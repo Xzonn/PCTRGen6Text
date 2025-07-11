@@ -15,13 +15,15 @@
     "index": 2,
     "key": "XY_Story_0124_0002",
     "original": "せつめいをきく",
-    "translation": "介绍"
+    "translation": "听说明",
+    "context": "官"
   },
   {
     "index": 3,
     "key": "XY_Story_0124_0003",
     "original": "やめる",
-    "translation": "没什么"
+    "translation": "退出",
+    "context": "官"
   },
   {
     "index": 4,
@@ -45,7 +47,8 @@
     "index": 7,
     "key": "XY_Story_0124_0007",
     "original": "では　いってらっしゃいませ！",
-    "translation": "祝您玩得开心！"
+    "translation": "祝您好运！",
+    "context": "官"
   },
   {
     "index": 8,

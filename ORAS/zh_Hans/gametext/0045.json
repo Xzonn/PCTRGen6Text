@@ -45,7 +45,8 @@
     "index": 7,
     "key": "ORAS_Game_0045_0007",
     "original": "[VAR 0200(0000)]/[VAR 0200(0001)]",
-    "translation": "[VAR 0200(0000)]/[VAR 0200(0001)]"
+    "translation": "[VAR 0200(0000)]/[VAR 0200(0001)]",
+    "context": "官"
   },
   {
     "index": 8,
@@ -395,43 +396,50 @@
     "index": 65,
     "key": "ORAS_Game_0045_0065",
     "original": "HP",
-    "translation": "HP"
+    "translation": "HP",
+    "context": "官"
   },
   {
     "index": 66,
     "key": "ORAS_Game_0045_0066",
     "original": "こうげき",
-    "translation": "攻击"
+    "translation": "攻击",
+    "context": "官"
   },
   {
     "index": 67,
     "key": "ORAS_Game_0045_0067",
     "original": "ぼうぎょ",
-    "translation": "防御"
+    "translation": "防御",
+    "context": "官"
   },
   {
     "index": 68,
     "key": "ORAS_Game_0045_0068",
     "original": "とくこう",
-    "translation": "特攻"
+    "translation": "特攻",
+    "context": "官"
   },
   {
     "index": 69,
     "key": "ORAS_Game_0045_0069",
     "original": "とくぼう",
-    "translation": "特防"
+    "translation": "特防",
+    "context": "官"
   },
   {
     "index": 70,
     "key": "ORAS_Game_0045_0070",
     "original": "すばやさ",
-    "translation": "速度"
+    "translation": "速度",
+    "context": "官"
   },
   {
     "index": 71,
     "key": "ORAS_Game_0045_0071",
     "original": "+[VAR 0201(0000)]",
-    "translation": "+[VAR 0201(0000)]"
+    "translation": "+[VAR 0201(0000)]",
+    "context": "官"
   },
   {
     "index": 72,
@@ -443,7 +451,8 @@
     "index": 73,
     "key": "ORAS_Game_0045_0073",
     "original": "さいこうきろく",
-    "translation": "最快时间："
+    "translation": "最高记录",
+    "context": "官"
   },
   {
     "index": 74,
@@ -774,7 +783,8 @@
     "index": 130,
     "key": "ORAS_Game_0045_0130",
     "original": "のこりじかん",
-    "translation": "剩余时间"
+    "translation": "剩余时间",
+    "context": "官"
   },
   {
     "index": 131,

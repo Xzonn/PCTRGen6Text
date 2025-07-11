@@ -3,115 +3,134 @@
     "index": 0,
     "key": "XY_Game_0036_0000",
     "original": "あなたの　なまえは？",
-    "translation": "你叫什么名字呢？"
+    "translation": "你的名字是？",
+    "context": "官"
   },
   {
     "index": 1,
     "key": "XY_Game_0036_0001",
     "original": "[VAR 0101(0000)]の　なまえは？",
-    "translation": "你想给[VAR 0101(0000)]取个什么昵称呢？"
+    "translation": "[VAR 0101(0000)]的名字是？",
+    "context": "官"
   },
   {
     "index": 2,
     "key": "XY_Game_0036_0002",
     "original": "ボックスの　なまえは？",
-    "translation": "你想给盒子取什么名字呢？"
+    "translation": "盒子的名字是？",
+    "context": "官"
   },
   {
     "index": 3,
     "key": "XY_Game_0036_0003",
     "original": "みんなへの　あいさつは？",
-    "translation": "你对大家有什么问候的话吗？"
+    "translation": "给大家的问候语是？",
+    "context": "官"
   },
   {
     "index": 4,
     "key": "XY_Game_0036_0004",
     "original": "あなたの　ニックネームは？",
-    "translation": "你的昵称是什么呢？"
+    "translation": "你的昵称是？",
+    "context": "官"
   },
   {
     "index": 5,
     "key": "XY_Game_0036_0005",
     "original": "こうかんする　あいてへ　つたえたい\nひとこと　メッセージは？",
-    "translation": "你想对交换伙伴说什么呢？"
+    "translation": "想要给交换的对方转达的一句话是？",
+    "context": "官"
   },
   {
     "index": 6,
     "key": "XY_Game_0036_0006",
     "original": "さがしたい　ポケモンは？",
-    "translation": "你想找什么宝可梦呢？"
+    "translation": "想要寻找的宝可梦是？",
+    "context": "官"
   },
   {
     "index": 7,
     "key": "XY_Game_0036_0007",
     "original": "ハッピーな　ことは？",
-    "translation": "你在开心的时候会说什么呢？"
+    "translation": "开心的事是？",
+    "context": "官"
   },
   {
     "index": 8,
     "key": "XY_Game_0036_0008",
     "original": "その　もじは\nにゅうりょく　できません",
-    "translation": "你是不能使用这个词的。"
+    "translation": "这个文字无法输入。",
+    "context": "官"
   },
   {
     "index": 9,
     "key": "XY_Game_0036_0009",
     "original": "にゅうりょく　できる　すうじは\n５もじ　までです",
-    "translation": "你输入的数字最多只能有5个。"
+    "translation": "可输入的数字最多５个。",
+    "context": "官"
   },
   {
     "index": 10,
     "key": "XY_Game_0036_0010",
     "original": "その　なまえは\nにゅうりょく　できません",
-    "translation": "你是无法使用这个名字的。"
+    "translation": "这个名字无法输入。",
+    "context": "官"
   },
   {
     "index": 11,
     "key": "XY_Game_0036_0011",
     "original": "ニックネームを\nにゅうりょく　してください",
-    "translation": "请输入一个昵称。"
+    "translation": "请输入昵称。",
+    "context": "官"
   },
   {
     "index": 12,
     "key": "XY_Game_0036_0012",
     "original": "なまえを\nにゅうりょく　してください",
-    "translation": "请输入一个名字。"
+    "translation": "请输入名字。",
+    "context": "官"
   },
   {
     "index": 13,
     "key": "XY_Game_0036_0013",
     "original": "けす",
-    "translation": "删除"
+    "translation": "删除",
+    "context": "官"
   },
   {
     "index": 14,
     "key": "XY_Game_0036_0014",
     "original": "おわり",
-    "translation": "结束"
+    "translation": "结束",
+    "context": "官"
   },
   {
     "index": 15,
     "key": "XY_Game_0036_0015",
     "original": "Space",
-    "translation": "空格"
+    "translation": "Space",
+    "context": "官"
   },
   {
     "index": 16,
     "key": "XY_Game_0036_0016",
     "original": "Delete",
-    "translation": "删除"
+    "translation": "Delete",
+    "context": "官"
   },
   {
     "index": 17,
     "key": "XY_Game_0036_0017",
     "original": "[VAR FF00(0002)]♂[VAR FF00(0000)]",
-    "translation": "[VAR FF00(0002)]♂[VAR FF00(0000)]"
+    "translation": "[VAR FF00(0002)]♂[VAR FF00(0000)]",
+    "context": "官"
   },
   {
     "index": 18,
     "key": "XY_Game_0036_0018",
     "original": "[VAR FF00(0001)]♀[VAR FF00(0000)]",
-    "translation": "[VAR FF00(0001)]♀[VAR FF00(0000)]"
+    "translation": "[VAR FF00(0001)]♀[VAR FF00(0000)]",
+    "context": "官"
   },
   {
     "index": 19,
@@ -124,6 +143,7 @@
     "index": 20,
     "key": "XY_Game_0036_0020",
     "original": "ほしい　ポケモンは？",
-    "translation": "您想要什么样的宝可梦呢？"
+    "translation": "想要的宝可梦是？",
+    "context": "官"
   }
 ]

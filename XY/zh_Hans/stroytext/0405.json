@@ -26,7 +26,8 @@
     "index": 4,
     "key": "XY_Story_0405_0004",
     "original": "はーい！",
-    "translation": "我知道了，我知道了啊！"
+    "translation": "好～！",
+    "context": "官"
   },
   {
     "index": 5,
@@ -128,24 +129,28 @@
     "index": 21,
     "key": "XY_Story_0405_0021",
     "original": "なんかいに　いきますか？",
-    "translation": "你想去哪一层呢？"
+    "translation": "要去几层？",
+    "context": "官"
   },
   {
     "index": 22,
     "key": "XY_Story_0405_0022",
     "original": "１Ｆ",
-    "translation": "1层"
+    "translation": "１楼",
+    "context": "官"
   },
   {
     "index": 23,
     "key": "XY_Story_0405_0023",
     "original": "５Ｆ",
-    "translation": "5层"
+    "translation": "５楼",
+    "context": "官"
   },
   {
     "index": 24,
     "key": "XY_Story_0405_0024",
     "original": "やめる",
-    "translation": "哪层也不去"
+    "translation": "退出",
+    "context": "官"
   }
 ]

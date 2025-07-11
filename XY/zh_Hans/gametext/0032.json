@@ -525,7 +525,8 @@
     "index": 87,
     "key": "XY_Game_0032_0087",
     "original": "いじめる？　いじめる？",
-    "translation": "你要给我找麻烦吗？"
+    "translation": "该欺负你么？该不该欺负你呢？",
+    "context": "官"
   },
   {
     "index": 88,
@@ -1983,91 +1984,106 @@
     "index": 330,
     "key": "XY_Game_0032_0330",
     "original": "ダミー",
-    "translation": "空行"
+    "translation": "ダミー",
+    "context": "官"
   },
   {
     "index": 331,
     "key": "XY_Game_0032_0331",
     "original": "ダミー",
-    "translation": "空行"
+    "translation": "ダミー",
+    "context": "官"
   },
   {
     "index": 332,
     "key": "XY_Game_0032_0332",
     "original": "ダミー",
-    "translation": "空行"
+    "translation": "ダミー",
+    "context": "官"
   },
   {
     "index": 333,
     "key": "XY_Game_0032_0333",
     "original": "ダミー",
-    "translation": "空行"
+    "translation": "ダミー",
+    "context": "官"
   },
   {
     "index": 334,
     "key": "XY_Game_0032_0334",
     "original": "ダミー",
-    "translation": "空行"
+    "translation": "ダミー",
+    "context": "官"
   },
   {
     "index": 335,
     "key": "XY_Game_0032_0335",
     "original": "ダミー",
-    "translation": "空行"
+    "translation": "ダミー",
+    "context": "官"
   },
   {
     "index": 336,
     "key": "XY_Game_0032_0336",
     "original": "ダミー",
-    "translation": "空行"
+    "translation": "ダミー",
+    "context": "官"
   },
   {
     "index": 337,
     "key": "XY_Game_0032_0337",
     "original": "ダミー",
-    "translation": "空行"
+    "translation": "ダミー",
+    "context": "官"
   },
   {
     "index": 338,
     "key": "XY_Game_0032_0338",
     "original": "ダミー",
-    "translation": "空行"
+    "translation": "ダミー",
+    "context": "官"
   },
   {
     "index": 339,
     "key": "XY_Game_0032_0339",
     "original": "ダミー",
-    "translation": "空行"
+    "translation": "ダミー",
+    "context": "官"
   },
   {
     "index": 340,
     "key": "XY_Game_0032_0340",
     "original": "ダミー",
-    "translation": "空行"
+    "translation": "ダミー",
+    "context": "官"
   },
   {
     "index": 341,
     "key": "XY_Game_0032_0341",
     "original": "ダミー",
-    "translation": "空行"
+    "translation": "ダミー",
+    "context": "官"
   },
   {
     "index": 342,
     "key": "XY_Game_0032_0342",
     "original": "ダミー",
-    "translation": "空行"
+    "translation": "ダミー",
+    "context": "官"
   },
   {
     "index": 343,
     "key": "XY_Game_0032_0343",
     "original": "ダミー",
-    "translation": "空行"
+    "translation": "ダミー",
+    "context": "官"
   },
   {
     "index": 344,
     "key": "XY_Game_0032_0344",
     "original": "ダミー",
-    "translation": "空行"
+    "translation": "ダミー",
+    "context": "官"
   },
   {
     "index": 345,
@@ -2211,7 +2227,7 @@
     "index": 368,
     "key": "XY_Game_0032_0368",
     "original": "ルミタン『おふたりとも\nおつかれさまでした\\c\nルスワールと　ウチの\nコンビネーション\\r\nおたのしみ　いただけたでしょうか？\\c\nルスワールは　ひっこみじあんで\nすぐに　きんちょう　しますけれど\\r\nダブルバトルの　うでは　たしか　です\\c\nダブルバトルに　ちょうせんする　さいは\nよろしく　おねがい　いたしますわ\\c\nローテーションバトル　たんとうの\nウチ　ルミタンも　あわせて\\r\nごひいき　おねがい　いたします\\c\nそれでは　またの　ごりよう　ば\nこころより　おまちして　おりますね",
-    "translation": "朝蜜：啊，您两位都\n表现得很不错嘛。[WAIT 30]\\c\n对我们两个不怎么默契的\n配合还满意吗？[WAIT 30]\\c\n夕丝这个姑娘挺内向的，[WAIT 30]所以在这种大场合\n多少会有点紧张啦。[WAIT 30]\\c\n不过在双打对战中\n她就很轻车熟路了。[WAIT 30]\\c\n您两位应该马上就会在双打对战中\n遇见她了[WAIT 30]。\\c\n另外，要是我能在我所负责的\n轮盘对战中看到您两位的话。[WAIT 30]\\c\n那对我来说可就是无比的荣幸啦。[WAIT 30]\\c\n我们都很期待您两位下次光临，[WAIT 30]\n一定不要太勉强自己啊！"
+    "translation": "朝蜜：啊，您两位都\n表现得很不错嘛。[WAIT 30]\\c\n对我们两个不怎么默契的\n配合还满意吗？[WAIT 30]\\c\n夕丝这个姑娘挺内向的，[WAIT 30]所以在这种大场合\n多少会有点紧张啦。[WAIT 30]\\c\n不过在双打对战中\n她就很轻车熟路了。[WAIT 30]\\c\n您两位应该马上就会在双打对战中\n遇见她了[WAIT 30]。\\c\n另外，要是我能在我所负责的\n转盘对战中看到您两位的话。[WAIT 30]\\c\n那对我来说可就是无比的荣幸啦。[WAIT 30]\\c\n我们都很期待您两位下次光临，[WAIT 30]\n一定不要太勉强自己啊！"
   },
   {
     "index": 369,
@@ -4125,7 +4141,8 @@
     "index": 687,
     "key": "XY_Game_0032_0687",
     "original": "てーっす！",
-    "translation": "哟！"
+    "translation": "喔～嘶！",
+    "context": "官"
   },
   {
     "index": 688,
@@ -4137,7 +4154,8 @@
     "index": 689,
     "key": "XY_Game_0032_0689",
     "original": "てっす！",
-    "translation": "哟！"
+    "translation": "喔～嘶！",
+    "context": "官"
   },
   {
     "index": 690,
@@ -5637,91 +5655,106 @@
     "index": 939,
     "key": "XY_Game_0032_0939",
     "original": "ダミー",
-    "translation": "空行"
+    "translation": "ダミー",
+    "context": "官"
   },
   {
     "index": 940,
     "key": "XY_Game_0032_0940",
     "original": "ダミー",
-    "translation": "空行"
+    "translation": "ダミー",
+    "context": "官"
   },
   {
     "index": 941,
     "key": "XY_Game_0032_0941",
     "original": "ダミー",
-    "translation": "空行"
+    "translation": "ダミー",
+    "context": "官"
   },
   {
     "index": 942,
     "key": "XY_Game_0032_0942",
     "original": "ダミー",
-    "translation": "空行"
+    "translation": "ダミー",
+    "context": "官"
   },
   {
     "index": 943,
     "key": "XY_Game_0032_0943",
     "original": "ダミー",
-    "translation": "空行"
+    "translation": "ダミー",
+    "context": "官"
   },
   {
     "index": 944,
     "key": "XY_Game_0032_0944",
     "original": "ダミー",
-    "translation": "空行"
+    "translation": "ダミー",
+    "context": "官"
   },
   {
     "index": 945,
     "key": "XY_Game_0032_0945",
     "original": "ダミー",
-    "translation": "空行"
+    "translation": "ダミー",
+    "context": "官"
   },
   {
     "index": 946,
     "key": "XY_Game_0032_0946",
     "original": "ダミー",
-    "translation": "空行"
+    "translation": "ダミー",
+    "context": "官"
   },
   {
     "index": 947,
     "key": "XY_Game_0032_0947",
     "original": "ダミー",
-    "translation": "空行"
+    "translation": "ダミー",
+    "context": "官"
   },
   {
     "index": 948,
     "key": "XY_Game_0032_0948",
     "original": "ダミー",
-    "translation": "空行"
+    "translation": "ダミー",
+    "context": "官"
   },
   {
     "index": 949,
     "key": "XY_Game_0032_0949",
     "original": "ダミー",
-    "translation": "空行"
+    "translation": "ダミー",
+    "context": "官"
   },
   {
     "index": 950,
     "key": "XY_Game_0032_0950",
     "original": "ダミー",
-    "translation": "空行"
+    "translation": "ダミー",
+    "context": "官"
   },
   {
     "index": 951,
     "key": "XY_Game_0032_0951",
     "original": "ダミー",
-    "translation": "空行"
+    "translation": "ダミー",
+    "context": "官"
   },
   {
     "index": 952,
     "key": "XY_Game_0032_0952",
     "original": "ダミー",
-    "translation": "空行"
+    "translation": "ダミー",
+    "context": "官"
   },
   {
     "index": 953,
     "key": "XY_Game_0032_0953",
     "original": "ダミー",
-    "translation": "空行"
+    "translation": "ダミー",
+    "context": "官"
   },
   {
     "index": 954,

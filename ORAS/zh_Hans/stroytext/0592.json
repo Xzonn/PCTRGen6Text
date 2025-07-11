@@ -39,7 +39,8 @@
     "index": 6,
     "key": "ORAS_Story_0592_0006",
     "original": "ふむふむ……\nなるほど……",
-    "translation": "嗯……\\c\n我明白了……"
+    "translation": "嗯嗯……\n原来如此……",
+    "context": "官"
   },
   {
     "index": 7,
@@ -116,7 +117,7 @@
     "index": 19,
     "key": "ORAS_Story_0592_0019",
     "original": "ポケモンしょうぶに　まけて\nひんしに　させて　ばかりだと\\r\nポケモンが　どんどん　いじけて\\r\nトレーナーを　うたがう　ようになる\\c\nつまり　なついて　くれなくなるよ",
-    "translation": "宝可梦要是经常陷入濒死状态，它就\n会对自己越来越失望了。\\c\n久而久之，它也会对自己的训练家\n越来越不信任了。"
+    "translation": "宝可梦要是经常陷入昏厥状态，它就\n会对自己越来越失望了。\\c\n久而久之，它也会对自己的训练家\n越来越不信任了。"
   },
   {
     "index": 20,
@@ -176,67 +177,78 @@
     "index": 29,
     "key": "ORAS_Story_0592_0029",
     "original": "ハートカット",
-    "translation": "心形造型"
+    "translation": "心形造型",
+    "context": "官"
   },
   {
     "index": 30,
     "key": "ORAS_Story_0592_0030",
     "original": "スターカット",
-    "translation": "星形造型"
+    "translation": "星形造型",
+    "context": "官"
   },
   {
     "index": 31,
     "key": "ORAS_Story_0592_0031",
     "original": "ダイヤカット",
-    "translation": "菱形造型"
+    "translation": "菱形造型",
+    "context": "官"
   },
   {
     "index": 32,
     "key": "ORAS_Story_0592_0032",
     "original": "レディカット",
-    "translation": "淑女造型"
+    "translation": "淑女造型",
+    "context": "官"
   },
   {
     "index": 33,
     "key": "ORAS_Story_0592_0033",
     "original": "マダムカット",
-    "translation": "贵妇造型"
+    "translation": "贵妇造型",
+    "context": "官"
   },
   {
     "index": 34,
     "key": "ORAS_Story_0592_0034",
     "original": "ジェントルカット",
-    "translation": "绅士造型"
+    "translation": "绅士造型",
+    "context": "官"
   },
   {
     "index": 35,
     "key": "ORAS_Story_0592_0035",
     "original": "クイーンカット",
-    "translation": "女王造型"
+    "translation": "女王造型",
+    "context": "官"
   },
   {
     "index": 36,
     "key": "ORAS_Story_0592_0036",
     "original": "カブキカット",
-    "translation": "歌舞伎造型"
+    "translation": "歌舞伎造型",
+    "context": "官"
   },
   {
     "index": 37,
     "key": "ORAS_Story_0592_0037",
     "original": "キングダムカット",
-    "translation": "国王造型"
+    "translation": "国王造型",
+    "context": "官"
   },
   {
     "index": 38,
     "key": "ORAS_Story_0592_0038",
     "original": "あるがままに　もどす",
-    "translation": "回到自然状态"
+    "translation": "回到自然状态",
+    "context": "官"
   },
   {
     "index": 39,
     "key": "ORAS_Story_0592_0039",
     "original": "やっぱり　やめる",
-    "translation": "算了吧"
+    "translation": "还是算了",
+    "context": "官"
   },
   {
     "index": 40,

@@ -10,19 +10,22 @@
     "index": 1,
     "key": "ORAS_Game_0031_0001",
     "original": "[VAR FF00(0002)]♂[VAR FF00(0000)]",
-    "translation": "[VAR FF00(0002)]♂[VAR FF00(0000)]"
+    "translation": "[VAR FF00(0002)]♂[VAR FF00(0000)]",
+    "context": "官"
   },
   {
     "index": 2,
     "key": "ORAS_Game_0031_0002",
     "original": "[VAR FF00(0001)]♀[VAR FF00(0000)]",
-    "translation": "[VAR FF00(0001)]♀[VAR FF00(0000)]"
+    "translation": "[VAR FF00(0001)]♀[VAR FF00(0000)]",
+    "context": "官"
   },
   {
     "index": 3,
     "key": "ORAS_Game_0031_0003",
     "original": "Lv.",
-    "translation": "Lv."
+    "translation": "Lv.",
+    "context": "官"
   },
   {
     "index": 4,
@@ -49,7 +52,8 @@
     "index": 7,
     "key": "ORAS_Game_0031_0007",
     "original": "てもち",
-    "translation": "在队伍中"
+    "translation": "同行",
+    "context": "官"
   },
   {
     "index": 8,
@@ -68,43 +72,50 @@
     "index": 10,
     "key": "ORAS_Game_0031_0010",
     "original": "こうかんにだす",
-    "translation": "准备交换"
+    "translation": "拿去交换",
+    "context": "官"
   },
   {
     "index": 11,
     "key": "ORAS_Game_0031_0011",
     "original": "こうかんする",
-    "translation": "交换"
+    "translation": "交换",
+    "context": "官"
   },
   {
     "index": 12,
     "key": "ORAS_Game_0031_0012",
     "original": "つよさをみる",
-    "translation": "概况"
+    "translation": "查看能力",
+    "context": "官"
   },
   {
     "index": 13,
     "key": "ORAS_Game_0031_0013",
     "original": "やめる",
-    "translation": "取消"
+    "translation": "退出",
+    "context": "官"
   },
   {
     "index": 14,
     "key": "ORAS_Game_0031_0014",
     "original": "こうかんを　やめますか？",
-    "translation": "您想要放弃交换了吗？"
+    "translation": "要退出交换吗？",
+    "context": "官"
   },
   {
     "index": 15,
     "key": "ORAS_Game_0031_0015",
     "original": "はい",
-    "translation": "想"
+    "translation": "是",
+    "context": "官"
   },
   {
     "index": 16,
     "key": "ORAS_Game_0031_0016",
     "original": "いいえ",
-    "translation": "不想"
+    "translation": "否",
+    "context": "官"
   },
   {
     "index": 17,
@@ -128,7 +139,8 @@
     "index": 20,
     "key": "ORAS_Game_0031_0020",
     "original": "つうしん　たいきちゅう！\nしばらく　おまちください",
-    "translation": "正在通信，请稍候……"
+    "translation": "正在等待连接……\n请稍等片刻。",
+    "context": "官"
   },
   {
     "index": 21,
@@ -140,13 +152,15 @@
     "index": 22,
     "key": "ORAS_Game_0031_0022",
     "original": "こうかんは\nキャンセルされました",
-    "translation": "交换已取消。"
+    "translation": "已取消交换。",
+    "context": "官"
   },
   {
     "index": 23,
     "key": "ORAS_Game_0031_0023",
     "original": "その　ポケモンを　こうかんすると\nぼうけん　できなくなっちゃうよ！",
-    "translation": "交换了这只宝可梦就没法\n继续冒险了！"
+    "translation": "要是将此宝可梦交换的话，\n就无法进行冒险了哦！",
+    "context": "官"
   },
   {
     "index": 24,
@@ -218,25 +232,26 @@
     "index": 35,
     "key": "ORAS_Game_0031_0035",
     "original": "[VAR 0102(0000)]を　GTSに　おくります！！\nバイバイ　[VAR 0102(0000)]！",
-    "translation": "正在将[VAR 0102(0000)]传送到全球贸易中心。\n[VAR 0102(0000)]，再见了！"
+    "translation": "将[VAR 0102(0000)]传送到ＧＴＳ！\n拜拜！[VAR 0102(0000)]。"
   },
   {
     "index": 36,
     "key": "ORAS_Game_0031_0036",
     "original": "[VAR 0102(0000)]を　GTSに　あずけます！！\nバイバイ　[VAR 0102(0000)]！",
-    "translation": "正在将[VAR 0102(0000)]存放到全球贸易中心。\n[VAR 0102(0000)]，再见了！"
+    "translation": "将[VAR 0102(0000)]寄放到ＧＴＳ！\n拜拜！[VAR 0102(0000)]。",
+    "context": "官"
   },
   {
     "index": 37,
     "key": "ORAS_Game_0031_0037",
     "original": "[VAR 0102(0001)]が\nGTSから　もどってきた！",
-    "translation": "[VAR 0102(0001)]从全球贸易中心回来了！"
+    "translation": "[VAR 0102(0001)]从ＧＴＳ回来了！"
   },
   {
     "index": 38,
     "key": "ORAS_Game_0031_0038",
     "original": "[VAR 0102(0001)]が\nGTSから　やってきた！",
-    "translation": "[VAR 0102(0001)]从全球贸易中心来了！"
+    "translation": "[VAR 0102(0001)]从ＧＴＳ来了！"
   },
   {
     "index": 39,

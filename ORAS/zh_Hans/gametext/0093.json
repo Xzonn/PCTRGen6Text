@@ -3,97 +3,113 @@
     "index": 0,
     "key": "ORAS_Game_0093_0000",
     "original": "せっていを　かえる",
-    "translation": "设置"
+    "translation": "设置",
+    "context": "官"
   },
   {
     "index": 1,
     "key": "ORAS_Game_0093_0001",
     "original": "けってい",
-    "translation": "确认"
+    "translation": "确定",
+    "context": "官"
   },
   {
     "index": 2,
     "key": "ORAS_Game_0093_0002",
     "original": "やめる",
-    "translation": "退出"
+    "translation": "退出",
+    "context": "官"
   },
   {
     "index": 3,
     "key": "ORAS_Game_0093_0003",
     "original": "はなしの　はやさ",
-    "translation": "语速"
+    "translation": "语速",
+    "context": "官"
   },
   {
     "index": 4,
     "key": "ORAS_Game_0093_0004",
     "original": "おそい",
-    "translation": "慢"
+    "translation": "慢",
+    "context": "官"
   },
   {
     "index": 5,
     "key": "ORAS_Game_0093_0005",
     "original": "ふつう",
-    "translation": "普通"
+    "translation": "普通",
+    "context": "官"
   },
   {
     "index": 6,
     "key": "ORAS_Game_0093_0006",
     "original": "はやい",
-    "translation": "快"
+    "translation": "快",
+    "context": "官"
   },
   {
     "index": 7,
     "key": "ORAS_Game_0093_0007",
     "original": "メッセージの　はやさを\n3しゅるいから　えらべます",
-    "translation": "您可以在这里更改文本滚动的速度，\n总共有慢、普通、快三种。"
+    "translation": "可以选择３种\n不同的消息显示速度。",
+    "context": "官"
   },
   {
     "index": 8,
     "key": "ORAS_Game_0093_0008",
     "original": "せんとうアニメ",
-    "translation": "对战动画"
+    "translation": "对战动画",
+    "context": "官"
   },
   {
     "index": 9,
     "key": "ORAS_Game_0093_0009",
     "original": "みる",
-    "translation": "看"
+    "translation": "看",
+    "context": "官"
   },
   {
     "index": 10,
     "key": "ORAS_Game_0093_0010",
     "original": "みない",
-    "translation": "不看"
+    "translation": "不看",
+    "context": "官"
   },
   {
     "index": 11,
     "key": "ORAS_Game_0093_0011",
     "original": "せんとうのとき　すべての\nアニメを　みるかどうか　えらべます",
-    "translation": "您可以选择是否开启对战动画。"
+    "translation": "可以选择要不要看\n对战时的所有动画。",
+    "context": "官"
   },
   {
     "index": 12,
     "key": "ORAS_Game_0093_0012",
     "original": "しあいのルール",
-    "translation": "比赛规则"
+    "translation": "比赛规则",
+    "context": "官"
   },
   {
     "index": 13,
     "key": "ORAS_Game_0093_0013",
     "original": "いれかえ",
-    "translation": "替换"
+    "translation": "替换",
+    "context": "官"
   },
   {
     "index": 14,
     "key": "ORAS_Game_0093_0014",
     "original": "かちぬき",
-    "translation": "连战"
+    "translation": "连战",
+    "context": "官"
   },
   {
     "index": 15,
     "key": "ORAS_Game_0093_0015",
     "original": "しょうぶの　ルールを\nえらぶことが　できます",
-    "translation": "你可以在这里更换比赛规则。"
+    "translation": "可以选择比赛规则。",
+    "context": "官"
   },
   {
     "index": 16,
@@ -124,25 +140,29 @@
     "index": 21,
     "key": "ORAS_Game_0093_0021",
     "original": "もじモード",
-    "translation": "精灵名显示语言"
+    "translation": "宝可梦名称",
+    "context": "官"
   },
   {
     "index": 22,
     "key": "ORAS_Game_0093_0022",
     "original": "ひらがな",
-    "translation": "简体中文"
+    "translation": "简体中文",
+    "context": "官"
   },
   {
     "index": 23,
     "key": "ORAS_Game_0093_0023",
     "original": "漢字",
-    "translation": "日文"
+    "translation": "日文",
+    "context": "官"
   },
   {
     "index": 24,
     "key": "ORAS_Game_0093_0024",
     "original": "もじの　ひょうじを\nきりかえることが　できます",
-    "translation": "切换精灵名称的显示语言。"
+    "translation": "可以切换文字显示。",
+    "context": "官"
   },
   {
     "index": 25,
@@ -236,19 +256,22 @@
     "index": 42,
     "key": "ORAS_Game_0093_0042",
     "original": "ボタンモード",
-    "translation": "按键模式"
+    "translation": "按键模式",
+    "context": "官"
   },
   {
     "index": 43,
     "key": "ORAS_Game_0093_0043",
     "original": "ノーマル",
-    "translation": "默认"
+    "translation": "一般",
+    "context": "官"
   },
   {
     "index": 44,
     "key": "ORAS_Game_0093_0044",
     "original": "L=A",
-    "translation": "L=A"
+    "translation": "Ｌ＝Ａ",
+    "context": "官"
   },
   {
     "index": 45,
@@ -272,7 +295,8 @@
     "index": 48,
     "key": "ORAS_Game_0093_0048",
     "original": "かく",
-    "translation": "保存"
+    "translation": "记录",
+    "context": "官"
   },
   {
     "index": 49,
@@ -290,18 +314,21 @@
     "index": 51,
     "key": "ORAS_Game_0093_0051",
     "original": "えらんだ　せっていに　かえますか？",
-    "translation": "要不要保存改动呢？"
+    "translation": "要更改所选的设置吗？",
+    "context": "官"
   },
   {
     "index": 52,
     "key": "ORAS_Game_0093_0052",
     "original": "はい",
-    "translation": "要"
+    "translation": "是",
+    "context": "官"
   },
   {
     "index": 53,
     "key": "ORAS_Game_0093_0053",
     "original": "いいえ",
-    "translation": "不要"
+    "translation": "否",
+    "context": "官"
   }
 ]

@@ -27,7 +27,8 @@
     "index": 4,
     "key": "XY_Story_0399_0004",
     "original": "そんじゃ　いきますよー！",
-    "translation": "好的，那我们就出发吧！"
+    "translation": "那么，开始吧！",
+    "context": "官"
   },
   {
     "index": 5,
@@ -39,7 +40,8 @@
     "index": 6,
     "key": "XY_Story_0399_0006",
     "original": "それでは　また！",
-    "translation": "希望您再次选择我们。"
+    "translation": "那就，再会啦！",
+    "context": "官"
   },
   {
     "index": 7,
@@ -711,13 +713,13 @@
     "index": 130,
     "key": "XY_Story_0399_0130",
     "original": "レストラン・ド・フツー",
-    "translation": "朴桐餐馆"
+    "translation": "谱通餐馆"
   },
   {
     "index": 131,
     "key": "XY_Story_0399_0131",
     "original": "カフェ・ツイスター",
-    "translation": "旋风咖啡馆"
+    "translation": "龙卷风咖啡馆"
   },
   {
     "index": 132,
@@ -729,7 +731,7 @@
     "index": 133,
     "key": "XY_Story_0399_0133",
     "original": "４ばんどうろがわゲート",
-    "translation": "4号道路出入口"
+    "translation": "４号道路出入口"
   },
   {
     "index": 134,
@@ -741,13 +743,13 @@
     "index": 135,
     "key": "XY_Story_0399_0135",
     "original": "メゾン・ド・ポルテ",
-    "translation": "福庄时装馆"
+    "translation": "时尚服饰馆"
   },
   {
     "index": 136,
     "key": "XY_Story_0399_0136",
     "original": "カフェ・ひとみしり",
-    "translation": "内向咖啡馆"
+    "translation": "帕生咖啡馆"
   },
   {
     "index": 137,
@@ -765,7 +767,8 @@
     "index": 139,
     "key": "XY_Story_0399_0139",
     "original": "ポケモンけんきゅうしょ",
-    "translation": "宝可梦研究所"
+    "translation": "宝可梦研究所",
+    "context": "官"
   },
   {
     "index": 140,
@@ -819,7 +822,7 @@
     "index": 148,
     "key": "XY_Story_0399_0148",
     "original": "５ばんどうろがわゲート",
-    "translation": "5号道路出入口"
+    "translation": "５号道路出入口"
   },
   {
     "index": 149,
@@ -831,7 +834,7 @@
     "index": 150,
     "key": "XY_Story_0399_0150",
     "original": "ＩＤくじセンター",
-    "translation": "ID抽奖中心"
+    "translation": "ＩＤ抽奖中心"
   },
   {
     "index": 151,
@@ -849,7 +852,7 @@
     "index": 153,
     "key": "XY_Story_0399_0153",
     "original": "カフェ・フォーカス",
-    "translation": "对焦咖啡馆"
+    "translation": "定焦咖啡馆"
   },
   {
     "index": 154,
@@ -867,7 +870,7 @@
     "index": 156,
     "key": "XY_Story_0399_0156",
     "original": "カフェ・スラローム",
-    "translation": "平花咖啡馆"
+    "translation": "回旋咖啡馆"
   },
   {
     "index": 157,
@@ -885,7 +888,7 @@
     "index": 159,
     "key": "XY_Story_0399_0159",
     "original": "１３ばんどうろがわゲート",
-    "translation": "13号道路出入口"
+    "translation": "１３号道路出入口"
   },
   {
     "index": 160,
@@ -903,7 +906,7 @@
     "index": 162,
     "key": "XY_Story_0399_0162",
     "original": "カフェ・かわいがり",
-    "translation": "珍爱咖啡馆"
+    "translation": "友友乐咖啡馆"
   },
   {
     "index": 163,
@@ -951,7 +954,7 @@
     "index": 170,
     "key": "XY_Story_0399_0170",
     "original": "リストランテ　ニ・リュー",
-    "translation": "二柳餐馆"
+    "translation": "贰流餐馆"
   },
   {
     "index": 171,
@@ -969,19 +972,20 @@
     "index": 173,
     "key": "XY_Story_0399_0173",
     "original": "１４ばんどうろがわゲート",
-    "translation": "14号道路出入口"
+    "translation": "１４号道路出入口"
   },
   {
     "index": 174,
     "key": "XY_Story_0399_0174",
     "original": "レストラン・ド・キワミ",
-    "translation": "顶极餐馆"
+    "translation": "鼎极餐馆"
   },
   {
     "index": 175,
     "key": "XY_Story_0399_0175",
     "original": "レストラン　ローリングドリーマー",
-    "translation": "回转梦想家"
+    "translation": "回转梦想家",
+    "context": "官"
   },
   {
     "index": 176,
@@ -1011,25 +1015,25 @@
     "index": 180,
     "key": "XY_Story_0399_0180",
     "original": "カフェ・アルティメット",
-    "translation": "究极咖啡馆"
+    "translation": "极训咖啡馆"
   },
   {
     "index": 181,
     "key": "XY_Story_0399_0181",
     "original": "カフェ・パルトネール",
-    "translation": "拍档咖啡馆"
+    "translation": "牵绊咖啡馆"
   },
   {
     "index": 182,
     "key": "XY_Story_0399_0182",
     "original": "カフェ・リテイク",
-    "translation": "重拍咖啡馆"
+    "translation": "开拍咖啡馆"
   },
   {
     "index": 183,
     "key": "XY_Story_0399_0183",
     "original": "カフェ・バタイユ",
-    "translation": "对战咖啡馆"
+    "translation": "对战迷咖啡馆"
   },
   {
     "index": 184,
@@ -1041,7 +1045,7 @@
     "index": 185,
     "key": "XY_Story_0399_0185",
     "original": "１６ばんどうろがわゲート",
-    "translation": "16号道路出入口"
+    "translation": "１６号道路出入口"
   },
   {
     "index": 186,
@@ -1053,13 +1057,15 @@
     "index": 187,
     "key": "XY_Story_0399_0187",
     "original": "ミアレステーション",
-    "translation": "密阿雷车站"
+    "translation": "密阿雷车站",
+    "context": "官"
   },
   {
     "index": 188,
     "key": "XY_Story_0399_0188",
     "original": "プリズムタワー",
-    "translation": "棱镜塔"
+    "translation": "棱镜塔",
+    "context": "官"
   },
   {
     "index": 189,
@@ -1083,7 +1089,7 @@
     "index": 192,
     "key": "XY_Story_0399_0192",
     "original": "４ばんどうろゲート　ていりゅうしょ",
-    "translation": "4号道路出入口站"
+    "translation": "４号道路出入口站"
   },
   {
     "index": 193,
@@ -1119,7 +1125,7 @@
     "index": 198,
     "key": "XY_Story_0399_0198",
     "original": "１６ばんどうろゲート　ていりゅうしょ",
-    "translation": "16号道路出入口站"
+    "translation": "１６号道路出入口站"
   },
   {
     "index": 199,
@@ -1131,7 +1137,7 @@
     "index": 200,
     "key": "XY_Story_0399_0200",
     "original": "１４ばんどうろゲート　ていりゅうしょ",
-    "translation": "14号道路出入口站"
+    "translation": "１４号道路出入口站"
   },
   {
     "index": 201,
@@ -1167,7 +1173,8 @@
     "index": 206,
     "key": "XY_Story_0399_0206",
     "original": "ショッピング",
-    "translation": "购物"
+    "translation": "购物",
+    "context": "官"
   },
   {
     "index": 207,
@@ -1185,19 +1192,22 @@
     "index": 209,
     "key": "XY_Story_0399_0209",
     "original": "やめる",
-    "translation": "算了吧"
+    "translation": "退出",
+    "context": "官"
   },
   {
     "index": 210,
     "key": "XY_Story_0399_0210",
     "original": "はい",
-    "translation": "是的"
+    "translation": "是",
+    "context": "官"
   },
   {
     "index": 211,
     "key": "XY_Story_0399_0211",
     "original": "いいえ",
-    "translation": "不是"
+    "translation": "否",
+    "context": "官"
   },
   {
     "index": 212,

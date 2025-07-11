@@ -3,31 +3,31 @@
     "index": 0,
     "key": "ORAS_Game_0118_0000",
     "original": "ゲームで　つかう　もじは\nひらがな・カタカナに　しますか？\\r\nそれとも　漢字に　しますか？\\c",
-    "translation": "\\c"
+    "translation": "宝可梦的名字想使用简体中文呢？\n还是日文呢？\\c\n之后也可以在设置中修改。"
   },
   {
     "index": 1,
     "key": "ORAS_Game_0118_0001",
     "original": "かな",
-    "translation": ""
+    "translation": "简体中文"
   },
   {
     "index": 2,
     "key": "ORAS_Game_0118_0002",
     "original": "漢字",
-    "translation": ""
+    "translation": "日文"
   },
   {
     "index": 3,
     "key": "ORAS_Game_0118_0003",
     "original": "それでは　ゲームで　つかう　もじは\nひらがな・カタカナに　します\\c",
-    "translation": "\\c"
+    "translation": "好的，那宝可梦的名字就显示成\n简体中文了。"
   },
   {
     "index": 4,
     "key": "ORAS_Game_0118_0004",
     "original": "それでは　ゲームでは\n漢字も　使います\\c",
-    "translation": "\\c"
+    "translation": "好的，那宝可梦的名字就显示成\n日文了。"
   },
   {
     "index": 5,
@@ -204,7 +204,7 @@
     "index": 39,
     "key": "ORAS_Game_0118_0039",
     "original": "ポケットモンスターの　せかいへ\nようこそ！",
-    "translation": "欢迎来到精灵宝可梦的世界！"
+    "translation": "欢迎来到宝可梦的世界！"
   },
   {
     "index": 40,
@@ -228,7 +228,8 @@
     "index": 43,
     "key": "ORAS_Game_0118_0043",
     "original": "この　せかいには\nポケモンと　よばれる　いきもの　たちが\\r\nいたるところに　すんでいる！",
-    "translation": "这种叫做宝可梦的生物在这个\n世界上到处都能找到。"
+    "translation": "在这个世界上，\n到处都生活着许多叫做“宝可梦”的神奇生物！",
+    "context": "官"
   },
   {
     "index": 44,
@@ -264,7 +265,8 @@
     "index": 49,
     "key": "ORAS_Game_0118_0049",
     "original": "ところで……",
-    "translation": "你就来介绍一下你自己吧。"
+    "translation": "话说回来……",
+    "context": "官"
   },
   {
     "index": 50,
@@ -312,13 +314,14 @@
     "index": 57,
     "key": "ORAS_Game_0118_0057",
     "original": "よーし　じゅんびは　いいかい？",
-    "translation": "你马上就要开启一段只属于\n你自己的冒险了。"
+    "translation": "准备好了吗？",
+    "context": "官"
   },
   {
     "index": 58,
     "key": "ORAS_Game_0118_0058",
     "original": "これから　きみ　だけの　ものがたりが\nはじまろうと　している！",
-    "translation": "你已经准备好了吗？"
+    "translation": "你马上就要开启一段只属于\n你自己的冒险了。"
   },
   {
     "index": 59,

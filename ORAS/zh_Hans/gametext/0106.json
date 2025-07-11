@@ -16,7 +16,8 @@
     "index": 2,
     "key": "ORAS_Game_0106_0002",
     "original": "のこり",
-    "translation": "剩余："
+    "translation": "剩余",
+    "context": "官"
   },
   {
     "index": 3,
@@ -137,7 +138,8 @@
     "index": 22,
     "key": "ORAS_Game_0106_0022",
     "original": "やめる",
-    "translation": "退出"
+    "translation": "退出",
+    "context": "官"
   },
   {
     "index": 23,
@@ -303,7 +305,8 @@
     "index": 53,
     "key": "ORAS_Game_0106_0053",
     "original": "ごうけい",
-    "translation": "合计："
+    "translation": "总计",
+    "context": "官"
   },
   {
     "index": 54,
@@ -321,13 +324,13 @@
     "index": 56,
     "key": "ORAS_Game_0106_0056",
     "original": "ポフレを　てにいれました！",
-    "translation": "您得到了一个波伏蕾！"
+    "translation": "您得到了一个宝芙蕾！"
   },
   {
     "index": 57,
     "key": "ORAS_Game_0106_0057",
     "original": "ポフレを　てにいれました！",
-    "translation": "您得到了一些波伏蕾！"
+    "translation": "您得到了一些宝芙蕾！"
   },
   {
     "index": 58,
@@ -346,6 +349,6 @@
     "index": 60,
     "key": "ORAS_Game_0106_0060",
     "original": "ポフレが　いっぱいに　なったよ！",
-    "translation": "您已经无法携带更多的波伏蕾了。"
+    "translation": "您已经无法携带更多的宝芙蕾了。"
   }
 ]

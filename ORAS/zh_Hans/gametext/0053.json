@@ -88,7 +88,8 @@
     "index": 14,
     "key": "ORAS_Game_0053_0014",
     "original": "スイッチをきる",
-    "translation": "关机"
+    "translation": "关闭电源",
+    "context": "官"
   },
   {
     "index": 15,
@@ -118,7 +119,8 @@
     "index": 19,
     "key": "ORAS_Game_0053_0019",
     "original": "もどる",
-    "translation": "返回"
+    "translation": "返回",
+    "context": "官"
   },
   {
     "index": 20,
@@ -317,13 +319,15 @@
     "index": 53,
     "key": "ORAS_Game_0053_0053",
     "original": "はい",
-    "translation": "是的"
+    "translation": "是",
+    "context": "官"
   },
   {
     "index": 54,
     "key": "ORAS_Game_0053_0054",
     "original": "いいえ",
-    "translation": "不是"
+    "translation": "否",
+    "context": "官"
   },
   {
     "index": 55,
@@ -431,13 +435,13 @@
     "index": 72,
     "key": "ORAS_Game_0053_0072",
     "original": "えらんだ　ひとの　ひみつきちを\nさくじょ　できます",
-    "translation": "将所选玩家的秘密\n基地移除。"
+    "translation": "将所选玩家的\n秘密基地移除。"
   },
   {
     "index": 73,
     "key": "ORAS_Game_0053_0073",
     "original": "ひみつきちを　もっている　ひとは　いません",
-    "translation": "你目前还不认识任何秘密\n基地的主人呢。"
+    "translation": "你目前还不认识任何\n秘密基地的主人呢。"
   },
   {
     "index": 74,
@@ -455,7 +459,8 @@
     "index": 76,
     "key": "ORAS_Game_0053_0076",
     "original": "ほんとうに　よろしいですか？",
-    "translation": "你确定要这么做吗？"
+    "translation": "确定要继续吗？",
+    "context": "官"
   },
   {
     "index": 77,
@@ -467,7 +472,7 @@
     "index": 78,
     "key": "ORAS_Game_0053_0078",
     "original": "[VAR 0105(0000)]　にある\n[VAR 0100(0001)]さんの　ひみつきちを\\r\nさくじょ　しました",
-    "translation": "[VAR 0100(0001)]位于[VAR 0105(0000)]的那个秘密\n基地已经被移除了。"
+    "translation": "[VAR 0100(0001)]位于[VAR 0105(0000)]的那个\n秘密基地已经被移除了。"
   },
   {
     "index": 79,
@@ -479,7 +484,7 @@
     "index": 80,
     "key": "ORAS_Game_0053_0080",
     "original": "この　ひみつきちを\nさくじょ　することが　できます",
-    "translation": "你可以将这个秘密\n基地给移除。"
+    "translation": "你可以将这个\n秘密基地给移除。"
   },
   {
     "index": 81,

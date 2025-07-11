@@ -3,13 +3,15 @@
     "index": 0,
     "key": "ORAS_Game_0142_0000",
     "original": "つうしん　しています\nしばらく　おまち　ください",
-    "translation": "正在通信中……请稍等片刻。"
+    "translation": "正在连接……\n请稍等片刻。",
+    "context": "官"
   },
   {
     "index": 1,
     "key": "ORAS_Game_0142_0001",
     "original": "つうしんに　しっぱいしました",
-    "translation": "通信失败。"
+    "translation": "连接失败。",
+    "context": "官"
   },
   {
     "index": 2,

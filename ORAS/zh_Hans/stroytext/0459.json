@@ -3,109 +3,127 @@
     "index": 0,
     "key": "ORAS_Story_0459_0000",
     "original": "なかに　でんかせいひんの　はいった\nダンボールが　たくさん　おかれている",
-    "translation": "这里堆满了装着家用\n电器的纸箱子。"
+    "translation": "这里堆放着许多纸板箱，\n里面装着电器制品。",
+    "context": "官"
   },
   {
     "index": 1,
     "key": "ORAS_Story_0459_0001",
     "original": "なかに　でんかせいひんの　はいった\nダンボールが　たくさん　おかれている\\c\nおや？　ロトムが　でんかせいひんの\nモーターを　きにしている……\\c\nロトムを\nなかに　いれてあげますか？",
-    "translation": "这里堆满了装着家用\n电器的纸箱子。\\c\n哦？洛托姆突然对这些电器\n产生了兴趣……\n可以让它看看吗？"
+    "translation": "这里堆放着许多纸板箱，\n里面装着电器制品。\\c\n哦？洛托姆正在关注\n电器制品的马达……\\c\n要把洛托姆放进去吗？",
+    "context": "官"
   },
   {
     "index": 2,
     "key": "ORAS_Story_0459_0002",
     "original": "ロトムは　モーターの　なかに\nはいるのを　あきらめた……",
-    "translation": "洛托姆没有潜入任何家用电器，\n它看起来很不甘心呢……"
+    "translation": "洛托姆放弃了\n进入马达中……",
+    "context": "官"
   },
   {
     "index": 3,
     "key": "ORAS_Story_0459_0003",
     "original": "どの　ロトムを\nモーターに　いれてあげますか？",
-    "translation": "你要让哪只洛托姆潜入\n家用电器呢？"
+    "translation": "要把哪只洛托姆\n放进马达中？",
+    "context": "官"
   },
   {
     "index": 4,
     "key": "ORAS_Story_0459_0004",
     "original": "そのポケモンでは　モーターの　なかに\nはいることが　できません",
-    "translation": "那只宝可梦是不能潜入\n家用电器的。"
+    "translation": "这只宝可梦无法进入马达中。",
+    "context": "官"
   },
   {
     "index": 5,
     "key": "ORAS_Story_0459_0005",
     "original": "タマゴでは　モーターの　なかに\nはいることが　できません",
-    "translation": "蛋是不能潜入家用电器的。"
+    "translation": "蛋无法进入马达中。",
+    "context": "官"
   },
   {
     "index": 6,
     "key": "ORAS_Story_0459_0006",
     "original": "どの　でんかせいひんの　モーターに\n[VAR 0102(0000)]を　いれてあげますか？",
-    "translation": "那你想让[VAR 0102(0000)]潜入\n哪个家用电器呢？"
+    "translation": "要把[VAR 0102(0000)]\n放进哪个电器制品的马达中？",
+    "context": "官"
   },
   {
     "index": 7,
     "key": "ORAS_Story_0459_0007",
     "original": "レンジ",
-    "translation": "微波炉"
+    "translation": "微波炉",
+    "context": "官"
   },
   {
     "index": 8,
     "key": "ORAS_Story_0459_0008",
     "original": "せんたくき",
-    "translation": "洗衣机"
+    "translation": "洗衣机",
+    "context": "官"
   },
   {
     "index": 9,
     "key": "ORAS_Story_0459_0009",
     "original": "せんぷうき",
-    "translation": "电风扇"
+    "translation": "电风扇",
+    "context": "官"
   },
   {
     "index": 10,
     "key": "ORAS_Story_0459_0010",
     "original": "れいぞうこ",
-    "translation": "电冰箱"
+    "translation": "冰箱",
+    "context": "官"
   },
   {
     "index": 11,
     "key": "ORAS_Story_0459_0011",
     "original": "しばかりき",
-    "translation": "除草机"
+    "translation": "割草机",
+    "context": "官"
   },
   {
     "index": 12,
     "key": "ORAS_Story_0459_0012",
     "original": "もとにもどす",
-    "translation": "跑出来"
+    "translation": "复原",
+    "context": "官"
   },
   {
     "index": 13,
     "key": "ORAS_Story_0459_0013",
     "original": "やめる",
-    "translation": "算了吧"
+    "translation": "退出",
+    "context": "官"
   },
   {
     "index": 14,
     "key": "ORAS_Story_0459_0014",
     "original": "[VAR 0102(0000)]は\nモーターの　なかに　はいりこんだ！",
-    "translation": "[VAR 0102(0000)]进入了您选中的\n家用电器中。"
+    "translation": "[VAR 0102(0000)]\n进入马达中了！",
+    "context": "官"
   },
   {
     "index": 15,
     "key": "ORAS_Story_0459_0015",
     "original": "[VAR 0102(0000)]は　あたらしく\n[VAR 0107(0001)]を　おぼえたい……！\\c\nしかし　[VAR 0102(0000)]は\nすでに　わざを　４つ　おぼえている！\\c\n[VAR 0107(0001)]の　かわりに\nほかの　わざを　わすれさせますか？",
-    "translation": "[VAR 0102(0000)]想要记住[VAR 0107(0001)]，但是它最多\n只能记住四个招式。\\c\n要不要为了[VAR 0107(0001)]而忘记\n其他的招式呢？"
+    "translation": "[VAR 0102(0000)]想要学习\n[VAR 0107(0001)]……！\\c\n但是[VAR 0102(0000)]\n已经学习了４个招式！\\c\n为了学习[VAR 0107(0001)]，\n要忘记其他的招式吗？",
+    "context": "官"
   },
   {
     "index": 16,
     "key": "ORAS_Story_0459_0016",
     "original": "それでは　[VAR 0107(0001)]を\nおぼえさせるのを　あきらめますか？",
-    "translation": "您想放弃让它记住[VAR 0107(0001)]了吗？"
+    "translation": "那么，要放弃学习\n[VAR 0107(0001)]吗？",
+    "context": "官"
   },
   {
     "index": 17,
     "key": "ORAS_Story_0459_0017",
     "original": "[VAR 0102(0000)]は　[VAR 0107(0001)]を\nおぼえずに　おわった！\\c\n[VAR 0102(0000)]は\nモーターの　なかから　でてきた！",
-    "translation": "[VAR 0102(0000)]没有记住[VAR 0107(0001)]，不过\n家用电器上出现了它的笑脸。"
+    "translation": "[VAR 0102(0000)]没有学习\n[VAR 0107(0001)]就结束了！\\c\n[VAR 0102(0000)]\n从马达中出来了！",
+    "context": "官"
   },
   {
     "index": 18,
@@ -117,42 +135,49 @@
     "index": 19,
     "key": "ORAS_Story_0459_0019",
     "original": "１[WAIT 20]　２の[WAIT 20]　…[WAIT 20]…[WAIT 20]　ポカン！[VAR BE05(0003)][VAR BE05(0006)]\\c\n[VAR 0102(0000)]は　[VAR 0107(0002)]の\nつかいかたを　きれいに　わすれた！\\c\nそして……！",
-    "translation": "1，[WAIT 20]2……[WAIT 20]\\c\n……[WAIT 20]\\c\n……[WAIT 20]\\c\n……当当！\\c\n[VAR BE05(0003)][VAR BE05(0006)][VAR 0102(0000)]忘记了[VAR 0107(0002)]的\n使用方法，然后……"
+    "translation": "１[WAIT 20]，２[WAIT 20]…[WAIT 20]…[WAIT 20]空！[VAR BE05(0003)][VAR BE05(0006)]\\c\n[VAR 0102(0000)]把[VAR 0107(0002)]的\n使用方法忘得干干净净了！\\c\n于是……！",
+    "context": "官"
   },
   {
     "index": 20,
     "key": "ORAS_Story_0459_0020",
     "original": "[VAR 0102(0000)]は　あたらしく\n[VAR 0107(0001)]を　おぼえた！",
-    "translation": "[VAR 0102(0000)]学会了[VAR 0107(0001)]！"
+    "translation": "[VAR 0102(0000)]\n学会了[VAR 0107(0001)]！",
+    "context": "官"
   },
   {
     "index": 21,
     "key": "ORAS_Story_0459_0021",
     "original": "[VAR 0102(0000)]は\n[VAR 0107(0002)]を　わすれた……",
-    "translation": "[VAR 0102(0000)]忘记了[VAR 0107(0002)]的\n使用方法……"
+    "translation": "[VAR 0102(0000)]忘记了\n[VAR 0107(0002)]……",
+    "context": "官"
   },
   {
     "index": 22,
     "key": "ORAS_Story_0459_0022",
     "original": "えらんだ　[VAR 0102(0000)]は　すでに\nその　でんかせいひんの\\r\nモーターに　はいっています！",
-    "translation": "[VAR 0102(0000)]已经在这个家用\n电器里面了。"
+    "translation": "所选的[VAR 0102(0000)]已经\n进入那个电器制品的马达中了！",
+    "context": "官"
   },
   {
     "index": 23,
     "key": "ORAS_Story_0459_0023",
     "original": "[VAR 0102(0000)]は\nモーターから　でてきた！",
-    "translation": "家用电器上出现了[VAR 0102(0000)]的笑脸。"
+    "translation": "[VAR 0102(0000)]\n从马达中出来了！",
+    "context": "官"
   },
   {
     "index": 24,
     "key": "ORAS_Story_0459_0024",
     "original": "[VAR 0102(0000)]は\nモーターに　はいっていません！",
-    "translation": "[VAR 0102(0000)]没有潜入到家用\n电器之中。"
+    "translation": "[VAR 0102(0000)]\n没有进入马达中！",
+    "context": "官"
   },
   {
     "index": 25,
     "key": "ORAS_Story_0459_0025",
     "original": "[VAR 0102(0000)]は　モーターの　なかに\nはいるのを　あきらめた……",
-    "translation": "因为没有潜入到家用电器中，洛托姆\n好像很不甘心呢……"
+    "translation": "[VAR 0102(0000)]放弃了\n进入马达中……",
+    "context": "官"
   }
 ]

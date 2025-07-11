@@ -17,7 +17,8 @@
     "index": 2,
     "key": "XY_Game_0016_0002",
     "original": "L",
-    "translation": "L"
+    "translation": "L",
+    "context": "官"
   },
   {
     "index": 3,
@@ -30,12 +31,14 @@
     "index": 4,
     "key": "XY_Game_0016_0004",
     "original": "[VAR FF00(0002)]♂[VAR FF00(0000)]",
-    "translation": "[VAR FF00(0002)]♂[VAR FF00(0000)]"
+    "translation": "[VAR FF00(0002)]♂[VAR FF00(0000)]",
+    "context": "官"
   },
   {
     "index": 5,
     "key": "XY_Game_0016_0005",
     "original": "[VAR FF00(0001)]♀[VAR FF00(0000)]",
-    "translation": "[VAR FF00(0001)]♀[VAR FF00(0000)]"
+    "translation": "[VAR FF00(0001)]♀[VAR FF00(0000)]",
+    "context": "官"
   }
 ]

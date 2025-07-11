@@ -3,7 +3,8 @@
     "index": 0,
     "key": "ORAS_Story_0007_0000",
     "original": "じどう　はんばいき　がある！\nほしい　のみもの　は……",
-    "translation": "这里有个自动贩卖机呢，你想\n从这里买点饮料吗？"
+    "translation": "是自动贩卖机！\n想要的饮料是……",
+    "context": "官"
   },
   {
     "index": 1,
@@ -15,31 +16,36 @@
     "index": 2,
     "key": "ORAS_Story_0007_0002",
     "original": "[VAR 0109(0000)]が　でてきた！",
-    "translation": "有一瓶[VAR 0109(0000)]从里面\n掉出来了。"
+    "translation": "[VAR 0109(0000)]掉出来了！",
+    "context": "官"
   },
   {
     "index": 3,
     "key": "ORAS_Story_0007_0003",
     "original": "あたりだ！　もういっぽん\n[VAR 0109(0000)]が　でてきた！",
-    "translation": "你这运气也太好了吧！\\c\n又有一瓶[VAR 0109(0000)]从自动贩卖机里\n掉出来了。"
+    "translation": "中奖了！\n又掉出来一瓶[VAR 0109(0000)]！",
+    "context": "官"
   },
   {
     "index": 4,
     "key": "ORAS_Story_0007_0004",
     "original": "おかねが　たりない！",
-    "translation": "你好像没带够钱呢。"
+    "translation": "钱不够！",
+    "context": "官"
   },
   {
     "index": 5,
     "key": "ORAS_Story_0007_0005",
     "original": "……やっぱり　やめた！",
-    "translation": "啊……还是算了吧。"
+    "translation": "……还是算了！",
+    "context": "官"
   },
   {
     "index": 6,
     "key": "ORAS_Story_0007_0006",
     "original": "もういっぽん　かう？",
-    "translation": "你还想再买点饮料吗？"
+    "translation": "要再买一瓶吗？",
+    "context": "官"
   },
   {
     "index": 7,
@@ -56,30 +62,32 @@
     "index": 9,
     "key": "ORAS_Story_0007_0009",
     "original": "おいしいみず　[VAR BD03(0000)][VAR 0202(0001)]円",
-    "translation": "美味之水 [VAR BD03(0000)][VAR 0202(0001)]元"
+    "translation": "美味之水 [VAR BD03(0000)]$[VAR 0202(0001)]"
   },
   {
     "index": 10,
     "key": "ORAS_Story_0007_0010",
     "original": "サイコソーダ　[VAR BD03(0000)][VAR 0202(0001)]円",
-    "translation": "劲爽汽水 [VAR BD03(0000)][VAR 0202(0001)]元"
+    "translation": "劲爽汽水 [VAR BD03(0000)]$[VAR 0202(0001)]"
   },
   {
     "index": 11,
     "key": "ORAS_Story_0007_0011",
     "original": "ミックスオレ　[VAR BD03(0000)][VAR 0202(0001)]円",
-    "translation": "果汁牛奶 [VAR BD03(0000)][VAR 0202(0001)]元"
+    "translation": "果汁牛奶 [VAR BD03(0000)]$[VAR 0202(0001)]"
   },
   {
     "index": 12,
     "key": "ORAS_Story_0007_0012",
     "original": "やめる",
-    "translation": "算了吧"
+    "translation": "退出",
+    "context": "官"
   },
   {
     "index": 13,
     "key": "ORAS_Story_0007_0013",
     "original": "これいじょう　もちきれない！",
-    "translation": "这种饮料你已经带不了更多了。"
+    "translation": "你已无法拿更多了！",
+    "context": "官"
   }
 ]

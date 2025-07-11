@@ -144,7 +144,8 @@
     "index": 28,
     "key": "ORAS_Story_0133_0028",
     "original": "なにを　しますか？",
-    "translation": "你想要做些什么呢？"
+    "translation": "您要做什么？",
+    "context": "官"
   },
   {
     "index": 29,
@@ -276,7 +277,8 @@
     "index": 52,
     "key": "ORAS_Story_0133_0052",
     "original": "[VAR 0100(0000)]は\nパソコンの　スイッチを　いれた！",
-    "translation": "[VAR 0100(0000)]把电脑打开了。"
+    "translation": "[VAR 0100(0000)]\n按下了电脑的开关！",
+    "context": "官"
   },
   {
     "index": 53,
@@ -288,31 +290,36 @@
     "index": 54,
     "key": "ORAS_Story_0133_0054",
     "original": "あいことば",
-    "translation": "口号"
+    "translation": "密语",
+    "context": "官"
   },
   {
     "index": 55,
     "key": "ORAS_Story_0133_0055",
     "original": "やった！",
-    "translation": "太好啦！"
+    "translation": "太好了！",
+    "context": "官"
   },
   {
     "index": 56,
     "key": "ORAS_Story_0133_0056",
     "original": "がんばって！",
-    "translation": "加油哦！"
+    "translation": "加油！",
+    "context": "官"
   },
   {
     "index": 57,
     "key": "ORAS_Story_0133_0057",
     "original": "こんにちは！",
-    "translation": "你好啊！"
+    "translation": "你好！",
+    "context": "官"
   },
   {
     "index": 58,
     "key": "ORAS_Story_0133_0058",
     "original": "おめでとう！",
-    "translation": "恭喜你啦！"
+    "translation": "恭喜！",
+    "context": "官"
   },
   {
     "index": 59,

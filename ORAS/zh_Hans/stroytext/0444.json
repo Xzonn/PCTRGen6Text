@@ -75,7 +75,8 @@
     "index": 12,
     "key": "ORAS_Story_0444_0012",
     "original": "サンキュー！",
-    "translation": "谢谢你啦！"
+    "translation": "谢谢啦！",
+    "context": "官"
   },
   {
     "index": 13,
@@ -195,7 +196,8 @@
     "index": 32,
     "key": "ORAS_Story_0444_0032",
     "original": "ぎょい！",
-    "translation": "是！"
+    "translation": "我知道了！",
+    "context": "官"
   },
   {
     "index": 33,
@@ -255,7 +257,8 @@
     "index": 42,
     "key": "ORAS_Story_0444_0042",
     "original": "フンっ……",
-    "translation": "唉……"
+    "translation": "……",
+    "context": "官"
   },
   {
     "index": 43,
@@ -289,7 +292,8 @@
     "index": 48,
     "key": "ORAS_Story_0444_0048",
     "original": "うむ……",
-    "translation": "嗯……"
+    "translation": "嗯～",
+    "context": "官"
   },
   {
     "index": 49,
@@ -355,13 +359,13 @@
     "index": 59,
     "key": "ORAS_Story_0444_0059",
     "original": "[VAR 0100(0000)]くん",
-    "translation": "[VAR 0100(0000)]……"
+    "translation": "[VAR 0100(0000)]。"
   },
   {
     "index": 60,
     "key": "ORAS_Story_0444_0060",
     "original": "[VAR 0100(0000)]",
-    "translation": "[VAR 0100(0000)]……",
+    "translation": "[VAR 0100(0000)]。",
     "trash": true
   },
   {
@@ -473,7 +477,8 @@
     "index": 81,
     "key": "ORAS_Story_0444_0081",
     "original": "……　……　……",
-    "translation": "……"
+    "translation": "………………",
+    "context": "官"
   },
   {
     "index": 82,
@@ -515,7 +520,8 @@
     "index": 88,
     "key": "ORAS_Story_0444_0088",
     "original": "……　……　……",
-    "translation": "……"
+    "translation": "………………",
+    "context": "官"
   },
   {
     "index": 89,
@@ -533,7 +539,8 @@
     "index": 91,
     "key": "ORAS_Story_0444_0091",
     "original": "……　……　……",
-    "translation": "……"
+    "translation": "………………",
+    "context": "官"
   },
   {
     "index": 92,

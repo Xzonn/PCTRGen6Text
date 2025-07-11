@@ -96,30 +96,35 @@
     "index": 16,
     "key": "XY_Story_0114_0016",
     "original": "うけとる",
-    "translation": "接收快递"
+    "translation": "接收",
+    "context": "官"
   },
   {
     "index": 17,
     "key": "XY_Story_0114_0017",
     "original": "かくにんする",
-    "translation": "查看快递"
+    "translation": "查看",
+    "context": "官"
   },
   {
     "index": 18,
     "key": "XY_Story_0114_0018",
     "original": "やめる",
-    "translation": "先这样吧"
+    "translation": "退出",
+    "context": "官"
   },
   {
     "index": 19,
     "key": "XY_Story_0114_0019",
     "original": "はい",
-    "translation": "好的"
+    "translation": "是",
+    "context": "官"
   },
   {
     "index": 20,
     "key": "XY_Story_0114_0020",
     "original": "いいえ",
-    "translation": "算了吧"
+    "translation": "否",
+    "context": "官"
   }
 ]

@@ -3,49 +3,57 @@
     "index": 0,
     "key": "XY_Story_0219_0000",
     "original": "はい",
-    "translation": "是的"
+    "translation": "是",
+    "context": "官"
   },
   {
     "index": 1,
     "key": "XY_Story_0219_0001",
     "original": "いいえ",
-    "translation": "不是"
+    "translation": "否",
+    "context": "官"
   },
   {
     "index": 2,
     "key": "XY_Story_0219_0002",
     "original": "[VAR 0206(0008,0000)]円",
-    "translation": "[VAR 0206(0008,0000)]元"
+    "translation": "$[VAR 0206(0008,0000)]",
+    "context": "官"
   },
   {
     "index": 3,
     "key": "XY_Story_0219_0003",
     "original": "ここまでの　ぼうけんを\nレポートに　きろくしますか？",
-    "translation": "需要保存一下目前的\n游戏进度吗？"
+    "translation": "要保存目前为止的\n冒险记录吗？",
+    "context": "官"
   },
   {
     "index": 4,
     "key": "XY_Story_0219_0004",
     "original": "レポートを　かきこんでいます\nでんげんを　きらないでください",
-    "translation": "游戏进度保存中……\n请不要关闭电源。"
+    "translation": "正在写入记录……\n请勿切断电源。",
+    "context": "官"
   },
   {
     "index": 5,
     "key": "XY_Story_0219_0005",
     "original": "[VAR 0100(0000)]は\nレポートを　しっかり　かきのこした",
-    "translation": "游戏保存成功。"
+    "translation": "[VAR 0100(0000)]\n完好地写下了记录。",
+    "context": "官"
   },
   {
     "index": 6,
     "key": "XY_Story_0219_0006",
     "original": "すでに　べつの　ポケモンレポートが\nかかれていますので\\r\nレポートが　かけません\\c\nくわしくは　とりあつかい\nせつめいしょを　ごらんください",
-    "translation": "您已经有一个存档了，所以您目前的\n游戏进度无法保存。\\c\n详情请查阅本游戏的\n电子说明书。"
+    "translation": "因为已经写入了其他的宝可梦记录，\n所以不能再写入。\\c\n详情请查看使用说明书。",
+    "context": "官"
   },
   {
     "index": 7,
     "key": "XY_Story_0219_0007",
     "original": "レポートの　きろくに\nしっぱい　しました",
-    "translation": "游戏保存失败。"
+    "translation": "保存记录失败。",
+    "context": "官"
   },
   {
     "index": 8,
@@ -81,18 +89,21 @@
     "index": 13,
     "key": "XY_Story_0219_0013",
     "original": "まずは　ポケモンを\nかいふく　させましょう",
-    "translation": "就先让你的宝可梦闭目\n养神一下吧。"
+    "translation": "先让宝可梦回复一下吧！",
+    "context": "官"
   },
   {
     "index": 14,
     "key": "XY_Story_0219_0014",
     "original": "ポケモンの　たいりょく……\nＨＰが　なくなってきたら\\r\nこまめに　ここに　きてくださいね\\c\nすこしでも　とおいところへ\nおでかけに　なるときは\\c\nフレンドリィショップで\nキズぐすりを　かっておくのが\\r\nおすすめです\\c\nそれでは　がんばってください！",
-    "translation": "宝可梦的HP要是不够了的话，\n就来宝可梦中心吧。\\c\n另外，如果有出远门的打算的话，最好\n是先到友好商店去置办一些伤药。\\c\n祝你一路顺风！"
+    "translation": "宝可梦的体力……\n也就是ＨＰ变少了的话，\\r\n请随时来这里回复吧。\\c\n如果要去稍微有点远的地方，\n建议你先去友好商店购买伤药备用。\\c\n那么，请加油吧！",
+    "context": "官"
   },
   {
     "index": 15,
     "key": "XY_Story_0219_0015",
     "original": "みんな　げんきに　なりましたよ！\\c\nそれでは　がんばってください！",
-    "translation": "既然都休息好了，那你们\n就继续上路吧！\\c\n祝你们一路顺风！"
+    "translation": "大家都变得精力充沛了哦！\\c\n那么，请加油吧！",
+    "context": "官"
   }
 ]

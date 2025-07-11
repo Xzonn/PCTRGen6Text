@@ -8,7 +8,8 @@
     "index": 1,
     "key": "ORAS_Story_0173_0001",
     "original": "やあ！",
-    "translation": "嗨！"
+    "translation": "嗨！",
+    "context": "官"
   },
   {
     "index": 2,
@@ -80,13 +81,15 @@
     "index": 13,
     "key": "ORAS_Story_0173_0013",
     "original": "ひゅああーん！",
-    "translation": "亚斯！"
+    "translation": "嘿啊啊——嗯！",
+    "context": "官"
   },
   {
     "index": 14,
     "key": "ORAS_Story_0173_0014",
     "original": "しゅわーん！",
-    "translation": "欧斯！"
+    "translation": "嘻啊啊——嗯！",
+    "context": "官"
   },
   {
     "index": 15,
@@ -230,7 +233,7 @@
     "index": 38,
     "key": "ORAS_Story_0173_0038",
     "original": "きみたちの　ちからが　あれば\nこの　さきに　つづく\\r\n１１９ばんどうろ　も\\c\nさらに　そのさきにある\nヒワマキシティの　ジムだって\\r\nのりこえられる　かもしれないな",
-    "translation": "这么说来，119号道路上的训练家应该\n已经对你构不成什么威胁了。"
+    "translation": "这么说来，１１９号道路上的训练家应该\n已经对你构不成什么威胁了。"
   },
   {
     "index": 39,
@@ -284,13 +287,15 @@
     "index": 47,
     "key": "ORAS_Story_0173_0047",
     "original": "みずの　ある　ところなら\nどこでも　つりを　すると　いいよ！",
-    "translation": "遇到有水的地方，你就可以\n去钓钓鱼试试看了。"
+    "translation": "只要是有水的地方，\n都能垂钓！",
+    "context": "官"
   },
   {
     "index": 48,
     "key": "ORAS_Story_0173_0048",
     "original": "つりは　きらい　かい？",
-    "translation": "啊，你难道就不喜欢钓鱼吗？"
+    "translation": "你讨厌垂钓吗？",
+    "context": "官"
   },
   {
     "index": 49,
@@ -308,19 +313,19 @@
     "index": 51,
     "key": "ORAS_Story_0173_0051",
     "original": "ここは　１１８ばん　どうろ\n←　キンセツシティ",
-    "translation": "118号道路\n← 紫堇市"
+    "translation": "这里是１１８号道路\n←　紫堇市"
   },
   {
     "index": 52,
     "key": "ORAS_Story_0173_0052",
     "original": "ここは　１１８ばん　どうろ\n↑　１１９ばん　どうろ",
-    "translation": "118号道路\n↑ 119号道路"
+    "translation": "这里是１１８号道路\n↑　１１９号道路"
   },
   {
     "index": 53,
     "key": "ORAS_Story_0173_0053",
     "original": "ギリー　っちゅう　ヤツの　おかげで　ワシも\nひみつきちの　ロマンに　めざめたんじゃ\\c\nヤツは　ひみつきちギルドで　まっちょると\nいうとったが　ヒワマキシティは　とおいのう",
-    "translation": "基利那个家伙搞得我对秘密\n基地产生兴趣了。\\c\n我想去秘密基地公会找他，不过茵郁市\n距离这里还有好长一段路呢。"
+    "translation": "基利那个家伙搞得我对\n秘密基地产生兴趣了。\\c\n我想去秘密基地公会找他，不过茵郁市\n距离这里还有好长一段路呢。"
   },
   {
     "index": 54,

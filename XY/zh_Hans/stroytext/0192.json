@@ -117,13 +117,15 @@
     "index": 19,
     "key": "XY_Story_0192_0019",
     "original": "いくよ",
-    "translation": "好的，我们上吧！"
+    "translation": "接招吧",
+    "context": "官"
   },
   {
     "index": 20,
     "key": "XY_Story_0192_0020",
     "original": "わかった",
-    "translation": "好吧……"
+    "translation": "好吧",
+    "context": "官"
   },
   {
     "index": 21,
@@ -147,7 +149,8 @@
     "index": 24,
     "key": "XY_Story_0192_0024",
     "original": "りょうかい",
-    "translation": "好吧……"
+    "translation": "好的！",
+    "context": "官"
   },
   {
     "index": 25,
@@ -225,13 +228,15 @@
     "index": 37,
     "key": "XY_Story_0192_0037",
     "original": "マスターボール",
-    "translation": "大师球"
+    "translation": "大师球",
+    "context": "官"
   },
   {
     "index": 38,
     "key": "XY_Story_0192_0038",
     "original": "でかいきんのたま",
-    "translation": "巨大金珠"
+    "translation": "巨大金珠",
+    "context": "官"
   },
   {
     "index": 39,

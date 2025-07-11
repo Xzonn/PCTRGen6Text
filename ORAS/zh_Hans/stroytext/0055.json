@@ -9,7 +9,7 @@
     "index": 1,
     "key": "ORAS_Story_0055_0001",
     "original": "ここは　ムロタウン\nあおい　うみに　うかぶ　ちいさな　しま",
-    "translation": "武斗镇\n碧海环绕的怡人小岛"
+    "translation": "这里是武斗镇\n漂浮于蓝海上的小岛"
   },
   {
     "index": 2,
@@ -335,7 +335,8 @@
     "index": 59,
     "key": "ORAS_Story_0055_0059",
     "original": "マスター",
-    "translation": "达人"
+    "translation": "老板",
+    "context": "官"
   },
   {
     "index": 60,
@@ -347,7 +348,8 @@
     "index": 61,
     "key": "ORAS_Story_0055_0061",
     "original": "ダンス",
-    "translation": "舞蹈"
+    "translation": "舞蹈",
+    "context": "官"
   },
   {
     "index": 62,
@@ -377,13 +379,15 @@
     "index": 66,
     "key": "ORAS_Story_0055_0066",
     "original": "ずかん",
-    "translation": "图鉴"
+    "translation": "图鉴",
+    "context": "官"
   },
   {
     "index": 67,
     "key": "ORAS_Story_0055_0067",
     "original": "やめる",
-    "translation": "离开"
+    "translation": "退出",
+    "context": "官"
   },
   {
     "index": 68,
@@ -649,6 +653,7 @@
     "index": 113,
     "key": "ORAS_Story_0055_0113",
     "original": "[VAR 0100(0000)]は　[VAR 0101(0002)]に\n[VAR 0127(0001)]を\\r\nつけてあげた！",
-    "translation": "[VAR 0100(0000)]把这根[VAR 0127(0001)]\n戴在[VAR 0101(0002)]的身上了。"
+    "translation": "[VAR 0100(0000)]给[VAR 0101(0002)]戴上了\n[VAR 0127(0001)]！",
+    "context": "官"
   }
 ]

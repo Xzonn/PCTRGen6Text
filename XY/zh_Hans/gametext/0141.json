@@ -27,13 +27,15 @@
     "index": 4,
     "key": "XY_Game_0141_0004",
     "original": "あいて",
-    "translation": "别人"
+    "translation": "对手",
+    "context": "官"
   },
   {
     "index": 5,
     "key": "XY_Game_0141_0005",
     "original": "やめる",
-    "translation": "取消"
+    "translation": "退出",
+    "context": "官"
   },
   {
     "index": 6,
@@ -64,13 +66,15 @@
     "index": 10,
     "key": "XY_Game_0141_0010",
     "original": "[VAR 0201(0000)]:[VAR 0201(0001)]",
-    "translation": "[VAR 0201(0000)]:[VAR 0201(0001)]"
+    "translation": "[VAR 0201(0000)]:[VAR 0201(0001)]",
+    "context": "官"
   },
   {
     "index": 11,
     "key": "XY_Game_0141_0011",
     "original": "×",
-    "translation": "×"
+    "translation": "×",
+    "context": "官"
   },
   {
     "index": 12,

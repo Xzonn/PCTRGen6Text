@@ -57,7 +57,7 @@
     "index": 9,
     "key": "XY_Story_0140_0009",
     "original": "ハンサムメモ\nミアレの　ろじうらの　ばしょ\\c\n★サウスサイドストリートの\nレストラン・ド・フツー　そば\\c\n★ノースサイドストリートの\nガレットや　むかい\\c\n★ノースサイドストリートの\nミアレステーション　むかい\\c\n★ノースサイドストリートの\nカフェ・カンコドール　そば",
-    "translation": "帅哥的笔记本\\c\n密阿雷市全部小巷的位置：\\c\n★　南侧街道　朴桐餐馆旁边\\c\n★　北侧街道　脆皮饼店对面\\c\n★　北侧街道　密阿雷车站对面\\c\n★　北侧街道　罗雀咖啡馆旁边"
+    "translation": "帅哥的笔记本\\c\n密阿雷市全部小巷的位置：\\c\n★　南侧街道　谱通餐馆旁边\\c\n★　北侧街道　脆皮饼店对面\\c\n★　北侧街道　密阿雷车站对面\\c\n★　北侧街道　罗雀咖啡馆旁边"
   },
   {
     "index": 10,
@@ -225,7 +225,8 @@
     "index": 37,
     "key": "XY_Story_0140_0037",
     "original": "なに？",
-    "translation": "嗯？"
+    "translation": "什么事？",
+    "context": "官"
   },
   {
     "index": 38,
@@ -315,7 +316,8 @@
     "index": 52,
     "key": "XY_Story_0140_0052",
     "original": "ムム……",
-    "translation": "嗯……"
+    "translation": "原来如此啊……",
+    "context": "官"
   },
   {
     "index": 53,
@@ -585,13 +587,15 @@
     "index": 97,
     "key": "XY_Story_0140_0097",
     "original": "はい",
-    "translation": "是的"
+    "translation": "是",
+    "context": "官"
   },
   {
     "index": 98,
     "key": "XY_Story_0140_0098",
     "original": "いいえ",
-    "translation": "不是"
+    "translation": "否",
+    "context": "官"
   },
   {
     "index": 99,
@@ -609,19 +613,22 @@
     "index": 101,
     "key": "XY_Story_0140_0101",
     "original": "おどる",
-    "translation": "对它跳舞"
+    "translation": "舞蹈",
+    "context": "官"
   },
   {
     "index": 102,
     "key": "XY_Story_0140_0102",
     "original": "なでる",
-    "translation": "摸它的头"
+    "translation": "抚摸",
+    "context": "官"
   },
   {
     "index": 103,
     "key": "XY_Story_0140_0103",
     "original": "うたう",
-    "translation": "对它唱歌"
+    "translation": "唱歌",
+    "context": "官"
   },
   {
     "index": 104,

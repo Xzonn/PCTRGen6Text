@@ -3,13 +3,15 @@
     "index": 0,
     "key": "XY_Game_0056_0000",
     "original": "たいせん　しましょう！",
-    "translation": "我们来对战吧！"
+    "translation": "想和你对战",
+    "context": "官"
   },
   {
     "index": 1,
     "key": "XY_Game_0056_0001",
     "original": "こうかん　しましょう！",
-    "translation": "我们来交换宝可梦吧！"
+    "translation": "嗯，交换吧！",
+    "context": "官"
   },
   {
     "index": 2,
@@ -33,6 +35,7 @@
     "index": 5,
     "key": "XY_Game_0056_0005",
     "original": "？？？",
-    "translation": "？？？"
+    "translation": "？？？",
+    "context": "官"
   }
 ]

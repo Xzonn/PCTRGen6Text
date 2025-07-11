@@ -57,7 +57,8 @@
     "index": 9,
     "key": "ORAS_Game_0029_0009",
     "original": "[VAR 0203(0000,0000)]/[VAR 0201(0001)]/[VAR 0201(0002)]",
-    "translation": "[VAR 0203(0000,0000)]/[VAR 0201(0001)]/[VAR 0201(0002)]"
+    "translation": "[VAR 0203(0000,0000)]/[VAR 0201(0001)]/[VAR 0201(0002)]",
+    "context": "官"
   },
   {
     "index": 10,
@@ -69,49 +70,54 @@
     "index": 11,
     "key": "ORAS_Game_0029_0011",
     "original": "ポイント",
-    "translation": "点数"
+    "translation": "分",
+    "context": "官"
   },
   {
     "index": 12,
     "key": "ORAS_Game_0029_0012",
     "original": "ビギナーランク",
-    "translation": "入门"
+    "translation": "入门级"
   },
   {
     "index": 13,
     "key": "ORAS_Game_0029_0013",
     "original": "ノービスランク",
-    "translation": "新手"
+    "translation": "新手级"
   },
   {
     "index": 14,
     "key": "ORAS_Game_0029_0014",
     "original": "ノーマルランク",
-    "translation": "普通"
+    "translation": "普通级",
+    "context": "官"
   },
   {
     "index": 15,
     "key": "ORAS_Game_0029_0015",
     "original": "スーパーランク",
-    "translation": "超级"
+    "translation": "超级级",
+    "context": "官"
   },
   {
     "index": 16,
     "key": "ORAS_Game_0029_0016",
     "original": "ハイパーランク",
-    "translation": "高级"
+    "translation": "高级级",
+    "context": "官"
   },
   {
     "index": 17,
     "key": "ORAS_Game_0029_0017",
     "original": "エリートランク",
-    "translation": "天王"
+    "translation": "精英级"
   },
   {
     "index": 18,
     "key": "ORAS_Game_0029_0018",
     "original": "マスターランク",
-    "translation": "大师"
+    "translation": "大师级",
+    "context": "官"
   },
   {
     "index": 19,

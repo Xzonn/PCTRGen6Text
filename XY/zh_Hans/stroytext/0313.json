@@ -21,7 +21,7 @@
     "index": 3,
     "key": "XY_Story_0313_0003",
     "original": "ここは　イベール　アベニュー\\c\nミアレの　ほこる　みつぼしレストラン\nレストラン・ド・キワミと\\c\nいくつかの　カフェが　ならぶ\nちょいと　しずかな　おおどおり",
-    "translation": "这里是冬天大道。\\c\n这条安静舒适的大街上坐落着拥有\n三星级荣誉称号的顶极餐馆。\\c\n另外密阿雷市的很多热门\n的咖啡馆也都位于此处。"
+    "translation": "这里是冬天大道。\\c\n这条安静舒适的大街上坐落着拥有\n三星级荣誉称号的鼎极餐馆。\\c\n另外密阿雷市的很多热门\n的咖啡馆也都位于此处。"
   },
   {
     "index": 4,
@@ -39,7 +39,7 @@
     "index": 6,
     "key": "XY_Story_0313_0006",
     "original": "リストランテ　ニ・リュー",
-    "translation": "二柳餐馆"
+    "translation": "贰流餐馆"
   },
   {
     "index": 7,
@@ -63,31 +63,32 @@
     "index": 10,
     "key": "XY_Story_0313_0010",
     "original": "カフェ・かわいがり",
-    "translation": "珍爱咖啡馆"
+    "translation": "友友乐咖啡馆"
   },
   {
     "index": 11,
     "key": "XY_Story_0313_0011",
     "original": "レストラン・ド・キワミ",
-    "translation": "顶极餐馆"
+    "translation": "鼎极餐馆"
   },
   {
     "index": 12,
     "key": "XY_Story_0313_0012",
     "original": "レストラン　ローリングドリーマー",
-    "translation": "回转梦想家"
+    "translation": "回转梦想家",
+    "context": "官"
   },
   {
     "index": 13,
     "key": "XY_Story_0313_0013",
     "original": "カフェ・パルトネール",
-    "translation": "拍档咖啡馆"
+    "translation": "牵绊咖啡馆"
   },
   {
     "index": 14,
     "key": "XY_Story_0313_0014",
     "original": "カフェ・スラローム",
-    "translation": "平花咖啡馆"
+    "translation": "回旋咖啡馆"
   },
   {
     "index": 15,
@@ -387,6 +388,7 @@
     "index": 69,
     "key": "XY_Story_0313_0069",
     "original": "ポケモンセンター",
-    "translation": "宝可梦中心"
+    "translation": "宝可梦中心",
+    "context": "官"
   }
 ]

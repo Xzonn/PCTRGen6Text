@@ -3,7 +3,8 @@
     "index": 0,
     "key": "XY_Game_0087_0000",
     "original": "あそびかた",
-    "translation": "游戏说明"
+    "translation": "游玩方式",
+    "context": "官"
   },
   {
     "index": 1,
@@ -15,7 +16,7 @@
     "index": 2,
     "key": "XY_Game_0087_0002",
     "original": "Bボタン　：　やめる",
-    "translation": "想退出的话，按B键就可以了。"
+    "translation": "B键　：　退出"
   },
   {
     "index": 3,
@@ -26,13 +27,14 @@
     "index": 4,
     "key": "XY_Game_0087_0004",
     "original": "タイム",
-    "translation": "时间："
+    "translation": "时间"
   },
   {
     "index": 5,
     "key": "XY_Game_0087_0005",
     "original": "[VAR 0201(0000)]:[VAR 0201(0001)]",
-    "translation": "[VAR 0201(0000)]:[VAR 0201(0001)]"
+    "translation": "[VAR 0201(0000)]:[VAR 0201(0001)]",
+    "context": "官"
   },
   {
     "index": 6,
@@ -89,7 +91,8 @@
     "index": 15,
     "key": "XY_Game_0087_0015",
     "original": "NEW",
-    "translation": "NEW"
+    "translation": "NEW",
+    "context": "官"
   },
   {
     "index": 16,
@@ -191,43 +194,50 @@
     "index": 33,
     "key": "XY_Game_0087_0033",
     "original": "NEW",
-    "translation": "新"
+    "translation": "NEW",
+    "context": "官"
   },
   {
     "index": 34,
     "key": "XY_Game_0087_0034",
     "original": "[VAR 0201(0000)]:[VAR 0201(0001)]",
-    "translation": "[VAR 0201(0000)]:[VAR 0201(0001)]"
+    "translation": "[VAR 0201(0000)]:[VAR 0201(0001)]",
+    "context": "官"
   },
   {
     "index": 35,
     "key": "XY_Game_0087_0035",
     "original": "[VAR 0201(0000)]:[VAR 0201(0001)]",
-    "translation": "[VAR 0201(0000)]:[VAR 0201(0001)]"
+    "translation": "[VAR 0201(0000)]:[VAR 0201(0001)]",
+    "context": "官"
   },
   {
     "index": 36,
     "key": "XY_Game_0087_0036",
     "original": "[VAR 0201(0000)]:[VAR 0201(0001)]",
-    "translation": "[VAR 0201(0000)]:[VAR 0201(0001)]"
+    "translation": "[VAR 0201(0000)]:[VAR 0201(0001)]",
+    "context": "官"
   },
   {
     "index": 37,
     "key": "XY_Game_0087_0037",
     "original": "[VAR 0201(0000)]:[VAR 0201(0001)]",
-    "translation": "[VAR 0201(0000)]:[VAR 0201(0001)]"
+    "translation": "[VAR 0201(0000)]:[VAR 0201(0001)]",
+    "context": "官"
   },
   {
     "index": 38,
     "key": "XY_Game_0087_0038",
     "original": "[VAR 0201(0000)]:[VAR 0201(0001)]",
-    "translation": "[VAR 0201(0000)]:[VAR 0201(0001)]"
+    "translation": "[VAR 0201(0000)]:[VAR 0201(0001)]",
+    "context": "官"
   },
   {
     "index": 39,
     "key": "XY_Game_0087_0039",
     "original": "[VAR 0201(0000)]:[VAR 0201(0001)]",
-    "translation": "[VAR 0201(0000)]:[VAR 0201(0001)]"
+    "translation": "[VAR 0201(0000)]:[VAR 0201(0001)]",
+    "context": "官"
   },
   {
     "index": 40,
@@ -329,19 +339,22 @@
     "index": 59,
     "key": "XY_Game_0087_0059",
     "original": "はい",
-    "translation": "要"
+    "translation": "是",
+    "context": "官"
   },
   {
     "index": 60,
     "key": "XY_Game_0087_0060",
     "original": "いいえ",
-    "translation": "不要"
+    "translation": "否",
+    "context": "官"
   },
   {
     "index": 61,
     "key": "XY_Game_0087_0061",
     "original": "はじめる",
-    "translation": "开始"
+    "translation": "开始",
+    "context": "官"
   },
   {
     "index": 62,
@@ -365,7 +378,8 @@
     "index": 65,
     "key": "XY_Game_0087_0065",
     "original": "やめる",
-    "translation": "退出"
+    "translation": "退出",
+    "context": "官"
   },
   {
     "index": 66,
@@ -403,13 +417,15 @@
     "index": 72,
     "key": "XY_Game_0087_0072",
     "original": "のこりじかん",
-    "translation": "剩余时间："
+    "translation": "剩余时间",
+    "context": "官"
   },
   {
     "index": 73,
     "key": "XY_Game_0087_0073",
     "original": "[VAR 0201(0000)]:[VAR 0201(0001)]",
-    "translation": "[VAR 0201(0000)]:[VAR 0201(0001)]"
+    "translation": "[VAR 0201(0000)]:[VAR 0201(0001)]",
+    "context": "官"
   },
   {
     "index": 74,
@@ -426,7 +442,8 @@
     "index": 76,
     "key": "XY_Game_0087_0076",
     "original": "＋",
-    "translation": "+"
+    "translation": "＋",
+    "context": "官"
   },
   {
     "index": 77,
@@ -443,7 +460,8 @@
     "index": 79,
     "key": "XY_Game_0087_0079",
     "original": "＋",
-    "translation": "+"
+    "translation": "＋",
+    "context": "官"
   },
   {
     "index": 80,

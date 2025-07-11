@@ -39,25 +39,28 @@
     "index": 6,
     "key": "ORAS_Story_0202_0006",
     "original": "からくりニンギョウ　１ゴウ　くいず！\\c\nこのなかで　１０３ばんどうろに\nいない　ポケモンは　どれ？",
-    "translation": "1号机关人偶的问题\\c\n以下的几种宝可梦中有一种是\n在103号道路上找不到的。\\c\n请问这是哪一种\n宝可梦呢？"
+    "translation": "1号机关人偶的问题\\c\n以下的几种宝可梦中有一种是\n在１０３号道路上找不到的。\\c\n请问这是哪一种\n宝可梦呢？"
   },
   {
     "index": 7,
     "key": "ORAS_Story_0202_0007",
     "original": "ジグザグマ",
-    "translation": "蛇纹熊"
+    "translation": "蛇纹熊",
+    "context": "官"
   },
   {
     "index": 8,
     "key": "ORAS_Story_0202_0008",
     "original": "ツチニン",
-    "translation": "土居忍士"
+    "translation": "土居忍士",
+    "context": "官"
   },
   {
     "index": 9,
     "key": "ORAS_Story_0202_0009",
     "original": "ポチエナ",
-    "translation": "土狼犬"
+    "translation": "土狼犬",
+    "context": "官"
   },
   {
     "index": 10,
@@ -69,19 +72,22 @@
     "index": 11,
     "key": "ORAS_Story_0202_0011",
     "original": "ツチニン",
-    "translation": "土居忍士"
+    "translation": "土居忍士",
+    "context": "官"
   },
   {
     "index": 12,
     "key": "ORAS_Story_0202_0012",
     "original": "ハスボー",
-    "translation": "莲叶童子"
+    "translation": "莲叶童子",
+    "context": "官"
   },
   {
     "index": 13,
     "key": "ORAS_Story_0202_0013",
     "original": "ロゼリア",
-    "translation": "毒蔷薇"
+    "translation": "毒蔷薇",
+    "context": "官"
   },
   {
     "index": 14,
@@ -93,19 +99,22 @@
     "index": 15,
     "key": "ORAS_Story_0202_0015",
     "original": "キノココ",
-    "translation": "蘑蘑菇"
+    "translation": "蘑蘑菇",
+    "context": "官"
   },
   {
     "index": 16,
     "key": "ORAS_Story_0202_0016",
     "original": "ツチニン",
-    "translation": "土居忍士"
+    "translation": "土居忍士",
+    "context": "官"
   },
   {
     "index": 17,
     "key": "ORAS_Story_0202_0017",
     "original": "アメタマ",
-    "translation": "溜溜糖球"
+    "translation": "溜溜糖球",
+    "context": "官"
   },
   {
     "index": 18,
@@ -147,19 +156,22 @@
     "index": 24,
     "key": "ORAS_Story_0202_0024",
     "original": "キモリ",
-    "translation": "木守宫"
+    "translation": "木守宫",
+    "context": "官"
   },
   {
     "index": 25,
     "key": "ORAS_Story_0202_0025",
     "original": "アチャモ",
-    "translation": "火稚鸡"
+    "translation": "火稚鸡",
+    "context": "官"
   },
   {
     "index": 26,
     "key": "ORAS_Story_0202_0026",
     "original": "ミズゴロウ",
-    "translation": "水跃鱼"
+    "translation": "水跃鱼",
+    "context": "官"
   },
   {
     "index": 27,
@@ -171,19 +183,22 @@
     "index": 28,
     "key": "ORAS_Story_0202_0028",
     "original": "タネボー",
-    "translation": "橡实果"
+    "translation": "橡实果",
+    "context": "官"
   },
   {
     "index": 29,
     "key": "ORAS_Story_0202_0029",
     "original": "キノココ",
-    "translation": "蘑蘑菇"
+    "translation": "蘑蘑菇",
+    "context": "官"
   },
   {
     "index": 30,
     "key": "ORAS_Story_0202_0030",
     "original": "パッチール",
-    "translation": "晃晃斑"
+    "translation": "晃晃斑",
+    "context": "官"
   },
   {
     "index": 31,
@@ -195,19 +210,22 @@
     "index": 32,
     "key": "ORAS_Story_0202_0032",
     "original": "キノココ",
-    "translation": "蘑蘑菇"
+    "translation": "蘑蘑菇",
+    "context": "官"
   },
   {
     "index": 33,
     "key": "ORAS_Story_0202_0033",
     "original": "ジグザグマ",
-    "translation": "蛇纹熊"
+    "translation": "蛇纹熊",
+    "context": "官"
   },
   {
     "index": 34,
     "key": "ORAS_Story_0202_0034",
     "original": "ケムッソ",
-    "translation": "刺尾虫"
+    "translation": "刺尾虫",
+    "context": "官"
   },
   {
     "index": 35,
@@ -231,13 +249,15 @@
     "index": 38,
     "key": "ORAS_Story_0202_0038",
     "original": "モンスターボール",
-    "translation": "3个精灵球"
+    "translation": "精灵球",
+    "context": "官"
   },
   {
     "index": 39,
     "key": "ORAS_Story_0202_0039",
     "original": "いいキズぐすり",
-    "translation": "1个好伤药"
+    "translation": "好伤药",
+    "context": "官"
   },
   {
     "index": 40,
@@ -255,19 +275,19 @@
     "index": 42,
     "key": "ORAS_Story_0202_0042",
     "original": "１３５えん",
-    "translation": "135元"
+    "translation": "$135"
   },
   {
     "index": 43,
     "key": "ORAS_Story_0202_0043",
     "original": "１５５えん",
-    "translation": "155元"
+    "translation": "$155"
   },
   {
     "index": 44,
     "key": "ORAS_Story_0202_0044",
     "original": "１７５えん",
-    "translation": "175元"
+    "translation": "$175"
   },
   {
     "index": 45,
@@ -321,19 +341,21 @@
     "index": 53,
     "key": "ORAS_Story_0202_0053",
     "original": "メス",
-    "translation": "雌性的"
+    "translation": "雌性"
   },
   {
     "index": 54,
     "key": "ORAS_Story_0202_0054",
     "original": "オス",
-    "translation": "雄性的"
+    "translation": "雄性",
+    "context": "官"
   },
   {
     "index": 55,
     "key": "ORAS_Story_0202_0055",
     "original": "どっちでもない",
-    "translation": "都不是"
+    "translation": "两者都不是",
+    "context": "官"
   },
   {
     "index": 56,
@@ -369,19 +391,20 @@
     "index": 61,
     "key": "ORAS_Story_0202_0061",
     "original": "だんせい",
-    "translation": "男的"
+    "translation": "男性"
   },
   {
     "index": 62,
     "key": "ORAS_Story_0202_0062",
     "original": "じょせい",
-    "translation": "女的"
+    "translation": "女性"
   },
   {
     "index": 63,
     "key": "ORAS_Story_0202_0063",
     "original": "きまってない",
-    "translation": "不一定"
+    "translation": "不确定",
+    "context": "官"
   },
   {
     "index": 64,
@@ -405,19 +428,22 @@
     "index": 67,
     "key": "ORAS_Story_0202_0067",
     "original": "１だい",
-    "translation": "一辆"
+    "translation": "１辆",
+    "context": "官"
   },
   {
     "index": 68,
     "key": "ORAS_Story_0202_0068",
     "original": "２だい",
-    "translation": "两辆"
+    "translation": "２辆",
+    "context": "官"
   },
   {
     "index": 69,
     "key": "ORAS_Story_0202_0069",
     "original": "３だい",
-    "translation": "三辆"
+    "translation": "３辆",
+    "context": "官"
   },
   {
     "index": 70,
@@ -429,19 +455,22 @@
     "index": 71,
     "key": "ORAS_Story_0202_0071",
     "original": "ひとり",
-    "translation": "一个人"
+    "translation": "一人",
+    "context": "官"
   },
   {
     "index": 72,
     "key": "ORAS_Story_0202_0072",
     "original": "ふたり",
-    "translation": "两个人"
+    "translation": "两人",
+    "context": "官"
   },
   {
     "index": 73,
     "key": "ORAS_Story_0202_0073",
     "original": "さんにん",
-    "translation": "三个人"
+    "translation": "三人",
+    "context": "官"
   },
   {
     "index": 74,
@@ -453,19 +482,19 @@
     "index": 75,
     "key": "ORAS_Story_0202_0075",
     "original": "６つ",
-    "translation": "六块"
+    "translation": "６块"
   },
   {
     "index": 76,
     "key": "ORAS_Story_0202_0076",
     "original": "７つ",
-    "translation": "七块"
+    "translation": "７块"
   },
   {
     "index": 77,
     "key": "ORAS_Story_0202_0077",
     "original": "８つ",
-    "translation": "八块"
+    "translation": "８块"
   },
   {
     "index": 78,

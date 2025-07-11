@@ -3,31 +3,36 @@
     "index": 0,
     "key": "XY_Game_0137_0000",
     "original": "バトル　スポット",
-    "translation": "对战现场"
+    "translation": "对战地点",
+    "context": "官"
   },
   {
     "index": 1,
     "key": "XY_Game_0137_0001",
     "original": "フリーバトル",
-    "translation": "自由对战"
+    "translation": "自由对战",
+    "context": "官"
   },
   {
     "index": 2,
     "key": "XY_Game_0137_0002",
     "original": "レーティングバトル",
-    "translation": "排位对战"
+    "translation": "积分对战",
+    "context": "官"
   },
   {
     "index": 3,
     "key": "XY_Game_0137_0003",
     "original": "シングル",
-    "translation": "单打对战"
+    "translation": "单打",
+    "context": "官"
   },
   {
     "index": 4,
     "key": "XY_Game_0137_0004",
     "original": "ダブル",
-    "translation": "双打对战"
+    "translation": "双打",
+    "context": "官"
   },
   {
     "index": 5,
@@ -39,25 +44,27 @@
     "index": 6,
     "key": "XY_Game_0137_0006",
     "original": "ローテーション",
-    "translation": "轮盘对战"
+    "translation": "转盘对战"
   },
   {
     "index": 7,
     "key": "XY_Game_0137_0007",
     "original": "スペシャル",
-    "translation": "特殊类型"
+    "translation": "特殊对战",
+    "context": "官"
   },
   {
     "index": 8,
     "key": "XY_Game_0137_0008",
     "original": "インターネットたいかい",
-    "translation": "现场大赛"
+    "translation": "互联网大赛",
+    "context": "官"
   },
   {
     "index": 9,
     "key": "XY_Game_0137_0009",
     "original": "ここでは　せかいじゅうの　ひとと\nつうしんたいせん　することが　できます\n\nたいせんちゅうに　つうしんが　きれると\nまけたと　はんてい　されるので\nつうしん　かんきょうの　よい　ばしょで\nあそぶことを　おすすめ　します",
-    "translation": "在这里，您可以和世界各地的人\n进行通讯对战。\n\n如果通信连接在对战过程中不幸中断了，\n这场对战就会判为您的失利。\n\n所以还请您尽量选择网络好的地方\n进行这种对战。"
+    "translation": "在这里，您可以和世界各地的人\n进行连接对战。\n\n如果通信连接在对战过程中不幸中断了，\n这场对战就会判为您的失利。\n\n所以还请您尽量选择网络好的地方\n进行这种对战。"
   },
   {
     "index": 10,
@@ -104,13 +111,15 @@
     "index": 17,
     "key": "XY_Game_0137_0017",
     "original": "フリーバトルに　ちょうせん！\nどのルールで　たたかいますか？",
-    "translation": "您选择了自由对战模式，那么您\n想要进行哪种类型的对战呢？"
+    "translation": "挑战自由对战！\n要以哪种规则战斗？",
+    "context": "官"
   },
   {
     "index": 18,
     "key": "XY_Game_0137_0018",
     "original": "レーティングバトルに　ちょうせん！\nどのルールで　たたかいますか？",
-    "translation": "您选择了排位对战模式，那么您\n想要进行哪种类型的对战呢？"
+    "translation": "挑战积分对战！\n要以哪种规则战斗？",
+    "context": "官"
   },
   {
     "index": 19,
@@ -128,25 +137,29 @@
     "index": 21,
     "key": "XY_Game_0137_0021",
     "original": "つうしん　しています\nしばらく　おまちください",
-    "translation": "正在通讯中……\n请耐心等待。"
+    "translation": "正在连接……\n请稍等片刻。",
+    "context": "官"
   },
   {
     "index": 22,
     "key": "XY_Game_0137_0022",
     "original": "たいせん　あいてを　さがしています\nしばらく　おまちください",
-    "translation": "正在搜索对战对手……\n请耐心等待。"
+    "translation": "正在搜寻对战对手……\n请稍等片刻。",
+    "context": "官"
   },
   {
     "index": 23,
     "key": "XY_Game_0137_0023",
     "original": "たいせん　あいてが　みつかりました！\nまもなく　たいせんが　はじまります",
-    "translation": "对战对手已找到，\n对战即将开始。"
+    "translation": "对战对手已找到！\n对战即将开始。",
+    "context": "官"
   },
   {
     "index": 24,
     "key": "XY_Game_0137_0024",
     "original": "たいせんを　つづけますか？",
-    "translation": "您想要继续对战吗？"
+    "translation": "要继续对战吗？",
+    "context": "官"
   },
   {
     "index": 25,
@@ -182,7 +195,8 @@
     "index": 30,
     "key": "XY_Game_0137_0030",
     "original": "せいせきが　こうしん　されるまで\nすこし　じかんが　かかります\\c\n『ポケモングローバルリンク』　でも\nたいせんけっかを　かくにん　できます\\c\nたいせんを　つづけますか？",
-    "translation": "对战结果会在一段时间后更新，您也可以在\n宝可梦全球链接上查看您的对战结果。\\c\n您想要继续对战吗？"
+    "translation": "成绩更新需要一些时间。\\c\n在“宝可梦全球连接”中\n也能确认对战结果。\\c\n要继续对战吗？",
+    "context": "官"
   },
   {
     "index": 31,
@@ -200,13 +214,15 @@
     "index": 33,
     "key": "XY_Game_0137_0033",
     "original": "インターネットたいかい",
-    "translation": "现场大赛"
+    "translation": "互联网大赛",
+    "context": "官"
   },
   {
     "index": 34,
     "key": "XY_Game_0137_0034",
     "original": "しゅうりょう　する",
-    "translation": "退出"
+    "translation": "结束",
+    "context": "官"
   },
   {
     "index": 35,
@@ -222,25 +238,29 @@
     "index": 37,
     "key": "XY_Game_0137_0037",
     "original": "フリーバトル",
-    "translation": "自由对战"
+    "translation": "自由对战",
+    "context": "官"
   },
   {
     "index": 38,
     "key": "XY_Game_0137_0038",
     "original": "レーティングバトル",
-    "translation": "排位对战"
+    "translation": "积分对战",
+    "context": "官"
   },
   {
     "index": 39,
     "key": "XY_Game_0137_0039",
     "original": "シングル",
-    "translation": "单打对战"
+    "translation": "单打",
+    "context": "官"
   },
   {
     "index": 40,
     "key": "XY_Game_0137_0040",
     "original": "ダブル",
-    "translation": "双打对战"
+    "translation": "双打",
+    "context": "官"
   },
   {
     "index": 41,
@@ -252,19 +272,21 @@
     "index": 42,
     "key": "XY_Game_0137_0042",
     "original": "ローテーション",
-    "translation": "轮盘对战"
+    "translation": "转盘对战"
   },
   {
     "index": 43,
     "key": "XY_Game_0137_0043",
     "original": "スペシャル",
-    "translation": "特殊类型"
+    "translation": "特殊对战",
+    "context": "官"
   },
   {
     "index": 44,
     "key": "XY_Game_0137_0044",
     "original": "もどる",
-    "translation": "返回"
+    "translation": "返回",
+    "context": "官"
   },
   {
     "index": 45,
@@ -276,25 +298,29 @@
     "index": 46,
     "key": "XY_Game_0137_0046",
     "original": "てもち",
-    "translation": "队伍"
+    "translation": "同行",
+    "context": "官"
   },
   {
     "index": 47,
     "key": "XY_Game_0137_0047",
     "original": "ちょうせん　する",
-    "translation": "挑战"
+    "translation": "挑战",
+    "context": "官"
   },
   {
     "index": 48,
     "key": "XY_Game_0137_0048",
     "original": "はい",
-    "translation": "是的"
+    "translation": "是",
+    "context": "官"
   },
   {
     "index": 49,
     "key": "XY_Game_0137_0049",
     "original": "いいえ",
-    "translation": "不是"
+    "translation": "否",
+    "context": "官"
   },
   {
     "index": 50,
@@ -306,25 +332,29 @@
     "index": 51,
     "key": "XY_Game_0137_0051",
     "original": "レート：",
-    "translation": "排位："
+    "translation": "积分：",
+    "context": "官"
   },
   {
     "index": 52,
     "key": "XY_Game_0137_0052",
     "original": "たいせん　かいすう：",
-    "translation": "对战场次："
+    "translation": "对战次数：",
+    "context": "官"
   },
   {
     "index": 53,
     "key": "XY_Game_0137_0053",
     "original": "かった　かいすう：",
-    "translation": "胜利场次："
+    "translation": "胜利次数：",
+    "context": "官"
   },
   {
     "index": 54,
     "key": "XY_Game_0137_0054",
     "original": "まけた　かいすう：",
-    "translation": "失利场次："
+    "translation": "败北次数：",
+    "context": "官"
   },
   {
     "index": 55,
@@ -349,7 +379,8 @@
     "index": 58,
     "key": "XY_Game_0137_0058",
     "original": "レート：",
-    "translation": "排位："
+    "translation": "积分：",
+    "context": "官"
   },
   {
     "index": 59,
@@ -377,7 +408,8 @@
     "index": 63,
     "key": "XY_Game_0137_0063",
     "original": "タマゴは\nさんかすることが　できません",
-    "translation": "蛋是不能参战的。"
+    "translation": "蛋是无法参加的。",
+    "context": "官"
   },
   {
     "index": 64,
@@ -389,7 +421,8 @@
     "index": 65,
     "key": "XY_Game_0137_0065",
     "original": "おなじ　どうぐを　もっている\nポケモンが　います",
-    "translation": "您的队伍中有宝可梦\n携带了相同的道具。"
+    "translation": "队伍中有携带相同道具的宝可梦。",
+    "context": "官"
   },
   {
     "index": 66,
@@ -401,7 +434,8 @@
     "index": 67,
     "key": "XY_Game_0137_0067",
     "original": "さんかする　ポケモンの　かずが\nふそく　しています",
-    "translation": "您参战的宝可梦数量\n没有达到要求。"
+    "translation": "参加的宝可梦数量不足。",
+    "context": "官"
   },
   {
     "index": 68,
@@ -437,13 +471,15 @@
     "index": 73,
     "key": "XY_Game_0137_0073",
     "original": "さんか　する　ポケモンに\nもんだいが　あります",
-    "translation": "您参战的宝可梦存在问题。"
+    "translation": "参加的宝可梦有问题。",
+    "context": "官"
   },
   {
     "index": 74,
     "key": "XY_Game_0137_0074",
     "original": "L",
-    "translation": "L"
+    "translation": "L",
+    "context": "官"
   },
   {
     "index": 75,
@@ -456,13 +492,15 @@
     "index": 76,
     "key": "XY_Game_0137_0076",
     "original": "[VAR FF00(0002)]♂[VAR FF00(0000)]",
-    "translation": "[VAR FF00(0002)]♂[VAR FF00(0000)]"
+    "translation": "[VAR FF00(0002)]♂[VAR FF00(0000)]",
+    "context": "官"
   },
   {
     "index": 77,
     "key": "XY_Game_0137_0077",
     "original": "[VAR FF00(0001)]♀[VAR FF00(0000)]",
-    "translation": "[VAR FF00(0001)]♀[VAR FF00(0000)]"
+    "translation": "[VAR FF00(0001)]♀[VAR FF00(0000)]",
+    "context": "官"
   },
   {
     "index": 78,
@@ -479,13 +517,15 @@
     "index": 80,
     "key": "XY_Game_0137_0080",
     "original": "レーティングバトルを　あそぶためには\nほんたいの　じょうほうを\\r\nとうろく　する　ひつようが　あります\\c\nこの　ほんたいを\nとうろく　しますか？",
-    "translation": "想参加排位对战的话，您需要\n先登记您的系统信息。\\c\n您现在就想要登记您的系统信息吗？"
+    "translation": "要参加积分对战，\n必须登录主机的信息。\\c\n要登录这台主机吗？\n",
+    "context": "官"
   },
   {
     "index": 81,
     "key": "XY_Game_0137_0081",
     "original": "ほんたいを\nとうろく　しています",
-    "translation": "系统信息登记中……"
+    "translation": "正在登录主机……",
+    "context": "官"
   },
   {
     "index": 82,
@@ -497,13 +537,15 @@
     "index": 83,
     "key": "XY_Game_0137_0083",
     "original": "ぜんかいの　ほんたいと\nことなる　ほんたいで\\c\nさんか　しようと　しています\nこれまでの　せいせきが\\c\nリセット　されてしまいますが\nほんとうに　よろしい　ですか？",
-    "translation": "您正在尝试使用另一个系统\n参加排位对战。\\c\n如果您使用另一个系统参加排位对战，\n您之前的对战记录将会被重置。\\c\n您觉着这样可以吗？"
+    "translation": "正准备在与上次不同的\n主机上参加对战，\\c\n此前的成绩将被重置，\n真的可以吗？",
+    "context": "官"
   },
   {
     "index": 84,
     "key": "XY_Game_0137_0084",
     "original": "せいせきを　リセットして\nほんたいを　とうろく　しています",
-    "translation": "正在重置您的对战记录并登记\n您的系统信息……"
+    "translation": "正在重置成绩，登录主机……",
+    "context": "官"
   },
   {
     "index": 85,
@@ -515,7 +557,8 @@
     "index": 86,
     "key": "XY_Game_0137_0086",
     "original": "SDカードを　かくにん　しています\nでんげんを　きらないで　ください",
-    "translation": "正在检查您的SD卡，\n请不要关闭电源。"
+    "translation": "正在确认SD卡……\n请勿切断电源。",
+    "context": "官"
   },
   {
     "index": 87,
@@ -551,103 +594,120 @@
     "index": 92,
     "key": "XY_Game_0137_0092",
     "original": "バトルビデオの　じどうそうしんを\nきょか　しますか？",
-    "translation": "您愿意开启对战录像的\n自动上传功能吗？"
+    "translation": "要允许自动发送对战视频吗？",
+    "context": "官"
   },
   {
     "index": 93,
     "key": "XY_Game_0137_0093",
     "original": "はい",
-    "translation": "愿意"
+    "translation": "是",
+    "context": "官"
   },
   {
     "index": 94,
     "key": "XY_Game_0137_0094",
     "original": "いいえ",
-    "translation": "不愿意"
+    "translation": "否",
+    "context": "官"
   },
   {
     "index": 95,
     "key": "XY_Game_0137_0095",
     "original": "さんか　する",
-    "translation": "参战"
+    "translation": "参加",
+    "context": "官"
   },
   {
     "index": 96,
     "key": "XY_Game_0137_0096",
     "original": "たいせん　する",
-    "translation": "对战"
+    "translation": "对战",
+    "context": "官"
   },
   {
     "index": 97,
     "key": "XY_Game_0137_0097",
     "original": "デジタルせんしゅしょう",
-    "translation": "玩家数字ID"
+    "translation": "电子选手证",
+    "context": "官"
   },
   {
     "index": 98,
     "key": "XY_Game_0137_0098",
     "original": "ぜんかいの　たいかい",
-    "translation": "上一场对战"
+    "translation": "上次大赛",
+    "context": "官"
   },
   {
     "index": 99,
     "key": "XY_Game_0137_0099",
     "original": "さんかを　かいじょする",
-    "translation": "不参战"
+    "translation": "取消参赛",
+    "context": "官"
   },
   {
     "index": 100,
     "key": "XY_Game_0137_0100",
     "original": "もどる",
-    "translation": "返回"
+    "translation": "返回",
+    "context": "官"
   },
   {
     "index": 101,
     "key": "XY_Game_0137_0101",
     "original": "たいかいの　じょうほう",
-    "translation": "比赛信息"
+    "translation": "大赛信息",
+    "context": "官"
   },
   {
     "index": 102,
     "key": "XY_Game_0137_0102",
     "original": "とうろく　する",
-    "translation": "登记"
+    "translation": "登录",
+    "context": "官"
   },
   {
     "index": 103,
     "key": "XY_Game_0137_0103",
     "original": "やめる",
-    "translation": "退出"
+    "translation": "退出",
+    "context": "官"
   },
   {
     "index": 104,
     "key": "XY_Game_0137_0104",
     "original": "さんかちゅうの　たいかい　です",
-    "translation": "当前的比赛"
+    "translation": "正在参加的大赛",
+    "context": "官"
   },
   {
     "index": 105,
     "key": "XY_Game_0137_0105",
     "original": "ぜんかい　さんかした　たいかい　です",
-    "translation": "上一场比赛"
+    "translation": "上次大赛",
+    "context": "官"
   },
   {
     "index": 106,
     "key": "XY_Game_0137_0106",
     "original": "さんかを　とちゅうでかいじょしました",
-    "translation": "您成功地取消了自己的参赛资格。"
+    "translation": "本次大赛已弃赛。",
+    "context": "官"
   },
   {
     "index": 107,
     "key": "XY_Game_0137_0107",
     "original": "この　たいかいには　さんかできません",
-    "translation": "您是不能参加这场比赛的。"
+    "translation": "无法参加本次大赛。",
+    "context": "官"
   },
   {
     "index": 108,
     "key": "XY_Game_0137_0108",
     "original": "たいかいの　じょうたいを\nかくにん　しています",
-    "translation": "正在检查这场比赛的情况。"
+    "translation": "正在确认大赛的状态……",
+    "context": "官"
   },
   {
     "index": 109,
@@ -677,7 +737,8 @@
     "index": 113,
     "key": "XY_Game_0137_0113",
     "original": "デジタルせんしゅしょうを\nダウンロード　しています",
-    "translation": "正在下载玩家数字ID中……"
+    "translation": "正在下载数字选手证……",
+    "context": "官"
   },
   {
     "index": 114,
@@ -755,7 +816,8 @@
     "index": 126,
     "key": "XY_Game_0137_0126",
     "original": "たいせん　かいすう",
-    "translation": "对战场次"
+    "translation": "对战次数",
+    "context": "官"
   },
   {
     "index": 127,
@@ -767,7 +829,8 @@
     "index": 128,
     "key": "XY_Game_0137_0128",
     "original": "さんかする　ポケモンは　さいしょの\nたいせんのまえに　とうろく　します",
-    "translation": "请在第一场对战之前登记\n参赛的宝可梦队伍。"
+    "translation": "参加的宝可梦\n要在初次对战之前登录。",
+    "context": "官"
   },
   {
     "index": 129,

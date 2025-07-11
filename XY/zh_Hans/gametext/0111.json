@@ -15,7 +15,8 @@
     "index": 2,
     "key": "XY_Game_0111_0002",
     "original": "あいての　へんじを　まっています\nしばらく　おまち　ください",
-    "translation": "正在等待对方确认，\n请稍候。"
+    "translation": "正在等待对方的回复……\n请稍等片刻。",
+    "context": "官"
   },
   {
     "index": 3,
@@ -64,7 +65,8 @@
     "index": 10,
     "key": "XY_Game_0111_0010",
     "original": "とうろく　する",
-    "translation": "添加"
+    "translation": "登录",
+    "context": "官"
   },
   {
     "index": 11,

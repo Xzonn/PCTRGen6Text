@@ -27,19 +27,22 @@
     "index": 4,
     "key": "XY_Story_0364_0004",
     "original": "ダウンロードする",
-    "translation": "下载对战测试"
+    "translation": "下载",
+    "context": "官"
   },
   {
     "index": 5,
     "key": "XY_Story_0364_0005",
     "original": "せつめいをきく",
-    "translation": "帮助"
+    "translation": "听说明",
+    "context": "官"
   },
   {
     "index": 6,
     "key": "XY_Story_0364_0006",
     "original": "やめる",
-    "translation": "算了吧"
+    "translation": "退出",
+    "context": "官"
   },
   {
     "index": 7,
@@ -153,7 +156,8 @@
     "index": 25,
     "key": "XY_Story_0364_0025",
     "original": "どの　せつめいを　ききますか？",
-    "translation": "请问你有哪方面的问题呢？"
+    "translation": "您想听哪部分的说明呢？",
+    "context": "官"
   },
   {
     "index": 26,
@@ -165,7 +169,8 @@
     "index": 27,
     "key": "XY_Story_0364_0027",
     "original": "ルールについて",
-    "translation": "对战测试的规则"
+    "translation": "关于规则",
+    "context": "官"
   },
   {
     "index": 28,
@@ -177,7 +182,8 @@
     "index": 29,
     "key": "XY_Story_0364_0029",
     "original": "やめる",
-    "translation": "我没有问题了"
+    "translation": "退出",
+    "context": "官"
   },
   {
     "index": 30,
@@ -201,7 +207,8 @@
     "index": 33,
     "key": "XY_Story_0364_0033",
     "original": "それでは　またの　ごりようを\nおまちして　おります！",
-    "translation": "希望您下次再来！"
+    "translation": "期待您的再次挑战！",
+    "context": "官"
   },
   {
     "index": 34,

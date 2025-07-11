@@ -3,7 +3,8 @@
     "index": 0,
     "key": "XY_Game_0025_0000",
     "original": "なまえ",
-    "translation": "名字"
+    "translation": "名字",
+    "context": "官"
   },
   {
     "index": 1,
@@ -16,7 +17,8 @@
     "index": 2,
     "key": "XY_Game_0025_0002",
     "original": "IDNo.",
-    "translation": "ID No."
+    "translation": "IDNo.",
+    "context": "官"
   },
   {
     "index": 3,
@@ -29,7 +31,8 @@
     "index": 4,
     "key": "XY_Game_0025_0004",
     "original": "ずかん",
-    "translation": "图鉴"
+    "translation": "图鉴",
+    "context": "官"
   },
   {
     "index": 5,
@@ -42,19 +45,22 @@
     "index": 6,
     "key": "XY_Game_0025_0006",
     "original": "ひき",
-    "translation": "页"
+    "translation": "只",
+    "context": "官"
   },
   {
     "index": 7,
     "key": "XY_Game_0025_0007",
     "original": "おこづかい",
-    "translation": "零花钱"
+    "translation": "零花钱",
+    "context": "官"
   },
   {
     "index": 8,
     "key": "XY_Game_0025_0008",
     "original": "[VAR 0206(0000,0000)]円",
-    "translation": "[VAR 0206(0000,0000)]元"
+    "translation": "$[VAR 0206(0000,0000)]",
+    "context": "官"
   },
   {
     "index": 9,
@@ -65,7 +71,8 @@
     "index": 10,
     "key": "XY_Game_0025_0010",
     "original": "プレイじかん",
-    "translation": "游戏时间"
+    "translation": "游戏时间",
+    "context": "官"
   },
   {
     "index": 11,
@@ -78,7 +85,8 @@
     "index": 12,
     "key": "XY_Game_0025_0012",
     "original": ":",
-    "translation": ":"
+    "translation": ":",
+    "context": "官"
   },
   {
     "index": 13,
@@ -91,13 +99,15 @@
     "index": 14,
     "key": "XY_Game_0025_0014",
     "original": "ぼうけんをはじめたとき",
-    "translation": "开始冒险的时间"
+    "translation": "开始冒险的时间",
+    "context": "官"
   },
   {
     "index": 15,
     "key": "XY_Game_0025_0015",
     "original": "[VAR 0203(0000,0000)]/[VAR 0201(0001)]/[VAR 0201(0002)]",
-    "translation": "[VAR 0203(0000,0000)]/[VAR 0201(0001)]/[VAR 0201(0002)]"
+    "translation": "[VAR 0203(0000,0000)]/[VAR 0201(0001)]/[VAR 0201(0002)]",
+    "context": "官"
   },
   {
     "index": 16,
@@ -139,7 +149,8 @@
     "index": 23,
     "key": "XY_Game_0025_0023",
     "original": "はじめてのでんどういり",
-    "translation": "初次进入名人堂的时间"
+    "translation": "初次登入名人堂",
+    "context": "官"
   },
   {
     "index": 24,

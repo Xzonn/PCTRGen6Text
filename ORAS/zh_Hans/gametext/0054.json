@@ -363,7 +363,8 @@
     "index": 60,
     "key": "ORAS_Game_0054_0060",
     "original": "ポケモンのふえ[VAR 1101(00FE,0000)]",
-    "translation": "宝可梦之笛[VAR 1101(00FE,0000)]"
+    "translation": "宝可梦之笛[VAR 1101(00FE,0000)]",
+    "context": "官"
   },
   {
     "index": 61,
@@ -897,7 +898,7 @@
     "index": 149,
     "key": "ORAS_Game_0054_0149",
     "original": "どろだんご[VAR 1101(00FE,0000)]",
-    "translation": "泥巴丸子[VAR 1101(00FE,0000)]"
+    "translation": "泥丸[VAR 1101(00FE,0000)]"
   },
   {
     "index": 150,

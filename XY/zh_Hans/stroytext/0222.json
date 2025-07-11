@@ -9,13 +9,15 @@
     "index": 1,
     "key": "XY_Story_0222_0001",
     "original": "しゃしんを　とる",
-    "translation": "拍摄照片"
+    "translation": "拍摄相片",
+    "context": "官"
   },
   {
     "index": 2,
     "key": "XY_Story_0222_0002",
     "original": "しゃしんを　みる",
-    "translation": "浏览照片"
+    "translation": "查看相片",
+    "context": "官"
   },
   {
     "index": 3,
@@ -27,7 +29,8 @@
     "index": 4,
     "key": "XY_Story_0222_0004",
     "original": "さようなら",
-    "translation": "再见"
+    "translation": "再见",
+    "context": "官"
   },
   {
     "index": 5,

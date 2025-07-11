@@ -147,25 +147,29 @@
     "index": 24,
     "key": "XY_Story_0395_0024",
     "original": "[VAR 0109(0000)]の",
-    "translation": "[VAR 0109(0000)]"
+    "translation": "[VAR 0109(0000)]",
+    "context": "官"
   },
   {
     "index": 25,
     "key": "XY_Story_0395_0025",
     "original": "[VAR 0109(0001)]の",
-    "translation": "[VAR 0109(0001)]"
+    "translation": "[VAR 0109(0001)]",
+    "context": "官"
   },
   {
     "index": 26,
     "key": "XY_Story_0395_0026",
     "original": "[VAR 0109(0002)]の",
-    "translation": "[VAR 0109(0002)]"
+    "translation": "[VAR 0109(0002)]",
+    "context": "官"
   },
   {
     "index": 27,
     "key": "XY_Story_0395_0027",
     "original": "[VAR 0109(0003)]の",
-    "translation": "[VAR 0109(0003)]"
+    "translation": "[VAR 0109(0003)]",
+    "context": "官"
   },
   {
     "index": 28,
@@ -247,7 +251,8 @@
     "index": 40,
     "key": "XY_Story_0395_0040",
     "original": "やあ",
-    "translation": "哇……"
+    "translation": "嗨！",
+    "context": "官"
   },
   {
     "index": 41,
@@ -445,7 +450,8 @@
     "index": 73,
     "key": "XY_Story_0395_0073",
     "original": "サンドイッチ",
-    "translation": "三明治"
+    "translation": "三明治",
+    "context": "官"
   },
   {
     "index": 74,
@@ -493,7 +499,8 @@
     "index": 81,
     "key": "XY_Story_0395_0081",
     "original": "ステーキ",
-    "translation": "肉排"
+    "translation": "肉排",
+    "context": "官"
   },
   {
     "index": 82,
@@ -541,7 +548,8 @@
     "index": 89,
     "key": "XY_Story_0395_0089",
     "original": "ラーメン",
-    "translation": "拉面"
+    "translation": "拉面",
+    "context": "官"
   },
   {
     "index": 90,

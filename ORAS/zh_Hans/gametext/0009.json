@@ -15,19 +15,22 @@
     "index": 2,
     "key": "ORAS_Game_0009_0002",
     "original": "あめ",
-    "translation": "雨天"
+    "translation": "下雨",
+    "context": "官"
   },
   {
     "index": 3,
     "key": "ORAS_Game_0009_0003",
     "original": "ゆき",
-    "translation": "雪天"
+    "translation": "下雪",
+    "context": "官"
   },
   {
     "index": 4,
     "key": "ORAS_Game_0009_0004",
     "original": "ふぶき",
-    "translation": "暴风雪"
+    "translation": "暴风雪",
+    "context": "官"
   },
   {
     "index": 5,

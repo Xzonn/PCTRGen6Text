@@ -3,7 +3,7 @@
     "index": 0,
     "key": "XY_Game_0136_0000",
     "original": "バトルビデオが　ありません\n\nつうしんたいせん　などで\nバトルビデオを\nろくが　することが　できます",
-    "translation": "您目前还没有录制过任何对战录像呢。\n\n无论是通讯对战还是其他类型的对战，\n都是可以被记录为对战录像的。"
+    "translation": "您目前还没有录制过任何对战录像呢。\n\n无论是连接对战还是其他类型的对战，\n都是可以被记录为对战录像的。"
   },
   {
     "index": 1,
@@ -15,7 +15,8 @@
     "index": 2,
     "key": "XY_Game_0136_0002",
     "original": "バトルビデオを　さくじょ　しています\nでんげんを　きらないでください",
-    "translation": "对战录像删除中……\n请不要关闭电源。"
+    "translation": "正在删除对战视频……\n请勿切断电源。",
+    "context": "官"
   },
   {
     "index": 3,
@@ -27,13 +28,15 @@
     "index": 4,
     "key": "XY_Game_0136_0004",
     "original": "サーバーを　かくにん　しています\nでんげんを　きらないで　ください",
-    "translation": "正在检查服务器……\n请不要关闭电源。"
+    "translation": "正在确认服务器……\n请勿切断电源。",
+    "context": "官"
   },
   {
     "index": 5,
     "key": "XY_Game_0136_0005",
     "original": "この　バトルビデオの\nこうかいを　とりけしますか？",
-    "translation": "您想要放弃向大家展示\n这段对战录像吗？"
+    "translation": "要取消这个对战视频的公开吗？",
+    "context": "官"
   },
   {
     "index": 6,
@@ -99,13 +102,15 @@
     "index": 16,
     "key": "XY_Game_0136_0016",
     "original": "バトルビデオを　そうしんちゅう　です\nでんげんを　きらないで　ください",
-    "translation": "对战录像上传中，\n请不要关闭电源。"
+    "translation": "正在发送对战视频……\n请勿切断电源。",
+    "context": "官"
   },
   {
     "index": 17,
     "key": "XY_Game_0136_0017",
     "original": "こうかいを　とりけし　しています\nでんげんを　きらないで　ください",
-    "translation": "正在撤回公开的对战录像……\n请不要关闭电源。"
+    "translation": "正在取消公开……\n请勿切断电源。",
+    "context": "官"
   },
   {
     "index": 18,
@@ -141,13 +146,15 @@
     "index": 23,
     "key": "XY_Game_0136_0023",
     "original": "バトルビデオを　さがしています",
-    "translation": "对战录像搜索中……"
+    "translation": "正在搜寻对战视频……",
+    "context": "官"
   },
   {
     "index": 24,
     "key": "XY_Game_0136_0024",
     "original": "さいせい",
-    "translation": "对战录像播放次数"
+    "translation": "预览",
+    "context": "官"
   },
   {
     "index": 25,
@@ -158,7 +165,8 @@
     "index": 26,
     "key": "XY_Game_0136_0026",
     "original": "SDカードを　かくにん　しています\nでんげんを　きらないで　ください",
-    "translation": "SD卡检查中，请不要关闭电源。"
+    "translation": "正在确认SD卡……\n请勿切断电源。",
+    "context": "官"
   },
   {
     "index": 27,
@@ -176,7 +184,8 @@
     "index": 29,
     "key": "XY_Game_0136_0029",
     "original": "[VAR 0202(0000)]/[VAR 0202(0001)]",
-    "translation": "[VAR 0202(0000)]/[VAR 0202(0001)]"
+    "translation": "[VAR 0202(0000)]/[VAR 0202(0001)]",
+    "context": "官"
   },
   {
     "index": 30,
@@ -187,7 +196,8 @@
     "index": 31,
     "key": "XY_Game_0136_0031",
     "original": "てもち",
-    "translation": "队伍中"
+    "translation": "同行",
+    "context": "官"
   },
   {
     "index": 32,
@@ -199,7 +209,8 @@
     "index": 33,
     "key": "XY_Game_0136_0033",
     "original": "やめる",
-    "translation": "退出"
+    "translation": "退出",
+    "context": "官"
   },
   {
     "index": 34,
@@ -212,19 +223,22 @@
     "index": 35,
     "key": "XY_Game_0136_0035",
     "original": "とうろく",
-    "translation": "已登记"
+    "translation": "添加",
+    "context": "官"
   },
   {
     "index": 36,
     "key": "XY_Game_0136_0036",
     "original": "[VAR 0203(0000,0000)]/[VAR 0201(0001)]/[VAR 0201(0002)]",
-    "translation": "[VAR 0203(0000,0000)]/[VAR 0201(0001)]/[VAR 0201(0002)]"
+    "translation": "[VAR 0203(0000,0000)]/[VAR 0201(0001)]/[VAR 0201(0002)]",
+    "context": "官"
   },
   {
     "index": 37,
     "key": "XY_Game_0136_0037",
     "original": "さいせい",
-    "translation": "播放次数："
+    "translation": "预览",
+    "context": "官"
   },
   {
     "index": 38,
@@ -237,7 +251,8 @@
     "index": 39,
     "key": "XY_Game_0136_0039",
     "original": "[VAR 0203(0000,0000)]せんめ",
-    "translation": "第[VAR 0203(0000,0000)]战"
+    "translation": "第[VAR 0203(0000,0000)]战",
+    "context": "官"
   },
   {
     "index": 40,
@@ -249,19 +264,22 @@
     "index": 41,
     "key": "XY_Game_0136_0041",
     "original": "さかさバトル",
-    "translation": "反转对战"
+    "translation": "反转对战",
+    "context": "官"
   },
   {
     "index": 42,
     "key": "XY_Game_0136_0042",
     "original": "シングル",
-    "translation": "单打对战"
+    "translation": "单打",
+    "context": "官"
   },
   {
     "index": 43,
     "key": "XY_Game_0136_0043",
     "original": "ダブル",
-    "translation": "双打对战"
+    "translation": "双打",
+    "context": "官"
   },
   {
     "index": 44,
@@ -273,13 +291,14 @@
     "index": 45,
     "key": "XY_Game_0136_0045",
     "original": "ローテーション",
-    "translation": "轮盘对战"
+    "translation": "转盘对战"
   },
   {
     "index": 46,
     "key": "XY_Game_0136_0046",
     "original": "マルチ",
-    "translation": "多人对战"
+    "translation": "多人对战",
+    "context": "官"
   },
   {
     "index": 47,
@@ -290,25 +309,29 @@
     "index": 48,
     "key": "XY_Game_0136_0048",
     "original": "つうしん　たいせん",
-    "translation": "通讯对战"
+    "translation": "连接对战",
+    "context": "官"
   },
   {
     "index": 49,
     "key": "XY_Game_0136_0049",
     "original": "バトルハウス",
-    "translation": "对战屋"
+    "translation": "对战屋",
+    "context": "官"
   },
   {
     "index": 50,
     "key": "XY_Game_0136_0050",
     "original": "スーパーシングル",
-    "translation": "超级单打对战"
+    "translation": "超级单打对战",
+    "context": "官"
   },
   {
     "index": 51,
     "key": "XY_Game_0136_0051",
     "original": "スーパーダブル",
-    "translation": "超级双打对战"
+    "translation": "超级双打对战",
+    "context": "官"
   },
   {
     "index": 52,
@@ -320,37 +343,42 @@
     "index": 53,
     "key": "XY_Game_0136_0053",
     "original": "スーパーローテーション",
-    "translation": "超级轮盘对战"
+    "translation": "超级转盘对战"
   },
   {
     "index": 54,
     "key": "XY_Game_0136_0054",
     "original": "スーパーマルチ",
-    "translation": "超级多人对战"
+    "translation": "超级多人对战",
+    "context": "官"
   },
   {
     "index": 55,
     "key": "XY_Game_0136_0055",
     "original": "バトルスポット",
-    "translation": "对战现场"
+    "translation": "对战地点",
+    "context": "官"
   },
   {
     "index": 56,
     "key": "XY_Game_0136_0056",
     "original": "フリー",
-    "translation": "自由对战"
+    "translation": "自由对战",
+    "context": "官"
   },
   {
     "index": 57,
     "key": "XY_Game_0136_0057",
     "original": "レーティング",
-    "translation": "排位对战"
+    "translation": "积分对战",
+    "context": "官"
   },
   {
     "index": 58,
     "key": "XY_Game_0136_0058",
     "original": "スペシャル",
-    "translation": "特殊对战"
+    "translation": "特殊对战",
+    "context": "官"
   },
   {
     "index": 59,

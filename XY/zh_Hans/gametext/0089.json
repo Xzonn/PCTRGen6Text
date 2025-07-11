@@ -87,13 +87,15 @@
     "index": 15,
     "key": "XY_Game_0089_0015",
     "original": "きのみのかず",
-    "translation": "树果"
+    "translation": "树果",
+    "context": "官"
   },
   {
     "index": 16,
     "key": "XY_Game_0089_0016",
     "original": "こ",
-    "translation": "个"
+    "translation": "个",
+    "context": "官"
   },
   {
     "index": 17,
@@ -142,7 +144,8 @@
     "index": 25,
     "key": "XY_Game_0089_0025",
     "original": "やめる",
-    "translation": "退出"
+    "translation": "退出",
+    "context": "官"
   },
   {
     "index": 26,

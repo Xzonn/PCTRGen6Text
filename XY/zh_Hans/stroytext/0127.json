@@ -3,7 +3,8 @@
     "index": 0,
     "key": "XY_Story_0127_0000",
     "original": "ふかふかの　つちだ",
-    "translation": "这片土壤好像挺松软的呢。"
+    "translation": "松软的土地。",
+    "context": "官"
   },
   {
     "index": 1,
@@ -33,13 +34,15 @@
     "index": 5,
     "key": "XY_Story_0127_0005",
     "original": "きのみをうめる",
-    "translation": "种棵果树"
+    "translation": "种树果",
+    "context": "官"
   },
   {
     "index": 6,
     "key": "XY_Story_0127_0006",
     "original": "なにもしない",
-    "translation": "先算了吧"
+    "translation": "什么也不做",
+    "context": "官"
   },
   {
     "index": 7,
@@ -51,13 +54,15 @@
     "index": 8,
     "key": "XY_Story_0127_0008",
     "original": "やっぱりやめる",
-    "translation": "还是算了吧"
+    "translation": "还是算了",
+    "context": "官"
   },
   {
     "index": 9,
     "key": "XY_Story_0127_0009",
     "original": "きのみを　うめますか？",
-    "translation": "是要种棵果树吗？"
+    "translation": "要种树果吗？",
+    "context": "官"
   },
   {
     "index": 10,
@@ -297,7 +302,8 @@
     "index": 49,
     "key": "XY_Story_0127_0049",
     "original": "……　……　……\n……　……　……",
-    "translation": "……"
+    "translation": "………………\n………………",
+    "context": "官"
   },
   {
     "index": 50,

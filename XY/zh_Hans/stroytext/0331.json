@@ -9,13 +9,15 @@
     "index": 1,
     "key": "XY_Story_0331_0001",
     "original": "しりたい！",
-    "translation": "当然想了！"
+    "translation": "想知道！",
+    "context": "官"
   },
   {
     "index": 2,
     "key": "XY_Story_0331_0002",
     "original": "べつに……",
-    "translation": "算了吧"
+    "translation": "没什么……",
+    "context": "官"
   },
   {
     "index": 3,
@@ -33,19 +35,22 @@
     "index": 5,
     "key": "XY_Story_0331_0005",
     "original": "ハクダンシティ",
-    "translation": "白檀市时装店"
+    "translation": "白檀市",
+    "context": "官"
   },
   {
     "index": 6,
     "key": "XY_Story_0331_0006",
     "original": "ミアレシティ",
-    "translation": "密阿雷市时装店"
+    "translation": "密阿雷市",
+    "context": "官"
   },
   {
     "index": 7,
     "key": "XY_Story_0331_0007",
     "original": "ヒャッコクシティ",
-    "translation": "百刻市时装店"
+    "translation": "百刻市",
+    "context": "官"
   },
   {
     "index": 8,
@@ -63,25 +68,29 @@
     "index": 10,
     "key": "XY_Story_0331_0010",
     "original": "ショウヨウシティ",
-    "translation": "遥香市时装店"
+    "translation": "遥香市",
+    "context": "官"
   },
   {
     "index": 11,
     "key": "XY_Story_0331_0011",
     "original": "クノエシティ",
-    "translation": "香薰市时装店"
+    "translation": "香薰市",
+    "context": "官"
   },
   {
     "index": 12,
     "key": "XY_Story_0331_0012",
     "original": "エイセツシティ",
-    "translation": "映雪市时装店"
+    "translation": "映雪市",
+    "context": "官"
   },
   {
     "index": 13,
     "key": "XY_Story_0331_0013",
     "original": "やめる",
-    "translation": "没有想了解的"
+    "translation": "退出",
+    "context": "官"
   },
   {
     "index": 14,

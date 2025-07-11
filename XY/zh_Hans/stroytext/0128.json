@@ -33,13 +33,15 @@
     "index": 5,
     "key": "XY_Story_0128_0005",
     "original": "ぜんこくずかん",
-    "translation": "全国图鉴"
+    "translation": "全国图鉴",
+    "context": "官"
   },
   {
     "index": 6,
     "key": "XY_Story_0128_0006",
     "original": "やめる",
-    "translation": "还是算了吧"
+    "translation": "退出",
+    "context": "官"
   },
   {
     "index": 7,
@@ -369,7 +371,7 @@
     "index": 61,
     "key": "XY_Story_0128_0061",
     "original": "ＧＴＳを　つかえるなら\nりよう　するのも　いいよねー！",
-    "translation": "有机会的话，你可以去试试使用\n全球贸易中心的服务。"
+    "translation": "有机会的话，你可以去试试使用\nＧＴＳ的服务。"
   },
   {
     "index": 62,

@@ -17,25 +17,29 @@
     "index": 2,
     "key": "XY_Game_0129_0002",
     "original": "[VAR FF00(0002)]♂[VAR FF00(0000)]",
-    "translation": "[VAR FF00(0002)]♂[VAR FF00(0000)]"
+    "translation": "[VAR FF00(0002)]♂[VAR FF00(0000)]",
+    "context": "官"
   },
   {
     "index": 3,
     "key": "XY_Game_0129_0003",
     "original": "[VAR FF00(0001)]♀[VAR FF00(0000)]",
-    "translation": "[VAR FF00(0001)]♀[VAR FF00(0000)]"
+    "translation": "[VAR FF00(0001)]♀[VAR FF00(0000)]",
+    "context": "官"
   },
   {
     "index": 4,
     "key": "XY_Game_0129_0004",
     "original": "-",
-    "translation": "-"
+    "translation": "-",
+    "context": "官"
   },
   {
     "index": 5,
     "key": "XY_Game_0129_0005",
     "original": "Lv.",
-    "translation": "Lv."
+    "translation": "Lv.",
+    "context": "官"
   },
   {
     "index": 6,
@@ -48,7 +52,8 @@
     "index": 7,
     "key": "XY_Game_0129_0007",
     "original": "ずかんNo.",
-    "translation": "图鉴No."
+    "translation": "图鉴No.",
+    "context": "官"
   },
   {
     "index": 8,
@@ -61,13 +66,15 @@
     "index": 9,
     "key": "XY_Game_0129_0009",
     "original": "???",
-    "translation": "???"
+    "translation": "???",
+    "context": "官"
   },
   {
     "index": 10,
     "key": "XY_Game_0129_0010",
     "original": "HP",
-    "translation": "HP"
+    "translation": "HP",
+    "context": "官"
   },
   {
     "index": 11,
@@ -80,7 +87,8 @@
     "index": 12,
     "key": "XY_Game_0129_0012",
     "original": "/",
-    "translation": "/"
+    "translation": "/",
+    "context": "官"
   },
   {
     "index": 13,
@@ -93,7 +101,8 @@
     "index": 14,
     "key": "XY_Game_0129_0014",
     "original": "こうげき",
-    "translation": "攻击"
+    "translation": "攻击",
+    "context": "官"
   },
   {
     "index": 15,
@@ -106,7 +115,8 @@
     "index": 16,
     "key": "XY_Game_0129_0016",
     "original": "ぼうぎょ",
-    "translation": "防御"
+    "translation": "防御",
+    "context": "官"
   },
   {
     "index": 17,
@@ -119,7 +129,8 @@
     "index": 18,
     "key": "XY_Game_0129_0018",
     "original": "とくこう",
-    "translation": "特攻"
+    "translation": "特攻",
+    "context": "官"
   },
   {
     "index": 19,
@@ -132,7 +143,8 @@
     "index": 20,
     "key": "XY_Game_0129_0020",
     "original": "とくぼう",
-    "translation": "特防"
+    "translation": "特防",
+    "context": "官"
   },
   {
     "index": 21,
@@ -145,7 +157,8 @@
     "index": 22,
     "key": "XY_Game_0129_0022",
     "original": "すばやさ",
-    "translation": "速度"
+    "translation": "速度",
+    "context": "官"
   },
   {
     "index": 23,
@@ -158,7 +171,8 @@
     "index": 24,
     "key": "XY_Game_0129_0024",
     "original": "せいかく",
-    "translation": "性格"
+    "translation": "性格",
+    "context": "官"
   },
   {
     "index": 25,
@@ -171,7 +185,8 @@
     "index": 26,
     "key": "XY_Game_0129_0026",
     "original": "とくせい",
-    "translation": "特性"
+    "translation": "特性",
+    "context": "官"
   },
   {
     "index": 27,
@@ -184,7 +199,8 @@
     "index": 28,
     "key": "XY_Game_0129_0028",
     "original": "もちもの",
-    "translation": "持有物"
+    "translation": "持有物",
+    "context": "官"
   },
   {
     "index": 29,
@@ -197,7 +213,8 @@
     "index": 30,
     "key": "XY_Game_0129_0030",
     "original": "もっているわざ",
-    "translation": "已学会的招式"
+    "translation": "已学习的招式",
+    "context": "官"
   },
   {
     "index": 31,
@@ -244,7 +261,8 @@
     "index": 37,
     "key": "XY_Game_0129_0037",
     "original": "あずける",
-    "translation": "存放"
+    "translation": "寄放",
+    "context": "官"
   },
   {
     "index": 38,
@@ -256,169 +274,197 @@
     "index": 39,
     "key": "XY_Game_0129_0039",
     "original": "いどうする",
-    "translation": "移动"
+    "translation": "移动",
+    "context": "官"
   },
   {
     "index": 40,
     "key": "XY_Game_0129_0040",
     "original": "もちもの",
-    "translation": "道具"
+    "translation": "持有物",
+    "context": "官"
   },
   {
     "index": 41,
     "key": "XY_Game_0129_0041",
     "original": "ようすをみる",
-    "translation": "概况"
+    "translation": "进化",
+    "context": "官"
   },
   {
     "index": 42,
     "key": "XY_Game_0129_0042",
     "original": "マーキング",
-    "translation": "标记"
+    "translation": "标记",
+    "context": "官"
   },
   {
     "index": 43,
     "key": "XY_Game_0129_0043",
     "original": "ジャンプする",
-    "translation": "切换盒子"
+    "translation": "跳转",
+    "context": "官"
   },
   {
     "index": 44,
     "key": "XY_Game_0129_0044",
     "original": "かべがみ",
-    "translation": "壁纸"
+    "translation": "壁纸",
+    "context": "官"
   },
   {
     "index": 45,
     "key": "XY_Game_0129_0045",
     "original": "なまえ",
-    "translation": "名字"
+    "translation": "名字",
+    "context": "官"
   },
   {
     "index": 46,
     "key": "XY_Game_0129_0046",
     "original": "ふうけい１",
-    "translation": "风景1"
+    "translation": "风景１",
+    "context": "官"
   },
   {
     "index": 47,
     "key": "XY_Game_0129_0047",
     "original": "ふうけい２",
-    "translation": "风景2"
+    "translation": "风景２",
+    "context": "官"
   },
   {
     "index": 48,
     "key": "XY_Game_0129_0048",
     "original": "ふうけい３",
-    "translation": "风景3"
+    "translation": "风景３",
+    "context": "官"
   },
   {
     "index": 49,
     "key": "XY_Game_0129_0049",
     "original": "エトセトラ",
-    "translation": "混杂"
+    "translation": "其他",
+    "context": "官"
   },
   {
     "index": 50,
     "key": "XY_Game_0129_0050",
     "original": "スペシャル",
-    "translation": "特殊"
+    "translation": "特殊对战",
+    "context": "官"
   },
   {
     "index": 51,
     "key": "XY_Game_0129_0051",
     "original": "もり",
-    "translation": "森林"
+    "translation": "森林",
+    "context": "官"
   },
   {
     "index": 52,
     "key": "XY_Game_0129_0052",
     "original": "シティ",
-    "translation": "城市"
+    "translation": "都市",
+    "context": "官"
   },
   {
     "index": 53,
     "key": "XY_Game_0129_0053",
     "original": "さばく",
-    "translation": "沙漠"
+    "translation": "沙漠",
+    "context": "官"
   },
   {
     "index": 54,
     "key": "XY_Game_0129_0054",
     "original": "サバンナ",
-    "translation": "热带草原"
+    "translation": "热带草原",
+    "context": "官"
   },
   {
     "index": 55,
     "key": "XY_Game_0129_0055",
     "original": "いわやま",
-    "translation": "峭壁"
+    "translation": "岩山",
+    "context": "官"
   },
   {
     "index": 56,
     "key": "XY_Game_0129_0056",
     "original": "かざん",
-    "translation": "火山"
+    "translation": "火山",
+    "context": "官"
   },
   {
     "index": 57,
     "key": "XY_Game_0129_0057",
     "original": "ゆきやま",
-    "translation": "雪地"
+    "translation": "雪山",
+    "context": "官"
   },
   {
     "index": 58,
     "key": "XY_Game_0129_0058",
     "original": "どうくつ",
-    "translation": "洞穴"
+    "translation": "洞窟",
+    "context": "官"
   },
   {
     "index": 59,
     "key": "XY_Game_0129_0059",
     "original": "うみべ",
-    "translation": "沙滩"
+    "translation": "海边",
+    "context": "官"
   },
   {
     "index": 60,
     "key": "XY_Game_0129_0060",
     "original": "かいてい",
-    "translation": "海底"
+    "translation": "海底",
+    "context": "官"
   },
   {
     "index": 61,
     "key": "XY_Game_0129_0061",
     "original": "かわ",
-    "translation": "河流"
+    "translation": "河川",
+    "context": "官"
   },
   {
     "index": 62,
     "key": "XY_Game_0129_0062",
     "original": "そら",
-    "translation": "天空"
+    "translation": "天蓝",
+    "context": "官"
   },
   {
     "index": 63,
     "key": "XY_Game_0129_0063",
     "original": "ポケセン",
-    "translation": "宝可梦中心"
+    "translation": "宝可梦中心",
+    "context": "官"
   },
   {
     "index": 64,
     "key": "XY_Game_0129_0064",
     "original": "きんぞく",
-    "translation": "机器"
+    "translation": "金属",
+    "context": "官"
   },
   {
     "index": 65,
     "key": "XY_Game_0129_0065",
     "original": "チェック",
-    "translation": "格纹"
+    "translation": "确认",
+    "context": "官"
   },
   {
     "index": 66,
     "key": "XY_Game_0129_0066",
     "original": "シンプル",
-    "translation": "简约"
+    "translation": "简洁",
+    "context": "官"
   },
   {
     "index": 67,
@@ -472,61 +518,71 @@
     "index": 75,
     "key": "XY_Game_0129_0075",
     "original": "つぎへ",
-    "translation": "下一页"
+    "translation": "下一步",
+    "context": "官"
   },
   {
     "index": 76,
     "key": "XY_Game_0129_0076",
     "original": "まえへ",
-    "translation": "上一页"
+    "translation": "上一页",
+    "context": "官"
   },
   {
     "index": 77,
     "key": "XY_Game_0129_0077",
     "original": "もどる",
-    "translation": "返回"
+    "translation": "返回",
+    "context": "官"
   },
   {
     "index": 78,
     "key": "XY_Game_0129_0078",
     "original": "けってい",
-    "translation": "确定"
+    "translation": "确定",
+    "context": "官"
   },
   {
     "index": 79,
     "key": "XY_Game_0129_0079",
     "original": "バッグへ",
-    "translation": "包包"
+    "translation": "放回包包",
+    "context": "官"
   },
   {
     "index": 80,
     "key": "XY_Game_0129_0080",
     "original": "もたせる",
-    "translation": "给予"
+    "translation": "携带",
+    "context": "官"
   },
   {
     "index": 81,
     "key": "XY_Game_0129_0081",
     "original": "にがす",
-    "translation": "放生"
+    "translation": "放生",
+    "context": "官"
   },
   {
     "index": 82,
     "key": "XY_Game_0129_0082",
     "original": "やめる",
-    "translation": "取消"
+    "translation": "退出",
+    "context": "官"
   },
   {
     "index": 83,
     "key": "XY_Game_0129_0083",
     "original": "はい",
-    "translation": "想"
+    "translation": "是",
+    "context": "官"
   },
   {
     "index": 84,
     "key": "XY_Game_0129_0084",
     "original": "いいえ",
-    "translation": "不想"
+    "translation": "否",
+    "context": "官"
   },
   {
     "index": 85,
@@ -538,7 +594,8 @@
     "index": 86,
     "key": "XY_Game_0129_0086",
     "original": "[VAR 0102(0000)]をどうする？",
-    "translation": "你选中了[VAR 0102(0000)]。"
+    "translation": "要让[VAR 0102(0000)]怎么办？",
+    "context": "官"
   },
   {
     "index": 87,
@@ -549,7 +606,8 @@
     "index": 88,
     "key": "XY_Game_0129_0088",
     "original": "たたかうポケモンが　いなくなります！",
-    "translation": "你身上至少要带着一只宝可梦的。"
+    "translation": "这样就没有可以战斗的宝可梦了！",
+    "context": "官"
   },
   {
     "index": 89,
@@ -573,91 +631,106 @@
     "index": 92,
     "key": "XY_Game_0129_0092",
     "original": "この　ボックスを　どうしますか？",
-    "translation": "你想做什么呢？"
+    "translation": "要拿这个盒子做什么？",
+    "context": "官"
   },
   {
     "index": 93,
     "key": "XY_Game_0129_0093",
     "original": "どこに　ジャンプしますか？",
-    "translation": "你想要跳转到哪里呢？"
+    "translation": "要转移到哪里？",
+    "context": "官"
   },
   {
     "index": 94,
     "key": "XY_Game_0129_0094",
     "original": "どの　テーマに　しますか？",
-    "translation": "请选择一个主题。"
+    "translation": "要选哪个主题？",
+    "context": "官"
   },
   {
     "index": 95,
     "key": "XY_Game_0129_0095",
     "original": "どの　かべがみに　しますか？",
-    "translation": "请选择一张壁纸。"
+    "translation": "要选哪个壁纸？",
+    "context": "官"
   },
   {
     "index": 96,
     "key": "XY_Game_0129_0096",
     "original": "[VAR 0109(0000)]を　あずかりますか？",
-    "translation": "要拿走[VAR 0109(0000)]吗？"
+    "translation": "要收回[VAR 0109(0000)]吗？",
+    "context": "官"
   },
   {
     "index": 97,
     "key": "XY_Game_0129_0097",
     "original": "バッグが　いっぱいです！",
-    "translation": "包包已经满了。"
+    "translation": "包包已满！",
+    "context": "官"
   },
   {
     "index": 98,
     "key": "XY_Game_0129_0098",
     "original": "[VAR 0109(0000)]を　バッグにいれた！",
-    "translation": "[VAR 0109(0000)]已经被放进包包了。"
+    "translation": "将[VAR 0109(0000)]放进包包里了！",
+    "context": "官"
   },
   {
     "index": 99,
     "key": "XY_Game_0129_0099",
     "original": "タマゴは　どうぐを　もてません！",
-    "translation": "蛋是不能携带道具的。"
+    "translation": "蛋无法携带道具！",
+    "context": "官"
   },
   {
     "index": 100,
     "key": "XY_Game_0129_0100",
     "original": "マーキング　してください",
-    "translation": "请选择一个标记。"
+    "translation": "请做标记。",
+    "context": "官"
   },
   {
     "index": 101,
     "key": "XY_Game_0129_0101",
     "original": "ほんとうに　にがしますか？",
-    "translation": "你想要把这只宝可梦放生吗？"
+    "translation": "真的要放生吗？",
+    "context": "官"
   },
   {
     "index": 102,
     "key": "XY_Game_0129_0102",
     "original": "[VAR 0102(0000)]を　にがしてあげた",
-    "translation": "[VAR 0102(0000)]已经被放生了。"
+    "translation": "已将[VAR 0102(0000)]放生了。",
+    "context": "官"
   },
   {
     "index": 103,
     "key": "XY_Game_0129_0103",
     "original": "ばいばい　[VAR 0102(0000)]！",
-    "translation": "[VAR 0102(0000)]，再见了！"
+    "translation": "再见，[VAR 0102(0000)]！",
+    "context": "官"
   },
   {
     "index": 104,
     "key": "XY_Game_0129_0104",
     "original": "[VAR 0109(0000)]を　どうしますか？",
-    "translation": "你选中了[VAR 0109(0000)]。"
+    "translation": "要拿[VAR 0109(0000)]做什么？",
+    "context": "官"
   },
   {
     "index": 105,
     "key": "XY_Game_0129_0105",
     "original": "どうぐを　もつことが　できます",
-    "translation": "这只宝可梦是可以携带道具的。"
+    "translation": "可以携带道具。",
+    "context": "官"
   },
   {
     "index": 106,
     "key": "XY_Game_0129_0106",
     "original": "タマゴを　にがすことは　できません！",
-    "translation": "蛋是不能被放生的。"
+    "translation": "无法将蛋放生！",
+    "context": "官"
   },
   {
     "index": 107,
@@ -669,7 +742,8 @@
     "index": 108,
     "key": "XY_Game_0129_0108",
     "original": "がったいした　キュレムは　にがせない",
-    "translation": "合体后的酋雷姆是不能被放生的。"
+    "translation": "已合体的酋雷姆不能放生！",
+    "context": "官"
   },
   {
     "index": 109,
@@ -693,25 +767,29 @@
     "index": 112,
     "key": "XY_Game_0129_0112",
     "original": "[VAR 0102(0000)]をどうする？",
-    "translation": "你选中了[VAR 0102(0000)]。"
+    "translation": "要让[VAR 0102(0000)]怎么办？",
+    "context": "官"
   },
   {
     "index": 113,
     "key": "XY_Game_0129_0113",
     "original": "こうかんする",
-    "translation": "交换"
+    "translation": "交换",
+    "context": "官"
   },
   {
     "index": 114,
     "key": "XY_Game_0129_0114",
     "original": "あずける",
-    "translation": "存放"
+    "translation": "寄放",
+    "context": "官"
   },
   {
     "index": 115,
     "key": "XY_Game_0129_0115",
     "original": "やめる",
-    "translation": "取消"
+    "translation": "退出",
+    "context": "官"
   },
   {
     "index": 116,
@@ -723,13 +801,15 @@
     "index": 117,
     "key": "XY_Game_0129_0117",
     "original": "その　ポケモンを　こうかんすると\nぼうけん　できなくなっちゃうよ！",
-    "translation": "如果这只宝可梦被交换出去了，\n你就没法继续冒险了！"
+    "translation": "要是将此宝可梦交换的话，\n就无法进行冒险了哦！",
+    "context": "官"
   },
   {
     "index": 118,
     "key": "XY_Game_0129_0118",
     "original": "その　ポケモンは\nこうかんに　だせません",
-    "translation": "这只宝可梦是不能被交换的。"
+    "translation": "那只宝可梦不能用来交换。",
+    "context": "官"
   },
   {
     "index": 119,
@@ -741,19 +821,22 @@
     "index": 120,
     "key": "XY_Game_0129_0120",
     "original": "はい",
-    "translation": "要"
+    "translation": "是",
+    "context": "官"
   },
   {
     "index": 121,
     "key": "XY_Game_0129_0121",
     "original": "いいえ",
-    "translation": "不要"
+    "translation": "否",
+    "context": "官"
   },
   {
     "index": 122,
     "key": "XY_Game_0129_0122",
     "original": "タマゴは\nこうかんに　だせません",
-    "translation": "蛋是不能被交换出去的。"
+    "translation": "蛋是不能用来交换的。",
+    "context": "官"
   },
   {
     "index": 123,
@@ -796,25 +879,29 @@
     "index": 129,
     "key": "XY_Game_0129_0129",
     "original": "リセット",
-    "translation": "重置"
+    "translation": "重置",
+    "context": "官"
   },
   {
     "index": 130,
     "key": "XY_Game_0129_0130",
     "original": "さがす",
-    "translation": "搜索"
+    "translation": "搜寻",
+    "context": "官"
   },
   {
     "index": 131,
     "key": "XY_Game_0129_0131",
     "original": "やめる",
-    "translation": "取消"
+    "translation": "退出",
+    "context": "官"
   },
   {
     "index": 132,
     "key": "XY_Game_0129_0132",
     "original": "ポケモン",
-    "translation": "宝可梦"
+    "translation": "宝可梦",
+    "context": "官"
   },
   {
     "index": 133,
@@ -827,7 +914,8 @@
     "index": 134,
     "key": "XY_Game_0129_0134",
     "original": "タイプ１",
-    "translation": "第1个属性"
+    "translation": "属性１",
+    "context": "官"
   },
   {
     "index": 135,
@@ -840,7 +928,8 @@
     "index": 136,
     "key": "XY_Game_0129_0136",
     "original": "タイプ２",
-    "translation": "第2个属性"
+    "translation": "属性２",
+    "context": "官"
   },
   {
     "index": 137,
@@ -853,7 +942,8 @@
     "index": 138,
     "key": "XY_Game_0129_0138",
     "original": "わざ",
-    "translation": "招式"
+    "translation": "招式",
+    "context": "官"
   },
   {
     "index": 139,
@@ -866,7 +956,8 @@
     "index": 140,
     "key": "XY_Game_0129_0140",
     "original": "わざマシン",
-    "translation": "招式学习器"
+    "translation": "招式学习器",
+    "context": "官"
   },
   {
     "index": 141,
@@ -879,7 +970,8 @@
     "index": 142,
     "key": "XY_Game_0129_0142",
     "original": "とくせい",
-    "translation": "特性"
+    "translation": "特性",
+    "context": "官"
   },
   {
     "index": 143,
@@ -892,7 +984,8 @@
     "index": 144,
     "key": "XY_Game_0129_0144",
     "original": "せいかく",
-    "translation": "性格"
+    "translation": "性格",
+    "context": "官"
   },
   {
     "index": 145,
@@ -905,37 +998,43 @@
     "index": 146,
     "key": "XY_Game_0129_0146",
     "original": "せいべつ",
-    "translation": "性别"
+    "translation": "性别",
+    "context": "官"
   },
   {
     "index": 147,
     "key": "XY_Game_0129_0147",
     "original": "♂",
-    "translation": "♂"
+    "translation": "♂",
+    "context": "官"
   },
   {
     "index": 148,
     "key": "XY_Game_0129_0148",
     "original": "♀",
-    "translation": "♀"
+    "translation": "♀",
+    "context": "官"
   },
   {
     "index": 149,
     "key": "XY_Game_0129_0149",
     "original": "せいべつなし",
-    "translation": "性别不明"
+    "translation": "性别无",
+    "context": "官"
   },
   {
     "index": 150,
     "key": "XY_Game_0129_0150",
     "original": "-",
-    "translation": "-"
+    "translation": "-",
+    "context": "官"
   },
   {
     "index": 151,
     "key": "XY_Game_0129_0151",
     "original": "もちもの",
-    "translation": "持有物"
+    "translation": "持有物",
+    "context": "官"
   },
   {
     "index": 152,
@@ -948,25 +1047,29 @@
     "index": 153,
     "key": "XY_Game_0129_0153",
     "original": "マーク",
-    "translation": "标记"
+    "translation": "标记",
+    "context": "官"
   },
   {
     "index": 154,
     "key": "XY_Game_0129_0154",
     "original": "もっている",
-    "translation": "携带着道具"
+    "translation": "携带",
+    "context": "官"
   },
   {
     "index": 155,
     "key": "XY_Game_0129_0155",
     "original": "もっていない",
-    "translation": "未携带道具"
+    "translation": "不携带",
+    "context": "官"
   },
   {
     "index": 156,
     "key": "XY_Game_0129_0156",
     "original": "じょうけんを　えらび　「さがす」をおすと\nしぼりこみを　かいし　します！",
-    "translation": "请选择一个条件，然后点击\n“搜索”开始进行筛选。"
+    "translation": "选择条件后按“搜寻”，就会开始筛选！",
+    "context": "官"
   },
   {
     "index": 157,
@@ -978,67 +1081,78 @@
     "index": 158,
     "key": "XY_Game_0129_0158",
     "original": "ポケモンの　なまえを\nかしらもじで　えらんでください",
-    "translation": "请选择宝可梦名字的第一个字。"
+    "translation": "请选择宝可梦名字的首字母。",
+    "context": "官"
   },
   {
     "index": 159,
     "key": "XY_Game_0129_0159",
     "original": "ポケモンを　えらんでください",
-    "translation": "请选择一只宝可梦。"
+    "translation": "请选择宝可梦。",
+    "context": "官"
   },
   {
     "index": 160,
     "key": "XY_Game_0129_0160",
     "original": "タイプ1を　えらんでください",
-    "translation": "请选择第1个属性"
+    "translation": "请选择属性1。",
+    "context": "官"
   },
   {
     "index": 161,
     "key": "XY_Game_0129_0161",
     "original": "タイプ2を　えらんでください",
-    "translation": "请选择第2个属性"
+    "translation": "请选择属性2。",
+    "context": "官"
   },
   {
     "index": 162,
     "key": "XY_Game_0129_0162",
     "original": "わざの　なまえの\nかしらもじを　えらんでください",
-    "translation": "请选择招式名称的第一个字。"
+    "translation": "请选择招式名字的首字母。",
+    "context": "官"
   },
   {
     "index": 163,
     "key": "XY_Game_0129_0163",
     "original": "えらんだ　わざマシンを　ポケモンが\nつかえるかどうか　しらべます",
-    "translation": "你可以查看某只宝可梦能否使用\n被选中的招式学习器。"
+    "translation": "查一查所选的招式学习器\n能用在哪一只宝可梦上。",
+    "context": "官"
   },
   {
     "index": 164,
     "key": "XY_Game_0129_0164",
     "original": "ポケモンの\nせいかくを　えらんでください",
-    "translation": "请选择一个性格。"
+    "translation": "请选择宝可梦的性格。",
+    "context": "官"
   },
   {
     "index": 165,
     "key": "XY_Game_0129_0165",
     "original": "ポケモンの　とくせいの\nかしらもじを　えらんでください",
-    "translation": "请选择特性的第一个字。"
+    "translation": "请选择宝可梦特性的首字母。",
+    "context": "官"
   },
   {
     "index": 166,
     "key": "XY_Game_0129_0166",
     "original": "ポケモンの　せいべつを\nえらんでください",
-    "translation": "请选择一个性别。"
+    "translation": "请选择宝可梦的性别。",
+    "context": "官"
   },
   {
     "index": 167,
     "key": "XY_Game_0129_0167",
     "original": "もちものを　もっている　ポケモンを\nしらべることが　できます",
-    "translation": "你可以查看携带道具的宝可梦。"
+    "translation": "可以查到携带持有物的宝可梦。",
+    "context": "官"
   },
   {
     "index": 168,
     "key": "XY_Game_0129_0168",
     "original": "マークを　つけた　ポケモンを\nしらべることが　できます",
-    "translation": "你可以查看带有标记的宝可梦。"
+    "translation": "可以查到有标记的宝可梦。",
+    "context": "官"
   },
   {
     "index": 169,
@@ -1091,151 +1205,176 @@
     "index": 176,
     "key": "XY_Game_0129_0176",
     "original": "バランスよく　せいちょう　しやすい。",
-    "translation": "各方面能力的成长比较均衡。"
+    "translation": "比较容易均衡地增长。",
+    "context": "官"
   },
   {
     "index": 177,
     "key": "XY_Game_0129_0177",
     "original": "こうげきが　せいちょう　しやすい。\nぼうぎょが　せいちょう　しにくい。",
-    "translation": "攻击成长较快，\n而防御成长较慢。"
+    "translation": "攻击增长容易。\n防御增长困难。",
+    "context": "官"
   },
   {
     "index": 178,
     "key": "XY_Game_0129_0178",
     "original": "こうげきが　せいちょう　しやすい。\nすばやさが　せいちょう　しにくい。",
-    "translation": "攻击成长较快，\n而速度成长较慢。"
+    "translation": "攻击增长容易。\n速度增长困难。",
+    "context": "官"
   },
   {
     "index": 179,
     "key": "XY_Game_0129_0179",
     "original": "こうげきが　せいちょう　しやすい。\nとくこうが　せいちょう　しにくい。",
-    "translation": "攻击成长较快，\n而特攻成长较慢。"
+    "translation": "攻击增长容易。\n特攻增长困难。",
+    "context": "官"
   },
   {
     "index": 180,
     "key": "XY_Game_0129_0180",
     "original": "こうげきが　せいちょう　しやすい。\nとくぼうが　せいちょう　しにくい。",
-    "translation": "攻击成长较快，\n而特防成长较慢。"
+    "translation": "攻击增长容易。\n特防增长困难。",
+    "context": "官"
   },
   {
     "index": 181,
     "key": "XY_Game_0129_0181",
     "original": "ぼうぎょが　せいちょう　しやすい。\nこうげきが　せいちょう　しにくい。",
-    "translation": "防御成长较快，\n而攻击成长较慢。"
+    "translation": "防御增长容易。\n攻击增长困难。",
+    "context": "官"
   },
   {
     "index": 182,
     "key": "XY_Game_0129_0182",
     "original": "バランスよく　せいちょう　しやすい。",
-    "translation": "各方面能力的成长比较均衡。"
+    "translation": "比较容易均衡地增长。",
+    "context": "官"
   },
   {
     "index": 183,
     "key": "XY_Game_0129_0183",
     "original": "ぼうぎょが　せいちょう　しやすい。\nすばやさが　せいちょう　しにくい。",
-    "translation": "防御成长较快，\n而速度成长较慢。"
+    "translation": "防御增长容易。\n速度增长困难。",
+    "context": "官"
   },
   {
     "index": 184,
     "key": "XY_Game_0129_0184",
     "original": "ぼうぎょが　せいちょう　しやすい。\nとくこうが　せいちょう　しにくい。",
-    "translation": "防御成长较快，\n而特攻成长较慢。"
+    "translation": "防御增长容易。\n特攻增长困难。",
+    "context": "官"
   },
   {
     "index": 185,
     "key": "XY_Game_0129_0185",
     "original": "ぼうぎょが　せいちょう　しやすい。\nとくぼうが　せいちょう　しにくい。",
-    "translation": "防御成长较快，\n而特防成长较慢。"
+    "translation": "防御增长容易。\n特防增长困难。",
+    "context": "官"
   },
   {
     "index": 186,
     "key": "XY_Game_0129_0186",
     "original": "すばやさが　せいちょう　しやすい。\nこうげきが　せいちょう　しにくい。",
-    "translation": "速度成长较快，\n而攻击成长较慢"
+    "translation": "速度增长容易。\n攻击增长困难。",
+    "context": "官"
   },
   {
     "index": 187,
     "key": "XY_Game_0129_0187",
     "original": "すばやさが　せいちょう　しやすい。\nぼうぎょが　せいちょう　しにくい。",
-    "translation": "速度成长较快，\n而防御成长较慢。"
+    "translation": "速度增长容易。\n防御增长困难。",
+    "context": "官"
   },
   {
     "index": 188,
     "key": "XY_Game_0129_0188",
     "original": "バランスよく　せいちょう　しやすい。",
-    "translation": "各方面能力的成长比较均衡。"
+    "translation": "比较容易均衡地增长。",
+    "context": "官"
   },
   {
     "index": 189,
     "key": "XY_Game_0129_0189",
     "original": "すばやさが　せいちょう　しやすい。\nとくこうが　せいちょう　しにくい。",
-    "translation": "速度成长较快，\n而特攻成长较慢。"
+    "translation": "速度增长容易。\n特攻增长困难。",
+    "context": "官"
   },
   {
     "index": 190,
     "key": "XY_Game_0129_0190",
     "original": "すばやさが　せいちょう　しやすい。\nとくぼうが　せいちょう　しにくい。",
-    "translation": "速度成长较快，\n而特防成长较慢。"
+    "translation": "速度增长容易。\n特防增长困难。",
+    "context": "官"
   },
   {
     "index": 191,
     "key": "XY_Game_0129_0191",
     "original": "とくこうが　せいちょう　しやすい。\nこうげきが　せいちょう　しにくい。",
-    "translation": "特攻成长较快，\n而攻击成长较慢。"
+    "translation": "特攻增长容易。\n攻击增长困难。",
+    "context": "官"
   },
   {
     "index": 192,
     "key": "XY_Game_0129_0192",
     "original": "とくこうが　せいちょう　しやすい。\nぼうぎょが　せいちょう　しにくい。",
-    "translation": "特攻成长较快，\n而防御成长较慢。"
+    "translation": "特攻增长容易。\n防御增长困难。",
+    "context": "官"
   },
   {
     "index": 193,
     "key": "XY_Game_0129_0193",
     "original": "とくこうが　せいちょう　しやすい。\nすばやさが　せいちょう　しにくい。",
-    "translation": "特攻成长较快，\n而速度成长较慢。"
+    "translation": "特攻增长容易。\n速度增长困难。",
+    "context": "官"
   },
   {
     "index": 194,
     "key": "XY_Game_0129_0194",
     "original": "バランスよく　せいちょう　しやすい。",
-    "translation": "各方面能力的成长比较均衡。"
+    "translation": "比较容易均衡地增长。",
+    "context": "官"
   },
   {
     "index": 195,
     "key": "XY_Game_0129_0195",
     "original": "とくこうが　せいちょう　しやすい。\nとくぼうが　せいちょう　しにくい。",
-    "translation": "特攻成长较快，\n而特防成长较慢。"
+    "translation": "特攻增长容易。\n特防增长困难。",
+    "context": "官"
   },
   {
     "index": 196,
     "key": "XY_Game_0129_0196",
     "original": "とくぼうが　せいちょう　しやすい。\nこうげきが　せいちょう　しにくい。",
-    "translation": "特防成长较快，\n而攻击成长较慢。"
+    "translation": "特防增长容易。\n攻击增长困难。",
+    "context": "官"
   },
   {
     "index": 197,
     "key": "XY_Game_0129_0197",
     "original": "とくぼうが　せいちょう　しやすい。\nぼうぎょが　せいちょう　しにくい。",
-    "translation": "特防成长较快，\n而防御成长较慢。"
+    "translation": "特防增长容易。\n防御增长困难。",
+    "context": "官"
   },
   {
     "index": 198,
     "key": "XY_Game_0129_0198",
     "original": "とくぼうが　せいちょう　しやすい。\nすばやさが　せいちょう　しにくい。",
-    "translation": "特防成长较快，\n而速度成长较慢。"
+    "translation": "特防增长容易。\n速度增长困难。",
+    "context": "官"
   },
   {
     "index": 199,
     "key": "XY_Game_0129_0199",
     "original": "とくぼうが　せいちょう　しやすい。\nとくこうが　せいちょう　しにくい。",
-    "translation": "特防成长较快，\n而特攻成长较慢。"
+    "translation": "特防增长容易。\n特攻增长困难。",
+    "context": "官"
   },
   {
     "index": 200,
     "key": "XY_Game_0129_0200",
     "original": "バランスよく　せいちょう　しやすい。",
-    "translation": "各方面能力的成长比较均衡。"
+    "translation": "比较容易均衡地增长。",
+    "context": "官"
   },
   {
     "index": 201,
@@ -1247,18 +1386,21 @@
     "index": 202,
     "key": "XY_Game_0129_0202",
     "original": "わざを　えらんでください",
-    "translation": "请选择一个招式。"
+    "translation": "请选择招式。",
+    "context": "官"
   },
   {
     "index": 203,
     "key": "XY_Game_0129_0203",
     "original": "とくせいを　えらんでください",
-    "translation": "请选择一种特性。"
+    "translation": "请选择特性。",
+    "context": "官"
   },
   {
     "index": 204,
     "key": "XY_Game_0129_0204",
     "original": "とくべつな　どうぐを　もっているので\nこうかんに　だすことが　できません",
-    "translation": "这只宝可梦携带着一件很特殊的物品，\n它现在是不能被交换出去的。"
+    "translation": "因为携带特别的道具，\n所以无法用来交换。",
+    "context": "官"
   }
 ]

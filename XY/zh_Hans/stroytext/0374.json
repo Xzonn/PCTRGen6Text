@@ -3,19 +3,22 @@
     "index": 0,
     "key": "XY_Story_0374_0000",
     "original": "ベッドが　ある……！\nすこし　やすんで　いきますか？",
-    "translation": "这张床看起来非常舒适，想在\n上面休息一下吗？"
+    "translation": "有张床……！\n要休息一会儿吗？",
+    "context": "官"
   },
   {
     "index": 1,
     "key": "XY_Story_0374_0001",
     "original": "[VAR 0100(0000)]は　ベッドに　はいり\nすやすやと　ねいきを　たてた……",
-    "translation": "[VAR 0100(0000)]躺在床上睡着了……"
+    "translation": "[VAR 0100(0000)]爬上了床，\n一会儿就进入了梦乡……",
+    "context": "官"
   },
   {
     "index": 2,
     "key": "XY_Story_0374_0002",
     "original": "[VAR 0100(0000)]と　ポケモンは\nやすんで　げんきいっぱいに　なった！",
-    "translation": "[VAR 0100(0000)]和[VAR 1100(0000,0101)]他她的宝可梦在小睡之后\n又变得精力充沛了。"
+    "translation": "[VAR 0100(0000)]和宝可梦\n休息后变得精力充沛！",
+    "context": "官"
   },
   {
     "index": 3,

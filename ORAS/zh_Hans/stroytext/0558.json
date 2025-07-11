@@ -15,37 +15,43 @@
     "index": 2,
     "key": "ORAS_Story_0558_0002",
     "original": "どく",
-    "translation": "中毒"
+    "translation": "中毒",
+    "context": "官"
   },
   {
     "index": 3,
     "key": "ORAS_Story_0558_0003",
     "original": "まひ",
-    "translation": "麻痹"
+    "translation": "麻痹",
+    "context": "官"
   },
   {
     "index": 4,
     "key": "ORAS_Story_0558_0004",
     "original": "ねむり",
-    "translation": "睡眠"
+    "translation": "睡眠",
+    "context": "官"
   },
   {
     "index": 5,
     "key": "ORAS_Story_0558_0005",
     "original": "やけど",
-    "translation": "灼伤"
+    "translation": "灼伤",
+    "context": "官"
   },
   {
     "index": 6,
     "key": "ORAS_Story_0558_0006",
     "original": "こおり",
-    "translation": "冰冻"
+    "translation": "冰冻",
+    "context": "官"
   },
   {
     "index": 7,
     "key": "ORAS_Story_0558_0007",
     "original": "やめる",
-    "translation": "先不读了"
+    "translation": "退出",
+    "context": "官"
   },
   {
     "index": 8,
@@ -93,7 +99,8 @@
     "index": 15,
     "key": "ORAS_Story_0558_0015",
     "original": "いま　ともだちと\nポケモンを　こうかん　してるんだ！",
-    "translation": "我正在和朋友交换\n宝可梦呢。"
+    "translation": "我正在和朋友交换宝可梦哦！",
+    "context": "官"
   },
   {
     "index": 16,
@@ -249,6 +256,7 @@
     "index": 41,
     "key": "ORAS_Story_0558_0041",
     "original": "やめる",
-    "translation": "先算了吧"
+    "translation": "退出",
+    "context": "官"
   }
 ]

@@ -63,7 +63,8 @@
     "index": 10,
     "key": "ORAS_Story_0446_0010",
     "original": "それでは　また　おこしください\n",
-    "translation": "有时间的话一定要\n再来玩哦！"
+    "translation": "有机会再来啊。",
+    "context": "官"
   },
   {
     "index": 11,
@@ -153,49 +154,57 @@
     "index": 25,
     "key": "ORAS_Story_0446_0025",
     "original": "はい",
-    "translation": "需要"
+    "translation": "是",
+    "context": "官"
   },
   {
     "index": 26,
     "key": "ORAS_Story_0446_0026",
     "original": "いいえ",
-    "translation": "不需要"
+    "translation": "否",
+    "context": "官"
   },
   {
     "index": 27,
     "key": "ORAS_Story_0446_0027",
     "original": "もどる",
-    "translation": "返回"
+    "translation": "返回",
+    "context": "官"
   },
   {
     "index": 28,
     "key": "ORAS_Story_0446_0028",
     "original": "さんかする",
-    "translation": "参赛"
+    "translation": "参加",
+    "context": "官"
   },
   {
     "index": 29,
     "key": "ORAS_Story_0446_0029",
     "original": "さんかしない",
-    "translation": "不参赛"
+    "translation": "不参加",
+    "context": "官"
   },
   {
     "index": 30,
     "key": "ORAS_Story_0446_0030",
     "original": "せつめいをきく",
-    "translation": "帮助"
+    "translation": "听说明",
+    "context": "官"
   },
   {
     "index": 31,
     "key": "ORAS_Story_0446_0031",
     "original": "グループに　はいる",
-    "translation": "加入比赛"
+    "translation": "加入群组",
+    "context": "官"
   },
   {
     "index": 32,
     "key": "ORAS_Story_0446_0032",
     "original": "リーダーになる",
-    "translation": "发起比赛"
+    "translation": "成为组长",
+    "context": "官"
   },
   {
     "index": 33,
@@ -219,55 +228,64 @@
     "index": 36,
     "key": "ORAS_Story_0446_0036",
     "original": "かっこよさコンテスト",
-    "translation": "帅气比赛"
+    "translation": "帅气华丽大赛",
+    "context": "官"
   },
   {
     "index": 37,
     "key": "ORAS_Story_0446_0037",
     "original": "うつくしさコンテスト",
-    "translation": "美丽比赛"
+    "translation": "美丽华丽大赛",
+    "context": "官"
   },
   {
     "index": 38,
     "key": "ORAS_Story_0446_0038",
     "original": "かわいさコンテスト",
-    "translation": "可爱比赛"
+    "translation": "可爱华丽大赛",
+    "context": "官"
   },
   {
     "index": 39,
     "key": "ORAS_Story_0446_0039",
     "original": "かしこさコンテスト",
-    "translation": "聪明比赛"
+    "translation": "聪明华丽大赛",
+    "context": "官"
   },
   {
     "index": 40,
     "key": "ORAS_Story_0446_0040",
     "original": "たくましさコンテスト",
-    "translation": "强壮比赛"
+    "translation": "强壮华丽大赛",
+    "context": "官"
   },
   {
     "index": 41,
     "key": "ORAS_Story_0446_0041",
     "original": "ノーマルランク",
-    "translation": "普通"
+    "translation": "普通级",
+    "context": "官"
   },
   {
     "index": 42,
     "key": "ORAS_Story_0446_0042",
     "original": "スーパーランク",
-    "translation": "超级"
+    "translation": "超级级",
+    "context": "官"
   },
   {
     "index": 43,
     "key": "ORAS_Story_0446_0043",
     "original": "ハイパーランク",
-    "translation": "高级"
+    "translation": "高级级",
+    "context": "官"
   },
   {
     "index": 44,
     "key": "ORAS_Story_0446_0044",
     "original": "マスターランク",
-    "translation": "大师级"
+    "translation": "大师级",
+    "context": "官"
   },
   {
     "index": 45,
@@ -513,7 +531,8 @@
     "index": 85,
     "key": "ORAS_Story_0446_0085",
     "original": "ポロックキットについて",
-    "translation": "宝可方块套装"
+    "translation": "宝可方块套装",
+    "context": "官"
   },
   {
     "index": 86,
@@ -543,7 +562,8 @@
     "index": 90,
     "key": "ORAS_Story_0446_0090",
     "original": "それでは　こちらへ　どうぞ！",
-    "translation": "请跟我来。"
+    "translation": "请往这边走！",
+    "context": "官"
   },
   {
     "index": 91,
@@ -561,7 +581,8 @@
     "index": 93,
     "key": "ORAS_Story_0446_0093",
     "original": "むせんつうしん　が\nＯＦＦに　なっています\\c\nむせんつうしん　を\nＯＮに　してください",
-    "translation": "无线通讯功能已被禁用，请开启\n无线通讯开关。"
+    "translation": "无线连接已“关闭”。\n请“开启”无线连接。",
+    "context": "官"
   },
   {
     "index": 94,

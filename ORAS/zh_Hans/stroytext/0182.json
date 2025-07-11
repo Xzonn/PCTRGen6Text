@@ -21,19 +21,19 @@
     "index": 3,
     "key": "ORAS_Story_0182_0003",
     "original": "ここは　りゅうせいのたき\nとおりぬけると　カナズミシティ",
-    "translation": "流星瀑布\n前往卡那兹市的近道"
+    "translation": "这里是流星瀑布\n前往卡那兹市的近道"
   },
   {
     "index": 4,
     "key": "ORAS_Story_0182_0004",
     "original": "「かせきマニアの　いえ」\nめずらしい　かせきは　みんな　ぼくのもの！",
-    "translation": "化石狂的家\n珍贵的化石全都是老子的东西！"
+    "translation": "“化石狂的家”\n珍贵的化石全都是老子的东西！"
   },
   {
     "index": 5,
     "key": "ORAS_Story_0182_0005",
     "original": "「マユミの　いえ」",
-    "translation": "真由美的家"
+    "translation": "“真由美的家”"
   },
   {
     "index": 6,
@@ -81,7 +81,8 @@
     "index": 13,
     "key": "ORAS_Story_0182_0013",
     "original": "ここは　１１４ばんどうろ",
-    "translation": "114号道路"
+    "translation": "这里是１１４号道路",
+    "context": "官"
   },
   {
     "index": 14,
@@ -207,19 +208,22 @@
     "index": 34,
     "key": "ORAS_Story_0182_0034",
     "original": "かう",
-    "translation": "购买石头"
+    "translation": "购买",
+    "context": "官"
   },
   {
     "index": 35,
     "key": "ORAS_Story_0182_0035",
     "original": "ここは？",
-    "translation": "您想要做什么呢？"
+    "translation": "这里是什么地方？",
+    "context": "官"
   },
   {
     "index": 36,
     "key": "ORAS_Story_0182_0036",
     "original": "さよなら",
-    "translation": "先算了吧"
+    "translation": "再见",
+    "context": "官"
   },
   {
     "index": 37,

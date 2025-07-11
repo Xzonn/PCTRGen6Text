@@ -3,31 +3,35 @@
     "index": 0,
     "key": "XY_Game_0149_0000",
     "original": "ポケモンリンク",
-    "translation": "宝可梦链接"
+    "translation": "宝可梦连接",
+    "context": "官"
   },
   {
     "index": 1,
     "key": "XY_Game_0149_0001",
     "original": "はい",
-    "translation": "要"
+    "translation": "是",
+    "context": "官"
   },
   {
     "index": 2,
     "key": "XY_Game_0149_0002",
     "original": "いいえ",
-    "translation": "不要"
+    "translation": "否",
+    "context": "官"
   },
   {
     "index": 3,
     "key": "XY_Game_0149_0003",
     "original": "せつめいをきく",
-    "translation": "信息"
+    "translation": "听说明",
+    "context": "官"
   },
   {
     "index": 4,
     "key": "XY_Game_0149_0004",
     "original": "ポケモンリンクで\nデータを　うけとりますか？",
-    "translation": "要使用宝可梦链接接收数据吗?"
+    "translation": "要使用宝可梦连接接收数据吗?"
   },
   {
     "index": 5,
@@ -59,7 +63,7 @@
     "index": 10,
     "key": "XY_Game_0149_0010",
     "original": "データが　みつかりませんでした\\c\nポケモンリンクを　おこなえる\nニンテンドー3DS\\r\nダウンロードソフトから\\r\nデータを　おくってください\\c",
-    "translation": "没有发现数据，请使用支持宝可梦链接的\n任天堂3DS可下载软件发送数据。\\c"
+    "translation": "没有发现数据，请使用支持宝可梦连接的\n任天堂3DS可下载软件发送数据。\\c"
   },
   {
     "index": 11,
@@ -152,7 +156,7 @@
     "index": 26,
     "key": "XY_Game_0149_0026",
     "original": "ポケモンリンクが　おこなえる\nニンテンドー3DS\\r\nダウンロードソフトから\\r\nおくられたデータを　うけとります\\c\nうけとった　ポケモンや\nどうぐは　ちょくせつ　ボックスや\\r\nバッグに　おくられます\\c",
-    "translation": "宝可梦链接可以让你接收来自任天堂\n3DS可下载软件的数据。\\c\n接收到的宝可梦和道具都会被直接\n传送到你的盒子和包包里。\\c"
+    "translation": "宝可梦连接可以让你接收来自任天堂\n3DS可下载软件的数据。\\c\n接收到的宝可梦和道具都会被直接\n传送到你的盒子和包包里。\\c"
   },
   {
     "index": 27,

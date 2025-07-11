@@ -51,7 +51,7 @@
     "index": 8,
     "key": "ORAS_Story_0226_0008",
     "original": "ここは　１０１ばん　どうろ\n↑　コトキタウン",
-    "translation": "101号道路\n↑ 古玫镇"
+    "translation": "这里是１０１号道路\n↑　古玫镇"
   },
   {
     "index": 9,
@@ -143,13 +143,15 @@
     "index": 26,
     "key": "ORAS_Story_0226_0026",
     "original": "[VAR 0100(0000)]！",
-    "translation": "[VAR 0100(0000)]！"
+    "translation": "[VAR 0100(0000)]！",
+    "context": "官"
   },
   {
     "index": 27,
     "key": "ORAS_Story_0226_0027",
     "original": "[VAR 0100(0000)]くん！",
-    "translation": "[VAR 0100(0000)]！"
+    "translation": "[VAR 0100(0000)]！",
+    "context": "官"
   },
   {
     "index": 28,
@@ -401,6 +403,7 @@
     "index": 69,
     "key": "ORAS_Story_0226_0069",
     "original": "[VAR 0100(0000)]は\n[VAR 0101(0001)]を　もらった！",
-    "translation": "[VAR 0100(0000)]获得了一只[VAR 0101(0001)]！"
+    "translation": "[VAR 0100(0000)]\n得到了[VAR 0101(0001)]！",
+    "context": "官"
   }
 ]

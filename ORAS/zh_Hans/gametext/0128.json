@@ -9,43 +9,50 @@
     "index": 1,
     "key": "ORAS_Game_0128_0001",
     "original": "おくりものを　うけとる",
-    "translation": "接收礼物"
+    "translation": "接收礼物",
+    "context": "官"
   },
   {
     "index": 2,
     "key": "ORAS_Game_0128_0002",
     "original": "カードアルバムを　みる",
-    "translation": "查看集卡册"
+    "translation": "查看卡册",
+    "context": "官"
   },
   {
     "index": 3,
     "key": "ORAS_Game_0128_0003",
     "original": "せつめいを　きく",
-    "translation": "帮助"
+    "translation": "听说明",
+    "context": "官"
   },
   {
     "index": 4,
     "key": "ORAS_Game_0128_0004",
     "original": "やめる",
-    "translation": "退出"
+    "translation": "退出",
+    "context": "官"
   },
   {
     "index": 5,
     "key": "ORAS_Game_0128_0005",
     "original": "ローカルつうしんで　うけとる",
-    "translation": "通过本地无线通信接收"
+    "translation": "通过本地联机接收",
+    "context": "官"
   },
   {
     "index": 6,
     "key": "ORAS_Game_0128_0006",
     "original": "インターネットで　うけとる",
-    "translation": "通过互联网接收"
+    "translation": "通过互联网接收",
+    "context": "官"
   },
   {
     "index": 7,
     "key": "ORAS_Game_0128_0007",
     "original": "せきがいせんで　うけとる",
-    "translation": "通过红外线接收"
+    "translation": "通过红外线接收",
+    "context": "官"
   },
   {
     "index": 8,
@@ -57,25 +64,29 @@
     "index": 9,
     "key": "ORAS_Game_0128_0009",
     "original": "もどる",
-    "translation": "返回"
+    "translation": "返回",
+    "context": "官"
   },
   {
     "index": 10,
     "key": "ORAS_Game_0128_0010",
     "original": "ふしぎな　おくりもの　に　ついて",
-    "translation": "关于神秘礼物"
+    "translation": "关于神秘礼物",
+    "context": "官"
   },
   {
     "index": 11,
     "key": "ORAS_Game_0128_0011",
     "original": "カードアルバム　について",
-    "translation": "关于集卡册"
+    "translation": "关于卡册",
+    "context": "官"
   },
   {
     "index": 12,
     "key": "ORAS_Game_0128_0012",
     "original": "アルバムが　いっぱいのとき",
-    "translation": "集卡册满了的时候"
+    "translation": "卡册已满时",
+    "context": "官"
   },
   {
     "index": 13,
@@ -87,13 +98,15 @@
     "index": 14,
     "key": "ORAS_Game_0128_0014",
     "original": "おくりものの　うけとりかたを\nえらんで　ください",
-    "translation": "请选择您想要接收礼物的方式。"
+    "translation": "请选择礼物的接收方法。",
+    "context": "官"
   },
   {
     "index": 15,
     "key": "ORAS_Game_0128_0015",
     "original": "ローカルつうしん　を\nかいし　します",
-    "translation": "您想要启动本地无线通信吗？"
+    "translation": "即将开始本地联机。",
+    "context": "官"
   },
   {
     "index": 16,
@@ -127,13 +140,14 @@
     "index": 21,
     "key": "ORAS_Game_0128_0021",
     "original": "おくりものを　じゅしんちゅうです\nでんげんを　きらないで　ください",
-    "translation": "礼物接收中……\n请不要关闭电源。"
+    "translation": "正在接收礼物……\n请勿切断电源。",
+    "context": "官"
   },
   {
     "index": 22,
     "key": "ORAS_Game_0128_0022",
     "original": "おくりものを　うけとりました！\\c\nポケモンセンターに　いる\nはいたついんから　うけとってね！",
-    "translation": "这份礼物已经收到了！\\c\n请到任意一家宝可梦中心的\n派送女孩那里收取礼物。"
+    "translation": "这份礼物已经收到了！\\c\n请到任意一家宝可梦中心的\n快递员那里收取礼物。"
   },
   {
     "index": 23,
@@ -192,49 +206,56 @@
     "index": 32,
     "key": "ORAS_Game_0128_0032",
     "original": "おくりものが\nありませんでした",
-    "translation": "礼物并不存在……"
+    "translation": "没有礼物。",
+    "context": "官"
   },
   {
     "index": 33,
     "key": "ORAS_Game_0128_0033",
     "original": "むせんつうしん　が\nOFFに　なっています\\c\nむせんつうしん　を\nONに　してください",
-    "translation": "无线通信当前未开启，\n请开启无线通信。"
+    "translation": "无线连接已“关闭”。\n请“开启”无线连接。",
+    "context": "官"
   },
   {
     "index": 34,
     "key": "ORAS_Game_0128_0034",
     "original": "ふしぎなカード",
-    "translation": "梦幻卡片"
+    "translation": "神秘卡片",
+    "context": "官"
   },
   {
     "index": 35,
     "key": "ORAS_Game_0128_0035",
     "original": "じゅしんしたひ",
-    "translation": "接收日期"
+    "translation": "接收日",
+    "context": "官"
   },
   {
     "index": 36,
     "key": "ORAS_Game_0128_0036",
     "original": "A：おわる",
-    "translation": "A键：完成"
+    "translation": "Ａ：结束",
+    "context": "官"
   },
   {
     "index": 37,
     "key": "ORAS_Game_0128_0037",
     "original": "A：せいりする",
-    "translation": "A键：排序"
+    "translation": "排序"
   },
   {
     "index": 38,
     "key": "ORAS_Game_0128_0038",
     "original": "カードアルバム",
-    "translation": "集卡册"
+    "translation": "卡册",
+    "context": "官"
   },
   {
     "index": 39,
     "key": "ORAS_Game_0128_0039",
     "original": "20[VAR 0201(0000)]/[VAR 0201(0001)]/[VAR 0201(0002)]",
-    "translation": "20[VAR 0201(0000)]年[VAR 0201(0001)]月[VAR 0201(0002)]日"
+    "translation": "20[VAR 0201(0000)].[VAR 0201(0001)].[VAR 0201(0002)]",
+    "context": "官"
   },
   {
     "index": 40,
@@ -246,7 +267,8 @@
     "index": 41,
     "key": "ORAS_Game_0128_0041",
     "original": "ふしぎなカードを　どうしますか？",
-    "translation": "您想对这张不可思议的\n卡片做什么呢？"
+    "translation": "要拿神秘卡片做什么？",
+    "context": "官"
   },
   {
     "index": 42,
@@ -258,67 +280,75 @@
     "index": 43,
     "key": "ORAS_Game_0128_0043",
     "original": "このカードを　すてても\nよろしいですか？",
-    "translation": "您想要扔掉这张卡片吗？"
+    "translation": "扔掉此卡片，可以吗？",
+    "context": "官"
   },
   {
     "index": 44,
     "key": "ORAS_Game_0128_0044",
     "original": "いれかえるカードを　えらんでください",
-    "translation": "请选择一张用于交换的卡片。"
+    "translation": "请选择要调换的卡片。",
+    "context": "官"
   },
   {
     "index": 45,
     "key": "ORAS_Game_0128_0045",
     "original": "アルバムを　ほぞんしています……\nでんげんを　きらないでください",
-    "translation": "正在记录您集卡册中的信息……\n请不要关闭电源。"
+    "translation": "正在保存卡册……\n请勿切断电源。",
+    "context": "官"
   },
   {
     "index": 46,
     "key": "ORAS_Game_0128_0046",
     "original": "いれかえる",
-    "translation": "交换"
+    "translation": "调换",
+    "context": "官"
   },
   {
     "index": 47,
     "key": "ORAS_Game_0128_0047",
     "original": "カードをすてる",
-    "translation": "丢弃"
+    "translation": "扔掉卡片",
+    "context": "官"
   },
   {
     "index": 48,
     "key": "ORAS_Game_0128_0048",
     "original": "どの　せつめいを　ききますか？",
-    "translation": "您想要了解哪方面的信息呢？"
+    "translation": "您想听哪部分的说明呢？",
+    "context": "官"
   },
   {
     "index": 49,
     "key": "ORAS_Game_0128_0049",
     "original": "ふしぎな　おくりものでは\nつうしんを　つかって\\c\nすてきな　おくりものを\nうけとることが　できます\\c\nぶじ　おくりものを　うけとれたら\nポケモンセンターにいる\\r\nはいたついんから　もらってください",
-    "translation": "您可以通过各种各样的方式\n来接收您的神秘礼物。\\c\n在接收到礼物以后，您就可以在任何一家\n宝可梦中心的派送女孩那里领取它们了。"
+    "translation": "您可以通过各种各样的方式\n来接收您的神秘礼物。\\c\n在接收到礼物以后，您就可以在任何一家\n宝可梦中心的快递员那里领取它们了。"
   },
   {
     "index": 50,
     "key": "ORAS_Game_0128_0050",
     "original": "カードアルバムには\nふしぎな　おくりものを　うけとると\\r\nふしぎなカードが　かざられていきます\\c\nはいたついんから\nおくりものを　もらった　カードには\\r\nスタンプが　おされます\\c\nスタンプが　おされていない\nおくりものを　うけとってください\\c\nアルバムに　ほぞんできる　カードは\nさいだい　24まい　です\\c\n24まい　いっぱいに　なると\nつうしんを　つかって\\c\nおくりものが　うけとれなく　なるので\nカードを　せいり　してください",
-    "translation": "在收到神秘礼物后，它会以梦幻\n卡片的形式出现在卡册中。\\c\n在您从派送女孩那里领取到这份礼物之后，\n卡片上就会出现“已领取”的标记了。\\c\n如果有的卡片上还没有“已领取”的标记，\n您可一定不要忘了去领取它们哦。\\c\n卡册中可以保存的卡片数量是有上限的，\n您最多只能保存24张卡片。\\c\n卡册满了以后，您就不能\n获得新的卡片了。\\c\n所以在这种情况下，您就得去\n扔掉其中的一些卡片了。"
+    "translation": "在收到神秘礼物后，它会以梦幻\n卡片的形式出现在卡册中。\\c\n在您从快递员那里领取到这份礼物之后，\n卡片上就会出现“已领取”的标记了。\\c\n如果有的卡片上还没有“已领取”的标记，\n您可一定不要忘了去领取它们哦。\\c\n卡册中可以保存的卡片数量是有上限的，\n您最多只能保存24张卡片。\\c\n卡册满了以后，您就不能\n获得新的卡片了。\\c\n所以在这种情况下，您就得去\n扔掉其中的一些卡片了。"
   },
   {
     "index": 51,
     "key": "ORAS_Game_0128_0051",
     "original": "おくりものを　うけとれないときは\nカードアルバムを　みてください\\c\nふしぎなカードが　24まい　あって\nいっぱいの　ときは\\c\nはいたついんから\nおくりものを　うけとった\\r\nカードを　えらび　Ａボタンを　おして\\r\nせいり　してください\\c\nまた　アルバムに　ある　すべての\nおくりものを　もらっていないときは\\c\nぼうけんを　さいかいして\nポケモンセンターに　いる\\r\nはいたついんの　ところへ\\r\nうけとりに　いってください",
-    "translation": "在您不能接收新的卡片时，\n请先检查一下集卡册。\\c\n集卡册中最多能装24张卡片。\\c\n如果集卡册已满，请从中选择一张您已经\n领取过礼物的卡片并按A键把它扔掉。\\c\n卡片中的礼物可以在宝可梦中心的\n派送女孩那里领取。"
+    "translation": "在您不能接收新的卡片时，\n请先检查一下集卡册。\\c\n集卡册中最多能装24张卡片。\\c\n如果集卡册已满，请从中选择一张您已经\n领取过礼物的卡片并按A键把它扔掉。\\c\n卡片中的礼物可以在宝可梦中心的\n快递员那里领取。"
   },
   {
     "index": 52,
     "key": "ORAS_Game_0128_0052",
     "original": "インターネットに　せつぞくします\nよろしいですか？",
-    "translation": "您想要连接到互联网上吗？"
+    "translation": "连接互联网，可以吗？",
+    "context": "官"
   },
   {
     "index": 53,
     "key": "ORAS_Game_0128_0053",
     "original": "せつぞく　しています\nしばらく　おまちください……",
-    "translation": "网络连接中，请稍候……"
+    "translation": "正在连接……\n请稍等片刻。",
+    "context": "官"
   },
   {
     "index": 54,
@@ -347,7 +377,8 @@
     "index": 58,
     "key": "ORAS_Game_0128_0058",
     "original": "ポケモンレポートを　かきこんでいます\nでんげんを　きらないでください",
-    "translation": "游戏保存中……\n请不要关闭电源。"
+    "translation": "正在写入记录……\n请勿切断电源。",
+    "context": "官"
   },
   {
     "index": 59,

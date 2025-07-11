@@ -44,7 +44,8 @@
     "index": 7,
     "key": "ORAS_Game_0075_0007",
     "original": "いろ",
-    "translation": "颜色"
+    "translation": "颜色",
+    "context": "官"
   },
   {
     "index": 8,
@@ -178,31 +179,36 @@
     "index": 29,
     "key": "ORAS_Game_0075_0029",
     "original": "きのみを　もどす",
-    "translation": "收回树果"
+    "translation": "放回树果",
+    "context": "官"
   },
   {
     "index": 30,
     "key": "ORAS_Game_0075_0030",
     "original": "ポケモンにあげる",
-    "translation": "喂食"
+    "translation": "取昵称",
+    "context": "官"
   },
   {
     "index": 31,
     "key": "ORAS_Game_0075_0031",
     "original": "やめる",
-    "translation": "返回"
+    "translation": "退出",
+    "context": "官"
   },
   {
     "index": 32,
     "key": "ORAS_Game_0075_0032",
     "original": "はい",
-    "translation": "是的"
+    "translation": "是",
+    "context": "官"
   },
   {
     "index": 33,
     "key": "ORAS_Game_0075_0033",
     "original": "いいえ",
-    "translation": "不是"
+    "translation": "否",
+    "context": "官"
   },
   {
     "index": 34,
@@ -214,25 +220,29 @@
     "index": 35,
     "key": "ORAS_Game_0075_0035",
     "original": "あか",
-    "translation": "红色"
+    "translation": "红色",
+    "context": "官"
   },
   {
     "index": 36,
     "key": "ORAS_Game_0075_0036",
     "original": "あお",
-    "translation": "蓝色"
+    "translation": "蓝色",
+    "context": "官"
   },
   {
     "index": 37,
     "key": "ORAS_Game_0075_0037",
     "original": "ももいろ",
-    "translation": "粉色"
+    "translation": "粉红",
+    "context": "官"
   },
   {
     "index": 38,
     "key": "ORAS_Game_0075_0038",
     "original": "みどり",
-    "translation": "绿色"
+    "translation": "绿色",
+    "context": "官"
   },
   {
     "index": 39,

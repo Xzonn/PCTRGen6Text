@@ -3,7 +3,8 @@
     "index": 0,
     "key": "XY_Game_0104_0000",
     "original": "GTSの　じょうたいを\nかくにんちゅう...",
-    "translation": "正在检查全球贸易中心的\n服务器情况……"
+    "translation": "正在确认ＧＴＳ的状态……",
+    "context": "官"
   },
   {
     "index": 1,
@@ -15,73 +16,84 @@
     "index": 2,
     "key": "XY_Game_0104_0002",
     "original": "GTSへ　ようこそ！\nなにを　しますか？",
-    "translation": "欢迎来到全球贸易中心系统，\n请问您想要做什么呢？"
+    "translation": "欢迎来到ＧＴＳ！\n要做什么呢？",
+    "context": "官"
   },
   {
     "index": 3,
     "key": "XY_Game_0104_0003",
     "original": "ポケモンを　さがす",
-    "translation": "搜索宝可梦"
+    "translation": "搜寻宝可梦",
+    "context": "官"
   },
   {
     "index": 4,
     "key": "XY_Game_0104_0004",
     "original": "ポケモンを　あずける",
-    "translation": "存放宝可梦"
+    "translation": "寄放宝可梦",
+    "context": "官"
   },
   {
     "index": 5,
     "key": "XY_Game_0104_0005",
     "original": "[VAR 0102(0000)]の　ようすをみる",
-    "translation": "查看[VAR 0102(0000)]的能力值"
+    "translation": "查看[VAR 0102(0000)]的样子",
+    "context": "官"
   },
   {
     "index": 6,
     "key": "XY_Game_0104_0006",
     "original": "GTSを　しゅうりょう　する",
-    "translation": "退出全球贸易中心系统"
+    "translation": "退出ＧＴＳ"
   },
   {
     "index": 7,
     "key": "XY_Game_0104_0007",
     "original": "ポケモンを　さがす",
-    "translation": "搜索宝可梦"
+    "translation": "搜寻宝可梦",
+    "context": "官"
   },
   {
     "index": 8,
     "key": "XY_Game_0104_0008",
     "original": "ほしいポケモン",
-    "translation": "您想要的宝可梦"
+    "translation": "想要的宝可梦",
+    "context": "官"
   },
   {
     "index": 9,
     "key": "XY_Game_0104_0009",
     "original": "せいべつ",
-    "translation": "性别"
+    "translation": "性别",
+    "context": "官"
   },
   {
     "index": 10,
     "key": "XY_Game_0104_0010",
     "original": "レベル",
-    "translation": "等级"
+    "translation": "等级",
+    "context": "官"
   },
   {
     "index": 11,
     "key": "XY_Game_0104_0011",
     "original": "この　じょうけんで　さがす！",
-    "translation": "就通过这些条件搜索吧！"
+    "translation": "按以上条件搜寻！",
+    "context": "官"
   },
   {
     "index": 12,
     "key": "XY_Game_0104_0012",
     "original": "オプション",
-    "translation": "选项"
+    "translation": "选项",
+    "context": "官"
   },
   {
     "index": 13,
     "key": "XY_Game_0104_0013",
     "original": "もどる",
-    "translation": "返回"
+    "translation": "返回",
+    "context": "官"
   },
   {
     "index": 14,
@@ -100,19 +112,22 @@
     "index": 16,
     "key": "XY_Game_0104_0016",
     "original": "ポケモンを　さがして　います...",
-    "translation": "正在搜索您想要的宝可梦……"
+    "translation": "正在搜寻宝可梦……",
+    "context": "官"
   },
   {
     "index": 17,
     "key": "XY_Game_0104_0017",
     "original": "どの　ポケモンを　さがしますか？",
-    "translation": "您想找那种宝可梦呢？"
+    "translation": "要搜寻哪只宝可梦？",
+    "context": "官"
   },
   {
     "index": 18,
     "key": "XY_Game_0104_0018",
     "original": "にゅうりょく",
-    "translation": "自行输入"
+    "translation": "日语输入",
+    "context": "官"
   },
   {
     "index": 19,
@@ -143,97 +158,113 @@
     "index": 23,
     "key": "XY_Game_0104_0023",
     "original": "せいべつを　えらんでください",
-    "translation": "请选择它的性别。"
+    "translation": "请选择性别。",
+    "context": "官"
   },
   {
     "index": 24,
     "key": "XY_Game_0104_0024",
     "original": "きにしない",
-    "translation": "无限制"
+    "translation": "无所谓",
+    "context": "官"
   },
   {
     "index": 25,
     "key": "XY_Game_0104_0025",
     "original": "[VAR FF00(0002)]♂[VAR FF00(0000)]",
-    "translation": "[VAR FF00(0002)]♂[VAR FF00(0000)]"
+    "translation": "[VAR FF00(0002)]♂[VAR FF00(0000)]",
+    "context": "官"
   },
   {
     "index": 26,
     "key": "XY_Game_0104_0026",
     "original": "[VAR FF00(0001)]♀[VAR FF00(0000)]",
-    "translation": "[VAR FF00(0001)]♀[VAR FF00(0000)]"
+    "translation": "[VAR FF00(0001)]♀[VAR FF00(0000)]",
+    "context": "官"
   },
   {
     "index": 27,
     "key": "XY_Game_0104_0027",
     "original": "レベルを　えらんでください",
-    "translation": "请选择它的等级。"
+    "translation": "请选择等级。",
+    "context": "官"
   },
   {
     "index": 28,
     "key": "XY_Game_0104_0028",
     "original": "きにしない",
-    "translation": "无限制"
+    "translation": "无所谓",
+    "context": "官"
   },
   {
     "index": 29,
     "key": "XY_Game_0104_0029",
     "original": "1から10",
-    "translation": "1到10级"
+    "translation": "1到10",
+    "context": "官"
   },
   {
     "index": 30,
     "key": "XY_Game_0104_0030",
     "original": "11から20",
-    "translation": "11到20级"
+    "translation": "11到20",
+    "context": "官"
   },
   {
     "index": 31,
     "key": "XY_Game_0104_0031",
     "original": "21から30",
-    "translation": "21到30级"
+    "translation": "21到30",
+    "context": "官"
   },
   {
     "index": 32,
     "key": "XY_Game_0104_0032",
     "original": "31から40",
-    "translation": "31到40级"
+    "translation": "31到40",
+    "context": "官"
   },
   {
     "index": 33,
     "key": "XY_Game_0104_0033",
     "original": "41から50",
-    "translation": "41到50级"
+    "translation": "41到50",
+    "context": "官"
   },
   {
     "index": 34,
     "key": "XY_Game_0104_0034",
     "original": "51から60",
-    "translation": "51到60级"
+    "translation": "51到60",
+    "context": "官"
   },
   {
     "index": 35,
     "key": "XY_Game_0104_0035",
     "original": "61から70",
-    "translation": "61到70级"
+    "translation": "61到70",
+    "context": "官"
   },
   {
     "index": 36,
     "key": "XY_Game_0104_0036",
     "original": "71から80",
-    "translation": "71到80级"
+    "translation": "71到80",
+    "context": "官"
   },
   {
     "index": 37,
     "key": "XY_Game_0104_0037",
     "original": "81から90",
-    "translation": "81到90级"
+    "translation": "81到90",
+    "context": "官"
   },
   {
     "index": 38,
     "key": "XY_Game_0104_0038",
     "original": "91いじょう",
-    "translation": "91级或更高"
+    "translation": "91以上",
+    "context": "官"
   },
   {
     "index": 39,
@@ -251,61 +282,71 @@
     "index": 41,
     "key": "XY_Game_0104_0041",
     "original": "さがす",
-    "translation": "想"
+    "translation": "搜寻",
+    "context": "官"
   },
   {
     "index": 42,
     "key": "XY_Game_0104_0042",
     "original": "さがさない",
-    "translation": "不想"
+    "translation": "不搜寻",
+    "context": "官"
   },
   {
     "index": 43,
     "key": "XY_Game_0104_0043",
     "original": "こうかんあいてを　えらんでください",
-    "translation": "请选择您的交换对象。"
+    "translation": "请选择交换对象。",
+    "context": "官"
   },
   {
     "index": 44,
     "key": "XY_Game_0104_0044",
     "original": "Lv.",
-    "translation": "Lv."
+    "translation": "Lv.",
+    "context": "官"
   },
   {
     "index": 45,
     "key": "XY_Game_0104_0045",
     "original": "さらに　けんさく　しています\nしばらく　おまちください",
-    "translation": "搜索中……\n请耐心等待。"
+    "translation": "正在进一步搜寻……\n请稍等片刻。",
+    "context": "官"
   },
   {
     "index": 46,
     "key": "XY_Game_0104_0046",
     "original": "じょうけんを　えらんでください",
-    "translation": "请选择筛选条件。"
+    "translation": "请选择条件。",
+    "context": "官"
   },
   {
     "index": 47,
     "key": "XY_Game_0104_0047",
     "original": "あいてが　ほしい　ポケモン",
-    "translation": "对方想要的宝可梦"
+    "translation": "对方想要的宝可梦",
+    "context": "官"
   },
   {
     "index": 48,
     "key": "XY_Game_0104_0048",
     "original": "ちいき",
-    "translation": "地区"
+    "translation": "地区",
+    "context": "官"
   },
   {
     "index": 49,
     "key": "XY_Game_0104_0049",
     "original": "この　じょうけんで　しぼりこむ",
-    "translation": "通过这些条件进行筛选。"
+    "translation": "按此条件筛选",
+    "context": "官"
   },
   {
     "index": 50,
     "key": "XY_Game_0104_0050",
     "original": "もどる",
-    "translation": "返回"
+    "translation": "返回",
+    "context": "官"
   },
   {
     "index": 51,
@@ -317,55 +358,64 @@
     "index": 52,
     "key": "XY_Game_0104_0052",
     "original": "あいてが　ほしいポケモンで　しぼる",
-    "translation": "通过对方想要的宝可梦进行筛选。"
+    "translation": "按对方想要的宝可梦筛选",
+    "context": "官"
   },
   {
     "index": 53,
     "key": "XY_Game_0104_0053",
     "original": "きにしない",
-    "translation": "无限制"
+    "translation": "无所谓",
+    "context": "官"
   },
   {
     "index": 54,
     "key": "XY_Game_0104_0054",
     "original": "じぶんが　もっている　ポケモン",
-    "translation": "自己拥有的宝可梦"
+    "translation": "自己持有的宝可梦",
+    "context": "官"
   },
   {
     "index": 55,
     "key": "XY_Game_0104_0055",
     "original": "もどる",
-    "translation": "返回"
+    "translation": "返回",
+    "context": "官"
   },
   {
     "index": 56,
     "key": "XY_Game_0104_0056",
     "original": "あいての　ちいきで　しぼる",
-    "translation": "通过地区进行筛选。"
+    "translation": "按对方的地区筛选",
+    "context": "官"
   },
   {
     "index": 57,
     "key": "XY_Game_0104_0057",
     "original": "きにしない",
-    "translation": "无限制"
+    "translation": "无所谓",
+    "context": "官"
   },
   {
     "index": 58,
     "key": "XY_Game_0104_0058",
     "original": "じぶんと　おなじ　ちいき",
-    "translation": "跟自己所在的地区一致"
+    "translation": "与自己相同的地区",
+    "context": "官"
   },
   {
     "index": 59,
     "key": "XY_Game_0104_0059",
     "original": "じぶんと　ことなる　ちいき",
-    "translation": "跟自己所在的地区不同"
+    "translation": "与自己不同的地区",
+    "context": "官"
   },
   {
     "index": 60,
     "key": "XY_Game_0104_0060",
     "original": "もどる",
-    "translation": "返回"
+    "translation": "返回",
+    "context": "官"
   },
   {
     "index": 61,
@@ -448,25 +498,29 @@
     "index": 76,
     "key": "XY_Game_0104_0076",
     "original": "もどる",
-    "translation": "返回"
+    "translation": "返回",
+    "context": "官"
   },
   {
     "index": 77,
     "key": "XY_Game_0104_0077",
     "original": "ほしい　ポケモンを　えらんでください",
-    "translation": "请选择您想要的宝可梦。"
+    "translation": "请选择想要的宝可梦。",
+    "context": "官"
   },
   {
     "index": 78,
     "key": "XY_Game_0104_0078",
     "original": "[VAR 0102(0000)]を　ひきとりますか？",
-    "translation": "您想要取回[VAR 0102(0000)]吗？"
+    "translation": "要把[VAR 0102(0000)]领回吗？",
+    "context": "官"
   },
   {
     "index": 79,
     "key": "XY_Game_0104_0079",
     "original": "ひきとる",
-    "translation": "取回"
+    "translation": "领回",
+    "context": "官"
   },
   {
     "index": 80,
@@ -486,13 +540,13 @@
     "index": 82,
     "key": "XY_Game_0104_0082",
     "original": "GTSは　メンテナンスちゅう　です",
-    "translation": "全球贸易中心系统正在维护中。"
+    "translation": "ＧＴＳ正在维护中。"
   },
   {
     "index": 83,
     "key": "XY_Game_0104_0083",
     "original": "GTSは　げんざい　こみあっています\\c\nしばらく　じかんを　あけて\nごりよう　ください",
-    "translation": "全球贸易中心系统繁忙，\n请稍后再试。"
+    "translation": "ＧＴＳ繁忙，\n请稍后再试。"
   },
   {
     "index": 84,
@@ -510,13 +564,13 @@
     "index": 86,
     "key": "XY_Game_0104_0086",
     "original": "GTSに　せつぞく　できませんでした",
-    "translation": "无法连接到全球贸易中心系统。"
+    "translation": "无法连接到ＧＴＳ。"
   },
   {
     "index": 87,
     "key": "XY_Game_0104_0087",
     "original": "GTSとの　つうしんが\nせつだん　されました",
-    "translation": "与全球贸易中心系统的连接中断。"
+    "translation": "与ＧＴＳ的连接中断。"
   },
   {
     "index": 88,
@@ -534,7 +588,8 @@
     "index": 90,
     "key": "XY_Game_0104_0090",
     "original": "ほしいポケモンを　きめてください！",
-    "translation": "请选择您想要的宝可梦。"
+    "translation": "请选择想要的宝可梦。",
+    "context": "官"
   },
   {
     "index": 91,

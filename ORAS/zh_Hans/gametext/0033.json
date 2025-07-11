@@ -17,37 +17,43 @@
     "index": 2,
     "key": "ORAS_Game_0033_0002",
     "original": "せいそくち　ふめい",
-    "translation": "栖息地不明"
+    "translation": "栖息地不明",
+    "context": "官"
   },
   {
     "index": 3,
     "key": "ORAS_Game_0033_0003",
     "original": "どこへ　とびますか？",
-    "translation": "你想要飞到哪里呢？"
+    "translation": "飞往哪里？",
+    "context": "官"
   },
   {
     "index": 4,
     "key": "ORAS_Game_0033_0004",
     "original": "そらをとぶ",
-    "translation": "飞到这里"
+    "translation": "飞翔",
+    "context": "官"
   },
   {
     "index": 5,
     "key": "ORAS_Game_0033_0005",
     "original": "[VAR 0105(0000)]へ\nいどう　しますか？",
-    "translation": "你是要飞到[VAR 0105(0000)]吗？"
+    "translation": "移动到[VAR 0105(0000)]吗？",
+    "context": "官"
   },
   {
     "index": 6,
     "key": "ORAS_Game_0033_0006",
     "original": "はい",
-    "translation": "是的"
+    "translation": "是",
+    "context": "官"
   },
   {
     "index": 7,
     "key": "ORAS_Game_0033_0007",
     "original": "いいえ",
-    "translation": "不是"
+    "translation": "否",
+    "context": "官"
   },
   {
     "index": 8,
@@ -59,25 +65,29 @@
     "index": 9,
     "key": "ORAS_Game_0033_0009",
     "original": "ここでは　とべません",
-    "translation": "这个招式是不能在\n这里使用的。"
+    "translation": "无法在这里飞翔。",
+    "context": "官"
   },
   {
     "index": 10,
     "key": "ORAS_Game_0033_0010",
     "original": "くわしくみる",
-    "translation": "查看详情"
+    "translation": "查看详情",
+    "context": "官"
   },
   {
     "index": 11,
     "key": "ORAS_Game_0033_0011",
     "original": "マップ",
-    "translation": "地图"
+    "translation": "地图",
+    "context": "官"
   },
   {
     "index": 12,
     "key": "ORAS_Game_0033_0012",
     "original": "ぶんぷ",
-    "translation": "分布"
+    "translation": "分布",
+    "context": "官"
   },
   {
     "index": 13,
@@ -95,7 +105,8 @@
     "index": 15,
     "key": "ORAS_Game_0033_0015",
     "original": "そだてているきのみ",
-    "translation": "果树"
+    "translation": "培育着的树果",
+    "context": "官"
   },
   {
     "index": 16,
@@ -1466,7 +1477,8 @@
     "index": 243,
     "key": "ORAS_Game_0033_0243",
     "original": "ちいさなことから　コツコツと！",
-    "translation": "抓住小机会不断建立优势"
+    "translation": "万事都靠日积月累！",
+    "context": "官"
   },
   {
     "index": 244,
@@ -1490,7 +1502,8 @@
     "index": 247,
     "key": "ORAS_Game_0033_0247",
     "original": "ヒミツ",
-    "translation": "这是个秘密。"
+    "translation": "这是秘密。",
+    "context": "官"
   },
   {
     "index": 248,
@@ -1592,7 +1605,8 @@
     "index": 264,
     "key": "ORAS_Game_0033_0264",
     "original": "[VAR 0100(0000)]の　ひみつきち",
-    "translation": "[VAR 0100(0000)]的秘密基地"
+    "translation": "[VAR 0100(0000)]的秘密基地",
+    "context": "官"
   },
   {
     "index": 265,
@@ -1748,13 +1762,13 @@
     "index": 290,
     "key": "ORAS_Game_0033_0290",
     "original": "はまべの　つりびと　たちと\nうみの　ポケモン　たちの　しんけんしょうぶの　ば",
-    "translation": "这条水道是一个垂钓者和野生\n宝可梦的天然战场。"
+    "translation": "这条水路是一个垂钓者和野生\n宝可梦的天然战场。"
   },
   {
     "index": 291,
     "key": "ORAS_Game_0033_0291",
     "original": "ムロタウンの　こどもたちは　この　すいどうで\nとおくまで　およぐ　れんしゅうを　する",
-    "translation": "武斗镇的小孩都会来这条水道\n训练自己的长距离游泳。"
+    "translation": "武斗镇的小孩都会来这条水路\n训练自己的长距离游泳。"
   },
   {
     "index": 292,
@@ -1766,7 +1780,7 @@
     "index": 293,
     "key": "ORAS_Game_0033_0293",
     "original": "ひとびと　だけでなく　ポケモンたちも\nかいすいよくを　たのしんでいる",
-    "translation": "人类和宝可梦都特别喜欢在\n这条水道这里游泳。"
+    "translation": "人类和宝可梦都特别喜欢在\n这条水路这里游泳。"
   },
   {
     "index": 294,
@@ -1874,7 +1888,7 @@
     "index": 312,
     "key": "ORAS_Game_0033_0312",
     "original": "たくさんの　おもいでを　ふりかえりながら\nひとびとが　おくりびやまを　めざす　すいどう",
-    "translation": "送神山就位于这条水道这里，很多人会在前往\n送神山的途中回忆起过去的事来。"
+    "translation": "送神山就位于这条水路这里，很多人会在前往\n送神山的途中回忆起过去的事来。"
   },
   {
     "index": 313,
@@ -1886,13 +1900,13 @@
     "index": 314,
     "key": "ORAS_Game_0033_0314",
     "original": "ミナモシティ　トクサネシティ　ルネシティの\nちゅうけいちてん　となる　うみ",
-    "translation": "这条水道将水静市、绿岭市和琉璃市\n这三座城市连接在了一起。"
+    "translation": "这条水路将水静市、绿岭市和琉璃市\n这三座城市连接在了一起。"
   },
   {
     "index": 315,
     "key": "ORAS_Game_0033_0315",
     "original": "あさせのほらあな　までの　あいだは\nちいさい　こどもも　およぐことが　ゆるされている",
-    "translation": "这条水道的最北端是浅滩洞穴，孩子们\n都很喜欢在这里玩耍。"
+    "translation": "这条水路的最北端是浅滩洞穴，孩子们\n都很喜欢在这里玩耍。"
   },
   {
     "index": 316,
@@ -1904,13 +1918,13 @@
     "index": 317,
     "key": "ORAS_Game_0033_0317",
     "original": "とちゅうで　やすめる　ばしょが　なく\nひとの　ちからでは　およぎきるのが　むずかしい",
-    "translation": "这条水道上并没有可以停下来休息的地方，\n所以很多人都不会来这里游泳。"
+    "translation": "这条水路上并没有可以停下来休息的地方，\n所以很多人都不会来这里游泳。"
   },
   {
     "index": 318,
     "key": "ORAS_Game_0033_0318",
     "original": "かいていに　みはっけんの　いせきが　あると\nウワサ　されている　すいどう",
-    "translation": "这条水道的底部据说有一处\n从未被发现过的古迹。"
+    "translation": "这条水路的底部据说有一处\n从未被发现过的古迹。"
   },
   {
     "index": 319,
@@ -1922,13 +1936,13 @@
     "index": 320,
     "key": "ORAS_Game_0033_0320",
     "original": "あらわれたり　きえたりする　ふしぎなしまが\nいちじき　わだいになった　すいどう",
-    "translation": "这条水道上的那个时隐时现的小岛\n曾经让这里火过一阵。"
+    "translation": "这条水路上的那个时隐时现的小岛\n曾经让这里火过一阵。"
   },
   {
     "index": 321,
     "key": "ORAS_Game_0033_0321",
     "original": "ここで　ひとおよぎ　してから　あさごはんを\nたべるのが　キナギタウンの　しゅうかん",
-    "translation": "暮水镇的居民都有在吃早餐之前来这个\n水道游上一个来回的习惯。"
+    "translation": "暮水镇的居民都有在吃早餐之前来这个\n水路游上一个来回的习惯。"
   },
   {
     "index": 322,
@@ -2090,43 +2104,50 @@
     "index": 348,
     "key": "ORAS_Game_0033_0348",
     "original": "ポケモンセンター",
-    "translation": "宝可梦中心"
+    "translation": "宝可梦中心",
+    "context": "官"
   },
   {
     "index": 349,
     "key": "ORAS_Game_0033_0349",
     "original": "せいめいはんだんし",
-    "translation": "姓名鉴定师"
+    "translation": "姓名鉴定师",
+    "context": "官"
   },
   {
     "index": 350,
     "key": "ORAS_Game_0033_0350",
     "original": "わざおもいだし",
-    "translation": "招式教学狂"
+    "translation": "回忆招式",
+    "context": "官"
   },
   {
     "index": 351,
     "key": "ORAS_Game_0033_0351",
     "original": "わざわすれ",
-    "translation": "遗忘爷爷"
+    "translation": "忘记招式",
+    "context": "官"
   },
   {
     "index": 352,
     "key": "ORAS_Game_0033_0352",
     "original": "わざおしえ",
-    "translation": "招式教学"
+    "translation": "传授招式",
+    "context": "官"
   },
   {
     "index": 353,
     "key": "ORAS_Game_0033_0353",
     "original": "コンテストライブかいじょう",
-    "translation": "华丽大赛会场"
+    "translation": "华丽现场大赛会场",
+    "context": "官"
   },
   {
     "index": 354,
     "key": "ORAS_Game_0033_0354",
     "original": "フレンドリィショップ",
-    "translation": "友好商店"
+    "translation": "友好商店",
+    "context": "官"
   },
   {
     "index": 355,
@@ -2156,7 +2177,8 @@
     "index": 359,
     "key": "ORAS_Game_0033_0359",
     "original": "トレーナーズスクール",
-    "translation": "训练家学校"
+    "translation": "训练家学校",
+    "context": "官"
   },
   {
     "index": 360,
@@ -2252,7 +2274,8 @@
     "index": 375,
     "key": "ORAS_Game_0033_0375",
     "original": "めざめのほこら",
-    "translation": "觉醒祠堂"
+    "translation": "觉醒神殿",
+    "context": "官"
   },
   {
     "index": 376,
@@ -2282,13 +2305,15 @@
     "index": 380,
     "key": "ORAS_Game_0033_0380",
     "original": "バトルハウス",
-    "translation": "对战屋"
+    "translation": "对战屋",
+    "context": "官"
   },
   {
     "index": 381,
     "key": "ORAS_Game_0033_0381",
     "original": "ポケモンけんきゅうじょ",
-    "translation": "宝可梦研究所"
+    "translation": "宝可梦研究所",
+    "context": "官"
   },
   {
     "index": 382,
@@ -2318,7 +2343,8 @@
     "index": 386,
     "key": "ORAS_Game_0033_0386",
     "original": "ポケモンだいすきクラブ",
-    "translation": "宝可梦发烧友俱乐部"
+    "translation": "宝可梦发烧友俱乐部",
+    "context": "官"
   },
   {
     "index": 387,

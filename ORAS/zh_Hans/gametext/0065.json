@@ -9,7 +9,8 @@
     "index": 1,
     "key": "ORAS_Game_0065_0001",
     "original": "こ",
-    "translation": "个"
+    "translation": "个",
+    "context": "官"
   },
   {
     "index": 2,
@@ -22,13 +23,15 @@
     "index": 3,
     "key": "ORAS_Game_0065_0003",
     "original": "ずかん",
-    "translation": "图鉴"
+    "translation": "图鉴",
+    "context": "官"
   },
   {
     "index": 4,
     "key": "ORAS_Game_0065_0004",
     "original": "ひき",
-    "translation": "页"
+    "translation": "只",
+    "context": "官"
   },
   {
     "index": 5,
@@ -41,7 +44,8 @@
     "index": 6,
     "key": "ORAS_Game_0065_0006",
     "original": "プレイじかん",
-    "translation": "游戏时间"
+    "translation": "游戏时间",
+    "context": "官"
   },
   {
     "index": 7,
@@ -61,19 +65,22 @@
     "index": 9,
     "key": "ORAS_Game_0065_0009",
     "original": "ぜんかいのレポート",
-    "translation": "上次的记录"
+    "translation": "上一次的记录：",
+    "context": "官"
   },
   {
     "index": 10,
     "key": "ORAS_Game_0065_0010",
     "original": ":",
-    "translation": ":"
+    "translation": ":",
+    "context": "官"
   },
   {
     "index": 11,
     "key": "ORAS_Game_0065_0011",
     "original": "[VAR 0203(0000,0000)]/[VAR 0201(0001)]/[VAR 0201(0002)]",
-    "translation": "[VAR 0203(0000,0000)]/[VAR 0201(0001)]/[VAR 0201(0002)]"
+    "translation": "[VAR 0203(0000,0000)]/[VAR 0201(0001)]/[VAR 0201(0002)]",
+    "context": "官"
   },
   {
     "index": 12,
@@ -106,7 +113,8 @@
     "index": 16,
     "key": "ORAS_Game_0065_0016",
     "original": "ポケモンレポートを　かきこんでいます\nでんげんを　きらないでください",
-    "translation": "游戏保存中……\n请不要关闭电源。"
+    "translation": "正在写入记录……\n请勿切断电源。",
+    "context": "官"
   },
   {
     "index": 17,
@@ -118,25 +126,29 @@
     "index": 18,
     "key": "ORAS_Game_0065_0018",
     "original": "すでに　べつの　ポケモンレポートが\nかかれていますので\\r\nレポートが　かけません\\c\nくわしくは　とりあつかい\nせつめいしょを　ごらんください",
-    "translation": "存档文件已存在，您现在\n无法保存当前存档。\\c\n详情参见电子说明书。"
+    "translation": "因为已经写入了其他的宝可梦记录，\n所以不能再写入。\\c\n详情请查看使用说明书。",
+    "context": "官"
   },
   {
     "index": 19,
     "key": "ORAS_Game_0065_0019",
     "original": "レポートの　きろくに\nしっぱいしました",
-    "translation": "游戏保存失败。"
+    "translation": "保存记录失败。",
+    "context": "官"
   },
   {
     "index": 20,
     "key": "ORAS_Game_0065_0020",
     "original": "ゲームシンクちゅうです\nでんげんを　きらないでください",
-    "translation": "游戏同步进行中……\n请不要关闭电源。"
+    "translation": "正在进行游戏同步……\n请勿切断电源。",
+    "context": "官"
   },
   {
     "index": 21,
     "key": "ORAS_Game_0065_0021",
     "original": "サーバーが　こみあっています……\nゲームシンクを　ちゅうし　します……",
-    "translation": "服务器正忙，正在退出游戏同步……"
+    "translation": "服务器拥堵，\n中止游戏同步……",
+    "context": "官"
   },
   {
     "index": 22,
@@ -147,6 +159,7 @@
     "index": 23,
     "key": "ORAS_Game_0065_0023",
     "original": "インターネットの　せつぞくに\nひつような　データを　うけとりました\\c\nここまでの　ぼうけんを\nレポートに　きろくしますか？",
-    "translation": "已获得连接网络所需的数据，您想要\n保存当前游戏进度吗？"
+    "translation": "接收到了互联网连接\n所必需的数据。\\c\n要保存目前为止的\n冒险记录吗？",
+    "context": "官"
   }
 ]

@@ -51,13 +51,15 @@
     "index": 8,
     "key": "XY_Story_0118_0008",
     "original": "[VAR 0100(0002)]は\n[VAR 0101(0001)]を　てにいれた！",
-    "translation": "[VAR 0100(0002)]获得了一只[VAR 0101(0001)]！"
+    "translation": "[VAR 0100(0002)]\n获得了[VAR 0101(0001)]！",
+    "context": "官"
   },
   {
     "index": 9,
     "key": "XY_Story_0118_0009",
     "original": "てにいれた　[VAR 0101(0001)]に\nニックネームを　つけますか？",
-    "translation": "要给刚刚重生的[VAR 0101(0001)]\n取一个昵称吗？"
+    "translation": "要给得到的[VAR 0101(0001)]\n起昵称吗？",
+    "context": "官"
   },
   {
     "index": 10,
@@ -89,60 +91,70 @@
     "index": 14,
     "key": "XY_Story_0118_0014",
     "original": "ねっこのカセキ",
-    "translation": "树根化石"
+    "translation": "根状化石",
+    "context": "官"
   },
   {
     "index": 15,
     "key": "XY_Story_0118_0015",
     "original": "ツメのカセキ",
-    "translation": "尖爪化石"
+    "translation": "爪子化石",
+    "context": "官"
   },
   {
     "index": 16,
     "key": "XY_Story_0118_0016",
     "original": "かいのカセキ",
-    "translation": "贝之化石"
+    "translation": "贝壳化石",
+    "context": "官"
   },
   {
     "index": 17,
     "key": "XY_Story_0118_0017",
     "original": "こうらのカセキ",
-    "translation": "龟壳化石"
+    "translation": "甲壳化石",
+    "context": "官"
   },
   {
     "index": 18,
     "key": "XY_Story_0118_0018",
     "original": "ひみつのコハク",
-    "translation": "秘密琥珀"
+    "translation": "秘密琥珀",
+    "context": "官"
   },
   {
     "index": 19,
     "key": "XY_Story_0118_0019",
     "original": "たてのカセキ",
-    "translation": "盾牌化石"
+    "translation": "盾甲化石",
+    "context": "官"
   },
   {
     "index": 20,
     "key": "XY_Story_0118_0020",
     "original": "ずがいのカセキ",
-    "translation": "头盖化石"
+    "translation": "头盖化石",
+    "context": "官"
   },
   {
     "index": 21,
     "key": "XY_Story_0118_0021",
     "original": "ふたのカセキ",
-    "translation": "盖状化石"
+    "translation": "背盖化石",
+    "context": "官"
   },
   {
     "index": 22,
     "key": "XY_Story_0118_0022",
     "original": "はねのカセキ",
-    "translation": "羽之化石"
+    "translation": "羽毛化石",
+    "context": "官"
   },
   {
     "index": 23,
     "key": "XY_Story_0118_0023",
     "original": "やめる",
-    "translation": "算了吧"
+    "translation": "退出",
+    "context": "官"
   }
 ]

@@ -15,19 +15,22 @@
     "index": 2,
     "key": "XY_Story_0332_0002",
     "original": "ながいの",
-    "translation": "长的"
+    "translation": "长的",
+    "context": "官"
   },
   {
     "index": 3,
     "key": "XY_Story_0332_0003",
     "original": "みじかいの",
-    "translation": "短的"
+    "translation": "短的",
+    "context": "官"
   },
   {
     "index": 4,
     "key": "XY_Story_0332_0004",
     "original": "なんのこと？",
-    "translation": "你在说什么东西？"
+    "translation": "什么？",
+    "context": "官"
   },
   {
     "index": 5,
@@ -111,7 +114,8 @@
     "index": 18,
     "key": "XY_Story_0332_0018",
     "original": "しゃしんを　とる",
-    "translation": "拍照"
+    "translation": "拍摄相片",
+    "context": "官"
   },
   {
     "index": 19,

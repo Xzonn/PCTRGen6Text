@@ -41,19 +41,22 @@
     "index": 7,
     "key": "ORAS_Story_0434_0007",
     "original": "ん？",
-    "translation": "哦？"
+    "translation": "哦……？",
+    "context": "官"
   },
   {
     "index": 8,
     "key": "ORAS_Story_0434_0008",
     "original": "きみは……？",
-    "translation": "你是……？"
+    "translation": "你是……？",
+    "context": "官"
   },
   {
     "index": 9,
     "key": "ORAS_Story_0434_0009",
     "original": "……　……　……",
-    "translation": "……"
+    "translation": "………………",
+    "context": "官"
   },
   {
     "index": 10,
@@ -173,7 +176,8 @@
     "index": 29,
     "key": "ORAS_Story_0434_0029",
     "original": "…………あら？",
-    "translation": "哦？"
+    "translation": "哦……？",
+    "context": "官"
   },
   {
     "index": 30,

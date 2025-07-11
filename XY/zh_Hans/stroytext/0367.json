@@ -9,19 +9,22 @@
     "index": 1,
     "key": "XY_Story_0367_0001",
     "original": "はい",
-    "translation": "好啊"
+    "translation": "是",
+    "context": "官"
   },
   {
     "index": 2,
     "key": "XY_Story_0367_0002",
     "original": "いいえ",
-    "translation": "算了吧"
+    "translation": "否",
+    "context": "官"
   },
   {
     "index": 3,
     "key": "XY_Story_0367_0003",
     "original": "せつめい",
-    "translation": "介绍一下"
+    "translation": "说明",
+    "context": "官"
   },
   {
     "index": 4,
@@ -93,13 +96,15 @@
     "index": 15,
     "key": "XY_Story_0367_0015",
     "original": "たのしい",
-    "translation": "幽默"
+    "translation": "开心",
+    "context": "官"
   },
   {
     "index": 16,
     "key": "XY_Story_0367_0016",
     "original": "かわいい",
-    "translation": "可爱"
+    "translation": "可爱",
+    "context": "官"
   },
   {
     "index": 17,

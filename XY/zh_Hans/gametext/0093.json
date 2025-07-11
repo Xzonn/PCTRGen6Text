@@ -32,7 +32,8 @@
     "index": 5,
     "key": "XY_Game_0093_0005",
     "original": "ポケモンの　いれかえ",
-    "translation": "交换宝可梦"
+    "translation": "替换宝可梦",
+    "context": "官"
   },
   {
     "index": 6,
@@ -82,25 +83,28 @@
     "index": 14,
     "key": "XY_Game_0093_0014",
     "original": "なかよし",
-    "translation": "友谊"
+    "translation": "友好度",
+    "context": "官"
   },
   {
     "index": 15,
     "key": "XY_Game_0093_0015",
     "original": "おなか",
-    "translation": "饱腹感"
+    "translation": "饱腹度"
   },
   {
     "index": 16,
     "key": "XY_Game_0093_0016",
     "original": "あそび",
-    "translation": "心情"
+    "translation": "抚摸度",
+    "context": "官"
   },
   {
     "index": 17,
     "key": "XY_Game_0093_0017",
     "original": "ポケモンを　いれかえる",
-    "translation": "就选这只了！"
+    "translation": "替换宝可梦",
+    "context": "官"
   },
   {
     "index": 18,

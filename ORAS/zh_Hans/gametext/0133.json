@@ -3,19 +3,22 @@
     "index": 0,
     "key": "ORAS_Game_0133_0000",
     "original": "ポケモン",
-    "translation": "宝可梦"
+    "translation": "宝可梦",
+    "context": "官"
   },
   {
     "index": 1,
     "key": "ORAS_Game_0133_0001",
     "original": "ずかん",
-    "translation": "图鉴"
+    "translation": "图鉴",
+    "context": "官"
   },
   {
     "index": 2,
     "key": "ORAS_Game_0133_0002",
     "original": "バッグ",
-    "translation": "包包"
+    "translation": "包包",
+    "context": "官"
   },
   {
     "index": 3,
@@ -28,12 +31,14 @@
     "index": 4,
     "key": "ORAS_Game_0133_0004",
     "original": "レポート",
-    "translation": "记录"
+    "translation": "记录",
+    "context": "官"
   },
   {
     "index": 5,
     "key": "ORAS_Game_0133_0005",
     "original": "せってい",
-    "translation": "设置"
+    "translation": "设置",
+    "context": "官"
   }
 ]

@@ -3,66 +3,77 @@
     "index": 0,
     "key": "XY_Game_0068_0000",
     "original": "つうしんこうかん",
-    "translation": "通信交换"
+    "translation": "连接交换",
+    "context": "官"
   },
   {
     "index": 1,
     "key": "XY_Game_0068_0001",
     "original": "つうしんこうかん",
-    "translation": "通信交换"
+    "translation": "连接交换",
+    "context": "官"
   },
   {
     "index": 2,
     "key": "XY_Game_0068_0002",
     "original": "カントーちほう",
-    "translation": "关都地区"
+    "translation": "关都地区",
+    "context": "官"
   },
   {
     "index": 3,
     "key": "XY_Game_0068_0003",
     "original": "ジョウトちほう",
-    "translation": "城都地区"
+    "translation": "城都地区",
+    "context": "官"
   },
   {
     "index": 4,
     "key": "XY_Game_0068_0004",
     "original": "ホウエンちほう",
-    "translation": "丰缘地区"
+    "translation": "丰缘地区",
+    "context": "官"
   },
   {
     "index": 5,
     "key": "XY_Game_0068_0005",
     "original": "シンオウちほう",
-    "translation": "神奥地区"
+    "translation": "神奥地区",
+    "context": "官"
   },
   {
     "index": 6,
     "key": "XY_Game_0068_0006",
     "original": "とおくはなれたとち",
-    "translation": "遥远的地方"
+    "translation": "遥远的土地",
+    "context": "官"
   },
   {
     "index": 7,
     "key": "XY_Game_0068_0007",
     "original": "－－－－－－－－－－",
-    "translation": "----------"
+    "translation": "－－－－－－－－－－",
+    "context": "官"
   },
   {
     "index": 8,
     "key": "XY_Game_0068_0008",
     "original": "イッシュちほう",
-    "translation": "合众地区"
+    "translation": "合众地区",
+    "context": "官"
   },
   {
     "index": 9,
     "key": "XY_Game_0068_0009",
     "original": "カロスちほう",
-    "translation": "卡洛斯地区"
+    "translation": "卡洛斯地区",
+    "context": "官"
   },
   {
     "index": 10,
     "key": "XY_Game_0068_0010",
     "original": "ポケモンリンク",
-    "translation": "宝可梦链接"
+    "translation": "宝可梦连接",
+    "context": "官"
   }
 ]

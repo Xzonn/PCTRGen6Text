@@ -45,7 +45,8 @@
     "index": 7,
     "key": "XY_Story_0396_0007",
     "original": "ルームサービス",
-    "translation": "客房服务"
+    "translation": "客房服务",
+    "context": "官"
   },
   {
     "index": 8,
@@ -63,7 +64,8 @@
     "index": 10,
     "key": "XY_Story_0396_0010",
     "original": "やめる",
-    "translation": "算了吧"
+    "translation": "退出",
+    "context": "官"
   },
   {
     "index": 11,

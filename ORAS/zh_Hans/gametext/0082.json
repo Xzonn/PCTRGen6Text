@@ -15,7 +15,8 @@
     "index": 2,
     "key": "ORAS_Game_0082_0002",
     "original": "マスター",
-    "translation": "达人"
+    "translation": "老板",
+    "context": "官"
   },
   {
     "index": 3,
@@ -27,7 +28,8 @@
     "index": 4,
     "key": "ORAS_Game_0082_0004",
     "original": "ダンス",
-    "translation": "舞蹈"
+    "translation": "舞蹈",
+    "context": "官"
   },
   {
     "index": 5,
@@ -57,6 +59,7 @@
     "index": 9,
     "key": "ORAS_Game_0082_0009",
     "original": "ずかん",
-    "translation": "图鉴"
+    "translation": "图鉴",
+    "context": "官"
   }
 ]

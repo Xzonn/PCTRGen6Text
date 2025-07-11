@@ -3,7 +3,8 @@
     "index": 0,
     "key": "ORAS_Game_0077_0000",
     "original": "ポケモンを　えらんでください",
-    "translation": "请选择一只宝可梦。"
+    "translation": "请选择宝可梦。",
+    "context": "官"
   },
   {
     "index": 1,
@@ -33,7 +34,8 @@
     "index": 5,
     "key": "ORAS_Game_0077_0005",
     "original": "[VAR 0101(0000)]に　きめた！",
-    "translation": "你选择了[VAR 0101(0000)]！"
+    "translation": "决定选[VAR 0101(0000)]！",
+    "context": "官"
   },
   {
     "index": 6,

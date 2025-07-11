@@ -3,43 +3,50 @@
     "index": 0,
     "key": "ORAS_Story_0128_0000",
     "original": "かいに　きた",
-    "translation": "购买商品"
+    "translation": "购买",
+    "context": "官"
   },
   {
     "index": 1,
     "key": "ORAS_Story_0128_0001",
     "original": "うりに　きた",
-    "translation": "卖出商品"
+    "translation": "出售",
+    "context": "官"
   },
   {
     "index": 2,
     "key": "ORAS_Story_0128_0002",
     "original": "なんでも　ないです",
-    "translation": "先算了吧"
+    "translation": "什么也不需要",
+    "context": "官"
   },
   {
     "index": 3,
     "key": "ORAS_Story_0128_0003",
     "original": "ようこそ　フレンドリィショップへ！\nおかいもの　ですね？",
-    "translation": "欢迎来到友好商店，您想要\n买点什么吗？"
+    "translation": "欢迎光临友好商店！\n请问您有什么需要？",
+    "context": "官"
   },
   {
     "index": 4,
     "key": "ORAS_Story_0128_0004",
     "original": "また　どうぞ！",
-    "translation": "希望您下次再来！"
+    "translation": "欢迎再来！",
+    "context": "官"
   },
   {
     "index": 5,
     "key": "ORAS_Story_0128_0005",
     "original": "その　ほかに　わたしどもで\nなにか　おちからに　なれることは？",
-    "translation": "您还需要些别的什么吗？"
+    "translation": "其他还有什么\n可以帮到您的吗？",
+    "context": "官"
   },
   {
     "index": 6,
     "key": "ORAS_Story_0128_0006",
     "original": "おこづかい",
-    "translation": "零花钱"
+    "translation": "零花钱",
+    "context": "官"
   },
   {
     "index": 7,
@@ -51,19 +58,22 @@
     "index": 8,
     "key": "ORAS_Story_0128_0008",
     "original": "バトルポイント",
-    "translation": "对战点数"
+    "translation": "对战点数",
+    "context": "官"
   },
   {
     "index": 9,
     "key": "ORAS_Story_0128_0009",
     "original": "[VAR 0206(0000,0000)]円",
-    "translation": "[VAR 0206(0000,0000)]元"
+    "translation": "$[VAR 0206(0000,0000)]",
+    "context": "官"
   },
   {
     "index": 10,
     "key": "ORAS_Story_0128_0010",
     "original": "[VAR 0204(0000,0000)]円",
-    "translation": "[VAR 0204(0000,0000)]元"
+    "translation": "$[VAR 0204(0000,0000)]",
+    "context": "官"
   },
   {
     "index": 11,
@@ -74,25 +84,29 @@
     "index": 12,
     "key": "ORAS_Story_0128_0012",
     "original": "－－－",
-    "translation": "——"
+    "translation": "－－－",
+    "context": "官"
   },
   {
     "index": 13,
     "key": "ORAS_Story_0128_0013",
     "original": "[VAR 0206(0000,0000)]P",
-    "translation": "[VAR 0206(0000,0000)]分"
+    "translation": "[VAR 0206(0000,0000)]",
+    "context": "官"
   },
   {
     "index": 14,
     "key": "ORAS_Story_0128_0014",
     "original": "[VAR 0204(0000,0000)]BP",
-    "translation": "[VAR 0205(0000,0000)]点"
+    "translation": "[VAR 0204(0000,0000)]BP",
+    "context": "官"
   },
   {
     "index": 15,
     "key": "ORAS_Story_0128_0015",
     "original": "やめる",
-    "translation": "离开"
+    "translation": "退出",
+    "context": "官"
   },
   {
     "index": 16,
@@ -105,7 +119,8 @@
     "index": 17,
     "key": "ORAS_Story_0128_0017",
     "original": "もっているかず",
-    "translation": "已持有："
+    "translation": "持有数",
+    "context": "官"
   },
   {
     "index": 18,
@@ -130,7 +145,8 @@
     "index": 21,
     "key": "ORAS_Story_0128_0021",
     "original": "×",
-    "translation": "×"
+    "translation": "×",
+    "context": "官"
   },
   {
     "index": 22,
@@ -143,79 +159,92 @@
     "index": 23,
     "key": "ORAS_Story_0128_0023",
     "original": "[VAR 0109(0000)]を\nいくつ　おかいあげに　なりますか？",
-    "translation": "您想买几个[VAR 0109(0000)]呢？"
+    "translation": "您要买几个[VAR 0109(0000)]？",
+    "context": "官"
   },
   {
     "index": 24,
     "key": "ORAS_Story_0128_0024",
     "original": "おかねが　たりないですよ！",
-    "translation": "您的钱没有带够呢。"
+    "translation": "您的钱不够呢！",
+    "context": "官"
   },
   {
     "index": 25,
     "key": "ORAS_Story_0128_0025",
     "original": "[VAR 0109(0000)]　ですね\n[VAR 0201(0001)]コで　[VAR 0206(0002,0000)]円に　なりますが？",
-    "translation": "[VAR 0201(0001)]个[VAR 0109(0000)]的话总共是[VAR 0206(0002,0000)]元，\n您确定要买吗？"
+    "translation": "是[VAR 0109(0000)]啊。\n[VAR 0201(0001)]个一共$[VAR 0206(0002,0000)]，可以吗？",
+    "context": "官"
   },
   {
     "index": 26,
     "key": "ORAS_Story_0128_0026",
     "original": "[VAR 0109(0000)]　ですね\n[VAR 0201(0001)]コで　[VAR 0206(0002,0000)]円に　なりますが？",
-    "translation": "[VAR 0201(0001)]个[VAR 0109(0000)]的话总共是[VAR 0206(0002,0000)]元，\n您确定要买吗？"
+    "translation": "是[VAR 0109(0000)]啊。\n[VAR 0201(0001)]个一共$[VAR 0206(0002,0000)]，可以吗？",
+    "context": "官"
   },
   {
     "index": 27,
     "key": "ORAS_Story_0128_0027",
     "original": "はい",
-    "translation": "我要买"
+    "translation": "是",
+    "context": "官"
   },
   {
     "index": 28,
     "key": "ORAS_Story_0128_0028",
     "original": "いいえ",
-    "translation": "算了吧"
+    "translation": "否",
+    "context": "官"
   },
   {
     "index": 29,
     "key": "ORAS_Story_0128_0029",
     "original": "はい　どうぞ\nまいど　ありがとう　ございます",
-    "translation": "请拿好，谢谢您的惠顾。"
+    "translation": "请拿好。\n谢谢惠顾。",
+    "context": "官"
   },
   {
     "index": 30,
     "key": "ORAS_Story_0128_0030",
     "original": "[VAR 0109(0000)]を\n[VAR 0112(0001)]ポケットに　しまった",
-    "translation": "[VAR 0109(0000)]已经被放进[VAR 0112(0001)]\n口袋中了。"
+    "translation": "将[VAR 0109(0000)]放入了\n[VAR 0112(0001)]口袋。",
+    "context": "官"
   },
   {
     "index": 31,
     "key": "ORAS_Story_0128_0031",
     "original": "それ　いじょう\nもちきれないですよ！",
-    "translation": "抱歉，这个道具您已经\n拿不了更多了。"
+    "translation": "您已经拿不下了呢！",
+    "context": "官"
   },
   {
     "index": 32,
     "key": "ORAS_Story_0128_0032",
     "original": "プレミアボール　1コ\nおまけ　しておきますね！",
-    "translation": "店员还赠送了你一个首席球。"
+    "translation": "还要多送１个纪念球给您哦！",
+    "context": "官"
   },
   {
     "index": 33,
     "key": "ORAS_Story_0128_0033",
     "original": "わざマシン　うりばへ　ようこそ！\nおかいもの　ですね？",
-    "translation": "欢迎光临招式学习器专卖店，\n您想要买点什么吗？"
+    "translation": "欢迎光临招式学习器卖场！\n请问您需要什么？",
+    "context": "官"
   },
   {
     "index": 34,
     "key": "ORAS_Story_0128_0034",
     "original": "すでに　もっています！",
-    "translation": "这个招式学习器您已经有了。"
+    "translation": "您已经有了！",
+    "context": "官"
   },
   {
     "index": 35,
     "key": "ORAS_Story_0128_0035",
     "original": "No.[VAR 0202(0000)]「[VAR 0107(0001)]」は\n[VAR 0206(0002,0000)]円に　なりますが？",
-    "translation": "招式学习器[VAR 0202(0000)][VAR 0107(0001)]的价格\n是[VAR 0206(0002,0000)]元。\\c\n您确定要买吗？"
+    "translation": "No.[VAR 0202(0000)]“[VAR 0107(0001)]”要\n$[VAR 0206(0002,0000)]，可以吗？",
+    "context": "官"
   },
   {
     "index": 36,
@@ -384,13 +413,15 @@
     "index": 68,
     "key": "ORAS_Story_0128_0068",
     "original": "[VAR 0109(0000)]を\nいくつ　こうかん　しますか？",
-    "translation": "您想用您的宝可梦里程交换多少个\n[VAR 0109(0000)]呢？"
+    "translation": "要换取几个\n[VAR 0109(0000)]呢？",
+    "context": "官"
   },
   {
     "index": 69,
     "key": "ORAS_Story_0128_0069",
     "original": "[VAR 0109(0000)]を\nいくつ　こうかん　しますか？",
-    "translation": "您想用您的对战点数交换多少个\n[VAR 0109(0000)]呢？"
+    "translation": "要换取几个\n[VAR 0109(0000)]呢？",
+    "context": "官"
   },
   {
     "index": 70,
@@ -402,7 +433,8 @@
     "index": 71,
     "key": "ORAS_Story_0128_0071",
     "original": "[VAR 0109(0000)]　ですね\n[VAR 0201(0001)]コで　[VAR 0206(0002,0000)]BPに　なりますが？",
-    "translation": "[VAR 0201(0001)]个[VAR 0109(0000)]需要您用[VAR 0206(0002,0000)]点对战点数来换，\n确定要交换吗？"
+    "translation": "是[VAR 0109(0000)]吗？\n[VAR 0201(0001)]个一共[VAR 0206(0002,0000)]BP哦？",
+    "context": "官"
   },
   {
     "index": 72,
@@ -414,31 +446,36 @@
     "index": 73,
     "key": "ORAS_Story_0128_0073",
     "original": "[VAR 0109(0000)]　ですね\n[VAR 0201(0001)]コで　[VAR 0206(0002,0000)]BPに　なりますが？",
-    "translation": "[VAR 0201(0001)]个[VAR 0109(0000)]需要您用[VAR 0206(0002,0000)]点对战点数来换，\n确定要交换吗？"
+    "translation": "是[VAR 0109(0000)]吗？\n[VAR 0201(0001)]个一共[VAR 0206(0002,0000)]BP哦？",
+    "context": "官"
   },
   {
     "index": 74,
     "key": "ORAS_Story_0128_0074",
     "original": "はい　どうぞ\nありがとうございます",
-    "translation": "请拿好您的东西，\n感谢您的惠顾。"
+    "translation": "请拿好。\n谢谢惠顾。",
+    "context": "官"
   },
   {
     "index": 75,
     "key": "ORAS_Story_0128_0075",
     "original": "はい　どうぞ\nありがとうございます",
-    "translation": "请拿好您的东西，\n感谢您的惠顾。"
+    "translation": "请拿好。\n谢谢惠顾。",
+    "context": "官"
   },
   {
     "index": 76,
     "key": "ORAS_Story_0128_0076",
     "original": "それいじょう\nもちきれないですよ",
-    "translation": "这个道具您已经拿不了\n更多了呢。"
+    "translation": "您已经拿不下了呢！",
+    "context": "官"
   },
   {
     "index": 77,
     "key": "ORAS_Story_0128_0077",
     "original": "それいじょう\nもちきれないですよ",
-    "translation": "这个道具您已经拿不了\n更多了呢。"
+    "translation": "您已经拿不下了呢！",
+    "context": "官"
   },
   {
     "index": 78,
@@ -480,25 +517,29 @@
     "index": 84,
     "key": "ORAS_Story_0128_0084",
     "original": "バトルポイントを　ためて\nまた　おこしくださいね！",
-    "translation": "好的，那您就再去收集\n一些对战点数吧。"
+    "translation": "等对战点数存够了再来吧。",
+    "context": "官"
   },
   {
     "index": 85,
     "key": "ORAS_Story_0128_0085",
     "original": "はい",
-    "translation": "换一些吧"
+    "translation": "是",
+    "context": "官"
   },
   {
     "index": 86,
     "key": "ORAS_Story_0128_0086",
     "original": "いいえ",
-    "translation": "先算了吧"
+    "translation": "否",
+    "context": "官"
   },
   {
     "index": 87,
     "key": "ORAS_Story_0128_0087",
     "original": "せつめいをきく",
-    "translation": "介绍一下"
+    "translation": "听说明",
+    "context": "官"
   },
   {
     "index": 88,
@@ -520,13 +561,15 @@
     "index": 91,
     "key": "ORAS_Story_0128_0091",
     "original": "また　いらしてくださいね",
-    "translation": "希望您下次再来。"
+    "translation": "有机会再来啊。",
+    "context": "官"
   },
   {
     "index": 92,
     "key": "ORAS_Story_0128_0092",
     "original": "ほかにも　なにか　ありますか？",
-    "translation": "您还需要些别的什么吗？"
+    "translation": "那么！\n我还能为您做点什么吗！？",
+    "context": "官"
   },
   {
     "index": 93,
@@ -574,13 +617,15 @@
     "index": 100,
     "key": "ORAS_Story_0128_0100",
     "original": "まいど！",
-    "translation": "感谢您的惠顾。"
+    "translation": "谢谢惠顾！",
+    "context": "官"
   },
   {
     "index": 101,
     "key": "ORAS_Story_0128_0101",
     "original": "ほかに　ごようは？",
-    "translation": "您还需要些别的什么吗？"
+    "translation": "还要再看看别的不？",
+    "context": "官"
   },
   {
     "index": 102,
@@ -628,7 +673,8 @@
     "index": 109,
     "key": "ORAS_Story_0128_0109",
     "original": "ありがとう　ございました！",
-    "translation": "感谢您的光临。"
+    "translation": "谢谢你！",
+    "context": "官"
   },
   {
     "index": 110,
@@ -640,19 +686,22 @@
     "index": 111,
     "key": "ORAS_Story_0128_0111",
     "original": "[VAR 0109(0000)]を\nいくつ　おかいあげに　なりますか？",
-    "translation": "那么您想要多少个[VAR 0109(0000)]呢？"
+    "translation": "您要买几个[VAR 0109(0000)]？",
+    "context": "官"
   },
   {
     "index": 112,
     "key": "ORAS_Story_0128_0112",
     "original": "[VAR 0109(0000)]ですね\n[VAR 0201(0001)]コで　[VAR 0206(0002,0000)]円に　なりますが？",
-    "translation": "[VAR 0201(0001)]个[VAR 0109(0000)]的话总共是[VAR 0206(0002,0000)]块钱，\n您觉着这样可以吗？"
+    "translation": "是[VAR 0109(0000)]啊。\n[VAR 0201(0001)]个一共$[VAR 0206(0002,0000)]，可以吗？",
+    "context": "官"
   },
   {
     "index": 113,
     "key": "ORAS_Story_0128_0113",
     "original": "[VAR 0109(0000)]ですね\n[VAR 0201(0001)]コで　[VAR 0206(0002,0000)]円に　なりますが？",
-    "translation": "[VAR 0201(0001)]个[VAR 0109(0000)]的话总共是[VAR 0206(0002,0000)]块钱，\n您觉着这样可以吗？"
+    "translation": "是[VAR 0109(0000)]啊。\n[VAR 0201(0001)]个一共$[VAR 0206(0002,0000)]，可以吗？",
+    "context": "官"
   },
   {
     "index": 114,
@@ -670,7 +719,8 @@
     "index": 116,
     "key": "ORAS_Story_0128_0116",
     "original": "おかねが　たりないですよ！",
-    "translation": "不好意思，您身上好像\n没有带够钱呢。"
+    "translation": "您的钱不够呢！",
+    "context": "官"
   },
   {
     "index": 117,
@@ -682,13 +732,15 @@
     "index": 118,
     "key": "ORAS_Story_0128_0118",
     "original": "また　どうぞー",
-    "translation": "别忘了下次再来哦！"
+    "translation": "下次再来哦！",
+    "context": "官"
   },
   {
     "index": 119,
     "key": "ORAS_Story_0128_0119",
     "original": "そのほかに　ごようは　あります？",
-    "translation": "您还需要些别的什么吗？"
+    "translation": "还有其他需要吗？",
+    "context": "官"
   },
   {
     "index": 120,
@@ -712,7 +764,8 @@
     "index": 123,
     "key": "ORAS_Story_0128_0123",
     "original": "はいどうぞー\nよく　ききますよ！",
-    "translation": "请拿好您的草药，我们这里\n卖的药绝对药到病除。"
+    "translation": "拿好！这就是您要的东西哦！\n很有效的，您就放心好了！",
+    "context": "官"
   },
   {
     "index": 124,
@@ -736,19 +789,22 @@
     "index": 127,
     "key": "ORAS_Story_0128_0127",
     "original": "また　どうぞ！",
-    "translation": "希望您下次再来。"
+    "translation": "欢迎再来！",
+    "context": "官"
   },
   {
     "index": 128,
     "key": "ORAS_Story_0128_0128",
     "original": "その　ほかに　わたしどもで\nなにか　おちからに　なれることは？",
-    "translation": "您还需要些别的什么吗？"
+    "translation": "其他还有什么\n可以帮到您的吗？",
+    "context": "官"
   },
   {
     "index": 129,
     "key": "ORAS_Story_0128_0129",
     "original": "[VAR 0109(0000)]を\nいくつ　おかいあげに　なりますか？",
-    "translation": "那么您想要多少个[VAR 0109(0000)]呢？"
+    "translation": "您要买几个[VAR 0109(0000)]？",
+    "context": "官"
   },
   {
     "index": 130,
@@ -778,7 +834,8 @@
     "index": 134,
     "key": "ORAS_Story_0128_0134",
     "original": "おかねが　たりないですよ！",
-    "translation": "不好意思，您身上好像\n没有带够钱呢。"
+    "translation": "您的钱不够呢！",
+    "context": "官"
   },
   {
     "index": 135,
@@ -802,7 +859,8 @@
     "index": 138,
     "key": "ORAS_Story_0128_0138",
     "original": "[VAR 0109(0000)]を\nいくつ　おかいあげに　なりますか？",
-    "translation": "那么您想要几个[VAR 0109(0000)]呢？"
+    "translation": "您要买几个[VAR 0109(0000)]？",
+    "context": "官"
   },
   {
     "index": 139,
@@ -850,7 +908,8 @@
     "index": 146,
     "key": "ORAS_Story_0128_0146",
     "original": "そのほかには？",
-    "translation": "您还需要些别的什么吗？"
+    "translation": "还有什么其他需要吗？",
+    "context": "官"
   },
   {
     "index": 147,
@@ -1093,7 +1152,8 @@
     "index": 191,
     "key": "ORAS_Story_0128_0191",
     "original": "どの　ポケモンに　おぼえさせやすか？",
-    "translation": "您想让我把招式教给\n哪只宝可梦呢？"
+    "translation": "要让哪只宝可梦学习？",
+    "context": "官"
   },
   {
     "index": 192,
@@ -1111,7 +1171,8 @@
     "index": 194,
     "key": "ORAS_Story_0128_0194",
     "original": "また　きてね！",
-    "translation": "希望您下次再来！"
+    "translation": "下次再来哦！",
+    "context": "官"
   },
   {
     "index": 195,
@@ -1489,19 +1550,22 @@
     "index": 266,
     "key": "ORAS_Story_0128_0266",
     "original": "また　どうぞ！",
-    "translation": "希望您下次再来。"
+    "translation": "欢迎再来！",
+    "context": "官"
   },
   {
     "index": 267,
     "key": "ORAS_Story_0128_0267",
     "original": "その　ほかに　わたしどもで\nなにか　おちからに　なれることは？",
-    "translation": "您还需要些别的什么吗？"
+    "translation": "其他还有什么\n可以帮到您的吗？",
+    "context": "官"
   },
   {
     "index": 268,
     "key": "ORAS_Story_0128_0268",
     "original": "[VAR 0109(0000)]を\nいくつ　おかいあげに　なりますか？",
-    "translation": "那么您想要多少个[VAR 0109(0000)]呢？"
+    "translation": "您要买几个[VAR 0109(0000)]？",
+    "context": "官"
   },
   {
     "index": 269,
@@ -1531,7 +1595,8 @@
     "index": 273,
     "key": "ORAS_Story_0128_0273",
     "original": "おかねが　たりないですよ！",
-    "translation": "不好意思，您身上好像\n没有带够钱呢。"
+    "translation": "您的钱不够呢！",
+    "context": "官"
   },
   {
     "index": 274,
@@ -1543,19 +1608,22 @@
     "index": 275,
     "key": "ORAS_Story_0128_0275",
     "original": "また　どうぞ！",
-    "translation": "希望您下次再来。"
+    "translation": "欢迎再来！",
+    "context": "官"
   },
   {
     "index": 276,
     "key": "ORAS_Story_0128_0276",
     "original": "その　ほかに　わたしどもで\nなにか　おちからに　なれることは？",
-    "translation": "您还需要些别的什么吗？"
+    "translation": "其他还有什么\n可以帮到您的吗？",
+    "context": "官"
   },
   {
     "index": 277,
     "key": "ORAS_Story_0128_0277",
     "original": "[VAR 0109(0000)]を\nいくつ　おかいあげに　なりますか？",
-    "translation": "那么您想要多少个[VAR 0109(0000)]呢？"
+    "translation": "您要买几个[VAR 0109(0000)]？",
+    "context": "官"
   },
   {
     "index": 278,
@@ -1585,7 +1653,8 @@
     "index": 282,
     "key": "ORAS_Story_0128_0282",
     "original": "おかねが　たりないですよ！",
-    "translation": "不好意思，您身上好像\n没有带够钱呢。"
+    "translation": "您的钱不够呢！",
+    "context": "官"
   },
   {
     "index": 283,
@@ -1597,19 +1666,22 @@
     "index": 284,
     "key": "ORAS_Story_0128_0284",
     "original": "また　どうぞ！",
-    "translation": "希望您下次再来。"
+    "translation": "欢迎再来！",
+    "context": "官"
   },
   {
     "index": 285,
     "key": "ORAS_Story_0128_0285",
     "original": "その　ほかに　わたしどもで\nなにか　おちからに　なれることは？",
-    "translation": "您还需要些别的什么吗？"
+    "translation": "其他还有什么\n可以帮到您的吗？",
+    "context": "官"
   },
   {
     "index": 286,
     "key": "ORAS_Story_0128_0286",
     "original": "[VAR 0109(0000)]を\nいくつ　おかいあげに　なりますか？",
-    "translation": "那么您想要多少个[VAR 0109(0000)]呢？"
+    "translation": "您要买几个[VAR 0109(0000)]？",
+    "context": "官"
   },
   {
     "index": 287,
@@ -1639,7 +1711,8 @@
     "index": 291,
     "key": "ORAS_Story_0128_0291",
     "original": "おかねが　たりないですよ！",
-    "translation": "不好意思，您身上好像\n没有带够钱呢。"
+    "translation": "您的钱不够呢！",
+    "context": "官"
   },
   {
     "index": 292,
@@ -1651,19 +1724,22 @@
     "index": 293,
     "key": "ORAS_Story_0128_0293",
     "original": "また　どうぞ！",
-    "translation": "希望您下次再来。"
+    "translation": "欢迎再来！",
+    "context": "官"
   },
   {
     "index": 294,
     "key": "ORAS_Story_0128_0294",
     "original": "その　ほかに　わたしどもで\nなにか　おちからに　なれることは？",
-    "translation": "您还需要些别的什么吗？"
+    "translation": "其他还有什么\n可以帮到您的吗？",
+    "context": "官"
   },
   {
     "index": 295,
     "key": "ORAS_Story_0128_0295",
     "original": "[VAR 0109(0000)]を\nいくつ　おかいあげに　なりますか？",
-    "translation": "那么您想要多少个[VAR 0109(0000)]呢？"
+    "translation": "您要买几个[VAR 0109(0000)]？",
+    "context": "官"
   },
   {
     "index": 296,
@@ -1693,7 +1769,8 @@
     "index": 300,
     "key": "ORAS_Story_0128_0300",
     "original": "おかねが　たりないですよ！",
-    "translation": "不好意思，您身上好像\n没有带够钱呢。"
+    "translation": "您的钱不够呢！",
+    "context": "官"
   },
   {
     "index": 301,
@@ -1753,13 +1830,15 @@
     "index": 310,
     "key": "ORAS_Story_0128_0310",
     "original": "それでは……　[VAR 0107(0001)]を\nおぼえるのを　あきらめますか？",
-    "translation": "你想放弃让它学习[VAR 0107(0001)]了吗？"
+    "translation": "那么，要放弃学习\n[VAR 0107(0001)]吗？",
+    "context": "官"
   },
   {
     "index": 311,
     "key": "ORAS_Story_0128_0311",
     "original": "[VAR 0102(0000)]は　[VAR 0107(0001)]を\nおぼえずに　おわった！\\c",
-    "translation": "[VAR 0102(0000)]没有学会[VAR 0107(0001)]。\\c"
+    "translation": "[VAR 0102(0000)]没有学习\n[VAR 0107(0001)]就结束了！\\c",
+    "context": "官"
   },
   {
     "index": 312,
@@ -1777,13 +1856,15 @@
     "index": 314,
     "key": "ORAS_Story_0128_0314",
     "original": "１[WAIT 20]　２の[WAIT 20]　…[WAIT 20]…[WAIT 20]　ポカン！[VAR BE05(0003)][VAR BE05(0005)]\\c\n[VAR 0102(0000)]は　[VAR 0107(0002)]の\nつかいかたを　きれいにわすれた！\\c\nそして……！",
-    "translation": "1，[WAIT 20]2……[WAIT 20]\\c\n……[WAIT 20] ……[WAIT 20] ……\\c\n当当！[VAR BE05(0003)][VAR BE05(0005)]\\c\n[VAR 0102(0000)]把[VAR 0107(0002)]给忘掉了。\\c\n然后……"
+    "translation": "１[WAIT 20]，２[WAIT 20]…[WAIT 20]…[WAIT 20]空！[VAR BE05(0003)][VAR BE05(0005)]\\c\n[VAR 0102(0000)]把[VAR 0107(0002)]的\n使用方法忘得干干净净了！\\c\n于是……！",
+    "context": "官"
   },
   {
     "index": 315,
     "key": "ORAS_Story_0128_0315",
     "original": "[VAR 0102(0000)]は　あたらしく\n[VAR 0107(0001)]を　おぼえた！",
-    "translation": "[VAR 0102(0000)]学会了[VAR 0107(0001)]！"
+    "translation": "[VAR 0102(0000)]\n学会了[VAR 0107(0001)]！",
+    "context": "官"
   },
   {
     "index": 316,
@@ -1795,7 +1876,7 @@
     "index": 317,
     "key": "ORAS_Story_0128_0317",
     "original": "[VAR 0100(0000)]は　[VAR 01A6(0001)]を\nひみつのパソコンに　おくった！",
-    "translation": "[VAR 0100(0000)]把[VAR 01A6(0001)]传送到[VAR 1100(0000,0101)]他她在秘密\n基地里的电脑去了。"
+    "translation": "[VAR 0100(0000)]把[VAR 01A6(0001)]传送到[VAR 1100(0000,0101)]他她在\n秘密基地里的电脑去了。"
   },
   {
     "index": 318,

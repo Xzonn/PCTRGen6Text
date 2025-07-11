@@ -3,7 +3,8 @@
     "index": 0,
     "key": "XY_Story_0402_0000",
     "original": "もんだい！",
-    "translation": "请听题！"
+    "translation": "问题！",
+    "context": "官"
   },
   {
     "index": 1,
@@ -123,24 +124,28 @@
     "index": 20,
     "key": "XY_Story_0402_0020",
     "original": "なんかいに　いきますか？",
-    "translation": "你想去哪一层呢？"
+    "translation": "要去几层？",
+    "context": "官"
   },
   {
     "index": 21,
     "key": "XY_Story_0402_0021",
     "original": "１Ｆ",
-    "translation": "1层"
+    "translation": "１楼",
+    "context": "官"
   },
   {
     "index": 22,
     "key": "XY_Story_0402_0022",
     "original": "３Ｆ",
-    "translation": "3层"
+    "translation": "３楼",
+    "context": "官"
   },
   {
     "index": 23,
     "key": "XY_Story_0402_0023",
     "original": "やめる",
-    "translation": "哪层也不去"
+    "translation": "退出",
+    "context": "官"
   }
 ]

@@ -85,31 +85,33 @@
     "index": 14,
     "key": "ORAS_Story_0066_0014",
     "original": "ここは　ミシロタウン\nどんな　いろにも　そまらない　まち",
-    "translation": "未白镇\n这个小镇是不会被任何颜料给染上颜色的。"
+    "translation": "这里是未白镇\n未能被任何颜色染上的城镇"
   },
   {
     "index": 15,
     "key": "ORAS_Story_0066_0015",
     "original": "「オダマキ　ポケモン　けんきゅうじょ」",
-    "translation": "小田卷博士宝可梦研究所"
+    "translation": "“小田卷博士宝可梦研究所”"
   },
   {
     "index": 16,
     "key": "ORAS_Story_0066_0016",
     "original": "「[VAR 0100(0000)]の　いえ」",
-    "translation": "[VAR 0100(0000)]的家"
+    "translation": "“[VAR 0100(0000)]的家”",
+    "context": "官"
   },
   {
     "index": 17,
     "key": "ORAS_Story_0066_0017",
     "original": "「オダマキ　はかせの　いえ」",
-    "translation": "小田卷博士的家"
+    "translation": "“小田卷博士的家”"
   },
   {
     "index": 18,
     "key": "ORAS_Story_0066_0018",
     "original": "あれ？",
-    "translation": "哦？"
+    "translation": "咦？",
+    "context": "官"
   },
   {
     "index": 19,
@@ -139,7 +141,8 @@
     "index": 23,
     "key": "ORAS_Story_0066_0023",
     "original": "マー……",
-    "translation": "嘛……"
+    "translation": "喵——咯。",
+    "context": "官"
   },
   {
     "index": 24,
@@ -175,25 +178,29 @@
     "index": 29,
     "key": "ORAS_Story_0066_0029",
     "original": "……　……　……",
-    "translation": "……"
+    "translation": "………………",
+    "context": "官"
   },
   {
     "index": 30,
     "key": "ORAS_Story_0066_0030",
     "original": "……　……　……",
-    "translation": "……"
+    "translation": "………………",
+    "context": "官"
   },
   {
     "index": 31,
     "key": "ORAS_Story_0066_0031",
     "original": "[VAR 0100(0000)]くん！",
-    "translation": "那个，[VAR 0100(0000)]。"
+    "translation": "[VAR 0100(0000)]！",
+    "context": "官"
   },
   {
     "index": 32,
     "key": "ORAS_Story_0066_0032",
     "original": "[VAR 0100(0000)]！",
-    "translation": "那个，[VAR 0100(0000)]。"
+    "translation": "[VAR 0100(0000)]！",
+    "context": "官"
   },
   {
     "index": 33,

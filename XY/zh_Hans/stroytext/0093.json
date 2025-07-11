@@ -51,24 +51,27 @@
     "index": 8,
     "key": "XY_Story_0093_0008",
     "original": "その　ポケモンですが\nたたかう　げんきが　ありませぬ",
-    "translation": "这只宝可梦正处于\n濒死状态呢。"
+    "translation": "这只宝可梦正处于\n昏厥状态呢。"
   },
   {
     "index": 9,
     "key": "XY_Story_0093_0009",
     "original": "[VAR 0102(0000)]は\n[VAR 0107(0001)]を　おぼえた！",
-    "translation": "[VAR 0102(0000)]学会了[VAR 0107(0001)]。"
+    "translation": "[VAR 0102(0000)]\n学会了[VAR 0107(0001)]！",
+    "context": "官"
   },
   {
     "index": 10,
     "key": "XY_Story_0093_0010",
     "original": "……おや！？\n[VAR 0102(0000)]の　ようすが……？",
-    "translation": "啊？\\c\n[VAR 0102(0000)]它……"
+    "translation": "……哦！？\n[VAR 0102(0000)]的样子……？",
+    "context": "官"
   },
   {
     "index": 11,
     "key": "XY_Story_0093_0011",
     "original": "[VAR 0102(0000)]は\nたたかう　けついも　あらたに\\r\nかくごのすがたに　なった！",
-    "translation": "[VAR 0102(0000)]战意已决，变成了\n觉悟的样子！"
+    "translation": "[VAR 0102(0000)]重新下定决心去战斗，\n变成了觉悟的样子！",
+    "context": "官"
   }
 ]

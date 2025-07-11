@@ -21,25 +21,29 @@
     "index": 3,
     "key": "ORAS_Game_0124_0003",
     "original": "やさしい",
-    "translation": "简单"
+    "translation": "初级",
+    "context": "官"
   },
   {
     "index": 4,
     "key": "ORAS_Game_0124_0004",
     "original": "ふつう",
-    "translation": "普通"
+    "translation": "普通",
+    "context": "官"
   },
   {
     "index": 5,
     "key": "ORAS_Game_0124_0005",
     "original": "むずかしい",
-    "translation": "困难"
+    "translation": "困难",
+    "context": "官"
   },
   {
     "index": 6,
     "key": "ORAS_Game_0124_0006",
     "original": "むげん",
-    "translation": "无限"
+    "translation": "无限制",
+    "context": "官"
   },
   {
     "index": 7,

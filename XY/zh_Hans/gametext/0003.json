@@ -8,7 +8,8 @@
     "index": 1,
     "key": "XY_Game_0003_0001",
     "original": "みつけた",
-    "translation": "已发现"
+    "translation": "已找到",
+    "context": "官"
   },
   {
     "index": 2,
@@ -21,7 +22,8 @@
     "index": 3,
     "key": "XY_Game_0003_0003",
     "original": "つかまえた",
-    "translation": "已收服"
+    "translation": "已捉到",
+    "context": "官"
   },
   {
     "index": 4,
@@ -34,7 +36,8 @@
     "index": 5,
     "key": "XY_Game_0003_0005",
     "original": "No.",
-    "translation": "No."
+    "translation": "No.",
+    "context": "官"
   },
   {
     "index": 6,
@@ -57,13 +60,15 @@
     "index": 9,
     "key": "XY_Game_0003_0009",
     "original": "タイプ",
-    "translation": "属性"
+    "translation": "属性",
+    "context": "官"
   },
   {
     "index": 10,
     "key": "XY_Game_0003_0010",
     "original": "たかさ",
-    "translation": "身高"
+    "translation": "身高",
+    "context": "官"
   },
   {
     "index": 11,
@@ -74,7 +79,8 @@
     "index": 12,
     "key": "XY_Game_0003_0012",
     "original": "おもさ",
-    "translation": "体重"
+    "translation": "体重",
+    "context": "官"
   },
   {
     "index": 13,
@@ -85,7 +91,8 @@
     "index": 14,
     "key": "XY_Game_0003_0014",
     "original": "？？？？？？",
-    "translation": "？？？？？？"
+    "translation": "？？？？？？",
+    "context": "官"
   },
   {
     "index": 15,
@@ -96,19 +103,22 @@
     "index": 16,
     "key": "XY_Game_0003_0016",
     "original": "???.?m",
-    "translation": "???cm"
+    "translation": "???.?m",
+    "context": "官"
   },
   {
     "index": 17,
     "key": "XY_Game_0003_0017",
     "original": "???.?kg",
-    "translation": "???.?kg"
+    "translation": "???.?kg",
+    "context": "官"
   },
   {
     "index": 18,
     "key": "XY_Game_0003_0018",
     "original": "とうろく　かんりょう！",
-    "translation": "添加完成！"
+    "translation": "添加完毕！",
+    "context": "官"
   },
   {
     "index": 19,
@@ -154,7 +164,8 @@
     "index": 27,
     "key": "XY_Game_0003_0027",
     "original": "けんさく",
-    "translation": "搜索"
+    "translation": "搜寻",
+    "context": "官"
   },
   {
     "index": 28,
@@ -166,157 +177,183 @@
     "index": 29,
     "key": "XY_Game_0003_0029",
     "original": "ならびじゅん",
-    "translation": "排序方法"
+    "translation": "排列顺序",
+    "context": "官"
   },
   {
     "index": 30,
     "key": "XY_Game_0003_0030",
     "original": "なまえ",
-    "translation": "名字"
+    "translation": "名字",
+    "context": "官"
   },
   {
     "index": 31,
     "key": "XY_Game_0003_0031",
     "original": "タイプ",
-    "translation": "属性"
+    "translation": "属性",
+    "context": "官"
   },
   {
     "index": 32,
     "key": "XY_Game_0003_0032",
     "original": "いろ",
-    "translation": "颜色"
+    "translation": "颜色",
+    "context": "官"
   },
   {
     "index": 33,
     "key": "XY_Game_0003_0033",
     "original": "かたち",
-    "translation": "外形"
+    "translation": "外形",
+    "context": "官"
   },
   {
     "index": 34,
     "key": "XY_Game_0003_0034",
     "original": "みる",
-    "translation": "搜索"
+    "translation": "看",
+    "context": "官"
   },
   {
     "index": 35,
     "key": "XY_Game_0003_0035",
     "original": "ばんごうじゅん",
-    "translation": "按编号"
+    "translation": "编号排序",
+    "context": "官"
   },
   {
     "index": 36,
     "key": "XY_Game_0003_0036",
     "original": "ごじゅうおん",
-    "translation": "按五十音顺序"
+    "translation": "按拼音",
+    "context": "官"
   },
   {
     "index": 37,
     "key": "XY_Game_0003_0037",
     "original": "おもいじゅん",
-    "translation": "从重到轻"
+    "translation": "从重到轻",
+    "context": "官"
   },
   {
     "index": 38,
     "key": "XY_Game_0003_0038",
     "original": "かるいじゅん",
-    "translation": "从轻到重"
+    "translation": "从轻到重",
+    "context": "官"
   },
   {
     "index": 39,
     "key": "XY_Game_0003_0039",
     "original": "たかいじゅん",
-    "translation": "从高到矮"
+    "translation": "从高到矮",
+    "context": "官"
   },
   {
     "index": 40,
     "key": "XY_Game_0003_0040",
     "original": "ひくいじゅん",
-    "translation": "从矮到高"
+    "translation": "从矮到高",
+    "context": "官"
   },
   {
     "index": 41,
     "key": "XY_Game_0003_0041",
     "original": "つかまえていない",
-    "translation": "未收服"
+    "translation": "未捉到",
+    "context": "官"
   },
   {
     "index": 42,
     "key": "XY_Game_0003_0042",
     "original": "あか",
-    "translation": "红色"
+    "translation": "红色",
+    "context": "官"
   },
   {
     "index": 43,
     "key": "XY_Game_0003_0043",
     "original": "あお",
-    "translation": "蓝色"
+    "translation": "蓝色",
+    "context": "官"
   },
   {
     "index": 44,
     "key": "XY_Game_0003_0044",
     "original": "き",
-    "translation": "黄色"
+    "translation": "黄色",
+    "context": "官"
   },
   {
     "index": 45,
     "key": "XY_Game_0003_0045",
     "original": "みどり",
-    "translation": "绿色"
+    "translation": "绿色",
+    "context": "官"
   },
   {
     "index": 46,
     "key": "XY_Game_0003_0046",
     "original": "くろ",
-    "translation": "黑色"
+    "translation": "黑色",
+    "context": "手"
   },
   {
     "index": 47,
     "key": "XY_Game_0003_0047",
     "original": "ちゃ",
-    "translation": "棕色"
+    "translation": "褐色",
+    "context": "官"
   },
   {
     "index": 48,
     "key": "XY_Game_0003_0048",
     "original": "むらさき",
-    "translation": "紫色"
+    "translation": "紫色",
+    "context": "官"
   },
   {
     "index": 49,
     "key": "XY_Game_0003_0049",
     "original": "はい",
-    "translation": "灰色"
+    "translation": "灰色",
+    "context": "手"
   },
   {
     "index": 50,
     "key": "XY_Game_0003_0050",
     "original": "しろ",
-    "translation": "白色"
+    "translation": "白色",
+    "context": "手"
   },
   {
     "index": 51,
     "key": "XY_Game_0003_0051",
     "original": "もも",
-    "translation": "粉色"
+    "translation": "粉桃",
+    "context": "官"
   },
   {
     "index": 52,
     "key": "XY_Game_0003_0052",
     "original": "－",
-    "translation": "---"
+    "translation": "－",
+    "context": "官"
   },
   {
     "index": 53,
     "key": "XY_Game_0003_0053",
     "original": "－－－",
-    "translation": "---"
+    "translation": "－－－",
+    "context": "官"
   },
   {
     "index": 54,
     "key": "XY_Game_0003_0054",
     "original": "－－－",
-    "translation": "---"
+    "translation": "－－－",
+    "context": "官"
   },
   {
     "index": 55,
@@ -342,7 +379,7 @@
     "index": 59,
     "key": "XY_Game_0003_0059",
     "original": "[VAR 0101(0000)]",
-    "translation": "[VAR 0101(0000)]的样子",
+    "translation": "[VAR 0101(0000)]",
     "trash": true
   },
   {
@@ -380,13 +417,15 @@
     "index": 65,
     "key": "XY_Game_0003_0065",
     "original": "いろちがい",
-    "translation": "异色"
+    "translation": "异色",
+    "context": "官"
   },
   {
     "index": 66,
     "key": "XY_Game_0003_0066",
     "original": "メガシンカ",
-    "translation": "超级进化"
+    "translation": "超级进化",
+    "context": "官"
   },
   {
     "index": 67,
@@ -398,19 +437,22 @@
     "index": 68,
     "key": "XY_Game_0003_0068",
     "original": "オスのすがた",
-    "translation": "雄性的样子"
+    "translation": "雄性的样子",
+    "context": "官"
   },
   {
     "index": 69,
     "key": "XY_Game_0003_0069",
     "original": "メスのすがた",
-    "translation": "雌性的样子"
+    "translation": "雌性的样子",
+    "context": "官"
   },
   {
     "index": 70,
     "key": "XY_Game_0003_0070",
     "original": "[VAR 0101(0000)]のすがた",
-    "translation": "[VAR 0101(0000)]"
+    "translation": "[VAR 0101(0000)]的样子",
+    "context": "官"
   },
   {
     "index": 71,
@@ -486,7 +528,8 @@
     "index": 84,
     "key": "XY_Game_0003_0084",
     "original": "ぜんこくずかん",
-    "translation": "全国图鉴"
+    "translation": "全国图鉴",
+    "context": "官"
   },
   {
     "index": 85,

@@ -3,7 +3,8 @@
     "index": 0,
     "key": "XY_Story_0350_0000",
     "original": "いらっしゃいませー！",
-    "translation": "欢迎光临！"
+    "translation": "欢迎！",
+    "context": "官"
   },
   {
     "index": 1,
@@ -39,7 +40,8 @@
     "index": 6,
     "key": "XY_Story_0350_0006",
     "original": "かしこまりました！",
-    "translation": "好的，我知道了。"
+    "translation": "明白了！",
+    "context": "官"
   },
   {
     "index": 7,
@@ -99,19 +101,22 @@
     "index": 16,
     "key": "XY_Story_0350_0016",
     "original": "ヘアアレンジ",
-    "translation": "做发型"
+    "translation": "发型打理",
+    "context": "官"
   },
   {
     "index": 17,
     "key": "XY_Story_0350_0017",
     "original": "カラー",
-    "translation": "染发"
+    "translation": "染发",
+    "context": "官"
   },
   {
     "index": 18,
     "key": "XY_Story_0350_0018",
     "original": "なんでもない",
-    "translation": "算了吧"
+    "translation": "什么也不做",
+    "context": "官"
   },
   {
     "index": 19,
@@ -129,7 +134,8 @@
     "index": 21,
     "key": "XY_Story_0350_0021",
     "original": "やっぱりやめる",
-    "translation": "算了吧"
+    "translation": "还是算了",
+    "context": "官"
   },
   {
     "index": 22,
@@ -147,7 +153,8 @@
     "index": 24,
     "key": "XY_Story_0350_0024",
     "original": "ショート",
-    "translation": "短发"
+    "translation": "短发",
+    "context": "官"
   },
   {
     "index": 25,
@@ -159,13 +166,15 @@
     "index": 26,
     "key": "XY_Story_0350_0026",
     "original": "ミディアム",
-    "translation": "中发"
+    "translation": "中发",
+    "context": "官"
   },
   {
     "index": 27,
     "key": "XY_Story_0350_0027",
     "original": "ロング",
-    "translation": "长发"
+    "translation": "长发",
+    "context": "官"
   },
   {
     "index": 28,
@@ -177,49 +186,57 @@
     "index": 29,
     "key": "XY_Story_0350_0029",
     "original": "つぎへ",
-    "translation": "下一个"
+    "translation": "下一步",
+    "context": "官"
   },
   {
     "index": 30,
     "key": "XY_Story_0350_0030",
     "original": "もどる",
-    "translation": "返回"
+    "translation": "返回",
+    "context": "官"
   },
   {
     "index": 31,
     "key": "XY_Story_0350_0031",
     "original": "ベリーショート",
-    "translation": "超短发"
+    "translation": "超短发",
+    "context": "官"
   },
   {
     "index": 32,
     "key": "XY_Story_0350_0032",
     "original": "ショート",
-    "translation": "短发"
+    "translation": "短发",
+    "context": "官"
   },
   {
     "index": 33,
     "key": "XY_Story_0350_0033",
     "original": "ミディアム",
-    "translation": "中发"
+    "translation": "中发",
+    "context": "官"
   },
   {
     "index": 34,
     "key": "XY_Story_0350_0034",
     "original": "ミディアムパーマ",
-    "translation": "中烫发"
+    "translation": "中卷发",
+    "context": "官"
   },
   {
     "index": 35,
     "key": "XY_Story_0350_0035",
     "original": "ポニーテール",
-    "translation": "单马尾"
+    "translation": "马尾",
+    "context": "官"
   },
   {
     "index": 36,
     "key": "XY_Story_0350_0036",
     "original": "ツインテール",
-    "translation": "双马尾"
+    "translation": "双马尾",
+    "context": "官"
   },
   {
     "index": 37,
@@ -429,7 +446,8 @@
     "index": 71,
     "key": "XY_Story_0350_0071",
     "original": "ながす",
-    "translation": "偏分刘海"
+    "translation": "斜刘海",
+    "context": "官"
   },
   {
     "index": 72,

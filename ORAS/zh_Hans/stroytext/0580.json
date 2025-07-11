@@ -283,19 +283,22 @@
     "index": 47,
     "key": "ORAS_Story_0580_0047",
     "original": "キズぐすり",
-    "translation": "伤药"
+    "translation": "伤药",
+    "context": "官"
   },
   {
     "index": 48,
     "key": "ORAS_Story_0580_0048",
     "original": "どくけし",
-    "translation": "解毒药"
+    "translation": "解毒药",
+    "context": "官"
   },
   {
     "index": 49,
     "key": "ORAS_Story_0580_0049",
     "original": "モンスターボール",
-    "translation": "精灵球"
+    "translation": "精灵球",
+    "context": "官"
   },
   {
     "index": 50,
@@ -337,7 +340,7 @@
     "index": 56,
     "key": "ORAS_Story_0580_0056",
     "original": "やー　ありがとね\nきみとも　グッズを　こうかん　できたし\\r\nもう　そろそろ　かえろうかな\\c\nじゃ　またね\nグッズ　かざって　くれよ！",
-    "translation": "谢谢你啦。\\c\n交换完了，我也该走了。\\c\n希望我的东西可以让你的秘密\n基地变得更有意思。"
+    "translation": "谢谢你啦。\\c\n交换完了，我也该走了。\\c\n希望我的东西可以让你的\n秘密基地变得更有意思。"
   },
   {
     "index": 57,
@@ -439,6 +442,7 @@
     "index": 73,
     "key": "ORAS_Story_0580_0073",
     "original": "やめる",
-    "translation": "算了吧"
+    "translation": "退出",
+    "context": "官"
   }
 ]

@@ -207,13 +207,15 @@
     "index": 34,
     "key": "ORAS_Story_0130_0034",
     "original": "シングルバトル",
-    "translation": "单打对战"
+    "translation": "单打对战",
+    "context": "官"
   },
   {
     "index": 35,
     "key": "ORAS_Story_0130_0035",
     "original": "ダブルバトル",
-    "translation": "双打对战"
+    "translation": "双打对战",
+    "context": "官"
   },
   {
     "index": 36,
@@ -225,13 +227,14 @@
     "index": 37,
     "key": "ORAS_Story_0130_0037",
     "original": "ローテーションバトル",
-    "translation": "轮盘对战"
+    "translation": "转盘对战"
   },
   {
     "index": 38,
     "key": "ORAS_Story_0130_0038",
     "original": "さかさバトル",
-    "translation": "反转对战"
+    "translation": "反转对战",
+    "context": "官"
   },
   {
     "index": 39,
@@ -435,7 +438,8 @@
     "index": 72,
     "key": "ORAS_Story_0130_0072",
     "original": "しょうぶ　しよう！",
-    "translation": "我好想和你对战啊。"
+    "translation": "和他们对战吧！",
+    "context": "官"
   },
   {
     "index": 73,
@@ -453,7 +457,8 @@
     "index": 75,
     "key": "ORAS_Story_0130_0075",
     "original": "なんでもない",
-    "translation": "我其实没什么事。"
+    "translation": "什么也不做",
+    "context": "官"
   },
   {
     "index": 76,
@@ -483,7 +488,8 @@
     "index": 80,
     "key": "ORAS_Story_0130_0080",
     "original": "しょうぶ　しよう！",
-    "translation": "我们来对战吧！"
+    "translation": "想和你对战",
+    "context": "官"
   },
   {
     "index": 81,
@@ -501,7 +507,8 @@
     "index": 83,
     "key": "ORAS_Story_0130_0083",
     "original": "なんでもない",
-    "translation": "还是算了吧。"
+    "translation": "什么也不做",
+    "context": "官"
   },
   {
     "index": 84,
@@ -537,13 +544,15 @@
     "index": 89,
     "key": "ORAS_Story_0130_0089",
     "original": "シングルバトル",
-    "translation": "单打对战"
+    "translation": "单打对战",
+    "context": "官"
   },
   {
     "index": 90,
     "key": "ORAS_Story_0130_0090",
     "original": "ダブルバトル",
-    "translation": "双打对战"
+    "translation": "双打对战",
+    "context": "官"
   },
   {
     "index": 91,
@@ -555,13 +564,14 @@
     "index": 92,
     "key": "ORAS_Story_0130_0092",
     "original": "ローテーションバトル",
-    "translation": "轮盘对战"
+    "translation": "转盘对战"
   },
   {
     "index": 93,
     "key": "ORAS_Story_0130_0093",
     "original": "さかさバトル",
-    "translation": "反转对战"
+    "translation": "反转对战",
+    "context": "官"
   },
   {
     "index": 94,
@@ -765,7 +775,8 @@
     "index": 127,
     "key": "ORAS_Story_0130_0127",
     "original": "やめておく",
-    "translation": "没什么"
+    "translation": "还是算了",
+    "context": "官"
   },
   {
     "index": 128,
@@ -1035,7 +1046,8 @@
     "index": 172,
     "key": "ORAS_Story_0130_0172",
     "original": "やっぱり　やめる",
-    "translation": "算了吧"
+    "translation": "还是算了",
+    "context": "官"
   },
   {
     "index": 173,
@@ -1515,7 +1527,7 @@
     "index": 252,
     "key": "ORAS_Story_0130_0252",
     "original": "ぼくは　[VAR 0100(0000)]！\nひみつきちライフ　たのしんでる？",
-    "translation": "我叫[VAR 0100(0000)]，你觉着秘密\n基地好不好玩啊？"
+    "translation": "我叫[VAR 0100(0000)]，你觉着\n秘密基地好不好玩啊？"
   },
   {
     "index": 253,
@@ -1551,7 +1563,7 @@
     "index": 258,
     "key": "ORAS_Story_0130_0258",
     "original": "わたし　[VAR 0100(0000)]！\nひみつきちライフ　たのしんでる？",
-    "translation": "我叫[VAR 0100(0000)]，你觉着秘密\n基地好不好玩啊？"
+    "translation": "我叫[VAR 0100(0000)]，你觉着\n秘密基地好不好玩啊？"
   },
   {
     "index": 259,

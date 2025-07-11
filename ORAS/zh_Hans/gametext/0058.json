@@ -111,7 +111,7 @@
     "index": 18,
     "key": "ORAS_Game_0058_0018",
     "original": "GTSって　しってる？\\c\nこのまえ　[VAR 0101(0000)]　を\nこうかんで　うけとったんだよ！\\c\nすっごい　べんりだよな！",
-    "translation": "你有没有听说过全球\n贸易中心呢？\\c\n我这只[VAR 0101(0000)]就是我之前在全球贸易\n中心从别人那里交换过来的。\\c\n总的来说，全球贸易中心\n还是蛮方便的。"
+    "translation": "你有没有听说过\nＧＴＳ呢？\\c\n我这只[VAR 0101(0000)]就是我之前在ＧＴＳ\n从别人那里交换过来的。\\c\n总的来说，ＧＴＳ\n还是蛮方便的。"
   },
   {
     "index": 19,
@@ -279,7 +279,7 @@
     "index": 46,
     "key": "ORAS_Game_0058_0046",
     "original": "GTSって　しってる？\\c\nこのまえ　[VAR 0101(0000)]　を\nこうかんで　うけとったの！\\c\nすっごい　べんりよね！",
-    "translation": "你有没有听说过全球\n贸易中心呢？\\c\n我这只[VAR 0101(0000)]就是我之前在全球贸易\n中心从别人那里交换过来的。\\c\n总的来说，全球贸易中心\n还是蛮方便的。"
+    "translation": "你有没有听说过\nＧＴＳ呢？\\c\n我这只[VAR 0101(0000)]就是我之前在ＧＴＳ\n从别人那里交换过来的。\\c\n总的来说，ＧＴＳ\n还是蛮方便的。"
   },
   {
     "index": 47,
@@ -339,37 +339,43 @@
     "index": 56,
     "key": "ORAS_Game_0058_0056",
     "original": "かっこよさコンテスト",
-    "translation": "帅气比赛"
+    "translation": "帅气华丽大赛",
+    "context": "官"
   },
   {
     "index": 57,
     "key": "ORAS_Game_0058_0057",
     "original": "うつくしさコンテスト",
-    "translation": "美丽比赛"
+    "translation": "美丽华丽大赛",
+    "context": "官"
   },
   {
     "index": 58,
     "key": "ORAS_Game_0058_0058",
     "original": "かわいさコンテスト",
-    "translation": "可爱比赛"
+    "translation": "可爱华丽大赛",
+    "context": "官"
   },
   {
     "index": 59,
     "key": "ORAS_Game_0058_0059",
     "original": "かしこさコンテスト",
-    "translation": "聪明比赛"
+    "translation": "聪明华丽大赛",
+    "context": "官"
   },
   {
     "index": 60,
     "key": "ORAS_Game_0058_0060",
     "original": "たくましさコンテスト",
-    "translation": "强壮比赛"
+    "translation": "强壮华丽大赛",
+    "context": "官"
   },
   {
     "index": 61,
     "key": "ORAS_Game_0058_0061",
     "original": "ビレッジサンド",
-    "translation": "村庄三明治"
+    "translation": "村庄三明治",
+    "context": "官"
   },
   {
     "index": 62,

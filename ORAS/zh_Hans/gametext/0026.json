@@ -3,7 +3,8 @@
     "index": 0,
     "key": "ORAS_Game_0026_0000",
     "original": "なまえ",
-    "translation": "名字"
+    "translation": "名字",
+    "context": "官"
   },
   {
     "index": 1,
@@ -16,7 +17,8 @@
     "index": 2,
     "key": "ORAS_Game_0026_0002",
     "original": "IDNo.",
-    "translation": "ID No."
+    "translation": "IDNo.",
+    "context": "官"
   },
   {
     "index": 3,
@@ -42,19 +44,22 @@
     "index": 6,
     "key": "ORAS_Game_0026_0006",
     "original": "ひき",
-    "translation": "页"
+    "translation": "只",
+    "context": "官"
   },
   {
     "index": 7,
     "key": "ORAS_Game_0026_0007",
     "original": "おこづかい",
-    "translation": "零花钱"
+    "translation": "零花钱",
+    "context": "官"
   },
   {
     "index": 8,
     "key": "ORAS_Game_0026_0008",
     "original": "[VAR 0206(0000,0000)]円",
-    "translation": "[VAR 0206(0000,0000)]元"
+    "translation": "$[VAR 0206(0000,0000)]",
+    "context": "官"
   },
   {
     "index": 9,
@@ -65,7 +70,8 @@
     "index": 10,
     "key": "ORAS_Game_0026_0010",
     "original": "プレイじかん",
-    "translation": "游戏时间"
+    "translation": "游戏时间",
+    "context": "官"
   },
   {
     "index": 11,
@@ -78,7 +84,8 @@
     "index": 12,
     "key": "ORAS_Game_0026_0012",
     "original": ":",
-    "translation": ":"
+    "translation": ":",
+    "context": "官"
   },
   {
     "index": 13,
@@ -91,13 +98,15 @@
     "index": 14,
     "key": "ORAS_Game_0026_0014",
     "original": "ぼうけんをはじめたとき",
-    "translation": "开始冒险的时间"
+    "translation": "开始冒险的时间",
+    "context": "官"
   },
   {
     "index": 15,
     "key": "ORAS_Game_0026_0015",
     "original": "[VAR 0203(0000,0000)]/[VAR 0201(0001)]/[VAR 0201(0002)]",
-    "translation": "[VAR 0203(0000,0000)]/[VAR 0201(0001)]/[VAR 0201(0002)]"
+    "translation": "[VAR 0203(0000,0000)]/[VAR 0201(0001)]/[VAR 0201(0002)]",
+    "context": "官"
   },
   {
     "index": 16,
@@ -139,7 +148,8 @@
     "index": 23,
     "key": "ORAS_Game_0026_0023",
     "original": "はじめてのでんどういり",
-    "translation": "初次进入名人堂的时间"
+    "translation": "初次登入名人堂",
+    "context": "官"
   },
   {
     "index": 24,
@@ -158,7 +168,8 @@
     "index": 26,
     "key": "ORAS_Game_0026_0026",
     "original": "バトルポイント",
-    "translation": "对战点数"
+    "translation": "对战点数",
+    "context": "官"
   },
   {
     "index": 27,
@@ -171,7 +182,8 @@
     "index": 28,
     "key": "ORAS_Game_0026_0028",
     "original": "バッジをみる",
-    "translation": "查看徽章"
+    "translation": "查看徽章",
+    "context": "官"
   },
   {
     "index": 29,
@@ -273,6 +285,7 @@
     "index": 45,
     "key": "ORAS_Game_0026_0045",
     "original": "ぜんこくずかん",
-    "translation": "全国图鉴"
+    "translation": "全国图鉴",
+    "context": "官"
   }
 ]

@@ -3,13 +3,15 @@
     "index": 0,
     "key": "XY_Game_0120_0000",
     "original": "はい",
-    "translation": "想"
+    "translation": "是",
+    "context": "官"
   },
   {
     "index": 1,
     "key": "XY_Game_0120_0001",
     "original": "いいえ",
-    "translation": "不想"
+    "translation": "否",
+    "context": "官"
   },
   {
     "index": 2,
@@ -21,13 +23,15 @@
     "index": 3,
     "key": "XY_Game_0120_0003",
     "original": "シングルバトル",
-    "translation": "单打对战"
+    "translation": "单打对战",
+    "context": "官"
   },
   {
     "index": 4,
     "key": "XY_Game_0120_0004",
     "original": "ダブルバトル",
-    "translation": "双打对战"
+    "translation": "双打对战",
+    "context": "官"
   },
   {
     "index": 5,
@@ -39,31 +43,35 @@
     "index": 6,
     "key": "XY_Game_0120_0006",
     "original": "ローテーションバトル",
-    "translation": "轮盘对战"
+    "translation": "转盘对战"
   },
   {
     "index": 7,
     "key": "XY_Game_0120_0007",
     "original": "マルチバトル",
-    "translation": "多人对战"
+    "translation": "多人对战",
+    "context": "官"
   },
   {
     "index": 8,
     "key": "XY_Game_0120_0008",
     "original": "ノーマルルール",
-    "translation": "普通规则"
+    "translation": "普通规则",
+    "context": "官"
   },
   {
     "index": 9,
     "key": "XY_Game_0120_0009",
     "original": "フラットルール",
-    "translation": "标准规则"
+    "translation": "受限规则",
+    "context": "官"
   },
   {
     "index": 10,
     "key": "XY_Game_0120_0010",
     "original": "せいげんなし",
-    "translation": "没有限制"
+    "translation": "无限制",
+    "context": "官"
   },
   {
     "index": 11,
@@ -93,13 +101,15 @@
     "index": 15,
     "key": "XY_Game_0120_0015",
     "original": "[VAR FF00(0002)]♂[VAR FF00(0000)]",
-    "translation": "[VAR FF00(0002)]♂[VAR FF00(0000)]"
+    "translation": "[VAR FF00(0002)]♂[VAR FF00(0000)]",
+    "context": "官"
   },
   {
     "index": 16,
     "key": "XY_Game_0120_0016",
     "original": "[VAR FF00(0001)]♀[VAR FF00(0000)]",
-    "translation": "[VAR FF00(0001)]♀[VAR FF00(0000)]"
+    "translation": "[VAR FF00(0001)]♀[VAR FF00(0000)]",
+    "context": "官"
   },
   {
     "index": 17,
@@ -110,7 +120,8 @@
     "index": 18,
     "key": "XY_Game_0120_0018",
     "original": "L",
-    "translation": "L"
+    "translation": "L",
+    "context": "官"
   },
   {
     "index": 19,
@@ -153,31 +164,36 @@
     "index": 25,
     "key": "XY_Game_0120_0025",
     "original": "？？？",
-    "translation": "？？？"
+    "translation": "？？？",
+    "context": "官"
   },
   {
     "index": 26,
     "key": "XY_Game_0120_0026",
     "original": "ポケモンリスト",
-    "translation": "宝可梦列表"
+    "translation": "宝可梦列表",
+    "context": "官"
   },
   {
     "index": 27,
     "key": "XY_Game_0120_0027",
     "original": "バッグ",
-    "translation": "包包"
+    "translation": "包包",
+    "context": "官"
   },
   {
     "index": 28,
     "key": "XY_Game_0120_0028",
     "original": "しょうぶかいし！",
-    "translation": "对战开始！"
+    "translation": "开始一决胜负！",
+    "context": "官"
   },
   {
     "index": 29,
     "key": "XY_Game_0120_0029",
     "original": "それでは　さんかする　ポケモンを\nえらんで　ください",
-    "translation": "请选择将要参战的宝可梦。"
+    "translation": "请选择参加对战的宝可梦。",
+    "context": "官"
   },
   {
     "index": 30,
@@ -219,13 +235,15 @@
     "index": 36,
     "key": "XY_Game_0120_0036",
     "original": "つよい",
-    "translation": "很强"
+    "translation": "很强",
+    "context": "官"
   },
   {
     "index": 37,
     "key": "XY_Game_0120_0037",
     "original": "ふつう",
-    "translation": "一般"
+    "translation": "普通",
+    "context": "官"
   },
   {
     "index": 38,

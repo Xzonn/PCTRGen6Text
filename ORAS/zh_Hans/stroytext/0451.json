@@ -3,13 +3,15 @@
     "index": 0,
     "key": "ORAS_Story_0451_0000",
     "original": "[VAR 0100(0000)]くんッ！",
-    "translation": "[VAR 0100(0000)]！"
+    "translation": "[VAR 0100(0000)]！",
+    "context": "官"
   },
   {
     "index": 1,
     "key": "ORAS_Story_0451_0001",
     "original": "[VAR 0100(0000)]ちゃんッ！",
-    "translation": "[VAR 0100(0000)]！"
+    "translation": "[VAR 0100(0000)]！",
+    "context": "官"
   },
   {
     "index": 2,
@@ -57,6 +59,7 @@
     "index": 9,
     "key": "ORAS_Story_0451_0009",
     "original": "じゃあ……　またね！",
-    "translation": "那我就先告辞啦。"
+    "translation": "再见～",
+    "context": "官"
   }
 ]

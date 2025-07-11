@@ -183,7 +183,8 @@
     "index": 32,
     "key": "XY_Story_0057_0032",
     "original": "やった！",
-    "translation": "太好了！"
+    "translation": "太好了！",
+    "context": "官"
   },
   {
     "index": 33,
@@ -237,7 +238,8 @@
     "index": 41,
     "key": "XY_Story_0057_0041",
     "original": "[VAR 0100(0000)]の　いえ",
-    "translation": "[VAR 0100(0000)]温馨的小屋"
+    "translation": "[VAR 0100(0000)]的家",
+    "context": "官"
   },
   {
     "index": 42,
@@ -255,6 +257,6 @@
     "index": 44,
     "key": "XY_Story_0057_0044",
     "original": "ここは　アサメタウン\nこれから　はなひらく　まち",
-    "translation": "朝香镇\n这个生机勃勃的小镇即将百花齐放。"
+    "translation": "这里是朝香镇\n鲜花开始盛开的小镇"
   }
 ]

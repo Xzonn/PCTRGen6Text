@@ -3,13 +3,15 @@
     "index": 0,
     "key": "XY_Game_0132_0000",
     "original": "いろとりどりの　ポケモン　グッズが\nにぎやかに　ならべられている！",
-    "translation": "这里摆满了五颜六色的\n宝可梦周边呢。"
+    "translation": "五颜六色的宝可梦商品\n摆放得满满当当！",
+    "context": "官"
   },
   {
     "index": 1,
     "key": "XY_Game_0132_0001",
     "original": "ポケモンの　ほんや　しゃしんしゅうが\nズラリと　ならんでいる！",
-    "translation": "这里摆着许多关于宝可梦的\n书籍和照片集呢。"
+    "translation": "宝可梦的书和写真集排成一排！",
+    "context": "官"
   },
   {
     "index": 2,
@@ -39,6 +41,7 @@
     "index": 6,
     "key": "XY_Game_0132_0006",
     "original": "ゴミばこの　なかは　からっぽ！",
-    "translation": "这个垃圾桶里什么\n也没有呢。"
+    "translation": "垃圾箱内空空如也！",
+    "context": "官"
   }
 ]

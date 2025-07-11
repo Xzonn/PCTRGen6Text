@@ -81,13 +81,15 @@
     "index": 13,
     "key": "ORAS_Game_0030_0013",
     "original": "インターネットに　せつぞくします\nよろしいですか？",
-    "translation": "即将连接到互联网，\n你想要继续吗？"
+    "translation": "连接互联网，可以吗？",
+    "context": "官"
   },
   {
     "index": 14,
     "key": "ORAS_Game_0030_0014",
     "original": "SDカードを　かくにん　しています\nでんげんを　きらないでください",
-    "translation": "正在检查SD卡……\n请稍候。"
+    "translation": "正在确认SD卡……\n请勿切断电源。",
+    "context": "官"
   },
   {
     "index": 15,
@@ -123,13 +125,15 @@
     "index": 20,
     "key": "ORAS_Game_0030_0020",
     "original": "むせんつうしん　が\nOFFに　なっています\\c\nむせんつうしん　を\nONに　してください\\c",
-    "translation": "无线连接已禁用，\n请打开无线连接。\\c"
+    "translation": "无线连接已“关闭”。\n请“开启”无线连接。\\c",
+    "context": "官"
   },
   {
     "index": 21,
     "key": "ORAS_Game_0030_0021",
     "original": "SDカードの　ファイルに\nはそんが　みつかったため\\r\nデータを　さくじょしました\\c",
-    "translation": "SD卡上的文件有错误,\n你保存过的数据已被删除。\\c"
+    "translation": "由于SD卡的文件出现破损，\n因此已删除数据。\\c",
+    "context": "官"
   },
   {
     "index": 22,
@@ -159,19 +163,22 @@
     "index": 26,
     "key": "ORAS_Game_0030_0026",
     "original": "データが　みつかりませんでした\\c",
-    "translation": "未找到数据。\\c"
+    "translation": "没有找到数据。\\c",
+    "context": "官"
   },
   {
     "index": 27,
     "key": "ORAS_Game_0030_0027",
     "original": "データが　みつかりませんでした\\c",
-    "translation": "未找到数据。\\c"
+    "translation": "没有找到数据。\\c",
+    "context": "官"
   },
   {
     "index": 28,
     "key": "ORAS_Game_0030_0028",
     "original": "データが　みつかりませんでした\\c",
-    "translation": "未找到数据。\\c"
+    "translation": "没有找到数据。\\c",
+    "context": "官"
   },
   {
     "index": 29,
@@ -201,85 +208,99 @@
     "index": 33,
     "key": "ORAS_Game_0030_0033",
     "original": "はい",
-    "translation": "想"
+    "translation": "是",
+    "context": "官"
   },
   {
     "index": 34,
     "key": "ORAS_Game_0030_0034",
     "original": "いいえ",
-    "translation": "不想"
+    "translation": "否",
+    "context": "官"
   },
   {
     "index": 35,
     "key": "ORAS_Game_0030_0035",
     "original": "さんかする",
-    "translation": "参战"
+    "translation": "参加",
+    "context": "官"
   },
   {
     "index": 36,
     "key": "ORAS_Game_0030_0036",
     "original": "くわしくみる",
-    "translation": "介绍"
+    "translation": "查看详情",
+    "context": "官"
   },
   {
     "index": 37,
     "key": "ORAS_Game_0030_0037",
     "original": "やめる",
-    "translation": "返回"
+    "translation": "退出",
+    "context": "官"
   },
   {
     "index": 38,
     "key": "ORAS_Game_0030_0038",
     "original": "ローカルつうしん",
-    "translation": "本地无线通信"
+    "translation": "本地联机",
+    "context": "官"
   },
   {
     "index": 39,
     "key": "ORAS_Game_0030_0039",
     "original": "インターネット",
-    "translation": "互联网"
+    "translation": "互联网",
+    "context": "官"
   },
   {
     "index": 40,
     "key": "ORAS_Game_0030_0040",
     "original": "やめる",
-    "translation": "返回"
+    "translation": "退出",
+    "context": "官"
   },
   {
     "index": 41,
     "key": "ORAS_Game_0030_0041",
     "original": "くわしくみる",
-    "translation": "介绍"
+    "translation": "查看详情",
+    "context": "官"
   },
   {
     "index": 42,
     "key": "ORAS_Game_0030_0042",
     "original": "ダウンロードする",
-    "translation": "下载"
+    "translation": "下载",
+    "context": "官"
   },
   {
     "index": 43,
     "key": "ORAS_Game_0030_0043",
     "original": "やめる",
-    "translation": "返回"
+    "translation": "退出",
+    "context": "官"
   },
   {
     "index": 44,
     "key": "ORAS_Game_0030_0044",
     "original": "くわしくみる",
-    "translation": "介绍"
+    "translation": "查看详情",
+    "context": "官"
   },
   {
     "index": 45,
     "key": "ORAS_Game_0030_0045",
     "original": "さくじょする",
-    "translation": "删除"
+    "translation": "删除",
+    "context": "官"
   },
   {
     "index": 46,
     "key": "ORAS_Game_0030_0046",
     "original": "やめる",
-    "translation": "返回"
+    "translation": "退出",
+    "context": "官"
   },
   {
     "index": 47,
@@ -337,13 +358,15 @@
     "index": 55,
     "key": "ORAS_Game_0030_0055",
     "original": "・なし",
-    "translation": "・无"
+    "translation": "无",
+    "context": "官"
   },
   {
     "index": 56,
     "key": "ORAS_Game_0030_0056",
     "original": "たいせんルール",
-    "translation": "对战种类"
+    "translation": "对战规则",
+    "context": "官"
   },
   {
     "index": 57,
@@ -382,13 +405,15 @@
     "index": 63,
     "key": "ORAS_Game_0030_0063",
     "original": "シングルバトル　に\nさんか　しますか？",
-    "translation": "你想要参加单打对战吗？"
+    "translation": "要参加单打对战吗？",
+    "context": "官"
   },
   {
     "index": 64,
     "key": "ORAS_Game_0030_0064",
     "original": "ダブルバトル　に\nさんか　しますか？",
-    "translation": "你想要参加双打对战吗？"
+    "translation": "要参加双打对战吗？",
+    "context": "官"
   },
   {
     "index": 65,
@@ -400,13 +425,14 @@
     "index": 66,
     "key": "ORAS_Game_0030_0066",
     "original": "ローテーションバトル　に\nさんか　しますか？",
-    "translation": "你想要参加轮盘对战吗？"
+    "translation": "你想要参加转盘对战吗？"
   },
   {
     "index": 67,
     "key": "ORAS_Game_0030_0067",
     "original": "マルチバトル　に\nさんか　しますか？",
-    "translation": "你想要参加多人对战吗？"
+    "translation": "要参加多人对战吗？",
+    "context": "官"
   },
   {
     "index": 68,
@@ -430,7 +456,7 @@
     "index": 71,
     "key": "ORAS_Game_0030_0071",
     "original": "スーパーローテーションバトル　に\nさんか　しますか？",
-    "translation": "你想要参加超级轮盘对战吗？"
+    "translation": "你想要参加超级转盘对战吗？"
   },
   {
     "index": 72,
@@ -520,31 +546,36 @@
     "index": 86,
     "key": "ORAS_Game_0030_0086",
     "original": "はい",
-    "translation": "是的"
+    "translation": "是",
+    "context": "官"
   },
   {
     "index": 87,
     "key": "ORAS_Game_0030_0087",
     "original": "いいえ",
-    "translation": "不是"
+    "translation": "否",
+    "context": "官"
   },
   {
     "index": 88,
     "key": "ORAS_Game_0030_0088",
     "original": "さんかする",
-    "translation": "参加"
+    "translation": "参加",
+    "context": "官"
   },
   {
     "index": 89,
     "key": "ORAS_Game_0030_0089",
     "original": "くわしくみる",
-    "translation": "介绍"
+    "translation": "查看详情",
+    "context": "官"
   },
   {
     "index": 90,
     "key": "ORAS_Game_0030_0090",
     "original": "やめる",
-    "translation": "退出"
+    "translation": "退出",
+    "context": "官"
   },
   {
     "index": 91,
@@ -562,13 +593,15 @@
     "index": 93,
     "key": "ORAS_Game_0030_0093",
     "original": "シングルバトル",
-    "translation": "单打对战"
+    "translation": "单打对战",
+    "context": "官"
   },
   {
     "index": 94,
     "key": "ORAS_Game_0030_0094",
     "original": "ダブルバトル",
-    "translation": "双打对战"
+    "translation": "双打对战",
+    "context": "官"
   },
   {
     "index": 95,
@@ -580,25 +613,28 @@
     "index": 96,
     "key": "ORAS_Game_0030_0096",
     "original": "ローテーションバトル",
-    "translation": "轮盘对战"
+    "translation": "转盘对战"
   },
   {
     "index": 97,
     "key": "ORAS_Game_0030_0097",
     "original": "マルチバトル",
-    "translation": "多人对战"
+    "translation": "多人对战",
+    "context": "官"
   },
   {
     "index": 98,
     "key": "ORAS_Game_0030_0098",
     "original": "スーパーシングルバトル",
-    "translation": "超级单打对战"
+    "translation": "超级单打对战",
+    "context": "官"
   },
   {
     "index": 99,
     "key": "ORAS_Game_0030_0099",
     "original": "スーパーダブルバトル",
-    "translation": "超级双打对战"
+    "translation": "超级双打对战",
+    "context": "官"
   },
   {
     "index": 100,
@@ -610,13 +646,14 @@
     "index": 101,
     "key": "ORAS_Game_0030_0101",
     "original": "スーパーローテーションバトル",
-    "translation": "超级轮盘对战"
+    "translation": "超级转盘对战"
   },
   {
     "index": 102,
     "key": "ORAS_Game_0030_0102",
     "original": "スーパーマルチバトル",
-    "translation": "超级多人对战"
+    "translation": "超级多人对战",
+    "context": "官"
   },
   {
     "index": 103,
@@ -634,25 +671,28 @@
     "index": 105,
     "key": "ORAS_Game_0030_0105",
     "original": "シングル",
-    "translation": "单打对战"
+    "translation": "单打",
+    "context": "官"
   },
   {
     "index": 106,
     "key": "ORAS_Game_0030_0106",
     "original": "ダブル",
-    "translation": "双打对战"
+    "translation": "双打",
+    "context": "官"
   },
   {
     "index": 107,
     "key": "ORAS_Game_0030_0107",
     "original": "ローテーション",
-    "translation": "轮盘对战"
+    "translation": "转盘对战"
   },
   {
     "index": 108,
     "key": "ORAS_Game_0030_0108",
     "original": "マルチ",
-    "translation": "多人对战"
+    "translation": "多人对战",
+    "context": "官"
   },
   {
     "index": 109,

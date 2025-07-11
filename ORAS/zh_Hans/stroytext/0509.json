@@ -87,25 +87,27 @@
     "index": 14,
     "key": "ORAS_Story_0509_0014",
     "original": "ここは　トクサネシティ\n「ポケモンを　たいせつに！」が　あいことば",
-    "translation": "绿岭市\\c\n我们的口号是：要珍惜所有的宝可梦！"
+    "translation": "这里是绿岭市\\c\n我们的口号：“珍惜宝可梦！”"
   },
   {
     "index": 15,
     "key": "ORAS_Story_0509_0015",
     "original": "「トクサネ　うちゅうセンター」\nうちゅうに　いちばん　ちかい　ばしょ",
-    "translation": "绿岭宇宙中心\\c\n这里是您与宇宙空间近距离\n接触的最佳场所。"
+    "translation": "“绿岭宇宙中心”\\c\n这里是您与宇宙空间近距离\n接触的最佳场所。"
   },
   {
     "index": 16,
     "key": "ORAS_Story_0509_0016",
     "original": "[VAR 0100(0000)]くん！",
-    "translation": "[VAR 0100(0000)]……"
+    "translation": "[VAR 0100(0000)]！",
+    "context": "官"
   },
   {
     "index": 17,
     "key": "ORAS_Story_0509_0017",
     "original": "[VAR 0100(0000)]ちゃん！",
-    "translation": "[VAR 0100(0000)]……"
+    "translation": "[VAR 0100(0000)]！",
+    "context": "官"
   },
   {
     "index": 18,
@@ -159,7 +161,7 @@
     "index": 26,
     "key": "ORAS_Story_0509_0026",
     "original": "あっち……\n１２８ばんすいどうの　ほう……！？",
-    "translation": "那里……\\c\n那里不就是128号水道吗？"
+    "translation": "那里……\\c\n那里不就是１２８号水路吗？"
   },
   {
     "index": 27,

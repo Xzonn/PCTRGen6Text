@@ -3,7 +3,8 @@
     "index": 0,
     "key": "ORAS_Game_0090_0000",
     "original": "－－－－－－－－－－",
-    "translation": "——————"
+    "translation": "－－－－－－－－－－",
+    "context": "官"
   },
   {
     "index": 1,
@@ -16,7 +17,8 @@
     "index": 2,
     "key": "ORAS_Game_0090_0002",
     "original": "なぞのばしょ",
-    "translation": "神秘地带"
+    "translation": "神秘的地方",
+    "context": "官"
   },
   {
     "index": 3,
@@ -29,7 +31,8 @@
     "index": 4,
     "key": "ORAS_Game_0090_0004",
     "original": "とおいばしょ",
-    "translation": "遥远的地方"
+    "translation": "遥远的地方",
+    "context": "官"
   },
   {
     "index": 5,
@@ -42,7 +45,8 @@
     "index": 6,
     "key": "ORAS_Game_0090_0006",
     "original": "アサメタウン",
-    "translation": "朝香镇"
+    "translation": "朝香镇",
+    "context": "官"
   },
   {
     "index": 7,
@@ -55,19 +59,22 @@
     "index": 8,
     "key": "ORAS_Game_0090_0008",
     "original": "１ばんどうろ",
-    "translation": "1号道路"
+    "translation": "１号道路",
+    "context": "官"
   },
   {
     "index": 9,
     "key": "ORAS_Game_0090_0009",
     "original": "アサメのこみち",
-    "translation": "朝香小径"
+    "translation": "朝香小径",
+    "context": "官"
   },
   {
     "index": 10,
     "key": "ORAS_Game_0090_0010",
     "original": "メイスイタウン",
-    "translation": "美川镇"
+    "translation": "名水镇",
+    "context": "官"
   },
   {
     "index": 11,
@@ -80,19 +87,22 @@
     "index": 12,
     "key": "ORAS_Game_0090_0012",
     "original": "２ばんどうろ",
-    "translation": "2号道路"
+    "translation": "２号道路",
+    "context": "官"
   },
   {
     "index": 13,
     "key": "ORAS_Game_0090_0013",
     "original": "アバンセどおり",
-    "translation": "前进道路"
+    "translation": "前进道路",
+    "context": "官"
   },
   {
     "index": 14,
     "key": "ORAS_Game_0090_0014",
     "original": "ハクダンのもり",
-    "translation": "白檀森林"
+    "translation": "白檀森林",
+    "context": "官"
   },
   {
     "index": 15,
@@ -105,19 +115,22 @@
     "index": 16,
     "key": "ORAS_Game_0090_0016",
     "original": "３ばんどうろ",
-    "translation": "3号道路"
+    "translation": "３号道路",
+    "context": "官"
   },
   {
     "index": 17,
     "key": "ORAS_Game_0090_0017",
     "original": "ウベールどおり",
-    "translation": "开阔道路"
+    "translation": "开阔道路",
+    "context": "官"
   },
   {
     "index": 18,
     "key": "ORAS_Game_0090_0018",
     "original": "ハクダンシティ",
-    "translation": "白檀市"
+    "translation": "白檀市",
+    "context": "官"
   },
   {
     "index": 19,
@@ -130,19 +143,22 @@
     "index": 20,
     "key": "ORAS_Game_0090_0020",
     "original": "４ばんどうろ",
-    "translation": "4号道路"
+    "translation": "４号道路",
+    "context": "官"
   },
   {
     "index": 21,
     "key": "ORAS_Game_0090_0021",
     "original": "パルテールかいどう",
-    "translation": "花坛街道"
+    "translation": "庭园街道",
+    "context": "官"
   },
   {
     "index": 22,
     "key": "ORAS_Game_0090_0022",
     "original": "ミアレシティ",
-    "translation": "密阿雷市"
+    "translation": "密阿雷市",
+    "context": "官"
   },
   {
     "index": 23,
@@ -155,7 +171,8 @@
     "index": 24,
     "key": "ORAS_Game_0090_0024",
     "original": "プリズムタワー",
-    "translation": "幻彩水晶塔"
+    "translation": "棱镜塔",
+    "context": "官"
   },
   {
     "index": 25,
@@ -168,7 +185,8 @@
     "index": 26,
     "key": "ORAS_Game_0090_0026",
     "original": "フラダリラボ",
-    "translation": "弗拉达利实验室"
+    "translation": "弗拉达利研究所",
+    "context": "官"
   },
   {
     "index": 27,
@@ -181,19 +199,22 @@
     "index": 28,
     "key": "ORAS_Game_0090_0028",
     "original": "５ばんどうろ",
-    "translation": "5号道路"
+    "translation": "５号道路",
+    "context": "官"
   },
   {
     "index": 29,
     "key": "ORAS_Game_0090_0029",
     "original": "ベルサンどおり",
-    "translation": "斜坡道路"
+    "translation": "斜坡道路",
+    "context": "官"
   },
   {
     "index": 30,
     "key": "ORAS_Game_0090_0030",
     "original": "コボクタウン",
-    "translation": "古木镇"
+    "translation": "古木镇",
+    "context": "官"
   },
   {
     "index": 31,
@@ -206,7 +227,8 @@
     "index": 32,
     "key": "ORAS_Game_0090_0032",
     "original": "ショボンヌじょう",
-    "translation": "懒洋洋城"
+    "translation": "逊毕勒城",
+    "context": "官"
   },
   {
     "index": 33,
@@ -219,19 +241,22 @@
     "index": 34,
     "key": "ORAS_Game_0090_0034",
     "original": "６ばんどうろ",
-    "translation": "6号道路"
+    "translation": "６号道路",
+    "context": "官"
   },
   {
     "index": 35,
     "key": "ORAS_Game_0090_0035",
     "original": "パレのなみきみち",
-    "translation": "宫殿林荫道"
+    "translation": "宫殿林荫道",
+    "context": "官"
   },
   {
     "index": 36,
     "key": "ORAS_Game_0090_0036",
     "original": "パルファムきゅうでん",
-    "translation": "巴尔法姆香殿"
+    "translation": "巴尔法姆香殿",
+    "context": "官"
   },
   {
     "index": 37,
@@ -244,19 +269,22 @@
     "index": 38,
     "key": "ORAS_Game_0090_0038",
     "original": "７ばんどうろ",
-    "translation": "7号道路"
+    "translation": "７号道路",
+    "context": "官"
   },
   {
     "index": 39,
     "key": "ORAS_Game_0090_0039",
     "original": "リビエールライン",
-    "translation": "环河小径"
+    "translation": "环河小径",
+    "context": "官"
   },
   {
     "index": 40,
     "key": "ORAS_Game_0090_0040",
     "original": "ショウヨウシティ",
-    "translation": "遥香市"
+    "translation": "遥香市",
+    "context": "官"
   },
   {
     "index": 41,
@@ -269,19 +297,22 @@
     "index": 42,
     "key": "ORAS_Game_0090_0042",
     "original": "８ばんどうろ",
-    "translation": "8号道路"
+    "translation": "８号道路",
+    "context": "官"
   },
   {
     "index": 43,
     "key": "ORAS_Game_0090_0043",
     "original": "ミュライユかいがん",
-    "translation": "岩壁海滩"
+    "translation": "岩壁海岸",
+    "context": "官"
   },
   {
     "index": 44,
     "key": "ORAS_Game_0090_0044",
     "original": "コウジンタウン",
-    "translation": "古香镇"
+    "translation": "古香镇",
+    "context": "官"
   },
   {
     "index": 45,
@@ -294,19 +325,22 @@
     "index": 46,
     "key": "ORAS_Game_0090_0046",
     "original": "９ばんどうろ",
-    "translation": "9号道路"
+    "translation": "９号道路",
+    "context": "官"
   },
   {
     "index": 47,
     "key": "ORAS_Game_0090_0047",
     "original": "トゲトゲさんどう",
-    "translation": "刺刺山道"
+    "translation": "尖尖山道",
+    "context": "官"
   },
   {
     "index": 48,
     "key": "ORAS_Game_0090_0048",
     "original": "バトルシャトー",
-    "translation": "对战城堡"
+    "translation": "对战城塞",
+    "context": "官"
   },
   {
     "index": 49,
@@ -319,19 +353,22 @@
     "index": 50,
     "key": "ORAS_Game_0090_0050",
     "original": "１０ばんどうろ",
-    "translation": "10号道路"
+    "translation": "１０号道路",
+    "context": "官"
   },
   {
     "index": 51,
     "key": "ORAS_Game_0090_0051",
     "original": "メンヒルロード",
-    "translation": "石柱之路"
+    "translation": "巨石之路",
+    "context": "官"
   },
   {
     "index": 52,
     "key": "ORAS_Game_0090_0052",
     "original": "セキタイタウン",
-    "translation": "石林镇"
+    "translation": "石香镇",
+    "context": "官"
   },
   {
     "index": 53,
@@ -344,19 +381,22 @@
     "index": 54,
     "key": "ORAS_Game_0090_0054",
     "original": "１１ばんどうろ",
-    "translation": "11号道路"
+    "translation": "１１号道路",
+    "context": "官"
   },
   {
     "index": 55,
     "key": "ORAS_Game_0090_0055",
     "original": "ミロワールどおり",
-    "translation": "明镜道路"
+    "translation": "明镜道路",
+    "context": "官"
   },
   {
     "index": 56,
     "key": "ORAS_Game_0090_0056",
     "original": "うつしみのどうくつ",
-    "translation": "镜之洞窟"
+    "translation": "镜穴",
+    "context": "官"
   },
   {
     "index": 57,
@@ -369,7 +409,8 @@
     "index": 58,
     "key": "ORAS_Game_0090_0058",
     "original": "シャラシティ",
-    "translation": "娑罗市"
+    "translation": "娑罗市",
+    "context": "官"
   },
   {
     "index": 59,
@@ -382,7 +423,8 @@
     "index": 60,
     "key": "ORAS_Game_0090_0060",
     "original": "マスタータワー",
-    "translation": "精练之塔"
+    "translation": "精练之塔",
+    "context": "官"
   },
   {
     "index": 61,
@@ -395,19 +437,22 @@
     "index": 62,
     "key": "ORAS_Game_0090_0062",
     "original": "１２ばんどうろ",
-    "translation": "12号道路"
+    "translation": "１２号道路",
+    "context": "官"
   },
   {
     "index": 63,
     "key": "ORAS_Game_0090_0063",
     "original": "フラージュどおり",
-    "translation": "牧场大门"
+    "translation": "牧场道路",
+    "context": "官"
   },
   {
     "index": 64,
     "key": "ORAS_Game_0090_0064",
     "original": "ヒヨクシティ",
-    "translation": "海翼市"
+    "translation": "比翼市",
+    "context": "官"
   },
   {
     "index": 65,
@@ -420,31 +465,36 @@
     "index": 66,
     "key": "ORAS_Game_0090_0066",
     "original": "１３ばんどうろ",
-    "translation": "13号道路"
+    "translation": "１３号道路",
+    "context": "官"
   },
   {
     "index": 67,
     "key": "ORAS_Game_0090_0067",
     "original": "ミアレのこうや",
-    "translation": "密阿雷荒野"
+    "translation": "密阿雷荒野",
+    "context": "官"
   },
   {
     "index": 68,
     "key": "ORAS_Game_0090_0068",
     "original": "１４ばんどうろ",
-    "translation": "14号道路"
+    "translation": "１４号道路",
+    "context": "官"
   },
   {
     "index": 69,
     "key": "ORAS_Game_0090_0069",
     "original": "クノエのりんどう",
-    "translation": "香薰林道"
+    "translation": "香薰林道",
+    "context": "官"
   },
   {
     "index": 70,
     "key": "ORAS_Game_0090_0070",
     "original": "クノエシティ",
-    "translation": "香薰市"
+    "translation": "香薰市",
+    "context": "官"
   },
   {
     "index": 71,
@@ -457,7 +507,8 @@
     "index": 72,
     "key": "ORAS_Game_0090_0072",
     "original": "ボールこうじょう",
-    "translation": "精灵球工厂"
+    "translation": "精灵球工厂",
+    "context": "官"
   },
   {
     "index": 73,
@@ -470,19 +521,22 @@
     "index": 74,
     "key": "ORAS_Game_0090_0074",
     "original": "１５ばんどうろ",
-    "translation": "15号道路"
+    "translation": "１５号水路",
+    "context": "官"
   },
   {
     "index": 75,
     "key": "ORAS_Game_0090_0075",
     "original": "ブランどおり",
-    "translation": "褐棕道路"
+    "translation": "褐棕道路",
+    "context": "官"
   },
   {
     "index": 76,
     "key": "ORAS_Game_0090_0076",
     "original": "フウジョタウン",
-    "translation": "雪风镇"
+    "translation": "风絮镇",
+    "context": "官"
   },
   {
     "index": 77,
@@ -495,13 +549,15 @@
     "index": 78,
     "key": "ORAS_Game_0090_0078",
     "original": "１６ばんどうろ",
-    "translation": "16号道路"
+    "translation": "１６号道路",
+    "context": "官"
   },
   {
     "index": 79,
     "key": "ORAS_Game_0090_0079",
     "original": "トリストどおり",
-    "translation": "忧郁道路"
+    "translation": "忧郁道路",
+    "context": "官"
   },
   {
     "index": 80,
@@ -517,7 +573,8 @@
     "index": 82,
     "key": "ORAS_Game_0090_0082",
     "original": "フロストケイブ",
-    "translation": "冰结洞窟"
+    "translation": "冰结洞窟",
+    "context": "官"
   },
   {
     "index": 83,
@@ -530,19 +587,22 @@
     "index": 84,
     "key": "ORAS_Game_0090_0084",
     "original": "１７ばんどうろ",
-    "translation": "17号道路"
+    "translation": "１７号道路",
+    "context": "官"
   },
   {
     "index": 85,
     "key": "ORAS_Game_0090_0085",
     "original": "マンムーロード",
-    "translation": "象牙猪路"
+    "translation": "象牙猪之路",
+    "context": "官"
   },
   {
     "index": 86,
     "key": "ORAS_Game_0090_0086",
     "original": "ヒャッコクシティ",
-    "translation": "百刻市"
+    "translation": "百刻市",
+    "context": "官"
   },
   {
     "index": 87,
@@ -555,19 +615,22 @@
     "index": 88,
     "key": "ORAS_Game_0090_0088",
     "original": "１８ばんどうろ",
-    "translation": "18号道路"
+    "translation": "１８号道路",
+    "context": "官"
   },
   {
     "index": 89,
     "key": "ORAS_Game_0090_0089",
     "original": "エトロワ・バレどおり",
-    "translation": "狭谷道路"
+    "translation": "峡谷道路",
+    "context": "官"
   },
   {
     "index": 90,
     "key": "ORAS_Game_0090_0090",
     "original": "レンリタウン",
-    "translation": "水涟镇"
+    "translation": "连理镇",
+    "context": "官"
   },
   {
     "index": 91,
@@ -580,19 +643,22 @@
     "index": 92,
     "key": "ORAS_Game_0090_0092",
     "original": "１９ばんどうろ",
-    "translation": "19号道路"
+    "translation": "１９号道路",
+    "context": "官"
   },
   {
     "index": 93,
     "key": "ORAS_Game_0090_0093",
     "original": "ラルジュ・バレどおり",
-    "translation": "巨谷道路"
+    "translation": "巨谷道路",
+    "context": "官"
   },
   {
     "index": 94,
     "key": "ORAS_Game_0090_0094",
     "original": "エイセツシティ",
-    "translation": "映雪市"
+    "translation": "映雪市",
+    "context": "官"
   },
   {
     "index": 95,
@@ -605,19 +671,22 @@
     "index": 96,
     "key": "ORAS_Game_0090_0096",
     "original": "２０ばんどうろ",
-    "translation": "20号道路"
+    "translation": "２０号道路",
+    "context": "官"
   },
   {
     "index": 97,
     "key": "ORAS_Game_0090_0097",
     "original": "まよいのもり",
-    "translation": "迷幻森林"
+    "translation": "迷幻森林",
+    "context": "官"
   },
   {
     "index": 98,
     "key": "ORAS_Game_0090_0098",
     "original": "ポケモンのむら",
-    "translation": "宝可梦村庄"
+    "translation": "宝可梦村",
+    "context": "官"
   },
   {
     "index": 99,
@@ -630,31 +699,36 @@
     "index": 100,
     "key": "ORAS_Game_0090_0100",
     "original": "２１ばんどうろ",
-    "translation": "21号道路"
+    "translation": "２１号道路",
+    "context": "官"
   },
   {
     "index": 101,
     "key": "ORAS_Game_0090_0101",
     "original": "デルニエどおり",
-    "translation": "最后道路"
+    "translation": "最后道路",
+    "context": "官"
   },
   {
     "index": 102,
     "key": "ORAS_Game_0090_0102",
     "original": "２２ばんどうろ",
-    "translation": "22号道路"
+    "translation": "２２号道路",
+    "context": "官"
   },
   {
     "index": 103,
     "key": "ORAS_Game_0090_0103",
     "original": "デトルネどおり",
-    "translation": "绕行道路"
+    "translation": "绕行道路",
+    "context": "官"
   },
   {
     "index": 104,
     "key": "ORAS_Game_0090_0104",
     "original": "チャンピオンロード",
-    "translation": "冠军之路"
+    "translation": "冠军之路",
+    "context": "官"
   },
   {
     "index": 105,
@@ -667,7 +741,8 @@
     "index": 106,
     "key": "ORAS_Game_0090_0106",
     "original": "ポケモンリーグ",
-    "translation": "宝可梦联盟"
+    "translation": "宝可梦联盟",
+    "context": "官"
   },
   {
     "index": 107,
@@ -680,7 +755,8 @@
     "index": 108,
     "key": "ORAS_Game_0090_0108",
     "original": "キナンシティ",
-    "translation": "奇楠市"
+    "translation": "奇楠市",
+    "context": "官"
   },
   {
     "index": 109,
@@ -693,7 +769,8 @@
     "index": 110,
     "key": "ORAS_Game_0090_0110",
     "original": "バトルハウス",
-    "translation": "对战屋"
+    "translation": "对战屋",
+    "context": "官"
   },
   {
     "index": 111,
@@ -706,7 +783,8 @@
     "index": 112,
     "key": "ORAS_Game_0090_0112",
     "original": "アズールわん",
-    "translation": "蔚蓝湾"
+    "translation": "蔚蓝湾",
+    "context": "官"
   },
   {
     "index": 113,
@@ -719,7 +797,8 @@
     "index": 114,
     "key": "ORAS_Game_0090_0114",
     "original": "フウジョゲート",
-    "translation": "雪风大门"
+    "translation": "风絮闸口",
+    "context": "官"
   },
   {
     "index": 115,
@@ -732,7 +811,8 @@
     "index": 116,
     "key": "ORAS_Game_0090_0116",
     "original": "レンリゲート",
-    "translation": "水涟大门"
+    "translation": "连理闸口",
+    "context": "官"
   },
   {
     "index": 117,
@@ -745,7 +825,8 @@
     "index": 118,
     "key": "ORAS_Game_0090_0118",
     "original": "コウジンゲート",
-    "translation": "古香大门"
+    "translation": "古香闸口",
+    "context": "官"
   },
   {
     "index": 119,
@@ -758,7 +839,8 @@
     "index": 120,
     "key": "ORAS_Game_0090_0120",
     "original": "ミアレゲート",
-    "translation": "密阿雷大门"
+    "translation": "密阿雷闸口",
+    "context": "官"
   },
   {
     "index": 121,
@@ -771,7 +853,8 @@
     "index": 122,
     "key": "ORAS_Game_0090_0122",
     "original": "シャラゲート",
-    "translation": "婆罗大门"
+    "translation": "娑罗闸口",
+    "context": "官"
   },
   {
     "index": 123,
@@ -784,7 +867,8 @@
     "index": 124,
     "key": "ORAS_Game_0090_0124",
     "original": "ヒヨクゲート",
-    "translation": "海翼大门"
+    "translation": "比翼闸口",
+    "context": "官"
   },
   {
     "index": 125,
@@ -797,7 +881,8 @@
     "index": 126,
     "key": "ORAS_Game_0090_0126",
     "original": "クノエゲート",
-    "translation": "香薰大门"
+    "translation": "香薰闸口",
+    "context": "官"
   },
   {
     "index": 127,
@@ -810,7 +895,8 @@
     "index": 128,
     "key": "ORAS_Game_0090_0128",
     "original": "ヒャッコクゲート",
-    "translation": "百刻大门"
+    "translation": "百刻闸口",
+    "context": "官"
   },
   {
     "index": 129,
@@ -823,7 +909,8 @@
     "index": 130,
     "key": "ORAS_Game_0090_0130",
     "original": "エイセツゲート",
-    "translation": "映雪大门"
+    "translation": "映雪闸口",
+    "context": "官"
   },
   {
     "index": 131,
@@ -836,7 +923,8 @@
     "index": 132,
     "key": "ORAS_Game_0090_0132",
     "original": "かがやきのどうくつ",
-    "translation": "闪耀洞窟"
+    "translation": "闪耀洞窟",
+    "context": "官"
   },
   {
     "index": 133,
@@ -849,19 +937,22 @@
     "index": 134,
     "key": "ORAS_Game_0090_0134",
     "original": "じつなぎのどうけつ",
-    "translation": "串连地洞"
+    "translation": "串连地洞",
+    "context": "官"
   },
   {
     "index": 135,
     "key": "ORAS_Game_0090_0135",
     "original": "ズバットたちのすみか",
-    "translation": "超音蝠们的住所"
+    "translation": "超音蝠的巢穴",
+    "context": "官"
   },
   {
     "index": 136,
     "key": "ORAS_Game_0090_0136",
     "original": "カロスはつでんしょ",
-    "translation": "卡洛斯发电厂"
+    "translation": "卡洛斯发电厂",
+    "context": "官"
   },
   {
     "index": 137,
@@ -874,7 +965,8 @@
     "index": 138,
     "key": "ORAS_Game_0090_0138",
     "original": "フレアだんひみつきち",
-    "translation": "闪焰队秘密基地"
+    "translation": "闪焰队秘密基地",
+    "context": "官"
   },
   {
     "index": 139,
@@ -887,7 +979,8 @@
     "index": 140,
     "key": "ORAS_Game_0090_0140",
     "original": "ついのどうくつ",
-    "translation": "终结洞窟"
+    "translation": "终结洞窟",
+    "context": "官"
   },
   {
     "index": 141,
@@ -900,7 +993,8 @@
     "index": 142,
     "key": "ORAS_Game_0090_0142",
     "original": "あれはてホテル",
-    "translation": "荒废旅馆"
+    "translation": "荒废酒店",
+    "context": "官"
   },
   {
     "index": 143,
@@ -913,7 +1007,8 @@
     "index": 144,
     "key": "ORAS_Game_0090_0144",
     "original": "うつろのま",
-    "translation": "虚空之间"
+    "translation": "虚空之室",
+    "context": "官"
   },
   {
     "index": 145,
@@ -926,7 +1021,8 @@
     "index": 146,
     "key": "ORAS_Game_0090_0146",
     "original": "わだつみのあな",
-    "translation": "海神之穴"
+    "translation": "海神之穴",
+    "context": "官"
   },
   {
     "index": 147,
@@ -939,7 +1035,8 @@
     "index": 148,
     "key": "ORAS_Game_0090_0148",
     "original": "フレンドサファリ",
-    "translation": "朋友原野区"
+    "translation": "朋友狩猎",
+    "context": "官"
   },
   {
     "index": 149,
@@ -952,7 +1049,8 @@
     "index": 150,
     "key": "ORAS_Game_0090_0150",
     "original": "かえんのま",
-    "translation": "火炎之间"
+    "translation": "火炎之室",
+    "context": "官"
   },
   {
     "index": 151,
@@ -965,7 +1063,8 @@
     "index": 152,
     "key": "ORAS_Game_0090_0152",
     "original": "すいもんのま",
-    "translation": "水门之间"
+    "translation": "水门之室",
+    "context": "官"
   },
   {
     "index": 153,
@@ -978,7 +1077,8 @@
     "index": 154,
     "key": "ORAS_Game_0090_0154",
     "original": "こうてつのま",
-    "translation": "钢铁之间"
+    "translation": "钢铁之室",
+    "context": "官"
   },
   {
     "index": 155,
@@ -991,7 +1091,8 @@
     "index": 156,
     "key": "ORAS_Game_0090_0156",
     "original": "りゅうしょうのま",
-    "translation": "龙章之间"
+    "translation": "龙章之室",
+    "context": "官"
   },
   {
     "index": 157,
@@ -1004,7 +1105,8 @@
     "index": 158,
     "key": "ORAS_Game_0090_0158",
     "original": "ひかりのま",
-    "translation": "光之间"
+    "translation": "光芒之室",
+    "context": "官"
   },
   {
     "index": 159,
@@ -1017,7 +1119,8 @@
     "index": 160,
     "key": "ORAS_Game_0090_0160",
     "original": "ポケモンリーグゲート",
-    "translation": "宝可梦联盟大门"
+    "translation": "宝可梦联盟闸口",
+    "context": "官"
   },
   {
     "index": 161,
@@ -1030,7 +1133,8 @@
     "index": 162,
     "key": "ORAS_Game_0090_0162",
     "original": "ミアレステーション",
-    "translation": "密阿雷车站"
+    "translation": "密阿雷车站",
+    "context": "官"
   },
   {
     "index": 163,
@@ -1043,7 +1147,8 @@
     "index": 164,
     "key": "ORAS_Game_0090_0164",
     "original": "キナンステーション",
-    "translation": "奇楠车站"
+    "translation": "奇楠车站",
+    "context": "官"
   },
   {
     "index": 165,
@@ -1056,7 +1161,8 @@
     "index": 166,
     "key": "ORAS_Game_0090_0166",
     "original": "コウジンすいぞくかん",
-    "translation": "古香水族馆"
+    "translation": "古香水族馆",
+    "context": "官"
   },
   {
     "index": 167,
@@ -1069,7 +1175,8 @@
     "index": 168,
     "key": "ORAS_Game_0090_0168",
     "original": "ななしのどうくつ",
-    "translation": "无名洞窟"
+    "translation": "无名洞窟",
+    "context": "官"
   },
   {
     "index": 169,
@@ -1082,7 +1189,8 @@
     "index": 170,
     "key": "ORAS_Game_0090_0170",
     "original": "ミシロタウン",
-    "translation": "未白镇"
+    "translation": "未白镇",
+    "context": "官"
   },
   {
     "index": 171,
@@ -1095,7 +1203,8 @@
     "index": 172,
     "key": "ORAS_Game_0090_0172",
     "original": "コトキタウン",
-    "translation": "古玫镇"
+    "translation": "古玫镇",
+    "context": "官"
   },
   {
     "index": 173,
@@ -1108,7 +1217,8 @@
     "index": 174,
     "key": "ORAS_Game_0090_0174",
     "original": "ムロタウン",
-    "translation": "武斗镇"
+    "translation": "武斗镇",
+    "context": "官"
   },
   {
     "index": 175,
@@ -1121,7 +1231,8 @@
     "index": 176,
     "key": "ORAS_Game_0090_0176",
     "original": "フエンタウン",
-    "translation": "釜炎镇"
+    "translation": "釜炎镇",
+    "context": "官"
   },
   {
     "index": 177,
@@ -1134,7 +1245,8 @@
     "index": 178,
     "key": "ORAS_Game_0090_0178",
     "original": "ハジツゲタウン",
-    "translation": "秋叶镇"
+    "translation": "秋叶镇",
+    "context": "官"
   },
   {
     "index": 179,
@@ -1147,7 +1259,8 @@
     "index": 180,
     "key": "ORAS_Game_0090_0180",
     "original": "シダケタウン",
-    "translation": "绿荫镇"
+    "translation": "绿茵镇",
+    "context": "官"
   },
   {
     "index": 181,
@@ -1160,7 +1273,8 @@
     "index": 182,
     "key": "ORAS_Game_0090_0182",
     "original": "キナギタウン",
-    "translation": "暮水镇"
+    "translation": "暮水镇",
+    "context": "官"
   },
   {
     "index": 183,
@@ -1173,7 +1287,8 @@
     "index": 184,
     "key": "ORAS_Game_0090_0184",
     "original": "トウカシティ",
-    "translation": "橙华市"
+    "translation": "橙华市",
+    "context": "官"
   },
   {
     "index": 185,
@@ -1186,7 +1301,8 @@
     "index": 186,
     "key": "ORAS_Game_0090_0186",
     "original": "カイナシティ",
-    "translation": "凯那市"
+    "translation": "凯那市",
+    "context": "官"
   },
   {
     "index": 187,
@@ -1199,7 +1315,8 @@
     "index": 188,
     "key": "ORAS_Game_0090_0188",
     "original": "キンセツシティ",
-    "translation": "紫堇市"
+    "translation": "紫堇市",
+    "context": "官"
   },
   {
     "index": 189,
@@ -1212,7 +1329,8 @@
     "index": 190,
     "key": "ORAS_Game_0090_0190",
     "original": "カナズミシティ",
-    "translation": "卡那兹市"
+    "translation": "卡那兹市",
+    "context": "官"
   },
   {
     "index": 191,
@@ -1225,7 +1343,8 @@
     "index": 192,
     "key": "ORAS_Game_0090_0192",
     "original": "ヒワマキシティ",
-    "translation": "茵郁市"
+    "translation": "茵郁市",
+    "context": "官"
   },
   {
     "index": 193,
@@ -1238,7 +1357,8 @@
     "index": 194,
     "key": "ORAS_Game_0090_0194",
     "original": "ミナモシティ",
-    "translation": "水静市"
+    "translation": "水静市",
+    "context": "官"
   },
   {
     "index": 195,
@@ -1251,7 +1371,8 @@
     "index": 196,
     "key": "ORAS_Game_0090_0196",
     "original": "トクサネシティ",
-    "translation": "绿岭市"
+    "translation": "绿岭市",
+    "context": "官"
   },
   {
     "index": 197,
@@ -1264,7 +1385,8 @@
     "index": 198,
     "key": "ORAS_Game_0090_0198",
     "original": "ルネシティ",
-    "translation": "琉璃市"
+    "translation": "琉璃市",
+    "context": "官"
   },
   {
     "index": 199,
@@ -1277,7 +1399,8 @@
     "index": 200,
     "key": "ORAS_Game_0090_0200",
     "original": "サイユウシティ",
-    "translation": "彩幽市"
+    "translation": "彩悠市",
+    "context": "官"
   },
   {
     "index": 201,
@@ -1290,7 +1413,8 @@
     "index": 202,
     "key": "ORAS_Game_0090_0202",
     "original": "ポケモンリーグ",
-    "translation": "宝可梦联盟"
+    "translation": "宝可梦联盟",
+    "context": "官"
   },
   {
     "index": 203,
@@ -1303,7 +1427,8 @@
     "index": 204,
     "key": "ORAS_Game_0090_0204",
     "original": "１０１ばんどうろ",
-    "translation": "101号道路"
+    "translation": "１０１号道路",
+    "context": "官"
   },
   {
     "index": 205,
@@ -1316,7 +1441,8 @@
     "index": 206,
     "key": "ORAS_Game_0090_0206",
     "original": "１０２ばんどうろ",
-    "translation": "102号道路"
+    "translation": "１０２号道路",
+    "context": "官"
   },
   {
     "index": 207,
@@ -1329,7 +1455,8 @@
     "index": 208,
     "key": "ORAS_Game_0090_0208",
     "original": "１０３ばんどうろ",
-    "translation": "103号道路"
+    "translation": "１０３号道路",
+    "context": "官"
   },
   {
     "index": 209,
@@ -1342,7 +1469,8 @@
     "index": 210,
     "key": "ORAS_Game_0090_0210",
     "original": "１０４ばんどうろ",
-    "translation": "104号道路"
+    "translation": "１０４号道路",
+    "context": "官"
   },
   {
     "index": 211,
@@ -1355,7 +1483,8 @@
     "index": 212,
     "key": "ORAS_Game_0090_0212",
     "original": "１０５ばんすいどう",
-    "translation": "105号水道"
+    "translation": "１０５号水路",
+    "context": "官"
   },
   {
     "index": 213,
@@ -1368,7 +1497,8 @@
     "index": 214,
     "key": "ORAS_Game_0090_0214",
     "original": "１０６ばんすいどう",
-    "translation": "106号水道"
+    "translation": "１０６号水路",
+    "context": "官"
   },
   {
     "index": 215,
@@ -1381,7 +1511,8 @@
     "index": 216,
     "key": "ORAS_Game_0090_0216",
     "original": "１０７ばんすいどう",
-    "translation": "107号水道"
+    "translation": "１０７号水路",
+    "context": "官"
   },
   {
     "index": 217,
@@ -1394,7 +1525,8 @@
     "index": 218,
     "key": "ORAS_Game_0090_0218",
     "original": "１０８ばんすいどう",
-    "translation": "108号水道"
+    "translation": "１０８号水路",
+    "context": "官"
   },
   {
     "index": 219,
@@ -1407,7 +1539,8 @@
     "index": 220,
     "key": "ORAS_Game_0090_0220",
     "original": "１０９ばんすいどう",
-    "translation": "109号水道"
+    "translation": "１０９号水路",
+    "context": "官"
   },
   {
     "index": 221,
@@ -1420,7 +1553,8 @@
     "index": 222,
     "key": "ORAS_Game_0090_0222",
     "original": "１１０ばんどうろ",
-    "translation": "110号道路"
+    "translation": "１１０号道路",
+    "context": "官"
   },
   {
     "index": 223,
@@ -1433,7 +1567,8 @@
     "index": 224,
     "key": "ORAS_Game_0090_0224",
     "original": "１１１ばんどうろ",
-    "translation": "111号道路"
+    "translation": "１１１号道路",
+    "context": "官"
   },
   {
     "index": 225,
@@ -1446,7 +1581,8 @@
     "index": 226,
     "key": "ORAS_Game_0090_0226",
     "original": "１１２ばんどうろ",
-    "translation": "112号道路"
+    "translation": "１１２号道路",
+    "context": "官"
   },
   {
     "index": 227,
@@ -1459,7 +1595,8 @@
     "index": 228,
     "key": "ORAS_Game_0090_0228",
     "original": "１１３ばんどうろ",
-    "translation": "113号道路"
+    "translation": "１１３号道路",
+    "context": "官"
   },
   {
     "index": 229,
@@ -1472,7 +1609,8 @@
     "index": 230,
     "key": "ORAS_Game_0090_0230",
     "original": "１１４ばんどうろ",
-    "translation": "114号道路"
+    "translation": "１１４号道路",
+    "context": "官"
   },
   {
     "index": 231,
@@ -1485,7 +1623,8 @@
     "index": 232,
     "key": "ORAS_Game_0090_0232",
     "original": "１１５ばんどうろ",
-    "translation": "115号道路"
+    "translation": "１１５号道路",
+    "context": "官"
   },
   {
     "index": 233,
@@ -1498,7 +1637,8 @@
     "index": 234,
     "key": "ORAS_Game_0090_0234",
     "original": "１１６ばんどうろ",
-    "translation": "116号道路"
+    "translation": "１１６号道路",
+    "context": "官"
   },
   {
     "index": 235,
@@ -1511,7 +1651,8 @@
     "index": 236,
     "key": "ORAS_Game_0090_0236",
     "original": "１１７ばんどうろ",
-    "translation": "117号道路"
+    "translation": "１１７号道路",
+    "context": "官"
   },
   {
     "index": 237,
@@ -1524,7 +1665,8 @@
     "index": 238,
     "key": "ORAS_Game_0090_0238",
     "original": "１１８ばんどうろ",
-    "translation": "118号道路"
+    "translation": "１１８号道路",
+    "context": "官"
   },
   {
     "index": 239,
@@ -1537,7 +1679,8 @@
     "index": 240,
     "key": "ORAS_Game_0090_0240",
     "original": "１１９ばんどうろ",
-    "translation": "119号道路"
+    "translation": "１１９号道路",
+    "context": "官"
   },
   {
     "index": 241,
@@ -1550,7 +1693,8 @@
     "index": 242,
     "key": "ORAS_Game_0090_0242",
     "original": "１２０ばんどうろ",
-    "translation": "120号道路"
+    "translation": "１２０号道路",
+    "context": "官"
   },
   {
     "index": 243,
@@ -1563,7 +1707,8 @@
     "index": 244,
     "key": "ORAS_Game_0090_0244",
     "original": "１２１ばんどうろ",
-    "translation": "121号道路"
+    "translation": "１２１号道路",
+    "context": "官"
   },
   {
     "index": 245,
@@ -1576,7 +1721,8 @@
     "index": 246,
     "key": "ORAS_Game_0090_0246",
     "original": "１２２ばんすいどう",
-    "translation": "122号水道"
+    "translation": "１２２号水路",
+    "context": "官"
   },
   {
     "index": 247,
@@ -1589,7 +1735,8 @@
     "index": 248,
     "key": "ORAS_Game_0090_0248",
     "original": "１２３ばんどうろ",
-    "translation": "123号道路"
+    "translation": "１２３号道路",
+    "context": "官"
   },
   {
     "index": 249,
@@ -1602,7 +1749,8 @@
     "index": 250,
     "key": "ORAS_Game_0090_0250",
     "original": "１２４ばんすいどう",
-    "translation": "124号水道"
+    "translation": "１２４号水路",
+    "context": "官"
   },
   {
     "index": 251,
@@ -1615,7 +1763,8 @@
     "index": 252,
     "key": "ORAS_Game_0090_0252",
     "original": "１２５ばんすいどう",
-    "translation": "125号水道"
+    "translation": "１２５号水路",
+    "context": "官"
   },
   {
     "index": 253,
@@ -1628,7 +1777,8 @@
     "index": 254,
     "key": "ORAS_Game_0090_0254",
     "original": "１２６ばんすいどう",
-    "translation": "126号水道"
+    "translation": "１２６号水路",
+    "context": "官"
   },
   {
     "index": 255,
@@ -1641,7 +1791,8 @@
     "index": 256,
     "key": "ORAS_Game_0090_0256",
     "original": "１２７ばんすいどう",
-    "translation": "127号水道"
+    "translation": "１２７号水路",
+    "context": "官"
   },
   {
     "index": 257,
@@ -1654,7 +1805,8 @@
     "index": 258,
     "key": "ORAS_Game_0090_0258",
     "original": "１２８ばんすいどう",
-    "translation": "128号水道"
+    "translation": "１２８号水路",
+    "context": "官"
   },
   {
     "index": 259,
@@ -1667,7 +1819,8 @@
     "index": 260,
     "key": "ORAS_Game_0090_0260",
     "original": "１２９ばんすいどう",
-    "translation": "129号水道"
+    "translation": "１２９号水路",
+    "context": "官"
   },
   {
     "index": 261,
@@ -1680,7 +1833,8 @@
     "index": 262,
     "key": "ORAS_Game_0090_0262",
     "original": "１３０ばんすいどう",
-    "translation": "130号水道"
+    "translation": "１３０号水路",
+    "context": "官"
   },
   {
     "index": 263,
@@ -1693,7 +1847,8 @@
     "index": 264,
     "key": "ORAS_Game_0090_0264",
     "original": "１３１ばんすいどう",
-    "translation": "131号水道"
+    "translation": "１３１号水路",
+    "context": "官"
   },
   {
     "index": 265,
@@ -1706,7 +1861,8 @@
     "index": 266,
     "key": "ORAS_Game_0090_0266",
     "original": "１３２ばんすいどう",
-    "translation": "132号水道"
+    "translation": "１３２号水路",
+    "context": "官"
   },
   {
     "index": 267,
@@ -1719,7 +1875,8 @@
     "index": 268,
     "key": "ORAS_Game_0090_0268",
     "original": "１３３ばんすいどう",
-    "translation": "133号水道"
+    "translation": "１３３号水路",
+    "context": "官"
   },
   {
     "index": 269,
@@ -1732,7 +1889,8 @@
     "index": 270,
     "key": "ORAS_Game_0090_0270",
     "original": "１３４ばんすいどう",
-    "translation": "134号水道"
+    "translation": "１３４号水路",
+    "context": "官"
   },
   {
     "index": 271,
@@ -1745,7 +1903,8 @@
     "index": 272,
     "key": "ORAS_Game_0090_0272",
     "original": "りゅうせいのたき",
-    "translation": "流星瀑布"
+    "translation": "流星瀑布",
+    "context": "官"
   },
   {
     "index": 273,
@@ -1758,7 +1917,8 @@
     "index": 274,
     "key": "ORAS_Game_0090_0274",
     "original": "カナシダトンネル",
-    "translation": "卡绿隧道"
+    "translation": "卡绿隧道",
+    "context": "官"
   },
   {
     "index": 275,
@@ -1771,7 +1931,8 @@
     "index": 276,
     "key": "ORAS_Game_0090_0276",
     "original": "？？？",
-    "translation": "？？？"
+    "translation": "？？？",
+    "context": "官"
   },
   {
     "index": 277,
@@ -1784,7 +1945,8 @@
     "index": 278,
     "key": "ORAS_Game_0090_0278",
     "original": "さばくいせき",
-    "translation": "沙漠遗迹"
+    "translation": "沙漠遗迹",
+    "context": "官"
   },
   {
     "index": 279,
@@ -1797,7 +1959,8 @@
     "index": 280,
     "key": "ORAS_Game_0090_0280",
     "original": "いしのどうくつ",
-    "translation": "石之洞窟"
+    "translation": "石之洞窟",
+    "context": "官"
   },
   {
     "index": 281,
@@ -1810,7 +1973,8 @@
     "index": 282,
     "key": "ORAS_Game_0090_0282",
     "original": "トウカのもり",
-    "translation": "橙华森林"
+    "translation": "橙华森林",
+    "context": "官"
   },
   {
     "index": 283,
@@ -1823,7 +1987,8 @@
     "index": 284,
     "key": "ORAS_Game_0090_0284",
     "original": "えんとつやま",
-    "translation": "烟囱山"
+    "translation": "烟囱山",
+    "context": "官"
   },
   {
     "index": 285,
@@ -1836,7 +2001,8 @@
     "index": 286,
     "key": "ORAS_Game_0090_0286",
     "original": "デコボコさんどう",
-    "translation": "凹凸山道"
+    "translation": "凹凸山道",
+    "context": "官"
   },
   {
     "index": 287,
@@ -1849,7 +2015,8 @@
     "index": 288,
     "key": "ORAS_Game_0090_0288",
     "original": "ほのおのぬけみち",
-    "translation": "热焰小径"
+    "translation": "烈焰小径",
+    "context": "官"
   },
   {
     "index": 289,
@@ -1862,7 +2029,8 @@
     "index": 290,
     "key": "ORAS_Game_0090_0290",
     "original": "おくりびやま",
-    "translation": "送神山"
+    "translation": "送神山",
+    "context": "官"
   },
   {
     "index": 291,
@@ -1875,7 +2043,8 @@
     "index": 292,
     "key": "ORAS_Game_0090_0292",
     "original": "アクアだんアジト",
-    "translation": "海洋队本部"
+    "translation": "海洋队基地",
+    "context": "官"
   },
   {
     "index": 293,
@@ -1888,7 +2057,8 @@
     "index": 294,
     "key": "ORAS_Game_0090_0294",
     "original": "かいていどうくつ",
-    "translation": "海底洞窟"
+    "translation": "海底洞窟",
+    "context": "官"
   },
   {
     "index": 295,
@@ -1901,7 +2071,8 @@
     "index": 296,
     "key": "ORAS_Game_0090_0296",
     "original": "めざめのほこら",
-    "translation": "觉醒祠堂"
+    "translation": "觉醒神殿",
+    "context": "官"
   },
   {
     "index": 297,
@@ -1914,7 +2085,8 @@
     "index": 298,
     "key": "ORAS_Game_0090_0298",
     "original": "チャンピオンロード",
-    "translation": "冠军之路"
+    "translation": "冠军之路",
+    "context": "官"
   },
   {
     "index": 299,
@@ -1927,7 +2099,8 @@
     "index": 300,
     "key": "ORAS_Game_0090_0300",
     "original": "あさせのほらあな",
-    "translation": "浅滩洞穴"
+    "translation": "浅滩洞穴",
+    "context": "官"
   },
   {
     "index": 301,
@@ -1940,7 +2113,8 @@
     "index": 302,
     "key": "ORAS_Game_0090_0302",
     "original": "ニューキンセツ",
-    "translation": "新紫堇"
+    "translation": "新紫堇",
+    "context": "官"
   },
   {
     "index": 303,
@@ -1953,7 +2127,8 @@
     "index": 304,
     "key": "ORAS_Game_0090_0304",
     "original": "シーキンセツ",
-    "translation": "海紫堇"
+    "translation": "海紫堇",
+    "context": "官"
   },
   {
     "index": 305,
@@ -1966,7 +2141,8 @@
     "index": 306,
     "key": "ORAS_Game_0090_0306",
     "original": "こじまのよこあな",
-    "translation": "小岛横穴"
+    "translation": "小岛洞穴",
+    "context": "官"
   },
   {
     "index": 307,
@@ -1979,7 +2155,8 @@
     "index": 308,
     "key": "ORAS_Game_0090_0308",
     "original": "こだいづか",
-    "translation": "古代坟墓"
+    "translation": "古代坟墓",
+    "context": "官"
   },
   {
     "index": 309,
@@ -1992,7 +2169,8 @@
     "index": 310,
     "key": "ORAS_Game_0090_0310",
     "original": "おふれのせきしつ",
-    "translation": "布告石室"
+    "translation": "布告石室",
+    "context": "官"
   },
   {
     "index": 311,
@@ -2005,7 +2183,8 @@
     "index": 312,
     "key": "ORAS_Game_0090_0312",
     "original": "ひでりのいわと",
-    "translation": "天旱石窟"
+    "translation": "天旱石窟",
+    "context": "官"
   },
   {
     "index": 313,
@@ -2018,7 +2197,8 @@
     "index": 314,
     "key": "ORAS_Game_0090_0314",
     "original": "マグマだんアジト",
-    "translation": "熔岩队本部"
+    "translation": "熔岩队基地",
+    "context": "官"
   },
   {
     "index": 315,
@@ -2031,7 +2211,8 @@
     "index": 316,
     "key": "ORAS_Game_0090_0316",
     "original": "そらのはしら",
-    "translation": "天空之柱"
+    "translation": "天空之柱",
+    "context": "官"
   },
   {
     "index": 317,
@@ -2044,7 +2225,8 @@
     "index": 318,
     "key": "ORAS_Game_0090_0318",
     "original": "バトルリゾート",
-    "translation": "对战名胜区"
+    "translation": "对战度假地",
+    "context": "官"
   },
   {
     "index": 319,
@@ -2057,7 +2239,8 @@
     "index": 320,
     "key": "ORAS_Game_0090_0320",
     "original": "みなみのことう",
-    "translation": "南方孤岛"
+    "translation": "南方孤岛",
+    "context": "官"
   },
   {
     "index": 321,
@@ -2070,7 +2253,8 @@
     "index": 322,
     "key": "ORAS_Game_0090_0322",
     "original": "タイドリップごう",
-    "translation": "破浪号"
+    "translation": "破浪号",
+    "context": "官"
   },
   {
     "index": 323,
@@ -2083,7 +2267,8 @@
     "index": 324,
     "key": "ORAS_Game_0090_0324",
     "original": "サファリゾーン",
-    "translation": "狩猎地带"
+    "translation": "狩猎地带",
+    "context": "官"
   },
   {
     "index": 325,
@@ -2096,7 +2281,8 @@
     "index": 326,
     "key": "ORAS_Game_0090_0326",
     "original": "マボロシもり",
-    "translation": "幻影森林"
+    "translation": "幻之森林",
+    "context": "官"
   },
   {
     "index": 327,
@@ -2109,7 +2295,8 @@
     "index": 328,
     "key": "ORAS_Game_0090_0328",
     "original": "マボロシどうくつ",
-    "translation": "幻影洞窟"
+    "translation": "幻之洞窟",
+    "context": "官"
   },
   {
     "index": 329,
@@ -2122,7 +2309,8 @@
     "index": 330,
     "key": "ORAS_Game_0090_0330",
     "original": "マボロシじま",
-    "translation": "幻影岛屿"
+    "translation": "幻之岛",
+    "context": "官"
   },
   {
     "index": 331,
@@ -2135,7 +2323,8 @@
     "index": 332,
     "key": "ORAS_Game_0090_0332",
     "original": "マボロシやま",
-    "translation": "幻影山脉"
+    "translation": "幻之山脉",
+    "context": "官"
   },
   {
     "index": 333,
@@ -2148,7 +2337,8 @@
     "index": 334,
     "key": "ORAS_Game_0090_0334",
     "original": "みかいのもり",
-    "translation": "原始森林"
+    "translation": "原始森林",
+    "context": "官"
   },
   {
     "index": 335,
@@ -2161,7 +2351,8 @@
     "index": 336,
     "key": "ORAS_Game_0090_0336",
     "original": "なもなきへいげん",
-    "translation": "无名平原"
+    "translation": "无名平原",
+    "context": "官"
   },
   {
     "index": 337,
@@ -2174,7 +2365,8 @@
     "index": 338,
     "key": "ORAS_Game_0090_0338",
     "original": "みちのどうくつ",
-    "translation": "未知洞窟"
+    "translation": "未知洞窟",
+    "context": "官"
   },
   {
     "index": 339,
@@ -2187,7 +2379,8 @@
     "index": 340,
     "key": "ORAS_Game_0090_0340",
     "original": "おぼろのどうくつ",
-    "translation": "朦胧洞窟"
+    "translation": "朦胧洞窟",
+    "context": "官"
   },
   {
     "index": 341,
@@ -2200,7 +2393,8 @@
     "index": 342,
     "key": "ORAS_Game_0090_0342",
     "original": "いびつなあな",
-    "translation": "歪曲洞穴"
+    "translation": "歪曲洞穴",
+    "context": "官"
   },
   {
     "index": 343,
@@ -2213,7 +2407,8 @@
     "index": 344,
     "key": "ORAS_Game_0090_0344",
     "original": "ゆみなりのしま",
-    "translation": "弓形之岛"
+    "translation": "弓形岛",
+    "context": "官"
   },
   {
     "index": 345,
@@ -2226,7 +2421,8 @@
     "index": 346,
     "key": "ORAS_Game_0090_0346",
     "original": "ひみつのこじま",
-    "translation": "秘密小岛"
+    "translation": "秘密小岛",
+    "context": "官"
   },
   {
     "index": 347,
@@ -2239,7 +2435,8 @@
     "index": 348,
     "key": "ORAS_Game_0090_0348",
     "original": "おおぞら",
-    "translation": "天空"
+    "translation": "高空",
+    "context": "官"
   },
   {
     "index": 349,
@@ -2252,7 +2449,8 @@
     "index": 350,
     "key": "ORAS_Game_0090_0350",
     "original": "ひみつのいそべ",
-    "translation": "秘密海滨"
+    "translation": "秘密海滨",
+    "context": "官"
   },
   {
     "index": 351,
@@ -2265,7 +2463,8 @@
     "index": 352,
     "key": "ORAS_Game_0090_0352",
     "original": "ひみつのはなばたけ",
-    "translation": "秘密花圃"
+    "translation": "秘密花圃",
+    "context": "官"
   },
   {
     "index": 353,
@@ -2278,7 +2477,8 @@
     "index": 354,
     "key": "ORAS_Game_0090_0354",
     "original": "ひみつきち",
-    "translation": "秘密基地"
+    "translation": "秘密基地",
+    "context": "官"
   },
   {
     "index": 355,

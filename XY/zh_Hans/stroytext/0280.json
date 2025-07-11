@@ -21,13 +21,15 @@
     "index": 3,
     "key": "XY_Story_0280_0003",
     "original": "つりたい！",
-    "translation": "给我一根吧"
+    "translation": "好！",
+    "context": "官"
   },
   {
     "index": 4,
     "key": "XY_Story_0280_0004",
     "original": "また　こんど",
-    "translation": "下次再给我吧"
+    "translation": "下次",
+    "context": "官"
   },
   {
     "index": 5,
@@ -57,7 +59,7 @@
     "index": 9,
     "key": "XY_Story_0280_0009",
     "original": "１３ばんどうろの　はつでんしょは\nカロスじまんの　はつでんしょ\\c\nさいせんたん　ぎじゅつで\nでんきを　うみだしているんだよ",
-    "translation": "13号道路上的发电厂是卡洛斯\n地区的名胜。\\c\n它的发电技术放眼全世界\n都是遥遥领先的。"
+    "translation": "１３号道路上的发电厂是卡洛斯\n地区的名胜。\\c\n它的发电技术放眼全世界\n都是遥遥领先的。"
   },
   {
     "index": 10,
@@ -105,7 +107,8 @@
     "index": 17,
     "key": "XY_Story_0280_0017",
     "original": "……おかねが　たりなかった",
-    "translation": "钱没有带够呢……"
+    "translation": "……你的钱不够呀！",
+    "context": "官"
   },
   {
     "index": 18,
@@ -165,25 +168,29 @@
     "index": 27,
     "key": "XY_Story_0280_0027",
     "original": "ないしょばなし",
-    "translation": "密语"
+    "translation": "密语",
+    "context": "官"
   },
   {
     "index": 28,
     "key": "XY_Story_0280_0028",
     "original": "アクロバット",
-    "translation": "杂技"
+    "translation": "杂技",
+    "context": "官"
   },
   {
     "index": 29,
     "key": "XY_Story_0280_0029",
     "original": "さしおさえ",
-    "translation": "查封"
+    "translation": "查封",
+    "context": "官"
   },
   {
     "index": 30,
     "key": "XY_Story_0280_0030",
     "original": "トリックルーム",
-    "translation": "戏法空间"
+    "translation": "戏法空间",
+    "context": "官"
   },
   {
     "index": 31,

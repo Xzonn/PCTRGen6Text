@@ -15,7 +15,8 @@
     "index": 2,
     "key": "ORAS_Story_0629_0002",
     "original": "どの　ポケモン　でしょうか？",
-    "translation": "你想让我看看哪一只\n宝可梦呢？"
+    "translation": "哪只宝可梦呢？",
+    "context": "官"
   },
   {
     "index": 3,
@@ -74,7 +75,8 @@
     "index": 12,
     "key": "ORAS_Story_0629_0012",
     "original": "[VAR 0100(0000)]は　[VAR 0101(0001)]に\nあしあとリボンを　つけてあげた！",
-    "translation": "[VAR 0100(0000)]把脚印奖章戴到了\n[VAR 0101(0001)]的身上。"
+    "translation": "[VAR 0100(0000)]给[VAR 0101(0001)]\n戴上了脚印奖章！",
+    "context": "官"
   },
   {
     "index": 13,

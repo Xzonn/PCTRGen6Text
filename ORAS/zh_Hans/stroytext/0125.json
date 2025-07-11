@@ -51,7 +51,8 @@
     "index": 8,
     "key": "ORAS_Story_0125_0008",
     "original": "だいじに　そだてなさいよ！",
-    "translation": "您一定要好好照顾它哦！"
+    "translation": "记得好好照顾它哦！",
+    "context": "官"
   },
   {
     "index": 9,
@@ -63,13 +64,15 @@
     "index": 10,
     "key": "ORAS_Story_0125_0010",
     "original": "わしが　もらってしまうぞ\nほんとうは　ほしいんじゃろ？",
-    "translation": "那我就把它收下了，您真的\n没有反悔吗？"
+    "translation": "那我就拿走啦，\n其实你很想要吧？",
+    "context": "官"
   },
   {
     "index": 11,
     "key": "ORAS_Story_0125_0011",
     "original": "それじゃ　わしが　もらおう\nありがとよ",
-    "translation": "好吧，那我就收下了，\n谢谢您！"
+    "translation": "那就送给我吧，\n谢谢啦。",
+    "context": "官"
   },
   {
     "index": 12,
@@ -87,7 +90,8 @@
     "index": 14,
     "key": "ORAS_Story_0125_0014",
     "original": "それじゃ　また　きておくれ",
-    "translation": "好的，别忘了下次再来哦。"
+    "translation": "那么，下次再来哦。",
+    "context": "官"
   },
   {
     "index": 15,
@@ -147,7 +151,8 @@
     "index": 24,
     "key": "ORAS_Story_0125_0024",
     "original": "[VAR 0101(0000)]を　ひきとるなら\nりょうきんは　[VAR 0204(0001,0000)]円　だよ",
-    "translation": "您目前的保管费是[VAR 0204(0001,0000)]元，现在\n就要把[VAR 0101(0000)]接走吗？"
+    "translation": "如果领回[VAR 0101(0000)]，\n需要支付费用$[VAR 0204(0001,0000)]哦。",
+    "context": "官"
   },
   {
     "index": 25,
@@ -165,7 +170,8 @@
     "index": 27,
     "key": "ORAS_Story_0125_0027",
     "original": "もう　１ぴきも　ひきとるかい？",
-    "translation": "另一只要不要也一起接走呢？"
+    "translation": "要不要领回剩下的１只宝可梦？",
+    "context": "官"
   },
   {
     "index": 28,
@@ -183,61 +189,71 @@
     "index": 30,
     "key": "ORAS_Story_0125_0030",
     "original": "あずける",
-    "translation": "寄存宝可梦"
+    "translation": "寄放",
+    "context": "官"
   },
   {
     "index": 31,
     "key": "ORAS_Story_0125_0031",
     "original": "ひきとる",
-    "translation": "把宝可梦接走"
+    "translation": "领回",
+    "context": "官"
   },
   {
     "index": 32,
     "key": "ORAS_Story_0125_0032",
     "original": "やめる",
-    "translation": "就先这样吧"
+    "translation": "退出",
+    "context": "官"
   },
   {
     "index": 33,
     "key": "ORAS_Story_0125_0033",
     "original": "ＬＶ[VAR 0202(0001)]",
-    "translation": "[VAR 0202(0001)]级"
+    "translation": "ＬＶ[VAR 0202(0001)]",
+    "context": "官"
   },
   {
     "index": 34,
     "key": "ORAS_Story_0125_0034",
     "original": "[VAR 0101(0000)]♂　ＬＶ[VAR 0202(0001)]",
-    "translation": "[VAR 0202(0001)]级的雄性[VAR 0101(0000)]"
+    "translation": "[VAR 0101(0000)]♂　ＬＶ[VAR 0202(0001)]",
+    "context": "官"
   },
   {
     "index": 35,
     "key": "ORAS_Story_0125_0035",
     "original": "[VAR 0101(0000)]♀　ＬＶ[VAR 0202(0001)]",
-    "translation": "[VAR 0202(0001)]级的雌性[VAR 0101(0000)]"
+    "translation": "[VAR 0101(0000)]♀　ＬＶ[VAR 0202(0001)]",
+    "context": "官"
   },
   {
     "index": 36,
     "key": "ORAS_Story_0125_0036",
     "original": "[VAR 0101(0000)]　ＬＶ[VAR 0202(0001)]",
-    "translation": "[VAR 0202(0001)]级的[VAR 0101(0000)]"
+    "translation": "[VAR 0101(0000)]　ＬＶ[VAR 0202(0001)]",
+    "context": "官"
   },
   {
     "index": 37,
     "key": "ORAS_Story_0125_0037",
     "original": "おや……？",
-    "translation": "咦？"
+    "translation": "哦……？",
+    "context": "官"
   },
   {
     "index": 38,
     "key": "ORAS_Story_0125_0038",
     "original": "タマゴが　かえって\n[VAR 0101(0000)]が　うまれた！",
-    "translation": "[VAR 0101(0000)]从蛋中孵出来了！"
+    "translation": "蛋孵化成[VAR 0101(0000)]了！",
+    "context": "官"
   },
   {
     "index": 39,
     "key": "ORAS_Story_0125_0039",
     "original": "うまれた　[VAR 0101(0000)]に\nニックネームを　つけますか？",
-    "translation": "要给刚孵出来的[VAR 0101(0000)]\n取个昵称吗？"
+    "translation": "要给孵出来的[VAR 0101(0000)]\n起昵称吗？",
+    "context": "官"
   },
   {
     "index": 40,
@@ -387,7 +403,7 @@
     "index": 64,
     "key": "ORAS_Story_0125_0064",
     "original": "[VAR 0101(0000)]を　ひきとるなら\nりょうきんは　[VAR 0204(0001,0000)]円　になります！\\r\nひきとりますか？",
-    "translation": "您目前的保管费是[VAR 0204(0001,0000)]元，现在\n就要把[VAR 0101(0000)]接走吗？"
+    "translation": "您目前的保管费是$[VAR 0204(0001,0000)]，现在\n就要把[VAR 0101(0000)]接走吗？"
   },
   {
     "index": 65,

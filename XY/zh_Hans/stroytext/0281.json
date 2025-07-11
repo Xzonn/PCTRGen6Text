@@ -3,7 +3,8 @@
     "index": 0,
     "key": "XY_Story_0281_0000",
     "original": "おっ？",
-    "translation": "哦？"
+    "translation": "哦……？",
+    "context": "官"
   },
   {
     "index": 1,
@@ -27,7 +28,8 @@
     "index": 4,
     "key": "XY_Story_0281_0004",
     "original": "あっ",
-    "translation": "[VAR 0100(0000)]，我们来了！"
+    "translation": "……！",
+    "context": "官"
   },
   {
     "index": 5,
@@ -87,7 +89,8 @@
     "index": 14,
     "key": "XY_Story_0281_0014",
     "original": "うんうん",
-    "translation": "没错，就是这样了"
+    "translation": "嗯嗯",
+    "context": "官"
   },
   {
     "index": 15,

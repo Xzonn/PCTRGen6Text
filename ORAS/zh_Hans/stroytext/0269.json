@@ -3,13 +3,13 @@
     "index": 0,
     "key": "ORAS_Story_0269_0000",
     "original": "……なつかしいな\n１０３ばんどうろ",
-    "translation": "再次回到103号道路的感觉\n真是好让人怀念啊。"
+    "translation": "再次回到１０３号道路的感觉\n真是好让人怀念啊。"
   },
   {
     "index": 1,
     "key": "ORAS_Story_0269_0001",
     "original": "わあ！\nなつかしいなあ　１０３ばんどうろ",
-    "translation": "我们又回到103号道路了。\n这种感觉真是好让人怀念啊！"
+    "translation": "我们又回到１０３号道路了。\n这种感觉真是好让人怀念啊！"
   },
   {
     "index": 2,
@@ -99,13 +99,15 @@
     "index": 16,
     "key": "ORAS_Story_0269_0016",
     "original": "……　……　……",
-    "translation": "……"
+    "translation": "………………",
+    "context": "官"
   },
   {
     "index": 17,
     "key": "ORAS_Story_0269_0017",
     "original": "……　……　……",
-    "translation": "……"
+    "translation": "………………",
+    "context": "官"
   },
   {
     "index": 18,
@@ -171,7 +173,8 @@
     "index": 28,
     "key": "ORAS_Story_0269_0028",
     "original": "……おっ",
-    "translation": "哦？"
+    "translation": "……！",
+    "context": "官"
   },
   {
     "index": 29,

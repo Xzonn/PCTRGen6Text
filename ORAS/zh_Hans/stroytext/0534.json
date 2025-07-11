@@ -39,13 +39,15 @@
     "index": 6,
     "key": "ORAS_Story_0534_0006",
     "original": "ほんとに？",
-    "translation": "真的吗？"
+    "translation": "真的吗？",
+    "context": "官"
   },
   {
     "index": 7,
     "key": "ORAS_Story_0534_0007",
     "original": "………",
-    "translation": "嗯……"
+    "translation": "………………",
+    "context": "官"
   },
   {
     "index": 8,
@@ -164,7 +166,8 @@
     "index": 27,
     "key": "ORAS_Story_0534_0027",
     "original": "ん？",
-    "translation": "哦？"
+    "translation": "哦……？",
+    "context": "官"
   },
   {
     "index": 28,
@@ -457,7 +460,7 @@
     "index": 76,
     "key": "ORAS_Story_0534_0076",
     "original": "ここは　ミナモシティ\nりくちの　さいはて　うみの　はじまり",
-    "translation": "水静市\n陆地与大海就是在这里相接的。"
+    "translation": "这里是水静市\n陆地止息，大海开始之地"
   },
   {
     "index": 77,

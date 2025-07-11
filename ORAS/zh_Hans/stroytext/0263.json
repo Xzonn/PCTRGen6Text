@@ -3,19 +3,22 @@
     "index": 0,
     "key": "ORAS_Story_0263_0000",
     "original": "スプレーの　こうかが　きれた！",
-    "translation": "这个喷雾已经用完了。"
+    "translation": "喷雾的效果消失了！",
+    "context": "官"
   },
   {
     "index": 1,
     "key": "ORAS_Story_0263_0001",
     "original": "スプレーの　こうかが　きれた！\nつづけて　つかいますか？",
-    "translation": "这个喷雾已经用完了，\n再用一个吗？"
+    "translation": "喷雾的效果消失了！\n要继续使用吗？",
+    "context": "官"
   },
   {
     "index": 2,
     "key": "ORAS_Story_0263_0002",
     "original": "[VAR 0100(0000)]は\n[VAR 0109(0001)]を　つかった！",
-    "translation": "[VAR 0100(0000)]使用了[VAR 0109(0001)]。"
+    "translation": "[VAR 0100(0000)]\n使用了[VAR 0109(0001)]！",
+    "context": "官"
   },
   {
     "index": 3,
@@ -51,25 +54,29 @@
     "index": 8,
     "key": "ORAS_Story_0263_0008",
     "original": "なぜだか\nあまいかおりは　きえてしまった……",
-    "translation": "甜甜香气好像变淡了呢……"
+    "translation": "不知为何，\n甜甜香气消散了……",
+    "context": "官"
   },
   {
     "index": 9,
     "key": "ORAS_Story_0263_0009",
     "original": "タイミングが　はやすぎた！",
-    "translation": "糟糕，刚才杆收得太快了。"
+    "translation": "提竿时机太早！",
+    "context": "官"
   },
   {
     "index": 10,
     "key": "ORAS_Story_0263_0010",
     "original": "タイミングが　おそすぎた！",
-    "translation": "糟糕，刚才杆收得太慢了。"
+    "translation": "提竿时机太晚！",
+    "context": "官"
   },
   {
     "index": 11,
     "key": "ORAS_Story_0263_0011",
     "original": "つれないなぁ……",
-    "translation": "好像没有宝可梦\n在咬杆呢……"
+    "translation": "钓不到啊……",
+    "context": "官"
   },
   {
     "index": 12,
@@ -105,6 +112,7 @@
     "index": 17,
     "key": "ORAS_Story_0263_0017",
     "original": "ここでは　おりられない！",
-    "translation": "你是不能从这里离开的。"
+    "translation": "这里无法下车！",
+    "context": "官"
   }
 ]

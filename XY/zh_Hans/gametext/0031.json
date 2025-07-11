@@ -10,13 +10,15 @@
     "index": 1,
     "key": "XY_Game_0031_0001",
     "original": "どこへ　とびますか？",
-    "translation": "你想要飞到哪里呢？"
+    "translation": "飞往哪里？",
+    "context": "官"
   },
   {
     "index": 2,
     "key": "XY_Game_0031_0002",
     "original": "せいそくちふめい",
-    "translation": "栖息地不明"
+    "translation": "栖息地不明",
+    "context": "官"
   },
   {
     "index": 3,
@@ -201,7 +203,7 @@
     "index": 33,
     "key": "XY_Game_0031_0033",
     "original": "７ばんどうろと　ショウヨウシティを　むすぶ\nポケモン　ズバットが　めだつ　ほらあな",
-    "translation": "这个连结7号道路和遥香市的洞穴\n因为超音蝠聚居而广为人知。"
+    "translation": "这个连接７号道路和遥香市的洞穴\n因为超音蝠聚居而广为人知。"
   },
   {
     "index": 34,
@@ -391,7 +393,8 @@
     "index": 65,
     "key": "XY_Game_0031_0065",
     "original": "ショボンヌじょう",
-    "translation": "懒洋洋城"
+    "translation": "逊毕勒城",
+    "context": "官"
   },
   {
     "index": 66,
@@ -409,13 +412,15 @@
     "index": 68,
     "key": "XY_Game_0031_0068",
     "original": "トレーナーズスクール",
-    "translation": "训练家学校"
+    "translation": "训练家学校",
+    "context": "官"
   },
   {
     "index": 69,
     "key": "XY_Game_0031_0069",
     "original": "プリズムタワー",
-    "translation": "棱镜塔"
+    "translation": "棱镜塔",
+    "context": "官"
   },
   {
     "index": 70,
@@ -427,7 +432,8 @@
     "index": 71,
     "key": "XY_Game_0031_0071",
     "original": "ミアレステーション",
-    "translation": "密阿雷车站"
+    "translation": "密阿雷车站",
+    "context": "官"
   },
   {
     "index": 72,
@@ -439,7 +445,8 @@
     "index": 73,
     "key": "XY_Game_0031_0073",
     "original": "ポケモンけんきゅうじょ",
-    "translation": "宝可梦研究所"
+    "translation": "宝可梦研究所",
+    "context": "官"
   },
   {
     "index": 74,
@@ -451,7 +458,7 @@
     "index": 75,
     "key": "XY_Game_0031_0075",
     "original": "メゾン・ド・ポルテ",
-    "translation": "福庄时装馆"
+    "translation": "时尚服饰馆"
   },
   {
     "index": 76,
@@ -463,7 +470,8 @@
     "index": 77,
     "key": "XY_Game_0031_0077",
     "original": "サイクルショップ",
-    "translation": "自行车商店"
+    "translation": "自行车店",
+    "context": "官"
   },
   {
     "index": 78,
@@ -475,7 +483,8 @@
     "index": 79,
     "key": "XY_Game_0031_0079",
     "original": "マスタータワー",
-    "translation": "精练之塔"
+    "translation": "精练之塔",
+    "context": "官"
   },
   {
     "index": 80,
@@ -505,19 +514,22 @@
     "index": 84,
     "key": "XY_Game_0031_0084",
     "original": "バトルハウス",
-    "translation": "对战屋"
+    "translation": "对战屋",
+    "context": "官"
   },
   {
     "index": 85,
     "key": "XY_Game_0031_0085",
     "original": "フレンドサファリ",
-    "translation": "朋友狩猎"
+    "translation": "朋友狩猎",
+    "context": "官"
   },
   {
     "index": 86,
     "key": "XY_Game_0031_0086",
     "original": "キナンステーション",
-    "translation": "奇楠市车站"
+    "translation": "奇楠车站",
+    "context": "官"
   },
   {
     "index": 87,
@@ -549,49 +561,57 @@
     "index": 92,
     "key": "XY_Game_0031_0092",
     "original": "バトルシャトー",
-    "translation": "对战城堡"
+    "translation": "对战城塞",
+    "context": "官"
   },
   {
     "index": 93,
     "key": "XY_Game_0031_0093",
     "original": "きのみばたけ",
-    "translation": "树果园"
+    "translation": "树果园",
+    "context": "官"
   },
   {
     "index": 94,
     "key": "XY_Game_0031_0094",
     "original": "ポケモンセンター",
-    "translation": "宝可梦中心"
+    "translation": "宝可梦中心",
+    "context": "官"
   },
   {
     "index": 95,
     "key": "XY_Game_0031_0095",
     "original": "せいめいはんだんし",
-    "translation": "姓名鉴定师"
+    "translation": "姓名鉴定师",
+    "context": "官"
   },
   {
     "index": 96,
     "key": "XY_Game_0031_0096",
     "original": "わざおもいだし",
-    "translation": "招式教学狂"
+    "translation": "回忆招式",
+    "context": "官"
   },
   {
     "index": 97,
     "key": "XY_Game_0031_0097",
     "original": "わざわすれ",
-    "translation": "招式遗忘爷爷"
+    "translation": "忘记招式",
+    "context": "官"
   },
   {
     "index": 98,
     "key": "XY_Game_0031_0098",
     "original": "わざおしえ",
-    "translation": "招式教学者"
+    "translation": "传授招式",
+    "context": "官"
   },
   {
     "index": 99,
     "key": "XY_Game_0031_0099",
     "original": "ブティック",
-    "translation": "时装店"
+    "translation": "时装店",
+    "context": "官"
   },
   {
     "index": 100,
@@ -621,7 +641,8 @@
     "index": 104,
     "key": "XY_Game_0031_0104",
     "original": "コウジンすいぞくかん",
-    "translation": "古香水族馆"
+    "translation": "古香水族馆",
+    "context": "官"
   },
   {
     "index": 105,
@@ -651,13 +672,14 @@
     "index": 109,
     "key": "XY_Game_0031_0109",
     "original": "こわいいえ",
-    "translation": "恐怖之家"
+    "translation": "恐怖小屋"
   },
   {
     "index": 110,
     "key": "XY_Game_0031_0110",
     "original": "さかさバトル",
-    "translation": "反转对战"
+    "translation": "反转对战",
+    "context": "官"
   },
   {
     "index": 111,
@@ -675,7 +697,8 @@
     "index": 113,
     "key": "XY_Game_0031_0113",
     "original": "ポケモンだいすきクラブ",
-    "translation": "宝可梦发烧友俱乐部"
+    "translation": "宝可梦发烧友俱乐部",
+    "context": "官"
   },
   {
     "index": 114,

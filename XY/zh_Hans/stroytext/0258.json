@@ -27,13 +27,15 @@
     "index": 4,
     "key": "XY_Story_0258_0004",
     "original": "[VAR 0100(0000)]は\nがんばリボンを　もらった！",
-    "translation": "[VAR 0100(0000)]获得了努力奖章！"
+    "translation": "[VAR 0100(0000)]\n获得了努力奖章！",
+    "context": "官"
   },
   {
     "index": 5,
     "key": "XY_Story_0258_0005",
     "original": "[VAR 0100(0000)]は　[VAR 0101(0001)]に\nがんばリボンを　つけてあげた！",
-    "translation": "[VAR 0100(0000)]把努力奖章戴到了\n[VAR 0101(0001)]的身上！"
+    "translation": "[VAR 0100(0000)]给[VAR 0101(0001)]\n戴上了努力奖章！",
+    "context": "官"
   },
   {
     "index": 6,
@@ -45,13 +47,15 @@
     "index": 7,
     "key": "XY_Story_0258_0007",
     "original": "まあ　すてきな　トレーナーさん\nどんな　ポケモンと　いっしょなの？\\c\nあら　あなたの　[VAR 0101(0000)]……",
-    "translation": "小训练家，你好啊！\\c\n让我来看一下你的[VAR 0101(0000)]吧。"
+    "translation": "哎呀，出色的训练家。\n你都带着什么宝可梦呢？\\c\n哎呀，你的[VAR 0101(0000)]……",
+    "context": "官"
   },
   {
     "index": 8,
     "key": "XY_Story_0258_0008",
     "original": "ものすごーく　なついているのね！\nいっしょにいると　しあわせ　なんだ",
-    "translation": "你们两个真是亲密无间啊，它每天\n在你身边都很幸福吧！"
+    "translation": "和你极其亲密呢！\n在一起的话，真是无比幸福啊。",
+    "context": "官"
   },
   {
     "index": 9,
@@ -63,31 +67,36 @@
     "index": 10,
     "key": "XY_Story_0258_0010",
     "original": "あなたと　[VAR 0101(0000)]\nもっと　すてきな　コンビに　なれそう！",
-    "translation": "那个，你们两个总有一天会成为\n亲密无间的朋友的。"
+    "translation": "你和[VAR 0101(0000)]\n好像会成为更棒的组合呢！",
+    "context": "官"
   },
   {
     "index": 11,
     "key": "XY_Story_0258_0011",
     "original": "ちょっぴり　なついている……\nそんな　かんじかしら",
-    "translation": "它对你还算有一点好感……\\c\n差不多就是这样啦。"
+    "translation": "有一点亲密……\n我是这么感觉的。",
+    "context": "官"
   },
   {
     "index": 12,
     "key": "XY_Story_0258_0012",
     "original": "うーん……\nまだまだ　これからって　かんじね",
-    "translation": "那个……\\c\n你们两个要考虑一下\n该怎么相处了。"
+    "translation": "嗯……\n感觉还是刚开始相处的阶段。",
+    "context": "官"
   },
   {
     "index": 13,
     "key": "XY_Story_0258_0013",
     "original": "ひょっとして　ポケモンしょうぶで\nきぜつ　させて　ばかりじゃない？",
-    "translation": "你难道一直在让它上场\n打酱油吗？！"
+    "translation": "该不会是，你总让它在\n宝可梦对战里晕厥吧？",
+    "context": "官"
   },
   {
     "index": 14,
     "key": "XY_Story_0258_0014",
     "original": "あらま？　スパルタ？　それとも\nやつあたりの　わざを　つかうの？",
-    "translation": "啊？\\c\n你这是强迫症犯了？\\c\n还是打算一直让它\n使用迁怒呢？"
+    "translation": "哎呀？你在斯巴达式培育吗？\n还是用了迁怒的招式？",
+    "context": "官"
   },
   {
     "index": 15,

@@ -35,7 +35,7 @@
     "index": 5,
     "key": "XY_Game_0026_0005",
     "original": "－[VAR 0202(0000)]",
-    "translation": "＋[VAR 0202(0000)]"
+    "translation": "－[VAR 0202(0000)]"
   },
   {
     "index": 6,
@@ -83,31 +83,36 @@
     "index": 13,
     "key": "XY_Game_0026_0013",
     "original": "つかう",
-    "translation": "使用"
+    "translation": "使用",
+    "context": "官"
   },
   {
     "index": 14,
     "key": "XY_Game_0026_0014",
     "original": "すてる",
-    "translation": "丢弃"
+    "translation": "丢弃",
+    "context": "官"
   },
   {
     "index": 15,
     "key": "XY_Game_0026_0015",
     "original": "もどる",
-    "translation": "返回"
+    "translation": "返回",
+    "context": "官"
   },
   {
     "index": 16,
     "key": "XY_Game_0026_0016",
     "original": "はい",
-    "translation": "要"
+    "translation": "是",
+    "context": "官"
   },
   {
     "index": 17,
     "key": "XY_Game_0026_0017",
     "original": "いいえ",
-    "translation": "不要"
+    "translation": "否",
+    "context": "官"
   },
   {
     "index": 18,

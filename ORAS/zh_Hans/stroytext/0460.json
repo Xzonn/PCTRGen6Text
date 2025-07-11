@@ -51,13 +51,15 @@
     "index": 8,
     "key": "ORAS_Story_0460_0008",
     "original": "うつくしい",
-    "translation": "美丽"
+    "translation": "美丽",
+    "context": "官"
   },
   {
     "index": 9,
     "key": "ORAS_Story_0460_0009",
     "original": "かわいい",
-    "translation": "可爱"
+    "translation": "可爱",
+    "context": "官"
   },
   {
     "index": 10,
@@ -81,7 +83,8 @@
     "index": 13,
     "key": "ORAS_Story_0460_0013",
     "original": "やめる",
-    "translation": "算了吧"
+    "translation": "退出",
+    "context": "官"
   },
   {
     "index": 14,
@@ -93,13 +96,15 @@
     "index": 15,
     "key": "ORAS_Story_0460_0015",
     "original": "[VAR 0102(0000)]は　あたらしく\n[VAR 0107(0001)]を　おぼえたい……！\\c\nしかし　[VAR 0102(0000)]は\nすでに　わざを　４つ　おぼえている！\\c\n[VAR 0107(0001)]の　かわりに\nほかの　わざを　わすれさせますか？",
-    "translation": "[VAR 0102(0000)]想要记住[VAR 0107(0001)]，但是它最多\n只能记住四个招式。\\c\n要不要为了[VAR 0107(0001)]而忘记\n其他的招式呢？"
+    "translation": "[VAR 0102(0000)]想要学习\n[VAR 0107(0001)]……！\\c\n但是[VAR 0102(0000)]\n已经学习了４个招式！\\c\n为了学习[VAR 0107(0001)]，\n要忘记其他的招式吗？",
+    "context": "官"
   },
   {
     "index": 16,
     "key": "ORAS_Story_0460_0016",
     "original": "それでは　[VAR 0107(0001)]を\nおぼえさせるのを　あきらめますか？",
-    "translation": "您想放弃让它记住[VAR 0107(0001)]了吗？"
+    "translation": "那么，要放弃学习\n[VAR 0107(0001)]吗？",
+    "context": "官"
   },
   {
     "index": 17,
@@ -117,19 +122,22 @@
     "index": 19,
     "key": "ORAS_Story_0460_0019",
     "original": "１[WAIT 20]　２の[WAIT 20]　…[WAIT 20]…[WAIT 20]　ポカン！[VAR BE05(0003)][VAR BE05(0006)]\\c\n[VAR 0102(0000)]は　[VAR 0107(0002)]の\nつかいかたを　きれいに　わすれた！\\c\nそして……！",
-    "translation": "1，[WAIT 20]2……[WAIT 20]\\c\n……[WAIT 20]\\c\n……[WAIT 20]\\c\n……当当！\\c\n[VAR BE05(0003)][VAR BE05(0006)][VAR 0102(0000)]忘记了[VAR 0107(0002)]的\n使用方法，然后……"
+    "translation": "１[WAIT 20]，２[WAIT 20]…[WAIT 20]…[WAIT 20]空！[VAR BE05(0003)][VAR BE05(0006)]\\c\n[VAR 0102(0000)]把[VAR 0107(0002)]的\n使用方法忘得干干净净了！\\c\n于是……！",
+    "context": "官"
   },
   {
     "index": 20,
     "key": "ORAS_Story_0460_0020",
     "original": "[VAR 0102(0000)]は　あたらしく\n[VAR 0107(0001)]を　おぼえた！",
-    "translation": "[VAR 0102(0000)]学会了[VAR 0107(0001)]！"
+    "translation": "[VAR 0102(0000)]\n学会了[VAR 0107(0001)]！",
+    "context": "官"
   },
   {
     "index": 21,
     "key": "ORAS_Story_0460_0021",
     "original": "[VAR 0102(0000)]は\n[VAR 0107(0002)]を　わすれた……",
-    "translation": "[VAR 0102(0000)]忘记了[VAR 0107(0002)]的\n使用方法……"
+    "translation": "[VAR 0102(0000)]忘记了\n[VAR 0107(0002)]……",
+    "context": "官"
   },
   {
     "index": 22,

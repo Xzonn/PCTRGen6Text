@@ -3,108 +3,126 @@
     "index": 0,
     "key": "XY_Game_0086_0000",
     "original": "[VAR 0187(0000)]\n[VAR 0188(0001)]",
-    "translation": "[VAR 0187(0000)]\n[VAR 0188(0001)]"
+    "translation": "[VAR 0187(0000)]\n[VAR 0188(0001)]",
+    "context": "官"
   },
   {
     "index": 1,
     "key": "XY_Game_0086_0001",
     "original": "ひだりかたむき",
-    "translation": "把你的头稍微倾向左边吧！"
+    "translation": "向左倾斜",
+    "context": "官"
   },
   {
     "index": 2,
     "key": "XY_Game_0086_0002",
     "original": "みぎかたむき",
-    "translation": "把你的头稍微倾向右边吧！"
+    "translation": "向右倾斜",
+    "context": "官"
   },
   {
     "index": 3,
     "key": "XY_Game_0086_0003",
     "original": "まがおを　キープ",
-    "translation": "表情稍微严肃一点吧！"
+    "translation": "保持严肃",
+    "context": "官"
   },
   {
     "index": 4,
     "key": "XY_Game_0086_0004",
     "original": "ちょっと　ニッコリ",
-    "translation": "稍微笑一笑吧！"
+    "translation": "稍微笑一下",
+    "context": "官"
   },
   {
     "index": 5,
     "key": "XY_Game_0086_0005",
     "original": "さわやか　スマイル",
-    "translation": "来，露出你的笑容来吧！"
+    "translation": "爽朗的笑",
+    "context": "官"
   },
   {
     "index": 6,
     "key": "XY_Game_0086_0006",
     "original": "ばくはつ　スマイル",
-    "translation": "来露出一个灿烂的微笑吧！"
+    "translation": "哈哈大笑",
+    "context": "官"
   },
   {
     "index": 7,
     "key": "XY_Game_0086_0007",
     "original": "めを　まんまるに",
-    "translation": "把眼睛稍微睁大点吧！"
+    "translation": "睁大眼睛",
+    "context": "官"
   },
   {
     "index": 8,
     "key": "XY_Game_0086_0008",
     "original": "はんめで　ストップ",
-    "translation": "把眼睛稍微闭一点吧！"
+    "translation": "保持眯眼",
+    "context": "官"
   },
   {
     "index": 9,
     "key": "XY_Game_0086_0009",
     "original": "めを　とじて　がまん",
-    "translation": "把眼睛闭上吧！"
+    "translation": "闭上眼镜忍耐",
+    "context": "官"
   },
   {
     "index": 10,
     "key": "XY_Game_0086_0010",
     "original": "ひだりめ　ウィンク",
-    "translation": "来稍微眨一下你的左眼吧！"
+    "translation": "眨眨左眼",
+    "context": "官"
   },
   {
     "index": 11,
     "key": "XY_Game_0086_0011",
     "original": "みぎめ　ウィンク",
-    "translation": "来稍微眨一下你的右眼吧！"
+    "translation": "眨眨右眼",
+    "context": "官"
   },
   {
     "index": 12,
     "key": "XY_Game_0086_0012",
     "original": "チュウ",
-    "translation": "把嘴撅起来吧！"
+    "translation": "亲吻",
+    "context": "官"
   },
   {
     "index": 13,
     "key": "XY_Game_0086_0013",
     "original": "くちを　ひらいて",
-    "translation": "把你的嘴巴张开吧！"
+    "translation": "张开嘴巴",
+    "context": "官"
   },
   {
     "index": 14,
     "key": "XY_Game_0086_0014",
     "original": "めを　とじて　あーん",
-    "translation": "把你的眼睛闭上吧，同时\n把你的嘴巴张开！"
+    "translation": "闭上眼睛张开嘴巴",
+    "context": "官"
   },
   {
     "index": 15,
     "key": "XY_Game_0086_0015",
     "original": "めをとじて　チュウ",
-    "translation": "把你的眼睛闭上吧，同时\n把嘴撅起来吧！"
+    "translation": "闭上眼睛亲吻",
+    "context": "官"
   },
   {
     "index": 16,
     "key": "XY_Game_0086_0016",
     "original": "めとくち　まんまるに",
-    "translation": "把你的眼睛睁大点吧，同时\n把你的嘴巴张开！"
+    "translation": "将眼睛和嘴巴变得圆圆的",
+    "context": "官"
   },
   {
     "index": 17,
     "key": "XY_Game_0086_0017",
     "original": "めをひらいて　チュウ",
-    "translation": "把你的眼睛睁大点吧，\n同时把把嘴撅起来！"
+    "translation": "睁开眼亲吻",
+    "context": "官"
   }
 ]

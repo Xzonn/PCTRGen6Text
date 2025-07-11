@@ -3,31 +3,36 @@
     "index": 0,
     "key": "XY_Game_0045_0000",
     "original": "……おや！？\n[VAR 0102(0000)]の　ようすが……！",
-    "translation": "啊，[VAR 0102(0000)]好像要进化了！"
+    "translation": "……哦！？\n[VAR 0102(0000)]的样子……！",
+    "context": "官"
   },
   {
     "index": 1,
     "key": "XY_Game_0045_0001",
     "original": "あれ……？\n[VAR 0102(0000)]の　へんかが　とまった！",
-    "translation": "啊，[VAR 0102(0000)]被吓得\n不敢进化了。"
+    "translation": "什么……？\n[VAR 0102(0000)]的变化停止了！",
+    "context": "官"
   },
   {
     "index": 2,
     "key": "XY_Game_0045_0002",
     "original": "おめでとう！　[VAR 0102(0000)]は\n[VAR 0101(0001)]に　しんかした！",
-    "translation": "恭喜，你的[VAR 0102(0000)]已经\n进化成[VAR 0102(0001)]了！"
+    "translation": "恭喜！[VAR 0102(0000)]\n进化为[VAR 0101(0001)]了！",
+    "context": "官"
   },
   {
     "index": 3,
     "key": "XY_Game_0045_0003",
     "original": "わすれさせる",
-    "translation": "忘记"
+    "translation": "忘记",
+    "context": "官"
   },
   {
     "index": 4,
     "key": "XY_Game_0045_0004",
     "original": "わすれさせない",
-    "translation": "保持原有招式"
+    "translation": "不忘记",
+    "context": "官"
   },
   {
     "index": 5,

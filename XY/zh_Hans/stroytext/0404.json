@@ -9,7 +9,8 @@
     "index": 1,
     "key": "XY_Story_0404_0001",
     "original": "もんだい！",
-    "translation": "请听题！"
+    "translation": "问题！",
+    "context": "官"
   },
   {
     "index": 2,
@@ -87,7 +88,8 @@
     "index": 14,
     "key": "XY_Story_0404_0014",
     "original": "にやにや……",
-    "translation": "嘻嘻……"
+    "translation": "投投……",
+    "context": "官"
   },
   {
     "index": 15,
@@ -129,18 +131,21 @@
     "index": 21,
     "key": "XY_Story_0404_0021",
     "original": "なんかいに　いきますか？",
-    "translation": "你想去哪一层呢？"
+    "translation": "要去几层？",
+    "context": "官"
   },
   {
     "index": 22,
     "key": "XY_Story_0404_0022",
     "original": "１Ｆ",
-    "translation": "1层"
+    "translation": "１楼",
+    "context": "官"
   },
   {
     "index": 23,
     "key": "XY_Story_0404_0023",
     "original": "やめる",
-    "translation": "哪层也不去"
+    "translation": "退出",
+    "context": "官"
   }
 ]

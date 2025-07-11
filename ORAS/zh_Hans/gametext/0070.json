@@ -106,13 +106,15 @@
     "index": 17,
     "key": "ORAS_Game_0070_0017",
     "original": "ローカルつうしん",
-    "translation": "本地无线连接"
+    "translation": "本地联机",
+    "context": "官"
   },
   {
     "index": 18,
     "key": "ORAS_Game_0070_0018",
     "original": "インターネット",
-    "translation": "互联网"
+    "translation": "互联网",
+    "context": "官"
   },
   {
     "index": 19,
@@ -128,13 +130,15 @@
     "index": 21,
     "key": "ORAS_Game_0070_0021",
     "original": "はい",
-    "translation": "要"
+    "translation": "是",
+    "context": "官"
   },
   {
     "index": 22,
     "key": "ORAS_Game_0070_0022",
     "original": "いいえ",
-    "translation": "不要"
+    "translation": "否",
+    "context": "官"
   },
   {
     "index": 23,
@@ -352,19 +356,19 @@
     "index": 60,
     "key": "ORAS_Game_0070_0060",
     "original": "ローテーションバトルの\nノーマルルールで　もうしこみますか？",
-    "translation": "您想要进行普通规则下的\n轮盘对战吗？"
+    "translation": "您想要进行普通规则下的\n转盘对战吗？"
   },
   {
     "index": 61,
     "key": "ORAS_Game_0070_0061",
     "original": "ローテーションバトルの\nフラットルールで　もうしこみますか？",
-    "translation": "您想要进行标准规则下的\n轮盘对战吗？"
+    "translation": "您想要进行标准规则下的\n转盘对战吗？"
   },
   {
     "index": 62,
     "key": "ORAS_Game_0070_0062",
     "original": "ローテーションバトルの\nせいげんなしで　もうしこみますか？",
-    "translation": "您想要进行无限制规则下的\n轮盘对战吗？"
+    "translation": "您想要进行无限制规则下的\n转盘对战吗？"
   },
   {
     "index": 63,
@@ -450,7 +454,8 @@
     "index": 77,
     "key": "ORAS_Game_0070_0077",
     "original": "たいせん",
-    "translation": "对战"
+    "translation": "对战",
+    "context": "官"
   },
   {
     "index": 78,
@@ -474,19 +479,22 @@
     "index": 81,
     "key": "ORAS_Game_0070_0081",
     "original": "たいせんけいしき",
-    "translation": "对战形式"
+    "translation": "对战规则",
+    "context": "官"
   },
   {
     "index": 82,
     "key": "ORAS_Game_0070_0082",
     "original": "シングルバトル",
-    "translation": "单打对战"
+    "translation": "单打对战",
+    "context": "官"
   },
   {
     "index": 83,
     "key": "ORAS_Game_0070_0083",
     "original": "ダブルバトル",
-    "translation": "双打对战"
+    "translation": "双打对战",
+    "context": "官"
   },
   {
     "index": 84,
@@ -498,37 +506,42 @@
     "index": 85,
     "key": "ORAS_Game_0070_0085",
     "original": "ローテーションバトル",
-    "translation": "轮盘对战"
+    "translation": "转盘对战"
   },
   {
     "index": 86,
     "key": "ORAS_Game_0070_0086",
     "original": "マルチバトル",
-    "translation": "多人对战"
+    "translation": "多人对战",
+    "context": "官"
   },
   {
     "index": 87,
     "key": "ORAS_Game_0070_0087",
     "original": "たいせんルール",
-    "translation": "对战规则"
+    "translation": "对战规则",
+    "context": "官"
   },
   {
     "index": 88,
     "key": "ORAS_Game_0070_0088",
     "original": "ノーマルルール",
-    "translation": "普通"
+    "translation": "普通规则",
+    "context": "官"
   },
   {
     "index": 89,
     "key": "ORAS_Game_0070_0089",
     "original": "フラットルール",
-    "translation": "标准"
+    "translation": "受限规则",
+    "context": "官"
   },
   {
     "index": 90,
     "key": "ORAS_Game_0070_0090",
     "original": "せいげんなし",
-    "translation": "无限制"
+    "translation": "无限制",
+    "context": "官"
   },
   {
     "index": 91,
@@ -551,7 +564,8 @@
     "index": 94,
     "key": "ORAS_Game_0070_0094",
     "original": "けってい",
-    "translation": "确定"
+    "translation": "确定",
+    "context": "官"
   },
   {
     "index": 95,
@@ -677,19 +691,19 @@
     "index": 116,
     "key": "ORAS_Game_0070_0116",
     "original": "ローテーションバトルの\nノーマルルールで　しょうぶ　しよう！",
-    "translation": "我们来打一场普通规则下的\n轮盘对战吧！"
+    "translation": "我们来打一场普通规则下的\n转盘对战吧！"
   },
   {
     "index": 117,
     "key": "ORAS_Game_0070_0117",
     "original": "ローテーションバトルの\nフラットルールで　しょうぶ　しよう！",
-    "translation": "我们来打一场标准规则下的\n轮盘对战吧！"
+    "translation": "我们来打一场标准规则下的\n转盘对战吧！"
   },
   {
     "index": 118,
     "key": "ORAS_Game_0070_0118",
     "original": "ローテーションバトルの\nせいげんなしで　しょうぶ　しよう！",
-    "translation": "我们来打一场无限制规则下的\n轮盘对战吧！"
+    "translation": "我们来打一场无限制规则下的\n转盘对战吧！"
   },
   {
     "index": 119,
@@ -748,7 +762,8 @@
     "index": 128,
     "key": "ORAS_Game_0070_0128",
     "original": "：リーダー",
-    "translation": "：队长"
+    "translation": "：组长",
+    "context": "官"
   },
   {
     "index": 129,
@@ -760,19 +775,22 @@
     "index": 130,
     "key": "ORAS_Game_0070_0130",
     "original": "：たいきちゅう",
-    "translation": "：待机中"
+    "translation": "：正在等待",
+    "context": "官"
   },
   {
     "index": 131,
     "key": "ORAS_Game_0070_0131",
     "original": "ポケモンのかず",
-    "translation": "宝可梦的数量"
+    "translation": "宝可梦的数量",
+    "context": "官"
   },
   {
     "index": 132,
     "key": "ORAS_Game_0070_0132",
     "original": "：せいげんなし",
-    "translation": "：无限制"
+    "translation": "：无限制",
+    "context": "官"
   },
   {
     "index": 133,
@@ -795,31 +813,32 @@
     "index": 136,
     "key": "ORAS_Game_0070_0136",
     "original": "：３ひき",
-    "translation": "：3只"
+    "translation": "：３只"
   },
   {
     "index": 137,
     "key": "ORAS_Game_0070_0137",
     "original": "：４ひき",
-    "translation": "：4只"
+    "translation": "：４只"
   },
   {
     "index": 138,
     "key": "ORAS_Game_0070_0138",
     "original": "：６ひき",
-    "translation": "：6只"
+    "translation": "：６只"
   },
   {
     "index": 139,
     "key": "ORAS_Game_0070_0139",
     "original": "：１～３ひき",
-    "translation": "：1-3只"
+    "translation": "：１～３只"
   },
   {
     "index": 140,
     "key": "ORAS_Game_0070_0140",
     "original": "ポケモンのレベル",
-    "translation": "宝可梦等级"
+    "translation": "宝可梦的等级",
+    "context": "官"
   },
   {
     "index": 141,
@@ -837,61 +856,71 @@
     "index": 143,
     "key": "ORAS_Game_0070_0143",
     "original": "：せいげんなし",
-    "translation": "：无限制"
+    "translation": "：无限制",
+    "context": "官"
   },
   {
     "index": 144,
     "key": "ORAS_Game_0070_0144",
     "original": "とくべつなポケモン",
-    "translation": "特殊宝可梦"
+    "translation": "特殊的宝可梦",
+    "context": "官"
   },
   {
     "index": 145,
     "key": "ORAS_Game_0070_0145",
     "original": "：さんかできる",
-    "translation": "：允许参战"
+    "translation": "：可以参加",
+    "context": "官"
   },
   {
     "index": 146,
     "key": "ORAS_Game_0070_0146",
     "original": "：さんかできない",
-    "translation": "：禁止参战"
+    "translation": "：无法参加",
+    "context": "官"
   },
   {
     "index": 147,
     "key": "ORAS_Game_0070_0147",
     "original": "おなじどうぐ",
-    "translation": "相同的道具"
+    "translation": "相同的道具",
+    "context": "官"
   },
   {
     "index": 148,
     "key": "ORAS_Game_0070_0148",
     "original": "：もたせられる",
-    "translation": "：允许携带"
+    "translation": "：允许携带",
+    "context": "官"
   },
   {
     "index": 149,
     "key": "ORAS_Game_0070_0149",
     "original": "：もたせられない",
-    "translation": "：禁止携带"
+    "translation": "：不允许携带",
+    "context": "官"
   },
   {
     "index": 150,
     "key": "ORAS_Game_0070_0150",
     "original": "おなじポケモン",
-    "translation": "相同的宝可梦"
+    "translation": "相同的宝可梦",
+    "context": "官"
   },
   {
     "index": 151,
     "key": "ORAS_Game_0070_0151",
     "original": "：さんかできる",
-    "translation": "：允许参战"
+    "translation": "：可以参加",
+    "context": "官"
   },
   {
     "index": 152,
     "key": "ORAS_Game_0070_0152",
     "original": "：さんかできない",
-    "translation": "：禁止参战"
+    "translation": "：无法参加",
+    "context": "官"
   },
   {
     "index": 153,
@@ -903,13 +932,15 @@
     "index": 154,
     "key": "ORAS_Game_0070_0154",
     "original": "：あり",
-    "translation": "：开启"
+    "translation": "看",
+    "context": "官"
   },
   {
     "index": 155,
     "key": "ORAS_Game_0070_0155",
     "original": "：なし",
-    "translation": "：关闭"
+    "translation": "不看",
+    "context": "官"
   },
   {
     "index": 156,
@@ -993,7 +1024,8 @@
     "index": 170,
     "key": "ORAS_Game_0070_0170",
     "original": "てもちに　つれていけない\nポケモンが　います",
-    "translation": "您的队伍中有不能\n被交换的宝可梦。"
+    "translation": "同行队伍中有无法参加的宝可梦存在。",
+    "context": "官"
   },
   {
     "index": 171,
@@ -1228,7 +1260,8 @@
     "index": 210,
     "key": "ORAS_Game_0070_0210",
     "original": "やめる",
-    "translation": "退出"
+    "translation": "退出",
+    "context": "官"
   },
   {
     "index": 211,
@@ -1343,7 +1376,7 @@
     "index": 229,
     "key": "ORAS_Game_0070_0229",
     "original": "「とおりすがり」は　いま　せかいの\nどこかで　あそんでいる　ひと　です。\nつうしんで　いっしょに　あそぶと\n「しりあい」に　なれますよ！\nいっしょに　あそんでみよう！",
-    "translation": "陌生人指的是世界各地在玩\n精灵宝可梦的一些玩家。\n\n和他们玩过之后，他们就会\n变成您的熟人了。\n\n快去通过精灵宝可梦认识\n更多的朋友吧！"
+    "translation": "陌生人指的是世界各地在玩\n宝可梦的一些玩家。\n\n和他们玩过之后，他们就会\n变成您的熟人了。\n\n快去通过宝可梦认识\n更多的朋友吧！"
   },
   {
     "index": 230,
@@ -1361,25 +1394,27 @@
     "index": 232,
     "key": "ORAS_Game_0070_0232",
     "original": "つうしんこうかん",
-    "translation": "通讯交换"
+    "translation": "连接交换",
+    "context": "官"
   },
   {
     "index": 233,
     "key": "ORAS_Game_0070_0233",
     "original": "つうしんを　つかって\nいろいろな　ひとと　ポケモンを\nこうかん　することが　できます！\nつうしん　こうかんを　しますか？",
-    "translation": "您可以和各种各样的人进行通讯交换，\n您有没有通讯交换的想法呢？"
+    "translation": "您可以和各种各样的人进行连接交换，\n您有没有连接交换的想法呢？"
   },
   {
     "index": 234,
     "key": "ORAS_Game_0070_0234",
     "original": "つうしんたいせん",
-    "translation": "通讯对战"
+    "translation": "连接对战",
+    "context": "官"
   },
   {
     "index": 235,
     "key": "ORAS_Game_0070_0235",
     "original": "つうしんを　つかって　いろいろな\nひとと　ポケモンしょうぶを\nすることが　できます！\nつうしん　たいせんを　しますか？",
-    "translation": "您可以和各种各样的人进行通讯对战，\n您有没有通讯对战的想法呢？"
+    "translation": "您可以和各种各样的人进行连接对战，\n您有没有连接对战的想法呢？"
   },
   {
     "index": 236,
@@ -1397,13 +1432,14 @@
     "index": 238,
     "key": "ORAS_Game_0070_0238",
     "original": "ＧＴＳ",
-    "translation": "全球贸易中心"
+    "translation": "ＧＴＳ",
+    "context": "官"
   },
   {
     "index": 239,
     "key": "ORAS_Game_0070_0239",
     "original": "ＧＴＳを　つかえば\nせかいじゅうの　ひとと\nポケモンを　こうかん　できますよ！\n\nＧＴＳを　つかいますか？",
-    "translation": "您可以通过全球贸易中心来和全世界的人\n交换宝可梦。\n\n您想要前往全球贸易中心系统吗？"
+    "translation": "您可以通过ＧＴＳ来和全世界的人\n交换宝可梦。\n\n您想要前往ＧＴＳ吗？"
   },
   {
     "index": 240,
@@ -1479,7 +1515,8 @@
     "index": 252,
     "key": "ORAS_Game_0070_0252",
     "original": "ゲームシンク",
-    "translation": "游戏同步"
+    "translation": "游戏同步",
+    "context": "官"
   },
   {
     "index": 253,
@@ -1511,7 +1548,8 @@
     "index": 258,
     "key": "ORAS_Game_0070_0258",
     "original": "バトルスポット",
-    "translation": "对战现场"
+    "translation": "对战地点",
+    "context": "官"
   },
   {
     "index": 259,
@@ -1523,7 +1561,8 @@
     "index": 260,
     "key": "ORAS_Game_0070_0260",
     "original": "MYプロフィール",
-    "translation": "个人简介"
+    "translation": "个人简介",
+    "context": "官"
   },
   {
     "index": 261,
@@ -1547,7 +1586,8 @@
     "index": 264,
     "key": "ORAS_Game_0070_0264",
     "original": "ホロキャスター",
-    "translation": "全息影像通讯器"
+    "translation": "全息影像通讯器",
+    "context": "官"
   },
   {
     "index": 265,
@@ -1559,7 +1599,8 @@
     "index": 266,
     "key": "ORAS_Game_0070_0266",
     "original": "ミラクルこうかん",
-    "translation": "奇迹交换"
+    "translation": "奇迹交换",
+    "context": "官"
   },
   {
     "index": 267,
@@ -1648,25 +1689,29 @@
     "index": 283,
     "key": "ORAS_Game_0070_0283",
     "original": "たいせん",
-    "translation": "对战"
+    "translation": "对战",
+    "context": "官"
   },
   {
     "index": 284,
     "key": "ORAS_Game_0070_0284",
     "original": "こうかん",
-    "translation": "交换"
+    "translation": "交换",
+    "context": "官"
   },
   {
     "index": 285,
     "key": "ORAS_Game_0070_0285",
     "original": "バトルスポット",
-    "translation": "对战现场"
+    "translation": "对战地点",
+    "context": "官"
   },
   {
     "index": 286,
     "key": "ORAS_Game_0070_0286",
     "original": "MYプロフィール",
-    "translation": "个人简介"
+    "translation": "个人简介",
+    "context": "官"
   },
   {
     "index": 287,
@@ -1684,7 +1729,8 @@
     "index": 289,
     "key": "ORAS_Game_0070_0289",
     "original": "GTS",
-    "translation": "全球贸易中心"
+    "translation": "ＧＴＳ",
+    "context": "官"
   },
   {
     "index": 290,
@@ -1696,19 +1742,22 @@
     "index": 291,
     "key": "ORAS_Game_0070_0291",
     "original": "ホロキャスター",
-    "translation": "全息影像通讯器"
+    "translation": "全息影像通讯器",
+    "context": "官"
   },
   {
     "index": 292,
     "key": "ORAS_Game_0070_0292",
     "original": "ゲームシンク",
-    "translation": "游戏同步"
+    "translation": "游戏同步",
+    "context": "官"
   },
   {
     "index": 293,
     "key": "ORAS_Game_0070_0293",
     "original": "ミラクルこうかん",
-    "translation": "奇迹交换"
+    "translation": "奇迹交换",
+    "context": "官"
   },
   {
     "index": 294,
@@ -1732,13 +1781,15 @@
     "index": 297,
     "key": "ORAS_Game_0070_0297",
     "original": "ナイス！",
-    "translation": "好样的！"
+    "translation": "不错！",
+    "context": "官"
   },
   {
     "index": 298,
     "key": "ORAS_Game_0070_0298",
     "original": "おめでとう！",
-    "translation": "恭喜你了！"
+    "translation": "恭喜！",
+    "context": "官"
   },
   {
     "index": 299,
@@ -1898,7 +1949,8 @@
     "index": 325,
     "key": "ORAS_Game_0070_0325",
     "original": "みんなに　みせる",
-    "translation": "公开"
+    "translation": "分享给大家",
+    "context": "官"
   },
   {
     "index": 326,
@@ -1958,7 +2010,8 @@
     "index": 335,
     "key": "ORAS_Game_0070_0335",
     "original": "むせんつうしん　が\nOFFに　なっています",
-    "translation": "无线通讯功能已被禁用，请开启\n无线通讯开关。"
+    "translation": "无线连接已“关闭”。\n请“开启”无线连接。",
+    "context": "官"
   },
   {
     "index": 336,
@@ -1982,13 +2035,15 @@
     "index": 339,
     "key": "ORAS_Game_0070_0339",
     "original": "ほごしゃによる　しようせいげんのため\nインターネットに　せつぞくできません",
-    "translation": "由于家长控制，网络\n连接被禁用。"
+    "translation": "由于监护人实施的使用限制，\n因此无法连接互联网。",
+    "context": "官"
   },
   {
     "index": 340,
     "key": "ORAS_Game_0070_0340",
     "original": "？？？",
-    "translation": "？？？"
+    "translation": "？？？",
+    "context": "官"
   },
   {
     "index": 341,
@@ -2029,7 +2084,7 @@
     "index": 347,
     "key": "ORAS_Game_0070_0347",
     "original": "ポケットモンスター Ｘ・Ｙを\nあそんでいる　ひとと\nたいせんするための　ルールです\n\nポケットモンスター\nオメガルビー・アルファサファイアで\nあたらしく　ついかされた　どうぐと\nわざと　ポケモンが　しようできません",
-    "translation": "卡洛斯规则\n\n卡洛斯规则是在跟精灵宝可梦X&Y的玩家\n进行对战时所必须遵守的规则。\n\n在这个规则下，您是不能使用精灵宝可梦\n欧米伽红宝石&阿尔法蓝宝石中新出现的\n道具、招式和宝可梦的。"
+    "translation": "卡洛斯规则\n\n卡洛斯规则是在跟《宝可梦 Ｘ／Ｙ》的玩家\n进行对战时所必须遵守的规则。\n\n在这个规则下，您是不能使用\n《宝可梦 欧米伽红宝石／阿尔法蓝宝石》中\n新出现的道具、招式和宝可梦的。"
   },
   {
     "index": 348,
@@ -2041,13 +2096,15 @@
     "index": 349,
     "key": "ORAS_Game_0070_0349",
     "original": "くわしくみる",
-    "translation": "帮助"
+    "translation": "查看详情",
+    "context": "官"
   },
   {
     "index": 350,
     "key": "ORAS_Game_0070_0350",
     "original": "もどる",
-    "translation": "返回"
+    "translation": "返回",
+    "context": "官"
   },
   {
     "index": 351,
@@ -2065,13 +2122,15 @@
     "index": 353,
     "key": "ORAS_Game_0070_0353",
     "original": "さんかできない",
-    "translation": "无法使用"
+    "translation": "无法参加",
+    "context": "官"
   },
   {
     "index": 354,
     "key": "ORAS_Game_0070_0354",
     "original": "もたせられない",
-    "translation": "无法使用"
+    "translation": "不允许携带",
+    "context": "官"
   },
   {
     "index": 355,

@@ -3,7 +3,8 @@
     "index": 0,
     "key": "ORAS_Game_0105_0000",
     "original": "あそびかた",
-    "translation": "游戏说明"
+    "translation": "游玩方式",
+    "context": "官"
   },
   {
     "index": 1,
@@ -32,7 +33,8 @@
     "index": 5,
     "key": "ORAS_Game_0105_0005",
     "original": "[VAR 0201(0000)]:[VAR 0201(0001)]",
-    "translation": "[VAR 0201(0000)]:[VAR 0201(0001)]"
+    "translation": "[VAR 0201(0000)]:[VAR 0201(0001)]",
+    "context": "官"
   },
   {
     "index": 6,
@@ -89,7 +91,8 @@
     "index": 15,
     "key": "ORAS_Game_0105_0015",
     "original": "NEW",
-    "translation": "NEW"
+    "translation": "NEW",
+    "context": "官"
   },
   {
     "index": 16,
@@ -191,43 +194,50 @@
     "index": 33,
     "key": "ORAS_Game_0105_0033",
     "original": "NEW",
-    "translation": "新"
+    "translation": "NEW",
+    "context": "官"
   },
   {
     "index": 34,
     "key": "ORAS_Game_0105_0034",
     "original": "[VAR 0201(0000)]:[VAR 0201(0001)]",
-    "translation": "[VAR 0201(0000)]:[VAR 0201(0001)]"
+    "translation": "[VAR 0201(0000)]:[VAR 0201(0001)]",
+    "context": "官"
   },
   {
     "index": 35,
     "key": "ORAS_Game_0105_0035",
     "original": "[VAR 0201(0000)]:[VAR 0201(0001)]",
-    "translation": "[VAR 0201(0000)]:[VAR 0201(0001)]"
+    "translation": "[VAR 0201(0000)]:[VAR 0201(0001)]",
+    "context": "官"
   },
   {
     "index": 36,
     "key": "ORAS_Game_0105_0036",
     "original": "[VAR 0201(0000)]:[VAR 0201(0001)]",
-    "translation": "[VAR 0201(0000)]:[VAR 0201(0001)]"
+    "translation": "[VAR 0201(0000)]:[VAR 0201(0001)]",
+    "context": "官"
   },
   {
     "index": 37,
     "key": "ORAS_Game_0105_0037",
     "original": "[VAR 0201(0000)]:[VAR 0201(0001)]",
-    "translation": "[VAR 0201(0000)]:[VAR 0201(0001)]"
+    "translation": "[VAR 0201(0000)]:[VAR 0201(0001)]",
+    "context": "官"
   },
   {
     "index": 38,
     "key": "ORAS_Game_0105_0038",
     "original": "[VAR 0201(0000)]:[VAR 0201(0001)]",
-    "translation": "[VAR 0201(0000)]:[VAR 0201(0001)]"
+    "translation": "[VAR 0201(0000)]:[VAR 0201(0001)]",
+    "context": "官"
   },
   {
     "index": 39,
     "key": "ORAS_Game_0105_0039",
     "original": "[VAR 0201(0000)]:[VAR 0201(0001)]",
-    "translation": "[VAR 0201(0000)]:[VAR 0201(0001)]"
+    "translation": "[VAR 0201(0000)]:[VAR 0201(0001)]",
+    "context": "官"
   },
   {
     "index": 40,
@@ -329,19 +339,22 @@
     "index": 59,
     "key": "ORAS_Game_0105_0059",
     "original": "はい",
-    "translation": "要"
+    "translation": "是",
+    "context": "官"
   },
   {
     "index": 60,
     "key": "ORAS_Game_0105_0060",
     "original": "いいえ",
-    "translation": "不要"
+    "translation": "否",
+    "context": "官"
   },
   {
     "index": 61,
     "key": "ORAS_Game_0105_0061",
     "original": "はじめる",
-    "translation": "开始"
+    "translation": "开始",
+    "context": "官"
   },
   {
     "index": 62,
@@ -365,7 +378,8 @@
     "index": 65,
     "key": "ORAS_Game_0105_0065",
     "original": "やめる",
-    "translation": "退出"
+    "translation": "退出",
+    "context": "官"
   },
   {
     "index": 66,
@@ -403,13 +417,15 @@
     "index": 72,
     "key": "ORAS_Game_0105_0072",
     "original": "のこりじかん",
-    "translation": "剩余时间："
+    "translation": "剩余时间",
+    "context": "官"
   },
   {
     "index": 73,
     "key": "ORAS_Game_0105_0073",
     "original": "[VAR 0201(0000)]:[VAR 0201(0001)]",
-    "translation": "[VAR 0201(0000)]:[VAR 0201(0001)]"
+    "translation": "[VAR 0201(0000)]:[VAR 0201(0001)]",
+    "context": "官"
   },
   {
     "index": 74,
@@ -426,7 +442,8 @@
     "index": 76,
     "key": "ORAS_Game_0105_0076",
     "original": "＋",
-    "translation": "+"
+    "translation": "＋",
+    "context": "官"
   },
   {
     "index": 77,
@@ -443,7 +460,8 @@
     "index": 79,
     "key": "ORAS_Game_0105_0079",
     "original": "＋",
-    "translation": "+"
+    "translation": "＋",
+    "context": "官"
   },
   {
     "index": 80,
@@ -697,13 +715,13 @@
     "index": 126,
     "key": "ORAS_Game_0105_0126",
     "original": "ポフレを　てにいれました！",
-    "translation": "您得到了一个波伏蕾！"
+    "translation": "您得到了一个宝芙蕾！"
   },
   {
     "index": 127,
     "key": "ORAS_Game_0105_0127",
     "original": "ポフレを　てにいれました！",
-    "translation": "您得到了一些波伏蕾！"
+    "translation": "您得到了一些宝芙蕾！"
   },
   {
     "index": 128,
@@ -715,6 +733,6 @@
     "index": 129,
     "key": "ORAS_Game_0105_0129",
     "original": "ポフレが　いっぱいに　なったよ！",
-    "translation": "您已经无法携带更多的波伏蕾了。"
+    "translation": "您已经无法携带更多的宝芙蕾了。"
   }
 ]

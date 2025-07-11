@@ -3,4308 +3,5026 @@
     "index": 0,
     "key": "XY_Game_0096_0000",
     "original": "なし",
-    "translation": "无"
+    "translation": "无",
+    "context": "官"
   },
   {
     "index": 1,
     "key": "XY_Game_0096_0001",
     "original": "マスターボール",
-    "translation": "大师球"
+    "translation": "大师球",
+    "context": "官"
   },
   {
     "index": 2,
     "key": "XY_Game_0096_0002",
     "original": "ハイパーボール",
-    "translation": "高级球"
+    "translation": "高级球",
+    "context": "官"
   },
   {
     "index": 3,
     "key": "XY_Game_0096_0003",
     "original": "スーパーボール",
-    "translation": "超级球"
+    "translation": "超级球",
+    "context": "官"
   },
   {
     "index": 4,
     "key": "XY_Game_0096_0004",
     "original": "モンスターボール",
-    "translation": "精灵球"
+    "translation": "精灵球",
+    "context": "官"
   },
   {
     "index": 5,
     "key": "XY_Game_0096_0005",
     "original": "サファリボール",
-    "translation": "狩猎球"
+    "translation": "狩猎球",
+    "context": "官"
   },
   {
     "index": 6,
     "key": "XY_Game_0096_0006",
     "original": "ネットボール",
-    "translation": "捕网球"
+    "translation": "捕网球",
+    "context": "官"
   },
   {
     "index": 7,
     "key": "XY_Game_0096_0007",
     "original": "ダイブボール",
-    "translation": "潜水球"
+    "translation": "潜水球",
+    "context": "官"
   },
   {
     "index": 8,
     "key": "XY_Game_0096_0008",
     "original": "ネストボール",
-    "translation": "巢穴球"
+    "translation": "巢穴球",
+    "context": "官"
   },
   {
     "index": 9,
     "key": "XY_Game_0096_0009",
     "original": "リピートボール",
-    "translation": "重复球"
+    "translation": "重复球",
+    "context": "官"
   },
   {
     "index": 10,
     "key": "XY_Game_0096_0010",
     "original": "タイマーボール",
-    "translation": "计时球"
+    "translation": "计时球",
+    "context": "官"
   },
   {
     "index": 11,
     "key": "XY_Game_0096_0011",
     "original": "ゴージャスボール",
-    "translation": "豪华球"
+    "translation": "豪华球",
+    "context": "官"
   },
   {
     "index": 12,
     "key": "XY_Game_0096_0012",
     "original": "プレミアボール",
-    "translation": "纪念球"
+    "translation": "纪念球",
+    "context": "官"
   },
   {
     "index": 13,
     "key": "XY_Game_0096_0013",
     "original": "ダークボール",
-    "translation": "黑暗球"
+    "translation": "黑暗球",
+    "context": "官"
   },
   {
     "index": 14,
     "key": "XY_Game_0096_0014",
     "original": "ヒールボール",
-    "translation": "治愈球"
+    "translation": "治愈球",
+    "context": "官"
   },
   {
     "index": 15,
     "key": "XY_Game_0096_0015",
     "original": "クイックボール",
-    "translation": "先机球"
+    "translation": "先机球",
+    "context": "官"
   },
   {
     "index": 16,
     "key": "XY_Game_0096_0016",
     "original": "プレシャスボール",
-    "translation": "贵重球"
+    "translation": "贵重球",
+    "context": "官"
   },
   {
     "index": 17,
     "key": "XY_Game_0096_0017",
     "original": "キズぐすり",
-    "translation": "伤药"
+    "translation": "伤药",
+    "context": "官"
   },
   {
     "index": 18,
     "key": "XY_Game_0096_0018",
     "original": "どくけし",
-    "translation": "解毒药"
+    "translation": "解毒药",
+    "context": "官"
   },
   {
     "index": 19,
     "key": "XY_Game_0096_0019",
     "original": "やけどなおし",
-    "translation": "灼伤药"
+    "translation": "灼伤药",
+    "context": "官"
   },
   {
     "index": 20,
     "key": "XY_Game_0096_0020",
     "original": "こおりなおし",
-    "translation": "解冻药"
+    "translation": "解冻药",
+    "context": "官"
   },
   {
     "index": 21,
     "key": "XY_Game_0096_0021",
     "original": "ねむけざまし",
-    "translation": "解眠药"
+    "translation": "解眠药",
+    "context": "官"
   },
   {
     "index": 22,
     "key": "XY_Game_0096_0022",
     "original": "まひなおし",
-    "translation": "解麻药"
+    "translation": "解麻药",
+    "context": "官"
   },
   {
     "index": 23,
     "key": "XY_Game_0096_0023",
     "original": "かいふくのくすり",
-    "translation": "全复药"
+    "translation": "全复药",
+    "context": "官"
   },
   {
     "index": 24,
     "key": "XY_Game_0096_0024",
     "original": "まんたんのくすり",
-    "translation": "全满药"
+    "translation": "全满药",
+    "context": "官"
   },
   {
     "index": 25,
     "key": "XY_Game_0096_0025",
     "original": "すごいキズぐすり",
-    "translation": "厉害伤药"
+    "translation": "厉害伤药",
+    "context": "官"
   },
   {
     "index": 26,
     "key": "XY_Game_0096_0026",
     "original": "いいキズぐすり",
-    "translation": "好伤药"
+    "translation": "好伤药",
+    "context": "官"
   },
   {
     "index": 27,
     "key": "XY_Game_0096_0027",
     "original": "なんでもなおし",
-    "translation": "万灵药"
+    "translation": "万灵药",
+    "context": "官"
   },
   {
     "index": 28,
     "key": "XY_Game_0096_0028",
     "original": "げんきのかけら",
-    "translation": "活力碎片"
+    "translation": "活力碎片",
+    "context": "官"
   },
   {
     "index": 29,
     "key": "XY_Game_0096_0029",
     "original": "げんきのかたまり",
-    "translation": "活力块"
+    "translation": "活力块",
+    "context": "官"
   },
   {
     "index": 30,
     "key": "XY_Game_0096_0030",
     "original": "おいしいみず",
-    "translation": "美味之水"
+    "translation": "美味之水",
+    "context": "官"
   },
   {
     "index": 31,
     "key": "XY_Game_0096_0031",
     "original": "サイコソーダ",
-    "translation": "劲爽汽水"
+    "translation": "劲爽汽水",
+    "context": "官"
   },
   {
     "index": 32,
     "key": "XY_Game_0096_0032",
     "original": "ミックスオレ",
-    "translation": "果汁牛奶"
+    "translation": "果汁牛奶",
+    "context": "官"
   },
   {
     "index": 33,
     "key": "XY_Game_0096_0033",
     "original": "モーモーミルク",
-    "translation": "哞哞鲜奶"
+    "translation": "哞哞鲜奶",
+    "context": "官"
   },
   {
     "index": 34,
     "key": "XY_Game_0096_0034",
     "original": "ちからのこな",
-    "translation": "元气粉"
+    "translation": "元气粉",
+    "context": "官"
   },
   {
     "index": 35,
     "key": "XY_Game_0096_0035",
     "original": "ちからのねっこ",
-    "translation": "元气根"
+    "translation": "元气根",
+    "context": "官"
   },
   {
     "index": 36,
     "key": "XY_Game_0096_0036",
     "original": "ばんのうごな",
-    "translation": "万能粉"
+    "translation": "万能粉",
+    "context": "官"
   },
   {
     "index": 37,
     "key": "XY_Game_0096_0037",
     "original": "ふっかつそう",
-    "translation": "复活草"
+    "translation": "复活草",
+    "context": "官"
   },
   {
     "index": 38,
     "key": "XY_Game_0096_0038",
     "original": "ピーピーエイド",
-    "translation": "PP单项小补剂"
+    "translation": "ＰＰ单项小补剂",
+    "context": "官"
   },
   {
     "index": 39,
     "key": "XY_Game_0096_0039",
     "original": "ピーピーリカバー",
-    "translation": "PP单项全补剂"
+    "translation": "ＰＰ单项全补剂",
+    "context": "官"
   },
   {
     "index": 40,
     "key": "XY_Game_0096_0040",
     "original": "ピーピーエイダー",
-    "translation": "PP多项小补剂"
+    "translation": "ＰＰ多项小补剂",
+    "context": "官"
   },
   {
     "index": 41,
     "key": "XY_Game_0096_0041",
     "original": "ピーピーマックス",
-    "translation": "PP多项全补剂"
+    "translation": "ＰＰ多项全补剂",
+    "context": "官"
   },
   {
     "index": 42,
     "key": "XY_Game_0096_0042",
     "original": "フエンせんべい",
-    "translation": "釜炎仙贝"
+    "translation": "釜炎仙贝",
+    "context": "官"
   },
   {
     "index": 43,
     "key": "XY_Game_0096_0043",
     "original": "きのみジュース",
-    "translation": "树果汁"
+    "translation": "树果汁",
+    "context": "官"
   },
   {
     "index": 44,
     "key": "XY_Game_0096_0044",
     "original": "せいなるはい",
-    "translation": "圣灰"
+    "translation": "圣灰",
+    "context": "官"
   },
   {
     "index": 45,
     "key": "XY_Game_0096_0045",
     "original": "マックスアップ",
-    "translation": "HP增强剂"
+    "translation": "ＨＰ增强剂",
+    "context": "官"
   },
   {
     "index": 46,
     "key": "XY_Game_0096_0046",
     "original": "タウリン",
-    "translation": "攻击增强剂"
+    "translation": "攻击增强剂",
+    "context": "官"
   },
   {
     "index": 47,
     "key": "XY_Game_0096_0047",
     "original": "ブロムヘキシン",
-    "translation": "防御增强剂"
+    "translation": "防御增强剂",
+    "context": "官"
   },
   {
     "index": 48,
     "key": "XY_Game_0096_0048",
     "original": "インドメタシン",
-    "translation": "速度增强剂"
+    "translation": "速度增强剂",
+    "context": "官"
   },
   {
     "index": 49,
     "key": "XY_Game_0096_0049",
     "original": "リゾチウム",
-    "translation": "特攻增强剂"
+    "translation": "特攻增强剂",
+    "context": "官"
   },
   {
     "index": 50,
     "key": "XY_Game_0096_0050",
     "original": "ふしぎなアメ",
-    "translation": "神奇糖果"
+    "translation": "神奇糖果",
+    "context": "官"
   },
   {
     "index": 51,
     "key": "XY_Game_0096_0051",
     "original": "ポイントアップ",
-    "translation": "PP提升剂"
+    "translation": "ＰＰ提升剂",
+    "context": "官"
   },
   {
     "index": 52,
     "key": "XY_Game_0096_0052",
     "original": "キトサン",
-    "translation": "特防增强剂"
+    "translation": "特防增强剂",
+    "context": "官"
   },
   {
     "index": 53,
     "key": "XY_Game_0096_0053",
     "original": "ポイントマックス",
-    "translation": "PP极限提升剂"
+    "translation": "ＰＰ极限提升剂",
+    "context": "官"
   },
   {
     "index": 54,
     "key": "XY_Game_0096_0054",
     "original": "もりのヨウカン",
-    "translation": "森之羊羹"
+    "translation": "森之羊羹",
+    "context": "官"
   },
   {
     "index": 55,
     "key": "XY_Game_0096_0055",
     "original": "エフェクトガード",
-    "translation": "能力防守"
+    "translation": "能力防守",
+    "context": "官"
   },
   {
     "index": 56,
     "key": "XY_Game_0096_0056",
     "original": "クリティカット",
-    "translation": "要害攻击"
+    "translation": "要害攻击",
+    "context": "官"
   },
   {
     "index": 57,
     "key": "XY_Game_0096_0057",
     "original": "プラスパワー",
-    "translation": "力量强化"
+    "translation": "力量强化",
+    "context": "官"
   },
   {
     "index": 58,
     "key": "XY_Game_0096_0058",
     "original": "ディフェンダー",
-    "translation": "防御强化"
+    "translation": "防御强化",
+    "context": "官"
   },
   {
     "index": 59,
     "key": "XY_Game_0096_0059",
     "original": "スピーダー",
-    "translation": "速度强化"
+    "translation": "速度强化",
+    "context": "官"
   },
   {
     "index": 60,
     "key": "XY_Game_0096_0060",
     "original": "ヨクアタール",
-    "translation": "命中强化"
+    "translation": "命中强化",
+    "context": "官"
   },
   {
     "index": 61,
     "key": "XY_Game_0096_0061",
     "original": "スペシャルアップ",
-    "translation": "特攻强化"
+    "translation": "特攻强化",
+    "context": "官"
   },
   {
     "index": 62,
     "key": "XY_Game_0096_0062",
     "original": "スペシャルガード",
-    "translation": "特防强化"
+    "translation": "特防强化",
+    "context": "官"
   },
   {
     "index": 63,
     "key": "XY_Game_0096_0063",
     "original": "ピッピにんぎょう",
-    "translation": "皮皮玩偶"
+    "translation": "皮皮玩偶",
+    "context": "官"
   },
   {
     "index": 64,
     "key": "XY_Game_0096_0064",
     "original": "エネコのシッポ",
-    "translation": "向尾喵的尾巴"
+    "translation": "向尾喵的尾巴",
+    "context": "官"
   },
   {
     "index": 65,
     "key": "XY_Game_0096_0065",
     "original": "あおいビードロ",
-    "translation": "蓝色玻璃哨"
+    "translation": "蓝色玻璃哨",
+    "context": "官"
   },
   {
     "index": 66,
     "key": "XY_Game_0096_0066",
     "original": "きいろビードロ",
-    "translation": "黄色玻璃哨"
+    "translation": "黄色玻璃哨",
+    "context": "官"
   },
   {
     "index": 67,
     "key": "XY_Game_0096_0067",
     "original": "あかいビードロ",
-    "translation": "红色玻璃哨"
+    "translation": "红色玻璃哨",
+    "context": "官"
   },
   {
     "index": 68,
     "key": "XY_Game_0096_0068",
     "original": "くろいビードロ",
-    "translation": "黑色玻璃哨"
+    "translation": "黑色玻璃哨",
+    "context": "官"
   },
   {
     "index": 69,
     "key": "XY_Game_0096_0069",
     "original": "しろいビードロ",
-    "translation": "白色玻璃哨"
+    "translation": "白色玻璃哨",
+    "context": "官"
   },
   {
     "index": 70,
     "key": "XY_Game_0096_0070",
     "original": "あさせのしお",
-    "translation": "浅滩海盐"
+    "translation": "浅滩海盐",
+    "context": "官"
   },
   {
     "index": 71,
     "key": "XY_Game_0096_0071",
     "original": "あさせのかいがら",
-    "translation": "浅滩贝壳"
+    "translation": "浅滩贝壳",
+    "context": "官"
   },
   {
     "index": 72,
     "key": "XY_Game_0096_0072",
     "original": "あかいかけら",
-    "translation": "红色碎片"
+    "translation": "红色碎片",
+    "context": "官"
   },
   {
     "index": 73,
     "key": "XY_Game_0096_0073",
     "original": "あおいかけら",
-    "translation": "蓝色碎片"
+    "translation": "蓝色碎片",
+    "context": "官"
   },
   {
     "index": 74,
     "key": "XY_Game_0096_0074",
     "original": "きいろいかけら",
-    "translation": "黄色碎片"
+    "translation": "黄色碎片",
+    "context": "官"
   },
   {
     "index": 75,
     "key": "XY_Game_0096_0075",
     "original": "みどりのかけら",
-    "translation": "绿色碎片"
+    "translation": "绿色碎片",
+    "context": "官"
   },
   {
     "index": 76,
     "key": "XY_Game_0096_0076",
     "original": "シルバースプレー",
-    "translation": "白银喷雾"
+    "translation": "白银喷雾",
+    "context": "官"
   },
   {
     "index": 77,
     "key": "XY_Game_0096_0077",
     "original": "ゴールドスプレー",
-    "translation": "黄金喷雾"
+    "translation": "黄金喷雾",
+    "context": "官"
   },
   {
     "index": 78,
     "key": "XY_Game_0096_0078",
     "original": "あなぬけのヒモ",
-    "translation": "离洞绳"
+    "translation": "离洞绳",
+    "context": "官"
   },
   {
     "index": 79,
     "key": "XY_Game_0096_0079",
     "original": "むしよけスプレー",
-    "translation": "除虫喷雾"
+    "translation": "除虫喷雾",
+    "context": "官"
   },
   {
     "index": 80,
     "key": "XY_Game_0096_0080",
     "original": "たいようのいし",
-    "translation": "日之石"
+    "translation": "日之石",
+    "context": "官"
   },
   {
     "index": 81,
     "key": "XY_Game_0096_0081",
     "original": "つきのいし",
-    "translation": "月之石"
+    "translation": "月之石",
+    "context": "官"
   },
   {
     "index": 82,
     "key": "XY_Game_0096_0082",
     "original": "ほのおのいし",
-    "translation": "火之石"
+    "translation": "火之石",
+    "context": "官"
   },
   {
     "index": 83,
     "key": "XY_Game_0096_0083",
     "original": "かみなりのいし",
-    "translation": "雷之石"
+    "translation": "雷之石",
+    "context": "官"
   },
   {
     "index": 84,
     "key": "XY_Game_0096_0084",
     "original": "みずのいし",
-    "translation": "水之石"
+    "translation": "水之石",
+    "context": "官"
   },
   {
     "index": 85,
     "key": "XY_Game_0096_0085",
     "original": "リーフのいし",
-    "translation": "叶之石"
+    "translation": "叶之石",
+    "context": "官"
   },
   {
     "index": 86,
     "key": "XY_Game_0096_0086",
     "original": "ちいさなキノコ",
-    "translation": "小蘑菇"
+    "translation": "小蘑菇",
+    "context": "官"
   },
   {
     "index": 87,
     "key": "XY_Game_0096_0087",
     "original": "おおきなキノコ",
-    "translation": "大蘑菇"
+    "translation": "大蘑菇",
+    "context": "官"
   },
   {
     "index": 88,
     "key": "XY_Game_0096_0088",
     "original": "しんじゅ",
-    "translation": "珍珠"
+    "translation": "珍珠",
+    "context": "官"
   },
   {
     "index": 89,
     "key": "XY_Game_0096_0089",
     "original": "おおきなしんじゅ",
-    "translation": "大珍珠"
+    "translation": "大珍珠",
+    "context": "官"
   },
   {
     "index": 90,
     "key": "XY_Game_0096_0090",
     "original": "ほしのすな",
-    "translation": "星星沙子"
+    "translation": "星星沙子",
+    "context": "官"
   },
   {
     "index": 91,
     "key": "XY_Game_0096_0091",
     "original": "ほしのかけら",
-    "translation": "星星碎片"
+    "translation": "星星碎片",
+    "context": "官"
   },
   {
     "index": 92,
     "key": "XY_Game_0096_0092",
     "original": "きんのたま",
-    "translation": "金珠"
+    "translation": "金珠",
+    "context": "官"
   },
   {
     "index": 93,
     "key": "XY_Game_0096_0093",
     "original": "ハートのウロコ",
-    "translation": "心之鳞片"
+    "translation": "心之鳞片",
+    "context": "官"
   },
   {
     "index": 94,
     "key": "XY_Game_0096_0094",
     "original": "あまいミツ",
-    "translation": "甜甜蜜"
+    "translation": "甜甜蜜",
+    "context": "官"
   },
   {
     "index": 95,
     "key": "XY_Game_0096_0095",
     "original": "すくすくこやし",
-    "translation": "速速肥"
+    "translation": "速速肥",
+    "context": "官"
   },
   {
     "index": 96,
     "key": "XY_Game_0096_0096",
     "original": "じめじめこやし",
-    "translation": "湿湿肥"
+    "translation": "湿湿肥",
+    "context": "官"
   },
   {
     "index": 97,
     "key": "XY_Game_0096_0097",
     "original": "ながながこやし",
-    "translation": "久久肥"
+    "translation": "久久肥",
+    "context": "官"
   },
   {
     "index": 98,
     "key": "XY_Game_0096_0098",
     "original": "ねばねばこやし",
-    "translation": "粘粘肥"
+    "translation": "粘粘肥",
+    "context": "官"
   },
   {
     "index": 99,
     "key": "XY_Game_0096_0099",
     "original": "ねっこのカセキ",
-    "translation": "根状化石"
+    "translation": "根状化石",
+    "context": "官"
   },
   {
     "index": 100,
     "key": "XY_Game_0096_0100",
     "original": "ツメのカセキ",
-    "translation": "爪子化石"
+    "translation": "爪子化石",
+    "context": "官"
   },
   {
     "index": 101,
     "key": "XY_Game_0096_0101",
     "original": "かいのカセキ",
-    "translation": "贝壳化石"
+    "translation": "贝壳化石",
+    "context": "官"
   },
   {
     "index": 102,
     "key": "XY_Game_0096_0102",
     "original": "こうらのカセキ",
-    "translation": "甲壳化石"
+    "translation": "甲壳化石",
+    "context": "官"
   },
   {
     "index": 103,
     "key": "XY_Game_0096_0103",
     "original": "ひみつのコハク",
-    "translation": "秘密琥珀"
+    "translation": "秘密琥珀",
+    "context": "官"
   },
   {
     "index": 104,
     "key": "XY_Game_0096_0104",
     "original": "たてのカセキ",
-    "translation": "盾甲化石"
+    "translation": "盾甲化石",
+    "context": "官"
   },
   {
     "index": 105,
     "key": "XY_Game_0096_0105",
     "original": "ずがいのカセキ",
-    "translation": "头盖化石"
+    "translation": "头盖化石",
+    "context": "官"
   },
   {
     "index": 106,
     "key": "XY_Game_0096_0106",
     "original": "きちょうなホネ",
-    "translation": "贵重骨头"
+    "translation": "贵重骨头",
+    "context": "官"
   },
   {
     "index": 107,
     "key": "XY_Game_0096_0107",
     "original": "ひかりのいし",
-    "translation": "光之石"
+    "translation": "光之石",
+    "context": "官"
   },
   {
     "index": 108,
     "key": "XY_Game_0096_0108",
     "original": "やみのいし",
-    "translation": "暗之石"
+    "translation": "暗之石",
+    "context": "官"
   },
   {
     "index": 109,
     "key": "XY_Game_0096_0109",
     "original": "めざめいし",
-    "translation": "觉醒之石"
+    "translation": "觉醒之石",
+    "context": "官"
   },
   {
     "index": 110,
     "key": "XY_Game_0096_0110",
     "original": "まんまるいし",
-    "translation": "浑圆之石"
+    "translation": "浑圆之石",
+    "context": "官"
   },
   {
     "index": 111,
     "key": "XY_Game_0096_0111",
     "original": "かなめいし",
-    "translation": "楔石"
+    "translation": "楔石",
+    "context": "官"
   },
   {
     "index": 112,
     "key": "XY_Game_0096_0112",
     "original": "はっきんだま",
-    "translation": "白金宝珠"
+    "translation": "白金宝珠",
+    "context": "官"
   },
   {
     "index": 113,
     "key": "XY_Game_0096_0113",
     "original": "？？？",
-    "translation": "？？？"
+    "translation": "？？？",
+    "context": "官"
   },
   {
     "index": 114,
     "key": "XY_Game_0096_0114",
     "original": "？？？",
-    "translation": "？？？"
+    "translation": "？？？",
+    "context": "官"
   },
   {
     "index": 115,
     "key": "XY_Game_0096_0115",
     "original": "？？？",
-    "translation": "？？？"
+    "translation": "？？？",
+    "context": "官"
   },
   {
     "index": 116,
     "key": "XY_Game_0096_0116",
     "original": "アクアカセット",
-    "translation": "水流卡带"
+    "translation": "水流卡带",
+    "context": "官"
   },
   {
     "index": 117,
     "key": "XY_Game_0096_0117",
     "original": "イナズマカセット",
-    "translation": "闪电卡带"
+    "translation": "闪电卡带",
+    "context": "官"
   },
   {
     "index": 118,
     "key": "XY_Game_0096_0118",
     "original": "ブレイズカセット",
-    "translation": "火焰卡带"
+    "translation": "火焰卡带",
+    "context": "官"
   },
   {
     "index": 119,
     "key": "XY_Game_0096_0119",
     "original": "フリーズカセット",
-    "translation": "冰冻卡带"
+    "translation": "冰冻卡带",
+    "context": "官"
   },
   {
     "index": 120,
     "key": "XY_Game_0096_0120",
     "original": "？？？",
-    "translation": "？？？"
+    "translation": "？？？",
+    "context": "官"
   },
   {
     "index": 121,
     "key": "XY_Game_0096_0121",
     "original": "？？？",
-    "translation": "？？？"
+    "translation": "？？？",
+    "context": "官"
   },
   {
     "index": 122,
     "key": "XY_Game_0096_0122",
     "original": "？？？",
-    "translation": "？？？"
+    "translation": "？？？",
+    "context": "官"
   },
   {
     "index": 123,
     "key": "XY_Game_0096_0123",
     "original": "？？？",
-    "translation": "？？？"
+    "translation": "？？？",
+    "context": "官"
   },
   {
     "index": 124,
     "key": "XY_Game_0096_0124",
     "original": "？？？",
-    "translation": "？？？"
+    "translation": "？？？",
+    "context": "官"
   },
   {
     "index": 125,
     "key": "XY_Game_0096_0125",
     "original": "？？？",
-    "translation": "？？？"
+    "translation": "？？？",
+    "context": "官"
   },
   {
     "index": 126,
     "key": "XY_Game_0096_0126",
     "original": "？？？",
-    "translation": "？？？"
+    "translation": "？？？",
+    "context": "官"
   },
   {
     "index": 127,
     "key": "XY_Game_0096_0127",
     "original": "？？？",
-    "translation": "？？？"
+    "translation": "？？？",
+    "context": "官"
   },
   {
     "index": 128,
     "key": "XY_Game_0096_0128",
     "original": "？？？",
-    "translation": "？？？"
+    "translation": "？？？",
+    "context": "官"
   },
   {
     "index": 129,
     "key": "XY_Game_0096_0129",
     "original": "？？？",
-    "translation": "？？？"
+    "translation": "？？？",
+    "context": "官"
   },
   {
     "index": 130,
     "key": "XY_Game_0096_0130",
     "original": "？？？",
-    "translation": "？？？"
+    "translation": "？？？",
+    "context": "官"
   },
   {
     "index": 131,
     "key": "XY_Game_0096_0131",
     "original": "？？？",
-    "translation": "？？？"
+    "translation": "？？？",
+    "context": "官"
   },
   {
     "index": 132,
     "key": "XY_Game_0096_0132",
     "original": "？？？",
-    "translation": "？？？"
+    "translation": "？？？",
+    "context": "官"
   },
   {
     "index": 133,
     "key": "XY_Game_0096_0133",
     "original": "？？？",
-    "translation": "？？？"
+    "translation": "？？？",
+    "context": "官"
   },
   {
     "index": 134,
     "key": "XY_Game_0096_0134",
     "original": "ハートスイーツ",
-    "translation": "心形甜点"
+    "translation": "心形甜点",
+    "context": "官"
   },
   {
     "index": 135,
     "key": "XY_Game_0096_0135",
     "original": "こんごうだま",
-    "translation": "金刚宝珠"
+    "translation": "金刚宝珠",
+    "context": "官"
   },
   {
     "index": 136,
     "key": "XY_Game_0096_0136",
     "original": "しらたま",
-    "translation": "白玉宝珠"
+    "translation": "白玉宝珠",
+    "context": "官"
   },
   {
     "index": 137,
     "key": "XY_Game_0096_0137",
     "original": "はじめてメール",
-    "translation": "初次邮件"
+    "translation": "初次邮件",
+    "context": "官"
   },
   {
     "index": 138,
     "key": "XY_Game_0096_0138",
     "original": "だいすきメール",
-    "translation": "喜爱邮件"
+    "translation": "喜爱邮件",
+    "context": "官"
   },
   {
     "index": 139,
     "key": "XY_Game_0096_0139",
     "original": "おさそいメール",
-    "translation": "邀请邮件"
+    "translation": "邀请邮件",
+    "context": "官"
   },
   {
     "index": 140,
     "key": "XY_Game_0096_0140",
     "original": "かんしゃメール",
-    "translation": "感谢邮件"
+    "translation": "感谢邮件",
+    "context": "官"
   },
   {
     "index": 141,
     "key": "XY_Game_0096_0141",
     "original": "しつもんメール",
-    "translation": "询问邮件"
+    "translation": "询问邮件",
+    "context": "官"
   },
   {
     "index": 142,
     "key": "XY_Game_0096_0142",
     "original": "おすすめメール",
-    "translation": "推荐邮件"
+    "translation": "推荐邮件",
+    "context": "官"
   },
   {
     "index": 143,
     "key": "XY_Game_0096_0143",
     "original": "おかえしメール",
-    "translation": "回复邮件"
+    "translation": "回复邮件",
+    "context": "官"
   },
   {
     "index": 144,
     "key": "XY_Game_0096_0144",
     "original": "ブリッジメールＳ",
-    "translation": "桥梁邮件S"
+    "translation": "桥梁邮件Ｓ",
+    "context": "官"
   },
   {
     "index": 145,
     "key": "XY_Game_0096_0145",
     "original": "ブリッジメールＨ",
-    "translation": "桥梁邮件H"
+    "translation": "桥梁邮件Ｈ",
+    "context": "官"
   },
   {
     "index": 146,
     "key": "XY_Game_0096_0146",
     "original": "ブリッジメールＣ",
-    "translation": "桥梁邮件C"
+    "translation": "桥梁邮件Ｃ",
+    "context": "官"
   },
   {
     "index": 147,
     "key": "XY_Game_0096_0147",
     "original": "ブリッジメールＶ",
-    "translation": "桥梁邮件V"
+    "translation": "桥梁邮件Ｖ",
+    "context": "官"
   },
   {
     "index": 148,
     "key": "XY_Game_0096_0148",
     "original": "ブリッジメールＷ",
-    "translation": "桥梁邮件W"
+    "translation": "桥梁邮件Ｗ",
+    "context": "官"
   },
   {
     "index": 149,
     "key": "XY_Game_0096_0149",
     "original": "クラボのみ",
-    "translation": "樱子果"
+    "translation": "樱子果",
+    "context": "官"
   },
   {
     "index": 150,
     "key": "XY_Game_0096_0150",
     "original": "カゴのみ",
-    "translation": "零余果"
+    "translation": "零余果",
+    "context": "官"
   },
   {
     "index": 151,
     "key": "XY_Game_0096_0151",
     "original": "モモンのみ",
-    "translation": "桃桃果"
+    "translation": "桃桃果",
+    "context": "官"
   },
   {
     "index": 152,
     "key": "XY_Game_0096_0152",
     "original": "チーゴのみ",
-    "translation": "莓莓果"
+    "translation": "莓莓果",
+    "context": "官"
   },
   {
     "index": 153,
     "key": "XY_Game_0096_0153",
     "original": "ナナシのみ",
-    "translation": "利木果"
+    "translation": "利木果",
+    "context": "官"
   },
   {
     "index": 154,
     "key": "XY_Game_0096_0154",
     "original": "ヒメリのみ",
-    "translation": "苹野果"
+    "translation": "苹野果",
+    "context": "官"
   },
   {
     "index": 155,
     "key": "XY_Game_0096_0155",
     "original": "オレンのみ",
-    "translation": "橙橙果"
+    "translation": "橙橙果",
+    "context": "官"
   },
   {
     "index": 156,
     "key": "XY_Game_0096_0156",
     "original": "キーのみ",
-    "translation": "柿仔果"
+    "translation": "柿仔果",
+    "context": "官"
   },
   {
     "index": 157,
     "key": "XY_Game_0096_0157",
     "original": "ラムのみ",
-    "translation": "木子果"
+    "translation": "木子果",
+    "context": "官"
   },
   {
     "index": 158,
     "key": "XY_Game_0096_0158",
     "original": "オボンのみ",
-    "translation": "文柚果"
+    "translation": "文柚果",
+    "context": "官"
   },
   {
     "index": 159,
     "key": "XY_Game_0096_0159",
     "original": "フィラのみ",
-    "translation": "勿花果"
+    "translation": "勿花果",
+    "context": "官"
   },
   {
     "index": 160,
     "key": "XY_Game_0096_0160",
     "original": "ウイのみ",
-    "translation": "异奇果"
+    "translation": "异奇果",
+    "context": "官"
   },
   {
     "index": 161,
     "key": "XY_Game_0096_0161",
     "original": "マゴのみ",
-    "translation": "芒芒果"
+    "translation": "芒芒果",
+    "context": "官"
   },
   {
     "index": 162,
     "key": "XY_Game_0096_0162",
     "original": "バンジのみ",
-    "translation": "乐芭果"
+    "translation": "乐芭果",
+    "context": "官"
   },
   {
     "index": 163,
     "key": "XY_Game_0096_0163",
     "original": "イアのみ",
-    "translation": "芭亚果"
+    "translation": "芭亚果",
+    "context": "官"
   },
   {
     "index": 164,
     "key": "XY_Game_0096_0164",
     "original": "ズリのみ",
-    "translation": "蔓莓果"
+    "translation": "蔓莓果",
+    "context": "官"
   },
   {
     "index": 165,
     "key": "XY_Game_0096_0165",
     "original": "ブリーのみ",
-    "translation": "墨莓果"
+    "translation": "墨莓果",
+    "context": "官"
   },
   {
     "index": 166,
     "key": "XY_Game_0096_0166",
     "original": "ナナのみ",
-    "translation": "蕉香果"
+    "translation": "蕉香果",
+    "context": "官"
   },
   {
     "index": 167,
     "key": "XY_Game_0096_0167",
     "original": "セシナのみ",
-    "translation": "西梨果"
+    "translation": "西梨果",
+    "context": "官"
   },
   {
     "index": 168,
     "key": "XY_Game_0096_0168",
     "original": "パイルのみ",
-    "translation": "凰梨果"
+    "translation": "凰梨果",
+    "context": "官"
   },
   {
     "index": 169,
     "key": "XY_Game_0096_0169",
     "original": "ザロクのみ",
-    "translation": "榴石果"
+    "translation": "榴石果",
+    "context": "官"
   },
   {
     "index": 170,
     "key": "XY_Game_0096_0170",
     "original": "ネコブのみ",
-    "translation": "藻根果"
+    "translation": "藻根果",
+    "context": "官"
   },
   {
     "index": 171,
     "key": "XY_Game_0096_0171",
     "original": "タポルのみ",
-    "translation": "比巴果"
+    "translation": "比巴果",
+    "context": "官"
   },
   {
     "index": 172,
     "key": "XY_Game_0096_0172",
     "original": "ロメのみ",
-    "translation": "哈密果"
+    "translation": "哈密果",
+    "context": "官"
   },
   {
     "index": 173,
     "key": "XY_Game_0096_0173",
     "original": "ウブのみ",
-    "translation": "萄葡果"
+    "translation": "萄葡果",
+    "context": "官"
   },
   {
     "index": 174,
     "key": "XY_Game_0096_0174",
     "original": "マトマのみ",
-    "translation": "茄番果"
+    "translation": "茄番果",
+    "context": "官"
   },
   {
     "index": 175,
     "key": "XY_Game_0096_0175",
     "original": "モコシのみ",
-    "translation": "玉黍果"
+    "translation": "玉黍果",
+    "context": "官"
   },
   {
     "index": 176,
     "key": "XY_Game_0096_0176",
     "original": "ゴスのみ",
-    "translation": "岳竹果"
+    "translation": "岳竹果",
+    "context": "官"
   },
   {
     "index": 177,
     "key": "XY_Game_0096_0177",
     "original": "ラブタのみ",
-    "translation": "茸丹果"
+    "translation": "茸丹果",
+    "context": "官"
   },
   {
     "index": 178,
     "key": "XY_Game_0096_0178",
     "original": "ノメルのみ",
-    "translation": "檬柠果"
+    "translation": "檬柠果",
+    "context": "官"
   },
   {
     "index": 179,
     "key": "XY_Game_0096_0179",
     "original": "ノワキのみ",
-    "translation": "刺角果"
+    "translation": "刺角果",
+    "context": "官"
   },
   {
     "index": 180,
     "key": "XY_Game_0096_0180",
     "original": "シーヤのみ",
-    "translation": "椰木果"
+    "translation": "椰木果",
+    "context": "官"
   },
   {
     "index": 181,
     "key": "XY_Game_0096_0181",
     "original": "カイスのみ",
-    "translation": "瓜西果"
+    "translation": "瓜西果",
+    "context": "官"
   },
   {
     "index": 182,
     "key": "XY_Game_0096_0182",
     "original": "ドリのみ",
-    "translation": "金枕果"
+    "translation": "金枕果",
+    "context": "官"
   },
   {
     "index": 183,
     "key": "XY_Game_0096_0183",
     "original": "ベリブのみ",
-    "translation": "靛莓果"
+    "translation": "靛莓果",
+    "context": "官"
   },
   {
     "index": 184,
     "key": "XY_Game_0096_0184",
     "original": "オッカのみ",
-    "translation": "巧可果"
+    "translation": "巧可果",
+    "context": "官"
   },
   {
     "index": 185,
     "key": "XY_Game_0096_0185",
     "original": "イトケのみ",
-    "translation": "千香果"
+    "translation": "千香果",
+    "context": "官"
   },
   {
     "index": 186,
     "key": "XY_Game_0096_0186",
     "original": "ソクノのみ",
-    "translation": "烛木果"
+    "translation": "烛木果",
+    "context": "官"
   },
   {
     "index": 187,
     "key": "XY_Game_0096_0187",
     "original": "リンドのみ",
-    "translation": "罗子果"
+    "translation": "罗子果",
+    "context": "官"
   },
   {
     "index": 188,
     "key": "XY_Game_0096_0188",
     "original": "ヤチェのみ",
-    "translation": "番荔果"
+    "translation": "番荔果",
+    "context": "官"
   },
   {
     "index": 189,
     "key": "XY_Game_0096_0189",
     "original": "ヨプのみ",
-    "translation": "莲蒲果"
+    "translation": "莲蒲果",
+    "context": "官"
   },
   {
     "index": 190,
     "key": "XY_Game_0096_0190",
     "original": "ビアーのみ",
-    "translation": "通通果"
+    "translation": "通通果",
+    "context": "官"
   },
   {
     "index": 191,
     "key": "XY_Game_0096_0191",
     "original": "シュカのみ",
-    "translation": "腰木果"
+    "translation": "腰木果",
+    "context": "官"
   },
   {
     "index": 192,
     "key": "XY_Game_0096_0192",
     "original": "バコウのみ",
-    "translation": "棱瓜果"
+    "translation": "棱瓜果",
+    "context": "官"
   },
   {
     "index": 193,
     "key": "XY_Game_0096_0193",
     "original": "ウタンのみ",
-    "translation": "福禄果"
+    "translation": "福禄果",
+    "context": "官"
   },
   {
     "index": 194,
     "key": "XY_Game_0096_0194",
     "original": "タンガのみ",
-    "translation": "扁樱果"
+    "translation": "扁樱果",
+    "context": "官"
   },
   {
     "index": 195,
     "key": "XY_Game_0096_0195",
     "original": "ヨロギのみ",
-    "translation": "草蚕果"
+    "translation": "草蚕果",
+    "context": "官"
   },
   {
     "index": 196,
     "key": "XY_Game_0096_0196",
     "original": "カシブのみ",
-    "translation": "佛柑果"
+    "translation": "佛柑果",
+    "context": "官"
   },
   {
     "index": 197,
     "key": "XY_Game_0096_0197",
     "original": "ハバンのみ",
-    "translation": "莓榴果"
+    "translation": "莓榴果",
+    "context": "官"
   },
   {
     "index": 198,
     "key": "XY_Game_0096_0198",
     "original": "ナモのみ",
-    "translation": "刺耳果"
+    "translation": "刺耳果",
+    "context": "官"
   },
   {
     "index": 199,
     "key": "XY_Game_0096_0199",
     "original": "リリバのみ",
-    "translation": "霹霹果"
+    "translation": "霹霹果",
+    "context": "官"
   },
   {
     "index": 200,
     "key": "XY_Game_0096_0200",
     "original": "ホズのみ",
-    "translation": "灯浆果"
+    "translation": "灯浆果",
+    "context": "官"
   },
   {
     "index": 201,
     "key": "XY_Game_0096_0201",
     "original": "チイラのみ",
-    "translation": "枝荔果"
+    "translation": "枝荔果",
+    "context": "官"
   },
   {
     "index": 202,
     "key": "XY_Game_0096_0202",
     "original": "リュガのみ",
-    "translation": "龙睛果"
+    "translation": "龙睛果",
+    "context": "官"
   },
   {
     "index": 203,
     "key": "XY_Game_0096_0203",
     "original": "カムラのみ",
-    "translation": "沙鳞果"
+    "translation": "沙鳞果",
+    "context": "官"
   },
   {
     "index": 204,
     "key": "XY_Game_0096_0204",
     "original": "ヤタピのみ",
-    "translation": "龙火果"
+    "translation": "龙火果",
+    "context": "官"
   },
   {
     "index": 205,
     "key": "XY_Game_0096_0205",
     "original": "ズアのみ",
-    "translation": "杏仔果"
+    "translation": "杏仔果",
+    "context": "官"
   },
   {
     "index": 206,
     "key": "XY_Game_0096_0206",
     "original": "サンのみ",
-    "translation": "兰萨果"
+    "translation": "兰萨果",
+    "context": "官"
   },
   {
     "index": 207,
     "key": "XY_Game_0096_0207",
     "original": "スターのみ",
-    "translation": "星桃果"
+    "translation": "星桃果",
+    "context": "官"
   },
   {
     "index": 208,
     "key": "XY_Game_0096_0208",
     "original": "ナゾのみ",
-    "translation": "谜芝果"
+    "translation": "谜芝果",
+    "context": "官"
   },
   {
     "index": 209,
     "key": "XY_Game_0096_0209",
     "original": "ミクルのみ",
-    "translation": "奇秘果"
+    "translation": "奇秘果",
+    "context": "官"
   },
   {
     "index": 210,
     "key": "XY_Game_0096_0210",
     "original": "イバンのみ",
-    "translation": "释陀果"
+    "translation": "释陀果",
+    "context": "官"
   },
   {
     "index": 211,
     "key": "XY_Game_0096_0211",
     "original": "ジャポのみ",
-    "translation": "嘉珍果"
+    "translation": "嘉珍果",
+    "context": "官"
   },
   {
     "index": 212,
     "key": "XY_Game_0096_0212",
     "original": "レンブのみ",
-    "translation": "雾莲果"
+    "translation": "雾莲果",
+    "context": "官"
   },
   {
     "index": 213,
     "key": "XY_Game_0096_0213",
     "original": "ひかりのこな",
-    "translation": "光粉"
+    "translation": "光粉",
+    "context": "官"
   },
   {
     "index": 214,
     "key": "XY_Game_0096_0214",
     "original": "しろいハーブ",
-    "translation": "白色香草"
+    "translation": "白色香草",
+    "context": "官"
   },
   {
     "index": 215,
     "key": "XY_Game_0096_0215",
     "original": "きょうせいギプス",
-    "translation": "强制锻炼器"
+    "translation": "强制锻炼器",
+    "context": "官"
   },
   {
     "index": 216,
     "key": "XY_Game_0096_0216",
     "original": "がくしゅうそうち",
-    "translation": "学习装置"
+    "translation": "学习装置",
+    "context": "官"
   },
   {
     "index": 217,
     "key": "XY_Game_0096_0217",
     "original": "せんせいのツメ",
-    "translation": "先制之爪"
+    "translation": "先制之爪",
+    "context": "官"
   },
   {
     "index": 218,
     "key": "XY_Game_0096_0218",
     "original": "やすらぎのすず",
-    "translation": "安抚之铃"
+    "translation": "安抚之铃",
+    "context": "官"
   },
   {
     "index": 219,
     "key": "XY_Game_0096_0219",
     "original": "メンタルハーブ",
-    "translation": "心灵香草"
+    "translation": "心灵香草",
+    "context": "官"
   },
   {
     "index": 220,
     "key": "XY_Game_0096_0220",
     "original": "こだわりハチマキ",
-    "translation": "讲究头带"
+    "translation": "讲究头带",
+    "context": "官"
   },
   {
     "index": 221,
     "key": "XY_Game_0096_0221",
     "original": "おうじゃのしるし",
-    "translation": "王者之证"
+    "translation": "王者之证",
+    "context": "官"
   },
   {
     "index": 222,
     "key": "XY_Game_0096_0222",
     "original": "ぎんのこな",
-    "translation": "银粉"
+    "translation": "银粉",
+    "context": "官"
   },
   {
     "index": 223,
     "key": "XY_Game_0096_0223",
     "original": "おまもりこばん",
-    "translation": "护符金币"
+    "translation": "护符金币",
+    "context": "官"
   },
   {
     "index": 224,
     "key": "XY_Game_0096_0224",
     "original": "きよめのおふだ",
-    "translation": "洁净之符"
+    "translation": "洁净之符",
+    "context": "官"
   },
   {
     "index": 225,
     "key": "XY_Game_0096_0225",
     "original": "こころのしずく",
-    "translation": "心之水滴"
+    "translation": "心之水滴",
+    "context": "官"
   },
   {
     "index": 226,
     "key": "XY_Game_0096_0226",
     "original": "しんかいのキバ",
-    "translation": "深海之牙"
+    "translation": "深海之牙",
+    "context": "官"
   },
   {
     "index": 227,
     "key": "XY_Game_0096_0227",
     "original": "しんかいのウロコ",
-    "translation": "深海鳞片"
+    "translation": "深海鳞片",
+    "context": "官"
   },
   {
     "index": 228,
     "key": "XY_Game_0096_0228",
     "original": "けむりだま",
-    "translation": "烟雾球"
+    "translation": "烟雾球",
+    "context": "官"
   },
   {
     "index": 229,
     "key": "XY_Game_0096_0229",
     "original": "かわらずのいし",
-    "translation": "不变之石"
+    "translation": "不变之石",
+    "context": "官"
   },
   {
     "index": 230,
     "key": "XY_Game_0096_0230",
     "original": "きあいのハチマキ",
-    "translation": "气势头带"
+    "translation": "气势头带",
+    "context": "官"
   },
   {
     "index": 231,
     "key": "XY_Game_0096_0231",
     "original": "しあわせタマゴ",
-    "translation": "幸运蛋"
+    "translation": "幸运蛋",
+    "context": "官"
   },
   {
     "index": 232,
     "key": "XY_Game_0096_0232",
     "original": "ピントレンズ",
-    "translation": "焦点镜"
+    "translation": "焦点镜",
+    "context": "官"
   },
   {
     "index": 233,
     "key": "XY_Game_0096_0233",
     "original": "メタルコート",
-    "translation": "金属膜"
+    "translation": "金属膜",
+    "context": "官"
   },
   {
     "index": 234,
     "key": "XY_Game_0096_0234",
     "original": "たべのこし",
-    "translation": "吃剩的东西"
+    "translation": "吃剩的东西",
+    "context": "官"
   },
   {
     "index": 235,
     "key": "XY_Game_0096_0235",
     "original": "りゅうのウロコ",
-    "translation": "龙之鳞片"
+    "translation": "龙之鳞片",
+    "context": "官"
   },
   {
     "index": 236,
     "key": "XY_Game_0096_0236",
     "original": "でんきだま",
-    "translation": "电气球"
+    "translation": "电气球",
+    "context": "官"
   },
   {
     "index": 237,
     "key": "XY_Game_0096_0237",
     "original": "やわらかいすな",
-    "translation": "柔软沙子"
+    "translation": "柔软沙子",
+    "context": "官"
   },
   {
     "index": 238,
     "key": "XY_Game_0096_0238",
     "original": "かたいいし",
-    "translation": "硬石头"
+    "translation": "硬石头",
+    "context": "官"
   },
   {
     "index": 239,
     "key": "XY_Game_0096_0239",
     "original": "きせきのタネ",
-    "translation": "奇迹种子"
+    "translation": "奇迹种子",
+    "context": "官"
   },
   {
     "index": 240,
     "key": "XY_Game_0096_0240",
     "original": "くろいメガネ",
-    "translation": "黑色眼镜"
+    "translation": "黑色眼镜",
+    "context": "官"
   },
   {
     "index": 241,
     "key": "XY_Game_0096_0241",
     "original": "くろおび",
-    "translation": "黑带"
+    "translation": "黑带",
+    "context": "官"
   },
   {
     "index": 242,
     "key": "XY_Game_0096_0242",
     "original": "じしゃく",
-    "translation": "磁铁"
+    "translation": "磁铁",
+    "context": "官"
   },
   {
     "index": 243,
     "key": "XY_Game_0096_0243",
     "original": "しんぴのしずく",
-    "translation": "神秘水滴"
+    "translation": "神秘水滴",
+    "context": "官"
   },
   {
     "index": 244,
     "key": "XY_Game_0096_0244",
     "original": "するどいくちばし",
-    "translation": "锐利鸟嘴"
+    "translation": "锐利鸟嘴",
+    "context": "官"
   },
   {
     "index": 245,
     "key": "XY_Game_0096_0245",
     "original": "どくバリ",
-    "translation": "毒针"
+    "translation": "毒针",
+    "context": "官"
   },
   {
     "index": 246,
     "key": "XY_Game_0096_0246",
     "original": "とけないこおり",
-    "translation": "不融冰"
+    "translation": "不融冰",
+    "context": "官"
   },
   {
     "index": 247,
     "key": "XY_Game_0096_0247",
     "original": "のろいのおふだ",
-    "translation": "诅咒之符"
+    "translation": "咒术之符",
+    "context": "官"
   },
   {
     "index": 248,
     "key": "XY_Game_0096_0248",
     "original": "まがったスプーン",
-    "translation": "弯曲的汤匙"
+    "translation": "弯曲的汤匙",
+    "context": "官"
   },
   {
     "index": 249,
     "key": "XY_Game_0096_0249",
     "original": "もくたん",
-    "translation": "木炭"
+    "translation": "木炭",
+    "context": "官"
   },
   {
     "index": 250,
     "key": "XY_Game_0096_0250",
     "original": "りゅうのキバ",
-    "translation": "龙之牙"
+    "translation": "龙之牙",
+    "context": "官"
   },
   {
     "index": 251,
     "key": "XY_Game_0096_0251",
     "original": "シルクのスカーフ",
-    "translation": "丝绸围巾"
+    "translation": "丝绸围巾",
+    "context": "官"
   },
   {
     "index": 252,
     "key": "XY_Game_0096_0252",
     "original": "アップグレード",
-    "translation": "升级数据"
+    "translation": "升级数据",
+    "context": "官"
   },
   {
     "index": 253,
     "key": "XY_Game_0096_0253",
     "original": "かいがらのすず",
-    "translation": "贝壳之铃"
+    "translation": "贝壳之铃",
+    "context": "官"
   },
   {
     "index": 254,
     "key": "XY_Game_0096_0254",
     "original": "うしおのおこう",
-    "translation": "海潮薰香"
+    "translation": "海潮薰香",
+    "context": "官"
   },
   {
     "index": 255,
     "key": "XY_Game_0096_0255",
     "original": "のんきのおこう",
-    "translation": "悠闲薰香"
+    "translation": "悠闲薰香",
+    "context": "官"
   },
   {
     "index": 256,
     "key": "XY_Game_0096_0256",
     "original": "ラッキーパンチ",
-    "translation": "吉利拳"
+    "translation": "吉利拳",
+    "context": "官"
   },
   {
     "index": 257,
     "key": "XY_Game_0096_0257",
     "original": "メタルパウダー",
-    "translation": "金属粉"
+    "translation": "金属粉",
+    "context": "官"
   },
   {
     "index": 258,
     "key": "XY_Game_0096_0258",
     "original": "ふといホネ",
-    "translation": "粗骨头"
+    "translation": "粗骨头",
+    "context": "官"
   },
   {
     "index": 259,
     "key": "XY_Game_0096_0259",
     "original": "ながねぎ",
-    "translation": "大葱"
+    "translation": "大葱",
+    "context": "官"
   },
   {
     "index": 260,
     "key": "XY_Game_0096_0260",
     "original": "あかいバンダナ",
-    "translation": "红色头巾"
+    "translation": "红色头巾",
+    "context": "官"
   },
   {
     "index": 261,
     "key": "XY_Game_0096_0261",
     "original": "あおいバンダナ",
-    "translation": "蓝色头巾"
+    "translation": "蓝色头巾",
+    "context": "官"
   },
   {
     "index": 262,
     "key": "XY_Game_0096_0262",
     "original": "ピンクのバンダナ",
-    "translation": "粉红头巾"
+    "translation": "粉红头巾",
+    "context": "官"
   },
   {
     "index": 263,
     "key": "XY_Game_0096_0263",
     "original": "みどりのバンダナ",
-    "translation": "绿色头巾"
+    "translation": "绿色头巾",
+    "context": "官"
   },
   {
     "index": 264,
     "key": "XY_Game_0096_0264",
     "original": "きいろのバンダナ",
-    "translation": "黄色头巾"
+    "translation": "黄色头巾",
+    "context": "官"
   },
   {
     "index": 265,
     "key": "XY_Game_0096_0265",
     "original": "こうかくレンズ",
-    "translation": "广角镜"
+    "translation": "广角镜",
+    "context": "官"
   },
   {
     "index": 266,
     "key": "XY_Game_0096_0266",
     "original": "ちからのハチマキ",
-    "translation": "力量头带"
+    "translation": "力量头带",
+    "context": "官"
   },
   {
     "index": 267,
     "key": "XY_Game_0096_0267",
     "original": "ものしりメガネ",
-    "translation": "博识眼镜"
+    "translation": "博识眼镜",
+    "context": "官"
   },
   {
     "index": 268,
     "key": "XY_Game_0096_0268",
     "original": "たつじんのおび",
-    "translation": "达人带"
+    "translation": "达人带",
+    "context": "官"
   },
   {
     "index": 269,
     "key": "XY_Game_0096_0269",
     "original": "ひかりのねんど",
-    "translation": "光之黏土"
+    "translation": "光之黏土",
+    "context": "官"
   },
   {
     "index": 270,
     "key": "XY_Game_0096_0270",
     "original": "いのちのたま",
-    "translation": "生命宝珠"
+    "translation": "生命宝珠",
+    "context": "官"
   },
   {
     "index": 271,
     "key": "XY_Game_0096_0271",
     "original": "パワフルハーブ",
-    "translation": "强力香草"
+    "translation": "强力香草",
+    "context": "官"
   },
   {
     "index": 272,
     "key": "XY_Game_0096_0272",
     "original": "どくどくだま",
-    "translation": "剧毒宝珠"
+    "translation": "剧毒宝珠",
+    "context": "官"
   },
   {
     "index": 273,
     "key": "XY_Game_0096_0273",
     "original": "かえんだま",
-    "translation": "火焰宝珠"
+    "translation": "火焰宝珠",
+    "context": "官"
   },
   {
     "index": 274,
     "key": "XY_Game_0096_0274",
     "original": "スピードパウダー",
-    "translation": "速度粉"
+    "translation": "速度粉",
+    "context": "官"
   },
   {
     "index": 275,
     "key": "XY_Game_0096_0275",
     "original": "きあいのタスキ",
-    "translation": "气势披带"
+    "translation": "气势披带",
+    "context": "官"
   },
   {
     "index": 276,
     "key": "XY_Game_0096_0276",
     "original": "フォーカスレンズ",
-    "translation": "对焦镜"
+    "translation": "对焦镜",
+    "context": "官"
   },
   {
     "index": 277,
     "key": "XY_Game_0096_0277",
     "original": "メトロノーム",
-    "translation": "节拍器"
+    "translation": "节拍器",
+    "context": "官"
   },
   {
     "index": 278,
     "key": "XY_Game_0096_0278",
     "original": "くろいてっきゅう",
-    "translation": "黑色铁球"
+    "translation": "黑色铁球",
+    "context": "官"
   },
   {
     "index": 279,
     "key": "XY_Game_0096_0279",
     "original": "こうこうのしっぽ",
-    "translation": "后攻之尾"
+    "translation": "后攻之尾",
+    "context": "官"
   },
   {
     "index": 280,
     "key": "XY_Game_0096_0280",
     "original": "あかいいと",
-    "translation": "红线"
+    "translation": "红线",
+    "context": "官"
   },
   {
     "index": 281,
     "key": "XY_Game_0096_0281",
     "original": "くろいヘドロ",
-    "translation": "黑色污泥"
+    "translation": "黑色污泥",
+    "context": "官"
   },
   {
     "index": 282,
     "key": "XY_Game_0096_0282",
     "original": "つめたいいわ",
-    "translation": "冰冷岩石"
+    "translation": "冰冷岩石",
+    "context": "官"
   },
   {
     "index": 283,
     "key": "XY_Game_0096_0283",
     "original": "さらさらいわ",
-    "translation": "沙沙岩石"
+    "translation": "沙沙岩石",
+    "context": "官"
   },
   {
     "index": 284,
     "key": "XY_Game_0096_0284",
     "original": "あついいわ",
-    "translation": "炽热岩石"
+    "translation": "炽热岩石",
+    "context": "官"
   },
   {
     "index": 285,
     "key": "XY_Game_0096_0285",
     "original": "しめったいわ",
-    "translation": "潮湿岩石"
+    "translation": "潮湿岩石",
+    "context": "官"
   },
   {
     "index": 286,
     "key": "XY_Game_0096_0286",
     "original": "ねばりのかぎづめ",
-    "translation": "紧缠钩爪"
+    "translation": "紧缠钩爪",
+    "context": "官"
   },
   {
     "index": 287,
     "key": "XY_Game_0096_0287",
     "original": "こだわりスカーフ",
-    "translation": "讲究围巾"
+    "translation": "讲究围巾",
+    "context": "官"
   },
   {
     "index": 288,
     "key": "XY_Game_0096_0288",
     "original": "くっつきバリ",
-    "translation": "附着针"
+    "translation": "附着针",
+    "context": "官"
   },
   {
     "index": 289,
     "key": "XY_Game_0096_0289",
     "original": "パワーリスト",
-    "translation": "力量护腕"
+    "translation": "力量护腕",
+    "context": "官"
   },
   {
     "index": 290,
     "key": "XY_Game_0096_0290",
     "original": "パワーベルト",
-    "translation": "力量腰带"
+    "translation": "力量腰带",
+    "context": "官"
   },
   {
     "index": 291,
     "key": "XY_Game_0096_0291",
     "original": "パワーレンズ",
-    "translation": "力量镜"
+    "translation": "力量镜",
+    "context": "官"
   },
   {
     "index": 292,
     "key": "XY_Game_0096_0292",
     "original": "パワーバンド",
-    "translation": "力量束带"
+    "translation": "力量束带",
+    "context": "官"
   },
   {
     "index": 293,
     "key": "XY_Game_0096_0293",
     "original": "パワーアンクル",
-    "translation": "力量护踝"
+    "translation": "力量护踝",
+    "context": "官"
   },
   {
     "index": 294,
     "key": "XY_Game_0096_0294",
     "original": "パワーウエイト",
-    "translation": "力量负重"
+    "translation": "力量负重",
+    "context": "官"
   },
   {
     "index": 295,
     "key": "XY_Game_0096_0295",
     "original": "きれいなぬけがら",
-    "translation": "美丽空壳"
+    "translation": "美丽空壳",
+    "context": "官"
   },
   {
     "index": 296,
     "key": "XY_Game_0096_0296",
     "original": "おおきなねっこ",
-    "translation": "大根茎"
+    "translation": "大根茎",
+    "context": "官"
   },
   {
     "index": 297,
     "key": "XY_Game_0096_0297",
     "original": "こだわりメガネ",
-    "translation": "讲究眼镜"
+    "translation": "讲究眼镜",
+    "context": "官"
   },
   {
     "index": 298,
     "key": "XY_Game_0096_0298",
     "original": "ひのたまプレート",
-    "translation": "火球石板"
+    "translation": "火球石板",
+    "context": "官"
   },
   {
     "index": 299,
     "key": "XY_Game_0096_0299",
     "original": "しずくプレート",
-    "translation": "水滴石板"
+    "translation": "水滴石板",
+    "context": "官"
   },
   {
     "index": 300,
     "key": "XY_Game_0096_0300",
     "original": "いかずちプレート",
-    "translation": "雷电石板"
+    "translation": "雷电石板",
+    "context": "官"
   },
   {
     "index": 301,
     "key": "XY_Game_0096_0301",
     "original": "みどりのプレート",
-    "translation": "碧绿石板"
+    "translation": "碧绿石板",
+    "context": "官"
   },
   {
     "index": 302,
     "key": "XY_Game_0096_0302",
     "original": "つららのプレート",
-    "translation": "冰柱石板"
+    "translation": "冰柱石板",
+    "context": "官"
   },
   {
     "index": 303,
     "key": "XY_Game_0096_0303",
     "original": "こぶしのプレート",
-    "translation": "拳头石板"
+    "translation": "拳头石板",
+    "context": "官"
   },
   {
     "index": 304,
     "key": "XY_Game_0096_0304",
     "original": "もうどくプレート",
-    "translation": "剧毒石板"
+    "translation": "剧毒石板",
+    "context": "官"
   },
   {
     "index": 305,
     "key": "XY_Game_0096_0305",
     "original": "だいちのプレート",
-    "translation": "大地石板"
+    "translation": "大地石板",
+    "context": "官"
   },
   {
     "index": 306,
     "key": "XY_Game_0096_0306",
     "original": "あおぞらプレート",
-    "translation": "蓝天石板"
+    "translation": "蓝天石板",
+    "context": "官"
   },
   {
     "index": 307,
     "key": "XY_Game_0096_0307",
     "original": "ふしぎのプレート",
-    "translation": "神奇石板"
+    "translation": "神奇石板",
+    "context": "官"
   },
   {
     "index": 308,
     "key": "XY_Game_0096_0308",
     "original": "たまむしプレート",
-    "translation": "玉虫石板"
+    "translation": "玉虫石板",
+    "context": "官"
   },
   {
     "index": 309,
     "key": "XY_Game_0096_0309",
     "original": "がんせきプレート",
-    "translation": "岩石石板"
+    "translation": "岩石石板",
+    "context": "官"
   },
   {
     "index": 310,
     "key": "XY_Game_0096_0310",
     "original": "もののけプレート",
-    "translation": "妖怪石板"
+    "translation": "妖怪石板",
+    "context": "官"
   },
   {
     "index": 311,
     "key": "XY_Game_0096_0311",
     "original": "りゅうのプレート",
-    "translation": "龙之石板"
+    "translation": "龙之石板",
+    "context": "官"
   },
   {
     "index": 312,
     "key": "XY_Game_0096_0312",
     "original": "こわもてプレート",
-    "translation": "恶颜石板"
+    "translation": "恶颜石板",
+    "context": "官"
   },
   {
     "index": 313,
     "key": "XY_Game_0096_0313",
     "original": "こうてつプレート",
-    "translation": "钢铁石板"
+    "translation": "钢铁石板",
+    "context": "官"
   },
   {
     "index": 314,
     "key": "XY_Game_0096_0314",
     "original": "あやしいおこう",
-    "translation": "奇异薰香"
+    "translation": "奇异薰香",
+    "context": "官"
   },
   {
     "index": 315,
     "key": "XY_Game_0096_0315",
     "original": "がんせきおこう",
-    "translation": "岩石薰香"
+    "translation": "岩石薰香",
+    "context": "官"
   },
   {
     "index": 316,
     "key": "XY_Game_0096_0316",
     "original": "まんぷくおこう",
-    "translation": "饱腹薰香"
+    "translation": "饱腹薰香",
+    "context": "官"
   },
   {
     "index": 317,
     "key": "XY_Game_0096_0317",
     "original": "さざなみのおこう",
-    "translation": "涟漪薰香"
+    "translation": "涟漪薰香",
+    "context": "官"
   },
   {
     "index": 318,
     "key": "XY_Game_0096_0318",
     "original": "おはなのおこう",
-    "translation": "花朵薰香"
+    "translation": "花朵薰香",
+    "context": "官"
   },
   {
     "index": 319,
     "key": "XY_Game_0096_0319",
     "original": "こううんのおこう",
-    "translation": "幸运薰香"
+    "translation": "幸运薰香",
+    "context": "官"
   },
   {
     "index": 320,
     "key": "XY_Game_0096_0320",
     "original": "きよめのおこう",
-    "translation": "洁净薰香"
+    "translation": "洁净薰香",
+    "context": "官"
   },
   {
     "index": 321,
     "key": "XY_Game_0096_0321",
     "original": "プロテクター",
-    "translation": "护具"
+    "translation": "护具",
+    "context": "官"
   },
   {
     "index": 322,
     "key": "XY_Game_0096_0322",
     "original": "エレキブースター",
-    "translation": "电力增幅器"
+    "translation": "电力增幅器",
+    "context": "官"
   },
   {
     "index": 323,
     "key": "XY_Game_0096_0323",
     "original": "マグマブースター",
-    "translation": "熔岩增幅器"
+    "translation": "熔岩增幅器",
+    "context": "官"
   },
   {
     "index": 324,
     "key": "XY_Game_0096_0324",
     "original": "あやしいパッチ",
-    "translation": "可疑补丁"
+    "translation": "可疑补丁",
+    "context": "官"
   },
   {
     "index": 325,
     "key": "XY_Game_0096_0325",
     "original": "れいかいのぬの",
-    "translation": "灵界之布"
+    "translation": "灵界之布",
+    "context": "官"
   },
   {
     "index": 326,
     "key": "XY_Game_0096_0326",
     "original": "するどいツメ",
-    "translation": "锐利之爪"
+    "translation": "锐利之爪",
+    "context": "官"
   },
   {
     "index": 327,
     "key": "XY_Game_0096_0327",
     "original": "するどいキバ",
-    "translation": "锐利之牙"
+    "translation": "锐利之牙",
+    "context": "官"
   },
   {
     "index": 328,
     "key": "XY_Game_0096_0328",
     "original": "わざマシン０１",
-    "translation": "招式学习器01"
+    "translation": "招式学习器０１",
+    "context": "官"
   },
   {
     "index": 329,
     "key": "XY_Game_0096_0329",
     "original": "わざマシン０２",
-    "translation": "招式学习器02"
+    "translation": "招式学习器０２",
+    "context": "官"
   },
   {
     "index": 330,
     "key": "XY_Game_0096_0330",
     "original": "わざマシン０３",
-    "translation": "招式学习器03"
+    "translation": "招式学习器０３",
+    "context": "官"
   },
   {
     "index": 331,
     "key": "XY_Game_0096_0331",
     "original": "わざマシン０４",
-    "translation": "招式学习器04"
+    "translation": "招式学习器０４",
+    "context": "官"
   },
   {
     "index": 332,
     "key": "XY_Game_0096_0332",
     "original": "わざマシン０５",
-    "translation": "招式学习器05"
+    "translation": "招式学习器０５",
+    "context": "官"
   },
   {
     "index": 333,
     "key": "XY_Game_0096_0333",
     "original": "わざマシン０６",
-    "translation": "招式学习器06"
+    "translation": "招式学习器０６",
+    "context": "官"
   },
   {
     "index": 334,
     "key": "XY_Game_0096_0334",
     "original": "わざマシン０７",
-    "translation": "招式学习器07"
+    "translation": "招式学习器０７",
+    "context": "官"
   },
   {
     "index": 335,
     "key": "XY_Game_0096_0335",
     "original": "わざマシン０８",
-    "translation": "招式学习器08"
+    "translation": "招式学习器０８",
+    "context": "官"
   },
   {
     "index": 336,
     "key": "XY_Game_0096_0336",
     "original": "わざマシン０９",
-    "translation": "招式学习器09"
+    "translation": "招式学习器０９",
+    "context": "官"
   },
   {
     "index": 337,
     "key": "XY_Game_0096_0337",
     "original": "わざマシン１０",
-    "translation": "招式学习器10"
+    "translation": "招式学习器１０",
+    "context": "官"
   },
   {
     "index": 338,
     "key": "XY_Game_0096_0338",
     "original": "わざマシン１１",
-    "translation": "招式学习器11"
+    "translation": "招式学习器１１",
+    "context": "官"
   },
   {
     "index": 339,
     "key": "XY_Game_0096_0339",
     "original": "わざマシン１２",
-    "translation": "招式学习器12"
+    "translation": "招式学习器１２",
+    "context": "官"
   },
   {
     "index": 340,
     "key": "XY_Game_0096_0340",
     "original": "わざマシン１３",
-    "translation": "招式学习器13"
+    "translation": "招式学习器１３",
+    "context": "官"
   },
   {
     "index": 341,
     "key": "XY_Game_0096_0341",
     "original": "わざマシン１４",
-    "translation": "招式学习器14"
+    "translation": "招式学习器１４",
+    "context": "官"
   },
   {
     "index": 342,
     "key": "XY_Game_0096_0342",
     "original": "わざマシン１５",
-    "translation": "招式学习器15"
+    "translation": "招式学习器１５",
+    "context": "官"
   },
   {
     "index": 343,
     "key": "XY_Game_0096_0343",
     "original": "わざマシン１６",
-    "translation": "招式学习器16"
+    "translation": "招式学习器１６",
+    "context": "官"
   },
   {
     "index": 344,
     "key": "XY_Game_0096_0344",
     "original": "わざマシン１７",
-    "translation": "招式学习器17"
+    "translation": "招式学习器１７",
+    "context": "官"
   },
   {
     "index": 345,
     "key": "XY_Game_0096_0345",
     "original": "わざマシン１８",
-    "translation": "招式学习器18"
+    "translation": "招式学习器１８",
+    "context": "官"
   },
   {
     "index": 346,
     "key": "XY_Game_0096_0346",
     "original": "わざマシン１９",
-    "translation": "招式学习器19"
+    "translation": "招式学习器１９",
+    "context": "官"
   },
   {
     "index": 347,
     "key": "XY_Game_0096_0347",
     "original": "わざマシン２０",
-    "translation": "招式学习器20"
+    "translation": "招式学习器２０",
+    "context": "官"
   },
   {
     "index": 348,
     "key": "XY_Game_0096_0348",
     "original": "わざマシン２１",
-    "translation": "招式学习器21"
+    "translation": "招式学习器２１",
+    "context": "官"
   },
   {
     "index": 349,
     "key": "XY_Game_0096_0349",
     "original": "わざマシン２２",
-    "translation": "招式学习器22"
+    "translation": "招式学习器２２",
+    "context": "官"
   },
   {
     "index": 350,
     "key": "XY_Game_0096_0350",
     "original": "わざマシン２３",
-    "translation": "招式学习器23"
+    "translation": "招式学习器２３",
+    "context": "官"
   },
   {
     "index": 351,
     "key": "XY_Game_0096_0351",
     "original": "わざマシン２４",
-    "translation": "招式学习器24"
+    "translation": "招式学习器２４",
+    "context": "官"
   },
   {
     "index": 352,
     "key": "XY_Game_0096_0352",
     "original": "わざマシン２５",
-    "translation": "招式学习器25"
+    "translation": "招式学习器２５",
+    "context": "官"
   },
   {
     "index": 353,
     "key": "XY_Game_0096_0353",
     "original": "わざマシン２６",
-    "translation": "招式学习器26"
+    "translation": "招式学习器２６",
+    "context": "官"
   },
   {
     "index": 354,
     "key": "XY_Game_0096_0354",
     "original": "わざマシン２７",
-    "translation": "招式学习器27"
+    "translation": "招式学习器２７",
+    "context": "官"
   },
   {
     "index": 355,
     "key": "XY_Game_0096_0355",
     "original": "わざマシン２８",
-    "translation": "招式学习器28"
+    "translation": "招式学习器２８",
+    "context": "官"
   },
   {
     "index": 356,
     "key": "XY_Game_0096_0356",
     "original": "わざマシン２９",
-    "translation": "招式学习器29"
+    "translation": "招式学习器２９",
+    "context": "官"
   },
   {
     "index": 357,
     "key": "XY_Game_0096_0357",
     "original": "わざマシン３０",
-    "translation": "招式学习器30"
+    "translation": "招式学习器３０",
+    "context": "官"
   },
   {
     "index": 358,
     "key": "XY_Game_0096_0358",
     "original": "わざマシン３１",
-    "translation": "招式学习器31"
+    "translation": "招式学习器３１",
+    "context": "官"
   },
   {
     "index": 359,
     "key": "XY_Game_0096_0359",
     "original": "わざマシン３２",
-    "translation": "招式学习器32"
+    "translation": "招式学习器３２",
+    "context": "官"
   },
   {
     "index": 360,
     "key": "XY_Game_0096_0360",
     "original": "わざマシン３３",
-    "translation": "招式学习器33"
+    "translation": "招式学习器３３",
+    "context": "官"
   },
   {
     "index": 361,
     "key": "XY_Game_0096_0361",
     "original": "わざマシン３４",
-    "translation": "招式学习器34"
+    "translation": "招式学习器３４",
+    "context": "官"
   },
   {
     "index": 362,
     "key": "XY_Game_0096_0362",
     "original": "わざマシン３５",
-    "translation": "招式学习器35"
+    "translation": "招式学习器３５",
+    "context": "官"
   },
   {
     "index": 363,
     "key": "XY_Game_0096_0363",
     "original": "わざマシン３６",
-    "translation": "招式学习器36"
+    "translation": "招式学习器３６",
+    "context": "官"
   },
   {
     "index": 364,
     "key": "XY_Game_0096_0364",
     "original": "わざマシン３７",
-    "translation": "招式学习器37"
+    "translation": "招式学习器３７",
+    "context": "官"
   },
   {
     "index": 365,
     "key": "XY_Game_0096_0365",
     "original": "わざマシン３８",
-    "translation": "招式学习器38"
+    "translation": "招式学习器３８",
+    "context": "官"
   },
   {
     "index": 366,
     "key": "XY_Game_0096_0366",
     "original": "わざマシン３９",
-    "translation": "招式学习器39"
+    "translation": "招式学习器３９",
+    "context": "官"
   },
   {
     "index": 367,
     "key": "XY_Game_0096_0367",
     "original": "わざマシン４０",
-    "translation": "招式学习器40"
+    "translation": "招式学习器４０",
+    "context": "官"
   },
   {
     "index": 368,
     "key": "XY_Game_0096_0368",
     "original": "わざマシン４１",
-    "translation": "招式学习器41"
+    "translation": "招式学习器４１",
+    "context": "官"
   },
   {
     "index": 369,
     "key": "XY_Game_0096_0369",
     "original": "わざマシン４２",
-    "translation": "招式学习器42"
+    "translation": "招式学习器４２",
+    "context": "官"
   },
   {
     "index": 370,
     "key": "XY_Game_0096_0370",
     "original": "わざマシン４３",
-    "translation": "招式学习器43"
+    "translation": "招式学习器４３",
+    "context": "官"
   },
   {
     "index": 371,
     "key": "XY_Game_0096_0371",
     "original": "わざマシン４４",
-    "translation": "招式学习器44"
+    "translation": "招式学习器４４",
+    "context": "官"
   },
   {
     "index": 372,
     "key": "XY_Game_0096_0372",
     "original": "わざマシン４５",
-    "translation": "招式学习器45"
+    "translation": "招式学习器４５",
+    "context": "官"
   },
   {
     "index": 373,
     "key": "XY_Game_0096_0373",
     "original": "わざマシン４６",
-    "translation": "招式学习器46"
+    "translation": "招式学习器４６",
+    "context": "官"
   },
   {
     "index": 374,
     "key": "XY_Game_0096_0374",
     "original": "わざマシン４７",
-    "translation": "招式学习器47"
+    "translation": "招式学习器４７",
+    "context": "官"
   },
   {
     "index": 375,
     "key": "XY_Game_0096_0375",
     "original": "わざマシン４８",
-    "translation": "招式学习器48"
+    "translation": "招式学习器４８",
+    "context": "官"
   },
   {
     "index": 376,
     "key": "XY_Game_0096_0376",
     "original": "わざマシン４９",
-    "translation": "招式学习器49"
+    "translation": "招式学习器４９",
+    "context": "官"
   },
   {
     "index": 377,
     "key": "XY_Game_0096_0377",
     "original": "わざマシン５０",
-    "translation": "招式学习器50"
+    "translation": "招式学习器５０",
+    "context": "官"
   },
   {
     "index": 378,
     "key": "XY_Game_0096_0378",
     "original": "わざマシン５１",
-    "translation": "招式学习器51"
+    "translation": "招式学习器５１",
+    "context": "官"
   },
   {
     "index": 379,
     "key": "XY_Game_0096_0379",
     "original": "わざマシン５２",
-    "translation": "招式学习器52"
+    "translation": "招式学习器５２",
+    "context": "官"
   },
   {
     "index": 380,
     "key": "XY_Game_0096_0380",
     "original": "わざマシン５３",
-    "translation": "招式学习器53"
+    "translation": "招式学习器５３",
+    "context": "官"
   },
   {
     "index": 381,
     "key": "XY_Game_0096_0381",
     "original": "わざマシン５４",
-    "translation": "招式学习器54"
+    "translation": "招式学习器５４",
+    "context": "官"
   },
   {
     "index": 382,
     "key": "XY_Game_0096_0382",
     "original": "わざマシン５５",
-    "translation": "招式学习器55"
+    "translation": "招式学习器５５",
+    "context": "官"
   },
   {
     "index": 383,
     "key": "XY_Game_0096_0383",
     "original": "わざマシン５６",
-    "translation": "招式学习器56"
+    "translation": "招式学习器５６",
+    "context": "官"
   },
   {
     "index": 384,
     "key": "XY_Game_0096_0384",
     "original": "わざマシン５７",
-    "translation": "招式学习器57"
+    "translation": "招式学习器５７",
+    "context": "官"
   },
   {
     "index": 385,
     "key": "XY_Game_0096_0385",
     "original": "わざマシン５８",
-    "translation": "招式学习器58"
+    "translation": "招式学习器５８",
+    "context": "官"
   },
   {
     "index": 386,
     "key": "XY_Game_0096_0386",
     "original": "わざマシン５９",
-    "translation": "招式学习器59"
+    "translation": "招式学习器５９",
+    "context": "官"
   },
   {
     "index": 387,
     "key": "XY_Game_0096_0387",
     "original": "わざマシン６０",
-    "translation": "招式学习器60"
+    "translation": "招式学习器６０",
+    "context": "官"
   },
   {
     "index": 388,
     "key": "XY_Game_0096_0388",
     "original": "わざマシン６１",
-    "translation": "招式学习器61"
+    "translation": "招式学习器６１",
+    "context": "官"
   },
   {
     "index": 389,
     "key": "XY_Game_0096_0389",
     "original": "わざマシン６２",
-    "translation": "招式学习器62"
+    "translation": "招式学习器６２",
+    "context": "官"
   },
   {
     "index": 390,
     "key": "XY_Game_0096_0390",
     "original": "わざマシン６３",
-    "translation": "招式学习器63"
+    "translation": "招式学习器６３",
+    "context": "官"
   },
   {
     "index": 391,
     "key": "XY_Game_0096_0391",
     "original": "わざマシン６４",
-    "translation": "招式学习器64"
+    "translation": "招式学习器６４",
+    "context": "官"
   },
   {
     "index": 392,
     "key": "XY_Game_0096_0392",
     "original": "わざマシン６５",
-    "translation": "招式学习器65"
+    "translation": "招式学习器６５",
+    "context": "官"
   },
   {
     "index": 393,
     "key": "XY_Game_0096_0393",
     "original": "わざマシン６６",
-    "translation": "招式学习器66"
+    "translation": "招式学习器６６",
+    "context": "官"
   },
   {
     "index": 394,
     "key": "XY_Game_0096_0394",
     "original": "わざマシン６７",
-    "translation": "招式学习器67"
+    "translation": "招式学习器６７",
+    "context": "官"
   },
   {
     "index": 395,
     "key": "XY_Game_0096_0395",
     "original": "わざマシン６８",
-    "translation": "招式学习器68"
+    "translation": "招式学习器６８",
+    "context": "官"
   },
   {
     "index": 396,
     "key": "XY_Game_0096_0396",
     "original": "わざマシン６９",
-    "translation": "招式学习器69"
+    "translation": "招式学习器６９",
+    "context": "官"
   },
   {
     "index": 397,
     "key": "XY_Game_0096_0397",
     "original": "わざマシン７０",
-    "translation": "招式学习器70"
+    "translation": "招式学习器７０",
+    "context": "官"
   },
   {
     "index": 398,
     "key": "XY_Game_0096_0398",
     "original": "わざマシン７１",
-    "translation": "招式学习器71"
+    "translation": "招式学习器７１",
+    "context": "官"
   },
   {
     "index": 399,
     "key": "XY_Game_0096_0399",
     "original": "わざマシン７２",
-    "translation": "招式学习器72"
+    "translation": "招式学习器７２",
+    "context": "官"
   },
   {
     "index": 400,
     "key": "XY_Game_0096_0400",
     "original": "わざマシン７３",
-    "translation": "招式学习器73"
+    "translation": "招式学习器７３",
+    "context": "官"
   },
   {
     "index": 401,
     "key": "XY_Game_0096_0401",
     "original": "わざマシン７４",
-    "translation": "招式学习器74"
+    "translation": "招式学习器７４",
+    "context": "官"
   },
   {
     "index": 402,
     "key": "XY_Game_0096_0402",
     "original": "わざマシン７５",
-    "translation": "招式学习器75"
+    "translation": "招式学习器７５",
+    "context": "官"
   },
   {
     "index": 403,
     "key": "XY_Game_0096_0403",
     "original": "わざマシン７６",
-    "translation": "招式学习器76"
+    "translation": "招式学习器７６",
+    "context": "官"
   },
   {
     "index": 404,
     "key": "XY_Game_0096_0404",
     "original": "わざマシン７７",
-    "translation": "招式学习器77"
+    "translation": "招式学习器７７",
+    "context": "官"
   },
   {
     "index": 405,
     "key": "XY_Game_0096_0405",
     "original": "わざマシン７８",
-    "translation": "招式学习器78"
+    "translation": "招式学习器７８",
+    "context": "官"
   },
   {
     "index": 406,
     "key": "XY_Game_0096_0406",
     "original": "わざマシン７９",
-    "translation": "招式学习器79"
+    "translation": "招式学习器７９",
+    "context": "官"
   },
   {
     "index": 407,
     "key": "XY_Game_0096_0407",
     "original": "わざマシン８０",
-    "translation": "招式学习器80"
+    "translation": "招式学习器８０",
+    "context": "官"
   },
   {
     "index": 408,
     "key": "XY_Game_0096_0408",
     "original": "わざマシン８１",
-    "translation": "招式学习器81"
+    "translation": "招式学习器８１",
+    "context": "官"
   },
   {
     "index": 409,
     "key": "XY_Game_0096_0409",
     "original": "わざマシン８２",
-    "translation": "招式学习器82"
+    "translation": "招式学习器８２",
+    "context": "官"
   },
   {
     "index": 410,
     "key": "XY_Game_0096_0410",
     "original": "わざマシン８３",
-    "translation": "招式学习器83"
+    "translation": "招式学习器８３",
+    "context": "官"
   },
   {
     "index": 411,
     "key": "XY_Game_0096_0411",
     "original": "わざマシン８４",
-    "translation": "招式学习器84"
+    "translation": "招式学习器８４",
+    "context": "官"
   },
   {
     "index": 412,
     "key": "XY_Game_0096_0412",
     "original": "わざマシン８５",
-    "translation": "招式学习器85"
+    "translation": "招式学习器８５",
+    "context": "官"
   },
   {
     "index": 413,
     "key": "XY_Game_0096_0413",
     "original": "わざマシン８６",
-    "translation": "招式学习器86"
+    "translation": "招式学习器８６",
+    "context": "官"
   },
   {
     "index": 414,
     "key": "XY_Game_0096_0414",
     "original": "わざマシン８７",
-    "translation": "招式学习器87"
+    "translation": "招式学习器８７",
+    "context": "官"
   },
   {
     "index": 415,
     "key": "XY_Game_0096_0415",
     "original": "わざマシン８８",
-    "translation": "招式学习器88"
+    "translation": "招式学习器８８",
+    "context": "官"
   },
   {
     "index": 416,
     "key": "XY_Game_0096_0416",
     "original": "わざマシン８９",
-    "translation": "招式学习器89"
+    "translation": "招式学习器８９",
+    "context": "官"
   },
   {
     "index": 417,
     "key": "XY_Game_0096_0417",
     "original": "わざマシン９０",
-    "translation": "招式学习器90"
+    "translation": "招式学习器９０",
+    "context": "官"
   },
   {
     "index": 418,
     "key": "XY_Game_0096_0418",
     "original": "わざマシン９１",
-    "translation": "招式学习器91"
+    "translation": "招式学习器９１",
+    "context": "官"
   },
   {
     "index": 419,
     "key": "XY_Game_0096_0419",
     "original": "わざマシン９２",
-    "translation": "招式学习器92"
+    "translation": "招式学习器９２",
+    "context": "官"
   },
   {
     "index": 420,
     "key": "XY_Game_0096_0420",
     "original": "ひでんマシン０１",
-    "translation": "秘传学习器01"
+    "translation": "秘传学习器０１",
+    "context": "官"
   },
   {
     "index": 421,
     "key": "XY_Game_0096_0421",
     "original": "ひでんマシン０２",
-    "translation": "秘传学习器02"
+    "translation": "秘传学习器０２",
+    "context": "官"
   },
   {
     "index": 422,
     "key": "XY_Game_0096_0422",
     "original": "ひでんマシン０３",
-    "translation": "秘传学习器03"
+    "translation": "秘传学习器０３",
+    "context": "官"
   },
   {
     "index": 423,
     "key": "XY_Game_0096_0423",
     "original": "ひでんマシン０４",
-    "translation": "秘传学习器04"
+    "translation": "秘传学习器０４",
+    "context": "官"
   },
   {
     "index": 424,
     "key": "XY_Game_0096_0424",
     "original": "ひでんマシン０５",
-    "translation": "秘传学习器05"
+    "translation": "秘传学习器０５",
+    "context": "官"
   },
   {
     "index": 425,
     "key": "XY_Game_0096_0425",
     "original": "ひでんマシン０６",
-    "translation": "秘传学习器06"
+    "translation": "秘传学习器０６",
+    "context": "官"
   },
   {
     "index": 426,
     "key": "XY_Game_0096_0426",
     "original": "？？？",
-    "translation": "？？？"
+    "translation": "？？？",
+    "context": "官"
   },
   {
     "index": 427,
     "key": "XY_Game_0096_0427",
     "original": "？？？",
-    "translation": "？？？"
+    "translation": "？？？",
+    "context": "官"
   },
   {
     "index": 428,
     "key": "XY_Game_0096_0428",
     "original": "たんけんセット",
-    "translation": "探险套装"
+    "translation": "探险套装",
+    "context": "官"
   },
   {
     "index": 429,
     "key": "XY_Game_0096_0429",
     "original": "たからぶくろ",
-    "translation": "宝物袋"
+    "translation": "宝物袋",
+    "context": "官"
   },
   {
     "index": 430,
     "key": "XY_Game_0096_0430",
     "original": "ルールブック",
-    "translation": "规则书"
+    "translation": "规则书",
+    "context": "官"
   },
   {
     "index": 431,
     "key": "XY_Game_0096_0431",
     "original": "ポケトレ",
-    "translation": "宝可追踪"
+    "translation": "宝可追踪",
+    "context": "官"
   },
   {
     "index": 432,
     "key": "XY_Game_0096_0432",
     "original": "ポイントカード",
-    "translation": "点数卡"
+    "translation": "点数卡",
+    "context": "官"
   },
   {
     "index": 433,
     "key": "XY_Game_0096_0433",
     "original": "ぼうけんノート",
-    "translation": "冒险笔记"
+    "translation": "冒险笔记",
+    "context": "官"
   },
   {
     "index": 434,
     "key": "XY_Game_0096_0434",
     "original": "シールいれ",
-    "translation": "贴纸盒"
+    "translation": "贴纸盒",
+    "context": "官"
   },
   {
     "index": 435,
     "key": "XY_Game_0096_0435",
     "original": "アクセサリーいれ",
-    "translation": "饰品盒"
+    "translation": "饰品盒",
+    "context": "官"
   },
   {
     "index": 436,
     "key": "XY_Game_0096_0436",
     "original": "シールぶくろ",
-    "translation": "贴纸袋"
+    "translation": "贴纸袋",
+    "context": "官"
   },
   {
     "index": 437,
     "key": "XY_Game_0096_0437",
     "original": "ともだちてちょう",
-    "translation": "朋友手册"
+    "translation": "朋友手册",
+    "context": "官"
   },
   {
     "index": 438,
     "key": "XY_Game_0096_0438",
     "original": "はつでんしょキー",
-    "translation": "发电厂钥匙"
+    "translation": "发电厂钥匙",
+    "context": "官"
   },
   {
     "index": 439,
     "key": "XY_Game_0096_0439",
     "original": "こだいのおまもり",
-    "translation": "古代护符"
+    "translation": "古代护符",
+    "context": "官"
   },
   {
     "index": 440,
     "key": "XY_Game_0096_0440",
     "original": "ギンガだんのカギ",
-    "translation": "银河队钥匙"
+    "translation": "银河队钥匙",
+    "context": "官"
   },
   {
     "index": 441,
     "key": "XY_Game_0096_0441",
     "original": "あかいくさり",
-    "translation": "红色锁链"
+    "translation": "红色锁链",
+    "context": "官"
   },
   {
     "index": 442,
     "key": "XY_Game_0096_0442",
     "original": "タウンマップ",
-    "translation": "城镇地图"
+    "translation": "城镇地图",
+    "context": "官"
   },
   {
     "index": 443,
     "key": "XY_Game_0096_0443",
     "original": "バトルサーチャー",
-    "translation": "对战搜寻器"
+    "translation": "对战搜寻器",
+    "context": "官"
   },
   {
     "index": 444,
     "key": "XY_Game_0096_0444",
     "original": "コインケース",
-    "translation": "代币盒"
+    "translation": "代币盒",
+    "context": "官"
   },
   {
     "index": 445,
     "key": "XY_Game_0096_0445",
     "original": "ボロのつりざお",
-    "translation": "破旧钓竿"
+    "translation": "破旧钓竿",
+    "context": "官"
   },
   {
     "index": 446,
     "key": "XY_Game_0096_0446",
     "original": "いいつりざお",
-    "translation": "好钓竿"
+    "translation": "好钓竿",
+    "context": "官"
   },
   {
     "index": 447,
     "key": "XY_Game_0096_0447",
     "original": "すごいつりざお",
-    "translation": "厉害钓竿"
+    "translation": "厉害钓竿",
+    "context": "官"
   },
   {
     "index": 448,
     "key": "XY_Game_0096_0448",
     "original": "コダックじょうろ",
-    "translation": "可达鸭喷壶"
+    "translation": "可达鸭喷壶",
+    "context": "官"
   },
   {
     "index": 449,
     "key": "XY_Game_0096_0449",
     "original": "ポフィンケース",
-    "translation": "宝芬盒"
+    "translation": "宝芬盒",
+    "context": "官"
   },
   {
     "index": 450,
     "key": "XY_Game_0096_0450",
     "original": "じてんしゃ",
-    "translation": "自行车"
+    "translation": "自行车",
+    "context": "官"
   },
   {
     "index": 451,
     "key": "XY_Game_0096_0451",
     "original": "ルームキー",
-    "translation": "房间钥匙"
+    "translation": "房间钥匙",
+    "context": "官"
   },
   {
     "index": 452,
     "key": "XY_Game_0096_0452",
     "original": "オーキドのてがみ",
-    "translation": "大木的信"
+    "translation": "大木的信",
+    "context": "官"
   },
   {
     "index": 453,
     "key": "XY_Game_0096_0453",
     "original": "みかづきのはね",
-    "translation": "新月之羽"
+    "translation": "新月之羽",
+    "context": "官"
   },
   {
     "index": 454,
     "key": "XY_Game_0096_0454",
     "original": "メンバーズカード",
-    "translation": "会员卡"
+    "translation": "会员卡",
+    "context": "官"
   },
   {
     "index": 455,
     "key": "XY_Game_0096_0455",
     "original": "てんかいのふえ",
-    "translation": "天界之笛"
+    "translation": "天界之笛",
+    "context": "官"
   },
   {
     "index": 456,
     "key": "XY_Game_0096_0456",
     "original": "ふねのチケット",
-    "translation": "船票"
+    "translation": "船票",
+    "context": "官"
   },
   {
     "index": 457,
     "key": "XY_Game_0096_0457",
     "original": "コンテストパス",
-    "translation": "华丽大赛参加证"
+    "translation": "华丽大赛参加证",
+    "context": "官"
   },
   {
     "index": 458,
     "key": "XY_Game_0096_0458",
     "original": "かざんのおきいし",
-    "translation": "火山镇石"
+    "translation": "火山镇石",
+    "context": "官"
   },
   {
     "index": 459,
     "key": "XY_Game_0096_0459",
     "original": "おとどけもの",
-    "translation": "包裹"
+    "translation": "包裹",
+    "context": "官"
   },
   {
     "index": 460,
     "key": "XY_Game_0096_0460",
     "original": "ひきかえけん１",
-    "translation": "兑换券1"
+    "translation": "兑换券１",
+    "context": "官"
   },
   {
     "index": 461,
     "key": "XY_Game_0096_0461",
     "original": "ひきかえけん２",
-    "translation": "兑换券2"
+    "translation": "兑换券２",
+    "context": "官"
   },
   {
     "index": 462,
     "key": "XY_Game_0096_0462",
     "original": "ひきかえけん３",
-    "translation": "兑换券3"
+    "translation": "兑换券３",
+    "context": "官"
   },
   {
     "index": 463,
     "key": "XY_Game_0096_0463",
     "original": "そうこのカギ",
-    "translation": "仓库钥匙"
+    "translation": "仓库钥匙",
+    "context": "官"
   },
   {
     "index": 464,
     "key": "XY_Game_0096_0464",
     "original": "ひでんのくすり",
-    "translation": "秘传之药"
+    "translation": "秘传之药",
+    "context": "官"
   },
   {
     "index": 465,
     "key": "XY_Game_0096_0465",
     "original": "バトルレコーダー",
-    "translation": "对战记录器"
+    "translation": "对战记录器",
+    "context": "官"
   },
   {
     "index": 466,
     "key": "XY_Game_0096_0466",
     "original": "グラシデアのはな",
-    "translation": "葛拉西蒂亚花"
+    "translation": "葛拉西蒂亚花",
+    "context": "官"
   },
   {
     "index": 467,
     "key": "XY_Game_0096_0467",
     "original": "ひみつのカギ",
-    "translation": "秘密钥匙"
+    "translation": "秘密钥匙",
+    "context": "官"
   },
   {
     "index": 468,
     "key": "XY_Game_0096_0468",
     "original": "ぼんぐりケース",
-    "translation": "球果盒"
+    "translation": "球果盒",
+    "context": "官"
   },
   {
     "index": 469,
     "key": "XY_Game_0096_0469",
     "original": "アンノーンノート",
-    "translation": "未知图腾笔记"
+    "translation": "未知图腾笔记",
+    "context": "官"
   },
   {
     "index": 470,
     "key": "XY_Game_0096_0470",
     "original": "きのみプランター",
-    "translation": "树果种植盆"
+    "translation": "树果种植盆",
+    "context": "官"
   },
   {
     "index": 471,
     "key": "XY_Game_0096_0471",
     "original": "ダウジングマシン",
-    "translation": "探宝器"
+    "translation": "探宝器",
+    "context": "官"
   },
   {
     "index": 472,
     "key": "XY_Game_0096_0472",
     "original": "ブルーカード",
-    "translation": "蓝卡"
+    "translation": "蓝卡",
+    "context": "官"
   },
   {
     "index": 473,
     "key": "XY_Game_0096_0473",
     "original": "おいしいシッポ",
-    "translation": "美味尾巴"
+    "translation": "美味尾巴",
+    "context": "官"
   },
   {
     "index": 474,
     "key": "XY_Game_0096_0474",
     "original": "とうめいなスズ",
-    "translation": "透明铃铛"
+    "translation": "透明铃铛",
+    "context": "官"
   },
   {
     "index": 475,
     "key": "XY_Game_0096_0475",
     "original": "カードキー",
-    "translation": "钥匙卡"
+    "translation": "钥匙卡",
+    "context": "官"
   },
   {
     "index": 476,
     "key": "XY_Game_0096_0476",
     "original": "ちかのかぎ",
-    "translation": "地下钥匙"
+    "translation": "地下钥匙",
+    "context": "官"
   },
   {
     "index": 477,
     "key": "XY_Game_0096_0477",
     "original": "ゼニガメじょうろ",
-    "translation": "杰尼龟喷壶"
+    "translation": "杰尼龟喷壶",
+    "context": "官"
   },
   {
     "index": 478,
     "key": "XY_Game_0096_0478",
     "original": "あかいウロコ",
-    "translation": "红色鳞片"
+    "translation": "红色鳞片",
+    "context": "官"
   },
   {
     "index": 479,
     "key": "XY_Game_0096_0479",
     "original": "おとしもの",
-    "translation": "遗失物"
+    "translation": "遗失物",
+    "context": "官"
   },
   {
     "index": 480,
     "key": "XY_Game_0096_0480",
     "original": "リニアパス",
-    "translation": "磁浮列车自由票"
+    "translation": "磁浮列车自由票",
+    "context": "官"
   },
   {
     "index": 481,
     "key": "XY_Game_0096_0481",
     "original": "きかいのぶひん",
-    "translation": "机械零件"
+    "translation": "机械零件",
+    "context": "官"
   },
   {
     "index": 482,
     "key": "XY_Game_0096_0482",
     "original": "ぎんいろのはね",
-    "translation": "银色之羽"
+    "translation": "银色之羽",
+    "context": "官"
   },
   {
     "index": 483,
     "key": "XY_Game_0096_0483",
     "original": "にじいろのはね",
-    "translation": "虹色之羽"
+    "translation": "虹色之羽",
+    "context": "官"
   },
   {
     "index": 484,
     "key": "XY_Game_0096_0484",
     "original": "ふしぎなタマゴ",
-    "translation": "神奇蛋"
+    "translation": "神奇蛋",
+    "context": "官"
   },
   {
     "index": 485,
     "key": "XY_Game_0096_0485",
     "original": "あかぼんぐり",
-    "translation": "红球果"
+    "translation": "红球果",
+    "context": "官"
   },
   {
     "index": 486,
     "key": "XY_Game_0096_0486",
     "original": "あおぼんぐり",
-    "translation": "蓝球果"
+    "translation": "蓝球果",
+    "context": "官"
   },
   {
     "index": 487,
     "key": "XY_Game_0096_0487",
     "original": "きぼんぐり",
-    "translation": "黄球果"
+    "translation": "黄球果",
+    "context": "官"
   },
   {
     "index": 488,
     "key": "XY_Game_0096_0488",
     "original": "みどぼんぐり",
-    "translation": "绿球果"
+    "translation": "绿球果",
+    "context": "官"
   },
   {
     "index": 489,
     "key": "XY_Game_0096_0489",
     "original": "ももぼんぐり",
-    "translation": "粉球果"
+    "translation": "粉球果",
+    "context": "官"
   },
   {
     "index": 490,
     "key": "XY_Game_0096_0490",
     "original": "しろぼんぐり",
-    "translation": "白球果"
+    "translation": "白球果",
+    "context": "官"
   },
   {
     "index": 491,
     "key": "XY_Game_0096_0491",
     "original": "くろぼんぐり",
-    "translation": "黑球果"
+    "translation": "黑球果",
+    "context": "官"
   },
   {
     "index": 492,
     "key": "XY_Game_0096_0492",
     "original": "スピードボール",
-    "translation": "速度球"
+    "translation": "速度球",
+    "context": "官"
   },
   {
     "index": 493,
     "key": "XY_Game_0096_0493",
     "original": "レベルボール",
-    "translation": "等级球"
+    "translation": "等级球",
+    "context": "官"
   },
   {
     "index": 494,
     "key": "XY_Game_0096_0494",
     "original": "ルアーボール",
-    "translation": "诱饵球"
+    "translation": "诱饵球",
+    "context": "官"
   },
   {
     "index": 495,
     "key": "XY_Game_0096_0495",
     "original": "ヘビーボール",
-    "translation": "沉重球"
+    "translation": "沉重球",
+    "context": "官"
   },
   {
     "index": 496,
     "key": "XY_Game_0096_0496",
     "original": "ラブラブボール",
-    "translation": "甜蜜球"
+    "translation": "甜蜜球",
+    "context": "官"
   },
   {
     "index": 497,
     "key": "XY_Game_0096_0497",
     "original": "フレンドボール",
-    "translation": "友友球"
+    "translation": "友友球",
+    "context": "官"
   },
   {
     "index": 498,
     "key": "XY_Game_0096_0498",
     "original": "ムーンボール",
-    "translation": "月亮球"
+    "translation": "月亮球",
+    "context": "官"
   },
   {
     "index": 499,
     "key": "XY_Game_0096_0499",
     "original": "コンペボール",
-    "translation": "竞赛球"
+    "translation": "竞赛球",
+    "context": "官"
   },
   {
     "index": 500,
     "key": "XY_Game_0096_0500",
     "original": "パークボール",
-    "translation": "公园球"
+    "translation": "公园球",
+    "context": "官"
   },
   {
     "index": 501,
     "key": "XY_Game_0096_0501",
     "original": "フォトアルバム",
-    "translation": "相册"
+    "translation": "相册",
+    "context": "官"
   },
   {
     "index": 502,
     "key": "XY_Game_0096_0502",
     "original": "ジービープレイヤー",
-    "translation": "GB播放器"
+    "translation": "ＧＢ播放器",
+    "context": "官"
   },
   {
     "index": 503,
     "key": "XY_Game_0096_0503",
     "original": "うみなりのスズ",
-    "translation": "海声铃铛"
+    "translation": "海声铃铛",
+    "context": "官"
   },
   {
     "index": 504,
     "key": "XY_Game_0096_0504",
     "original": "いかりまんじゅう",
-    "translation": "愤怒馒头"
+    "translation": "愤怒馒头",
+    "context": "官"
   },
   {
     "index": 505,
     "key": "XY_Game_0096_0505",
     "original": "データカード０１",
-    "translation": "数据卡01"
+    "translation": "数据卡０１",
+    "context": "官"
   },
   {
     "index": 506,
     "key": "XY_Game_0096_0506",
     "original": "データカード０２",
-    "translation": "数据卡02"
+    "translation": "数据卡０２",
+    "context": "官"
   },
   {
     "index": 507,
     "key": "XY_Game_0096_0507",
     "original": "データカード０３",
-    "translation": "数据卡03"
+    "translation": "数据卡０３",
+    "context": "官"
   },
   {
     "index": 508,
     "key": "XY_Game_0096_0508",
     "original": "データカード０４",
-    "translation": "数据卡04"
+    "translation": "数据卡０４",
+    "context": "官"
   },
   {
     "index": 509,
     "key": "XY_Game_0096_0509",
     "original": "データカード０５",
-    "translation": "数据卡05"
+    "translation": "数据卡０５",
+    "context": "官"
   },
   {
     "index": 510,
     "key": "XY_Game_0096_0510",
     "original": "データカード０６",
-    "translation": "数据卡06"
+    "translation": "数据卡０６",
+    "context": "官"
   },
   {
     "index": 511,
     "key": "XY_Game_0096_0511",
     "original": "データカード０７",
-    "translation": "数据卡07"
+    "translation": "数据卡０７",
+    "context": "官"
   },
   {
     "index": 512,
     "key": "XY_Game_0096_0512",
     "original": "データカード０８",
-    "translation": "数据卡08"
+    "translation": "数据卡０８",
+    "context": "官"
   },
   {
     "index": 513,
     "key": "XY_Game_0096_0513",
     "original": "データカード０９",
-    "translation": "数据卡09"
+    "translation": "数据卡０９",
+    "context": "官"
   },
   {
     "index": 514,
     "key": "XY_Game_0096_0514",
     "original": "データカード１０",
-    "translation": "数据卡10"
+    "translation": "数据卡１０",
+    "context": "官"
   },
   {
     "index": 515,
     "key": "XY_Game_0096_0515",
     "original": "データカード１１",
-    "translation": "数据卡11"
+    "translation": "数据卡１１",
+    "context": "官"
   },
   {
     "index": 516,
     "key": "XY_Game_0096_0516",
     "original": "データカード１２",
-    "translation": "数据卡12"
+    "translation": "数据卡１２",
+    "context": "官"
   },
   {
     "index": 517,
     "key": "XY_Game_0096_0517",
     "original": "データカード１３",
-    "translation": "数据卡13"
+    "translation": "数据卡１３",
+    "context": "官"
   },
   {
     "index": 518,
     "key": "XY_Game_0096_0518",
     "original": "データカード１４",
-    "translation": "数据卡14"
+    "translation": "数据卡１４",
+    "context": "官"
   },
   {
     "index": 519,
     "key": "XY_Game_0096_0519",
     "original": "データカード１５",
-    "translation": "数据卡15"
+    "translation": "数据卡１５",
+    "context": "官"
   },
   {
     "index": 520,
     "key": "XY_Game_0096_0520",
     "original": "データカード１６",
-    "translation": "数据卡16"
+    "translation": "数据卡１６",
+    "context": "官"
   },
   {
     "index": 521,
     "key": "XY_Game_0096_0521",
     "original": "データカード１７",
-    "translation": "数据卡17"
+    "translation": "数据卡１７",
+    "context": "官"
   },
   {
     "index": 522,
     "key": "XY_Game_0096_0522",
     "original": "データカード１８",
-    "translation": "数据卡18"
+    "translation": "数据卡１８",
+    "context": "官"
   },
   {
     "index": 523,
     "key": "XY_Game_0096_0523",
     "original": "データカード１９",
-    "translation": "数据卡19"
+    "translation": "数据卡１９",
+    "context": "官"
   },
   {
     "index": 524,
     "key": "XY_Game_0096_0524",
     "original": "データカード２０",
-    "translation": "数据卡20"
+    "translation": "数据卡２０",
+    "context": "官"
   },
   {
     "index": 525,
     "key": "XY_Game_0096_0525",
     "original": "データカード２１",
-    "translation": "数据卡21"
+    "translation": "数据卡２１",
+    "context": "官"
   },
   {
     "index": 526,
     "key": "XY_Game_0096_0526",
     "original": "データカード２２",
-    "translation": "数据卡22"
+    "translation": "数据卡２２",
+    "context": "官"
   },
   {
     "index": 527,
     "key": "XY_Game_0096_0527",
     "original": "データカード２３",
-    "translation": "数据卡23"
+    "translation": "数据卡２３",
+    "context": "官"
   },
   {
     "index": 528,
     "key": "XY_Game_0096_0528",
     "original": "データカード２４",
-    "translation": "数据卡24"
+    "translation": "数据卡２４",
+    "context": "官"
   },
   {
     "index": 529,
     "key": "XY_Game_0096_0529",
     "original": "データカード２５",
-    "translation": "数据卡25"
+    "translation": "数据卡２５",
+    "context": "官"
   },
   {
     "index": 530,
     "key": "XY_Game_0096_0530",
     "original": "データカード２６",
-    "translation": "数据卡26"
+    "translation": "数据卡２６",
+    "context": "官"
   },
   {
     "index": 531,
     "key": "XY_Game_0096_0531",
     "original": "データカード２７",
-    "translation": "数据卡27"
+    "translation": "数据卡２７",
+    "context": "官"
   },
   {
     "index": 532,
     "key": "XY_Game_0096_0532",
     "original": "もえぎいろのたま",
-    "translation": "草绿色宝珠"
+    "translation": "草绿色宝珠",
+    "context": "官"
   },
   {
     "index": 533,
     "key": "XY_Game_0096_0533",
     "original": "ロックカプセル",
-    "translation": "上锁的容器"
+    "translation": "上锁的容器",
+    "context": "官"
   },
   {
     "index": 534,
     "key": "XY_Game_0096_0534",
     "original": "べにいろのたま",
-    "translation": "朱红色宝珠"
+    "translation": "朱红色宝珠",
+    "context": "官"
   },
   {
     "index": 535,
     "key": "XY_Game_0096_0535",
     "original": "あいいろのたま",
-    "translation": "靛蓝色宝珠"
+    "translation": "靛蓝色宝珠",
+    "context": "官"
   },
   {
     "index": 536,
     "key": "XY_Game_0096_0536",
     "original": "なぞのすいしょう",
-    "translation": "谜之水晶"
+    "translation": "谜之水晶",
+    "context": "官"
   },
   {
     "index": 537,
     "key": "XY_Game_0096_0537",
     "original": "きれいなウロコ",
-    "translation": "美丽鳞片"
+    "translation": "美丽鳞片",
+    "context": "官"
   },
   {
     "index": 538,
     "key": "XY_Game_0096_0538",
     "original": "しんかのきせき",
-    "translation": "进化奇石"
+    "translation": "进化奇石",
+    "context": "官"
   },
   {
     "index": 539,
     "key": "XY_Game_0096_0539",
     "original": "かるいし",
-    "translation": "浮石"
+    "translation": "轻石",
+    "context": "官"
   },
   {
     "index": 540,
     "key": "XY_Game_0096_0540",
     "original": "ゴツゴツメット",
-    "translation": "凸凸头盔"
+    "translation": "凸凸头盔",
+    "context": "官"
   },
   {
     "index": 541,
     "key": "XY_Game_0096_0541",
     "original": "ふうせん",
-    "translation": "气球"
+    "translation": "气球",
+    "context": "官"
   },
   {
     "index": 542,
     "key": "XY_Game_0096_0542",
     "original": "レッドカード",
-    "translation": "红牌"
+    "translation": "红牌",
+    "context": "官"
   },
   {
     "index": 543,
     "key": "XY_Game_0096_0543",
     "original": "ねらいのまと",
-    "translation": "标靶"
+    "translation": "标靶",
+    "context": "官"
   },
   {
     "index": 544,
     "key": "XY_Game_0096_0544",
     "original": "しめつけバンド",
-    "translation": "紧绑束带"
+    "translation": "紧绑束带",
+    "context": "官"
   },
   {
     "index": 545,
     "key": "XY_Game_0096_0545",
     "original": "きゅうこん",
-    "translation": "球根"
+    "translation": "球根",
+    "context": "官"
   },
   {
     "index": 546,
     "key": "XY_Game_0096_0546",
     "original": "じゅうでんち",
-    "translation": "充电电池"
+    "translation": "充电电池",
+    "context": "官"
   },
   {
     "index": 547,
     "key": "XY_Game_0096_0547",
     "original": "だっしゅつボタン",
-    "translation": "逃脱按键"
+    "translation": "逃脱按键",
+    "context": "官"
   },
   {
     "index": 548,
     "key": "XY_Game_0096_0548",
     "original": "ほのおのジュエル",
-    "translation": "火之宝石"
+    "translation": "火之宝石",
+    "context": "官"
   },
   {
     "index": 549,
     "key": "XY_Game_0096_0549",
     "original": "みずのジュエル",
-    "translation": "水之宝石"
+    "translation": "水之宝石",
+    "context": "官"
   },
   {
     "index": 550,
     "key": "XY_Game_0096_0550",
     "original": "でんきのジュエル",
-    "translation": "电之宝石"
+    "translation": "电之宝石",
+    "context": "官"
   },
   {
     "index": 551,
     "key": "XY_Game_0096_0551",
     "original": "くさのジュエル",
-    "translation": "草之宝石"
+    "translation": "草之宝石",
+    "context": "官"
   },
   {
     "index": 552,
     "key": "XY_Game_0096_0552",
     "original": "こおりのジュエル",
-    "translation": "冰之宝石"
+    "translation": "冰之宝石",
+    "context": "官"
   },
   {
     "index": 553,
     "key": "XY_Game_0096_0553",
     "original": "かくとうジュエル",
-    "translation": "格斗宝石"
+    "translation": "格斗宝石",
+    "context": "官"
   },
   {
     "index": 554,
     "key": "XY_Game_0096_0554",
     "original": "どくのジュエル",
-    "translation": "毒之宝石"
+    "translation": "毒之宝石",
+    "context": "官"
   },
   {
     "index": 555,
     "key": "XY_Game_0096_0555",
     "original": "じめんのジュエル",
-    "translation": "地面宝石"
+    "translation": "地面宝石",
+    "context": "官"
   },
   {
     "index": 556,
     "key": "XY_Game_0096_0556",
     "original": "ひこうのジュエル",
-    "translation": "飞行宝石"
+    "translation": "飞行宝石",
+    "context": "官"
   },
   {
     "index": 557,
     "key": "XY_Game_0096_0557",
     "original": "エスパージュエル",
-    "translation": "超能力宝石"
+    "translation": "超能力宝石",
+    "context": "官"
   },
   {
     "index": 558,
     "key": "XY_Game_0096_0558",
     "original": "むしのジュエル",
-    "translation": "虫之宝石"
+    "translation": "虫之宝石",
+    "context": "官"
   },
   {
     "index": 559,
     "key": "XY_Game_0096_0559",
     "original": "いわのジュエル",
-    "translation": "岩石宝石"
+    "translation": "岩石宝石",
+    "context": "官"
   },
   {
     "index": 560,
     "key": "XY_Game_0096_0560",
     "original": "ゴーストジュエル",
-    "translation": "幽灵宝石"
+    "translation": "幽灵宝石",
+    "context": "官"
   },
   {
     "index": 561,
     "key": "XY_Game_0096_0561",
     "original": "ドラゴンジュエル",
-    "translation": "龙之宝石"
+    "translation": "龙之宝石",
+    "context": "官"
   },
   {
     "index": 562,
     "key": "XY_Game_0096_0562",
     "original": "あくのジュエル",
-    "translation": "恶之宝石"
+    "translation": "恶之宝石",
+    "context": "官"
   },
   {
     "index": 563,
     "key": "XY_Game_0096_0563",
     "original": "はがねのジュエル",
-    "translation": "钢之宝石"
+    "translation": "钢之宝石",
+    "context": "官"
   },
   {
     "index": 564,
     "key": "XY_Game_0096_0564",
     "original": "ノーマルジュエル",
-    "translation": "一般宝石"
+    "translation": "一般宝石",
+    "context": "官"
   },
   {
     "index": 565,
     "key": "XY_Game_0096_0565",
     "original": "たいりょくのハネ",
-    "translation": "体力之羽"
+    "translation": "体力之羽",
+    "context": "官"
   },
   {
     "index": 566,
     "key": "XY_Game_0096_0566",
     "original": "きんりょくのハネ",
-    "translation": "肌力之羽"
+    "translation": "肌力之羽",
+    "context": "官"
   },
   {
     "index": 567,
     "key": "XY_Game_0096_0567",
     "original": "ていこうのハネ",
-    "translation": "抵抗之羽"
+    "translation": "抵抗之羽",
+    "context": "官"
   },
   {
     "index": 568,
     "key": "XY_Game_0096_0568",
     "original": "ちりょくのハネ",
-    "translation": "智力之羽"
+    "translation": "智力之羽",
+    "context": "官"
   },
   {
     "index": 569,
     "key": "XY_Game_0096_0569",
     "original": "せいしんのハネ",
-    "translation": "精神之羽"
+    "translation": "精神之羽",
+    "context": "官"
   },
   {
     "index": 570,
     "key": "XY_Game_0096_0570",
     "original": "しゅんぱつのハネ",
-    "translation": "瞬发之羽"
+    "translation": "瞬发之羽",
+    "context": "官"
   },
   {
     "index": 571,
     "key": "XY_Game_0096_0571",
     "original": "きれいなハネ",
-    "translation": "美丽之羽"
+    "translation": "美丽之羽",
+    "context": "官"
   },
   {
     "index": 572,
     "key": "XY_Game_0096_0572",
     "original": "ふたのカセキ",
-    "translation": "背盖化石"
+    "translation": "背盖化石",
+    "context": "官"
   },
   {
     "index": 573,
     "key": "XY_Game_0096_0573",
     "original": "はねのカセキ",
-    "translation": "羽毛化石"
+    "translation": "羽毛化石",
+    "context": "官"
   },
   {
     "index": 574,
     "key": "XY_Game_0096_0574",
     "original": "リバティチケット",
-    "translation": "自由船票"
+    "translation": "自由船票",
+    "context": "官"
   },
   {
     "index": 575,
     "key": "XY_Game_0096_0575",
     "original": "デルダマ",
-    "translation": "释出之玉"
+    "translation": "释出之玉",
+    "context": "官"
   },
   {
     "index": 576,
     "key": "XY_Game_0096_0576",
     "original": "ドリームボール",
-    "translation": "梦境球"
+    "translation": "梦境球",
+    "context": "官"
   },
   {
     "index": 577,
     "key": "XY_Game_0096_0577",
     "original": "ポケじゃらし",
-    "translation": "宝可尾草"
+    "translation": "宝可尾草",
+    "context": "官"
   },
   {
     "index": 578,
     "key": "XY_Game_0096_0578",
     "original": "グッズケース",
-    "translation": "物品箱"
+    "translation": "物品箱",
+    "context": "官"
   },
   {
     "index": 579,
     "key": "XY_Game_0096_0579",
     "original": "ドラゴンのホネ",
-    "translation": "龙之骨"
+    "translation": "龙之骨",
+    "context": "官"
   },
   {
     "index": 580,
     "key": "XY_Game_0096_0580",
     "original": "かおるキノコ",
-    "translation": "芳香蘑菇"
+    "translation": "芳香蘑菇",
+    "context": "官"
   },
   {
     "index": 581,
     "key": "XY_Game_0096_0581",
     "original": "でかいきんのたま",
-    "translation": "巨大金珠"
+    "translation": "巨大金珠",
+    "context": "官"
   },
   {
     "index": 582,
     "key": "XY_Game_0096_0582",
     "original": "おだんごしんじゅ",
-    "translation": "丸子珍珠"
+    "translation": "丸子珍珠",
+    "context": "官"
   },
   {
     "index": 583,
     "key": "XY_Game_0096_0583",
     "original": "すいせいのかけら",
-    "translation": "彗星碎片"
+    "translation": "彗星碎片",
+    "context": "官"
   },
   {
     "index": 584,
     "key": "XY_Game_0096_0584",
     "original": "こだいのどうか",
-    "translation": "古代铜币"
+    "translation": "古代铜币",
+    "context": "官"
   },
   {
     "index": 585,
     "key": "XY_Game_0096_0585",
     "original": "こだいのぎんか",
-    "translation": "古代银币"
+    "translation": "古代银币",
+    "context": "官"
   },
   {
     "index": 586,
     "key": "XY_Game_0096_0586",
     "original": "こだいのきんか",
-    "translation": "古代金币"
+    "translation": "古代金币",
+    "context": "官"
   },
   {
     "index": 587,
     "key": "XY_Game_0096_0587",
     "original": "こだいのツボ",
-    "translation": "古代之壶"
+    "translation": "古代之壶",
+    "context": "官"
   },
   {
     "index": 588,
     "key": "XY_Game_0096_0588",
     "original": "こだいのうでわ",
-    "translation": "古代手镯"
+    "translation": "古代手镯",
+    "context": "官"
   },
   {
     "index": 589,
     "key": "XY_Game_0096_0589",
     "original": "こだいのせきぞう",
-    "translation": "古代石像"
+    "translation": "古代石像",
+    "context": "官"
   },
   {
     "index": 590,
     "key": "XY_Game_0096_0590",
     "original": "こだいのおうかん",
-    "translation": "古代王冠"
+    "translation": "古代王冠",
+    "context": "官"
   },
   {
     "index": 591,
     "key": "XY_Game_0096_0591",
     "original": "ヒウンアイス",
-    "translation": "飞云冰淇淋"
+    "translation": "飞云冰淇淋",
+    "context": "官"
   },
   {
     "index": 592,
     "key": "XY_Game_0096_0592",
     "original": "クリティカット２",
-    "translation": "要害攻击 2"
+    "translation": "要害攻击２",
+    "context": "官"
   },
   {
     "index": 593,
     "key": "XY_Game_0096_0593",
     "original": "スピーダー２",
-    "translation": "速度强化 2"
+    "translation": "速度强化２",
+    "context": "官"
   },
   {
     "index": 594,
     "key": "XY_Game_0096_0594",
     "original": "スペシャルアップ２",
-    "translation": "特攻强化 2"
+    "translation": "特攻强化２",
+    "context": "官"
   },
   {
     "index": 595,
     "key": "XY_Game_0096_0595",
     "original": "スペシャルガード２",
-    "translation": "特防强化 2"
+    "translation": "特防强化２",
+    "context": "官"
   },
   {
     "index": 596,
     "key": "XY_Game_0096_0596",
     "original": "ディフェンダー２",
-    "translation": "防御强化 2"
+    "translation": "防御强化２",
+    "context": "官"
   },
   {
     "index": 597,
     "key": "XY_Game_0096_0597",
     "original": "プラスパワー２",
-    "translation": "力量强化 2"
+    "translation": "力量强化２",
+    "context": "官"
   },
   {
     "index": 598,
     "key": "XY_Game_0096_0598",
     "original": "ヨクアタール２",
-    "translation": "命中强化 2"
+    "translation": "命中强化２",
+    "context": "官"
   },
   {
     "index": 599,
     "key": "XY_Game_0096_0599",
     "original": "スピーダー３",
-    "translation": "速度强化 3"
+    "translation": "速度强化３",
+    "context": "官"
   },
   {
     "index": 600,
     "key": "XY_Game_0096_0600",
     "original": "スペシャルアップ３",
-    "translation": "特攻强化 3"
+    "translation": "特攻强化３",
+    "context": "官"
   },
   {
     "index": 601,
     "key": "XY_Game_0096_0601",
     "original": "スペシャルガード３",
-    "translation": "特防强化 3"
+    "translation": "特防强化３",
+    "context": "官"
   },
   {
     "index": 602,
     "key": "XY_Game_0096_0602",
     "original": "ディフェンダー３",
-    "translation": "防御强化 3"
+    "translation": "防御强化３",
+    "context": "官"
   },
   {
     "index": 603,
     "key": "XY_Game_0096_0603",
     "original": "プラスパワー３",
-    "translation": "力量强化 3"
+    "translation": "力量强化３",
+    "context": "官"
   },
   {
     "index": 604,
     "key": "XY_Game_0096_0604",
     "original": "ヨクアタール３",
-    "translation": "命中强化 3"
+    "translation": "命中强化３",
+    "context": "官"
   },
   {
     "index": 605,
     "key": "XY_Game_0096_0605",
     "original": "スピーダー６",
-    "translation": "速度强化 6"
+    "translation": "速度强化６",
+    "context": "官"
   },
   {
     "index": 606,
     "key": "XY_Game_0096_0606",
     "original": "スペシャルアップ６",
-    "translation": "特攻强化 6"
+    "translation": "特攻强化６",
+    "context": "官"
   },
   {
     "index": 607,
     "key": "XY_Game_0096_0607",
     "original": "スペシャルガード６",
-    "translation": "特防强化 6"
+    "translation": "特防强化６",
+    "context": "官"
   },
   {
     "index": 608,
     "key": "XY_Game_0096_0608",
     "original": "ディフェンダー６",
-    "translation": "防御强化 6"
+    "translation": "防御强化６",
+    "context": "官"
   },
   {
     "index": 609,
     "key": "XY_Game_0096_0609",
     "original": "プラスパワー６",
-    "translation": "力量强化 6"
+    "translation": "力量强化６",
+    "context": "官"
   },
   {
     "index": 610,
     "key": "XY_Game_0096_0610",
     "original": "ヨクアタール６",
-    "translation": "命中强化 6"
+    "translation": "命中强化６",
+    "context": "官"
   },
   {
     "index": 611,
     "key": "XY_Game_0096_0611",
     "original": "スキルコール",
-    "translation": "特效召唤"
+    "translation": "？？？",
+    "context": "官"
   },
   {
     "index": 612,
     "key": "XY_Game_0096_0612",
     "original": "アイテムドロップ",
-    "translation": "道具击落"
+    "translation": "？？？",
+    "context": "官"
   },
   {
     "index": 613,
     "key": "XY_Game_0096_0613",
     "original": "アイテムコール",
-    "translation": "道具召唤"
+    "translation": "？？？",
+    "context": "官"
   },
   {
     "index": 614,
     "key": "XY_Game_0096_0614",
     "original": "フラットコール",
-    "translation": "恢复召唤"
+    "translation": "？？？",
+    "context": "官"
   },
   {
     "index": 615,
     "key": "XY_Game_0096_0615",
     "original": "クリティカット３",
-    "translation": "要害攻击 3"
+    "translation": "要害攻击３",
+    "context": "官"
   },
   {
     "index": 616,
     "key": "XY_Game_0096_0616",
     "original": "ライトストーン",
-    "translation": "光明石"
+    "translation": "光明石",
+    "context": "官"
   },
   {
     "index": 617,
     "key": "XY_Game_0096_0617",
     "original": "ダークストーン",
-    "translation": "黑暗石"
+    "translation": "黑暗石",
+    "context": "官"
   },
   {
     "index": 618,
     "key": "XY_Game_0096_0618",
     "original": "わざマシン９３",
-    "translation": "招式学习器93"
+    "translation": "招式学习器９３",
+    "context": "官"
   },
   {
     "index": 619,
     "key": "XY_Game_0096_0619",
     "original": "わざマシン９４",
-    "translation": "招式学习器94"
+    "translation": "招式学习器９４",
+    "context": "官"
   },
   {
     "index": 620,
     "key": "XY_Game_0096_0620",
     "original": "わざマシン９５",
-    "translation": "招式学习器95"
+    "translation": "招式学习器９５",
+    "context": "官"
   },
   {
     "index": 621,
     "key": "XY_Game_0096_0621",
     "original": "ライブキャスター",
-    "translation": "即时通讯器"
+    "translation": "即时通讯器",
+    "context": "官"
   },
   {
     "index": 622,
     "key": "XY_Game_0096_0622",
     "original": "ゴッドストーン",
-    "translation": "神石"
+    "translation": "神石",
+    "context": "官"
   },
   {
     "index": 623,
     "key": "XY_Game_0096_0623",
     "original": "はいたつぶつ１",
-    "translation": "配送物品1"
+    "translation": "配送物品１",
+    "context": "官"
   },
   {
     "index": 624,
     "key": "XY_Game_0096_0624",
     "original": "はいたつぶつ２",
-    "translation": "配送物品2"
+    "translation": "配送物品２",
+    "context": "官"
   },
   {
     "index": 625,
     "key": "XY_Game_0096_0625",
     "original": "はいたつぶつ３",
-    "translation": "配送物品3"
+    "translation": "配送物品３",
+    "context": "官"
   },
   {
     "index": 626,
     "key": "XY_Game_0096_0626",
     "original": "ライブキャスター",
-    "translation": "即时通讯器"
+    "translation": "即时通讯器",
+    "context": "官"
   },
   {
     "index": 627,
     "key": "XY_Game_0096_0627",
     "original": "メダルボックス",
-    "translation": "奖牌盒"
+    "translation": "奖牌盒",
+    "context": "官"
   },
   {
     "index": 628,
     "key": "XY_Game_0096_0628",
     "original": "いでんしのくさび",
-    "translation": "基因之楔"
+    "translation": "基因之楔",
+    "context": "官"
   },
   {
     "index": 629,
     "key": "XY_Game_0096_0629",
     "original": "いでんしのくさび",
-    "translation": "基因之楔"
+    "translation": "基因之楔",
+    "context": "官"
   },
   {
     "index": 630,
     "key": "XY_Game_0096_0630",
     "original": "きょかしょう",
-    "translation": "许可证"
+    "translation": "许可证",
+    "context": "官"
   },
   {
     "index": 631,
     "key": "XY_Game_0096_0631",
     "original": "まるいおまもり",
-    "translation": "圆形护符"
+    "translation": "圆形护符",
+    "context": "官"
   },
   {
     "index": 632,
     "key": "XY_Game_0096_0632",
     "original": "ひかるおまもり",
-    "translation": "闪耀护符"
+    "translation": "闪耀护符",
+    "context": "官"
   },
   {
     "index": 633,
     "key": "XY_Game_0096_0633",
     "original": "プラズマカード",
-    "translation": "等离子卡"
+    "translation": "等离子卡",
+    "context": "官"
   },
   {
     "index": 634,
     "key": "XY_Game_0096_0634",
     "original": "よごれたハンカチ",
-    "translation": "脏手帕"
+    "translation": "脏手帕",
+    "context": "官"
   },
   {
     "index": 635,
     "key": "XY_Game_0096_0635",
     "original": "アクロママシーン",
-    "translation": "阿克罗玛机器"
+    "translation": "阿克罗玛机器",
+    "context": "官"
   },
   {
     "index": 636,
     "key": "XY_Game_0096_0636",
     "original": "わすれもの",
-    "translation": "遗忘物"
+    "translation": "遗忘物",
+    "context": "官"
   },
   {
     "index": 637,
     "key": "XY_Game_0096_0637",
     "original": "わすれもの",
-    "translation": "遗忘物"
+    "translation": "遗忘物",
+    "context": "官"
   },
   {
     "index": 638,
     "key": "XY_Game_0096_0638",
     "original": "うつしかがみ",
-    "translation": "现形镜"
+    "translation": "现形镜",
+    "context": "官"
   },
   {
     "index": 639,
     "key": "XY_Game_0096_0639",
     "original": "じゃくてんほけん",
-    "translation": "弱点保险"
+    "translation": "弱点保险",
+    "context": "官"
   },
   {
     "index": 640,
     "key": "XY_Game_0096_0640",
     "original": "とつげきチョッキ",
-    "translation": "突击背心"
+    "translation": "突击背心",
+    "context": "官"
   },
   {
     "index": 641,
     "key": "XY_Game_0096_0641",
     "original": "ホロキャスター",
-    "translation": "全息影像通讯器"
+    "translation": "全息影像通讯器",
+    "context": "官"
   },
   {
     "index": 642,
     "key": "XY_Game_0096_0642",
     "original": "はかせのてがみ",
-    "translation": "博士的信"
+    "translation": "博士的信",
+    "context": "官"
   },
   {
     "index": 643,
     "key": "XY_Game_0096_0643",
     "original": "ローラースケート",
-    "translation": "轮滑鞋"
+    "translation": "轮滑鞋",
+    "context": "官"
   },
   {
     "index": 644,
     "key": "XY_Game_0096_0644",
     "original": "せいれいプレート",
-    "translation": "妖精石板"
+    "translation": "妖精石板",
+    "context": "官"
   },
   {
     "index": 645,
     "key": "XY_Game_0096_0645",
     "original": "とくせいカプセル",
-    "translation": "特性胶囊"
+    "translation": "特性胶囊",
+    "context": "官"
   },
   {
     "index": 646,
     "key": "XY_Game_0096_0646",
     "original": "ホイップポップ",
-    "translation": "泡沫奶油"
+    "translation": "泡沫奶油",
+    "context": "官"
   },
   {
     "index": 647,
     "key": "XY_Game_0096_0647",
     "original": "においぶくろ",
-    "translation": "香袋"
+    "translation": "香袋",
+    "context": "官"
   },
   {
     "index": 648,
     "key": "XY_Game_0096_0648",
     "original": "ひかりごけ",
-    "translation": "光苔"
+    "translation": "光苔",
+    "context": "官"
   },
   {
     "index": 649,
     "key": "XY_Game_0096_0649",
     "original": "ゆきだま",
-    "translation": "雪球"
+    "translation": "雪球",
+    "context": "官"
   },
   {
     "index": 650,
     "key": "XY_Game_0096_0650",
     "original": "ぼうじんゴーグル",
-    "translation": "防尘护目镜"
+    "translation": "防尘护目镜",
+    "context": "官"
   },
   {
     "index": 651,
     "key": "XY_Game_0096_0651",
     "original": "ポケモンのふえ",
-    "translation": "宝可梦之笛"
+    "translation": "宝可梦之笛",
+    "context": "官"
   },
   {
     "index": 652,
     "key": "XY_Game_0096_0652",
     "original": "たわわこやし",
-    "translation": "硕果肥"
+    "translation": "硕果肥",
+    "context": "官"
   },
   {
     "index": 653,
     "key": "XY_Game_0096_0653",
     "original": "びっくりこやし",
-    "translation": "吃惊肥"
+    "translation": "吃惊肥",
+    "context": "官"
   },
   {
     "index": 654,
     "key": "XY_Game_0096_0654",
     "original": "ぐんぐんこやし",
-    "translation": "劲劲肥"
+    "translation": "劲劲肥",
+    "context": "官"
   },
   {
     "index": 655,
     "key": "XY_Game_0096_0655",
     "original": "とんでもこやし",
-    "translation": "超效肥"
+    "translation": "超效肥",
+    "context": "官"
   },
   {
     "index": 656,
     "key": "XY_Game_0096_0656",
     "original": "ゲンガナイト",
-    "translation": "耿鬼进化石"
+    "translation": "耿鬼进化石",
+    "context": "官"
   },
   {
     "index": 657,
     "key": "XY_Game_0096_0657",
     "original": "サーナイトナイト",
-    "translation": "沙奈朵进化石"
+    "translation": "沙奈朵进化石",
+    "context": "官"
   },
   {
     "index": 658,
     "key": "XY_Game_0096_0658",
     "original": "デンリュウナイト",
-    "translation": "电龙进化石"
+    "translation": "电龙进化石",
+    "context": "官"
   },
   {
     "index": 659,
     "key": "XY_Game_0096_0659",
     "original": "フシギバナイト",
-    "translation": "妙蛙花进化石"
+    "translation": "妙蛙花进化石",
+    "context": "官"
   },
   {
     "index": 660,
     "key": "XY_Game_0096_0660",
     "original": "リザードナイトＸ",
-    "translation": "喷火龙进化石X"
+    "translation": "喷火龙进化石Ｘ",
+    "context": "官"
   },
   {
     "index": 661,
     "key": "XY_Game_0096_0661",
     "original": "カメックスナイト",
-    "translation": "水箭龟进化石"
+    "translation": "水箭龟进化石",
+    "context": "官"
   },
   {
     "index": 662,
     "key": "XY_Game_0096_0662",
     "original": "ミュウツナイトＸ",
-    "translation": "超梦进化石X"
+    "translation": "超梦进化石Ｘ",
+    "context": "官"
   },
   {
     "index": 663,
     "key": "XY_Game_0096_0663",
     "original": "ミュウツナイトＹ",
-    "translation": "超梦进化石Y"
+    "translation": "超梦进化石Ｙ",
+    "context": "官"
   },
   {
     "index": 664,
     "key": "XY_Game_0096_0664",
     "original": "バシャーモナイト",
-    "translation": "火焰鸡进化石"
+    "translation": "火焰鸡进化石",
+    "context": "官"
   },
   {
     "index": 665,
     "key": "XY_Game_0096_0665",
     "original": "チャーレムナイト",
-    "translation": "恰雷姆进化石"
+    "translation": "恰雷姆进化石",
+    "context": "官"
   },
   {
     "index": 666,
     "key": "XY_Game_0096_0666",
     "original": "ヘルガナイト",
-    "translation": "黑鲁加进化石"
+    "translation": "黑鲁加进化石",
+    "context": "官"
   },
   {
     "index": 667,
     "key": "XY_Game_0096_0667",
     "original": "ボスゴドラナイト",
-    "translation": "波士可多拉进化石"
+    "translation": "波士可多拉进化石",
+    "context": "官"
   },
   {
     "index": 668,
     "key": "XY_Game_0096_0668",
     "original": "ジュペッタナイト",
-    "translation": "诅咒娃娃进化石"
+    "translation": "诅咒娃娃进化石",
+    "context": "官"
   },
   {
     "index": 669,
     "key": "XY_Game_0096_0669",
     "original": "バンギラスナイト",
-    "translation": "班基拉斯进化石"
+    "translation": "班基拉斯进化石",
+    "context": "官"
   },
   {
     "index": 670,
     "key": "XY_Game_0096_0670",
     "original": "ハッサムナイト",
-    "translation": "巨钳螳螂进化石"
+    "translation": "巨钳螳螂进化石",
+    "context": "官"
   },
   {
     "index": 671,
     "key": "XY_Game_0096_0671",
     "original": "カイロスナイト",
-    "translation": "凯罗斯进化石"
+    "translation": "凯罗斯进化石",
+    "context": "官"
   },
   {
     "index": 672,
     "key": "XY_Game_0096_0672",
     "original": "プテラナイト",
-    "translation": "化石翼龙进化石"
+    "translation": "化石翼龙进化石",
+    "context": "官"
   },
   {
     "index": 673,
     "key": "XY_Game_0096_0673",
     "original": "ルカリオナイト",
-    "translation": "路卡利欧进化石"
+    "translation": "路卡利欧进化石",
+    "context": "官"
   },
   {
     "index": 674,
     "key": "XY_Game_0096_0674",
     "original": "ユキノオナイト",
-    "translation": "暴雪王进化石"
+    "translation": "暴雪王进化石",
+    "context": "官"
   },
   {
     "index": 675,
     "key": "XY_Game_0096_0675",
     "original": "ガルーラナイト",
-    "translation": "袋兽进化石"
+    "translation": "袋兽进化石",
+    "context": "官"
   },
   {
     "index": 676,
     "key": "XY_Game_0096_0676",
     "original": "ギャラドスナイト",
-    "translation": "暴鲤龙进化石"
+    "translation": "暴鲤龙进化石",
+    "context": "官"
   },
   {
     "index": 677,
     "key": "XY_Game_0096_0677",
     "original": "アブソルナイト",
-    "translation": "阿勃梭鲁进化石"
+    "translation": "阿勃梭鲁进化石",
+    "context": "官"
   },
   {
     "index": 678,
     "key": "XY_Game_0096_0678",
     "original": "リザードナイトＹ",
-    "translation": "喷火龙进化石Y"
+    "translation": "喷火龙进化石Ｙ",
+    "context": "官"
   },
   {
     "index": 679,
     "key": "XY_Game_0096_0679",
     "original": "フーディナイト",
-    "translation": "胡地进化石"
+    "translation": "胡地进化石",
+    "context": "官"
   },
   {
     "index": 680,
     "key": "XY_Game_0096_0680",
     "original": "ヘラクロスナイト",
-    "translation": "赫拉克罗斯进化石"
+    "translation": "赫拉克罗斯进化石",
+    "context": "官"
   },
   {
     "index": 681,
     "key": "XY_Game_0096_0681",
     "original": "クチートナイト",
-    "translation": "大嘴娃进化石"
+    "translation": "大嘴娃进化石",
+    "context": "官"
   },
   {
     "index": 682,
     "key": "XY_Game_0096_0682",
     "original": "ライボルトナイト",
-    "translation": "雷电兽进化石"
+    "translation": "雷电兽进化石",
+    "context": "官"
   },
   {
     "index": 683,
     "key": "XY_Game_0096_0683",
     "original": "ガブリアスナイト",
-    "translation": "烈咬陆鲨进化石"
+    "translation": "烈咬陆鲨进化石",
+    "context": "官"
   },
   {
     "index": 684,
     "key": "XY_Game_0096_0684",
     "original": "ラティアスナイト",
-    "translation": "拉帝亚斯进化石"
+    "translation": "拉帝亚斯进化石",
+    "context": "官"
   },
   {
     "index": 685,
     "key": "XY_Game_0096_0685",
     "original": "ラティオスナイト",
-    "translation": "拉帝欧斯进化石"
+    "translation": "拉帝欧斯进化石",
+    "context": "官"
   },
   {
     "index": 686,
     "key": "XY_Game_0096_0686",
     "original": "ロゼルのみ",
-    "translation": "洛玫果"
+    "translation": "洛玫果",
+    "context": "官"
   },
   {
     "index": 687,
     "key": "XY_Game_0096_0687",
     "original": "アッキのみ",
-    "translation": "亚开果"
+    "translation": "亚开果",
+    "context": "官"
   },
   {
     "index": 688,
     "key": "XY_Game_0096_0688",
     "original": "タラプのみ",
-    "translation": "香罗果"
+    "translation": "香罗果",
+    "context": "官"
   },
   {
     "index": 689,
     "key": "XY_Game_0096_0689",
     "original": "ハスボーじょうろ",
-    "translation": "莲叶童子喷壶"
+    "translation": "莲叶童子喷壶",
+    "context": "官"
   },
   {
     "index": 690,
     "key": "XY_Game_0096_0690",
     "original": "わざマシン９６",
-    "translation": "招式学习器96"
+    "translation": "招式学习器９６",
+    "context": "官"
   },
   {
     "index": 691,
     "key": "XY_Game_0096_0691",
     "original": "わざマシン９７",
-    "translation": "招式学习器97"
+    "translation": "招式学习器９７",
+    "context": "官"
   },
   {
     "index": 692,
     "key": "XY_Game_0096_0692",
     "original": "わざマシン９８",
-    "translation": "招式学习器98"
+    "translation": "招式学习器９８",
+    "context": "官"
   },
   {
     "index": 693,
     "key": "XY_Game_0096_0693",
     "original": "わざマシン９９",
-    "translation": "招式学习器99"
+    "translation": "招式学习器９９",
+    "context": "官"
   },
   {
     "index": 694,
     "key": "XY_Game_0096_0694",
     "original": "わざマシン１００",
-    "translation": "招式学习器100"
+    "translation": "招式学习器１００",
+    "context": "官"
   },
   {
     "index": 695,
     "key": "XY_Game_0096_0695",
     "original": "はつでんしょパス",
-    "translation": "发电厂通行证"
+    "translation": "发电厂通行证",
+    "context": "官"
   },
   {
     "index": 696,
     "key": "XY_Game_0096_0696",
     "original": "メガリング",
-    "translation": "超级环"
+    "translation": "超级环",
+    "context": "官"
   },
   {
     "index": 697,
     "key": "XY_Game_0096_0697",
     "original": "すごそうないし",
-    "translation": "似珍石"
+    "translation": "似珍石",
+    "context": "官"
   },
   {
     "index": 698,
     "key": "XY_Game_0096_0698",
     "original": "ありふれたいし",
-    "translation": "常见石"
+    "translation": "常见石",
+    "context": "官"
   },
   {
     "index": 699,
     "key": "XY_Game_0096_0699",
     "original": "バーゲンチケット",
-    "translation": "折价券"
+    "translation": "折价券",
+    "context": "官"
   },
   {
     "index": 700,
     "key": "XY_Game_0096_0700",
     "original": "エレベータのキー",
-    "translation": "电梯钥匙"
+    "translation": "电梯钥匙",
+    "context": "官"
   },
   {
     "index": 701,
     "key": "XY_Game_0096_0701",
     "original": "ティーエムブイパス",
-    "translation": "TMV自由票"
+    "translation": "ＴＭＶ自由票",
+    "context": "官"
   },
   {
     "index": 702,
     "key": "XY_Game_0096_0702",
     "original": "カロスエンブレム",
-    "translation": "卡洛斯勋章"
+    "translation": "卡洛斯勋章",
+    "context": "官"
   },
   {
     "index": 703,
     "key": "XY_Game_0096_0703",
     "original": "たんけんこころえ",
-    "translation": "探险心得"
+    "translation": "探险心得",
+    "context": "官"
   },
   {
     "index": 704,
     "key": "XY_Game_0096_0704",
     "original": "ふしぎなおきもの",
-    "translation": "神秘摆设"
+    "translation": "神秘摆设",
+    "context": "官"
   },
   {
     "index": 705,
     "key": "XY_Game_0096_0705",
     "original": "レンズケース",
-    "translation": "隐形眼镜盒"
+    "translation": "隐形眼镜盒",
+    "context": "官"
   },
   {
     "index": 706,
     "key": "XY_Game_0096_0706",
     "original": "いしょうトランク",
-    "translation": "化妆包"
+    "translation": "衣物箱",
+    "context": "官"
   },
   {
     "index": 707,
     "key": "XY_Game_0096_0707",
     "original": "いしょうトランク",
-    "translation": "衣物箱"
+    "translation": "衣物箱",
+    "context": "官"
   },
   {
     "index": 708,
     "key": "XY_Game_0096_0708",
     "original": "ミアレガレット",
-    "translation": "密阿雷格雷派饼"
+    "translation": "密阿雷格雷派饼",
+    "context": "官"
   },
   {
     "index": 709,
     "key": "XY_Game_0096_0709",
     "original": "シャラサブレ",
-    "translation": "娑罗沙布蕾"
+    "translation": "娑罗沙布蕾",
+    "context": "官"
   },
   {
     "index": 710,
     "key": "XY_Game_0096_0710",
     "original": "アゴのカセキ",
-    "translation": "颚之化石"
+    "translation": "颚之化石",
+    "context": "官"
   },
   {
     "index": 711,
     "key": "XY_Game_0096_0711",
     "original": "ヒレのカセキ",
-    "translation": "鳍之化石"
+    "translation": "鳍之化石",
+    "context": "官"
   },
   {
     "index": 712,
     "key": "XY_Game_0096_0712",
     "original": "ハンサムチケット",
-    "translation": "帅哥券"
+    "translation": "帅哥券",
+    "context": "官"
   },
   {
     "index": 713,
     "key": "XY_Game_0096_0713",
     "original": "じてんしゃ",
-    "translation": "自行车"
+    "translation": "自行车",
+    "context": "官"
   },
   {
     "index": 714,
     "key": "XY_Game_0096_0714",
     "original": "ホロキャスター",
-    "translation": "全息影像通讯器"
+    "translation": "全息影像通讯器",
+    "context": "官"
   },
   {
     "index": 715,
     "key": "XY_Game_0096_0715",
     "original": "ようせいジュエル",
-    "translation": "妖精宝石"
+    "translation": "妖精宝石",
+    "context": "官"
   },
   {
     "index": 716,
     "key": "XY_Game_0096_0716",
     "original": "メガチャーム",
-    "translation": "超级坠饰"
+    "translation": "超级坠饰",
+    "context": "官"
   },
   {
     "index": 717,
     "key": "XY_Game_0096_0717",
     "original": "メガグローブ",
-    "translation": "钥石"
+    "translation": "超级手套",
+    "context": "官"
   }
 ]

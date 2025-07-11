@@ -19,7 +19,8 @@
     "index": 3,
     "key": "XY_Game_0012_0003",
     "original": "[VAR 0102(0000)]は　あたらしく\n[VAR 0107(0001)]を　おぼえた！",
-    "translation": "[VAR 0102(0000)]学会了[VAR 0107(0001)]！"
+    "translation": "[VAR 0102(0000)]\n学会了[VAR 0107(0001)]！",
+    "context": "官"
   },
   {
     "index": 4,
@@ -42,13 +43,15 @@
     "index": 7,
     "key": "XY_Game_0012_0007",
     "original": "それでは……　[VAR 0107(0001)]を\nおぼえるのを　あきらめますか？",
-    "translation": "你想放弃让它学习[VAR 0107(0001)]了吗？"
+    "translation": "那么，要放弃学习\n[VAR 0107(0001)]吗？",
+    "context": "官"
   },
   {
     "index": 8,
     "key": "XY_Game_0012_0008",
     "original": "[VAR 0102(0000)]は　[VAR 0107(0001)]を\nおぼえずに　おわった！\\c",
-    "translation": "[VAR 0102(0000)]没有学会[VAR 0107(0001)]。"
+    "translation": "[VAR 0102(0000)]没有学习\n[VAR 0107(0001)]就结束了！\\c",
+    "context": "官"
   },
   {
     "index": 9,
@@ -144,7 +147,8 @@
     "index": 27,
     "key": "XY_Game_0012_0027",
     "original": "PP",
-    "translation": "PP"
+    "translation": "PP",
+    "context": "官"
   },
   {
     "index": 28,
@@ -164,7 +168,8 @@
     "index": 30,
     "key": "XY_Game_0012_0030",
     "original": "/",
-    "translation": "/"
+    "translation": "/",
+    "context": "官"
   },
   {
     "index": 31,
@@ -195,7 +200,8 @@
     "index": 36,
     "key": "XY_Game_0012_0036",
     "original": "わすれさせる！",
-    "translation": "忘记"
+    "translation": "忘记！",
+    "context": "官"
   },
   {
     "index": 37,
@@ -212,7 +218,8 @@
     "index": 39,
     "key": "XY_Game_0012_0039",
     "original": "ずかんNo.",
-    "translation": "图鉴No."
+    "translation": "图鉴No.",
+    "context": "官"
   },
   {
     "index": 40,
@@ -225,25 +232,29 @@
     "index": 41,
     "key": "XY_Game_0012_0041",
     "original": "なまえ",
-    "translation": "名字"
+    "translation": "名字",
+    "context": "官"
   },
   {
     "index": 42,
     "key": "XY_Game_0012_0042",
     "original": "タイプ",
-    "translation": "属性"
+    "translation": "属性",
+    "context": "官"
   },
   {
     "index": 43,
     "key": "XY_Game_0012_0043",
     "original": "ぶんるい",
-    "translation": "分类"
+    "translation": "分类",
+    "context": "官"
   },
   {
     "index": 44,
     "key": "XY_Game_0012_0044",
     "original": "めいちゅう",
-    "translation": "命中"
+    "translation": "命中",
+    "context": "官"
   },
   {
     "index": 45,
@@ -256,7 +267,8 @@
     "index": 46,
     "key": "XY_Game_0012_0046",
     "original": "いりょく",
-    "translation": "威力"
+    "translation": "威力",
+    "context": "官"
   },
   {
     "index": 47,
@@ -269,7 +281,8 @@
     "index": 48,
     "key": "XY_Game_0012_0048",
     "original": "HP",
-    "translation": "HP"
+    "translation": "HP",
+    "context": "官"
   },
   {
     "index": 49,
@@ -289,7 +302,8 @@
     "index": 51,
     "key": "XY_Game_0012_0051",
     "original": "こうげき",
-    "translation": "攻击"
+    "translation": "攻击",
+    "context": "官"
   },
   {
     "index": 52,
@@ -302,7 +316,8 @@
     "index": 53,
     "key": "XY_Game_0012_0053",
     "original": "ぼうぎょ",
-    "translation": "防御"
+    "translation": "防御",
+    "context": "官"
   },
   {
     "index": 54,
@@ -315,7 +330,8 @@
     "index": 55,
     "key": "XY_Game_0012_0055",
     "original": "とくこう",
-    "translation": "特攻"
+    "translation": "特攻",
+    "context": "官"
   },
   {
     "index": 56,
@@ -328,7 +344,8 @@
     "index": 57,
     "key": "XY_Game_0012_0057",
     "original": "とくぼう",
-    "translation": "特防"
+    "translation": "特防",
+    "context": "官"
   },
   {
     "index": 58,
@@ -341,7 +358,8 @@
     "index": 59,
     "key": "XY_Game_0012_0059",
     "original": "すばやさ",
-    "translation": "速度"
+    "translation": "速度",
+    "context": "官"
   },
   {
     "index": 60,
@@ -359,19 +377,22 @@
     "index": 62,
     "key": "XY_Game_0012_0062",
     "original": "[VAR FF00(0002)]♂[VAR FF00(0000)]",
-    "translation": "[VAR FF00(0002)]♂[VAR FF00(0000)]"
+    "translation": "[VAR FF00(0002)]♂[VAR FF00(0000)]",
+    "context": "官"
   },
   {
     "index": 63,
     "key": "XY_Game_0012_0063",
     "original": "[VAR FF00(0001)]♀[VAR FF00(0000)]",
-    "translation": "[VAR FF00(0001)]♀[VAR FF00(0000)]"
+    "translation": "[VAR FF00(0001)]♀[VAR FF00(0000)]",
+    "context": "官"
   },
   {
     "index": 64,
     "key": "XY_Game_0012_0064",
     "original": "？",
-    "translation": "？"
+    "translation": "？",
+    "context": "官"
   },
   {
     "index": 65,
@@ -409,7 +430,8 @@
     "index": 71,
     "key": "XY_Game_0012_0071",
     "original": "???",
-    "translation": "???"
+    "translation": "???",
+    "context": "官"
   },
   {
     "index": 72,
@@ -430,18 +452,21 @@
     "index": 75,
     "key": "XY_Game_0012_0075",
     "original": "－",
-    "translation": "--"
+    "translation": "－",
+    "context": "官"
   },
   {
     "index": 76,
     "key": "XY_Game_0012_0076",
     "original": "－",
-    "translation": "--"
+    "translation": "－",
+    "context": "官"
   },
   {
     "index": 77,
     "key": "XY_Game_0012_0077",
     "original": "Lv.",
-    "translation": "Lv."
+    "translation": "Lv.",
+    "context": "官"
   }
 ]

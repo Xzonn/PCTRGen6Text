@@ -637,7 +637,8 @@
     "index": 108,
     "key": "ORAS_Game_0023_0108",
     "original": "まいりましたーっ！",
-    "translation": "唉，我认输了。"
+    "translation": "我放弃了！",
+    "context": "官"
   },
   {
     "index": 109,
@@ -955,7 +956,8 @@
     "index": 161,
     "key": "ORAS_Game_0023_0161",
     "original": "あちちちちっ！",
-    "translation": "呀，疼死我啦！"
+    "translation": "烫死啦！烫死啦！",
+    "context": "官"
   },
   {
     "index": 162,
@@ -1257,7 +1259,8 @@
     "index": 213,
     "key": "ORAS_Game_0023_0213",
     "original": "……　……　……\n……　……　……",
-    "translation": "……"
+    "translation": "………………\n………………",
+    "context": "官"
   },
   {
     "index": 214,
@@ -2012,7 +2015,8 @@
     "index": 346,
     "key": "ORAS_Game_0023_0346",
     "original": "いててててっ！",
-    "translation": "哎呀！"
+    "translation": "烫死啦！烫死啦！",
+    "context": "官"
   },
   {
     "index": 347,
@@ -2948,7 +2952,8 @@
     "index": 505,
     "key": "ORAS_Game_0023_0505",
     "original": "ひょえええええっ！",
-    "translation": "唉……"
+    "translation": "哼～！",
+    "context": "官"
   },
   {
     "index": 506,
@@ -2990,7 +2995,7 @@
     "index": 512,
     "key": "ORAS_Game_0023_0512",
     "original": "キミみたいな　つよい　トレーナーが\nながされて　くるなんて……\\r\nオレも　ツキが　ないなぁ……",
-    "translation": "能遇到你这么强大的\n训练家……\\c\n我绝对是被人给\n诅咒了……"
+    "translation": "能遇到你这么强大的\n训练家……\\c\n我绝对是被人给\n咒术了……"
   },
   {
     "index": 513,
@@ -3113,7 +3118,8 @@
     "index": 533,
     "key": "ORAS_Game_0023_0533",
     "original": "まけた……",
-    "translation": "唉，是我输了啊……"
+    "translation": "我输了……",
+    "context": "官"
   },
   {
     "index": 534,
@@ -3221,7 +3227,8 @@
     "index": 551,
     "key": "ORAS_Game_0023_0551",
     "original": "いやああああんっ！",
-    "translation": "呀，这下可麻烦了。"
+    "translation": "好舍不得！",
+    "context": "官"
   },
   {
     "index": 552,
@@ -3651,7 +3658,8 @@
     "index": 627,
     "key": "ORAS_Game_0023_0627",
     "original": "……さすが…だな…ッ！",
-    "translation": "结果果然是这样啊……"
+    "translation": "果然很强……啊！",
+    "context": "官"
   },
   {
     "index": 628,
@@ -4216,7 +4224,7 @@
     "index": 729,
     "key": "ORAS_Game_0023_0729",
     "original": "おぼえさせた　ばかりの　いあいぎりで\nきって　きって　きりまくりよ！",
-    "translation": "愿我刚学的居合斩可以帮我斩断\n胜利之路上的荆棘。"
+    "translation": "愿我刚学的居合劈可以帮我斩断\n胜利之路上的荆棘。"
   },
   {
     "index": 730,
@@ -5019,7 +5027,8 @@
     "index": 871,
     "key": "ORAS_Game_0023_0871",
     "original": "こいつは　まいった！",
-    "translation": "唉，是你赢了。"
+    "translation": "没错！",
+    "context": "官"
   },
   {
     "index": 872,
@@ -5106,7 +5115,8 @@
     "index": 886,
     "key": "ORAS_Game_0023_0886",
     "original": "たまらず　まけを　みとめる！",
-    "translation": "唉，是你赢了。"
+    "translation": "没错！",
+    "context": "官"
   },
   {
     "index": 887,
@@ -5171,7 +5181,8 @@
     "index": 898,
     "key": "ORAS_Game_0023_0898",
     "original": "うわー！",
-    "translation": "哇！"
+    "translation": "哇～！",
+    "context": "官"
   },
   {
     "index": 899,
@@ -5187,7 +5198,8 @@
     "index": 901,
     "key": "ORAS_Game_0023_0901",
     "original": "なんだとう！？",
-    "translation": "啊？！"
+    "translation": "咦？？",
+    "context": "官"
   },
   {
     "index": 902,
@@ -6286,7 +6298,8 @@
     "index": 1092,
     "key": "ORAS_Game_0023_1092",
     "original": "しょんぼり……",
-    "translation": "唉，我真是好难过啊……"
+    "translation": "太丧了……",
+    "context": "官"
   },
   {
     "index": 1093,
@@ -6304,7 +6317,8 @@
     "index": 1095,
     "key": "ORAS_Game_0023_1095",
     "original": "しょんぼり……",
-    "translation": "唉，我真是好难过啊……"
+    "translation": "太丧了……",
+    "context": "官"
   },
   {
     "index": 1096,
@@ -6513,7 +6527,8 @@
     "index": 1131,
     "key": "ORAS_Game_0023_1131",
     "original": "ちからが　ぬけていく……",
-    "translation": "那股力量好像要离开我了呢……"
+    "translation": "一泻千里……",
+    "context": "官"
   },
   {
     "index": 1132,
@@ -6603,7 +6618,7 @@
     "index": 1146,
     "key": "ORAS_Game_0023_1146",
     "original": "あたしたちと　たたかいたいなら\nせめて　２ひきは　ポケモン　いないと\\c\nあたしの　かれし　つよいんだから\nいっぴきじゃ　はなしに　ならないわ",
-    "translation": "想跟我们对战的话，身上是至少\n要有两只宝可梦的哦。\\c\n我的男朋友可强了，光用一只宝可梦\n是绝对打不过他的。\uE092"
+    "translation": "想跟我们对战的话，身上是至少\n要有两只宝可梦的哦。\\c\n我的男朋友可强了，光用一只宝可梦\n是绝对打不过他的。"
   },
   {
     "index": 1147,
@@ -6921,7 +6936,8 @@
     "index": 1199,
     "key": "ORAS_Game_0023_1199",
     "original": "その　ちょうし！",
-    "translation": "干得不错嘛！"
+    "translation": "保持这个势头！",
+    "context": "官"
   },
   {
     "index": 1200,
@@ -9548,7 +9564,8 @@
     "index": 1704,
     "key": "ORAS_Game_0023_1704",
     "original": "すなおに　まけを　みとめよう",
-    "translation": "唉，是我输了啊。"
+    "translation": "在下认输……",
+    "context": "官"
   },
   {
     "index": 1705,
@@ -9941,7 +9958,8 @@
     "index": 1779,
     "key": "ORAS_Game_0023_1779",
     "original": "……　……　……　……",
-    "translation": "……"
+    "translation": "……………………",
+    "context": "官"
   },
   {
     "index": 1780,
@@ -9957,7 +9975,8 @@
     "index": 1782,
     "key": "ORAS_Game_0023_1782",
     "original": "……　……　……　……",
-    "translation": "……"
+    "translation": "……………………",
+    "context": "官"
   },
   {
     "index": 1783,
@@ -9973,7 +9992,8 @@
     "index": 1785,
     "key": "ORAS_Game_0023_1785",
     "original": "……　……　……　……",
-    "translation": "……"
+    "translation": "……………………",
+    "context": "官"
   },
   {
     "index": 1786,
@@ -10672,7 +10692,8 @@
     "index": 1909,
     "key": "ORAS_Game_0023_1909",
     "original": "うーん……",
-    "translation": "唉……"
+    "translation": "呃……",
+    "context": "官"
   },
   {
     "index": 1910,
@@ -10828,7 +10849,8 @@
     "index": 1937,
     "key": "ORAS_Game_0023_1937",
     "original": "すばらしい……！",
-    "translation": "哇，你真是好厉害啊！"
+    "translation": "万岁～！",
+    "context": "官"
   },
   {
     "index": 1938,
@@ -10869,7 +10891,7 @@
     "index": 1944,
     "key": "ORAS_Game_0023_1944",
     "original": "すなあらしの　なかで　たたかうなら\nポケモンの　たいりょくに　きを　つけないと\\r\nすぐに　きぜつ　しちゃうわよ！",
-    "translation": "在沙暴中对战的时候，一定要格外\n留意宝可梦的HP哦。\\c\n不小心一点的话，它们甚至\n都有可能会濒死呢。"
+    "translation": "在沙暴中对战的时候，一定要格外\n留意宝可梦的HP哦。\\c\n不小心一点的话，它们甚至\n都有可能会昏厥呢。"
   },
   {
     "index": 1945,
@@ -11795,7 +11817,7 @@
     "index": 2110,
     "key": "ORAS_Game_0023_2110",
     "original": "やはり　ちょうせいを　まちがったか……\nだとすると……　あいつを……\\c\nいや……　それだと　ぬかれて　しまうよ……\nだったら……　わざのこうせいを　かえて……\\c\nうん……　うん　それならば　いけたはずだ……\\c\n……　……あ！　すいません！\nつい　かんがえごと　しちゃって！\\c\nでも　さすがは　[VAR 0100(0000)]さん！\nすばらしい　せんりゃく　でした！\\c\nただ　ぼくだって　いつまでも\nまけっぱなし　じゃあ　ありません！\\c\nバトルリゾートに　きてから\nきそいあえる　なかまも　できて\\r\nあらためて　しょうぶの　たのしさと\\r\nおくぶかさに　めざめましたから！\\c\nありがとうございました！　[VAR 0100(0000)]さん！\nできたら　また　しょうぶしてくださいね！",
-    "translation": "我的队伍搭配似乎还有\n一些问题呢。\\c\n那我就不带这只了吧。\\c\n不行啊，这样的话遇到那种\n情况的时候……\\c\n嗯……\\c\n那我就给这只宝可梦\n换个招式吧……\\c\n嗯，嗯，这样应该就行了。\\c\n不好意思啊，我刚才只是\n在自言自语罢了。\\c\n[VAR 0100(0000)]，你的强大真是\n一点都没变呢。\\c\n不过你还是不要觉着我\n一定就会输给你。\\c\n来到对战名胜区以后，我已经\n受过很多高人的指点了。\\c\n我现在也越来越能体会到\n对战的乐趣了。\\c\n[VAR 0100(0000)]啊，以后有机会的话\n就再来打上一场吧。"
+    "translation": "我的队伍搭配似乎还有\n一些问题呢。\\c\n那我就不带这只了吧。\\c\n不行啊，这样的话遇到那种\n情况的时候……\\c\n嗯……\\c\n那我就给这只宝可梦\n换个招式吧……\\c\n嗯，嗯，这样应该就行了。\\c\n不好意思啊，我刚才只是\n在自言自语罢了。\\c\n[VAR 0100(0000)]，你的强大真是\n一点都没变呢。\\c\n不过你还是不要觉着我\n一定就会输给你。\\c\n来到对战度假地以后，我已经\n受过很多高人的指点了。\\c\n我现在也越来越能体会到\n对战的乐趣了。\\c\n[VAR 0100(0000)]啊，以后有机会的话\n就再来打上一场吧。"
   },
   {
     "index": 2111,
@@ -12496,7 +12518,7 @@
     "index": 2239,
     "key": "ORAS_Game_0023_2239",
     "original": "かわいい　ポケモンちゃんは\nやられた　すがたも　かわいいな……",
-    "translation": "我的宝可梦在濒死的时候\n也是那么的可爱啊。"
+    "translation": "我的宝可梦在昏厥的时候\n也是那么的可爱啊。"
   },
   {
     "index": 2240,
@@ -14440,7 +14462,8 @@
     "index": 2571,
     "key": "ORAS_Game_0023_2571",
     "original": "まけちゃった～",
-    "translation": "唉，是我输了啊……"
+    "translation": "我输了……",
+    "context": "官"
   },
   {
     "index": 2572,
@@ -14648,7 +14671,8 @@
     "index": 2606,
     "key": "ORAS_Game_0023_2606",
     "original": "おのれーっ！！",
-    "translation": "不会吧！"
+    "translation": "不——！！！",
+    "context": "官"
   },
   {
     "index": 2607,
@@ -14798,13 +14822,13 @@
     "index": 2631,
     "key": "ORAS_Game_0023_2631",
     "original": "おおいなる　ゴーストの　のろいで\nしまいに　なった　わたしたちは　さいきょう……",
-    "translation": "我们姐妹是被幽灵的诅咒\n召唤到一起的。\\c\n我们是这个世界上\n最强的……"
+    "translation": "我们姐妹是被幽灵的咒术\n召唤到一起的。\\c\n我们是这个世界上\n最强的……"
   },
   {
     "index": 2632,
     "key": "ORAS_Game_0023_2632",
     "original": "コト『いやー！　まほうが　とけるー！\nトコ『オオ……　のろいが　とける……",
-    "translation": "琴：这下可麻烦了，\n魔法失效了。\\c\n瑟：哎呀，诅咒被\n解除了呢。"
+    "translation": "琴：这下可麻烦了，\n魔法失效了。\\c\n瑟：哎呀，咒术被\n解除了呢。"
   },
   {
     "index": 2633,
@@ -15511,7 +15535,8 @@
     "index": 2756,
     "key": "ORAS_Game_0023_2756",
     "original": "……",
-    "translation": "……"
+    "translation": "……",
+    "context": "官"
   },
   {
     "index": 2757,
@@ -15582,7 +15607,8 @@
     "index": 2769,
     "key": "ORAS_Game_0023_2769",
     "original": "またもや　はいぼく！",
-    "translation": "唉，我又输了一场啊。"
+    "translation": "我又输了！",
+    "context": "官"
   },
   {
     "index": 2770,
@@ -15600,7 +15626,8 @@
     "index": 2772,
     "key": "ORAS_Game_0023_2772",
     "original": "またもや　はいぼく！",
-    "translation": "唉，我又输了一场啊。"
+    "translation": "我又输了！",
+    "context": "官"
   },
   {
     "index": 2773,
@@ -15732,7 +15759,8 @@
     "index": 2794,
     "key": "ORAS_Game_0023_2794",
     "original": "ふうっ……",
-    "translation": "呼……"
+    "translation": "得救了。",
+    "context": "官"
   },
   {
     "index": 2795,

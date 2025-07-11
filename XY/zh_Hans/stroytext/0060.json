@@ -3,43 +3,50 @@
     "index": 0,
     "key": "XY_Story_0060_0000",
     "original": "かいに　きた",
-    "translation": "购买商品"
+    "translation": "购买",
+    "context": "官"
   },
   {
     "index": 1,
     "key": "XY_Story_0060_0001",
     "original": "うりに　きた",
-    "translation": "卖出商品"
+    "translation": "出售",
+    "context": "官"
   },
   {
     "index": 2,
     "key": "XY_Story_0060_0002",
     "original": "なんでも　ないです",
-    "translation": "先算了吧"
+    "translation": "什么也不需要",
+    "context": "官"
   },
   {
     "index": 3,
     "key": "XY_Story_0060_0003",
     "original": "ようこそ　フレンドリィショップへ！\nおかいもの　ですね？",
-    "translation": "欢迎来到友好商店，您想要\n买点什么东西吗？"
+    "translation": "欢迎光临友好商店！\n请问您有什么需要？",
+    "context": "官"
   },
   {
     "index": 4,
     "key": "XY_Story_0060_0004",
     "original": "また　どうぞ！",
-    "translation": "希望您下次再来！"
+    "translation": "欢迎再来！",
+    "context": "官"
   },
   {
     "index": 5,
     "key": "XY_Story_0060_0005",
     "original": "その　ほかに　わたしどもで\nなにか　おちからに　なれることは？",
-    "translation": "您还需要些别的什么吗？"
+    "translation": "其他还有什么\n可以帮到您的吗？",
+    "context": "官"
   },
   {
     "index": 6,
     "key": "XY_Story_0060_0006",
     "original": "おこづかい",
-    "translation": "零花钱"
+    "translation": "零花钱",
+    "context": "官"
   },
   {
     "index": 7,
@@ -51,19 +58,22 @@
     "index": 8,
     "key": "XY_Story_0060_0008",
     "original": "バトルポイント",
-    "translation": "对战点数"
+    "translation": "对战点数",
+    "context": "官"
   },
   {
     "index": 9,
     "key": "XY_Story_0060_0009",
     "original": "[VAR 0206(0000,0000)]円",
-    "translation": "[VAR 0206(0000,0000)]元"
+    "translation": "$[VAR 0206(0000,0000)]",
+    "context": "官"
   },
   {
     "index": 10,
     "key": "XY_Story_0060_0010",
     "original": "[VAR 0204(0000,0000)]円",
-    "translation": "[VAR 0204(0000,0000)]元"
+    "translation": "$[VAR 0204(0000,0000)]",
+    "context": "官"
   },
   {
     "index": 11,
@@ -74,25 +84,29 @@
     "index": 12,
     "key": "XY_Story_0060_0012",
     "original": "－－－",
-    "translation": "---"
+    "translation": "－－－",
+    "context": "官"
   },
   {
     "index": 13,
     "key": "XY_Story_0060_0013",
     "original": "[VAR 0206(0000,0000)]P",
-    "translation": "[VAR 0206(0000,0000)]分"
+    "translation": "[VAR 0206(0000,0000)]",
+    "context": "官"
   },
   {
     "index": 14,
     "key": "XY_Story_0060_0014",
     "original": "[VAR 0204(0000,0000)]P",
-    "translation": "[VAR 0205(0000,0000)]点"
+    "translation": "[VAR 0204(0000,0000)]",
+    "context": "官"
   },
   {
     "index": 15,
     "key": "XY_Story_0060_0015",
     "original": "やめる",
-    "translation": "离开"
+    "translation": "退出",
+    "context": "官"
   },
   {
     "index": 16,
@@ -105,7 +119,8 @@
     "index": 17,
     "key": "XY_Story_0060_0017",
     "original": "もっているかず",
-    "translation": "已持有："
+    "translation": "持有数",
+    "context": "官"
   },
   {
     "index": 18,
@@ -130,7 +145,8 @@
     "index": 21,
     "key": "XY_Story_0060_0021",
     "original": "×",
-    "translation": "×"
+    "translation": "×",
+    "context": "官"
   },
   {
     "index": 22,
@@ -143,79 +159,92 @@
     "index": 23,
     "key": "XY_Story_0060_0023",
     "original": "[VAR 0109(0000)]を\nいくつ　おかいあげに　なりますか？",
-    "translation": "您想买几个[VAR 0109(0000)]呢？"
+    "translation": "您要买几个[VAR 0109(0000)]？",
+    "context": "官"
   },
   {
     "index": 24,
     "key": "XY_Story_0060_0024",
     "original": "おかねが　たりないですよ！",
-    "translation": "您的钱好像没有带够呢。"
+    "translation": "您的钱不够呢！",
+    "context": "官"
   },
   {
     "index": 25,
     "key": "XY_Story_0060_0025",
     "original": "[VAR 0109(0000)]　ですね\n[VAR 0201(0001)]コで　[VAR 0206(0002,0000)]円に　なりますが？",
-    "translation": "[VAR 0201(0001)]个[VAR 0109(0000)]的话总共是[VAR 0206(0002,0000)]元，\n确定要买吗？"
+    "translation": "是[VAR 0109(0000)]啊。\n[VAR 0201(0001)]个一共$[VAR 0206(0002,0000)]，可以吗？",
+    "context": "官"
   },
   {
     "index": 26,
     "key": "XY_Story_0060_0026",
     "original": "[VAR 0109(0000)]　ですね\n[VAR 0201(0001)]コで　[VAR 0206(0002,0000)]円に　なりますが？",
-    "translation": "[VAR 0201(0001)]个[VAR 0109(0000)]的话总共是[VAR 0206(0002,0000)]元，\n确定要买吗？"
+    "translation": "是[VAR 0109(0000)]啊。\n[VAR 0201(0001)]个一共$[VAR 0206(0002,0000)]，可以吗？",
+    "context": "官"
   },
   {
     "index": 27,
     "key": "XY_Story_0060_0027",
     "original": "はい",
-    "translation": "我要买"
+    "translation": "是",
+    "context": "官"
   },
   {
     "index": 28,
     "key": "XY_Story_0060_0028",
     "original": "いいえ",
-    "translation": "算了吧"
+    "translation": "否",
+    "context": "官"
   },
   {
     "index": 29,
     "key": "XY_Story_0060_0029",
     "original": "はい　どうぞ\nまいど　ありがとう　ございます",
-    "translation": "请拿好，谢谢您的惠顾。"
+    "translation": "请拿好。\n谢谢惠顾。",
+    "context": "官"
   },
   {
     "index": 30,
     "key": "XY_Story_0060_0030",
     "original": "[VAR 0109(0000)]を\n[VAR 0112(0001)]ポケットに　しまった",
-    "translation": "[VAR 0109(0000)]已经被放进[VAR 0112(0001)]\n口袋中了。"
+    "translation": "将[VAR 0109(0000)]放入了\n[VAR 0112(0001)]口袋。",
+    "context": "官"
   },
   {
     "index": 31,
     "key": "XY_Story_0060_0031",
     "original": "それ　いじょう\nもちきれないですよ！",
-    "translation": "不好意思，这个道具你已经\n拿不了更多了。"
+    "translation": "您已经拿不下了呢！",
+    "context": "官"
   },
   {
     "index": 32,
     "key": "XY_Story_0060_0032",
     "original": "プレミアボール　1コ\nおまけ　しておきますね！",
-    "translation": "店员还赠送了你一个纪念球。"
+    "translation": "还要多送１个纪念球给您哦！",
+    "context": "官"
   },
   {
     "index": 33,
     "key": "XY_Story_0060_0033",
     "original": "わざマシン　うりばへ　ようこそ！\nおかいもの　ですね？",
-    "translation": "欢迎光临招式学习器专卖店，\n您想要买点什么东西吗？"
+    "translation": "欢迎光临招式学习器卖场！\n请问您需要什么？",
+    "context": "官"
   },
   {
     "index": 34,
     "key": "XY_Story_0060_0034",
     "original": "すでに　もっています！",
-    "translation": "这个招式学习器您已经有了。"
+    "translation": "您已经有了！",
+    "context": "官"
   },
   {
     "index": 35,
     "key": "XY_Story_0060_0035",
     "original": "No.[VAR 0202(0000)]「[VAR 0107(0001)]」は\n[VAR 0206(0002,0000)]円に　なりますが？",
-    "translation": "招式学习器[VAR 0202(0000)] [VAR 0107(0001)]的价格\n是[VAR 0206(0002,0000)]元。\\c\n确定要买吗？"
+    "translation": "No.[VAR 0202(0000)]“[VAR 0107(0001)]”要\n$[VAR 0206(0002,0000)]，可以吗？",
+    "context": "官"
   },
   {
     "index": 36,
@@ -239,7 +268,8 @@
     "index": 39,
     "key": "XY_Story_0060_0039",
     "original": "ほかにも　なにか　かっていくカ？",
-    "translation": "您还需要些别的什么吗？"
+    "translation": "那么！\n我还能为您做点什么吗！？",
+    "context": "官"
   },
   {
     "index": 40,
@@ -251,13 +281,13 @@
     "index": 41,
     "key": "XY_Story_0060_0041",
     "original": "[VAR 0109(0000)]ネ！\n[VAR 0201(0001)]コで　[VAR 0206(0002,0000)]円に　なるヨ？",
-    "translation": "[VAR 0201(0001)]个[VAR 0109(0000)]的话总共是[VAR 0206(0002,0000)]元。"
+    "translation": "[VAR 0201(0001)]个[VAR 0109(0000)]的话总共是$[VAR 0206(0002,0000)]。"
   },
   {
     "index": 42,
     "key": "XY_Story_0060_0042",
     "original": "[VAR 0109(0000)]ネ！\n[VAR 0201(0001)]コで　[VAR 0206(0002,0000)]円に　なるヨ？",
-    "translation": "[VAR 0201(0001)]个[VAR 0109(0000)]的话总共是[VAR 0206(0002,0000)]元。"
+    "translation": "[VAR 0201(0001)]个[VAR 0109(0000)]的话总共是$[VAR 0206(0002,0000)]。"
   },
   {
     "index": 43,
@@ -293,7 +323,8 @@
     "index": 48,
     "key": "XY_Story_0060_0048",
     "original": "ほかに　ひつような\nストーンは　ございませんか？",
-    "translation": "您还需要些别的什么吗？"
+    "translation": "还有什么其他需要吗？",
+    "context": "官"
   },
   {
     "index": 49,
@@ -305,13 +336,13 @@
     "index": 50,
     "key": "XY_Story_0060_0050",
     "original": "[VAR 0201(0001)]コで　[VAR 0206(0002,0000)]円に\nなります　よろしいですか？",
-    "translation": "[VAR 0201(0001)]个的话总共是[VAR 0206(0002,0000)]元，\n您觉着可以吗？"
+    "translation": "[VAR 0201(0001)]个的话总共是$[VAR 0206(0002,0000)]，\n您觉着可以吗？"
   },
   {
     "index": 51,
     "key": "XY_Story_0060_0051",
     "original": "[VAR 0201(0001)]コで　[VAR 0206(0002,0000)]円に\nなります　よろしいですか？",
-    "translation": "[VAR 0201(0001)]个的话总共是[VAR 0206(0002,0000)]元，\n您觉着可以吗？"
+    "translation": "[VAR 0201(0001)]个的话总共是$[VAR 0206(0002,0000)]，\n您觉着可以吗？"
   },
   {
     "index": 52,
@@ -359,13 +390,13 @@
     "index": 59,
     "key": "XY_Story_0060_0059",
     "original": "はーい　[VAR 0201(0001)]コで\n[VAR 0206(0002,0000)]円ね！",
-    "translation": "好的，[VAR 0201(0001)]个的话总共是[VAR 0206(0002,0000)]元。"
+    "translation": "好的，[VAR 0201(0001)]个的话总共是$[VAR 0206(0002,0000)]。"
   },
   {
     "index": 60,
     "key": "XY_Story_0060_0060",
     "original": "はい！　すてきな　ポケモン\nつかまると　いいわね",
-    "translation": "好的，希望您能用它们\n抓到不错的精灵。"
+    "translation": "好的，希望您能用它们\n抓到不错的宝可梦。"
   },
   {
     "index": 61,
@@ -413,13 +444,15 @@
     "index": 68,
     "key": "XY_Story_0060_0068",
     "original": "[VAR 0109(0000)]を\nいくつ　こうかん　しますか？",
-    "translation": "您想用您的宝可梦里程交换多少个\n[VAR 0109(0000)]呢？"
+    "translation": "要换取几个\n[VAR 0109(0000)]呢？",
+    "context": "官"
   },
   {
     "index": 69,
     "key": "XY_Story_0060_0069",
     "original": "[VAR 0109(0000)]を\nいくつ　こうかん　しますか？",
-    "translation": "您想用您的对战点数交换多少个\n[VAR 0109(0000)]呢？"
+    "translation": "要换取几个\n[VAR 0109(0000)]呢？",
+    "context": "官"
   },
   {
     "index": 70,
@@ -431,7 +464,8 @@
     "index": 71,
     "key": "XY_Story_0060_0071",
     "original": "[VAR 0109(0000)]　ですね\n[VAR 0201(0001)]コで　[VAR 0206(0002,0000)]Pに　なりますが？",
-    "translation": "[VAR 0201(0001)]个[VAR 0109(0000)]需要您用[VAR 0206(0002,0000)]点对战点数来换，\n确定要交换吗？"
+    "translation": "是[VAR 0109(0000)]吗？\n[VAR 0201(0001)]个一共[VAR 0206(0002,0000)]BP哦？",
+    "context": "官"
   },
   {
     "index": 72,
@@ -443,31 +477,36 @@
     "index": 73,
     "key": "XY_Story_0060_0073",
     "original": "[VAR 0109(0000)]　ですね\n[VAR 0201(0001)]コで　[VAR 0206(0002,0000)]Pに　なりますが？",
-    "translation": "[VAR 0201(0001)]个[VAR 0109(0000)]需要您用[VAR 0206(0002,0000)]点对战点数来换，\n确定要交换吗？"
+    "translation": "是[VAR 0109(0000)]吗？\n[VAR 0201(0001)]个一共[VAR 0206(0002,0000)]BP哦？",
+    "context": "官"
   },
   {
     "index": 74,
     "key": "XY_Story_0060_0074",
     "original": "はい　どうぞ\nありがとうございます",
-    "translation": "请拿好您的东西，感谢\n您的惠顾。"
+    "translation": "请拿好。\n谢谢惠顾。",
+    "context": "官"
   },
   {
     "index": 75,
     "key": "XY_Story_0060_0075",
     "original": "はい　どうぞ\nありがとうございます",
-    "translation": "请拿好您的东西，感谢\n您的惠顾。"
+    "translation": "请拿好。\n谢谢惠顾。",
+    "context": "官"
   },
   {
     "index": 76,
     "key": "XY_Story_0060_0076",
     "original": "それいじょう\nもちきれないですよ",
-    "translation": "这个道具您已经拿不了\n更多了呢。"
+    "translation": "您已经拿不下了呢！",
+    "context": "官"
   },
   {
     "index": 77,
     "key": "XY_Story_0060_0077",
     "original": "それいじょう\nもちきれないですよ",
-    "translation": "这个道具您已经拿不了\n更多了呢。"
+    "translation": "您已经拿不下了呢！",
+    "context": "官"
   },
   {
     "index": 78,
@@ -509,25 +548,29 @@
     "index": 84,
     "key": "XY_Story_0060_0084",
     "original": "バトルポイントを　ためて\nまた　おこしくださいね！",
-    "translation": "好的，那您就再去收集\n一些对战点数吧。"
+    "translation": "等对战点数存够了再来吧。",
+    "context": "官"
   },
   {
     "index": 85,
     "key": "XY_Story_0060_0085",
     "original": "はい",
-    "translation": "换一些吧"
+    "translation": "是",
+    "context": "官"
   },
   {
     "index": 86,
     "key": "XY_Story_0060_0086",
     "original": "いいえ",
-    "translation": "先算了吧"
+    "translation": "否",
+    "context": "官"
   },
   {
     "index": 87,
     "key": "XY_Story_0060_0087",
     "original": "せつめいをきく",
-    "translation": "介绍一下"
+    "translation": "听说明",
+    "context": "官"
   },
   {
     "index": 88,
@@ -539,6 +582,6 @@
     "index": 89,
     "key": "XY_Story_0060_0089",
     "original": "はーい　[VAR 0201(0001)]コで\n[VAR 0206(0002,0000)]円ね！",
-    "translation": "[VAR 0201(0001)]个的话总共是[VAR 0206(0002,0000)]元。"
+    "translation": "[VAR 0201(0001)]个的话总共是$[VAR 0206(0002,0000)]。"
   }
 ]

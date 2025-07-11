@@ -9,13 +9,15 @@
     "index": 1,
     "key": "ORAS_Story_0132_0001",
     "original": "シングルバトル",
-    "translation": "单打对战"
+    "translation": "单打对战",
+    "context": "官"
   },
   {
     "index": 2,
     "key": "ORAS_Story_0132_0002",
     "original": "ダブルバトル",
-    "translation": "双打对战"
+    "translation": "双打对战",
+    "context": "官"
   },
   {
     "index": 3,
@@ -27,13 +29,14 @@
     "index": 4,
     "key": "ORAS_Story_0132_0004",
     "original": "ローテーションバトル",
-    "translation": "轮盘对战"
+    "translation": "转盘对战"
   },
   {
     "index": 5,
     "key": "ORAS_Story_0132_0005",
     "original": "さかさバトル",
-    "translation": "反转对战"
+    "translation": "反转对战",
+    "context": "官"
   },
   {
     "index": 6,
@@ -63,13 +66,15 @@
     "index": 10,
     "key": "ORAS_Story_0132_0010",
     "original": "シングルバトル",
-    "translation": "单打对战"
+    "translation": "单打对战",
+    "context": "官"
   },
   {
     "index": 11,
     "key": "ORAS_Story_0132_0011",
     "original": "ダブルバトル",
-    "translation": "双打对战"
+    "translation": "双打对战",
+    "context": "官"
   },
   {
     "index": 12,
@@ -81,13 +86,14 @@
     "index": 13,
     "key": "ORAS_Story_0132_0013",
     "original": "ローテーションバトル",
-    "translation": "轮盘对战"
+    "translation": "转盘对战"
   },
   {
     "index": 14,
     "key": "ORAS_Story_0132_0014",
     "original": "さかさバトル",
-    "translation": "反转对战"
+    "translation": "反转对战",
+    "context": "官"
   },
   {
     "index": 15,
@@ -147,7 +153,8 @@
     "index": 24,
     "key": "ORAS_Story_0132_0024",
     "original": "せつめいを　よむ",
-    "translation": "阅读一下介绍"
+    "translation": "阅读说明",
+    "context": "官"
   },
   {
     "index": 25,
@@ -304,31 +311,36 @@
     "index": 50,
     "key": "ORAS_Story_0132_0050",
     "original": "おんがく１",
-    "translation": "音乐1"
+    "translation": "音乐１",
+    "context": "官"
   },
   {
     "index": 51,
     "key": "ORAS_Story_0132_0051",
     "original": "おんがく２",
-    "translation": "音乐2"
+    "translation": "音乐２",
+    "context": "官"
   },
   {
     "index": 52,
     "key": "ORAS_Story_0132_0052",
     "original": "おんがく３",
-    "translation": "音乐3"
+    "translation": "音乐３",
+    "context": "官"
   },
   {
     "index": 53,
     "key": "ORAS_Story_0132_0053",
     "original": "おんがく４",
-    "translation": "音乐4"
+    "translation": "音乐４",
+    "context": "官"
   },
   {
     "index": 54,
     "key": "ORAS_Story_0132_0054",
     "original": "おんがく５",
-    "translation": "音乐5"
+    "translation": "音乐５",
+    "context": "官"
   },
   {
     "index": 55,
@@ -346,7 +358,7 @@
     "index": 57,
     "key": "ORAS_Story_0132_0057",
     "original": "かたく　まかれた　わら　だ！\nポケモンの　わざなら　きれるかも？\\c\nいあいぎりで　きりますか？",
-    "translation": "这里有一捆稻草，它好像可以\n被宝可梦给切开呢。\\c\n你想要使用居合斩吗？"
+    "translation": "这里有一捆稻草，它好像可以\n被宝可梦给切开呢。\\c\n你想要使用居合劈吗？"
   },
   {
     "index": 58,
@@ -364,7 +376,8 @@
     "index": 60,
     "key": "ORAS_Story_0132_0060",
     "original": "……　……　……\n……　……　……\\c\n……　……　……\n……　……　……",
-    "translation": "……"
+    "translation": "……………………",
+    "context": "官"
   },
   {
     "index": 61,
@@ -382,7 +395,8 @@
     "index": 63,
     "key": "ORAS_Story_0132_0063",
     "original": "ゴミばこの　なかは　からっぽ！",
-    "translation": "这个垃圾桶里什么也没有。"
+    "translation": "垃圾箱内空空如也！",
+    "context": "官"
   },
   {
     "index": 64,
@@ -772,13 +786,15 @@
     "index": 128,
     "key": "ORAS_Story_0132_0128",
     "original": "おんがく６",
-    "translation": "音乐6"
+    "translation": "音乐６",
+    "context": "官"
   },
   {
     "index": 129,
     "key": "ORAS_Story_0132_0129",
     "original": "おんがく７",
-    "translation": "音乐7"
+    "translation": "音乐７",
+    "context": "官"
   },
   {
     "index": 130,

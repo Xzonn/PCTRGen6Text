@@ -3,67 +3,78 @@
     "index": 0,
     "key": "ORAS_Game_0150_0000",
     "original": "PP",
-    "translation": "PP"
+    "translation": "PP",
+    "context": "官"
   },
   {
     "index": 1,
     "key": "ORAS_Game_0150_0001",
     "original": "Lv.",
-    "translation": "Lv."
+    "translation": "Lv.",
+    "context": "官"
   },
   {
     "index": 2,
     "key": "ORAS_Game_0150_0002",
     "original": "つぎのレベルまで",
-    "translation": "下一级"
+    "translation": "距离下一等级",
+    "context": "官"
   },
   {
     "index": 3,
     "key": "ORAS_Game_0150_0003",
     "original": "HP",
-    "translation": "HP"
+    "translation": "HP",
+    "context": "官"
   },
   {
     "index": 4,
     "key": "ORAS_Game_0150_0004",
     "original": "こうげき",
-    "translation": "攻击"
+    "translation": "攻击",
+    "context": "官"
   },
   {
     "index": 5,
     "key": "ORAS_Game_0150_0005",
     "original": "ぼうぎょ",
-    "translation": "防御"
+    "translation": "防御",
+    "context": "官"
   },
   {
     "index": 6,
     "key": "ORAS_Game_0150_0006",
     "original": "とくこう",
-    "translation": "特攻"
+    "translation": "特攻",
+    "context": "官"
   },
   {
     "index": 7,
     "key": "ORAS_Game_0150_0007",
     "original": "とくぼう",
-    "translation": "特防"
+    "translation": "特防",
+    "context": "官"
   },
   {
     "index": 8,
     "key": "ORAS_Game_0150_0008",
     "original": "すばやさ",
-    "translation": "速度"
+    "translation": "速度",
+    "context": "官"
   },
   {
     "index": 9,
     "key": "ORAS_Game_0150_0009",
     "original": "[VAR FF00(0002)]♂[VAR FF00(0000)]",
-    "translation": "[VAR FF00(0002)]♂[VAR FF00(0000)]"
+    "translation": "[VAR FF00(0002)]♂[VAR FF00(0000)]",
+    "context": "官"
   },
   {
     "index": 10,
     "key": "ORAS_Game_0150_0010",
     "original": "[VAR FF00(0001)]♀[VAR FF00(0000)]",
-    "translation": "[VAR FF00(0001)]♀[VAR FF00(0000)]"
+    "translation": "[VAR FF00(0001)]♀[VAR FF00(0000)]",
+    "context": "官"
   },
   {
     "index": 11,
@@ -74,49 +85,57 @@
     "index": 12,
     "key": "ORAS_Game_0150_0012",
     "original": "つよさをみる",
-    "translation": "概况"
+    "translation": "查看能力",
+    "context": "官"
   },
   {
     "index": 13,
     "key": "ORAS_Game_0150_0013",
     "original": "わざをみる",
-    "translation": "查看招式详情"
+    "translation": "查看招式",
+    "context": "官"
   },
   {
     "index": 14,
     "key": "ORAS_Game_0150_0014",
     "original": "ぶんるい",
-    "translation": "分类"
+    "translation": "分类",
+    "context": "官"
   },
   {
     "index": 15,
     "key": "ORAS_Game_0150_0015",
     "original": "いりょく",
-    "translation": "威力"
+    "translation": "威力",
+    "context": "官"
   },
   {
     "index": 16,
     "key": "ORAS_Game_0150_0016",
     "original": "めいちゅう",
-    "translation": "命中"
+    "translation": "命中",
+    "context": "官"
   },
   {
     "index": 17,
     "key": "ORAS_Game_0150_0017",
     "original": "へんか",
-    "translation": "变化"
+    "translation": "变化",
+    "context": "官"
   },
   {
     "index": 18,
     "key": "ORAS_Game_0150_0018",
     "original": "ぶつり",
-    "translation": "物理"
+    "translation": "物理",
+    "context": "官"
   },
   {
     "index": 19,
     "key": "ORAS_Game_0150_0019",
     "original": "とくしゅ",
-    "translation": "特殊"
+    "translation": "特殊",
+    "context": "官"
   },
   {
     "index": 20,
@@ -134,91 +153,106 @@
     "index": 22,
     "key": "ORAS_Game_0150_0022",
     "original": "ポケモンを　えらんでください",
-    "translation": "请选择一只宝可梦。"
+    "translation": "请选择宝可梦。",
+    "context": "官"
   },
   {
     "index": 23,
     "key": "ORAS_Game_0150_0023",
     "original": "どの　ポケモンに　つかう？",
-    "translation": "你想要对哪只宝可梦使用呢？"
+    "translation": "要用于哪只宝可梦？",
+    "context": "官"
   },
   {
     "index": 24,
     "key": "ORAS_Game_0150_0024",
     "original": "どの　ポケモンで　たたかう？",
-    "translation": "你想要派哪只宝可梦参加对战呢？"
+    "translation": "要用哪只宝可梦战斗？",
+    "context": "官"
   },
   {
     "index": 25,
     "key": "ORAS_Game_0150_0025",
     "original": "いれかえる",
-    "translation": "替换"
+    "translation": "调换",
+    "context": "官"
   },
   {
     "index": 26,
     "key": "ORAS_Game_0150_0026",
     "original": "せんとうちゅう",
-    "translation": "正在参战中"
+    "translation": "战斗中",
+    "context": "官"
   },
   {
     "index": 27,
     "key": "ORAS_Game_0150_0027",
     "original": "たたかえない",
-    "translation": "无法参战"
+    "translation": "无法战斗",
+    "context": "官"
   },
   {
     "index": 28,
     "key": "ORAS_Game_0150_0028",
     "original": "パートナー",
-    "translation": "搭档的宝可梦"
+    "translation": "同伴",
+    "context": "官"
   },
   {
     "index": 29,
     "key": "ORAS_Game_0150_0029",
     "original": "かいふくする",
-    "translation": "回复活力"
+    "translation": "回复",
+    "context": "官"
   },
   {
     "index": 30,
     "key": "ORAS_Game_0150_0030",
     "original": "つよさをみる",
-    "translation": "概况"
+    "translation": "查看能力",
+    "context": "官"
   },
   {
     "index": 31,
     "key": "ORAS_Game_0150_0031",
     "original": "わざをみる",
-    "translation": "查看招式详情"
+    "translation": "查看招式",
+    "context": "官"
   },
   {
     "index": 32,
     "key": "ORAS_Game_0150_0032",
     "original": "[VAR 0102(0001)]は\nすでに　せんとうに　でています",
-    "translation": "[VAR 0102(0001)]已经在对战中了。"
+    "translation": "[VAR 0102(0001)]\n已经在战斗了。",
+    "context": "官"
   },
   {
     "index": 33,
     "key": "ORAS_Game_0150_0033",
     "original": "[VAR 0102(0001)]は　たたかうための\nげんきが　のこっていません！",
-    "translation": "[VAR 0102(0001)]没有体力继续战斗了。"
+    "translation": "[VAR 0102(0001)]已没有\n精力再战了！",
+    "context": "官"
   },
   {
     "index": 34,
     "key": "ORAS_Game_0150_0034",
     "original": "タマゴを\nせんとうに　だすことは　できません",
-    "translation": "蛋是不能参加对战的。"
+    "translation": "无法让蛋出场战斗。",
+    "context": "官"
   },
   {
     "index": 35,
     "key": "ORAS_Game_0150_0035",
     "original": "パートナーの　ポケモンを\nえらぶことは　できません！",
-    "translation": "你可不能替搭档做决定啊！"
+    "translation": "无法选择同伴的宝可梦！",
+    "context": "官"
   },
   {
     "index": 36,
     "key": "ORAS_Game_0150_0036",
     "original": "[VAR 0102(0001)]を\nもどすことが　できない！",
-    "translation": "[VAR 0102(0001)]不能被替换下场。"
+    "translation": "无法让[VAR 0102(0001)]回来！",
+    "context": "官"
   },
   {
     "index": 37,
@@ -269,13 +303,15 @@
     "index": 45,
     "key": "ORAS_Game_0150_0045",
     "original": "ボール",
-    "translation": "精灵球"
+    "translation": "精灵球",
+    "context": "官"
   },
   {
     "index": 46,
     "key": "ORAS_Game_0150_0046",
     "original": "せんとうよう",
-    "translation": "对战道具"
+    "translation": "战斗道具",
+    "context": "官"
   },
   {
     "index": 47,
@@ -287,7 +323,8 @@
     "index": 48,
     "key": "ORAS_Game_0150_0048",
     "original": "つかう",
-    "translation": "使用"
+    "translation": "使用",
+    "context": "官"
   },
   {
     "index": 49,
@@ -298,97 +335,113 @@
     "index": 50,
     "key": "ORAS_Game_0150_0050",
     "original": "だめだ！　１ぴき　じゃないと\nねらいが　さだまらない……！",
-    "translation": "不行，在场上的宝可梦多于一只的\n时候是无法瞄准的。"
+    "translation": "不行！除非是１只，\n不然无法瞄准……！",
+    "context": "官"
   },
   {
     "index": 51,
     "key": "ORAS_Game_0150_0051",
     "original": "ボックスが　いっぱいです！",
-    "translation": "电脑里没有空位了。"
+    "translation": "盒子满了！",
+    "context": "官"
   },
   {
     "index": 52,
     "key": "ORAS_Game_0150_0052",
     "original": "だめだ！　ポケモンが　みえなくて\nねらいが　さだまらない……！",
-    "translation": "不行，不在视野中的宝可梦\n是无法瞄准的。"
+    "translation": "不行！看不见宝可梦，\n无法瞄准……！",
+    "context": "官"
   },
   {
     "index": 53,
     "key": "ORAS_Game_0150_0053",
     "original": "しゅうちゅう　しないと\nボールは　じょうずに　なげられない！",
-    "translation": "不集中注意力的话是瞄不准的。"
+    "translation": "不集中精神的话，\n就无法很好地投球！",
+    "context": "官"
   },
   {
     "index": 54,
     "key": "ORAS_Game_0150_0054",
     "original": "[VAR 0107(0001)]の　こうかで\n[VAR 0102(0000)]には　つかえません！",
-    "translation": "[VAR 0107(0001)]的效果使你不能\n对[VAR 0102(0000)]使用道具了。"
+    "translation": "因[VAR 0107(0001)]的效果，\n无法对[VAR 0102(0000)]使用！",
+    "context": "官"
   },
   {
     "index": 55,
     "key": "ORAS_Game_0150_0055",
     "original": "はい",
-    "translation": "是的"
+    "translation": "是",
+    "context": "官"
   },
   {
     "index": 56,
     "key": "ORAS_Game_0150_0056",
     "original": "いいえ",
-    "translation": "不是"
+    "translation": "否",
+    "context": "官"
   },
   {
     "index": 57,
     "key": "ORAS_Game_0150_0057",
     "original": "つぎの　ポケモンを　つかう",
-    "translation": "派出下一只宝可梦"
+    "translation": "使用下只宝可梦",
+    "context": "官"
   },
   {
     "index": 58,
     "key": "ORAS_Game_0150_0058",
     "original": "にげる",
-    "translation": "逃走"
+    "translation": "逃走",
+    "context": "官"
   },
   {
     "index": 59,
     "key": "ORAS_Game_0150_0059",
     "original": "わすれさせる！",
-    "translation": "忘记"
+    "translation": "忘记！",
+    "context": "官"
   },
   {
     "index": 60,
     "key": "ORAS_Game_0150_0060",
     "original": "わすれさせない",
-    "translation": "保持原有招式"
+    "translation": "不忘记",
+    "context": "官"
   },
   {
     "index": 61,
     "key": "ORAS_Game_0150_0061",
     "original": "ポケモンを　いれかえる",
-    "translation": "换上另一只宝可梦"
+    "translation": "替换宝可梦",
+    "context": "官"
   },
   {
     "index": 62,
     "key": "ORAS_Game_0150_0062",
     "original": "そのまま　たたかう",
-    "translation": "继续战斗"
+    "translation": "继续战斗",
+    "context": "官"
   },
   {
     "index": 63,
     "key": "ORAS_Game_0150_0063",
     "original": "どの　ばしょに　だす？",
-    "translation": "对哪只宝可梦使用呢？"
+    "translation": "让它出现在哪里？",
+    "context": "官"
   },
   {
     "index": 64,
     "key": "ORAS_Game_0150_0064",
     "original": "どの　わざを　かいふくする？",
-    "translation": "回复哪个招式呢？"
+    "translation": "要回复哪个招式？",
+    "context": "官"
   },
   {
     "index": 65,
     "key": "ORAS_Game_0150_0065",
     "original": "つかっても　こうかが　ないよ！",
-    "translation": "它是没有任何效果的。"
+    "translation": "即便使用也无效果哦。",
+    "context": "官"
   },
   {
     "index": 66,
@@ -400,7 +453,8 @@
     "index": 67,
     "key": "ORAS_Game_0150_0067",
     "original": "やめる",
-    "translation": "退出"
+    "translation": "退出",
+    "context": "官"
   },
   {
     "index": 68,
@@ -433,37 +487,43 @@
     "index": 73,
     "key": "ORAS_Game_0150_0073",
     "original": "×",
-    "translation": "×"
+    "translation": "×",
+    "context": "官"
   },
   {
     "index": 74,
     "key": "ORAS_Game_0150_0074",
     "original": "/",
-    "translation": "/"
+    "translation": "/",
+    "context": "官"
   },
   {
     "index": 75,
     "key": "ORAS_Game_0150_0075",
     "original": "/",
-    "translation": "/"
+    "translation": "/",
+    "context": "官"
   },
   {
     "index": 76,
     "key": "ORAS_Game_0150_0076",
     "original": "L",
-    "translation": "L"
+    "translation": "L",
+    "context": "官"
   },
   {
     "index": 77,
     "key": "ORAS_Game_0150_0077",
     "original": "Right",
-    "translation": "右"
+    "translation": "右",
+    "context": "官"
   },
   {
     "index": 78,
     "key": "ORAS_Game_0150_0078",
     "original": "Left",
-    "translation": "左"
+    "translation": "左",
+    "context": "官"
   },
   {
     "index": 79,
@@ -482,19 +542,22 @@
     "index": 81,
     "key": "ORAS_Game_0150_0081",
     "original": "-",
-    "translation": "-"
+    "translation": "-",
+    "context": "官"
   },
   {
     "index": 82,
     "key": "ORAS_Game_0150_0082",
     "original": "たいきちゅう",
-    "translation": "待机中"
+    "translation": "正在等待……",
+    "context": "官"
   },
   {
     "index": 83,
     "key": "ORAS_Game_0150_0083",
     "original": "[VAR 0102(0001)]は\nすでに　せんたく　されています",
-    "translation": "[VAR 0102(0001)]已经被选中了。"
+    "translation": "[VAR 0102(0001)]\n已经被选中了。",
+    "context": "官"
   },
   {
     "index": 84,

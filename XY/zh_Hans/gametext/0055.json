@@ -106,7 +106,8 @@
     "index": 17,
     "key": "XY_Game_0055_0017",
     "original": "りれき",
-    "translation": "履历"
+    "translation": "明细",
+    "context": "官"
   },
   {
     "index": 18,
@@ -118,19 +119,22 @@
     "index": 19,
     "key": "XY_Game_0055_0019",
     "original": "[VAR 0208(0000,0000)]かい",
-    "translation": "[VAR 0208(0000,0000)]"
+    "translation": "[VAR 0208(0000,0000)]",
+    "context": "官"
   },
   {
     "index": 20,
     "key": "XY_Game_0055_0020",
     "original": "つうしん　こうかんした　かいすう",
-    "translation": "通信交换次数"
+    "translation": "连接交换",
+    "context": "官"
   },
   {
     "index": 21,
     "key": "XY_Game_0055_0021",
     "original": "[VAR 0208(0000,0000)]かい",
-    "translation": "[VAR 0208(0000,0000)]"
+    "translation": "[VAR 0208(0000,0000)]",
+    "context": "官"
   },
   {
     "index": 22,
@@ -490,175 +494,204 @@
     "index": 88,
     "key": "XY_Game_0055_0088",
     "original": "すきな　ポケモンの　タイプ",
-    "translation": "您最喜欢的宝可梦的属性是什么呢？"
+    "translation": "喜爱的宝可梦的属性",
+    "context": "官"
   },
   {
     "index": 89,
     "key": "XY_Game_0055_0089",
     "original": "ノーマル",
-    "translation": "一般属性"
+    "translation": "一般",
+    "context": "官"
   },
   {
     "index": 90,
     "key": "XY_Game_0055_0090",
     "original": "ほのお",
-    "translation": "火属性"
+    "translation": "火",
+    "context": "官"
   },
   {
     "index": 91,
     "key": "XY_Game_0055_0091",
     "original": "みず",
-    "translation": "水属性"
+    "translation": "水",
+    "context": "官"
   },
   {
     "index": 92,
     "key": "XY_Game_0055_0092",
     "original": "くさ",
-    "translation": "草属性"
+    "translation": "草",
+    "context": "官"
   },
   {
     "index": 93,
     "key": "XY_Game_0055_0093",
     "original": "でんき",
-    "translation": "电属性"
+    "translation": "电",
+    "context": "官"
   },
   {
     "index": 94,
     "key": "XY_Game_0055_0094",
     "original": "こおり",
-    "translation": "冰属性"
+    "translation": "冰",
+    "context": "官"
   },
   {
     "index": 95,
     "key": "XY_Game_0055_0095",
     "original": "かくとう",
-    "translation": "格斗属性"
+    "translation": "格斗",
+    "context": "官"
   },
   {
     "index": 96,
     "key": "XY_Game_0055_0096",
     "original": "どく",
-    "translation": "毒属性"
+    "translation": "毒",
+    "context": "官"
   },
   {
     "index": 97,
     "key": "XY_Game_0055_0097",
     "original": "じめん",
-    "translation": "地面属性"
+    "translation": "地面",
+    "context": "官"
   },
   {
     "index": 98,
     "key": "XY_Game_0055_0098",
     "original": "ひこう",
-    "translation": "飞行属性"
+    "translation": "飞行",
+    "context": "官"
   },
   {
     "index": 99,
     "key": "XY_Game_0055_0099",
     "original": "エスパー",
-    "translation": "超能力属性"
+    "translation": "超能力",
+    "context": "官"
   },
   {
     "index": 100,
     "key": "XY_Game_0055_0100",
     "original": "むし",
-    "translation": "虫属性"
+    "translation": "虫",
+    "context": "官"
   },
   {
     "index": 101,
     "key": "XY_Game_0055_0101",
     "original": "いわ",
-    "translation": "岩石属性"
+    "translation": "岩石",
+    "context": "官"
   },
   {
     "index": 102,
     "key": "XY_Game_0055_0102",
     "original": "ゴースト",
-    "translation": "幽灵属性"
+    "translation": "幽灵",
+    "context": "官"
   },
   {
     "index": 103,
     "key": "XY_Game_0055_0103",
     "original": "ドラゴン",
-    "translation": "龙属性"
+    "translation": "龙",
+    "context": "官"
   },
   {
     "index": 104,
     "key": "XY_Game_0055_0104",
     "original": "あく",
-    "translation": "恶属性"
+    "translation": "恶",
+    "context": "官"
   },
   {
     "index": 105,
     "key": "XY_Game_0055_0105",
     "original": "はがね",
-    "translation": "钢属性"
+    "translation": "钢",
+    "context": "官"
   },
   {
     "index": 106,
     "key": "XY_Game_0055_0106",
     "original": "フェアリー",
-    "translation": "妖精属性"
+    "translation": "妖精",
+    "context": "官"
   },
   {
     "index": 107,
     "key": "XY_Game_0055_0107",
     "original": "なにを　するひと？",
-    "translation": "您的工作是什么呢？"
+    "translation": "你是做什么的？",
+    "context": "官"
   },
   {
     "index": 108,
     "key": "XY_Game_0055_0108",
     "original": "べんきょうする",
-    "translation": "学生"
+    "translation": "学习",
+    "context": "官"
   },
   {
     "index": 109,
     "key": "XY_Game_0055_0109",
     "original": "オフィスではたらく",
-    "translation": "办公室白领"
+    "translation": "在办公室工作",
+    "context": "官"
   },
   {
     "index": 110,
     "key": "XY_Game_0055_0110",
     "original": "そとではたらく",
-    "translation": "户外工作者"
+    "translation": "在外面工作",
+    "context": "官"
   },
   {
     "index": 111,
     "key": "XY_Game_0055_0111",
     "original": "いえではたらく",
-    "translation": "在家工作"
+    "translation": "在家工作",
+    "context": "官"
   },
   {
     "index": 112,
     "key": "XY_Game_0055_0112",
     "original": "なにかをつくる",
-    "translation": "制造物品"
+    "translation": "做东西",
+    "context": "官"
   },
   {
     "index": 113,
     "key": "XY_Game_0055_0113",
     "original": "けいえいする",
-    "translation": "管理事务"
+    "translation": "做生意",
+    "context": "官"
   },
   {
     "index": 114,
     "key": "XY_Game_0055_0114",
     "original": "アーティスト",
-    "translation": "搞艺术"
+    "translation": "艺术创作",
+    "context": "官"
   },
   {
     "index": 115,
     "key": "XY_Game_0055_0115",
     "original": "アルバイト",
-    "translation": "做兼职"
+    "translation": "打工",
+    "context": "官"
   },
   {
     "index": 116,
     "key": "XY_Game_0055_0116",
     "original": "ものを　なおす",
-    "translation": "修理"
+    "translation": "修东西",
+    "context": "官"
   },
   {
     "index": 117,
@@ -676,61 +709,71 @@
     "index": 119,
     "key": "XY_Game_0055_0119",
     "original": "きゅうじつの　すごしかた",
-    "translation": "您空闲的时候喜欢做些什么呢？"
+    "translation": "休息日你都怎么过？",
+    "context": "官"
   },
   {
     "index": 120,
     "key": "XY_Game_0055_0120",
     "original": "スポーツ",
-    "translation": "做运动"
+    "translation": "运动",
+    "context": "官"
   },
   {
     "index": 121,
     "key": "XY_Game_0055_0121",
     "original": "どくしょ",
-    "translation": "读书"
+    "translation": "看书",
+    "context": "官"
   },
   {
     "index": 122,
     "key": "XY_Game_0055_0122",
     "original": "えいが",
-    "translation": "看电影"
+    "translation": "看电影",
+    "context": "官"
   },
   {
     "index": 123,
     "key": "XY_Game_0055_0123",
     "original": "ショッピング",
-    "translation": "购物"
+    "translation": "购物",
+    "context": "官"
   },
   {
     "index": 124,
     "key": "XY_Game_0055_0124",
     "original": "おしゃべり",
-    "translation": "聊天"
+    "translation": "喋喋不休",
+    "context": "官"
   },
   {
     "index": 125,
     "key": "XY_Game_0055_0125",
     "original": "インターネット",
-    "translation": "上网"
+    "translation": "互联网",
+    "context": "官"
   },
   {
     "index": 126,
     "key": "XY_Game_0055_0126",
     "original": "ゲーム",
-    "translation": "玩电子游戏"
+    "translation": "玩游戏",
+    "context": "官"
   },
   {
     "index": 127,
     "key": "XY_Game_0055_0127",
     "original": "べんきょう",
-    "translation": "学习"
+    "translation": "学习",
+    "context": "官"
   },
   {
     "index": 128,
     "key": "XY_Game_0055_0128",
     "original": "かじ",
-    "translation": "做家务"
+    "translation": "做家务",
+    "context": "官"
   },
   {
     "index": 129,
@@ -748,157 +791,183 @@
     "index": 131,
     "key": "XY_Game_0055_0131",
     "original": "せいかく",
-    "translation": "您的性格是怎么样的呢？"
+    "translation": "性格",
+    "context": "官"
   },
   {
     "index": 132,
     "key": "XY_Game_0055_0132",
     "original": "がんばりや",
-    "translation": "勤奋"
+    "translation": "勤奋",
+    "context": "官"
   },
   {
     "index": 133,
     "key": "XY_Game_0055_0133",
     "original": "さみしがり",
-    "translation": "怕寂寞"
+    "translation": "怕寂寞",
+    "context": "官"
   },
   {
     "index": 134,
     "key": "XY_Game_0055_0134",
     "original": "ゆうかん",
-    "translation": "勇敢"
+    "translation": "勇敢",
+    "context": "官"
   },
   {
     "index": 135,
     "key": "XY_Game_0055_0135",
     "original": "いじっぱり",
-    "translation": "固执"
+    "translation": "固执",
+    "context": "官"
   },
   {
     "index": 136,
     "key": "XY_Game_0055_0136",
     "original": "やんちゃ",
-    "translation": "顽皮"
+    "translation": "顽皮",
+    "context": "官"
   },
   {
     "index": 137,
     "key": "XY_Game_0055_0137",
     "original": "ずぶとい",
-    "translation": "大胆"
+    "translation": "大胆",
+    "context": "官"
   },
   {
     "index": 138,
     "key": "XY_Game_0055_0138",
     "original": "すなお",
-    "translation": "坦率"
+    "translation": "坦率",
+    "context": "官"
   },
   {
     "index": 139,
     "key": "XY_Game_0055_0139",
     "original": "のんき",
-    "translation": "悠闲"
+    "translation": "悠闲",
+    "context": "官"
   },
   {
     "index": 140,
     "key": "XY_Game_0055_0140",
     "original": "わんぱく",
-    "translation": "淘气"
+    "translation": "淘气",
+    "context": "官"
   },
   {
     "index": 141,
     "key": "XY_Game_0055_0141",
     "original": "のうてんき",
-    "translation": "乐天"
+    "translation": "乐天",
+    "context": "官"
   },
   {
     "index": 142,
     "key": "XY_Game_0055_0142",
     "original": "おくびょう",
-    "translation": "胆小"
+    "translation": "胆小",
+    "context": "官"
   },
   {
     "index": 143,
     "key": "XY_Game_0055_0143",
     "original": "せっかち",
-    "translation": "急躁"
+    "translation": "急躁",
+    "context": "官"
   },
   {
     "index": 144,
     "key": "XY_Game_0055_0144",
     "original": "まじめ",
-    "translation": "认真"
+    "translation": "认真",
+    "context": "官"
   },
   {
     "index": 145,
     "key": "XY_Game_0055_0145",
     "original": "ようき",
-    "translation": "爽朗"
+    "translation": "爽朗",
+    "context": "官"
   },
   {
     "index": 146,
     "key": "XY_Game_0055_0146",
     "original": "むじゃき",
-    "translation": "天真"
+    "translation": "天真",
+    "context": "官"
   },
   {
     "index": 147,
     "key": "XY_Game_0055_0147",
     "original": "ひかえめ",
-    "translation": "内敛"
+    "translation": "内敛",
+    "context": "官"
   },
   {
     "index": 148,
     "key": "XY_Game_0055_0148",
     "original": "おっとり",
-    "translation": "慢吞吞"
+    "translation": "慢吞吞",
+    "context": "官"
   },
   {
     "index": 149,
     "key": "XY_Game_0055_0149",
     "original": "れいせい",
-    "translation": "冷静"
+    "translation": "冷静",
+    "context": "官"
   },
   {
     "index": 150,
     "key": "XY_Game_0055_0150",
     "original": "てれや",
-    "translation": "害羞"
+    "translation": "害羞",
+    "context": "官"
   },
   {
     "index": 151,
     "key": "XY_Game_0055_0151",
     "original": "うっかりや",
-    "translation": "马虎"
+    "translation": "马虎",
+    "context": "官"
   },
   {
     "index": 152,
     "key": "XY_Game_0055_0152",
     "original": "おだやか",
-    "translation": "温和"
+    "translation": "温和",
+    "context": "官"
   },
   {
     "index": 153,
     "key": "XY_Game_0055_0153",
     "original": "おとなしい",
-    "translation": "温顺"
+    "translation": "温顺",
+    "context": "官"
   },
   {
     "index": 154,
     "key": "XY_Game_0055_0154",
     "original": "なまいき",
-    "translation": "自大"
+    "translation": "自大",
+    "context": "官"
   },
   {
     "index": 155,
     "key": "XY_Game_0055_0155",
     "original": "しんちょう",
-    "translation": "慎重"
+    "translation": "慎重",
+    "context": "官"
   },
   {
     "index": 156,
     "key": "XY_Game_0055_0156",
     "original": "きまぐれ",
-    "translation": "浮躁"
+    "translation": "浮躁",
+    "context": "官"
   },
   {
     "index": 157,
@@ -976,43 +1045,49 @@
     "index": 169,
     "key": "XY_Game_0055_0169",
     "original": "ポケモンの　すきな　ところ",
-    "translation": "您最喜欢《精灵宝可梦》的哪个方面呢？"
+    "translation": "您最喜欢宝可梦的哪个方面呢？"
   },
   {
     "index": 170,
     "key": "XY_Game_0055_0170",
     "original": "おはなし",
-    "translation": "故事情节"
+    "translation": "剧情",
+    "context": "官"
   },
   {
     "index": 171,
     "key": "XY_Game_0055_0171",
     "original": "キャラクター",
-    "translation": "人物"
+    "translation": "角色",
+    "context": "官"
   },
   {
     "index": 172,
     "key": "XY_Game_0055_0172",
     "original": "しょうぶ",
-    "translation": "对战"
+    "translation": "胜负",
+    "context": "官"
   },
   {
     "index": 173,
     "key": "XY_Game_0055_0173",
     "original": "こうかん",
-    "translation": "交换"
+    "translation": "交换",
+    "context": "官"
   },
   {
     "index": 174,
     "key": "XY_Game_0055_0174",
     "original": "ずかん",
-    "translation": "图鉴"
+    "translation": "图鉴",
+    "context": "官"
   },
   {
     "index": 175,
     "key": "XY_Game_0055_0175",
     "original": "そだてる",
-    "translation": "培养宝可梦的过程"
+    "translation": "养成",
+    "context": "官"
   },
   {
     "index": 176,
@@ -1024,7 +1099,8 @@
     "index": 177,
     "key": "XY_Game_0055_0177",
     "original": "つうしんであそぶ",
-    "translation": "通讯"
+    "translation": "通过连接来玩",
+    "context": "官"
   },
   {
     "index": 178,
@@ -1048,7 +1124,8 @@
     "index": 181,
     "key": "XY_Game_0055_0181",
     "original": "アクション",
-    "translation": "动作"
+    "translation": "动作",
+    "context": "官"
   },
   {
     "index": 182,
@@ -1108,49 +1185,57 @@
     "index": 191,
     "key": "XY_Game_0055_0191",
     "original": "かぞく",
-    "translation": "家庭"
+    "translation": "家人",
+    "context": "官"
   },
   {
     "index": 192,
     "key": "XY_Game_0055_0192",
     "original": "ゆうじょう",
-    "translation": "友谊"
+    "translation": "友情",
+    "context": "官"
   },
   {
     "index": 193,
     "key": "XY_Game_0055_0193",
     "original": "あいじょう",
-    "translation": "爱情"
+    "translation": "爱情",
+    "context": "官"
   },
   {
     "index": 194,
     "key": "XY_Game_0055_0194",
     "original": "しごと",
-    "translation": "工作"
+    "translation": "工作",
+    "context": "官"
   },
   {
     "index": 195,
     "key": "XY_Game_0055_0195",
     "original": "しゅみ",
-    "translation": "爱好"
+    "translation": "爱好",
+    "context": "官"
   },
   {
     "index": 196,
     "key": "XY_Game_0055_0196",
     "original": "べんきょう",
-    "translation": "学习"
+    "translation": "学习",
+    "context": "官"
   },
   {
     "index": 197,
     "key": "XY_Game_0055_0197",
     "original": "おかね",
-    "translation": "金钱"
+    "translation": "金钱",
+    "context": "官"
   },
   {
     "index": 198,
     "key": "XY_Game_0055_0198",
     "original": "じかん",
-    "translation": "时间"
+    "translation": "时间",
+    "context": "官"
   },
   {
     "index": 199,
@@ -1186,7 +1271,8 @@
     "index": 204,
     "key": "XY_Game_0055_0204",
     "original": "ひみつ！",
-    "translation": "这是秘密！"
+    "translation": "就不告诉你～！",
+    "context": "官"
   },
   {
     "index": 205,
@@ -1228,43 +1314,50 @@
     "index": 211,
     "key": "XY_Game_0055_0211",
     "original": "タウンマップ",
-    "translation": "城镇地图"
+    "translation": "城镇地图",
+    "context": "官"
   },
   {
     "index": 212,
     "key": "XY_Game_0055_0212",
     "original": "ダウジングマシン",
-    "translation": "探宝器"
+    "translation": "探宝器",
+    "context": "官"
   },
   {
     "index": 213,
     "key": "XY_Game_0055_0213",
     "original": "じてんしゃ",
-    "translation": "自行车"
+    "translation": "自行车",
+    "context": "官"
   },
   {
     "index": 214,
     "key": "XY_Game_0055_0214",
     "original": "ローラースケート",
-    "translation": "轮滑鞋"
+    "translation": "轮滑鞋",
+    "context": "官"
   },
   {
     "index": 215,
     "key": "XY_Game_0055_0215",
     "original": "つりざお",
-    "translation": "钓竿"
+    "translation": "钓竿",
+    "context": "官"
   },
   {
     "index": 216,
     "key": "XY_Game_0055_0216",
     "original": "ポケトレ",
-    "translation": "宝可追踪"
+    "translation": "宝可追踪",
+    "context": "官"
   },
   {
     "index": 217,
     "key": "XY_Game_0055_0217",
     "original": "バトルレコーダー",
-    "translation": "对战记录器"
+    "translation": "对战记录器",
+    "context": "官"
   },
   {
     "index": 218,
@@ -1282,7 +1375,8 @@
     "index": 220,
     "key": "XY_Game_0055_0220",
     "original": "がっこう",
-    "translation": "学校"
+    "translation": "学校",
+    "context": "官"
   },
   {
     "index": 221,
@@ -1300,7 +1394,8 @@
     "index": 223,
     "key": "XY_Game_0055_0223",
     "original": "えき",
-    "translation": "车站"
+    "translation": "车站",
+    "context": "官"
   },
   {
     "index": 224,
@@ -1330,13 +1425,15 @@
     "index": 228,
     "key": "XY_Game_0055_0228",
     "original": "ポケモンセンター",
-    "translation": "宝可梦中心"
+    "translation": "宝可梦中心",
+    "context": "官"
   },
   {
     "index": 229,
     "key": "XY_Game_0055_0229",
     "original": "わたしの　ひみつ",
-    "translation": "您有什么秘密呢？"
+    "translation": "我的秘密",
+    "context": "官"
   },
   {
     "index": 230,
@@ -1348,7 +1445,8 @@
     "index": 231,
     "key": "XY_Game_0055_0231",
     "original": "ほんとは　おんなのこ！",
-    "translation": "人家其实是个妹子啦！"
+    "translation": "内在是女孩子！",
+    "context": "官"
   },
   {
     "index": 232,
@@ -1471,13 +1569,15 @@
     "index": 252,
     "key": "XY_Game_0055_0252",
     "original": "プレイじかん",
-    "translation": "游戏时间"
+    "translation": "游戏时间",
+    "context": "官"
   },
   {
     "index": 253,
     "key": "XY_Game_0055_0253",
     "original": "[VAR 0202(0000)]:[VAR 0201(0001)]",
-    "translation": "[VAR 0202(0000)]:[VAR 0201(0001)]"
+    "translation": "[VAR 0202(0000)]:[VAR 0201(0001)]",
+    "context": "官"
   },
   {
     "index": 254,

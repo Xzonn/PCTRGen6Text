@@ -57,7 +57,7 @@
     "index": 9,
     "key": "ORAS_Story_0187_0009",
     "original": "ここは　１１２ばん　どうろ\n←　フエンタウン",
-    "translation": "112号道路\n← 釜炎镇"
+    "translation": "这里是１１２号道路\n←　釜炎镇"
   },
   {
     "index": 10,
@@ -69,7 +69,8 @@
     "index": 11,
     "key": "ORAS_Story_0187_0011",
     "original": "[VAR 0100(0000)]くん！",
-    "translation": "[VAR 0100(0000)]！"
+    "translation": "[VAR 0100(0000)]！",
+    "context": "官"
   },
   {
     "index": 12,
@@ -123,7 +124,8 @@
     "index": 20,
     "key": "ORAS_Story_0187_0020",
     "original": "……ん？",
-    "translation": "哦？"
+    "translation": "哦……？",
+    "context": "官"
   },
   {
     "index": 21,

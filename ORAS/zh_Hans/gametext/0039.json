@@ -3,157 +3,183 @@
     "index": 0,
     "key": "ORAS_Game_0039_0000",
     "original": "あなたの　なまえは？",
-    "translation": "你叫什么名字呢？"
+    "translation": "你的名字是？",
+    "context": "官"
   },
   {
     "index": 1,
     "key": "ORAS_Game_0039_0001",
     "original": "[VAR 0101(0000)]の　なまえは？",
-    "translation": "你想给[VAR 0101(0000)]取个什么昵称呢？"
+    "translation": "[VAR 0101(0000)]的名字是？",
+    "context": "官"
   },
   {
     "index": 2,
     "key": "ORAS_Game_0039_0002",
     "original": "ボックスの　なまえは？",
-    "translation": "你想给盒子取什么名字呢？"
+    "translation": "盒子的名字是？",
+    "context": "官"
   },
   {
     "index": 3,
     "key": "ORAS_Game_0039_0003",
     "original": "みんなへの　あいさつは？",
-    "translation": "你对大家有什么问候的话吗？"
+    "translation": "给大家的问候语是？",
+    "context": "官"
   },
   {
     "index": 4,
     "key": "ORAS_Game_0039_0004",
     "original": "あなたの　ニックネームは？",
-    "translation": "你的昵称是什么呢？"
+    "translation": "你的昵称是？",
+    "context": "官"
   },
   {
     "index": 5,
     "key": "ORAS_Game_0039_0005",
     "original": "こうかんする　あいてへ　つたえたい\nひとこと　メッセージは？",
-    "translation": "你想对交换伙伴说什么呢？"
+    "translation": "想要给交换的对方转达的一句话是？",
+    "context": "官"
   },
   {
     "index": 6,
     "key": "ORAS_Game_0039_0006",
     "original": "さがしたい　ポケモンは？",
-    "translation": "你想找什么宝可梦呢？"
+    "translation": "想要寻找的宝可梦是？",
+    "context": "官"
   },
   {
     "index": 7,
     "key": "ORAS_Game_0039_0007",
     "original": "ハッピーな　ことは？",
-    "translation": "你在开心的时候会说什么呢？"
+    "translation": "开心的事是？",
+    "context": "官"
   },
   {
     "index": 8,
     "key": "ORAS_Game_0039_0008",
     "original": "あなたの　こたえは？",
-    "translation": "你想要说些什么呢？"
+    "translation": "你的回答是？",
+    "context": "官"
   },
   {
     "index": 9,
     "key": "ORAS_Game_0039_0009",
     "original": "なにに　しますか？",
-    "translation": "你想做些什么呢？"
+    "translation": "要选择哪个？",
+    "context": "官"
   },
   {
     "index": 10,
     "key": "ORAS_Game_0039_0010",
     "original": "うれしい　ときの　ことばは？",
-    "translation": "你在开心的时候会说什么呢？"
+    "translation": "高兴时的话是？",
+    "context": "官"
   },
   {
     "index": 11,
     "key": "ORAS_Game_0039_0011",
     "original": "はげます　ときの　ことばは？",
-    "translation": "你在鼓励别人的时候会说什么呢？"
+    "translation": "鼓励时的话是？",
+    "context": "官"
   },
   {
     "index": 12,
     "key": "ORAS_Game_0039_0012",
     "original": "みんなへ　ひとこと！",
-    "translation": "你想对大家说些什么呢？"
+    "translation": "给大家的一句话！",
+    "context": "官"
   },
   {
     "index": 13,
     "key": "ORAS_Game_0039_0013",
     "original": "なんて　かく？",
-    "translation": "你想写些什么呢？"
+    "translation": "写的什么？",
+    "context": "官"
   },
   {
     "index": 14,
     "key": "ORAS_Game_0039_0014",
     "original": "その　もじは\nにゅうりょく　できません",
-    "translation": "你是不能使用这个词的。"
+    "translation": "这个文字无法输入。",
+    "context": "官"
   },
   {
     "index": 15,
     "key": "ORAS_Game_0039_0015",
     "original": "にゅうりょく　できる　すうじは\n５もじ　までです",
-    "translation": "你输入的数字最多是只能有5个的。"
+    "translation": "可输入的数字最多５个。",
+    "context": "官"
   },
   {
     "index": 16,
     "key": "ORAS_Game_0039_0016",
     "original": "その　なまえは\nにゅうりょく　できません",
-    "translation": "你是无法使用这个名字的。"
+    "translation": "这个名字无法输入。",
+    "context": "官"
   },
   {
     "index": 17,
     "key": "ORAS_Game_0039_0017",
     "original": "ニックネームを\nにゅうりょく　してください",
-    "translation": "请输入一个昵称。"
+    "translation": "请输入昵称。",
+    "context": "官"
   },
   {
     "index": 18,
     "key": "ORAS_Game_0039_0018",
     "original": "なまえを\nにゅうりょく　してください",
-    "translation": "请输入一个名字。"
+    "translation": "请输入名字。",
+    "context": "官"
   },
   {
     "index": 19,
     "key": "ORAS_Game_0039_0019",
     "original": "なにか　こたえを　いれてください！",
-    "translation": "请随便说上一句话。"
+    "translation": "请输入一个答案！",
+    "context": "官"
   },
   {
     "index": 20,
     "key": "ORAS_Game_0039_0020",
     "original": "けす",
-    "translation": "删除"
+    "translation": "删除",
+    "context": "官"
   },
   {
     "index": 21,
     "key": "ORAS_Game_0039_0021",
     "original": "おわり",
-    "translation": "结束"
+    "translation": "结束",
+    "context": "官"
   },
   {
     "index": 22,
     "key": "ORAS_Game_0039_0022",
     "original": "Space",
-    "translation": "空格"
+    "translation": "Space",
+    "context": "官"
   },
   {
     "index": 23,
     "key": "ORAS_Game_0039_0023",
     "original": "Delete",
-    "translation": "删除"
+    "translation": "Delete",
+    "context": "官"
   },
   {
     "index": 24,
     "key": "ORAS_Game_0039_0024",
     "original": "[VAR FF00(0002)]♂[VAR FF00(0000)]",
-    "translation": "[VAR FF00(0002)]♂[VAR FF00(0000)]"
+    "translation": "[VAR FF00(0002)]♂[VAR FF00(0000)]",
+    "context": "官"
   },
   {
     "index": 25,
     "key": "ORAS_Game_0039_0025",
     "original": "[VAR FF00(0001)]♀[VAR FF00(0000)]",
-    "translation": "[VAR FF00(0001)]♀[VAR FF00(0000)]"
+    "translation": "[VAR FF00(0001)]♀[VAR FF00(0000)]",
+    "context": "官"
   },
   {
     "index": 26,
@@ -166,12 +192,14 @@
     "index": 27,
     "key": "ORAS_Game_0039_0027",
     "original": "ほしい　ポケモンは？",
-    "translation": "你想要什么样的宝可梦呢？"
+    "translation": "想要的宝可梦是？",
+    "context": "官"
   },
   {
     "index": 28,
     "key": "ORAS_Game_0039_0028",
     "original": "にゅうりょくした　もじは　つうしんで\nほかのひとに　おくられることが　あります",
-    "translation": "你在这里写的东西\n有可能会被大家看到。"
+    "translation": "输入的文字可能会通过连接发送给其他人。",
+    "context": "官"
   }
 ]

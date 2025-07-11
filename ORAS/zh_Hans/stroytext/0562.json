@@ -15,7 +15,7 @@
     "index": 2,
     "key": "ORAS_Story_0562_0002",
     "original": "となりの　いえの　おじさんが　くれた\nひでんマシンで　あたしの　ポケモン\\r\nとげとげの　き　を　きることが　できるんだ！",
-    "translation": "隔壁的那个叔叔送给了我\n一个秘传学习器。\\c\n我用它把居合斩教给了\n我的一只宝可梦。\\c\n现在它已经可以斩断那些\n带刺的荆棘了。"
+    "translation": "隔壁的那个叔叔送给了我\n一个秘传学习器。\\c\n我用它把居合劈教给了\n我的一只宝可梦。\\c\n现在它已经可以斩断那些\n带刺的荆棘了。"
   },
   {
     "index": 3,
@@ -45,37 +45,43 @@
     "index": 7,
     "key": "ORAS_Story_0562_0007",
     "original": "エリートトレーナー",
-    "translation": "精英训练家"
+    "translation": "精英训练家",
+    "context": "官"
   },
   {
     "index": 8,
     "key": "ORAS_Story_0562_0008",
     "original": "おぼっちゃま",
-    "translation": "富家少爷"
+    "translation": "富家少爷",
+    "context": "官"
   },
   {
     "index": 9,
     "key": "ORAS_Story_0562_0009",
     "original": "かいパンやろう",
-    "translation": "泳裤小伙子"
+    "translation": "泳裤小伙子",
+    "context": "官"
   },
   {
     "index": 10,
     "key": "ORAS_Story_0562_0010",
     "original": "カラテおう",
-    "translation": "空手道王"
+    "translation": "空手道王",
+    "context": "官"
   },
   {
     "index": 11,
     "key": "ORAS_Story_0562_0011",
     "original": "ギタリスト",
-    "translation": "吉他手"
+    "translation": "吉他手",
+    "context": "官"
   },
   {
     "index": 12,
     "key": "ORAS_Story_0562_0012",
     "original": "かいじゅうマニア",
-    "translation": "怪兽狂"
+    "translation": "怪兽狂",
+    "context": "官"
   },
   {
     "index": 13,
@@ -87,103 +93,120 @@
     "index": 14,
     "key": "ORAS_Story_0562_0014",
     "original": "じゅくがえり",
-    "translation": "小学生"
+    "translation": "补习班学生",
+    "context": "官"
   },
   {
     "index": 15,
     "key": "ORAS_Story_0562_0015",
     "original": "だいすきクラブ",
-    "translation": "发烧友俱乐部成员"
+    "translation": "发烧友俱乐部",
+    "context": "官"
   },
   {
     "index": 16,
     "key": "ORAS_Story_0562_0016",
     "original": "たつじん",
-    "translation": "达人"
+    "translation": "达人",
+    "context": "官"
   },
   {
     "index": 17,
     "key": "ORAS_Story_0562_0017",
     "original": "ニンジャごっこ",
-    "translation": "忍者小子"
+    "translation": "忍者小子",
+    "context": "官"
   },
   {
     "index": 18,
     "key": "ORAS_Story_0562_0018",
     "original": "ポケモンブリーダー",
-    "translation": "宝可梦培育家"
+    "translation": "宝可梦培育家",
+    "context": "官"
   },
   {
     "index": 19,
     "key": "ORAS_Story_0562_0019",
     "original": "キャンプボーイ",
-    "translation": "露营少年"
+    "translation": "露营少年",
+    "context": "官"
   },
   {
     "index": 20,
     "key": "ORAS_Story_0562_0020",
     "original": "やまおとこ",
-    "translation": "登山男"
+    "translation": "登山男",
+    "context": "官"
   },
   {
     "index": 21,
     "key": "ORAS_Story_0562_0021",
     "original": "ポケモンレンジャー",
-    "translation": "宝可梦巡护员"
+    "translation": "宝可梦巡护员",
+    "context": "官"
   },
   {
     "index": 22,
     "key": "ORAS_Story_0562_0022",
     "original": "やめる",
-    "translation": "我也不知道"
+    "translation": "退出",
+    "context": "官"
   },
   {
     "index": 23,
     "key": "ORAS_Story_0562_0023",
     "original": "アロマなおねえさん",
-    "translation": "香氛姐姐"
+    "translation": "香氛姐姐",
+    "context": "官"
   },
   {
     "index": 24,
     "key": "ORAS_Story_0562_0024",
     "original": "エリートトレーナー",
-    "translation": "精英训练家"
+    "translation": "精英训练家",
+    "context": "官"
   },
   {
     "index": 25,
     "key": "ORAS_Story_0562_0025",
     "original": "おじょうさま",
-    "translation": "千金小姐"
+    "translation": "千金小姐",
+    "context": "官"
   },
   {
     "index": 26,
     "key": "ORAS_Story_0562_0026",
     "original": "こわいおねえさん",
-    "translation": "大姐头"
+    "translation": "可怕的姐姐",
+    "context": "官"
   },
   {
     "index": 27,
     "key": "ORAS_Story_0562_0027",
     "original": "じゅくがえり",
-    "translation": "小学生"
+    "translation": "补习班学生",
+    "context": "官"
   },
   {
     "index": 28,
     "key": "ORAS_Story_0562_0028",
     "original": "だいすきクラブ",
-    "translation": "发烧友俱乐部成员"
+    "translation": "发烧友俱乐部",
+    "context": "官"
   },
   {
     "index": 29,
     "key": "ORAS_Story_0562_0029",
     "original": "たつじん",
-    "translation": "达人"
+    "translation": "达人",
+    "context": "官"
   },
   {
     "index": 30,
     "key": "ORAS_Story_0562_0030",
     "original": "バトルガール",
-    "translation": "对战女孩"
+    "translation": "对战少女",
+    "context": "官"
   },
   {
     "index": 31,
@@ -195,25 +218,29 @@
     "index": 32,
     "key": "ORAS_Story_0562_0032",
     "original": "おとなのおねえさん",
-    "translation": "大姐姐"
+    "translation": "大姐姐",
+    "context": "官"
   },
   {
     "index": 33,
     "key": "ORAS_Story_0562_0033",
     "original": "ピクニックガール",
-    "translation": "野餐少女"
+    "translation": "野餐女孩",
+    "context": "官"
   },
   {
     "index": 34,
     "key": "ORAS_Story_0562_0034",
     "original": "ポケモンブリーダー",
-    "translation": "宝可梦培育家"
+    "translation": "宝可梦培育家",
+    "context": "官"
   },
   {
     "index": 35,
     "key": "ORAS_Story_0562_0035",
     "original": "ミニスカート",
-    "translation": "迷你裙"
+    "translation": "迷你裙",
+    "context": "官"
   },
   {
     "index": 36,
@@ -225,13 +252,15 @@
     "index": 37,
     "key": "ORAS_Story_0562_0037",
     "original": "ポケモンレンジャー",
-    "translation": "宝可梦巡护员"
+    "translation": "宝可梦巡护员",
+    "context": "官"
   },
   {
     "index": 38,
     "key": "ORAS_Story_0562_0038",
     "original": "やめる",
-    "translation": "我也不知道"
+    "translation": "退出",
+    "context": "官"
   },
   {
     "index": 39,

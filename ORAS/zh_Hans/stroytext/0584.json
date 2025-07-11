@@ -3,7 +3,7 @@
     "index": 0,
     "key": "ORAS_Story_0584_0000",
     "original": "１ごうしつ\nろーてんしょんばばあ　の　いえ",
-    "translation": "1室\n轮盘老太婆的家"
+    "translation": "1室\n转盘老太婆的家"
   },
   {
     "index": 1,
@@ -147,7 +147,8 @@
     "index": 24,
     "key": "ORAS_Story_0584_0024",
     "original": "……　……　……\n……　……　……",
-    "translation": "……"
+    "translation": "………………\n………………",
+    "context": "官"
   },
   {
     "index": 25,
@@ -189,7 +190,8 @@
     "index": 31,
     "key": "ORAS_Story_0584_0031",
     "original": "うう……",
-    "translation": "呜呜……"
+    "translation": "唔唔……",
+    "context": "官"
   },
   {
     "index": 32,

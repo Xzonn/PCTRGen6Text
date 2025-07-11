@@ -3,37 +3,41 @@
     "index": 0,
     "key": "ORAS_Game_0123_0000",
     "original": "たたかう\nFIGHT",
-    "translation": "战斗"
+    "translation": "战斗\nFIGHT",
+    "context": "官"
   },
   {
     "index": 1,
     "key": "ORAS_Game_0123_0001",
     "original": "バッグ\nBAG",
-    "translation": "包包"
+    "translation": "包包\nBAG",
+    "context": "官"
   },
   {
     "index": 2,
     "key": "ORAS_Game_0123_0002",
     "original": "ポケモン\nPOKÉMON",
-    "translation": "宝可梦"
+    "translation": "宝可梦\nPOKÉMON",
+    "context": "官"
   },
   {
     "index": 3,
     "key": "ORAS_Game_0123_0003",
     "original": "にげる\nRUN",
-    "translation": "逃走"
+    "translation": "逃走\nRUN",
+    "context": "官"
   },
   {
     "index": 4,
     "key": "ORAS_Game_0123_0004",
     "original": "いどう\nMOVE",
-    "translation": "交换"
+    "translation": "交换\nMOVE"
   },
   {
     "index": 5,
     "key": "ORAS_Game_0123_0005",
     "original": "メガシンカ\nMEGA EVOLUTION",
-    "translation": "超级\n进化"
+    "translation": "超级进化\nMEGA EVOLUTION"
   },
   {
     "index": 6,
@@ -51,19 +55,22 @@
     "index": 8,
     "key": "ORAS_Game_0123_0008",
     "original": "1/♪",
-    "translation": "1/♪"
+    "translation": "1/♪",
+    "context": "官"
   },
   {
     "index": 9,
     "key": "ORAS_Game_0123_0009",
     "original": "NEW",
-    "translation": "NEW"
+    "translation": "NEW",
+    "context": "官"
   },
   {
     "index": 10,
     "key": "ORAS_Game_0123_0010",
     "original": "NEW",
-    "translation": "NEW"
+    "translation": "NEW",
+    "context": "官"
   },
   {
     "index": 11,
@@ -74,7 +81,8 @@
     "index": 12,
     "key": "ORAS_Game_0123_0012",
     "original": "HP",
-    "translation": "HP"
+    "translation": "HP",
+    "context": "官"
   },
   {
     "index": 13,
@@ -128,7 +136,8 @@
     "index": 21,
     "key": "ORAS_Game_0123_0021",
     "original": "トレーニング　スタート！",
-    "translation": "特新开始！"
+    "translation": "开始",
+    "context": "官"
   },
   {
     "index": 22,
@@ -164,49 +173,57 @@
     "index": 28,
     "key": "ORAS_Game_0123_0028",
     "original": "JPN",
-    "translation": "JPN"
+    "translation": "JPN",
+    "context": "官"
   },
   {
     "index": 29,
     "key": "ORAS_Game_0123_0029",
     "original": "ENG",
-    "translation": "ENG"
+    "translation": "ENG",
+    "context": "官"
   },
   {
     "index": 30,
     "key": "ORAS_Game_0123_0030",
     "original": "FRA",
-    "translation": "FRE"
+    "translation": "FRA",
+    "context": "官"
   },
   {
     "index": 31,
     "key": "ORAS_Game_0123_0031",
     "original": "GER",
-    "translation": "GER"
+    "translation": "GER",
+    "context": "官"
   },
   {
     "index": 32,
     "key": "ORAS_Game_0123_0032",
     "original": "ITA",
-    "translation": "ITA"
+    "translation": "ITA",
+    "context": "官"
   },
   {
     "index": 33,
     "key": "ORAS_Game_0123_0033",
     "original": "KOR",
-    "translation": "KOR"
+    "translation": "KOR",
+    "context": "官"
   },
   {
     "index": 34,
     "key": "ORAS_Game_0123_0034",
     "original": "SPA",
-    "translation": "SPA"
+    "translation": "SPA",
+    "context": "官"
   },
   {
     "index": 35,
     "key": "ORAS_Game_0123_0035",
     "original": "ポケモンずかん\nPOKÉDEX",
-    "translation": "宝可梦图鉴\nPOKEDEX"
+    "translation": "宝可梦图鉴\nPOKÉDEX",
+    "context": "官"
   },
   {
     "index": 36,
@@ -247,55 +264,64 @@
     "index": 43,
     "key": "ORAS_Game_0123_0043",
     "original": "JPN",
-    "translation": "JPN"
+    "translation": "JPN",
+    "context": "官"
   },
   {
     "index": 44,
     "key": "ORAS_Game_0123_0044",
     "original": "ENG",
-    "translation": "ENG"
+    "translation": "ENG",
+    "context": "官"
   },
   {
     "index": 45,
     "key": "ORAS_Game_0123_0045",
     "original": "FRA",
-    "translation": "FRE"
+    "translation": "FRA",
+    "context": "官"
   },
   {
     "index": 46,
     "key": "ORAS_Game_0123_0046",
     "original": "GER",
-    "translation": "GER"
+    "translation": "GER",
+    "context": "官"
   },
   {
     "index": 47,
     "key": "ORAS_Game_0123_0047",
     "original": "ITA",
-    "translation": "ITA"
+    "translation": "ITA",
+    "context": "官"
   },
   {
     "index": 48,
     "key": "ORAS_Game_0123_0048",
     "original": "KOR",
-    "translation": "KOR"
+    "translation": "KOR",
+    "context": "官"
   },
   {
     "index": 49,
     "key": "ORAS_Game_0123_0049",
     "original": "SPA",
-    "translation": "SPA"
+    "translation": "SPA",
+    "context": "官"
   },
   {
     "index": 50,
     "key": "ORAS_Game_0123_0050",
     "original": "まひ",
-    "translation": "麻痹"
+    "translation": "麻痹",
+    "context": "官"
   },
   {
     "index": 51,
     "key": "ORAS_Game_0123_0051",
     "original": "ねむり",
-    "translation": "睡眠"
+    "translation": "睡眠",
+    "context": "官"
   },
   {
     "index": 52,
@@ -307,139 +333,162 @@
     "index": 53,
     "key": "ORAS_Game_0123_0053",
     "original": "やけど",
-    "translation": "灼伤"
+    "translation": "灼伤",
+    "context": "官"
   },
   {
     "index": 54,
     "key": "ORAS_Game_0123_0054",
     "original": "どく",
-    "translation": "中毒"
+    "translation": "中毒",
+    "context": "官"
   },
   {
     "index": 55,
     "key": "ORAS_Game_0123_0055",
     "original": "ひんし",
-    "translation": "濒死"
+    "translation": "昏厥",
+    "context": "官"
   },
   {
     "index": 56,
     "key": "ORAS_Game_0123_0056",
     "original": "ポケルス",
-    "translation": "宝可病毒"
+    "translation": "宝可病毒",
+    "context": "官"
   },
   {
     "index": 57,
     "key": "ORAS_Game_0123_0057",
     "original": "ノーマル",
-    "translation": "一般"
+    "translation": "一般",
+    "context": "官"
   },
   {
     "index": 58,
     "key": "ORAS_Game_0123_0058",
     "original": "かくとう",
-    "translation": "格斗"
+    "translation": "格斗",
+    "context": "官"
   },
   {
     "index": 59,
     "key": "ORAS_Game_0123_0059",
     "original": "ひこう",
-    "translation": "飞行"
+    "translation": "飞行",
+    "context": "官"
   },
   {
     "index": 60,
     "key": "ORAS_Game_0123_0060",
     "original": "どく",
-    "translation": "毒"
+    "translation": "毒",
+    "context": "官"
   },
   {
     "index": 61,
     "key": "ORAS_Game_0123_0061",
     "original": "じめん",
-    "translation": "地面"
+    "translation": "地面",
+    "context": "官"
   },
   {
     "index": 62,
     "key": "ORAS_Game_0123_0062",
     "original": "いわ",
-    "translation": "岩石"
+    "translation": "岩石",
+    "context": "官"
   },
   {
     "index": 63,
     "key": "ORAS_Game_0123_0063",
     "original": "むし",
-    "translation": "虫"
+    "translation": "虫",
+    "context": "官"
   },
   {
     "index": 64,
     "key": "ORAS_Game_0123_0064",
     "original": "ゴースト",
-    "translation": "幽灵"
+    "translation": "幽灵",
+    "context": "官"
   },
   {
     "index": 65,
     "key": "ORAS_Game_0123_0065",
     "original": "はがね",
-    "translation": "钢"
+    "translation": "钢",
+    "context": "官"
   },
   {
     "index": 66,
     "key": "ORAS_Game_0123_0066",
     "original": "ほのお",
-    "translation": "火"
+    "translation": "火",
+    "context": "官"
   },
   {
     "index": 67,
     "key": "ORAS_Game_0123_0067",
     "original": "みず",
-    "translation": "水"
+    "translation": "水",
+    "context": "官"
   },
   {
     "index": 68,
     "key": "ORAS_Game_0123_0068",
     "original": "くさ",
-    "translation": "草"
+    "translation": "草",
+    "context": "官"
   },
   {
     "index": 69,
     "key": "ORAS_Game_0123_0069",
     "original": "でんき",
-    "translation": "电"
+    "translation": "电",
+    "context": "官"
   },
   {
     "index": 70,
     "key": "ORAS_Game_0123_0070",
     "original": "エスパー",
-    "translation": "超能力"
+    "translation": "超能力",
+    "context": "官"
   },
   {
     "index": 71,
     "key": "ORAS_Game_0123_0071",
     "original": "こおり",
-    "translation": "冰"
+    "translation": "冰",
+    "context": "官"
   },
   {
     "index": 72,
     "key": "ORAS_Game_0123_0072",
     "original": "ドラゴン",
-    "translation": "龙"
+    "translation": "龙",
+    "context": "官"
   },
   {
     "index": 73,
     "key": "ORAS_Game_0123_0073",
     "original": "あく",
-    "translation": "恶"
+    "translation": "恶",
+    "context": "官"
   },
   {
     "index": 74,
     "key": "ORAS_Game_0123_0074",
     "original": "フェアリー",
-    "translation": "妖精"
+    "translation": "妖精",
+    "context": "官"
   },
   {
     "index": 75,
     "key": "ORAS_Game_0123_0075",
     "original": "けっかはっぴょう",
-    "translation": "结果"
+    "translation": "公布结果",
+    "context": "官"
   },
   {
     "index": 76,
@@ -450,7 +499,8 @@
     "index": 77,
     "key": "ORAS_Game_0123_0077",
     "original": "あそぶ",
-    "translation": "玩耍"
+    "translation": "玩",
+    "context": "官"
   },
   {
     "index": 78,
@@ -462,31 +512,36 @@
     "index": 79,
     "key": "ORAS_Game_0123_0079",
     "original": "いれかえ",
-    "translation": "交换"
+    "translation": "替换",
+    "context": "官"
   },
   {
     "index": 80,
     "key": "ORAS_Game_0123_0080",
     "original": "VS",
-    "translation": "VS"
+    "translation": "VS",
+    "context": "官"
   },
   {
     "index": 81,
     "key": "ORAS_Game_0123_0081",
     "original": "LOSE",
-    "translation": "LOSE"
+    "translation": "LOSE",
+    "context": "官"
   },
   {
     "index": 82,
     "key": "ORAS_Game_0123_0082",
     "original": "WIN",
-    "translation": "WIN"
+    "translation": "WIN",
+    "context": "官"
   },
   {
     "index": 83,
     "key": "ORAS_Game_0123_0083",
     "original": "DRAW",
-    "translation": "DRAW"
+    "translation": "DRAW",
+    "context": "官"
   },
   {
     "index": 84,
@@ -510,7 +565,8 @@
     "index": 87,
     "key": "ORAS_Game_0123_0087",
     "original": "HP",
-    "translation": "HP"
+    "translation": "HP",
+    "context": "官"
   },
   {
     "index": 88,
@@ -522,25 +578,29 @@
     "index": 89,
     "key": "ORAS_Game_0123_0089",
     "original": "HP",
-    "translation": "HP"
+    "translation": "HP",
+    "context": "官"
   },
   {
     "index": 90,
     "key": "ORAS_Game_0123_0090",
     "original": "Lv.",
-    "translation": "Lv."
+    "translation": "Lv.",
+    "context": "官"
   },
   {
     "index": 91,
     "key": "ORAS_Game_0123_0091",
     "original": "THE END",
-    "translation": "THE END"
+    "translation": "THE END",
+    "context": "官"
   },
   {
     "index": 92,
     "key": "ORAS_Game_0123_0092",
     "original": "ＶＳ",
-    "translation": "VS"
+    "translation": "VS",
+    "context": "官"
   },
   {
     "index": 93,
@@ -570,7 +630,8 @@
     "index": 97,
     "key": "ORAS_Game_0123_0097",
     "original": "ＶＳ",
-    "translation": "VS"
+    "translation": "VS",
+    "context": "官"
   },
   {
     "index": 98,
@@ -588,7 +649,8 @@
     "index": 100,
     "key": "ORAS_Game_0123_0100",
     "original": "ＶＳ",
-    "translation": "VS"
+    "translation": "VS",
+    "context": "官"
   },
   {
     "index": 101,
@@ -642,13 +704,15 @@
     "index": 109,
     "key": "ORAS_Game_0123_0109",
     "original": "でんどういり　おめでとう！",
-    "translation": "名人堂"
+    "translation": "登入名人堂",
+    "context": "官"
   },
   {
     "index": 110,
     "key": "ORAS_Game_0123_0110",
     "original": "おめでとう！",
-    "translation": "恭喜！"
+    "translation": "恭喜！",
+    "context": "官"
   },
   {
     "index": 111,
@@ -666,7 +730,8 @@
     "index": 113,
     "key": "ORAS_Game_0123_0113",
     "original": "PUSH START BUTTON",
-    "translation": "请按START键开始"
+    "translation": "按START键",
+    "context": "官"
   },
   {
     "index": 114,
@@ -696,25 +761,29 @@
     "index": 118,
     "key": "ORAS_Game_0123_0118",
     "original": "ノーマルランク",
-    "translation": "普通"
+    "translation": "普通级",
+    "context": "官"
   },
   {
     "index": 119,
     "key": "ORAS_Game_0123_0119",
     "original": "スーパーランク",
-    "translation": "超级"
+    "translation": "超级级",
+    "context": "官"
   },
   {
     "index": 120,
     "key": "ORAS_Game_0123_0120",
     "original": "ハイパーランク",
-    "translation": "高级"
+    "translation": "高级级",
+    "context": "官"
   },
   {
     "index": 121,
     "key": "ORAS_Game_0123_0121",
     "original": "マスターランク",
-    "translation": "大师级"
+    "translation": "大师级",
+    "context": "官"
   },
   {
     "index": 122,
@@ -751,37 +820,43 @@
     "index": 128,
     "key": "ORAS_Game_0123_0128",
     "original": "けっかはっぴょう",
-    "translation": "比赛结果"
+    "translation": "公布结果",
+    "context": "官"
   },
   {
     "index": 129,
     "key": "ORAS_Game_0123_0129",
     "original": "かっこよさ",
-    "translation": "帅气"
+    "translation": "帅气",
+    "context": "官"
   },
   {
     "index": 130,
     "key": "ORAS_Game_0123_0130",
     "original": "うつくしさ",
-    "translation": "美丽"
+    "translation": "美丽",
+    "context": "官"
   },
   {
     "index": 131,
     "key": "ORAS_Game_0123_0131",
     "original": "かわいさ",
-    "translation": "可爱"
+    "translation": "可爱",
+    "context": "官"
   },
   {
     "index": 132,
     "key": "ORAS_Game_0123_0132",
     "original": "かしこさ",
-    "translation": "聪明"
+    "translation": "聪明",
+    "context": "官"
   },
   {
     "index": 133,
     "key": "ORAS_Game_0123_0133",
     "original": "たくましさ",
-    "translation": "强壮"
+    "translation": "强壮",
+    "context": "官"
   },
   {
     "index": 134,
@@ -836,13 +911,15 @@
     "index": 143,
     "key": "ORAS_Game_0123_0143",
     "original": "マップ",
-    "translation": "地图"
+    "translation": "地图",
+    "context": "官"
   },
   {
     "index": 144,
     "key": "ORAS_Game_0123_0144",
     "original": "ぶんぷ",
-    "translation": "分布"
+    "translation": "分布",
+    "context": "官"
   },
   {
     "index": 145,
@@ -854,19 +931,22 @@
     "index": 146,
     "key": "ORAS_Game_0123_0146",
     "original": "ひみつきち",
-    "translation": "秘密基地"
+    "translation": "秘密基地",
+    "context": "官"
   },
   {
     "index": 147,
     "key": "ORAS_Game_0123_0147",
     "original": "きのみ",
-    "translation": "树果"
+    "translation": "树果",
+    "context": "官"
   },
   {
     "index": 148,
     "key": "ORAS_Game_0123_0148",
     "original": "the big four",
-    "translation": "四天王"
+    "translation": "四天王",
+    "context": "官"
   },
   {
     "index": 149,

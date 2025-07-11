@@ -3,7 +3,8 @@
     "index": 0,
     "key": "ORAS_Game_0099_0000",
     "original": "ミラクルこうかん",
-    "translation": "奇迹交换"
+    "translation": "奇迹交换",
+    "context": "官"
   },
   {
     "index": 1,
@@ -15,7 +16,8 @@
     "index": 2,
     "key": "ORAS_Game_0099_0002",
     "original": "ミラクルこうかんを\nかいし　しますか？",
-    "translation": "您想要开始使用奇迹交换吗？"
+    "translation": "要开始奇迹交换吗？",
+    "context": "官"
   },
   {
     "index": 3,
@@ -27,7 +29,8 @@
     "index": 4,
     "key": "ORAS_Game_0099_0004",
     "original": "こうかんあいてを　さがしています\nしばらく　おまちください",
-    "translation": "正在寻找交换对象……\n请稍候。"
+    "translation": "正在搜寻对方……\n请稍等片刻。",
+    "context": "官"
   },
   {
     "index": 5,
@@ -45,19 +48,22 @@
     "index": 7,
     "key": "ORAS_Game_0099_0007",
     "original": "つうしんを　せつだん　しています\nしばらく　おまちください",
-    "translation": "通信结束，请稍候。"
+    "translation": "正在断开……\n请稍等片刻。",
+    "context": "官"
   },
   {
     "index": 8,
     "key": "ORAS_Game_0099_0008",
     "original": "はい",
-    "translation": "是的"
+    "translation": "是",
+    "context": "官"
   },
   {
     "index": 9,
     "key": "ORAS_Game_0099_0009",
     "original": "いいえ",
-    "translation": "不是"
+    "translation": "否",
+    "context": "官"
   },
   {
     "index": 10,
@@ -97,18 +103,21 @@
     "index": 15,
     "key": "ORAS_Game_0099_0015",
     "original": "Lv.",
-    "translation": "Lv."
+    "translation": "Lv.",
+    "context": "官"
   },
   {
     "index": 16,
     "key": "ORAS_Game_0099_0016",
     "original": "[VAR FF00(0002)]♂[VAR FF00(0000)]",
-    "translation": "[VAR FF00(0002)]♂[VAR FF00(0000)]"
+    "translation": "[VAR FF00(0002)]♂[VAR FF00(0000)]",
+    "context": "官"
   },
   {
     "index": 17,
     "key": "ORAS_Game_0099_0017",
     "original": "[VAR FF00(0001)]♀[VAR FF00(0000)]",
-    "translation": "[VAR FF00(0001)]♀[VAR FF00(0000)]"
+    "translation": "[VAR FF00(0001)]♀[VAR FF00(0000)]",
+    "context": "官"
   }
 ]

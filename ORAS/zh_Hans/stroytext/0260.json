@@ -3,19 +3,22 @@
     "index": 0,
     "key": "ORAS_Story_0260_0000",
     "original": "[VAR 0100(0000)]は\n[VAR BD00(0007,0000,0000)][VAR 0109(0001)][VAR BD01]を　てにいれた！",
-    "translation": "[VAR 0100(0000)]获得了[VAR BD00(0007,0000,0000)][VAR 0109(0001)][VAR BD01]！"
+    "translation": "[VAR 0100(0000)]\n获得了[VAR BD00(0007,0000,0000)][VAR 0109(0001)][VAR BD01]！",
+    "context": "官"
   },
   {
     "index": 1,
     "key": "ORAS_Story_0260_0001",
     "original": "[VAR 0100(0000)]は\n[VAR BD00(0007,0000,0000)][VAR 0109(0001)][VAR BD01]を　てにいれた！",
-    "translation": "[VAR 0100(0000)]获得了[VAR BD00(0007,0000,0000)][VAR 0109(0001)][VAR BD01]！"
+    "translation": "[VAR 0100(0000)]\n获得了[VAR BD00(0007,0000,0000)][VAR 0109(0001)][VAR BD01]！",
+    "context": "官"
   },
   {
     "index": 2,
     "key": "ORAS_Story_0260_0002",
     "original": "[VAR 0100(0000)]は\n[VAR BD00(0007,0000,0000)][VAR 0109(0001)][VAR BD01]を　てにいれた！",
-    "translation": "[VAR 0100(0000)]获得了[VAR BD00(0007,0000,0000)][VAR 0109(0001)][VAR BD01]！"
+    "translation": "[VAR 0100(0000)]\n获得了[VAR BD00(0007,0000,0000)][VAR 0109(0001)][VAR BD01]！",
+    "context": "官"
   },
   {
     "index": 3,
@@ -51,7 +54,8 @@
     "index": 8,
     "key": "ORAS_Story_0260_0008",
     "original": "[VAR 0109(0000)]を　てにいれた！\\c\nざんねん！\nバッグが　いっぱいだ……",
-    "translation": "你获得了[VAR 0109(0000)]！\\c\n不过呢……你的包包\n已经满了。"
+    "translation": "得到了[VAR 0109(0000)]！\\c\n真遗憾！\n包包已满……",
+    "context": "官"
   },
   {
     "index": 9,
@@ -116,13 +120,15 @@
     "index": 19,
     "key": "ORAS_Story_0260_0019",
     "original": "[VAR 0100(0000)]は　[VAR 0101(0002)]に\n[VAR 0127(0001)]を\\r\nつけてあげた！",
-    "translation": "[VAR 0100(0000)]把[VAR 0127(0001)]戴在了\n[VAR 0101(0002)]的身上。"
+    "translation": "[VAR 0100(0000)]给[VAR 0101(0002)]戴上了\n[VAR 0127(0001)]！",
+    "context": "官"
   },
   {
     "index": 20,
     "key": "ORAS_Story_0260_0020",
     "original": "[VAR 0100(0000)]は\n[VAR BD00(0007,0000,0000)][VAR 0109(0001)][VAR BD01]を　てにいれた！",
-    "translation": "[VAR 0100(0000)]获得了[VAR BD00(0007,0000,0000)][VAR 0109(0001)][VAR BD01]！"
+    "translation": "[VAR 0100(0000)]\n获得了[VAR BD00(0007,0000,0000)][VAR 0109(0001)][VAR BD01]！",
+    "context": "官"
   },
   {
     "index": 21,

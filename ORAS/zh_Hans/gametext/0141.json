@@ -65,7 +65,8 @@
     "index": 11,
     "key": "ORAS_Game_0141_0011",
     "original": "だけど　しっぱいしちゃった！",
-    "translation": "然而它并没有成功。"
+    "translation": "但是，没有起到效果！！",
+    "context": "官"
   },
   {
     "index": 12,
@@ -579,7 +580,8 @@
     "index": 101,
     "key": "ORAS_Game_0141_0101",
     "original": "でも　しっぱい　しちゃった！",
-    "translation": "然而它并没有成功。"
+    "translation": "但是，没有起到效果！！",
+    "context": "官"
   },
   {
     "index": 102,
@@ -693,31 +695,36 @@
     "index": 121,
     "key": "ORAS_Game_0141_0121",
     "original": "かっこよさ",
-    "translation": "帅气"
+    "translation": "帅气",
+    "context": "官"
   },
   {
     "index": 122,
     "key": "ORAS_Game_0141_0122",
     "original": "うつくしさ",
-    "translation": "美丽"
+    "translation": "美丽",
+    "context": "官"
   },
   {
     "index": 123,
     "key": "ORAS_Game_0141_0123",
     "original": "かわいさ",
-    "translation": "可爱"
+    "translation": "可爱",
+    "context": "官"
   },
   {
     "index": 124,
     "key": "ORAS_Game_0141_0124",
     "original": "かしこさ",
-    "translation": "聪明"
+    "translation": "聪明",
+    "context": "官"
   },
   {
     "index": 125,
     "key": "ORAS_Game_0141_0125",
     "original": "たくましさ",
-    "translation": "强壮"
+    "translation": "强壮",
+    "context": "官"
   },
   {
     "index": 126,
@@ -784,13 +791,15 @@
     "index": 138,
     "key": "ORAS_Game_0141_0138",
     "original": "ポケモン",
-    "translation": "宝可梦"
+    "translation": "宝可梦",
+    "context": "官"
   },
   {
     "index": 139,
     "key": "ORAS_Game_0141_0139",
     "original": "トレーナー",
-    "translation": "训练家"
+    "translation": "训练家",
+    "context": "官"
   },
   {
     "index": 140,
@@ -1444,25 +1453,29 @@
     "index": 248,
     "key": "ORAS_Game_0141_0248",
     "original": "ノーマルランク",
-    "translation": "普通"
+    "translation": "普通级",
+    "context": "官"
   },
   {
     "index": 249,
     "key": "ORAS_Game_0141_0249",
     "original": "スーパーランク",
-    "translation": "超级"
+    "translation": "超级级",
+    "context": "官"
   },
   {
     "index": 250,
     "key": "ORAS_Game_0141_0250",
     "original": "ハイパーランク",
-    "translation": "高级"
+    "translation": "高级级",
+    "context": "官"
   },
   {
     "index": 251,
     "key": "ORAS_Game_0141_0251",
     "original": "マスターランク",
-    "translation": "大师级"
+    "translation": "大师级",
+    "context": "官"
   },
   {
     "index": 252,
@@ -1474,6 +1487,7 @@
     "index": 253,
     "key": "ORAS_Game_0141_0253",
     "original": "トレーナー",
-    "translation": "训练家"
+    "translation": "训练家",
+    "context": "官"
   }
 ]

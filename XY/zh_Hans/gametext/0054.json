@@ -21,13 +21,15 @@
     "index": 3,
     "key": "XY_Game_0054_0003",
     "original": "はい",
-    "translation": "要"
+    "translation": "是",
+    "context": "官"
   },
   {
     "index": 4,
     "key": "XY_Game_0054_0004",
     "original": "いいえ",
-    "translation": "不要"
+    "translation": "否",
+    "context": "官"
   },
   {
     "index": 5,
@@ -71,7 +73,8 @@
     "index": 12,
     "key": "XY_Game_0054_0012",
     "original": "ほごしゃによる　しようせいげんのため\nインターネットに　せつぞくできません",
-    "translation": "由于家长控制，网络连接被禁用。"
+    "translation": "由于监护人实施的使用限制，\n因此无法连接互联网。",
+    "context": "官"
   },
   {
     "index": 13,

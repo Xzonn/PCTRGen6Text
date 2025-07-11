@@ -108,37 +108,43 @@
     "index": 17,
     "key": "ORAS_Game_0043_0017",
     "original": "HP",
-    "translation": "HP"
+    "translation": "HP",
+    "context": "官"
   },
   {
     "index": 18,
     "key": "ORAS_Game_0043_0018",
     "original": "こうげき",
-    "translation": "攻击"
+    "translation": "攻击",
+    "context": "官"
   },
   {
     "index": 19,
     "key": "ORAS_Game_0043_0019",
     "original": "ぼうぎょ",
-    "translation": "防御"
+    "translation": "防御",
+    "context": "官"
   },
   {
     "index": 20,
     "key": "ORAS_Game_0043_0020",
     "original": "とくこう",
-    "translation": "特攻"
+    "translation": "特攻",
+    "context": "官"
   },
   {
     "index": 21,
     "key": "ORAS_Game_0043_0021",
     "original": "とくぼう",
-    "translation": "特防"
+    "translation": "特防",
+    "context": "官"
   },
   {
     "index": 22,
     "key": "ORAS_Game_0043_0022",
     "original": "すばやさ",
-    "translation": "速度"
+    "translation": "速度",
+    "context": "官"
   },
   {
     "index": 23,

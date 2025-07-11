@@ -27,13 +27,15 @@
     "index": 4,
     "key": "ORAS_Story_0579_0004",
     "original": "マッハじてんしゃ",
-    "translation": "音速自行车"
+    "translation": "音速自行车",
+    "context": "官"
   },
   {
     "index": 5,
     "key": "ORAS_Story_0579_0005",
     "original": "ダートじてんしゃ",
-    "translation": "越野自行车"
+    "translation": "越野自行车",
+    "context": "官"
   },
   {
     "index": 6,
@@ -157,7 +159,8 @@
     "index": 26,
     "key": "ORAS_Story_0579_0026",
     "original": "やめる",
-    "translation": "算了吧"
+    "translation": "退出",
+    "context": "官"
   },
   {
     "index": 27,
@@ -199,13 +202,15 @@
     "index": 33,
     "key": "ORAS_Story_0579_0033",
     "original": "ジャンプ",
-    "translation": "大跳"
+    "translation": "跳跃",
+    "context": "官"
   },
   {
     "index": 34,
     "key": "ORAS_Story_0579_0034",
     "original": "やめる",
-    "translation": "算了吧"
+    "translation": "退出",
+    "context": "官"
   },
   {
     "index": 35,

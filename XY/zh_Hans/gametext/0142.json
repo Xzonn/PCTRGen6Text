@@ -39,7 +39,8 @@
     "index": 7,
     "key": "XY_Game_0142_0007",
     "original": "こうにゅうする",
-    "translation": "购买"
+    "translation": "购买",
+    "context": "官"
   },
   {
     "index": 8,
@@ -349,19 +350,22 @@
     "index": 68,
     "key": "XY_Game_0142_0068",
     "original": "えらびなおす",
-    "translation": "重新选择"
+    "translation": "重新选择",
+    "context": "官"
   },
   {
     "index": 69,
     "key": "XY_Game_0142_0069",
     "original": "きがえる",
-    "translation": "更换"
+    "translation": "换装",
+    "context": "官"
   },
   {
     "index": 70,
     "key": "XY_Game_0142_0070",
     "original": "おこづかい",
-    "translation": "零花钱"
+    "translation": "零花钱",
+    "context": "官"
   },
   {
     "index": 71,
@@ -415,7 +419,8 @@
     "index": 80,
     "key": "XY_Game_0142_0080",
     "original": "[VAR 0206(0000,0000)]円",
-    "translation": "[VAR 0206(0000,0000)]元"
+    "translation": "$[VAR 0206(0000,0000)]",
+    "context": "官"
   },
   {
     "index": 81,
@@ -449,7 +454,8 @@
     "index": 86,
     "key": "XY_Game_0142_0086",
     "original": "ようふく",
-    "translation": "衣服"
+    "translation": "衣服",
+    "context": "官"
   },
   {
     "index": 87,
@@ -503,19 +509,22 @@
     "index": 95,
     "key": "XY_Game_0142_0095",
     "original": "はずす",
-    "translation": "摘下"
+    "translation": "移除",
+    "context": "官"
   },
   {
     "index": 96,
     "key": "XY_Game_0142_0096",
     "original": "つぎへ",
-    "translation": "继续"
+    "translation": "下一步",
+    "context": "官"
   },
   {
     "index": 97,
     "key": "XY_Game_0142_0097",
     "original": "やっぱりやめる",
-    "translation": "算了吧"
+    "translation": "还是算了",
+    "context": "官"
   },
   {
     "index": 98,
@@ -579,7 +588,8 @@
     "index": 109,
     "key": "XY_Game_0142_0109",
     "original": "メニュー",
-    "translation": "菜单"
+    "translation": "菜单",
+    "context": "官"
   },
   {
     "index": 110,
@@ -613,7 +623,8 @@
     "index": 115,
     "key": "XY_Game_0142_0115",
     "original": "メニューをひらく",
-    "translation": "打开菜单"
+    "translation": "打开菜单",
+    "context": "官"
   },
   {
     "index": 116,
@@ -914,13 +925,15 @@
     "index": 168,
     "key": "XY_Game_0142_0168",
     "original": "はい",
-    "translation": "想"
+    "translation": "是",
+    "context": "官"
   },
   {
     "index": 169,
     "key": "XY_Game_0142_0169",
     "original": "いいえ",
-    "translation": "不想"
+    "translation": "否",
+    "context": "官"
   },
   {
     "index": 170,
@@ -950,7 +963,8 @@
     "index": 174,
     "key": "XY_Game_0142_0174",
     "original": "なんでもない",
-    "translation": "暂时不需要"
+    "translation": "什么也不做",
+    "context": "官"
   },
   {
     "index": 175,
@@ -992,13 +1006,13 @@
     "index": 181,
     "key": "XY_Game_0142_0181",
     "original": "わあ！　とっても　おにあいです！\\c\nこちら　[VAR 0201(0000)]てんで\n[VAR 0206(0001,0000)]円　です\\r\nおもとめに　なりますか？",
-    "translation": "哇，您穿上以后简直棒极了！\\c\n这[VAR 0201(0000)]件衣服总共是[VAR 0206(0001,0000)]元，\n您确定要买吗？"
+    "translation": "哇，您穿上以后简直棒极了！\\c\n这[VAR 0201(0000)]件衣服总共是$[VAR 0206(0001,0000)]，\n您确定要买吗？"
   },
   {
     "index": 182,
     "key": "XY_Game_0142_0182",
     "original": "おきゃくさま\nたいへん　おにあいですよ\\c\nこちら　[VAR 0201(0000)]てんで\n[VAR 0206(0001,0000)]円で　ございます\\r\nごこうにゅう　なさいますか？",
-    "translation": "您穿上以后简直棒极了！\\c\n这[VAR 0201(0000)]件衣服总共是[VAR 0206(0001,0000)]元，\n您确定要买吗？"
+    "translation": "您穿上以后简直棒极了！\\c\n这[VAR 0201(0000)]件衣服总共是$[VAR 0206(0001,0000)]，\n您确定要买吗？"
   },
   {
     "index": 183,
@@ -1082,13 +1096,14 @@
     "index": 196,
     "key": "XY_Game_0142_0196",
     "original": "おかいもとめ\nありがとうございます",
-    "translation": "非常感谢您的惠顾！"
+    "translation": "谢谢您的惠顾！"
   },
   {
     "index": 197,
     "key": "XY_Game_0142_0197",
     "original": "また　おこしください！",
-    "translation": "希望您下次再来！"
+    "translation": "欢迎再来！",
+    "context": "官"
   },
   {
     "index": 198,
@@ -1196,19 +1211,22 @@
     "index": 215,
     "key": "XY_Game_0142_0215",
     "original": "えらびなおす",
-    "translation": "再选一次"
+    "translation": "重新选择",
+    "context": "官"
   },
   {
     "index": 216,
     "key": "XY_Game_0142_0216",
     "original": "けってい",
-    "translation": "确定"
+    "translation": "确定",
+    "context": "官"
   },
   {
     "index": 217,
     "key": "XY_Game_0142_0217",
     "original": "つぎへ",
-    "translation": "继续"
+    "translation": "下一步",
+    "context": "官"
   },
   {
     "index": 218,
@@ -1286,12 +1304,14 @@
     "index": 230,
     "key": "XY_Game_0142_0230",
     "original": "こうにゅうずみ",
-    "translation": "已购买"
+    "translation": "已购入",
+    "context": "官"
   },
   {
     "index": 231,
     "key": "XY_Game_0142_0231",
     "original": "もどる",
-    "translation": "返回"
+    "translation": "返回",
+    "context": "官"
   }
 ]

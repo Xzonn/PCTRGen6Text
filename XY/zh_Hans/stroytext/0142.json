@@ -3,19 +3,22 @@
     "index": 0,
     "key": "XY_Story_0142_0000",
     "original": "[VAR 0100(0000)]は\n[VAR FF00(0002)][VAR 0109(0001)][VAR FF00(0000)]を　てにいれた！",
-    "translation": "[VAR 0100(0000)]获得了[VAR FF00(0002)][VAR 0109(0001)][VAR FF00(0000)]！"
+    "translation": "[VAR 0100(0000)]\n得到了[VAR FF00(0002)][VAR 0109(0001)][VAR FF00(0000)]！",
+    "context": "官"
   },
   {
     "index": 1,
     "key": "XY_Story_0142_0001",
     "original": "[VAR 0100(0000)]は\n[VAR FF00(0002)][VAR 0109(0001)][VAR FF00(0000)]を　てにいれた！",
-    "translation": "[VAR 0100(0000)]获得了[VAR FF00(0002)][VAR 0109(0001)][VAR FF00(0000)]！"
+    "translation": "[VAR 0100(0000)]\n得到了[VAR FF00(0002)][VAR 0109(0001)][VAR FF00(0000)]！",
+    "context": "官"
   },
   {
     "index": 2,
     "key": "XY_Story_0142_0002",
     "original": "[VAR 0100(0000)]は\n[VAR FF00(0002)][VAR 0109(0001)][VAR FF00(0000)]を　てにいれた！",
-    "translation": "[VAR 0100(0000)]获得了[VAR FF00(0002)][VAR 0109(0001)][VAR FF00(0000)]！"
+    "translation": "[VAR 0100(0000)]\n得到了[VAR FF00(0002)][VAR 0109(0001)][VAR FF00(0000)]！",
+    "context": "官"
   },
   {
     "index": 3,
@@ -39,7 +42,8 @@
     "index": 6,
     "key": "XY_Story_0142_0006",
     "original": "[VAR 0100(0000)]は　[VAR 0109(0001)]\n「[VAR 0107(0002)]」を　みつけた！",
-    "translation": "[VAR 0100(0000)]找到了[VAR 0109(0001)][VAR 0107(0002)]！"
+    "translation": "[VAR 0100(0000)]找到了\n[VAR 0109(0001)]\\r\n“[VAR 0107(0002)]”！",
+    "context": "官"
   },
   {
     "index": 7,
@@ -51,13 +55,15 @@
     "index": 8,
     "key": "XY_Story_0142_0008",
     "original": "[VAR 0109(0000)]を　てにいれた！\\c\nざんねん！\nバッグが　いっぱいだ……",
-    "translation": "你获得了[VAR 0109(0000)]，但是你的\n包包已经装不下它了。"
+    "translation": "得到了[VAR 0109(0000)]！\\c\n真遗憾！\n包包已满……",
+    "context": "官"
   },
   {
     "index": 9,
     "key": "XY_Story_0142_0009",
     "original": "[VAR 0100(0000)]は　[VAR 0109(0001)]を\n[VAR FF00(0002)][VAR 0112(0002)]ポケット[VAR FF00(0000)]に　しまった",
-    "translation": "[VAR 0100(0000)]把[VAR 0109(0001)]放进了\n[VAR FF00(0002)][VAR 0112(0002)]口袋[VAR FF00(0000)]中。"
+    "translation": "[VAR 0100(0000)]把[VAR 0109(0001)]\n放入了[VAR FF00(0002)][VAR 0112(0002)]口袋[VAR FF00(0000)]里。",
+    "context": "官"
   },
   {
     "index": 10,
@@ -116,12 +122,14 @@
     "index": 19,
     "key": "XY_Story_0142_0019",
     "original": "[VAR 0100(0000)]は　[VAR 0101(0002)]に\n[VAR 0127(0001)]を\\r\nつけてあげた！",
-    "translation": "[VAR 0100(0000)]把[VAR 0127(0001)]戴在了\n[VAR 0101(0002)]的身上。"
+    "translation": "[VAR 0100(0000)]给[VAR 0101(0002)]戴上了\n[VAR 0127(0001)]！",
+    "context": "官"
   },
   {
     "index": 20,
     "key": "XY_Story_0142_0020",
     "original": "[VAR 0100(0000)]は\n[VAR FF00(0002)][VAR 0109(0001)][VAR FF00(0000)]を　てにいれた！",
-    "translation": "[VAR 0100(0000)]获得了[VAR FF00(0002)][VAR 0109(0001)][VAR FF00(0000)]！"
+    "translation": "[VAR 0100(0000)]\n得到了[VAR FF00(0002)][VAR 0109(0001)][VAR FF00(0000)]！",
+    "context": "官"
   }
 ]

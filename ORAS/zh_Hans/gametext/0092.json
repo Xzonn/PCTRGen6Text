@@ -9,13 +9,15 @@
     "index": 1,
     "key": "ORAS_Game_0092_0001",
     "original": "どこの　パソコンに　せつぞくして\nつうしんを　しますか？",
-    "translation": "要连接哪台电脑呢？"
+    "translation": "要连接哪台电脑？",
+    "context": "官"
   },
   {
     "index": 2,
     "key": "ORAS_Game_0092_0002",
     "original": "だれかのパソコン",
-    "translation": "某人的电脑"
+    "translation": "某人的电脑",
+    "context": "官"
   },
   {
     "index": 3,
@@ -27,7 +29,8 @@
     "index": 4,
     "key": "ORAS_Game_0092_0004",
     "original": "きろくをみる",
-    "translation": "记录"
+    "translation": "查看记录",
+    "context": "官"
   },
   {
     "index": 5,
@@ -44,13 +47,15 @@
     "index": 7,
     "key": "ORAS_Game_0092_0007",
     "original": "スイッチをきる",
-    "translation": "关机"
+    "translation": "关闭电源",
+    "context": "官"
   },
   {
     "index": 8,
     "key": "ORAS_Game_0092_0008",
     "original": "ポケモンを　あずける",
-    "translation": "存放宝可梦"
+    "translation": "寄放宝可梦",
+    "context": "官"
   },
   {
     "index": 9,
@@ -74,7 +79,8 @@
     "index": 12,
     "key": "ORAS_Game_0092_0012",
     "original": "さようなら",
-    "translation": "注销"
+    "translation": "再见",
+    "context": "官"
   },
   {
     "index": 13,
@@ -127,13 +133,15 @@
     "index": 21,
     "key": "ORAS_Game_0092_0021",
     "original": "しゃしんをみる",
-    "translation": "查看最新的照片"
+    "translation": "查看相片",
+    "context": "官"
   },
   {
     "index": 22,
     "key": "ORAS_Game_0092_0022",
     "original": "でんどういり",
-    "translation": "进入名人堂"
+    "translation": "登入名人堂",
+    "context": "官"
   },
   {
     "index": 23,
@@ -191,13 +199,15 @@
     "index": 32,
     "key": "ORAS_Game_0092_0032",
     "original": "ぜんこくずかんの　ひょうか",
-    "translation": "全国图鉴"
+    "translation": "全国图鉴",
+    "context": "官"
   },
   {
     "index": 33,
     "key": "ORAS_Game_0092_0033",
     "original": "さようなら",
-    "translation": "注销"
+    "translation": "再见",
+    "context": "官"
   },
   {
     "index": 34,

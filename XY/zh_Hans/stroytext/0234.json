@@ -63,7 +63,8 @@
     "index": 10,
     "key": "XY_Story_0234_0010",
     "original": "ラッサンブレ　サリューエ！",
-    "translation": "预备！\\c\n开始！"
+    "translation": "做好觉悟吧！！",
+    "context": "官"
   },
   {
     "index": 11,
@@ -105,13 +106,15 @@
     "index": 17,
     "key": "XY_Story_0234_0017",
     "original": "そうです",
-    "translation": "嗯，没错"
+    "translation": "没错",
+    "context": "官"
   },
   {
     "index": 18,
     "key": "XY_Story_0234_0018",
     "original": "ちがいます",
-    "translation": "你认错人了"
+    "translation": "不是",
+    "context": "官"
   },
   {
     "index": 19,
@@ -171,7 +174,8 @@
     "index": 28,
     "key": "XY_Story_0234_0028",
     "original": "キナンステーション",
-    "translation": "奇楠车站"
+    "translation": "奇楠车站",
+    "context": "官"
   },
   {
     "index": 29,
@@ -213,7 +217,8 @@
     "index": 35,
     "key": "XY_Story_0234_0035",
     "original": "[VAR 0100(0000)]は\n[VAR FF00(0002)][VAR 0109(0001)][VAR FF00(0000)]を　てにいれた！",
-    "translation": "[VAR 0100(0000)]获得了[VAR FF00(0002)][VAR 0109(0001)][VAR FF00(0000)]！"
+    "translation": "[VAR 0100(0000)]\n得到了[VAR FF00(0002)][VAR 0109(0001)][VAR FF00(0000)]！",
+    "context": "官"
   },
   {
     "index": 36,

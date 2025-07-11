@@ -3,13 +3,15 @@
     "index": 0,
     "key": "ORAS_Game_0139_0000",
     "original": "はい",
-    "translation": "想"
+    "translation": "是",
+    "context": "官"
   },
   {
     "index": 1,
     "key": "ORAS_Game_0139_0001",
     "original": "いいえ",
-    "translation": "不想"
+    "translation": "否",
+    "context": "官"
   },
   {
     "index": 2,
@@ -44,19 +46,21 @@
     "index": 7,
     "key": "ORAS_Game_0139_0007",
     "original": "ニンテンドー3DSカメラへ\nしゃしんを　ほぞんしました！\\c\nごちゅうい！\\c\nほぞんした　しゃしんは\nようりょうが　おおきいため\\c\n『ポケモングローバルリンク』へ\nおくることが　できません！",
-    "translation": "这张照片已经被保存到你的任天堂\n3DS相机里面了！\\c\n友情提示！\\c\n由于文件大小问题，被保存的照片是不能\n上传到宝可梦全球链接里去的。"
+    "translation": "这张照片已经被保存到你的任天堂\n3DS相机里面了！\\c\n友情提示！\\c\n由于文件大小问题，被保存的照片是不能\n上传到宝可梦全球连接里去的。"
   },
   {
     "index": 8,
     "key": "ORAS_Game_0139_0008",
     "original": "SDカードの　ようりょうが\nたりません\\c\nしゃしんの　ほぞんに\nしっぱい　しました",
-    "translation": "你的SD卡空间不够了呢，所以\n这张照片就没法保存了。"
+    "translation": "SD卡的空间不足。\n相片保存失败。",
+    "context": "官"
   },
   {
     "index": 9,
     "key": "ORAS_Game_0139_0009",
     "original": "ニンテンドー3DSカメラの\nしゃしんが　いっぱいで\\r\nこれいじょう　ほぞんできません\\c\nしゃしんの　ほぞんに\nしっぱい　しました",
-    "translation": "你的任天堂3DS相机应用已经\n无法储存新的照片了。\\c\n所以这张照片就没法保存了。"
+    "translation": "《Nintendo 3DS Camera》的相片已满，\n无法再保存更多。\\c\n相片保存失败。",
+    "context": "官"
   },
   {
     "index": 10,
@@ -68,7 +72,8 @@
     "index": 11,
     "key": "ORAS_Game_0139_0011",
     "original": "しゃしんの　ほぞんに\nしっぱい　しました",
-    "translation": "保存照片失败。"
+    "translation": "相片保存失败。",
+    "context": "官"
   },
   {
     "index": 12,
@@ -79,6 +84,7 @@
     "index": 13,
     "key": "ORAS_Game_0139_0013",
     "original": "おわる",
-    "translation": "完成"
+    "translation": "结束",
+    "context": "官"
   }
 ]

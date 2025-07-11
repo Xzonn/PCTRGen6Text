@@ -111,7 +111,8 @@
     "index": 18,
     "key": "XY_Game_0060_0018",
     "original": "おすすめに　する",
-    "translation": "收藏"
+    "translation": "我的最爱",
+    "context": "官"
   },
   {
     "index": 19,
@@ -123,19 +124,22 @@
     "index": 20,
     "key": "XY_Game_0060_0020",
     "original": "みる",
-    "translation": "查看"
+    "translation": "看",
+    "context": "官"
   },
   {
     "index": 21,
     "key": "XY_Game_0060_0021",
     "original": "へんしゅうする",
-    "translation": "编辑"
+    "translation": "编辑",
+    "context": "官"
   },
   {
     "index": 22,
     "key": "XY_Game_0060_0022",
     "original": "やめる",
-    "translation": "返回"
+    "translation": "退出",
+    "context": "官"
   },
   {
     "index": 23,
@@ -153,13 +157,15 @@
     "index": 25,
     "key": "XY_Game_0060_0025",
     "original": "おまかせ",
-    "translation": "随便弄弄"
+    "translation": "自主行动",
+    "context": "官"
   },
   {
     "index": 26,
     "key": "XY_Game_0060_0026",
     "original": "みせるのをやめる",
-    "translation": "不展示"
+    "translation": "不显示",
+    "context": "官"
   },
   {
     "index": 27,
@@ -183,7 +189,8 @@
     "index": 30,
     "key": "XY_Game_0060_0030",
     "original": "しゃしんをとる",
-    "translation": "拍张照片"
+    "translation": "拍摄相片",
+    "context": "官"
   },
   {
     "index": 31,
@@ -201,7 +208,8 @@
     "index": 33,
     "key": "XY_Game_0060_0033",
     "original": "はじめからみる",
-    "translation": "从头再看"
+    "translation": "从最开始重来",
+    "context": "官"
   },
   {
     "index": 34,
@@ -219,7 +227,8 @@
     "index": 36,
     "key": "XY_Game_0060_0036",
     "original": "ほぞんに　しっぱい　しました",
-    "translation": "保存失败。"
+    "translation": "写入记录失败。",
+    "context": "官"
   },
   {
     "index": 37,
@@ -243,13 +252,15 @@
     "index": 40,
     "key": "XY_Game_0060_0040",
     "original": "たのしい",
-    "translation": "搞怪"
+    "translation": "开心",
+    "context": "官"
   },
   {
     "index": 41,
     "key": "XY_Game_0060_0041",
     "original": "かわいい",
-    "translation": "可爱"
+    "translation": "可爱",
+    "context": "官"
   },
   {
     "index": 42,
@@ -324,19 +335,22 @@
     "index": 54,
     "key": "XY_Game_0060_0054",
     "original": "ほぞんする",
-    "translation": "保存"
+    "translation": "记录",
+    "context": "官"
   },
   {
     "index": 55,
     "key": "XY_Game_0060_0055",
     "original": "ほぞんしない",
-    "translation": "不保存"
+    "translation": "不保存",
+    "context": "官"
   },
   {
     "index": 56,
     "key": "XY_Game_0060_0056",
     "original": "もどる",
-    "translation": "返回"
+    "translation": "返回",
+    "context": "官"
   },
   {
     "index": 57,
@@ -366,7 +380,8 @@
     "index": 61,
     "key": "XY_Game_0060_0061",
     "original": "けす",
-    "translation": "重置"
+    "translation": "删除",
+    "context": "官"
   },
   {
     "index": 62,
@@ -378,7 +393,8 @@
     "index": 63,
     "key": "XY_Game_0060_0063",
     "original": "はいけい",
-    "translation": "背景"
+    "translation": "背景",
+    "context": "官"
   },
   {
     "index": 64,
@@ -390,7 +406,8 @@
     "index": 65,
     "key": "XY_Game_0060_0065",
     "original": "ふつう",
-    "translation": "普通"
+    "translation": "普通",
+    "context": "官"
   },
   {
     "index": 66,
@@ -444,13 +461,15 @@
     "index": 74,
     "key": "XY_Game_0060_0074",
     "original": "トレーナー",
-    "translation": "训练家"
+    "translation": "训练家",
+    "context": "官"
   },
   {
     "index": 75,
     "key": "XY_Game_0060_0075",
     "original": "うちゅう",
-    "translation": "太空"
+    "translation": "宇宙",
+    "context": "官"
   },
   {
     "index": 76,
@@ -498,13 +517,15 @@
     "index": 83,
     "key": "XY_Game_0060_0083",
     "original": "もり",
-    "translation": "森林"
+    "translation": "森林",
+    "context": "官"
   },
   {
     "index": 84,
     "key": "XY_Game_0060_0084",
     "original": "ドット",
-    "translation": "圆点"
+    "translation": "圆点",
+    "context": "官"
   },
   {
     "index": 85,
@@ -552,7 +573,8 @@
     "index": 92,
     "key": "XY_Game_0060_0092",
     "original": "ミアレシティ",
-    "translation": "密阿雷市"
+    "translation": "密阿雷市",
+    "context": "官"
   },
   {
     "index": 93,
@@ -1134,13 +1156,15 @@
     "index": 189,
     "key": "XY_Game_0060_0189",
     "original": "はしる",
-    "translation": "跑"
+    "translation": "奔跑",
+    "context": "官"
   },
   {
     "index": 190,
     "key": "XY_Game_0060_0190",
     "original": "あるく",
-    "translation": "走"
+    "translation": "行走",
+    "context": "官"
   },
   {
     "index": 191,
@@ -1272,25 +1296,29 @@
     "index": 212,
     "key": "XY_Game_0060_0212",
     "original": "はしる",
-    "translation": "跑"
+    "translation": "奔跑",
+    "context": "官"
   },
   {
     "index": 213,
     "key": "XY_Game_0060_0213",
     "original": "あるく",
-    "translation": "走"
+    "translation": "行走",
+    "context": "官"
   },
   {
     "index": 214,
     "key": "XY_Game_0060_0214",
     "original": "シルエット",
-    "translation": "剪影"
+    "translation": "剪影",
+    "context": "官"
   },
   {
     "index": 215,
     "key": "XY_Game_0060_0215",
     "original": "ふつう",
-    "translation": "普通"
+    "translation": "普通",
+    "context": "官"
   },
   {
     "index": 216,
@@ -1380,7 +1408,8 @@
     "index": 230,
     "key": "XY_Game_0060_0230",
     "original": "はなび",
-    "translation": "烟火"
+    "translation": "冲天烟花",
+    "context": "官"
   },
   {
     "index": 231,
@@ -1398,19 +1427,22 @@
     "index": 233,
     "key": "XY_Game_0060_0233",
     "original": "あめ",
-    "translation": "雨"
+    "translation": "下雨",
+    "context": "官"
   },
   {
     "index": 234,
     "key": "XY_Game_0060_0234",
     "original": "にじ",
-    "translation": "彩虹"
+    "translation": "彩虹",
+    "context": "官"
   },
   {
     "index": 235,
     "key": "XY_Game_0060_0235",
     "original": "オーロラ",
-    "translation": "晨曦"
+    "translation": "极光",
+    "context": "官"
   },
   {
     "index": 236,
@@ -1422,13 +1454,15 @@
     "index": 237,
     "key": "XY_Game_0060_0237",
     "original": "かみなり",
-    "translation": "闪电"
+    "translation": "打雷",
+    "context": "官"
   },
   {
     "index": 238,
     "key": "XY_Game_0060_0238",
     "original": "こおり",
-    "translation": "冰"
+    "translation": "冰冻",
+    "context": "官"
   },
   {
     "index": 239,
@@ -1458,13 +1492,15 @@
     "index": 243,
     "key": "XY_Game_0060_0243",
     "original": "ひょうじょう",
-    "translation": "面部表情"
+    "translation": "表情",
+    "context": "官"
   },
   {
     "index": 244,
     "key": "XY_Game_0060_0244",
     "original": "め",
-    "translation": "眼睛"
+    "translation": "眼睛",
+    "context": "官"
   },
   {
     "index": 245,
@@ -1518,7 +1554,8 @@
     "index": 253,
     "key": "XY_Game_0060_0253",
     "original": "くち",
-    "translation": "嘴"
+    "translation": "嘴",
+    "context": "官"
   },
   {
     "index": 254,
@@ -1536,7 +1573,8 @@
     "index": 256,
     "key": "XY_Game_0060_0256",
     "original": "あー",
-    "translation": "啊"
+    "translation": "啊～",
+    "context": "官"
   },
   {
     "index": 257,
@@ -1578,7 +1616,8 @@
     "index": 263,
     "key": "XY_Game_0060_0263",
     "original": "わーい",
-    "translation": "哇"
+    "translation": "耶～",
+    "context": "官"
   },
   {
     "index": 264,
@@ -1596,7 +1635,8 @@
     "index": 266,
     "key": "XY_Game_0060_0266",
     "original": "びっくり",
-    "translation": "惊讶"
+    "translation": "惊讶",
+    "context": "官"
   },
   {
     "index": 267,
@@ -1620,13 +1660,15 @@
     "index": 270,
     "key": "XY_Game_0060_0270",
     "original": "ポケモン",
-    "translation": "宝可梦"
+    "translation": "宝可梦",
+    "context": "官"
   },
   {
     "index": 271,
     "key": "XY_Game_0060_0271",
     "original": "[VAR 0102(0000)]を　だす",
-    "translation": "让[VAR 0102(0000)]参演"
+    "translation": "叫出[VAR 0102(0000)]",
+    "context": "官"
   },
   {
     "index": 272,

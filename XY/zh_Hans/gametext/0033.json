@@ -3,7 +3,8 @@
     "index": 0,
     "key": "XY_Game_0033_0000",
     "original": "―\n―",
-    "translation": "―\n―"
+    "translation": "―\n―",
+    "context": "官"
   },
   {
     "index": 1,
@@ -39,7 +40,7 @@
     "index": 6,
     "key": "XY_Game_0033_0006",
     "original": "だれも　ばくはつが\nできなくなる。",
-    "translation": "阻止自爆类型招式发动。"
+    "translation": "阻止玉石俱碎类型招式发动。"
   },
   {
     "index": 7,
@@ -303,7 +304,8 @@
     "index": 50,
     "key": "XY_Game_0033_0050",
     "original": "やせいの　ポケモンから\nかならず　にげられる。",
-    "translation": "与野生宝可梦相遇时\n一定可以逃跑。"
+    "translation": "一定能从野生宝可梦\n那儿逃走。",
+    "context": "官"
   },
   {
     "index": 51,
@@ -429,7 +431,8 @@
     "index": 71,
     "key": "XY_Game_0033_0071",
     "original": "せんとうで　あいてを\nにげられなくする。",
-    "translation": "阻止对手宝可梦离场。"
+    "translation": "在战斗中让对手无法逃走。",
+    "context": "官"
   },
   {
     "index": 72,
@@ -489,7 +492,8 @@
     "index": 81,
     "key": "XY_Game_0033_0081",
     "original": "てんきが　あられのとき\nかいひりつが　あがる。",
-    "translation": "在冰雹天气时\n回避率提升。"
+    "translation": "冰雹天气时，\n闪避率会提高。",
+    "context": "官"
   },
   {
     "index": 82,
@@ -537,7 +541,8 @@
     "index": 89,
     "key": "XY_Game_0033_0089",
     "original": "パンチを　つかう　わざの\nいりょくが　あがる。",
-    "translation": "拳击类招式威力提升。"
+    "translation": "使用拳类招式的威力会提高。",
+    "context": "官"
   },
   {
     "index": 90,
@@ -591,7 +596,8 @@
     "index": 98,
     "key": "XY_Game_0033_0098",
     "original": "こうげき　いがいでは\nダメージを　うけない。",
-    "translation": "宝可梦将不会受到\n间接伤害。"
+    "translation": "不会受到攻击以外的伤害。",
+    "context": "官"
   },
   {
     "index": 99,
@@ -621,7 +627,8 @@
     "index": 103,
     "key": "XY_Game_0033_0103",
     "original": "もっている　どうぐを\nつかうことが　できない。",
-    "translation": "宝可梦不能使用持有物。"
+    "translation": "无法使用持有的道具。",
+    "context": "官"
   },
   {
     "index": 104,
@@ -729,7 +736,8 @@
     "index": 121,
     "key": "XY_Game_0033_0121",
     "original": "もっている　プレートで\nタイプが　かわる。",
-    "translation": "携带相应石板时改变\n自身的属性。"
+    "translation": "属性会根据持有的石板而改变。",
+    "context": "官"
   },
   {
     "index": 122,
@@ -795,7 +803,8 @@
     "index": 132,
     "key": "XY_Game_0033_0132",
     "original": "みかたの　ダメージを\nへらすことができる。",
-    "translation": "减轻同伴受到的伤害。"
+    "translation": "可以减少我方的伤害。",
+    "context": "官"
   },
   {
     "index": 133,
@@ -807,13 +816,15 @@
     "index": 134,
     "key": "XY_Game_0033_0134",
     "original": "じぶんの　おもさが\n２ばいに　なる。",
-    "translation": "自身体重加倍。"
+    "translation": "自身的重量会变为２倍。",
+    "context": "官"
   },
   {
     "index": 135,
     "key": "XY_Game_0033_0135",
     "original": "じぶんの　おもさが\nはんぶんに　なる。",
-    "translation": "自身体重减半。"
+    "translation": "自身的重量会减半。",
+    "context": "官"
   },
   {
     "index": 136,
@@ -837,7 +848,8 @@
     "index": 139,
     "key": "XY_Game_0033_0139",
     "original": "つかった　きのみを\nなんかいも　つくりだす。",
-    "translation": "使用过的树果可能被收回。"
+    "translation": "可以多次制作出\n已被使用掉的树果。",
+    "context": "官"
   },
   {
     "index": 140,
@@ -885,7 +897,8 @@
     "index": 147,
     "key": "XY_Game_0033_0147",
     "original": "へんかわざを　うけにくい\nからだに　なっている。",
-    "translation": "有可能不受到变化\n招式的影响。"
+    "translation": "成为不易受到变化招式\n攻击的身体。",
+    "context": "官"
   },
   {
     "index": 148,
@@ -903,7 +916,8 @@
     "index": 150,
     "key": "XY_Game_0033_0150",
     "original": "めのまえの　ポケモンに\nへんしん　してしまう。",
-    "translation": "变身成对手的样子。"
+    "translation": "变身为当前面对的宝可梦。",
+    "context": "官"
   },
   {
     "index": 151,
@@ -951,7 +965,8 @@
     "index": 158,
     "key": "XY_Game_0033_0158",
     "original": "へんかわざを　せんせいで\nだすことが　できる。",
-    "translation": "使用变化招式将会先出。"
+    "translation": "可以率先使出变化招式。",
+    "context": "官"
   },
   {
     "index": 159,
@@ -1023,7 +1038,8 @@
     "index": 170,
     "key": "XY_Game_0033_0170",
     "original": "わざを　あてた　あいての\nどうぐを　うばってしまう。",
-    "translation": "击中对方时，偷取\n其持有物。"
+    "translation": "夺走被自己的招式\n击中的对手的道具。",
+    "context": "官"
   },
   {
     "index": 171,
@@ -1053,7 +1069,8 @@
     "index": 175,
     "key": "XY_Game_0033_0175",
     "original": "みかたの　ポケモンは\nねむらなくなる。",
-    "translation": "保护同伴不陷入睡眠。"
+    "translation": "我方的宝可梦\n不会变为睡眠状态。",
+    "context": "官"
   },
   {
     "index": 176,
@@ -1071,13 +1088,15 @@
     "index": 178,
     "key": "XY_Game_0033_0178",
     "original": "はどうの　わざの\nいりょくが　たかい。",
-    "translation": "波动类招式威力提升。"
+    "translation": "波动和波导类招式的\n威力会提高。",
+    "context": "官"
   },
   {
     "index": 179,
     "key": "XY_Game_0033_0179",
     "original": "グラスフィールドのとき\nぼうぎょが　あがる。",
-    "translation": "在草地上时防御提升。"
+    "translation": "在青草场地时，\n防御会提高。",
+    "context": "官"
   },
   {
     "index": 180,
@@ -1119,7 +1138,8 @@
     "index": 186,
     "key": "XY_Game_0033_0186",
     "original": "ぜんいんの　あくタイプの\nわざが　つよくなる。",
-    "translation": "提升恶属性招式的威力。"
+    "translation": "全体的恶属性招式变强。",
+    "context": "官"
   },
   {
     "index": 187,

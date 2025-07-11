@@ -3,19 +3,21 @@
     "index": 0,
     "key": "ORAS_Game_0103_0000",
     "original": "\nゲームを　はじめるための　じゅんびと\nついかデータの　さくせいを\nしています\n\nSDカードを　ぬいたり\nでんげんを　きったり\nしないで　ください",
-    "translation": "\n游戏加载中，\n正在创建外部数据。\n\n请不要取出SD卡或关闭电源。"
+    "translation": "\n正在进行开始游戏的准备\n以及追加数据的创建。\n\n请不要拔出SD卡\n或是切断电源。",
+    "context": "官"
   },
   {
     "index": 1,
     "key": "ORAS_Game_0103_0001",
     "original": "じゅうじボタンで　げんごを　えらんで\nAボタンで　けってい　します\n\n[VAR FF00(0001)]いちど　けっていした　げんごは\nとちゅうで　へんこう　できません[VAR FF00(0000)]\n\nよくわからない　ときは\nほごしゃと　いっしょに\nえらんでください",
-    "translation": "请使用十字键选择一个语言，并按A键确认。\n\n[VAR FF00(0001)]友情提示：语言一经设定，将无法在游戏中更改。\n如果您想联网，请使用英文或日文精灵名称。\n请优先使用日文版存档。[VAR FF00(0000)]\n\n如果您不确定该如何选择语言，请向他人寻求帮助。"
+    "translation": "请使用十字键选择一个语言，并按A键确认。\n\n[VAR FF00(0001)]语言一经设定，将无法在游戏中更改。\n如需联网，请使用英文或日文名称。\n请优先使用日文版存档。[VAR FF00(0000)]\n\n如果您不确定该如何选择语言，请向他人寻求帮助。"
   },
   {
     "index": 2,
     "key": "ORAS_Game_0103_0002",
     "original": "\n\nこの　げんごで\nゲームを　はじめますか？\n\n\n[VAR FF00(0001)]いちど　けっていした　げんごは\nとちゅうで　へんこう　できません[VAR FF00(0000)]",
-    "translation": "\n\n确定要选择这种语言吗？\n\n[VAR FF00(0001)]友情提示：语言一经设定，将无法在游戏中更改。[VAR FF00(0000)]"
+    "translation": "\n\n要以这个语言开始游戏吗？\n\n\n[VAR FF00(0001)]语言一旦确定，中途无法更改。[VAR FF00(0000)]",
+    "context": "官"
   },
   {
     "index": 3,
@@ -26,67 +28,74 @@
     "index": 4,
     "key": "ORAS_Game_0103_0004",
     "original": "ポケットモンスター アルファサファイア　を",
-    "translation": "您想玩哪种文字的精灵宝可梦阿尔法蓝宝石呢？"
+    "translation": "您想玩哪种文字的《宝可梦 阿尔法蓝宝石》呢？"
   },
   {
     "index": 5,
     "key": "ORAS_Game_0103_0005",
     "original": "ポケットモンスター オメガルビー　を",
-    "translation": "您想玩哪种文字的精灵宝可梦欧米伽红宝石呢？"
+    "translation": "您想玩哪种文字的《宝可梦 欧米伽红宝石》呢？"
   },
   {
     "index": 6,
     "key": "ORAS_Game_0103_0006",
     "original": "英語　で　あそぶ",
-    "translation": "简体中文（英文版存档）（不推荐）"
+    "translation": "以简体中文进行游戏（英文版存档，不推荐）"
   },
   {
     "index": 7,
     "key": "ORAS_Game_0103_0007",
     "original": "スペイン語　で　あそぶ",
-    "translation": "西班牙文"
+    "translation": "以西班牙语进行游戏",
+    "context": "官"
   },
   {
     "index": 8,
     "key": "ORAS_Game_0103_0008",
     "original": "フランス語　で　あそぶ",
-    "translation": "法文"
+    "translation": "以法语进行游戏",
+    "context": "官"
   },
   {
     "index": 9,
     "key": "ORAS_Game_0103_0009",
     "original": "ドイツ語　で　あそぶ",
-    "translation": "德文"
+    "translation": "以德语进行游戏",
+    "context": "官"
   },
   {
     "index": 10,
     "key": "ORAS_Game_0103_0010",
     "original": "イタリア語　で　あそぶ",
-    "translation": "意大利文"
+    "translation": "以意大利语进行游戏",
+    "context": "官"
   },
   {
     "index": 11,
     "key": "ORAS_Game_0103_0011",
     "original": "にほんご　で　あそぶ",
-    "translation": "简体中文（日文版存档）（推荐）"
+    "translation": "以简体中文进行游戏（日文版存档，推荐）"
   },
   {
     "index": 12,
     "key": "ORAS_Game_0103_0012",
     "original": "韓国語　で　あそぶ",
-    "translation": "韩文"
+    "translation": "以韩语进行游戏",
+    "context": "官"
   },
   {
     "index": 13,
     "key": "ORAS_Game_0103_0013",
     "original": "ゲームを　はじめる",
-    "translation": "开始游戏"
+    "translation": "开始游戏",
+    "context": "官"
   },
   {
     "index": 14,
     "key": "ORAS_Game_0103_0014",
     "original": "げんごを　えらびなおす",
-    "translation": "选择游戏语言"
+    "translation": "重新选择语言",
+    "context": "官"
   },
   {
     "index": 15,
@@ -98,13 +107,15 @@
     "index": 16,
     "key": "ORAS_Game_0103_0016",
     "original": "SDカードの\nついかデータが　こわれています\n\nAボタンを　おすと\nついかデータを　しょきか　します",
-    "translation": "SD卡中的数据已损坏，\n\n按A键初始化数据。"
+    "translation": "SD卡的追加数据已损坏。\n\n按Ａ键后初始化追加数据。",
+    "context": "官"
   },
   {
     "index": 17,
     "key": "ORAS_Game_0103_0017",
     "original": "SDカードを\nにんしき　できませんでした\n\nゲームを　しゅうりょうして\nやりなおして　ください",
-    "translation": "SD卡无法被识别，\n\n请退出游戏并重新进入。"
+    "translation": "无法识别SD卡。\n\n请结束游戏后重试。",
+    "context": "官"
   },
   {
     "index": 18,
@@ -116,7 +127,8 @@
     "index": 19,
     "key": "ORAS_Game_0103_0019",
     "original": "レポートを　しゅうふく　しています\n\nでんげんを　きらないで　ください",
-    "translation": "正在修复存档，\n\n不要关闭电源。"
+    "translation": "正在修复记录。\n\n请勿切断电源。",
+    "context": "官"
   },
   {
     "index": 20,

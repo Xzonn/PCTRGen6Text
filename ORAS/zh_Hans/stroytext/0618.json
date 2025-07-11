@@ -47,13 +47,13 @@
     "index": 8,
     "key": "ORAS_Story_0618_0008",
     "original": "ここは　トウカシティ\nしぜんと　ひとが　ふれあう　まち",
-    "translation": "橙华市\\c\n这座温馨的城市是一个适合人类\n与大自然和谐共处的地方。"
+    "translation": "这里是橙华市\n人与自然沟通的城市"
   },
   {
     "index": 9,
     "key": "ORAS_Story_0618_0009",
     "original": "「ミツルの　いえ」",
-    "translation": "满充的家"
+    "translation": "“满充的家”"
   },
   {
     "index": 10,
@@ -179,13 +179,15 @@
     "index": 30,
     "key": "ORAS_Story_0618_0030",
     "original": "…………",
-    "translation": "……"
+    "translation": "…………",
+    "context": "官"
   },
   {
     "index": 31,
     "key": "ORAS_Story_0618_0031",
     "original": "…………",
-    "translation": "……"
+    "translation": "…………",
+    "context": "官"
   },
   {
     "index": 32,
@@ -239,13 +241,13 @@
     "index": 40,
     "key": "ORAS_Story_0618_0040",
     "original": "[VAR FF00(0002)]１１８ばんどうろ[VAR FF00(0000)]って　ことは\nキンセツシティの　みぎがわ　かあ……",
-    "translation": "[VAR FF00(0002)]118号道路[VAR FF00(0000)]应该就位于\n紫堇市的东边吧？"
+    "translation": "[VAR FF00(0002)]１１８号道路[VAR FF00(0000)]应该就位于\n紫堇市的东边吧？"
   },
   {
     "index": 41,
     "key": "ORAS_Story_0618_0041",
     "original": "[VAR 0100(0000)]さん　せっかくですし\nいっしょに　キンセツシティまで　いきましょう！\\c\nぼくも　１１８ばんどうろ　まで\nいくつもり　ですし！",
-    "translation": "[VAR 0100(0000)]，咱们俩不如一起\n去紫堇市吧。\\c\n我一定会听从你爸爸的建议\n去118号道路看看的。"
+    "translation": "[VAR 0100(0000)]，咱们俩不如一起\n去紫堇市吧。\\c\n我一定会听从你爸爸的建议\n去１１８号道路看看的。"
   },
   {
     "index": 42,
@@ -281,7 +283,8 @@
     "index": 47,
     "key": "ORAS_Story_0618_0047",
     "original": "……ん？",
-    "translation": "哦？"
+    "translation": "哦……？",
+    "context": "官"
   },
   {
     "index": 48,
@@ -359,7 +362,8 @@
     "index": 60,
     "key": "ORAS_Story_0618_0060",
     "original": "……キィ……ッ……",
-    "translation": "啊……"
+    "translation": "嗯……",
+    "context": "官"
   },
   {
     "index": 61,
@@ -515,7 +519,8 @@
     "index": 86,
     "key": "ORAS_Story_0618_0086",
     "original": "じゃな",
-    "translation": "回见！"
+    "translation": "再会喽！",
+    "context": "官"
   },
   {
     "index": 87,
@@ -533,6 +538,7 @@
     "index": 89,
     "key": "ORAS_Story_0618_0089",
     "original": "じゃね！",
-    "translation": "回见！"
+    "translation": "再见啦～",
+    "context": "官"
   }
 ]

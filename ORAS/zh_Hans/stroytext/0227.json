@@ -21,19 +21,22 @@
     "index": 3,
     "key": "ORAS_Story_0227_0003",
     "original": "おあずかり　している\nおくりものは　もう　ありません\\c\nまたの　ごりようを\nおまちして　おります",
-    "translation": "您的东西就只有这些了，不过我也不知道\n您的下个包裹什么时候会到。"
+    "translation": "我这里已经没有您的神秘礼物了。\\c\n欢迎下次再来。",
+    "context": "官"
   },
   {
     "index": 4,
     "key": "ORAS_Story_0227_0004",
     "original": "またの　ごりようを\nおまちしております",
-    "translation": "希望我们下次还能\n为您服务！"
+    "translation": "期待您的再次光临。",
+    "context": "官"
   },
   {
     "index": 5,
     "key": "ORAS_Story_0227_0005",
     "original": "[VAR 0100(0000)]は\n[VAR 0101(0001)]を　うけとった！",
-    "translation": "[VAR 0100(0000)]收到了宝可梦[VAR 0101(0001)]。"
+    "translation": "[VAR 0100(0000)]接收了\n[VAR 0101(0001)]！",
+    "context": "官"
   },
   {
     "index": 6,
@@ -45,7 +48,8 @@
     "index": 7,
     "key": "ORAS_Story_0227_0007",
     "original": "[VAR 0100(0000)]は\n[VAR BD00(0007,0000,0000)][VAR 0109(0001)][VAR BD01]を　てにいれた！",
-    "translation": "[VAR 0100(0000)]收到了[VAR BD00(0007,0000,0000)][VAR 0109(0001)][VAR BD01]！"
+    "translation": "[VAR 0100(0000)]\n获得了[VAR BD00(0007,0000,0000)][VAR 0109(0001)][VAR BD01]！",
+    "context": "官"
   },
   {
     "index": 8,
@@ -69,7 +73,8 @@
     "index": 11,
     "key": "ORAS_Story_0227_0011",
     "original": "[VAR 0100(0000)]は\nポケモンのタマゴを　てにいれた！",
-    "translation": "[VAR 0100(0000)]收到了一个蛋。"
+    "translation": "[VAR 0100(0000)]\n获得了宝可梦蛋！",
+    "context": "官"
   },
   {
     "index": 12,

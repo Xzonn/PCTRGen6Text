@@ -15,7 +15,8 @@
     "index": 2,
     "key": "XY_Game_0146_0002",
     "original": "キャスケット",
-    "translation": "鸭舌帽"
+    "translation": "报童帽",
+    "context": "官"
   },
   {
     "index": 3,
@@ -27,7 +28,8 @@
     "index": 4,
     "key": "XY_Game_0146_0004",
     "original": "カラフルキャップ",
-    "translation": "彩色帽子"
+    "translation": "运动帽",
+    "context": "官"
   },
   {
     "index": 5,
@@ -39,7 +41,8 @@
     "index": 6,
     "key": "XY_Game_0146_0006",
     "original": "なかおれハット",
-    "translation": "中折礼帽"
+    "translation": "费多拉帽",
+    "context": "官"
   },
   {
     "index": 7,
@@ -57,7 +60,8 @@
     "index": 9,
     "key": "XY_Game_0146_0009",
     "original": "フリルタンクトップ",
-    "translation": "荷叶边背心"
+    "translation": "花边背心",
+    "context": "官"
   },
   {
     "index": 10,
@@ -255,7 +259,8 @@
     "index": 42,
     "key": "XY_Game_0146_0042",
     "original": "ハイソックス",
-    "translation": "及膝袜"
+    "translation": "及膝袜",
+    "context": "官"
   },
   {
     "index": 43,
@@ -291,13 +296,15 @@
     "index": 48,
     "key": "XY_Game_0146_0048",
     "original": "レギンス",
-    "translation": "打底裤"
+    "translation": "打底裤",
+    "context": "官"
   },
   {
     "index": 49,
     "key": "XY_Game_0146_0049",
     "original": "タイツ",
-    "translation": "裤袜"
+    "translation": "连裤袜",
+    "context": "官"
   },
   {
     "index": 50,
@@ -321,7 +328,8 @@
     "index": 53,
     "key": "XY_Game_0146_0053",
     "original": "ハイカットスニーカー",
-    "translation": "高帮运动鞋"
+    "translation": "高帮运动鞋",
+    "context": "官"
   },
   {
     "index": 54,
@@ -411,7 +419,8 @@
     "index": 68,
     "key": "XY_Game_0146_0068",
     "original": "ハンチング",
-    "translation": "狩猎帽"
+    "translation": "猎帽",
+    "context": "官"
   },
   {
     "index": 69,
@@ -423,7 +432,8 @@
     "index": 70,
     "key": "XY_Game_0146_0070",
     "original": "ニットぼう",
-    "translation": "绒帽"
+    "translation": "绒线帽",
+    "context": "官"
   },
   {
     "index": 71,
@@ -435,7 +445,8 @@
     "index": 72,
     "key": "XY_Game_0146_0072",
     "original": "なかおれハット",
-    "translation": "中折礼帽"
+    "translation": "费多拉帽",
+    "context": "官"
   },
   {
     "index": 73,
@@ -477,7 +488,8 @@
     "index": 79,
     "key": "XY_Game_0146_0079",
     "original": "フードつきパーカ",
-    "translation": "连帽衫"
+    "translation": "连帽卫衣",
+    "context": "官"
   },
   {
     "index": 80,
@@ -573,7 +585,8 @@
     "index": 95,
     "key": "XY_Game_0146_0095",
     "original": "ローファー",
-    "translation": "休闲鞋"
+    "translation": "乐福鞋",
+    "context": "官"
   },
   {
     "index": 96,

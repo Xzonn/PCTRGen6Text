@@ -31,13 +31,15 @@
     "index": 5,
     "key": "ORAS_Story_0251_0005",
     "original": "ぜんこくずかん",
-    "translation": "全国图鉴"
+    "translation": "全国图鉴",
+    "context": "官"
   },
   {
     "index": 6,
     "key": "ORAS_Story_0251_0006",
     "original": "やめる",
-    "translation": "算了吧"
+    "translation": "退出",
+    "context": "官"
   },
   {
     "index": 7,
@@ -376,7 +378,7 @@
     "index": 68,
     "key": "ORAS_Story_0251_0068",
     "original": "ＧＴＳを　使えるなら\nりよう　するのも　こうかてき　だろうな！",
-    "translation": "全球贸易中心也是一个用来完成\n图鉴的不错的手段。\\c\n有空别忘了去试试哦！"
+    "translation": "ＧＴＳ也是一个用来完成\n图鉴的不错的手段。\\c\n有空别忘了去试试哦！"
   },
   {
     "index": 69,

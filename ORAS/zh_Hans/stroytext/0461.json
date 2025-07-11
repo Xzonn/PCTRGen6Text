@@ -3,7 +3,8 @@
     "index": 0,
     "key": "ORAS_Story_0461_0000",
     "original": "デオキシスが　いんせきに\nはんのう　している……\\c\nつれている　デオキシスを\nいんせきに　ちかづけますか？",
-    "translation": "代欧奇希斯对这块陨石\n有反应……\\c\n你想让队中的代欧奇希斯\n和它接触吗？"
+    "translation": "代欧奇希斯正对陨石\n起反应……\\c\n要让你带着的代欧奇希斯\n靠近陨石吗？",
+    "context": "官"
   },
   {
     "index": 1,
@@ -15,42 +16,49 @@
     "index": 2,
     "key": "ORAS_Story_0461_0002",
     "original": "その　ポケモンは\nいんせきに　はんのう　していません",
-    "translation": "这只宝可梦对这块陨石\n没有一点反应。"
+    "translation": "这只宝可梦\n对陨石不起反应。",
+    "context": "官"
   },
   {
     "index": 3,
     "key": "ORAS_Story_0461_0003",
     "original": "タマゴは\nいんせきに　はんのう　していません",
-    "translation": "这个蛋对这块陨石没有\n一点反应。"
+    "translation": "蛋对陨石不起反应。",
+    "context": "官"
   },
   {
     "index": 4,
     "key": "ORAS_Story_0461_0004",
     "original": "[VAR 0102(0000)]は　バランスの　とれた\nじょうたいに　へんか　した！",
-    "translation": "[VAR 0102(0000)]变成了普通形态！"
+    "translation": "[VAR 0102(0000)]变成\n能力均衡的状态了！",
+    "context": "官"
   },
   {
     "index": 5,
     "key": "ORAS_Story_0461_0005",
     "original": "[VAR 0102(0000)]は　こうげきが　すぐれた\nじょうたいに　へんか　した！",
-    "translation": "[VAR 0102(0000)]变成了攻击形态！"
+    "translation": "[VAR 0102(0000)]变成\n攻击优越的状态了！",
+    "context": "官"
   },
   {
     "index": 6,
     "key": "ORAS_Story_0461_0006",
     "original": "[VAR 0102(0000)]は　ぼうぎょが　すぐれた\nじょうたいに　へんか　した！",
-    "translation": "[VAR 0102(0000)]变成了防御形态！"
+    "translation": "[VAR 0102(0000)]变成\n防御优越的状态了！",
+    "context": "官"
   },
   {
     "index": 7,
     "key": "ORAS_Story_0461_0007",
     "original": "[VAR 0102(0000)]は　すばやさが　ました\nじょうたいに　へんか　した！",
-    "translation": "[VAR 0102(0000)]变成了速度形态！"
+    "translation": "[VAR 0102(0000)]变成\n加快速度的状态了！",
+    "context": "官"
   },
   {
     "index": 8,
     "key": "ORAS_Story_0461_0008",
     "original": "うちゅうから　ふってきた\nふしぎな　いんせきが　ある……",
-    "translation": "这里有一块来自外太空的\n陨石呢……"
+    "translation": "这里有块\n从太空坠落的神奇陨石……",
+    "context": "官"
   }
 ]

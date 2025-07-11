@@ -29,13 +29,15 @@
     "index": 4,
     "key": "XY_Game_0061_0004",
     "original": "[VAR 0100(0000)]！",
-    "translation": "[VAR 0100(0000)]！"
+    "translation": "[VAR 0100(0000)]！",
+    "context": "官"
   },
   {
     "index": 5,
     "key": "XY_Game_0061_0005",
     "original": "[VAR 0100(0000)]！",
-    "translation": "[VAR 0100(0000)]！"
+    "translation": "[VAR 0100(0000)]！",
+    "context": "官"
   },
   {
     "index": 6,
@@ -77,13 +79,15 @@
     "index": 12,
     "key": "XY_Game_0061_0012",
     "original": "それは　[VAR 0100(0000)]！",
-    "translation": "这就是[VAR 0100(0000)]了。"
+    "translation": "我叫[VAR 0100(0000)]！",
+    "context": "官"
   },
   {
     "index": 13,
     "key": "XY_Game_0061_0013",
     "original": "それは　[VAR 0100(0000)]！",
-    "translation": "这就是[VAR 0100(0000)]了。"
+    "translation": "我叫[VAR 0100(0000)]！",
+    "context": "官"
   },
   {
     "index": 14,
@@ -125,13 +129,15 @@
     "index": 20,
     "key": "XY_Game_0061_0020",
     "original": "[VAR 0100(0000)]　です！",
-    "translation": "这就是[VAR 0100(0000)]了。"
+    "translation": "我是[VAR 0100(0000)]！",
+    "context": "官"
   },
   {
     "index": 21,
     "key": "XY_Game_0061_0021",
     "original": "[VAR 0100(0000)]　です！",
-    "translation": "这就是[VAR 0100(0000)]了。"
+    "translation": "我是[VAR 0100(0000)]！",
+    "context": "官"
   },
   {
     "index": 22,
@@ -365,13 +371,15 @@
     "index": 60,
     "key": "XY_Game_0061_0060",
     "original": "いけ！　[VAR 0102(0000)]！",
-    "translation": "[VAR 0102(0000)]，上吧！"
+    "translation": "上吧！[VAR 0102(0000)]！",
+    "context": "官"
   },
   {
     "index": 61,
     "key": "XY_Game_0061_0061",
     "original": "いけ！　[VAR 0102(0000)]！",
-    "translation": "[VAR 0102(0000)]，上吧！"
+    "translation": "上吧！[VAR 0102(0000)]！",
+    "context": "官"
   },
   {
     "index": 62,
@@ -545,13 +553,15 @@
     "index": 90,
     "key": "XY_Game_0061_0090",
     "original": "チャンピオン！",
-    "translation": "他就是冠军了。"
+    "translation": "冠军！",
+    "context": "官"
   },
   {
     "index": 91,
     "key": "XY_Game_0061_0091",
     "original": "チャンピオン！",
-    "translation": "她就是冠军了。"
+    "translation": "冠军！",
+    "context": "官"
   },
   {
     "index": 92,
@@ -1133,37 +1143,43 @@
     "index": 188,
     "key": "XY_Game_0061_0188",
     "original": "ハロー！",
-    "translation": "哈喽！"
+    "translation": "哈啰～！",
+    "context": "官"
   },
   {
     "index": 189,
     "key": "XY_Game_0061_0189",
     "original": "ハロー！",
-    "translation": "哈喽！"
+    "translation": "哈啰～！",
+    "context": "官"
   },
   {
     "index": 190,
     "key": "XY_Game_0061_0190",
     "original": "ボンジュール！",
-    "translation": "Bonjour！"
+    "translation": "Bonjour !",
+    "context": "官"
   },
   {
     "index": 191,
     "key": "XY_Game_0061_0191",
     "original": "ボンジュール！",
-    "translation": "Bonjour！"
+    "translation": "Bonjour !",
+    "context": "官"
   },
   {
     "index": 192,
     "key": "XY_Game_0061_0192",
     "original": "イエス！",
-    "translation": "好的！"
+    "translation": "Yes！",
+    "context": "官"
   },
   {
     "index": 193,
     "key": "XY_Game_0061_0193",
     "original": "イエス！",
-    "translation": "好的！"
+    "translation": "Yes！",
+    "context": "官"
   },
   {
     "index": 194,
@@ -1181,37 +1197,43 @@
     "index": 196,
     "key": "XY_Game_0061_0196",
     "original": "……　……　……",
-    "translation": "……　……　……"
+    "translation": "………………",
+    "context": "官"
   },
   {
     "index": 197,
     "key": "XY_Game_0061_0197",
     "original": "……　……　……",
-    "translation": "……　……　……"
+    "translation": "………………",
+    "context": "官"
   },
   {
     "index": 198,
     "key": "XY_Game_0061_0198",
     "original": "やっほー！",
-    "translation": "嗨！"
+    "translation": "呀嚯～！",
+    "context": "官"
   },
   {
     "index": 199,
     "key": "XY_Game_0061_0199",
     "original": "やっほー！",
-    "translation": "嗨！"
+    "translation": "呀嚯～！",
+    "context": "官"
   },
   {
     "index": 200,
     "key": "XY_Game_0061_0200",
     "original": "そう！",
-    "translation": "对！"
+    "translation": "确定！",
+    "context": "官"
   },
   {
     "index": 201,
     "key": "XY_Game_0061_0201",
     "original": "そう！",
-    "translation": "对！"
+    "translation": "确定！",
+    "context": "官"
   },
   {
     "index": 202,
@@ -1253,13 +1275,15 @@
     "index": 208,
     "key": "XY_Game_0061_0208",
     "original": "ざんねん！",
-    "translation": "好可惜啊。"
+    "translation": "太遗憾了！",
+    "context": "官"
   },
   {
     "index": 209,
     "key": "XY_Game_0061_0209",
     "original": "ざんねん！",
-    "translation": "好可惜啊。"
+    "translation": "太遗憾了！",
+    "context": "官"
   },
   {
     "index": 210,
@@ -1289,13 +1313,15 @@
     "index": 214,
     "key": "XY_Game_0061_0214",
     "original": "バイバイ！",
-    "translation": "拜拜！"
+    "translation": "拜拜！",
+    "context": "官"
   },
   {
     "index": 215,
     "key": "XY_Game_0061_0215",
     "original": "バイバイ！",
-    "translation": "拜拜！"
+    "translation": "拜拜！",
+    "context": "官"
   },
   {
     "index": 216,
@@ -1313,13 +1339,15 @@
     "index": 218,
     "key": "XY_Game_0061_0218",
     "original": "……！",
-    "translation": "啊？！"
+    "translation": "……！",
+    "context": "官"
   },
   {
     "index": 219,
     "key": "XY_Game_0061_0219",
     "original": "……！",
-    "translation": "啊？！"
+    "translation": "……！",
+    "context": "官"
   },
   {
     "index": 220,
@@ -1349,13 +1377,15 @@
     "index": 224,
     "key": "XY_Game_0061_0224",
     "original": "ちょっとまって！",
-    "translation": "等一下！"
+    "translation": "你等一下！",
+    "context": "官"
   },
   {
     "index": 225,
     "key": "XY_Game_0061_0225",
     "original": "ちょっとまって！",
-    "translation": "等一下！"
+    "translation": "你等一下！",
+    "context": "官"
   },
   {
     "index": 226,
@@ -1373,13 +1403,15 @@
     "index": 228,
     "key": "XY_Game_0061_0228",
     "original": "ありがとう！",
-    "translation": "谢啦！"
+    "translation": "谢谢！",
+    "context": "官"
   },
   {
     "index": 229,
     "key": "XY_Game_0061_0229",
     "original": "ありがとう！",
-    "translation": "谢啦！"
+    "translation": "谢谢！",
+    "context": "官"
   },
   {
     "index": 230,

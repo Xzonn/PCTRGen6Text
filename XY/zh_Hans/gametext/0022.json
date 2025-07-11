@@ -991,7 +991,7 @@
     "index": 172,
     "key": "XY_Game_0022_0172",
     "original": "ひとこと　アドバイス！\\c\nこの　さきの　さかを　くだっちまうと\n１１ばんどうろがわに　もどっちまうよ",
-    "translation": "给你个提示吧！\\c\n从前面的小坡下去，你就\n又回到11号道路了。"
+    "translation": "给你个提示吧！\\c\n从前面的小坡下去，你就\n又回到１１号道路了。"
   },
   {
     "index": 173,
@@ -1939,7 +1939,7 @@
     "index": 333,
     "key": "XY_Game_0022_0333",
     "original": "５ばんどうろ……\nベルサンどおり……\\r\n……オレたちの　ストリート\\c\n……あついのは　オレたちの　ポケモン\n……そして　トリック　なのさ……",
-    "translation": "5号道路是我们的地盘，知道吧？\\c\n我们管它叫斜坡道路……\\c\n想见识到一些疯狂的滑冰技巧\n和娴熟的宝可梦招式……\\c\n就去那里看看吧！"
+    "translation": "５号道路是我们的地盘，知道吧？\\c\n我们管它叫斜坡道路……\\c\n想见识到一些疯狂的滑冰技巧\n和娴熟的宝可梦招式……\\c\n就去那里看看吧！"
   },
   {
     "index": 334,
@@ -1951,7 +1951,8 @@
     "index": 335,
     "key": "XY_Game_0022_0335",
     "original": "ズッ！！",
-    "translation": "唉……"
+    "translation": "叽叽叽。",
+    "context": "官"
   },
   {
     "index": 336,
@@ -2659,7 +2660,7 @@
     "index": 453,
     "key": "XY_Game_0022_0453",
     "original": "１０ばんどうろの　いし……\nエネルギーに　かんけい　しています？",
-    "translation": "10号道路上的这些大石头和能量\n之间到底有什么关系呢……"
+    "translation": "１０号道路上的这些大石头和能量\n之间到底有什么关系呢……"
   },
   {
     "index": 454,
@@ -4457,7 +4458,7 @@
     "index": 762,
     "key": "XY_Game_0022_0762",
     "original": "これぞ\nローテーションバトル　～きわみ～……",
-    "translation": "轮盘对战就该是\n这样的嘛。"
+    "translation": "转盘对战就该是\n这样的嘛。"
   },
   {
     "index": 763,
@@ -4883,7 +4884,8 @@
     "index": 833,
     "key": "XY_Game_0022_0833",
     "original": "あーれー",
-    "translation": "什，什么？！"
+    "translation": "什～么～～？",
+    "context": "官"
   },
   {
     "index": 834,
@@ -5417,7 +5419,7 @@
     "index": 922,
     "key": "XY_Game_0022_0922",
     "original": "あれはてホテル　しってるかい？\nすごい　ひとがいるって　はなし",
-    "translation": "听说过荒废饭店吗？\\c\n有人说那里有个宗师级的轮滑手。"
+    "translation": "听说过荒废酒店吗？\\c\n有人说那里有个宗师级的轮滑手。"
   },
   {
     "index": 923,
@@ -6062,7 +6064,8 @@
     "index": 1031,
     "key": "XY_Game_0022_1031",
     "original": "チーン……",
-    "translation": "唉……"
+    "translation": "呼……",
+    "context": "官"
   },
   {
     "index": 1032,
@@ -6536,7 +6539,7 @@
     "index": 1113,
     "key": "XY_Game_0022_1113",
     "original": "つよい！　よわそうな　コラッタでも\nひっさつまえばを　つかえるってか！",
-    "translation": "原来如此……\\c\n就连表面上看起来这么\n弱小的小拉达……\\c\n在使用必杀门牙这样的招式时\n都会构成不小的威胁呢。"
+    "translation": "原来如此……\\c\n就连表面上看起来这么\n弱小的小拉达……\\c\n在使用终结门牙这样的招式时\n都会构成不小的威胁呢。"
   },
   {
     "index": 1114,
@@ -6952,7 +6955,8 @@
     "index": 1186,
     "key": "XY_Game_0022_1186",
     "original": "フンッ！",
-    "translation": "可恶！"
+    "translation": "哼！",
+    "context": "官"
   },
   {
     "index": 1187,
@@ -7012,19 +7016,22 @@
     "index": 1196,
     "key": "XY_Game_0022_1196",
     "original": "……　……",
-    "translation": "……"
+    "translation": "…………",
+    "context": "官"
   },
   {
     "index": 1197,
     "key": "XY_Game_0022_1197",
     "original": "……　……",
-    "translation": "……"
+    "translation": "…………",
+    "context": "官"
   },
   {
     "index": 1198,
     "key": "XY_Game_0022_1198",
     "original": "……　……",
-    "translation": "……"
+    "translation": "…………",
+    "context": "官"
   },
   {
     "index": 1199,
@@ -7807,7 +7814,8 @@
     "index": 1329,
     "key": "XY_Game_0022_1329",
     "original": "やれやれ……",
-    "translation": "唉……"
+    "translation": "呼……",
+    "context": "官"
   },
   {
     "index": 1330,

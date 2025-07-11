@@ -57,7 +57,7 @@
     "index": 9,
     "key": "ORAS_Story_0259_0009",
     "original": "トウカにむかう",
-    "translation": "104号道路（橙华市一侧）"
+    "translation": "前往橙华市"
   },
   {
     "index": 10,
@@ -69,13 +69,14 @@
     "index": 11,
     "key": "ORAS_Story_0259_0011",
     "original": "カイナにむかう",
-    "translation": "109号道路（凯那市一侧）"
+    "translation": "前往凯那市"
   },
   {
     "index": 12,
     "key": "ORAS_Story_0259_0012",
     "original": "やめる",
-    "translation": "先算了吧"
+    "translation": "退出",
+    "context": "官"
   },
   {
     "index": 13,

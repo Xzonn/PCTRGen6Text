@@ -16,7 +16,8 @@
     "index": 2,
     "key": "ORAS_Game_0084_0002",
     "original": "つうしんで　あそぶ",
-    "translation": "和网上的朋友一起玩"
+    "translation": "通过连接来玩",
+    "context": "官"
   },
   {
     "index": 3,
@@ -82,7 +83,8 @@
     "index": 13,
     "key": "ORAS_Game_0084_0013",
     "original": "なまえ",
-    "translation": "名称"
+    "translation": "名字",
+    "context": "官"
   },
   {
     "index": 14,
@@ -121,13 +123,15 @@
     "index": 19,
     "key": "ORAS_Game_0084_0019",
     "original": "レベル",
-    "translation": "等级"
+    "translation": "等级",
+    "context": "官"
   },
   {
     "index": 20,
     "key": "ORAS_Game_0084_0020",
     "original": "Lv.",
-    "translation": "Lv."
+    "translation": "Lv.",
+    "context": "官"
   },
   {
     "index": 21,
@@ -140,19 +144,22 @@
     "index": 22,
     "key": "ORAS_Game_0084_0022",
     "original": "タイプ",
-    "translation": "属性"
+    "translation": "属性",
+    "context": "官"
   },
   {
     "index": 23,
     "key": "ORAS_Game_0084_0023",
     "original": "のうりょく",
-    "translation": "潜力"
+    "translation": "能力",
+    "context": "官"
   },
   {
     "index": 24,
     "key": "ORAS_Game_0084_0024",
     "original": "わざ",
-    "translation": "第一个招式"
+    "translation": "招式",
+    "context": "官"
   },
   {
     "index": 25,
@@ -165,7 +172,8 @@
     "index": 26,
     "key": "ORAS_Game_0084_0026",
     "original": "とくせい",
-    "translation": "特性"
+    "translation": "特性",
+    "context": "官"
   },
   {
     "index": 27,
@@ -202,7 +210,8 @@
     "index": 32,
     "key": "ORAS_Game_0084_0032",
     "original": "もちもの",
-    "translation": "持有物"
+    "translation": "持有物",
+    "context": "官"
   },
   {
     "index": 33,
@@ -221,55 +230,59 @@
     "index": 35,
     "key": "ORAS_Game_0084_0035",
     "original": "すれちがいつうしんで\nニュースの　こうかんが　できます\n\nすれちがいつうしんを\nとうろく　しますか？",
-    "translation": "瞬间交错通讯是可以让你和\n其他玩家交换咨询的。\n\n要不要打开瞬间交错\n通讯功能呢？"
+    "translation": "瞬缘连接是可以让你和\n其他玩家交换咨询的。\n\n要不要打开\n瞬缘连接功能呢？"
   },
   {
     "index": 36,
     "key": "ORAS_Game_0084_0036",
     "original": "すれちがいつうしんを\nとうろく　しました！\n\n（このソフトを　しゅうりょう　しても\nすれちがいつうしんは　おこなわれます）",
-    "translation": "瞬间交错通讯已开启！\n\n（瞬间交错通讯在本游戏关闭后\n　仍然会处于开启状态。）"
+    "translation": "瞬缘连接已开启！\n\n（瞬缘连接在本游戏关闭后\n　仍然会处于开启状态。）"
   },
   {
     "index": 37,
     "key": "ORAS_Game_0084_0037",
     "original": "すれちがいつうしんが　いっぱいです\nほんたいせっていで　ほかの　ソフトの\nすれちがいつうしんを　やめてください",
-    "translation": "瞬间交错通讯数据已满。\n请先在系统设置中的瞬间交错通讯\n设置里取消其他游戏的\n瞬间交错通讯。"
+    "translation": "瞬缘连接数据已满。\n请先在系统设置中的瞬缘连接\n设置里取消其他游戏的\n瞬缘连接。"
   },
   {
     "index": 38,
     "key": "ORAS_Game_0084_0038",
     "original": "ほごしゃによる　しようせいげんのため\nすれちがいつうしんを\nりよう　できません",
-    "translation": "由于家长控制，您是不能使用\n瞬间交错通讯功能的。"
+    "translation": "由于家长控制，您是不能使用\n瞬缘连接功能的。"
   },
   {
     "index": 39,
     "key": "ORAS_Game_0084_0039",
     "original": "ネットワークサービスに　かんする\nさいしんの　りようきやくに\nどうい　しないと\nすれちがいつうしんは　できません",
-    "translation": "在同意最新的任天堂3DS\n服务用户协议之前，\n您是不能使用瞬间交错\n通讯功能的。"
+    "translation": "在同意最新的任天堂3DS\n服务用户协议之前，\n您是不能使用\n瞬缘连接功能的。"
   },
   {
     "index": 40,
     "key": "ORAS_Game_0084_0040",
     "original": "はい",
-    "translation": "要"
+    "translation": "是",
+    "context": "官"
   },
   {
     "index": 41,
     "key": "ORAS_Game_0084_0041",
     "original": "いいえ",
-    "translation": "不要"
+    "translation": "否",
+    "context": "官"
   },
   {
     "index": 42,
     "key": "ORAS_Game_0084_0042",
     "original": "つぎへ",
-    "translation": "下一步"
+    "translation": "下一步",
+    "context": "官"
   },
   {
     "index": 43,
     "key": "ORAS_Game_0084_0043",
     "original": "おわり",
-    "translation": "结束"
+    "translation": "结束",
+    "context": "官"
   },
   {
     "index": 44,
@@ -370,7 +383,8 @@
     "index": 61,
     "key": "ORAS_Game_0084_0061",
     "original": "ずかん",
-    "translation": "图鉴"
+    "translation": "图鉴",
+    "context": "官"
   },
   {
     "index": 62,
@@ -388,7 +402,7 @@
     "index": 64,
     "key": "ORAS_Game_0084_0064",
     "original": "すれちがいつうしんを　おこなうと\nにゅうりょくした　フリーワードや\nひみつきちを　おくったり\nうけとったりしますが　よろしい　ですか？",
-    "translation": "在开启瞬间交错通讯后，您的秘密基地\n还有您想说的话就都会被发送到\n其他玩家的设备上了。\n您的设备上也会接收到他们的秘密\n基地还有他们想说的话。\n您确定要开启这个功能吗？"
+    "translation": "在开启瞬缘连接后，您的秘密基地\n还有您想说的话就都会被发送到\n其他玩家的设备上了。\n您的设备上也会接收到他们的\n秘密基地还有他们想说的话。\n您确定要开启这个功能吗？"
   },
   {
     "index": 65,
@@ -400,7 +414,7 @@
     "index": 66,
     "key": "ORAS_Game_0084_0066",
     "original": "とうろくが　かんりょう　しないと\nニュースの　こうかんは　おこなわれません\n\nテレビナビがめんの　みぎうえに　ある\nあおいアイコンを　おすと\nもういちど　とうろく　できます",
-    "translation": "瞬间交错通讯功能关闭的时候，您是\n不能和他人交换咨询的。\n\n请先点击电视导航界面右上角的蓝色\n按钮开启瞬间交错通讯功能。"
+    "translation": "瞬缘连接功能关闭的时候，您是\n不能和他人交换咨询的。\n\n请先点击电视导航界面右上角的蓝色\n按钮开启瞬缘连接功能。"
   },
   {
     "index": 67,

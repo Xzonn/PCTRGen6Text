@@ -39,19 +39,22 @@
     "index": 6,
     "key": "XY_Story_0300_0006",
     "original": "キーのみ",
-    "translation": "柿仔果"
+    "translation": "柿仔果",
+    "context": "官"
   },
   {
     "index": 7,
     "key": "XY_Story_0300_0007",
     "original": "ナナシのみ",
-    "translation": "利木果"
+    "translation": "利木果",
+    "context": "官"
   },
   {
     "index": 8,
     "key": "XY_Story_0300_0008",
     "original": "モモンのみ",
-    "translation": "桃桃果"
+    "translation": "桃桃果",
+    "context": "官"
   },
   {
     "index": 9,
@@ -69,7 +72,8 @@
     "index": 11,
     "key": "XY_Story_0300_0011",
     "original": "ねむり",
-    "translation": "睡眠"
+    "translation": "睡眠",
+    "context": "官"
   },
   {
     "index": 12,
@@ -81,7 +85,8 @@
     "index": 13,
     "key": "XY_Story_0300_0013",
     "original": "こんらん",
-    "translation": "混乱"
+    "translation": "混乱",
+    "context": "官"
   },
   {
     "index": 14,

@@ -15,7 +15,8 @@
     "index": 2,
     "key": "ORAS_Game_0130_0002",
     "original": "あいての　へんじを　まっています\nしばらく　おまち　ください",
-    "translation": "正在等待对方确认，\n请稍候。"
+    "translation": "正在等待对方的回复……\n请稍等片刻。",
+    "context": "官"
   },
   {
     "index": 3,
@@ -64,7 +65,8 @@
     "index": 10,
     "key": "ORAS_Game_0130_0010",
     "original": "とうろく　する",
-    "translation": "添加"
+    "translation": "登录",
+    "context": "官"
   },
   {
     "index": 11,

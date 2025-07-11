@@ -3,13 +3,15 @@
     "index": 0,
     "key": "ORAS_Game_0059_0000",
     "original": "はい",
-    "translation": "想"
+    "translation": "是",
+    "context": "官"
   },
   {
     "index": 1,
     "key": "ORAS_Game_0059_0001",
     "original": "いいえ",
-    "translation": "不想"
+    "translation": "否",
+    "context": "官"
   },
   {
     "index": 2,
@@ -39,13 +41,15 @@
     "index": 6,
     "key": "ORAS_Game_0059_0006",
     "original": "SDカードの　ようりょうが\nたりません\\c\nしゃしんの　ほぞんに\nしっぱい　しました",
-    "translation": "你的SD卡空间不够了呢，所以\n这张照片就没法保存了。"
+    "translation": "SD卡的空间不足。\n相片保存失败。",
+    "context": "官"
   },
   {
     "index": 7,
     "key": "ORAS_Game_0059_0007",
     "original": "ニンテンドー3DSカメラの\nしゃしんが　いっぱいで\\r\nこれいじょう　ほぞんできません\\c\nしゃしんの　ほぞんに\nしっぱい　しました",
-    "translation": "你的任天堂3DS相机应用已经\n无法储存新的照片了。\\c\n所以这张照片就没法保存了。"
+    "translation": "《Nintendo 3DS Camera》的相片已满，\n无法再保存更多。\\c\n相片保存失败。",
+    "context": "官"
   },
   {
     "index": 8,
@@ -57,7 +61,8 @@
     "index": 9,
     "key": "ORAS_Game_0059_0009",
     "original": "しゃしんの　ほぞんに\nしっぱい　しました",
-    "translation": "保存照片失败。"
+    "translation": "相片保存失败。",
+    "context": "官"
   },
   {
     "index": 10,

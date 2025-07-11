@@ -3,19 +3,22 @@
     "index": 0,
     "key": "XY_Game_0044_0000",
     "original": "プレイヤー",
-    "translation": "玩家"
+    "translation": "主人公",
+    "context": "官"
   },
   {
     "index": 1,
     "key": "XY_Game_0044_0001",
     "original": "[VAR 0100(0000)]さま",
-    "translation": "[VAR 0100(0000)]"
+    "translation": "[VAR 0100(0000)]",
+    "context": "官"
   },
   {
     "index": 2,
     "key": "XY_Game_0044_0002",
     "original": "ゲームフリーク",
-    "translation": "GAME FREAK"
+    "translation": "GAME FREAK",
+    "context": "官"
   },
   {
     "index": 3,
@@ -51,7 +54,8 @@
     "index": 8,
     "key": "XY_Game_0044_0008",
     "original": "ぜんこく　ポケモンずかんを\nみごと　かんせい　させた\nいだいな　こうせきを　たたえ\nここに　しょうめい　します",
-    "translation": "我们特此证明这位训练家捕捉到了\n全国所有的宝可梦，恭喜恭喜！"
+    "translation": "为表扬您漂亮地完成\n全国宝可梦图鉴的伟大功绩，\n特颁此状，以资鼓励。",
+    "context": "官"
   },
   {
     "index": 9,

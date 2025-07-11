@@ -3,7 +3,8 @@
     "index": 0,
     "key": "XY_Game_0064_0000",
     "original": "ずかんNo.",
-    "translation": "图鉴No."
+    "translation": "图鉴No.",
+    "context": "官"
   },
   {
     "index": 1,
@@ -16,25 +17,29 @@
     "index": 2,
     "key": "XY_Game_0064_0002",
     "original": "なまえ",
-    "translation": "名字"
+    "translation": "名字",
+    "context": "官"
   },
   {
     "index": 3,
     "key": "XY_Game_0064_0003",
     "original": "タイプ",
-    "translation": "属性"
+    "translation": "属性",
+    "context": "官"
   },
   {
     "index": 4,
     "key": "XY_Game_0064_0004",
     "original": "[VAR FF00(0002)]♂[VAR FF00(0000)]",
-    "translation": "[VAR FF00(0002)]♂[VAR FF00(0000)]"
+    "translation": "[VAR FF00(0002)]♂[VAR FF00(0000)]",
+    "context": "官"
   },
   {
     "index": 5,
     "key": "XY_Game_0064_0005",
     "original": "[VAR FF00(0001)]♀[VAR FF00(0000)]",
-    "translation": "[VAR FF00(0001)]♀[VAR FF00(0000)]"
+    "translation": "[VAR FF00(0001)]♀[VAR FF00(0000)]",
+    "context": "官"
   },
   {
     "index": 6,
@@ -45,25 +50,29 @@
     "index": 7,
     "key": "XY_Game_0064_0007",
     "original": "－",
-    "translation": "--"
+    "translation": "－",
+    "context": "官"
   },
   {
     "index": 8,
     "key": "XY_Game_0064_0008",
     "original": "おや",
-    "translation": "初训家"
+    "translation": "初训家",
+    "context": "官"
   },
   {
     "index": 9,
     "key": "XY_Game_0064_0009",
     "original": "IDNo.",
-    "translation": "ID No."
+    "translation": "IDNo.",
+    "context": "官"
   },
   {
     "index": 10,
     "key": "XY_Game_0064_0010",
     "original": "げんざいのけいけんち",
-    "translation": "现在的经验值"
+    "translation": "现在的经验值",
+    "context": "官"
   },
   {
     "index": 11,
@@ -76,13 +85,15 @@
     "index": 12,
     "key": "XY_Game_0064_0012",
     "original": "つぎのレベルまで",
-    "translation": "距离下一等级"
+    "translation": "距离下一等级",
+    "context": "官"
   },
   {
     "index": 13,
     "key": "XY_Game_0064_0013",
     "original": "あと",
-    "translation": "还有"
+    "translation": "还有",
+    "context": "官"
   },
   {
     "index": 14,
@@ -95,7 +106,8 @@
     "index": 15,
     "key": "XY_Game_0064_0015",
     "original": "HP",
-    "translation": "HP"
+    "translation": "HP",
+    "context": "官"
   },
   {
     "index": 16,
@@ -115,7 +127,8 @@
     "index": 18,
     "key": "XY_Game_0064_0018",
     "original": "こうげき",
-    "translation": "攻击"
+    "translation": "攻击",
+    "context": "官"
   },
   {
     "index": 19,
@@ -128,7 +141,8 @@
     "index": 20,
     "key": "XY_Game_0064_0020",
     "original": "ぼうぎょ",
-    "translation": "防御"
+    "translation": "防御",
+    "context": "官"
   },
   {
     "index": 21,
@@ -141,7 +155,8 @@
     "index": 22,
     "key": "XY_Game_0064_0022",
     "original": "とくこう",
-    "translation": "特攻"
+    "translation": "特攻",
+    "context": "官"
   },
   {
     "index": 23,
@@ -154,7 +169,8 @@
     "index": 24,
     "key": "XY_Game_0064_0024",
     "original": "とくぼう",
-    "translation": "特防"
+    "translation": "特防",
+    "context": "官"
   },
   {
     "index": 25,
@@ -167,7 +183,8 @@
     "index": 26,
     "key": "XY_Game_0064_0026",
     "original": "すばやさ",
-    "translation": "速度"
+    "translation": "速度",
+    "context": "官"
   },
   {
     "index": 27,
@@ -185,7 +202,8 @@
     "index": 29,
     "key": "XY_Game_0064_0029",
     "original": "Lv.",
-    "translation": "Lv."
+    "translation": "Lv.",
+    "context": "官"
   },
   {
     "index": 30,
@@ -203,13 +221,15 @@
     "index": 32,
     "key": "XY_Game_0064_0032",
     "original": "PP",
-    "translation": "PP"
+    "translation": "PP",
+    "context": "官"
   },
   {
     "index": 33,
     "key": "XY_Game_0064_0033",
     "original": "/",
-    "translation": "/"
+    "translation": "/",
+    "context": "官"
   },
   {
     "index": 34,
@@ -229,13 +249,15 @@
     "index": 36,
     "key": "XY_Game_0064_0036",
     "original": "ぶんるい",
-    "translation": "分类"
+    "translation": "分类",
+    "context": "官"
   },
   {
     "index": 37,
     "key": "XY_Game_0064_0037",
     "original": "いりょく",
-    "translation": "威力"
+    "translation": "威力",
+    "context": "官"
   },
   {
     "index": 38,
@@ -248,7 +270,8 @@
     "index": 39,
     "key": "XY_Game_0064_0039",
     "original": "めいちゅう",
-    "translation": "命中"
+    "translation": "命中",
+    "context": "官"
   },
   {
     "index": 40,
@@ -273,7 +296,8 @@
     "index": 43,
     "key": "XY_Game_0064_0043",
     "original": "こ",
-    "translation": ""
+    "translation": "个",
+    "context": "官"
   },
   {
     "index": 44,
@@ -328,13 +352,15 @@
     "index": 51,
     "key": "XY_Game_0064_0051",
     "original": "???",
-    "translation": "???"
+    "translation": "???",
+    "context": "官"
   },
   {
     "index": 52,
     "key": "XY_Game_0064_0052",
     "original": "わざの　ならびかえが　できます",
-    "translation": "你可以改变招式的排列顺序。"
+    "translation": "可以更改招式的排序。",
+    "context": "官"
   },
   {
     "index": 53,

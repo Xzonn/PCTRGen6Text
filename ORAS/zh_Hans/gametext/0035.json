@@ -777,19 +777,22 @@
     "index": 129,
     "key": "ORAS_Game_0035_0129",
     "original": "いらっしゃいやせー",
-    "translation": "欢迎光临！"
+    "translation": "欢迎！",
+    "context": "官"
   },
   {
     "index": 130,
     "key": "ORAS_Game_0035_0130",
     "original": "ありがとやしたー",
-    "translation": "谢谢您啦！"
+    "translation": "谢谢您！",
+    "context": "官"
   },
   {
     "index": 131,
     "key": "ORAS_Game_0035_0131",
     "original": "また　おこしくださいやせー",
-    "translation": "希望您下次再来！"
+    "translation": "欢迎再来！",
+    "context": "官"
   },
   {
     "index": 132,
@@ -1647,7 +1650,7 @@
     "index": 274,
     "key": "ORAS_Game_0035_0274",
     "original": "とくぎと　しゅみは　きりきざむこと！\nすきなわざは　ハサミギロチンぢゃ！",
-    "translation": "我既擅长修剪东西又喜欢\n修剪东西。\\c\n我最喜欢的剪刀招式\n就是断头钳了。"
+    "translation": "我既擅长修剪东西又喜欢\n修剪东西。\\c\n我最喜欢的剪刀招式\n就是极落钳了。"
   },
   {
     "index": 275,
@@ -1983,91 +1986,106 @@
     "index": 330,
     "key": "ORAS_Game_0035_0330",
     "original": "ダミー",
-    "translation": "空行"
+    "translation": "ダミー",
+    "context": "官"
   },
   {
     "index": 331,
     "key": "ORAS_Game_0035_0331",
     "original": "ダミー",
-    "translation": "空行"
+    "translation": "ダミー",
+    "context": "官"
   },
   {
     "index": 332,
     "key": "ORAS_Game_0035_0332",
     "original": "ダミー",
-    "translation": "空行"
+    "translation": "ダミー",
+    "context": "官"
   },
   {
     "index": 333,
     "key": "ORAS_Game_0035_0333",
     "original": "ダミー",
-    "translation": "空行"
+    "translation": "ダミー",
+    "context": "官"
   },
   {
     "index": 334,
     "key": "ORAS_Game_0035_0334",
     "original": "ダミー",
-    "translation": "空行"
+    "translation": "ダミー",
+    "context": "官"
   },
   {
     "index": 335,
     "key": "ORAS_Game_0035_0335",
     "original": "ダミー",
-    "translation": "空行"
+    "translation": "ダミー",
+    "context": "官"
   },
   {
     "index": 336,
     "key": "ORAS_Game_0035_0336",
     "original": "ダミー",
-    "translation": "空行"
+    "translation": "ダミー",
+    "context": "官"
   },
   {
     "index": 337,
     "key": "ORAS_Game_0035_0337",
     "original": "ダミー",
-    "translation": "空行"
+    "translation": "ダミー",
+    "context": "官"
   },
   {
     "index": 338,
     "key": "ORAS_Game_0035_0338",
     "original": "ダミー",
-    "translation": "空行"
+    "translation": "ダミー",
+    "context": "官"
   },
   {
     "index": 339,
     "key": "ORAS_Game_0035_0339",
     "original": "ダミー",
-    "translation": "空行"
+    "translation": "ダミー",
+    "context": "官"
   },
   {
     "index": 340,
     "key": "ORAS_Game_0035_0340",
     "original": "ダミー",
-    "translation": "空行"
+    "translation": "ダミー",
+    "context": "官"
   },
   {
     "index": 341,
     "key": "ORAS_Game_0035_0341",
     "original": "ダミー",
-    "translation": "空行"
+    "translation": "ダミー",
+    "context": "官"
   },
   {
     "index": 342,
     "key": "ORAS_Game_0035_0342",
     "original": "ダミー",
-    "translation": "空行"
+    "translation": "ダミー",
+    "context": "官"
   },
   {
     "index": 343,
     "key": "ORAS_Game_0035_0343",
     "original": "ダミー",
-    "translation": "空行"
+    "translation": "ダミー",
+    "context": "官"
   },
   {
     "index": 344,
     "key": "ORAS_Game_0035_0344",
     "original": "ダミー",
-    "translation": "空行"
+    "translation": "ダミー",
+    "context": "官"
   },
   {
     "index": 345,
@@ -2211,7 +2229,7 @@
     "index": 368,
     "key": "ORAS_Game_0035_0368",
     "original": "ルミタン『おふたりとも\nおつかれさまでした\\c\nルスワールと　ウチの\nコンビネーション\\r\nおたのしみ　いただけたでしょうか？\\c\nルスワールは　ひっこみじあんで\nすぐに　きんちょう　しますけれど\\r\nダブルバトルの　うでは　たしか　です\\c\nダブルバトルに　ちょうせんする　さいは\nよろしく　おねがい　いたしますわ\\c\nローテーションバトル　たんとうの\nウチ　ルミタンも　あわせて\\r\nごひいき　おねがい　いたします\\c\nそれでは　またの　ごりよう　ば\nこころより　おまちして　おりますね",
-    "translation": "朝蜜：啊，您两位都\n表现得很不错嘛。[WAIT 30]\\c\n对我们两个不怎么默契的\n配合还满意吗？[WAIT 30]\\c\n夕丝这个姑娘挺内向的，[WAIT 30]所以在这种大场合\n多少会有点紧张啦。[WAIT 30]\\c\n不过在双打对战中\n她就很轻车熟路了。[WAIT 30]\\c\n您两位应该马上就会在双打对战中\n遇见她了[WAIT 30]。\\c\n另外，要是我能在我所负责的\n轮盘对战中看到您两位的话。[WAIT 30]\\c\n那对我来说可就是无比的荣幸啦。[WAIT 30]\\c\n我们都很期待您两位下次光临，[WAIT 30]\n一定不要太勉强自己啊！"
+    "translation": "朝蜜：啊，您两位都\n表现得很不错嘛。[WAIT 30]\\c\n对我们两个不怎么默契的\n配合还满意吗？[WAIT 30]\\c\n夕丝这个姑娘挺内向的，[WAIT 30]所以在这种大场合\n多少会有点紧张啦。[WAIT 30]\\c\n不过在双打对战中\n她就很轻车熟路了。[WAIT 30]\\c\n您两位应该马上就会在双打对战中\n遇见她了[WAIT 30]。\\c\n另外，要是我能在我所负责的\n转盘对战中看到您两位的话。[WAIT 30]\\c\n那对我来说可就是无比的荣幸啦。[WAIT 30]\\c\n我们都很期待您两位下次光临，[WAIT 30]\n一定不要太勉强自己啊！"
   },
   {
     "index": 369,
@@ -2433,19 +2451,22 @@
     "index": 405,
     "key": "ORAS_Game_0035_0405",
     "original": "おとうさんが　つかまえてくれました\nつよいのかは　わからないです",
-    "translation": "我的宝可梦都是我爸爸抓的，我也\n不知道它们到底有多强。"
+    "translation": "是爸爸帮我捉到的。\n也不知道厉不厉害。",
+    "context": "官"
   },
   {
     "index": 406,
     "key": "ORAS_Game_0035_0406",
     "original": "つよい　ぽけもん　だったです\nおとうさん　ありがとうございます",
-    "translation": "我和我的宝可梦都\n好厉害啊！\\c\n老爸，谢谢你啦！"
+    "translation": "是厉害的宝可梦。\n爸爸，谢谢你。",
+    "context": "官"
   },
   {
     "index": 407,
     "key": "ORAS_Game_0035_0407",
     "original": "よわいじゃないか　この　ぽけもん\nおとうさんの　ばかたれ",
-    "translation": "我和我的宝可梦都\n好弱啊……\\c\n老爸，我恨死你了！"
+    "translation": "这个宝可梦很弱啊。\n爸爸你这个笨蛋！",
+    "context": "官"
   },
   {
     "index": 408,
@@ -4125,7 +4146,8 @@
     "index": 687,
     "key": "ORAS_Game_0035_0687",
     "original": "てーっす！",
-    "translation": "哟！"
+    "translation": "喔～嘶！",
+    "context": "官"
   },
   {
     "index": 688,
@@ -4137,7 +4159,8 @@
     "index": 689,
     "key": "ORAS_Game_0035_0689",
     "original": "てっす！",
-    "translation": "哟！"
+    "translation": "喔～嘶！",
+    "context": "官"
   },
   {
     "index": 690,
@@ -4191,7 +4214,8 @@
     "index": 698,
     "key": "ORAS_Game_0035_0698",
     "original": "チッ……",
-    "translation": "呵呵……"
+    "translation": "哼……",
+    "context": "官"
   },
   {
     "index": 699,
@@ -5637,91 +5661,106 @@
     "index": 939,
     "key": "ORAS_Game_0035_0939",
     "original": "ダミー",
-    "translation": "空行"
+    "translation": "ダミー",
+    "context": "官"
   },
   {
     "index": 940,
     "key": "ORAS_Game_0035_0940",
     "original": "ダミー",
-    "translation": "空行"
+    "translation": "ダミー",
+    "context": "官"
   },
   {
     "index": 941,
     "key": "ORAS_Game_0035_0941",
     "original": "ダミー",
-    "translation": "空行"
+    "translation": "ダミー",
+    "context": "官"
   },
   {
     "index": 942,
     "key": "ORAS_Game_0035_0942",
     "original": "ダミー",
-    "translation": "空行"
+    "translation": "ダミー",
+    "context": "官"
   },
   {
     "index": 943,
     "key": "ORAS_Game_0035_0943",
     "original": "ダミー",
-    "translation": "空行"
+    "translation": "ダミー",
+    "context": "官"
   },
   {
     "index": 944,
     "key": "ORAS_Game_0035_0944",
     "original": "ダミー",
-    "translation": "空行"
+    "translation": "ダミー",
+    "context": "官"
   },
   {
     "index": 945,
     "key": "ORAS_Game_0035_0945",
     "original": "ダミー",
-    "translation": "空行"
+    "translation": "ダミー",
+    "context": "官"
   },
   {
     "index": 946,
     "key": "ORAS_Game_0035_0946",
     "original": "ダミー",
-    "translation": "空行"
+    "translation": "ダミー",
+    "context": "官"
   },
   {
     "index": 947,
     "key": "ORAS_Game_0035_0947",
     "original": "ダミー",
-    "translation": "空行"
+    "translation": "ダミー",
+    "context": "官"
   },
   {
     "index": 948,
     "key": "ORAS_Game_0035_0948",
     "original": "ダミー",
-    "translation": "空行"
+    "translation": "ダミー",
+    "context": "官"
   },
   {
     "index": 949,
     "key": "ORAS_Game_0035_0949",
     "original": "ダミー",
-    "translation": "空行"
+    "translation": "ダミー",
+    "context": "官"
   },
   {
     "index": 950,
     "key": "ORAS_Game_0035_0950",
     "original": "ダミー",
-    "translation": "空行"
+    "translation": "ダミー",
+    "context": "官"
   },
   {
     "index": 951,
     "key": "ORAS_Game_0035_0951",
     "original": "ダミー",
-    "translation": "空行"
+    "translation": "ダミー",
+    "context": "官"
   },
   {
     "index": 952,
     "key": "ORAS_Game_0035_0952",
     "original": "ダミー",
-    "translation": "空行"
+    "translation": "ダミー",
+    "context": "官"
   },
   {
     "index": 953,
     "key": "ORAS_Game_0035_0953",
     "original": "ダミー",
-    "translation": "空行"
+    "translation": "ダミー",
+    "context": "官"
   },
   {
     "index": 954,

@@ -3,25 +3,29 @@
     "index": 0,
     "key": "ORAS_Game_0164_0000",
     "original": "つかう",
-    "translation": "使用"
+    "translation": "使用",
+    "context": "官"
   },
   {
     "index": 1,
     "key": "ORAS_Game_0164_0001",
     "original": "すてる",
-    "translation": "丢弃"
+    "translation": "丢弃",
+    "context": "官"
   },
   {
     "index": 2,
     "key": "ORAS_Game_0164_0002",
     "original": "とうろく",
-    "translation": "登记"
+    "translation": "添加",
+    "context": "官"
   },
   {
     "index": 3,
     "key": "ORAS_Game_0164_0003",
     "original": "もたせる",
-    "translation": "给予"
+    "translation": "携带",
+    "context": "官"
   },
   {
     "index": 4,
@@ -32,7 +36,8 @@
     "index": 5,
     "key": "ORAS_Game_0164_0005",
     "original": "おりる",
-    "translation": "下车"
+    "translation": "下来",
+    "context": "官"
   },
   {
     "index": 6,
@@ -43,7 +48,8 @@
     "index": 7,
     "key": "ORAS_Game_0164_0007",
     "original": "やめる",
-    "translation": "取消"
+    "translation": "退出",
+    "context": "官"
   },
   {
     "index": 8,
@@ -79,7 +85,8 @@
     "index": 14,
     "key": "ORAS_Game_0164_0014",
     "original": "かいじょ",
-    "translation": "取消登记"
+    "translation": "解除",
+    "context": "官"
   },
   {
     "index": 15,
@@ -95,13 +102,15 @@
     "index": 17,
     "key": "ORAS_Game_0164_0017",
     "original": "/",
-    "translation": "/"
+    "translation": "/",
+    "context": "官"
   },
   {
     "index": 18,
     "key": "ORAS_Game_0164_0018",
     "original": "-",
-    "translation": "—"
+    "translation": "-",
+    "context": "官"
   },
   {
     "index": 19,
@@ -117,19 +126,22 @@
     "index": 21,
     "key": "ORAS_Game_0164_0021",
     "original": "[VAR FF00(0002)]♂[VAR FF00(0000)]",
-    "translation": "[VAR FF00(0002)]♂[VAR FF00(0000)]"
+    "translation": "[VAR FF00(0002)]♂[VAR FF00(0000)]",
+    "context": "官"
   },
   {
     "index": 22,
     "key": "ORAS_Game_0164_0022",
     "original": "[VAR FF00(0001)]♀[VAR FF00(0000)]",
-    "translation": "[VAR FF00(0001)]♀[VAR FF00(0000)]"
+    "translation": "[VAR FF00(0001)]♀[VAR FF00(0000)]",
+    "context": "官"
   },
   {
     "index": 23,
     "key": "ORAS_Game_0164_0023",
     "original": "L",
-    "translation": "L"
+    "translation": "L",
+    "context": "官"
   },
   {
     "index": 24,
@@ -175,7 +187,8 @@
     "index": 32,
     "key": "ORAS_Game_0164_0032",
     "original": "×",
-    "translation": "×"
+    "translation": "×",
+    "context": "官"
   },
   {
     "index": 33,
@@ -191,7 +204,8 @@
     "index": 35,
     "key": "ORAS_Game_0164_0035",
     "original": "[VAR 0109(0000)]を　どうしますか？",
-    "translation": "你选中了[VAR 0109(0000)]。"
+    "translation": "要拿[VAR 0109(0000)]做什么？",
+    "context": "官"
   },
   {
     "index": 36,
@@ -208,13 +222,15 @@
     "index": 38,
     "key": "ORAS_Game_0164_0038",
     "original": "[VAR 0109(0000)]を\nいくつ　すてますか？",
-    "translation": "要丢掉几个[VAR 0109(0000)]呢？"
+    "translation": "要丢弃多少个\n[VAR 0109(0000)]呢？",
+    "context": "官"
   },
   {
     "index": 39,
     "key": "ORAS_Game_0164_0039",
     "original": "[VAR 0109(0000)]を\n[VAR 0202(0001)]コ　すてました",
-    "translation": "丢掉了[VAR 0202(0001)]个[VAR 0109(0000)]。"
+    "translation": "扔掉了[VAR 0202(0001)]个[VAR 0109(0000)]。",
+    "context": "官"
   },
   {
     "index": 40,
@@ -252,13 +268,15 @@
     "index": 46,
     "key": "ORAS_Game_0164_0046",
     "original": "[VAR 0100(0000)]は\n[VAR 0109(0001)]を　つかった！",
-    "translation": "[VAR 0100(0000)]使用了[VAR 0109(0001)]。"
+    "translation": "[VAR 0100(0000)]\n使用了[VAR 0109(0001)]！",
+    "context": "官"
   },
   {
     "index": 47,
     "key": "ORAS_Game_0164_0047",
     "original": "まだ　まえに　つかった\nスプレーの　こうかが　のこってます！",
-    "translation": "上一个喷雾器的效果还没有结束呢，\n你还不能使用下一个。"
+    "translation": "之前使用的喷雾效果还留着！",
+    "context": "官"
   },
   {
     "index": 48,
@@ -276,7 +294,8 @@
     "index": 50,
     "key": "ORAS_Game_0164_0050",
     "original": "No.[VAR 0202(0000)]　[VAR 0107(0001)]",
-    "translation": "招式学习器[VAR 0202(0000)] [VAR 0107(0001)]"
+    "translation": "No.[VAR 0202(0000)]　[VAR 0107(0001)]",
+    "context": "官"
   },
   {
     "index": 51,
@@ -313,25 +332,29 @@
     "index": 57,
     "key": "ORAS_Game_0164_0057",
     "original": "PP",
-    "translation": "PP"
+    "translation": "PP",
+    "context": "官"
   },
   {
     "index": 58,
     "key": "ORAS_Game_0164_0058",
     "original": "いりょく",
-    "translation": "威力"
+    "translation": "威力",
+    "context": "官"
   },
   {
     "index": 59,
     "key": "ORAS_Game_0164_0059",
     "original": "めいちゅう",
-    "translation": "命中"
+    "translation": "命中",
+    "context": "官"
   },
   {
     "index": 60,
     "key": "ORAS_Game_0164_0060",
     "original": "ぶんるい",
-    "translation": "分类"
+    "translation": "分类",
+    "context": "官"
   },
   {
     "index": 61,
@@ -347,13 +370,15 @@
     "index": 63,
     "key": "ORAS_Game_0164_0063",
     "original": "タイプ",
-    "translation": "属性"
+    "translation": "属性",
+    "context": "官"
   },
   {
     "index": 64,
     "key": "ORAS_Game_0164_0064",
     "original": "ありません",
-    "translation": "空空如也"
+    "translation": "空空如也",
+    "context": "官"
   },
   {
     "index": 65,
@@ -374,13 +399,15 @@
     "index": 68,
     "key": "ORAS_Game_0164_0068",
     "original": "しゅるいじゅんに\nもちものを　せいり　しました！",
-    "translation": "道具被按照种类整理好了！"
+    "translation": "按类型排序整理了持有物！",
+    "context": "官"
   },
   {
     "index": 69,
     "key": "ORAS_Game_0164_0069",
     "original": "なまえじゅんに\nもちものを　せいり　しました！",
-    "translation": "道具被按照名称整理好了！"
+    "translation": "按名称排序整理了持有物！",
+    "context": "官"
   },
   {
     "index": 70,
@@ -433,19 +460,22 @@
     "index": 79,
     "key": "ORAS_Game_0164_0079",
     "original": "どの　ならびに　かえますか？",
-    "translation": "要按照什么顺序整理道具呢？"
+    "translation": "要按什么顺序排列？",
+    "context": "官"
   },
   {
     "index": 80,
     "key": "ORAS_Game_0164_0080",
     "original": "しゅるいじゅん",
-    "translation": "按照种类"
+    "translation": "类型排序",
+    "context": "官"
   },
   {
     "index": 81,
     "key": "ORAS_Game_0164_0081",
     "original": "なまえじゅん",
-    "translation": "按照名称"
+    "translation": "名称排序",
+    "context": "官"
   },
   {
     "index": 82,
@@ -463,7 +493,8 @@
     "index": 84,
     "key": "ORAS_Game_0164_0084",
     "original": "ばんごうじゅん",
-    "translation": "按照编号"
+    "translation": "编号排序",
+    "context": "官"
   },
   {
     "index": 85,
@@ -474,7 +505,8 @@
     "index": 86,
     "key": "ORAS_Game_0164_0086",
     "original": "ばんごうじゅんに\nもちものを　せいり　しました！",
-    "translation": "道具已经按照编号整理好了。"
+    "translation": "按编号排序整理了持有物！",
+    "context": "官"
   },
   {
     "index": 87,
@@ -491,7 +523,8 @@
     "index": 89,
     "key": "ORAS_Game_0164_0089",
     "original": "[VAR 0102(0001)]は　すでに\n[VAR 0109(0000)]を　もっています\\c\nもっている　どうぐを\nとりかえますか？",
-    "translation": "[VAR 0102(0001)]的身上还带着[VAR 0109(0000)]呢，\n要替换它所携带的道具吗？"
+    "translation": "[VAR 0102(0001)]\n已携带[VAR 0109(0000)]。\\c\n要替换已携带的道具吗？",
+    "context": "官"
   },
   {
     "index": 90,
@@ -503,13 +536,15 @@
     "index": 91,
     "key": "ORAS_Game_0164_0091",
     "original": "[VAR 0109(0000)]を　あずかって\n[VAR 0109(0001)]を　もたせた！",
-    "translation": "它身上的[VAR 0109(0000)]被换成了\n[VAR 0109(0001)]。"
+    "translation": "收回了[VAR 0109(0000)]，\n让宝可梦携带了[VAR 0109(0001)]！",
+    "context": "官"
   },
   {
     "index": 92,
     "key": "ORAS_Game_0164_0092",
     "original": "だれに　つかいますか？",
-    "translation": "要对哪只宝可梦使用呢？"
+    "translation": "要用于哪只宝可梦？",
+    "context": "官"
   },
   {
     "index": 93,
@@ -521,7 +556,8 @@
     "index": 94,
     "key": "ORAS_Game_0164_0094",
     "original": "[VAR 0109(0000)]を\nもたせることは　できません！",
-    "translation": "[VAR 0109(0000)]是无法被宝可梦携带的。"
+    "translation": "无法携带[VAR 0109(0000)]！",
+    "context": "官"
   },
   {
     "index": 95,
@@ -532,7 +568,8 @@
     "index": 96,
     "key": "ORAS_Game_0164_0096",
     "original": "わざマシンを　きどうした！[VAR BE05(0002)][VAR BE05(0000)]",
-    "translation": "招式学习器启动！[VAR BE05(0002)][VAR BE05(0000)]"
+    "translation": "启动了招式学习器！[VAR BE05(0002)][VAR BE05(0000)]",
+    "context": "官"
   },
   {
     "index": 97,
@@ -562,37 +599,43 @@
     "index": 101,
     "key": "ORAS_Game_0164_0101",
     "original": "１[WAIT 20]　２の[WAIT 20]　…[WAIT 20]…[WAIT 20]　ポカン！[VAR BE05(0003)][VAR BE05(0000)]\\c\n[VAR 0102(0000)]は　[VAR 0107(0001)]の\nつかいかたを　きれいにわすれた！\\c\nそして……！\\c\n[VAR 0102(0000)]は　あたらしく\n[VAR 0107(0002)]を　おぼえた！[VAR BE05(0004)][VAR BE05(0001)]",
-    "translation": "1…… [WAIT 20]2……\\c\n[WAIT 20]……[WAIT 20] ……[WAIT 20] ……\\c\n当当！[VAR BE05(0003)][VAR BE05(0000)][VAR 0102(0000)]忘记了[VAR 0107(0001)]的\n使用方法，然后……\\c\n[VAR 0102(0000)]记住了[VAR 0107(0002)]！[VAR BE05(0004)][VAR BE05(0001)]"
+    "translation": "１[WAIT 20]，２[WAIT 20]…[WAIT 20]…[WAIT 20]空！[VAR BE05(0003)][VAR BE05(0000)]\\c\n[VAR 0102(0000)]把[VAR 0107(0001)]的\n使用方法忘得干干净净了！\\c\n于是……！\\c\n[VAR 0102(0000)]学会了\n[VAR 0107(0002)]！[VAR BE05(0004)][VAR BE05(0001)]",
+    "context": "官"
   },
   {
     "index": 102,
     "key": "ORAS_Game_0164_0102",
     "original": "それでは……　[VAR 0107(0001)]を\nおぼえるのを　あきらめますか？",
-    "translation": "你想要放弃让它记住[VAR 0107(0001)]吗？"
+    "translation": "那么，要放弃学习\n[VAR 0107(0001)]吗？",
+    "context": "官"
   },
   {
     "index": 103,
     "key": "ORAS_Game_0164_0103",
     "original": "[VAR 0102(0000)]は　[VAR 0107(0001)]を\nおぼえずに　おわった！",
-    "translation": "[VAR 0102(0000)]没有记住[VAR 0107(0001)]。"
+    "translation": "[VAR 0102(0000)]没有学习\n[VAR 0107(0001)]就结束了！",
+    "context": "官"
   },
   {
     "index": 104,
     "key": "ORAS_Game_0164_0104",
     "original": "[VAR 0102(0000)]と　[VAR 0107(0001)]は\nあいしょうが　わるかった！\\c\n[VAR 0107(0001)]は\nおぼえられない！",
-    "translation": "[VAR 0102(0000)]命中与[VAR 0107(0001)]无缘，\n它怎么也记不住[VAR 0107(0001)]。"
+    "translation": "[VAR 0102(0000)]\n和[VAR 0107(0001)]不匹配！\\c\n[VAR 0107(0001)]是学不会的！",
+    "context": "官"
   },
   {
     "index": 105,
     "key": "ORAS_Game_0164_0105",
     "original": "[VAR 0102(0000)]は　すでに\n[VAR 0107(0001)]を　おぼえています",
-    "translation": "[VAR 0102(0000)]已经记住[VAR 0107(0001)]了。"
+    "translation": "[VAR 0102(0000)]已经\n学会了[VAR 0107(0001)]。",
+    "context": "官"
   },
   {
     "index": 106,
     "key": "ORAS_Game_0164_0106",
     "original": "[VAR 0102(0000)]は\n[VAR 0107(0001)]を　おぼえた！[VAR BE05(0004)][VAR BE05(0001)]",
-    "translation": "[VAR 0102(0000)]记住了[VAR 0107(0001)]！[VAR BE05(0004)][VAR BE05(0001)]"
+    "translation": "[VAR 0102(0000)]\n学会了[VAR 0107(0001)]！[VAR BE05(0004)][VAR BE05(0001)]",
+    "context": "官"
   },
   {
     "index": 107,
@@ -605,181 +648,211 @@
     "index": 108,
     "key": "ORAS_Game_0164_0108",
     "original": "つかっても　こうかがないよ",
-    "translation": "好像并没有什么效果呢。"
+    "translation": "即便使用也无效果哦。",
+    "context": "官"
   },
   {
     "index": 109,
     "key": "ORAS_Game_0164_0109",
     "original": "[VAR 0102(0000)]の　たいりょくが\n[VAR 0202(0001)]　かいふくした！",
-    "translation": "[VAR 0102(0000)]的HP恢复了[VAR 0202(0001)]点。"
+    "translation": "[VAR 0102(0000)]的体力回复了[VAR 0202(0001)]！",
+    "context": "官"
   },
   {
     "index": 110,
     "key": "ORAS_Game_0164_0110",
     "original": "[VAR 0102(0000)]の　どくは\nきれい　さっぱり　なくなった！",
-    "translation": "[VAR 0102(0000)]的中毒状态被治愈了。"
+    "translation": "[VAR 0102(0000)]的毒消失得干干净净！",
+    "context": "官"
   },
   {
     "index": 111,
     "key": "ORAS_Game_0164_0111",
     "original": "[VAR 0102(0000)]の\nからだの　しびれが　とれた！",
-    "translation": "[VAR 0102(0000)]的麻痹状态被治愈了。"
+    "translation": "[VAR 0102(0000)]身体的麻痹状态消除了！",
+    "context": "官"
   },
   {
     "index": 112,
     "key": "ORAS_Game_0164_0112",
     "original": "[VAR 0102(0000)]の\nやけどが　なおった！",
-    "translation": "[VAR 0102(0000)]的灼伤恢复了。"
+    "translation": "[VAR 0102(0000)]的\n灼伤治愈了！",
+    "context": "官"
   },
   {
     "index": 113,
     "key": "ORAS_Game_0164_0113",
     "original": "[VAR 0102(0000)]の\nからだの　こおりが　とけた！",
-    "translation": "[VAR 0102(0000)]解冻了。"
+    "translation": "[VAR 0102(0000)]身体的冰融化了！",
+    "context": "官"
   },
   {
     "index": 114,
     "key": "ORAS_Game_0164_0114",
     "original": "パワーポイントが　かいふくした！",
-    "translation": "PP值已经被恢复了。"
+    "translation": "ＰＰ回复了！",
+    "context": "官"
   },
   {
     "index": 115,
     "key": "ORAS_Game_0164_0115",
     "original": "[VAR 0102(0000)]は\nげんきを　とりもどした！",
-    "translation": "[VAR 0102(0000)]又重新打起精神来了！"
+    "translation": "[VAR 0102(0000)]\n恢复了活力！",
+    "context": "官"
   },
   {
     "index": 116,
     "key": "ORAS_Game_0164_0116",
     "original": "[VAR 0102(0000)]は\nけんこうに　なった！",
-    "translation": "[VAR 0102(0000)]恢复了健康。"
+    "translation": "[VAR 0102(0000)]变得健康了！",
+    "context": "官"
   },
   {
     "index": 117,
     "key": "ORAS_Game_0164_0117",
     "original": "[VAR 0107(0000)]の\nパワーポイントが　ふえた！",
-    "translation": "[VAR 0107(0000)]的PP值提高了。"
+    "translation": "[VAR 0107(0000)]的ＰＰ增加了！",
+    "context": "官"
   },
   {
     "index": 118,
     "key": "ORAS_Game_0164_0118",
     "original": "[VAR 0102(0000)]は　[VAR 010D(0001)]の\nきそポイントが　あがった！",
-    "translation": "[VAR 0102(0000)]的[VAR 010D(0001)]基础点数提高了。"
+    "translation": "[VAR 0102(0000)][VAR 010D(0001)]的\n基础点数上升了！",
+    "context": "官"
   },
   {
     "index": 119,
     "key": "ORAS_Game_0164_0119",
     "original": "ポケモンが　いませんよ！",
-    "translation": "你已经没有另外的宝可梦了。"
+    "translation": "没有宝可梦哦！",
+    "context": "官"
   },
   {
     "index": 120,
     "key": "ORAS_Game_0164_0120",
     "original": "[VAR 0102(0000)]は\nめを　さました！",
-    "translation": "[VAR 0102(0000)]醒了！"
+    "translation": "[VAR 0102(0000)]醒过来了！",
+    "context": "官"
   },
   {
     "index": 121,
     "key": "ORAS_Game_0164_0121",
     "original": "さいだいHP",
-    "translation": "最大HP"
+    "translation": "最大HP",
+    "context": "官"
   },
   {
     "index": 122,
     "key": "ORAS_Game_0164_0122",
     "original": "こうげき",
-    "translation": "攻击"
+    "translation": "攻击",
+    "context": "官"
   },
   {
     "index": 123,
     "key": "ORAS_Game_0164_0123",
     "original": "ぼうぎょ",
-    "translation": "防御"
+    "translation": "防御",
+    "context": "官"
   },
   {
     "index": 124,
     "key": "ORAS_Game_0164_0124",
     "original": "とくこう",
-    "translation": "特攻"
+    "translation": "特攻",
+    "context": "官"
   },
   {
     "index": 125,
     "key": "ORAS_Game_0164_0125",
     "original": "とくぼう",
-    "translation": "特防"
+    "translation": "特防",
+    "context": "官"
   },
   {
     "index": 126,
     "key": "ORAS_Game_0164_0126",
     "original": "すばやさ",
-    "translation": "速度"
+    "translation": "速度",
+    "context": "官"
   },
   {
     "index": 127,
     "key": "ORAS_Game_0164_0127",
     "original": "＋[VAR 0202(0000)]",
-    "translation": "+[VAR 0202(0000)]"
+    "translation": "＋[VAR 0202(0000)]",
+    "context": "官"
   },
   {
     "index": 128,
     "key": "ORAS_Game_0164_0128",
     "original": "[VAR 0102(0000)]は\nレベル[VAR 0202(0001)]　に　あがった！[VAR BE05(0005)][VAR BE05(0001)]",
-    "translation": "[VAR 0102(0000)]升到[VAR 0202(0001)]级了！[VAR BE05(0005)][VAR BE05(0001)]"
+    "translation": "[VAR 0102(0000)]提高到\n等级[VAR 0202(0001)]了！[VAR BE05(0005)][VAR BE05(0001)]",
+    "context": "官"
   },
   {
     "index": 129,
     "key": "ORAS_Game_0164_0129",
     "original": "こうげき",
-    "translation": "攻击"
+    "translation": "攻击",
+    "context": "官"
   },
   {
     "index": 130,
     "key": "ORAS_Game_0164_0130",
     "original": "ぼうぎょ",
-    "translation": "防御"
+    "translation": "防御",
+    "context": "官"
   },
   {
     "index": 131,
     "key": "ORAS_Game_0164_0131",
     "original": "とくこう",
-    "translation": "特攻"
+    "translation": "特攻",
+    "context": "官"
   },
   {
     "index": 132,
     "key": "ORAS_Game_0164_0132",
     "original": "とくぼう",
-    "translation": "特防"
+    "translation": "特防",
+    "context": "官"
   },
   {
     "index": 133,
     "key": "ORAS_Game_0164_0133",
     "original": "すばやさ",
-    "translation": "速度"
+    "translation": "速度",
+    "context": "官"
   },
   {
     "index": 134,
     "key": "ORAS_Game_0164_0134",
     "original": "HP",
-    "translation": "HP"
+    "translation": "HP",
+    "context": "官"
   },
   {
     "index": 135,
     "key": "ORAS_Game_0164_0135",
     "original": "[VAR 0102(0000)]は\nちょっと　なついた！\\c\n[VAR 010D(0001)]の\nきそポイントが　さがった！",
-    "translation": "你和[VAR 0102(0000)]变得关系更好了，然而\n它的[VAR 010D(0001)]基础点数降低了。"
+    "translation": "[VAR 0102(0000)]和你有点亲密了！\\c\n[VAR 010D(0001)]的基础点数降低了！",
+    "context": "官"
   },
   {
     "index": 136,
     "key": "ORAS_Game_0164_0136",
     "original": "[VAR 0102(0000)]は\nさいこうに　なついている！\\c\n[VAR 010D(0001)]の\nきそポイントが　さがった！",
-    "translation": "你和[VAR 0102(0000)]的关系已经不能更好了，然而\n它的[VAR 010D(0001)]基础点数降低了。"
+    "translation": "[VAR 0102(0000)]\n和你的亲密度已经最高了！\\c\n[VAR 010D(0001)]的基础点数降低了！",
+    "context": "官"
   },
   {
     "index": 137,
     "key": "ORAS_Game_0164_0137",
     "original": "[VAR 0102(0000)]は\nちょっと　なついた！\\c\n[VAR 010D(0001)]の\nきそポイントは　もうさがらない！",
-    "translation": "你和[VAR 0102(0000)]变得关系更好了。\\c\n它的[VAR 010D(0001)]基础点数已经\n不能再降低了。"
+    "translation": "[VAR 0102(0000)]和你有点亲密了！\\c\n[VAR 010D(0001)]的基础点数不再降低！",
+    "context": "官"
   },
   {
     "index": 138,
@@ -797,31 +870,36 @@
     "index": 140,
     "key": "ORAS_Game_0164_0140",
     "original": "おぼえる！",
-    "translation": "可以记住！"
+    "translation": "能学习！",
+    "context": "官"
   },
   {
     "index": 141,
     "key": "ORAS_Game_0164_0141",
     "original": "[VAR FF00(0001)]おぼえない[VAR FF00(0000)]",
-    "translation": "[VAR FF00(0001)]无法记住！[VAR FF00(0000)]"
+    "translation": "[VAR FF00(0001)]不能学[VAR FF00(0000)]",
+    "context": "官"
   },
   {
     "index": 142,
     "key": "ORAS_Game_0164_0142",
     "original": "[VAR FF00(0002)]おぼえている[VAR FF00(0000)]",
-    "translation": "[VAR FF00(0002)]已记住！[VAR FF00(0000)]"
+    "translation": "[VAR FF00(0002)]已学会[VAR FF00(0000)]",
+    "context": "官"
   },
   {
     "index": 143,
     "key": "ORAS_Game_0164_0143",
     "original": "つかえます",
-    "translation": "可以使用"
+    "translation": "能使用",
+    "context": "官"
   },
   {
     "index": 144,
     "key": "ORAS_Game_0164_0144",
     "original": "[VAR FF00(0001)]つかえません[VAR FF00(0000)]",
-    "translation": "[VAR FF00(0001)]无法使用！[VAR FF00(0000)]"
+    "translation": "[VAR FF00(0001)]不能使用[VAR FF00(0000)]",
+    "context": "官"
   },
   {
     "index": 145,
@@ -833,13 +911,15 @@
     "index": 146,
     "key": "ORAS_Game_0164_0146",
     "original": "もっている　どうぐ",
-    "translation": "携带道具"
+    "translation": "携带的道具",
+    "context": "官"
   },
   {
     "index": 147,
     "key": "ORAS_Game_0164_0147",
     "original": "[VAR 0109(0000)]を　[VAR 0102(0001)]に\nどうしますか？",
-    "translation": "要用[VAR 0109(0000)]对[VAR 0102(0001)]做什么呢？"
+    "translation": "要拿[VAR 0109(0000)]\n给[VAR 0102(0001)]做什么？",
+    "context": "官"
   },
   {
     "index": 148,
@@ -851,37 +931,43 @@
     "index": 149,
     "key": "ORAS_Game_0164_0149",
     "original": "[VAR 0102(0000)]の　とくせいを\n[VAR 0106(0001)]に　かえますか？",
-    "translation": "你想将[VAR 0102(0000)]的特性\n变为[VAR 0106(0001)]吗？"
+    "translation": "要将[VAR 0102(0000)]的特性\n更改成[VAR 0106(0001)]吗？",
+    "context": "官"
   },
   {
     "index": 150,
     "key": "ORAS_Game_0164_0150",
     "original": "[VAR 0102(0000)]の　とくせいが\n[VAR 0106(0001)]に　へんかした！[VAR BE05(0005)][VAR BE05(0001)]",
-    "translation": "[VAR 0102(0000)]的特性变成了\n[VAR 0106(0001)]。[VAR BE05(0005)][VAR BE05(0001)]"
+    "translation": "[VAR 0102(0000)]的特性\n变成了[VAR 0106(0001)]！[VAR BE05(0005)][VAR BE05(0001)]",
+    "context": "官"
   },
   {
     "index": 151,
     "key": "ORAS_Game_0164_0151",
     "original": "その　ポケモンとは\nがったい　できません",
-    "translation": "它是不能跟这只宝可梦\n进行合体的。"
+    "translation": "无法与那只宝可梦合体。",
+    "context": "官"
   },
   {
     "index": 152,
     "key": "ORAS_Game_0164_0152",
     "original": "ひんしの　ポケモンとは\nがったい　できません",
-    "translation": "它是不能跟濒死的宝可梦\n进行合体的。"
+    "translation": "无法与昏厥的宝可梦合体。",
+    "context": "官"
   },
   {
     "index": 153,
     "key": "ORAS_Game_0164_0153",
     "original": "タマゴとは\nがったい　できません",
-    "translation": "它是不能跟蛋进行合体的。"
+    "translation": "无法与蛋合体。",
+    "context": "官"
   },
   {
     "index": 154,
     "key": "ORAS_Game_0164_0154",
     "original": "てもちが　いっぱい　なので\nぶんり　できません",
-    "translation": "队伍中没有空位让这只\n宝可梦解除合体。"
+    "translation": "同行的宝可梦已满，无法分离。",
+    "context": "官"
   },
   {
     "index": 155,
@@ -893,13 +979,15 @@
     "index": 156,
     "key": "ORAS_Game_0164_0156",
     "original": "ひんしの　ポケモンには\nつかえません",
-    "translation": "这个道具是不能对濒死的\n宝可梦使用的。"
+    "translation": "不能用于昏厥的宝可梦。",
+    "context": "官"
   },
   {
     "index": 157,
     "key": "ORAS_Game_0164_0157",
     "original": "[VAR 0101(0000)]は\nべつの　すがたに　へんかした",
-    "translation": "[VAR 0101(0000)]的型态改变了！"
+    "translation": "[VAR 0101(0000)]变成其他样子了。",
+    "context": "官"
   },
   {
     "index": 158,
@@ -912,19 +1000,22 @@
     "index": 159,
     "key": "ORAS_Game_0164_0159",
     "original": "[VAR 0206(0000,0000)]円",
-    "translation": "[VAR 0206(0000,0000)]元"
+    "translation": "$[VAR 0206(0000,0000)]",
+    "context": "官"
   },
   {
     "index": 160,
     "key": "ORAS_Game_0164_0160",
     "original": "がくしゅうそうちを　オンに　しました",
-    "translation": "学习装置被开启了。"
+    "translation": "学习装置设为开启状态。",
+    "context": "官"
   },
   {
     "index": 161,
     "key": "ORAS_Game_0164_0161",
     "original": "がくしゅうそうちを　オフに　しました",
-    "translation": "学习装置被关闭了。"
+    "translation": "学习装置设为关闭状态。",
+    "context": "官"
   },
   {
     "index": 162,
@@ -971,13 +1062,15 @@
     "index": 169,
     "key": "ORAS_Game_0164_0169",
     "original": "おこづかい",
-    "translation": "零花钱"
+    "translation": "零花钱",
+    "context": "官"
   },
   {
     "index": 170,
     "key": "ORAS_Game_0164_0170",
     "original": "[VAR 0109(0000)]を\nいくつ　うりますか？",
-    "translation": "您想卖掉几个[VAR 0109(0000)]呢？"
+    "translation": "要卖出多少个[VAR 0109(0000)]？",
+    "context": "官"
   },
   {
     "index": 171,
@@ -1001,43 +1094,50 @@
     "index": 174,
     "key": "ORAS_Game_0164_0174",
     "original": "[VAR 0109(0000)]を\nかいとることは　できません",
-    "translation": "您想把[VAR 0109(0000)]卖掉吗？\\c\n抱歉，我这里不收[VAR 0109(0000)]的。"
+    "translation": "无法收购[VAR 0109(0000)]。",
+    "context": "官"
   },
   {
     "index": 175,
     "key": "ORAS_Game_0164_0175",
     "original": "オン",
-    "translation": "打开"
+    "translation": "打开",
+    "context": "官"
   },
   {
     "index": 176,
     "key": "ORAS_Game_0164_0176",
     "original": "オフ",
-    "translation": "关闭"
+    "translation": "关闭",
+    "context": "官"
   },
   {
     "index": 177,
     "key": "ORAS_Game_0164_0177",
     "original": "しまう",
-    "translation": "收起"
+    "translation": "收回",
+    "context": "官"
   },
   {
     "index": 178,
     "key": "ORAS_Game_0164_0178",
     "original": "バッグが　いっぱいで\nどうぐを　うけとれません！",
-    "translation": "包包已经满了。"
+    "translation": "包包已满，不能接收道具了！",
+    "context": "官"
   },
   {
     "index": 179,
     "key": "ORAS_Game_0164_0179",
     "original": "たたかうわざ",
-    "translation": "对战效果"
+    "translation": "战斗招式",
+    "context": "官"
   },
   {
     "index": 180,
     "key": "ORAS_Game_0164_0180",
     "original": "コンテストわざ",
-    "translation": "比赛效果"
+    "translation": "华丽大赛招式",
+    "context": "官"
   },
   {
     "index": 181,

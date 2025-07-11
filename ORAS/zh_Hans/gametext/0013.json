@@ -3,217 +3,253 @@
     "index": 0,
     "key": "ORAS_Game_0013_0000",
     "original": "たくさん　アピール　できる\n",
-    "translation": "这个招式蛮有魅力的。"
+    "translation": "可以尽情表演。",
+    "context": "官"
   },
   {
     "index": 1,
     "key": "ORAS_Game_0013_0001",
     "original": "とても　アピール　できるが\nこのあと　おどろきやすく　なる",
-    "translation": "这个招式蛮有魅力的。\n不过使用者在用过它之后\n会变得更容易受惊。"
+    "translation": "虽然本回合能很好地完成表演，\n但之后会变得容易受到惊吓。",
+    "context": "官"
   },
   {
     "index": 2,
     "key": "ORAS_Game_0013_0002",
     "original": "すごい　アピールに　なるが　このあと\nさいごまで　なにも　できなくなる",
-    "translation": "这个招式超级有魅力。\n不过使用者在用过它之后就不能在大赛中\n使用其他的招式了。"
+    "translation": "虽然本回合能非常出色地完成表演，\n但之后直到结束为止，将再也无法行动。",
+    "context": "官"
   },
   {
     "index": 3,
     "key": "ORAS_Game_0013_0003",
     "original": "つづけて　だしても　かんきゃくに\nあきられずに　アピール　できる",
-    "translation": "这个招式特别有魅力，\n不管用多少次观众都看不腻。"
+    "translation": "即使重复使用此招式来表演，\n也不会让观众感到厌倦。",
+    "context": "官"
   },
   {
     "index": 4,
     "key": "ORAS_Game_0013_0004",
     "original": "ほかの　ポケモンに　おどろかされても\n１かい　くらいは　がまんできる",
-    "translation": "让使用者在本回合中\n少受一次惊吓。"
+    "translation": "即使是受到其他宝可梦的惊吓，\n也至少能忍受一次。",
+    "context": "官"
   },
   {
     "index": 5,
     "key": "ORAS_Game_0013_0005",
     "original": "ほかの　ポケモンに　おどろかされても\nがまんできる",
-    "translation": "让使用者直到本回合结束\n都不会受惊。"
+    "translation": "即使是受到其他宝可梦的惊吓，\n也都能忍受。",
+    "context": "官"
   },
   {
     "index": 6,
     "key": "ORAS_Game_0013_0006",
     "original": "じぶんの　まえに　アピールした\nポケモンを　おどろかす",
-    "translation": "让前一只出场的宝可梦受惊。"
+    "translation": "惊吓在自己之前表演的宝可梦。",
+    "context": "官"
   },
   {
     "index": 7,
     "key": "ORAS_Game_0013_0007",
     "original": "アピールが　おわっている\nポケモン　みんなを　おどろかす",
-    "translation": "让之前出场的所有宝可梦都受惊。"
+    "translation": "惊吓已经完成表演的所有宝可梦。",
+    "context": "官"
   },
   {
     "index": 8,
     "key": "ORAS_Game_0013_0008",
     "original": "じぶんの　まえに　アピールした\nポケモンを　かなり　おどろかす",
-    "translation": "让前一只出场的宝可梦\n受到严重的惊吓。"
+    "translation": "严重惊吓在自己之前表演的宝可梦。",
+    "context": "官"
   },
   {
     "index": 9,
     "key": "ORAS_Game_0013_0009",
     "original": "アピールが　おわっている　ポケモン\nみんなを　かなり　おどろかす",
-    "translation": "让之前出场的所有宝可梦\n都受到严重的惊吓。"
+    "translation": "严重惊吓已经完成表演的所有宝可梦。",
+    "context": "官"
   },
   {
     "index": 10,
     "key": "ORAS_Game_0013_0010",
     "original": "かんきゃくの　ほかの　ポケモンへの\nきたいを　なくすことが　できる",
-    "translation": "让观众不看好其他的参赛者。"
+    "translation": "可以让观众失去对其他宝可梦的期待。",
+    "context": "官"
   },
   {
     "index": 11,
     "key": "ORAS_Game_0013_0011",
     "original": "かんきゃくに　きたい　されている\nポケモンを　とくに　おどろかす",
-    "translation": "让观众最看好的宝可梦\n受到严重的惊吓。"
+    "translation": "尤其能惊吓被观众所期待的宝可梦。",
+    "context": "官"
   },
   {
     "index": 12,
     "key": "ORAS_Game_0013_0012",
     "original": "みんなの　じゃまを　しまくって\nつぎの　アピールは　さんか　しない",
-    "translation": "让其他所有的宝可梦都受惊，\n使用者在下个回合不能行动。"
+    "translation": "到处捣乱，不再参加下一回合的表演。",
+    "context": "官"
   },
   {
     "index": 13,
     "key": "ORAS_Game_0013_0013",
     "original": "おなじ　タイプの　アピールを　した\nポケモンを　とくに　おどろかす",
-    "translation": "让之前使用过同一属性的招式的\n宝可梦都受到严重的惊吓。"
+    "translation": "尤其能惊吓用相同属性招式\n进行表演的宝可梦。",
+    "context": "官"
   },
   {
     "index": 14,
     "key": "ORAS_Game_0013_0014",
     "original": "このあと　アピールする　ポケモン\nみんなを　きんちょう　させる",
-    "translation": "让还没有出场的宝可梦\n感到紧张。"
+    "translation": "让在自己之后表演的所有宝可梦紧张。",
+    "context": "官"
   },
   {
     "index": 15,
     "key": "ORAS_Game_0013_0015",
     "original": "アピールが　おわった　ポケモンの\nちょうしを　さげる",
-    "translation": "让本回合已经使用过招式的\n宝可梦信心下降。"
+    "translation": "使已经完成表演的宝可梦状态变差。",
+    "context": "官"
   },
   {
     "index": 16,
     "key": "ORAS_Game_0013_0016",
     "original": "１ばん　はじめに　アピールすると\nアピールが　すごく　うまくいく",
-    "translation": "在本回合第一个登场的话\n效果会更好。"
+    "translation": "如果在本回合率先登场，\n就会表演得非常出色。",
+    "context": "官"
   },
   {
     "index": 17,
     "key": "ORAS_Game_0013_0017",
     "original": "１ばん　さいごに　アピールすると\nアピールが　すごく　うまくいく",
-    "translation": "在本回合最后一个登场的话\n效果会更好。"
+    "translation": "如果在本回合最后登场，\n就会表演得非常出色。",
+    "context": "官"
   },
   {
     "index": 18,
     "key": "ORAS_Game_0013_0018",
     "original": "それまでの　ポケモンの　アピールと\nおなじくらいの　アピールに　みせる",
-    "translation": "展现出本回合中已经使用过的\n全部招式的魅力。"
+    "translation": "能展现出和此前已表演的宝可梦\n相似的表演。",
+    "context": "官"
   },
   {
     "index": 19,
     "key": "ORAS_Game_0013_0019",
     "original": "１つまえの　ポケモンの　アピールと\nおなじくらい　うまく　できる",
-    "translation": "展现出本回合中上一个\n招式的魅力。"
+    "translation": "能够和前１个登场的宝可梦\n表演得同样出色。",
+    "context": "官"
   },
   {
     "index": 20,
     "key": "ORAS_Game_0013_0020",
     "original": "みんなの　あとで　アピールするほど\nすごい　アピールに　みせられる",
-    "translation": "在本回合中出场顺序越靠后\n效果越好。"
+    "translation": "登场顺序越靠后，\n越能够出色地完成表演。",
+    "context": "官"
   },
   {
     "index": 21,
     "key": "ORAS_Game_0013_0021",
     "original": "だすときに　よって　アピールの\nできぐあいが　いろいろと　かわる",
-    "translation": "招式效果跟使用的\n时机有关。"
+    "translation": "表演的完成度根据不同使用时机而变化。",
+    "context": "官"
   },
   {
     "index": 22,
     "key": "ORAS_Game_0013_0022",
     "original": "１つまえの　ポケモンの　アピールと\nタイプが　おなじなら　きにいられる",
-    "translation": "与前一只出场的宝可梦所使用的招式\n属性相同的话效果会更好。"
+    "translation": "如果和前１个登场的宝可梦使用相同属性\n招式表演，就能受到观众的欢迎。",
+    "context": "官"
   },
   {
     "index": 23,
     "key": "ORAS_Game_0013_0023",
     "original": "１つまえの　ポケモンの　アピールの\nうまさに　えいきょう　される",
-    "translation": "跟前一只出场的宝可梦的\n招式效果有关。"
+    "translation": "会被前一只宝可梦的登场表现所影响。",
+    "context": "官"
   },
   {
     "index": 24,
     "key": "ORAS_Game_0013_0024",
     "original": "アピールの　ちょうしが　あがる\nきんちょうも　しにくくなる",
-    "translation": "让自己充满信心，\n也能让自己不容易紧张。"
+    "translation": "提升表演状态，\n也不容易紧张。",
+    "context": "官"
   },
   {
     "index": 25,
     "key": "ORAS_Game_0013_0025",
     "original": "ちょうしが　いいときに　だすと\nアピールが　とても　うまくいく",
-    "translation": "信心越强，招式的\n效果就越好。"
+    "translation": "在状态好的时候使用，\n就能出色地完成表演。",
+    "context": "官"
   },
   {
     "index": 26,
     "key": "ORAS_Game_0013_0026",
     "original": "このつぎの　アピールを\nはじめの　ほうに　だすことが　できる",
-    "translation": "让使用者在下个回合中\n更早登场。"
+    "translation": "能在下一回合中率先表演。",
+    "context": "官"
   },
   {
     "index": 27,
     "key": "ORAS_Game_0013_0027",
     "original": "このつぎの　アピールを\nおわりの　ほうに　だすことが　できる",
-    "translation": "让使用者在下个回合中\n更晚登场。"
+    "translation": "能在下一回合中最后表演。",
+    "context": "官"
   },
   {
     "index": 28,
     "key": "ORAS_Game_0013_0028",
     "original": "このつぎの　アピールの\nじゅんばんを　めちゃくちゃに　する",
-    "translation": "将下个回合的宝可梦\n登场顺序打乱。"
+    "translation": "打乱下一回合的表演顺序。",
+    "context": "官"
   },
   {
     "index": 29,
     "key": "ORAS_Game_0013_0029",
     "original": "どの　コンテストで　みせても\nかならず　もりあがる　アピール",
-    "translation": "在所有分组的比赛中都能\n让观众感到兴奋。"
+    "translation": "足以燃爆任何赛事的精彩表演。",
+    "context": "官"
   },
   {
     "index": 30,
     "key": "ORAS_Game_0013_0030",
     "original": "アピールが　うまくいった　ポケモン\nみんなを　かなり　おどろかす",
-    "translation": "让所有展现过自身魅力的宝可梦\n都受到严重的惊吓。"
+    "translation": "严重惊吓所有表演出色的宝可梦。",
+    "context": "官"
   },
   {
     "index": 31,
     "key": "ORAS_Game_0013_0031",
     "original": "かいじょうが　もりあがっている　ほど\nアピールが　きにいられる",
-    "translation": "观众越兴奋，效果就越好。"
+    "translation": "会场的兴奋度越高，\n表演就越受欢迎。",
+    "context": "官"
   },
   {
     "index": 32,
     "key": "ORAS_Game_0013_0032",
     "original": "このアピールの　あと　かいじょうが\nしばらく　もりあがらなく　なる",
-    "translation": "让观众在短时间内\n兴奋不起来。"
+    "translation": "完成此次表演后，\n使会场的兴奋度暂时不再上升。",
+    "context": "官"
   },
   {
     "index": 33,
     "key": "ORAS_Game_0013_0033",
     "original": "１ばん　はじめに　アピールすると\nかいじょうが　とても　もりあがる",
-    "translation": "一开始用的话会让观众\n特别兴奋。"
+    "translation": "如果在本回合率先登场，\n会场兴奋度将大幅提升。",
+    "context": "官"
   },
   {
     "index": 34,
     "key": "ORAS_Game_0013_0034",
     "original": "１ばん　さいごに　アピールすると\nかいじょうが　とても　もりあがる",
-    "translation": "最后使用的话会让观众\n特别兴奋。"
+    "translation": "如果在本回合最后登场，\n会场兴奋度将大幅提升。",
+    "context": "官"
   },
   {
     "index": 35,
     "key": "ORAS_Game_0013_0035",
     "original": "もりあがらない　アピールだったとき\nかいじょうが　とても　しらけてしまう",
-    "translation": "让观众更容易对魅力不足的\n招式感到失望。"
+    "translation": "如果表演不能让兴奋度提升，\n就会陷入冷场。",
+    "context": "官"
   },
   {
     "index": 36,

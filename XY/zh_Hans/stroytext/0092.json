@@ -9,7 +9,8 @@
     "index": 1,
     "key": "XY_Story_0092_0001",
     "original": "きゅうきょくの　わざ！\nおぬしの　ポケモンに　おしえるのか？",
-    "translation": "这几个招式都算得上是终极招式了，\n要让你的宝可梦学习吗？"
+    "translation": "究极的招式！\n要让你的宝可梦学习吗？",
+    "context": "官"
   },
   {
     "index": 2,
@@ -21,13 +22,15 @@
     "index": 3,
     "key": "XY_Story_0092_0003",
     "original": "ふむう　それも　よかろう……\nきがむけば　また　あしを　はこべよ",
-    "translation": "嗯……\\c\n好吧，这也行啊。\\c\n改变心意的话就再\n来找我吧。"
+    "translation": "嗯，这样也好……\n有兴趣的话再来吧。",
+    "context": "官"
   },
   {
     "index": 4,
     "key": "XY_Story_0092_0004",
     "original": "では　どの　ポケモンに\nわざを　おぼえさせるのじゃ？",
-    "translation": "那个，你想让哪只宝可梦\n来学习呢？"
+    "translation": "那么，\n要让哪只宝可梦学习招式啊？",
+    "context": "官"
   },
   {
     "index": 5,
@@ -39,7 +42,8 @@
     "index": 6,
     "key": "XY_Story_0092_0006",
     "original": "タマゴに　わざを　おしえることは\nわしとて　ふかのうじゃ！　カッ！！",
-    "translation": "你想让蛋学习招式吗？\\c\n这种事情就算是我也\n无能为力啊。"
+    "translation": "要老夫把招式教给一颗蛋？\n这老夫可做不到啊！喝！！",
+    "context": "官"
   },
   {
     "index": 7,
@@ -57,6 +61,7 @@
     "index": 9,
     "key": "XY_Story_0092_0009",
     "original": "[VAR 0101(0000)]に　[VAR 0107(0001)]を\nおぼえさせるのじゃな！　カッ！！",
-    "translation": "你是想让你的[VAR 0101(0000)]学习\n[VAR 0107(0001)]吗？"
+    "translation": "要让[VAR 0101(0000)]\n学习[VAR 0107(0001)]是吧！喝！！",
+    "context": "官"
   }
 ]

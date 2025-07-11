@@ -15,13 +15,15 @@
     "index": 2,
     "key": "XY_Game_0083_0002",
     "original": "でんどういり",
-    "translation": "进入名人堂时间"
+    "translation": "登入名人堂",
+    "context": "官"
   },
   {
     "index": 3,
     "key": "XY_Game_0083_0003",
     "original": "[VAR 0203(0000,0000)]/[VAR 0201(0001)]/[VAR 0201(0002)]",
-    "translation": "[VAR 0203(0000,0000)]/[VAR 0201(0001)]/[VAR 0201(0002)]"
+    "translation": "[VAR 0203(0000,0000)]/[VAR 0201(0001)]/[VAR 0201(0002)]",
+    "context": "官"
   },
   {
     "index": 4,
@@ -34,37 +36,43 @@
     "index": 5,
     "key": "XY_Game_0083_0005",
     "original": "[VAR FF00(0002)]♂[VAR FF00(0000)]",
-    "translation": "[VAR FF00(0002)]♂[VAR FF00(0000)]"
+    "translation": "[VAR FF00(0002)]♂[VAR FF00(0000)]",
+    "context": "官"
   },
   {
     "index": 6,
     "key": "XY_Game_0083_0006",
     "original": "[VAR FF00(0001)]♀[VAR FF00(0000)]",
-    "translation": "[VAR FF00(0001)]♀[VAR FF00(0000)]"
+    "translation": "[VAR FF00(0001)]♀[VAR FF00(0000)]",
+    "context": "官"
   },
   {
     "index": 7,
     "key": "XY_Game_0083_0007",
     "original": "-",
-    "translation": "-"
+    "translation": "-",
+    "context": "官"
   },
   {
     "index": 8,
     "key": "XY_Game_0083_0008",
     "original": "Lv.[VAR 0202(0000)]",
-    "translation": "[VAR 0202(0000)]级"
+    "translation": "Lv.[VAR 0202(0000)]",
+    "context": "官"
   },
   {
     "index": 9,
     "key": "XY_Game_0083_0009",
     "original": "なまえ",
-    "translation": "名字"
+    "translation": "名字",
+    "context": "官"
   },
   {
     "index": 10,
     "key": "XY_Game_0083_0010",
     "original": "おや",
-    "translation": "初训家"
+    "translation": "初训家",
+    "context": "官"
   },
   {
     "index": 11,
@@ -119,6 +127,7 @@
     "index": 18,
     "key": "XY_Game_0083_0018",
     "original": "/",
-    "translation": "/"
+    "translation": "/",
+    "context": "官"
   }
 ]

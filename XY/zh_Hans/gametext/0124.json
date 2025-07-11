@@ -3,223 +3,260 @@
     "index": 0,
     "key": "XY_Game_0124_0000",
     "original": "●●",
-    "translation": "●●"
+    "translation": "●●",
+    "context": "官"
   },
   {
     "index": 1,
     "key": "XY_Game_0124_0001",
     "original": "あっ！　やせいの\n[VAR 0101(0000)]が　とびだしてきた！",
-    "translation": "啊，有只野生的[VAR 0101(0000)]\n扑过来了！"
+    "translation": "啊！野生的\n[VAR 0101(0000)]扑过来了！",
+    "context": "官"
   },
   {
     "index": 2,
     "key": "XY_Game_0124_0002",
     "original": "うわっ！　やせいの\n[VAR 0101(0000)]が　とびかかってきた！",
-    "translation": "哇，有只野生的[VAR 0101(0000)]\n猛扑来了！"
+    "translation": "呜哇！野生的\n[VAR 0101(0000)]猛扑过来了！",
+    "context": "官"
   },
   {
     "index": 3,
     "key": "XY_Game_0124_0003",
     "original": "あっ！　やせいの\n[VAR 0101(0000)]が　あらわれた！",
-    "translation": "啊，有只野生的[VAR 0101(0000)]\n出现了！"
+    "translation": "啊！野生的\n[VAR 0101(0000)]出现了！",
+    "context": "官"
   },
   {
     "index": 4,
     "key": "XY_Game_0124_0004",
     "original": "やせいの\n[VAR 0101(0000)]が　あらわれた！",
-    "translation": "有只野生的[VAR 0101(0000)]\n出现了！"
+    "translation": "野生的\n[VAR 0101(0000)]出现了！",
+    "context": "官"
   },
   {
     "index": 5,
     "key": "XY_Game_0124_0005",
     "original": "うわっ！　ふみつけた\n[VAR 0101(0000)]が　とびかかってきた！",
-    "translation": "哇，被踩到的那只[VAR 0101(0000)]\n攻过来了！"
+    "translation": "呜哇，踩到的\n[VAR 0101(0000)]猛扑过来了！",
+    "context": "官"
   },
   {
     "index": 6,
     "key": "XY_Game_0124_0006",
     "original": "[VAR 0101(0000)]が　あらわれた！",
-    "translation": "[VAR 0101(0000)]现身了！"
+    "translation": "[VAR 0101(0000)]出现了！",
+    "context": "官"
   },
   {
     "index": 7,
     "key": "XY_Game_0124_0007",
     "original": "うわっ！　[VAR 0101(0000)]の　むれに\nそうぐうした！",
-    "translation": "哇，有一群[VAR 0101(0000)]\n出现了！"
+    "translation": "呜哇！遇到了一群\n[VAR 0101(0000)]！",
+    "context": "官"
   },
   {
     "index": 8,
     "key": "XY_Game_0124_0008",
     "original": "[VAR 010E(0000)]の　[VAR 0100(0001)]が\nしょうぶを　しかけてきた！\\c",
-    "translation": "[VAR 010E(0000)][VAR 0100(0001)]前来挑战了！\\c"
+    "translation": "[VAR 010E(0000)][VAR 0100(0001)]\n前来挑战了！\\c",
+    "context": "官"
   },
   {
     "index": 9,
     "key": "XY_Game_0124_0009",
     "original": "[VAR 0100(0000)]が\nしょうぶを　しかけてきた！\\c",
-    "translation": "[VAR 0100(0000)]前来挑战了！\\c"
+    "translation": "[VAR 0100(0000)]\n前来挑战了！\\c",
+    "context": "官"
   },
   {
     "index": 10,
     "key": "XY_Game_0124_0010",
     "original": "[VAR 010E(0000)]の　[VAR 0100(0001)]と\n[VAR 010E(0002)]の　[VAR 0100(0003)]が\\r\nしょうぶを　しかけてきた！\\c",
-    "translation": "[VAR 010E(0000)][VAR 0100(0001)]和[VAR 010E(0002)][VAR 0100(0003)]\n前来挑战了！\\c"
+    "translation": "[VAR 010E(0000)][VAR 0100(0001)]和\n[VAR 010E(0002)][VAR 0100(0003)]\\r\n前来挑战了！\\c",
+    "context": "官"
   },
   {
     "index": 11,
     "key": "XY_Game_0124_0011",
     "original": "[VAR 0100(0000)]と　[VAR 0100(0001)]が\nしょうぶを　しかけてきた！\\c",
-    "translation": "[VAR 0100(0000)]和[VAR 0100(0001)]\n前来挑战了！\\c"
+    "translation": "[VAR 0100(0000)]和[VAR 0100(0001)]\n前来挑战了！\\c",
+    "context": "官"
   },
   {
     "index": 12,
     "key": "XY_Game_0124_0012",
     "original": "ゆけっ！　[VAR 0102(0000)]！\n",
-    "translation": "[VAR 0102(0000)]，就决定是你了！"
+    "translation": "上吧！[VAR 0102(0000)]！",
+    "context": "官"
   },
   {
     "index": 13,
     "key": "XY_Game_0124_0013",
     "original": "ゆけっ！　[VAR 0102(0000)]！\n[VAR 0102(0001)]！",
-    "translation": "[VAR 0102(0000)]和[VAR 0102(0001)]，就决定\n是你们了！"
+    "translation": "上吧！[VAR 0102(0000)]！\n[VAR 0102(0001)]！",
+    "context": "官"
   },
   {
     "index": 14,
     "key": "XY_Game_0124_0014",
     "original": "ゆけっ！　[VAR 0102(0000)]！\n[VAR 0102(0001)]！　[VAR 0102(0002)]！",
-    "translation": "[VAR 0102(0000)]、[VAR 0102(0001)]和[VAR 0102(0002)]，\n就决定是你们了！"
+    "translation": "上吧！[VAR 0102(0000)]！\n[VAR 0102(0001)]！[VAR 0102(0002)]！",
+    "context": "官"
   },
   {
     "index": 15,
     "key": "XY_Game_0124_0015",
     "original": "[VAR 010E(0000)]の　[VAR 0100(0001)]は\n[VAR 0102(0002)]を　くりだした！",
-    "translation": "[VAR 010E(0000)][VAR 0100(0001)]派出了\n[VAR 0102(0002)]。"
+    "translation": "[VAR 010E(0000)][VAR 0100(0001)]\n派出了[VAR 0102(0002)]！",
+    "context": "官"
   },
   {
     "index": 16,
     "key": "XY_Game_0124_0016",
     "original": "[VAR 010E(0000)]の　[VAR 0100(0001)]は\n[VAR 0102(0002)]と\\r\n[VAR 0102(0003)]を　くりだした！",
-    "translation": "[VAR 010E(0000)][VAR 0100(0001)]派出了\n[VAR 0102(0002)]和[VAR 0102(0003)]。"
+    "translation": "[VAR 010E(0000)][VAR 0100(0001)]\n派出了[VAR 0102(0002)]和\\r\n[VAR 0102(0003)]！",
+    "context": "官"
   },
   {
     "index": 17,
     "key": "XY_Game_0124_0017",
     "original": "[VAR 010E(0000)]の　[VAR 0100(0001)]は\n[VAR 0102(0002)]と　[VAR 0102(0003)]と\\r\n[VAR 0102(0004)]を　くりだした！",
-    "translation": "[VAR 010E(0000)][VAR 0100(0001)]派出了[VAR 0102(0002)]、\n[VAR 0102(0003)]和[VAR 0102(0004)]。"
+    "translation": "[VAR 010E(0000)][VAR 0100(0001)]派出了\n[VAR 0102(0002)]、[VAR 0102(0003)]和\\r\n[VAR 0102(0004)]！",
+    "context": "官"
   },
   {
     "index": 18,
     "key": "XY_Game_0124_0018",
     "original": "[VAR 0100(0000)]は\n[VAR 0102(0001)]を　くりだした！",
-    "translation": "[VAR 0100(0000)]派出了[VAR 0102(0001)]。"
+    "translation": "[VAR 0100(0000)]派出了\n[VAR 0102(0001)]！",
+    "context": "官"
   },
   {
     "index": 19,
     "key": "XY_Game_0124_0019",
     "original": "[VAR 0100(0000)]は　[VAR 0102(0001)]と\n[VAR 0102(0002)]を　くりだした！",
-    "translation": "[VAR 0100(0000)]派出了[VAR 0102(0001)]和\n[VAR 0102(0002)]。"
+    "translation": "[VAR 0100(0000)]派出了\n[VAR 0102(0001)]和[VAR 0102(0002)]！",
+    "context": "官"
   },
   {
     "index": 20,
     "key": "XY_Game_0124_0020",
     "original": "[VAR 0100(0000)]は\n[VAR 0102(0001)]と　[VAR 0102(0002)]と\\r\n[VAR 0102(0003)]を　くりだした！",
-    "translation": "[VAR 0100(0000)]派出了[VAR 0102(0001)]、[VAR 0102(0002)]和\n[VAR 0102(0003)]。"
+    "translation": "[VAR 0100(0000)]派出了\n[VAR 0102(0001)]、[VAR 0102(0002)]和\\r\n[VAR 0102(0003)]！",
+    "context": "官"
   },
   {
     "index": 21,
     "key": "XY_Game_0124_0021",
     "original": "[VAR 010E(0000)]の　[VAR 0100(0001)]は\n[VAR 0102(0002)]を　くりだそうとしている\\r\nポケモンを　いれかえますか？",
-    "translation": "[VAR 010E(0000)][VAR 0100(0001)]准备派出[VAR 0102(0002)]，\n你要不要换上另一只宝可梦呢？"
+    "translation": "[VAR 010E(0000)][VAR 0100(0001)]\n正准备派出[VAR 0102(0002)]。\\r\n要替换宝可梦吗？",
+    "context": "官"
   },
   {
     "index": 22,
     "key": "XY_Game_0124_0022",
     "original": "まかせた！　[VAR 0102(0000)]！",
-    "translation": "[VAR 0102(0000)]，就交给你了！"
+    "translation": "看你的了！[VAR 0102(0000)]！",
+    "context": "官"
   },
   {
     "index": 23,
     "key": "XY_Game_0124_0023",
     "original": "がんばれ！　[VAR 0102(0000)]！",
-    "translation": "[VAR 0102(0000)]，加油！"
+    "translation": "加油！[VAR 0102(0000)]！",
+    "context": "官"
   },
   {
     "index": 24,
     "key": "XY_Game_0124_0024",
     "original": "あとすこしだ！\nがんばれ！　[VAR 0102(0000)]！",
-    "translation": "还差最后一点了！\\c\n[VAR 0102(0000)]，再坚持一下吧！"
+    "translation": "只差一点了！\n加油！[VAR 0102(0000)]！",
+    "context": "官"
   },
   {
     "index": 25,
     "key": "XY_Game_0124_0025",
     "original": "あいてが　よわっている！\nチャンスだ！　[VAR 0102(0000)]！",
-    "translation": "对方已经很虚弱了！\\c\n[VAR 0102(0000)]，我们的机会来了！"
+    "translation": "对手变弱了！\n机会来了！[VAR 0102(0000)]！",
+    "context": "官"
   },
   {
     "index": 26,
     "key": "XY_Game_0124_0026",
     "original": "[VAR 0102(0000)]　こうたい！\nもどれ！",
-    "translation": "[VAR 0102(0000)]，交换，快回来吧！"
+    "translation": "[VAR 0102(0000)]，替换！\n回来！",
+    "context": "官"
   },
   {
     "index": 27,
     "key": "XY_Game_0124_0027",
     "original": "[VAR 0102(0000)]\nもどれ！",
-    "translation": "[VAR 0102(0000)]，快回来吧！"
+    "translation": "[VAR 0102(0000)]，\n回来！",
+    "context": "官"
   },
   {
     "index": 28,
     "key": "XY_Game_0124_0028",
     "original": "[VAR 0102(0000)]　よし！\nもどれ！",
-    "translation": "[VAR 0102(0000)]，你做得已经够好了，\n快回来吧！"
+    "translation": "[VAR 0102(0000)]，好了！\n回来！",
+    "context": "官"
   },
   {
     "index": 29,
     "key": "XY_Game_0124_0029",
     "original": "[VAR 0102(0000)]　いいぞ！\nもどれ！",
-    "translation": "好的，[VAR 0102(0000)]，快回来吧！"
+    "translation": "[VAR 0102(0000)]，很好！\n回来！",
+    "context": "官"
   },
   {
     "index": 30,
     "key": "XY_Game_0124_0030",
     "original": "[VAR 0102(0000)]　よくやった！\nもどれ！",
-    "translation": "[VAR 0102(0000)]，干得漂亮，\n快回来吧！"
+    "translation": "[VAR 0102(0000)]，干得漂亮！\n回来！",
+    "context": "官"
   },
   {
     "index": 31,
     "key": "XY_Game_0124_0031",
     "original": "[VAR 010E(0000)]の　[VAR 0100(0001)]は\n[VAR 0102(0002)]を　ひっこめた！",
-    "translation": "[VAR 010E(0000)][VAR 0100(0001)]把[VAR 0102(0002)]\n收了回去。"
+    "translation": "[VAR 010E(0000)][VAR 0100(0001)]换下了\n[VAR 0102(0002)]！",
+    "context": "官"
   },
   {
     "index": 32,
     "key": "XY_Game_0124_0032",
     "original": "[VAR 0100(0000)]は\n[VAR 0102(0001)]を　ひっこめた！",
-    "translation": "[VAR 0100(0000)]把[VAR 0102(0001)]收了回去。"
+    "translation": "[VAR 0100(0000)]换下了\n[VAR 0102(0001)]！",
+    "context": "官"
   },
   {
     "index": 33,
     "key": "XY_Game_0124_0033",
     "original": "[VAR 0200(0000)]かい　あたった！",
-    "translation": "击中了[VAR 0200(0000)]次。"
+    "translation": "击中了[VAR 0200(0000)]次！",
+    "context": "官"
   },
   {
     "index": 34,
     "key": "XY_Game_0124_0034",
     "original": "[VAR 0100(0000)]は\n[VAR 0109(0001)]を　つかった！",
-    "translation": "[VAR 0100(0000)]使用了[VAR 0109(0001)]。"
+    "translation": "[VAR 0100(0000)]\n使用了[VAR 0109(0001)]！",
+    "context": "官"
   },
   {
     "index": 35,
     "key": "XY_Game_0124_0035",
     "original": "[VAR 0100(0000)]は\n[VAR 0109(0001)]を　つかった！",
-    "translation": "[VAR 0100(0000)]使用了[VAR 0109(0001)]。"
+    "translation": "[VAR 0100(0000)]\n使用了[VAR 0109(0001)]！",
+    "context": "官"
   },
   {
     "index": 36,
     "key": "XY_Game_0124_0036",
     "original": "[VAR 010E(0000)]の　[VAR 0100(0001)]は\n[VAR 0109(0002)]を　つかった！",
-    "translation": "[VAR 010E(0000)][VAR 0100(0001)]使用了\n[VAR 0109(0002)]！"
+    "translation": "[VAR 010E(0000)][VAR 0100(0001)]\n使用了[VAR 0109(0002)]！",
+    "context": "官"
   },
   {
     "index": 37,
@@ -273,1051 +310,1226 @@
     "index": 45,
     "key": "XY_Game_0124_0045",
     "original": "がくしゅうそうちで　それぞれ\nけいけんちを　もらった！",
-    "translation": "学习装置让队伍里的宝可梦\n都获得了经验值。"
+    "translation": "通过学习装置，\n各自都获得了经验值！",
+    "context": "官"
   },
   {
     "index": 46,
     "key": "XY_Game_0124_0046",
     "original": "[VAR 010E(0000)]の　[VAR 0100(0001)]との\nしょうぶに　かった！",
-    "translation": "[VAR 010E(0000)][VAR 0100(0001)]败在了\n你的手上。"
+    "translation": "战胜了\n[VAR 010E(0000)][VAR 0100(0001)]！",
+    "context": "官"
   },
   {
     "index": 47,
     "key": "XY_Game_0124_0047",
     "original": "[VAR 010E(0000)]の　[VAR 0100(0001)]と\n[VAR 010E(0002)]の　[VAR 0100(0003)]との\\r\nしょうぶに　かった！",
-    "translation": "[VAR 010E(0000)][VAR 0100(0001)]和[VAR 010E(0002)][VAR 0100(0003)]\n败在了你的手上。"
+    "translation": "战胜了\n[VAR 010E(0000)][VAR 0100(0001)]和\\r\n[VAR 010E(0002)][VAR 0100(0003)]！",
+    "context": "官"
   },
   {
     "index": 48,
     "key": "XY_Game_0124_0048",
     "original": "[VAR 010E(0000)]の　[VAR 0100(0001)]との\nしょうぶに　まけた！",
-    "translation": "你输给了[VAR 010E(0000)][VAR 0100(0001)]。"
+    "translation": "被[VAR 010E(0000)][VAR 0100(0001)]\n打败了！",
+    "context": "官"
   },
   {
     "index": 49,
     "key": "XY_Game_0124_0049",
     "original": "[VAR 010E(0000)]の　[VAR 0100(0001)]との\nしょうぶは　ひきわけだ！",
-    "translation": "你和[VAR 010E(0000)][VAR 0100(0001)]打成了平局。"
+    "translation": "和[VAR 010E(0000)][VAR 0100(0001)]\n打成了平局！",
+    "context": "官"
   },
   {
     "index": 50,
     "key": "XY_Game_0124_0050",
     "original": "[VAR 0100(0000)]との\nしょうぶに　かった！",
-    "translation": "[VAR 0100(0000)]败在了你的手上。"
+    "translation": "战胜了\n[VAR 0100(0000)]！",
+    "context": "官"
   },
   {
     "index": 51,
     "key": "XY_Game_0124_0051",
     "original": "[VAR 0100(0000)]と　[VAR 0100(0001)]との\nしょうぶに　かった！",
-    "translation": "[VAR 0100(0000)]和[VAR 0100(0001)]\n败在了你的手上。"
+    "translation": "战胜了\n[VAR 0100(0000)]和[VAR 0100(0001)]！",
+    "context": "官"
   },
   {
     "index": 52,
     "key": "XY_Game_0124_0052",
     "original": "[VAR 0100(0000)]との\nしょうぶに　まけた！",
-    "translation": "你输给了[VAR 0100(0000)]。"
+    "translation": "被[VAR 0100(0000)]\n打败了！",
+    "context": "官"
   },
   {
     "index": 53,
     "key": "XY_Game_0124_0053",
     "original": "[VAR 0100(0000)]と　[VAR 0100(0001)]との\nしょうぶに　まけた！",
-    "translation": "你输给了[VAR 0100(0000)]和[VAR 0100(0001)]。"
+    "translation": "被[VAR 0100(0000)]和[VAR 0100(0001)]\n打败了！",
+    "context": "官"
   },
   {
     "index": 54,
     "key": "XY_Game_0124_0054",
     "original": "[VAR 0100(0000)]との\nしょうぶは　ひきわけだ！",
-    "translation": "你和[VAR 0100(0000)]打成了平局。"
+    "translation": "和[VAR 0100(0000)]\n打成了平局！",
+    "context": "官"
   },
   {
     "index": 55,
     "key": "XY_Game_0124_0055",
     "original": "[VAR 0100(0000)]と　[VAR 0100(0001)]との\nしょうぶは　ひきわけだ！",
-    "translation": "你和[VAR 0100(0000)]与[VAR 0100(0001)]\n打成了平局。"
+    "translation": "与[VAR 0100(0000)]和[VAR 0100(0001)]\n打成了平局！",
+    "context": "官"
   },
   {
     "index": 56,
     "key": "XY_Game_0124_0056",
     "original": "[VAR 0100(0000)]の　てもとには\nたたかえる　ポケモンが　いない！\\c",
-    "translation": "[VAR 0100(0000)]已经没有能\n战斗的宝可梦了。\\c"
+    "translation": "[VAR 0100(0000)]的手上没有\n可以战斗的宝可梦！\\c",
+    "context": "官"
   },
   {
     "index": 57,
     "key": "XY_Game_0124_0057",
     "original": "[VAR 0100(0000)]は　あわてて\n[VAR 0204(0001,0000)]円　なくしてしまった……",
-    "translation": "[VAR 0100(0000)]狼狈地给了对手\n[VAR 0204(0001,0000)]块钱……"
+    "translation": "[VAR 0100(0000)]在慌乱中\n丢失了$[VAR 0204(0001,0000)]……",
+    "context": "官"
   },
   {
     "index": 58,
     "key": "XY_Game_0124_0058",
     "original": "[VAR 0100(0000)]は　しょうきんとして\n[VAR 0204(0001,0000)]円　しはらった……",
-    "translation": "[VAR 0100(0000)]给了对手[VAR 0204(0001,0000)]块钱……"
+    "translation": "[VAR 0100(0000)]支付了$[VAR 0204(0001,0000)]\n作为奖金……",
+    "context": "官"
   },
   {
     "index": 59,
     "key": "XY_Game_0124_0059",
     "original": "……　……　……\n……　……　……\\c\n[VAR 0100(0000)]は\nめのまえが　まっくらに　なった！",
-    "translation": "[VAR 0100(0000)]的眼前突然变得\n一片漆黑了。"
+    "translation": "………………\n………………\\c\n[VAR 0100(0000)]的眼前变得一片漆黑！",
+    "context": "官"
   },
   {
     "index": 60,
     "key": "XY_Game_0124_0060",
     "original": "[VAR 0100(0000)]は　しょうきんとして\n[VAR 0205(0001,0000)]円　てにいれた！\\c",
-    "translation": "[VAR 0100(0000)]获得了[VAR 0205(0001,0000)]块钱的奖金！\\c"
+    "translation": "作为奖金，\n[VAR 0100(0000)]获得了$[VAR 0205(0001,0000)]！\\c",
+    "context": "官"
   },
   {
     "index": 61,
     "key": "XY_Game_0124_0061",
     "original": "[VAR 0100(0000)]は　[VAR 0204(0001,0000)]円　ひろった！",
-    "translation": "[VAR 0100(0000)]捡到了[VAR 0204(0001,0000)]块钱！"
+    "translation": "[VAR 0100(0000)]捡到了$[VAR 0204(0001,0000)]！",
+    "context": "官"
   },
   {
     "index": 62,
     "key": "XY_Game_0124_0062",
     "original": "[VAR 010C(0000)]は\nレベル[VAR 0202(0001)]　に　あがった！",
-    "translation": "[VAR 010C(0000)]升到[VAR 0202(0001)]级了！"
+    "translation": "[VAR 010C(0000)]\n上升到了等级[VAR 0202(0001)]！",
+    "context": "官"
   },
   {
     "index": 63,
     "key": "XY_Game_0124_0063",
     "original": "だめだ！　ポケモンが\nボールから　でてしまった！",
-    "translation": "不好，宝可梦从球里\n挣脱出来了！"
+    "translation": "不行！宝可梦从\n球里挣脱出来了！",
+    "context": "官"
   },
   {
     "index": 64,
     "key": "XY_Game_0124_0064",
     "original": "ああ！\nつかまえたと　おもったのに！",
-    "translation": "啊啊，还以为抓住了呢！"
+    "translation": "啊啊！\n还以为捉到了！",
+    "context": "官"
   },
   {
     "index": 65,
     "key": "XY_Game_0124_0065",
     "original": "ざんねん！\nもうすこしで　つかまえられたのに！",
-    "translation": "可恶，差点就能收服了！"
+    "translation": "真遗憾！\n差一点就捉到了！",
+    "context": "官"
   },
   {
     "index": 66,
     "key": "XY_Game_0124_0066",
     "original": "おしい！\nあとちょっとの　ところだったのに！",
-    "translation": "可惜，就差一点点了！"
+    "translation": "可惜啊！\n就还差一点点了！",
+    "context": "官"
   },
   {
     "index": 67,
     "key": "XY_Game_0124_0067",
     "original": "やったー！\n[VAR 0101(0000)]を　つかまえたぞ！",
-    "translation": "成功了，[VAR 0101(0000)]被收服了！"
+    "translation": "太好了！\n捉到[VAR 0101(0001)]了！",
+    "context": "官"
   },
   {
     "index": 68,
     "key": "XY_Game_0124_0068",
     "original": "[VAR 0101(0000)]の　データが　あたらしく\nポケモンずかんに　とうろく　されます！",
-    "translation": "[VAR 0101(0000)]的资料被添加\n到图鉴中了。"
+    "translation": "[VAR 0101(0000)]的资料被\n添加到宝可梦图鉴里了！",
+    "context": "官"
   },
   {
     "index": 69,
     "key": "XY_Game_0124_0069",
     "original": "トレーナーに　ボールをはじかれた！\\c\nひとのものを　とったら　どろぼう！",
-    "translation": "你的精灵球被对方打飞了，\n千万不要当小偷啊！"
+    "translation": "球被训练家击飞了！\\c\n拿别人东西的是小偷！",
+    "context": "官"
   },
   {
     "index": 70,
     "key": "XY_Game_0124_0070",
     "original": "しかし　こうかが　なかった！",
-    "translation": "然而并没有什么效果。"
+    "translation": "但是，没有效果！",
+    "context": "官"
   },
   {
     "index": 71,
     "key": "XY_Game_0124_0071",
     "original": "[VAR 010C(0000)]は　どうする？",
-    "translation": "[VAR 010C(0000)]该做什么呢？"
+    "translation": "[VAR 010C(0000)]该怎么办？",
+    "context": "官"
   },
   {
     "index": 72,
     "key": "XY_Game_0124_0072",
     "original": "[VAR 0100(0000)]は　どうする？",
-    "translation": "[VAR 0100(0000)]该做什么呢？"
+    "translation": "[VAR 0100(0000)]该怎么办？",
+    "context": "官"
   },
   {
     "index": 73,
     "key": "XY_Game_0124_0073",
     "original": "[VAR 010C(0000)]は　[VAR 0100(0001)]の\nしじを　まっている……",
-    "translation": "[VAR 010C(0000)]正在等待[VAR 0100(0001)]的指示……"
+    "translation": "[VAR 010C(0000)]在等待\n[VAR 0100(0001)]的指示……",
+    "context": "官"
   },
   {
     "index": 74,
     "key": "XY_Game_0124_0074",
     "original": "しかし　うまく　きまらなかった！！",
-    "translation": "然而它没有想好该不该出击。"
+    "translation": "但是，招式失败了！！",
+    "context": "官"
   },
   {
     "index": 75,
     "key": "XY_Game_0124_0075",
     "original": "うまく　にげきれた！",
-    "translation": "逃走成功！"
+    "translation": "顺利逃走了！",
+    "context": "官"
   },
   {
     "index": 76,
     "key": "XY_Game_0124_0076",
     "original": "にげられなかった！",
-    "translation": "逃走失败。"
+    "translation": "没能逃掉！",
+    "context": "官"
   },
   {
     "index": 77,
     "key": "XY_Game_0124_0077",
     "original": "にげることが　できない！",
-    "translation": "你是无法逃走的。"
+    "translation": "无法逃走！",
+    "context": "官"
   },
   {
     "index": 78,
     "key": "XY_Game_0124_0078",
     "original": "やせいの　[VAR 0102(0000)]は\nにげだした！",
-    "translation": "野生的[VAR 0102(0000)]逃走了。"
+    "translation": "野生的[VAR 0102(0000)]\n逃走了！",
+    "context": "官"
   },
   {
     "index": 79,
     "key": "XY_Game_0124_0079",
     "original": "ダメだ！　しょうぶのさいちゅうに\nあいてに　せなかを　みせられない！",
-    "translation": "不行，和训练家对战的时候\n是不能逃走的。"
+    "translation": "不行！不能在对战中\n临阵脱逃！",
+    "context": "官"
   },
   {
     "index": 80,
     "key": "XY_Game_0124_0080",
     "original": "しょうぶを　あきらめて\nこうさん　しますか？",
-    "translation": "要不要放弃比赛离开呢？"
+    "translation": "要放弃对战，\n直接投降吗？",
+    "context": "官"
   },
   {
     "index": 81,
     "key": "XY_Game_0124_0081",
     "original": "こうかは　ばつぐんだ！",
-    "translation": "效果绝佳！"
+    "translation": "效果绝佳！",
+    "context": "官"
   },
   {
     "index": 82,
     "key": "XY_Game_0124_0082",
     "original": "こうかは　いまひとつ　のようだ……",
-    "translation": "效果不好……"
+    "translation": "好像效果不好……",
+    "context": "官"
   },
   {
     "index": 83,
     "key": "XY_Game_0124_0083",
     "original": "わけも　わからず\nじぶんを　こうげきした！",
-    "translation": "由于混乱，它打中了自己。"
+    "translation": "不知所以地攻击了自己！",
+    "context": "官"
   },
   {
     "index": 84,
     "key": "XY_Game_0124_0084",
     "original": "きゅうしょに　あたった！",
-    "translation": "击中了要害！"
+    "translation": "击中了要害！",
+    "context": "官"
   },
   {
     "index": 85,
     "key": "XY_Game_0124_0085",
     "original": "しかし　わざの　のこりポイントが\nなかった！",
-    "translation": "然而这个招式的PP\n已经用完了。"
+    "translation": "但是，招式的剩余点数\n已经用完了！",
+    "context": "官"
   },
   {
     "index": 86,
     "key": "XY_Game_0124_0086",
     "original": "たすけにきた　[VAR 0100(0000)]の　おかげで\n[VAR 0102(0001)]の　たいりょくが　かいふくした！",
-    "translation": "[VAR 0100(0000)]帮助[VAR 0102(0001)]\n恢复了体力。"
+    "translation": "多亏了前来支援的[VAR 0100(0000)]，\n[VAR 0102(0001)]的体力回复了！",
+    "context": "官"
   },
   {
     "index": 87,
     "key": "XY_Game_0124_0087",
     "original": "ひざしが　つよくなった！",
-    "translation": "阳光开始变得猛烈了。"
+    "translation": "日照变强了！",
+    "context": "官"
   },
   {
     "index": 88,
     "key": "XY_Game_0124_0088",
     "original": "あめが　ふりはじめた！",
-    "translation": "开始下雨了。"
+    "translation": "开始下雨了！",
+    "context": "官"
   },
   {
     "index": 89,
     "key": "XY_Game_0124_0089",
     "original": "すなあらしが　ふきはじめた！",
-    "translation": "开始刮沙尘暴了。"
+    "translation": "开始刮沙暴了！",
+    "context": "官"
   },
   {
     "index": 90,
     "key": "XY_Game_0124_0090",
     "original": "あられが　ふりはじめた！",
-    "translation": "开始下冰雹了。"
+    "translation": "开始下冰雹了！",
+    "context": "官"
   },
   {
     "index": 91,
     "key": "XY_Game_0124_0091",
     "original": "きりが　ただよいはじめた！",
-    "translation": "四周出现了乳白色的浓雾。"
+    "translation": "开始起雾了！",
+    "context": "官"
   },
   {
     "index": 92,
     "key": "XY_Game_0124_0092",
     "original": "ひざしが　もとに　もどった！",
-    "translation": "阳光减弱了。"
+    "translation": "日照复原了！",
+    "context": "官"
   },
   {
     "index": 93,
     "key": "XY_Game_0124_0093",
     "original": "あめが　あがった！",
-    "translation": "雨停了。"
+    "translation": "雨停了！",
+    "context": "官"
   },
   {
     "index": 94,
     "key": "XY_Game_0124_0094",
     "original": "すなあらしが　おさまった！",
-    "translation": "沙尘暴平息了。"
+    "translation": "沙暴停止了！",
+    "context": "官"
   },
   {
     "index": 95,
     "key": "XY_Game_0124_0095",
     "original": "あられが　やんだ！",
-    "translation": "冰雹停了。"
+    "translation": "冰雹不下了！",
+    "context": "官"
   },
   {
     "index": 96,
     "key": "XY_Game_0124_0096",
     "original": "きりが　はれた！",
-    "translation": "大雾已经散去了。"
+    "translation": "雾散开了！",
+    "context": "官"
   },
   {
     "index": 97,
     "key": "XY_Game_0124_0097",
     "original": "てんこうの　えいきょうが　なくなった！",
-    "translation": "天气的影响全都消失了。"
+    "translation": "天气的影响消失了！",
+    "context": "官"
   },
   {
     "index": 98,
     "key": "XY_Game_0124_0098",
     "original": "すなあらしが　ふきあれる！",
-    "translation": "沙尘暴还在猛烈地刮着。"
+    "translation": "沙暴肆虐！",
+    "context": "官"
   },
   {
     "index": 99,
     "key": "XY_Game_0124_0099",
     "original": "あられが　ふきすさぶ！",
-    "translation": "冰雹还在猛烈地下着。"
+    "translation": "冰雹漫天！",
+    "context": "官"
   },
   {
     "index": 100,
     "key": "XY_Game_0124_0100",
     "original": "いちげきひっさつ！",
-    "translation": "一击必杀！"
+    "translation": "一击必杀！",
+    "context": "官"
   },
   {
     "index": 101,
     "key": "XY_Game_0124_0101",
     "original": "[VAR 0109(0000)]は\n[VAR 0107(0001)]の　いりょくを　よわめた！",
-    "translation": "[VAR 0109(0000)]让[VAR 0107(0001)]的威力变弱了。"
+    "translation": "[VAR 0109(0000)]\n减弱了[VAR 0107(0001)]的威力！",
+    "context": "官"
   },
   {
     "index": 102,
     "key": "XY_Game_0124_0102",
     "original": "[VAR 0109(0000)]の　こうかで\n[VAR 0107(0001)]しか　だせない！",
-    "translation": "用了[VAR 0109(0000)]以后，就不能使用\n[VAR 0107(0001)]以外的招式了。"
+    "translation": "因为[VAR 0109(0000)]的效果，\n只能使出[VAR 0107(0001)]！",
+    "context": "官"
   },
   {
     "index": 103,
     "key": "XY_Game_0124_0103",
     "original": "[VAR 0109(0000)]の　こうかで\nへんかわざが　だせない！",
-    "translation": "用了[VAR 0109(0000)]\\]以后，就不能\n使用变化招式了。"
+    "translation": "因为[VAR 0109(0000)]的效果，\n无法使出变化招式！",
+    "context": "官"
   },
   {
     "index": 104,
     "key": "XY_Game_0124_0104",
     "original": "[VAR 010C(0000)]は\n[VAR 0107(0001)]しか　だせない！",
-    "translation": "[VAR 010C(0000)]不能使用[VAR 0107(0001)]\n以外的招式。"
+    "translation": "[VAR 010C(0000)]\n只能使出[VAR 0107(0001)]！",
+    "context": "官"
   },
   {
     "index": 105,
     "key": "XY_Game_0124_0105",
     "original": "すべての　ステータスが\nもとに　もどった！",
-    "translation": "所有的能力都变回原样了。"
+    "translation": "所有能力都复原了！",
+    "context": "官"
   },
   {
     "index": 106,
     "key": "XY_Game_0124_0106",
     "original": "しかし　なにもおこらない！",
-    "translation": "然而并没有什么效果。"
+    "translation": "但是，什么也没有发生！",
+    "context": "官"
   },
   {
     "index": 107,
     "key": "XY_Game_0124_0107",
     "original": "[VAR 0102(0000)]の\n[VAR 0106(0001)]",
-    "translation": "[VAR 0102(0000)]的[VAR FF00(0001)][VAR 0106(0001)][VAR FF00(0000)]特性\n产生了效果"
+    "translation": "[VAR 0102(0000)]的\n[VAR 0106(0001)]",
+    "context": "官"
   },
   {
     "index": 108,
     "key": "XY_Game_0124_0108",
     "original": "マグニチュード4！",
-    "translation": "震级4！"
+    "translation": "震级4！",
+    "context": "官"
   },
   {
     "index": 109,
     "key": "XY_Game_0124_0109",
     "original": "マグニチュード5！",
-    "translation": "震级5！"
+    "translation": "震级5！",
+    "context": "官"
   },
   {
     "index": 110,
     "key": "XY_Game_0124_0110",
     "original": "マグニチュード6！",
-    "translation": "震级6！"
+    "translation": "震级6！",
+    "context": "官"
   },
   {
     "index": 111,
     "key": "XY_Game_0124_0111",
     "original": "マグニチュード7！",
-    "translation": "震级7！"
+    "translation": "震级7！",
+    "context": "官"
   },
   {
     "index": 112,
     "key": "XY_Game_0124_0112",
     "original": "マグニチュード8！",
-    "translation": "震级8！"
+    "translation": "震级8！",
+    "context": "官"
   },
   {
     "index": 113,
     "key": "XY_Game_0124_0113",
     "original": "マグニチュード9！",
-    "translation": "震级9！"
+    "translation": "震级9！",
+    "context": "官"
   },
   {
     "index": 114,
     "key": "XY_Game_0124_0114",
     "original": "マグニチュード10！！！",
-    "translation": "震级10！！！"
+    "translation": "震级10！！！",
+    "context": "官"
   },
   {
     "index": 115,
     "key": "XY_Game_0124_0115",
     "original": "すずのねが　ひびきわたった！",
-    "translation": "响起了一阵铃声。"
+    "translation": "铃声响彻四周！",
+    "context": "官"
   },
   {
     "index": 116,
     "key": "XY_Game_0124_0116",
     "original": "ここちよい　かおりが　ひろがった！",
-    "translation": "这片区域飘起了一阵\n清新的香味。"
+    "translation": "怡人的香气扩散了开来！",
+    "context": "官"
   },
   {
     "index": 117,
     "key": "XY_Game_0124_0117",
     "original": "おたがいの　たいりょくを　わかちあった！",
-    "translation": "场上的宝可梦共同分享了\n它们的痛苦。"
+    "translation": "均分了彼此的体力！",
+    "context": "官"
   },
   {
     "index": 118,
     "key": "XY_Game_0124_0118",
     "original": "ほのおの　いりょくが　よわまった！",
-    "translation": "火属性招式的威力减弱了。"
+    "translation": "火焰的威力减弱了！",
+    "context": "官"
   },
   {
     "index": 119,
     "key": "XY_Game_0124_0119",
     "original": "みずあそびの　こうかが\nなくなった！",
-    "translation": "玩水的效果消失了。"
+    "translation": "玩水的效果消失了！",
+    "context": "官"
   },
   {
     "index": 120,
     "key": "XY_Game_0124_0120",
     "original": "でんきの　いりょくが　よわまった！",
-    "translation": "电属性招式的威力减弱了。"
+    "translation": "电气的威力减弱了！",
+    "context": "官"
   },
   {
     "index": 121,
     "key": "XY_Game_0124_0121",
     "original": "どろあそびの　こうかが\nなくなった！",
-    "translation": "玩泥巴的效果消失了！"
+    "translation": "玩泥巴的效果消失了！",
+    "context": "官"
   },
   {
     "index": 122,
     "key": "XY_Game_0124_0122",
     "original": "ゆがんだ　じくうが　もとに　もどった！",
-    "translation": "扭曲的时空恢复正常了。"
+    "translation": "扭曲的时空复原了！",
+    "context": "官"
   },
   {
     "index": 123,
     "key": "XY_Game_0124_0123",
     "original": "じゅうりょくが　つよくなった！",
-    "translation": "重力加强了。"
+    "translation": "重力变强了！",
+    "context": "官"
   },
   {
     "index": 124,
     "key": "XY_Game_0124_0124",
     "original": "じゅうりょくが　もとにもどった！",
-    "translation": "重力恢复正常了。"
+    "translation": "重力复原了！",
+    "context": "官"
   },
   {
     "index": 125,
     "key": "XY_Game_0124_0125",
     "original": "ほろびのうたを　きいた　ポケモンは\n３ターンごに　ほろびてしまう！",
-    "translation": "所有听到歌声的宝可梦都将\n会在三回合后倒下。"
+    "translation": "听过终焉之歌的宝可梦\n会在３回合后步向终焉！",
+    "context": "官"
   },
   {
     "index": 126,
     "key": "XY_Game_0124_0126",
     "original": "ゆびをふったら　[VAR 0107(0000)]がでた！",
-    "translation": "挥了挥手指，使出了[VAR 0107(0000)]。"
+    "translation": "挥动手指后，使出了[VAR 0107(0000)]！",
+    "context": "官"
   },
   {
     "index": 127,
     "key": "XY_Game_0124_0127",
     "original": "しぜんのちからは\n[VAR 0107(0000)]　になった！",
-    "translation": "自然之力的效果是[VAR 0107(0000)]。"
+    "translation": "自然之力变成了\n[VAR 0107(0000)]！",
+    "context": "官"
   },
   {
     "index": 128,
     "key": "XY_Game_0124_0128",
     "original": "こばんが　あたりに　ちらばった！",
-    "translation": "硬币撒得到处都是了。"
+    "translation": "金币散落一地！",
+    "context": "官"
   },
   {
     "index": 129,
     "key": "XY_Game_0124_0129",
     "original": "しかし　みがわりを　だすには\nたいりょくが　たりなかった！",
-    "translation": "然而制造替身的HP\n已经不够了。"
+    "translation": "但是，体力已经不够\n放出替身了！",
+    "context": "官"
   },
   {
     "index": 130,
     "key": "XY_Game_0124_0130",
     "original": "みかたは　リフレクターで\nぶつりに　つよくなった！",
-    "translation": "反射壁提高了己方队伍的防御。"
+    "translation": "反射壁使我方的\n物理抗性提高了！",
+    "context": "官"
   },
   {
     "index": 131,
     "key": "XY_Game_0124_0131",
     "original": "あいては　リフレクターで\nぶつりに　つよくなった！",
-    "translation": "反射壁提高了对方队伍的防御。"
+    "translation": "反射壁使对手的\n物理抗性提高了！",
+    "context": "官"
   },
   {
     "index": 132,
     "key": "XY_Game_0124_0132",
     "original": "みかたの　リフレクターが\nなくなった！",
-    "translation": "己方队伍的反射壁效果\n已经消失了。"
+    "translation": "我方的反射壁消失了！",
+    "context": "官"
   },
   {
     "index": 133,
     "key": "XY_Game_0124_0133",
     "original": "あいての　リフレクターが\nなくなった！",
-    "translation": "对方队伍的反射壁效果\n已经消失了。"
+    "translation": "对手的反射壁消失了！",
+    "context": "官"
   },
   {
     "index": 134,
     "key": "XY_Game_0124_0134",
     "original": "みかたは　ひかりのかべで\nとくしゅに　つよくなった！",
-    "translation": "光墙提高了己方队伍的特防。"
+    "translation": "光墙使我方的\n特殊抗性提高了！",
+    "context": "官"
   },
   {
     "index": 135,
     "key": "XY_Game_0124_0135",
     "original": "あいては　ひかりのかべで\nとくしゅに　つよくなった！",
-    "translation": "光墙提高了对方队伍的特防。"
+    "translation": "光墙使对手的\n特殊抗性提高了！",
+    "context": "官"
   },
   {
     "index": 136,
     "key": "XY_Game_0124_0136",
     "original": "みかたの　ひかりのかべが\nなくなった！",
-    "translation": "己方队伍的光墙已经消失了。"
+    "translation": "我方的光墙消失了！",
+    "context": "官"
   },
   {
     "index": 137,
     "key": "XY_Game_0124_0137",
     "original": "あいての　ひかりのかべが\nなくなった！",
-    "translation": "对方队伍的光墙已经消失了。"
+    "translation": "对手的光墙消失了！",
+    "context": "官"
   },
   {
     "index": 138,
     "key": "XY_Game_0124_0138",
     "original": "みかたは\nしんぴのベールに　つつまれた！",
-    "translation": "己方队伍被一种神奇的\n力量包围了。"
+    "translation": "我方被\n神秘之幕包围了！",
+    "context": "官"
   },
   {
     "index": 139,
     "key": "XY_Game_0124_0139",
     "original": "あいては\nしんぴのベールに　つつまれた！",
-    "translation": "对方队伍被一种神奇的\n力量包围了。"
+    "translation": "对手被\n神秘之幕包围了！",
+    "context": "官"
   },
   {
     "index": 140,
     "key": "XY_Game_0124_0140",
     "original": "みかたを　つつんでいた\nしんぴのベールが　なくなった！",
-    "translation": "己方队伍已经不再受到\n神秘守护的保护了。"
+    "translation": "包围我方的\n神秘之幕消失了！",
+    "context": "官"
   },
   {
     "index": 141,
     "key": "XY_Game_0124_0141",
     "original": "あいてを　つつんでいた\nしんぴのベールが　なくなった！",
-    "translation": "对方队伍已经不再受到\n神秘守护的保护了。"
+    "translation": "包围对手的\n神秘之幕消失了！",
+    "context": "官"
   },
   {
     "index": 142,
     "key": "XY_Game_0124_0142",
     "original": "みかたは\nしろいきりに　つつまれた！",
-    "translation": "己方队伍被一层白雾覆盖了。"
+    "translation": "我方被\n白雾包围了！",
+    "context": "官"
   },
   {
     "index": 143,
     "key": "XY_Game_0124_0143",
     "original": "あいては\nしろいきりに　つつまれた！",
-    "translation": "对方队伍被一层白雾覆盖了。"
+    "translation": "对手被\n白雾包围了！",
+    "context": "官"
   },
   {
     "index": 144,
     "key": "XY_Game_0124_0144",
     "original": "みかたを　つつんでいた\nしろいきりが　なくなった！",
-    "translation": "你的队伍已经不再受到\n白雾的保护了。"
+    "translation": "包围我方的\n白雾消失了！",
+    "context": "官"
   },
   {
     "index": 145,
     "key": "XY_Game_0124_0145",
     "original": "あいてを　つつんでいた\nしろいきりが　なくなった！",
-    "translation": "对方队伍已经不再受到\n白雾的保护了。"
+    "translation": "包围对手的\n白雾消失了！",
+    "context": "官"
   },
   {
     "index": 146,
     "key": "XY_Game_0124_0146",
     "original": "みかたに\nおいかぜが　ふきはじめた！",
-    "translation": "从己方队伍这里刮过去了\n一阵大风。"
+    "translation": "从我方身后\n吹起了顺风！",
+    "context": "官"
   },
   {
     "index": 147,
     "key": "XY_Game_0124_0147",
     "original": "あいてに\nおいかぜが　ふきはじめた！",
-    "translation": "从对方队伍那里刮来了\n一阵大风。"
+    "translation": "从对手身后\n吹起了顺风！",
+    "context": "官"
   },
   {
     "index": 148,
     "key": "XY_Game_0124_0148",
     "original": "みかたの\nおいかぜが　やんだ！",
-    "translation": "己方队伍的顺风效果\n逐渐消失了。"
+    "translation": "我方的顺风停止了！",
+    "context": "官"
   },
   {
     "index": 149,
     "key": "XY_Game_0124_0149",
     "original": "あいての\nおいかぜが　やんだ！",
-    "translation": "对方队伍的顺风效果\n逐渐消失了。"
+    "translation": "对手的顺风停止了！",
+    "context": "官"
   },
   {
     "index": 150,
     "key": "XY_Game_0124_0150",
     "original": "おまじないの　ちからで\nみかたの　きゅうしょが　かくれた！",
-    "translation": "幸运咒语可以保佑己方队伍\n不被击中要害。"
+    "translation": "因幸运咒语的力量，\n我方的要害被隐藏了起来！",
+    "context": "官"
   },
   {
     "index": 151,
     "key": "XY_Game_0124_0151",
     "original": "おまじないの　ちからで\nあいての　きゅうしょが　かくれた！",
-    "translation": "幸运咒语可以保佑对方队伍\n不被击中要害。"
+    "translation": "因幸运咒语的力量，\n对手的要害被隐藏了起来！",
+    "context": "官"
   },
   {
     "index": 152,
     "key": "XY_Game_0124_0152",
     "original": "みかたの　おまじないが　とけた！",
-    "translation": "己方队伍的幸运咒语消失了。"
+    "translation": "我方的幸运咒语解除了！",
+    "context": "官"
   },
   {
     "index": 153,
     "key": "XY_Game_0124_0153",
     "original": "あいての　おまじないが　とけた！",
-    "translation": "对方队伍的幸运咒语消失了。"
+    "translation": "对手的幸运咒语解除了！",
+    "context": "官"
   },
   {
     "index": 154,
     "key": "XY_Game_0124_0154",
     "original": "みかたの　あしもとに\nまきびしが　ちらばった！",
-    "translation": "己方队伍的脚下撒满了铁菱。"
+    "translation": "我方脚下\n散落着撒菱！",
+    "context": "官"
   },
   {
     "index": 155,
     "key": "XY_Game_0124_0155",
     "original": "あいての　あしもとに\nまきびしが　ちらばった！",
-    "translation": "对方队伍的脚下撒满了铁菱。"
+    "translation": "对手脚下\n散落着撒菱！",
+    "context": "官"
   },
   {
     "index": 156,
     "key": "XY_Game_0124_0156",
     "original": "みかたの　あしもとの\nまきびしが　きえさった！",
-    "translation": "己方队伍脚下的铁菱消失了。"
+    "translation": "我方脚下的\n撒菱消失不见了！",
+    "context": "官"
   },
   {
     "index": 157,
     "key": "XY_Game_0124_0157",
     "original": "あいての　あしもとの\nまきびしが　きえさった！",
-    "translation": "对方队伍脚下的铁菱消失了。"
+    "translation": "对手脚下的\n撒菱消失不见了！",
+    "context": "官"
   },
   {
     "index": 158,
     "key": "XY_Game_0124_0158",
     "original": "みかたの　あしもとに\nどくびしが　ちらばった！",
-    "translation": "己方队伍的脚下撒满了毒菱。"
+    "translation": "我方脚下\n散落着毒菱！",
+    "context": "官"
   },
   {
     "index": 159,
     "key": "XY_Game_0124_0159",
     "original": "あいての　あしもとに\nどくびしが　ちらばった！",
-    "translation": "对方队伍的脚下撒满了毒菱。"
+    "translation": "对手脚下\n散落着毒菱！",
+    "context": "官"
   },
   {
     "index": 160,
     "key": "XY_Game_0124_0160",
     "original": "みかたの　あしもとの\nどくびしが　きえさった！",
-    "translation": "己方队伍脚下的毒菱消失了。"
+    "translation": "我方脚下的\n毒菱消失不见了！",
+    "context": "官"
   },
   {
     "index": 161,
     "key": "XY_Game_0124_0161",
     "original": "あいての　あしもとの\nどくびしが　きえさった！",
-    "translation": "对方队伍脚下的毒菱消失了。"
+    "translation": "对手脚下的\n毒菱消失不见了！",
+    "context": "官"
   },
   {
     "index": 162,
     "key": "XY_Game_0124_0162",
     "original": "みかたの　まわりに\nとがった　いわが　ただよいはじめた！",
-    "translation": "无数尖锐的岩石悬浮在了\n己方队伍的周围。"
+    "translation": "我方周围开始浮现出\n尖锐的岩石！",
+    "context": "官"
   },
   {
     "index": 163,
     "key": "XY_Game_0124_0163",
     "original": "あいての　まわりに\nとがった　いわが　ただよいはじめた！",
-    "translation": "无数尖锐的岩石悬浮在了\n对方队伍的周围。"
+    "translation": "对手周围开始浮现出\n尖锐的岩石！",
+    "context": "官"
   },
   {
     "index": 164,
     "key": "XY_Game_0124_0164",
     "original": "みかたの　まわりの\nステルスロックが　きえさった！",
-    "translation": "己方队伍周围的隐形岩消失了。"
+    "translation": "我方周围的\n隐形岩消失不见了！",
+    "context": "官"
   },
   {
     "index": 165,
     "key": "XY_Game_0124_0165",
     "original": "あいての　まわりの\nステルスロックが　きえさった！",
-    "translation": "对方队伍周围的隐形岩消失了。"
+    "translation": "对手周围的\n隐形岩消失不见了！",
+    "context": "官"
   },
   {
     "index": 166,
     "key": "XY_Game_0124_0166",
     "original": "みかたの　まわりを\nワイドガードが　まもっている！",
-    "translation": "广域防守把己方队伍\n给保护住了。"
+    "translation": "我方周围正受到\n广域防守的保护！",
+    "context": "官"
   },
   {
     "index": 167,
     "key": "XY_Game_0124_0167",
     "original": "あいての　まわりを\nワイドガードが　まもっている！",
-    "translation": "广域防守把对方队伍\n给保护住了。"
+    "translation": "对手周围正受到\n广域防守的保护！",
+    "context": "官"
   },
   {
     "index": 168,
     "key": "XY_Game_0124_0168",
     "original": "みかたの　まわりを\nファストガードが　まもっている！",
-    "translation": "快速防守把己方队伍\n给保护住了。"
+    "translation": "我方周围正受到\n快速防守的保护！",
+    "context": "官"
   },
   {
     "index": 169,
     "key": "XY_Game_0124_0169",
     "original": "あいての　まわりを\nファストガードが　まもっている！",
-    "translation": "快速防守把对方队伍\n给保护住了。"
+    "translation": "对手周围正受到\n快速防守的保护！",
+    "context": "官"
   },
   {
     "index": 170,
     "key": "XY_Game_0124_0170",
     "original": "みかたの　そらに　にじが　かかった！",
-    "translation": "己方队伍上方的天空中\n出现了一道彩虹。"
+    "translation": "彩虹出现在了我方上空！",
+    "context": "官"
   },
   {
     "index": 171,
     "key": "XY_Game_0124_0171",
     "original": "あいての　そらに　にじが　かかった！",
-    "translation": "对方队伍上方的天空中\n出现了一道彩虹。"
+    "translation": "彩虹出现在了对手上空！",
+    "context": "官"
   },
   {
     "index": 172,
     "key": "XY_Game_0124_0172",
     "original": "みかたの　そらから　にじが　きえた！",
-    "translation": "己方队伍旁的彩虹消失了。"
+    "translation": "彩虹从我方上空消失了！",
+    "context": "官"
   },
   {
     "index": 173,
     "key": "XY_Game_0124_0173",
     "original": "あいての　そらから　にじが　きえた！",
-    "translation": "对方队伍旁的彩虹消失了。"
+    "translation": "彩虹从对手上空消失了！",
+    "context": "官"
   },
   {
     "index": 174,
     "key": "XY_Game_0124_0174",
     "original": "みかたの　まわりが\nひのうみに　つつまれた！",
-    "translation": "己方队伍被一片火海包围了。"
+    "translation": "我方周围被\n火海包围了！",
+    "context": "官"
   },
   {
     "index": 175,
     "key": "XY_Game_0124_0175",
     "original": "あいての　まわりが\nひのうみに　つつまれた！",
-    "translation": "对方队伍被一片火海包围了。"
+    "translation": "对手周围被\n火海包围了！",
+    "context": "官"
   },
   {
     "index": 176,
     "key": "XY_Game_0124_0176",
     "original": "みかたの　まわりの\nひのうみが　きえさった！",
-    "translation": "己方队伍周围的火海消失了。"
+    "translation": "我方周围的火海\n消失不见了！",
+    "context": "官"
   },
   {
     "index": 177,
     "key": "XY_Game_0124_0177",
     "original": "あいての　まわりの\nひのうみが　きえさった！",
-    "translation": "对方队伍周围的火海消失了。"
+    "translation": "对手周围的火海\n消失不见了！",
+    "context": "官"
   },
   {
     "index": 178,
     "key": "XY_Game_0124_0178",
     "original": "みかたの　まわりに\nしつげんが　ひろがった！",
-    "translation": "己方队伍被一片沼泽包围了。"
+    "translation": "在我方周围\n延伸出了湿地！",
+    "context": "官"
   },
   {
     "index": 179,
     "key": "XY_Game_0124_0179",
     "original": "あいての　まわりに\nしつげんが　ひろがった！",
-    "translation": "对方队伍被一片沼泽包围了。"
+    "translation": "在对手周围\n延伸出了湿地！",
+    "context": "官"
   },
   {
     "index": 180,
     "key": "XY_Game_0124_0180",
     "original": "みかたの　まわりの\nしつげんが　きえさった！",
-    "translation": "己方队伍的周围沼泽消失了。"
+    "translation": "我方周围的湿地\n消失不见了！",
+    "context": "官"
   },
   {
     "index": 181,
     "key": "XY_Game_0124_0181",
     "original": "あいての　まわりの\nしつげんが　きえさった！",
-    "translation": "对方队伍周围的沼泽消失了。"
+    "translation": "对手周围的湿地\n消失不见了！",
+    "context": "官"
   },
   {
     "index": 182,
     "key": "XY_Game_0124_0182",
     "original": "みかたは　きんちょうして\nきのみが　たべられなくなった！",
-    "translation": "己方队伍紧张得连树果\n都吃不了了。"
+    "translation": "我方因太紧张\n而无法食用树果！",
+    "context": "官"
   },
   {
     "index": 183,
     "key": "XY_Game_0124_0183",
     "original": "あいては　きんちょうして\nきのみが　たべられなくなった！",
-    "translation": "对方队伍紧张得连树果\n都吃不了了。"
+    "translation": "对手因太紧张\n而无法食用树果！",
+    "context": "官"
   },
   {
     "index": 184,
     "key": "XY_Game_0124_0184",
     "original": "ぼうぎょと　とくぼうが　いれかわる\nくうかんを　つくりだした！",
-    "translation": "它创造了一个奇异空间，场上宝可梦的\n防御和特防点数互换了。"
+    "translation": "凭空制造出了互换\n防御和特防的空间！",
+    "context": "官"
   },
   {
     "index": 185,
     "key": "XY_Game_0124_0185",
     "original": "ワンダールームが　かいじょされ\nぼうぎょと　とくぼうが　もとにもどった！",
-    "translation": "奇妙空间消失了，宝可梦的防御和\n特防点数都恢复正常了。"
+    "translation": "奇妙空间被解除，\n防御和特防复原了！",
+    "context": "官"
   },
   {
     "index": 186,
     "key": "XY_Game_0124_0186",
     "original": "もたせた　どうぐの　こうかが\nなくなる　くうかんを　つくりだした！",
-    "translation": "它创造了一个奇异空间，场上宝可梦\n携带的道具都失去效果了。"
+    "translation": "凭空制造出了会让持有道具的\n效果消失的空间！",
+    "context": "官"
   },
   {
     "index": 187,
     "key": "XY_Game_0124_0187",
     "original": "マジックルームが　かいじょされ\nどうぐの　こうかが　もとにもどった！",
-    "translation": "魔法空间消失了，携带道具的\n效果恢复正常。"
+    "translation": "魔法空间被解除，\n道具的效果复原了！",
+    "context": "官"
   },
   {
     "index": 188,
     "key": "XY_Game_0124_0188",
     "original": "[VAR 0109(0000)]は　[VAR 0107(0001)]の\nいりょくを　つよめた！",
-    "translation": "[VAR 0109(0000)]加强了[VAR 0107(0001)]的威力。"
+    "translation": "[VAR 0109(0000)]加强了\n[VAR 0107(0001)]的威力！",
+    "context": "官"
   },
   {
     "index": 189,
     "key": "XY_Game_0124_0189",
     "original": "せいげんじかんが　なくなりました！\nたいせんを　しゅうりょう　します！",
-    "translation": "时间到了！\n对战结束！"
+    "translation": "限制时间到了！\n对战结束！",
+    "context": "官"
   },
   {
     "index": 190,
     "key": "XY_Game_0124_0190",
     "original": "しょうぶの　じかんが　ながすぎるため\nさいせいを　ちゅうだん　します！",
-    "translation": "对战时间太长了，回放被取消了。"
+    "translation": "因对战的时间太长，\n重放中断！",
+    "context": "官"
   },
   {
     "index": 191,
     "key": "XY_Game_0124_0191",
     "original": "ダルマモード　はつどう！",
-    "translation": "达摩模式发动。"
+    "translation": "达摩模式，启动！",
+    "context": "官"
   },
   {
     "index": 192,
     "key": "XY_Game_0124_0192",
     "original": "ダルマモード　かいじょ！",
-    "translation": "达摩模式解除。"
+    "translation": "达摩模式，解除！",
+    "context": "官"
   },
   {
     "index": 193,
     "key": "XY_Game_0124_0193",
     "original": "2つのわざが　1つになった！\nコンビネーションわざ　だ！",
-    "translation": "两个招式融合成了一个\n组合招式。"
+    "translation": "两个招式合二为一！\n这是合体招式！！",
+    "context": "官"
   },
   {
     "index": 194,
     "key": "XY_Game_0124_0194",
     "original": "[VAR 010C(0000)]は　いうことを　きかない！",
-    "translation": "[VAR 010C(0000)]没有听你的话。"
+    "translation": "[VAR 010C(0000)]不听话！",
+    "context": "官"
   },
   {
     "index": 195,
     "key": "XY_Game_0124_0195",
     "original": "[VAR 010C(0000)]は　なまけている！",
-    "translation": "[VAR 010C(0000)]自己去玩了。"
+    "translation": "[VAR 010C(0000)]在偷懒！",
+    "context": "官"
   },
   {
     "index": 196,
     "key": "XY_Game_0124_0196",
     "original": "[VAR 010C(0000)]は　そっぽをむいた！",
-    "translation": "[VAR 010C(0000)]没有理睬你。"
+    "translation": "[VAR 010C(0000)]把头转向了一旁！",
+    "context": "官"
   },
   {
     "index": 197,
     "key": "XY_Game_0124_0197",
     "original": "[VAR 010C(0000)]は　しらんぷりした！",
-    "translation": "[VAR 010C(0000)]装作了没有听见的样子。"
+    "translation": "[VAR 010C(0000)]在装傻！",
+    "context": "官"
   },
   {
     "index": 198,
     "key": "XY_Game_0124_0198",
     "original": "[VAR 010C(0000)]は　めいれいを　むしした！",
-    "translation": "[VAR 010C(0000)]无视了命令。"
+    "translation": "[VAR 010C(0000)]没有服从命令！",
+    "context": "官"
   },
   {
     "index": 199,
     "key": "XY_Game_0124_0199",
     "original": "[VAR 010C(0000)]は　ひるねを　はじめた！",
-    "translation": "[VAR 010C(0000)]开始打盹了。"
+    "translation": "[VAR 010C(0000)]开始睡午觉了！",
+    "context": "官"
   },
   {
     "index": 200,
     "key": "XY_Game_0124_0200",
     "original": "[VAR 010C(0000)]は　ねむったまま\nめいれいを　むしした！",
-    "translation": "[VAR 010C(0000)]无视了命令，\n继续睡觉了。"
+    "translation": "[VAR 010C(0000)]仍在睡觉，\n没有服从命令！",
+    "context": "官"
   },
   {
     "index": 201,
     "key": "XY_Game_0124_0201",
     "original": "リセットムーブ！！",
-    "translation": "招式重置。"
+    "translation": "复位移动！！",
+    "context": "官"
   },
   {
     "index": 202,
     "key": "XY_Game_0124_0202",
     "original": "しかし　この　どうぐを\nつかえる　ばしょに　いなかった！",
-    "translation": "然而这个道具并没有什么效果。"
+    "translation": "但是，它所在的地方\n无法使用此道具！",
+    "context": "官"
   },
   {
     "index": 203,
     "key": "XY_Game_0124_0203",
     "original": "[VAR 010C(0000)]は　フリーフォールで\nじゆうに　ならない！",
-    "translation": "[VAR 010C(0000)]被自由落体带到天上去了，\n所以它就不能离场了。"
+    "translation": "[VAR 010C(0000)]因自由落体\n而无法自由行动！",
+    "context": "官"
   },
   {
     "index": 204,
     "key": "XY_Game_0124_0204",
     "original": "こうさんが　えらばれました",
-    "translation": "对方投降了。"
+    "translation": "有一方选择了投降。",
+    "context": "官"
   },
   {
     "index": 205,
     "key": "XY_Game_0124_0205",
     "original": "あしもとに　くさが　おいしげった！",
-    "translation": "草长满了整个战场。"
+    "translation": "脚下青草如茵！",
+    "context": "官"
   },
   {
     "index": 206,
     "key": "XY_Game_0124_0206",
     "original": "あしもとの　くさが　きえさった！",
-    "translation": "战场上的草已经消失了。"
+    "translation": "脚下的青草消失不见了！",
+    "context": "官"
   },
   {
     "index": 207,
     "key": "XY_Game_0124_0207",
     "original": "あしもとに　きりが　たちこめた！",
-    "translation": "战场上出现了一层薄雾。"
+    "translation": "脚下雾气缭绕！",
+    "context": "官"
   },
   {
     "index": 208,
     "key": "XY_Game_0124_0208",
     "original": "あしもとの　きりが　きえさった！",
-    "translation": "战场上的薄雾已经消退了。"
+    "translation": "脚下的雾气消失不见了！",
+    "context": "官"
   },
   {
     "index": 209,
     "key": "XY_Game_0124_0209",
     "original": "あしもとに　でんきが　かけめぐる！",
-    "translation": "战场上布满了电流。"
+    "translation": "脚下电光飞闪！",
+    "context": "官"
   },
   {
     "index": 210,
     "key": "XY_Game_0124_0210",
     "original": "あしもとの　でんきが　きえさった！",
-    "translation": "战场上的电流已经消失了。"
+    "translation": "脚下的电光消失不见了！",
+    "context": "官"
   },
   {
     "index": 211,
     "key": "XY_Game_0124_0211",
     "original": "みかたの　まわりを\nトリックガードが　まもっている！",
-    "translation": "戏法防守把己方队伍\n给保护住了。"
+    "translation": "我方周围正受到\n戏法防守的保护！",
+    "context": "官"
   },
   {
     "index": 212,
     "key": "XY_Game_0124_0212",
     "original": "あいての　まわりを\nトリックガードが　まもっている！",
-    "translation": "戏法防守把对方队伍\n给保护住了。"
+    "translation": "对手周围正受到\n戏法防守的保护！",
+    "context": "官"
   },
   {
     "index": 213,
     "key": "XY_Game_0124_0213",
     "original": "[VAR 0107(0000)]は\nたたみがえしで　ふせがれた！",
-    "translation": "[VAR 0107(0000)]被垫子防御住了。"
+    "translation": "[VAR 0107(0000)]被\n掀榻榻米保护住了！",
+    "context": "官"
   },
   {
     "index": 214,
     "key": "XY_Game_0124_0214",
     "original": "みかたの　あしもとに\nねばねばネットが　ひろがった！",
-    "translation": "己方队伍的脚下散落了\n一张黏糊糊的网。"
+    "translation": "我方的脚下\n延伸出了黏黏网！",
+    "context": "官"
   },
   {
     "index": 215,
     "key": "XY_Game_0124_0215",
     "original": "あいての　あしもとに\nねばねばネットが　ひろがった！",
-    "translation": "对方队伍的脚下散落了\n一张黏糊糊的网。"
+    "translation": "对手的脚下\n延伸出了黏黏网！",
+    "context": "官"
   },
   {
     "index": 216,
     "key": "XY_Game_0124_0216",
     "original": "みかたの　あしもとの\nねばねばネットが　きえさった！",
-    "translation": "黏糊糊的网已经从己方队伍的\n脚下消失了。"
+    "translation": "我方脚下的\n黏黏网消失不见了！",
+    "context": "官"
   },
   {
     "index": 217,
     "key": "XY_Game_0124_0217",
     "original": "あいての　あしもとの\nねばねばネットが　きえさった！",
-    "translation": "黏糊糊的网已经从对方队伍的\n脚下消失了。"
+    "translation": "对手脚下的\n黏黏网消失不见了！",
+    "context": "官"
   },
   {
     "index": 218,
     "key": "XY_Game_0124_0218",
     "original": "きのみを　たべていないので\nわざが　だせない！",
-    "translation": "由于没有吃过树果，你的宝可梦\n不能使用此招式。"
+    "translation": "因为没有食用树果，\n所以无法使出招式！",
+    "context": "官"
   },
   {
     "index": 219,
     "key": "XY_Game_0124_0219",
     "original": "[VAR 0100(0000)]は\n[VAR 0109(0001)]を　ひろった！",
-    "translation": "[VAR 0100(0000)]捡到了[VAR 0109(0001)]。"
+    "translation": "[VAR 0100(0000)]捡到了\n[VAR 0109(0001)]！",
+    "context": "官"
   },
   {
     "index": 220,
@@ -1371,7 +1583,8 @@
     "index": 228,
     "key": "XY_Game_0124_0228",
     "original": "[VAR 010C(0000)]は\n[VAR 0100(0001)]のほうを　むいて　うなずいた！",
-    "translation": "[VAR 010C(0000)]回过头来朝[VAR 0100(0001)]点了点头。"
+    "translation": "[VAR 010C(0000)]向着\n[VAR 0100(0001)]点了点头！",
+    "context": "官"
   },
   {
     "index": 229,
@@ -1413,7 +1626,8 @@
     "index": 235,
     "key": "XY_Game_0124_0235",
     "original": "[VAR 010C(0000)]は　あいての　ポケモンの\nにおいが　きになるみたい……",
-    "translation": "[VAR 010C(0000)]似乎很在意对方宝可梦的气味呢……"
+    "translation": "[VAR 010C(0000)]好像对对手的\n宝可梦的气味非常感兴趣……",
+    "context": "官"
   },
   {
     "index": 236,
@@ -1467,37 +1681,43 @@
     "index": 244,
     "key": "XY_Game_0124_0244",
     "original": "いっておいで！　[VAR 010C(0000)]！",
-    "translation": "[VAR 010C(0000)]，就决定是你了，\n你一定能行的！"
+    "translation": "去吧！[VAR 010C(0000)]！",
+    "context": "官"
   },
   {
     "index": 245,
     "key": "XY_Game_0124_0245",
     "original": "[VAR 010C(0000)]　こうたい！\nもどっておいで！",
-    "translation": "[VAR 010C(0000)]，快回来吧，你刚才的表现非常出色！"
+    "translation": "[VAR 010C(0000)]，替换！\n回来吧！",
+    "context": "官"
   },
   {
     "index": 246,
     "key": "XY_Game_0124_0246",
     "original": "やったね！",
-    "translation": "干得漂亮，我就知道\n你能行的！"
+    "translation": "成功了！",
+    "context": "官"
   },
   {
     "index": 247,
     "key": "XY_Game_0124_0247",
     "original": "[VAR 010C(0000)]は　ちょっと\nピンチで　なきそう……",
-    "translation": "[VAR 010C(0000)]伤心得都快要哭出来了……"
+    "translation": "[VAR 010C(0000)]有点危险，\n它好像要哭了……",
+    "context": "官"
   },
   {
     "index": 248,
     "key": "XY_Game_0124_0248",
     "original": "[VAR 010C(0000)]は　よろこんでいる！",
-    "translation": "[VAR 010C(0000)]已经欣喜若狂了。"
+    "translation": "[VAR 010C(0000)]很高兴！",
+    "context": "官"
   },
   {
     "index": 249,
     "key": "XY_Game_0124_0249",
     "original": "むにゃむにゃ……",
-    "translation": "呼噜……呼噜……"
+    "translation": "呼噜噜……呼噜噜……",
+    "context": "官"
   },
   {
     "index": 250,
@@ -1509,31 +1729,36 @@
     "index": 251,
     "key": "XY_Game_0124_0251",
     "original": "[VAR 0200(0000)]ひき　どうじに　たおした！",
-    "translation": "你同时把[VAR 0200(0000)]只宝可梦\n给击倒了呢。"
+    "translation": "同时打倒了[VAR 0200(0000)]只！",
+    "context": "官"
   },
   {
     "index": 252,
     "key": "XY_Game_0124_0252",
     "original": "ブレードフォルム　チェンジ！",
-    "translation": "刀剑形态，变身！"
+    "translation": "刀剑形态，变形！",
+    "context": "官"
   },
   {
     "index": 253,
     "key": "XY_Game_0124_0253",
     "original": "シールドフォルム　チェンジ！",
-    "translation": "盾牌形态，变身！"
+    "translation": "盾牌形态，变形！",
+    "context": "官"
   },
   {
     "index": 254,
     "key": "XY_Game_0124_0254",
     "original": "[VAR 0102(0000)]の\n[VAR 0109(0001)]も　おみとおしだ！",
-    "translation": "[VAR 0102(0000)]被搜出来了一个[VAR 0109(0001)]了。"
+    "translation": "连[VAR 0102(0000)]携带的\n[VAR 0109(0001)]也察觉到了！",
+    "context": "官"
   },
   {
     "index": 255,
     "key": "XY_Game_0124_0255",
     "original": "みんなが　ハッピーなきぶんに\nつつまれた！",
-    "translation": "大家都陷入了一片喜气洋洋的气氛之中。"
+    "translation": "大家被欢乐的\n气氛包围了！",
+    "context": "官"
   },
   {
     "index": 256,
@@ -1545,55 +1770,64 @@
     "index": 257,
     "key": "XY_Game_0124_0257",
     "original": "でんしのシャワーが　ふりそそいだ！",
-    "translation": "大量的离子洒落在了战场上。"
+    "translation": "等离子雨倾盆而下！",
+    "context": "官"
   },
   {
     "index": 258,
     "key": "XY_Game_0124_0258",
     "original": "つぎのターンは　にげられない！",
-    "translation": "下回合所有的宝可梦都不能逃走。"
+    "translation": "下回合无法逃走！",
+    "context": "官"
   },
   {
     "index": 259,
     "key": "XY_Game_0124_0259",
     "original": "[VAR 0107(0000)]に　はんのうして\nふんじんが　ばくはつした！",
-    "translation": "[VAR 0107(0000)]和宝可梦身上的粉尘\n起了反应，发生了爆炸。"
+    "translation": "和[VAR 0107(0000)]起了反应，\n粉尘爆炸了！",
+    "context": "官"
   },
   {
     "index": 260,
     "key": "XY_Game_0124_0260",
     "original": "（[VAR 0200(0000)]）のゆびをふる　[VAR 0202(0001)]：[VAR 0107(0002)]",
-    "translation": "[VAR 0200(0000)]的挥指[VAR 0202(0001)]：\n[VAR 0107(0002)]"
+    "translation": "（[VAR 0200(0000)]）的挥指[VAR 0202(0001)]：[VAR 0107(0002)]",
+    "context": "官"
   },
   {
     "index": 261,
     "key": "XY_Game_0124_0261",
     "original": "うわっ！　やせいの\n[VAR 0101(0000)]が　くさのなかから　でてきた！",
-    "translation": "哇，有只野生的[VAR 0101(0000)]\n从草丛中跳出来了！"
+    "translation": "呜哇！野生的\n[VAR 0101(0000)]从草丛中出来了！",
+    "context": "官"
   },
   {
     "index": 262,
     "key": "XY_Game_0124_0262",
     "original": "うわっ！　やせいの\n[VAR 0101(0000)]が　つちのなかから　でてきた！",
-    "translation": "哇，有只野生的[VAR 0101(0000)]\n从地下钻出来了！"
+    "translation": "呜哇！野生的\n[VAR 0101(0000)]从地底钻出来了！",
+    "context": "官"
   },
   {
     "index": 263,
     "key": "XY_Game_0124_0263",
     "original": "うわっ！　やせいの\n[VAR 0101(0000)]が　そらから　とびかかってきた！",
-    "translation": "哇，有只野生的[VAR 0101(0000)]\n从空中俯冲下来了！"
+    "translation": "呜哇！野生的\n[VAR 0101(0000)]从空中飞过来了！",
+    "context": "官"
   },
   {
     "index": 264,
     "key": "XY_Game_0124_0264",
     "original": "うわっ！　やせいの\n[VAR 0101(0000)]が　てんじょうから　おちてきた！",
-    "translation": "哇，有只野生的[VAR 0101(0000)]\n从上面掉下来了！"
+    "translation": "呜哇！野生的\n[VAR 0101(0000)]从天花板上掉下来了！",
+    "context": "官"
   },
   {
     "index": 265,
     "key": "XY_Game_0124_0265",
     "original": "うわっ！　やせいの\n[VAR 0101(0000)]が　ゴミばこから　でてきた！",
-    "translation": "哇，有只野生的[VAR 0101(0000)]\n从垃圾桶里钻出来了！"
+    "translation": "呜哇！野生的\n[VAR 0101(0000)]从垃圾箱中出来了！",
+    "context": "官"
   },
   {
     "index": 266,
@@ -1605,6 +1839,7 @@
     "index": 267,
     "key": "XY_Game_0124_0267",
     "original": "おめでとう！\n[VAR 0100(0000)]！！",
-    "translation": "[VAR 0100(0000)]，恭喜你了！"
+    "translation": "恭喜恭喜！\n[VAR 0100(0000)]！！",
+    "context": "官"
   }
 ]

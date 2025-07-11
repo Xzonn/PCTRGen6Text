@@ -32,13 +32,15 @@
     "index": 5,
     "key": "ORAS_Story_0494_0005",
     "original": "[VAR 0100(0000)]くん！",
-    "translation": "[VAR 0100(0000)]……"
+    "translation": "[VAR 0100(0000)]！",
+    "context": "官"
   },
   {
     "index": 6,
     "key": "ORAS_Story_0494_0006",
     "original": "[VAR 0100(0000)]ちゃん！",
-    "translation": "[VAR 0100(0000)]……"
+    "translation": "[VAR 0100(0000)]！",
+    "context": "官"
   },
   {
     "index": 7,
@@ -62,19 +64,19 @@
     "index": 10,
     "key": "ORAS_Story_0494_0010",
     "original": "わたしは　ミクリ\nこの　まちの　ジムリーダー\\c\nそして\nめざめのほこらを　まもる　もの",
-    "translation": "我叫米可利，我是这座\n城市的道馆馆主。\\c\n这个觉醒祠堂就是由我\n来负责保护的。"
+    "translation": "我叫米可利，我是这座\n城市的道馆馆主。\\c\n这个觉醒神殿就是由我\n来负责保护的。"
   },
   {
     "index": 11,
     "key": "ORAS_Story_0494_0011",
     "original": "この　ひでりは　めざめのほこら　からの\nちからに　よって　おこされています",
-    "translation": "造成这场大旱的能量来源\n就在觉醒祠堂这里。"
+    "translation": "造成这场大旱的能量来源\n就在觉醒神殿这里。"
   },
   {
     "index": 12,
     "key": "ORAS_Story_0494_0012",
     "original": "この　おおあめは　めざめのほこら　からの\nちからに　よって　おこされています",
-    "translation": "造成这场大雨的能量来源\n就在觉醒祠堂这里。"
+    "translation": "造成这场大雨的能量来源\n就在觉醒神殿这里。"
   },
   {
     "index": 13,
@@ -169,7 +171,7 @@
     "index": 28,
     "key": "ORAS_Story_0494_0028",
     "original": "ここは　ルネシティ\nれきしが　ねむる　しんぴの　まち",
-    "translation": "琉璃市\n历史仿佛在这座城市中驻下了脚步。"
+    "translation": "这里是琉璃市\n历史沉睡的神秘城市"
   },
   {
     "index": 29,

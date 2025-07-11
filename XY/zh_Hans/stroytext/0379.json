@@ -74,7 +74,8 @@
     "index": 12,
     "key": "XY_Story_0379_0012",
     "original": "[VAR 0100(0000)]は\nあかの　スイッチを　おした！",
-    "translation": "[VAR 0100(0000)]把红色按钮\n按了下去。"
+    "translation": "[VAR 0100(0000)]\n按下了红色的开关！",
+    "context": "官"
   },
   {
     "index": 13,
@@ -97,7 +98,8 @@
     "index": 16,
     "key": "XY_Story_0379_0016",
     "original": "[VAR 0100(0000)]は\nあおの　スイッチを　おした！",
-    "translation": "[VAR 0100(0000)]把蓝色按钮\n按了下去。"
+    "translation": "[VAR 0100(0000)]\n按下了蓝色的开关！",
+    "context": "官"
   },
   {
     "index": 17,

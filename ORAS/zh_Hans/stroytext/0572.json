@@ -405,7 +405,8 @@
     "index": 67,
     "key": "ORAS_Story_0572_0067",
     "original": "あいよ……",
-    "translation": "好吧……"
+    "translation": "我明白了……",
+    "context": "官"
   },
   {
     "index": 68,
@@ -531,13 +532,15 @@
     "index": 88,
     "key": "ORAS_Story_0572_0088",
     "original": "せつめいをうける",
-    "translation": "听说明"
+    "translation": "听说明",
+    "context": "官"
   },
   {
     "index": 89,
     "key": "ORAS_Story_0572_0089",
     "original": "やめる",
-    "translation": "算了吧"
+    "translation": "退出",
+    "context": "官"
   },
   {
     "index": 90,
