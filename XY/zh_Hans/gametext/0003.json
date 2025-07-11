@@ -1,0 +1,498 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Game_0003_0000",
+    "trash": true
+  },
+  {
+    "index": 1,
+    "key": "XY_Game_0003_0001",
+    "original": "みつけた",
+    "translation": "已发现"
+  },
+  {
+    "index": 2,
+    "key": "XY_Game_0003_0002",
+    "original": "[VAR 0202(0000)]",
+    "translation": "[VAR 0202(0000)]",
+    "trash": true
+  },
+  {
+    "index": 3,
+    "key": "XY_Game_0003_0003",
+    "original": "つかまえた",
+    "translation": "已收服"
+  },
+  {
+    "index": 4,
+    "key": "XY_Game_0003_0004",
+    "original": "[VAR 0202(0000)]",
+    "translation": "[VAR 0202(0000)]",
+    "trash": true
+  },
+  {
+    "index": 5,
+    "key": "XY_Game_0003_0005",
+    "original": "No.",
+    "translation": "No."
+  },
+  {
+    "index": 6,
+    "key": "XY_Game_0003_0006",
+    "original": "[VAR 0202(0000)]",
+    "translation": "[VAR 0202(0000)]",
+    "trash": true
+  },
+  {
+    "index": 7,
+    "key": "XY_Game_0003_0007",
+    "trash": true
+  },
+  {
+    "index": 8,
+    "key": "XY_Game_0003_0008",
+    "trash": true
+  },
+  {
+    "index": 9,
+    "key": "XY_Game_0003_0009",
+    "original": "タイプ",
+    "translation": "属性"
+  },
+  {
+    "index": 10,
+    "key": "XY_Game_0003_0010",
+    "original": "たかさ",
+    "translation": "身高"
+  },
+  {
+    "index": 11,
+    "key": "XY_Game_0003_0011",
+    "trash": true
+  },
+  {
+    "index": 12,
+    "key": "XY_Game_0003_0012",
+    "original": "おもさ",
+    "translation": "体重"
+  },
+  {
+    "index": 13,
+    "key": "XY_Game_0003_0013",
+    "trash": true
+  },
+  {
+    "index": 14,
+    "key": "XY_Game_0003_0014",
+    "original": "？？？？？？",
+    "translation": "？？？？？？"
+  },
+  {
+    "index": 15,
+    "key": "XY_Game_0003_0015",
+    "trash": true
+  },
+  {
+    "index": 16,
+    "key": "XY_Game_0003_0016",
+    "original": "???.?m",
+    "translation": "???cm"
+  },
+  {
+    "index": 17,
+    "key": "XY_Game_0003_0017",
+    "original": "???.?kg",
+    "translation": "???.?kg"
+  },
+  {
+    "index": 18,
+    "key": "XY_Game_0003_0018",
+    "original": "とうろく　かんりょう！",
+    "translation": "添加完成！"
+  },
+  {
+    "index": 19,
+    "key": "XY_Game_0003_0019",
+    "trash": true
+  },
+  {
+    "index": 20,
+    "key": "XY_Game_0003_0020",
+    "trash": true
+  },
+  {
+    "index": 21,
+    "key": "XY_Game_0003_0021",
+    "trash": true
+  },
+  {
+    "index": 22,
+    "key": "XY_Game_0003_0022",
+    "trash": true
+  },
+  {
+    "index": 23,
+    "key": "XY_Game_0003_0023",
+    "trash": true
+  },
+  {
+    "index": 24,
+    "key": "XY_Game_0003_0024",
+    "trash": true
+  },
+  {
+    "index": 25,
+    "key": "XY_Game_0003_0025",
+    "trash": true
+  },
+  {
+    "index": 26,
+    "key": "XY_Game_0003_0026",
+    "trash": true
+  },
+  {
+    "index": 27,
+    "key": "XY_Game_0003_0027",
+    "original": "けんさく",
+    "translation": "搜索"
+  },
+  {
+    "index": 28,
+    "key": "XY_Game_0003_0028",
+    "original": "じょうけんを　えらんで\n「みる」で　かくにん　できます",
+    "translation": "请设定条件并点击\n“搜索”按钮。"
+  },
+  {
+    "index": 29,
+    "key": "XY_Game_0003_0029",
+    "original": "ならびじゅん",
+    "translation": "排序方法"
+  },
+  {
+    "index": 30,
+    "key": "XY_Game_0003_0030",
+    "original": "なまえ",
+    "translation": "名字"
+  },
+  {
+    "index": 31,
+    "key": "XY_Game_0003_0031",
+    "original": "タイプ",
+    "translation": "属性"
+  },
+  {
+    "index": 32,
+    "key": "XY_Game_0003_0032",
+    "original": "いろ",
+    "translation": "颜色"
+  },
+  {
+    "index": 33,
+    "key": "XY_Game_0003_0033",
+    "original": "かたち",
+    "translation": "外形"
+  },
+  {
+    "index": 34,
+    "key": "XY_Game_0003_0034",
+    "original": "みる",
+    "translation": "搜索"
+  },
+  {
+    "index": 35,
+    "key": "XY_Game_0003_0035",
+    "original": "ばんごうじゅん",
+    "translation": "按编号"
+  },
+  {
+    "index": 36,
+    "key": "XY_Game_0003_0036",
+    "original": "ごじゅうおん",
+    "translation": "按五十音顺序"
+  },
+  {
+    "index": 37,
+    "key": "XY_Game_0003_0037",
+    "original": "おもいじゅん",
+    "translation": "从重到轻"
+  },
+  {
+    "index": 38,
+    "key": "XY_Game_0003_0038",
+    "original": "かるいじゅん",
+    "translation": "从轻到重"
+  },
+  {
+    "index": 39,
+    "key": "XY_Game_0003_0039",
+    "original": "たかいじゅん",
+    "translation": "从高到矮"
+  },
+  {
+    "index": 40,
+    "key": "XY_Game_0003_0040",
+    "original": "ひくいじゅん",
+    "translation": "从矮到高"
+  },
+  {
+    "index": 41,
+    "key": "XY_Game_0003_0041",
+    "original": "つかまえていない",
+    "translation": "未收服"
+  },
+  {
+    "index": 42,
+    "key": "XY_Game_0003_0042",
+    "original": "あか",
+    "translation": "红色"
+  },
+  {
+    "index": 43,
+    "key": "XY_Game_0003_0043",
+    "original": "あお",
+    "translation": "蓝色"
+  },
+  {
+    "index": 44,
+    "key": "XY_Game_0003_0044",
+    "original": "き",
+    "translation": "黄色"
+  },
+  {
+    "index": 45,
+    "key": "XY_Game_0003_0045",
+    "original": "みどり",
+    "translation": "绿色"
+  },
+  {
+    "index": 46,
+    "key": "XY_Game_0003_0046",
+    "original": "くろ",
+    "translation": "黑色"
+  },
+  {
+    "index": 47,
+    "key": "XY_Game_0003_0047",
+    "original": "ちゃ",
+    "translation": "棕色"
+  },
+  {
+    "index": 48,
+    "key": "XY_Game_0003_0048",
+    "original": "むらさき",
+    "translation": "紫色"
+  },
+  {
+    "index": 49,
+    "key": "XY_Game_0003_0049",
+    "original": "はい",
+    "translation": "灰色"
+  },
+  {
+    "index": 50,
+    "key": "XY_Game_0003_0050",
+    "original": "しろ",
+    "translation": "白色"
+  },
+  {
+    "index": 51,
+    "key": "XY_Game_0003_0051",
+    "original": "もも",
+    "translation": "粉色"
+  },
+  {
+    "index": 52,
+    "key": "XY_Game_0003_0052",
+    "original": "－",
+    "translation": "---"
+  },
+  {
+    "index": 53,
+    "key": "XY_Game_0003_0053",
+    "original": "－－－",
+    "translation": "---"
+  },
+  {
+    "index": 54,
+    "key": "XY_Game_0003_0054",
+    "original": "－－－",
+    "translation": "---"
+  },
+  {
+    "index": 55,
+    "key": "XY_Game_0003_0055",
+    "trash": true
+  },
+  {
+    "index": 56,
+    "key": "XY_Game_0003_0056",
+    "trash": true
+  },
+  {
+    "index": 57,
+    "key": "XY_Game_0003_0057",
+    "trash": true
+  },
+  {
+    "index": 58,
+    "key": "XY_Game_0003_0058",
+    "trash": true
+  },
+  {
+    "index": 59,
+    "key": "XY_Game_0003_0059",
+    "original": "[VAR 0101(0000)]",
+    "translation": "[VAR 0101(0000)]的样子",
+    "trash": true
+  },
+  {
+    "index": 60,
+    "key": "XY_Game_0003_0060",
+    "original": "[VAR 0105(0001)]",
+    "translation": "[VAR 0105(0001)]",
+    "trash": true
+  },
+  {
+    "index": 61,
+    "key": "XY_Game_0003_0061",
+    "trash": true
+  },
+  {
+    "index": 62,
+    "key": "XY_Game_0003_0062",
+    "trash": true
+  },
+  {
+    "index": 63,
+    "key": "XY_Game_0003_0063",
+    "original": "[VAR 0202(0000)]",
+    "translation": "[VAR 0202(0000)]",
+    "trash": true
+  },
+  {
+    "index": 64,
+    "key": "XY_Game_0003_0064",
+    "original": "[VAR 0202(0000)]",
+    "translation": "[VAR 0202(0000)]",
+    "trash": true
+  },
+  {
+    "index": 65,
+    "key": "XY_Game_0003_0065",
+    "original": "いろちがい",
+    "translation": "异色"
+  },
+  {
+    "index": 66,
+    "key": "XY_Game_0003_0066",
+    "original": "メガシンカ",
+    "translation": "超级进化"
+  },
+  {
+    "index": 67,
+    "key": "XY_Game_0003_0067",
+    "original": "メガシンカいろちがい",
+    "translation": "异色超级进化"
+  },
+  {
+    "index": 68,
+    "key": "XY_Game_0003_0068",
+    "original": "オスのすがた",
+    "translation": "雄性的样子"
+  },
+  {
+    "index": 69,
+    "key": "XY_Game_0003_0069",
+    "original": "メスのすがた",
+    "translation": "雌性的样子"
+  },
+  {
+    "index": 70,
+    "key": "XY_Game_0003_0070",
+    "original": "[VAR 0101(0000)]のすがた",
+    "translation": "[VAR 0101(0000)]"
+  },
+  {
+    "index": 71,
+    "key": "XY_Game_0003_0071",
+    "trash": true
+  },
+  {
+    "index": 72,
+    "key": "XY_Game_0003_0072",
+    "original": "[VAR 0101(0000)]",
+    "translation": "[VAR 0101(0000)]",
+    "trash": true
+  },
+  {
+    "index": 73,
+    "key": "XY_Game_0003_0073",
+    "trash": true
+  },
+  {
+    "index": 74,
+    "key": "XY_Game_0003_0074",
+    "trash": true
+  },
+  {
+    "index": 75,
+    "key": "XY_Game_0003_0075",
+    "trash": true
+  },
+  {
+    "index": 76,
+    "key": "XY_Game_0003_0076",
+    "trash": true
+  },
+  {
+    "index": 77,
+    "key": "XY_Game_0003_0077",
+    "trash": true
+  },
+  {
+    "index": 78,
+    "key": "XY_Game_0003_0078",
+    "trash": true
+  },
+  {
+    "index": 79,
+    "key": "XY_Game_0003_0079",
+    "trash": true
+  },
+  {
+    "index": 80,
+    "key": "XY_Game_0003_0080",
+    "trash": true
+  },
+  {
+    "index": 81,
+    "key": "XY_Game_0003_0081",
+    "original": "セントラルカロスずかん",
+    "translation": "卡洛斯中央图鉴"
+  },
+  {
+    "index": 82,
+    "key": "XY_Game_0003_0082",
+    "original": "コーストカロスずかん",
+    "translation": "卡洛斯海岸图鉴"
+  },
+  {
+    "index": 83,
+    "key": "XY_Game_0003_0083",
+    "original": "マウンテンカロスずかん",
+    "translation": "卡洛斯山岳图鉴"
+  },
+  {
+    "index": 84,
+    "key": "XY_Game_0003_0084",
+    "original": "ぜんこくずかん",
+    "translation": "全国图鉴"
+  },
+  {
+    "index": 85,
+    "key": "XY_Game_0003_0085",
+    "original": "[VAR 0202(0000)]",
+    "translation": "[VAR 0202(0000)]",
+    "trash": true
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Story_0301_0000",
+    "original": "こんにちは！\\c\nよろしければ　あなたの　[VAR 0101(0000)]\nマッサージ　しましょうか？",
+    "translation": "Why, hello there!\\c\nWould you like me to\nmassage your [VAR 0101(0000)]?"
+  },
+  {
+    "index": 1,
+    "key": "XY_Story_0301_0001",
+    "original": "きがむいたら\nまた　きてくださいね",
+    "translation": "I see. Well, come back\nif you change your mind."
+  },
+  {
+    "index": 2,
+    "key": "XY_Story_0301_0002",
+    "original": "はーい！\nそれでは　はじめますね",
+    "translation": "All right! Let me get started."
+  },
+  {
+    "index": 3,
+    "key": "XY_Story_0301_0003",
+    "original": "タマゴに　マッサージね……\nまだ　ちょっと　はやいかも",
+    "translation": "You want me to massage an Egg?\nIt may be a bit too early for that."
+  },
+  {
+    "index": 4,
+    "key": "XY_Story_0301_0004",
+    "original": "はい　おつかれさま！！\\c\nいまの　マッサージで\nあなたに　とても　なついたみたい！",
+    "translation": "Phew! That’s it. I’m all done here!\\c\nThe massage made your Pokémon\nmuch more friendly toward you!"
+  },
+  {
+    "index": 5,
+    "key": "XY_Story_0301_0005",
+    "original": "はい　おつかれさまでした！\\c\nいまの　マッサージで\nあなたに　なついたみたいね！",
+    "translation": "Phew! That’s it. I’m all done here!\\c\nThe massage made your Pokémon\nsomewhat more friendly toward you!"
+  },
+  {
+    "index": 6,
+    "key": "XY_Story_0301_0006",
+    "original": "はい　おつかれさまでした\\c\nいまの　マッサージで\nあなたに　すこし　なついたみたいね！",
+    "translation": "Phew! That’s it. I’m all done here!\\c\nThe massage made your Pokémon\na little bit more friendly toward you!"
+  },
+  {
+    "index": 7,
+    "key": "XY_Story_0301_0007",
+    "original": "ごめんなさい！　さっきの\nマッサージで　あたし　クタクタ……\\r\nまた　あした　きてみてね！",
+    "translation": "Ohh, sorry. I wish I could, but I’m still\nexhausted from that massage earlier.\\c\nPlease come back again tomorrow!"
+  },
+  {
+    "index": 8,
+    "key": "XY_Story_0301_0008",
+    "original": "マッサージで　こころ　ほぐされたら\nそりゃ　なついちゃうってもんです",
+    "translation": "It loosens up your muscles an’ your heart!\nNo wonder Pokémon like gettin’ massaged!"
+  },
+  {
+    "index": 9,
+    "key": "XY_Story_0301_0009",
+    "original": "くふ",
+    "translation": "Mrrr!"
+  }
+]

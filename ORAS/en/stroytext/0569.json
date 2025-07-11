@@ -1,0 +1,86 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Story_0569_0000",
+    "original": "おお　きてくれたか　[VAR 0100(0000)]くん\nわざわざ　よびだして　すまんのう\\c\nでは　さっそく　おねがい　じゃ\\c\nさっきも　いったが　あの　かくちゅうのとうの\nライトが　つよく　ひかっとる　ということは\\r\nニューキンセツに\\r\nなにか　あったのかもしれん\\c\nそこで　きみに　ニューキンセツの\nようすを　みてきて　ほしいんじゃ",
+    "translation": "Oh, [VAR 0100(0000)], you made it!\nI’m sure sorry to call you all the way out here.\\c\nWell, I’ve got a favor I need done right away.\\c\nI’ve mentioned this before, but that bright,\nflashing light on top of that tower means\\r\nsomething may have happened in New Mauville!\\c\nThat’s why I called you here. I want you to\ngo check on things in New Mauville."
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Story_0569_0001",
+    "original": "……ただ　ふだん　ニューキンセツは\nたちいりきんしに　しとるからの\\c\nむかしは　ふつうに　カギを　かけとったが\nセキュリティも　しんか　しとってな",
+    "translation": "There’s just one thing, though.\nNew Mauville is usually a prohibited area.\\c\nBack in my day, it was just locked up normally,\nbut security has been evolving, too!"
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Story_0569_0002",
+    "original": "ちょっと　そのまま　うごかんで　くれよ……",
+    "translation": "Don’t you go anywhere just yet..."
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Story_0569_0003",
+    "original": "ほいほい　ありがとさん\\c\nいま　きみの　ひとみの\nしゃしんを　とったからの\\c\nで　この　しゃしんの　データを\nコンピュータで　てんそう　と……",
+    "translation": "Hey, thanks!\\c\nI just took a picture of your eyes.\nNow if we just use the computer to transmit this data..."
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Story_0569_0004",
+    "original": "これで　きみが　ニューキンセツへ　いけば\nいりぐちが　じどうで　ひらくように　なる\\c\nいわゆる　アイリスにんしょう　による\nちかのカギ　っちゅう　やつじゃの\\c\nなかに　はいったら　おくの　コンピュータの\nボタンを　ポチっと　おしてきて　くれんか？\\c\nそれで　コンピュータが　ちゃんと　うごいたら\nまた　ここへ　ほうこくに　きておくれ\\c\nめんどう　かけて　もうしわけないが\nどうか　よろしく　たのむぞい",
+    "translation": "Now if you go to New Mauville,\nthe doors will open automatically!\\c\nThe Basement Key has what they\ncall “iris recognition.”\\c\nWhen you get inside, go press the\nbutton on the computer in the back.\\c\nWhen that computer starts working right,\ncome back here and report to me.\\c\nI sure am sorry to bug you with all this,\nbut I’m really counting on you!"
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Story_0569_0005",
+    "original": "では　ニューキンセツ　ちょうさの　けん\nよろしく　たのむよ\\c\n[VAR FF00(0002)]ニューキンセツ[VAR FF00(0000)]には　[VAR FF00(0002)]１１０ばんどうろ[VAR FF00(0000)]　から\n[VAR FF00(0002)]なみのり[VAR FF00(0000)]で　いけるからの",
+    "translation": "All righty then, I’m counting on you\nfor that investigation of New Mauville!\\c\nYou can [VAR FF00(0002)]Surf[VAR FF00(0000)] from [VAR FF00(0002)]Route 110[VAR FF00(0000)]\nto get to [VAR FF00(0002)]New Mauville[VAR FF00(0000)]."
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Story_0569_0006",
+    "original": "[VAR 0100(0000)]さん　ですね？\nしゅじんが　おせわに　なっております\\c\nごめんどうを　おかけ　しますが\nどうか　よろしく　おねがい　しますね",
+    "translation": "You’re [VAR 0100(0000)], right?\nThank you for taking such good care of my husband.\\c\nI do apologize for all the trouble that we may cause you,\nbut please do find some way to forgive us."
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Story_0569_0007",
+    "original": "ぷ～ら～　ぷ～ら～",
+    "translation": "Plah! Plah!"
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Story_0569_0008",
+    "original": "ま……　ま……　ま……",
+    "translation": "Mah... Mah... Mah..."
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Story_0569_0009",
+    "original": "おお　[VAR 0100(0000)]くん　わざわざ　すまんのう\nニューキンセツに　いってくれたんじゃろ",
+    "translation": "Oh, [VAR 0100(0000)]! Sorry to make you come\nall this way. You went out to New Mauville, right?"
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Story_0569_0010",
+    "original": "うちの　コンピュータにも　ちょうさの\nけっかが　おくられて　きとるんじゃ\\c\nひとまず　なんの　いじょうも\nなかったようで　なにより\\c\nめんどう　かけた　おわびに\nこいつを　もらって　おくれ！",
+    "translation": "The results of your investigation\nhave been sent here to my computer, too.\\c\nThe most important thing is that there don’t\nappear to be any abnormalities for the time being.\\c\nLet me give you this as a way to\nsay sorry for causing you such a hassle."
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Story_0569_0011",
+    "original": "……ところで　ニューキンセツには\nなーんも　なかったじゃろ？\\c\nでも　あそこはな　ほんとう　ならば\nあたらしい　まち……\\c\nはるか　ちかふかく　まで　のびる　きょだいな\nちかとしが　できるはず　じゃったんじゃ",
+    "translation": "By the way, there wasn’t anything\ngoing on in New Mauville, right?\\r\nThat was supposed to be a new town, though...\\c\nWe should’ve been able to build a huge\nunderground city stretching down into the depths."
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Story_0569_0012",
+    "original": "いろいろ　あって　かいはつが\nちゅうだん　してからは　ほったらかし　での\\c\nなかに　あった　せつび　には　いろいろ\nガタが　きておるのかも　しれんなあ",
+    "translation": "Things happened, and its development had to\nbe suspended. Since then it’s just been left to rot.\\c\nAll the equipment inside might have seen better days.\n"
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Story_0569_0013",
+    "original": "ニューキンセツ　かいはつ　プロジェクト……\\c\nその　かいはつじたいは\nとても　じゅんちょう　だったんです\\c\nただ　かんせいを　もくぜんに　して\nもんだいが　はっかく　してしまいました\\c\nあの　ばしょに　まちが　でき\nひとが　ふえると　あたりに　くらす\\r\nポケモンに　わるい　えいきょうが　あると……\\c\nそれいらい　かいはつは　ちゅうし\nニューキンセツは　ほうち　されて　いるんです",
+    "translation": "The New Mauville Development Project...\\c\nThe development itself was really smooth.\nJust when its completion was right before\\r\nour eyes, though, we discovered a problem.\\c\nWe realized that if we built a\ntown where people could live,\\r\nit would have a negative impact\\r\non the Pokémon that live there.\\c\nSince then development has been on hold.\nNew Mauville has been abandoned..."
+  }
+]

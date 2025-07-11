@@ -1,0 +1,184 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Game_0060_0000",
+    "original": "きちの　もようがえ",
+    "translation": "Decorate Your Base"
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Game_0060_0001",
+    "original": "グッズせんたく",
+    "translation": "Decoration Categories"
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Game_0060_0002",
+    "original": "グッズを　はいちして\nひみつきちの　レイアウトを　きめよう",
+    "translation": "Place Decorations in your Secret Base and\nadjust their location to suit your preferences."
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Game_0060_0003",
+    "original": "…カーソルいどう",
+    "translation": "Move cursor"
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Game_0060_0004",
+    "original": "…ばしょを　えらぶ",
+    "translation": "Select location"
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Game_0060_0005",
+    "original": "…グッズを　もつ",
+    "translation": "Select item"
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Game_0060_0006",
+    "original": "…もようがえを　やめる",
+    "translation": "Quit decorating"
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Game_0060_0007",
+    "original": "…グッズせんたくを　ひらく",
+    "translation": "Open item list"
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Game_0060_0008",
+    "original": "…グッズを　いどう",
+    "translation": "Move item"
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Game_0060_0009",
+    "original": "…グッズを　おく",
+    "translation": "Set down item"
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Game_0060_0010",
+    "original": "…もとのばしょに　もどす",
+    "translation": "Return to original location"
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Game_0060_0011",
+    "original": "…グッズせんたくに　もどる",
+    "translation": "Back to item list"
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Game_0060_0012",
+    "original": "…グッズを　かたづける",
+    "translation": "Put away item"
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Game_0060_0013",
+    "original": "…グッズを　かいてんさせる",
+    "translation": "Rotate item"
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Game_0060_0014",
+    "original": "のこりこすう：",
+    "translation": "Spaces Remaining:"
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Game_0060_0015",
+    "original": "[VAR 0201(0000)]",
+    "translation": "[VAR 0201(0000)]",
+    "trash": true
+  },
+  {
+    "index": 16,
+    "key": "ORAS_Game_0060_0016",
+    "original": "ここには　おけません！",
+    "translation": "You cannot set it there!"
+  },
+  {
+    "index": 17,
+    "key": "ORAS_Game_0060_0017",
+    "original": "このレイアウトで　よろしいですか？",
+    "translation": "Are you done decorating for now?"
+  },
+  {
+    "index": 18,
+    "key": "ORAS_Game_0060_0018",
+    "original": "はい",
+    "translation": "YES"
+  },
+  {
+    "index": 19,
+    "key": "ORAS_Game_0060_0019",
+    "original": "いいえ",
+    "translation": "NO"
+  },
+  {
+    "index": 20,
+    "key": "ORAS_Game_0060_0020",
+    "original": "グッズの　カテゴリを　えらんでください",
+    "translation": "Which category would you like?"
+  },
+  {
+    "index": 21,
+    "key": "ORAS_Game_0060_0021",
+    "original": "[VAR 01A6(0000)]",
+    "translation": "[VAR 01A6(0000)]",
+    "trash": true
+  },
+  {
+    "index": 22,
+    "key": "ORAS_Game_0060_0022",
+    "original": "じぶんのいばしょは　かたづけられません！",
+    "translation": "You can’t put away yourself!"
+  },
+  {
+    "index": 23,
+    "key": "ORAS_Game_0060_0023",
+    "original": "ひみつのなかまが　いるので\nかたづけられません！",
+    "translation": "That’s your Secret Pal!\nYou can’t put away a pal!"
+  },
+  {
+    "index": 24,
+    "key": "ORAS_Game_0060_0024",
+    "original": "ライトは　ひとつしか　おけません！",
+    "translation": "You can’t place more than one light at a time!"
+  },
+  {
+    "index": 25,
+    "key": "ORAS_Game_0060_0025",
+    "original": "これいじょう　グッズを　おけません！",
+    "translation": "You can’t put out any more Decorations!"
+  },
+  {
+    "index": 26,
+    "key": "ORAS_Game_0060_0026",
+    "original": "おける　グッズが　ありません！",
+    "translation": "You don’t have any Decorations to put out!"
+  },
+  {
+    "index": 27,
+    "key": "ORAS_Game_0060_0027",
+    "original": "このグッズは　かいてん　できません！",
+    "translation": "You can’t rotate this one!"
+  },
+  {
+    "index": 28,
+    "key": "ORAS_Game_0060_0028",
+    "original": "このグッズは\nかべに　しか　おけません！",
+    "translation": "This item can only be placed against a wall."
+  },
+  {
+    "index": 29,
+    "key": "ORAS_Game_0060_0029",
+    "original": "×[VAR 0201(0001)]",
+    "translation": "×[VAR 0201(0001)]"
+  }
+]

@@ -1,0 +1,75 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Game_0111_0000",
+    "original": "ほんたいフレンドリストに　とうろくする\nあいてを　タッチして　ください",
+    "translation": "Tap their icons below if you wish to add them\nto the friend list on your Nintendo 3DS."
+  },
+  {
+    "index": 1,
+    "key": "XY_Game_0111_0001",
+    "original": "[VAR 0100(0000)]さんの\nフレンドコードを　とうろくしました！",
+    "translation": "[VAR 0100(0000)]’s friend code\nhas been registered!"
+  },
+  {
+    "index": 2,
+    "key": "XY_Game_0111_0002",
+    "original": "あいての　へんじを　まっています\nしばらく　おまち　ください",
+    "translation": "Awaiting the other party’s decision.\nPlease wait."
+  },
+  {
+    "index": 3,
+    "key": "XY_Game_0111_0003",
+    "original": "[VAR 0100(0000)]さんは\nとうろく　できませんでした",
+    "translation": "[VAR 0100(0000)] could not be registered."
+  },
+  {
+    "index": 4,
+    "key": "XY_Game_0111_0004",
+    "original": "しばらく　おまち　ください",
+    "translation": "Please wait a moment."
+  },
+  {
+    "index": 5,
+    "key": "XY_Game_0111_0005",
+    "original": "ほんたいの　フレンドリストが\nいっぱいで　とうろく　できません",
+    "translation": "The friend list on your Nintendo 3DS is full.\nYou cannot register a new Friend."
+  },
+  {
+    "index": 6,
+    "key": "XY_Game_0111_0006",
+    "original": "ほごしゃによる　しようせいげんのため\nともだちを　とうろく　できません",
+    "translation": "Your Friend cannot be registered to your list\ndue to your Parental Controls."
+  },
+  {
+    "index": 7,
+    "key": "XY_Game_0111_0007",
+    "original": "あいての　つごうにより\nともだちを　とうろく　できません",
+    "translation": "Your Friend cannot be registered to your list\ndue to his or her settings."
+  },
+  {
+    "index": 8,
+    "key": "XY_Game_0111_0008",
+    "original": "[VAR 0100(0000)]",
+    "translation": "[VAR 0100(0000)]",
+    "trash": true
+  },
+  {
+    "index": 9,
+    "key": "XY_Game_0111_0009",
+    "original": "つぎへ　すすむ",
+    "translation": "Don’t register"
+  },
+  {
+    "index": 10,
+    "key": "XY_Game_0111_0010",
+    "original": "とうろく　する",
+    "translation": "Register"
+  },
+  {
+    "index": 11,
+    "key": "XY_Game_0111_0011",
+    "original": "フレンドコードが　ないので\nともだちを　とうろく　できません",
+    "translation": "You have no friend code, so you cannot\nregister any Friends."
+  }
+]

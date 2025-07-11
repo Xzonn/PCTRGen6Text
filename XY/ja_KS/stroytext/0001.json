@@ -1,0 +1,56 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Story_0001_0000",
+    "original": "チップを　わたしますか？",
+    "translation": "チップを　渡しますか？"
+  },
+  {
+    "index": 1,
+    "key": "XY_Story_0001_0001",
+    "original": "いくら　わたしますか？",
+    "translation": "いくら　渡しますか？"
+  },
+  {
+    "index": 2,
+    "key": "XY_Story_0001_0002",
+    "original": "やめる",
+    "translation": "やめる"
+  },
+  {
+    "index": 3,
+    "key": "XY_Story_0001_0003",
+    "original": "[VAR 0204(0000,0000)]円",
+    "translation": "[VAR 0204(0000,0000)]円"
+  },
+  {
+    "index": 4,
+    "key": "XY_Story_0001_0004",
+    "original": "[VAR 0204(0001,0000)]円",
+    "translation": "[VAR 0204(0001,0000)]円"
+  },
+  {
+    "index": 5,
+    "key": "XY_Story_0001_0005",
+    "original": "[VAR 0204(0002,0000)]円",
+    "translation": "[VAR 0204(0002,0000)]円"
+  },
+  {
+    "index": 6,
+    "key": "XY_Story_0001_0006",
+    "original": "[VAR 0204(0003,0000)]円",
+    "translation": "[VAR 0204(0003,0000)]円"
+  },
+  {
+    "index": 7,
+    "key": "XY_Story_0001_0007",
+    "original": "[VAR 0204(0000,0000)]円　わたしました",
+    "translation": "[VAR 0204(0000,0000)]円　渡しました"
+  },
+  {
+    "index": 8,
+    "key": "XY_Story_0001_0008",
+    "original": "おかねが　たりません",
+    "translation": "お金が　足りません"
+  }
+]

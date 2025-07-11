@@ -1,0 +1,38 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Game_0117_0000",
+    "original": "[VAR 0100(0000)]さんと\nつづけて　あそびますか？",
+    "translation": "您想和[VAR 0100(0000)]继续玩吗？"
+  },
+  {
+    "index": 1,
+    "key": "XY_Game_0117_0001",
+    "original": "あいての　つごうが\nわるい　ようです",
+    "translation": "对方好像不是很方便呢。"
+  },
+  {
+    "index": 2,
+    "key": "XY_Game_0117_0002",
+    "original": "しばらく　おまちください……",
+    "translation": "请稍候……"
+  },
+  {
+    "index": 3,
+    "key": "XY_Game_0117_0003",
+    "original": "[VAR 0100(0000)]さんとの\nハンデさが　[VAR 0201(0001)]になった！",
+    "translation": "您决定让[VAR 0100(0000)][VAR 0201(0001)]分了。"
+  },
+  {
+    "index": 4,
+    "key": "XY_Game_0117_0004",
+    "original": "はい",
+    "translation": "想"
+  },
+  {
+    "index": 5,
+    "key": "XY_Game_0117_0005",
+    "original": "いいえ",
+    "translation": "不想"
+  }
+]

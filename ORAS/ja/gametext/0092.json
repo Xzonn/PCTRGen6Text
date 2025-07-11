@@ -1,0 +1,236 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Game_0092_0000",
+    "original": "[VAR 0100(0000)]は\nパソコンの　スイッチを　いれた！\\c",
+    "translation": "[VAR 0100(0000)]は\nパソコンの　スイッチを　いれた！\\c"
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Game_0092_0001",
+    "original": "どこの　パソコンに　せつぞくして\nつうしんを　しますか？",
+    "translation": "どこの　パソコンに　せつぞくして\nつうしんを　しますか？"
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Game_0092_0002",
+    "original": "だれかのパソコン",
+    "translation": "だれかのパソコン"
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Game_0092_0003",
+    "original": "マユミのパソコン",
+    "translation": "マユミのパソコン"
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Game_0092_0004",
+    "original": "きろくをみる",
+    "translation": "きろくをみる"
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Game_0092_0005",
+    "trash": true
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Game_0092_0006",
+    "original": "はかせのパソコン",
+    "translation": "はかせのパソコン"
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Game_0092_0007",
+    "original": "スイッチをきる",
+    "translation": "スイッチをきる"
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Game_0092_0008",
+    "original": "ポケモンを　あずける",
+    "translation": "ポケモンを　あずける"
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Game_0092_0009",
+    "original": "ポケモンを　つれていく",
+    "translation": "ポケモンを　つれていく"
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Game_0092_0010",
+    "original": "ボックスを　せいりする",
+    "translation": "ボックスを　せいりする"
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Game_0092_0011",
+    "original": "もちものを　せいりする",
+    "translation": "もちものを　せいりする"
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Game_0092_0012",
+    "original": "さようなら",
+    "translation": "さようなら"
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Game_0092_0013",
+    "original": "てもち　ポケモンを\nボックスに　あずけることが　できます",
+    "translation": "てもち　ポケモンを\nボックスに　あずけることが　できます"
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Game_0092_0014",
+    "original": "ボックスに　あずけている　ポケモンを\nてもちに　くわえることが　できます",
+    "translation": "ボックスに　あずけている　ポケモンを\nてもちに　くわえることが　できます"
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Game_0092_0015",
+    "original": "ボックスに　あずけている　ポケモンや\nてもちのポケモンを　せいり　できます",
+    "translation": "ボックスに　あずけている　ポケモンや\nてもちのポケモンを　せいり　できます"
+  },
+  {
+    "index": 16,
+    "key": "ORAS_Game_0092_0016",
+    "original": "ポケモンが　もっている　どうぐを\nせいり　できます",
+    "translation": "ポケモンが　もっている　どうぐを\nせいり　できます"
+  },
+  {
+    "index": 17,
+    "key": "ORAS_Game_0092_0017",
+    "original": "ボックスへの\nつうしんを　せつだん　します",
+    "translation": "ボックスへの\nつうしんを　せつだん　します"
+  },
+  {
+    "index": 18,
+    "key": "ORAS_Game_0092_0018",
+    "original": "おめでとうございます！\\c\nはじめて　クリアした　きねんとして\nかべがみが　ついか　されました！[VAR BE05(0000)][VAR BE05(0001)]\\c",
+    "translation": "おめでとうございます！\\c\nはじめて　クリアした　きねんとして\nかべがみが　ついか　されました！[VAR BE05(0000)][VAR BE05(0001)]\\c"
+  },
+  {
+    "index": 19,
+    "key": "ORAS_Game_0092_0019",
+    "trash": true
+  },
+  {
+    "index": 20,
+    "key": "ORAS_Game_0092_0020",
+    "original": "はじめてのクリア",
+    "translation": "はじめてのクリア"
+  },
+  {
+    "index": 21,
+    "key": "ORAS_Game_0092_0021",
+    "original": "しゃしんをみる",
+    "translation": "しゃしんをみる"
+  },
+  {
+    "index": 22,
+    "key": "ORAS_Game_0092_0022",
+    "original": "でんどういり",
+    "translation": "でんどういり"
+  },
+  {
+    "index": 23,
+    "key": "ORAS_Game_0092_0023",
+    "original": "せつぞくを　きる",
+    "translation": "せつぞくを　きる"
+  },
+  {
+    "index": 24,
+    "key": "ORAS_Game_0092_0024",
+    "original": "はじめて　クリアしたときの\nメンバーを　みることが　できます",
+    "translation": "はじめて　クリアしたときの\nメンバーを　みることが　できます"
+  },
+  {
+    "index": 25,
+    "key": "ORAS_Game_0092_0025",
+    "original": "さつえいした　しゃしんを\nみることが　できます",
+    "translation": "さつえいした　しゃしんを\nみることが　できます"
+  },
+  {
+    "index": 26,
+    "key": "ORAS_Game_0092_0026",
+    "original": "でんどういり　したときの\nメンバーを　みることが　できます",
+    "translation": "でんどういり　したときの\nメンバーを　みることが　できます"
+  },
+  {
+    "index": 27,
+    "key": "ORAS_Game_0092_0027",
+    "original": "きろくシステム　への\nつうしんを　せつだん　します",
+    "translation": "きろくシステム　への\nつうしんを　せつだん　します"
+  },
+  {
+    "index": 28,
+    "key": "ORAS_Game_0092_0028",
+    "original": "でんどういりの\nデータが　こわれています\\c\nもういちど　でんどういり　すれば\nだいじょうぶ　です\\c",
+    "translation": "でんどういりの\nデータが　こわれています\\c\nもういちど　でんどういり　すれば\nだいじょうぶ　です\\c"
+  },
+  {
+    "index": 29,
+    "key": "ORAS_Game_0092_0029",
+    "original": "ホウエンずかんの　ひょうか",
+    "translation": "ホウエンずかんの　ひょうか"
+  },
+  {
+    "index": 30,
+    "key": "ORAS_Game_0092_0030",
+    "trash": true
+  },
+  {
+    "index": 31,
+    "key": "ORAS_Game_0092_0031",
+    "trash": true
+  },
+  {
+    "index": 32,
+    "key": "ORAS_Game_0092_0032",
+    "original": "ぜんこくずかんの　ひょうか",
+    "translation": "ぜんこくずかんの　ひょうか"
+  },
+  {
+    "index": 33,
+    "key": "ORAS_Game_0092_0033",
+    "original": "さようなら",
+    "translation": "さようなら"
+  },
+  {
+    "index": 34,
+    "key": "ORAS_Game_0092_0034",
+    "original": "ホウエンずかんを\nはかせに　ひょうか　してもらえます",
+    "translation": "ホウエンずかんを\nはかせに　ひょうか　してもらえます"
+  },
+  {
+    "index": 35,
+    "key": "ORAS_Game_0092_0035",
+    "trash": true
+  },
+  {
+    "index": 36,
+    "key": "ORAS_Game_0092_0036",
+    "trash": true
+  },
+  {
+    "index": 37,
+    "key": "ORAS_Game_0092_0037",
+    "original": "ぜんこくずかんを\nはかせに　ひょうか　してもらえます",
+    "translation": "ぜんこくずかんを\nはかせに　ひょうか　してもらえます"
+  },
+  {
+    "index": 38,
+    "key": "ORAS_Game_0092_0038",
+    "original": "はかせのパソコンへの\nつうしんを　せつだん　します",
+    "translation": "はかせのパソコンへの\nつうしんを　せつだん　します"
+  },
+  {
+    "index": 39,
+    "key": "ORAS_Game_0092_0039",
+    "original": "ほかの　ずかんも　ひょうか　する？",
+    "translation": "ほかの　ずかんも　ひょうか　する？"
+  }
+]

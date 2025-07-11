@@ -1,0 +1,422 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Story_0125_0000",
+    "original": "わしは　そだてや　じいさんじゃ\\c\nここで　みんなの　だいじな　ポケモンの\nめんどうを　みて　おるのじゃよ\\c\nなにか　そだてて　ほしければ\nばあさんに　たのんで　おくれ",
+    "translation": "I’m known as the Day Care Man.\\c\nI help take care of the precious\nPokémon of Trainers like you.\\c\nIf you’d like us to raise a Pokémon\nfor you, have a word with my wife."
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Story_0125_0001",
+    "original": "おお　あんたか！　よくきたな\n[VAR 0101(0000)]は　げんきじゃぞ",
+    "translation": "Why, you again! Good to see you back.\nYour [VAR 0101(0000)]’s doing fine."
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Story_0125_0002",
+    "original": "よくきたな！\\c\n[VAR 0102(0000)]と\n[VAR 0102(0001)]は　げんきじゃぞ！\\c\n２ひきの　なかは\nとっても　よいようじゃな",
+    "translation": "Good to see you back!\\c\nYour [VAR 0102(0000)] and your [VAR 0102(0001)]\nare doing just fine.\\c\nThose two seem to get along\nlike a house on fire."
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Story_0125_0003",
+    "original": "よくきたな！\\c\n[VAR 0102(0000)]と\n[VAR 0102(0001)]は　げんきじゃぞ！\\c\n２ひきの　なかは\nまずまずの　ようじゃな",
+    "translation": "Good to see you back!\\c\nYour [VAR 0102(0000)] and your [VAR 0102(0001)]\nare doing just fine.\\c\nThose two seem peaceable\nenough toward each other."
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Story_0125_0004",
+    "original": "よくきたな！\\c\n[VAR 0102(0000)]と\n[VAR 0102(0001)]は　げんきじゃな！\\c\n２ひきの　なかは\nあんまり　よくないがな……",
+    "translation": "Good to see you back!\\c\nYour [VAR 0102(0000)] and your [VAR 0102(0001)]\nare doing just fine.\\c\nBut I have to say, those two don’t seem\nto like each other all that much."
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Story_0125_0005",
+    "original": "よくきたな！\\c\n[VAR 0102(0000)]と\n[VAR 0102(0001)]は　げんきじゃぞ！\\c\n２ひきは　おたがいに　ちがう\nポケモンと　あそんでいるがな……",
+    "translation": "Good to see you back!\\c\nYour [VAR 0102(0000)] and your [VAR 0102(0001)]\nare doing just fine.\\c\nThose two would really rather play with other\nPokémon, though, and not each other."
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Story_0125_0006",
+    "original": "おお！　あんたか\\c\nあずかっていた　ポケモンを\nそだてていたら……なんと！\\c\nポケモンが　タマゴを\nもっておったんじゃ！\\c\nどこから　もってきたか　わからんが\nあんたの　ポケモンが　もってたんじゃ\\c\nやっぱり　ほしいじゃろ？",
+    "translation": "Ah! You’re back!\\c\nWe were raising your Pokémon and,\nme oh my, were we surprised!\\c\nWhile we were caring for it, your\nPokémon somehow found an Egg!\\c\nDon’t know where it might’ve come from,\nbut your Pokémon ended up with it.\\c\nYou’ll be wanting it, won’t you?"
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Story_0125_0007",
+    "original": "[VAR 0100(0000)]は　そだてや　じいさんから\nタマゴを　もらった！",
+    "translation": "[VAR 0100(0000)] received the Egg from the Day Care Man."
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Story_0125_0008",
+    "original": "だいじに　そだてなさいよ！",
+    "translation": "Be sure you take good care of it!"
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Story_0125_0009",
+    "original": "てもちが　いっぱいの　ようじゃな…\nてもちを　せいりしてから　またきなさい",
+    "translation": "You’ve got no room for an Egg now...\nCome back when you’ve made some space."
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Story_0125_0010",
+    "original": "わしが　もらってしまうぞ\nほんとうは　ほしいんじゃろ？",
+    "translation": "I’ll take it off your hands, then.\nBe honest—you do want it, don’t you?"
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Story_0125_0011",
+    "original": "それじゃ　わしが　もらおう\nありがとよ",
+    "translation": "Well then, I’ll be having this one!\nThanks!"
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Story_0125_0012",
+    "original": "わしは　そだてや　ばあさんじゃ\\c\nおまえさんの　かわりに　ポケモンを\nそだてて　あげるよ\\c\nなにか　そだてて　ほしいのかい？",
+    "translation": "I’m the Day Care Lady, dearie.\\c\nWe can raise your Pokémon for you\nhere at our Pokémon Day Care.\\c\nWould you like us to raise one?"
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Story_0125_0013",
+    "original": "わしは　そだてや　ばあさんじゃ\\c\nおまえさんの　かわりに　ポケモンを\nそだてて　あげるよ\\c\nきょうは　どんな　ごようだい？",
+    "translation": "I’m the Day Care Lady.\\c\nWe can raise your Pokémon for you\nhere at our Pokémon Day Care.\\c\nWhat can we do you for today?"
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Story_0125_0014",
+    "original": "それじゃ　また　きておくれ",
+    "translation": "Righty-oh. Come again."
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Story_0125_0015",
+    "original": "じいさんが　あんたを　さがして　おったぞ",
+    "translation": "My husband was looking for you, you know."
+  },
+  {
+    "index": 16,
+    "key": "ORAS_Story_0125_0016",
+    "original": "その　ポケモンを　あずけると\nたたかえなく　なるぞ\\c\nまた　きなさいよ",
+    "translation": "If you leave me that Pokémon,\nwhat will you battle with?\\c\nCome back when you have\nmore of a team."
+  },
+  {
+    "index": 17,
+    "key": "ORAS_Story_0125_0017",
+    "original": "どのこを　そだてて　みるかね？",
+    "translation": "Which Pokémon shall we raise for you?"
+  },
+  {
+    "index": 18,
+    "key": "ORAS_Story_0125_0018",
+    "original": "タマゴは　そだてられんよ",
+    "translation": "Oh...\nThat is naught but an Egg!"
+  },
+  {
+    "index": 19,
+    "key": "ORAS_Story_0125_0019",
+    "original": "それでは　[VAR 0101(0000)]を\nしばらく　あずかるぞ",
+    "translation": "Righty-oh.\nWe’ll raise your [VAR 0101(0000)] for a while."
+  },
+  {
+    "index": 20,
+    "key": "ORAS_Story_0125_0020",
+    "original": "てきとうに　じかんが\nたったら　またきなさい",
+    "translation": "Come back for it later, though."
+  },
+  {
+    "index": 21,
+    "key": "ORAS_Story_0125_0021",
+    "original": "２ひき　までなら　あずかれるけど\nもう　１ぴき　そだててみるかい？",
+    "translation": "We can take up to two of your Pokémon.\nWould you like us to raise one more?"
+  },
+  {
+    "index": 22,
+    "key": "ORAS_Story_0125_0022",
+    "original": "おお　あんたか！　よくきたな\nおまえさんの　ポケモンは　げんきじゃぞ\\r\nひきとって　いくかね？",
+    "translation": "Oh, so you’ve come again!\nYou have mighty spirited Pokémon, you know.\\r\nAre you here to take one back?"
+  },
+  {
+    "index": 23,
+    "key": "ORAS_Story_0125_0023",
+    "original": "[VAR 0101(0000)]は　レベルで　いうと\n[VAR 0201(0001)]くらい　そだって　おるぞ",
+    "translation": "Well, we’ve raised your [VAR 0101(0000)] up by\nabout [VAR 0201(0001)] level[VAR 1101(0001,0100)]s."
+  },
+  {
+    "index": 24,
+    "key": "ORAS_Story_0125_0024",
+    "original": "[VAR 0101(0000)]を　ひきとるなら\nりょうきんは　[VAR 0204(0001,0000)]円　だよ",
+    "translation": "If you’ll be wanting your [VAR 0101(0000)] back now,\nit will cost you $[VAR 0204(0001,002C)]."
+  },
+  {
+    "index": 25,
+    "key": "ORAS_Story_0125_0025",
+    "original": "おかねが　たりない　ようじゃのう…",
+    "translation": "Oopsie! It looks as though your\npurse is a little light at the moment..."
+  },
+  {
+    "index": 26,
+    "key": "ORAS_Story_0125_0026",
+    "original": "[VAR 0100(0001)]は　そだてや　ばあさんから\n[VAR 0101(0000)]を　ひきとった！",
+    "translation": "[VAR 0100(0001)] took back h[VAR 1100(00FF,0202)]iser [VAR 0101(0000)]\nfrom the Day Care Lady."
+  },
+  {
+    "index": 27,
+    "key": "ORAS_Story_0125_0027",
+    "original": "もう　１ぴきも　ひきとるかい？",
+    "translation": "You wanna take the other one back, too?"
+  },
+  {
+    "index": 28,
+    "key": "ORAS_Story_0125_0028",
+    "original": "おや？\nその　ポケモンを　あずけると\\c\nポケモンが　１ぴき　だけに\nなってしまうな\\c\nもっと　たくさん　つかまえてから\nきなさいよ",
+    "translation": "Oh me...\\c\nIf you leave a Pokémon with me,\nyou’ll be left with only the one.\\c\nYou’d better go catch some more\nbefore you try such a thing."
+  },
+  {
+    "index": 29,
+    "key": "ORAS_Story_0125_0029",
+    "original": "てもちの　ポケモンが　いっぱいじゃよ！\nポケモンを　せいりしてから　きなさい",
+    "translation": "Oh me, your Pokémon team is full up!\nMake room, and then come see me again."
+  },
+  {
+    "index": 30,
+    "key": "ORAS_Story_0125_0030",
+    "original": "あずける",
+    "translation": "Leave Pokémon"
+  },
+  {
+    "index": 31,
+    "key": "ORAS_Story_0125_0031",
+    "original": "ひきとる",
+    "translation": "Take back"
+  },
+  {
+    "index": 32,
+    "key": "ORAS_Story_0125_0032",
+    "original": "やめる",
+    "translation": "Cancel"
+  },
+  {
+    "index": 33,
+    "key": "ORAS_Story_0125_0033",
+    "original": "ＬＶ[VAR 0202(0001)]",
+    "translation": "Lv. [VAR 0202(0001)]"
+  },
+  {
+    "index": 34,
+    "key": "ORAS_Story_0125_0034",
+    "original": "[VAR 0101(0000)]♂　ＬＶ[VAR 0202(0001)]",
+    "translation": "[VAR 0101(0000)]\uE08E Lv. [VAR 0202(0001)]"
+  },
+  {
+    "index": 35,
+    "key": "ORAS_Story_0125_0035",
+    "original": "[VAR 0101(0000)]♀　ＬＶ[VAR 0202(0001)]",
+    "translation": "[VAR 0101(0000)]\uE08F Lv. [VAR 0202(0001)]"
+  },
+  {
+    "index": 36,
+    "key": "ORAS_Story_0125_0036",
+    "original": "[VAR 0101(0000)]　ＬＶ[VAR 0202(0001)]",
+    "translation": "[VAR 0101(0000)] Lv. [VAR 0202(0001)]"
+  },
+  {
+    "index": 37,
+    "key": "ORAS_Story_0125_0037",
+    "original": "おや……？",
+    "translation": "Oh?"
+  },
+  {
+    "index": 38,
+    "key": "ORAS_Story_0125_0038",
+    "original": "タマゴが　かえって\n[VAR 0101(0000)]が　うまれた！",
+    "translation": "[VAR 0101(0000)] hatched from the Egg!"
+  },
+  {
+    "index": 39,
+    "key": "ORAS_Story_0125_0039",
+    "original": "うまれた　[VAR 0101(0000)]に\nニックネームを　つけますか？",
+    "translation": "Would you like to give a nickname to the newly\nhatched [VAR 0101(0000)]?"
+  },
+  {
+    "index": 40,
+    "key": "ORAS_Story_0125_0040",
+    "original": "ぼく　そだてやさん\nみんなの　ポケモン　だいじに　そだてるよ！\\c\nあずけたい　ときは　なかにいる\nおねえちゃんに　たのんでね",
+    "translation": "Hi, I’m the Day Care Lad!\\c\nIt’s my job to help take care of other\nTrainers’ precious Pokémon.\\c\nIf you want us to raise your Pokémon,\nplease go inside and talk to my big sister."
+  },
+  {
+    "index": 41,
+    "key": "ORAS_Story_0125_0041",
+    "original": "こんにちは！\n[VAR 0102(0000)]は　げんきだよ！",
+    "translation": "Hi there!\n[VAR 0102(0000)]’s doing just fine!"
+  },
+  {
+    "index": 42,
+    "key": "ORAS_Story_0125_0042",
+    "original": "こんにちは！\\c\n[VAR 0102(0000)]と\n[VAR 0102(0001)]は　げんきだよ！\\r\nそれに　とっても　なかよしみたい",
+    "translation": "Hi there!\\c\nYour [VAR 0102(0000)] and\n[VAR 0102(0001)] are doing just fine.\\c\nThey really seem to like hanging out!"
+  },
+  {
+    "index": 43,
+    "key": "ORAS_Story_0125_0043",
+    "original": "こんにちは！\\c\n[VAR 0102(0000)]と\n[VAR 0102(0001)]は　げんきだよ！\\r\nそれに　わりと　なかよしみたい",
+    "translation": "Hi there!\\c\nYour [VAR 0102(0000)] and\n[VAR 0102(0001)] are doing just fine.\\c\nThe two seem to get along all right."
+  },
+  {
+    "index": 44,
+    "key": "ORAS_Story_0125_0044",
+    "original": "こんにちは！\\c\n[VAR 0102(0000)]と\n[VAR 0102(0001)]は　げんきだよ！\\r\nでも　あんまり　なかよくは　ないかも",
+    "translation": "Hi there!\\c\nYour [VAR 0102(0000)] and\n[VAR 0102(0001)] are doing just fine.\\c\nBut they don’t seem to like each\nother very much..."
+  },
+  {
+    "index": 45,
+    "key": "ORAS_Story_0125_0045",
+    "original": "こんにちは！\\c\n[VAR 0102(0000)]と\n[VAR 0102(0001)]は　げんきだよ！\\r\nぜんぜん　いっしょに　あそんでないけど……",
+    "translation": "Hi there!\\c\nYour [VAR 0102(0000)] and\n[VAR 0102(0001)] are doing just fine.\\c\nSeems they’d rather play with other Pokémon—\nnot so much with each other."
+  },
+  {
+    "index": 46,
+    "key": "ORAS_Story_0125_0046",
+    "original": "あのね！\\c\nきみから　あずかった　ポケモンを\nそだてていたら　びっくり\\r\nタマゴを　もってたの！\\c\nどこから　きたのか　ふしぎなタマゴ\nほしい　でしょ？",
+    "translation": "Oh hey!\\c\nWhen we were raising your Pokémon,\nsomething amazing happened!\\c\nIt somehow ended up holding an Egg!\\c\nI have no idea where it came from.\nIt’s like a total mystery!\\c\nYou’ve gotta want it, right?"
+  },
+  {
+    "index": 47,
+    "key": "ORAS_Story_0125_0047",
+    "original": "[VAR 0100(0000)]は　そだてやさん　から\nタマゴを　もらった！",
+    "translation": "[VAR 0100(0000)] received the Egg from the Day Care Lad."
+  },
+  {
+    "index": 48,
+    "key": "ORAS_Story_0125_0048",
+    "original": "はい！　だいじに　そだててね",
+    "translation": "There you go! Take good care of it!"
+  },
+  {
+    "index": 49,
+    "key": "ORAS_Story_0125_0049",
+    "original": "あっ　てもちが　いっぱいで　わたせないや！\nパソコンに　あずけてから　きてね",
+    "translation": "Ah! You’ve got a whole team already!\nThere’s no space for this Egg now.\\c\nWhy don’t you deposit one of your\nPokémon in the PC to make space?"
+  },
+  {
+    "index": 50,
+    "key": "ORAS_Story_0125_0050",
+    "original": "いらないなら　ぼく　もらっちゃうよ\nほんとは　ほしいでしょ？",
+    "translation": "If you don’t want it, I’ll keep it!\nBut you’ve gotta want it, right?"
+  },
+  {
+    "index": 51,
+    "key": "ORAS_Story_0125_0051",
+    "original": "そっかー　じゃあ\nぼくが　もらうね　ありがとう",
+    "translation": "Really really? Well...\nI’ll keep it, then! Thanks!"
+  },
+  {
+    "index": 52,
+    "key": "ORAS_Story_0125_0052",
+    "original": "ここは　そだてやさん　です！\nあなたの　かわりに　ポケモン\\r\nだいじに　そだてまーす！\\c\nポケモン　あずかりましょうか？",
+    "translation": "Welcome to the Pokémon Day Care.\nWe’re happy to raise your Pokémon here!\\c\nWould you like to entrust us with your Pokémon?"
+  },
+  {
+    "index": 53,
+    "key": "ORAS_Story_0125_0053",
+    "original": "ここは　そだてやさん　です！\nあなたの　かわりに　ポケモン\\r\nだいじに　そだてまーす！\\c\nきょうは　どんな　ごようですか？",
+    "translation": "Welcome to the Pokémon Day Care.\nWe’re happy to raise your Pokémon here!\\c\nHow can we help you today?"
+  },
+  {
+    "index": 54,
+    "key": "ORAS_Story_0125_0054",
+    "original": "じゃあ　またきてね！",
+    "translation": "Come again, then!"
+  },
+  {
+    "index": 55,
+    "key": "ORAS_Story_0125_0055",
+    "original": "あっ！　おとうとが　さがしてたよ\nおもてに　でてみて　ください！",
+    "translation": "My little brother has been looking for you!\nHe’s probably out front. Go see him!"
+  },
+  {
+    "index": 56,
+    "key": "ORAS_Story_0125_0056",
+    "original": "その　ポケモンを　あずけると\nたたかえる　コが　いなくなるから\\r\nあずかれないんです",
+    "translation": "If you let me take that Pokémon now,\nyou’ll have no one left to battle with!\\c\nI just can’t let you do that!"
+  },
+  {
+    "index": 57,
+    "key": "ORAS_Story_0125_0057",
+    "original": "どのコを　そだてたら　いいですか？",
+    "translation": "Which Pokémon should we raise for you?"
+  },
+  {
+    "index": 58,
+    "key": "ORAS_Story_0125_0058",
+    "original": "ごめんなさい！　うちでは\nタマゴは　あずかって　いないの……",
+    "translation": "I’m so sorry, but we aren’t\nset up to raise Eggs here..."
+  },
+  {
+    "index": 59,
+    "key": "ORAS_Story_0125_0059",
+    "original": "わかりました！　[VAR 0101(0000)]を\nしばらく　あずかりますね",
+    "translation": "Got it! We’ll raise your\n[VAR 0101(0000)] for a while."
+  },
+  {
+    "index": 60,
+    "key": "ORAS_Story_0125_0060",
+    "original": "いつでも　すきなときに\nおむかえに　きてね！",
+    "translation": "You can come and pick it up anytime!"
+  },
+  {
+    "index": 61,
+    "key": "ORAS_Story_0125_0061",
+    "original": "トレーナーさん　ひとりにつき　２ひき\nあずかれるの！　もう１ぴき　あずけますか？",
+    "translation": "We can take up to two Pokémon per Trainer.\nWould you like us to raise another?"
+  },
+  {
+    "index": 62,
+    "key": "ORAS_Story_0125_0062",
+    "original": "あずかってる　ポケモンは　げんきですよ！\nいま　つれて　かえりますか？",
+    "translation": "We’ve had a great time with your Pokémon,\nbut are you here to make a pickup?"
+  },
+  {
+    "index": 63,
+    "key": "ORAS_Story_0125_0063",
+    "original": "[VAR 0101(0000)]は　レベルで　いえば\n[VAR 0201(0001)]くらい　そだちましたよー",
+    "translation": "Your [VAR 0101(0000)] has grown by\n[VAR 0201(0001)] level[VAR 1101(0000,0100)]s during its stay with us."
+  },
+  {
+    "index": 64,
+    "key": "ORAS_Story_0125_0064",
+    "original": "[VAR 0101(0000)]を　ひきとるなら\nりょうきんは　[VAR 0204(0001,0000)]円　になります！\\r\nひきとりますか？",
+    "translation": "If you’re going to collect your [VAR 0101(0000)] now,\nyou will owe us $[VAR 0204(0001,002C)]. Is that OK?"
+  },
+  {
+    "index": 65,
+    "key": "ORAS_Story_0125_0065",
+    "original": "おかねが　たりないみたい……",
+    "translation": "Oh, you don’t have that much money..."
+  },
+  {
+    "index": 66,
+    "key": "ORAS_Story_0125_0066",
+    "original": "[VAR 0100(0001)]は　そだてや　さんから\n[VAR 0101(0000)]を　ひきとった！",
+    "translation": "[VAR 0100(0001)] took [VAR 0101(0000)]\nback from the Pokémon Day Care."
+  },
+  {
+    "index": 67,
+    "key": "ORAS_Story_0125_0067",
+    "original": "もう１ぴきも　ひきとります？",
+    "translation": "Do you want to collect your\nother Pokémon now, too?"
+  },
+  {
+    "index": 68,
+    "key": "ORAS_Story_0125_0068",
+    "original": "あっ　そのポケモンを　あずけると\nポケモンが　１ぴきだけに　なっちゃう！\\r\nそれだと　あずかれないんです",
+    "translation": "Oh! If you leave a Pokémon with\nme, you’ll be left with only one!\\c\nI just can’t let you do that!"
+  },
+  {
+    "index": 69,
+    "key": "ORAS_Story_0125_0069",
+    "original": "てもちが　いっぱいなので\nポケモンを　かえせない　です\\c\nパソコンに　あずけるとか　してから\nひきとりに　きてね！",
+    "translation": "Your team is all full, so I can’t\nreturn your Pokémon to you.\\c\nYou could drop one off in a\nPC Box to make space."
+  }
+]

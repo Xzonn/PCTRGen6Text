@@ -1,0 +1,138 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Story_0379_0000",
+    "original": "いただいた　ボール\\c\nあつめた　ポケモン\\c\nすべて　はこんだ\\c\nイコール　すべての\nじゅんびが　ととのったゾ",
+    "translation": "So the Poké Balls we received and the Pokémon\nwe’ve gathered are where they need to be.\\c\nAdd it all up, and it means all preparations\nare complete!"
+  },
+  {
+    "index": 1,
+    "key": "XY_Story_0379_0001",
+    "original": "あとは　じっこう　するのみ……\\c\nでは　たのむ",
+    "translation": "The only thing left to do is put the plan in motion.\\c\nI’m counting on you."
+  },
+  {
+    "index": 2,
+    "key": "XY_Story_0379_0002",
+    "original": "スイッチ　ひとつで　ここから\nさいしゅうへいきを　きどう　できる",
+    "translation": "One push of a button, and we can activate\nthe ultimate weapon from this room."
+  },
+  {
+    "index": 3,
+    "key": "XY_Story_0379_0003",
+    "original": "わたしにとって\nえらばれし　ものとは\\c\nみらいを　かえる\nかのうせいを　もつ　もの！\\c\nさいしゅうへいきを\nきどう　させてしまうのか\\r\n……それとも　ふうじこめておくのか\\r\nきみの　かのうせいを　ためすよ",
+    "translation": "I believe being a chosen one means you\nhave the potential to change the future!\\c\nWhether we activate the ultimate weapon\nor leave it safely underground will rest upon\\r\nif you actually have this potential or not."
+  },
+  {
+    "index": 4,
+    "key": "XY_Story_0379_0004",
+    "original": "おおー\\c\nウワサの　オマエか\nまっていたゾ！",
+    "translation": "Oh ho ho!\\c\nYou’re the one I’ve heard so much about!\nI’ve been waiting for you!"
+  },
+  {
+    "index": 5,
+    "key": "XY_Story_0379_0005",
+    "original": "オマエを　しらべる\nほら　はじめるゾ！",
+    "translation": "I need to do a little research on you!\nCome, let us begin!"
+  },
+  {
+    "index": 6,
+    "key": "XY_Story_0379_0006",
+    "original": "すごいな　オマエ！\nすごいぞ　オマエ！\\c\nワタシは　オマエを　みとめる\nイコール　いいことを　おしえてやる",
+    "translation": "Wonderful!\nAmazing!\\c\nYou have tremendous skill and bravery!\\c\nWhen you add that up, it means I will\ntell you something very interesting."
+  },
+  {
+    "index": 7,
+    "key": "XY_Story_0379_0007",
+    "original": "さいしゅうへいき　は\\c\n3000ねんまえ　カロスで　あった\nせんそうを　いっしゅんで　おわらせた\\c\nその　すさまじい　ちからを　つかえば\nカロスの　ゴミ……\\r\nおろかな　にんげんたちを　けせるゾ！",
+    "translation": "It happened 3,000 years ago.\\c\nThe ultimate weapon was used to put an end\nto the war in an instant.\\c\nIf we use that incredible power, we can finally\nfree Kalos of the foolish humans that plague it!"
+  },
+  {
+    "index": 8,
+    "key": "XY_Story_0379_0008",
+    "original": "ワタシの　うしろにある\n[VAR FF00(0002)]あお[VAR FF00(0000)]と　[VAR FF00(0001)]あか[VAR FF00(0000)]の　スイッチ\\c\nどちらかが　さいしゅうへいきを\nきどう　させるための　スイッチだ\\c\nさあ　おせ！\nおすが　いいゾ！",
+    "translation": "Behind me you’ll find\na [VAR FF00(0001)]red button[VAR FF00(0000)] and a [VAR FF00(0002)]blue button[VAR FF00(0000)].\\c\nOne of them is the button for\nactivating the ultimate weapon.\\c\nPush one now!\nCome on! Push one!"
+  },
+  {
+    "index": 9,
+    "key": "XY_Story_0379_0009",
+    "original": "ワタシとしては\nけんきゅうの　せいかが　みたい\\c\nイコール　さいしゅうへいきを　うごかし\nせかいを　きれいに　するゾ……！！",
+    "translation": "I’m very curious to see the results of my research.\\c\nTo use the ultimate weapon to cleanse this world\nonce and for all... It’s fascinating!"
+  },
+  {
+    "index": 10,
+    "key": "XY_Story_0379_0010",
+    "trash": true
+  },
+  {
+    "index": 11,
+    "key": "XY_Story_0379_0011",
+    "original": "あかの　スイッチを　おしますか",
+    "translation": "Push the red button?"
+  },
+  {
+    "index": 12,
+    "key": "XY_Story_0379_0012",
+    "original": "[VAR 0100(0000)]は\nあかの　スイッチを　おした！",
+    "translation": "[VAR 0100(0000)] pushed the red button."
+  },
+  {
+    "index": 13,
+    "key": "XY_Story_0379_0013",
+    "original": "スイッチは　なにも\nはんのう　しない……",
+    "translation": "Nothing happened..."
+  },
+  {
+    "index": 14,
+    "key": "XY_Story_0379_0014",
+    "trash": true
+  },
+  {
+    "index": 15,
+    "key": "XY_Story_0379_0015",
+    "original": "あおの　スイッチを　おしますか",
+    "translation": "Push the blue button?"
+  },
+  {
+    "index": 16,
+    "key": "XY_Story_0379_0016",
+    "original": "[VAR 0100(0000)]は\nあおの　スイッチを　おした！",
+    "translation": "[VAR 0100(0000)] pushed the blue button."
+  },
+  {
+    "index": 17,
+    "key": "XY_Story_0379_0017",
+    "original": "スイッチは　なにも\nはんのう　しない……",
+    "translation": "Nothing happened..."
+  },
+  {
+    "index": 18,
+    "key": "XY_Story_0379_0018",
+    "original": "おした　おした！\\c\nあかの　スイッチを\nおしちゃった！\\c\nざんねん　でした\\c\nオマエの　せいで\nさいしゅうへいきが　つかえるゾ\\c\nもっとも　せいかいを　おしても\nワタシが　うごかすのだ",
+    "translation": "You pushed it! Oh ho ho!\\c\nYou pushed the little red button!\\c\nToo bad...for you!\\c\nPushing that button has enabled us\nto use the ultimate weapon!\\c\nDon’t feel too down, though. I would have\nactivated it even if you had guessed correctly."
+  },
+  {
+    "index": 19,
+    "key": "XY_Story_0379_0019",
+    "original": "おした　おした！\\c\nあおの　スイッチを\nおしちゃった！\\c\nせいかーい\\c\nおめでとう\\c\nだが　さいしゅうへいきは　うごかすゾ！\\c\nボスは　せいかいなら\nとめてもいいと　いっていたが\\r\nワタシが　ゆるさないのだ\\c\nリモコン　ポチッと\nスイッチ　オン！",
+    "translation": "You pressed it! Oh ho ho!\\c\nYou pressed the blue switch!\\c\nWinner, winner!\\c\nCongratulations!\\c\nBut I’m still going to activate the ultimate weapon!\\c\nI know the boss promised that we wouldn’t if you\npushed the correct button, but I refuse to let the\\r\npotential go to waste!\\c\nI’ll just use my remote, here! Click-click!\nAnd the power is ON!"
+  },
+  {
+    "index": 20,
+    "key": "XY_Story_0379_0020",
+    "original": "ほら　オマエ\nモニタだ　モニタ！",
+    "translation": "Come on! Look!\nLook at the monitor!"
+  },
+  {
+    "index": 21,
+    "key": "XY_Story_0379_0021",
+    "original": "ほら　みたか！\nうまれたぞ！　さいしゅうへいき\\r\nさいたゾ！　どくの　はな！\\r\nフレアだん　いがいを　けしさるゾ！",
+    "translation": "Did you see?\nThe ultimate weapon is reborn!\\r\nThe poisonous flower has bloomed!\\r\nAll shall perish! Except for Team Flare!"
+  },
+  {
+    "index": 22,
+    "key": "XY_Story_0379_0022",
+    "original": "ほら　セキタイだ\nセキタイタウンに　さいたゾ！\\c\nボスの　ゆめが　かない\nうつくしい　せかいが　うまれる！\\c\nイコール　われわれの\nかがくの　しょうり　だゾ！",
+    "translation": "Look at Geosenge!\nIt has bloomed in Geosenge Town!\\c\nThe boss’s dream of creating\na beautiful world will come true!\\c\nAdd it all up, and it equals...\na victory for our SCIENCE!"
+  }
+]

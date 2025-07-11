@@ -1,0 +1,80 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Game_0072_0000",
+    "original": "アイコンせんたく",
+    "translation": "Select an Icon"
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Game_0072_0001",
+    "original": "プロフィールがぞう",
+    "translation": "Profile Image"
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Game_0072_0002",
+    "original": "みんなにみせるアイコン",
+    "translation": "Public Icon"
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Game_0072_0003",
+    "original": "PSSで　みんなに　おくられる\nあなたの　すがたを　とうろくできます",
+    "translation": "You can select an icon to represent yourself,\nwhich will be shown to everyone on the PSS."
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Game_0072_0004",
+    "original": "「ともだち」だけに　みせる\nプロフィールの　がぞうは？",
+    "translation": "Which image would you like to show on\nyour profile for your Friends?"
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Game_0072_0005",
+    "original": "PSSで　つながった　ぜんいんに\nおくる　あなたの　すがたは？",
+    "translation": "Which icon would you like to show to\neveryone on the PSS?"
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Game_0072_0006",
+    "original": "ほごしゃによる　しようせいげんのため\nしゃしんは　えらべません",
+    "translation": "You cannot use a photograph due to the\nParental Controls set on your Nintendo 3DS."
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Game_0072_0007",
+    "original": "SDカードスロットに\nさされているものは　つかえません",
+    "translation": "The SD Card currently inserted into the\nSD Card slot cannot be used."
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Game_0072_0008",
+    "original": "SDカードの　よみこみに\nしっぱいしました",
+    "translation": "The SD Card failed to be read."
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Game_0072_0009",
+    "original": "プロフィールがぞうで　しゃしんを　えらぶと\nたいせんや　こうかんを　するときに\nあいてが　「ともだち」だった　ばあい\nしゃしんデータを　おくります",
+    "translation": "If you choose to use a photo for your profile\nimage, the photo data will be sent to\nany Friends you battle or trade with."
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Game_0072_0010",
+    "original": "ほごしゃによる　しようせいげんを\nかいじょするため\nあんしょうばんごうを　いれてください",
+    "translation": "Please input the PIN if you want to remove\nthe limitations set by the Parental Controls."
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Game_0072_0011",
+    "original": "ほんたいせっていで\n「ほごしゃによる　しようせいげん」の\n「Child Online Privacy Protection」を\nせってい　してください",
+    "translation": "To use this feature, a parent or guardian will \nneed to unrestrict data sharing in the \nChild Online Privacy Protection section of the \nsystem’s Parental Controls."
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Game_0072_0012",
+    "original": "あんしょうばんごうが　ちがいます\nしゃしんは　えらぶことが　できません\n",
+    "translation": "The PIN you have entered is not correct.\nYou cannot select a photo."
+  }
+]

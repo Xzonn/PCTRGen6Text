@@ -1,0 +1,236 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Game_0092_0000",
+    "original": "[VAR 0100(0000)]は\nパソコンの　スイッチを　いれた！\\c",
+    "translation": "[VAR 0100(0000)] booted up the PC!\\c"
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Game_0092_0001",
+    "original": "どこの　パソコンに　せつぞくして\nつうしんを　しますか？",
+    "translation": "Which PC should be accessed?"
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Game_0092_0002",
+    "original": "だれかのパソコン",
+    "translation": "Someone’s PC"
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Game_0092_0003",
+    "original": "マユミのパソコン",
+    "translation": "Lanette’s PC"
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Game_0092_0004",
+    "original": "きろくをみる",
+    "translation": "Records"
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Game_0092_0005",
+    "trash": true
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Game_0092_0006",
+    "original": "はかせのパソコン",
+    "translation": "Professor’s PC"
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Game_0092_0007",
+    "original": "スイッチをきる",
+    "translation": "Power Off"
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Game_0092_0008",
+    "original": "ポケモンを　あずける",
+    "translation": "Deposit Pokémon"
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Game_0092_0009",
+    "original": "ポケモンを　つれていく",
+    "translation": "Withdraw Pokémon"
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Game_0092_0010",
+    "original": "ボックスを　せいりする",
+    "translation": "Organize Boxes"
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Game_0092_0011",
+    "original": "もちものを　せいりする",
+    "translation": "Organize Items"
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Game_0092_0012",
+    "original": "さようなら",
+    "translation": "Log Out"
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Game_0092_0013",
+    "original": "てもち　ポケモンを\nボックスに　あずけることが　できます",
+    "translation": "Store Pokémon from your party in the storage\nsystem’s Boxes."
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Game_0092_0014",
+    "original": "ボックスに　あずけている　ポケモンを\nてもちに　くわえることが　できます",
+    "translation": "Add Pokémon from your Boxes to your party."
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Game_0092_0015",
+    "original": "ボックスに　あずけている　ポケモンや\nてもちのポケモンを　せいり　できます",
+    "translation": "Organize the Pokémon in your Boxes and in your party."
+  },
+  {
+    "index": 16,
+    "key": "ORAS_Game_0092_0016",
+    "original": "ポケモンが　もっている　どうぐを\nせいり　できます",
+    "translation": "Organize the items held by Pokémon in your Boxes and\nin your party."
+  },
+  {
+    "index": 17,
+    "key": "ORAS_Game_0092_0017",
+    "original": "ボックスへの\nつうしんを　せつだん　します",
+    "translation": "Disconnect from the storage system."
+  },
+  {
+    "index": 18,
+    "key": "ORAS_Game_0092_0018",
+    "original": "おめでとうございます！\\c\nはじめて　クリアした　きねんとして\nかべがみが　ついか　されました！[VAR BE05(0000)][VAR BE05(0001)]\\c",
+    "translation": "Congratulations!\\c\nWallpapers were added to commemorate your first time\nclearing the game.[VAR BE05(0000)][VAR BE05(0001)]\\c"
+  },
+  {
+    "index": 19,
+    "key": "ORAS_Game_0092_0019",
+    "trash": true
+  },
+  {
+    "index": 20,
+    "key": "ORAS_Game_0092_0020",
+    "original": "はじめてのクリア",
+    "translation": "First Game Clear"
+  },
+  {
+    "index": 21,
+    "key": "ORAS_Game_0092_0021",
+    "original": "しゃしんをみる",
+    "translation": "View Latest Photo"
+  },
+  {
+    "index": 22,
+    "key": "ORAS_Game_0092_0022",
+    "original": "でんどういり",
+    "translation": "Hall of Fame"
+  },
+  {
+    "index": 23,
+    "key": "ORAS_Game_0092_0023",
+    "original": "せつぞくを　きる",
+    "translation": "Log Out"
+  },
+  {
+    "index": 24,
+    "key": "ORAS_Game_0092_0024",
+    "original": "はじめて　クリアしたときの\nメンバーを　みることが　できます",
+    "translation": "See the team that was with you when\nyou cleared the game the first time."
+  },
+  {
+    "index": 25,
+    "key": "ORAS_Game_0092_0025",
+    "original": "さつえいした　しゃしんを\nみることが　できます",
+    "translation": "View the latest photo that you have taken on\nyour journey."
+  },
+  {
+    "index": 26,
+    "key": "ORAS_Game_0092_0026",
+    "original": "でんどういり　したときの\nメンバーを　みることが　できます",
+    "translation": "See the team that was with you when\nyou entered the Hall of Fame."
+  },
+  {
+    "index": 27,
+    "key": "ORAS_Game_0092_0027",
+    "original": "きろくシステム　への\nつうしんを　せつだん　します",
+    "translation": "Disconnect from the records system."
+  },
+  {
+    "index": 28,
+    "key": "ORAS_Game_0092_0028",
+    "original": "でんどういりの\nデータが　こわれています\\c\nもういちど　でんどういり　すれば\nだいじょうぶ　です\\c",
+    "translation": "Your Hall of Fame data is corrupted.\\c\nIt will be fixed if you enter the\nHall of Fame again.\\c"
+  },
+  {
+    "index": 29,
+    "key": "ORAS_Game_0092_0029",
+    "original": "ホウエンずかんの　ひょうか",
+    "translation": "Hoenn Pokédex"
+  },
+  {
+    "index": 30,
+    "key": "ORAS_Game_0092_0030",
+    "trash": true
+  },
+  {
+    "index": 31,
+    "key": "ORAS_Game_0092_0031",
+    "trash": true
+  },
+  {
+    "index": 32,
+    "key": "ORAS_Game_0092_0032",
+    "original": "ぜんこくずかんの　ひょうか",
+    "translation": "National Pokédex"
+  },
+  {
+    "index": 33,
+    "key": "ORAS_Game_0092_0033",
+    "original": "さようなら",
+    "translation": "Log Out"
+  },
+  {
+    "index": 34,
+    "key": "ORAS_Game_0092_0034",
+    "original": "ホウエンずかんを\nはかせに　ひょうか　してもらえます",
+    "translation": "Have the professor evaluate your progress\nwith the Hoenn Pokédex."
+  },
+  {
+    "index": 35,
+    "key": "ORAS_Game_0092_0035",
+    "trash": true
+  },
+  {
+    "index": 36,
+    "key": "ORAS_Game_0092_0036",
+    "trash": true
+  },
+  {
+    "index": 37,
+    "key": "ORAS_Game_0092_0037",
+    "original": "ぜんこくずかんを\nはかせに　ひょうか　してもらえます",
+    "translation": "Have the professor evaluate your progress\nwith the National Pokédex."
+  },
+  {
+    "index": 38,
+    "key": "ORAS_Game_0092_0038",
+    "original": "はかせのパソコンへの\nつうしんを　せつだん　します",
+    "translation": "Log out of the professor’s PC."
+  },
+  {
+    "index": 39,
+    "key": "ORAS_Game_0092_0039",
+    "original": "ほかの　ずかんも　ひょうか　する？",
+    "translation": "Check another Pokédex?"
+  }
+]

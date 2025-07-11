@@ -1,0 +1,68 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Story_0095_0000",
+    "original": "きみ　きみ！\\c\nはかせから　もらった\nポケモン　つれているか？\\c\nはかせから　もらった　ポケモンなら\nどの　しんかけい　でも\\r\nきみに　なついとったら\\c\nとくべつな　わざ……\nがったいわざを　おしえてあげるで？",
+    "translation": "Heya!\\c\nDo you still travel with a Pokémon\na professor gave you?\\c\nIf you two have a strong bond,\nthere’s a special move it can learn...\\c\nWant me to teach it a battle-combo move?"
+  },
+  {
+    "index": 1,
+    "key": "XY_Story_0095_0001",
+    "original": "とくべつな　わざ……\nがったいわざを　おしえてあげよか？",
+    "translation": "A special move...\nShould I teach it a battle-combo move?"
+  },
+  {
+    "index": 2,
+    "key": "XY_Story_0095_0002",
+    "original": "きみが　いっしょにおる　ポケモンに\nおしえられる　わざは　あらへんで",
+    "translation": "I can’t teach these Pokémon."
+  },
+  {
+    "index": 3,
+    "key": "XY_Story_0095_0003",
+    "original": "そうかいな……\nほな　また　きてな",
+    "translation": "Is that so...\nWell, come on back now, y’hear?"
+  },
+  {
+    "index": 4,
+    "key": "XY_Story_0095_0004",
+    "original": "ほな　どの　ポケモンに\nわざを　おぼえさせるん？",
+    "translation": "Which Pokémon should learn the move?"
+  },
+  {
+    "index": 5,
+    "key": "XY_Story_0095_0005",
+    "original": "その　ポケモンは\nとくべつな　わざを　おぼえへんよ\\c\nとくべつな　わざを　おぼえるのは\nポケモンはかせ　から\\r\nもらえる　ポケモン　ぜんぶ　なんや！",
+    "translation": "Now, that Pokémon can’t learn this\nspecial move!\\c\nHow about we try it with a Pokémon\nyou get from a Pokémon Professor?"
+  },
+  {
+    "index": 6,
+    "key": "XY_Story_0095_0006",
+    "original": "タマゴに　わざを　おしえるの？\nきみ　ムチャ　いうなあ！",
+    "translation": "Teach a move to an Egg?\nWhat kinda crazy talk is that?!"
+  },
+  {
+    "index": 7,
+    "key": "XY_Story_0095_0007",
+    "original": "そのポケモン……　まだ\nきみに　なついてへん　みたいやな",
+    "translation": "This Pokémon... Well, it doesn’t look\nlike it’s too comfortable with you yet."
+  },
+  {
+    "index": 8,
+    "key": "XY_Story_0095_0008",
+    "original": "その　ポケモンやけど　もう\nとくべつな　わざ　おぼえてるやん！",
+    "translation": "I can’t teach it twice. This Pokémon\nalready knows the special move!"
+  },
+  {
+    "index": 9,
+    "key": "XY_Story_0095_0009",
+    "original": "[VAR 0101(0000)]に　[VAR 0107(0001)]を\nおぼえさせるんか？",
+    "translation": "Want me to teach [VAR 0107(0001)]\nto [VAR 0101(0000)]?"
+  },
+  {
+    "index": 10,
+    "key": "XY_Story_0095_0010",
+    "original": "わいの　おきにいり　ポケモン\\c\nポケモンはかせ　から\nもらえる　ポケモン　ぜんぶ　なんや！\\c\nこいつらに　とくべつな　わざ……\nがったいわざを　おしえる……！\\r\nそれが　わいの　ちかい　や！",
+    "translation": "The Pokémon I’ve taken a shine to are\nthe ones you get from the professor!\\c\nTo teach all of these Pokémon a\nspecial move, a battle-combo move...\\r\nThat’s my pledge!"
+  }
+]

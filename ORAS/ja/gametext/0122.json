@@ -1,0 +1,562 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Game_0122_0000",
+    "original": "GTSの　じょうたいを\nかくにんちゅう...",
+    "translation": "GTSの　じょうたいを\nかくにんちゅう..."
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Game_0122_0001",
+    "original": "あずけていた　ポケモンが\nこうかん　されました！",
+    "translation": "あずけていた　ポケモンが\nこうかん　されました！"
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Game_0122_0002",
+    "original": "GTSへ　ようこそ！\nなにを　しますか？",
+    "translation": "GTSへ　ようこそ！\nなにを　しますか？"
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Game_0122_0003",
+    "original": "ポケモンを　さがす",
+    "translation": "ポケモンを　さがす"
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Game_0122_0004",
+    "original": "ポケモンを　あずける",
+    "translation": "ポケモンを　あずける"
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Game_0122_0005",
+    "original": "[VAR 0102(0000)]の　ようすをみる",
+    "translation": "[VAR 0102(0000)]の　ようすをみる"
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Game_0122_0006",
+    "original": "GTSを　しゅうりょう　する",
+    "translation": "GTSを　しゅうりょう　する"
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Game_0122_0007",
+    "original": "ポケモンを　さがす",
+    "translation": "ポケモンを　さがす"
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Game_0122_0008",
+    "original": "ほしいポケモン",
+    "translation": "ほしいポケモン"
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Game_0122_0009",
+    "original": "せいべつ",
+    "translation": "せいべつ"
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Game_0122_0010",
+    "original": "レベル",
+    "translation": "レベル"
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Game_0122_0011",
+    "original": "この　じょうけんで　さがす！",
+    "translation": "この　じょうけんで　さがす！"
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Game_0122_0012",
+    "original": "オプション",
+    "translation": "オプション"
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Game_0122_0013",
+    "original": "もどる",
+    "translation": "もどる"
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Game_0122_0014",
+    "original": "",
+    "translation": "",
+    "trash": true
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Game_0122_0015",
+    "original": "なまえを　にゅうりょく　したときは\nせいべつを　えらぶことは　できません",
+    "translation": "なまえを　にゅうりょく　したときは\nせいべつを　えらぶことは　できません"
+  },
+  {
+    "index": 16,
+    "key": "ORAS_Game_0122_0016",
+    "original": "ポケモンを　さがして　います...",
+    "translation": "ポケモンを　さがして　います..."
+  },
+  {
+    "index": 17,
+    "key": "ORAS_Game_0122_0017",
+    "original": "どの　ポケモンを　さがしますか？",
+    "translation": "どの　ポケモンを　さがしますか？"
+  },
+  {
+    "index": 18,
+    "key": "ORAS_Game_0122_0018",
+    "original": "にゅうりょく",
+    "translation": "にゅうりょく"
+  },
+  {
+    "index": 19,
+    "key": "ORAS_Game_0122_0019",
+    "original": "ガギグゲゴザジズゼゾダヂヅデドバビブベボパピプペポァィゥェォッ\n",
+    "translation": "ガギグゲゴザジズゼゾダヂヅデドバビブベボパピプペポァィゥェォッ\n"
+  },
+  {
+    "index": 20,
+    "key": "ORAS_Game_0122_0020",
+    "original": "カキクケコサシスセソタチツテトハヒフヘホハヒフヘホアイウエオツ",
+    "translation": "カキクケコサシスセソタチツテトハヒフヘホハヒフヘホアイウエオツ"
+  },
+  {
+    "index": 21,
+    "key": "ORAS_Game_0122_0021",
+    "original": "アイウエオカキクケコサシスセソタチツテトナニヌネノハヒフヘホマミムメモヤユヨラリルレロワ",
+    "translation": "アイウエオカキクケコサシスセソタチツテトナニヌネノハヒフヘホマミムメモヤユヨラリルレロワ"
+  },
+  {
+    "index": 22,
+    "key": "ORAS_Game_0122_0022",
+    "original": "[VAR 0101(0001)]",
+    "translation": "[VAR 0101(0001)]",
+    "trash": true
+  },
+  {
+    "index": 23,
+    "key": "ORAS_Game_0122_0023",
+    "original": "せいべつを　えらんでください",
+    "translation": "せいべつを　えらんでください"
+  },
+  {
+    "index": 24,
+    "key": "ORAS_Game_0122_0024",
+    "original": "きにしない",
+    "translation": "きにしない"
+  },
+  {
+    "index": 25,
+    "key": "ORAS_Game_0122_0025",
+    "original": "[VAR FF00(0002)]♂[VAR FF00(0000)]",
+    "translation": "[VAR FF00(0002)]♂[VAR FF00(0000)]"
+  },
+  {
+    "index": 26,
+    "key": "ORAS_Game_0122_0026",
+    "original": "[VAR FF00(0001)]♀[VAR FF00(0000)]",
+    "translation": "[VAR FF00(0001)]♀[VAR FF00(0000)]"
+  },
+  {
+    "index": 27,
+    "key": "ORAS_Game_0122_0027",
+    "original": "レベルを　えらんでください",
+    "translation": "レベルを　えらんでください"
+  },
+  {
+    "index": 28,
+    "key": "ORAS_Game_0122_0028",
+    "original": "きにしない",
+    "translation": "きにしない"
+  },
+  {
+    "index": 29,
+    "key": "ORAS_Game_0122_0029",
+    "original": "1から10",
+    "translation": "1から10"
+  },
+  {
+    "index": 30,
+    "key": "ORAS_Game_0122_0030",
+    "original": "11から20",
+    "translation": "11から20"
+  },
+  {
+    "index": 31,
+    "key": "ORAS_Game_0122_0031",
+    "original": "21から30",
+    "translation": "21から30"
+  },
+  {
+    "index": 32,
+    "key": "ORAS_Game_0122_0032",
+    "original": "31から40",
+    "translation": "31から40"
+  },
+  {
+    "index": 33,
+    "key": "ORAS_Game_0122_0033",
+    "original": "41から50",
+    "translation": "41から50"
+  },
+  {
+    "index": 34,
+    "key": "ORAS_Game_0122_0034",
+    "original": "51から60",
+    "translation": "51から60"
+  },
+  {
+    "index": 35,
+    "key": "ORAS_Game_0122_0035",
+    "original": "61から70",
+    "translation": "61から70"
+  },
+  {
+    "index": 36,
+    "key": "ORAS_Game_0122_0036",
+    "original": "71から80",
+    "translation": "71から80"
+  },
+  {
+    "index": 37,
+    "key": "ORAS_Game_0122_0037",
+    "original": "81から90",
+    "translation": "81から90"
+  },
+  {
+    "index": 38,
+    "key": "ORAS_Game_0122_0038",
+    "original": "91いじょう",
+    "translation": "91いじょう"
+  },
+  {
+    "index": 39,
+    "key": "ORAS_Game_0122_0039",
+    "original": "オプションを　してい　します",
+    "translation": "オプションを　してい　します"
+  },
+  {
+    "index": 40,
+    "key": "ORAS_Game_0122_0040",
+    "original": "とくべつな　ポケモンを\nほしがっている　ひとを",
+    "translation": "とくべつな　ポケモンを\nほしがっている　ひとを"
+  },
+  {
+    "index": 41,
+    "key": "ORAS_Game_0122_0041",
+    "original": "さがす",
+    "translation": "さがす"
+  },
+  {
+    "index": 42,
+    "key": "ORAS_Game_0122_0042",
+    "original": "さがさない",
+    "translation": "さがさない"
+  },
+  {
+    "index": 43,
+    "key": "ORAS_Game_0122_0043",
+    "original": "こうかんあいてを　えらんでください",
+    "translation": "こうかんあいてを　えらんでください"
+  },
+  {
+    "index": 44,
+    "key": "ORAS_Game_0122_0044",
+    "original": "Lv.",
+    "translation": "Lv."
+  },
+  {
+    "index": 45,
+    "key": "ORAS_Game_0122_0045",
+    "original": "さらに　けんさく　しています\nしばらく　おまちください",
+    "translation": "さらに　けんさく　しています\nしばらく　おまちください"
+  },
+  {
+    "index": 46,
+    "key": "ORAS_Game_0122_0046",
+    "original": "じょうけんを　えらんでください",
+    "translation": "じょうけんを　えらんでください"
+  },
+  {
+    "index": 47,
+    "key": "ORAS_Game_0122_0047",
+    "original": "あいてが　ほしい　ポケモン",
+    "translation": "あいてが　ほしい　ポケモン"
+  },
+  {
+    "index": 48,
+    "key": "ORAS_Game_0122_0048",
+    "original": "ちいき",
+    "translation": "ちいき"
+  },
+  {
+    "index": 49,
+    "key": "ORAS_Game_0122_0049",
+    "original": "この　じょうけんで　しぼりこむ",
+    "translation": "この　じょうけんで　しぼりこむ"
+  },
+  {
+    "index": 50,
+    "key": "ORAS_Game_0122_0050",
+    "original": "もどる",
+    "translation": "もどる"
+  },
+  {
+    "index": 51,
+    "key": "ORAS_Game_0122_0051",
+    "original": "このじょうけんでは　みつかりません！",
+    "translation": "このじょうけんでは　みつかりません！"
+  },
+  {
+    "index": 52,
+    "key": "ORAS_Game_0122_0052",
+    "original": "あいてが　ほしいポケモンで　しぼる",
+    "translation": "あいてが　ほしいポケモンで　しぼる"
+  },
+  {
+    "index": 53,
+    "key": "ORAS_Game_0122_0053",
+    "original": "きにしない",
+    "translation": "きにしない"
+  },
+  {
+    "index": 54,
+    "key": "ORAS_Game_0122_0054",
+    "original": "じぶんが　もっている　ポケモン",
+    "translation": "じぶんが　もっている　ポケモン"
+  },
+  {
+    "index": 55,
+    "key": "ORAS_Game_0122_0055",
+    "original": "もどる",
+    "translation": "もどる"
+  },
+  {
+    "index": 56,
+    "key": "ORAS_Game_0122_0056",
+    "original": "あいての　ちいきで　しぼる",
+    "translation": "あいての　ちいきで　しぼる"
+  },
+  {
+    "index": 57,
+    "key": "ORAS_Game_0122_0057",
+    "original": "きにしない",
+    "translation": "きにしない"
+  },
+  {
+    "index": 58,
+    "key": "ORAS_Game_0122_0058",
+    "original": "じぶんと　おなじ　ちいき",
+    "translation": "じぶんと　おなじ　ちいき"
+  },
+  {
+    "index": 59,
+    "key": "ORAS_Game_0122_0059",
+    "original": "じぶんと　ことなる　ちいき",
+    "translation": "じぶんと　ことなる　ちいき"
+  },
+  {
+    "index": 60,
+    "key": "ORAS_Game_0122_0060",
+    "original": "もどる",
+    "translation": "もどる"
+  },
+  {
+    "index": 61,
+    "key": "ORAS_Game_0122_0061",
+    "trash": true
+  },
+  {
+    "index": 62,
+    "key": "ORAS_Game_0122_0062",
+    "trash": true
+  },
+  {
+    "index": 63,
+    "key": "ORAS_Game_0122_0063",
+    "trash": true
+  },
+  {
+    "index": 64,
+    "key": "ORAS_Game_0122_0064",
+    "trash": true
+  },
+  {
+    "index": 65,
+    "key": "ORAS_Game_0122_0065",
+    "trash": true
+  },
+  {
+    "index": 66,
+    "key": "ORAS_Game_0122_0066",
+    "trash": true
+  },
+  {
+    "index": 67,
+    "key": "ORAS_Game_0122_0067",
+    "trash": true
+  },
+  {
+    "index": 68,
+    "key": "ORAS_Game_0122_0068",
+    "trash": true
+  },
+  {
+    "index": 69,
+    "key": "ORAS_Game_0122_0069",
+    "trash": true
+  },
+  {
+    "index": 70,
+    "key": "ORAS_Game_0122_0070",
+    "trash": true
+  },
+  {
+    "index": 71,
+    "key": "ORAS_Game_0122_0071",
+    "trash": true
+  },
+  {
+    "index": 72,
+    "key": "ORAS_Game_0122_0072",
+    "trash": true
+  },
+  {
+    "index": 73,
+    "key": "ORAS_Game_0122_0073",
+    "trash": true
+  },
+  {
+    "index": 74,
+    "key": "ORAS_Game_0122_0074",
+    "original": "メッセージ",
+    "translation": "メッセージ"
+  },
+  {
+    "index": 75,
+    "key": "ORAS_Game_0122_0075",
+    "original": "この　じょうけんで　あずける！",
+    "translation": "この　じょうけんで　あずける！"
+  },
+  {
+    "index": 76,
+    "key": "ORAS_Game_0122_0076",
+    "original": "もどる",
+    "translation": "もどる"
+  },
+  {
+    "index": 77,
+    "key": "ORAS_Game_0122_0077",
+    "original": "ほしい　ポケモンを　えらんでください",
+    "translation": "ほしい　ポケモンを　えらんでください"
+  },
+  {
+    "index": 78,
+    "key": "ORAS_Game_0122_0078",
+    "original": "[VAR 0102(0000)]を　ひきとりますか？",
+    "translation": "[VAR 0102(0000)]を　ひきとりますか？"
+  },
+  {
+    "index": 79,
+    "key": "ORAS_Game_0122_0079",
+    "original": "ひきとる",
+    "translation": "ひきとる"
+  },
+  {
+    "index": 80,
+    "key": "ORAS_Game_0122_0080",
+    "original": "[VAR 0202(0000)]",
+    "translation": "[VAR 0202(0000)]",
+    "trash": true
+  },
+  {
+    "index": 81,
+    "key": "ORAS_Game_0122_0081",
+    "original": "[VAR 0109(0000)]",
+    "translation": "[VAR 0109(0000)]",
+    "trash": true
+  },
+  {
+    "index": 82,
+    "key": "ORAS_Game_0122_0082",
+    "original": "GTSは　メンテナンスちゅう　です",
+    "translation": "GTSは　メンテナンスちゅう　です"
+  },
+  {
+    "index": 83,
+    "key": "ORAS_Game_0122_0083",
+    "original": "GTSは　げんざい　こみあっています\\c\nしばらく　じかんを　あけて\nごりよう　ください",
+    "translation": "GTSは　げんざい　こみあっています\\c\nしばらく　じかんを　あけて\nごりよう　ください"
+  },
+  {
+    "index": 84,
+    "key": "ORAS_Game_0122_0084",
+    "original": "けんさく　できませんでした",
+    "translation": "けんさく　できませんでした"
+  },
+  {
+    "index": 85,
+    "key": "ORAS_Game_0122_0085",
+    "original": "つうしんエラーが　はっせいしました",
+    "translation": "つうしんエラーが　はっせいしました"
+  },
+  {
+    "index": 86,
+    "key": "ORAS_Game_0122_0086",
+    "original": "GTSに　せつぞく　できませんでした",
+    "translation": "GTSに　せつぞく　できませんでした"
+  },
+  {
+    "index": 87,
+    "key": "ORAS_Game_0122_0087",
+    "original": "GTSとの　つうしんが\nせつだん　されました",
+    "translation": "GTSとの　つうしんが\nせつだん　されました"
+  },
+  {
+    "index": 88,
+    "key": "ORAS_Game_0122_0088",
+    "original": "けんさく　しましたが\nみつかりませんでした",
+    "translation": "けんさく　しましたが\nみつかりませんでした"
+  },
+  {
+    "index": 89,
+    "key": "ORAS_Game_0122_0089",
+    "original": "ほしいポケモンを　きめないと\nＧＴＳに　あずけられません",
+    "translation": "ほしいポケモンを　きめないと\nＧＴＳに　あずけられません"
+  },
+  {
+    "index": 90,
+    "key": "ORAS_Game_0122_0090",
+    "original": "ほしいポケモンを　きめてください！",
+    "translation": "ほしいポケモンを　きめてください！"
+  },
+  {
+    "index": 91,
+    "key": "ORAS_Game_0122_0091",
+    "trash": true
+  },
+  {
+    "index": 92,
+    "key": "ORAS_Game_0122_0092",
+    "original": "このポケモンは\nすでに　こうかん　されていました",
+    "translation": "このポケモンは\nすでに　こうかん　されていました"
+  },
+  {
+    "index": 93,
+    "key": "ORAS_Game_0122_0093",
+    "original": "あずけていた　ポケモンが\nかえって　きました！",
+    "translation": "あずけていた　ポケモンが\nかえって　きました！"
+  },
+  {
+    "index": 94,
+    "key": "ORAS_Game_0122_0094",
+    "original": "この　ポケモンを\nこうかんに　だすことは　できません",
+    "translation": "この　ポケモンを\nこうかんに　だすことは　できません"
+  }
+]

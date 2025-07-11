@@ -1,0 +1,351 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Game_0106_0000",
+    "original": "HIGH SCORE",
+    "translation": "最高分："
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Game_0106_0001",
+    "original": "[VAR 0203(0000,0000)]",
+    "translation": "[VAR 0203(0000,0000)]",
+    "trash": true
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Game_0106_0002",
+    "original": "のこり",
+    "translation": "剩余："
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Game_0106_0003",
+    "original": "のこりじかん[VAR 0202(0000)]",
+    "translation": "剩余时间：[VAR 0202(0000)]"
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Game_0106_0004",
+    "trash": true
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Game_0106_0005",
+    "original": "[VAR 0202(0000)]",
+    "translation": "[VAR 0202(0000)]",
+    "trash": true
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Game_0106_0006",
+    "original": "FEVER",
+    "translation": "状态来了！"
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Game_0106_0007",
+    "trash": true
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Game_0106_0008",
+    "original": "ミス！",
+    "translation": "漏掉了！"
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Game_0106_0009",
+    "original": "ミス！",
+    "translation": "漏掉了！"
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Game_0106_0010",
+    "original": "ミス！",
+    "translation": "漏掉了！"
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Game_0106_0011",
+    "original": "[VAR 0202(0000)]",
+    "translation": "[VAR 0202(0000)]",
+    "trash": true
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Game_0106_0012",
+    "trash": true
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Game_0106_0013",
+    "original": "SCORE",
+    "translation": "得分："
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Game_0106_0014",
+    "original": "ヘディング　ポイント",
+    "translation": "顶呱呱得分"
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Game_0106_0015",
+    "original": "BONUS",
+    "translation": "奖励："
+  },
+  {
+    "index": 16,
+    "key": "ORAS_Game_0106_0016",
+    "original": "さいこう　コンボすう",
+    "translation": "最高连击记录"
+  },
+  {
+    "index": 17,
+    "key": "ORAS_Game_0106_0017",
+    "original": "きょだい　ボーナス",
+    "translation": "大毛线球奖励"
+  },
+  {
+    "index": 18,
+    "key": "ORAS_Game_0106_0018",
+    "original": "[VAR 0202(0000)]",
+    "translation": "[VAR 0202(0000)]",
+    "trash": true
+  },
+  {
+    "index": 19,
+    "key": "ORAS_Game_0106_0019",
+    "original": "[VAR 0202(0000)]COMBO",
+    "translation": "[VAR 0202(0000)]-HIT COMBO"
+  },
+  {
+    "index": 20,
+    "key": "ORAS_Game_0106_0020",
+    "original": "[VAR 0202(0000)]",
+    "translation": "[VAR 0202(0000)]",
+    "trash": true
+  },
+  {
+    "index": 21,
+    "key": "ORAS_Game_0106_0021",
+    "original": "もういちど",
+    "translation": "再玩一次"
+  },
+  {
+    "index": 22,
+    "key": "ORAS_Game_0106_0022",
+    "original": "やめる",
+    "translation": "退出"
+  },
+  {
+    "index": 23,
+    "key": "ORAS_Game_0106_0023",
+    "original": "ヘディング　アマチュア",
+    "translation": "顶呱呱业余选手"
+  },
+  {
+    "index": 24,
+    "key": "ORAS_Game_0106_0024",
+    "trash": true
+  },
+  {
+    "index": 25,
+    "key": "ORAS_Game_0106_0025",
+    "trash": true
+  },
+  {
+    "index": 26,
+    "key": "ORAS_Game_0106_0026",
+    "trash": true
+  },
+  {
+    "index": 27,
+    "key": "ORAS_Game_0106_0027",
+    "trash": true
+  },
+  {
+    "index": 28,
+    "key": "ORAS_Game_0106_0028",
+    "trash": true
+  },
+  {
+    "index": 29,
+    "key": "ORAS_Game_0106_0029",
+    "original": "ヘディング　ハイパーマスター",
+    "translation": "顶呱呱超级大师"
+  },
+  {
+    "index": 30,
+    "key": "ORAS_Game_0106_0030",
+    "original": "ヘディング　セミプロ",
+    "translation": "顶呱呱半职业选手"
+  },
+  {
+    "index": 31,
+    "key": "ORAS_Game_0106_0031",
+    "trash": true
+  },
+  {
+    "index": 32,
+    "key": "ORAS_Game_0106_0032",
+    "trash": true
+  },
+  {
+    "index": 33,
+    "key": "ORAS_Game_0106_0033",
+    "trash": true
+  },
+  {
+    "index": 34,
+    "key": "ORAS_Game_0106_0034",
+    "trash": true
+  },
+  {
+    "index": 35,
+    "key": "ORAS_Game_0106_0035",
+    "trash": true
+  },
+  {
+    "index": 36,
+    "key": "ORAS_Game_0106_0036",
+    "original": "ヘディング　エキセントリックマスター",
+    "translation": "顶呱呱奇异大师"
+  },
+  {
+    "index": 37,
+    "key": "ORAS_Game_0106_0037",
+    "original": "ヘディング　プロ",
+    "translation": "顶呱呱职业选手"
+  },
+  {
+    "index": 38,
+    "key": "ORAS_Game_0106_0038",
+    "trash": true
+  },
+  {
+    "index": 39,
+    "key": "ORAS_Game_0106_0039",
+    "trash": true
+  },
+  {
+    "index": 40,
+    "key": "ORAS_Game_0106_0040",
+    "trash": true
+  },
+  {
+    "index": 41,
+    "key": "ORAS_Game_0106_0041",
+    "trash": true
+  },
+  {
+    "index": 42,
+    "key": "ORAS_Game_0106_0042",
+    "trash": true
+  },
+  {
+    "index": 43,
+    "key": "ORAS_Game_0106_0043",
+    "original": "ヘディング　アンビリバボーマスター",
+    "translation": "不可思议的顶呱呱大师"
+  },
+  {
+    "index": 44,
+    "key": "ORAS_Game_0106_0044",
+    "original": "ヘディング　エリート",
+    "translation": "顶呱呱精英"
+  },
+  {
+    "index": 45,
+    "key": "ORAS_Game_0106_0045",
+    "trash": true
+  },
+  {
+    "index": 46,
+    "key": "ORAS_Game_0106_0046",
+    "trash": true
+  },
+  {
+    "index": 47,
+    "key": "ORAS_Game_0106_0047",
+    "trash": true
+  },
+  {
+    "index": 48,
+    "key": "ORAS_Game_0106_0048",
+    "trash": true
+  },
+  {
+    "index": 49,
+    "key": "ORAS_Game_0106_0049",
+    "trash": true
+  },
+  {
+    "index": 50,
+    "key": "ORAS_Game_0106_0050",
+    "original": "ヘディング　アルティメットマスター",
+    "translation": "顶呱呱终极大师"
+  },
+  {
+    "index": 51,
+    "key": "ORAS_Game_0106_0051",
+    "original": "ポケモンを　タッチして\nおちてきた　けいとを　はねかえそう！",
+    "translation": "通过点击宝可梦，\n来击回落下的毛线球吧！"
+  },
+  {
+    "index": 52,
+    "key": "ORAS_Game_0106_0052",
+    "original": "たくさん　ヘディング　しよう！\nミスは　３かい　まで！",
+    "translation": "错过三个以后，游戏就会结束了。"
+  },
+  {
+    "index": 53,
+    "key": "ORAS_Game_0106_0053",
+    "original": "ごうけい",
+    "translation": "合计："
+  },
+  {
+    "index": 54,
+    "key": "ORAS_Game_0106_0054",
+    "original": "READY",
+    "translation": "准备"
+  },
+  {
+    "index": 55,
+    "key": "ORAS_Game_0106_0055",
+    "original": "START!",
+    "translation": "开始！"
+  },
+  {
+    "index": 56,
+    "key": "ORAS_Game_0106_0056",
+    "original": "ポフレを　てにいれました！",
+    "translation": "您得到了一个波伏蕾！"
+  },
+  {
+    "index": 57,
+    "key": "ORAS_Game_0106_0057",
+    "original": "ポフレを　てにいれました！",
+    "translation": "您得到了一些波伏蕾！"
+  },
+  {
+    "index": 58,
+    "key": "ORAS_Game_0106_0058",
+    "original": "つぎの　ランクで　あそべるよ！",
+    "translation": "您已经可以选择下一个等级了。"
+  },
+  {
+    "index": 59,
+    "key": "ORAS_Game_0106_0059",
+    "original": "[VAR 0202(0000)]",
+    "translation": "[VAR 0202(0000)]",
+    "trash": true
+  },
+  {
+    "index": 60,
+    "key": "ORAS_Game_0106_0060",
+    "original": "ポフレが　いっぱいに　なったよ！",
+    "translation": "您已经无法携带更多的波伏蕾了。"
+  }
+]

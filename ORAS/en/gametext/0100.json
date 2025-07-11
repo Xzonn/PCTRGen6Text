@@ -1,0 +1,258 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Game_0100_0000",
+    "original": "SDカードの容量が一杯です。\nデータをダウンロードできません。",
+    "translation": "The SD Card is full.\nYou can’t download data."
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Game_0100_0001",
+    "original": "サーバーにデータがみつかりません。\nしばらくしてから\nもう一度やり直してください。",
+    "translation": "No data is found on the server.\nPlease try again later."
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Game_0100_0002",
+    "original": "サーバーとの通信が\n切断されました。",
+    "translation": "Communication with the server\nwas interrupted."
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Game_0100_0003",
+    "trash": true
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Game_0100_0004",
+    "original": "通信に問題があるため\n終了しました。",
+    "translation": "Communication ended due to an error."
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Game_0100_0005",
+    "original": "相手との通信が\n切断されました。",
+    "translation": "Communication with the other Trainer\nwas interrupted."
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Game_0100_0006",
+    "original": "サーバーとの通信が\n切断されました。",
+    "translation": "Communication with the server\nwas interrupted."
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Game_0100_0007",
+    "original": "通信に失敗しました。",
+    "translation": "Communication failed."
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Game_0100_0008",
+    "original": "相手と接続できませんでした。\nもう一度\n最初からやり直してください。",
+    "translation": "Failed to connect with the other Trainer.\nPlease start again from the beginning."
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Game_0100_0009",
+    "original": "ただ今、メンテナンス中です。\nしばらくしてから\nもう一度やり直してください。",
+    "translation": "The server is undergoing maintenance.\nPlease try again later."
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Game_0100_0010",
+    "original": "赤外線受発光部が\n壊れている可能性があります。\n最初からやり直してください。\nどうしても直らない場合には\n任天堂サービスセンターへ\nお問い合わせください。",
+    "translation": "The infrared transceiver may be broken.\nPlease start again from the beginning.\nIf the problem persists, please contact\nNintendo Customer Service."
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Game_0100_0011",
+    "original": "サーバーとの通信が\n切断されました。",
+    "translation": "The communication with the server\nwas interrupted."
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Game_0100_0012",
+    "original": "赤外線の接続に失敗しました。\n接続したい相手と\n同じ通信を選んで\nもう一度やり直してください。",
+    "translation": "The infrared connection failed.\nPlease choose the same communication\nmethod as the communication partner."
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Game_0100_0013",
+    "original": "『ポケモングローバルリンク』の\nサーバーでエラーが発生しました。\nもう一度お試しください。\n（エラーコード：090-0200）",
+    "translation": "An error has occurred on the\nPokémon Global Link server.\nPlease try again.\n(Error Code: 090-0200)"
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Game_0100_0014",
+    "original": "『ポケモングローバルリンク』の\nサーバーでエラーが発生しました。\nもう一度お試しください。\n（エラーコード：090-0201）",
+    "translation": "An error has occurred on the\nPokémon Global Link server.\nPlease try again.\n(Error Code: 090-0201)"
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Game_0100_0015",
+    "original": "『ポケモングローバルリンク』の\nサーバーでエラーが発生しました。\nもう一度お試しください。\n（エラーコード：090-0202）",
+    "translation": "An error has occurred on the\nPokémon Global Link server.\nPlease try again.\n(Error Code: 090-0202)"
+  },
+  {
+    "index": 16,
+    "key": "ORAS_Game_0100_0016",
+    "original": "『ポケモングローバルリンク』の\nサーバーでエラーが発生しました。\nもう一度お試しください。\n（エラーコード：090-0203）",
+    "translation": "An error has occurred on the\nPokémon Global Link server.\nPlease try again.\n(Error Code: 090-0203)"
+  },
+  {
+    "index": 17,
+    "key": "ORAS_Game_0100_0017",
+    "original": "『ポケモングローバルリンク』の\nサーバーでエラーが発生しました。\nもう一度お試しください。\n（エラーコード：090-0204）",
+    "translation": "An error has occurred on the\nPokémon Global Link server.\nPlease try again.\n(Error Code: 090-0204)"
+  },
+  {
+    "index": 18,
+    "key": "ORAS_Game_0100_0018",
+    "original": "『ポケモングローバルリンク』の\nサーバーでエラーが発生しました。\nもう一度お試しください。\n（エラーコード：090-0205）",
+    "translation": "An error has occurred on the\nPokémon Global Link server.\nPlease try again.\n(Error Code: 090-0205)"
+  },
+  {
+    "index": 19,
+    "key": "ORAS_Game_0100_0019",
+    "original": "『ポケモングローバルリンク』の\nサーバーでエラーが発生しました。\nもう一度お試しください。\n（エラーコード：090-0206）",
+    "translation": "An error has occurred on the\nPokémon Global Link server.\nPlease try again.\n(Error Code: 090-0206)"
+  },
+  {
+    "index": 20,
+    "key": "ORAS_Game_0100_0020",
+    "original": "『ポケモングローバルリンク』の\nサーバーがこみ合っています。\nしばらく時間をおいてから\nもう一度ゲームシンクを\nお試しください。\n（エラーコード：090-0207）",
+    "translation": "The Pokémon Global Link server\nis experiencing high traffic volume.\nPlease wait awhile, and then try\nGame Sync again.\n(Error Code: 090-0207)"
+  },
+  {
+    "index": 21,
+    "key": "ORAS_Game_0100_0021",
+    "original": "『ポケモングローバルリンク』の\nサーバーでエラーが発生しました。\nもう一度お試しください。\n（エラーコード：090-0208）",
+    "translation": "An error has occurred on the\nPokémon Global Link server.\nPlease try again.\n(Error Code: 090-0208)"
+  },
+  {
+    "index": 22,
+    "key": "ORAS_Game_0100_0022",
+    "original": "『ポケモングローバルリンク』の\nサーバーでエラーが発生しました。\nもう一度お試しください。\n（エラーコード：090-0209）",
+    "translation": "An error has occurred on the\nPokémon Global Link server.\nPlease try again.\n(Error Code: 090-0209)"
+  },
+  {
+    "index": 23,
+    "key": "ORAS_Game_0100_0023",
+    "original": "『ポケモングローバルリンク』は\nメンテナンス中のため通信できません。\nしばらく時間をおいてから\nもう一度お試しください。\n（エラーコード：090-0210）",
+    "translation": "You can’t connect to the\nPokémon Global Link due\nto ongoing maintenance.\nPlease wait, and then try again.\n(Error Code: 090-0210)"
+  },
+  {
+    "index": 24,
+    "key": "ORAS_Game_0100_0024",
+    "original": "ご利用のサービスは終了いたしました。\nhttp://www.pokemon-gl.com\n（エラーコード：090-0211）\n",
+    "translation": "The service has been discontinued.\nhttp://www.pokemon-gl.com\n(Error Code: 090-0211)"
+  },
+  {
+    "index": 25,
+    "key": "ORAS_Game_0100_0025",
+    "original": "『ポケモングローバルリンク』の\nサーバーでエラーが発生しました。\nしばらく時間をおいてから\nもう一度お試しください。\n（HTTPエラー：500）",
+    "translation": "An error has occurred on the\nPokémon Global Link server.\nPlease wait awhile, and then try again.\n(HTTP Error: 500)"
+  },
+  {
+    "index": 26,
+    "key": "ORAS_Game_0100_0026",
+    "original": "『ポケモングローバルリンク』の\nサーバーでエラーが発生しました。\nしばらく時間をおいてから\nもう一度お試しください。\n（HTTPエラー：502）",
+    "translation": "An error has occurred on the\nPokémon Global Link server.\nPlease wait awhile, and then try again.\n(HTTP Error: 502)"
+  },
+  {
+    "index": 27,
+    "key": "ORAS_Game_0100_0027",
+    "original": "『ポケモングローバルリンク』の\nサーバーでエラーが発生しました。\nしばらく時間をおいてから\nもう一度お試しください。\n（HTTPエラー：503）",
+    "translation": "An error has occurred on the\nPokémon Global Link server.\nPlease wait awhile, and then try again.\n(HTTP Error: 503)"
+  },
+  {
+    "index": 28,
+    "key": "ORAS_Game_0100_0028",
+    "trash": true
+  },
+  {
+    "index": 29,
+    "key": "ORAS_Game_0100_0029",
+    "original": "シリアルコード認証の\nサーバーでエラーが発生しました。\nもう一度お試しください。\n（エラーコード：090-0200）",
+    "translation": "An error has occurred on the\nauthentication-code server.\nPlease try again.\n(Error Code: 090-0200)"
+  },
+  {
+    "index": 30,
+    "key": "ORAS_Game_0100_0030",
+    "original": "シリアルコード認証の\nサーバーでエラーが発生しました。\nもう一度お試しください。\n（エラーコード：090-0201）",
+    "translation": "An error has occurred on the\nauthentication-code server.\nPlease try again.\n(Error Code: 090-0201)"
+  },
+  {
+    "index": 31,
+    "key": "ORAS_Game_0100_0031",
+    "original": "シリアルコード認証の\nサーバーでエラーが発生しました。\nもう一度お試しください。\n（エラーコード：090-0202）",
+    "translation": "An error has occurred on the\nauthentication-code server.\nPlease try again.\n(Error Code: 090-0202)"
+  },
+  {
+    "index": 32,
+    "key": "ORAS_Game_0100_0032",
+    "original": "シリアルコード認証の\nサーバーでエラーが発生しました。\nもう一度お試しください。\n（エラーコード：090-0203）",
+    "translation": "An error has occurred on the\nauthentication-code server.\nPlease try again.\n(Error Code: 090-0203)"
+  },
+  {
+    "index": 33,
+    "key": "ORAS_Game_0100_0033",
+    "original": "シリアルコード認証の\nサーバーでエラーが発生しました。\nもう一度お試しください。\n（エラーコード：090-0204）",
+    "translation": "An error has occurred on the\nauthentication-code server.\nPlease try again.\n(Error Code: 090-0204)"
+  },
+  {
+    "index": 34,
+    "key": "ORAS_Game_0100_0034",
+    "original": "シリアルコード認証の\nサーバーでエラーが発生しました。\nもう一度お試しください。\n（エラーコード：090-0205）",
+    "translation": "An error has occurred on the\nauthentication-code server.\nPlease try again.\n(Error Code: 090-0205)"
+  },
+  {
+    "index": 35,
+    "key": "ORAS_Game_0100_0035",
+    "original": "シリアルコード認証の\nサーバーでエラーが発生しました。\nもう一度お試しください。\n（エラーコード：090-0206）",
+    "translation": "An error has occurred on the\nauthentication-code server.\nPlease try again.\n(Error Code: 090-0206)"
+  },
+  {
+    "index": 36,
+    "key": "ORAS_Game_0100_0036",
+    "original": "シリアルコード認証のサーバーは\nメンテナンス中のため通信できません。\nしばらく時間をおいてから\nもう一度お試しください。\n（エラーコード：090-0210）",
+    "translation": "You can’t connect to the server for\nauthentication of codes\ndue to ongoing maintenance.\nPlease wait awhile, and then try again.\n(Error Code: 090-0210)"
+  },
+  {
+    "index": 37,
+    "key": "ORAS_Game_0100_0037",
+    "original": "ご利用のサービスは終了いたしました。\n（エラーコード：090-0211）",
+    "translation": "The service has been discontinued.\n(Error Code: 090-0211)"
+  },
+  {
+    "index": 38,
+    "key": "ORAS_Game_0100_0038",
+    "original": "シリアルコード認証の\nサーバーでエラーが発生しました。\nしばらく時間をおいてから\nもう一度お試しください。\n（HTTPエラー：500）",
+    "translation": "An error has occurred on the\nauthentication-code server.\nPlease wait awhile, and then try again.\n(HTTP Error: 500)"
+  },
+  {
+    "index": 39,
+    "key": "ORAS_Game_0100_0039",
+    "original": "シリアルコード認証の\nサーバーでエラーが発生しました。\nしばらく時間をおいてから\nもう一度お試しください。\n（HTTPエラー：502）",
+    "translation": "An error has occurred on the\nauthentication-codes server.\nPlease wait awhile, and then try again.\n(HTTP Error: 502)"
+  },
+  {
+    "index": 40,
+    "key": "ORAS_Game_0100_0040",
+    "original": "シリアルコード認証の\nサーバーでエラーが発生しました。\nしばらく時間をおいてから\nもう一度お試しください。\n（HTTPエラー：503）",
+    "translation": "An error has occurred on the\nauthentication-codes server.\nPlease wait awhile, and then try again.\n(HTTP Error: 503)"
+  },
+  {
+    "index": 41,
+    "key": "ORAS_Game_0100_0041",
+    "original": "SDカードが\nにんしき　できませんでした。\n\nほんたいの　でんげんを　きってから\nSDカードを　さしなおしてください。",
+    "translation": "The SD Card couldn’t be recognized.\n\nPress the POWER Button, and insert\nthe SD Card again."
+  },
+  {
+    "index": 42,
+    "key": "ORAS_Game_0100_0042",
+    "original": "つうしんエラーが　はっせいしました。\n\nでんげんボタンを　おして\nしゅうりょう　してください。",
+    "translation": "A communication error has occurred.\n\nPress the POWER Button, and\nend the game.\n"
+  }
+]

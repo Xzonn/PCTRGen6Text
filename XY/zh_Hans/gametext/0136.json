@@ -1,0 +1,366 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Game_0136_0000",
+    "original": "バトルビデオが　ありません\n\nつうしんたいせん　などで\nバトルビデオを\nろくが　することが　できます",
+    "translation": "您目前还没有录制过任何对战录像呢。\n\n无论是通讯对战还是其他类型的对战，\n都是可以被记录为对战录像的。"
+  },
+  {
+    "index": 1,
+    "key": "XY_Game_0136_0001",
+    "original": "この　バトルビデオを\nさくじょ　しますか？",
+    "translation": "您想要删除这段对战录像吗？"
+  },
+  {
+    "index": 2,
+    "key": "XY_Game_0136_0002",
+    "original": "バトルビデオを　さくじょ　しています\nでんげんを　きらないでください",
+    "translation": "对战录像删除中……\n请不要关闭电源。"
+  },
+  {
+    "index": 3,
+    "key": "XY_Game_0136_0003",
+    "original": "バトルビデオの　さくじょが\nしゅうりょう　しました",
+    "translation": "对战录像已删除。"
+  },
+  {
+    "index": 4,
+    "key": "XY_Game_0136_0004",
+    "original": "サーバーを　かくにん　しています\nでんげんを　きらないで　ください",
+    "translation": "正在检查服务器……\n请不要关闭电源。"
+  },
+  {
+    "index": 5,
+    "key": "XY_Game_0136_0005",
+    "original": "この　バトルビデオの\nこうかいを　とりけしますか？",
+    "translation": "您想要放弃向大家展示\n这段对战录像吗？"
+  },
+  {
+    "index": 6,
+    "key": "XY_Game_0136_0006",
+    "original": "バトルビデオの　こうかいを\nとりけしました",
+    "translation": "大家已经看不到这段对战录像了。"
+  },
+  {
+    "index": 7,
+    "key": "XY_Game_0136_0007",
+    "original": "バトルビデオが　みつかりませんでした",
+    "translation": "未发现这段对战录像。"
+  },
+  {
+    "index": 8,
+    "key": "XY_Game_0136_0008",
+    "original": "この　バトルビデオは\nさいせい　できません",
+    "translation": "这段对战录像是不能被播放的。"
+  },
+  {
+    "index": 9,
+    "key": "XY_Game_0136_0009",
+    "original": "こうかい　した　バトルビデオは\nあしたまで　とりけすことができません\\c\nこのバトルビデオを　インターネットで\nこうかい　しますか？",
+    "translation": "对战录像一经公开，直到第二天之前\n都是不能被撤回的。\\c\n您确定要在网络上公开\n这段对战录像吗？"
+  },
+  {
+    "index": 10,
+    "key": "XY_Game_0136_0010",
+    "original": "バトルビデオを　インターネットで\nこうかい　しました",
+    "translation": "这段对战录像已经在网络上公开了。"
+  },
+  {
+    "index": 11,
+    "key": "XY_Game_0136_0011",
+    "original": "この　バトルビデオは\nこうかい　することが　できません",
+    "translation": "这段对战录像是不能向大家展示的。"
+  },
+  {
+    "index": 12,
+    "key": "XY_Game_0136_0012",
+    "original": "どちらの　トレーナーと\nもぎせんを　しますか？",
+    "translation": "您想和哪一位训练家\n进行模拟对战呢？"
+  },
+  {
+    "index": 13,
+    "key": "XY_Game_0136_0013",
+    "original": "どちらの　ポケモンで\nもぎせんを　しますか？",
+    "translation": "您想让哪些宝可梦参加\n模拟对战呢？"
+  },
+  {
+    "index": 14,
+    "key": "XY_Game_0136_0014",
+    "original": "もぎせんに　ひつような\nポケモンの　かずが　たりません！",
+    "translation": "想进行模拟对战的话，您需要\n让更多的宝可梦参加。"
+  },
+  {
+    "index": 15,
+    "key": "XY_Game_0136_0015",
+    "original": "もぎせんを　はじめますか？",
+    "translation": "您想要开始模拟对战了吗？"
+  },
+  {
+    "index": 16,
+    "key": "XY_Game_0136_0016",
+    "original": "バトルビデオを　そうしんちゅう　です\nでんげんを　きらないで　ください",
+    "translation": "对战录像上传中，\n请不要关闭电源。"
+  },
+  {
+    "index": 17,
+    "key": "XY_Game_0136_0017",
+    "original": "こうかいを　とりけし　しています\nでんげんを　きらないで　ください",
+    "translation": "正在撤回公开的对战录像……\n请不要关闭电源。"
+  },
+  {
+    "index": 18,
+    "key": "XY_Game_0136_0018",
+    "original": "こうかいする　バトルビデオを\nえらんでください",
+    "translation": "请选择一段您想要向大家\n展示的对战录像。"
+  },
+  {
+    "index": 19,
+    "key": "XY_Game_0136_0019",
+    "original": "さいせいの　じゅんびを　しています…",
+    "translation": "对战录像播放准备中……"
+  },
+  {
+    "index": 20,
+    "key": "XY_Game_0136_0020",
+    "original": "この　バトルビデオの　こうかいは\nあしたまで　とりけすことができません",
+    "translation": "这段对战录像在第二天之前\n是不能被撤回的。"
+  },
+  {
+    "index": 21,
+    "key": "XY_Game_0136_0021",
+    "original": "マルチバトルの　バトルビデオは\nもぎせんが　できません",
+    "translation": "多人对战的对战录像是不能\n用来进行模拟对战的。"
+  },
+  {
+    "index": 22,
+    "key": "XY_Game_0136_0022",
+    "original": "バトルレコーダーを　ごりよう\nいただき　ありがとう　ございます\\c\nPSSで　インターネットに　つなげて\nバトルレコーダーを　つかうと\\c\nろくが　した　バトルビデオを\nアップロード　することが　できます\\c\nアップロードした　バトルビデオの\nコードを　おともだちに　おしえると\\c\nとおく　はなれた　おともだちも\nインターネットから　ダウンロードして\\r\nバトルビデオを　みることが　できます\\c\nバトルレコーダーと　バトルビデオを\nぜひ　ごかつよう　ください！",
+    "translation": "欢迎使用对战记录器。\\c\n对战记录器可以让您在通过玩家搜索系统\n连接互联网的时候上传您所录制的对战录像。\\c\n您只要把上传过的对战录像的代码告诉您的朋友，\n他们就可以从互联网上下载到这些对战录像观看了。\\c\n就去尽情享受对战记录器\n带给您的乐趣吧！"
+  },
+  {
+    "index": 23,
+    "key": "XY_Game_0136_0023",
+    "original": "バトルビデオを　さがしています",
+    "translation": "对战录像搜索中……"
+  },
+  {
+    "index": 24,
+    "key": "XY_Game_0136_0024",
+    "original": "さいせい",
+    "translation": "对战录像播放次数"
+  },
+  {
+    "index": 25,
+    "key": "XY_Game_0136_0025",
+    "trash": true
+  },
+  {
+    "index": 26,
+    "key": "XY_Game_0136_0026",
+    "original": "SDカードを　かくにん　しています\nでんげんを　きらないで　ください",
+    "translation": "SD卡检查中，请不要关闭电源。"
+  },
+  {
+    "index": 27,
+    "key": "XY_Game_0136_0027",
+    "original": "こわれている　バトルビデオを\nさくじょ　しました",
+    "translation": "损坏了的对战录像已经被删除了。"
+  },
+  {
+    "index": 28,
+    "key": "XY_Game_0136_0028",
+    "original": "コードで　さがす",
+    "translation": "通过代码进行搜索"
+  },
+  {
+    "index": 29,
+    "key": "XY_Game_0136_0029",
+    "original": "[VAR 0202(0000)]/[VAR 0202(0001)]",
+    "translation": "[VAR 0202(0000)]/[VAR 0202(0001)]"
+  },
+  {
+    "index": 30,
+    "key": "XY_Game_0136_0030",
+    "trash": true
+  },
+  {
+    "index": 31,
+    "key": "XY_Game_0136_0031",
+    "original": "てもち",
+    "translation": "队伍中"
+  },
+  {
+    "index": 32,
+    "key": "XY_Game_0136_0032",
+    "original": "バトルボックス",
+    "translation": "对战盒子"
+  },
+  {
+    "index": 33,
+    "key": "XY_Game_0136_0033",
+    "original": "やめる",
+    "translation": "退出"
+  },
+  {
+    "index": 34,
+    "key": "XY_Game_0136_0034",
+    "original": "[VAR 0100(0000)]",
+    "translation": "[VAR 0100(0000)]",
+    "trash": true
+  },
+  {
+    "index": 35,
+    "key": "XY_Game_0136_0035",
+    "original": "とうろく",
+    "translation": "已登记"
+  },
+  {
+    "index": 36,
+    "key": "XY_Game_0136_0036",
+    "original": "[VAR 0203(0000,0000)]/[VAR 0201(0001)]/[VAR 0201(0002)]",
+    "translation": "[VAR 0203(0000,0000)]/[VAR 0201(0001)]/[VAR 0201(0002)]"
+  },
+  {
+    "index": 37,
+    "key": "XY_Game_0136_0037",
+    "original": "さいせい",
+    "translation": "播放次数："
+  },
+  {
+    "index": 38,
+    "key": "XY_Game_0136_0038",
+    "original": "[VAR 0206(0000,0000)]",
+    "translation": "[VAR 0206(0000,0000)]",
+    "trash": true
+  },
+  {
+    "index": 39,
+    "key": "XY_Game_0136_0039",
+    "original": "[VAR 0203(0000,0000)]せんめ",
+    "translation": "第[VAR 0203(0000,0000)]战"
+  },
+  {
+    "index": 40,
+    "key": "XY_Game_0136_0040",
+    "original": "せんめ",
+    "translation": ""
+  },
+  {
+    "index": 41,
+    "key": "XY_Game_0136_0041",
+    "original": "さかさバトル",
+    "translation": "反转对战"
+  },
+  {
+    "index": 42,
+    "key": "XY_Game_0136_0042",
+    "original": "シングル",
+    "translation": "单打对战"
+  },
+  {
+    "index": 43,
+    "key": "XY_Game_0136_0043",
+    "original": "ダブル",
+    "translation": "双打对战"
+  },
+  {
+    "index": 44,
+    "key": "XY_Game_0136_0044",
+    "original": "トリプル",
+    "translation": "三打对战"
+  },
+  {
+    "index": 45,
+    "key": "XY_Game_0136_0045",
+    "original": "ローテーション",
+    "translation": "轮盘对战"
+  },
+  {
+    "index": 46,
+    "key": "XY_Game_0136_0046",
+    "original": "マルチ",
+    "translation": "多人对战"
+  },
+  {
+    "index": 47,
+    "key": "XY_Game_0136_0047",
+    "trash": true
+  },
+  {
+    "index": 48,
+    "key": "XY_Game_0136_0048",
+    "original": "つうしん　たいせん",
+    "translation": "通讯对战"
+  },
+  {
+    "index": 49,
+    "key": "XY_Game_0136_0049",
+    "original": "バトルハウス",
+    "translation": "对战屋"
+  },
+  {
+    "index": 50,
+    "key": "XY_Game_0136_0050",
+    "original": "スーパーシングル",
+    "translation": "超级单打对战"
+  },
+  {
+    "index": 51,
+    "key": "XY_Game_0136_0051",
+    "original": "スーパーダブル",
+    "translation": "超级双打对战"
+  },
+  {
+    "index": 52,
+    "key": "XY_Game_0136_0052",
+    "original": "スーパートリプル",
+    "translation": "超级三打对战"
+  },
+  {
+    "index": 53,
+    "key": "XY_Game_0136_0053",
+    "original": "スーパーローテーション",
+    "translation": "超级轮盘对战"
+  },
+  {
+    "index": 54,
+    "key": "XY_Game_0136_0054",
+    "original": "スーパーマルチ",
+    "translation": "超级多人对战"
+  },
+  {
+    "index": 55,
+    "key": "XY_Game_0136_0055",
+    "original": "バトルスポット",
+    "translation": "对战现场"
+  },
+  {
+    "index": 56,
+    "key": "XY_Game_0136_0056",
+    "original": "フリー",
+    "translation": "自由对战"
+  },
+  {
+    "index": 57,
+    "key": "XY_Game_0136_0057",
+    "original": "レーティング",
+    "translation": "排位对战"
+  },
+  {
+    "index": 58,
+    "key": "XY_Game_0136_0058",
+    "original": "スペシャル",
+    "translation": "特殊对战"
+  },
+  {
+    "index": 59,
+    "key": "XY_Game_0136_0059",
+    "original": "つうしんエラーが　はっせい　しました\nさいしょから　やりなおして　ください",
+    "translation": "通信故障，请再试一遍。"
+  },
+  {
+    "index": 60,
+    "key": "XY_Game_0136_0060",
+    "trash": true
+  }
+]

@@ -1,0 +1,122 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Story_0130_0000",
+    "original": "ひびが　はいった　いわだ！\nポケモンの　わざで　こわせるかも？\\c\nいわくだきを　つかいますか？",
+    "translation": "It’s a cracked boulder. A Pokémon\nmay be able to break it.\\c\nWould you like to use Rock Smash?"
+  },
+  {
+    "index": 1,
+    "key": "XY_Story_0130_0001",
+    "original": "ひびが　はいった　いわだ！\nポケモンの　わざで　こわせるかも？",
+    "translation": "It’s a cracked boulder. A Pokémon\nmay be able to break it."
+  },
+  {
+    "index": 2,
+    "key": "XY_Story_0130_0002",
+    "original": "トゲが　あぶなくて　とおれないけど\nポケモンの　わざなら　きれるかも？\\c\nいあいぎりで　きりますか？",
+    "translation": "You can’t pass because of prickly thorns,\nbut a Pokémon may be able to cut the tree.\\c\nWould you like to use Cut?"
+  },
+  {
+    "index": 3,
+    "key": "XY_Story_0130_0003",
+    "original": "トゲが　あぶなくて　とおれないけど\nポケモンの　わざなら　きれるかも？",
+    "translation": "You can’t pass because of prickly thorns,\nbut a Pokémon may be able to cut the tree."
+  },
+  {
+    "index": 4,
+    "key": "XY_Story_0130_0004",
+    "original": "おおきな　いわ　だけど……\nポケモンの　わざで　おせるかも？\\c\nかいりきを　つかいますか？",
+    "translation": "It’s a big boulder, but a Pokémon\nmay be able to push it aside.\\c\nWould you like to use Strength?"
+  },
+  {
+    "index": 5,
+    "key": "XY_Story_0130_0005",
+    "original": "おおきな　いわ　だけど……\nポケモンの　わざで　おせるかも？",
+    "translation": "It’s a big boulder, but a Pokémon\nmay be able to push it aside."
+  },
+  {
+    "index": 6,
+    "key": "XY_Story_0130_0006",
+    "original": "かいりきの　おかげで\nいわを　おして　うごかせる！",
+    "translation": "Strength made it possible\nto move boulders around."
+  },
+  {
+    "index": 7,
+    "key": "XY_Story_0130_0007",
+    "original": "[VAR 0102(0000)]は\nかいりきを　はっき　した！",
+    "translation": "[VAR 0102(0000)] used Strength!"
+  },
+  {
+    "index": 8,
+    "key": "XY_Story_0130_0008",
+    "original": "ひびが　はいった　かべだ！\nポケモンの　わざで　こわせるかも？\\c\nいわくだきを　つかいますか？",
+    "translation": "It’s a cracked wall. A Pokémon\nmay be able to break it.\\c\nWould you like to use Rock Smash?"
+  },
+  {
+    "index": 9,
+    "key": "XY_Story_0130_0009",
+    "original": "ひびが　はいった　かべだ！\nポケモンの　わざで　こわせるかも？",
+    "translation": "It’s a cracked wall. A Pokémon\nmay be able to break it."
+  },
+  {
+    "index": 10,
+    "key": "XY_Story_0130_0010",
+    "original": "[VAR 0102(0000)]は\nあなをほるを　つかった！",
+    "translation": "[VAR 0102(0000)] used\nDig!"
+  },
+  {
+    "index": 11,
+    "key": "XY_Story_0130_0011",
+    "original": "[VAR 0102(0000)]は\nテレポートを　つかった！",
+    "translation": "[VAR 0102(0000)] used\nTeleport!"
+  },
+  {
+    "index": 12,
+    "key": "XY_Story_0130_0012",
+    "original": "みなもが　ゆらめいている……\nなみのりを　つかいますか？",
+    "translation": "Small waves roll on the water’s surface...\nWould you like to use Surf?"
+  },
+  {
+    "index": 13,
+    "key": "XY_Story_0130_0013",
+    "original": "[VAR 0102(0000)]は\nなみのりを　つかった！",
+    "translation": "[VAR 0102(0000)] used\nSurf!"
+  },
+  {
+    "index": 14,
+    "key": "XY_Story_0130_0014",
+    "original": "おおきな　たきだ！\nたきのぼりを　つかいますか？",
+    "translation": "It’s a large waterfall.\nWould you like to use Waterfall?"
+  },
+  {
+    "index": 15,
+    "key": "XY_Story_0130_0015",
+    "original": "[VAR 0102(0000)]は\nたきのぼりを　つかった！",
+    "translation": "[VAR 0102(0000)] used\nWaterfall!"
+  },
+  {
+    "index": 16,
+    "key": "XY_Story_0130_0016",
+    "original": "おおきな　おとを　たてて\nみずが　ながれおちている！",
+    "translation": "A wall of water is crashing down with\na mighty roar."
+  },
+  {
+    "index": 17,
+    "key": "XY_Story_0130_0017",
+    "original": "[VAR 0102(0000)]は\nフラッシュを　つかった！",
+    "translation": "[VAR 0102(0000)] used\nFlash!"
+  },
+  {
+    "index": 18,
+    "key": "XY_Story_0130_0018",
+    "original": "みなもが　ゆらめいている……",
+    "translation": "Small waves roll on the water’s surface..."
+  },
+  {
+    "index": 19,
+    "key": "XY_Story_0130_0019",
+    "original": "おおきな　おとを　たてて\nみずが　ながれおちている！",
+    "translation": "A wall of water is crashing down with\na mighty roar."
+  }
+]

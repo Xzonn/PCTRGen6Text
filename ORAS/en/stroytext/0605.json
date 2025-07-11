@@ -1,0 +1,188 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Story_0605_0000",
+    "original": "きみは……\nそうか　[VAR 0100(0000)]くん　だね？",
+    "translation": "You...\nAh. You’re [VAR 0100(0000)], aren’t you?"
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Story_0605_0001",
+    "original": "きみは……\nそうか　[VAR 0100(0000)]ちゃん　だね？",
+    "translation": "You...\nAh. You’re [VAR 0100(0000)], aren’t you?"
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Story_0605_0002",
+    "original": "さっきは　ミツルの　あいてを　してくれて\nありがとう……",
+    "translation": "Thank you for helping\nour Wally out back there."
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Story_0605_0003",
+    "original": "あのこは　うまれた　ときから\nからだが　じょうぶでは　なくてね",
+    "translation": "That boy has been sickly since\nthe time he was born, I’m afraid."
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Story_0605_0004",
+    "original": "それで　すこしの　あいだ　シダケタウンの\nわたしの　しんせきの　うちで\\r\nあずかってもらう　ことに　したんだよ",
+    "translation": "That’s why we decided to send him\nto stay with my brother’s family\\r\nin Verdanturf Town for a while."
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Story_0605_0005",
+    "original": "あそこは　ここよりも　ずっと\nくうきが　きれいな　ところ　だからね！",
+    "translation": "The air is far cleaner there\nthan it is around these parts."
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Story_0605_0006",
+    "original": "……で　ミツルかい？\\c\nごめんね\nもう　しゅっぱつして　しまったよ",
+    "translation": "Oh, you’re looking for Wally?\\c\nI’m sorry, young [VAR 1100(00FF,0403)]manlady, but\nI’m afraid he’s already left."
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Story_0605_0007",
+    "original": "いまごろは　どの　あたりかなあ……",
+    "translation": "I wonder where he is right this moment..."
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Story_0605_0008",
+    "original": "ミツルは　どうしてるかなあ……",
+    "translation": "I wonder how our Wally is doing..."
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Story_0605_0009",
+    "trash": true
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Story_0605_0010",
+    "trash": true
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Story_0605_0011",
+    "trash": true
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Story_0605_0012",
+    "trash": true
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Story_0605_0013",
+    "trash": true
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Story_0605_0014",
+    "original": "なみのり　やくに　たっているかい？\\c\nうみを　わたりたくなったら\nポケモンに　おぼえさせて　あげると　いいよ",
+    "translation": "Has Surf been proving useful?\\c\nTeach it to your Pokémon if you\nwant to travel across the sea."
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Story_0605_0015",
+    "original": "ええっ！？　サイユウシティで\nミツルと　であった　だって……？\\c\nまたまた　[VAR 0100(0000)]くん\\c\nいくら　あのこが　げんきに　なったからって\nそんな　とおくの　まち　まで\\r\nひとりで　いけるわけ　ないよねえ……",
+    "translation": "What?! You met Wally in Ever Grande City?!\\c\nOh, you joker, [VAR 0100(0000)]!\nYou really had me going there for a moment!\\c\nHe may be growing stronger, but he’d never\nmake it somewhere so far away all by himself."
+  },
+  {
+    "index": 16,
+    "key": "ORAS_Story_0605_0016",
+    "original": "ええっ！？　サイユウシティで\nミツルと　であった　だって……？\\c\nまたまた　[VAR 0100(0000)]ちゃん\\c\nいくら　あのこが　げんきに　なったからって\nそんな　とおくの　まち　まで\\r\nひとりで　いけるわけ　ないよねえ……",
+    "translation": "What?! You met Wally in Ever Grande City?!\\c\nOh, you joker, [VAR 0100(0000)]!\nYou really had me going there for a moment!\\c\nHe may be growing stronger, but he’d never\nmake it somewhere so far away all by himself."
+  },
+  {
+    "index": 17,
+    "key": "ORAS_Story_0605_0017",
+    "original": "ミツルが　「ポケモンを　つかまえた！」って\nすごく　うれしそうに　はなしていたの\\c\nあのこの　あんな　えがお　ひさしぶり",
+    "translation": "Wally was so happy when he told\nus that he’d caught a Pokémon...\\c\nIt’s been ages since I’ve seen him\nsmile like that."
+  },
+  {
+    "index": 18,
+    "key": "ORAS_Story_0605_0018",
+    "trash": true
+  },
+  {
+    "index": 19,
+    "key": "ORAS_Story_0605_0019",
+    "original": "ミツルったら　すっかり　げんきに　なって……\\c\nポケモンたちと　ほんとうに\nたのしそうに　はしゃいで……\\c\nあのこの　げんきな　すがたが\nみられるなんて……\\r\nしあわせ　だわ……",
+    "translation": "Wally has gotten so much healthier...\\c\nGetting to see him running about freely\nand having fun with his Pokémon...\\c\nI’m so glad to see him well, for once..."
+  },
+  {
+    "index": 20,
+    "key": "ORAS_Story_0605_0020",
+    "original": "おとうさん！　おかあさん！\nそれじゃ　ぼく　いってきます！",
+    "translation": "I’ll be leaving, then.\nGood-bye, Mom! Bye, Dad!"
+  },
+  {
+    "index": 21,
+    "key": "ORAS_Story_0605_0021",
+    "original": "ちょっ……\nまちなさい！　ミツル！",
+    "translation": "W-wait just a minute!\nWally!"
+  },
+  {
+    "index": 22,
+    "key": "ORAS_Story_0605_0022",
+    "original": "そうよ！\nからだは　だいじょうぶ　なの！？\\c\nこのあいだ　ウチの　まえに\nヘンな　ひとたちが　きたときも\\r\nいろいろ　たいへん　だったのに……！",
+    "translation": "That’s right!\\c\nAre you OK?\nYou looked like you were in trouble recently\\r\nwhen those strange thugs came around..."
+  },
+  {
+    "index": 23,
+    "key": "ORAS_Story_0605_0023",
+    "original": "もちろん！\\c\nぼくも　ポケモンたちも\nバッチリ　げんきだよ！",
+    "translation": "Of course!\\c\nMy Pokémon and I are fit for anything!"
+  },
+  {
+    "index": 24,
+    "key": "ORAS_Story_0605_0024",
+    "original": "[VAR 0100(0000)]さんが\nキーストーンを　とりかえして　くれたし\\c\nセンリさん　からも\nすっごく　たのしそうな　ばしょに　いける\\r\nチケットを　もらったんだもの！\\c\nじっと　していられないよ！",
+    "translation": "See, [VAR 0100(0000)] got my Key Stone back for me.\\c\nAnd Mr. Norman gave me a ticket to a resort that sounds\nreally neat.\\c\nI can’t wait to go and check it out!"
+  },
+  {
+    "index": 25,
+    "key": "ORAS_Story_0605_0025",
+    "original": "……やれやれ\nげんきに　なりすぎたなあ",
+    "translation": "My, my... I never dreamed I would one day think that\nWally was TOO well..."
+  },
+  {
+    "index": 26,
+    "key": "ORAS_Story_0605_0026",
+    "original": "……そうね\\c\nでも　ミツルったら\nほんとうに　たのしそうで……\\r\n……よかった",
+    "translation": "Yes...\nBut he looks so honestly happy...\\r\nthat I can’t help feeling happy, too."
+  },
+  {
+    "index": 27,
+    "key": "ORAS_Story_0605_0027",
+    "original": "ケガしなかったのが\nふこうちゅうの　さいわいだが……\\r\nこわい　よのなか　だ……\\c\nきみも　きをつけるんだよ",
+    "translation": "The fact that Wally wasn’t hurt was the\nonly silver lining in this incident.\\c\nWhat a frightening world we live in.\nYou be careful out there, too."
+  },
+  {
+    "index": 28,
+    "key": "ORAS_Story_0605_0028",
+    "original": "ミツルに　ひどいこと　するなんて……\nゆるせないわ……",
+    "translation": "I can’t forgive anyone who would do such\na terrible thing to a sweet boy like Wally..."
+  },
+  {
+    "index": 29,
+    "key": "ORAS_Story_0605_0029",
+    "original": "ぼくの　キーストーンを　ぬすんだのは\nいったい　だれなんでしょう……",
+    "translation": "Who in the world would\nsteal my Key Stone..."
+  },
+  {
+    "index": 30,
+    "key": "ORAS_Story_0605_0030",
+    "original": "ミツルは　センリさんに　いただいた\nふねのチケットを　にぎりしめて\\r\nまた　たびに　でてしまったよ\\c\nげんきに　なったのは　うれしいけれど\nげんき　すぎると\\r\nそれはそれで　しんぱいに\\r\nなってしまうの　だよねえ……",
+    "translation": "I’m afraid Wally headed out on another\njourney, this time clutching the ferry\\r\nticket that he got from your father.\\c\nI’m glad that he has so much energy\nthese days, but being overly energetic\\r\nbrings us its own set of worries..."
+  },
+  {
+    "index": 31,
+    "key": "ORAS_Story_0605_0031",
+    "original": "ミツル……\nげんきに　がんばっているかしら……\\c\nどこかで　みかけたら\nミツルのこと　よろしくね",
+    "translation": "Wally...\nI wonder if he’s out there somewhere, giving it his all...\\c\nIf you happen to see him, tell him we’re thinking of him..."
+  }
+]

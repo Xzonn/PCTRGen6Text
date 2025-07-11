@@ -1,0 +1,188 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Story_0496_0000",
+    "original": "わたしは\nジムバッジに　こめられた　おもい……\\c\nあなたと　いっしょに　たたかった\nポケモンが　わかるのです\\c\nあなたの　もっている\nジムバッジを　みても　いいですか？",
+    "translation": "Every Gym Badge tells the story of a hard-won\nvictory against a worthy opponent.\\c\nI can look at a Badge and tell you which\nPokémon were with you when you won it.\\c\nCan I see one of your Gym Badges?"
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Story_0496_0001",
+    "original": "……わたしが　みなくても\nきちんと　おぼえているのですね",
+    "translation": "I suppose you remember\neven if you don’t show me."
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Story_0496_0002",
+    "original": "どの　ジムバッジに\nこめられた　おもいを　みましょうか？",
+    "translation": "Which Badge’s story would you like to hear?"
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Story_0496_0003",
+    "original": "あなたが　ストーンバッジを\nてにしたときの　ポケモンは……",
+    "translation": "OK. You got the Stone Badge with..."
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Story_0496_0004",
+    "original": "あなたが　ナックルバッジを\nてにしたときの　ポケモンは……",
+    "translation": "OK. You got the Knuckle Badge with..."
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Story_0496_0005",
+    "original": "あなたが　ダイナモバッジを\nてにしたときの　ポケモンは……",
+    "translation": "OK. You got the Dynamo Badge with..."
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Story_0496_0006",
+    "original": "あなたが　ヒートバッジを\nてにしたときの　ポケモンは……",
+    "translation": "OK. You got the Heat Badge with..."
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Story_0496_0007",
+    "original": "あなたが　バランスバッジを\nてにしたときの　ポケモンは……",
+    "translation": "OK. You got the Balance Badge with..."
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Story_0496_0008",
+    "original": "あなたが　フェザーバッジを\nてにしたときの　ポケモンは……",
+    "translation": "OK. You got the Feather Badge with..."
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Story_0496_0009",
+    "original": "あなたが　マインドバッジを\nてにしたときの　ポケモンは……",
+    "translation": "OK. You got the Mind Badge with..."
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Story_0496_0010",
+    "original": "あなたが　レインバッジを\nてにしたときの　ポケモンは……",
+    "translation": "OK. You got the Rain Badge with..."
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Story_0496_0011",
+    "original": "[VAR 0101(0000)]　ですね",
+    "translation": "Just [VAR 0101(0000)], wasn’t it?"
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Story_0496_0012",
+    "original": "[VAR 0101(0000)]　[VAR 0101(0001)]　ですね",
+    "translation": "[VAR 0101(0000)] and [VAR 0101(0001)], wasn’t it?"
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Story_0496_0013",
+    "original": "[VAR 0101(0000)]　[VAR 0101(0001)]\n[VAR 0101(0002)]　ですね",
+    "translation": "[VAR 0101(0000)], [VAR 0101(0001)], and\nyour [VAR 0101(0002)], right?"
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Story_0496_0014",
+    "original": "[VAR 0101(0000)]　[VAR 0101(0001)]\n[VAR 0101(0002)]　[VAR 0101(0003)]　ですね",
+    "translation": "Your [VAR 0101(0000)], [VAR 0101(0001)],\n[VAR 0101(0002)], and [VAR 0101(0003)], right?"
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Story_0496_0015",
+    "original": "[VAR 0101(0000)]　[VAR 0101(0001)]\n[VAR 0101(0002)]　[VAR 0101(0003)]\\r\n[VAR 0101(0004)]　ですね",
+    "translation": "Wow! You had [VAR 0101(0000)] and [VAR 0101(0001)]\nand [VAR 0101(0002)] and [VAR 0101(0003)]...\\r\nAND [VAR 0101(0004)]!"
+  },
+  {
+    "index": 16,
+    "key": "ORAS_Story_0496_0016",
+    "original": "[VAR 0101(0000)]　[VAR 0101(0001)]\n[VAR 0101(0002)]　[VAR 0101(0003)]\\r\n[VAR 0101(0004)]　[VAR 0101(0005)]　ですね",
+    "translation": "Let’s see... [VAR 0101(0000)] and [VAR 0101(0001)]...\nAnd [VAR 0101(0002)] and [VAR 0101(0003)]...\\r\nAnd [VAR 0101(0004)] and [VAR 0101(0005)]!\\r\nA whole team! You were ready for anything."
+  },
+  {
+    "index": 17,
+    "key": "ORAS_Story_0496_0017",
+    "original": "ほかの　ジムバッジも　みましょうか？",
+    "translation": "Want to show me another Gym Badge?"
+  },
+  {
+    "index": 18,
+    "key": "ORAS_Story_0496_0018",
+    "original": "ストーンバッジ",
+    "translation": "Stone Badge"
+  },
+  {
+    "index": 19,
+    "key": "ORAS_Story_0496_0019",
+    "original": "ナックルバッジ",
+    "translation": "Knuckle Badge"
+  },
+  {
+    "index": 20,
+    "key": "ORAS_Story_0496_0020",
+    "original": "ダイナモバッジ",
+    "translation": "Dynamo Badge"
+  },
+  {
+    "index": 21,
+    "key": "ORAS_Story_0496_0021",
+    "original": "ヒートバッジ",
+    "translation": "Heat Badge"
+  },
+  {
+    "index": 22,
+    "key": "ORAS_Story_0496_0022",
+    "original": "バランスバッジ",
+    "translation": "Balance Badge"
+  },
+  {
+    "index": 23,
+    "key": "ORAS_Story_0496_0023",
+    "original": "フェザーバッジ",
+    "translation": "Feather Badge"
+  },
+  {
+    "index": 24,
+    "key": "ORAS_Story_0496_0024",
+    "original": "マインドバッジ",
+    "translation": "Mind Badge"
+  },
+  {
+    "index": 25,
+    "key": "ORAS_Story_0496_0025",
+    "original": "レインバッジ",
+    "translation": "Rain Badge"
+  },
+  {
+    "index": 26,
+    "key": "ORAS_Story_0496_0026",
+    "original": "やめる",
+    "translation": "No thanks."
+  },
+  {
+    "index": 27,
+    "key": "ORAS_Story_0496_0027",
+    "original": "えっ？　その　ジムバッジは\nまだ　もってないでしょ……？",
+    "translation": "Huh? But you don’t even\nhave that Badge yet..."
+  },
+  {
+    "index": 28,
+    "key": "ORAS_Story_0496_0028",
+    "original": "……おさないころ　から　ほとんど\nだれとも　くちを　きかなかった　あねは\\r\nいつしか　もの　の　こえが\\r\nきこえるように　なったのです",
+    "translation": "From the time she was a small child,\nmy older sister hardly ever spoke.\\c\nSomewhere along the line, she learned to\n“read” the experiences of certain objects."
+  },
+  {
+    "index": 29,
+    "key": "ORAS_Story_0496_0029",
+    "original": "ぬきあし……　さしあし……\nポケモンには　やさしく　しのびあし",
+    "translation": "Tippy-toes... Toppy-toes...\nSneaking up on Poké-toes... ♪"
+  },
+  {
+    "index": 30,
+    "key": "ORAS_Story_0496_0030",
+    "original": "くききっ",
+    "translation": "Chrrrr!"
+  }
+]

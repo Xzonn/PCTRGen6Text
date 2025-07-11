@@ -1,0 +1,554 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Game_0064_0000",
+    "original": "カロス　チャンプリボン",
+    "translation": "Kalos Champion Ribbon"
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Game_0064_0001",
+    "original": "チャンプリボン",
+    "translation": "Champion Ribbon"
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Game_0064_0002",
+    "original": "シンオウ　チャンプリボン",
+    "translation": "Sinnoh Champion Ribbon"
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Game_0064_0003",
+    "original": "なかよしリボン",
+    "translation": "Best Friends Ribbon"
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Game_0064_0004",
+    "original": "しゅぎょうリボン",
+    "translation": "Training Ribbon"
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Game_0064_0005",
+    "original": "グレートバトルリボン",
+    "translation": "Skillful Battler Ribbon"
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Game_0064_0006",
+    "original": "マスターバトルリボン",
+    "translation": "Expert Battler Ribbon"
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Game_0064_0007",
+    "original": "がんばリボン",
+    "translation": "Effort Ribbon"
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Game_0064_0008",
+    "original": "しゃっきリボン",
+    "translation": "Alert Ribbon"
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Game_0064_0009",
+    "original": "どっきリボン",
+    "translation": "Shock Ribbon"
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Game_0064_0010",
+    "original": "しょんぼリボン",
+    "translation": "Downcast Ribbon"
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Game_0064_0011",
+    "original": "うっかリボン",
+    "translation": "Careless Ribbon"
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Game_0064_0012",
+    "original": "すっきリボン",
+    "translation": "Relax Ribbon"
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Game_0064_0013",
+    "original": "ぐっすリボン",
+    "translation": "Snooze Ribbon"
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Game_0064_0014",
+    "original": "にっこリボン",
+    "translation": "Smile Ribbon"
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Game_0064_0015",
+    "original": "ゴージャスリボン",
+    "translation": "Gorgeous Ribbon"
+  },
+  {
+    "index": 16,
+    "key": "ORAS_Game_0064_0016",
+    "original": "ロイヤルリボン",
+    "translation": "Royal Ribbon"
+  },
+  {
+    "index": 17,
+    "key": "ORAS_Game_0064_0017",
+    "original": "ゴージャスロイヤルリボン",
+    "translation": "Gorgeous Royal Ribbon"
+  },
+  {
+    "index": 18,
+    "key": "ORAS_Game_0064_0018",
+    "original": "ブロマイドリボン",
+    "translation": "Artist Ribbon"
+  },
+  {
+    "index": 19,
+    "key": "ORAS_Game_0064_0019",
+    "original": "あしあとリボン",
+    "translation": "Footprint Ribbon"
+  },
+  {
+    "index": 20,
+    "key": "ORAS_Game_0064_0020",
+    "original": "レコードリボン",
+    "translation": "Record Ribbon"
+  },
+  {
+    "index": 21,
+    "key": "ORAS_Game_0064_0021",
+    "original": "レジェンドリボン",
+    "translation": "Legend Ribbon"
+  },
+  {
+    "index": 22,
+    "key": "ORAS_Game_0064_0022",
+    "original": "カントリーリボン",
+    "translation": "Country Ribbon"
+  },
+  {
+    "index": 23,
+    "key": "ORAS_Game_0064_0023",
+    "original": "ナショナルリボン",
+    "translation": "National Ribbon"
+  },
+  {
+    "index": 24,
+    "key": "ORAS_Game_0064_0024",
+    "original": "アースリボン",
+    "translation": "Earth Ribbon"
+  },
+  {
+    "index": 25,
+    "key": "ORAS_Game_0064_0025",
+    "original": "ワールドリボン",
+    "translation": "World Ribbon"
+  },
+  {
+    "index": 26,
+    "key": "ORAS_Game_0064_0026",
+    "original": "クラシックリボン",
+    "translation": "Classic Ribbon"
+  },
+  {
+    "index": 27,
+    "key": "ORAS_Game_0064_0027",
+    "original": "プレミアリボン",
+    "translation": "Premier Ribbon"
+  },
+  {
+    "index": 28,
+    "key": "ORAS_Game_0064_0028",
+    "original": "イベントリボン",
+    "translation": "Event Ribbon"
+  },
+  {
+    "index": 29,
+    "key": "ORAS_Game_0064_0029",
+    "original": "バースデーリボン",
+    "translation": "Birthday Ribbon"
+  },
+  {
+    "index": 30,
+    "key": "ORAS_Game_0064_0030",
+    "original": "スペシャルリボン",
+    "translation": "Special Ribbon"
+  },
+  {
+    "index": 31,
+    "key": "ORAS_Game_0064_0031",
+    "original": "メモリアルリボン",
+    "translation": "Souvenir Ribbon"
+  },
+  {
+    "index": 32,
+    "key": "ORAS_Game_0064_0032",
+    "original": "ウィッシュリボン",
+    "translation": "Wishing Ribbon"
+  },
+  {
+    "index": 33,
+    "key": "ORAS_Game_0064_0033",
+    "original": "バトルチャンプリボン",
+    "translation": "Battle Champion Ribbon"
+  },
+  {
+    "index": 34,
+    "key": "ORAS_Game_0064_0034",
+    "original": "エリアチャンプリボン",
+    "translation": "Regional Champion Ribbon"
+  },
+  {
+    "index": 35,
+    "key": "ORAS_Game_0064_0035",
+    "original": "ナショナルチャンプリボン",
+    "translation": "National Champion Ribbon"
+  },
+  {
+    "index": 36,
+    "key": "ORAS_Game_0064_0036",
+    "original": "ワールドチャンプリボン",
+    "translation": "World Champion Ribbon"
+  },
+  {
+    "index": 37,
+    "key": "ORAS_Game_0064_0037",
+    "original": "おもいでコンテストリボン",
+    "translation": "Contest Memory Ribbon"
+  },
+  {
+    "index": 38,
+    "key": "ORAS_Game_0064_0038",
+    "original": "おもいでバトルリボン",
+    "translation": "Battle Memory Ribbon"
+  },
+  {
+    "index": 39,
+    "key": "ORAS_Game_0064_0039",
+    "original": "ホウエン　チャンプリボン",
+    "translation": "Hoenn Champion Ribbon"
+  },
+  {
+    "index": 40,
+    "key": "ORAS_Game_0064_0040",
+    "original": "コンテストスターリボン",
+    "translation": "Contest Star Ribbon"
+  },
+  {
+    "index": 41,
+    "key": "ORAS_Game_0064_0041",
+    "original": "かっこよさマスターリボン",
+    "translation": "Coolness Master Ribbon"
+  },
+  {
+    "index": 42,
+    "key": "ORAS_Game_0064_0042",
+    "original": "うつくしさマスターリボン",
+    "translation": "Beauty Master Ribbon"
+  },
+  {
+    "index": 43,
+    "key": "ORAS_Game_0064_0043",
+    "original": "かわいさマスターリボン",
+    "translation": "Cuteness Master Ribbon"
+  },
+  {
+    "index": 44,
+    "key": "ORAS_Game_0064_0044",
+    "original": "かしこさマスターリボン",
+    "translation": "Cleverness Master Ribbon"
+  },
+  {
+    "index": 45,
+    "key": "ORAS_Game_0064_0045",
+    "original": "たくましさマスターリボン",
+    "translation": "Toughness Master Ribbon"
+  },
+  {
+    "index": 46,
+    "key": "ORAS_Game_0064_0046",
+    "original": "カロスで　チャンピオンに　かって\nでんどういり　した　きねんリボン",
+    "translation": "A Ribbon awarded for beating the Kalos Champion\nand entering the Kalos Hall of Fame."
+  },
+  {
+    "index": 47,
+    "key": "ORAS_Game_0064_0047",
+    "original": "むかし　どこかの　リーグで　かちぬき\nでんどういり　した　きねんリボン",
+    "translation": "A Ribbon awarded for clearing the Pokémon League\nand entering the Hall of Fame somewhere long ago."
+  },
+  {
+    "index": 48,
+    "key": "ORAS_Game_0064_0048",
+    "original": "シンオウで　チャンピオンに　かって\nでんどういり　した　きねんリボン",
+    "translation": "A Ribbon awarded for beating the Sinnoh Champion\nand entering the Sinnoh Hall of Fame."
+  },
+  {
+    "index": 49,
+    "key": "ORAS_Game_0064_0049",
+    "original": "ふかい　きずなで　むすばれた\nポケモンに　おくられる　リボン",
+    "translation": "A Ribbon that can be given to a Pokémon with which\nyou share a close and meaningful bond."
+  },
+  {
+    "index": 50,
+    "key": "ORAS_Game_0064_0050",
+    "original": "かこくな　しれんを　のりこえた\nポケモンに　おくられる　リボン",
+    "translation": "A Ribbon that can be given to a Pokémon that has\novercome rigorous trials and training."
+  },
+  {
+    "index": 51,
+    "key": "ORAS_Game_0064_0051",
+    "original": "きびしい　たたかいを　かちぬいた\nポケモンに　おくられる　リボン",
+    "translation": "A Ribbon that can be given to a Pokémon that has\nachieved victory in difficult battles."
+  },
+  {
+    "index": 52,
+    "key": "ORAS_Game_0064_0052",
+    "original": "たたかいを　きわめた　つわものの\nポケモンに　おくられる　リボン",
+    "translation": "A Ribbon that can be given to a brave Pokémon\nthat has honed its battle skills to an art."
+  },
+  {
+    "index": 53,
+    "key": "ORAS_Game_0064_0053",
+    "original": "たくさん　どりょく　している\nポケモンに　おくられる　リボン",
+    "translation": "A Ribbon awarded for being an exceptionally\nhard worker."
+  },
+  {
+    "index": 54,
+    "key": "ORAS_Game_0064_0054",
+    "original": "しゃっきりする　できごとを　おもいだして\nじんせいの　エネルギーとなる　リボン",
+    "translation": "A Ribbon for recalling an invigorating\nevent that created life energy."
+  },
+  {
+    "index": 55,
+    "key": "ORAS_Game_0064_0055",
+    "original": "どきどきした　ことがらを　おもいだして\nじんせいを　わくわくさせてくれる　リボン",
+    "translation": "A Ribbon for recalling a thrilling\nevent that made life more exciting."
+  },
+  {
+    "index": 56,
+    "key": "ORAS_Game_0064_0056",
+    "original": "しょんぼりした　きもちを　おもいだして\nじんせいの　スパイスとなる　リボン",
+    "translation": "A Ribbon for recalling feelings of\nsadness that added spice to life."
+  },
+  {
+    "index": 57,
+    "key": "ORAS_Game_0064_0057",
+    "original": "うっかりした　しっぱいを　おもいだして\nじんせいの　エッセンスとなる　リボン",
+    "translation": "A Ribbon for recalling a careless error\nthat helped steer life decisions."
+  },
+  {
+    "index": 58,
+    "key": "ORAS_Game_0064_0058",
+    "original": "すっきりした　けいけんを　おもいだして\nじんせいを　リフレッシュさせる　リボン",
+    "translation": "A Ribbon for recalling a refreshing\nevent that added sparkle to life."
+  },
+  {
+    "index": 59,
+    "key": "ORAS_Game_0064_0059",
+    "original": "ぐっすり　ねむったことを　おもいだして\nじんせいの　やすらぎとなる　リボン",
+    "translation": "A Ribbon for recalling a deep\nslumber that made life soothing."
+  },
+  {
+    "index": 60,
+    "key": "ORAS_Game_0064_0060",
+    "original": "にっこり　ほほえむことを　おもいだして\nじんせいを　ゆたかにしてくれる　リボン",
+    "translation": "A Ribbon for recalling that smiles\nenrich the quality of life."
+  },
+  {
+    "index": 61,
+    "key": "ORAS_Game_0064_0061",
+    "original": "このうえなく　ゴージャスで\nきらびやかな　かんじの　リボン",
+    "translation": "An extraordinarily gorgeous and extravagant Ribbon."
+  },
+  {
+    "index": 62,
+    "key": "ORAS_Game_0064_0062",
+    "original": "とてつもなく　ロイヤルで\nけだかい　かんじのする　リボン",
+    "translation": "An incredibly regal Ribbon with an air of nobility."
+  },
+  {
+    "index": 63,
+    "key": "ORAS_Game_0064_0063",
+    "original": "これいじょう　すばらしいものは　ない\nゴージャスで　ロイヤルな　リボン",
+    "translation": "A gorgeous and regal Ribbon\nthat is the peak of fabulous."
+  },
+  {
+    "index": 64,
+    "key": "ORAS_Game_0064_0064",
+    "original": "ホウエンで　ごうかな　にがおえの\nモデルになった　きねんの　リボン",
+    "translation": "A Ribbon awarded for being chosen as a super\nsketch model in the Hoenn region."
+  },
+  {
+    "index": 65,
+    "key": "ORAS_Game_0064_0065",
+    "original": "さいこうの　あしあとを　もつ\nポケモンが　もらえる　リボン",
+    "translation": "A Ribbon awarded to a Pokémon deemed\nto have a top-quality footprint."
+  },
+  {
+    "index": 66,
+    "key": "ORAS_Game_0064_0066",
+    "original": "ものすごい　きろくを　のこした\nきねんの　リボン",
+    "translation": "A Ribbon awarded for setting an incredible record."
+  },
+  {
+    "index": 67,
+    "key": "ORAS_Game_0064_0067",
+    "original": "でんせつてき　きろくを　のこした\nきねんの　リボン",
+    "translation": "A Ribbon awarded for setting a legendary record."
+  },
+  {
+    "index": 68,
+    "key": "ORAS_Game_0064_0068",
+    "original": "ポケモンリーグ\nゆうしょう　きねんリボン",
+    "translation": "A Ribbon awarded to a Pokémon League Champion."
+  },
+  {
+    "index": 69,
+    "key": "ORAS_Game_0064_0069",
+    "original": "すべての　こんなんを\nのりこえた　きねんリボン",
+    "translation": "A Ribbon awarded for overcoming\nall difficult challenges."
+  },
+  {
+    "index": 70,
+    "key": "ORAS_Game_0064_0070",
+    "original": "１００にんぬき　たっせい\nきねんリボン",
+    "translation": "A Ribbon awarded for winning 100 battles in a row."
+  },
+  {
+    "index": 71,
+    "key": "ORAS_Game_0064_0071",
+    "original": "ポケモンリーグ\nゆうしょう　きねんリボン",
+    "translation": "A Ribbon awarded to a Pokémon League Champion."
+  },
+  {
+    "index": 72,
+    "key": "ORAS_Game_0064_0072",
+    "original": "ポケモンが　だいすきな　ことを\nしょうめいする　きねんリボン",
+    "translation": "A Ribbon that proclaims love for Pokémon."
+  },
+  {
+    "index": 73,
+    "key": "ORAS_Game_0064_0073",
+    "original": "きねんび　きねんリボン",
+    "translation": "A Ribbon awarded for a special holiday."
+  },
+  {
+    "index": 74,
+    "key": "ORAS_Game_0064_0074",
+    "original": "ポケモンの　イベントに\nさんかした　きねんリボン",
+    "translation": "A Ribbon awarded for participating in a special\nPokémon event."
+  },
+  {
+    "index": 75,
+    "key": "ORAS_Game_0064_0075",
+    "original": "おたんじょうび　きねん　リボン",
+    "translation": "A Ribbon that commemorates a birthday."
+  },
+  {
+    "index": 76,
+    "key": "ORAS_Game_0064_0076",
+    "original": "とくべつな　ひの　とくべつな　リボン",
+    "translation": "A special Ribbon for a special day."
+  },
+  {
+    "index": 77,
+    "key": "ORAS_Game_0064_0077",
+    "original": "とくべつな　おもいでを　きねんする　リボン",
+    "translation": "A Ribbon for cherishing a special memory."
+  },
+  {
+    "index": 78,
+    "key": "ORAS_Game_0064_0078",
+    "original": "ねがいが　かなうと　いわれている　リボン",
+    "translation": "A Ribbon said to make your wish come true."
+  },
+  {
+    "index": 79,
+    "key": "ORAS_Game_0064_0079",
+    "original": "バトルたいかい　ゆうしょうきねんリボン",
+    "translation": "A Ribbon awarded to a Battle Competition Champion."
+  },
+  {
+    "index": 80,
+    "key": "ORAS_Game_0064_0080",
+    "original": "ポケモンワールドチャンピオンシップス\nエリアたいかい　ゆうしょうきねんリボン",
+    "translation": "A Ribbon awarded to a Regional Champion in the\nPokémon World Championships."
+  },
+  {
+    "index": 81,
+    "key": "ORAS_Game_0064_0081",
+    "original": "ポケモンワールドチャンピオンシップス\nこくないたいかい　ゆうしょうきねんリボン",
+    "translation": "A Ribbon awarded to a National Champion in the\nPokémon World Championships."
+  },
+  {
+    "index": 82,
+    "key": "ORAS_Game_0064_0082",
+    "original": "ポケモンワールドチャンピオンシップス\nせかいたいかい　ゆうしょうきねんリボン",
+    "translation": "A Ribbon awarded to a World Champion in the\nPokémon World Championships."
+  },
+  {
+    "index": 83,
+    "key": "ORAS_Game_0064_0083",
+    "original": "むかし　どこかで　あつめた　リボン\nコンテストの　おもいでが　つまっている！",
+    "translation": "A commemorative Ribbon representing all of the Ribbons\nyou collected for contests somewhere long ago."
+  },
+  {
+    "index": 84,
+    "key": "ORAS_Game_0064_0084",
+    "original": "むかし　どこかで　あつめた　リボン\nたたかいの　おもいでが　つまっている！",
+    "translation": "A commemorative Ribbon representing all of the Ribbons\nyou collected for battling somewhere long ago."
+  },
+  {
+    "index": 85,
+    "key": "ORAS_Game_0064_0085",
+    "original": "ホウエンで　チャンピオンに　かって\nでんどういり　した　きねんリボン",
+    "translation": "A Ribbon awarded for beating the Hoenn Champion\nand entering the Hoenn Hall of Fame."
+  },
+  {
+    "index": 86,
+    "key": "ORAS_Game_0064_0086",
+    "original": "あらゆる　コンテストで　だいかつやくした\nポケモンに　おくられる　きねんリボン",
+    "translation": "A Ribbon awarded to a Pokémon that has\nperformed superbly in every kind of contest."
+  },
+  {
+    "index": 87,
+    "key": "ORAS_Game_0064_0087",
+    "original": "コンテストで　かっこよさを　はっきした\nポケモンに　おくられる　きねんリボン",
+    "translation": "A Ribbon awarded to a Pokémon that has perfectly\nembodied Coolness in Pokémon Contests."
+  },
+  {
+    "index": 88,
+    "key": "ORAS_Game_0064_0088",
+    "original": "コンテストで　うつくしさを　はっきした\nポケモンに　おくられる　きねんリボン",
+    "translation": "A Ribbon awarded to a Pokémon that has perfectly\nembodied Beauty in Pokémon Contests."
+  },
+  {
+    "index": 89,
+    "key": "ORAS_Game_0064_0089",
+    "original": "コンテストで　かわいさを　はっきした\nポケモンに　おくられる　きねんリボン",
+    "translation": "A Ribbon awarded to a Pokémon that has perfectly\nembodied Cuteness in Pokémon Contests."
+  },
+  {
+    "index": 90,
+    "key": "ORAS_Game_0064_0090",
+    "original": "コンテストで　かしこさを　はっきした\nポケモンに　おくられる　きねんリボン",
+    "translation": "A Ribbon awarded to a Pokémon that has perfectly\nembodied Cleverness in Pokémon Contests."
+  },
+  {
+    "index": 91,
+    "key": "ORAS_Game_0064_0091",
+    "original": "コンテストで　たくましさを　はっきした\nポケモンに　おくられる　きねんリボン",
+    "translation": "A Ribbon awarded to a Pokémon that has perfectly\nembodied Toughness in Pokémon Contests."
+  }
+]

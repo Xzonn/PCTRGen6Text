@@ -1,0 +1,125 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Story_0114_0000",
+    "original": "おはようございます\\c\n『ポケモングローバルリンク』から\nおとどけものを　おあずかりしています",
+    "translation": "早上好，您有份通过宝可梦\n全球连接发来的快递。"
+  },
+  {
+    "index": 1,
+    "key": "XY_Story_0114_0001",
+    "original": "こんにちは\\c\n『ポケモングローバルリンク』から\nおとどけものを　おあずかりしています",
+    "translation": "您好，您有份通过宝可梦全球\n连接发来的快递。"
+  },
+  {
+    "index": 2,
+    "key": "XY_Story_0114_0002",
+    "original": "こんばんは\\c\n『ポケモングローバルリンク』から\nおとどけものを　おあずかりしています",
+    "translation": "晚上好，您有份通过宝可梦\n全球连接发来的快递。"
+  },
+  {
+    "index": 3,
+    "key": "XY_Story_0114_0003",
+    "original": "『ポケモングローバルリンク』からの\nおとどけものは　ありません\\c\nまたの　ごりようを　おまちしています",
+    "translation": "您已经没有通过宝可梦全球\n连接发来的快递了。\\c\n请稍后再来查看吧！"
+  },
+  {
+    "index": 4,
+    "key": "XY_Story_0114_0004",
+    "original": "おや？\\c\nバッグの　なかの　どうぐが\nいっぱいですね\\c\nどうぐを　せいりして\nまた　おこしください",
+    "translation": "那个……\\c\n您的包包好像已经满了呢，您就\n先去腾出些地方吧。"
+  },
+  {
+    "index": 5,
+    "key": "XY_Story_0114_0005",
+    "original": "おとどけものの　うけとりを\nおまちしています",
+    "translation": "再有快递的话就再\n来这找我吧。"
+  },
+  {
+    "index": 6,
+    "key": "XY_Story_0114_0006",
+    "original": "おとどけものは\nまだ　のこっていますが\\c\nバッグの　なかに　ある\nどうぐが　いっぱい　のようです\\c\nどうぐを　せいりして\nまた　おこしください",
+    "translation": "您的包包好像已经满了呢。\\c\n所以剩下的几个物品就不能交给您了，\n您就先去腾出些地方吧。"
+  },
+  {
+    "index": 7,
+    "key": "XY_Story_0114_0007",
+    "original": "[VAR 0100(0000)]は　おとどけものを\n[VAR 0202(0001)]コ　うけとった！",
+    "translation": "[VAR 0100(0000)]收到了一份包含\n[VAR 0202(0001)]个物品的快递。"
+  },
+  {
+    "index": 8,
+    "key": "XY_Story_0114_0008",
+    "trash": true
+  },
+  {
+    "index": 9,
+    "key": "XY_Story_0114_0009",
+    "original": "おとどけものの　なかみは\nこちらに　なります",
+    "translation": "快递中包含的道具如下："
+  },
+  {
+    "index": 10,
+    "key": "XY_Story_0114_0010",
+    "original": "[VAR 0109(0000)]　×　[VAR 0202(0001)]\n[VAR 0109(0002)]　×　[VAR 0202(0003)]",
+    "translation": "[VAR 0202(0001)]个[VAR 0109(0000)]\n[VAR 0202(0003)]个[VAR 0109(0002)]"
+  },
+  {
+    "index": 11,
+    "key": "XY_Story_0114_0011",
+    "original": "[VAR 0109(0000)]　×　[VAR 0202(0001)]",
+    "translation": "[VAR 0202(0001)]个[VAR 0109(0000)]"
+  },
+  {
+    "index": 12,
+    "key": "XY_Story_0114_0012",
+    "original": "いじょう　[VAR 0202(0001)]コの\nどうぐの　おとどけものが　あります",
+    "translation": "这就是这份快递中所有的道具了，\n总共有[VAR 0202(0001)]个东西。"
+  },
+  {
+    "index": 13,
+    "key": "XY_Story_0114_0013",
+    "original": "げんざい　おとどけものを　[VAR 0202(0000)]コ\nおあずかり　しています\\c\nおとどけものの　なかみを\nかくにんしますか？",
+    "translation": "您有份包含[VAR 0202(0000)]个道具的快递，想知道\n里面装得是什么吗？"
+  },
+  {
+    "index": 14,
+    "key": "XY_Story_0114_0014",
+    "trash": true
+  },
+  {
+    "index": 15,
+    "key": "XY_Story_0114_0015",
+    "trash": true
+  },
+  {
+    "index": 16,
+    "key": "XY_Story_0114_0016",
+    "original": "うけとる",
+    "translation": "接收快递"
+  },
+  {
+    "index": 17,
+    "key": "XY_Story_0114_0017",
+    "original": "かくにんする",
+    "translation": "查看快递"
+  },
+  {
+    "index": 18,
+    "key": "XY_Story_0114_0018",
+    "original": "やめる",
+    "translation": "先这样吧"
+  },
+  {
+    "index": 19,
+    "key": "XY_Story_0114_0019",
+    "original": "はい",
+    "translation": "好的"
+  },
+  {
+    "index": 20,
+    "key": "XY_Story_0114_0020",
+    "original": "いいえ",
+    "translation": "算了吧"
+  }
+]

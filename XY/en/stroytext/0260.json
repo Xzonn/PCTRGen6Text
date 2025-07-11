@@ -1,0 +1,56 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Story_0260_0000",
+    "original": "わし　メルヘンおやじ\nとても　いい　はなし　するよ\\c\nわしの　はなし　ききたい？",
+    "translation": "I’m Gaddy!\nI have a scintillating story for you!\\c\nWould you like to hear my story?"
+  },
+  {
+    "index": 1,
+    "key": "XY_Story_0260_0001",
+    "original": "[VAR 013E(0000)]って\nかわいい　よねー\\r\nそう　おもわない？",
+    "translation": "When the weather is [VAR 013E(0000)],\nit’s so darling!\\r\nDon’t you agree?"
+  },
+  {
+    "index": 2,
+    "key": "XY_Story_0260_0002",
+    "original": "[VAR 0109(0001)]　って\nのんびり　だよねー\\r\nそう　おもわない？",
+    "translation": "Having [VAR 1302(0001)][VAR 0109(0001)] makes you\nfeel so relaxed!\\r\nDon’t you agree?"
+  },
+  {
+    "index": 3,
+    "key": "XY_Story_0260_0003",
+    "original": "[VAR 0109(0002)]　って\nほっかほか　だよねー\\r\nそう　おもわない？",
+    "translation": "[VAR 1303(0002)][VAR 0109(0002)] makes\nevery battle sunny!\\r\nDon’t you agree?"
+  },
+  {
+    "index": 4,
+    "key": "XY_Story_0260_0004",
+    "original": "みどりの　しばで　ねころがると\nきもちいいよねー",
+    "translation": "Lying back in the green grass...\nOh, it’s so, so nice!"
+  },
+  {
+    "index": 5,
+    "key": "XY_Story_0260_0005",
+    "original": "ゆうやけを　みると\nウチに　かえりたく　ならない？",
+    "translation": "When you see the setting sun,\ndoes it make you want to go home?"
+  },
+  {
+    "index": 6,
+    "key": "XY_Story_0260_0006",
+    "original": "そう……\nわし　ざんねん……",
+    "translation": "Oh...\nYou’ve left me feeling the blues..."
+  },
+  {
+    "index": 7,
+    "key": "XY_Story_0260_0007",
+    "original": "おとうさまの　おにいさま……\nつまり　あたしの　オジさま\\r\nホウエンちほうに　いるですの",
+    "translation": "My dad’s older brother--that’s my uncle, you\nknow--lives in the Hoenn region."
+  },
+  {
+    "index": 8,
+    "key": "XY_Story_0260_0008",
+    "original": "アーボックがね　だっぴ　したあとの\nかわで　さいふを　つくるの！\\c\nいちぶの　ポケモンはね\nじょうたいいじょうに　なると\\r\nだっぴ　して　かいふく　するんだよ！",
+    "translation": "After an Arbok uses Shed Skin, I collect\nits discarded skin to make wallets!\\c\nDid you know that some Pokémon can use\nShed Skin to heal status conditions?"
+  }
+]

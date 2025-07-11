@@ -1,0 +1,222 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Story_0579_0000",
+    "original": "……おや？　こりゃまた　ずいぶん\nげんきそうな　おきゃくさんが　きたのう！\\c\nわたしは　ひとよんで　ミスターカゼノ\nこの　サイクルショップの　オーナーさ！",
+    "translation": "Well, well, what have we here?\nA most energetic customer!\\c\nMe? You may call me Rydel.\nI’m the owner of this cycle shop."
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Story_0579_0001",
+    "original": "きみの　ランニングシューズ\nものすごく　よごれて　いるけど\\r\nどこか　とおくから　やってきたのかい？",
+    "translation": "Your running shoes...\nThey’re awfully filthy.\\c\nDid you come from far away?"
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Story_0579_0002",
+    "original": "そうかい？\nじゃあ　わたしの　じてんしゃは\\r\nひつよう　なさそうだね",
+    "translation": "Is that right?\\c\nThen I guess you have no\nneed for any of my Bikes."
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Story_0579_0003",
+    "original": "フムフム……\n……　……　……　……\\c\nなんと　ミシロタウンから　はるばると！？\nすごい　とおく　じゃないか？\\c\nわたしの　じてんしゃが　あれば\nここちよい　かぜを　かんじながら\\r\nらくに　いろんな　ところへ　いけるのに！\\c\nよーし！\nきみに　じてんしゃを　あげよう！\\c\nいや　ちょっと　まて！\\c\nじてんしゃ　には　２しゅるいの\nタイプが　あるのを　わすれとった！\\c\nそれはな……\nマッハじてんしゃと　ダートじてんしゃだ！\\c\nマッハじてんしゃは\nぜんしんで　かぜを　かんじたい　ひとに！\\c\nダートじてんしゃは\nテクニックを　たのしみたい　ひとに！\\c\nおじさん　しんせつ　だから\nきみの　すきな　ほうを　あげちゃうよ！\\c\nさあ！　どちらを　えらぶ？",
+    "translation": "Hm, hm...\\c\nYou’re saying you came all the way from Littleroot?\\c\nMy goodness!\nThat’s ridiculously far!\\c\nIf you had one of my Bikes, you could go anywhere\neasily while feeling the gentle caress of the wind!\\c\nI’ll tell you what!\nI’ll give you a Bike!\\c\nOh, wait a second!\\c\nI forgot to tell you that there are two kinds of Bikes!\\c\nThey are the Mach Bike and the Acro Bike!\\c\nMach Bikes are for cyclists who want to feel the wild,\nblowing wind as they ride!\\c\nAcro Bikes are for those who prefer a technical ride!\\c\nI’m a real sweetheart, so you can have whichever one\nyou like!\\c\nWhich one will you choose?"
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Story_0579_0004",
+    "original": "マッハじてんしゃ",
+    "translation": "Mach Bike"
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Story_0579_0005",
+    "original": "ダートじてんしゃ",
+    "translation": "Acro Bike"
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Story_0579_0006",
+    "trash": true
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Story_0579_0007",
+    "original": "[VAR 0100(0000)]は\nマッハじてんしゃを　えらんだ！",
+    "translation": "[VAR 0100(0000)] chose the Mach Bike."
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Story_0579_0008",
+    "original": "[VAR 0100(0000)]は\nダートじてんしゃを　えらんだ！",
+    "translation": "[VAR 0100(0000)] chose the Acro Bike."
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Story_0579_0009",
+    "original": "もしも　べつの　タイプと\nこうかん　したくなった　ときには\\r\nいつでも　わたしに　こえを　かけてくれ！",
+    "translation": "If you get the urge to switch Bikes, just come see me!"
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Story_0579_0010",
+    "original": "おや？　ちがう　タイプの\nじてんしゃに　のりかえたく　なったのかな？",
+    "translation": "Oh? Were you thinking about switching Bikes?"
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Story_0579_0011",
+    "original": "じゃあ　きみが　いま　もっている\nじてんしゃを　こうかん　してあげよう！",
+    "translation": "OK, no problem!\nAre you ready to switch Bikes?"
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Story_0579_0012",
+    "original": "[VAR 0100(0000)]は　マッハじてんしゃを\nダートじてんしゃに　かえてもらった！",
+    "translation": "[VAR 0100(0000)] got the Mach Bike exchanged\nfor an Acro Bike."
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Story_0579_0013",
+    "original": "[VAR 0100(0000)]は　ダートじてんしゃを\nマッハじてんしゃに　かえてもらった！",
+    "translation": "[VAR 0100(0000)] got the Acro Bike exchanged\nfor a Mach Bike."
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Story_0579_0014",
+    "original": "そうか　そうか！\nきにいってくれて　うれしいぞ！",
+    "translation": "Good, good!\nI’m happy you like it!"
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Story_0579_0015",
+    "trash": true
+  },
+  {
+    "index": 16,
+    "key": "ORAS_Story_0579_0016",
+    "original": "ああ　きみ！\nきてくれるのを　まっていたんだ！\\c\nいやー　きみが　カゼノの　じてんしゃに\nほうぼうで　のってくれたのを　みて\\r\nじぶんも　かいたい　ってひとが\\r\nたくさん　きて　くれてね！\\c\nおかげで　おじさんの\nしょうばい　だいはんじょうだよ！\\r\nおれいに　もうひとつの\\r\nじてんしゃも　あげちゃうよ！",
+    "translation": "Oh, it’s you!\nI’ve been waiting for you!\\c\nMany people have come to my shop,\nsaying they saw you riding a Rydel’s Bike\\r\nhere and there and they want to buy\\r\na Bike, too.\\c\nThanks to you, my business is thriving!\nAs a token of my appreciation,\\r\nI’ll give you another Bike!"
+  },
+  {
+    "index": 17,
+    "key": "ORAS_Story_0579_0017",
+    "original": "きみの　ぼうけんに……\nおいかぜが　ふくことを　いのってるよ！",
+    "translation": "May the wind always be at your back\non your adventure!"
+  },
+  {
+    "index": 18,
+    "key": "ORAS_Story_0579_0018",
+    "original": "ぼくは　ここで　はたらき　ながら\nじてんしゃの　べんきょうを　してるんだ\\c\nじてんしゃの　のりかたで\nなにか　わからないことが　あったら\\c\nおくのへやに　かいせつしょが　あるから\nそれを　よんでみると　いいよ！",
+    "translation": "I’m learning about Bikes while\nI work here.\\c\nIf you need advice on how to ride\nyour Bike, there are a couple of\\r\nhandbooks in the back."
+  },
+  {
+    "index": 19,
+    "key": "ORAS_Story_0579_0019",
+    "original": "マッハじてんしゃの\nかいせつしょが　おいてある！\\c\nどの　ページを　よもうかな？",
+    "translation": "It’s a handbook on the Mach Bike.\\c\nWhich page do you want to read?"
+  },
+  {
+    "index": 20,
+    "key": "ORAS_Story_0579_0020",
+    "original": "じゅうじボタンか　スライドパッドを\nおしたほうに　じてんしゃは　はしります！\\c\nとまりたいときは\nじゅうじボタンか　スライドパッドから\\r\nてを　はなして　ください！\\c\nスピードは　おちて\nしぜんに　とまって　くれます！\\c\n……べつの　ページを　よみますか？",
+    "translation": "A Bike moves in the direction that the\n+Control Pad or the Circle Pad is pressed.\\c\nTo stop, release the +Control Pad or the Circle Pad.\nThe Bike will slow down and stop.\\c\nDo you want to read a different page?"
+  },
+  {
+    "index": 21,
+    "key": "ORAS_Story_0579_0021",
+    "original": "マッハじてんしゃは　スピードが　はやくて\nきゅうに　とまることは　できません\\c\nとまるには　ちょっとした　コツが\nひつよう　なのです\\c\nとまりたい　ばしょの　すこし　てまえで\nじゅうじボタンか　スライドパッドから\\r\nてを　はなして　みてください\\r\nうまく　とまることが　できますよ\\c\n……べつの　ページを　よみますか？",
+    "translation": "A Mach Bike is speedy, but it can’t stop very quickly,\nand that makes it a little tricky to stop the Bike.\\c\nRelease the +Control Pad or the Circle Pad\nshortly before the place where you want to stop,\\r\nand the Bike will stop at the place you want.\\c\nDo you want to read a different page?"
+  },
+  {
+    "index": 22,
+    "key": "ORAS_Story_0579_0022",
+    "original": "ホウエンちほう　には　ところどころに\nすなのさか　が　あります！\\c\nすなのさかは　くずれやすい　ため\nふつうは　のぼれませんが\\r\nマッハじてんしゃに　のっていれば\\r\nなんと　のぼることが　できるのです！\\c\n……べつの　ページを　よみますか？",
+    "translation": "There are sandy slopes throughout the Hoenn region.\\c\nThe loose, crumbly sand makes it\nimpossible to climb normally.\\c\nBut if you have a Mach Bike,\nyou can zip up a sandy slope.\\c\nDo you want to read a different page?"
+  },
+  {
+    "index": 23,
+    "key": "ORAS_Story_0579_0023",
+    "original": "はしりかた",
+    "translation": "How to ride"
+  },
+  {
+    "index": 24,
+    "key": "ORAS_Story_0579_0024",
+    "original": "とまるコツ",
+    "translation": "Tip on braking"
+  },
+  {
+    "index": 25,
+    "key": "ORAS_Story_0579_0025",
+    "original": "すなのさか",
+    "translation": "Sandy slopes"
+  },
+  {
+    "index": 26,
+    "key": "ORAS_Story_0579_0026",
+    "original": "やめる",
+    "translation": "Quit"
+  },
+  {
+    "index": 27,
+    "key": "ORAS_Story_0579_0027",
+    "original": "ダートじてんしゃの\nかいせつしょが　おいてある！\\c\nどの　ページを　よもうかな？",
+    "translation": "It’s a handbook on the Acro Bike.\\c\nWhich page do you want to read?"
+  },
+  {
+    "index": 28,
+    "key": "ORAS_Story_0579_0028",
+    "original": "じてんしゃに　のって　Ｂボタンを　おすと\nそのばで　ぜんりんが　もちあがります！\\c\nそのまま　じゅうじボタンか\nスライドパッドを　おせば\\r\nぜんりんを　あげた　じょうたいで\\r\nはしることが　できるのです！\\c\nそれが　[VAR FF00(0002)]ウイリー[VAR FF00(0000)]という　テクニック！\\c\n……べつの　ページを　よみますか？",
+    "translation": "Press the B Button while riding,\nand the front wheel lifts up.\\c\nYou can zip around with the front wheel up\nusing the +Control Pad or the Circle Pad.\\c\nThis technique is called a [VAR FF00(0002)]wheelie[VAR FF00(0000)].\\c\nDo you want to read a different page?"
+  },
+  {
+    "index": 29,
+    "key": "ORAS_Story_0579_0029",
+    "original": "Ｂボタンを　おしたままに　していると\nウイリーしながら　そのばで　ピョンピョン\\r\nとびはねることが　できます！\\c\nそれが　[VAR FF00(0002)]ダニエル[VAR FF00(0000)]という　テクニック！\\c\nダニエルのまま　はしれば\nとびいしが　ある　だんさを\\r\nのぼることが　できるのです！\\c\n……べつの　ページを　よみますか？",
+    "translation": "Keep the B Button pressed, and\nyour Bike can hop on the spot.\\c\nThis technique is called a [VAR FF00(0002)]bunny hop[VAR FF00(0000)].\\c\nZip around while bunny hopping,\nand you can jump over certain ledges\\r\nby hopping across at stepping stones.\\c\nDo you want to read a different page?"
+  },
+  {
+    "index": 30,
+    "key": "ORAS_Story_0579_0030",
+    "original": "ダートじてんしゃに　のっているとき\nＢボタンと　どうじに\\r\nじゅうじボタンか　スライドパッドを　おすと\\r\nジャンプします！\\c\nよこへ　おせば　よこに　ジャンプ！\\c\nうしろへ　おせば　ジャンプしながら\nほうこうを　かえることが　できます！\\c\nほそい　いっぽんみちが　つらなる　ところは\nジャンプで　いどうが　できます！\\c\n……べつの　ページを　よみますか？",
+    "translation": "Press the B Button and the +Control Pad or\nthe Circle Pad at the same time to jump.\\c\nPress the +Control Pad or the Circle Pad to\nthe side to jump sideways, or press backward\\r\nto make the Bike change directions while jumping.\\c\nAt a place where narrow paths run side by side,\nuse this technique to pass them.\\c\nDo you want to read a different page?"
+  },
+  {
+    "index": 31,
+    "key": "ORAS_Story_0579_0031",
+    "original": "ウイリー",
+    "translation": "Wheelie"
+  },
+  {
+    "index": 32,
+    "key": "ORAS_Story_0579_0032",
+    "original": "ダニエル",
+    "translation": "Bunny hop"
+  },
+  {
+    "index": 33,
+    "key": "ORAS_Story_0579_0033",
+    "original": "ジャンプ",
+    "translation": "Jump"
+  },
+  {
+    "index": 34,
+    "key": "ORAS_Story_0579_0034",
+    "original": "やめる",
+    "translation": "Quit"
+  },
+  {
+    "index": 35,
+    "key": "ORAS_Story_0579_0035",
+    "original": "「カロス　ちょくゆにゅうの　ランドナー\nこちらは　てんじひん　です」と　かかれてる！",
+    "translation": "The sign says, “A randonneur Bike imported\ndirectly from Kalos. For display only.”"
+  },
+  {
+    "index": 36,
+    "key": "ORAS_Story_0579_0036",
+    "original": "ドライバーや　レンチが\nむぞうさに　おいてある！",
+    "translation": "Wrenches and screwdrivers\nare lying around."
+  }
+]

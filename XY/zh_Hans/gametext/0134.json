@@ -1,0 +1,109 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Game_0134_0000",
+    "original": "あいてを　まっています\nしばらく　おまち　ください！",
+    "translation": "正在等待对方玩家的决定……\n请稍候。"
+  },
+  {
+    "index": 1,
+    "key": "XY_Game_0134_0001",
+    "original": "この　しょうぶは\nろくが　できません",
+    "translation": "这场对战是不能被录像的。"
+  },
+  {
+    "index": 2,
+    "key": "XY_Game_0134_0002",
+    "original": "いまの　しょうぶを\nバトルビデオに　きろく　しますか？",
+    "translation": "要保存上一场对战的录像吗？"
+  },
+  {
+    "index": 3,
+    "key": "XY_Game_0134_0003",
+    "original": "しょうぶの　きろくは　きえますが\nよろしいですか？",
+    "translation": "要放弃保存上一场对战的录像了吗？"
+  },
+  {
+    "index": 4,
+    "key": "XY_Game_0134_0004",
+    "original": "きろくちゅう　です！\nしばらく　おまち　ください！",
+    "translation": "正在保存对战录像，\n请稍候。"
+  },
+  {
+    "index": 5,
+    "key": "XY_Game_0134_0005",
+    "original": "たたかいが　きろく　されました！",
+    "translation": "对战录像保存成功。"
+  },
+  {
+    "index": 6,
+    "key": "XY_Game_0134_0006",
+    "original": "バトルビデオの　きろくが\nいっぱいに　なりました！",
+    "translation": "对战录像保存量已达上限。"
+  },
+  {
+    "index": 7,
+    "key": "XY_Game_0134_0007",
+    "original": "これ　いじょうは　ほぞん　できません\nごちゅうい　ください！",
+    "translation": "你已经无法保存更多的\n对战录像了。"
+  },
+  {
+    "index": 8,
+    "key": "XY_Game_0134_0008",
+    "original": "ふぐあいに　より\nきろく　できませんでした",
+    "translation": "发生错误，对战录像无法保存。"
+  },
+  {
+    "index": 9,
+    "key": "XY_Game_0134_0009",
+    "trash": true
+  },
+  {
+    "index": 10,
+    "key": "XY_Game_0134_0010",
+    "original": "この　あいてとは　ろくが　できません\nしばらく　おまち　ください！",
+    "translation": "您是不能记录这个训练家的\n对战录像的……请稍候。"
+  },
+  {
+    "index": 11,
+    "key": "XY_Game_0134_0011",
+    "original": "この　あいてとは　ろくが　できません",
+    "translation": "您是不能记录这个训练家的\n对战录像的。"
+  },
+  {
+    "index": 12,
+    "key": "XY_Game_0134_0012",
+    "original": "はい",
+    "translation": "要"
+  },
+  {
+    "index": 13,
+    "key": "XY_Game_0134_0013",
+    "original": "いいえ",
+    "translation": "不要"
+  },
+  {
+    "index": 14,
+    "key": "XY_Game_0134_0014",
+    "original": "SELECT TIME",
+    "translation": "时间限制"
+  },
+  {
+    "index": 15,
+    "key": "XY_Game_0134_0015",
+    "original": "[VAR 0201(0000)]:[VAR 0201(0001)]",
+    "translation": "[VAR 0201(0000)]:[VAR 0201(0001)]"
+  },
+  {
+    "index": 16,
+    "key": "XY_Game_0134_0016",
+    "original": "バトルビデオの　きろくが　いっぱいで\nほぞんすることは　できません",
+    "translation": "可用空间不足，对战录像\n无法保存。"
+  },
+  {
+    "index": 17,
+    "key": "XY_Game_0134_0017",
+    "original": "SDカードが　いっぱいで\nほぞんすることが　できません",
+    "translation": "SD卡容量已满，对战录像\n无法保存。"
+  }
+]

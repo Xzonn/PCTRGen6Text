@@ -1,0 +1,4310 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Game_0096_0000",
+    "original": "なし",
+    "translation": "???"
+  },
+  {
+    "index": 1,
+    "key": "XY_Game_0096_0001",
+    "original": "マスターボール",
+    "translation": "Master Ball"
+  },
+  {
+    "index": 2,
+    "key": "XY_Game_0096_0002",
+    "original": "ハイパーボール",
+    "translation": "Ultra Ball"
+  },
+  {
+    "index": 3,
+    "key": "XY_Game_0096_0003",
+    "original": "スーパーボール",
+    "translation": "Great Ball"
+  },
+  {
+    "index": 4,
+    "key": "XY_Game_0096_0004",
+    "original": "モンスターボール",
+    "translation": "Poké Ball"
+  },
+  {
+    "index": 5,
+    "key": "XY_Game_0096_0005",
+    "original": "サファリボール",
+    "translation": "Safari Ball"
+  },
+  {
+    "index": 6,
+    "key": "XY_Game_0096_0006",
+    "original": "ネットボール",
+    "translation": "Net Ball"
+  },
+  {
+    "index": 7,
+    "key": "XY_Game_0096_0007",
+    "original": "ダイブボール",
+    "translation": "Dive Ball"
+  },
+  {
+    "index": 8,
+    "key": "XY_Game_0096_0008",
+    "original": "ネストボール",
+    "translation": "Nest Ball"
+  },
+  {
+    "index": 9,
+    "key": "XY_Game_0096_0009",
+    "original": "リピートボール",
+    "translation": "Repeat Ball"
+  },
+  {
+    "index": 10,
+    "key": "XY_Game_0096_0010",
+    "original": "タイマーボール",
+    "translation": "Timer Ball"
+  },
+  {
+    "index": 11,
+    "key": "XY_Game_0096_0011",
+    "original": "ゴージャスボール",
+    "translation": "Luxury Ball"
+  },
+  {
+    "index": 12,
+    "key": "XY_Game_0096_0012",
+    "original": "プレミアボール",
+    "translation": "Premier Ball"
+  },
+  {
+    "index": 13,
+    "key": "XY_Game_0096_0013",
+    "original": "ダークボール",
+    "translation": "Dusk Ball"
+  },
+  {
+    "index": 14,
+    "key": "XY_Game_0096_0014",
+    "original": "ヒールボール",
+    "translation": "Heal Ball"
+  },
+  {
+    "index": 15,
+    "key": "XY_Game_0096_0015",
+    "original": "クイックボール",
+    "translation": "Quick Ball"
+  },
+  {
+    "index": 16,
+    "key": "XY_Game_0096_0016",
+    "original": "プレシャスボール",
+    "translation": "Cherish Ball"
+  },
+  {
+    "index": 17,
+    "key": "XY_Game_0096_0017",
+    "original": "キズぐすり",
+    "translation": "Potion"
+  },
+  {
+    "index": 18,
+    "key": "XY_Game_0096_0018",
+    "original": "どくけし",
+    "translation": "Antidote"
+  },
+  {
+    "index": 19,
+    "key": "XY_Game_0096_0019",
+    "original": "やけどなおし",
+    "translation": "Burn Heal"
+  },
+  {
+    "index": 20,
+    "key": "XY_Game_0096_0020",
+    "original": "こおりなおし",
+    "translation": "Ice Heal"
+  },
+  {
+    "index": 21,
+    "key": "XY_Game_0096_0021",
+    "original": "ねむけざまし",
+    "translation": "Awakening"
+  },
+  {
+    "index": 22,
+    "key": "XY_Game_0096_0022",
+    "original": "まひなおし",
+    "translation": "Paralyze Heal"
+  },
+  {
+    "index": 23,
+    "key": "XY_Game_0096_0023",
+    "original": "かいふくのくすり",
+    "translation": "Full Restore"
+  },
+  {
+    "index": 24,
+    "key": "XY_Game_0096_0024",
+    "original": "まんたんのくすり",
+    "translation": "Max Potion"
+  },
+  {
+    "index": 25,
+    "key": "XY_Game_0096_0025",
+    "original": "すごいキズぐすり",
+    "translation": "Hyper Potion"
+  },
+  {
+    "index": 26,
+    "key": "XY_Game_0096_0026",
+    "original": "いいキズぐすり",
+    "translation": "Super Potion"
+  },
+  {
+    "index": 27,
+    "key": "XY_Game_0096_0027",
+    "original": "なんでもなおし",
+    "translation": "Full Heal"
+  },
+  {
+    "index": 28,
+    "key": "XY_Game_0096_0028",
+    "original": "げんきのかけら",
+    "translation": "Revive"
+  },
+  {
+    "index": 29,
+    "key": "XY_Game_0096_0029",
+    "original": "げんきのかたまり",
+    "translation": "Max Revive"
+  },
+  {
+    "index": 30,
+    "key": "XY_Game_0096_0030",
+    "original": "おいしいみず",
+    "translation": "Fresh Water"
+  },
+  {
+    "index": 31,
+    "key": "XY_Game_0096_0031",
+    "original": "サイコソーダ",
+    "translation": "Soda Pop"
+  },
+  {
+    "index": 32,
+    "key": "XY_Game_0096_0032",
+    "original": "ミックスオレ",
+    "translation": "Lemonade"
+  },
+  {
+    "index": 33,
+    "key": "XY_Game_0096_0033",
+    "original": "モーモーミルク",
+    "translation": "Moomoo Milk"
+  },
+  {
+    "index": 34,
+    "key": "XY_Game_0096_0034",
+    "original": "ちからのこな",
+    "translation": "Energy Powder"
+  },
+  {
+    "index": 35,
+    "key": "XY_Game_0096_0035",
+    "original": "ちからのねっこ",
+    "translation": "Energy Root"
+  },
+  {
+    "index": 36,
+    "key": "XY_Game_0096_0036",
+    "original": "ばんのうごな",
+    "translation": "Heal Powder"
+  },
+  {
+    "index": 37,
+    "key": "XY_Game_0096_0037",
+    "original": "ふっかつそう",
+    "translation": "Revival Herb"
+  },
+  {
+    "index": 38,
+    "key": "XY_Game_0096_0038",
+    "original": "ピーピーエイド",
+    "translation": "Ether"
+  },
+  {
+    "index": 39,
+    "key": "XY_Game_0096_0039",
+    "original": "ピーピーリカバー",
+    "translation": "Max Ether"
+  },
+  {
+    "index": 40,
+    "key": "XY_Game_0096_0040",
+    "original": "ピーピーエイダー",
+    "translation": "Elixir"
+  },
+  {
+    "index": 41,
+    "key": "XY_Game_0096_0041",
+    "original": "ピーピーマックス",
+    "translation": "Max Elixir"
+  },
+  {
+    "index": 42,
+    "key": "XY_Game_0096_0042",
+    "original": "フエンせんべい",
+    "translation": "Lava Cookie"
+  },
+  {
+    "index": 43,
+    "key": "XY_Game_0096_0043",
+    "original": "きのみジュース",
+    "translation": "Berry Juice"
+  },
+  {
+    "index": 44,
+    "key": "XY_Game_0096_0044",
+    "original": "せいなるはい",
+    "translation": "Sacred Ash"
+  },
+  {
+    "index": 45,
+    "key": "XY_Game_0096_0045",
+    "original": "マックスアップ",
+    "translation": "HP Up"
+  },
+  {
+    "index": 46,
+    "key": "XY_Game_0096_0046",
+    "original": "タウリン",
+    "translation": "Protein"
+  },
+  {
+    "index": 47,
+    "key": "XY_Game_0096_0047",
+    "original": "ブロムヘキシン",
+    "translation": "Iron"
+  },
+  {
+    "index": 48,
+    "key": "XY_Game_0096_0048",
+    "original": "インドメタシン",
+    "translation": "Carbos"
+  },
+  {
+    "index": 49,
+    "key": "XY_Game_0096_0049",
+    "original": "リゾチウム",
+    "translation": "Calcium"
+  },
+  {
+    "index": 50,
+    "key": "XY_Game_0096_0050",
+    "original": "ふしぎなアメ",
+    "translation": "Rare Candy"
+  },
+  {
+    "index": 51,
+    "key": "XY_Game_0096_0051",
+    "original": "ポイントアップ",
+    "translation": "PP Up"
+  },
+  {
+    "index": 52,
+    "key": "XY_Game_0096_0052",
+    "original": "キトサン",
+    "translation": "Zinc"
+  },
+  {
+    "index": 53,
+    "key": "XY_Game_0096_0053",
+    "original": "ポイントマックス",
+    "translation": "PP Max"
+  },
+  {
+    "index": 54,
+    "key": "XY_Game_0096_0054",
+    "original": "もりのヨウカン",
+    "translation": "Old Gateau"
+  },
+  {
+    "index": 55,
+    "key": "XY_Game_0096_0055",
+    "original": "エフェクトガード",
+    "translation": "Guard Spec."
+  },
+  {
+    "index": 56,
+    "key": "XY_Game_0096_0056",
+    "original": "クリティカット",
+    "translation": "Dire Hit"
+  },
+  {
+    "index": 57,
+    "key": "XY_Game_0096_0057",
+    "original": "プラスパワー",
+    "translation": "X Attack"
+  },
+  {
+    "index": 58,
+    "key": "XY_Game_0096_0058",
+    "original": "ディフェンダー",
+    "translation": "X Defense"
+  },
+  {
+    "index": 59,
+    "key": "XY_Game_0096_0059",
+    "original": "スピーダー",
+    "translation": "X Speed"
+  },
+  {
+    "index": 60,
+    "key": "XY_Game_0096_0060",
+    "original": "ヨクアタール",
+    "translation": "X Accuracy"
+  },
+  {
+    "index": 61,
+    "key": "XY_Game_0096_0061",
+    "original": "スペシャルアップ",
+    "translation": "X Sp. Atk"
+  },
+  {
+    "index": 62,
+    "key": "XY_Game_0096_0062",
+    "original": "スペシャルガード",
+    "translation": "X Sp. Def"
+  },
+  {
+    "index": 63,
+    "key": "XY_Game_0096_0063",
+    "original": "ピッピにんぎょう",
+    "translation": "Poké Doll"
+  },
+  {
+    "index": 64,
+    "key": "XY_Game_0096_0064",
+    "original": "エネコのシッポ",
+    "translation": "Fluffy Tail"
+  },
+  {
+    "index": 65,
+    "key": "XY_Game_0096_0065",
+    "original": "あおいビードロ",
+    "translation": "Blue Flute"
+  },
+  {
+    "index": 66,
+    "key": "XY_Game_0096_0066",
+    "original": "きいろビードロ",
+    "translation": "Yellow Flute"
+  },
+  {
+    "index": 67,
+    "key": "XY_Game_0096_0067",
+    "original": "あかいビードロ",
+    "translation": "Red Flute"
+  },
+  {
+    "index": 68,
+    "key": "XY_Game_0096_0068",
+    "original": "くろいビードロ",
+    "translation": "Black Flute"
+  },
+  {
+    "index": 69,
+    "key": "XY_Game_0096_0069",
+    "original": "しろいビードロ",
+    "translation": "White Flute"
+  },
+  {
+    "index": 70,
+    "key": "XY_Game_0096_0070",
+    "original": "あさせのしお",
+    "translation": "Shoal Salt"
+  },
+  {
+    "index": 71,
+    "key": "XY_Game_0096_0071",
+    "original": "あさせのかいがら",
+    "translation": "Shoal Shell"
+  },
+  {
+    "index": 72,
+    "key": "XY_Game_0096_0072",
+    "original": "あかいかけら",
+    "translation": "Red Shard"
+  },
+  {
+    "index": 73,
+    "key": "XY_Game_0096_0073",
+    "original": "あおいかけら",
+    "translation": "Blue Shard"
+  },
+  {
+    "index": 74,
+    "key": "XY_Game_0096_0074",
+    "original": "きいろいかけら",
+    "translation": "Yellow Shard"
+  },
+  {
+    "index": 75,
+    "key": "XY_Game_0096_0075",
+    "original": "みどりのかけら",
+    "translation": "Green Shard"
+  },
+  {
+    "index": 76,
+    "key": "XY_Game_0096_0076",
+    "original": "シルバースプレー",
+    "translation": "Super Repel"
+  },
+  {
+    "index": 77,
+    "key": "XY_Game_0096_0077",
+    "original": "ゴールドスプレー",
+    "translation": "Max Repel"
+  },
+  {
+    "index": 78,
+    "key": "XY_Game_0096_0078",
+    "original": "あなぬけのヒモ",
+    "translation": "Escape Rope"
+  },
+  {
+    "index": 79,
+    "key": "XY_Game_0096_0079",
+    "original": "むしよけスプレー",
+    "translation": "Repel"
+  },
+  {
+    "index": 80,
+    "key": "XY_Game_0096_0080",
+    "original": "たいようのいし",
+    "translation": "Sun Stone"
+  },
+  {
+    "index": 81,
+    "key": "XY_Game_0096_0081",
+    "original": "つきのいし",
+    "translation": "Moon Stone"
+  },
+  {
+    "index": 82,
+    "key": "XY_Game_0096_0082",
+    "original": "ほのおのいし",
+    "translation": "Fire Stone"
+  },
+  {
+    "index": 83,
+    "key": "XY_Game_0096_0083",
+    "original": "かみなりのいし",
+    "translation": "Thunder Stone"
+  },
+  {
+    "index": 84,
+    "key": "XY_Game_0096_0084",
+    "original": "みずのいし",
+    "translation": "Water Stone"
+  },
+  {
+    "index": 85,
+    "key": "XY_Game_0096_0085",
+    "original": "リーフのいし",
+    "translation": "Leaf Stone"
+  },
+  {
+    "index": 86,
+    "key": "XY_Game_0096_0086",
+    "original": "ちいさなキノコ",
+    "translation": "Tiny Mushroom"
+  },
+  {
+    "index": 87,
+    "key": "XY_Game_0096_0087",
+    "original": "おおきなキノコ",
+    "translation": "Big Mushroom"
+  },
+  {
+    "index": 88,
+    "key": "XY_Game_0096_0088",
+    "original": "しんじゅ",
+    "translation": "Pearl"
+  },
+  {
+    "index": 89,
+    "key": "XY_Game_0096_0089",
+    "original": "おおきなしんじゅ",
+    "translation": "Big Pearl"
+  },
+  {
+    "index": 90,
+    "key": "XY_Game_0096_0090",
+    "original": "ほしのすな",
+    "translation": "Stardust"
+  },
+  {
+    "index": 91,
+    "key": "XY_Game_0096_0091",
+    "original": "ほしのかけら",
+    "translation": "Star Piece"
+  },
+  {
+    "index": 92,
+    "key": "XY_Game_0096_0092",
+    "original": "きんのたま",
+    "translation": "Nugget"
+  },
+  {
+    "index": 93,
+    "key": "XY_Game_0096_0093",
+    "original": "ハートのウロコ",
+    "translation": "Heart Scale"
+  },
+  {
+    "index": 94,
+    "key": "XY_Game_0096_0094",
+    "original": "あまいミツ",
+    "translation": "Honey"
+  },
+  {
+    "index": 95,
+    "key": "XY_Game_0096_0095",
+    "original": "すくすくこやし",
+    "translation": "Growth Mulch"
+  },
+  {
+    "index": 96,
+    "key": "XY_Game_0096_0096",
+    "original": "じめじめこやし",
+    "translation": "Damp Mulch"
+  },
+  {
+    "index": 97,
+    "key": "XY_Game_0096_0097",
+    "original": "ながながこやし",
+    "translation": "Stable Mulch"
+  },
+  {
+    "index": 98,
+    "key": "XY_Game_0096_0098",
+    "original": "ねばねばこやし",
+    "translation": "Gooey Mulch"
+  },
+  {
+    "index": 99,
+    "key": "XY_Game_0096_0099",
+    "original": "ねっこのカセキ",
+    "translation": "Root Fossil"
+  },
+  {
+    "index": 100,
+    "key": "XY_Game_0096_0100",
+    "original": "ツメのカセキ",
+    "translation": "Claw Fossil"
+  },
+  {
+    "index": 101,
+    "key": "XY_Game_0096_0101",
+    "original": "かいのカセキ",
+    "translation": "Helix Fossil"
+  },
+  {
+    "index": 102,
+    "key": "XY_Game_0096_0102",
+    "original": "こうらのカセキ",
+    "translation": "Dome Fossil"
+  },
+  {
+    "index": 103,
+    "key": "XY_Game_0096_0103",
+    "original": "ひみつのコハク",
+    "translation": "Old Amber"
+  },
+  {
+    "index": 104,
+    "key": "XY_Game_0096_0104",
+    "original": "たてのカセキ",
+    "translation": "Armor Fossil"
+  },
+  {
+    "index": 105,
+    "key": "XY_Game_0096_0105",
+    "original": "ずがいのカセキ",
+    "translation": "Skull Fossil"
+  },
+  {
+    "index": 106,
+    "key": "XY_Game_0096_0106",
+    "original": "きちょうなホネ",
+    "translation": "Rare Bone"
+  },
+  {
+    "index": 107,
+    "key": "XY_Game_0096_0107",
+    "original": "ひかりのいし",
+    "translation": "Shiny Stone"
+  },
+  {
+    "index": 108,
+    "key": "XY_Game_0096_0108",
+    "original": "やみのいし",
+    "translation": "Dusk Stone"
+  },
+  {
+    "index": 109,
+    "key": "XY_Game_0096_0109",
+    "original": "めざめいし",
+    "translation": "Dawn Stone"
+  },
+  {
+    "index": 110,
+    "key": "XY_Game_0096_0110",
+    "original": "まんまるいし",
+    "translation": "Oval Stone"
+  },
+  {
+    "index": 111,
+    "key": "XY_Game_0096_0111",
+    "original": "かなめいし",
+    "translation": "Odd Keystone"
+  },
+  {
+    "index": 112,
+    "key": "XY_Game_0096_0112",
+    "original": "はっきんだま",
+    "translation": "Griseous Orb"
+  },
+  {
+    "index": 113,
+    "key": "XY_Game_0096_0113",
+    "original": "？？？",
+    "translation": "???"
+  },
+  {
+    "index": 114,
+    "key": "XY_Game_0096_0114",
+    "original": "？？？",
+    "translation": "???"
+  },
+  {
+    "index": 115,
+    "key": "XY_Game_0096_0115",
+    "original": "？？？",
+    "translation": "???"
+  },
+  {
+    "index": 116,
+    "key": "XY_Game_0096_0116",
+    "original": "アクアカセット",
+    "translation": "Douse Drive"
+  },
+  {
+    "index": 117,
+    "key": "XY_Game_0096_0117",
+    "original": "イナズマカセット",
+    "translation": "Shock Drive"
+  },
+  {
+    "index": 118,
+    "key": "XY_Game_0096_0118",
+    "original": "ブレイズカセット",
+    "translation": "Burn Drive"
+  },
+  {
+    "index": 119,
+    "key": "XY_Game_0096_0119",
+    "original": "フリーズカセット",
+    "translation": "Chill Drive"
+  },
+  {
+    "index": 120,
+    "key": "XY_Game_0096_0120",
+    "original": "？？？",
+    "translation": "???"
+  },
+  {
+    "index": 121,
+    "key": "XY_Game_0096_0121",
+    "original": "？？？",
+    "translation": "???"
+  },
+  {
+    "index": 122,
+    "key": "XY_Game_0096_0122",
+    "original": "？？？",
+    "translation": "???"
+  },
+  {
+    "index": 123,
+    "key": "XY_Game_0096_0123",
+    "original": "？？？",
+    "translation": "???"
+  },
+  {
+    "index": 124,
+    "key": "XY_Game_0096_0124",
+    "original": "？？？",
+    "translation": "???"
+  },
+  {
+    "index": 125,
+    "key": "XY_Game_0096_0125",
+    "original": "？？？",
+    "translation": "???"
+  },
+  {
+    "index": 126,
+    "key": "XY_Game_0096_0126",
+    "original": "？？？",
+    "translation": "???"
+  },
+  {
+    "index": 127,
+    "key": "XY_Game_0096_0127",
+    "original": "？？？",
+    "translation": "???"
+  },
+  {
+    "index": 128,
+    "key": "XY_Game_0096_0128",
+    "original": "？？？",
+    "translation": "???"
+  },
+  {
+    "index": 129,
+    "key": "XY_Game_0096_0129",
+    "original": "？？？",
+    "translation": "???"
+  },
+  {
+    "index": 130,
+    "key": "XY_Game_0096_0130",
+    "original": "？？？",
+    "translation": "???"
+  },
+  {
+    "index": 131,
+    "key": "XY_Game_0096_0131",
+    "original": "？？？",
+    "translation": "???"
+  },
+  {
+    "index": 132,
+    "key": "XY_Game_0096_0132",
+    "original": "？？？",
+    "translation": "???"
+  },
+  {
+    "index": 133,
+    "key": "XY_Game_0096_0133",
+    "original": "？？？",
+    "translation": "???"
+  },
+  {
+    "index": 134,
+    "key": "XY_Game_0096_0134",
+    "original": "ハートスイーツ",
+    "translation": "Sweet Heart"
+  },
+  {
+    "index": 135,
+    "key": "XY_Game_0096_0135",
+    "original": "こんごうだま",
+    "translation": "Adamant Orb"
+  },
+  {
+    "index": 136,
+    "key": "XY_Game_0096_0136",
+    "original": "しらたま",
+    "translation": "Lustrous Orb"
+  },
+  {
+    "index": 137,
+    "key": "XY_Game_0096_0137",
+    "original": "はじめてメール",
+    "translation": "Greet Mail"
+  },
+  {
+    "index": 138,
+    "key": "XY_Game_0096_0138",
+    "original": "だいすきメール",
+    "translation": "Favored Mail"
+  },
+  {
+    "index": 139,
+    "key": "XY_Game_0096_0139",
+    "original": "おさそいメール",
+    "translation": "RSVP Mail"
+  },
+  {
+    "index": 140,
+    "key": "XY_Game_0096_0140",
+    "original": "かんしゃメール",
+    "translation": "Thanks Mail"
+  },
+  {
+    "index": 141,
+    "key": "XY_Game_0096_0141",
+    "original": "しつもんメール",
+    "translation": "Inquiry Mail"
+  },
+  {
+    "index": 142,
+    "key": "XY_Game_0096_0142",
+    "original": "おすすめメール",
+    "translation": "Like Mail"
+  },
+  {
+    "index": 143,
+    "key": "XY_Game_0096_0143",
+    "original": "おかえしメール",
+    "translation": "Reply Mail"
+  },
+  {
+    "index": 144,
+    "key": "XY_Game_0096_0144",
+    "original": "ブリッジメールＳ",
+    "translation": "Bridge Mail S"
+  },
+  {
+    "index": 145,
+    "key": "XY_Game_0096_0145",
+    "original": "ブリッジメールＨ",
+    "translation": "Bridge Mail D"
+  },
+  {
+    "index": 146,
+    "key": "XY_Game_0096_0146",
+    "original": "ブリッジメールＣ",
+    "translation": "Bridge Mail T"
+  },
+  {
+    "index": 147,
+    "key": "XY_Game_0096_0147",
+    "original": "ブリッジメールＶ",
+    "translation": "Bridge Mail V"
+  },
+  {
+    "index": 148,
+    "key": "XY_Game_0096_0148",
+    "original": "ブリッジメールＷ",
+    "translation": "Bridge Mail M"
+  },
+  {
+    "index": 149,
+    "key": "XY_Game_0096_0149",
+    "original": "クラボのみ",
+    "translation": "Cheri Berry"
+  },
+  {
+    "index": 150,
+    "key": "XY_Game_0096_0150",
+    "original": "カゴのみ",
+    "translation": "Chesto Berry"
+  },
+  {
+    "index": 151,
+    "key": "XY_Game_0096_0151",
+    "original": "モモンのみ",
+    "translation": "Pecha Berry"
+  },
+  {
+    "index": 152,
+    "key": "XY_Game_0096_0152",
+    "original": "チーゴのみ",
+    "translation": "Rawst Berry"
+  },
+  {
+    "index": 153,
+    "key": "XY_Game_0096_0153",
+    "original": "ナナシのみ",
+    "translation": "Aspear Berry"
+  },
+  {
+    "index": 154,
+    "key": "XY_Game_0096_0154",
+    "original": "ヒメリのみ",
+    "translation": "Leppa Berry"
+  },
+  {
+    "index": 155,
+    "key": "XY_Game_0096_0155",
+    "original": "オレンのみ",
+    "translation": "Oran Berry"
+  },
+  {
+    "index": 156,
+    "key": "XY_Game_0096_0156",
+    "original": "キーのみ",
+    "translation": "Persim Berry"
+  },
+  {
+    "index": 157,
+    "key": "XY_Game_0096_0157",
+    "original": "ラムのみ",
+    "translation": "Lum Berry"
+  },
+  {
+    "index": 158,
+    "key": "XY_Game_0096_0158",
+    "original": "オボンのみ",
+    "translation": "Sitrus Berry"
+  },
+  {
+    "index": 159,
+    "key": "XY_Game_0096_0159",
+    "original": "フィラのみ",
+    "translation": "Figy Berry"
+  },
+  {
+    "index": 160,
+    "key": "XY_Game_0096_0160",
+    "original": "ウイのみ",
+    "translation": "Wiki Berry"
+  },
+  {
+    "index": 161,
+    "key": "XY_Game_0096_0161",
+    "original": "マゴのみ",
+    "translation": "Mago Berry"
+  },
+  {
+    "index": 162,
+    "key": "XY_Game_0096_0162",
+    "original": "バンジのみ",
+    "translation": "Aguav Berry"
+  },
+  {
+    "index": 163,
+    "key": "XY_Game_0096_0163",
+    "original": "イアのみ",
+    "translation": "Iapapa Berry"
+  },
+  {
+    "index": 164,
+    "key": "XY_Game_0096_0164",
+    "original": "ズリのみ",
+    "translation": "Razz Berry"
+  },
+  {
+    "index": 165,
+    "key": "XY_Game_0096_0165",
+    "original": "ブリーのみ",
+    "translation": "Bluk Berry"
+  },
+  {
+    "index": 166,
+    "key": "XY_Game_0096_0166",
+    "original": "ナナのみ",
+    "translation": "Nanab Berry"
+  },
+  {
+    "index": 167,
+    "key": "XY_Game_0096_0167",
+    "original": "セシナのみ",
+    "translation": "Wepear Berry"
+  },
+  {
+    "index": 168,
+    "key": "XY_Game_0096_0168",
+    "original": "パイルのみ",
+    "translation": "Pinap Berry"
+  },
+  {
+    "index": 169,
+    "key": "XY_Game_0096_0169",
+    "original": "ザロクのみ",
+    "translation": "Pomeg Berry"
+  },
+  {
+    "index": 170,
+    "key": "XY_Game_0096_0170",
+    "original": "ネコブのみ",
+    "translation": "Kelpsy Berry"
+  },
+  {
+    "index": 171,
+    "key": "XY_Game_0096_0171",
+    "original": "タポルのみ",
+    "translation": "Qualot Berry"
+  },
+  {
+    "index": 172,
+    "key": "XY_Game_0096_0172",
+    "original": "ロメのみ",
+    "translation": "Hondew Berry"
+  },
+  {
+    "index": 173,
+    "key": "XY_Game_0096_0173",
+    "original": "ウブのみ",
+    "translation": "Grepa Berry"
+  },
+  {
+    "index": 174,
+    "key": "XY_Game_0096_0174",
+    "original": "マトマのみ",
+    "translation": "Tamato Berry"
+  },
+  {
+    "index": 175,
+    "key": "XY_Game_0096_0175",
+    "original": "モコシのみ",
+    "translation": "Cornn Berry"
+  },
+  {
+    "index": 176,
+    "key": "XY_Game_0096_0176",
+    "original": "ゴスのみ",
+    "translation": "Magost Berry"
+  },
+  {
+    "index": 177,
+    "key": "XY_Game_0096_0177",
+    "original": "ラブタのみ",
+    "translation": "Rabuta Berry"
+  },
+  {
+    "index": 178,
+    "key": "XY_Game_0096_0178",
+    "original": "ノメルのみ",
+    "translation": "Nomel Berry"
+  },
+  {
+    "index": 179,
+    "key": "XY_Game_0096_0179",
+    "original": "ノワキのみ",
+    "translation": "Spelon Berry"
+  },
+  {
+    "index": 180,
+    "key": "XY_Game_0096_0180",
+    "original": "シーヤのみ",
+    "translation": "Pamtre Berry"
+  },
+  {
+    "index": 181,
+    "key": "XY_Game_0096_0181",
+    "original": "カイスのみ",
+    "translation": "Watmel Berry"
+  },
+  {
+    "index": 182,
+    "key": "XY_Game_0096_0182",
+    "original": "ドリのみ",
+    "translation": "Durin Berry"
+  },
+  {
+    "index": 183,
+    "key": "XY_Game_0096_0183",
+    "original": "ベリブのみ",
+    "translation": "Belue Berry"
+  },
+  {
+    "index": 184,
+    "key": "XY_Game_0096_0184",
+    "original": "オッカのみ",
+    "translation": "Occa Berry"
+  },
+  {
+    "index": 185,
+    "key": "XY_Game_0096_0185",
+    "original": "イトケのみ",
+    "translation": "Passho Berry"
+  },
+  {
+    "index": 186,
+    "key": "XY_Game_0096_0186",
+    "original": "ソクノのみ",
+    "translation": "Wacan Berry"
+  },
+  {
+    "index": 187,
+    "key": "XY_Game_0096_0187",
+    "original": "リンドのみ",
+    "translation": "Rindo Berry"
+  },
+  {
+    "index": 188,
+    "key": "XY_Game_0096_0188",
+    "original": "ヤチェのみ",
+    "translation": "Yache Berry"
+  },
+  {
+    "index": 189,
+    "key": "XY_Game_0096_0189",
+    "original": "ヨプのみ",
+    "translation": "Chople Berry"
+  },
+  {
+    "index": 190,
+    "key": "XY_Game_0096_0190",
+    "original": "ビアーのみ",
+    "translation": "Kebia Berry"
+  },
+  {
+    "index": 191,
+    "key": "XY_Game_0096_0191",
+    "original": "シュカのみ",
+    "translation": "Shuca Berry"
+  },
+  {
+    "index": 192,
+    "key": "XY_Game_0096_0192",
+    "original": "バコウのみ",
+    "translation": "Coba Berry"
+  },
+  {
+    "index": 193,
+    "key": "XY_Game_0096_0193",
+    "original": "ウタンのみ",
+    "translation": "Payapa Berry"
+  },
+  {
+    "index": 194,
+    "key": "XY_Game_0096_0194",
+    "original": "タンガのみ",
+    "translation": "Tanga Berry"
+  },
+  {
+    "index": 195,
+    "key": "XY_Game_0096_0195",
+    "original": "ヨロギのみ",
+    "translation": "Charti Berry"
+  },
+  {
+    "index": 196,
+    "key": "XY_Game_0096_0196",
+    "original": "カシブのみ",
+    "translation": "Kasib Berry"
+  },
+  {
+    "index": 197,
+    "key": "XY_Game_0096_0197",
+    "original": "ハバンのみ",
+    "translation": "Haban Berry"
+  },
+  {
+    "index": 198,
+    "key": "XY_Game_0096_0198",
+    "original": "ナモのみ",
+    "translation": "Colbur Berry"
+  },
+  {
+    "index": 199,
+    "key": "XY_Game_0096_0199",
+    "original": "リリバのみ",
+    "translation": "Babiri Berry"
+  },
+  {
+    "index": 200,
+    "key": "XY_Game_0096_0200",
+    "original": "ホズのみ",
+    "translation": "Chilan Berry"
+  },
+  {
+    "index": 201,
+    "key": "XY_Game_0096_0201",
+    "original": "チイラのみ",
+    "translation": "Liechi Berry"
+  },
+  {
+    "index": 202,
+    "key": "XY_Game_0096_0202",
+    "original": "リュガのみ",
+    "translation": "Ganlon Berry"
+  },
+  {
+    "index": 203,
+    "key": "XY_Game_0096_0203",
+    "original": "カムラのみ",
+    "translation": "Salac Berry"
+  },
+  {
+    "index": 204,
+    "key": "XY_Game_0096_0204",
+    "original": "ヤタピのみ",
+    "translation": "Petaya Berry"
+  },
+  {
+    "index": 205,
+    "key": "XY_Game_0096_0205",
+    "original": "ズアのみ",
+    "translation": "Apicot Berry"
+  },
+  {
+    "index": 206,
+    "key": "XY_Game_0096_0206",
+    "original": "サンのみ",
+    "translation": "Lansat Berry"
+  },
+  {
+    "index": 207,
+    "key": "XY_Game_0096_0207",
+    "original": "スターのみ",
+    "translation": "Starf Berry"
+  },
+  {
+    "index": 208,
+    "key": "XY_Game_0096_0208",
+    "original": "ナゾのみ",
+    "translation": "Enigma Berry"
+  },
+  {
+    "index": 209,
+    "key": "XY_Game_0096_0209",
+    "original": "ミクルのみ",
+    "translation": "Micle Berry"
+  },
+  {
+    "index": 210,
+    "key": "XY_Game_0096_0210",
+    "original": "イバンのみ",
+    "translation": "Custap Berry"
+  },
+  {
+    "index": 211,
+    "key": "XY_Game_0096_0211",
+    "original": "ジャポのみ",
+    "translation": "Jaboca Berry"
+  },
+  {
+    "index": 212,
+    "key": "XY_Game_0096_0212",
+    "original": "レンブのみ",
+    "translation": "Rowap Berry"
+  },
+  {
+    "index": 213,
+    "key": "XY_Game_0096_0213",
+    "original": "ひかりのこな",
+    "translation": "Bright Powder"
+  },
+  {
+    "index": 214,
+    "key": "XY_Game_0096_0214",
+    "original": "しろいハーブ",
+    "translation": "White Herb"
+  },
+  {
+    "index": 215,
+    "key": "XY_Game_0096_0215",
+    "original": "きょうせいギプス",
+    "translation": "Macho Brace"
+  },
+  {
+    "index": 216,
+    "key": "XY_Game_0096_0216",
+    "original": "がくしゅうそうち",
+    "translation": "Exp. Share"
+  },
+  {
+    "index": 217,
+    "key": "XY_Game_0096_0217",
+    "original": "せんせいのツメ",
+    "translation": "Quick Claw"
+  },
+  {
+    "index": 218,
+    "key": "XY_Game_0096_0218",
+    "original": "やすらぎのすず",
+    "translation": "Soothe Bell"
+  },
+  {
+    "index": 219,
+    "key": "XY_Game_0096_0219",
+    "original": "メンタルハーブ",
+    "translation": "Mental Herb"
+  },
+  {
+    "index": 220,
+    "key": "XY_Game_0096_0220",
+    "original": "こだわりハチマキ",
+    "translation": "Choice Band"
+  },
+  {
+    "index": 221,
+    "key": "XY_Game_0096_0221",
+    "original": "おうじゃのしるし",
+    "translation": "King’s Rock"
+  },
+  {
+    "index": 222,
+    "key": "XY_Game_0096_0222",
+    "original": "ぎんのこな",
+    "translation": "Silver Powder"
+  },
+  {
+    "index": 223,
+    "key": "XY_Game_0096_0223",
+    "original": "おまもりこばん",
+    "translation": "Amulet Coin"
+  },
+  {
+    "index": 224,
+    "key": "XY_Game_0096_0224",
+    "original": "きよめのおふだ",
+    "translation": "Cleanse Tag"
+  },
+  {
+    "index": 225,
+    "key": "XY_Game_0096_0225",
+    "original": "こころのしずく",
+    "translation": "Soul Dew"
+  },
+  {
+    "index": 226,
+    "key": "XY_Game_0096_0226",
+    "original": "しんかいのキバ",
+    "translation": "Deep Sea Tooth"
+  },
+  {
+    "index": 227,
+    "key": "XY_Game_0096_0227",
+    "original": "しんかいのウロコ",
+    "translation": "Deep Sea Scale"
+  },
+  {
+    "index": 228,
+    "key": "XY_Game_0096_0228",
+    "original": "けむりだま",
+    "translation": "Smoke Ball"
+  },
+  {
+    "index": 229,
+    "key": "XY_Game_0096_0229",
+    "original": "かわらずのいし",
+    "translation": "Everstone"
+  },
+  {
+    "index": 230,
+    "key": "XY_Game_0096_0230",
+    "original": "きあいのハチマキ",
+    "translation": "Focus Band"
+  },
+  {
+    "index": 231,
+    "key": "XY_Game_0096_0231",
+    "original": "しあわせタマゴ",
+    "translation": "Lucky Egg"
+  },
+  {
+    "index": 232,
+    "key": "XY_Game_0096_0232",
+    "original": "ピントレンズ",
+    "translation": "Scope Lens"
+  },
+  {
+    "index": 233,
+    "key": "XY_Game_0096_0233",
+    "original": "メタルコート",
+    "translation": "Metal Coat"
+  },
+  {
+    "index": 234,
+    "key": "XY_Game_0096_0234",
+    "original": "たべのこし",
+    "translation": "Leftovers"
+  },
+  {
+    "index": 235,
+    "key": "XY_Game_0096_0235",
+    "original": "りゅうのウロコ",
+    "translation": "Dragon Scale"
+  },
+  {
+    "index": 236,
+    "key": "XY_Game_0096_0236",
+    "original": "でんきだま",
+    "translation": "Light Ball"
+  },
+  {
+    "index": 237,
+    "key": "XY_Game_0096_0237",
+    "original": "やわらかいすな",
+    "translation": "Soft Sand"
+  },
+  {
+    "index": 238,
+    "key": "XY_Game_0096_0238",
+    "original": "かたいいし",
+    "translation": "Hard Stone"
+  },
+  {
+    "index": 239,
+    "key": "XY_Game_0096_0239",
+    "original": "きせきのタネ",
+    "translation": "Miracle Seed"
+  },
+  {
+    "index": 240,
+    "key": "XY_Game_0096_0240",
+    "original": "くろいメガネ",
+    "translation": "Black Glasses"
+  },
+  {
+    "index": 241,
+    "key": "XY_Game_0096_0241",
+    "original": "くろおび",
+    "translation": "Black Belt"
+  },
+  {
+    "index": 242,
+    "key": "XY_Game_0096_0242",
+    "original": "じしゃく",
+    "translation": "Magnet"
+  },
+  {
+    "index": 243,
+    "key": "XY_Game_0096_0243",
+    "original": "しんぴのしずく",
+    "translation": "Mystic Water"
+  },
+  {
+    "index": 244,
+    "key": "XY_Game_0096_0244",
+    "original": "するどいくちばし",
+    "translation": "Sharp Beak"
+  },
+  {
+    "index": 245,
+    "key": "XY_Game_0096_0245",
+    "original": "どくバリ",
+    "translation": "Poison Barb"
+  },
+  {
+    "index": 246,
+    "key": "XY_Game_0096_0246",
+    "original": "とけないこおり",
+    "translation": "Never-Melt Ice"
+  },
+  {
+    "index": 247,
+    "key": "XY_Game_0096_0247",
+    "original": "のろいのおふだ",
+    "translation": "Spell Tag"
+  },
+  {
+    "index": 248,
+    "key": "XY_Game_0096_0248",
+    "original": "まがったスプーン",
+    "translation": "Twisted Spoon"
+  },
+  {
+    "index": 249,
+    "key": "XY_Game_0096_0249",
+    "original": "もくたん",
+    "translation": "Charcoal"
+  },
+  {
+    "index": 250,
+    "key": "XY_Game_0096_0250",
+    "original": "りゅうのキバ",
+    "translation": "Dragon Fang"
+  },
+  {
+    "index": 251,
+    "key": "XY_Game_0096_0251",
+    "original": "シルクのスカーフ",
+    "translation": "Silk Scarf"
+  },
+  {
+    "index": 252,
+    "key": "XY_Game_0096_0252",
+    "original": "アップグレード",
+    "translation": "Up-Grade"
+  },
+  {
+    "index": 253,
+    "key": "XY_Game_0096_0253",
+    "original": "かいがらのすず",
+    "translation": "Shell Bell"
+  },
+  {
+    "index": 254,
+    "key": "XY_Game_0096_0254",
+    "original": "うしおのおこう",
+    "translation": "Sea Incense"
+  },
+  {
+    "index": 255,
+    "key": "XY_Game_0096_0255",
+    "original": "のんきのおこう",
+    "translation": "Lax Incense"
+  },
+  {
+    "index": 256,
+    "key": "XY_Game_0096_0256",
+    "original": "ラッキーパンチ",
+    "translation": "Lucky Punch"
+  },
+  {
+    "index": 257,
+    "key": "XY_Game_0096_0257",
+    "original": "メタルパウダー",
+    "translation": "Metal Powder"
+  },
+  {
+    "index": 258,
+    "key": "XY_Game_0096_0258",
+    "original": "ふといホネ",
+    "translation": "Thick Club"
+  },
+  {
+    "index": 259,
+    "key": "XY_Game_0096_0259",
+    "original": "ながねぎ",
+    "translation": "Stick"
+  },
+  {
+    "index": 260,
+    "key": "XY_Game_0096_0260",
+    "original": "あかいバンダナ",
+    "translation": "Red Scarf"
+  },
+  {
+    "index": 261,
+    "key": "XY_Game_0096_0261",
+    "original": "あおいバンダナ",
+    "translation": "Blue Scarf"
+  },
+  {
+    "index": 262,
+    "key": "XY_Game_0096_0262",
+    "original": "ピンクのバンダナ",
+    "translation": "Pink Scarf"
+  },
+  {
+    "index": 263,
+    "key": "XY_Game_0096_0263",
+    "original": "みどりのバンダナ",
+    "translation": "Green Scarf"
+  },
+  {
+    "index": 264,
+    "key": "XY_Game_0096_0264",
+    "original": "きいろのバンダナ",
+    "translation": "Yellow Scarf"
+  },
+  {
+    "index": 265,
+    "key": "XY_Game_0096_0265",
+    "original": "こうかくレンズ",
+    "translation": "Wide Lens"
+  },
+  {
+    "index": 266,
+    "key": "XY_Game_0096_0266",
+    "original": "ちからのハチマキ",
+    "translation": "Muscle Band"
+  },
+  {
+    "index": 267,
+    "key": "XY_Game_0096_0267",
+    "original": "ものしりメガネ",
+    "translation": "Wise Glasses"
+  },
+  {
+    "index": 268,
+    "key": "XY_Game_0096_0268",
+    "original": "たつじんのおび",
+    "translation": "Expert Belt"
+  },
+  {
+    "index": 269,
+    "key": "XY_Game_0096_0269",
+    "original": "ひかりのねんど",
+    "translation": "Light Clay"
+  },
+  {
+    "index": 270,
+    "key": "XY_Game_0096_0270",
+    "original": "いのちのたま",
+    "translation": "Life Orb"
+  },
+  {
+    "index": 271,
+    "key": "XY_Game_0096_0271",
+    "original": "パワフルハーブ",
+    "translation": "Power Herb"
+  },
+  {
+    "index": 272,
+    "key": "XY_Game_0096_0272",
+    "original": "どくどくだま",
+    "translation": "Toxic Orb"
+  },
+  {
+    "index": 273,
+    "key": "XY_Game_0096_0273",
+    "original": "かえんだま",
+    "translation": "Flame Orb"
+  },
+  {
+    "index": 274,
+    "key": "XY_Game_0096_0274",
+    "original": "スピードパウダー",
+    "translation": "Quick Powder"
+  },
+  {
+    "index": 275,
+    "key": "XY_Game_0096_0275",
+    "original": "きあいのタスキ",
+    "translation": "Focus Sash"
+  },
+  {
+    "index": 276,
+    "key": "XY_Game_0096_0276",
+    "original": "フォーカスレンズ",
+    "translation": "Zoom Lens"
+  },
+  {
+    "index": 277,
+    "key": "XY_Game_0096_0277",
+    "original": "メトロノーム",
+    "translation": "Metronome"
+  },
+  {
+    "index": 278,
+    "key": "XY_Game_0096_0278",
+    "original": "くろいてっきゅう",
+    "translation": "Iron Ball"
+  },
+  {
+    "index": 279,
+    "key": "XY_Game_0096_0279",
+    "original": "こうこうのしっぽ",
+    "translation": "Lagging Tail"
+  },
+  {
+    "index": 280,
+    "key": "XY_Game_0096_0280",
+    "original": "あかいいと",
+    "translation": "Destiny Knot"
+  },
+  {
+    "index": 281,
+    "key": "XY_Game_0096_0281",
+    "original": "くろいヘドロ",
+    "translation": "Black Sludge"
+  },
+  {
+    "index": 282,
+    "key": "XY_Game_0096_0282",
+    "original": "つめたいいわ",
+    "translation": "Icy Rock"
+  },
+  {
+    "index": 283,
+    "key": "XY_Game_0096_0283",
+    "original": "さらさらいわ",
+    "translation": "Smooth Rock"
+  },
+  {
+    "index": 284,
+    "key": "XY_Game_0096_0284",
+    "original": "あついいわ",
+    "translation": "Heat Rock"
+  },
+  {
+    "index": 285,
+    "key": "XY_Game_0096_0285",
+    "original": "しめったいわ",
+    "translation": "Damp Rock"
+  },
+  {
+    "index": 286,
+    "key": "XY_Game_0096_0286",
+    "original": "ねばりのかぎづめ",
+    "translation": "Grip Claw"
+  },
+  {
+    "index": 287,
+    "key": "XY_Game_0096_0287",
+    "original": "こだわりスカーフ",
+    "translation": "Choice Scarf"
+  },
+  {
+    "index": 288,
+    "key": "XY_Game_0096_0288",
+    "original": "くっつきバリ",
+    "translation": "Sticky Barb"
+  },
+  {
+    "index": 289,
+    "key": "XY_Game_0096_0289",
+    "original": "パワーリスト",
+    "translation": "Power Bracer"
+  },
+  {
+    "index": 290,
+    "key": "XY_Game_0096_0290",
+    "original": "パワーベルト",
+    "translation": "Power Belt"
+  },
+  {
+    "index": 291,
+    "key": "XY_Game_0096_0291",
+    "original": "パワーレンズ",
+    "translation": "Power Lens"
+  },
+  {
+    "index": 292,
+    "key": "XY_Game_0096_0292",
+    "original": "パワーバンド",
+    "translation": "Power Band"
+  },
+  {
+    "index": 293,
+    "key": "XY_Game_0096_0293",
+    "original": "パワーアンクル",
+    "translation": "Power Anklet"
+  },
+  {
+    "index": 294,
+    "key": "XY_Game_0096_0294",
+    "original": "パワーウエイト",
+    "translation": "Power Weight"
+  },
+  {
+    "index": 295,
+    "key": "XY_Game_0096_0295",
+    "original": "きれいなぬけがら",
+    "translation": "Shed Shell"
+  },
+  {
+    "index": 296,
+    "key": "XY_Game_0096_0296",
+    "original": "おおきなねっこ",
+    "translation": "Big Root"
+  },
+  {
+    "index": 297,
+    "key": "XY_Game_0096_0297",
+    "original": "こだわりメガネ",
+    "translation": "Choice Specs"
+  },
+  {
+    "index": 298,
+    "key": "XY_Game_0096_0298",
+    "original": "ひのたまプレート",
+    "translation": "Flame Plate"
+  },
+  {
+    "index": 299,
+    "key": "XY_Game_0096_0299",
+    "original": "しずくプレート",
+    "translation": "Splash Plate"
+  },
+  {
+    "index": 300,
+    "key": "XY_Game_0096_0300",
+    "original": "いかずちプレート",
+    "translation": "Zap Plate"
+  },
+  {
+    "index": 301,
+    "key": "XY_Game_0096_0301",
+    "original": "みどりのプレート",
+    "translation": "Meadow Plate"
+  },
+  {
+    "index": 302,
+    "key": "XY_Game_0096_0302",
+    "original": "つららのプレート",
+    "translation": "Icicle Plate"
+  },
+  {
+    "index": 303,
+    "key": "XY_Game_0096_0303",
+    "original": "こぶしのプレート",
+    "translation": "Fist Plate"
+  },
+  {
+    "index": 304,
+    "key": "XY_Game_0096_0304",
+    "original": "もうどくプレート",
+    "translation": "Toxic Plate"
+  },
+  {
+    "index": 305,
+    "key": "XY_Game_0096_0305",
+    "original": "だいちのプレート",
+    "translation": "Earth Plate"
+  },
+  {
+    "index": 306,
+    "key": "XY_Game_0096_0306",
+    "original": "あおぞらプレート",
+    "translation": "Sky Plate"
+  },
+  {
+    "index": 307,
+    "key": "XY_Game_0096_0307",
+    "original": "ふしぎのプレート",
+    "translation": "Mind Plate"
+  },
+  {
+    "index": 308,
+    "key": "XY_Game_0096_0308",
+    "original": "たまむしプレート",
+    "translation": "Insect Plate"
+  },
+  {
+    "index": 309,
+    "key": "XY_Game_0096_0309",
+    "original": "がんせきプレート",
+    "translation": "Stone Plate"
+  },
+  {
+    "index": 310,
+    "key": "XY_Game_0096_0310",
+    "original": "もののけプレート",
+    "translation": "Spooky Plate"
+  },
+  {
+    "index": 311,
+    "key": "XY_Game_0096_0311",
+    "original": "りゅうのプレート",
+    "translation": "Draco Plate"
+  },
+  {
+    "index": 312,
+    "key": "XY_Game_0096_0312",
+    "original": "こわもてプレート",
+    "translation": "Dread Plate"
+  },
+  {
+    "index": 313,
+    "key": "XY_Game_0096_0313",
+    "original": "こうてつプレート",
+    "translation": "Iron Plate"
+  },
+  {
+    "index": 314,
+    "key": "XY_Game_0096_0314",
+    "original": "あやしいおこう",
+    "translation": "Odd Incense"
+  },
+  {
+    "index": 315,
+    "key": "XY_Game_0096_0315",
+    "original": "がんせきおこう",
+    "translation": "Rock Incense"
+  },
+  {
+    "index": 316,
+    "key": "XY_Game_0096_0316",
+    "original": "まんぷくおこう",
+    "translation": "Full Incense"
+  },
+  {
+    "index": 317,
+    "key": "XY_Game_0096_0317",
+    "original": "さざなみのおこう",
+    "translation": "Wave Incense"
+  },
+  {
+    "index": 318,
+    "key": "XY_Game_0096_0318",
+    "original": "おはなのおこう",
+    "translation": "Rose Incense"
+  },
+  {
+    "index": 319,
+    "key": "XY_Game_0096_0319",
+    "original": "こううんのおこう",
+    "translation": "Luck Incense"
+  },
+  {
+    "index": 320,
+    "key": "XY_Game_0096_0320",
+    "original": "きよめのおこう",
+    "translation": "Pure Incense"
+  },
+  {
+    "index": 321,
+    "key": "XY_Game_0096_0321",
+    "original": "プロテクター",
+    "translation": "Protector"
+  },
+  {
+    "index": 322,
+    "key": "XY_Game_0096_0322",
+    "original": "エレキブースター",
+    "translation": "Electirizer"
+  },
+  {
+    "index": 323,
+    "key": "XY_Game_0096_0323",
+    "original": "マグマブースター",
+    "translation": "Magmarizer"
+  },
+  {
+    "index": 324,
+    "key": "XY_Game_0096_0324",
+    "original": "あやしいパッチ",
+    "translation": "Dubious Disc"
+  },
+  {
+    "index": 325,
+    "key": "XY_Game_0096_0325",
+    "original": "れいかいのぬの",
+    "translation": "Reaper Cloth"
+  },
+  {
+    "index": 326,
+    "key": "XY_Game_0096_0326",
+    "original": "するどいツメ",
+    "translation": "Razor Claw"
+  },
+  {
+    "index": 327,
+    "key": "XY_Game_0096_0327",
+    "original": "するどいキバ",
+    "translation": "Razor Fang"
+  },
+  {
+    "index": 328,
+    "key": "XY_Game_0096_0328",
+    "original": "わざマシン０１",
+    "translation": "TM01"
+  },
+  {
+    "index": 329,
+    "key": "XY_Game_0096_0329",
+    "original": "わざマシン０２",
+    "translation": "TM02"
+  },
+  {
+    "index": 330,
+    "key": "XY_Game_0096_0330",
+    "original": "わざマシン０３",
+    "translation": "TM03"
+  },
+  {
+    "index": 331,
+    "key": "XY_Game_0096_0331",
+    "original": "わざマシン０４",
+    "translation": "TM04"
+  },
+  {
+    "index": 332,
+    "key": "XY_Game_0096_0332",
+    "original": "わざマシン０５",
+    "translation": "TM05"
+  },
+  {
+    "index": 333,
+    "key": "XY_Game_0096_0333",
+    "original": "わざマシン０６",
+    "translation": "TM06"
+  },
+  {
+    "index": 334,
+    "key": "XY_Game_0096_0334",
+    "original": "わざマシン０７",
+    "translation": "TM07"
+  },
+  {
+    "index": 335,
+    "key": "XY_Game_0096_0335",
+    "original": "わざマシン０８",
+    "translation": "TM08"
+  },
+  {
+    "index": 336,
+    "key": "XY_Game_0096_0336",
+    "original": "わざマシン０９",
+    "translation": "TM09"
+  },
+  {
+    "index": 337,
+    "key": "XY_Game_0096_0337",
+    "original": "わざマシン１０",
+    "translation": "TM10"
+  },
+  {
+    "index": 338,
+    "key": "XY_Game_0096_0338",
+    "original": "わざマシン１１",
+    "translation": "TM11"
+  },
+  {
+    "index": 339,
+    "key": "XY_Game_0096_0339",
+    "original": "わざマシン１２",
+    "translation": "TM12"
+  },
+  {
+    "index": 340,
+    "key": "XY_Game_0096_0340",
+    "original": "わざマシン１３",
+    "translation": "TM13"
+  },
+  {
+    "index": 341,
+    "key": "XY_Game_0096_0341",
+    "original": "わざマシン１４",
+    "translation": "TM14"
+  },
+  {
+    "index": 342,
+    "key": "XY_Game_0096_0342",
+    "original": "わざマシン１５",
+    "translation": "TM15"
+  },
+  {
+    "index": 343,
+    "key": "XY_Game_0096_0343",
+    "original": "わざマシン１６",
+    "translation": "TM16"
+  },
+  {
+    "index": 344,
+    "key": "XY_Game_0096_0344",
+    "original": "わざマシン１７",
+    "translation": "TM17"
+  },
+  {
+    "index": 345,
+    "key": "XY_Game_0096_0345",
+    "original": "わざマシン１８",
+    "translation": "TM18"
+  },
+  {
+    "index": 346,
+    "key": "XY_Game_0096_0346",
+    "original": "わざマシン１９",
+    "translation": "TM19"
+  },
+  {
+    "index": 347,
+    "key": "XY_Game_0096_0347",
+    "original": "わざマシン２０",
+    "translation": "TM20"
+  },
+  {
+    "index": 348,
+    "key": "XY_Game_0096_0348",
+    "original": "わざマシン２１",
+    "translation": "TM21"
+  },
+  {
+    "index": 349,
+    "key": "XY_Game_0096_0349",
+    "original": "わざマシン２２",
+    "translation": "TM22"
+  },
+  {
+    "index": 350,
+    "key": "XY_Game_0096_0350",
+    "original": "わざマシン２３",
+    "translation": "TM23"
+  },
+  {
+    "index": 351,
+    "key": "XY_Game_0096_0351",
+    "original": "わざマシン２４",
+    "translation": "TM24"
+  },
+  {
+    "index": 352,
+    "key": "XY_Game_0096_0352",
+    "original": "わざマシン２５",
+    "translation": "TM25"
+  },
+  {
+    "index": 353,
+    "key": "XY_Game_0096_0353",
+    "original": "わざマシン２６",
+    "translation": "TM26"
+  },
+  {
+    "index": 354,
+    "key": "XY_Game_0096_0354",
+    "original": "わざマシン２７",
+    "translation": "TM27"
+  },
+  {
+    "index": 355,
+    "key": "XY_Game_0096_0355",
+    "original": "わざマシン２８",
+    "translation": "TM28"
+  },
+  {
+    "index": 356,
+    "key": "XY_Game_0096_0356",
+    "original": "わざマシン２９",
+    "translation": "TM29"
+  },
+  {
+    "index": 357,
+    "key": "XY_Game_0096_0357",
+    "original": "わざマシン３０",
+    "translation": "TM30"
+  },
+  {
+    "index": 358,
+    "key": "XY_Game_0096_0358",
+    "original": "わざマシン３１",
+    "translation": "TM31"
+  },
+  {
+    "index": 359,
+    "key": "XY_Game_0096_0359",
+    "original": "わざマシン３２",
+    "translation": "TM32"
+  },
+  {
+    "index": 360,
+    "key": "XY_Game_0096_0360",
+    "original": "わざマシン３３",
+    "translation": "TM33"
+  },
+  {
+    "index": 361,
+    "key": "XY_Game_0096_0361",
+    "original": "わざマシン３４",
+    "translation": "TM34"
+  },
+  {
+    "index": 362,
+    "key": "XY_Game_0096_0362",
+    "original": "わざマシン３５",
+    "translation": "TM35"
+  },
+  {
+    "index": 363,
+    "key": "XY_Game_0096_0363",
+    "original": "わざマシン３６",
+    "translation": "TM36"
+  },
+  {
+    "index": 364,
+    "key": "XY_Game_0096_0364",
+    "original": "わざマシン３７",
+    "translation": "TM37"
+  },
+  {
+    "index": 365,
+    "key": "XY_Game_0096_0365",
+    "original": "わざマシン３８",
+    "translation": "TM38"
+  },
+  {
+    "index": 366,
+    "key": "XY_Game_0096_0366",
+    "original": "わざマシン３９",
+    "translation": "TM39"
+  },
+  {
+    "index": 367,
+    "key": "XY_Game_0096_0367",
+    "original": "わざマシン４０",
+    "translation": "TM40"
+  },
+  {
+    "index": 368,
+    "key": "XY_Game_0096_0368",
+    "original": "わざマシン４１",
+    "translation": "TM41"
+  },
+  {
+    "index": 369,
+    "key": "XY_Game_0096_0369",
+    "original": "わざマシン４２",
+    "translation": "TM42"
+  },
+  {
+    "index": 370,
+    "key": "XY_Game_0096_0370",
+    "original": "わざマシン４３",
+    "translation": "TM43"
+  },
+  {
+    "index": 371,
+    "key": "XY_Game_0096_0371",
+    "original": "わざマシン４４",
+    "translation": "TM44"
+  },
+  {
+    "index": 372,
+    "key": "XY_Game_0096_0372",
+    "original": "わざマシン４５",
+    "translation": "TM45"
+  },
+  {
+    "index": 373,
+    "key": "XY_Game_0096_0373",
+    "original": "わざマシン４６",
+    "translation": "TM46"
+  },
+  {
+    "index": 374,
+    "key": "XY_Game_0096_0374",
+    "original": "わざマシン４７",
+    "translation": "TM47"
+  },
+  {
+    "index": 375,
+    "key": "XY_Game_0096_0375",
+    "original": "わざマシン４８",
+    "translation": "TM48"
+  },
+  {
+    "index": 376,
+    "key": "XY_Game_0096_0376",
+    "original": "わざマシン４９",
+    "translation": "TM49"
+  },
+  {
+    "index": 377,
+    "key": "XY_Game_0096_0377",
+    "original": "わざマシン５０",
+    "translation": "TM50"
+  },
+  {
+    "index": 378,
+    "key": "XY_Game_0096_0378",
+    "original": "わざマシン５１",
+    "translation": "TM51"
+  },
+  {
+    "index": 379,
+    "key": "XY_Game_0096_0379",
+    "original": "わざマシン５２",
+    "translation": "TM52"
+  },
+  {
+    "index": 380,
+    "key": "XY_Game_0096_0380",
+    "original": "わざマシン５３",
+    "translation": "TM53"
+  },
+  {
+    "index": 381,
+    "key": "XY_Game_0096_0381",
+    "original": "わざマシン５４",
+    "translation": "TM54"
+  },
+  {
+    "index": 382,
+    "key": "XY_Game_0096_0382",
+    "original": "わざマシン５５",
+    "translation": "TM55"
+  },
+  {
+    "index": 383,
+    "key": "XY_Game_0096_0383",
+    "original": "わざマシン５６",
+    "translation": "TM56"
+  },
+  {
+    "index": 384,
+    "key": "XY_Game_0096_0384",
+    "original": "わざマシン５７",
+    "translation": "TM57"
+  },
+  {
+    "index": 385,
+    "key": "XY_Game_0096_0385",
+    "original": "わざマシン５８",
+    "translation": "TM58"
+  },
+  {
+    "index": 386,
+    "key": "XY_Game_0096_0386",
+    "original": "わざマシン５９",
+    "translation": "TM59"
+  },
+  {
+    "index": 387,
+    "key": "XY_Game_0096_0387",
+    "original": "わざマシン６０",
+    "translation": "TM60"
+  },
+  {
+    "index": 388,
+    "key": "XY_Game_0096_0388",
+    "original": "わざマシン６１",
+    "translation": "TM61"
+  },
+  {
+    "index": 389,
+    "key": "XY_Game_0096_0389",
+    "original": "わざマシン６２",
+    "translation": "TM62"
+  },
+  {
+    "index": 390,
+    "key": "XY_Game_0096_0390",
+    "original": "わざマシン６３",
+    "translation": "TM63"
+  },
+  {
+    "index": 391,
+    "key": "XY_Game_0096_0391",
+    "original": "わざマシン６４",
+    "translation": "TM64"
+  },
+  {
+    "index": 392,
+    "key": "XY_Game_0096_0392",
+    "original": "わざマシン６５",
+    "translation": "TM65"
+  },
+  {
+    "index": 393,
+    "key": "XY_Game_0096_0393",
+    "original": "わざマシン６６",
+    "translation": "TM66"
+  },
+  {
+    "index": 394,
+    "key": "XY_Game_0096_0394",
+    "original": "わざマシン６７",
+    "translation": "TM67"
+  },
+  {
+    "index": 395,
+    "key": "XY_Game_0096_0395",
+    "original": "わざマシン６８",
+    "translation": "TM68"
+  },
+  {
+    "index": 396,
+    "key": "XY_Game_0096_0396",
+    "original": "わざマシン６９",
+    "translation": "TM69"
+  },
+  {
+    "index": 397,
+    "key": "XY_Game_0096_0397",
+    "original": "わざマシン７０",
+    "translation": "TM70"
+  },
+  {
+    "index": 398,
+    "key": "XY_Game_0096_0398",
+    "original": "わざマシン７１",
+    "translation": "TM71"
+  },
+  {
+    "index": 399,
+    "key": "XY_Game_0096_0399",
+    "original": "わざマシン７２",
+    "translation": "TM72"
+  },
+  {
+    "index": 400,
+    "key": "XY_Game_0096_0400",
+    "original": "わざマシン７３",
+    "translation": "TM73"
+  },
+  {
+    "index": 401,
+    "key": "XY_Game_0096_0401",
+    "original": "わざマシン７４",
+    "translation": "TM74"
+  },
+  {
+    "index": 402,
+    "key": "XY_Game_0096_0402",
+    "original": "わざマシン７５",
+    "translation": "TM75"
+  },
+  {
+    "index": 403,
+    "key": "XY_Game_0096_0403",
+    "original": "わざマシン７６",
+    "translation": "TM76"
+  },
+  {
+    "index": 404,
+    "key": "XY_Game_0096_0404",
+    "original": "わざマシン７７",
+    "translation": "TM77"
+  },
+  {
+    "index": 405,
+    "key": "XY_Game_0096_0405",
+    "original": "わざマシン７８",
+    "translation": "TM78"
+  },
+  {
+    "index": 406,
+    "key": "XY_Game_0096_0406",
+    "original": "わざマシン７９",
+    "translation": "TM79"
+  },
+  {
+    "index": 407,
+    "key": "XY_Game_0096_0407",
+    "original": "わざマシン８０",
+    "translation": "TM80"
+  },
+  {
+    "index": 408,
+    "key": "XY_Game_0096_0408",
+    "original": "わざマシン８１",
+    "translation": "TM81"
+  },
+  {
+    "index": 409,
+    "key": "XY_Game_0096_0409",
+    "original": "わざマシン８２",
+    "translation": "TM82"
+  },
+  {
+    "index": 410,
+    "key": "XY_Game_0096_0410",
+    "original": "わざマシン８３",
+    "translation": "TM83"
+  },
+  {
+    "index": 411,
+    "key": "XY_Game_0096_0411",
+    "original": "わざマシン８４",
+    "translation": "TM84"
+  },
+  {
+    "index": 412,
+    "key": "XY_Game_0096_0412",
+    "original": "わざマシン８５",
+    "translation": "TM85"
+  },
+  {
+    "index": 413,
+    "key": "XY_Game_0096_0413",
+    "original": "わざマシン８６",
+    "translation": "TM86"
+  },
+  {
+    "index": 414,
+    "key": "XY_Game_0096_0414",
+    "original": "わざマシン８７",
+    "translation": "TM87"
+  },
+  {
+    "index": 415,
+    "key": "XY_Game_0096_0415",
+    "original": "わざマシン８８",
+    "translation": "TM88"
+  },
+  {
+    "index": 416,
+    "key": "XY_Game_0096_0416",
+    "original": "わざマシン８９",
+    "translation": "TM89"
+  },
+  {
+    "index": 417,
+    "key": "XY_Game_0096_0417",
+    "original": "わざマシン９０",
+    "translation": "TM90"
+  },
+  {
+    "index": 418,
+    "key": "XY_Game_0096_0418",
+    "original": "わざマシン９１",
+    "translation": "TM91"
+  },
+  {
+    "index": 419,
+    "key": "XY_Game_0096_0419",
+    "original": "わざマシン９２",
+    "translation": "TM92"
+  },
+  {
+    "index": 420,
+    "key": "XY_Game_0096_0420",
+    "original": "ひでんマシン０１",
+    "translation": "HM01"
+  },
+  {
+    "index": 421,
+    "key": "XY_Game_0096_0421",
+    "original": "ひでんマシン０２",
+    "translation": "HM02"
+  },
+  {
+    "index": 422,
+    "key": "XY_Game_0096_0422",
+    "original": "ひでんマシン０３",
+    "translation": "HM03"
+  },
+  {
+    "index": 423,
+    "key": "XY_Game_0096_0423",
+    "original": "ひでんマシン０４",
+    "translation": "HM04"
+  },
+  {
+    "index": 424,
+    "key": "XY_Game_0096_0424",
+    "original": "ひでんマシン０５",
+    "translation": "HM05"
+  },
+  {
+    "index": 425,
+    "key": "XY_Game_0096_0425",
+    "original": "ひでんマシン０６",
+    "translation": "HM06"
+  },
+  {
+    "index": 426,
+    "key": "XY_Game_0096_0426",
+    "original": "？？？",
+    "translation": "???"
+  },
+  {
+    "index": 427,
+    "key": "XY_Game_0096_0427",
+    "original": "？？？",
+    "translation": "???"
+  },
+  {
+    "index": 428,
+    "key": "XY_Game_0096_0428",
+    "original": "たんけんセット",
+    "translation": "Explorer Kit"
+  },
+  {
+    "index": 429,
+    "key": "XY_Game_0096_0429",
+    "original": "たからぶくろ",
+    "translation": "Loot Sack"
+  },
+  {
+    "index": 430,
+    "key": "XY_Game_0096_0430",
+    "original": "ルールブック",
+    "translation": "Rule Book"
+  },
+  {
+    "index": 431,
+    "key": "XY_Game_0096_0431",
+    "original": "ポケトレ",
+    "translation": "Poké Radar"
+  },
+  {
+    "index": 432,
+    "key": "XY_Game_0096_0432",
+    "original": "ポイントカード",
+    "translation": "Point Card"
+  },
+  {
+    "index": 433,
+    "key": "XY_Game_0096_0433",
+    "original": "ぼうけんノート",
+    "translation": "Journal"
+  },
+  {
+    "index": 434,
+    "key": "XY_Game_0096_0434",
+    "original": "シールいれ",
+    "translation": "Seal Case"
+  },
+  {
+    "index": 435,
+    "key": "XY_Game_0096_0435",
+    "original": "アクセサリーいれ",
+    "translation": "Fashion Case"
+  },
+  {
+    "index": 436,
+    "key": "XY_Game_0096_0436",
+    "original": "シールぶくろ",
+    "translation": "Seal Bag"
+  },
+  {
+    "index": 437,
+    "key": "XY_Game_0096_0437",
+    "original": "ともだちてちょう",
+    "translation": "Pal Pad"
+  },
+  {
+    "index": 438,
+    "key": "XY_Game_0096_0438",
+    "original": "はつでんしょキー",
+    "translation": "Works Key"
+  },
+  {
+    "index": 439,
+    "key": "XY_Game_0096_0439",
+    "original": "こだいのおまもり",
+    "translation": "Old Charm"
+  },
+  {
+    "index": 440,
+    "key": "XY_Game_0096_0440",
+    "original": "ギンガだんのカギ",
+    "translation": "Galactic Key"
+  },
+  {
+    "index": 441,
+    "key": "XY_Game_0096_0441",
+    "original": "あかいくさり",
+    "translation": "Red Chain"
+  },
+  {
+    "index": 442,
+    "key": "XY_Game_0096_0442",
+    "original": "タウンマップ",
+    "translation": "Town Map"
+  },
+  {
+    "index": 443,
+    "key": "XY_Game_0096_0443",
+    "original": "バトルサーチャー",
+    "translation": "Vs. Seeker"
+  },
+  {
+    "index": 444,
+    "key": "XY_Game_0096_0444",
+    "original": "コインケース",
+    "translation": "Coin Case"
+  },
+  {
+    "index": 445,
+    "key": "XY_Game_0096_0445",
+    "original": "ボロのつりざお",
+    "translation": "Old Rod"
+  },
+  {
+    "index": 446,
+    "key": "XY_Game_0096_0446",
+    "original": "いいつりざお",
+    "translation": "Good Rod"
+  },
+  {
+    "index": 447,
+    "key": "XY_Game_0096_0447",
+    "original": "すごいつりざお",
+    "translation": "Super Rod"
+  },
+  {
+    "index": 448,
+    "key": "XY_Game_0096_0448",
+    "original": "コダックじょうろ",
+    "translation": "Sprayduck"
+  },
+  {
+    "index": 449,
+    "key": "XY_Game_0096_0449",
+    "original": "ポフィンケース",
+    "translation": "Poffin Case"
+  },
+  {
+    "index": 450,
+    "key": "XY_Game_0096_0450",
+    "original": "じてんしゃ",
+    "translation": "Bicycle"
+  },
+  {
+    "index": 451,
+    "key": "XY_Game_0096_0451",
+    "original": "ルームキー",
+    "translation": "Suite Key"
+  },
+  {
+    "index": 452,
+    "key": "XY_Game_0096_0452",
+    "original": "オーキドのてがみ",
+    "translation": "Oak’s Letter"
+  },
+  {
+    "index": 453,
+    "key": "XY_Game_0096_0453",
+    "original": "みかづきのはね",
+    "translation": "Lunar Wing"
+  },
+  {
+    "index": 454,
+    "key": "XY_Game_0096_0454",
+    "original": "メンバーズカード",
+    "translation": "Member Card"
+  },
+  {
+    "index": 455,
+    "key": "XY_Game_0096_0455",
+    "original": "てんかいのふえ",
+    "translation": "Azure Flute"
+  },
+  {
+    "index": 456,
+    "key": "XY_Game_0096_0456",
+    "original": "ふねのチケット",
+    "translation": "S.S. Ticket"
+  },
+  {
+    "index": 457,
+    "key": "XY_Game_0096_0457",
+    "original": "コンテストパス",
+    "translation": "Contest Pass"
+  },
+  {
+    "index": 458,
+    "key": "XY_Game_0096_0458",
+    "original": "かざんのおきいし",
+    "translation": "Magma Stone"
+  },
+  {
+    "index": 459,
+    "key": "XY_Game_0096_0459",
+    "original": "おとどけもの",
+    "translation": "Parcel"
+  },
+  {
+    "index": 460,
+    "key": "XY_Game_0096_0460",
+    "original": "ひきかえけん１",
+    "translation": "Coupon 1"
+  },
+  {
+    "index": 461,
+    "key": "XY_Game_0096_0461",
+    "original": "ひきかえけん２",
+    "translation": "Coupon 2"
+  },
+  {
+    "index": 462,
+    "key": "XY_Game_0096_0462",
+    "original": "ひきかえけん３",
+    "translation": "Coupon 3"
+  },
+  {
+    "index": 463,
+    "key": "XY_Game_0096_0463",
+    "original": "そうこのカギ",
+    "translation": "Storage Key"
+  },
+  {
+    "index": 464,
+    "key": "XY_Game_0096_0464",
+    "original": "ひでんのくすり",
+    "translation": "Secret Potion"
+  },
+  {
+    "index": 465,
+    "key": "XY_Game_0096_0465",
+    "original": "バトルレコーダー",
+    "translation": "Vs. Recorder"
+  },
+  {
+    "index": 466,
+    "key": "XY_Game_0096_0466",
+    "original": "グラシデアのはな",
+    "translation": "Gracidea"
+  },
+  {
+    "index": 467,
+    "key": "XY_Game_0096_0467",
+    "original": "ひみつのカギ",
+    "translation": "Secret Key"
+  },
+  {
+    "index": 468,
+    "key": "XY_Game_0096_0468",
+    "original": "ぼんぐりケース",
+    "translation": "Apricorn Box"
+  },
+  {
+    "index": 469,
+    "key": "XY_Game_0096_0469",
+    "original": "アンノーンノート",
+    "translation": "Unown Report"
+  },
+  {
+    "index": 470,
+    "key": "XY_Game_0096_0470",
+    "original": "きのみプランター",
+    "translation": "Berry Pots"
+  },
+  {
+    "index": 471,
+    "key": "XY_Game_0096_0471",
+    "original": "ダウジングマシン",
+    "translation": "Dowsing Machine"
+  },
+  {
+    "index": 472,
+    "key": "XY_Game_0096_0472",
+    "original": "ブルーカード",
+    "translation": "Blue Card"
+  },
+  {
+    "index": 473,
+    "key": "XY_Game_0096_0473",
+    "original": "おいしいシッポ",
+    "translation": "Slowpoke Tail"
+  },
+  {
+    "index": 474,
+    "key": "XY_Game_0096_0474",
+    "original": "とうめいなスズ",
+    "translation": "Clear Bell"
+  },
+  {
+    "index": 475,
+    "key": "XY_Game_0096_0475",
+    "original": "カードキー",
+    "translation": "Card Key"
+  },
+  {
+    "index": 476,
+    "key": "XY_Game_0096_0476",
+    "original": "ちかのかぎ",
+    "translation": "Basement Key"
+  },
+  {
+    "index": 477,
+    "key": "XY_Game_0096_0477",
+    "original": "ゼニガメじょうろ",
+    "translation": "Squirt Bottle"
+  },
+  {
+    "index": 478,
+    "key": "XY_Game_0096_0478",
+    "original": "あかいウロコ",
+    "translation": "Red Scale"
+  },
+  {
+    "index": 479,
+    "key": "XY_Game_0096_0479",
+    "original": "おとしもの",
+    "translation": "Lost Item"
+  },
+  {
+    "index": 480,
+    "key": "XY_Game_0096_0480",
+    "original": "リニアパス",
+    "translation": "Pass"
+  },
+  {
+    "index": 481,
+    "key": "XY_Game_0096_0481",
+    "original": "きかいのぶひん",
+    "translation": "Machine Part"
+  },
+  {
+    "index": 482,
+    "key": "XY_Game_0096_0482",
+    "original": "ぎんいろのはね",
+    "translation": "Silver Wing"
+  },
+  {
+    "index": 483,
+    "key": "XY_Game_0096_0483",
+    "original": "にじいろのはね",
+    "translation": "Rainbow Wing"
+  },
+  {
+    "index": 484,
+    "key": "XY_Game_0096_0484",
+    "original": "ふしぎなタマゴ",
+    "translation": "Mystery Egg"
+  },
+  {
+    "index": 485,
+    "key": "XY_Game_0096_0485",
+    "original": "あかぼんぐり",
+    "translation": "Red Apricorn"
+  },
+  {
+    "index": 486,
+    "key": "XY_Game_0096_0486",
+    "original": "あおぼんぐり",
+    "translation": "Blue Apricorn"
+  },
+  {
+    "index": 487,
+    "key": "XY_Game_0096_0487",
+    "original": "きぼんぐり",
+    "translation": "Yellow Apricorn"
+  },
+  {
+    "index": 488,
+    "key": "XY_Game_0096_0488",
+    "original": "みどぼんぐり",
+    "translation": "Green Apricorn"
+  },
+  {
+    "index": 489,
+    "key": "XY_Game_0096_0489",
+    "original": "ももぼんぐり",
+    "translation": "Pink Apricorn"
+  },
+  {
+    "index": 490,
+    "key": "XY_Game_0096_0490",
+    "original": "しろぼんぐり",
+    "translation": "White Apricorn"
+  },
+  {
+    "index": 491,
+    "key": "XY_Game_0096_0491",
+    "original": "くろぼんぐり",
+    "translation": "Black Apricorn"
+  },
+  {
+    "index": 492,
+    "key": "XY_Game_0096_0492",
+    "original": "スピードボール",
+    "translation": "Fast Ball"
+  },
+  {
+    "index": 493,
+    "key": "XY_Game_0096_0493",
+    "original": "レベルボール",
+    "translation": "Level Ball"
+  },
+  {
+    "index": 494,
+    "key": "XY_Game_0096_0494",
+    "original": "ルアーボール",
+    "translation": "Lure Ball"
+  },
+  {
+    "index": 495,
+    "key": "XY_Game_0096_0495",
+    "original": "ヘビーボール",
+    "translation": "Heavy Ball"
+  },
+  {
+    "index": 496,
+    "key": "XY_Game_0096_0496",
+    "original": "ラブラブボール",
+    "translation": "Love Ball"
+  },
+  {
+    "index": 497,
+    "key": "XY_Game_0096_0497",
+    "original": "フレンドボール",
+    "translation": "Friend Ball"
+  },
+  {
+    "index": 498,
+    "key": "XY_Game_0096_0498",
+    "original": "ムーンボール",
+    "translation": "Moon Ball"
+  },
+  {
+    "index": 499,
+    "key": "XY_Game_0096_0499",
+    "original": "コンペボール",
+    "translation": "Sport Ball"
+  },
+  {
+    "index": 500,
+    "key": "XY_Game_0096_0500",
+    "original": "パークボール",
+    "translation": "Park Ball"
+  },
+  {
+    "index": 501,
+    "key": "XY_Game_0096_0501",
+    "original": "フォトアルバム",
+    "translation": "Photo Album"
+  },
+  {
+    "index": 502,
+    "key": "XY_Game_0096_0502",
+    "original": "ジービープレイヤー",
+    "translation": "GB Sounds"
+  },
+  {
+    "index": 503,
+    "key": "XY_Game_0096_0503",
+    "original": "うみなりのスズ",
+    "translation": "Tidal Bell"
+  },
+  {
+    "index": 504,
+    "key": "XY_Game_0096_0504",
+    "original": "いかりまんじゅう",
+    "translation": "Rage Candy Bar"
+  },
+  {
+    "index": 505,
+    "key": "XY_Game_0096_0505",
+    "original": "データカード０１",
+    "translation": "Data Card 01"
+  },
+  {
+    "index": 506,
+    "key": "XY_Game_0096_0506",
+    "original": "データカード０２",
+    "translation": "Data Card 02"
+  },
+  {
+    "index": 507,
+    "key": "XY_Game_0096_0507",
+    "original": "データカード０３",
+    "translation": "Data Card 03"
+  },
+  {
+    "index": 508,
+    "key": "XY_Game_0096_0508",
+    "original": "データカード０４",
+    "translation": "Data Card 04"
+  },
+  {
+    "index": 509,
+    "key": "XY_Game_0096_0509",
+    "original": "データカード０５",
+    "translation": "Data Card 05"
+  },
+  {
+    "index": 510,
+    "key": "XY_Game_0096_0510",
+    "original": "データカード０６",
+    "translation": "Data Card 06"
+  },
+  {
+    "index": 511,
+    "key": "XY_Game_0096_0511",
+    "original": "データカード０７",
+    "translation": "Data Card 07"
+  },
+  {
+    "index": 512,
+    "key": "XY_Game_0096_0512",
+    "original": "データカード０８",
+    "translation": "Data Card 08"
+  },
+  {
+    "index": 513,
+    "key": "XY_Game_0096_0513",
+    "original": "データカード０９",
+    "translation": "Data Card 09"
+  },
+  {
+    "index": 514,
+    "key": "XY_Game_0096_0514",
+    "original": "データカード１０",
+    "translation": "Data Card 10"
+  },
+  {
+    "index": 515,
+    "key": "XY_Game_0096_0515",
+    "original": "データカード１１",
+    "translation": "Data Card 11"
+  },
+  {
+    "index": 516,
+    "key": "XY_Game_0096_0516",
+    "original": "データカード１２",
+    "translation": "Data Card 12"
+  },
+  {
+    "index": 517,
+    "key": "XY_Game_0096_0517",
+    "original": "データカード１３",
+    "translation": "Data Card 13"
+  },
+  {
+    "index": 518,
+    "key": "XY_Game_0096_0518",
+    "original": "データカード１４",
+    "translation": "Data Card 14"
+  },
+  {
+    "index": 519,
+    "key": "XY_Game_0096_0519",
+    "original": "データカード１５",
+    "translation": "Data Card 15"
+  },
+  {
+    "index": 520,
+    "key": "XY_Game_0096_0520",
+    "original": "データカード１６",
+    "translation": "Data Card 16"
+  },
+  {
+    "index": 521,
+    "key": "XY_Game_0096_0521",
+    "original": "データカード１７",
+    "translation": "Data Card 17"
+  },
+  {
+    "index": 522,
+    "key": "XY_Game_0096_0522",
+    "original": "データカード１８",
+    "translation": "Data Card 18"
+  },
+  {
+    "index": 523,
+    "key": "XY_Game_0096_0523",
+    "original": "データカード１９",
+    "translation": "Data Card 19"
+  },
+  {
+    "index": 524,
+    "key": "XY_Game_0096_0524",
+    "original": "データカード２０",
+    "translation": "Data Card 20"
+  },
+  {
+    "index": 525,
+    "key": "XY_Game_0096_0525",
+    "original": "データカード２１",
+    "translation": "Data Card 21"
+  },
+  {
+    "index": 526,
+    "key": "XY_Game_0096_0526",
+    "original": "データカード２２",
+    "translation": "Data Card 22"
+  },
+  {
+    "index": 527,
+    "key": "XY_Game_0096_0527",
+    "original": "データカード２３",
+    "translation": "Data Card 23"
+  },
+  {
+    "index": 528,
+    "key": "XY_Game_0096_0528",
+    "original": "データカード２４",
+    "translation": "Data Card 24"
+  },
+  {
+    "index": 529,
+    "key": "XY_Game_0096_0529",
+    "original": "データカード２５",
+    "translation": "Data Card 25"
+  },
+  {
+    "index": 530,
+    "key": "XY_Game_0096_0530",
+    "original": "データカード２６",
+    "translation": "Data Card 26"
+  },
+  {
+    "index": 531,
+    "key": "XY_Game_0096_0531",
+    "original": "データカード２７",
+    "translation": "Data Card 27"
+  },
+  {
+    "index": 532,
+    "key": "XY_Game_0096_0532",
+    "original": "もえぎいろのたま",
+    "translation": "Jade Orb"
+  },
+  {
+    "index": 533,
+    "key": "XY_Game_0096_0533",
+    "original": "ロックカプセル",
+    "translation": "Lock Capsule"
+  },
+  {
+    "index": 534,
+    "key": "XY_Game_0096_0534",
+    "original": "べにいろのたま",
+    "translation": "Red Orb"
+  },
+  {
+    "index": 535,
+    "key": "XY_Game_0096_0535",
+    "original": "あいいろのたま",
+    "translation": "Blue Orb"
+  },
+  {
+    "index": 536,
+    "key": "XY_Game_0096_0536",
+    "original": "なぞのすいしょう",
+    "translation": "Enigma Stone"
+  },
+  {
+    "index": 537,
+    "key": "XY_Game_0096_0537",
+    "original": "きれいなウロコ",
+    "translation": "Prism Scale"
+  },
+  {
+    "index": 538,
+    "key": "XY_Game_0096_0538",
+    "original": "しんかのきせき",
+    "translation": "Eviolite"
+  },
+  {
+    "index": 539,
+    "key": "XY_Game_0096_0539",
+    "original": "かるいし",
+    "translation": "Float Stone"
+  },
+  {
+    "index": 540,
+    "key": "XY_Game_0096_0540",
+    "original": "ゴツゴツメット",
+    "translation": "Rocky Helmet"
+  },
+  {
+    "index": 541,
+    "key": "XY_Game_0096_0541",
+    "original": "ふうせん",
+    "translation": "Air Balloon"
+  },
+  {
+    "index": 542,
+    "key": "XY_Game_0096_0542",
+    "original": "レッドカード",
+    "translation": "Red Card"
+  },
+  {
+    "index": 543,
+    "key": "XY_Game_0096_0543",
+    "original": "ねらいのまと",
+    "translation": "Ring Target"
+  },
+  {
+    "index": 544,
+    "key": "XY_Game_0096_0544",
+    "original": "しめつけバンド",
+    "translation": "Binding Band"
+  },
+  {
+    "index": 545,
+    "key": "XY_Game_0096_0545",
+    "original": "きゅうこん",
+    "translation": "Absorb Bulb"
+  },
+  {
+    "index": 546,
+    "key": "XY_Game_0096_0546",
+    "original": "じゅうでんち",
+    "translation": "Cell Battery"
+  },
+  {
+    "index": 547,
+    "key": "XY_Game_0096_0547",
+    "original": "だっしゅつボタン",
+    "translation": "Eject Button"
+  },
+  {
+    "index": 548,
+    "key": "XY_Game_0096_0548",
+    "original": "ほのおのジュエル",
+    "translation": "Fire Gem"
+  },
+  {
+    "index": 549,
+    "key": "XY_Game_0096_0549",
+    "original": "みずのジュエル",
+    "translation": "Water Gem"
+  },
+  {
+    "index": 550,
+    "key": "XY_Game_0096_0550",
+    "original": "でんきのジュエル",
+    "translation": "Electric Gem"
+  },
+  {
+    "index": 551,
+    "key": "XY_Game_0096_0551",
+    "original": "くさのジュエル",
+    "translation": "Grass Gem"
+  },
+  {
+    "index": 552,
+    "key": "XY_Game_0096_0552",
+    "original": "こおりのジュエル",
+    "translation": "Ice Gem"
+  },
+  {
+    "index": 553,
+    "key": "XY_Game_0096_0553",
+    "original": "かくとうジュエル",
+    "translation": "Fighting Gem"
+  },
+  {
+    "index": 554,
+    "key": "XY_Game_0096_0554",
+    "original": "どくのジュエル",
+    "translation": "Poison Gem"
+  },
+  {
+    "index": 555,
+    "key": "XY_Game_0096_0555",
+    "original": "じめんのジュエル",
+    "translation": "Ground Gem"
+  },
+  {
+    "index": 556,
+    "key": "XY_Game_0096_0556",
+    "original": "ひこうのジュエル",
+    "translation": "Flying Gem"
+  },
+  {
+    "index": 557,
+    "key": "XY_Game_0096_0557",
+    "original": "エスパージュエル",
+    "translation": "Psychic Gem"
+  },
+  {
+    "index": 558,
+    "key": "XY_Game_0096_0558",
+    "original": "むしのジュエル",
+    "translation": "Bug Gem"
+  },
+  {
+    "index": 559,
+    "key": "XY_Game_0096_0559",
+    "original": "いわのジュエル",
+    "translation": "Rock Gem"
+  },
+  {
+    "index": 560,
+    "key": "XY_Game_0096_0560",
+    "original": "ゴーストジュエル",
+    "translation": "Ghost Gem"
+  },
+  {
+    "index": 561,
+    "key": "XY_Game_0096_0561",
+    "original": "ドラゴンジュエル",
+    "translation": "Dragon Gem"
+  },
+  {
+    "index": 562,
+    "key": "XY_Game_0096_0562",
+    "original": "あくのジュエル",
+    "translation": "Dark Gem"
+  },
+  {
+    "index": 563,
+    "key": "XY_Game_0096_0563",
+    "original": "はがねのジュエル",
+    "translation": "Steel Gem"
+  },
+  {
+    "index": 564,
+    "key": "XY_Game_0096_0564",
+    "original": "ノーマルジュエル",
+    "translation": "Normal Gem"
+  },
+  {
+    "index": 565,
+    "key": "XY_Game_0096_0565",
+    "original": "たいりょくのハネ",
+    "translation": "Health Wing"
+  },
+  {
+    "index": 566,
+    "key": "XY_Game_0096_0566",
+    "original": "きんりょくのハネ",
+    "translation": "Muscle Wing"
+  },
+  {
+    "index": 567,
+    "key": "XY_Game_0096_0567",
+    "original": "ていこうのハネ",
+    "translation": "Resist Wing"
+  },
+  {
+    "index": 568,
+    "key": "XY_Game_0096_0568",
+    "original": "ちりょくのハネ",
+    "translation": "Genius Wing"
+  },
+  {
+    "index": 569,
+    "key": "XY_Game_0096_0569",
+    "original": "せいしんのハネ",
+    "translation": "Clever Wing"
+  },
+  {
+    "index": 570,
+    "key": "XY_Game_0096_0570",
+    "original": "しゅんぱつのハネ",
+    "translation": "Swift Wing"
+  },
+  {
+    "index": 571,
+    "key": "XY_Game_0096_0571",
+    "original": "きれいなハネ",
+    "translation": "Pretty Wing"
+  },
+  {
+    "index": 572,
+    "key": "XY_Game_0096_0572",
+    "original": "ふたのカセキ",
+    "translation": "Cover Fossil"
+  },
+  {
+    "index": 573,
+    "key": "XY_Game_0096_0573",
+    "original": "はねのカセキ",
+    "translation": "Plume Fossil"
+  },
+  {
+    "index": 574,
+    "key": "XY_Game_0096_0574",
+    "original": "リバティチケット",
+    "translation": "Liberty Pass"
+  },
+  {
+    "index": 575,
+    "key": "XY_Game_0096_0575",
+    "original": "デルダマ",
+    "translation": "Pass Orb"
+  },
+  {
+    "index": 576,
+    "key": "XY_Game_0096_0576",
+    "original": "ドリームボール",
+    "translation": "Dream Ball"
+  },
+  {
+    "index": 577,
+    "key": "XY_Game_0096_0577",
+    "original": "ポケじゃらし",
+    "translation": "Poké Toy"
+  },
+  {
+    "index": 578,
+    "key": "XY_Game_0096_0578",
+    "original": "グッズケース",
+    "translation": "Prop Case"
+  },
+  {
+    "index": 579,
+    "key": "XY_Game_0096_0579",
+    "original": "ドラゴンのホネ",
+    "translation": "Dragon Skull"
+  },
+  {
+    "index": 580,
+    "key": "XY_Game_0096_0580",
+    "original": "かおるキノコ",
+    "translation": "Balm Mushroom"
+  },
+  {
+    "index": 581,
+    "key": "XY_Game_0096_0581",
+    "original": "でかいきんのたま",
+    "translation": "Big Nugget"
+  },
+  {
+    "index": 582,
+    "key": "XY_Game_0096_0582",
+    "original": "おだんごしんじゅ",
+    "translation": "Pearl String"
+  },
+  {
+    "index": 583,
+    "key": "XY_Game_0096_0583",
+    "original": "すいせいのかけら",
+    "translation": "Comet Shard"
+  },
+  {
+    "index": 584,
+    "key": "XY_Game_0096_0584",
+    "original": "こだいのどうか",
+    "translation": "Relic Copper"
+  },
+  {
+    "index": 585,
+    "key": "XY_Game_0096_0585",
+    "original": "こだいのぎんか",
+    "translation": "Relic Silver"
+  },
+  {
+    "index": 586,
+    "key": "XY_Game_0096_0586",
+    "original": "こだいのきんか",
+    "translation": "Relic Gold"
+  },
+  {
+    "index": 587,
+    "key": "XY_Game_0096_0587",
+    "original": "こだいのツボ",
+    "translation": "Relic Vase"
+  },
+  {
+    "index": 588,
+    "key": "XY_Game_0096_0588",
+    "original": "こだいのうでわ",
+    "translation": "Relic Band"
+  },
+  {
+    "index": 589,
+    "key": "XY_Game_0096_0589",
+    "original": "こだいのせきぞう",
+    "translation": "Relic Statue"
+  },
+  {
+    "index": 590,
+    "key": "XY_Game_0096_0590",
+    "original": "こだいのおうかん",
+    "translation": "Relic Crown"
+  },
+  {
+    "index": 591,
+    "key": "XY_Game_0096_0591",
+    "original": "ヒウンアイス",
+    "translation": "Casteliacone"
+  },
+  {
+    "index": 592,
+    "key": "XY_Game_0096_0592",
+    "original": "クリティカット２",
+    "translation": "Dire Hit 2"
+  },
+  {
+    "index": 593,
+    "key": "XY_Game_0096_0593",
+    "original": "スピーダー２",
+    "translation": "X Speed 2"
+  },
+  {
+    "index": 594,
+    "key": "XY_Game_0096_0594",
+    "original": "スペシャルアップ２",
+    "translation": "X Sp. Atk 2"
+  },
+  {
+    "index": 595,
+    "key": "XY_Game_0096_0595",
+    "original": "スペシャルガード２",
+    "translation": "X Sp. Def 2"
+  },
+  {
+    "index": 596,
+    "key": "XY_Game_0096_0596",
+    "original": "ディフェンダー２",
+    "translation": "X Defense 2"
+  },
+  {
+    "index": 597,
+    "key": "XY_Game_0096_0597",
+    "original": "プラスパワー２",
+    "translation": "X Attack 2"
+  },
+  {
+    "index": 598,
+    "key": "XY_Game_0096_0598",
+    "original": "ヨクアタール２",
+    "translation": "X Accuracy 2"
+  },
+  {
+    "index": 599,
+    "key": "XY_Game_0096_0599",
+    "original": "スピーダー３",
+    "translation": "X Speed 3"
+  },
+  {
+    "index": 600,
+    "key": "XY_Game_0096_0600",
+    "original": "スペシャルアップ３",
+    "translation": "X Sp. Atk 3"
+  },
+  {
+    "index": 601,
+    "key": "XY_Game_0096_0601",
+    "original": "スペシャルガード３",
+    "translation": "X Sp. Def 3"
+  },
+  {
+    "index": 602,
+    "key": "XY_Game_0096_0602",
+    "original": "ディフェンダー３",
+    "translation": "X Defense 3"
+  },
+  {
+    "index": 603,
+    "key": "XY_Game_0096_0603",
+    "original": "プラスパワー３",
+    "translation": "X Attack 3"
+  },
+  {
+    "index": 604,
+    "key": "XY_Game_0096_0604",
+    "original": "ヨクアタール３",
+    "translation": "X Accuracy 3"
+  },
+  {
+    "index": 605,
+    "key": "XY_Game_0096_0605",
+    "original": "スピーダー６",
+    "translation": "X Speed 6"
+  },
+  {
+    "index": 606,
+    "key": "XY_Game_0096_0606",
+    "original": "スペシャルアップ６",
+    "translation": "X Sp. Atk 6"
+  },
+  {
+    "index": 607,
+    "key": "XY_Game_0096_0607",
+    "original": "スペシャルガード６",
+    "translation": "X Sp. Def 6"
+  },
+  {
+    "index": 608,
+    "key": "XY_Game_0096_0608",
+    "original": "ディフェンダー６",
+    "translation": "X Defense 6"
+  },
+  {
+    "index": 609,
+    "key": "XY_Game_0096_0609",
+    "original": "プラスパワー６",
+    "translation": "X Attack 6"
+  },
+  {
+    "index": 610,
+    "key": "XY_Game_0096_0610",
+    "original": "ヨクアタール６",
+    "translation": "X Accuracy 6"
+  },
+  {
+    "index": 611,
+    "key": "XY_Game_0096_0611",
+    "original": "スキルコール",
+    "translation": "Ability Urge"
+  },
+  {
+    "index": 612,
+    "key": "XY_Game_0096_0612",
+    "original": "アイテムドロップ",
+    "translation": "Item Drop"
+  },
+  {
+    "index": 613,
+    "key": "XY_Game_0096_0613",
+    "original": "アイテムコール",
+    "translation": "Item Urge"
+  },
+  {
+    "index": 614,
+    "key": "XY_Game_0096_0614",
+    "original": "フラットコール",
+    "translation": "Reset Urge"
+  },
+  {
+    "index": 615,
+    "key": "XY_Game_0096_0615",
+    "original": "クリティカット３",
+    "translation": "Dire Hit 3"
+  },
+  {
+    "index": 616,
+    "key": "XY_Game_0096_0616",
+    "original": "ライトストーン",
+    "translation": "Light Stone"
+  },
+  {
+    "index": 617,
+    "key": "XY_Game_0096_0617",
+    "original": "ダークストーン",
+    "translation": "Dark Stone"
+  },
+  {
+    "index": 618,
+    "key": "XY_Game_0096_0618",
+    "original": "わざマシン９３",
+    "translation": "TM93"
+  },
+  {
+    "index": 619,
+    "key": "XY_Game_0096_0619",
+    "original": "わざマシン９４",
+    "translation": "TM94"
+  },
+  {
+    "index": 620,
+    "key": "XY_Game_0096_0620",
+    "original": "わざマシン９５",
+    "translation": "TM95"
+  },
+  {
+    "index": 621,
+    "key": "XY_Game_0096_0621",
+    "original": "ライブキャスター",
+    "translation": "Xtransceiver"
+  },
+  {
+    "index": 622,
+    "key": "XY_Game_0096_0622",
+    "original": "ゴッドストーン",
+    "translation": "???"
+  },
+  {
+    "index": 623,
+    "key": "XY_Game_0096_0623",
+    "original": "はいたつぶつ１",
+    "translation": "Gram 1"
+  },
+  {
+    "index": 624,
+    "key": "XY_Game_0096_0624",
+    "original": "はいたつぶつ２",
+    "translation": "Gram 2"
+  },
+  {
+    "index": 625,
+    "key": "XY_Game_0096_0625",
+    "original": "はいたつぶつ３",
+    "translation": "Gram 3"
+  },
+  {
+    "index": 626,
+    "key": "XY_Game_0096_0626",
+    "original": "ライブキャスター",
+    "translation": "Xtransceiver"
+  },
+  {
+    "index": 627,
+    "key": "XY_Game_0096_0627",
+    "original": "メダルボックス",
+    "translation": "Medal Box"
+  },
+  {
+    "index": 628,
+    "key": "XY_Game_0096_0628",
+    "original": "いでんしのくさび",
+    "translation": "DNA Splicers"
+  },
+  {
+    "index": 629,
+    "key": "XY_Game_0096_0629",
+    "original": "いでんしのくさび",
+    "translation": "DNA Splicers"
+  },
+  {
+    "index": 630,
+    "key": "XY_Game_0096_0630",
+    "original": "きょかしょう",
+    "translation": "Permit"
+  },
+  {
+    "index": 631,
+    "key": "XY_Game_0096_0631",
+    "original": "まるいおまもり",
+    "translation": "Oval Charm"
+  },
+  {
+    "index": 632,
+    "key": "XY_Game_0096_0632",
+    "original": "ひかるおまもり",
+    "translation": "Shiny Charm"
+  },
+  {
+    "index": 633,
+    "key": "XY_Game_0096_0633",
+    "original": "プラズマカード",
+    "translation": "Plasma Card"
+  },
+  {
+    "index": 634,
+    "key": "XY_Game_0096_0634",
+    "original": "よごれたハンカチ",
+    "translation": "Grubby Hanky"
+  },
+  {
+    "index": 635,
+    "key": "XY_Game_0096_0635",
+    "original": "アクロママシーン",
+    "translation": "Colress Machine"
+  },
+  {
+    "index": 636,
+    "key": "XY_Game_0096_0636",
+    "original": "わすれもの",
+    "translation": "Dropped Item"
+  },
+  {
+    "index": 637,
+    "key": "XY_Game_0096_0637",
+    "original": "わすれもの",
+    "translation": "Dropped Item"
+  },
+  {
+    "index": 638,
+    "key": "XY_Game_0096_0638",
+    "original": "うつしかがみ",
+    "translation": "Reveal Glass"
+  },
+  {
+    "index": 639,
+    "key": "XY_Game_0096_0639",
+    "original": "じゃくてんほけん",
+    "translation": "Weakness Policy"
+  },
+  {
+    "index": 640,
+    "key": "XY_Game_0096_0640",
+    "original": "とつげきチョッキ",
+    "translation": "Assault Vest"
+  },
+  {
+    "index": 641,
+    "key": "XY_Game_0096_0641",
+    "original": "ホロキャスター",
+    "translation": "Holo Caster"
+  },
+  {
+    "index": 642,
+    "key": "XY_Game_0096_0642",
+    "original": "はかせのてがみ",
+    "translation": "Prof’s Letter"
+  },
+  {
+    "index": 643,
+    "key": "XY_Game_0096_0643",
+    "original": "ローラースケート",
+    "translation": "Roller Skates"
+  },
+  {
+    "index": 644,
+    "key": "XY_Game_0096_0644",
+    "original": "せいれいプレート",
+    "translation": "Pixie Plate"
+  },
+  {
+    "index": 645,
+    "key": "XY_Game_0096_0645",
+    "original": "とくせいカプセル",
+    "translation": "Ability Capsule"
+  },
+  {
+    "index": 646,
+    "key": "XY_Game_0096_0646",
+    "original": "ホイップポップ",
+    "translation": "Whipped Dream"
+  },
+  {
+    "index": 647,
+    "key": "XY_Game_0096_0647",
+    "original": "においぶくろ",
+    "translation": "Sachet"
+  },
+  {
+    "index": 648,
+    "key": "XY_Game_0096_0648",
+    "original": "ひかりごけ",
+    "translation": "Luminous Moss"
+  },
+  {
+    "index": 649,
+    "key": "XY_Game_0096_0649",
+    "original": "ゆきだま",
+    "translation": "Snowball"
+  },
+  {
+    "index": 650,
+    "key": "XY_Game_0096_0650",
+    "original": "ぼうじんゴーグル",
+    "translation": "Safety Goggles"
+  },
+  {
+    "index": 651,
+    "key": "XY_Game_0096_0651",
+    "original": "ポケモンのふえ",
+    "translation": "Poké Flute"
+  },
+  {
+    "index": 652,
+    "key": "XY_Game_0096_0652",
+    "original": "たわわこやし",
+    "translation": "Rich Mulch"
+  },
+  {
+    "index": 653,
+    "key": "XY_Game_0096_0653",
+    "original": "びっくりこやし",
+    "translation": "Surprise Mulch"
+  },
+  {
+    "index": 654,
+    "key": "XY_Game_0096_0654",
+    "original": "ぐんぐんこやし",
+    "translation": "Boost Mulch"
+  },
+  {
+    "index": 655,
+    "key": "XY_Game_0096_0655",
+    "original": "とんでもこやし",
+    "translation": "Amaze Mulch"
+  },
+  {
+    "index": 656,
+    "key": "XY_Game_0096_0656",
+    "original": "ゲンガナイト",
+    "translation": "Gengarite"
+  },
+  {
+    "index": 657,
+    "key": "XY_Game_0096_0657",
+    "original": "サーナイトナイト",
+    "translation": "Gardevoirite"
+  },
+  {
+    "index": 658,
+    "key": "XY_Game_0096_0658",
+    "original": "デンリュウナイト",
+    "translation": "Ampharosite"
+  },
+  {
+    "index": 659,
+    "key": "XY_Game_0096_0659",
+    "original": "フシギバナイト",
+    "translation": "Venusaurite"
+  },
+  {
+    "index": 660,
+    "key": "XY_Game_0096_0660",
+    "original": "リザードナイトＸ",
+    "translation": "Charizardite X"
+  },
+  {
+    "index": 661,
+    "key": "XY_Game_0096_0661",
+    "original": "カメックスナイト",
+    "translation": "Blastoisinite"
+  },
+  {
+    "index": 662,
+    "key": "XY_Game_0096_0662",
+    "original": "ミュウツナイトＸ",
+    "translation": "Mewtwonite X"
+  },
+  {
+    "index": 663,
+    "key": "XY_Game_0096_0663",
+    "original": "ミュウツナイトＹ",
+    "translation": "Mewtwonite Y"
+  },
+  {
+    "index": 664,
+    "key": "XY_Game_0096_0664",
+    "original": "バシャーモナイト",
+    "translation": "Blazikenite"
+  },
+  {
+    "index": 665,
+    "key": "XY_Game_0096_0665",
+    "original": "チャーレムナイト",
+    "translation": "Medichamite"
+  },
+  {
+    "index": 666,
+    "key": "XY_Game_0096_0666",
+    "original": "ヘルガナイト",
+    "translation": "Houndoominite"
+  },
+  {
+    "index": 667,
+    "key": "XY_Game_0096_0667",
+    "original": "ボスゴドラナイト",
+    "translation": "Aggronite"
+  },
+  {
+    "index": 668,
+    "key": "XY_Game_0096_0668",
+    "original": "ジュペッタナイト",
+    "translation": "Banettite"
+  },
+  {
+    "index": 669,
+    "key": "XY_Game_0096_0669",
+    "original": "バンギラスナイト",
+    "translation": "Tyranitarite"
+  },
+  {
+    "index": 670,
+    "key": "XY_Game_0096_0670",
+    "original": "ハッサムナイト",
+    "translation": "Scizorite"
+  },
+  {
+    "index": 671,
+    "key": "XY_Game_0096_0671",
+    "original": "カイロスナイト",
+    "translation": "Pinsirite"
+  },
+  {
+    "index": 672,
+    "key": "XY_Game_0096_0672",
+    "original": "プテラナイト",
+    "translation": "Aerodactylite"
+  },
+  {
+    "index": 673,
+    "key": "XY_Game_0096_0673",
+    "original": "ルカリオナイト",
+    "translation": "Lucarionite"
+  },
+  {
+    "index": 674,
+    "key": "XY_Game_0096_0674",
+    "original": "ユキノオナイト",
+    "translation": "Abomasite"
+  },
+  {
+    "index": 675,
+    "key": "XY_Game_0096_0675",
+    "original": "ガルーラナイト",
+    "translation": "Kangaskhanite"
+  },
+  {
+    "index": 676,
+    "key": "XY_Game_0096_0676",
+    "original": "ギャラドスナイト",
+    "translation": "Gyaradosite"
+  },
+  {
+    "index": 677,
+    "key": "XY_Game_0096_0677",
+    "original": "アブソルナイト",
+    "translation": "Absolite"
+  },
+  {
+    "index": 678,
+    "key": "XY_Game_0096_0678",
+    "original": "リザードナイトＹ",
+    "translation": "Charizardite Y"
+  },
+  {
+    "index": 679,
+    "key": "XY_Game_0096_0679",
+    "original": "フーディナイト",
+    "translation": "Alakazite"
+  },
+  {
+    "index": 680,
+    "key": "XY_Game_0096_0680",
+    "original": "ヘラクロスナイト",
+    "translation": "Heracronite"
+  },
+  {
+    "index": 681,
+    "key": "XY_Game_0096_0681",
+    "original": "クチートナイト",
+    "translation": "Mawilite"
+  },
+  {
+    "index": 682,
+    "key": "XY_Game_0096_0682",
+    "original": "ライボルトナイト",
+    "translation": "Manectite"
+  },
+  {
+    "index": 683,
+    "key": "XY_Game_0096_0683",
+    "original": "ガブリアスナイト",
+    "translation": "Garchompite"
+  },
+  {
+    "index": 684,
+    "key": "XY_Game_0096_0684",
+    "original": "ラティアスナイト",
+    "translation": "Latiasite"
+  },
+  {
+    "index": 685,
+    "key": "XY_Game_0096_0685",
+    "original": "ラティオスナイト",
+    "translation": "Latiosite"
+  },
+  {
+    "index": 686,
+    "key": "XY_Game_0096_0686",
+    "original": "ロゼルのみ",
+    "translation": "Roseli Berry"
+  },
+  {
+    "index": 687,
+    "key": "XY_Game_0096_0687",
+    "original": "アッキのみ",
+    "translation": "Kee Berry"
+  },
+  {
+    "index": 688,
+    "key": "XY_Game_0096_0688",
+    "original": "タラプのみ",
+    "translation": "Maranga Berry"
+  },
+  {
+    "index": 689,
+    "key": "XY_Game_0096_0689",
+    "original": "ハスボーじょうろ",
+    "translation": "Sprinklotad"
+  },
+  {
+    "index": 690,
+    "key": "XY_Game_0096_0690",
+    "original": "わざマシン９６",
+    "translation": "TM96"
+  },
+  {
+    "index": 691,
+    "key": "XY_Game_0096_0691",
+    "original": "わざマシン９７",
+    "translation": "TM97"
+  },
+  {
+    "index": 692,
+    "key": "XY_Game_0096_0692",
+    "original": "わざマシン９８",
+    "translation": "TM98"
+  },
+  {
+    "index": 693,
+    "key": "XY_Game_0096_0693",
+    "original": "わざマシン９９",
+    "translation": "TM99"
+  },
+  {
+    "index": 694,
+    "key": "XY_Game_0096_0694",
+    "original": "わざマシン１００",
+    "translation": "TM100"
+  },
+  {
+    "index": 695,
+    "key": "XY_Game_0096_0695",
+    "original": "はつでんしょパス",
+    "translation": "Power Plant Pass"
+  },
+  {
+    "index": 696,
+    "key": "XY_Game_0096_0696",
+    "original": "メガリング",
+    "translation": "Mega Ring"
+  },
+  {
+    "index": 697,
+    "key": "XY_Game_0096_0697",
+    "original": "すごそうないし",
+    "translation": "Intriguing Stone"
+  },
+  {
+    "index": 698,
+    "key": "XY_Game_0096_0698",
+    "original": "ありふれたいし",
+    "translation": "Common Stone"
+  },
+  {
+    "index": 699,
+    "key": "XY_Game_0096_0699",
+    "original": "バーゲンチケット",
+    "translation": "Discount Coupon"
+  },
+  {
+    "index": 700,
+    "key": "XY_Game_0096_0700",
+    "original": "エレベータのキー",
+    "translation": "Elevator Key"
+  },
+  {
+    "index": 701,
+    "key": "XY_Game_0096_0701",
+    "original": "ティーエムブイパス",
+    "translation": "TMV Pass"
+  },
+  {
+    "index": 702,
+    "key": "XY_Game_0096_0702",
+    "original": "カロスエンブレム",
+    "translation": "Honor of Kalos"
+  },
+  {
+    "index": 703,
+    "key": "XY_Game_0096_0703",
+    "original": "たんけんこころえ",
+    "translation": "Adventure Rules"
+  },
+  {
+    "index": 704,
+    "key": "XY_Game_0096_0704",
+    "original": "ふしぎなおきもの",
+    "translation": "Strange Souvenir"
+  },
+  {
+    "index": 705,
+    "key": "XY_Game_0096_0705",
+    "original": "レンズケース",
+    "translation": "Lens Case"
+  },
+  {
+    "index": 706,
+    "key": "XY_Game_0096_0706",
+    "original": "いしょうトランク",
+    "translation": "Travel Trunk"
+  },
+  {
+    "index": 707,
+    "key": "XY_Game_0096_0707",
+    "original": "いしょうトランク",
+    "translation": "Travel Trunk"
+  },
+  {
+    "index": 708,
+    "key": "XY_Game_0096_0708",
+    "original": "ミアレガレット",
+    "translation": "Lumiose Galette"
+  },
+  {
+    "index": 709,
+    "key": "XY_Game_0096_0709",
+    "original": "シャラサブレ",
+    "translation": "Shalour Sable"
+  },
+  {
+    "index": 710,
+    "key": "XY_Game_0096_0710",
+    "original": "アゴのカセキ",
+    "translation": "Jaw Fossil"
+  },
+  {
+    "index": 711,
+    "key": "XY_Game_0096_0711",
+    "original": "ヒレのカセキ",
+    "translation": "Sail Fossil"
+  },
+  {
+    "index": 712,
+    "key": "XY_Game_0096_0712",
+    "original": "ハンサムチケット",
+    "translation": "Looker Ticket"
+  },
+  {
+    "index": 713,
+    "key": "XY_Game_0096_0713",
+    "original": "じてんしゃ",
+    "translation": "Bicycle"
+  },
+  {
+    "index": 714,
+    "key": "XY_Game_0096_0714",
+    "original": "ホロキャスター",
+    "translation": "Holo Caster"
+  },
+  {
+    "index": 715,
+    "key": "XY_Game_0096_0715",
+    "original": "ようせいジュエル",
+    "translation": "Fairy Gem"
+  },
+  {
+    "index": 716,
+    "key": "XY_Game_0096_0716",
+    "original": "メガチャーム",
+    "translation": "Mega Charm"
+  },
+  {
+    "index": 717,
+    "key": "XY_Game_0096_0717",
+    "original": "メガグローブ",
+    "translation": "Mega Glove"
+  }
+]

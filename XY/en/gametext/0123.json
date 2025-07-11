@@ -1,0 +1,416 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Game_0123_0000",
+    "trash": true
+  },
+  {
+    "index": 1,
+    "key": "XY_Game_0123_0001",
+    "trash": true
+  },
+  {
+    "index": 2,
+    "key": "XY_Game_0123_0002",
+    "trash": true
+  },
+  {
+    "index": 3,
+    "key": "XY_Game_0123_0003",
+    "trash": true
+  },
+  {
+    "index": 4,
+    "key": "XY_Game_0123_0004",
+    "trash": true
+  },
+  {
+    "index": 5,
+    "key": "XY_Game_0123_0005",
+    "original": "つぎの　ポケモンを　えらぶ",
+    "translation": "CHOOSE ANOTHER POKÉMON"
+  },
+  {
+    "index": 6,
+    "key": "XY_Game_0123_0006",
+    "original": "ポケモンを　いれかえる",
+    "translation": "SWITCH POKÉMON"
+  },
+  {
+    "index": 7,
+    "key": "XY_Game_0123_0007",
+    "original": "そのまま　たたかう",
+    "translation": "KEEP BATTLING"
+  },
+  {
+    "index": 8,
+    "key": "XY_Game_0123_0008",
+    "original": "はい",
+    "translation": "YES"
+  },
+  {
+    "index": 9,
+    "key": "XY_Game_0123_0009",
+    "original": "いいえ",
+    "translation": "NO"
+  },
+  {
+    "index": 10,
+    "key": "XY_Game_0123_0010",
+    "trash": true
+  },
+  {
+    "index": 11,
+    "key": "XY_Game_0123_0011",
+    "trash": true
+  },
+  {
+    "index": 12,
+    "key": "XY_Game_0123_0012",
+    "original": "[VAR 0102(0000)]は　もう\nたたかう　ちからが　のこっていない！",
+    "translation": "[VAR 0102(0000)] has no energy left to battle!"
+  },
+  {
+    "index": 13,
+    "key": "XY_Game_0123_0013",
+    "original": "[VAR 0102(0000)]は\nすでに　せんとうに　でています！",
+    "translation": "[VAR 0102(0000)] is already in battle!"
+  },
+  {
+    "index": 14,
+    "key": "XY_Game_0123_0014",
+    "original": "[VAR 0102(0000)]は　もう　えらんだよ！",
+    "translation": "[VAR 0102(0000)] is already selected!"
+  },
+  {
+    "index": 15,
+    "key": "XY_Game_0123_0015",
+    "original": "つうしんたいきちゅう…",
+    "translation": "Communicating. Please stand by..."
+  },
+  {
+    "index": 16,
+    "key": "XY_Game_0123_0016",
+    "trash": true
+  },
+  {
+    "index": 17,
+    "key": "XY_Game_0123_0017",
+    "trash": true
+  },
+  {
+    "index": 18,
+    "key": "XY_Game_0123_0018",
+    "original": "[VAR 0202(0000)]",
+    "translation": "[VAR 0202(0000)]",
+    "trash": true
+  },
+  {
+    "index": 19,
+    "key": "XY_Game_0123_0019",
+    "original": "[VAR 0202(0000)]/[VAR 0202(0001)]",
+    "translation": "[VAR 0202(0000)]/[VAR 0202(0001)]"
+  },
+  {
+    "index": 20,
+    "key": "XY_Game_0123_0020",
+    "original": "♂",
+    "translation": "♂"
+  },
+  {
+    "index": 21,
+    "key": "XY_Game_0123_0021",
+    "original": "♀",
+    "translation": "♀"
+  },
+  {
+    "index": 22,
+    "key": "XY_Game_0123_0022",
+    "original": "Game Set",
+    "translation": "Battle Time:"
+  },
+  {
+    "index": 23,
+    "key": "XY_Game_0123_0023",
+    "original": "Command Time",
+    "translation": "Command Time:"
+  },
+  {
+    "index": 24,
+    "key": "XY_Game_0123_0024",
+    "original": "： ０  １  ２  ３  ４\n ５  ６  ７  ８  ９",
+    "translation": ":0 1 2 3 4\n5 6 7 8 9"
+  },
+  {
+    "index": 25,
+    "key": "XY_Game_0123_0025",
+    "original": "ＨＰ",
+    "translation": "HP"
+  },
+  {
+    "index": 26,
+    "key": "XY_Game_0123_0026",
+    "original": "こうげき",
+    "translation": "ATTACK"
+  },
+  {
+    "index": 27,
+    "key": "XY_Game_0123_0027",
+    "original": "ぼうぎょ",
+    "translation": "DEFENSE"
+  },
+  {
+    "index": 28,
+    "key": "XY_Game_0123_0028",
+    "original": "とくこう",
+    "translation": "SP. ATK"
+  },
+  {
+    "index": 29,
+    "key": "XY_Game_0123_0029",
+    "original": "とくぼう",
+    "translation": "SP. DEF"
+  },
+  {
+    "index": 30,
+    "key": "XY_Game_0123_0030",
+    "original": "すばやさ",
+    "translation": "SPEED"
+  },
+  {
+    "index": 31,
+    "key": "XY_Game_0123_0031",
+    "original": "＋[VAR 0201(0000)]",
+    "translation": "+ [VAR 0201(0000)]"
+  },
+  {
+    "index": 32,
+    "key": "XY_Game_0123_0032",
+    "original": "＋[VAR 0201(0001)]",
+    "translation": "+ [VAR 0201(0001)]"
+  },
+  {
+    "index": 33,
+    "key": "XY_Game_0123_0033",
+    "original": "＋[VAR 0201(0002)]",
+    "translation": "+ [VAR 0201(0002)]"
+  },
+  {
+    "index": 34,
+    "key": "XY_Game_0123_0034",
+    "original": "＋[VAR 0201(0003)]",
+    "translation": "+ [VAR 0201(0003)]"
+  },
+  {
+    "index": 35,
+    "key": "XY_Game_0123_0035",
+    "original": "＋[VAR 0201(0004)]",
+    "translation": "+ [VAR 0201(0004)]"
+  },
+  {
+    "index": 36,
+    "key": "XY_Game_0123_0036",
+    "original": "＋[VAR 0201(0005)]",
+    "translation": "+ [VAR 0201(0005)]"
+  },
+  {
+    "index": 37,
+    "key": "XY_Game_0123_0037",
+    "original": "[VAR 0202(0000)]",
+    "translation": "[VAR 0202(0000)]",
+    "trash": true
+  },
+  {
+    "index": 38,
+    "key": "XY_Game_0123_0038",
+    "original": "[VAR 0202(0001)]",
+    "translation": "[VAR 0202(0001)]",
+    "trash": true
+  },
+  {
+    "index": 39,
+    "key": "XY_Game_0123_0039",
+    "original": "[VAR 0202(0002)]",
+    "translation": "[VAR 0202(0002)]",
+    "trash": true
+  },
+  {
+    "index": 40,
+    "key": "XY_Game_0123_0040",
+    "original": "[VAR 0202(0003)]",
+    "translation": "[VAR 0202(0003)]",
+    "trash": true
+  },
+  {
+    "index": 41,
+    "key": "XY_Game_0123_0041",
+    "original": "[VAR 0202(0004)]",
+    "translation": "[VAR 0202(0004)]",
+    "trash": true
+  },
+  {
+    "index": 42,
+    "key": "XY_Game_0123_0042",
+    "original": "[VAR 0202(0005)]",
+    "translation": "[VAR 0202(0005)]",
+    "trash": true
+  },
+  {
+    "index": 43,
+    "key": "XY_Game_0123_0043",
+    "original": "[VAR 0100(0000)]",
+    "translation": "[VAR 0100(0000)]",
+    "trash": true
+  },
+  {
+    "index": 44,
+    "key": "XY_Game_0123_0044",
+    "original": "すんでいる　ばしょ",
+    "translation": "Location"
+  },
+  {
+    "index": 45,
+    "key": "XY_Game_0123_0045",
+    "original": "[VAR 0124(0001)]",
+    "translation": "[VAR 0124(0001)]",
+    "trash": true
+  },
+  {
+    "index": 46,
+    "key": "XY_Game_0123_0046",
+    "original": "[VAR 0124(0001)]…",
+    "translation": "[VAR 0124(0001)]..."
+  },
+  {
+    "index": 47,
+    "key": "XY_Game_0123_0047",
+    "original": "つうしんたいせん",
+    "translation": "Link Battles"
+  },
+  {
+    "index": 48,
+    "key": "XY_Game_0123_0048",
+    "original": "[VAR 0204(0001,0000)]かい",
+    "translation": "[VAR 0204(0001,002C)] time[VAR 1101(0001,0100)]s"
+  },
+  {
+    "index": 49,
+    "key": "XY_Game_0123_0049",
+    "original": "ふかさせた　タマゴ",
+    "translation": "Eggs Hatched"
+  },
+  {
+    "index": 50,
+    "key": "XY_Game_0123_0050",
+    "original": "[VAR 0204(0001,0000)]こ",
+    "translation": "[VAR 0204(0001,002C)] Egg[VAR 1101(0001,0100)]s"
+  },
+  {
+    "index": 51,
+    "key": "XY_Game_0123_0051",
+    "original": "バトルハウス",
+    "translation": "Battle Maison"
+  },
+  {
+    "index": 52,
+    "key": "XY_Game_0123_0052",
+    "original": "[VAR 0203(0001,0000)]れんしょう",
+    "translation": "[VAR 0203(0001,002C)] [VAR 1101(0001,0D03)]winstraight wins"
+  },
+  {
+    "index": 53,
+    "key": "XY_Game_0123_0053",
+    "original": "バトルけんてい",
+    "translation": "Battle Test"
+  },
+  {
+    "index": 54,
+    "key": "XY_Game_0123_0054",
+    "original": "[VAR 0203(0001,0000)]てん",
+    "translation": "[VAR 0203(0001,002C)] point[VAR 1101(0001,0100)]s"
+  },
+  {
+    "index": 55,
+    "key": "XY_Game_0123_0055",
+    "original": "つかまえた　ポケモン",
+    "translation": "Pokémon Obtained"
+  },
+  {
+    "index": 56,
+    "key": "XY_Game_0123_0056",
+    "original": "[VAR 0204(0001,0000)]ひき",
+    "translation": "[VAR 0204(0001,0000)] Pokémon"
+  },
+  {
+    "index": 57,
+    "key": "XY_Game_0123_0057",
+    "original": "ポケモンしんか",
+    "translation": "Pokémon Evolution"
+  },
+  {
+    "index": 58,
+    "key": "XY_Game_0123_0058",
+    "original": "[VAR 0204(0001,0000)]かい",
+    "translation": "[VAR 0204(0001,002C)] time[VAR 1101(0001,0100)]s"
+  },
+  {
+    "index": 59,
+    "key": "XY_Game_0123_0059",
+    "original": "かちとった　BP",
+    "translation": "BP Earned"
+  },
+  {
+    "index": 60,
+    "key": "XY_Game_0123_0060",
+    "original": "[VAR 0205(0001,0000)]BP",
+    "translation": "[VAR 0205(0001,002C)] BP"
+  },
+  {
+    "index": 61,
+    "key": "XY_Game_0123_0061",
+    "original": "ジャッジの　はんてい",
+    "translation": "Evaluation by Judge"
+  },
+  {
+    "index": 62,
+    "key": "XY_Game_0123_0062",
+    "original": "[VAR 0205(0001,0000)]かい",
+    "translation": "[VAR 0205(0001,002C)] time[VAR 1101(0001,0100)]s"
+  },
+  {
+    "index": 63,
+    "key": "XY_Game_0123_0063",
+    "original": "スパトレ　クリア",
+    "translation": "S.T. Regimens Cleared"
+  },
+  {
+    "index": 64,
+    "key": "XY_Game_0123_0064",
+    "original": "[VAR 0204(0001,0000)]かい",
+    "translation": "[VAR 0204(0001,002C)] time[VAR 1101(0001,0100)]s"
+  },
+  {
+    "index": 65,
+    "key": "XY_Game_0123_0065",
+    "original": "ポイントアップ",
+    "translation": "PP Up"
+  },
+  {
+    "index": 66,
+    "key": "XY_Game_0123_0066",
+    "original": "[VAR 0203(0001,0000)]かい",
+    "translation": "[VAR 0203(0001,002C)] time[VAR 1101(0001,0100)]s"
+  },
+  {
+    "index": 67,
+    "key": "XY_Game_0123_0067",
+    "original": "でんどういり",
+    "translation": "Hall of Fame Entered"
+  },
+  {
+    "index": 68,
+    "key": "XY_Game_0123_0068",
+    "original": "[VAR 0203(0001,0000)]かい",
+    "translation": "[VAR 0203(0001,002C)] time[VAR 1101(0001,0100)]s"
+  }
+]

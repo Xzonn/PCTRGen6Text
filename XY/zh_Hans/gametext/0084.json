@@ -1,0 +1,481 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Game_0084_0000",
+    "original": "ライブたいかいは　イベントかいじょうでの\nこうしきたいかいに　さんかする　モードです\n\nこうしきたいかいの\nじょうほうや　ルールに　ついては\nポケモンの　こうしきサイトを\nごらん　ください\n",
+    "translation": "在现场大赛模式中，您可以参加\n一些官方举办的大赛。\n\n想了解更多官方比赛信息的话，\n请登陆宝可梦官方网站。"
+  },
+  {
+    "index": 1,
+    "key": "XY_Game_0084_0001",
+    "original": "せんしゅしょうを\nじゅしん　しますか？",
+    "translation": "您想要接收数字玩家ID吗？"
+  },
+  {
+    "index": 2,
+    "key": "XY_Game_0084_0002",
+    "original": "せんしゅしょうを　じゅしんしています\nBボタンで　キャンセル　できます",
+    "translation": "数字玩家ID接收中……\n想取消的话，请按B键。"
+  },
+  {
+    "index": 3,
+    "key": "XY_Game_0084_0003",
+    "original": "じゅしんを　キャンセル　しますか？",
+    "translation": "您确定要取消吗？"
+  },
+  {
+    "index": 4,
+    "key": "XY_Game_0084_0004",
+    "original": "この　たいかいには\nさんか　することが　できません",
+    "translation": "您是不能参加这场比赛的。"
+  },
+  {
+    "index": 5,
+    "key": "XY_Game_0084_0005",
+    "original": "この　たいかいには\nいちど　さんか　しています！",
+    "translation": "您要么是正在参加这场比赛呢，要么是\n已经参加过这场比赛了。"
+  },
+  {
+    "index": 6,
+    "key": "XY_Game_0084_0006",
+    "original": "この　バトルボックスの　ポケモンを\nたいかいに　とうろく　しますか？",
+    "translation": "您要在这场比赛中登记\n您对战盒子中的宝可梦吗？"
+  },
+  {
+    "index": 7,
+    "key": "XY_Game_0084_0007",
+    "original": "バトルボックスの　とうろくを\nちゅうし　しますか？",
+    "translation": "您想要取消您对战盒子的登记吗？"
+  },
+  {
+    "index": 8,
+    "key": "XY_Game_0084_0008",
+    "original": "バトルボックスを　とうろくしています\nでんげんを　きらないでください",
+    "translation": "对战盒子登记中……\n请您不要关闭电源。"
+  },
+  {
+    "index": 9,
+    "key": "XY_Game_0084_0009",
+    "original": "ライブたいかいへ　ようこそ！\nモードを　えらんで　ください",
+    "translation": "欢迎使用现场大赛功能！\n请选择一个对战模式。"
+  },
+  {
+    "index": 10,
+    "key": "XY_Game_0084_0010",
+    "original": "たいせんあいてを　さがしています\nしばらく　おまちください",
+    "translation": "对战对手搜索中……\n请稍等。"
+  },
+  {
+    "index": 11,
+    "key": "XY_Game_0084_0011",
+    "original": "つうしんを　ちゅうだん　しますか？",
+    "translation": "您想要取消搜索吗？"
+  },
+  {
+    "index": 12,
+    "key": "XY_Game_0084_0012",
+    "original": "たいかいの　レギュレーションが\nいっち　しません",
+    "translation": "您两位的参赛规则不一致。"
+  },
+  {
+    "index": 13,
+    "key": "XY_Game_0084_0013",
+    "original": "この　たいせんあいて　とは\nいちど　たたかっています",
+    "translation": "您已经和这位玩家交战过了。"
+  },
+  {
+    "index": 14,
+    "key": "XY_Game_0084_0014",
+    "original": "スタッフの　しじを　まって\nＡボタンを　おしてください",
+    "translation": "在按下A键之前，请等待\n活动工作人员的指示。"
+  },
+  {
+    "index": 15,
+    "key": "XY_Game_0084_0015",
+    "original": "たいせんのけっかを　きろくしています\nでんげんを　きらないでください",
+    "translation": "比赛结果保存中……\n请不要关闭电源。"
+  },
+  {
+    "index": 16,
+    "key": "XY_Game_0084_0016",
+    "original": "たいせんかいすうを　しょうかしました\nおつかれさまでした",
+    "translation": "您需要进行的对战已经全部完成了，\n辛苦您了！"
+  },
+  {
+    "index": 17,
+    "key": "XY_Game_0084_0017",
+    "original": "ぜんかいの　たいせん　です\nこの　たいせんを　ふりかえりますか？",
+    "translation": "这是您之前的对战，您想要\n查看它的对战录像吗？"
+  },
+  {
+    "index": 18,
+    "key": "XY_Game_0084_0018",
+    "original": "さんかを　かいじょ　すると\nたいかいに　ふっき　できません！\\c\nたいかいの　さんかを\nかいじょしても　よろしいですか？",
+    "translation": "如果您放弃了参赛资格，就不能\n继续参加比赛了。\\c\n您确定要放弃您的参赛资格吗？"
+  },
+  {
+    "index": 19,
+    "key": "XY_Game_0084_0019",
+    "original": "ほんとうに　さんかを\nかいじょ　しますか？",
+    "translation": "您真的十分肯定地要放弃\n您的参赛资格吗？"
+  },
+  {
+    "index": 20,
+    "key": "XY_Game_0084_0020",
+    "original": "たいかいの　さんかを\nかいじょ　しています",
+    "translation": "参赛资格取消中……"
+  },
+  {
+    "index": 21,
+    "key": "XY_Game_0084_0021",
+    "original": "たいかいの　さんかを　かいじょして\nバトルボックスを　かいじょ　しました",
+    "translation": "您的参赛资格已经被取消了，\n您的对战盒子也已经被解锁了。"
+  },
+  {
+    "index": 22,
+    "key": "XY_Game_0084_0022",
+    "original": "つうしん　しています\nしばらく　おまち　ください",
+    "translation": "通信进行中……\n请稍候。"
+  },
+  {
+    "index": 23,
+    "key": "XY_Game_0084_0023",
+    "original": "まだ　たいせんを\nおこなって　いません！",
+    "translation": "您还没有参加过任何对战呢。"
+  },
+  {
+    "index": 24,
+    "key": "XY_Game_0084_0024",
+    "original": "たいかいへの　さんかも\nかいじょ　しますか？",
+    "translation": "就算是这样，您也要放弃\n您的参赛资格吗？"
+  },
+  {
+    "index": 25,
+    "key": "XY_Game_0084_0025",
+    "original": "SDカードを　かくにん　しています\nでんげんを　きらないで　ください",
+    "translation": "SD卡检查中，请不要关闭电源。"
+  },
+  {
+    "index": 26,
+    "key": "XY_Game_0084_0026",
+    "original": "たいせんの　きろくが　こわれていて\nさいせい　できません",
+    "translation": "对战记录已损坏，对战录像无法播放。"
+  },
+  {
+    "index": 27,
+    "key": "XY_Game_0084_0027",
+    "original": "SDカードが　いっぱいで　たいせんの\nきろくを　ほぞん　できませんでした",
+    "translation": "SD卡已满，对战记录无法保存。"
+  },
+  {
+    "index": 28,
+    "key": "XY_Game_0084_0028",
+    "original": "つうしんを\nちゅうだん　しています",
+    "translation": "搜索取消中……"
+  },
+  {
+    "index": 29,
+    "key": "XY_Game_0084_0029",
+    "original": "じゅしんに　しっぱい　しました\nさいしょから　やりなおして　ください",
+    "translation": "数字玩家ID无法接收，\n请稍后重试。"
+  },
+  {
+    "index": 30,
+    "key": "XY_Game_0084_0030",
+    "original": "たいせんの　きろくが\nみつかりませんでした",
+    "translation": "对战记录未发现。"
+  },
+  {
+    "index": 31,
+    "key": "XY_Game_0084_0031",
+    "original": "ライブたいかい",
+    "translation": "现场大赛"
+  },
+  {
+    "index": 32,
+    "key": "XY_Game_0084_0032",
+    "original": "あなたの　バトルボックス",
+    "translation": "您的对战盒子"
+  },
+  {
+    "index": 33,
+    "key": "XY_Game_0084_0033",
+    "original": "[VAR 0203(0000,0000)]/[VAR 0201(0001)]/[VAR 0201(0002)]",
+    "translation": "[VAR 0203(0000,0000)]年[VAR 0201(0001)]日[VAR 0201(0002)]"
+  },
+  {
+    "index": 34,
+    "key": "XY_Game_0084_0034",
+    "original": "とうろく　する",
+    "translation": "登记"
+  },
+  {
+    "index": 35,
+    "key": "XY_Game_0084_0035",
+    "original": "やめる",
+    "translation": "取消"
+  },
+  {
+    "index": 36,
+    "key": "XY_Game_0084_0036",
+    "original": "ちょうせん　する",
+    "translation": "寻找对手"
+  },
+  {
+    "index": 37,
+    "key": "XY_Game_0084_0037",
+    "original": "まえのたいせんを　ふりかえる",
+    "translation": "回顾之前的比赛"
+  },
+  {
+    "index": 38,
+    "key": "XY_Game_0084_0038",
+    "original": "さんかを　かいじょする",
+    "translation": "取消参赛资格"
+  },
+  {
+    "index": 39,
+    "key": "XY_Game_0084_0039",
+    "original": "ふりかえる",
+    "translation": "观看对战录像"
+  },
+  {
+    "index": 40,
+    "key": "XY_Game_0084_0040",
+    "original": "もどる",
+    "translation": "返回"
+  },
+  {
+    "index": 41,
+    "key": "XY_Game_0084_0041",
+    "original": "はい",
+    "translation": "是的"
+  },
+  {
+    "index": 42,
+    "key": "XY_Game_0084_0042",
+    "original": "いいえ",
+    "translation": "不是"
+  },
+  {
+    "index": 43,
+    "key": "XY_Game_0084_0043",
+    "original": "L",
+    "translation": "L"
+  },
+  {
+    "index": 44,
+    "key": "XY_Game_0084_0044",
+    "original": "[VAR 0202(0000)]",
+    "translation": "[VAR 0202(0000)]",
+    "trash": true
+  },
+  {
+    "index": 45,
+    "key": "XY_Game_0084_0045",
+    "original": "[VAR FF00(0002)]♂[VAR FF00(0000)]",
+    "translation": "[VAR FF00(0002)]♂[VAR FF00(0000)]"
+  },
+  {
+    "index": 46,
+    "key": "XY_Game_0084_0046",
+    "original": "[VAR FF00(0001)]♀[VAR FF00(0000)]",
+    "translation": "[VAR FF00(0001)]♀[VAR FF00(0000)]"
+  },
+  {
+    "index": 47,
+    "key": "XY_Game_0084_0047",
+    "trash": true
+  },
+  {
+    "index": 48,
+    "key": "XY_Game_0084_0048",
+    "original": "あなたのせいせき",
+    "translation": "您的结果："
+  },
+  {
+    "index": 49,
+    "key": "XY_Game_0084_0049",
+    "original": "かち：",
+    "translation": "胜场数："
+  },
+  {
+    "index": 50,
+    "key": "XY_Game_0084_0050",
+    "original": "[VAR 0201(0000)]",
+    "translation": "[VAR 0201(0000)]",
+    "trash": true
+  },
+  {
+    "index": 51,
+    "key": "XY_Game_0084_0051",
+    "original": "まけ：",
+    "translation": "失利场数："
+  },
+  {
+    "index": 52,
+    "key": "XY_Game_0084_0052",
+    "original": "[VAR 0201(0000)]",
+    "translation": "[VAR 0201(0000)]",
+    "trash": true
+  },
+  {
+    "index": 53,
+    "key": "XY_Game_0084_0053",
+    "original": "たいせんかいすう：",
+    "translation": "对战场次："
+  },
+  {
+    "index": 54,
+    "key": "XY_Game_0084_0054",
+    "original": "[VAR 0201(0000)]/[VAR 0201(0001)]",
+    "translation": "[VAR 0201(0000)]/[VAR 0201(0001)]"
+  },
+  {
+    "index": 55,
+    "key": "XY_Game_0084_0055",
+    "original": "たいせんあいて",
+    "translation": "对手"
+  },
+  {
+    "index": 56,
+    "key": "XY_Game_0084_0056",
+    "trash": true
+  },
+  {
+    "index": 57,
+    "key": "XY_Game_0084_0057",
+    "trash": true
+  },
+  {
+    "index": 58,
+    "key": "XY_Game_0084_0058",
+    "trash": true
+  },
+  {
+    "index": 59,
+    "key": "XY_Game_0084_0059",
+    "trash": true
+  },
+  {
+    "index": 60,
+    "key": "XY_Game_0084_0060",
+    "original": "[VAR 0201(0000)]",
+    "translation": "[VAR 0201(0000)]",
+    "trash": true
+  },
+  {
+    "index": 61,
+    "key": "XY_Game_0084_0061",
+    "original": "[VAR 0100(0000)]さんの　しょうり　です",
+    "translation": "这场对战是[VAR 0100(0000)]赢了！"
+  },
+  {
+    "index": 62,
+    "key": "XY_Game_0084_0062",
+    "original": "[VAR 0100(0000)]さんが　とちゅうで　こうさんしました",
+    "translation": "在这场对战中，[VAR 0100(0000)]\n在中途投降了。"
+  },
+  {
+    "index": 63,
+    "key": "XY_Game_0084_0063",
+    "original": "ひきわけ　でした",
+    "translation": "这场对战打成了平局。"
+  },
+  {
+    "index": 64,
+    "key": "XY_Game_0084_0064",
+    "original": "バトルボックスの　ポケモンに\nもんだいが　あります",
+    "translation": "您的对战盒子中存在\n有问题的宝可梦。"
+  },
+  {
+    "index": 65,
+    "key": "XY_Game_0084_0065",
+    "original": "タマゴは\nさんかすることが　できません",
+    "translation": "蛋是不能参赛的。"
+  },
+  {
+    "index": 66,
+    "key": "XY_Game_0084_0066",
+    "original": "さんかする　ポケモンのかずが\nふそく　しています",
+    "translation": "您参赛所用的宝可梦数量不足。"
+  },
+  {
+    "index": 67,
+    "key": "XY_Game_0084_0067",
+    "original": "さんかする　ポケモンの　かずが\nおおすぎます",
+    "translation": "您参赛的宝可梦数量\n超过限制了。"
+  },
+  {
+    "index": 68,
+    "key": "XY_Game_0084_0068",
+    "original": "さんかに　ひつような　ポケモンが\nふくまれて　いません",
+    "translation": "您的队伍中还至少缺少一只\n必须参赛的宝可梦呢。"
+  },
+  {
+    "index": 69,
+    "key": "XY_Game_0084_0069",
+    "original": "きんし　されている　わざを\nおぼえている　ポケモンが　います\n\n[VAR 0101(0000)]\n[VAR 0101(0001)]\n[VAR 0101(0002)]\n[VAR 0101(0003)]\n[VAR 0101(0004)]\n[VAR 0101(0005)]",
+    "translation": "您的队伍中至少有一只宝可梦\n拥有被禁用的招式：\n\n[VAR 0101(0000)]\n[VAR 0101(0001)]\n[VAR 0101(0002)]\n[VAR 0101(0003)]\n[VAR 0101(0004)]\n[VAR 0101(0005)]"
+  },
+  {
+    "index": 70,
+    "key": "XY_Game_0084_0070",
+    "original": "さんか　できない　ポケモンが　います\n\n[VAR 0101(0000)]\n[VAR 0101(0001)]\n[VAR 0101(0002)]\n[VAR 0101(0003)]\n[VAR 0101(0004)]\n[VAR 0101(0005)]",
+    "translation": "您的队伍中至少有一只宝可梦\n是被禁止参赛的：\n\n[VAR 0101(0000)]\n[VAR 0101(0001)]\n[VAR 0101(0002)]\n[VAR 0101(0003)]\n[VAR 0101(0004)]\n[VAR 0101(0005)]"
+  },
+  {
+    "index": 71,
+    "key": "XY_Game_0084_0071",
+    "original": "もたせることが　できない\nどうぐを　もっています\n\n[VAR 0109(0000)]\n[VAR 0109(0001)]\n[VAR 0109(0002)]\n[VAR 0109(0003)]\n[VAR 0109(0004)]\n[VAR 0109(0005)]",
+    "translation": "您的队伍中至少有一只宝可梦\n持有被禁用的道具：\n\n[VAR 0109(0000)]\n[VAR 0109(0001)]\n[VAR 0109(0002)]\n[VAR 0109(0003)]\n[VAR 0109(0004)]\n[VAR 0109(0005)]"
+  },
+  {
+    "index": 72,
+    "key": "XY_Game_0084_0072",
+    "original": "ポケモンの　レベルが\nじょうけんを　みたしていません\n\n[VAR 0101(0000)]\n[VAR 0101(0001)]\n[VAR 0101(0002)]\n[VAR 0101(0003)]\n[VAR 0101(0004)]\n[VAR 0101(0005)]",
+    "translation": "您的队伍中至少有一只宝可梦\n不符合参赛的等级要求：\n\n[VAR 0101(0000)]\n[VAR 0101(0001)]\n[VAR 0101(0002)]\n[VAR 0101(0003)]\n[VAR 0101(0004)]\n[VAR 0101(0005)]"
+  },
+  {
+    "index": 73,
+    "key": "XY_Game_0084_0073",
+    "original": "おなじ　しゅるいの\nポケモンが　います\n\n[VAR 0101(0000)]\n[VAR 0101(0001)]\n[VAR 0101(0002)]\n[VAR 0101(0003)]\n[VAR 0101(0004)]\n[VAR 0101(0005)]",
+    "translation": "您的队伍中存在全国图鉴编号\n相同的宝可梦：\n\n[VAR 0101(0000)]\n[VAR 0101(0001)]\n[VAR 0101(0002)]\n[VAR 0101(0003)]\n[VAR 0101(0004)]\n[VAR 0101(0005)]"
+  },
+  {
+    "index": 74,
+    "key": "XY_Game_0084_0074",
+    "original": "おなじ　どうぐを　もった\nポケモンが　います\n\n[VAR 0109(0000)]\n[VAR 0109(0001)]\n[VAR 0109(0002)]\n[VAR 0109(0003)]\n[VAR 0109(0004)]\n[VAR 0109(0005)]",
+    "translation": "您队中有宝可梦携带了\n相同的道具：\n\n[VAR 0109(0000)]\n[VAR 0109(0001)]\n[VAR 0109(0002)]\n[VAR 0109(0003)]\n[VAR 0109(0004)]\n[VAR 0109(0005)]"
+  },
+  {
+    "index": 75,
+    "key": "XY_Game_0084_0075",
+    "original": "さんか　する　とくべつな\nポケモンのかずが　おおすぎます",
+    "translation": "您队中特殊宝可梦的\n数量超过了限制。"
+  },
+  {
+    "index": 76,
+    "key": "XY_Game_0084_0076",
+    "original": "インターネットたいかいに\nさんかちゅう　なので\\r\nライブたいかいに　さんか　できません\\c\nインターネットたいかいの　さんかを\nかいじょ　して　よろしいですか？",
+    "translation": "您现在正在参加现场大赛呢，所以\n您就不能参加现场大赛了。\\c\n您想要退出正在参加的现场大赛吗？"
+  },
+  {
+    "index": 77,
+    "key": "XY_Game_0084_0077",
+    "original": "げんざい　さんかちゅうの\nインターネットたいかい　には\\c\nふっき　できなくなります\nほんとうに　かいじょ　しますか？",
+    "translation": "您要是退出了正在参加的现场大赛，\n之后您就不能再次参加了。\\c\n您真的决定要退出吗？"
+  },
+  {
+    "index": 78,
+    "key": "XY_Game_0084_0078",
+    "original": "さんかを　かいじょ　しています\nでんげんを　きらないで　ください",
+    "translation": "参赛取消中……\n请不要关闭电源。"
+  },
+  {
+    "index": 79,
+    "key": "XY_Game_0084_0079",
+    "original": "インターネットたいかいの　さんかを\nかいじょ　しました",
+    "translation": "您已经成功地退出了\n正在参加的现场大赛。"
+  }
+]

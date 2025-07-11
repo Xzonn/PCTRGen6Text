@@ -1,0 +1,901 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Game_0123_0000",
+    "original": "たたかう\nFIGHT",
+    "translation": "战斗"
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Game_0123_0001",
+    "original": "バッグ\nBAG",
+    "translation": "包包"
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Game_0123_0002",
+    "original": "ポケモン\nPOKÉMON",
+    "translation": "宝可梦"
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Game_0123_0003",
+    "original": "にげる\nRUN",
+    "translation": "逃走"
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Game_0123_0004",
+    "original": "いどう\nMOVE",
+    "translation": "交换"
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Game_0123_0005",
+    "original": "メガシンカ\nMEGA EVOLUTION",
+    "translation": "超级\n进化"
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Game_0123_0006",
+    "original": "かな",
+    "translation": "平假"
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Game_0123_0007",
+    "original": "カナ",
+    "translation": "片假"
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Game_0123_0008",
+    "original": "1/♪",
+    "translation": "1/♪"
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Game_0123_0009",
+    "original": "NEW",
+    "translation": "NEW"
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Game_0123_0010",
+    "original": "NEW",
+    "translation": "NEW"
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Game_0123_0011",
+    "trash": true
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Game_0123_0012",
+    "original": "HP",
+    "translation": "HP"
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Game_0123_0013",
+    "original": "コウゲキ",
+    "translation": "攻击"
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Game_0123_0014",
+    "original": "ボウギョ",
+    "translation": "防御"
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Game_0123_0015",
+    "original": "トクコウ",
+    "translation": "特攻"
+  },
+  {
+    "index": 16,
+    "key": "ORAS_Game_0123_0016",
+    "original": "トクボウ",
+    "translation": "特防"
+  },
+  {
+    "index": 17,
+    "key": "ORAS_Game_0123_0017",
+    "original": "スバヤサ",
+    "translation": "速度"
+  },
+  {
+    "index": 18,
+    "key": "ORAS_Game_0123_0018",
+    "original": "CLEARED",
+    "translation": "CLEARED"
+  },
+  {
+    "index": 19,
+    "key": "ORAS_Game_0123_0019",
+    "original": "トレーニング　失敗！",
+    "translation": "特训失败！"
+  },
+  {
+    "index": 20,
+    "key": "ORAS_Game_0123_0020",
+    "original": "トレーニング　終了！",
+    "translation": "特训完成！"
+  },
+  {
+    "index": 21,
+    "key": "ORAS_Game_0123_0021",
+    "original": "トレーニング　スタート！",
+    "translation": "特新开始！"
+  },
+  {
+    "index": 22,
+    "key": "ORAS_Game_0123_0022",
+    "trash": true
+  },
+  {
+    "index": 23,
+    "key": "ORAS_Game_0123_0023",
+    "trash": true
+  },
+  {
+    "index": 24,
+    "key": "ORAS_Game_0123_0024",
+    "trash": true
+  },
+  {
+    "index": 25,
+    "key": "ORAS_Game_0123_0025",
+    "trash": true
+  },
+  {
+    "index": 26,
+    "key": "ORAS_Game_0123_0026",
+    "trash": true
+  },
+  {
+    "index": 27,
+    "key": "ORAS_Game_0123_0027",
+    "trash": true
+  },
+  {
+    "index": 28,
+    "key": "ORAS_Game_0123_0028",
+    "original": "JPN",
+    "translation": "JPN"
+  },
+  {
+    "index": 29,
+    "key": "ORAS_Game_0123_0029",
+    "original": "ENG",
+    "translation": "ENG"
+  },
+  {
+    "index": 30,
+    "key": "ORAS_Game_0123_0030",
+    "original": "FRA",
+    "translation": "FRE"
+  },
+  {
+    "index": 31,
+    "key": "ORAS_Game_0123_0031",
+    "original": "GER",
+    "translation": "GER"
+  },
+  {
+    "index": 32,
+    "key": "ORAS_Game_0123_0032",
+    "original": "ITA",
+    "translation": "ITA"
+  },
+  {
+    "index": 33,
+    "key": "ORAS_Game_0123_0033",
+    "original": "KOR",
+    "translation": "KOR"
+  },
+  {
+    "index": 34,
+    "key": "ORAS_Game_0123_0034",
+    "original": "SPA",
+    "translation": "SPA"
+  },
+  {
+    "index": 35,
+    "key": "ORAS_Game_0123_0035",
+    "original": "ポケモンずかん\nPOKÉDEX",
+    "translation": "宝可梦图鉴\nPOKEDEX"
+  },
+  {
+    "index": 36,
+    "key": "ORAS_Game_0123_0036",
+    "trash": true
+  },
+  {
+    "index": 37,
+    "key": "ORAS_Game_0123_0037",
+    "trash": true
+  },
+  {
+    "index": 38,
+    "key": "ORAS_Game_0123_0038",
+    "trash": true
+  },
+  {
+    "index": 39,
+    "key": "ORAS_Game_0123_0039",
+    "trash": true
+  },
+  {
+    "index": 40,
+    "key": "ORAS_Game_0123_0040",
+    "trash": true
+  },
+  {
+    "index": 41,
+    "key": "ORAS_Game_0123_0041",
+    "trash": true
+  },
+  {
+    "index": 42,
+    "key": "ORAS_Game_0123_0042",
+    "trash": true
+  },
+  {
+    "index": 43,
+    "key": "ORAS_Game_0123_0043",
+    "original": "JPN",
+    "translation": "JPN"
+  },
+  {
+    "index": 44,
+    "key": "ORAS_Game_0123_0044",
+    "original": "ENG",
+    "translation": "ENG"
+  },
+  {
+    "index": 45,
+    "key": "ORAS_Game_0123_0045",
+    "original": "FRA",
+    "translation": "FRE"
+  },
+  {
+    "index": 46,
+    "key": "ORAS_Game_0123_0046",
+    "original": "GER",
+    "translation": "GER"
+  },
+  {
+    "index": 47,
+    "key": "ORAS_Game_0123_0047",
+    "original": "ITA",
+    "translation": "ITA"
+  },
+  {
+    "index": 48,
+    "key": "ORAS_Game_0123_0048",
+    "original": "KOR",
+    "translation": "KOR"
+  },
+  {
+    "index": 49,
+    "key": "ORAS_Game_0123_0049",
+    "original": "SPA",
+    "translation": "SPA"
+  },
+  {
+    "index": 50,
+    "key": "ORAS_Game_0123_0050",
+    "original": "まひ",
+    "translation": "麻痹"
+  },
+  {
+    "index": 51,
+    "key": "ORAS_Game_0123_0051",
+    "original": "ねむり",
+    "translation": "睡眠"
+  },
+  {
+    "index": 52,
+    "key": "ORAS_Game_0123_0052",
+    "original": "こおり",
+    "translation": "冰冻"
+  },
+  {
+    "index": 53,
+    "key": "ORAS_Game_0123_0053",
+    "original": "やけど",
+    "translation": "灼伤"
+  },
+  {
+    "index": 54,
+    "key": "ORAS_Game_0123_0054",
+    "original": "どく",
+    "translation": "中毒"
+  },
+  {
+    "index": 55,
+    "key": "ORAS_Game_0123_0055",
+    "original": "ひんし",
+    "translation": "濒死"
+  },
+  {
+    "index": 56,
+    "key": "ORAS_Game_0123_0056",
+    "original": "ポケルス",
+    "translation": "宝可病毒"
+  },
+  {
+    "index": 57,
+    "key": "ORAS_Game_0123_0057",
+    "original": "ノーマル",
+    "translation": "一般"
+  },
+  {
+    "index": 58,
+    "key": "ORAS_Game_0123_0058",
+    "original": "かくとう",
+    "translation": "格斗"
+  },
+  {
+    "index": 59,
+    "key": "ORAS_Game_0123_0059",
+    "original": "ひこう",
+    "translation": "飞行"
+  },
+  {
+    "index": 60,
+    "key": "ORAS_Game_0123_0060",
+    "original": "どく",
+    "translation": "毒"
+  },
+  {
+    "index": 61,
+    "key": "ORAS_Game_0123_0061",
+    "original": "じめん",
+    "translation": "地面"
+  },
+  {
+    "index": 62,
+    "key": "ORAS_Game_0123_0062",
+    "original": "いわ",
+    "translation": "岩石"
+  },
+  {
+    "index": 63,
+    "key": "ORAS_Game_0123_0063",
+    "original": "むし",
+    "translation": "虫"
+  },
+  {
+    "index": 64,
+    "key": "ORAS_Game_0123_0064",
+    "original": "ゴースト",
+    "translation": "幽灵"
+  },
+  {
+    "index": 65,
+    "key": "ORAS_Game_0123_0065",
+    "original": "はがね",
+    "translation": "钢"
+  },
+  {
+    "index": 66,
+    "key": "ORAS_Game_0123_0066",
+    "original": "ほのお",
+    "translation": "火"
+  },
+  {
+    "index": 67,
+    "key": "ORAS_Game_0123_0067",
+    "original": "みず",
+    "translation": "水"
+  },
+  {
+    "index": 68,
+    "key": "ORAS_Game_0123_0068",
+    "original": "くさ",
+    "translation": "草"
+  },
+  {
+    "index": 69,
+    "key": "ORAS_Game_0123_0069",
+    "original": "でんき",
+    "translation": "电"
+  },
+  {
+    "index": 70,
+    "key": "ORAS_Game_0123_0070",
+    "original": "エスパー",
+    "translation": "超能力"
+  },
+  {
+    "index": 71,
+    "key": "ORAS_Game_0123_0071",
+    "original": "こおり",
+    "translation": "冰"
+  },
+  {
+    "index": 72,
+    "key": "ORAS_Game_0123_0072",
+    "original": "ドラゴン",
+    "translation": "龙"
+  },
+  {
+    "index": 73,
+    "key": "ORAS_Game_0123_0073",
+    "original": "あく",
+    "translation": "恶"
+  },
+  {
+    "index": 74,
+    "key": "ORAS_Game_0123_0074",
+    "original": "フェアリー",
+    "translation": "妖精"
+  },
+  {
+    "index": 75,
+    "key": "ORAS_Game_0123_0075",
+    "original": "けっかはっぴょう",
+    "translation": "结果"
+  },
+  {
+    "index": 76,
+    "key": "ORAS_Game_0123_0076",
+    "trash": true
+  },
+  {
+    "index": 77,
+    "key": "ORAS_Game_0123_0077",
+    "original": "あそぶ",
+    "translation": "玩耍"
+  },
+  {
+    "index": 78,
+    "key": "ORAS_Game_0123_0078",
+    "original": "もようがえ",
+    "translation": "装饰"
+  },
+  {
+    "index": 79,
+    "key": "ORAS_Game_0123_0079",
+    "original": "いれかえ",
+    "translation": "交换"
+  },
+  {
+    "index": 80,
+    "key": "ORAS_Game_0123_0080",
+    "original": "VS",
+    "translation": "VS"
+  },
+  {
+    "index": 81,
+    "key": "ORAS_Game_0123_0081",
+    "original": "LOSE",
+    "translation": "LOSE"
+  },
+  {
+    "index": 82,
+    "key": "ORAS_Game_0123_0082",
+    "original": "WIN",
+    "translation": "WIN"
+  },
+  {
+    "index": 83,
+    "key": "ORAS_Game_0123_0083",
+    "original": "DRAW",
+    "translation": "DRAW"
+  },
+  {
+    "index": 84,
+    "key": "ORAS_Game_0123_0084",
+    "original": "スーパートレーニング",
+    "translation": "超级特训"
+  },
+  {
+    "index": 85,
+    "key": "ORAS_Game_0123_0085",
+    "original": "Player Search System",
+    "translation": "玩家搜索系统"
+  },
+  {
+    "index": 86,
+    "key": "ORAS_Game_0123_0086",
+    "original": "ポケパルレ",
+    "translation": "宝可友友乐"
+  },
+  {
+    "index": 87,
+    "key": "ORAS_Game_0123_0087",
+    "original": "HP",
+    "translation": "HP"
+  },
+  {
+    "index": 88,
+    "key": "ORAS_Game_0123_0088",
+    "original": "EXP",
+    "translation": "EXP"
+  },
+  {
+    "index": 89,
+    "key": "ORAS_Game_0123_0089",
+    "original": "HP",
+    "translation": "HP"
+  },
+  {
+    "index": 90,
+    "key": "ORAS_Game_0123_0090",
+    "original": "Lv.",
+    "translation": "Lv."
+  },
+  {
+    "index": 91,
+    "key": "ORAS_Game_0123_0091",
+    "original": "THE END",
+    "translation": "THE END"
+  },
+  {
+    "index": 92,
+    "key": "ORAS_Game_0123_0092",
+    "original": "ＶＳ",
+    "translation": "VS"
+  },
+  {
+    "index": 93,
+    "key": "ORAS_Game_0123_0093",
+    "original": "カゲツ",
+    "translation": "花月"
+  },
+  {
+    "index": 94,
+    "key": "ORAS_Game_0123_0094",
+    "original": "フヨウ",
+    "translation": "芙蓉"
+  },
+  {
+    "index": 95,
+    "key": "ORAS_Game_0123_0095",
+    "original": "プリム",
+    "translation": "波妮"
+  },
+  {
+    "index": 96,
+    "key": "ORAS_Game_0123_0096",
+    "original": "ゲンジ",
+    "translation": "源治"
+  },
+  {
+    "index": 97,
+    "key": "ORAS_Game_0123_0097",
+    "original": "ＶＳ",
+    "translation": "VS"
+  },
+  {
+    "index": 98,
+    "key": "ORAS_Game_0123_0098",
+    "original": "ダイゴ",
+    "translation": "大吾"
+  },
+  {
+    "index": 99,
+    "key": "ORAS_Game_0123_0099",
+    "original": "POKÉMON LEAGUE CHAMPION",
+    "translation": "宝可梦联盟冠军"
+  },
+  {
+    "index": 100,
+    "key": "ORAS_Game_0123_0100",
+    "original": "ＶＳ",
+    "translation": "VS"
+  },
+  {
+    "index": 101,
+    "key": "ORAS_Game_0123_0101",
+    "original": "ツツジ",
+    "translation": "杜娟"
+  },
+  {
+    "index": 102,
+    "key": "ORAS_Game_0123_0102",
+    "original": "トウキ",
+    "translation": "藤树"
+  },
+  {
+    "index": 103,
+    "key": "ORAS_Game_0123_0103",
+    "original": "テッセン",
+    "translation": "铁旋"
+  },
+  {
+    "index": 104,
+    "key": "ORAS_Game_0123_0104",
+    "original": "アスナ",
+    "translation": "亚莎"
+  },
+  {
+    "index": 105,
+    "key": "ORAS_Game_0123_0105",
+    "original": "センリ",
+    "translation": "千里"
+  },
+  {
+    "index": 106,
+    "key": "ORAS_Game_0123_0106",
+    "original": "ナギ",
+    "translation": "娜琪"
+  },
+  {
+    "index": 107,
+    "key": "ORAS_Game_0123_0107",
+    "original": "フウとラン",
+    "translation": "小南和小枫"
+  },
+  {
+    "index": 108,
+    "key": "ORAS_Game_0123_0108",
+    "original": "ミクリ",
+    "translation": "米可利"
+  },
+  {
+    "index": 109,
+    "key": "ORAS_Game_0123_0109",
+    "original": "でんどういり　おめでとう！",
+    "translation": "名人堂"
+  },
+  {
+    "index": 110,
+    "key": "ORAS_Game_0123_0110",
+    "original": "おめでとう！",
+    "translation": "恭喜！"
+  },
+  {
+    "index": 111,
+    "key": "ORAS_Game_0123_0111",
+    "original": "ポケモンリーグ　チャンピオン　おめでとう！",
+    "translation": "恭喜你成为宝可梦联盟冠军！"
+  },
+  {
+    "index": 112,
+    "key": "ORAS_Game_0123_0112",
+    "original": "ポケモンリーグ　チャンピオン　おめでとう！",
+    "translation": "恭喜你成为宝可梦联盟冠军！"
+  },
+  {
+    "index": 113,
+    "key": "ORAS_Game_0123_0113",
+    "original": "PUSH START BUTTON",
+    "translation": "请按START键开始"
+  },
+  {
+    "index": 114,
+    "key": "ORAS_Game_0123_0114",
+    "original": "Game Set",
+    "translation": "对战时间"
+  },
+  {
+    "index": 115,
+    "key": "ORAS_Game_0123_0115",
+    "original": "Command Time",
+    "translation": "下命令时间"
+  },
+  {
+    "index": 116,
+    "key": "ORAS_Game_0123_0116",
+    "original": "アピールしんさ　かいし",
+    "translation": "表演环节　开始"
+  },
+  {
+    "index": 117,
+    "key": "ORAS_Game_0123_0117",
+    "original": "アピールしんさ　おわり",
+    "translation": "表演环节　结束"
+  },
+  {
+    "index": 118,
+    "key": "ORAS_Game_0123_0118",
+    "original": "ノーマルランク",
+    "translation": "普通"
+  },
+  {
+    "index": 119,
+    "key": "ORAS_Game_0123_0119",
+    "original": "スーパーランク",
+    "translation": "超级"
+  },
+  {
+    "index": 120,
+    "key": "ORAS_Game_0123_0120",
+    "original": "ハイパーランク",
+    "translation": "高级"
+  },
+  {
+    "index": 121,
+    "key": "ORAS_Game_0123_0121",
+    "original": "マスターランク",
+    "translation": "大师级"
+  },
+  {
+    "index": 122,
+    "key": "ORAS_Game_0123_0122",
+    "trash": true
+  },
+  {
+    "index": 123,
+    "key": "ORAS_Game_0123_0123",
+    "trash": true
+  },
+  {
+    "index": 124,
+    "key": "ORAS_Game_0123_0124",
+    "trash": true
+  },
+  {
+    "index": 125,
+    "key": "ORAS_Game_0123_0125",
+    "trash": true
+  },
+  {
+    "index": 126,
+    "key": "ORAS_Game_0123_0126",
+    "trash": true
+  },
+  {
+    "index": 127,
+    "key": "ORAS_Game_0123_0127",
+    "original": "おめでとう!!",
+    "translation": "恭喜您了！"
+  },
+  {
+    "index": 128,
+    "key": "ORAS_Game_0123_0128",
+    "original": "けっかはっぴょう",
+    "translation": "比赛结果"
+  },
+  {
+    "index": 129,
+    "key": "ORAS_Game_0123_0129",
+    "original": "かっこよさ",
+    "translation": "帅气"
+  },
+  {
+    "index": 130,
+    "key": "ORAS_Game_0123_0130",
+    "original": "うつくしさ",
+    "translation": "美丽"
+  },
+  {
+    "index": 131,
+    "key": "ORAS_Game_0123_0131",
+    "original": "かわいさ",
+    "translation": "可爱"
+  },
+  {
+    "index": 132,
+    "key": "ORAS_Game_0123_0132",
+    "original": "かしこさ",
+    "translation": "聪明"
+  },
+  {
+    "index": 133,
+    "key": "ORAS_Game_0123_0133",
+    "original": "たくましさ",
+    "translation": "强壮"
+  },
+  {
+    "index": 134,
+    "key": "ORAS_Game_0123_0134",
+    "trash": true
+  },
+  {
+    "index": 135,
+    "key": "ORAS_Game_0123_0135",
+    "trash": true
+  },
+  {
+    "index": 136,
+    "key": "ORAS_Game_0123_0136",
+    "trash": true
+  },
+  {
+    "index": 137,
+    "key": "ORAS_Game_0123_0137",
+    "trash": true
+  },
+  {
+    "index": 138,
+    "key": "ORAS_Game_0123_0138",
+    "trash": true
+  },
+  {
+    "index": 139,
+    "key": "ORAS_Game_0123_0139",
+    "original": "マップナビ",
+    "translation": "地图导航"
+  },
+  {
+    "index": 140,
+    "key": "ORAS_Game_0123_0140",
+    "original": "プレイナビ",
+    "translation": "游戏导航"
+  },
+  {
+    "index": 141,
+    "key": "ORAS_Game_0123_0141",
+    "original": "テレビナビ",
+    "translation": "电视导航"
+  },
+  {
+    "index": 142,
+    "key": "ORAS_Game_0123_0142",
+    "original": "ずかんナビ",
+    "translation": "图鉴导航"
+  },
+  {
+    "index": 143,
+    "key": "ORAS_Game_0123_0143",
+    "original": "マップ",
+    "translation": "地图"
+  },
+  {
+    "index": 144,
+    "key": "ORAS_Game_0123_0144",
+    "original": "ぶんぷ",
+    "translation": "分布"
+  },
+  {
+    "index": 145,
+    "key": "ORAS_Game_0123_0145",
+    "original": "トレーナーアイ",
+    "translation": "训练家之眼"
+  },
+  {
+    "index": 146,
+    "key": "ORAS_Game_0123_0146",
+    "original": "ひみつきち",
+    "translation": "秘密基地"
+  },
+  {
+    "index": 147,
+    "key": "ORAS_Game_0123_0147",
+    "original": "きのみ",
+    "translation": "树果"
+  },
+  {
+    "index": 148,
+    "key": "ORAS_Game_0123_0148",
+    "original": "the big four",
+    "translation": "四天王"
+  },
+  {
+    "index": 149,
+    "key": "ORAS_Game_0123_0149",
+    "original": "かっこよさ\nコンテスト",
+    "translation": "帅气\n比赛"
+  },
+  {
+    "index": 150,
+    "key": "ORAS_Game_0123_0150",
+    "original": "うつくしさ\nコンテスト",
+    "translation": "美丽\n比赛"
+  },
+  {
+    "index": 151,
+    "key": "ORAS_Game_0123_0151",
+    "original": "かわいさ\nコンテスト",
+    "translation": "可爱\n比赛"
+  },
+  {
+    "index": 152,
+    "key": "ORAS_Game_0123_0152",
+    "original": "かしこさ\nコンテスト",
+    "translation": "聪明\n比赛"
+  },
+  {
+    "index": 153,
+    "key": "ORAS_Game_0123_0153",
+    "original": "たくましさ\nコンテスト",
+    "translation": "强壮\n比赛"
+  }
+]

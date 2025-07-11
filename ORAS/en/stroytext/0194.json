@@ -1,0 +1,62 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Story_0194_0000",
+    "original": "ねっこのカセキを　みつけた！\\c\nこっちの　カセキを　とると\nもう　ひとつの　カセキは　しずみそうだ……\\c\nねっこのカセキを　とりますか？",
+    "translation": "You found the Root Fossil.\\c\nIf you take this Fossil, no doubt the other one\nwill sink into the sand.\\c\nTake the Root Fossil anyway?"
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Story_0194_0001",
+    "original": "[VAR 0100(0000)]は　ねっこのカセキを\nそのままに　しておいた",
+    "translation": "[VAR 0100(0000)] left the Root Fossil alone."
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Story_0194_0002",
+    "original": "ツメのカセキを　みつけた！\\c\nこっちの　カセキを　とると\nもう　ひとつの　カセキは　しずみそうだ……\\c\nツメのカセキを　とりますか？",
+    "translation": "You found the Claw Fossil.\\c\nIf you take this Fossil, no doubt the other one\nwill sink into the sand.\\c\nTake the Claw Fossil anyway?"
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Story_0194_0003",
+    "original": "[VAR 0100(0000)]は　ツメのカセキを\nそのままに　しておいた",
+    "translation": "[VAR 0100(0000)] left the Claw Fossil alone."
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Story_0194_0004",
+    "original": "わかってっから！\\c\nゴーグルずきな　ことを\nアピール　してんだろ？\\r\nわかってっから！",
+    "translation": "I get it, OK?!\\c\nYou’re trying to show me how\nmuch you like goggles, right?!\\r\nI get it, OK?!"
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Story_0194_0005",
+    "original": "ぼうじんゴーグルで\nいろいろ　ふせげっから！\\c\nおれのコレも　めがねに　みえて\nじつは　ゴーグルだから！",
+    "translation": "You can protect yourself from all\nkinds of stuff with Safety Goggles!\\c\nEven though these things that I’m wearing\nlook like glasses, they’re actually goggles, too!"
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Story_0194_0006",
+    "original": "あなた　ここに\nどうやって　のぼって　きたのかしら？\\r\nあたしのように　あやしい　ちからで　かしら？\\c\n……マッハじてんしゃで　のぼった？\nあやしい　ちからで　なしに？\\r\nあたしにも　それ　のれそう　かしら？",
+    "translation": "How did you manage to climb your way up here?\nDid you use a strange power like me, I wonder?\\c\n...You rode a Mach Bike up here?\nIt wasn’t some strange power?\\r\nDo you think I could ride one, too?"
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Story_0194_0007",
+    "original": "ヘルシーな　あたしも\nその　マッハじてんしゃ　とやらに\\r\nのって　みようかしら？",
+    "translation": "I’m in pretty good shape, so maybe\nI’ll try riding one of those Mach Bikes, too."
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Story_0194_0008",
+    "original": "さばくの　すなあらしが　ひどくて\nさきに　すすめない！",
+    "translation": "The sandstorm is vicious.\nIt’s impossible to keep going."
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Story_0194_0009",
+    "original": "[VAR 0100(0000)]は　ゴーゴーゴーグルを\nみに　つけた！",
+    "translation": "[VAR 0100(0000)] put on Go-Goggles!"
+  }
+]

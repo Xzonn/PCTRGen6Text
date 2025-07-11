@@ -1,0 +1,2389 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Game_0033_0000",
+    "original": "",
+    "translation": "",
+    "trash": true
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Game_0033_0001",
+    "original": "",
+    "translation": "",
+    "trash": true
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Game_0033_0002",
+    "original": "せいそくち　ふめい",
+    "translation": "生息地不明"
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Game_0033_0003",
+    "original": "どこへ　とびますか？",
+    "translation": "どこへ　飛びますか？"
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Game_0033_0004",
+    "original": "そらをとぶ",
+    "translation": "そらをとぶ"
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Game_0033_0005",
+    "original": "[VAR 0105(0000)]へ\nいどう　しますか？",
+    "translation": "[VAR 0105(0000)]へ\n移動しますか？"
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Game_0033_0006",
+    "original": "はい",
+    "translation": "はい"
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Game_0033_0007",
+    "original": "いいえ",
+    "translation": "いいえ"
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Game_0033_0008",
+    "original": "「そらをとぶ」を　おぼえたポケモンが\nてもちに　いません",
+    "translation": "「そらをとぶ」を　覚えたポケモンが\n手持ちに　いません"
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Game_0033_0009",
+    "original": "ここでは　とべません",
+    "translation": "ここでは　飛べません"
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Game_0033_0010",
+    "original": "くわしくみる",
+    "translation": "くわしくみる"
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Game_0033_0011",
+    "original": "マップ",
+    "translation": "マップ"
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Game_0033_0012",
+    "original": "ぶんぷ",
+    "translation": "分布"
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Game_0033_0013",
+    "original": "トレーナーアイ",
+    "translation": "トレーナーアイ"
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Game_0033_0014",
+    "original": "ひみつきちのばしょ",
+    "translation": "ひみつきちの場所"
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Game_0033_0015",
+    "original": "そだてているきのみ",
+    "translation": "育てているきのみ"
+  },
+  {
+    "index": 16,
+    "key": "ORAS_Game_0033_0016",
+    "original": "[VAR 0105(0000)]",
+    "translation": "[VAR 0105(0000)]",
+    "trash": true
+  },
+  {
+    "index": 17,
+    "key": "ORAS_Game_0033_0017",
+    "original": "[VAR 0100(0000)]",
+    "translation": "[VAR 0100(0000)]",
+    "trash": true
+  },
+  {
+    "index": 18,
+    "key": "ORAS_Game_0033_0018",
+    "original": "[VAR 010E(0000)]",
+    "translation": "[VAR 010E(0000)]",
+    "trash": true
+  },
+  {
+    "index": 19,
+    "key": "ORAS_Game_0033_0019",
+    "original": "さくせん",
+    "translation": "作戦"
+  },
+  {
+    "index": 20,
+    "key": "ORAS_Game_0033_0020",
+    "original": "すきなポケモン",
+    "translation": "好きなポケモン"
+  },
+  {
+    "index": 21,
+    "key": "ORAS_Game_0033_0021",
+    "original": "じこしょうかい",
+    "translation": "自己紹介"
+  },
+  {
+    "index": 22,
+    "key": "ORAS_Game_0033_0022",
+    "original": "SELECT/START　じょうほうOFF",
+    "translation": "SELECT/START　情報OFF"
+  },
+  {
+    "index": 23,
+    "key": "ORAS_Game_0033_0023",
+    "original": "さいせんＯＫ",
+    "translation": "再戦ＯＫ"
+  },
+  {
+    "index": 24,
+    "key": "ORAS_Game_0033_0024",
+    "original": "やさしい　きもちに　しちゃう",
+    "translation": "優しい　気持ちに　しちゃう"
+  },
+  {
+    "index": 25,
+    "key": "ORAS_Game_0033_0025",
+    "original": "いい　においの　くさポケモン",
+    "translation": "いい　においの　くさポケモン"
+  },
+  {
+    "index": 26,
+    "key": "ORAS_Game_0033_0026",
+    "original": "よい　かおりが　こころと\nからだを　けんこうに　します！",
+    "translation": "よい　香りが　心と\n身体を　健康に　します！"
+  },
+  {
+    "index": 27,
+    "key": "ORAS_Game_0033_0027",
+    "original": "ちからおしが　しんじょう！",
+    "translation": "力押しが　信条！"
+  },
+  {
+    "index": 28,
+    "key": "ORAS_Game_0033_0028",
+    "original": "ごっつい　いわポケモン！",
+    "translation": "ごっつい　いわポケモン！"
+  },
+  {
+    "index": 29,
+    "key": "ORAS_Game_0033_0029",
+    "original": "こだいの　ロマンを　もとめて\nとうざいなんぼく　どこへでも！",
+    "translation": "古代の　ロマンを　求めて\n東西南北　どこへでも！"
+  },
+  {
+    "index": 30,
+    "key": "ORAS_Game_0033_0030",
+    "original": "がんばりまーす！",
+    "translation": "がんばりまーす！"
+  },
+  {
+    "index": 31,
+    "key": "ORAS_Game_0033_0031",
+    "original": "およぎが　じょうずな　ポケモン",
+    "translation": "泳ぎが　上手な　ポケモン"
+  },
+  {
+    "index": 32,
+    "key": "ORAS_Game_0033_0032",
+    "original": "うきわが　なくても\nおよげるように　なりたいなー",
+    "translation": "うきわが　なくても\n泳げるように　なりたいなー"
+  },
+  {
+    "index": 33,
+    "key": "ORAS_Game_0033_0033",
+    "original": "よく　わからないけど　がんばる",
+    "translation": "よく　わからないけど　がんばる"
+  },
+  {
+    "index": 34,
+    "key": "ORAS_Game_0033_0034",
+    "original": "みずポケモンは　ともだち！",
+    "translation": "みずポケモンは　友達！"
+  },
+  {
+    "index": 35,
+    "key": "ORAS_Game_0033_0035",
+    "original": "およげない　わけじゃ　ないよ！\nうきわが　すき　なんだよ！",
+    "translation": "泳げない　わけじゃ　ないよ！\nうきわが　好き　なんだよ！"
+  },
+  {
+    "index": 36,
+    "key": "ORAS_Game_0033_0036",
+    "original": "やくわり　ぶんたん　してるわ",
+    "translation": "役割分担　してるわ"
+  },
+  {
+    "index": 37,
+    "key": "ORAS_Game_0033_0037",
+    "original": "なかの　いい　ポケモンよ！",
+    "translation": "仲の良い　ポケモンよ！"
+  },
+  {
+    "index": 38,
+    "key": "ORAS_Game_0033_0038",
+    "original": "きょうだい　なかよく\nポケモン　たのしく　ねっ！",
+    "translation": "姉弟　仲良く\nポケモン　楽しくねっ！"
+  },
+  {
+    "index": 39,
+    "key": "ORAS_Game_0033_0039",
+    "original": "あいての　じゃくてんを　せめる",
+    "translation": "相手の　弱点を　攻める"
+  },
+  {
+    "index": 40,
+    "key": "ORAS_Game_0033_0040",
+    "original": "バランスが　いのちよ！",
+    "translation": "バランスが　命よ！"
+  },
+  {
+    "index": 41,
+    "key": "ORAS_Game_0033_0041",
+    "original": "めざすは　ポケモンチャンピオン\nあきらめないわよ！",
+    "translation": "目指すは　ポケモンチャンピオン\nあきらめないわよ！"
+  },
+  {
+    "index": 42,
+    "key": "ORAS_Game_0033_0042",
+    "original": "あいてが　いやがる　たたかい",
+    "translation": "相手が　嫌がる　戦い"
+  },
+  {
+    "index": 43,
+    "key": "ORAS_Game_0033_0043",
+    "original": "タイプに　こだわらず　なんでも",
+    "translation": "タイプに　こだわらず　なんでも"
+  },
+  {
+    "index": 44,
+    "key": "ORAS_Game_0033_0044",
+    "original": "トレーナーズ　スクールの\nゆうとうせい　なんだよ",
+    "translation": "トレーナーズ　スクールの\n優等生　なんだよ"
+  },
+  {
+    "index": 45,
+    "key": "ORAS_Game_0033_0045",
+    "original": "じわりじわりと　くるしめます",
+    "translation": "じわりじわりと　苦しめます"
+  },
+  {
+    "index": 46,
+    "key": "ORAS_Game_0033_0046",
+    "original": "よるに　であうと　こわいです",
+    "translation": "夜に　出会うと　怖いです"
+  },
+  {
+    "index": 47,
+    "key": "ORAS_Game_0033_0047",
+    "original": "ほかの　ひとには　みえない\nモノが　みえてしまうの……",
+    "translation": "他の　人には　みえない\nモノが　みえてしまうの……"
+  },
+  {
+    "index": 48,
+    "key": "ORAS_Game_0033_0048",
+    "original": "かてば　いいのでしょう？",
+    "translation": "勝てば　良いのでしょう？"
+  },
+  {
+    "index": 49,
+    "key": "ORAS_Game_0033_0049",
+    "original": "ゴージャスタイプよ！",
+    "translation": "ゴージャスタイプよ！"
+  },
+  {
+    "index": 50,
+    "key": "ORAS_Game_0033_0050",
+    "original": "いえには　ポケモンせんようの\nプールが　ありますのよ",
+    "translation": "家には　ポケモン専用の\nプールが　ありますのよ"
+  },
+  {
+    "index": 51,
+    "key": "ORAS_Game_0033_0051",
+    "original": "まどわせちゃうわよ",
+    "translation": "惑わせちゃうわよ"
+  },
+  {
+    "index": 52,
+    "key": "ORAS_Game_0033_0052",
+    "original": "かわいいわよ",
+    "translation": "可愛いわよ"
+  },
+  {
+    "index": 53,
+    "key": "ORAS_Game_0033_0053",
+    "original": "サファリゾーン　だいすき！\nつい　あしを　はこんじゃう",
+    "translation": "サファリゾーン　大好き！\nつい　足を　運んじゃう"
+  },
+  {
+    "index": 54,
+    "key": "ORAS_Game_0033_0054",
+    "original": "さくせんなんて　ひつようないぜ",
+    "translation": "作戦なんて　必要ないぜ"
+  },
+  {
+    "index": 55,
+    "key": "ORAS_Game_0033_0055",
+    "original": "おかねを　かけて　そだてたよ！",
+    "translation": "お金を　かけて　育てたよ！"
+  },
+  {
+    "index": 56,
+    "key": "ORAS_Game_0033_0056",
+    "original": "おかねもちの　ボクだから\nポケモン　ベッドで　ねてるのさ",
+    "translation": "お金持ちの　ボクだから\nポケモン　ベッドで　寝てるのさ"
+  },
+  {
+    "index": 57,
+    "key": "ORAS_Game_0033_0057",
+    "original": "パワーで　ねじふせる……",
+    "translation": "パワーで　ねじふせる……"
+  },
+  {
+    "index": 58,
+    "key": "ORAS_Game_0033_0058",
+    "original": "てつやして　てにいれた……",
+    "translation": "徹夜して　手に入れた……"
+  },
+  {
+    "index": 59,
+    "key": "ORAS_Game_0033_0059",
+    "original": "おおきくて　たくましい\nポケモンが　さいこう……",
+    "translation": "大きくて　たくましい\nポケモンが　最高……"
+  },
+  {
+    "index": 60,
+    "key": "ORAS_Game_0033_0060",
+    "original": "ぜんりょくで　ぶつかる！",
+    "translation": "全力で　ぶつかる！"
+  },
+  {
+    "index": 61,
+    "key": "ORAS_Game_0033_0061",
+    "original": "いかした　みずタイプ",
+    "translation": "いかした　みずタイプ"
+  },
+  {
+    "index": 62,
+    "key": "ORAS_Game_0033_0062",
+    "original": "およげない　ときには\nきんトレ　やってるぜ！",
+    "translation": "泳げない　ときには\n筋トレ　やってるぜ！"
+  },
+  {
+    "index": 63,
+    "key": "ORAS_Game_0033_0063",
+    "original": "だげきワザで　がんがん！",
+    "translation": "打撃ワザで　がんがん！"
+  },
+  {
+    "index": 64,
+    "key": "ORAS_Game_0033_0064",
+    "original": "かくとうタイプ",
+    "translation": "かくとうタイプ"
+  },
+  {
+    "index": 65,
+    "key": "ORAS_Game_0033_0065",
+    "original": "じまん　じゃないけど\nかわら１０まい　われるぜ！",
+    "translation": "自慢　じゃないけど\nかわら１０まい　割れるぜ！"
+  },
+  {
+    "index": 66,
+    "key": "ORAS_Game_0033_0066",
+    "original": "ビリビリ　しびれさせるゼ！",
+    "translation": "ビリビリ　しびれさせるゼ！"
+  },
+  {
+    "index": 67,
+    "key": "ORAS_Game_0033_0067",
+    "original": "でんきの　ちからを　みせるゼ！",
+    "translation": "電気の　力を　みせるゼ！"
+  },
+  {
+    "index": 68,
+    "key": "ORAS_Game_0033_0068",
+    "original": "ぼくの　こころの　メロディで\nみんなを　なかせてみたいよ",
+    "translation": "ぼくの　心の　メロディで\nみんなを　泣かせてみたいよ"
+  },
+  {
+    "index": 69,
+    "key": "ORAS_Game_0033_0069",
+    "original": "ほのおで　すべて　やきつくす！",
+    "translation": "炎で　すべて　焼き尽くす！"
+  },
+  {
+    "index": 70,
+    "key": "ORAS_Game_0033_0070",
+    "original": "やけどしそうな　ポケモン",
+    "translation": "やけどしそうな　ポケモン"
+  },
+  {
+    "index": 71,
+    "key": "ORAS_Game_0033_0071",
+    "original": "キャンプファイヤーの　ときは\nひを　けす　みずを　わすれるな",
+    "translation": "キャンプファイヤーの　ときは\n火を消す　水を　忘れるな"
+  },
+  {
+    "index": 72,
+    "key": "ORAS_Game_0033_0072",
+    "original": "ねばって　ねばって　ねばる！",
+    "translation": "粘って　粘って　粘る！"
+  },
+  {
+    "index": 73,
+    "key": "ORAS_Game_0033_0073",
+    "original": "どんな　ポケモンでも　そだてる",
+    "translation": "どんな　ポケモンでも　育てる"
+  },
+  {
+    "index": 74,
+    "key": "ORAS_Game_0033_0074",
+    "original": "しぜんの　なかで　そだてた\nポケモンは　つよくなるよ！",
+    "translation": "自然の中で　育てた\nポケモンは　強くなるよ！"
+  },
+  {
+    "index": 75,
+    "key": "ORAS_Game_0033_0075",
+    "original": "ふうふの　あいで　かつのよ",
+    "translation": "夫婦の　愛で　勝つのよ"
+  },
+  {
+    "index": 76,
+    "key": "ORAS_Game_0033_0076",
+    "original": "ながねん　いっしょの　ポケモン",
+    "translation": "長年　一緒の　ポケモン"
+  },
+  {
+    "index": 77,
+    "key": "ORAS_Game_0033_0077",
+    "original": "けっこんして　５０ねん\nポケモン　そだてまくりじゃよ",
+    "translation": "結婚して　５０年\nポケモン　育てまくりじゃよ"
+  },
+  {
+    "index": 78,
+    "key": "ORAS_Game_0033_0078",
+    "original": "たたみかける　ような　こうげき",
+    "translation": "畳み掛ける　ような　攻撃"
+  },
+  {
+    "index": 79,
+    "key": "ORAS_Game_0033_0079",
+    "original": "むしポケモンって　かっこいいぜ",
+    "translation": "むしポケモンって　かっこいいぜ"
+  },
+  {
+    "index": 80,
+    "key": "ORAS_Game_0033_0080",
+    "original": "まいにち……　もりに　はいって\nむしポケモン　つかまえる……",
+    "translation": "毎日……　森に　はいって\nむしポケモン　捕まえる……"
+  },
+  {
+    "index": 81,
+    "key": "ORAS_Game_0033_0081",
+    "original": "あいてを　ほんろう　させる",
+    "translation": "相手を　翻弄させる"
+  },
+  {
+    "index": 82,
+    "key": "ORAS_Game_0033_0082",
+    "original": "ふしぎな　ちからを　もつ　ヤツ",
+    "translation": "不思議な力を　もつ　ヤツ"
+  },
+  {
+    "index": 83,
+    "key": "ORAS_Game_0033_0083",
+    "original": "おまえの　かんがえは\nすべて　おみとおしだ！",
+    "translation": "おまえの　考えは\nすべて　お見通しだ！"
+  },
+  {
+    "index": 84,
+    "key": "ORAS_Game_0033_0084",
+    "original": "フルパワーで　たたかう",
+    "translation": "フルパワーで　戦う"
+  },
+  {
+    "index": 85,
+    "key": "ORAS_Game_0033_0085",
+    "original": "ナゾの　おおい　ポケモン",
+    "translation": "ナゾの　多い　ポケモン"
+  },
+  {
+    "index": 86,
+    "key": "ORAS_Game_0033_0086",
+    "original": "ほんと　いうと　わたし\nテレパシーで　はなしてたの",
+    "translation": "ほんと　いうと　わたし\nテレパシーで　話してたの"
+  },
+  {
+    "index": 87,
+    "key": "ORAS_Game_0033_0087",
+    "original": "あわてず　さわがず",
+    "translation": "慌てず　騒がず"
+  },
+  {
+    "index": 88,
+    "key": "ORAS_Game_0033_0088",
+    "original": "きひん　あふれる　ポケモン",
+    "translation": "気品　あふれる　ポケモン"
+  },
+  {
+    "index": 89,
+    "key": "ORAS_Game_0033_0089",
+    "original": "がいこくの　おみやげで\nまいにちの　ティータイムです",
+    "translation": "外国の　お土産で\n毎日の　ティータイムです"
+  },
+  {
+    "index": 90,
+    "key": "ORAS_Game_0033_0090",
+    "original": "あたまを　つかって　たたかうよ",
+    "translation": "頭を　使って　戦うよ"
+  },
+  {
+    "index": 91,
+    "key": "ORAS_Game_0033_0091",
+    "original": "ポケモンは　なんでも　すき！",
+    "translation": "ポケモンは　なんでも　好き！"
+  },
+  {
+    "index": 92,
+    "key": "ORAS_Game_0033_0092",
+    "original": "テストで　いいてん　とると\nパパが　おこづかい　くれるの！",
+    "translation": "テストで　いい点　とると\nパパが　おこづかい　くれるの！"
+  },
+  {
+    "index": 93,
+    "key": "ORAS_Game_0033_0093",
+    "original": "ちしきなら　まけないぜ！",
+    "translation": "知識なら　負けないぜ！"
+  },
+  {
+    "index": 94,
+    "key": "ORAS_Game_0033_0094",
+    "original": "かしこそうな　ポケモン！",
+    "translation": "賢そうな　ポケモン！"
+  },
+  {
+    "index": 95,
+    "key": "ORAS_Game_0033_0095",
+    "original": "しょうらいは　ポケモンの\nけんきゅうしゃに　なりたい！",
+    "translation": "将来は　ポケモンの\n研究者に　なりたい！"
+  },
+  {
+    "index": 96,
+    "key": "ORAS_Game_0033_0096",
+    "original": "ふたりで　そうだん！",
+    "translation": "ふたりで　相談！"
+  },
+  {
+    "index": 97,
+    "key": "ORAS_Game_0033_0097",
+    "original": "ふたりが　すきな　ポケモン！",
+    "translation": "ふたりが　好きな　ポケモン！"
+  },
+  {
+    "index": 98,
+    "key": "ORAS_Game_0033_0098",
+    "original": "わたしたち　ポケモンクラブの\nセンパイと　コウハイでーす！",
+    "translation": "わたしたち　ポケモンクラブの\nセンパイと　コウハイでーす！"
+  },
+  {
+    "index": 99,
+    "key": "ORAS_Game_0033_0099",
+    "original": "がんばれ　ポケモンちゃん！",
+    "translation": "がんばれ　ポケモンちゃん！"
+  },
+  {
+    "index": 100,
+    "key": "ORAS_Game_0033_0100",
+    "original": "すき　きらいは　なしよ",
+    "translation": "好き嫌いは　なしよ"
+  },
+  {
+    "index": 101,
+    "key": "ORAS_Game_0033_0101",
+    "original": "ゆうはんの　かいもの　ついでに\nひとしょうぶ　してますの",
+    "translation": "夕飯の　買い物　ついでに\nひと勝負　してますの"
+  },
+  {
+    "index": 102,
+    "key": "ORAS_Game_0033_0102",
+    "original": "あいじょうで　しょうぶ！",
+    "translation": "愛情で　勝負！"
+  },
+  {
+    "index": 103,
+    "key": "ORAS_Game_0033_0103",
+    "original": "あいを　そそいだ　ポケモン",
+    "translation": "愛を　注いだ　ポケモン"
+  },
+  {
+    "index": 104,
+    "key": "ORAS_Game_0033_0104",
+    "original": "ポケモンと　しんらいかんけいを\nきずく　ことが　だいじだよ！",
+    "translation": "ポケモンと　信頼関係を\n築くことが　大事だよ！"
+  },
+  {
+    "index": 105,
+    "key": "ORAS_Game_0033_0105",
+    "original": "おぬしの　こうげきは　みきった",
+    "translation": "おぬしの　攻撃は　見切った"
+  },
+  {
+    "index": 106,
+    "key": "ORAS_Game_0033_0106",
+    "original": "かくとうの　おうぎを　みよ！",
+    "translation": "格闘の　奥義を　みよ！"
+  },
+  {
+    "index": 107,
+    "key": "ORAS_Game_0033_0107",
+    "original": "わかいもんには　まだまだ\nまけてられんわ！",
+    "translation": "若いモンには　まだまだ\n負けてられんわ！"
+  },
+  {
+    "index": 108,
+    "key": "ORAS_Game_0033_0108",
+    "original": "ぼうぎょ　しつつ　こうげき！",
+    "translation": "防御　しつつ　こうげき！"
+  },
+  {
+    "index": 109,
+    "key": "ORAS_Game_0033_0109",
+    "original": "かくとうタイプ　じゃよ",
+    "translation": "かくとうタイプ　じゃよ"
+  },
+  {
+    "index": 110,
+    "key": "ORAS_Game_0033_0110",
+    "original": "としよりには　としよりなりの\nたたかいかたが　あるのじゃ",
+    "translation": "年寄りには　年寄りなりの\n戦い方が　あるのじゃ"
+  },
+  {
+    "index": 111,
+    "key": "ORAS_Game_0033_0111",
+    "original": "できること　やってやるぜ！",
+    "translation": "できること　やってやるぜ！"
+  },
+  {
+    "index": 112,
+    "key": "ORAS_Game_0033_0112",
+    "original": "いろんな　タイプで　しょうぶ",
+    "translation": "いろんな　タイプで　勝負"
+  },
+  {
+    "index": 113,
+    "key": "ORAS_Game_0033_0113",
+    "original": "ジムリーダーに　かつまで\nがんばるぜ！",
+    "translation": "ジムリーダーに　勝つまで\nがんばるぜ！"
+  },
+  {
+    "index": 114,
+    "key": "ORAS_Game_0033_0114",
+    "original": "じっくり　たたかう！",
+    "translation": "じっくり　戦う！"
+  },
+  {
+    "index": 115,
+    "key": "ORAS_Game_0033_0115",
+    "original": "みずポケモンで　しょうぶ！",
+    "translation": "みずポケモンで　勝負！"
+  },
+  {
+    "index": 116,
+    "key": "ORAS_Game_0033_0116",
+    "original": "あんなに　でっかい　ポケモンを\nつったのは　せかいで　オレだけ",
+    "translation": "あんなに　でっかい　ポケモンを\n釣ったのは　世界で　オレだけ"
+  },
+  {
+    "index": 117,
+    "key": "ORAS_Game_0033_0117",
+    "original": "ぼうぎょを　だいじに",
+    "translation": "防御を　大事に"
+  },
+  {
+    "index": 118,
+    "key": "ORAS_Game_0033_0118",
+    "original": "わたしの　ポケモンは　カチカチ",
+    "translation": "わたしの　ポケモンは　カチカチ"
+  },
+  {
+    "index": 119,
+    "key": "ORAS_Game_0033_0119",
+    "original": "ダイエットの　つもりだったのに\nたのしくて　のめりこんじゃった",
+    "translation": "ダイエットの　つもりだったのに\n楽しくて　のめりこんじゃった"
+  },
+  {
+    "index": 120,
+    "key": "ORAS_Game_0033_0120",
+    "original": "おして　おしまくる　さくせん！",
+    "translation": "押して　押しまくる　作戦！"
+  },
+  {
+    "index": 121,
+    "key": "ORAS_Game_0033_0121",
+    "original": "はがねの　つよさを　みせてやる",
+    "translation": "鋼の　強さを　みせてやる"
+  },
+  {
+    "index": 122,
+    "key": "ORAS_Game_0033_0122",
+    "original": "あせを　かいたら　こまめに\nすいぶんを　ほきゅうしよう！",
+    "translation": "汗を　かいたら　こまめに\n水分を　補給しよう！"
+  },
+  {
+    "index": 123,
+    "key": "ORAS_Game_0033_0123",
+    "original": "ちのりを　りようする",
+    "translation": "地の利を　利用する"
+  },
+  {
+    "index": 124,
+    "key": "ORAS_Game_0033_0124",
+    "original": "みずタイプ　ばんざい！",
+    "translation": "みずタイプ　ばんざい！"
+  },
+  {
+    "index": 125,
+    "key": "ORAS_Game_0033_0125",
+    "original": "みずあそび　している\nかいパンやろうには　まけないぜ",
+    "translation": "みずあそび　している\nかいパンやろうには　負けないぜ"
+  },
+  {
+    "index": 126,
+    "key": "ORAS_Game_0033_0126",
+    "original": "がんがん　せめまくる！",
+    "translation": "がんがん　攻めまくる！"
+  },
+  {
+    "index": 127,
+    "key": "ORAS_Game_0033_0127",
+    "original": "みずポケモン　さいこう！",
+    "translation": "みずポケモン　最高！"
+  },
+  {
+    "index": 128,
+    "key": "ORAS_Game_0033_0128",
+    "original": "まいにち　１０キロは\nおよいでいるわね！",
+    "translation": "毎日　１０キロは\n泳いでいるわね！"
+  },
+  {
+    "index": 129,
+    "key": "ORAS_Game_0033_0129",
+    "original": "スピード　いのち！",
+    "translation": "スピード　命！"
+  },
+  {
+    "index": 130,
+    "key": "ORAS_Game_0033_0130",
+    "original": "すばやい　ポケモンを　つかう",
+    "translation": "素早い　ポケモンを　つかう"
+  },
+  {
+    "index": 131,
+    "key": "ORAS_Game_0033_0131",
+    "original": "マラソンは　じぶんとの\nたたかい　なのよ！",
+    "translation": "マラソンは　自分との\n戦い　なのよ！"
+  },
+  {
+    "index": 132,
+    "key": "ORAS_Game_0033_0132",
+    "original": "あいてより　さきに　こうげき！",
+    "translation": "相手より　先に　攻撃！"
+  },
+  {
+    "index": 133,
+    "key": "ORAS_Game_0033_0133",
+    "original": "いい　はしりをする　ポケモン",
+    "translation": "良い　走りをする　ポケモン"
+  },
+  {
+    "index": 134,
+    "key": "ORAS_Game_0033_0134",
+    "original": "はしりつづけていると\nかぜに　なれるのさ……！",
+    "translation": "走り続けていると\n風に　なれるのさ……！"
+  },
+  {
+    "index": 135,
+    "key": "ORAS_Game_0033_0135",
+    "original": "ポケモンの　パワーが　すべて！",
+    "translation": "ポケモンの　パワーが　すべて！"
+  },
+  {
+    "index": 136,
+    "key": "ORAS_Game_0033_0136",
+    "original": "ドラゴンの　つよさを　みろ！",
+    "translation": "ドラゴンの　強さを　みろ！"
+  },
+  {
+    "index": 137,
+    "key": "ORAS_Game_0033_0137",
+    "original": "いつか　さいきょうでんせつを\nつくってやるぜ！",
+    "translation": "いつか　最強伝説を\nつくってやるぜ！"
+  },
+  {
+    "index": 138,
+    "key": "ORAS_Game_0033_0138",
+    "original": "おれの　テクニック　みせてやる",
+    "translation": "おれの　テクニック　みせてやる"
+  },
+  {
+    "index": 139,
+    "key": "ORAS_Game_0033_0139",
+    "original": "とりポケの　かれいなる　まい！",
+    "translation": "とりポケの　華麗なる　舞い！"
+  },
+  {
+    "index": 140,
+    "key": "ORAS_Game_0033_0140",
+    "original": "とりポケよ　おれの　きもち\nあのこに　とどけておくれ",
+    "translation": "とりポケよ　おれの　気持ち\nあのこに　届けておくれ"
+  },
+  {
+    "index": 141,
+    "key": "ORAS_Game_0033_0141",
+    "original": "どく　こうげきで　くるしめる",
+    "translation": "どく　攻撃で　苦しめる"
+  },
+  {
+    "index": 142,
+    "key": "ORAS_Game_0033_0142",
+    "original": "どくどくしい　ポケモン",
+    "translation": "どくどくしい　ポケモン"
+  },
+  {
+    "index": 143,
+    "key": "ORAS_Game_0033_0143",
+    "original": "にんじゃに　なるため\nまいにち　しゅぎょうで　ござる",
+    "translation": "忍者に　なるため\n毎日　修行で　ござる"
+  },
+  {
+    "index": 144,
+    "key": "ORAS_Game_0033_0144",
+    "original": "せんてひっしょうよ！",
+    "translation": "先手必勝よ！"
+  },
+  {
+    "index": 145,
+    "key": "ORAS_Game_0033_0145",
+    "original": "すばやい　かくとうタイプ",
+    "translation": "素早い　かくとうタイプ"
+  },
+  {
+    "index": 146,
+    "key": "ORAS_Game_0033_0146",
+    "original": "ポケモンで　まけたら\nあたしが　たたかっちゃう！",
+    "translation": "ポケモンで　負けたら\nあたしが　戦っちゃう！"
+  },
+  {
+    "index": 147,
+    "key": "ORAS_Game_0033_0147",
+    "original": "がんばれ　わたしの　ポケモン！",
+    "translation": "頑張れ　わたしの　ポケモン！"
+  },
+  {
+    "index": 148,
+    "key": "ORAS_Game_0033_0148",
+    "original": "なんでも　そだてるわよ！",
+    "translation": "なんでも　育てるわよ！"
+  },
+  {
+    "index": 149,
+    "key": "ORAS_Game_0033_0149",
+    "original": "しがいせんは　おはだの　てき\nようじん　しなくちゃね！",
+    "translation": "紫外線は　お肌の　敵\n用心　しなくちゃね！"
+  },
+  {
+    "index": 150,
+    "key": "ORAS_Game_0033_0150",
+    "original": "ようしゃ　しないわよ！",
+    "translation": "容赦　しないわよ！"
+  },
+  {
+    "index": 151,
+    "key": "ORAS_Game_0033_0151",
+    "original": "かわいい　みずポケモン",
+    "translation": "可愛い　みずポケモン"
+  },
+  {
+    "index": 152,
+    "key": "ORAS_Game_0033_0152",
+    "original": "ファンが　おおくて　こまるわ\nテレビの　しゅざいも　うけたし",
+    "translation": "ファンが　多くて　困るわ\nテレビの　取材も　受けたし"
+  },
+  {
+    "index": 153,
+    "key": "ORAS_Game_0033_0153",
+    "original": "いろいろ　かんがえてるのよ",
+    "translation": "いろいろ　考えてるのよ"
+  },
+  {
+    "index": 154,
+    "key": "ORAS_Game_0033_0154",
+    "original": "ポケモンは　みんな　すき",
+    "translation": "ポケモンは　みんな　好き"
+  },
+  {
+    "index": 155,
+    "key": "ORAS_Game_0033_0155",
+    "original": "あの　おかの　むこうには\nなにが　あるのかしら……？",
+    "translation": "あの　丘の　向こうには\nなにが　あるのかしら……？"
+  },
+  {
+    "index": 156,
+    "key": "ORAS_Game_0033_0156",
+    "original": "いっしょに　たたかうの！",
+    "translation": "一緒に　戦うの！"
+  },
+  {
+    "index": 157,
+    "key": "ORAS_Game_0033_0157",
+    "original": "いっしょに　そだててるの！",
+    "translation": "一緒に　育ててるの！"
+  },
+  {
+    "index": 158,
+    "key": "ORAS_Game_0033_0158",
+    "original": "すきな　ポケモンは　おなじでも\nデザートの　このみは　ちがうよ",
+    "translation": "好きな　ポケモンは　同じでも\nデザートの　好みは　違うよ"
+  },
+  {
+    "index": 159,
+    "key": "ORAS_Game_0033_0159",
+    "original": "ちからで　おしまくるぜ",
+    "translation": "力で　押しまくるぜ"
+  },
+  {
+    "index": 160,
+    "key": "ORAS_Game_0033_0160",
+    "original": "みずと　かくとうタイプ",
+    "translation": "みずと　かくとうタイプ"
+  },
+  {
+    "index": 161,
+    "key": "ORAS_Game_0033_0161",
+    "original": "うみの　おとこは　きが　あらい\nもんく　あるか　こらー！",
+    "translation": "海の男は　気が荒い\n文句あるか　こらー！"
+  },
+  {
+    "index": 162,
+    "key": "ORAS_Game_0033_0162",
+    "original": "ポケモンを　キズつけないように",
+    "translation": "ポケモンを　キズつけないように"
+  },
+  {
+    "index": 163,
+    "key": "ORAS_Game_0033_0163",
+    "original": "めずらしい　ポケモン　だいすき",
+    "translation": "珍しい　ポケモン　大好き"
+  },
+  {
+    "index": 164,
+    "key": "ORAS_Game_0033_0164",
+    "original": "せかいじゅうの　めずらしい\nポケモンを　てにいれたい！",
+    "translation": "世界中の　珍しい\nポケモンを　手に入れたい！"
+  },
+  {
+    "index": 165,
+    "key": "ORAS_Game_0033_0165",
+    "original": "つよきで　たたかいます",
+    "translation": "強気で　戦います"
+  },
+  {
+    "index": 166,
+    "key": "ORAS_Game_0033_0166",
+    "original": "ポケモンは　じぶんの　こども",
+    "translation": "ポケモンは　自分の　子供"
+  },
+  {
+    "index": 167,
+    "key": "ORAS_Game_0033_0167",
+    "original": "ポケモンを　そだてる　コツは\nちしきと　あいじょうよ！",
+    "translation": "ポケモンを　育てる　コツは\n知識と　愛情よ！"
+  },
+  {
+    "index": 168,
+    "key": "ORAS_Game_0033_0168",
+    "original": "がんがん　おします！",
+    "translation": "がんがん　押します！"
+  },
+  {
+    "index": 169,
+    "key": "ORAS_Game_0033_0169",
+    "original": "なんでも　そだてる",
+    "translation": "なんでも　育てる"
+  },
+  {
+    "index": 170,
+    "key": "ORAS_Game_0033_0170",
+    "original": "ポロックを　たくさん　あたえて\nコンテストライブも　ねらってます",
+    "translation": "ポロックを　たくさん　与えて\nコンテストライブも　ねらってます"
+  },
+  {
+    "index": 171,
+    "key": "ORAS_Game_0033_0171",
+    "original": "ポケモンの　ちからを　しんじる",
+    "translation": "ポケモンの　力を　信じる"
+  },
+  {
+    "index": 172,
+    "key": "ORAS_Game_0033_0172",
+    "original": "つよい　ポケモンが　すき",
+    "translation": "強い　ポケモンが　好き"
+  },
+  {
+    "index": 173,
+    "key": "ORAS_Game_0033_0173",
+    "original": "ポケモンと　いっしょに\nきゅうじょ　くんれんを　してるの",
+    "translation": "ポケモンと　一緒に\n救助訓練を　してるの"
+  },
+  {
+    "index": 174,
+    "key": "ORAS_Game_0033_0174",
+    "original": "たたみかける　ような　こうげき",
+    "translation": "畳み掛ける　ような　攻撃"
+  },
+  {
+    "index": 175,
+    "key": "ORAS_Game_0033_0175",
+    "original": "いろんな　タイプで　しょうぶ",
+    "translation": "いろんな　タイプで　勝負"
+  },
+  {
+    "index": 176,
+    "key": "ORAS_Game_0033_0176",
+    "original": "しぜんを　こわす　やからは\nぜったいに　ゆるさない！",
+    "translation": "自然を壊す　輩は\n絶対に　許さない！"
+  },
+  {
+    "index": 177,
+    "key": "ORAS_Game_0033_0177",
+    "original": "こんじょう　みせちゃう！",
+    "translation": "根性　みせちゃう！"
+  },
+  {
+    "index": 178,
+    "key": "ORAS_Game_0033_0178",
+    "original": "かわいい　ポケモン　だいすき！",
+    "translation": "可愛い　ポケモン　大好き！"
+  },
+  {
+    "index": 179,
+    "key": "ORAS_Game_0033_0179",
+    "original": "たたかった　あとは　ポケモンと\nおふろに　はいりまーす",
+    "translation": "戦った　あとは　ポケモンと\nおふろに　はいりまーす"
+  },
+  {
+    "index": 180,
+    "key": "ORAS_Game_0033_0180",
+    "original": "すばやく　こうげきだ！",
+    "translation": "素早く　攻撃だ！"
+  },
+  {
+    "index": 181,
+    "key": "ORAS_Game_0033_0181",
+    "original": "むしタイプが　いちばん！",
+    "translation": "むしタイプが　一番！"
+  },
+  {
+    "index": 182,
+    "key": "ORAS_Game_0033_0182",
+    "original": "むしポケモンを　つかまえるなら\nあさはやく　おきないとね",
+    "translation": "むしポケモンを　捕まえるなら\n朝早く　起きないとね"
+  },
+  {
+    "index": 183,
+    "key": "ORAS_Game_0033_0183",
+    "original": "パワーで　しょうぶ！",
+    "translation": "パワーで　勝負！"
+  },
+  {
+    "index": 184,
+    "key": "ORAS_Game_0033_0184",
+    "original": "かたい　からだの　ポケモン！",
+    "translation": "固い　からだの　ポケモン！"
+  },
+  {
+    "index": 185,
+    "key": "ORAS_Game_0033_0185",
+    "original": "きょうの　とざんの　ために\nひとつきまえから　けいかく",
+    "translation": "今日の　登山の　ために\n一ヶ月前から　計画"
+  },
+  {
+    "index": 186,
+    "key": "ORAS_Game_0033_0186",
+    "original": "ラブラブさくせん！",
+    "translation": "ラブラブ作戦！"
+  },
+  {
+    "index": 187,
+    "key": "ORAS_Game_0033_0187",
+    "original": "ラブラブ　ポケモン！",
+    "translation": "ラブラブ　ポケモン！"
+  },
+  {
+    "index": 188,
+    "key": "ORAS_Game_0033_0188",
+    "original": "わたしたち　ラブラブ！\nえいえんに　ラブラブ！",
+    "translation": "わたしたち　ラブラブ！\n永遠に　ラブラブ！"
+  },
+  {
+    "index": 189,
+    "key": "ORAS_Game_0033_0189",
+    "original": "きもちを　すべて　だしきります",
+    "translation": "気持ちを　すべて　出し切ります"
+  },
+  {
+    "index": 190,
+    "key": "ORAS_Game_0033_0190",
+    "original": "はじめて　つかまえた　ポケモン",
+    "translation": "初めて　捕まえた　ポケモン"
+  },
+  {
+    "index": 191,
+    "key": "ORAS_Game_0033_0191",
+    "original": "ぼくと　ポケモンは\nいっしょに　つよくなったんです",
+    "translation": "ぼくと　ポケモンは\n一緒に　強くなったんです"
+  },
+  {
+    "index": 192,
+    "key": "ORAS_Game_0033_0192",
+    "original": "いわタイプ　パワーで　こうげき",
+    "translation": "いわタイプ　パワーで　攻撃"
+  },
+  {
+    "index": 193,
+    "key": "ORAS_Game_0033_0193",
+    "original": "がっしり　タイプが　いいですね",
+    "translation": "がっしり　タイプが　いいですね"
+  },
+  {
+    "index": 194,
+    "key": "ORAS_Game_0033_0194",
+    "original": "たたかうことで　ポケモンの\nすべてを　しりたいのです",
+    "translation": "戦うことで　ポケモンの\nすべてを　知りたいのです"
+  },
+  {
+    "index": 195,
+    "key": "ORAS_Game_0033_0195",
+    "original": "ちょくせつ　だげきが　とくい",
+    "translation": "直接打撃が　得意"
+  },
+  {
+    "index": 196,
+    "key": "ORAS_Game_0033_0196",
+    "original": "かくとう　ポケモン　いのち！",
+    "translation": "かくとう　ポケモン　命！"
+  },
+  {
+    "index": 197,
+    "key": "ORAS_Game_0033_0197",
+    "original": "せかいの　ビッグウェーブが\nオレを　よんでいるぜ！",
+    "translation": "世界の　ビッグウェーブが\nオレを　呼んでいるぜ！"
+  },
+  {
+    "index": 198,
+    "key": "ORAS_Game_0033_0198",
+    "original": "ビリビリ　しびれ　させる",
+    "translation": "ビリビリ　しびれ　させる"
+  },
+  {
+    "index": 199,
+    "key": "ORAS_Game_0033_0199",
+    "original": "でんきの　パワーを　くらえ！",
+    "translation": "電気の　パワーを　くらえ！"
+  },
+  {
+    "index": 200,
+    "key": "ORAS_Game_0033_0200",
+    "original": "わっはははは！　けんこうの\nひけつは　とにかく　わらうこと",
+    "translation": "わっはははは！　健康の\nひけつは　とにかく　笑うこと"
+  },
+  {
+    "index": 201,
+    "key": "ORAS_Game_0033_0201",
+    "original": "つよきに　せめる",
+    "translation": "強気に　攻める"
+  },
+  {
+    "index": 202,
+    "key": "ORAS_Game_0033_0202",
+    "original": "もえろ　じょうねつの　ほのお！",
+    "translation": "燃えろ　情熱の炎！"
+  },
+  {
+    "index": 203,
+    "key": "ORAS_Game_0033_0203",
+    "original": "いちにちの　つかれは\nおんせんで　スッキリ！",
+    "translation": "一日の　疲れは\n温泉で　スッキリ！"
+  },
+  {
+    "index": 204,
+    "key": "ORAS_Game_0033_0204",
+    "original": "りんきおうへんに　たたかう",
+    "translation": "臨機応変に　戦う"
+  },
+  {
+    "index": 205,
+    "key": "ORAS_Game_0033_0205",
+    "original": "バランスよく　そだてている",
+    "translation": "バランスよく　育てている"
+  },
+  {
+    "index": 206,
+    "key": "ORAS_Game_0033_0206",
+    "original": "ポケモン　ひとすじ……\nこの　みちは　きびしい……",
+    "translation": "ポケモン　一筋……\nこの道は　厳しい……"
+  },
+  {
+    "index": 207,
+    "key": "ORAS_Game_0033_0207",
+    "original": "スピードを　いかして　たたかう",
+    "translation": "スピードを　活かして　戦う"
+  },
+  {
+    "index": 208,
+    "key": "ORAS_Game_0033_0208",
+    "original": "かれいに　そらを　まう！",
+    "translation": "華麗に　空を　舞う！"
+  },
+  {
+    "index": 209,
+    "key": "ORAS_Game_0033_0209",
+    "original": "わたしには　かぜの\nながれが　みえるのよ",
+    "translation": "私には　風の\n流れが　みえるのよ"
+  },
+  {
+    "index": 210,
+    "key": "ORAS_Game_0033_0210",
+    "original": "ふたりで　きょうりょく！",
+    "translation": "２人で　協力！"
+  },
+  {
+    "index": 211,
+    "key": "ORAS_Game_0033_0211",
+    "original": "いつも　なかよしの　ポケモン！",
+    "translation": "いつも　仲良しの　ポケモン！"
+  },
+  {
+    "index": 212,
+    "key": "ORAS_Game_0033_0212",
+    "original": "おたがいの　こころが　わかる\nあいての　こころも　わかる",
+    "translation": "お互いの　心が　わかる\n相手の　心も　わかる"
+  },
+  {
+    "index": 213,
+    "key": "ORAS_Game_0033_0213",
+    "original": "つつしんで　おあいて　します",
+    "translation": "謹んで　お相手　します"
+  },
+  {
+    "index": 214,
+    "key": "ORAS_Game_0033_0214",
+    "original": "ゆうがな　ポケモンが　すき",
+    "translation": "優雅な　ポケモンが　好き"
+  },
+  {
+    "index": 215,
+    "key": "ORAS_Game_0033_0215",
+    "original": "みずの　イリュージョン\nかれいな　わたしに　ふさわしい",
+    "translation": "水の　イリュージョン\n華麗な　私に　相応しい"
+  },
+  {
+    "index": 216,
+    "key": "ORAS_Game_0033_0216",
+    "original": "ぼうぎょ　よりも　こうげき！",
+    "translation": "防御よりも　攻撃！"
+  },
+  {
+    "index": 217,
+    "key": "ORAS_Game_0033_0217",
+    "original": "あくの　びがく！",
+    "translation": "悪の　美学！"
+  },
+  {
+    "index": 218,
+    "key": "ORAS_Game_0033_0218",
+    "original": "なんだ　かんだ　いっても\nつよけりゃ　いいだろ？",
+    "translation": "なんだ　かんだ　いっても\n強けりゃ　いいだろ？"
+  },
+  {
+    "index": 219,
+    "key": "ORAS_Game_0033_0219",
+    "original": "あいてを　まどわせて　たたかう",
+    "translation": "相手を　惑わせて　戦う"
+  },
+  {
+    "index": 220,
+    "key": "ORAS_Game_0033_0220",
+    "original": "つかみどころ　ありません",
+    "translation": "つかみどころ　ありません"
+  },
+  {
+    "index": 221,
+    "key": "ORAS_Game_0033_0221",
+    "original": "おくりびやまの　おばあちゃん\nげんきに　している　かしら？",
+    "translation": "おくりび山の　おばあちゃん\n元気に　している　かしら？"
+  },
+  {
+    "index": 222,
+    "key": "ORAS_Game_0033_0222",
+    "original": "どうぐを　くしして　たたかう",
+    "translation": "どうぐを　駆使して　戦う"
+  },
+  {
+    "index": 223,
+    "key": "ORAS_Game_0033_0223",
+    "original": "ひょうてんかの　じょうねつ！",
+    "translation": "氷点下の　情熱！"
+  },
+  {
+    "index": 224,
+    "key": "ORAS_Game_0033_0224",
+    "original": "あたたかい　とち　だからこそ\nこおりタイプが　きたえられる！",
+    "translation": "暖かい　土地　だからこそ\nこおりタイプが　鍛えられる！"
+  },
+  {
+    "index": 225,
+    "key": "ORAS_Game_0033_0225",
+    "original": "たかい　のうりょくで　せめる！",
+    "translation": "高い能力で　攻める！"
+  },
+  {
+    "index": 226,
+    "key": "ORAS_Game_0033_0226",
+    "original": "ドラゴンタイプの　そこぢから！",
+    "translation": "ドラゴンタイプの　底力！"
+  },
+  {
+    "index": 227,
+    "key": "ORAS_Game_0033_0227",
+    "original": "ポケモンと　わかりあうために\nきょうも　たたかいつづける……",
+    "translation": "ポケモンと　解り合うために\n今日も　戦い続ける……"
+  },
+  {
+    "index": 228,
+    "key": "ORAS_Game_0033_0228",
+    "original": "あいての　じゃくてんを　つく！",
+    "translation": "相手の　弱点を　つく！"
+  },
+  {
+    "index": 229,
+    "key": "ORAS_Game_0033_0229",
+    "original": "さいきょうの　はがねポケモン",
+    "translation": "最強の　はがねポケモン"
+  },
+  {
+    "index": 230,
+    "key": "ORAS_Game_0033_0230",
+    "original": "けっきょく　ボクが　いちばん\nつよくて　すごいんだよね",
+    "translation": "結局　ボクが　一番\n強くて　すごいんだよね"
+  },
+  {
+    "index": 231,
+    "key": "ORAS_Game_0033_0231",
+    "original": "フィーリングだね　そういうのは",
+    "translation": "フィーリングだね　そういうのは"
+  },
+  {
+    "index": 232,
+    "key": "ORAS_Game_0033_0232",
+    "original": "なんでも　だいすきだよ",
+    "translation": "何でも　大好きだよ"
+  },
+  {
+    "index": 233,
+    "key": "ORAS_Game_0033_0233",
+    "original": "おもいでを　つくりたいからさ\nぼくと　しょうぶ　してほしいな",
+    "translation": "思い出を　つくりたいからさ\n僕と　勝負　してほしいな"
+  },
+  {
+    "index": 234,
+    "key": "ORAS_Game_0033_0234",
+    "original": "ぽけもんに　おまかせ　なの",
+    "translation": "ぽけもんに　おまかせ　なの"
+  },
+  {
+    "index": 235,
+    "key": "ORAS_Game_0033_0235",
+    "original": "ふぇありー　だけど",
+    "translation": "ふぇありー　だけど"
+  },
+  {
+    "index": 236,
+    "key": "ORAS_Game_0033_0236",
+    "original": "ぽけもん　だいすき\nひとは　にがて",
+    "translation": "ぽけもん　だいすき\nひとは　にがて"
+  },
+  {
+    "index": 237,
+    "key": "ORAS_Game_0033_0237",
+    "original": "ながれに　みを　まかせます",
+    "translation": "流れに　身を　任せます"
+  },
+  {
+    "index": 238,
+    "key": "ORAS_Game_0033_0238",
+    "original": "なみのりを　おぼえるポケモン",
+    "translation": "なみのりを　覚えるポケモン"
+  },
+  {
+    "index": 239,
+    "key": "ORAS_Game_0033_0239",
+    "original": "どんぶらこ　と　なみまに\nただよう　トレーナーです",
+    "translation": "どんぶらこ　と　波間に\n漂う　トレーナーです"
+  },
+  {
+    "index": 240,
+    "key": "ORAS_Game_0033_0240",
+    "original": "あんてい　した　たたかい",
+    "translation": "安定した　戦い"
+  },
+  {
+    "index": 241,
+    "key": "ORAS_Game_0033_0241",
+    "original": "うえに　のれる　おおきなポケモン",
+    "translation": "上に　のれる　大きなポケモン"
+  },
+  {
+    "index": 242,
+    "key": "ORAS_Game_0033_0242",
+    "original": "なみのりよいで　ちょうしは\nわるいけど　うでは　わるくない",
+    "translation": "なみのり酔いで　調子は\n悪いけど　腕は　悪くない"
+  },
+  {
+    "index": 243,
+    "key": "ORAS_Game_0033_0243",
+    "original": "ちいさなことから　コツコツと！",
+    "translation": "小さなことから　コツコツと！"
+  },
+  {
+    "index": 244,
+    "key": "ORAS_Game_0033_0244",
+    "original": "ウケの　ええ　ポケモン　ですわ",
+    "translation": "ウケの　ええ　ポケモン　ですわ"
+  },
+  {
+    "index": 245,
+    "key": "ORAS_Game_0033_0245",
+    "original": "ブレイン＆パワーズ　っちゅう\nコンビ　やっとりますっ！！",
+    "translation": "ブレイン＆パワーズ　っちゅう\nコンビ　やっとりますっ！！"
+  },
+  {
+    "index": 246,
+    "key": "ORAS_Game_0033_0246",
+    "original": "フェアリーと　ゴースト",
+    "translation": "フェアリーと　ゴースト"
+  },
+  {
+    "index": 247,
+    "key": "ORAS_Game_0033_0247",
+    "original": "ヒミツ",
+    "translation": "ヒミツ"
+  },
+  {
+    "index": 248,
+    "key": "ORAS_Game_0033_0248",
+    "original": "わたしたち　しまいの　きずなは\nだれにも　やぶれません",
+    "translation": "私たち　姉妹の　絆は\n誰にも　破れません"
+  },
+  {
+    "index": 249,
+    "key": "ORAS_Game_0033_0249",
+    "original": "ぜつみょうの　コンビネーション",
+    "translation": "絶妙の　コンビネーション"
+  },
+  {
+    "index": 250,
+    "key": "ORAS_Game_0033_0250",
+    "original": "つよければ　なんでも　かまわない",
+    "translation": "強ければ　なんでも　構わない"
+  },
+  {
+    "index": 251,
+    "key": "ORAS_Game_0033_0251",
+    "original": "さいきょうの　コンビ\nここに　あり！",
+    "translation": "最強の　コンビ\nここに　あり！"
+  },
+  {
+    "index": 252,
+    "key": "ORAS_Game_0033_0252",
+    "original": "せめて　せめて　せめまくりじゃ！",
+    "translation": "攻めて　攻めて　攻めまくりじゃ！"
+  },
+  {
+    "index": 253,
+    "key": "ORAS_Game_0033_0253",
+    "original": "かっこええのが　ええのう",
+    "translation": "かっこええのが　ええのう"
+  },
+  {
+    "index": 254,
+    "key": "ORAS_Game_0033_0254",
+    "original": "かおが　こわいと　いわれると\nじつは　きずつくんじゃ",
+    "translation": "顔が　怖いと　いわれると\n実は　傷つくんじゃ"
+  },
+  {
+    "index": 255,
+    "key": "ORAS_Game_0033_0255",
+    "original": "わかんねえよ　そういうの",
+    "translation": "わかんねえよ　そういうの"
+  },
+  {
+    "index": 256,
+    "key": "ORAS_Game_0033_0256",
+    "original": "か　かわいいポケモンだよっ！！",
+    "translation": "か　かわいいポケモンだよっ！！"
+  },
+  {
+    "index": 257,
+    "key": "ORAS_Game_0033_0257",
+    "original": "マジきあい　はいってるから\nマジヨロシクって　ことで",
+    "translation": "マジ気合い　はいってるから\nマジヨロシクって　ことで"
+  },
+  {
+    "index": 258,
+    "key": "ORAS_Game_0033_0258",
+    "original": "みずのような　いきおいで　せめる",
+    "translation": "水のような　勢いで　攻める"
+  },
+  {
+    "index": 259,
+    "key": "ORAS_Game_0033_0259",
+    "original": "パールルかな　やっぱり",
+    "translation": "パールルかな　やっぱり"
+  },
+  {
+    "index": 260,
+    "key": "ORAS_Game_0033_0260",
+    "original": "いつも　ふかい　うみに　いますが\nぜひ　あいに　きてください",
+    "translation": "いつも　深い海に　いますが\nぜひ　会いに　来てください"
+  },
+  {
+    "index": 261,
+    "key": "ORAS_Game_0033_0261",
+    "original": "がまんづよく！　ねばりづよく！",
+    "translation": "我慢強く！　粘り強く！"
+  },
+  {
+    "index": 262,
+    "key": "ORAS_Game_0033_0262",
+    "original": "ジーランスは　かわいいよね",
+    "translation": "ジーランスは　可愛いよね"
+  },
+  {
+    "index": 263,
+    "key": "ORAS_Game_0033_0263",
+    "original": "みずの　なかって　ベッドみたいに\nここちいいんだから",
+    "translation": "水の中って　ベッドみたいに\n心地良いんだから"
+  },
+  {
+    "index": 264,
+    "key": "ORAS_Game_0033_0264",
+    "original": "[VAR 0100(0000)]の　ひみつきち",
+    "translation": "[VAR 0100(0000)]の　ひみつきち"
+  },
+  {
+    "index": 265,
+    "key": "ORAS_Game_0033_0265",
+    "original": "？？？の　ひみつきち",
+    "translation": "？？？の　ひみつきち"
+  },
+  {
+    "index": 266,
+    "key": "ORAS_Game_0033_0266",
+    "original": "[VAR 018E(0000)]",
+    "translation": "[VAR 018E(0000)]",
+    "trash": true
+  },
+  {
+    "index": 267,
+    "key": "ORAS_Game_0033_0267",
+    "original": "なにいろにも　そまらない\nみずみずしい　しぜんに　かこまれた　いなかまち",
+    "translation": "何色にも　染まらない\nみずみずしい　自然に　囲まれた　田舎町"
+  },
+  {
+    "index": 268,
+    "key": "ORAS_Game_0033_0268",
+    "original": "いろとりどりの　はなばなと　じゅもくの　みどりの\nコントラストが　うつくしい　まち",
+    "translation": "色とりどりの　花々と　樹木の　緑の\nコントラストが　美しい　町"
+  },
+  {
+    "index": 269,
+    "key": "ORAS_Game_0033_0269",
+    "original": "しまの　ひとびとの　あいだでは\nいつも　なにかが　りゅうこう　している",
+    "translation": "島の　人々の　間では\nいつも　なにかが　流行している"
+  },
+  {
+    "index": 270,
+    "key": "ORAS_Game_0033_0270",
+    "original": "まんびょうに　きくと　ウワサの　おんせんは\nホウエンちほうの　にんきスポット",
+    "translation": "万病に　効くと　ウワサの　温泉は\nホウエン地方の　人気スポット"
+  },
+  {
+    "index": 271,
+    "key": "ORAS_Game_0033_0271",
+    "original": "いんせき　けんきゅうの　ために　あつまった\nがくしゃたちに　よって　つくられた　まち",
+    "translation": "隕石研究の　ために　集まった\n学者たちに　よって　つくられた　町"
+  },
+  {
+    "index": 272,
+    "key": "ORAS_Game_0033_0272",
+    "original": "かぜの　ながれの　えいきょうに　よって\nまちには　かざんばいが　とんでこない",
+    "translation": "風の　流れの　影響に　よって\n町には　火山灰が　飛んでこない"
+  },
+  {
+    "index": 273,
+    "key": "ORAS_Game_0033_0273",
+    "original": "もともとは　うみで　くらす　ひとびとが\nすいじょうそうこ　として　つかっていた　ばしょ",
+    "translation": "元々は　海で暮らす　人々が\n水上倉庫として　使っていた場所"
+  },
+  {
+    "index": 274,
+    "key": "ORAS_Game_0033_0274",
+    "original": "こうがいに　ひろがる　かいがん　から\nほのかに　しおの　かおりが　ただよう　まち",
+    "translation": "郊外に　広がる　海岸から\nほのかに　潮の香りが　漂う街"
+  },
+  {
+    "index": 275,
+    "key": "ORAS_Game_0033_0275",
+    "original": "さまざまな　ちほうから　ひとびとの　つどう\nかっきに　みちあふれた　みなとまち",
+    "translation": "様々な　地方から　人々の　集う\n活気に　満ちあふれた　港町"
+  },
+  {
+    "index": 276,
+    "key": "ORAS_Game_0033_0276",
+    "original": "あたらしさ　と　なつかしさ　とが　こうさする\nホウエンの　ちゅうしんに　いちする　だいとし",
+    "translation": "新しさ　と　懐かしさ　とが　交差する\nホウエンの　中心に　位置する　大都市"
+  },
+  {
+    "index": 277,
+    "key": "ORAS_Game_0033_0277",
+    "original": "デボンコーポレーションを　ちゅうしん　とする\nホウエンの　さんぎょうを　つかさどる　まち",
+    "translation": "デボンコーポレーションを　中心とする\nホウエンの　産業を司る　街"
+  },
+  {
+    "index": 278,
+    "key": "ORAS_Game_0033_0278",
+    "original": "まちに　すむ　ひとびとも　ポケモンも\nしぜんと　ともに　おき　しぜんと　ともに　ねる",
+    "translation": "街に住む　人々も　ポケモンも\n自然と共に　起き　自然と共に　寝る"
+  },
+  {
+    "index": 279,
+    "key": "ORAS_Game_0033_0279",
+    "original": "ポケモンコンテストライブ！　によって\nまちおこしを　おこなっている　かんこうとし",
+    "translation": "ポケモンコンテストライブ！　によって\n町おこしを　おこなっている　観光都市"
+  },
+  {
+    "index": 280,
+    "key": "ORAS_Game_0033_0280",
+    "original": "はるかなる　うちゅうを　めざして\nにちや　けんきゅうが　おこなわれている",
+    "translation": "はるかなる　宇宙を　目指して\n日夜　研究が　おこなわれている"
+  },
+  {
+    "index": 281,
+    "key": "ORAS_Game_0033_0281",
+    "original": "きょだい　いんせきの　らっかに　よって　できた\nそら　か　うみ　からしか　はいれない　まち",
+    "translation": "巨大隕石の　落下によって　できた\n空か　深海からしか　はいれない　街"
+  },
+  {
+    "index": 282,
+    "key": "ORAS_Game_0033_0282",
+    "original": "ごくさいしょくの　はなばなが　さきみだれる\nポケモンリーグが　ひらかれる　まち",
+    "translation": "極彩色の　花々が　咲き乱れる\nポケモンリーグが　開かれる　街"
+  },
+  {
+    "index": 283,
+    "key": "ORAS_Game_0033_0283",
+    "original": "すべての　ポケモンジムを　せいはした\nトレーナーだけが　いどむことが　できる　せいち",
+    "translation": "すべての　ポケモンジムを　制覇した\nトレーナーだけが　挑むことができる　聖地"
+  },
+  {
+    "index": 284,
+    "key": "ORAS_Game_0033_0284",
+    "original": "ミシロタウンと　コトキタウンを　むすぶ\nフィールドワークに　ぴったりな　のみち",
+    "translation": "ミシロタウンと　コトキタウンを　結ぶ\nフィールドワークに　ぴったりな　野道"
+  },
+  {
+    "index": 285,
+    "key": "ORAS_Game_0033_0285",
+    "original": "ポケモンと　ふれあうことを　もくてきに\nおおくの　トレーナーが　あつまる　みち",
+    "translation": "ポケモンと　ふれあうことを　目的に\n多くの　トレーナーが　集まる道"
+  },
+  {
+    "index": 286,
+    "key": "ORAS_Game_0033_0286",
+    "original": "きゅうじつに　なると　うみを　はさんだ\nりょうぎしに　つりずきな　ひとびとが　あつまる",
+    "translation": "休日に　なると　海を　はさんだ\n両岸に　釣り好きな　人々が　集まる"
+  },
+  {
+    "index": 287,
+    "key": "ORAS_Game_0033_0287",
+    "original": "トウカのもりを　はさんで　なんぼくを　つなぐ\nみずと　しょくぶつに　いろどられた　みち",
+    "translation": "トウカの森を　はさんで　南北を　つなぐ\n水と　植物に　彩られた　道"
+  },
+  {
+    "index": 288,
+    "key": "ORAS_Game_0033_0288",
+    "trash": true
+  },
+  {
+    "index": 289,
+    "key": "ORAS_Game_0033_0289",
+    "original": "およぐのが　にがてな　ひとにも　やさしい\nながれの　おだやかな　すいどう",
+    "translation": "泳ぐのが　苦手な　人にも　優しい\n流れの　おだやかな　水道"
+  },
+  {
+    "index": 290,
+    "key": "ORAS_Game_0033_0290",
+    "original": "はまべの　つりびと　たちと\nうみの　ポケモン　たちの　しんけんしょうぶの　ば",
+    "translation": "浜辺の　釣り人たちと\n海の　ポケモンたちの　真剣勝負の場"
+  },
+  {
+    "index": 291,
+    "key": "ORAS_Game_0033_0291",
+    "original": "ムロタウンの　こどもたちは　この　すいどうで\nとおくまで　およぐ　れんしゅうを　する",
+    "translation": "ムロタウンの　子供たちは　この水道で\n遠くまで　泳ぐ　練習をする"
+  },
+  {
+    "index": 292,
+    "key": "ORAS_Game_0033_0292",
+    "original": "シーキンセツを　けんぶつ　するために\nカロスちほう　からも　およいでくる　ひとが　いる",
+    "translation": "シーキンセツを　見物　するために\nカロス地方からも　泳いでくる　人がいる"
+  },
+  {
+    "index": 293,
+    "key": "ORAS_Game_0033_0293",
+    "original": "ひとびと　だけでなく　ポケモンたちも\nかいすいよくを　たのしんでいる",
+    "translation": "人々だけでなく　ポケモンたちも\n海水浴を　楽しんでいる"
+  },
+  {
+    "index": 294,
+    "key": "ORAS_Game_0033_0294",
+    "original": "しぜんが　おおく　のこされた　みちの　うえに\nきょだいな　サイクリングロードが　ひろがる",
+    "translation": "自然が　多く残された　道の　上に\n巨大な　サイクリングロードが　広がる"
+  },
+  {
+    "index": 295,
+    "key": "ORAS_Game_0033_0295",
+    "trash": true
+  },
+  {
+    "index": 296,
+    "key": "ORAS_Game_0033_0296",
+    "original": "つねに　すなあらしの　ふきあれる　さばく　と\nやまにつづく　みちから　なる　こうだいな　どうろ",
+    "translation": "常に　砂嵐の　吹き荒れる　砂漠と\n山に続く　道から　なる　広大な　道路"
+  },
+  {
+    "index": 297,
+    "key": "ORAS_Game_0033_0297",
+    "trash": true
+  },
+  {
+    "index": 298,
+    "key": "ORAS_Game_0033_0298",
+    "trash": true
+  },
+  {
+    "index": 299,
+    "key": "ORAS_Game_0033_0299",
+    "original": "えんとつやまを　みあげ　ながら　あるくのが\nトレーナーたちの　あいだで　にんきの　みち",
+    "translation": "えんとつ山を　見上げながら　歩くのが\nトレーナーたちの　あいだで　人気の　道"
+  },
+  {
+    "index": 300,
+    "key": "ORAS_Game_0033_0300",
+    "trash": true
+  },
+  {
+    "index": 301,
+    "key": "ORAS_Game_0033_0301",
+    "original": "えんとつやま　からの　かざんばいが　ふりそそぐ\nくさむらは　みんな　はいいろ",
+    "translation": "えんとつ山からの　火山灰が　降り注ぐ\n草むらは　みんな　灰色"
+  },
+  {
+    "index": 302,
+    "key": "ORAS_Game_0033_0302",
+    "original": "りゅうせいのたきに　つづく　やまみちは\nやまおとこでも　つかれるくらい　ながく　けわしい",
+    "translation": "流星の滝に　続く　山道は\nやまおとこでも　疲れるくらい　長く　険しい"
+  },
+  {
+    "index": 303,
+    "key": "ORAS_Game_0033_0303",
+    "original": "りゅうせいのたきに　すんでいた　ひとびとが\nカナズミシティへ　むかうため　きりひらいた　みち",
+    "translation": "流星の滝に　住んでいた　人々が\nカナズミシティへ　向かうために　切り拓いた道"
+  },
+  {
+    "index": 304,
+    "key": "ORAS_Game_0033_0304",
+    "original": "おおくの　さぎょうしゃ　たちが　カナズミシティと\nカナシダトンネルを　ゆききする　みち",
+    "translation": "多くの　作業者たちが　カナズミシティと\nカナシダトンネルを　行き来する　道"
+  },
+  {
+    "index": 305,
+    "key": "ORAS_Game_0033_0305",
+    "original": "ポケモンを　そだて　きたえる　ために\nたくさんの　トレーナーが　あつまる　みち",
+    "translation": "ポケモンを育て　鍛えるために\nたくさんの　トレーナーが　集まる　道"
+  },
+  {
+    "index": 306,
+    "key": "ORAS_Game_0033_0306",
+    "original": "うみを　はさんで　ホウエンちほうの\nひだりがわと　みぎがわを　つなぐ　どうろ",
+    "translation": "海を　はさんで　ホウエン地方の\n左側と　右側を　つなぐ　道路"
+  },
+  {
+    "index": 307,
+    "key": "ORAS_Game_0033_0307",
+    "original": "じゅんびをせずに　すすめば　５ふんと　かからず\nギブアップしてしまう　けわしい　ねったいうりん",
+    "translation": "準備をせずに　進めば　５分と　かからず\nギブアップしてしまう　険しい　熱帯雨林"
+  },
+  {
+    "index": 308,
+    "key": "ORAS_Game_0033_0308",
+    "trash": true
+  },
+  {
+    "index": 309,
+    "key": "ORAS_Game_0033_0309",
+    "original": "ゆたかな　しぜんの　なかに\nすがたを　ぎたいする　ポケモンが　ひそんでいる",
+    "translation": "豊かな　自然の中に\n自分の　姿を隠す　ポケモンが　住む"
+  },
+  {
+    "index": 310,
+    "key": "ORAS_Game_0033_0310",
+    "trash": true
+  },
+  {
+    "index": 311,
+    "key": "ORAS_Game_0033_0311",
+    "original": "サファリゾーンと　おくりびやまに　つづく　みち\nミナモシティから　おおくの　ひとが　おとずれる",
+    "translation": "サファリゾーンと　おくりび山に　続く道\nミナモシティから　多くの人が　訪れる"
+  },
+  {
+    "index": 312,
+    "key": "ORAS_Game_0033_0312",
+    "original": "たくさんの　おもいでを　ふりかえりながら\nひとびとが　おくりびやまを　めざす　すいどう",
+    "translation": "たくさんの　思い出を　振り返りながら\n人々が　おくりび山を　目指す　水道"
+  },
+  {
+    "index": 313,
+    "key": "ORAS_Game_0033_0313",
+    "original": "おくりびやまから　キンセツシティに　もどるときに\nべんりな　いっぽうつうこうの　どうろ",
+    "translation": "おくりび山から　キンセツシティに　もどるときに\n便利な　一方通行の　道路"
+  },
+  {
+    "index": 314,
+    "key": "ORAS_Game_0033_0314",
+    "original": "ミナモシティ　トクサネシティ　ルネシティの\nちゅうけいちてん　となる　うみ",
+    "translation": "ミナモシティ　トクサネシティ　ルネシティの\n中継地点となる　海"
+  },
+  {
+    "index": 315,
+    "key": "ORAS_Game_0033_0315",
+    "original": "あさせのほらあな　までの　あいだは\nちいさい　こどもも　およぐことが　ゆるされている",
+    "translation": "浅瀬の洞穴までの　間は\n小さい子供も　泳ぐことが　許されている"
+  },
+  {
+    "index": 316,
+    "key": "ORAS_Game_0033_0316",
+    "original": "ルネシティの　そとがわを　いっしゅう　するには\nプロの　スイマーでも　３かは　かかる",
+    "translation": "ルネシティの　外側を　一周するには\nプロの　スイマーでも　３日は　かかる"
+  },
+  {
+    "index": 317,
+    "key": "ORAS_Game_0033_0317",
+    "original": "とちゅうで　やすめる　ばしょが　なく\nひとの　ちからでは　およぎきるのが　むずかしい",
+    "translation": "途中で　休める場所が　なく\n人の力では　泳ぎ切るのが　難しい"
+  },
+  {
+    "index": 318,
+    "key": "ORAS_Game_0033_0318",
+    "original": "かいていに　みはっけんの　いせきが　あると\nウワサ　されている　すいどう",
+    "translation": "海底に　未発見の　遺跡が　あると\nウワサ　されている　水道"
+  },
+  {
+    "index": 319,
+    "key": "ORAS_Game_0033_0319",
+    "original": "ポケモンリーグに　ちょうせんする　まえに　ここで\nポケモンを　きたえる　トレーナーも　おおい",
+    "translation": "ポケモンリーグに　挑戦する前に　ここで\nポケモンを　鍛える　トレーナーも　多い"
+  },
+  {
+    "index": 320,
+    "key": "ORAS_Game_0033_0320",
+    "original": "あらわれたり　きえたりする　ふしぎなしまが\nいちじき　わだいになった　すいどう",
+    "translation": "現れたり　消えたりする　不思議な島が\n一時期　話題になった　水道"
+  },
+  {
+    "index": 321,
+    "key": "ORAS_Game_0033_0321",
+    "original": "ここで　ひとおよぎ　してから　あさごはんを\nたべるのが　キナギタウンの　しゅうかん",
+    "translation": "ここで　ひと泳ぎしてから　朝ごはんを\n食べるのが　キナギタウンの　習慣"
+  },
+  {
+    "index": 322,
+    "key": "ORAS_Game_0033_0322",
+    "original": "キナギタウンの　こどもたちは　この　げきりゅうを\nあそびばに　するくらいに　たくましい",
+    "translation": "キナギタウンの　子供たちは　この激流を\n遊び場に　するくらいに　たくましい"
+  },
+  {
+    "index": 323,
+    "key": "ORAS_Game_0033_0323",
+    "original": "げきりゅうを　のりこえた　さきに　なにかを\nもとめる　チャレンジャーたちで　にぎわう",
+    "translation": "激流を　乗り越えた先に　なにかを\n求める　チャレンジャーたちで　にぎわう"
+  },
+  {
+    "index": 324,
+    "key": "ORAS_Game_0033_0324",
+    "original": "いせきマニアの　あいだでは\nちょっと　ゆうめいな　ダイビングスポット",
+    "translation": "遺跡マニアの　間では\nちょっと　有名な　ダイビングスポット"
+  },
+  {
+    "index": 325,
+    "key": "ORAS_Game_0033_0325",
+    "original": "いろいろな　しゅるいの　ポケモンたちを\nつかまえることが　できる　レジャースポット",
+    "translation": "色々な　種類の　ポケモンたちを\n捕まえることが　できる　レジャースポット"
+  },
+  {
+    "index": 326,
+    "key": "ORAS_Game_0033_0326",
+    "original": "いんせきが　らっかしたと　される　たき\nそのむかし　ある　みんぞくが　くらしていた",
+    "translation": "隕石が　落下したと　言い伝えられる　滝\nその昔　ある民族が　暮らしていた"
+  },
+  {
+    "index": 327,
+    "key": "ORAS_Game_0033_0327",
+    "original": "カナズミと　シダケを　むすぶ　いわの　トンネル\nなまえの　ゆらいは　ふたつの　まちの　かしらもじ",
+    "translation": "カナズミと　シダケを結ぶ　岩のトンネル\n名前の　由来は　ふたつの町の　頭文字"
+  },
+  {
+    "index": 328,
+    "key": "ORAS_Game_0033_0328",
+    "original": "すうせんねんまえの　できごとが　えがかれた\nへきが　が　ゆうめいな　どうくつ",
+    "translation": "数千年前の　出来事が　描かれた\n壁画が　有名な　洞窟"
+  },
+  {
+    "index": 329,
+    "key": "ORAS_Game_0033_0329",
+    "original": "きが　うっそうと　おいしげる　もり\nキノココが　このんで　すみつくことで　ゆうめい",
+    "translation": "木が　うっそうと　生い茂る森\nキノココが　好んで　住み着くことで　有名"
+  },
+  {
+    "index": 330,
+    "key": "ORAS_Game_0033_0330",
+    "original": "１５００メートルを　こえる　たかさの　かざん\nちょうじょう　からの　ながめは　さいこう",
+    "translation": "１５００メートルを　越える　高さの　火山\n頂上からの　眺めは　最高"
+  },
+  {
+    "index": 331,
+    "key": "ORAS_Game_0033_0331",
+    "original": "おおむかしの　ふんかに　よって　できた　さんどう\nダートじてんしゃ　でしか　のぼることは　できない",
+    "translation": "大昔の　噴火によって　できた　山道\nダート自転車でしか　登ることは　できない"
+  },
+  {
+    "index": 332,
+    "key": "ORAS_Game_0033_0332",
+    "original": "ここに　すむ　ポケモンたちは　じめんから\nふきだす　ゆげを　おふろがわりに　している",
+    "translation": "ここに住む　ポケモンたちは　地面から\n噴き出す　湯気を　おふろ代わりに　している"
+  },
+  {
+    "index": 333,
+    "key": "ORAS_Game_0033_0333",
+    "original": "かこ　げんざい　みらいに　わたって\nポケモンの　たましいが　ねむる　やま",
+    "translation": "過去　現在　未来に　渡って\nポケモンの魂が　眠る　山"
+  },
+  {
+    "index": 334,
+    "key": "ORAS_Game_0033_0334",
+    "original": "ちょうこだいの　じだいに\nポケモンが　すみかに　していたと　いわれる",
+    "translation": "超古代の　時代に\nポケモンが　住み家に　していたと　いわれる"
+  },
+  {
+    "index": 335,
+    "key": "ORAS_Game_0033_0335",
+    "original": "ふかい　ねむりに　ついていた　ポケモンが\nちからを　とりもどし　めざめると　される　ばしょ",
+    "translation": "深い眠りに　ついていた　ポケモンが\n力を取り戻し　目覚めるとされる　場所"
+  },
+  {
+    "index": 336,
+    "key": "ORAS_Game_0033_0336",
+    "original": "ポケモンリーグを　めざす　トレーナーたちが\nみずからを　のりこえるために　いどむ　ばしょ",
+    "translation": "ポケモンリーグを　目指す　トレーナーたちが\n自らを　乗り越えるために　挑む場所"
+  },
+  {
+    "index": 337,
+    "key": "ORAS_Game_0033_0337",
+    "original": "しおの　みちひ　によって\nその　すがたを　かえる　ほらあな",
+    "translation": "潮の　満ち干によって\nその姿を　変える　洞穴"
+  },
+  {
+    "index": 338,
+    "key": "ORAS_Game_0033_0338",
+    "original": "ちか６９かいの　ジオフロントとして　かいはつが\nすすんでいたが　じじょうにより　ちゅうしとなった",
+    "translation": "地下６９階の　巨大ジオフロントとして\n開発は　進んでいたが　事情により　中止となった"
+  },
+  {
+    "index": 339,
+    "key": "ORAS_Game_0033_0339",
+    "original": "すうじゅうねんまえに　へいさ　された　しせつ\nいまは　しぜんほごく　として　ほぞん　されている",
+    "translation": "数十年前に　閉鎖　された　施設\n今は　自然保護区　として　保存されている"
+  },
+  {
+    "index": 340,
+    "key": "ORAS_Game_0033_0340",
+    "original": "はるか　てんくうに　すむ　でんせつポケモンに\nいのりを　ささげるため　つくられた　とう",
+    "translation": "はるか　天空に住む　伝説ポケモンに\n祈りを　ささげるため　造られた塔"
+  },
+  {
+    "index": 341,
+    "key": "ORAS_Game_0033_0341",
+    "original": "（未使用）",
+    "translation": "（未使用）"
+  },
+  {
+    "index": 342,
+    "key": "ORAS_Game_0033_0342",
+    "original": "ポケモンしょうぶを　あじわいつくす　ために\nつくられた　きょだい　リゾートスポット",
+    "translation": "ポケモン勝負を　味わい尽くす　ために\n造られた　巨大リゾートスポット"
+  },
+  {
+    "index": 343,
+    "key": "ORAS_Game_0033_0343",
+    "original": "ひとの　ちからでは　ちかづくことが　できない\nしんぴの　ベールに　つつまれた　ことう",
+    "translation": "人間の　力では　近づくことが　できない\n神秘のベールに　包まれた孤島"
+  },
+  {
+    "index": 344,
+    "key": "ORAS_Game_0033_0344",
+    "original": "ひみつきちに　ぴったりの\nおおきな　き　が　はえている　こじま",
+    "translation": "ひみつきちに　ぴったりの\n大きな木が　生えている　小島"
+  },
+  {
+    "index": 345,
+    "key": "ORAS_Game_0033_0345",
+    "original": "ひみつきちに　ぴったりの　あなが\nいくつも　あいている　いそべ",
+    "translation": "ひみつきちに　ぴったりの　穴が\nいくつも　空いている　いそべ"
+  },
+  {
+    "index": 346,
+    "key": "ORAS_Game_0033_0346",
+    "original": "ひみつきちに　ぴったりの　あなが\nいくつも　あいている　はなばたけ",
+    "translation": "ひみつきちに　ぴったりの　穴が\nいくつも　空いている　花畑"
+  },
+  {
+    "index": 347,
+    "key": "ORAS_Game_0033_0347",
+    "original": "（未使用）",
+    "translation": "（未使用）"
+  },
+  {
+    "index": 348,
+    "key": "ORAS_Game_0033_0348",
+    "original": "ポケモンセンター",
+    "translation": "ポケモンセンター"
+  },
+  {
+    "index": 349,
+    "key": "ORAS_Game_0033_0349",
+    "original": "せいめいはんだんし",
+    "translation": "姓名判断師"
+  },
+  {
+    "index": 350,
+    "key": "ORAS_Game_0033_0350",
+    "original": "わざおもいだし",
+    "translation": "技思い出し"
+  },
+  {
+    "index": 351,
+    "key": "ORAS_Game_0033_0351",
+    "original": "わざわすれ",
+    "translation": "技忘れ"
+  },
+  {
+    "index": 352,
+    "key": "ORAS_Game_0033_0352",
+    "original": "わざおしえ",
+    "translation": "技教え"
+  },
+  {
+    "index": 353,
+    "key": "ORAS_Game_0033_0353",
+    "original": "コンテストライブかいじょう",
+    "translation": "コンテストライブ会場"
+  },
+  {
+    "index": 354,
+    "key": "ORAS_Game_0033_0354",
+    "original": "フレンドリィショップ",
+    "translation": "フレンドリィショップ"
+  },
+  {
+    "index": 355,
+    "key": "ORAS_Game_0033_0355",
+    "original": "ふねのりば",
+    "translation": "船乗り場"
+  },
+  {
+    "index": 356,
+    "key": "ORAS_Game_0033_0356",
+    "original": "ロープウェイのりば",
+    "translation": "ロープウェイ乗り場"
+  },
+  {
+    "index": 357,
+    "key": "ORAS_Game_0033_0357",
+    "original": "カナズミシティジム",
+    "translation": "カナズミシティジム"
+  },
+  {
+    "index": 358,
+    "key": "ORAS_Game_0033_0358",
+    "original": "デボンコーポレーション",
+    "translation": "デボンコーポレーション"
+  },
+  {
+    "index": 359,
+    "key": "ORAS_Game_0033_0359",
+    "original": "トレーナーズスクール",
+    "translation": "トレーナーズスクール"
+  },
+  {
+    "index": 360,
+    "key": "ORAS_Game_0033_0360",
+    "original": "ムロタウンジム",
+    "translation": "ムロタウンジム"
+  },
+  {
+    "index": 361,
+    "key": "ORAS_Game_0033_0361",
+    "original": "ムロのしゅうかいじょ",
+    "translation": "ムロの集会所"
+  },
+  {
+    "index": 362,
+    "key": "ORAS_Game_0033_0362",
+    "original": "キンセツシティジム",
+    "translation": "キンセツシティジム"
+  },
+  {
+    "index": 363,
+    "key": "ORAS_Game_0033_0363",
+    "original": "キンセツキッチン",
+    "translation": "キンセツキッチン"
+  },
+  {
+    "index": 364,
+    "key": "ORAS_Game_0033_0364",
+    "original": "テレビキンセツ",
+    "translation": "テレビキンセツ"
+  },
+  {
+    "index": 365,
+    "key": "ORAS_Game_0033_0365",
+    "original": "バトルサービスさかさ",
+    "translation": "バトルサービスさかさ"
+  },
+  {
+    "index": 366,
+    "key": "ORAS_Game_0033_0366",
+    "original": "サイクルショップ　カゼノ",
+    "translation": "サイクルショップ　カゼノ"
+  },
+  {
+    "index": 367,
+    "key": "ORAS_Game_0033_0367",
+    "original": "フエンタウンジム",
+    "translation": "フエンタウンジム"
+  },
+  {
+    "index": 368,
+    "key": "ORAS_Game_0033_0368",
+    "original": "ポケモンかんぽうやく",
+    "translation": "ポケモン漢方薬"
+  },
+  {
+    "index": 369,
+    "key": "ORAS_Game_0033_0369",
+    "original": "トウカシティジム",
+    "translation": "トウカシティジム"
+  },
+  {
+    "index": 370,
+    "key": "ORAS_Game_0033_0370",
+    "original": "ヒワマキシティジム",
+    "translation": "ヒワマキシティジム"
+  },
+  {
+    "index": 371,
+    "key": "ORAS_Game_0033_0371",
+    "original": "ひみつきちギルド",
+    "translation": "ひみつきちギルド"
+  },
+  {
+    "index": 372,
+    "key": "ORAS_Game_0033_0372",
+    "original": "トクサネシティジム",
+    "translation": "トクサネシティジム"
+  },
+  {
+    "index": 373,
+    "key": "ORAS_Game_0033_0373",
+    "original": "トクサネうちゅうセンター",
+    "translation": "トクサネ宇宙センター"
+  },
+  {
+    "index": 374,
+    "key": "ORAS_Game_0033_0374",
+    "original": "ルネシティジム",
+    "translation": "ルネシティジム"
+  },
+  {
+    "index": 375,
+    "key": "ORAS_Game_0033_0375",
+    "original": "めざめのほこら",
+    "translation": "目覚めのほこら"
+  },
+  {
+    "index": 376,
+    "key": "ORAS_Game_0033_0376",
+    "original": "ミナモデパート",
+    "translation": "ミナモデパート"
+  },
+  {
+    "index": 377,
+    "key": "ORAS_Game_0033_0377",
+    "original": "ミナモびじゅつかん",
+    "translation": "ミナモ美術館"
+  },
+  {
+    "index": 378,
+    "key": "ORAS_Game_0033_0378",
+    "original": "トレーナーファンクラブ",
+    "translation": "トレーナーファンクラブ"
+  },
+  {
+    "index": 379,
+    "key": "ORAS_Game_0033_0379",
+    "original": "みんしゅくモナミ",
+    "translation": "民宿モナミ"
+  },
+  {
+    "index": 380,
+    "key": "ORAS_Game_0033_0380",
+    "original": "バトルハウス",
+    "translation": "バトルハウス"
+  },
+  {
+    "index": 381,
+    "key": "ORAS_Game_0033_0381",
+    "original": "ポケモンけんきゅうじょ",
+    "translation": "ポケモン研究所"
+  },
+  {
+    "index": 382,
+    "key": "ORAS_Game_0033_0382",
+    "original": "サン・トウカ",
+    "translation": "サン・トウカ"
+  },
+  {
+    "index": 383,
+    "key": "ORAS_Game_0033_0383",
+    "original": "ハギろうじんのこや",
+    "translation": "ハギ老人の小屋"
+  },
+  {
+    "index": 384,
+    "key": "ORAS_Game_0033_0384",
+    "original": "うみのかがくはくぶつかん",
+    "translation": "海の科学博物館"
+  },
+  {
+    "index": 385,
+    "key": "ORAS_Game_0033_0385",
+    "original": "クスノキぞうせんじょ",
+    "translation": "クスノキ造船所"
+  },
+  {
+    "index": 386,
+    "key": "ORAS_Game_0033_0386",
+    "original": "ポケモンだいすきクラブ",
+    "translation": "ポケモン大好きクラブ"
+  },
+  {
+    "index": 387,
+    "key": "ORAS_Game_0033_0387",
+    "original": "カイナいちば",
+    "translation": "カイナ市場"
+  },
+  {
+    "index": 388,
+    "key": "ORAS_Game_0033_0388",
+    "original": "うみのいえ",
+    "translation": "海の家"
+  },
+  {
+    "index": 389,
+    "key": "ORAS_Game_0033_0389",
+    "original": "カラクリやしき",
+    "translation": "カラクリ屋敷"
+  },
+  {
+    "index": 390,
+    "key": "ORAS_Game_0033_0390",
+    "original": "サイクリングロード",
+    "translation": "サイクリングロード"
+  },
+  {
+    "index": 391,
+    "key": "ORAS_Game_0033_0391",
+    "original": "ポケモンそだてや",
+    "translation": "ポケモン育て屋"
+  },
+  {
+    "index": 392,
+    "key": "ORAS_Game_0033_0392",
+    "original": "カチヌキファミリーのいえ",
+    "translation": "カチヌキファミリーの家"
+  },
+  {
+    "index": 393,
+    "key": "ORAS_Game_0033_0393",
+    "original": "ガラスざいくのおみせ",
+    "translation": "ガラス細工のお店"
+  },
+  {
+    "index": 394,
+    "key": "ORAS_Game_0033_0394",
+    "original": "ソライシけんきゅうじょ",
+    "translation": "ソライシ研究所"
+  },
+  {
+    "index": 395,
+    "key": "ORAS_Game_0033_0395",
+    "original": "きのみめいじんのいえ",
+    "translation": "きのみ名人の家"
+  },
+  {
+    "index": 396,
+    "key": "ORAS_Game_0033_0396",
+    "original": "トレジャーハンターのこや",
+    "translation": "トレジャーハンターの小屋"
+  },
+  {
+    "index": 397,
+    "key": "ORAS_Game_0033_0397",
+    "original": "きのみを　うえてからの　じかん\n[VAR 0202(0000)]にち　[VAR 0201(0001)]じかん　[VAR 0201(0002)]ふん",
+    "translation": "きのみを　植えてからの　時間\n[VAR 0202(0000)]日　[VAR 0201(0001)]時間　[VAR 0201(0002)]分"
+  }
+]

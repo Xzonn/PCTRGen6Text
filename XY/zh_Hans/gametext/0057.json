@@ -1,0 +1,2016 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Game_0057_0000",
+    "original": "ともだち",
+    "translation": "好友"
+  },
+  {
+    "index": 1,
+    "key": "XY_Game_0057_0001",
+    "original": "しりあい",
+    "translation": "熟人"
+  },
+  {
+    "index": 2,
+    "key": "XY_Game_0057_0002",
+    "original": "とおりすがり",
+    "translation": "陌生人"
+  },
+  {
+    "index": 3,
+    "key": "XY_Game_0057_0003",
+    "trash": true
+  },
+  {
+    "index": 4,
+    "key": "XY_Game_0057_0004",
+    "original": "ルールを　えらぶ",
+    "translation": "选择规则"
+  },
+  {
+    "index": 5,
+    "key": "XY_Game_0057_0005",
+    "original": "あいてに　えらんでもらう",
+    "translation": "让对方选择规则"
+  },
+  {
+    "index": 6,
+    "key": "XY_Game_0057_0006",
+    "original": "3DSほんたいが　かわったので\nともだちを　こうしん　します！",
+    "translation": "任天堂3DS设备已改变，\n正在更新好友列表。"
+  },
+  {
+    "index": 7,
+    "key": "XY_Game_0057_0007",
+    "original": "[VAR 0124(0000)]",
+    "translation": "[VAR 0124(0000)]",
+    "trash": true
+  },
+  {
+    "index": 8,
+    "key": "XY_Game_0057_0008",
+    "original": "[VAR 0124(0000)]…",
+    "translation": "[VAR 0124(0000)]……"
+  },
+  {
+    "index": 9,
+    "key": "XY_Game_0057_0009",
+    "original": "[VAR 0100(0000)]",
+    "translation": "[VAR 0100(0000)]",
+    "trash": true
+  },
+  {
+    "index": 10,
+    "key": "XY_Game_0057_0010",
+    "original": "ちかくの　ひとと　たいせん",
+    "translation": "与附近的人对战"
+  },
+  {
+    "index": 11,
+    "key": "XY_Game_0057_0011",
+    "original": "まわりの　ひとと　たいせん",
+    "translation": "与这个地区的人对战"
+  },
+  {
+    "index": 12,
+    "key": "XY_Game_0057_0012",
+    "original": "とおくの　ひとと　たいせん",
+    "translation": "与远方的人对战"
+  },
+  {
+    "index": 13,
+    "key": "XY_Game_0057_0013",
+    "original": "ちかくの　ひとと　こうかん",
+    "translation": "与附近的人交换宝可梦"
+  },
+  {
+    "index": 14,
+    "key": "XY_Game_0057_0014",
+    "original": "まわりの　ひとと　こうかん",
+    "translation": "与这个地区的人交换宝可梦"
+  },
+  {
+    "index": 15,
+    "key": "XY_Game_0057_0015",
+    "original": "とおくの　ひとと　こうかん",
+    "translation": "与远方的人交换宝可梦"
+  },
+  {
+    "index": 16,
+    "key": "XY_Game_0057_0016",
+    "original": "せきがいせんつうしん",
+    "translation": "红外线通讯"
+  },
+  {
+    "index": 17,
+    "key": "XY_Game_0057_0017",
+    "original": "ローカルつうしん",
+    "translation": "本地无线连接"
+  },
+  {
+    "index": 18,
+    "key": "XY_Game_0057_0018",
+    "original": "インターネット",
+    "translation": "互联网"
+  },
+  {
+    "index": 19,
+    "key": "XY_Game_0057_0019",
+    "trash": true
+  },
+  {
+    "index": 20,
+    "key": "XY_Game_0057_0020",
+    "trash": true
+  },
+  {
+    "index": 21,
+    "key": "XY_Game_0057_0021",
+    "original": "はい",
+    "translation": "要"
+  },
+  {
+    "index": 22,
+    "key": "XY_Game_0057_0022",
+    "original": "いいえ",
+    "translation": "不要"
+  },
+  {
+    "index": 23,
+    "key": "XY_Game_0057_0023",
+    "trash": true
+  },
+  {
+    "index": 24,
+    "key": "XY_Game_0057_0024",
+    "original": "ハッピーな　きもちや　できごとを\nみんなに　おくってみよう！",
+    "translation": "快来向大家传递您愉快的心情吧！"
+  },
+  {
+    "index": 25,
+    "key": "XY_Game_0057_0025",
+    "original": "[VAR 018B(0000)]\nと　みんなに　おくりました！",
+    "translation": "您向大家说了一句：\n[VAR 018B(0000)]！"
+  },
+  {
+    "index": 26,
+    "key": "XY_Game_0057_0026",
+    "original": "[VAR 018B(0000)]\nの　メッセージを　かえますか？",
+    "translation": "您想要改变向大家说的话吗？\n目前的是：[VAR 018B(0000)]"
+  },
+  {
+    "index": 27,
+    "key": "XY_Game_0057_0027",
+    "original": "しばらく　おまち　ください……",
+    "translation": "请稍候……"
+  },
+  {
+    "index": 28,
+    "key": "XY_Game_0057_0028",
+    "original": "あいての　じゅんびが　できたら\nせきがいせんを　あわせて　ください！",
+    "translation": "请将您设备上的红外线收发器\n朝向对方的设备。"
+  },
+  {
+    "index": 29,
+    "key": "XY_Game_0057_0029",
+    "original": "あいてと　ちがう　あそびを\nえらんで　います",
+    "translation": "您选择的游戏方式\n与对方不同。"
+  },
+  {
+    "index": 30,
+    "key": "XY_Game_0057_0030",
+    "original": "どちらかが　たいせんルールを\nえらんで　ください！",
+    "translation": "其中一位玩家必须选择\n对战的规则。"
+  },
+  {
+    "index": 31,
+    "key": "XY_Game_0057_0031",
+    "original": "せきがいせんを　はなして\nしばらく　おまち　ください……",
+    "translation": "您可以不必将设备上的红外线收发器\n朝向对方的设备了……\\c\n请稍候。"
+  },
+  {
+    "index": 32,
+    "key": "XY_Game_0057_0032",
+    "trash": true
+  },
+  {
+    "index": 33,
+    "key": "XY_Game_0057_0033",
+    "trash": true
+  },
+  {
+    "index": 34,
+    "key": "XY_Game_0057_0034",
+    "trash": true
+  },
+  {
+    "index": 35,
+    "key": "XY_Game_0057_0035",
+    "trash": true
+  },
+  {
+    "index": 36,
+    "key": "XY_Game_0057_0036",
+    "trash": true
+  },
+  {
+    "index": 37,
+    "key": "XY_Game_0057_0037",
+    "original": "あいての　にんずうが　おおいので\nいっしょに　あそべません",
+    "translation": "您是不能和这么多人\n一起玩的。"
+  },
+  {
+    "index": 38,
+    "key": "XY_Game_0057_0038",
+    "trash": true
+  },
+  {
+    "index": 39,
+    "key": "XY_Game_0057_0039",
+    "original": "あいてを　えらんで　ください！",
+    "translation": "您想要选择哪些人呢？"
+  },
+  {
+    "index": 40,
+    "key": "XY_Game_0057_0040",
+    "trash": true
+  },
+  {
+    "index": 41,
+    "key": "XY_Game_0057_0041",
+    "original": "ともだち／しりあいの　だれか",
+    "translation": "邀请好友/熟人"
+  },
+  {
+    "index": 42,
+    "key": "XY_Game_0057_0042",
+    "trash": true
+  },
+  {
+    "index": 43,
+    "key": "XY_Game_0057_0043",
+    "trash": true
+  },
+  {
+    "index": 44,
+    "key": "XY_Game_0057_0044",
+    "original": "この　メンバーを　さそいますが\nよろしい　ですか？",
+    "translation": "确定要选择这些人吗？"
+  },
+  {
+    "index": 45,
+    "key": "XY_Game_0057_0045",
+    "original": "ともだちの　[VAR 0100(0000)]さんに\nたいせんを　もうしこんでいます！",
+    "translation": "您向您的好友[VAR 0100(0000)]\n发起了挑战。"
+  },
+  {
+    "index": 46,
+    "key": "XY_Game_0057_0046",
+    "original": "しりあいの　[VAR 0100(0000)]さんに\nたいせんを　もうしこんでいます！",
+    "translation": "您向您的熟人[VAR 0100(0000)]\n发起了挑战。"
+  },
+  {
+    "index": 47,
+    "key": "XY_Game_0057_0047",
+    "original": "とおりすがりの　[VAR 0100(0000)]さんに\nたいせんを　もうしこんでいます！",
+    "translation": "您向陌生人[VAR 0100(0000)]\n发起了挑战。"
+  },
+  {
+    "index": 48,
+    "key": "XY_Game_0057_0048",
+    "original": "たいせん　あいてを　ぼしゅうちゅう！",
+    "translation": "对战对手寻找中……"
+  },
+  {
+    "index": 49,
+    "key": "XY_Game_0057_0049",
+    "original": "たいせんを　ちゅうし　しますか？",
+    "translation": "要取消对战吗？"
+  },
+  {
+    "index": 50,
+    "key": "XY_Game_0057_0050",
+    "original": "[VAR 0100(0000)]さんと　あそぶ！",
+    "translation": "您要和[VAR 0100(0000)]一起玩了。"
+  },
+  {
+    "index": 51,
+    "key": "XY_Game_0057_0051",
+    "original": "シングルバトルの\nノーマルルールで　もうしこみますか？",
+    "translation": "您想要进行普通规则下的\n单打对战吗？"
+  },
+  {
+    "index": 52,
+    "key": "XY_Game_0057_0052",
+    "original": "シングルバトルの\nフラットルールで　もうしこみますか？",
+    "translation": "您想要进行标准规则下的\n单打对战吗？"
+  },
+  {
+    "index": 53,
+    "key": "XY_Game_0057_0053",
+    "original": "シングルバトルの\nせいげんなしで　もうしこみますか？",
+    "translation": "您想要进行无限制规则下的\n单打对战吗？"
+  },
+  {
+    "index": 54,
+    "key": "XY_Game_0057_0054",
+    "original": "ダブルバトルの\nノーマルルールで　もうしこみますか？",
+    "translation": "您想要进行普通规则下的\n双打对战吗？"
+  },
+  {
+    "index": 55,
+    "key": "XY_Game_0057_0055",
+    "original": "ダブルバトルの\nフラットルールで　もうしこみますか？",
+    "translation": "您想要进行标准规则下的\n双打对战吗？"
+  },
+  {
+    "index": 56,
+    "key": "XY_Game_0057_0056",
+    "original": "ダブルバトルの\nせいげんなしで　もうしこみますか？",
+    "translation": "您想要进行无限制规则下的\n双打对战吗？"
+  },
+  {
+    "index": 57,
+    "key": "XY_Game_0057_0057",
+    "original": "トリプルバトルの\nノーマルルールで　もうしこみますか？",
+    "translation": "您想要进行普通规则下的\n三打对战吗？"
+  },
+  {
+    "index": 58,
+    "key": "XY_Game_0057_0058",
+    "original": "トリプルバトルの\nフラットルールで　もうしこみますか？",
+    "translation": "您想要进行标准规则下的\n三打对战吗？"
+  },
+  {
+    "index": 59,
+    "key": "XY_Game_0057_0059",
+    "original": "トリプルバトルの\nせいげんなしで　もうしこみますか？",
+    "translation": "您想要进行无限制规则下的\n三打对战吗？"
+  },
+  {
+    "index": 60,
+    "key": "XY_Game_0057_0060",
+    "original": "ローテーションバトルの\nノーマルルールで　もうしこみますか？",
+    "translation": "您想要进行普通规则下的\n轮盘对战吗？"
+  },
+  {
+    "index": 61,
+    "key": "XY_Game_0057_0061",
+    "original": "ローテーションバトルの\nフラットルールで　もうしこみますか？",
+    "translation": "您想要进行标准规则下的\n轮盘对战吗？"
+  },
+  {
+    "index": 62,
+    "key": "XY_Game_0057_0062",
+    "original": "ローテーションバトルの\nせいげんなしで　もうしこみますか？",
+    "translation": "您想要进行无限制规则下的\n轮盘对战吗？"
+  },
+  {
+    "index": 63,
+    "key": "XY_Game_0057_0063",
+    "trash": true
+  },
+  {
+    "index": 64,
+    "key": "XY_Game_0057_0064",
+    "trash": true
+  },
+  {
+    "index": 65,
+    "key": "XY_Game_0057_0065",
+    "trash": true
+  },
+  {
+    "index": 66,
+    "key": "XY_Game_0057_0066",
+    "original": "ともだちの　[VAR 0100(0000)]さんから\n[VAR 0110(0001)]を　もらった！",
+    "translation": "您从您的好友[VAR 0100(0000)]那里\n获得了[VAR 0110(0001)]！"
+  },
+  {
+    "index": 67,
+    "key": "XY_Game_0057_0067",
+    "original": "しりあいの　[VAR 0100(0000)]さんから\n[VAR 0110(0001)]を　もらった！",
+    "translation": "您从您的熟人[VAR 0100(0000)]那里\n获得了[VAR 0110(0001)]！"
+  },
+  {
+    "index": 68,
+    "key": "XY_Game_0057_0068",
+    "original": "とおりすがりの　[VAR 0100(0000)]さんから\n[VAR 0110(0001)]を　もらった！",
+    "translation": "您从您的陌生人[VAR 0100(0000)]那里\n获得了[VAR 0110(0001)]！"
+  },
+  {
+    "index": 69,
+    "key": "XY_Game_0057_0069",
+    "original": "[VAR 0110(0001)]を\nつかった！",
+    "translation": "您使用了[VAR 0110(0001)]！"
+  },
+  {
+    "index": 70,
+    "key": "XY_Game_0057_0070",
+    "original": "[VAR 0100(0000)]さんの\n[VAR 0110(0001)]を　つかった！",
+    "translation": "您使用了[VAR 0100(0000)]的\n[VAR 0110(0001)]！"
+  },
+  {
+    "index": 71,
+    "key": "XY_Game_0057_0071",
+    "trash": true
+  },
+  {
+    "index": 72,
+    "key": "XY_Game_0057_0072",
+    "original": "[VAR 0100(0000)]さんに　つかう？",
+    "translation": "要不要对[VAR 0100(0000)]使用呢？"
+  },
+  {
+    "index": 73,
+    "key": "XY_Game_0057_0073",
+    "original": "[VAR 0110(0001)]の\nレベルが　あがった！",
+    "translation": "[VAR 0110(0001)]的等级提升了！"
+  },
+  {
+    "index": 74,
+    "key": "XY_Game_0057_0074",
+    "original": "[VAR 0100(0000)]は　あらたに\n[VAR 0110(0001)]を　おぼえた！",
+    "translation": "[VAR 0100(0000)]学会了\n[VAR 0110(0001)]！"
+  },
+  {
+    "index": 75,
+    "key": "XY_Game_0057_0075",
+    "original": "[VAR 0100(0000)]さん　から　うけとる？",
+    "translation": "要从[VAR 0100(0000)]那里\n接受O力量吗？"
+  },
+  {
+    "index": 76,
+    "key": "XY_Game_0057_0076",
+    "original": "どの　たいせんを　するか\nきめてください！",
+    "translation": "请选择一个对战的形式。"
+  },
+  {
+    "index": 77,
+    "key": "XY_Game_0057_0077",
+    "original": "たいせん",
+    "translation": "对战"
+  },
+  {
+    "index": 78,
+    "key": "XY_Game_0057_0078",
+    "original": "あそぶにんずう",
+    "translation": "游戏人数"
+  },
+  {
+    "index": 79,
+    "key": "XY_Game_0057_0079",
+    "original": "ふたりで　たいせん",
+    "translation": "双人对战"
+  },
+  {
+    "index": 80,
+    "key": "XY_Game_0057_0080",
+    "original": "よにんで　たいせん",
+    "translation": "四人对战"
+  },
+  {
+    "index": 81,
+    "key": "XY_Game_0057_0081",
+    "original": "たいせんけいしき",
+    "translation": "对战形式"
+  },
+  {
+    "index": 82,
+    "key": "XY_Game_0057_0082",
+    "original": "シングルバトル",
+    "translation": "单打对战"
+  },
+  {
+    "index": 83,
+    "key": "XY_Game_0057_0083",
+    "original": "ダブルバトル",
+    "translation": "双打对战"
+  },
+  {
+    "index": 84,
+    "key": "XY_Game_0057_0084",
+    "original": "トリプルバトル",
+    "translation": "三打对战"
+  },
+  {
+    "index": 85,
+    "key": "XY_Game_0057_0085",
+    "original": "ローテーションバトル",
+    "translation": "轮盘对战"
+  },
+  {
+    "index": 86,
+    "key": "XY_Game_0057_0086",
+    "original": "マルチバトル",
+    "translation": "多人对战"
+  },
+  {
+    "index": 87,
+    "key": "XY_Game_0057_0087",
+    "original": "たいせんルール",
+    "translation": "对战规则"
+  },
+  {
+    "index": 88,
+    "key": "XY_Game_0057_0088",
+    "original": "ノーマルルール",
+    "translation": "普通"
+  },
+  {
+    "index": 89,
+    "key": "XY_Game_0057_0089",
+    "original": "フラットルール",
+    "translation": "标准"
+  },
+  {
+    "index": 90,
+    "key": "XY_Game_0057_0090",
+    "original": "せいげんなし",
+    "translation": "无限制"
+  },
+  {
+    "index": 91,
+    "key": "XY_Game_0057_0091",
+    "trash": true
+  },
+  {
+    "index": 92,
+    "key": "XY_Game_0057_0092",
+    "original": "ハンデあり",
+    "translation": "让分赛"
+  },
+  {
+    "index": 93,
+    "key": "XY_Game_0057_0093",
+    "original": "ハンデなし",
+    "translation": "不让分"
+  },
+  {
+    "index": 94,
+    "key": "XY_Game_0057_0094",
+    "original": "けってい",
+    "translation": "确定"
+  },
+  {
+    "index": 95,
+    "key": "XY_Game_0057_0095",
+    "trash": true
+  },
+  {
+    "index": 96,
+    "key": "XY_Game_0057_0096",
+    "trash": true
+  },
+  {
+    "index": 97,
+    "key": "XY_Game_0057_0097",
+    "trash": true
+  },
+  {
+    "index": 98,
+    "key": "XY_Game_0057_0098",
+    "trash": true
+  },
+  {
+    "index": 99,
+    "key": "XY_Game_0057_0099",
+    "original": "ともだちの　[VAR 0100(0000)]さんが\nたいせんを　もうしこんで　きました！",
+    "translation": "您的好友[VAR 0100(0000)]向您\n发出了挑战！"
+  },
+  {
+    "index": 100,
+    "key": "XY_Game_0057_0100",
+    "original": "しりあいの　[VAR 0100(0000)]さんが\nたいせんを　もうしこんで　きました！",
+    "translation": "您的熟人[VAR 0100(0000)]向您\n发出了挑战！"
+  },
+  {
+    "index": 101,
+    "key": "XY_Game_0057_0101",
+    "original": "とおりすがりの　[VAR 0100(0000)]さんが\nたいせんを　もうしこんで　きました！",
+    "translation": "陌生人[VAR 0100(0000)]向您\n发出了挑战！"
+  },
+  {
+    "index": 102,
+    "key": "XY_Game_0057_0102",
+    "original": "この　ルールで　しょうぶします！\nよろしいですか？",
+    "translation": "对战规则就定为这样好吗？"
+  },
+  {
+    "index": 103,
+    "key": "XY_Game_0057_0103",
+    "original": "あいての　つごうが　わるいので\nたいせんを　ちゅうし　します",
+    "translation": "出现故障，对战将被取消。"
+  },
+  {
+    "index": 104,
+    "key": "XY_Game_0057_0104",
+    "original": "じょうけんを　みたして　いないので\nさんか　できません",
+    "translation": "您没有符合参战条件，所以\n您就不能参加了。"
+  },
+  {
+    "index": 105,
+    "key": "XY_Game_0057_0105",
+    "trash": true
+  },
+  {
+    "index": 106,
+    "key": "XY_Game_0057_0106",
+    "trash": true
+  },
+  {
+    "index": 107,
+    "key": "XY_Game_0057_0107",
+    "original": "シングルバトルの\nノーマルルールで　しょうぶ　しよう！",
+    "translation": "我们来打一场普通规则下的\n单打对战吧！"
+  },
+  {
+    "index": 108,
+    "key": "XY_Game_0057_0108",
+    "original": "シングルバトルの\nフラットルールで　しょうぶ　しよう！",
+    "translation": "我们来打一场标准规则下的\n单打对战吧！"
+  },
+  {
+    "index": 109,
+    "key": "XY_Game_0057_0109",
+    "original": "シングルバトルの\nせいげんなしで　しょうぶ　しよう！",
+    "translation": "我们来打一场无限制规则下的\n单打对战吧！"
+  },
+  {
+    "index": 110,
+    "key": "XY_Game_0057_0110",
+    "original": "ダブルバトルの\nノーマルルールで　しょうぶ　しよう！",
+    "translation": "我们来打一场普通规则下的\n双打对战吧！"
+  },
+  {
+    "index": 111,
+    "key": "XY_Game_0057_0111",
+    "original": "ダブルバトルの\nフラットルールで　しょうぶ　しよう！",
+    "translation": "我们来打一场标准规则下的\n双打对战吧！"
+  },
+  {
+    "index": 112,
+    "key": "XY_Game_0057_0112",
+    "original": "ダブルバトルの\nせいげんなしで　しょうぶ　しよう！",
+    "translation": "我们来打一场无限制规则下的\n双打对战吧！"
+  },
+  {
+    "index": 113,
+    "key": "XY_Game_0057_0113",
+    "original": "トリプルバトルの\nノーマルルールで　しょうぶ　しよう！",
+    "translation": "我们来打一场普通规则下的\n三打对战吧！"
+  },
+  {
+    "index": 114,
+    "key": "XY_Game_0057_0114",
+    "original": "トリプルバトルの\nフラットルールで　しょうぶ　しよう！",
+    "translation": "我们来打一场标准规则下的\n三打对战吧！"
+  },
+  {
+    "index": 115,
+    "key": "XY_Game_0057_0115",
+    "original": "トリプルバトルの\nせいげんなしで　しょうぶ　しよう！",
+    "translation": "我们来打一场无限制规则下的\n三打对战吧！"
+  },
+  {
+    "index": 116,
+    "key": "XY_Game_0057_0116",
+    "original": "ローテーションバトルの\nノーマルルールで　しょうぶ　しよう！",
+    "translation": "我们来打一场普通规则下的\n轮盘对战吧！"
+  },
+  {
+    "index": 117,
+    "key": "XY_Game_0057_0117",
+    "original": "ローテーションバトルの\nフラットルールで　しょうぶ　しよう！",
+    "translation": "我们来打一场标准规则下的\n轮盘对战吧！"
+  },
+  {
+    "index": 118,
+    "key": "XY_Game_0057_0118",
+    "original": "ローテーションバトルの\nせいげんなしで　しょうぶ　しよう！",
+    "translation": "我们来打一场无限制规则下的\n轮盘对战吧！"
+  },
+  {
+    "index": 119,
+    "key": "XY_Game_0057_0119",
+    "original": "マルチバトルの\nノーマルルールで　しょうぶ　しよう！",
+    "translation": "我们来打一场普通规则下的\n多人对战吧！"
+  },
+  {
+    "index": 120,
+    "key": "XY_Game_0057_0120",
+    "original": "マルチバトルの\nフラットルールで　しょうぶ　しよう！",
+    "translation": "我们来打一场标准规则下的\n多人对战吧！"
+  },
+  {
+    "index": 121,
+    "key": "XY_Game_0057_0121",
+    "original": "マルチバトルの\nせいげんなしで　しょうぶ　しよう！",
+    "translation": "我们来打一场无限制规则下的\n多人对战吧！"
+  },
+  {
+    "index": 122,
+    "key": "XY_Game_0057_0122",
+    "original": "じゅんびが　できるまで\nしばらく　おまちください",
+    "translation": "请耐心等待其他玩家\n准备完成。"
+  },
+  {
+    "index": 123,
+    "key": "XY_Game_0057_0123",
+    "trash": true
+  },
+  {
+    "index": 124,
+    "key": "XY_Game_0057_0124",
+    "original": "[VAR 0100(0000)]さんが　たいせんを\nぼしゅう　しています！",
+    "translation": "[VAR 0100(0000)]正在寻找\n交战的对手呢。"
+  },
+  {
+    "index": 125,
+    "key": "XY_Game_0057_0125",
+    "original": "マルチバトル　ぼしゅうちゅう！",
+    "translation": "正在寻找想参加多人对战的玩家。"
+  },
+  {
+    "index": 126,
+    "key": "XY_Game_0057_0126",
+    "trash": true
+  },
+  {
+    "index": 127,
+    "key": "XY_Game_0057_0127",
+    "original": "[VAR 0100(0000)]",
+    "translation": "[VAR 0100(0000)]",
+    "trash": true
+  },
+  {
+    "index": 128,
+    "key": "XY_Game_0057_0128",
+    "original": "：リーダー",
+    "translation": "：队长"
+  },
+  {
+    "index": 129,
+    "key": "XY_Game_0057_0129",
+    "original": "：よびだしちゅう",
+    "translation": "：呼叫中"
+  },
+  {
+    "index": 130,
+    "key": "XY_Game_0057_0130",
+    "original": "：たいきちゅう",
+    "translation": "：待机中"
+  },
+  {
+    "index": 131,
+    "key": "XY_Game_0057_0131",
+    "original": "ポケモンのかず",
+    "translation": "宝可梦的数量"
+  },
+  {
+    "index": 132,
+    "key": "XY_Game_0057_0132",
+    "original": "：せいげんなし",
+    "translation": "：无限制"
+  },
+  {
+    "index": 133,
+    "key": "XY_Game_0057_0133",
+    "original": "：２ひきいじょう",
+    "translation": "：2只以上"
+  },
+  {
+    "index": 134,
+    "key": "XY_Game_0057_0134",
+    "original": "：３ひきいじょう",
+    "translation": "：3只以上"
+  },
+  {
+    "index": 135,
+    "key": "XY_Game_0057_0135",
+    "trash": true
+  },
+  {
+    "index": 136,
+    "key": "XY_Game_0057_0136",
+    "original": "：３ひき",
+    "translation": "：3只"
+  },
+  {
+    "index": 137,
+    "key": "XY_Game_0057_0137",
+    "original": "：４ひき",
+    "translation": "：4只"
+  },
+  {
+    "index": 138,
+    "key": "XY_Game_0057_0138",
+    "original": "：６ひき",
+    "translation": "：6只"
+  },
+  {
+    "index": 139,
+    "key": "XY_Game_0057_0139",
+    "original": "：１～３ひき",
+    "translation": "：1-3只"
+  },
+  {
+    "index": 140,
+    "key": "XY_Game_0057_0140",
+    "original": "ポケモンのレベル",
+    "translation": "宝可梦等级"
+  },
+  {
+    "index": 141,
+    "key": "XY_Game_0057_0141",
+    "original": "：すべて５０にする",
+    "translation": "：全部调整为50级"
+  },
+  {
+    "index": 142,
+    "key": "XY_Game_0057_0142",
+    "original": "：５０までにする",
+    "translation": "：最高为50级"
+  },
+  {
+    "index": 143,
+    "key": "XY_Game_0057_0143",
+    "original": "：せいげんなし",
+    "translation": "：无限制"
+  },
+  {
+    "index": 144,
+    "key": "XY_Game_0057_0144",
+    "original": "とくべつなポケモン",
+    "translation": "特殊宝可梦"
+  },
+  {
+    "index": 145,
+    "key": "XY_Game_0057_0145",
+    "original": "：さんかできる",
+    "translation": "：允许参战"
+  },
+  {
+    "index": 146,
+    "key": "XY_Game_0057_0146",
+    "original": "：さんかできない",
+    "translation": "：禁止参战"
+  },
+  {
+    "index": 147,
+    "key": "XY_Game_0057_0147",
+    "original": "おなじどうぐ",
+    "translation": "相同的道具"
+  },
+  {
+    "index": 148,
+    "key": "XY_Game_0057_0148",
+    "original": "：もたせられる",
+    "translation": "：允许携带"
+  },
+  {
+    "index": 149,
+    "key": "XY_Game_0057_0149",
+    "original": "：もたせられない",
+    "translation": "：禁止携带"
+  },
+  {
+    "index": 150,
+    "key": "XY_Game_0057_0150",
+    "original": "おなじポケモン",
+    "translation": "相同的宝可梦"
+  },
+  {
+    "index": 151,
+    "key": "XY_Game_0057_0151",
+    "original": "：さんかできる",
+    "translation": "：允许参战"
+  },
+  {
+    "index": 152,
+    "key": "XY_Game_0057_0152",
+    "original": "：さんかできない",
+    "translation": "：禁止参战"
+  },
+  {
+    "index": 153,
+    "key": "XY_Game_0057_0153",
+    "original": "ハンデ",
+    "translation": "让分"
+  },
+  {
+    "index": 154,
+    "key": "XY_Game_0057_0154",
+    "original": "：あり",
+    "translation": "：开启"
+  },
+  {
+    "index": 155,
+    "key": "XY_Game_0057_0155",
+    "original": "：なし",
+    "translation": "：关闭"
+  },
+  {
+    "index": 156,
+    "key": "XY_Game_0057_0156",
+    "trash": true
+  },
+  {
+    "index": 157,
+    "key": "XY_Game_0057_0157",
+    "trash": true
+  },
+  {
+    "index": 158,
+    "key": "XY_Game_0057_0158",
+    "original": "ともだちの　[VAR 0100(0000)]さんに\nこうかんを　もうしこんでいます！",
+    "translation": "正在向您的好友[VAR 0100(0000)]\n申请交换宝可梦。"
+  },
+  {
+    "index": 159,
+    "key": "XY_Game_0057_0159",
+    "original": "しりあいの　[VAR 0100(0000)]さんに\nこうかんを　もうしこんでいます！",
+    "translation": "正在向您的熟人[VAR 0100(0000)]\n申请交换宝可梦。"
+  },
+  {
+    "index": 160,
+    "key": "XY_Game_0057_0160",
+    "original": "とおりすがりの　[VAR 0100(0000)]さんに\nこうかんを　もうしこんでいます！",
+    "translation": "正在向陌生人[VAR 0100(0000)]\n申请交换宝可梦。"
+  },
+  {
+    "index": 161,
+    "key": "XY_Game_0057_0161",
+    "original": "こうかんあいてを　ぼしゅうちゅう！",
+    "translation": "正在寻找交换宝可梦的伙伴。"
+  },
+  {
+    "index": 162,
+    "key": "XY_Game_0057_0162",
+    "original": "こうかんを　ちゅうし　しますか？",
+    "translation": "您想要放弃交换宝可梦的想法了吗？"
+  },
+  {
+    "index": 163,
+    "key": "XY_Game_0057_0163",
+    "trash": true
+  },
+  {
+    "index": 164,
+    "key": "XY_Game_0057_0164",
+    "trash": true
+  },
+  {
+    "index": 165,
+    "key": "XY_Game_0057_0165",
+    "original": "ポケモンこうかんを　する？",
+    "translation": "您想要交换宝可梦吗？"
+  },
+  {
+    "index": 166,
+    "key": "XY_Game_0057_0166",
+    "trash": true
+  },
+  {
+    "index": 167,
+    "key": "XY_Game_0057_0167",
+    "trash": true
+  },
+  {
+    "index": 168,
+    "key": "XY_Game_0057_0168",
+    "original": "こうかんには　ポケモンが\n2ひき　いじょう　ひつようです",
+    "translation": "交换宝可梦时队伍中至少\n需要有2只宝可梦。"
+  },
+  {
+    "index": 169,
+    "key": "XY_Game_0057_0169",
+    "original": "てもちと　ボックスが　いっぱいで\nこうかん　できません",
+    "translation": "您的队伍和盒子都已经满了，\n所以您就不能进行交换了。"
+  },
+  {
+    "index": 170,
+    "key": "XY_Game_0057_0170",
+    "original": "てもちに　つれていけない\nポケモンが　います",
+    "translation": "您的队伍中有不能\n被交换的宝可梦。"
+  },
+  {
+    "index": 171,
+    "key": "XY_Game_0057_0171",
+    "original": "あいての　つごうが　わるいので\nこうかんを　ちゅうし　します",
+    "translation": "对方的连接中断，\n交换取消中……"
+  },
+  {
+    "index": 172,
+    "key": "XY_Game_0057_0172",
+    "original": "ともだちの　[VAR 0100(0000)]さんが\nこうかんを　もうしこんで　きました！",
+    "translation": "您的好友[VAR 0100(0000)]想和您\n交换宝可梦。"
+  },
+  {
+    "index": 173,
+    "key": "XY_Game_0057_0173",
+    "original": "しりあいの　[VAR 0100(0000)]さんが\nこうかんを　もうしこんで　きました！",
+    "translation": "您的熟人[VAR 0100(0000)]想和您\n交换宝可梦。"
+  },
+  {
+    "index": 174,
+    "key": "XY_Game_0057_0174",
+    "original": "とおりすがりの　[VAR 0100(0000)]さんが\nこうかんを　もうしこんで　きました！",
+    "translation": "陌生人[VAR 0100(0000)]想和您\n交换宝可梦。"
+  },
+  {
+    "index": 175,
+    "key": "XY_Game_0057_0175",
+    "original": "[VAR 0100(0000)]さんが　こうかんを\nぼしゅう　しています！",
+    "translation": "[VAR 0100(0000)]正在寻找\n交换的对象呢。"
+  },
+  {
+    "index": 176,
+    "key": "XY_Game_0057_0176",
+    "original": "ポケモンを　こうかん　しよう！",
+    "translation": "我们来交换宝可梦吧！"
+  },
+  {
+    "index": 177,
+    "key": "XY_Game_0057_0177",
+    "original": "[VAR 0100(0000)]さんと　あそぶ！",
+    "translation": "您要和[VAR 0100(0000)]一起玩了。"
+  },
+  {
+    "index": 178,
+    "key": "XY_Game_0057_0178",
+    "original": "ボイスチャットを　もうしこみますか？",
+    "translation": "您要邀请别人进入聊天室吗？"
+  },
+  {
+    "index": 179,
+    "key": "XY_Game_0057_0179",
+    "original": "ともだちの　[VAR 0100(0000)]さんに\nボイスチャットを　もうしこんでいます",
+    "translation": "正在邀请您的好友[VAR 0100(0000)]\n进入聊天室。"
+  },
+  {
+    "index": 180,
+    "key": "XY_Game_0057_0180",
+    "trash": true
+  },
+  {
+    "index": 181,
+    "key": "XY_Game_0057_0181",
+    "trash": true
+  },
+  {
+    "index": 182,
+    "key": "XY_Game_0057_0182",
+    "original": "ボイスチャットを\nちゅうし　しますか？",
+    "translation": "您要放弃邀请别人\n进入聊天室吗？"
+  },
+  {
+    "index": 183,
+    "key": "XY_Game_0057_0183",
+    "trash": true
+  },
+  {
+    "index": 184,
+    "key": "XY_Game_0057_0184",
+    "original": "[VAR 0100(0000)]さんと\nボイスチャットを　しています！",
+    "translation": "您正在聊天室内与[VAR 0100(0000)]\n对话中。"
+  },
+  {
+    "index": 185,
+    "key": "XY_Game_0057_0185",
+    "original": "ボイスチャットを\nしゅうりょう　しますか？",
+    "translation": "您想要退出聊天室吗？"
+  },
+  {
+    "index": 186,
+    "key": "XY_Game_0057_0186",
+    "original": "それでは　ボイスチャットを\nしゅうりょう　します",
+    "translation": "聊天室关闭中……"
+  },
+  {
+    "index": 187,
+    "key": "XY_Game_0057_0187",
+    "original": "[VAR 0100(0000)]さんが　ボイスチャットを\nしゅうりょう　しました",
+    "translation": "[VAR 0100(0000)]退出了聊天室。"
+  },
+  {
+    "index": 188,
+    "key": "XY_Game_0057_0188",
+    "original": "[VAR 0100(0000)]さんが　ボイスチャットを\nもうしこんで　きました！",
+    "translation": "[VAR 0100(0000)]邀请您\n进入聊天室。"
+  },
+  {
+    "index": 189,
+    "key": "XY_Game_0057_0189",
+    "original": "ボイスチャットを　しましょう！",
+    "translation": "我们一起去聊天室畅聊吧！"
+  },
+  {
+    "index": 190,
+    "key": "XY_Game_0057_0190",
+    "original": "じゅんびが　できるまで\nしばらく　おまちください",
+    "translation": "请耐心等待其他玩家\n准备完成。"
+  },
+  {
+    "index": 191,
+    "key": "XY_Game_0057_0191",
+    "original": "あいての　つごうが　わるいので\nボイスチャットを　ちゅうし　します",
+    "translation": "对方掉线了，\n聊天室关闭中……"
+  },
+  {
+    "index": 192,
+    "key": "XY_Game_0057_0192",
+    "original": "[VAR 0100(0000)]さんが\nトレーナープロモを　こうかいちゅう！",
+    "translation": "[VAR 0100(0000)]正在展示\n训练家宣传影片呢。"
+  },
+  {
+    "index": 193,
+    "key": "XY_Game_0057_0193",
+    "original": "トレーナープロモを\nみせて　もらいますか？",
+    "translation": "要观看这段训练家宣传影片吗？"
+  },
+  {
+    "index": 194,
+    "key": "XY_Game_0057_0194",
+    "original": "ともだちの　[VAR 0100(0000)]さんに\nといあわせちゅう　です…",
+    "translation": "正在向您的好友[VAR 0100(0000)]申请\n观看训练家宣传影片。"
+  },
+  {
+    "index": 195,
+    "key": "XY_Game_0057_0195",
+    "original": "しりあいの　[VAR 0100(0000)]さんに\nといあわせちゅう　です…",
+    "translation": "正在向您的熟人[VAR 0100(0000)]申请\n观看训练家宣传影片。"
+  },
+  {
+    "index": 196,
+    "key": "XY_Game_0057_0196",
+    "original": "とおりすがりの　[VAR 0100(0000)]さんに\nといあわせちゅう　です…",
+    "translation": "正在向陌生人[VAR 0100(0000)]申请\n观看训练家宣传影片。"
+  },
+  {
+    "index": 197,
+    "key": "XY_Game_0057_0197",
+    "original": "トレーナープロモの　うけわたしを\nちゅうし　しますか？",
+    "translation": "要取消训练家宣传影片的发送吗？"
+  },
+  {
+    "index": 198,
+    "key": "XY_Game_0057_0198",
+    "trash": true
+  },
+  {
+    "index": 199,
+    "key": "XY_Game_0057_0199",
+    "trash": true
+  },
+  {
+    "index": 200,
+    "key": "XY_Game_0057_0200",
+    "original": "あいての　つごうが\nわるい　ようです",
+    "translation": "对方不太方便。"
+  },
+  {
+    "index": 201,
+    "key": "XY_Game_0057_0201",
+    "original": "ともだちの　[VAR 0100(0000)]さんが\nトレーナープロモを　みにきました！",
+    "translation": "您的好友[VAR 0100(0000)]来观看\n您的训练家宣传影片了。"
+  },
+  {
+    "index": 202,
+    "key": "XY_Game_0057_0202",
+    "original": "しりあいの　[VAR 0100(0000)]さんが\nトレーナープロモを　みにきました！",
+    "translation": "您的熟人[VAR 0100(0000)]来观看\n您的训练家宣传影片了。"
+  },
+  {
+    "index": 203,
+    "key": "XY_Game_0057_0203",
+    "original": "とおりすがりの　[VAR 0100(0000)]さんが\nトレーナープロモを　みにきました！",
+    "translation": "陌生人[VAR 0100(0000)]来观看\n您的训练家宣传影片了。"
+  },
+  {
+    "index": 204,
+    "key": "XY_Game_0057_0204",
+    "original": "トレーナープロモを　みせますか？",
+    "translation": "您想要展示您的训练家宣传影片吗？"
+  },
+  {
+    "index": 205,
+    "key": "XY_Game_0057_0205",
+    "original": "トレーナープロモを　おくりました！",
+    "translation": "训练家宣传影片发送成功！"
+  },
+  {
+    "index": 206,
+    "key": "XY_Game_0057_0206",
+    "original": "あいての　つごうが　わるいので\nちゅうし　します",
+    "translation": "对方掉线了，\n发送取消中……"
+  },
+  {
+    "index": 207,
+    "key": "XY_Game_0057_0207",
+    "original": "[VAR 0100(0000)]さんと　Ｏパワー！",
+    "translation": "来和[VAR 0100(0000)]一起\n享受O力量吧！"
+  },
+  {
+    "index": 208,
+    "key": "XY_Game_0057_0208",
+    "original": "パワーを　つかう！",
+    "translation": "您使用了一种O力量！"
+  },
+  {
+    "index": 209,
+    "key": "XY_Game_0057_0209",
+    "original": "パワーを　うけとる！",
+    "translation": "您获得了一种O力量！"
+  },
+  {
+    "index": 210,
+    "key": "XY_Game_0057_0210",
+    "original": "やめる",
+    "translation": "退出"
+  },
+  {
+    "index": 211,
+    "key": "XY_Game_0057_0211",
+    "original": "ポケモンが　いないため\nOパワーは　つかえません",
+    "translation": "您还没有任何宝可梦呢，所以\n您就不能使用O力量了。"
+  },
+  {
+    "index": 212,
+    "key": "XY_Game_0057_0212",
+    "original": "[VAR 018B(0000)]",
+    "translation": "[VAR 018B(0000)]",
+    "trash": true
+  },
+  {
+    "index": 213,
+    "key": "XY_Game_0057_0213",
+    "original": "[VAR 0100(0000)]さんを\nおきにいりに　とうろく　しますか？",
+    "translation": "您要将[VAR 0100(0000)]添加到\n挚友名单中吗？"
+  },
+  {
+    "index": 214,
+    "key": "XY_Game_0057_0214",
+    "original": "おきにいりの　とうろくが\nいっぱい　です！",
+    "translation": "您的挚友名单已经满了。"
+  },
+  {
+    "index": 215,
+    "key": "XY_Game_0057_0215",
+    "original": "[VAR 0100(0000)]さんを\nおきにいりから　かいじょ　しますか？",
+    "translation": "您要将[VAR 0100(0000)]移出\n挚友名单吗？"
+  },
+  {
+    "index": 216,
+    "key": "XY_Game_0057_0216",
+    "original": "とうろくしたかず　[VAR 0202(0000)]/100",
+    "translation": "挚友名单人数 [VAR 0202(0000)]/100"
+  },
+  {
+    "index": 217,
+    "key": "XY_Game_0057_0217",
+    "original": "おきにいり　とうろくは　ありません\nおきにいりの　ひとを　みつけたら\nプロフィールを　とうろく　しましょう",
+    "translation": "您的挚友名单中还没有任何人呢。\n您如果和一个人关系非常好，可以\n将那个人添加到挚友名单中。"
+  },
+  {
+    "index": 218,
+    "key": "XY_Game_0057_0218",
+    "original": "バッテリーが　ありません",
+    "translation": "您的设备快要没电了。"
+  },
+  {
+    "index": 219,
+    "key": "XY_Game_0057_0219",
+    "original": "ゲームき　ほんたいの　バッテリーが\nのこりすくない　じょうたい　です！",
+    "translation": "您的任天堂3DS设备已经\n电量不足了。"
+  },
+  {
+    "index": 220,
+    "key": "XY_Game_0057_0220",
+    "original": "あそんでいる　ひとと　であう",
+    "translation": "和其他的玩家接触"
+  },
+  {
+    "index": 221,
+    "key": "XY_Game_0057_0221",
+    "original": "インターネットに　せつぞく　するか\nひとが　たくさんいる　ばしょへ\nいけば　ほかの　ひとに\nもっと　であえますよ！",
+    "translation": "连接上互联网或是前往人多的地方，\n就可以和其他的玩家接触了！"
+  },
+  {
+    "index": 222,
+    "key": "XY_Game_0057_0222",
+    "original": "ひと　から　えらぶ",
+    "translation": "选择玩家"
+  },
+  {
+    "index": 223,
+    "key": "XY_Game_0057_0223",
+    "original": "プレイヤーの　アイコンを　タッチすると\nその　ひとと　あそぶことが　できます！\nきになるひとを　みつけたら\nタッチしてみよう！",
+    "translation": "您只要点击其他玩家的头像，\n就可以和他一起玩了。\n\n如果您发现了有意思的家伙，\n就去点击他的头像吧！"
+  },
+  {
+    "index": 224,
+    "key": "XY_Game_0057_0224",
+    "original": "ともだち",
+    "translation": "好友"
+  },
+  {
+    "index": 225,
+    "key": "XY_Game_0057_0225",
+    "original": "「ともだち」は　3DS　ほんたいの\nフレンドリストに　とうろく　されている\nひと　です。\nともだちと　あそんでみよう！",
+    "translation": "好友指的是您任天堂3DS设备中的\n好友列表里的人。\n\n快去和您的好友一起玩吧！"
+  },
+  {
+    "index": 226,
+    "key": "XY_Game_0057_0226",
+    "original": "しりあい",
+    "translation": "熟人"
+  },
+  {
+    "index": 227,
+    "key": "XY_Game_0057_0227",
+    "original": "「しりあい」は　つうしんで\nあそんだ　ことの　ある　ひと　です。\nもういちど　あそぶと\nフレンドリストに　とうろく　できます。\nしりあいと　あそんでみよう！",
+    "translation": "熟人指的是您以前进行过通讯的人。\n\n还想和他们一起玩的话，就把他们\n加到好友列表里吧！\n\n多去和您的熟人一起玩吧！"
+  },
+  {
+    "index": 228,
+    "key": "XY_Game_0057_0228",
+    "original": "とおりすがり",
+    "translation": "陌生人"
+  },
+  {
+    "index": 229,
+    "key": "XY_Game_0057_0229",
+    "original": "「とおりすがり」は　いま　せかいの\nどこかで　あそんでいる　ひと　です。\nつうしんで　いっしょに　あそぶと\n「しりあい」に　なれますよ！\nいっしょに　あそんでみよう！",
+    "translation": "陌生人指的是世界各地在玩\n精灵宝可梦的一些玩家。\n\n和他们玩过之后，他们就会\n变成您的熟人了。\n\n快去通过精灵宝可梦认识\n更多的朋友吧！"
+  },
+  {
+    "index": 230,
+    "key": "XY_Game_0057_0230",
+    "original": "あそび　から　えらぶ",
+    "translation": "选择游戏方式"
+  },
+  {
+    "index": 231,
+    "key": "XY_Game_0057_0231",
+    "original": "メニューアイコンを　タッチすると\nたいせんや　こうかんなど\nいろんな　あそびを\nえらぶことが　できますよ！",
+    "translation": "您只需要点击菜单图标，就可以选择对战、\n交换等游戏方式了。"
+  },
+  {
+    "index": 232,
+    "key": "XY_Game_0057_0232",
+    "original": "つうしんこうかん",
+    "translation": "通讯交换"
+  },
+  {
+    "index": 233,
+    "key": "XY_Game_0057_0233",
+    "original": "つうしんを　つかって\nいろいろな　ひとと　ポケモンを\nこうかん　することが　できます！\nつうしん　こうかんを　しますか？",
+    "translation": "您可以和各种各样的人进行通讯交换，\n您有没有通讯交换的想法呢？"
+  },
+  {
+    "index": 234,
+    "key": "XY_Game_0057_0234",
+    "original": "つうしんたいせん",
+    "translation": "通讯对战"
+  },
+  {
+    "index": 235,
+    "key": "XY_Game_0057_0235",
+    "original": "つうしんを　つかって　いろいろな\nひとと　ポケモンしょうぶを\nすることが　できます！\nつうしん　たいせんを　しますか？",
+    "translation": "您可以和各种各样的人进行通讯对战，\n您有没有通讯对战的想法呢？"
+  },
+  {
+    "index": 236,
+    "key": "XY_Game_0057_0236",
+    "original": "ボイスチャット",
+    "translation": "聊天室"
+  },
+  {
+    "index": 237,
+    "key": "XY_Game_0057_0237",
+    "original": "あいてが　「ともだち」なら\nボイスチャットが　できますよ！\nおしゃべりしながら　たいせんや\nこうかんを　やってみよう！",
+    "translation": "您可以和您的好友在聊天室中畅聊，您也\n可以在聊天的同时进行对战和交换。"
+  },
+  {
+    "index": 238,
+    "key": "XY_Game_0057_0238",
+    "original": "ＧＴＳ",
+    "translation": "全球贸易中心"
+  },
+  {
+    "index": 239,
+    "key": "XY_Game_0057_0239",
+    "original": "ＧＴＳを　つかえば\nせかいじゅうの　ひとと\nポケモンを　こうかん　できますよ！\n\nＧＴＳを　つかいますか？",
+    "translation": "您可以通过全球贸易中心来和全世界的人\n交换宝可梦。\n\n您想要前往全球贸易中心系统吗？"
+  },
+  {
+    "index": 240,
+    "key": "XY_Game_0057_0240",
+    "original": "トレーナープロモ",
+    "translation": "训练家宣传影片"
+  },
+  {
+    "index": 241,
+    "key": "XY_Game_0057_0241",
+    "original": "プレイヤーの　アイコンを　タッチして\nいろんな　ひとの　トレーナープロモを\nみせてもらいましょう！",
+    "translation": "您只需要点击一个玩家的头像，就可以让他\n给您展示他的训练家宣传影片了。"
+  },
+  {
+    "index": 242,
+    "key": "XY_Game_0057_0242",
+    "trash": true
+  },
+  {
+    "index": 243,
+    "key": "XY_Game_0057_0243",
+    "trash": true
+  },
+  {
+    "index": 244,
+    "key": "XY_Game_0057_0244",
+    "original": "Ｏパワー",
+    "translation": "O力量"
+  },
+  {
+    "index": 245,
+    "key": "XY_Game_0057_0245",
+    "original": "Ｏパワーが　たまっています！\n\nぼうけんに　やくだつ　Ｏパワーを\nじぶんや　つうしん　あいてに\nつかいますか？",
+    "translation": "O力量发动所需的能量已经储存够了，\n这种力量让您的冒险变得轻松很多。\n\n要不要对您自己或是其他人\n使用O力量呢？"
+  },
+  {
+    "index": 246,
+    "key": "XY_Game_0057_0246",
+    "original": "おきにいりリスト",
+    "translation": "挚友列表"
+  },
+  {
+    "index": 247,
+    "key": "XY_Game_0057_0247",
+    "original": "おきにいりに　とうろくした　ひとの\nプロフィールは　100にんまで\nほぞんできます！\nリストを　みますか？",
+    "translation": "您最多可以在挚友列表中保存100个人，\n您想要查看您的挚友列表吗？"
+  },
+  {
+    "index": 248,
+    "key": "XY_Game_0057_0248",
+    "original": "ハッピーサイン",
+    "translation": "开心宣言"
+  },
+  {
+    "index": 249,
+    "key": "XY_Game_0057_0249",
+    "original": "たのしい　できごとに　であったり\nきもちが　はずむ　ときは\nハッピーサインを　タッチして\nみんなに　きもちを　つたえよう！\nなにか　たのしいこと　ありましたか？",
+    "translation": "心情愉快的时候，您可以向大家\n喊出您的开心宣言。\n\n要不要现在就向大家传递\n您愉快的心情呢？"
+  },
+  {
+    "index": 250,
+    "key": "XY_Game_0057_0250",
+    "original": "インターネットで　あそぶ",
+    "translation": "联网"
+  },
+  {
+    "index": 251,
+    "key": "XY_Game_0057_0251",
+    "original": "インターネットに　せつぞく　すると\nせかいじゅうの　ひとと\nあそぶ　ことが　できます！\n\nインターネットに　せつぞく　する？",
+    "translation": "在联网之后您就可以和世界各地的\n玩家一起玩了。\n\n要不要现在就联网呢？"
+  },
+  {
+    "index": 252,
+    "key": "XY_Game_0057_0252",
+    "original": "ゲームシンク",
+    "translation": "游戏同步"
+  },
+  {
+    "index": 253,
+    "key": "XY_Game_0057_0253",
+    "original": "ゲームシンクを　すると\nインターネットに　せつぞくして\nＰＧＬの　サービスを\nうけられるように　なります。\nゲームシンクを　やってみますか？",
+    "translation": "在您使用游戏同步时，您就可以使用\n宝可梦全球连接的各种功能了。\n\n要不要现在就使用游戏同步呢？"
+  },
+  {
+    "index": 254,
+    "key": "XY_Game_0057_0254",
+    "trash": true
+  },
+  {
+    "index": 255,
+    "key": "XY_Game_0057_0255",
+    "trash": true
+  },
+  {
+    "index": 256,
+    "key": "XY_Game_0057_0256",
+    "trash": true
+  },
+  {
+    "index": 257,
+    "key": "XY_Game_0057_0257",
+    "trash": true
+  },
+  {
+    "index": 258,
+    "key": "XY_Game_0057_0258",
+    "original": "バトルスポット",
+    "translation": "对战现场"
+  },
+  {
+    "index": 259,
+    "key": "XY_Game_0057_0259",
+    "original": "うでに　おぼえのある\nせかいじゅうの　トレーナーたちが\nあつまり　たたかう　ところです。\nバトルスポットに\nちょうせん　しますか？",
+    "translation": "对自身的对战技术充满自信的训练家们\n都会聚集到对战现场这里。\n\n您想要在对战现场进行对战吗？"
+  },
+  {
+    "index": 260,
+    "key": "XY_Game_0057_0260",
+    "original": "MYプロフィール",
+    "translation": "个人简介"
+  },
+  {
+    "index": 261,
+    "key": "XY_Game_0057_0261",
+    "original": "あなたに　おススメの\nしつもんが　あります！\nしつもんに　こたえて　プロフィールを\nあたらしく　しますか？",
+    "translation": "这里有一些大家想问您的问题，要不要\n完善一下您的个人简介呢？"
+  },
+  {
+    "index": 262,
+    "key": "XY_Game_0057_0262",
+    "original": "PSSせってい",
+    "translation": "玩家搜索系统设置"
+  },
+  {
+    "index": 263,
+    "key": "XY_Game_0057_0263",
+    "original": "PSSの　つうしん　せっていを\nへんこうできます。\n\nいまの　せっていを　かくにんしますか？",
+    "translation": "您可以在这里更改玩家搜索系统的设置。\n\n要不要查看您当前的设置呢？"
+  },
+  {
+    "index": 264,
+    "key": "XY_Game_0057_0264",
+    "original": "ホロキャスター",
+    "translation": "全息影像通讯器"
+  },
+  {
+    "index": 265,
+    "key": "XY_Game_0057_0265",
+    "original": "しんちゃく　メッセージが　あります！\n\nホロキャスターを　かくにん　しますか？",
+    "translation": "您收到了一条新信息！\n\n要打开全息影像通讯器\n查看新消息吗？"
+  },
+  {
+    "index": 266,
+    "key": "XY_Game_0057_0266",
+    "original": "ミラクルこうかん",
+    "translation": "奇迹交换"
+  },
+  {
+    "index": 267,
+    "key": "XY_Game_0057_0267",
+    "original": "せかいの　どこかに　いる\nプレイヤーと　ポケモンを　こうかん！\nどんな　ポケモンが　やってくるか\nうけとるまで　わからない！\nミラクルこうかんを　やってみますか？",
+    "translation": "您可以通过奇迹交换来和世界各地的\n玩家交换宝可梦。\n\n不过直到交换完成，您都不知道\n自己将会得到什么宝可梦。\n\n要不要来试试奇迹交换呢？"
+  },
+  {
+    "index": 268,
+    "key": "XY_Game_0057_0268",
+    "trash": true
+  },
+  {
+    "index": 269,
+    "key": "XY_Game_0057_0269",
+    "trash": true
+  },
+  {
+    "index": 270,
+    "key": "XY_Game_0057_0270",
+    "trash": true
+  },
+  {
+    "index": 271,
+    "key": "XY_Game_0057_0271",
+    "trash": true
+  },
+  {
+    "index": 272,
+    "key": "XY_Game_0057_0272",
+    "trash": true
+  },
+  {
+    "index": 273,
+    "key": "XY_Game_0057_0273",
+    "trash": true
+  },
+  {
+    "index": 274,
+    "key": "XY_Game_0057_0274",
+    "trash": true
+  },
+  {
+    "index": 275,
+    "key": "XY_Game_0057_0275",
+    "trash": true
+  },
+  {
+    "index": 276,
+    "key": "XY_Game_0057_0276",
+    "trash": true
+  },
+  {
+    "index": 277,
+    "key": "XY_Game_0057_0277",
+    "trash": true
+  },
+  {
+    "index": 278,
+    "key": "XY_Game_0057_0278",
+    "trash": true
+  },
+  {
+    "index": 279,
+    "key": "XY_Game_0057_0279",
+    "original": "[VAR 0100(0000)]さんを\nしりあいから　さくじょ　しますか？",
+    "translation": "您要将[VAR 0100(0000)]从您的\n熟人列表中移除吗？"
+  },
+  {
+    "index": 280,
+    "key": "XY_Game_0057_0280",
+    "original": "[VAR 0100(0000)]さんを\nしりあいから　さくじょ　しました",
+    "translation": "[VAR 0100(0000)]已经被您从您的\n熟人列表中移除了。"
+  },
+  {
+    "index": 281,
+    "key": "XY_Game_0057_0281",
+    "trash": true
+  },
+  {
+    "index": 282,
+    "key": "XY_Game_0057_0282",
+    "trash": true
+  },
+  {
+    "index": 283,
+    "key": "XY_Game_0057_0283",
+    "original": "たいせん",
+    "translation": "对战"
+  },
+  {
+    "index": 284,
+    "key": "XY_Game_0057_0284",
+    "original": "こうかん",
+    "translation": "交换"
+  },
+  {
+    "index": 285,
+    "key": "XY_Game_0057_0285",
+    "original": "バトルスポット",
+    "translation": "对战现场"
+  },
+  {
+    "index": 286,
+    "key": "XY_Game_0057_0286",
+    "original": "MYプロフィール",
+    "translation": "个人简介"
+  },
+  {
+    "index": 287,
+    "key": "XY_Game_0057_0287",
+    "original": "おきにいりリスト",
+    "translation": "挚友列表"
+  },
+  {
+    "index": 288,
+    "key": "XY_Game_0057_0288",
+    "original": "ハッピーサイン",
+    "translation": "开心宣言"
+  },
+  {
+    "index": 289,
+    "key": "XY_Game_0057_0289",
+    "original": "GTS",
+    "translation": "全球贸易中心"
+  },
+  {
+    "index": 290,
+    "key": "XY_Game_0057_0290",
+    "original": "Oパワー",
+    "translation": "O力量"
+  },
+  {
+    "index": 291,
+    "key": "XY_Game_0057_0291",
+    "original": "ホロキャスター",
+    "translation": "全息影像通讯器"
+  },
+  {
+    "index": 292,
+    "key": "XY_Game_0057_0292",
+    "original": "ゲームシンク",
+    "translation": "游戏同步"
+  },
+  {
+    "index": 293,
+    "key": "XY_Game_0057_0293",
+    "original": "ミラクルこうかん",
+    "translation": "奇迹交换"
+  },
+  {
+    "index": 294,
+    "key": "XY_Game_0057_0294",
+    "original": "PSSせってい",
+    "translation": "玩家搜索系统设置"
+  },
+  {
+    "index": 295,
+    "key": "XY_Game_0057_0295",
+    "original": "ボイスチャット",
+    "translation": "聊天室"
+  },
+  {
+    "index": 296,
+    "key": "XY_Game_0057_0296",
+    "original": "トレーナープロモ",
+    "translation": "训练家宣传影片"
+  },
+  {
+    "index": 297,
+    "key": "XY_Game_0057_0297",
+    "original": "ナイス！",
+    "translation": "好样的！"
+  },
+  {
+    "index": 298,
+    "key": "XY_Game_0057_0298",
+    "original": "おめでとう！",
+    "translation": "恭喜你了！"
+  },
+  {
+    "index": 299,
+    "key": "XY_Game_0057_0299",
+    "original": "ともだちの　[VAR 0100(0000)]さんが　たんじょうびを　いわって　くれました！",
+    "translation": "您的好友[VAR 0100(0000)]给您\n送来了生日祝福。"
+  },
+  {
+    "index": 300,
+    "key": "XY_Game_0057_0300",
+    "original": "しりあいの　[VAR 0100(0000)]さんが　たんじょうびを　いわって　くれました！",
+    "translation": "您的熟人[VAR 0100(0000)]给您\n送来了生日祝福。"
+  },
+  {
+    "index": 301,
+    "key": "XY_Game_0057_0301",
+    "original": "とおりすがりの　[VAR 0100(0000)]さんが　たんじょうびを　いわって　くれました！",
+    "translation": "陌生人[VAR 0100(0000)]给您\n送来了生日祝福。"
+  },
+  {
+    "index": 302,
+    "key": "XY_Game_0057_0302",
+    "original": "ともだちの　[VAR 0100(0000)]さんが　あなたを　ナイスと　いってました！",
+    "translation": "您的好友[VAR 0100(0000)]\n赞了您一下。"
+  },
+  {
+    "index": 303,
+    "key": "XY_Game_0057_0303",
+    "original": "しりあいの　[VAR 0100(0000)]さんが　あなたを　ナイスと　いってました！",
+    "translation": "您的熟人[VAR 0100(0000)]\n赞了您一下。"
+  },
+  {
+    "index": 304,
+    "key": "XY_Game_0057_0304",
+    "original": "とおりすがりの　[VAR 0100(0000)]さんが　あなたを　ナイスと　いってました！",
+    "translation": "陌生人[VAR 0100(0000)]\n赞了您一下。"
+  },
+  {
+    "index": 305,
+    "key": "XY_Game_0057_0305",
+    "trash": true
+  },
+  {
+    "index": 306,
+    "key": "XY_Game_0057_0306",
+    "original": "PSSせってい",
+    "translation": "玩家搜索系统设置"
+  },
+  {
+    "index": 307,
+    "key": "XY_Game_0057_0307",
+    "original": "つうしんリクエストの　せってい",
+    "translation": "通讯请求设置"
+  },
+  {
+    "index": 308,
+    "key": "XY_Game_0057_0308",
+    "trash": true
+  },
+  {
+    "index": 309,
+    "key": "XY_Game_0057_0309",
+    "original": "PSSの　つうしんを　とめる",
+    "translation": "禁用玩家搜索系统通讯"
+  },
+  {
+    "index": 310,
+    "key": "XY_Game_0057_0310",
+    "original": "トレーナープロモ：　[VAR FF00(0002)]みせる[VAR FF00(0000)]",
+    "translation": "训练家宣传影片：[VAR FF00(0002)]公开[VAR FF00(0000)]"
+  },
+  {
+    "index": 311,
+    "key": "XY_Game_0057_0311",
+    "original": "トレーナープロモ：　[VAR FF00(0001)]みせない[VAR FF00(0000)]",
+    "translation": "训练家宣传影片：[VAR FF00(0001)]不公开[VAR FF00(0000)]"
+  },
+  {
+    "index": 312,
+    "key": "XY_Game_0057_0312",
+    "original": "ボイスチャット：　[VAR FF00(0002)]つかう[VAR FF00(0000)]",
+    "translation": "聊天室：[VAR FF00(0002)]启用[VAR FF00(0000)]"
+  },
+  {
+    "index": 313,
+    "key": "XY_Game_0057_0313",
+    "original": "ボイスチャット：　[VAR FF00(0001)]つかわない[VAR FF00(0000)]",
+    "translation": "聊天室：[VAR FF00(0001)]关闭[VAR FF00(0000)]"
+  },
+  {
+    "index": 314,
+    "key": "XY_Game_0057_0314",
+    "original": "つうしんで　あそぶ　ひとたちを\nへんこう　できます",
+    "translation": "您可以通过点击来更改通讯对象。"
+  },
+  {
+    "index": 315,
+    "key": "XY_Game_0057_0315",
+    "original": "ともだちから　あそびの　さそいを\nうけるように　なりますが\nよろしいですか？",
+    "translation": "您确定要接收来自好友的请求吗？"
+  },
+  {
+    "index": 316,
+    "key": "XY_Game_0057_0316",
+    "original": "ともだちから　あそびの　さそいを\nうけなく　なりますが\nよろしいですか？",
+    "translation": "您确定要忽略来自好友的请求吗？"
+  },
+  {
+    "index": 317,
+    "key": "XY_Game_0057_0317",
+    "original": "しりあいから　あそびの　さそいを\nうけるように　なりますが\nよろしいですか？",
+    "translation": "您确定要接收来自熟人的请求吗？"
+  },
+  {
+    "index": 318,
+    "key": "XY_Game_0057_0318",
+    "original": "しりあいから　あそびの　さそいを\nうけなく　なりますが\nよろしいですか？",
+    "translation": "您确定要忽略来自熟人的请求吗？"
+  },
+  {
+    "index": 319,
+    "key": "XY_Game_0057_0319",
+    "original": "とおりすがりの　あいてから　あそびの\nさそいを　うけるように　なりますが\nよろしいですか？",
+    "translation": "您确定要接收来自陌生人的请求吗？"
+  },
+  {
+    "index": 320,
+    "key": "XY_Game_0057_0320",
+    "original": "とおりすがりの　あいてから　あそびの\nさそいを　うけなく　なりますが\nよろしいですか？",
+    "translation": "您确定要忽略来自陌生人的请求吗？"
+  },
+  {
+    "index": 321,
+    "key": "XY_Game_0057_0321",
+    "original": "PSSの　つうしんを　ていし　します\nとめている　あいだは　PSSで\nあそべませんが　よろしいですか？",
+    "translation": "您确定要禁用玩家搜索系统的通讯功能吗？"
+  },
+  {
+    "index": 322,
+    "key": "XY_Game_0057_0322",
+    "original": "PSSのつうしんを　ていし　しました\nニンテンドー3DSほんたいの\nつうしんを　じっこう　できます",
+    "translation": "玩家搜索系统的通讯功能禁用中，正在\n启用任天堂3DS设备的通讯功能。"
+  },
+  {
+    "index": 323,
+    "key": "XY_Game_0057_0323",
+    "original": "PSS　つうしんを　さいかいする",
+    "translation": "重新启用玩家搜索系统的通讯功能"
+  },
+  {
+    "index": 324,
+    "key": "XY_Game_0057_0324",
+    "original": "おすすめの　プロモを　みんなに\nみせるか　どうか　えらべます\nどちらに　しますか？",
+    "translation": "您愿不愿意将您最喜欢的\n训练家宣传影片公开呢？"
+  },
+  {
+    "index": 325,
+    "key": "XY_Game_0057_0325",
+    "original": "みんなに　みせる",
+    "translation": "公开"
+  },
+  {
+    "index": 326,
+    "key": "XY_Game_0057_0326",
+    "original": "みんなに　みせない",
+    "translation": "不公开"
+  },
+  {
+    "index": 327,
+    "key": "XY_Game_0057_0327",
+    "original": "ボイスチャットを　つかうと　はなれた\nともだちと　かいわ　できます\nボイスチャットを　つかいますか？",
+    "translation": "您可以和您的好友在聊天室中畅聊，\n要不要启用聊天室呢？"
+  },
+  {
+    "index": 328,
+    "key": "XY_Game_0057_0328",
+    "original": "ボイスチャットを　つかう",
+    "translation": "启用聊天室"
+  },
+  {
+    "index": 329,
+    "key": "XY_Game_0057_0329",
+    "original": "ボイスチャットを　つかわない",
+    "translation": "关闭聊天室"
+  },
+  {
+    "index": 330,
+    "key": "XY_Game_0057_0330",
+    "original": "この　ともだちと　あそぶ　あいだは\nボイスチャットを　ONにしてよい？",
+    "translation": "您想要在和这位好友一起玩的\n时候启用聊天室吗？"
+  },
+  {
+    "index": 331,
+    "key": "XY_Game_0057_0331",
+    "original": "この　ともだちと　あそぶ　あいだは\nボイスチャットを　OFFにしてよい？",
+    "translation": "您想要在和这位好友一起玩的\n时候关闭聊天室吗？"
+  },
+  {
+    "index": 332,
+    "key": "XY_Game_0057_0332",
+    "original": "ほごしゃによる　しようせいげんのため\nボイスチャットを　へんこうできません",
+    "translation": "由于家长控制，聊天室设置无法更改。"
+  },
+  {
+    "index": 333,
+    "key": "XY_Game_0057_0333",
+    "original": "[VAR 0100(0000)]さんに\nナイス！　と　つたえました",
+    "translation": "您称赞了[VAR 0100(0000)]一下。"
+  },
+  {
+    "index": 334,
+    "key": "XY_Game_0057_0334",
+    "original": "[VAR 0100(0000)]さんに\nおめでとう！　と　つたえました",
+    "translation": "您恭喜了[VAR 0100(0000)]一下。"
+  },
+  {
+    "index": 335,
+    "key": "XY_Game_0057_0335",
+    "original": "むせんつうしん　が\nOFFに　なっています",
+    "translation": "无线通讯功能已被禁用，请开启\n无线通讯开关。"
+  },
+  {
+    "index": 336,
+    "key": "XY_Game_0057_0336",
+    "original": "ボイスチャットを　つかいますか？",
+    "translation": "您想要启用聊天室吗？"
+  },
+  {
+    "index": 337,
+    "key": "XY_Game_0057_0337",
+    "original": "ともだちが　きたら　ボイスチャットを\nつかいますか？",
+    "translation": "您想要在好友回复您的请求时\n启用聊天室吗？"
+  },
+  {
+    "index": 338,
+    "key": "XY_Game_0057_0338",
+    "original": "あいての　つごうにより\nボイスチャットOFFで　もうしこみます",
+    "translation": "对方无法使用聊天室，\n聊天室关闭中。"
+  },
+  {
+    "index": 339,
+    "key": "XY_Game_0057_0339",
+    "original": "ほごしゃによる　しようせいげんのため\nインターネットに　せつぞくできません",
+    "translation": "由于家长控制，网络连接被禁用。"
+  },
+  {
+    "index": 340,
+    "key": "XY_Game_0057_0340",
+    "original": "？？？",
+    "translation": "？？？"
+  },
+  {
+    "index": 341,
+    "key": "XY_Game_0057_0341",
+    "original": "ほごしゃによる　しようせいげんを\nかいじょするため\nあんしょうばんごうを　いれてください",
+    "translation": "如果您希望移除家长控制的话，\n请输入密码。"
+  },
+  {
+    "index": 342,
+    "key": "XY_Game_0057_0342",
+    "original": "ほんたいせっていで\n「ほごしゃによる　しようせいげん」の\n「Child Online Privacy Protection」を\nせってい　してください",
+    "translation": "请在系统设置中的“家长控制”中\n选择“儿童在线隐私保护选项”，\n并解除联网限制。"
+  },
+  {
+    "index": 343,
+    "key": "XY_Game_0057_0343",
+    "trash": true
+  },
+  {
+    "index": 344,
+    "key": "XY_Game_0057_0344",
+    "original": "あんしょうばんごうが　ちがいます\nボイスチャットを　つかうことは\nできません",
+    "translation": "由于家长控制，聊天室设置无法更改。"
+  }
+]

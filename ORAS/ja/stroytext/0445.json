@@ -1,0 +1,830 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Story_0445_0000",
+    "original": "ゲンキ",
+    "translation": "ゲンキ"
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Story_0445_0001",
+    "original": "スミエ",
+    "translation": "スミエ"
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Story_0445_0002",
+    "original": "トキヤ",
+    "translation": "トキヤ"
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Story_0445_0003",
+    "original": "ナヅナ",
+    "translation": "ナヅナ"
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Story_0445_0004",
+    "original": "エミカ",
+    "translation": "エミカ"
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Story_0445_0005",
+    "original": "レン",
+    "translation": "レン"
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Story_0445_0006",
+    "original": "マサユキ",
+    "translation": "マサユキ"
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Story_0445_0007",
+    "original": "ユイカ",
+    "translation": "ユイカ"
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Story_0445_0008",
+    "original": "ヒトキ",
+    "translation": "ヒトキ"
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Story_0445_0009",
+    "original": "ミキヨ",
+    "translation": "ミキヨ"
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Story_0445_0010",
+    "original": "アキヒロ",
+    "translation": "アキヒロ"
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Story_0445_0011",
+    "original": "アオバ",
+    "translation": "アオバ"
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Story_0445_0012",
+    "original": "トオル",
+    "translation": "トオル"
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Story_0445_0013",
+    "original": "ユウナ",
+    "translation": "ユウナ"
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Story_0445_0014",
+    "original": "ノブヒロ",
+    "translation": "ノブヒロ"
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Story_0445_0015",
+    "original": "モモエ",
+    "translation": "モモエ"
+  },
+  {
+    "index": 16,
+    "key": "ORAS_Story_0445_0016",
+    "original": "ジンパチ",
+    "translation": "ジンパチ"
+  },
+  {
+    "index": 17,
+    "key": "ORAS_Story_0445_0017",
+    "original": "コウメ",
+    "translation": "コウメ"
+  },
+  {
+    "index": 18,
+    "key": "ORAS_Story_0445_0018",
+    "original": "ノリオ",
+    "translation": "ノリオ"
+  },
+  {
+    "index": 19,
+    "key": "ORAS_Story_0445_0019",
+    "original": "ワカバ",
+    "translation": "ワカバ"
+  },
+  {
+    "index": 20,
+    "key": "ORAS_Story_0445_0020",
+    "original": "ヒロヒコ",
+    "translation": "ヒロヒコ"
+  },
+  {
+    "index": 21,
+    "key": "ORAS_Story_0445_0021",
+    "original": "マオ",
+    "translation": "マオ"
+  },
+  {
+    "index": 22,
+    "key": "ORAS_Story_0445_0022",
+    "original": "シュウジ",
+    "translation": "シュウジ"
+  },
+  {
+    "index": 23,
+    "key": "ORAS_Story_0445_0023",
+    "original": "サワコ",
+    "translation": "サワコ"
+  },
+  {
+    "index": 24,
+    "key": "ORAS_Story_0445_0024",
+    "original": "ノブユキ",
+    "translation": "ノブユキ"
+  },
+  {
+    "index": 25,
+    "key": "ORAS_Story_0445_0025",
+    "original": "キョウカ",
+    "translation": "キョウカ"
+  },
+  {
+    "index": 26,
+    "key": "ORAS_Story_0445_0026",
+    "original": "コンタ",
+    "translation": "コンタ"
+  },
+  {
+    "index": 27,
+    "key": "ORAS_Story_0445_0027",
+    "original": "ミノリ",
+    "translation": "ミノリ"
+  },
+  {
+    "index": 28,
+    "key": "ORAS_Story_0445_0028",
+    "original": "ジュンタ",
+    "translation": "ジュンタ"
+  },
+  {
+    "index": 29,
+    "key": "ORAS_Story_0445_0029",
+    "original": "マイコ",
+    "translation": "マイコ"
+  },
+  {
+    "index": 30,
+    "key": "ORAS_Story_0445_0030",
+    "original": "カズラ",
+    "translation": "カズラ"
+  },
+  {
+    "index": 31,
+    "key": "ORAS_Story_0445_0031",
+    "original": "キミタカ",
+    "translation": "キミタカ"
+  },
+  {
+    "index": 32,
+    "key": "ORAS_Story_0445_0032",
+    "original": "ヒナコ",
+    "translation": "ヒナコ"
+  },
+  {
+    "index": 33,
+    "key": "ORAS_Story_0445_0033",
+    "original": "カンタロウ",
+    "translation": "カンタロウ"
+  },
+  {
+    "index": 34,
+    "key": "ORAS_Story_0445_0034",
+    "original": "ハツミ",
+    "translation": "ハツミ"
+  },
+  {
+    "index": 35,
+    "key": "ORAS_Story_0445_0035",
+    "original": "ハルト",
+    "translation": "ハルト"
+  },
+  {
+    "index": 36,
+    "key": "ORAS_Story_0445_0036",
+    "original": "ヒトネ",
+    "translation": "ヒトネ"
+  },
+  {
+    "index": 37,
+    "key": "ORAS_Story_0445_0037",
+    "original": "フミアキ",
+    "translation": "フミアキ"
+  },
+  {
+    "index": 38,
+    "key": "ORAS_Story_0445_0038",
+    "original": "サヤ",
+    "translation": "サヤ"
+  },
+  {
+    "index": 39,
+    "key": "ORAS_Story_0445_0039",
+    "original": "ハジメ",
+    "translation": "ハジメ"
+  },
+  {
+    "index": 40,
+    "key": "ORAS_Story_0445_0040",
+    "original": "シズル",
+    "translation": "シズル"
+  },
+  {
+    "index": 41,
+    "key": "ORAS_Story_0445_0041",
+    "original": "ヨシナリ",
+    "translation": "ヨシナリ"
+  },
+  {
+    "index": 42,
+    "key": "ORAS_Story_0445_0042",
+    "original": "エイミ",
+    "translation": "エイミ"
+  },
+  {
+    "index": 43,
+    "key": "ORAS_Story_0445_0043",
+    "original": "リキ",
+    "translation": "リキ"
+  },
+  {
+    "index": 44,
+    "key": "ORAS_Story_0445_0044",
+    "original": "カナミ",
+    "translation": "カナミ"
+  },
+  {
+    "index": 45,
+    "key": "ORAS_Story_0445_0045",
+    "original": "スエオ",
+    "translation": "スエオ"
+  },
+  {
+    "index": 46,
+    "key": "ORAS_Story_0445_0046",
+    "original": "カズラ",
+    "translation": "カズラ"
+  },
+  {
+    "index": 47,
+    "key": "ORAS_Story_0445_0047",
+    "original": "リョウコ",
+    "translation": "リョウコ"
+  },
+  {
+    "index": 48,
+    "key": "ORAS_Story_0445_0048",
+    "original": "タツヒロ",
+    "translation": "タツヒロ"
+  },
+  {
+    "index": 49,
+    "key": "ORAS_Story_0445_0049",
+    "original": "アキナ",
+    "translation": "アキナ"
+  },
+  {
+    "index": 50,
+    "key": "ORAS_Story_0445_0050",
+    "original": "イサミ",
+    "translation": "イサミ"
+  },
+  {
+    "index": 51,
+    "key": "ORAS_Story_0445_0051",
+    "original": "マスミ",
+    "translation": "マスミ"
+  },
+  {
+    "index": 52,
+    "key": "ORAS_Story_0445_0052",
+    "original": "トラジ",
+    "translation": "トラジ"
+  },
+  {
+    "index": 53,
+    "key": "ORAS_Story_0445_0053",
+    "original": "アロミ",
+    "translation": "アロミ"
+  },
+  {
+    "index": 54,
+    "key": "ORAS_Story_0445_0054",
+    "original": "キヨハル",
+    "translation": "キヨハル"
+  },
+  {
+    "index": 55,
+    "key": "ORAS_Story_0445_0055",
+    "original": "ミレイ",
+    "translation": "ミレイ"
+  },
+  {
+    "index": 56,
+    "key": "ORAS_Story_0445_0056",
+    "original": "キョウスケ",
+    "translation": "キョウスケ"
+  },
+  {
+    "index": 57,
+    "key": "ORAS_Story_0445_0057",
+    "original": "キリコ",
+    "translation": "キリコ"
+  },
+  {
+    "index": 58,
+    "key": "ORAS_Story_0445_0058",
+    "original": "アツシ",
+    "translation": "アツシ"
+  },
+  {
+    "index": 59,
+    "key": "ORAS_Story_0445_0059",
+    "original": "ナノハ",
+    "translation": "ナノハ"
+  },
+  {
+    "index": 60,
+    "key": "ORAS_Story_0445_0060",
+    "original": "シンタ",
+    "translation": "シンタ"
+  },
+  {
+    "index": 61,
+    "key": "ORAS_Story_0445_0061",
+    "original": "ミラ",
+    "translation": "ミラ"
+  },
+  {
+    "index": 62,
+    "key": "ORAS_Story_0445_0062",
+    "original": "カズラ",
+    "translation": "カズラ"
+  },
+  {
+    "index": 63,
+    "key": "ORAS_Story_0445_0063",
+    "original": "ルチア",
+    "translation": "ルチア"
+  },
+  {
+    "index": 64,
+    "key": "ORAS_Story_0445_0064",
+    "original": "ルチア",
+    "translation": "ルチア"
+  },
+  {
+    "index": 65,
+    "key": "ORAS_Story_0445_0065",
+    "original": "ルチア",
+    "translation": "ルチア"
+  },
+  {
+    "index": 66,
+    "key": "ORAS_Story_0445_0066",
+    "original": "ルチア",
+    "translation": "ルチア"
+  },
+  {
+    "index": 67,
+    "key": "ORAS_Story_0445_0067",
+    "original": "ルチア",
+    "translation": "ルチア"
+  },
+  {
+    "index": 68,
+    "key": "ORAS_Story_0445_0068",
+    "original": "ミクリ",
+    "translation": "ミクリ"
+  },
+  {
+    "index": 69,
+    "key": "ORAS_Story_0445_0069",
+    "original": "ぽち",
+    "translation": "ぽち"
+  },
+  {
+    "index": 70,
+    "key": "ORAS_Story_0445_0070",
+    "original": "ぐーま",
+    "translation": "ぐーま"
+  },
+  {
+    "index": 71,
+    "key": "ORAS_Story_0445_0071",
+    "original": "ゲイル",
+    "translation": "ゲイル"
+  },
+  {
+    "index": 72,
+    "key": "ORAS_Story_0445_0072",
+    "original": "たねぼん",
+    "translation": "たねぼん"
+  },
+  {
+    "index": 73,
+    "key": "ORAS_Story_0445_0073",
+    "original": "すばろう",
+    "translation": "すばろう"
+  },
+  {
+    "index": 74,
+    "key": "ORAS_Story_0445_0074",
+    "original": "ツッチー",
+    "translation": "ツッチー"
+  },
+  {
+    "index": 75,
+    "key": "ORAS_Story_0445_0075",
+    "original": "ココ",
+    "translation": "ココ"
+  },
+  {
+    "index": 76,
+    "key": "ORAS_Story_0445_0076",
+    "original": "ウミニャー",
+    "translation": "ウミニャー"
+  },
+  {
+    "index": 77,
+    "key": "ORAS_Story_0445_0077",
+    "original": "マケマケ",
+    "translation": "マケマケ"
+  },
+  {
+    "index": 78,
+    "key": "ORAS_Story_0445_0078",
+    "original": "ニョニョ",
+    "translation": "ニョニョ"
+  },
+  {
+    "index": 79,
+    "key": "ORAS_Story_0445_0079",
+    "original": "プンプン",
+    "translation": "プンプン"
+  },
+  {
+    "index": 80,
+    "key": "ORAS_Story_0445_0080",
+    "original": "ドラちゃん",
+    "translation": "ドラちゃん"
+  },
+  {
+    "index": 81,
+    "key": "ORAS_Story_0445_0081",
+    "original": "ズババ",
+    "translation": "ズババ"
+  },
+  {
+    "index": 82,
+    "key": "ORAS_Story_0445_0082",
+    "original": "ぱくもー",
+    "translation": "ぱくもー"
+  },
+  {
+    "index": 83,
+    "key": "ORAS_Story_0445_0083",
+    "original": "ライガン",
+    "translation": "ライガン"
+  },
+  {
+    "index": 84,
+    "key": "ORAS_Story_0445_0084",
+    "original": "ロザリー",
+    "translation": "ロザリー"
+  },
+  {
+    "index": 85,
+    "key": "ORAS_Story_0445_0085",
+    "original": "ドードン",
+    "translation": "ドードン"
+  },
+  {
+    "index": 86,
+    "key": "ORAS_Story_0445_0086",
+    "original": "クララ",
+    "translation": "クララ"
+  },
+  {
+    "index": 87,
+    "key": "ORAS_Story_0445_0087",
+    "original": "ボンチー",
+    "translation": "ボンチー"
+  },
+  {
+    "index": 88,
+    "key": "ORAS_Story_0445_0088",
+    "original": "どさんこ",
+    "translation": "どさんこ"
+  },
+  {
+    "index": 89,
+    "key": "ORAS_Story_0445_0089",
+    "original": "ヤジロー",
+    "translation": "ヤジロー"
+  },
+  {
+    "index": 90,
+    "key": "ORAS_Story_0445_0090",
+    "original": "メル",
+    "translation": "メル"
+  },
+  {
+    "index": 91,
+    "key": "ORAS_Story_0445_0091",
+    "original": "パッチーノ",
+    "translation": "パッチーノ"
+  },
+  {
+    "index": 92,
+    "key": "ORAS_Story_0445_0092",
+    "original": "ピュルリ",
+    "translation": "ピュルリ"
+  },
+  {
+    "index": 93,
+    "key": "ORAS_Story_0445_0093",
+    "original": "ヒデン",
+    "translation": "ヒデン"
+  },
+  {
+    "index": 94,
+    "key": "ORAS_Story_0445_0094",
+    "original": "レオニー",
+    "translation": "レオニー"
+  },
+  {
+    "index": 95,
+    "key": "ORAS_Story_0445_0095",
+    "original": "チョキ",
+    "translation": "チョキ"
+  },
+  {
+    "index": 96,
+    "key": "ORAS_Story_0445_0096",
+    "original": "ドジョンヌ",
+    "translation": "ドジョンヌ"
+  },
+  {
+    "index": 97,
+    "key": "ORAS_Story_0445_0097",
+    "original": "パール",
+    "translation": "パール"
+  },
+  {
+    "index": 98,
+    "key": "ORAS_Story_0445_0098",
+    "original": "ぼっち",
+    "translation": "ぼっち"
+  },
+  {
+    "index": 99,
+    "key": "ORAS_Story_0445_0099",
+    "original": "ゴルコ",
+    "translation": "ゴルコ"
+  },
+  {
+    "index": 100,
+    "key": "ORAS_Story_0445_0100",
+    "original": "ドラくん",
+    "translation": "ドラくん"
+  },
+  {
+    "index": 101,
+    "key": "ORAS_Story_0445_0101",
+    "original": "ぼうや",
+    "translation": "ぼうや"
+  },
+  {
+    "index": 102,
+    "key": "ORAS_Story_0445_0102",
+    "original": "シノビ",
+    "translation": "シノビ"
+  },
+  {
+    "index": 103,
+    "key": "ORAS_Story_0445_0103",
+    "original": "ハエーナ",
+    "translation": "ハエーナ"
+  },
+  {
+    "index": 104,
+    "key": "ORAS_Story_0445_0104",
+    "original": "グラン",
+    "translation": "グラン"
+  },
+  {
+    "index": 105,
+    "key": "ORAS_Story_0445_0105",
+    "original": "アゲハ",
+    "translation": "アゲハ"
+  },
+  {
+    "index": 106,
+    "key": "ORAS_Story_0445_0106",
+    "original": "まおう",
+    "translation": "まおう"
+  },
+  {
+    "index": 107,
+    "key": "ORAS_Story_0445_0107",
+    "original": "バクー",
+    "translation": "バクー"
+  },
+  {
+    "index": 108,
+    "key": "ORAS_Story_0445_0108",
+    "original": "カイワン",
+    "translation": "カイワン"
+  },
+  {
+    "index": 109,
+    "key": "ORAS_Story_0445_0109",
+    "original": "ブレロ",
+    "translation": "ブレロ"
+  },
+  {
+    "index": 110,
+    "key": "ORAS_Story_0445_0110",
+    "original": "スネーキー",
+    "translation": "スネーキー"
+  },
+  {
+    "index": 111,
+    "key": "ORAS_Story_0445_0111",
+    "original": "ぷかぷか",
+    "translation": "ぷかぷか"
+  },
+  {
+    "index": 112,
+    "key": "ORAS_Story_0445_0112",
+    "original": "キング",
+    "translation": "キング"
+  },
+  {
+    "index": 113,
+    "key": "ORAS_Story_0445_0113",
+    "original": "ミカリン",
+    "translation": "ミカリン"
+  },
+  {
+    "index": 114,
+    "key": "ORAS_Story_0445_0114",
+    "original": "ペーター",
+    "translation": "ペーター"
+  },
+  {
+    "index": 115,
+    "key": "ORAS_Story_0445_0115",
+    "original": "ゴルコ",
+    "translation": "ゴルコ"
+  },
+  {
+    "index": 116,
+    "key": "ORAS_Story_0445_0116",
+    "original": "ギャラクシー",
+    "translation": "ギャラクシー"
+  },
+  {
+    "index": 117,
+    "key": "ORAS_Story_0445_0117",
+    "original": "ごんきち",
+    "translation": "ごんきち"
+  },
+  {
+    "index": 118,
+    "key": "ORAS_Story_0445_0118",
+    "original": "ミャオーネ",
+    "translation": "ミャオーネ"
+  },
+  {
+    "index": 119,
+    "key": "ORAS_Story_0445_0119",
+    "original": "ジャイン",
+    "translation": "ジャイン"
+  },
+  {
+    "index": 120,
+    "key": "ORAS_Story_0445_0120",
+    "original": "トロピカ",
+    "translation": "トロピカ"
+  },
+  {
+    "index": 121,
+    "key": "ORAS_Story_0445_0121",
+    "original": "キルキル",
+    "translation": "キルキル"
+  },
+  {
+    "index": 122,
+    "key": "ORAS_Story_0445_0122",
+    "original": "レシアーン",
+    "translation": "レシアーン"
+  },
+  {
+    "index": 123,
+    "key": "ORAS_Story_0445_0123",
+    "original": "ワルべえ",
+    "translation": "ワルべえ"
+  },
+  {
+    "index": 124,
+    "key": "ORAS_Story_0445_0124",
+    "original": "ヒメ",
+    "translation": "ヒメ"
+  },
+  {
+    "index": 125,
+    "key": "ORAS_Story_0445_0125",
+    "original": "シャクろう",
+    "translation": "シャクろう"
+  },
+  {
+    "index": 126,
+    "key": "ORAS_Story_0445_0126",
+    "original": "ラブリーナ",
+    "translation": "ラブリーナ"
+  },
+  {
+    "index": 127,
+    "key": "ORAS_Story_0445_0127",
+    "original": "クロすけ",
+    "translation": "クロすけ"
+  },
+  {
+    "index": 128,
+    "key": "ORAS_Story_0445_0128",
+    "original": "まいん",
+    "translation": "まいん"
+  },
+  {
+    "index": 129,
+    "key": "ORAS_Story_0445_0129",
+    "original": "チュラガーン",
+    "translation": "チュラガーン"
+  },
+  {
+    "index": 130,
+    "key": "ORAS_Story_0445_0130",
+    "original": "エリザベス",
+    "translation": "エリザベス"
+  },
+  {
+    "index": 131,
+    "key": "ORAS_Story_0445_0131",
+    "original": "ゴルコ",
+    "translation": "ゴルコ"
+  },
+  {
+    "index": 132,
+    "key": "ORAS_Story_0445_0132",
+    "original": "チルル",
+    "translation": "チルル"
+  },
+  {
+    "index": 133,
+    "key": "ORAS_Story_0445_0133",
+    "original": "チルル",
+    "translation": "チルル"
+  },
+  {
+    "index": 134,
+    "key": "ORAS_Story_0445_0134",
+    "original": "チルル",
+    "translation": "チルル"
+  },
+  {
+    "index": 135,
+    "key": "ORAS_Story_0445_0135",
+    "original": "チルル",
+    "translation": "チルル"
+  },
+  {
+    "index": 136,
+    "key": "ORAS_Story_0445_0136",
+    "original": "チルル",
+    "translation": "チルル"
+  },
+  {
+    "index": 137,
+    "key": "ORAS_Story_0445_0137",
+    "original": "ミロカロス",
+    "translation": "ミロカロス"
+  }
+]

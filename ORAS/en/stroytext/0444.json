@@ -1,0 +1,580 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Story_0444_0000",
+    "original": "ちょっと　あなたたち！\nソライシはかせを　はなしなさい！",
+    "translation": "Give it up, you bozos!\nLet the professor go!"
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Story_0444_0001",
+    "original": "おい！　オマエら！\nソライシはかせを　はなせ！",
+    "translation": "Hey! You jerks!\nLet Professor Cozmo go!"
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Story_0444_0002",
+    "original": "……ウヒョ？\\c\nなんでしょうかね\nやぶからぼうに　この　チャイルドは？",
+    "translation": "Hyuh?\\c\nWhat have we here? Why has\nthis child suddenly appeared?"
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Story_0444_0003",
+    "original": "ああん？\\c\nなんだい？\nこの　クソなまいきな　オコチャマは……",
+    "translation": "Hahn?\\c\nWhat’s this? Who is this spoiled brat?"
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Story_0444_0004",
+    "original": "[VAR 0100(0000)]くん！\nきてくれたんだ！",
+    "translation": "[VAR 0100(0000)]!\nYou came!"
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Story_0444_0005",
+    "original": "[VAR 0100(0000)]！\nやっと　きてくれたか！",
+    "translation": "[VAR 0100(0000)]!\nYou finally made it, huh!"
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Story_0444_0006",
+    "original": "このひとたち　から\nはかせを　まもらないと……！",
+    "translation": "We’ve got to save Professor\nCozmo from these people!"
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Story_0444_0007",
+    "original": "コイツら　から\nはかせを　まもらないと……！",
+    "translation": "We’ve gotta protect the professor\nfrom these lunatics or else!"
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Story_0444_0008",
+    "original": "あっちも　ふたり\nこっちも　ふたり……\\c\n[VAR 0100(0000)]くん\nおねがい　いっしょに　たたかって！",
+    "translation": "There are two of them...\nAnd two of us...\\c\n[VAR 0100(0000)], please!\nBattle together with me!"
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Story_0444_0009",
+    "original": "コイツら　ふたり\nオレらも　ふたり……か\\c\n[VAR 0100(0000)]\nわるいけど　チカラ　かしてくれ！",
+    "translation": "There’s two of them...\nAnd two of us, huh?\\c\nSorry to ask, [VAR 0100(0000)], but...\nBattle alongside me!"
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Story_0444_0010",
+    "original": "え！？\\c\n……わかった！\nじゅんびが　あるんだね！\\r\nまってるから！",
+    "translation": "What?!\\c\nAh! I get it!\nYou’ve got to get ready first?\\r\nI’ll hold them here, so hurry!!"
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Story_0444_0011",
+    "original": "こんなときに　しんちょうだな……\\c\nわかった\nじゅんびが　できるまで　まってるよ",
+    "translation": "So even you get nervous, huh...\\c\nI get it.\nI’ll wait till you get ready."
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Story_0444_0012",
+    "original": "サンキュー！",
+    "translation": "Thanks a mill!"
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Story_0444_0013",
+    "original": "さんきゅな！",
+    "translation": "Thanks, pal!"
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Story_0444_0014",
+    "original": "ウヒョヒョヒョ！\nこりゃ　こっけいな！\\r\nたったの　おふたりで　わたくし―――\\c\nマグマだん　リーダーだいり　の\nホムラさんに　はむかう　おつもりで……？\\c\n……ン～ま～　よろしい！\\c\nここは　ひとつ　オトナの　おそろしさを！\nウヒョヒョヒョッ！\\c\nとっくり　コーチングして　さしあげましょう！\nウヒョヒョヒョヒョヒョッ！！",
+    "translation": "Ahyahyahya! Isn’t this amusing?!\\c\nIs it really your intention to oppose me,\na Team Magma Admin, just the two of you?\\c\nMmm... Very well then!\\c\nI’ll show you how terrifying adults can be!\nAhyahyahya!\\c\nI’m going to give you some very\nthorough coaching!"
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Story_0444_0015",
+    "original": "ハッ！\\c\nアクアだん　サブリーダーの\nイズミさまも　ナメられたもの　だわねえ\\c\n……いいわ！\\c\nクチの　ききかたを　しらない　オコチャマには\nたーんと　おしおき　してあげないとねえ……\\c\nおもらし　しちゃっても　ゆるしたげないわよっ！\nうふはははっ！",
+    "translation": "Ah!\\c\nSo even I, Team Aqua Admin Shelly, have been\nmade a fool.\\c\n...Fine!\\c\nBrats who don’t know how to watch their mouths\nmust be punished!\\c\nI won’t forgive you if you cower in fear either!\nWahahaha!"
+  },
+  {
+    "index": 16,
+    "key": "ORAS_Story_0444_0016",
+    "original": "[VAR 0100(0000)]くんと　はじめての　タッグ！\nがんばっちゃうんだから！",
+    "translation": "This’ll be my first time battling beside you,\n[VAR 0100(0000)]! I’ve got to do my best!"
+  },
+  {
+    "index": 17,
+    "key": "ORAS_Story_0444_0017",
+    "original": "……よしっ！\nいくぞっ！",
+    "translation": "All right!\nLet’s do this!"
+  },
+  {
+    "index": 18,
+    "key": "ORAS_Story_0444_0018",
+    "original": "ウヒョーん！？\nやこれ　よそうがいの　てんかい！？",
+    "translation": "Hyuhn?!\nAn unexpected development?!"
+  },
+  {
+    "index": 19,
+    "key": "ORAS_Story_0444_0019",
+    "original": "くううっ……！？\nてを　ぬきすぎちゃった　かしら……！",
+    "translation": "Ahhh?!\nDid I go too easy on you?!"
+  },
+  {
+    "index": 20,
+    "key": "ORAS_Story_0444_0020",
+    "original": "やったね！\n[VAR 0100(0000)]くん！",
+    "translation": "We did it, [VAR 0100(0000)]!"
+  },
+  {
+    "index": 21,
+    "key": "ORAS_Story_0444_0021",
+    "original": "……よしっ！\nやったな　[VAR 0100(0000)]！",
+    "translation": "All right!\nWe beat ’em!"
+  },
+  {
+    "index": 22,
+    "key": "ORAS_Story_0444_0022",
+    "original": "うぬう！　これ　チャイルドたち！\nじゃまを　しないで　いただきたいっ！\\c\nわれわれ　マグマだんの　かがくりょく　と\nえんとつやまの　エネルギー……\\c\nそして　いんせきの　ひめたる　チカラが\nあわされば　かの　ちょうこだいポケモンを―――",
+    "translation": "You children! I would like you to stay out of\nmy way!\\c\nTeam Magma’s scientific prowess,\nMt. Chimney’s energy...\\c\nAnd the hidden power of the Meteorite!\nIf we combine them all, a super-ancient Pokémon..."
+  },
+  {
+    "index": 23,
+    "key": "ORAS_Story_0444_0023",
+    "original": "いんせき　と　えんとつやまの\nばくだいな　エネルギーを　あわせられれば\\c\nあたしら　アクアだんの　のぞむ　せかいに\nドーンッと　ちかづくことが　できるんだ！\\c\nなにも　しらない　オコチャマどもが\nジャマすんじゃないよっ！",
+    "translation": "If the tremendous energy of Mt. Chimney\nand the Meteorite are combined,\\r\nwe of Team Aqua can take a giant step\\r\ntoward the world that we dream of!\\c\nWe won’t let ignorant little brats get in our way!"
+  },
+  {
+    "index": 24,
+    "key": "ORAS_Story_0444_0024",
+    "original": "フン……\\c\nこども　ふぜいに　てこずるとは\nしょうし　なり\\r\nアクアだんの　ものどもよ",
+    "translation": "Hmph...\\c\nDo these mere children give\nyou so much trouble?\\r\nYou—an Admin of Team Aqua..."
+  },
+  {
+    "index": 25,
+    "key": "ORAS_Story_0444_0025",
+    "original": "ふははははははッ！\\c\nガキンチョ　あいてに　ぶざまなモンだなァ！\nマグマだんの　ヘタレども！",
+    "translation": "Bwahahahahahaha!\\c\nYou lost to this scamp? What a pathetic bunch!\nYou lazy stooges will be the downfall of Team Magma!"
+  },
+  {
+    "index": 26,
+    "key": "ORAS_Story_0444_0026",
+    "original": "だ　だれっ！？",
+    "translation": "Wh-who’s there?!"
+  },
+  {
+    "index": 27,
+    "key": "ORAS_Story_0444_0027",
+    "original": "だれだ……！？",
+    "translation": "Who’s that?!"
+  },
+  {
+    "index": 28,
+    "key": "ORAS_Story_0444_0028",
+    "original": "ウヒョう……！\nアクアだん　まで　ごとうじょう　ですか……\\r\nさすがに　ぶが　わるいですねえ……",
+    "translation": "Hyahya!\nEven Team Aqua is making an appearance!\\r\nThe odds do not appear to be in my favor..."
+  },
+  {
+    "index": 29,
+    "key": "ORAS_Story_0444_0029",
+    "original": "フンっ……！\nマグマだん　まで　きやがったか……\\r\nしかた　ないわね……",
+    "translation": "Hmph!\nEven Team Magma showed their faces, huh?\\r\nThere’s nothing to be done about it..."
+  },
+  {
+    "index": 30,
+    "key": "ORAS_Story_0444_0030",
+    "original": "そこの　あなた！\nとりあえず　いんせきを！",
+    "translation": "You there! I’ll have the Meteorite now!"
+  },
+  {
+    "index": 31,
+    "key": "ORAS_Story_0444_0031",
+    "original": "オイ！\nとりあえず　いんせきを　うばっちまいな！",
+    "translation": "Hey!\nGrab that Meteorite!"
+  },
+  {
+    "index": 32,
+    "key": "ORAS_Story_0444_0032",
+    "original": "ぎょい！",
+    "translation": "Yes, sir!"
+  },
+  {
+    "index": 33,
+    "key": "ORAS_Story_0444_0033",
+    "original": "しょうち！",
+    "translation": "Aye aye!"
+  },
+  {
+    "index": 34,
+    "key": "ORAS_Story_0444_0034",
+    "original": "はわわわーー！？",
+    "translation": "Wha-wha-wha-what?!"
+  },
+  {
+    "index": 35,
+    "key": "ORAS_Story_0444_0035",
+    "original": "キサマ！\nいんせきを　よこすんだ！",
+    "translation": "Come now!\nHand over the Meteorite!"
+  },
+  {
+    "index": 36,
+    "key": "ORAS_Story_0444_0036",
+    "original": "さあ！\nいんせきを　よこしな！",
+    "translation": "Come on!\nHand over the Meteorite!"
+  },
+  {
+    "index": 37,
+    "key": "ORAS_Story_0444_0037",
+    "original": "ぬわっ！？",
+    "translation": "Augh?!"
+  },
+  {
+    "index": 38,
+    "key": "ORAS_Story_0444_0038",
+    "original": "はかせ！",
+    "translation": "Professor!"
+  },
+  {
+    "index": 39,
+    "key": "ORAS_Story_0444_0039",
+    "original": "はかせ！",
+    "translation": "Professor!"
+  },
+  {
+    "index": 40,
+    "key": "ORAS_Story_0444_0040",
+    "original": "ウヒョヒョ！\nいんせき　イン　マイ　ハーンド！\\c\nそれではでは！\nあでぃおーす！　みなみなさま！\\c\nいざいざ　[VAR FF00(0002)]えんとつやま[VAR FF00(0000)]へ！",
+    "translation": "Ahyahya!\nThe Meteorite is in the palm of my hand!\\c\nWell, well, well...\nAdios to each and every one of you!\\c\nAt long last I’m off to [VAR FF00(0002)]Mt. Chimney[VAR FF00(0000)]!"
+  },
+  {
+    "index": 41,
+    "key": "ORAS_Story_0444_0041",
+    "original": "ハハハッ！　そんじゃーねー！\nオコチャマ　アンド　マグマだん！\\c\nさあ！　[VAR FF00(0002)]えんとつやま[VAR FF00(0000)]に　いそぐわよ！",
+    "translation": "Ahahaha! Later days, brats and Team Magma!\nAll right, time to rush to [VAR FF00(0002)]Mt. Chimney[VAR FF00(0000)]!"
+  },
+  {
+    "index": 42,
+    "key": "ORAS_Story_0444_0042",
+    "original": "フンっ……",
+    "translation": "Hmph..."
+  },
+  {
+    "index": 43,
+    "key": "ORAS_Story_0444_0043",
+    "original": "ちいッ！",
+    "translation": "Tch!"
+  },
+  {
+    "index": 44,
+    "key": "ORAS_Story_0444_0044",
+    "trash": true
+  },
+  {
+    "index": 45,
+    "key": "ORAS_Story_0444_0045",
+    "trash": true
+  },
+  {
+    "index": 46,
+    "key": "ORAS_Story_0444_0046",
+    "original": "マツブサさま\nにげた　アクアだんを　おいかけないと……",
+    "translation": "Maxie...\nWe must give chase to Team Aqua or else..."
+  },
+  {
+    "index": 47,
+    "key": "ORAS_Story_0444_0047",
+    "original": "アオギリさま！\nわれわれは　ヤツらを　おいかけます！",
+    "translation": "Archie!\nWe will go after those monsters!"
+  },
+  {
+    "index": 48,
+    "key": "ORAS_Story_0444_0048",
+    "original": "うむ……",
+    "translation": "Hmm..."
+  },
+  {
+    "index": 49,
+    "key": "ORAS_Story_0444_0049",
+    "original": "おうっ！\nぜってぇ　にがすんじゃねえぞ！",
+    "translation": "That’s right!\nWe’re not letting them get away!"
+  },
+  {
+    "index": 50,
+    "key": "ORAS_Story_0444_0050",
+    "original": "……　……　……\\c\nわたしの　なまえは　マツブサ\\c\nにんげんの　しあわせを\nついきゅう　するための　そしき\\r\nマグマだんの　おさを　つとめている\\c\nみたところ　キサマらは　アクアだんと\nたいりつ　している　ようだが……\\c\n……　……まあ　よい\\c\nアクアだんと　じゃれあうのは　かまわんが\nくれぐれも　われわれの　じゃまに　ならぬよう\\r\nきを　つける　ことだな\\c\nものの　１びょうでも\nわれらに　たてつこう　ものなら\\r\nこの　マツブサ　ようしゃは　せぬぞ……！",
+    "translation": "...\\c\nMy name is Maxie.\\c\nI lead an organization known as Team Magma.\nWe work for the future happiness of all mankind.\\c\nFrom what I have seen here, it appears that you\nare working against our rivals in Team Aqua.\\c\n...Fine.\nAmuse yourself with those Team Aqua fools.\\c\nBut be careful you do not impede our goals.\\c\nBe you child or grown, oppose us in the slightest,\nand I, the great Maxie, will show no mercy!"
+  },
+  {
+    "index": 51,
+    "key": "ORAS_Story_0444_0051",
+    "original": "ほう……\\c\nガキンチョの　わりには\nなかなか　いいツラがまえ　してるじゃねえか！\\c\nオレは　アオギリ！\\c\nポケモンに　とっての　りそうきょう　を\nせかいに　とりもどす　ための　チーム\\r\nアクアだんの　リーダーを　やってるモンだ\\c\nテメェら　みたところ　マグマだんの　ヤツらと\nヤリあってる　みてえだが……\\c\n……まー　いいや\nオレに　クチだしする　けんりは　ねぇやな！\\c\n……だがよぉ\nこれだけは　おぼえとけ？\\c\nオレたち　アクアだんの　ジャマするような\nマネしたら　タダじゃ　おかねえからな\\c\n……そんじゃま　そーいうわけで\nあばよ！　ガキンチョ！\\c\nふはっ！　ふはははははははッ！",
+    "translation": "Oh? What’s this?\\c\nYou’ve got quite a fierce expression\non you for such a wee little thing.\\c\nThe name’s Archie.\\c\nI’m the leader of Team Aqua, a group that’s\nworking to return the world to a pristine state.\\r\nOne that’ll be perfect for Pokémon’s survival.\\c\nLooks like you were getting into it with Team\nMagma there, ’less my eyes deceive me.\\c\nIt’s not like I’m in a position to argue\nif that’s what you’re up to, hey?\\c\nBut I’ll tell you this much.\nSo remember.\\c\nIf you next get in the way of Team Aqua,\nyou won’t get off so lightly.\\c\nSo steer clear and keep your nose clean,\nscamp! I imagine I’ll be seeing you!\\c\nWaha! Bwahahahahah!"
+  },
+  {
+    "index": 52,
+    "key": "ORAS_Story_0444_0052",
+    "original": "もうっ！\\c\nいろんな　ひとが　でてきて\nわけわかんない！",
+    "translation": "Oh bother!\\c\nI have no idea what’s going on\nanymore with all these people!"
+  },
+  {
+    "index": 53,
+    "key": "ORAS_Story_0444_0053",
+    "original": "くそっ……\nなんだよ　あいつら……？",
+    "translation": "Oh man...\nWhat’s with those lunatics?"
+  },
+  {
+    "index": 54,
+    "key": "ORAS_Story_0444_0054",
+    "original": "……って\nはかせ　だいじょうぶですか！？",
+    "translation": "Never mind those nuts!\nProfessor, you doing OK?!"
+  },
+  {
+    "index": 55,
+    "key": "ORAS_Story_0444_0055",
+    "original": "……って　はかせ！\nしっかり　してください！",
+    "translation": "Forget those guys! Professor!\\c\nHey! Professor Cozmo!\nHang in there, OK?"
+  },
+  {
+    "index": 56,
+    "key": "ORAS_Story_0444_0056",
+    "original": "う……　うーん……",
+    "translation": "B-but...they...\nI...only..."
+  },
+  {
+    "index": 57,
+    "key": "ORAS_Story_0444_0057",
+    "original": "まだ　いしきが\nはっきり　してないみたい……",
+    "translation": "Looks like he’s still pretty out of it..."
+  },
+  {
+    "index": 58,
+    "key": "ORAS_Story_0444_0058",
+    "original": "ちょっと　いしきが\nはっきり　してないみたいだな",
+    "translation": "I think he’s still pretty out of it..."
+  },
+  {
+    "index": 59,
+    "key": "ORAS_Story_0444_0059",
+    "original": "[VAR 0100(0000)]くん",
+    "translation": "[VAR 0100(0000)]..."
+  },
+  {
+    "index": 60,
+    "key": "ORAS_Story_0444_0060",
+    "original": "[VAR 0100(0000)]",
+    "translation": "[VAR 0100(0000)]...",
+    "trash": true
+  },
+  {
+    "index": 61,
+    "key": "ORAS_Story_0444_0061",
+    "original": "とにかく　はかせを\nハジツゲの　けんきゅうじょ　まで\\r\nつれて　かえろ",
+    "translation": "Never mind what’s happened!\nI’ve got to get the professor back to his lab in Fallarbor!"
+  },
+  {
+    "index": 62,
+    "key": "ORAS_Story_0444_0062",
+    "original": "とにかく　はかせを\nハジツゲの　けんきゅうじょ　まで\\r\nつれて　かえろう",
+    "translation": "Never mind what’s happened!\nI’ve got to get the professor back to his lab in Fallarbor!"
+  },
+  {
+    "index": 63,
+    "key": "ORAS_Story_0444_0063",
+    "original": "……さ　はかせ",
+    "translation": "OK, Professor... Easy now..."
+  },
+  {
+    "index": 64,
+    "key": "ORAS_Story_0444_0064",
+    "original": "……さ　はかせ",
+    "translation": "OK, Professor... Easy now..."
+  },
+  {
+    "index": 65,
+    "key": "ORAS_Story_0444_0065",
+    "trash": true
+  },
+  {
+    "index": 66,
+    "key": "ORAS_Story_0444_0066",
+    "trash": true
+  },
+  {
+    "index": 67,
+    "key": "ORAS_Story_0444_0067",
+    "trash": true
+  },
+  {
+    "index": 68,
+    "key": "ORAS_Story_0444_0068",
+    "trash": true
+  },
+  {
+    "index": 69,
+    "key": "ORAS_Story_0444_0069",
+    "trash": true
+  },
+  {
+    "index": 70,
+    "key": "ORAS_Story_0444_0070",
+    "trash": true
+  },
+  {
+    "index": 71,
+    "key": "ORAS_Story_0444_0071",
+    "trash": true
+  },
+  {
+    "index": 72,
+    "key": "ORAS_Story_0444_0072",
+    "trash": true
+  },
+  {
+    "index": 73,
+    "key": "ORAS_Story_0444_0073",
+    "trash": true
+  },
+  {
+    "index": 74,
+    "key": "ORAS_Story_0444_0074",
+    "trash": true
+  },
+  {
+    "index": 75,
+    "key": "ORAS_Story_0444_0075",
+    "trash": true
+  },
+  {
+    "index": 76,
+    "key": "ORAS_Story_0444_0076",
+    "trash": true
+  },
+  {
+    "index": 77,
+    "key": "ORAS_Story_0444_0077",
+    "trash": true
+  },
+  {
+    "index": 78,
+    "key": "ORAS_Story_0444_0078",
+    "trash": true
+  },
+  {
+    "index": 79,
+    "key": "ORAS_Story_0444_0079",
+    "trash": true
+  },
+  {
+    "index": 80,
+    "key": "ORAS_Story_0444_0080",
+    "original": "あの　ぎんぱつの　イケメンは\nカナズミに　もどると　おっしゃっていましたな",
+    "translation": "That silver-haired dreamboat said\nhe was headed back to Rustboro."
+  },
+  {
+    "index": 81,
+    "key": "ORAS_Story_0444_0081",
+    "original": "……　……　……",
+    "translation": "..."
+  },
+  {
+    "index": 82,
+    "key": "ORAS_Story_0444_0082",
+    "original": "ママー",
+    "translation": "Mum..."
+  },
+  {
+    "index": 83,
+    "key": "ORAS_Story_0444_0083",
+    "original": "シガナ……",
+    "translation": "Aster..."
+  },
+  {
+    "index": 84,
+    "key": "ORAS_Story_0444_0084",
+    "original": "ぜんぶ……\\c\nぜんぶ\nおわったよ……",
+    "translation": "It’s over...\\c\nIt’s all over..."
+  },
+  {
+    "index": 85,
+    "key": "ORAS_Story_0444_0085",
+    "original": "……ヒガナよ",
+    "translation": "...Zinnia, my child."
+  },
+  {
+    "index": 86,
+    "key": "ORAS_Story_0444_0086",
+    "original": "……ババさま",
+    "translation": "...Grannie."
+  },
+  {
+    "index": 87,
+    "key": "ORAS_Story_0444_0087",
+    "original": "……よく　がんばったの",
+    "translation": "...You have worked so hard."
+  },
+  {
+    "index": 88,
+    "key": "ORAS_Story_0444_0088",
+    "original": "……　……　……",
+    "translation": "..."
+  },
+  {
+    "index": 89,
+    "key": "ORAS_Story_0444_0089",
+    "original": "……もう　ええ\\c\n……もう　なにも　せおわんで　ええ\\c\nいつか　すべては　おわり\nそして……\\r\nあらたな　はじまりを　むかえる\\c\nそれは　いきとし　いける　もの\nすべてに　つうずる　ふへんの　ことわり\\c\nわれわれ　りゅうせいのたみの　れきしも\nそなた　じしんの　じんせいも　おなじ　じゃ",
+    "translation": "...It is enough, child.\\c\n...Be done with your burden. Let it go now.\\c\nFor everything there must be an ending.\nOnly then...\\r\nOnly then can there be a new beginning.\\c\nThis is immutable truth that all living things\non this planet, great and small, must accept.\\c\nWe Draconids have seen it in our history,\nas you have seen it in your own life."
+  },
+  {
+    "index": 90,
+    "key": "ORAS_Story_0444_0090",
+    "original": "だから　まずは　おやすみ\\c\nせおい　つづけてきた\nおおくの　にもつを　おろし\\r\nあらたな　いっぽを　ふみだす　ためにも\\c\nいまは　ただ　おやすみ……",
+    "translation": "Now is the time for rest.\\c\nLet down the great burden you\nhave borne so long alone...\\r\nSo that you might at last take a\\r\nstep forward toward new life.\\c\nNow is the time for rest..."
+  },
+  {
+    "index": 91,
+    "key": "ORAS_Story_0444_0091",
+    "original": "……　……　……",
+    "translation": "..."
+  },
+  {
+    "index": 92,
+    "key": "ORAS_Story_0444_0092",
+    "original": "……　……　……\\c\n……　……　……\n……　……　……うん",
+    "translation": "...\\c\nYes."
+  },
+  {
+    "index": 93,
+    "key": "ORAS_Story_0444_0093",
+    "original": "おぬしは……",
+    "translation": "Child, you..."
+  },
+  {
+    "index": 94,
+    "key": "ORAS_Story_0444_0094",
+    "original": "ヒガナから　はなしは　きいておるよ\nせわに　なったようだね\\r\nありがとうよ",
+    "translation": "I heard of what happened from Zinnia.\nThe Draconids owe you much.\\r\nThank you, child."
+  },
+  {
+    "index": 95,
+    "key": "ORAS_Story_0444_0095",
+    "original": "ヒガナは　たびだったよ\nじぶんじしんの　これからを　さがす　たびにな",
+    "translation": "Zinnia has gone on a journey.\nA journey to find herself this time."
+  },
+  {
+    "index": 96,
+    "key": "ORAS_Story_0444_0096",
+    "original": "……そうじゃ\nこれは　あのこからの　あずかりもの\\r\nうけとって　おくれ",
+    "translation": "Ah, yes...\nShe did leave this for you, though.\\r\nI hope you will accept it."
+  },
+  {
+    "index": 97,
+    "key": "ORAS_Story_0444_0097",
+    "original": "りゅうせいのたみ　としての\nさだめから　かいほう　された　ヒガナが\\r\nどんな　みらいを　みつけるのか……\\c\n……まあ　あの　むすめならば\nしんぱい　あるまいて",
+    "translation": "I wonder what kind of future\nZinnia might find for herself,\\r\nnow that she is free from the\\r\nfate of the Draconids.\\c\nThough I don’t think that I\nneed worry about it."
+  },
+  {
+    "index": 98,
+    "key": "ORAS_Story_0444_0098",
+    "original": "……そうじゃ\nもし　おぬしの　レックウザが\\r\nガリョウテンセイを　わすれて　しまったときは\\r\nわしに　ひとこと　かけておくれ\\c\nわしとて　りゅうせいのたみの　はしくれ\nガリョウテンセイを　おもいだすための\\r\nてほどきは　してやれるからの",
+    "translation": "Ah, yes.\nIf ever your Rayquaza forgets how to\\r\nuse Dragon Ascent, come call upon me.\\c\nI may not seem like much, but I am also\none of the last Draconids. I can help the\\r\nDragon lord remember that grand move."
+  }
+]

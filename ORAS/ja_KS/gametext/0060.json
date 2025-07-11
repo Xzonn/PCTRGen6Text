@@ -1,0 +1,184 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Game_0060_0000",
+    "original": "きちの　もようがえ",
+    "translation": "きちの模様替え"
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Game_0060_0001",
+    "original": "グッズせんたく",
+    "translation": "グッズ選択"
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Game_0060_0002",
+    "original": "グッズを　はいちして\nひみつきちの　レイアウトを　きめよう",
+    "translation": "グッズを　配置して\nひみつきちの　レイアウトを　決めよう"
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Game_0060_0003",
+    "original": "…カーソルいどう",
+    "translation": "…カーソル移動"
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Game_0060_0004",
+    "original": "…ばしょを　えらぶ",
+    "translation": "…場所を選ぶ"
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Game_0060_0005",
+    "original": "…グッズを　もつ",
+    "translation": "…グッズを持つ"
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Game_0060_0006",
+    "original": "…もようがえを　やめる",
+    "translation": "…もようがえをやめる"
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Game_0060_0007",
+    "original": "…グッズせんたくを　ひらく",
+    "translation": "…グッズ選択をひらく"
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Game_0060_0008",
+    "original": "…グッズを　いどう",
+    "translation": "…グッズを移動"
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Game_0060_0009",
+    "original": "…グッズを　おく",
+    "translation": "…グッズを置く"
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Game_0060_0010",
+    "original": "…もとのばしょに　もどす",
+    "translation": "…元の場所に戻す"
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Game_0060_0011",
+    "original": "…グッズせんたくに　もどる",
+    "translation": "…グッズ選択に戻る"
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Game_0060_0012",
+    "original": "…グッズを　かたづける",
+    "translation": "…グッズを片付ける"
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Game_0060_0013",
+    "original": "…グッズを　かいてんさせる",
+    "translation": "…グッズを回転させる"
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Game_0060_0014",
+    "original": "のこりこすう：",
+    "translation": "残り個数："
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Game_0060_0015",
+    "original": "[VAR 0201(0000)]",
+    "translation": "[VAR 0201(0000)]",
+    "trash": true
+  },
+  {
+    "index": 16,
+    "key": "ORAS_Game_0060_0016",
+    "original": "ここには　おけません！",
+    "translation": "ここには　置けません！"
+  },
+  {
+    "index": 17,
+    "key": "ORAS_Game_0060_0017",
+    "original": "このレイアウトで　よろしいですか？",
+    "translation": "このレイアウトで　よろしいですか？"
+  },
+  {
+    "index": 18,
+    "key": "ORAS_Game_0060_0018",
+    "original": "はい",
+    "translation": "はい"
+  },
+  {
+    "index": 19,
+    "key": "ORAS_Game_0060_0019",
+    "original": "いいえ",
+    "translation": "いいえ"
+  },
+  {
+    "index": 20,
+    "key": "ORAS_Game_0060_0020",
+    "original": "グッズの　カテゴリを　えらんでください",
+    "translation": "グッズの　カテゴリを　選んでください"
+  },
+  {
+    "index": 21,
+    "key": "ORAS_Game_0060_0021",
+    "original": "[VAR 01A6(0000)]",
+    "translation": "[VAR 01A6(0000)]",
+    "trash": true
+  },
+  {
+    "index": 22,
+    "key": "ORAS_Game_0060_0022",
+    "original": "じぶんのいばしょは　かたづけられません！",
+    "translation": "じぶんのいばしょは　片付けられません！"
+  },
+  {
+    "index": 23,
+    "key": "ORAS_Game_0060_0023",
+    "original": "ひみつのなかまが　いるので\nかたづけられません！",
+    "translation": "ひみつのなかまが　いるので\n片付けられません！"
+  },
+  {
+    "index": 24,
+    "key": "ORAS_Game_0060_0024",
+    "original": "ライトは　ひとつしか　おけません！",
+    "translation": "ライトは　１つしか　置けません！"
+  },
+  {
+    "index": 25,
+    "key": "ORAS_Game_0060_0025",
+    "original": "これいじょう　グッズを　おけません！",
+    "translation": "これ以上　グッズを　置けません！"
+  },
+  {
+    "index": 26,
+    "key": "ORAS_Game_0060_0026",
+    "original": "おける　グッズが　ありません！",
+    "translation": "置ける　グッズが　ありません！"
+  },
+  {
+    "index": 27,
+    "key": "ORAS_Game_0060_0027",
+    "original": "このグッズは　かいてん　できません！",
+    "translation": "このグッズは　回転できません！"
+  },
+  {
+    "index": 28,
+    "key": "ORAS_Game_0060_0028",
+    "original": "このグッズは\nかべに　しか　おけません！",
+    "translation": "このグッズは\n壁にしか　置けません！"
+  },
+  {
+    "index": 29,
+    "key": "ORAS_Game_0060_0029",
+    "original": "×[VAR 0201(0001)]",
+    "translation": "×[VAR 0201(0001)]"
+  }
+]

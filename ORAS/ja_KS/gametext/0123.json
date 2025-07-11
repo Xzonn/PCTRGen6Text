@@ -1,0 +1,901 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Game_0123_0000",
+    "original": "たたかう\nFIGHT",
+    "translation": "たたかう\nFIGHT"
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Game_0123_0001",
+    "original": "バッグ\nBAG",
+    "translation": "バッグ\nBAG"
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Game_0123_0002",
+    "original": "ポケモン\nPOKÉMON",
+    "translation": "ポケモン\nPOKÉMON"
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Game_0123_0003",
+    "original": "にげる\nRUN",
+    "translation": "にげる\nRUN"
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Game_0123_0004",
+    "original": "いどう\nMOVE",
+    "translation": "いどう\nMOVE"
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Game_0123_0005",
+    "original": "メガシンカ\nMEGA EVOLUTION",
+    "translation": "メガシンカ\nMEGA EVOLUTION"
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Game_0123_0006",
+    "original": "かな",
+    "translation": "かな"
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Game_0123_0007",
+    "original": "カナ",
+    "translation": "カナ"
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Game_0123_0008",
+    "original": "1/♪",
+    "translation": "1/♪"
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Game_0123_0009",
+    "original": "NEW",
+    "translation": "NEW"
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Game_0123_0010",
+    "original": "NEW",
+    "translation": "NEW"
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Game_0123_0011",
+    "trash": true
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Game_0123_0012",
+    "original": "HP",
+    "translation": "HP"
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Game_0123_0013",
+    "original": "コウゲキ",
+    "translation": "コウゲキ"
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Game_0123_0014",
+    "original": "ボウギョ",
+    "translation": "ボウギョ"
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Game_0123_0015",
+    "original": "トクコウ",
+    "translation": "トクコウ"
+  },
+  {
+    "index": 16,
+    "key": "ORAS_Game_0123_0016",
+    "original": "トクボウ",
+    "translation": "トクボウ"
+  },
+  {
+    "index": 17,
+    "key": "ORAS_Game_0123_0017",
+    "original": "スバヤサ",
+    "translation": "スバヤサ"
+  },
+  {
+    "index": 18,
+    "key": "ORAS_Game_0123_0018",
+    "original": "CLEARED",
+    "translation": "CLEARED"
+  },
+  {
+    "index": 19,
+    "key": "ORAS_Game_0123_0019",
+    "original": "トレーニング　失敗！",
+    "translation": "トレーニング　失敗！"
+  },
+  {
+    "index": 20,
+    "key": "ORAS_Game_0123_0020",
+    "original": "トレーニング　終了！",
+    "translation": "トレーニング　終了！"
+  },
+  {
+    "index": 21,
+    "key": "ORAS_Game_0123_0021",
+    "original": "トレーニング　スタート！",
+    "translation": "トレーニング　スタート！"
+  },
+  {
+    "index": 22,
+    "key": "ORAS_Game_0123_0022",
+    "trash": true
+  },
+  {
+    "index": 23,
+    "key": "ORAS_Game_0123_0023",
+    "trash": true
+  },
+  {
+    "index": 24,
+    "key": "ORAS_Game_0123_0024",
+    "trash": true
+  },
+  {
+    "index": 25,
+    "key": "ORAS_Game_0123_0025",
+    "trash": true
+  },
+  {
+    "index": 26,
+    "key": "ORAS_Game_0123_0026",
+    "trash": true
+  },
+  {
+    "index": 27,
+    "key": "ORAS_Game_0123_0027",
+    "trash": true
+  },
+  {
+    "index": 28,
+    "key": "ORAS_Game_0123_0028",
+    "original": "JPN",
+    "translation": "JPN"
+  },
+  {
+    "index": 29,
+    "key": "ORAS_Game_0123_0029",
+    "original": "ENG",
+    "translation": "ENG"
+  },
+  {
+    "index": 30,
+    "key": "ORAS_Game_0123_0030",
+    "original": "FRA",
+    "translation": "FRA"
+  },
+  {
+    "index": 31,
+    "key": "ORAS_Game_0123_0031",
+    "original": "GER",
+    "translation": "GER"
+  },
+  {
+    "index": 32,
+    "key": "ORAS_Game_0123_0032",
+    "original": "ITA",
+    "translation": "ITA"
+  },
+  {
+    "index": 33,
+    "key": "ORAS_Game_0123_0033",
+    "original": "KOR",
+    "translation": "KOR"
+  },
+  {
+    "index": 34,
+    "key": "ORAS_Game_0123_0034",
+    "original": "SPA",
+    "translation": "SPA"
+  },
+  {
+    "index": 35,
+    "key": "ORAS_Game_0123_0035",
+    "original": "ポケモンずかん\nPOKÉDEX",
+    "translation": "ポケモンずかん\nPOKÉDEX"
+  },
+  {
+    "index": 36,
+    "key": "ORAS_Game_0123_0036",
+    "trash": true
+  },
+  {
+    "index": 37,
+    "key": "ORAS_Game_0123_0037",
+    "trash": true
+  },
+  {
+    "index": 38,
+    "key": "ORAS_Game_0123_0038",
+    "trash": true
+  },
+  {
+    "index": 39,
+    "key": "ORAS_Game_0123_0039",
+    "trash": true
+  },
+  {
+    "index": 40,
+    "key": "ORAS_Game_0123_0040",
+    "trash": true
+  },
+  {
+    "index": 41,
+    "key": "ORAS_Game_0123_0041",
+    "trash": true
+  },
+  {
+    "index": 42,
+    "key": "ORAS_Game_0123_0042",
+    "trash": true
+  },
+  {
+    "index": 43,
+    "key": "ORAS_Game_0123_0043",
+    "original": "JPN",
+    "translation": "JPN"
+  },
+  {
+    "index": 44,
+    "key": "ORAS_Game_0123_0044",
+    "original": "ENG",
+    "translation": "ENG"
+  },
+  {
+    "index": 45,
+    "key": "ORAS_Game_0123_0045",
+    "original": "FRA",
+    "translation": "FRA"
+  },
+  {
+    "index": 46,
+    "key": "ORAS_Game_0123_0046",
+    "original": "GER",
+    "translation": "GER"
+  },
+  {
+    "index": 47,
+    "key": "ORAS_Game_0123_0047",
+    "original": "ITA",
+    "translation": "ITA"
+  },
+  {
+    "index": 48,
+    "key": "ORAS_Game_0123_0048",
+    "original": "KOR",
+    "translation": "KOR"
+  },
+  {
+    "index": 49,
+    "key": "ORAS_Game_0123_0049",
+    "original": "SPA",
+    "translation": "SPA"
+  },
+  {
+    "index": 50,
+    "key": "ORAS_Game_0123_0050",
+    "original": "まひ",
+    "translation": "まひ"
+  },
+  {
+    "index": 51,
+    "key": "ORAS_Game_0123_0051",
+    "original": "ねむり",
+    "translation": "ねむり"
+  },
+  {
+    "index": 52,
+    "key": "ORAS_Game_0123_0052",
+    "original": "こおり",
+    "translation": "こおり"
+  },
+  {
+    "index": 53,
+    "key": "ORAS_Game_0123_0053",
+    "original": "やけど",
+    "translation": "やけど"
+  },
+  {
+    "index": 54,
+    "key": "ORAS_Game_0123_0054",
+    "original": "どく",
+    "translation": "どく"
+  },
+  {
+    "index": 55,
+    "key": "ORAS_Game_0123_0055",
+    "original": "ひんし",
+    "translation": "ひんし"
+  },
+  {
+    "index": 56,
+    "key": "ORAS_Game_0123_0056",
+    "original": "ポケルス",
+    "translation": "ポケルス"
+  },
+  {
+    "index": 57,
+    "key": "ORAS_Game_0123_0057",
+    "original": "ノーマル",
+    "translation": "ノーマル"
+  },
+  {
+    "index": 58,
+    "key": "ORAS_Game_0123_0058",
+    "original": "かくとう",
+    "translation": "かくとう"
+  },
+  {
+    "index": 59,
+    "key": "ORAS_Game_0123_0059",
+    "original": "ひこう",
+    "translation": "ひこう"
+  },
+  {
+    "index": 60,
+    "key": "ORAS_Game_0123_0060",
+    "original": "どく",
+    "translation": "どく"
+  },
+  {
+    "index": 61,
+    "key": "ORAS_Game_0123_0061",
+    "original": "じめん",
+    "translation": "じめん"
+  },
+  {
+    "index": 62,
+    "key": "ORAS_Game_0123_0062",
+    "original": "いわ",
+    "translation": "いわ"
+  },
+  {
+    "index": 63,
+    "key": "ORAS_Game_0123_0063",
+    "original": "むし",
+    "translation": "むし"
+  },
+  {
+    "index": 64,
+    "key": "ORAS_Game_0123_0064",
+    "original": "ゴースト",
+    "translation": "ゴースト"
+  },
+  {
+    "index": 65,
+    "key": "ORAS_Game_0123_0065",
+    "original": "はがね",
+    "translation": "はがね"
+  },
+  {
+    "index": 66,
+    "key": "ORAS_Game_0123_0066",
+    "original": "ほのお",
+    "translation": "ほのお"
+  },
+  {
+    "index": 67,
+    "key": "ORAS_Game_0123_0067",
+    "original": "みず",
+    "translation": "みず"
+  },
+  {
+    "index": 68,
+    "key": "ORAS_Game_0123_0068",
+    "original": "くさ",
+    "translation": "くさ"
+  },
+  {
+    "index": 69,
+    "key": "ORAS_Game_0123_0069",
+    "original": "でんき",
+    "translation": "でんき"
+  },
+  {
+    "index": 70,
+    "key": "ORAS_Game_0123_0070",
+    "original": "エスパー",
+    "translation": "エスパー"
+  },
+  {
+    "index": 71,
+    "key": "ORAS_Game_0123_0071",
+    "original": "こおり",
+    "translation": "こおり"
+  },
+  {
+    "index": 72,
+    "key": "ORAS_Game_0123_0072",
+    "original": "ドラゴン",
+    "translation": "ドラゴン"
+  },
+  {
+    "index": 73,
+    "key": "ORAS_Game_0123_0073",
+    "original": "あく",
+    "translation": "あく"
+  },
+  {
+    "index": 74,
+    "key": "ORAS_Game_0123_0074",
+    "original": "フェアリー",
+    "translation": "フェアリー"
+  },
+  {
+    "index": 75,
+    "key": "ORAS_Game_0123_0075",
+    "original": "けっかはっぴょう",
+    "translation": "けっかはっぴょう"
+  },
+  {
+    "index": 76,
+    "key": "ORAS_Game_0123_0076",
+    "trash": true
+  },
+  {
+    "index": 77,
+    "key": "ORAS_Game_0123_0077",
+    "original": "あそぶ",
+    "translation": "あそぶ"
+  },
+  {
+    "index": 78,
+    "key": "ORAS_Game_0123_0078",
+    "original": "もようがえ",
+    "translation": "もようがえ"
+  },
+  {
+    "index": 79,
+    "key": "ORAS_Game_0123_0079",
+    "original": "いれかえ",
+    "translation": "いれかえ"
+  },
+  {
+    "index": 80,
+    "key": "ORAS_Game_0123_0080",
+    "original": "VS",
+    "translation": "VS"
+  },
+  {
+    "index": 81,
+    "key": "ORAS_Game_0123_0081",
+    "original": "LOSE",
+    "translation": "LOSE"
+  },
+  {
+    "index": 82,
+    "key": "ORAS_Game_0123_0082",
+    "original": "WIN",
+    "translation": "WIN"
+  },
+  {
+    "index": 83,
+    "key": "ORAS_Game_0123_0083",
+    "original": "DRAW",
+    "translation": "DRAW"
+  },
+  {
+    "index": 84,
+    "key": "ORAS_Game_0123_0084",
+    "original": "スーパートレーニング",
+    "translation": "スーパートレーニング"
+  },
+  {
+    "index": 85,
+    "key": "ORAS_Game_0123_0085",
+    "original": "Player Search System",
+    "translation": "Player Search System"
+  },
+  {
+    "index": 86,
+    "key": "ORAS_Game_0123_0086",
+    "original": "ポケパルレ",
+    "translation": "ポケパルレ"
+  },
+  {
+    "index": 87,
+    "key": "ORAS_Game_0123_0087",
+    "original": "HP",
+    "translation": "HP"
+  },
+  {
+    "index": 88,
+    "key": "ORAS_Game_0123_0088",
+    "original": "EXP",
+    "translation": "EXP"
+  },
+  {
+    "index": 89,
+    "key": "ORAS_Game_0123_0089",
+    "original": "HP",
+    "translation": "HP"
+  },
+  {
+    "index": 90,
+    "key": "ORAS_Game_0123_0090",
+    "original": "Lv.",
+    "translation": "Lv."
+  },
+  {
+    "index": 91,
+    "key": "ORAS_Game_0123_0091",
+    "original": "THE END",
+    "translation": "THE END"
+  },
+  {
+    "index": 92,
+    "key": "ORAS_Game_0123_0092",
+    "original": "ＶＳ",
+    "translation": "ＶＳ"
+  },
+  {
+    "index": 93,
+    "key": "ORAS_Game_0123_0093",
+    "original": "カゲツ",
+    "translation": "カゲツ"
+  },
+  {
+    "index": 94,
+    "key": "ORAS_Game_0123_0094",
+    "original": "フヨウ",
+    "translation": "フヨウ"
+  },
+  {
+    "index": 95,
+    "key": "ORAS_Game_0123_0095",
+    "original": "プリム",
+    "translation": "プリム"
+  },
+  {
+    "index": 96,
+    "key": "ORAS_Game_0123_0096",
+    "original": "ゲンジ",
+    "translation": "ゲンジ"
+  },
+  {
+    "index": 97,
+    "key": "ORAS_Game_0123_0097",
+    "original": "ＶＳ",
+    "translation": "ＶＳ"
+  },
+  {
+    "index": 98,
+    "key": "ORAS_Game_0123_0098",
+    "original": "ダイゴ",
+    "translation": "ダイゴ"
+  },
+  {
+    "index": 99,
+    "key": "ORAS_Game_0123_0099",
+    "original": "POKÉMON LEAGUE CHAMPION",
+    "translation": "POKÉMON LEAGUE CHAMPION"
+  },
+  {
+    "index": 100,
+    "key": "ORAS_Game_0123_0100",
+    "original": "ＶＳ",
+    "translation": "ＶＳ"
+  },
+  {
+    "index": 101,
+    "key": "ORAS_Game_0123_0101",
+    "original": "ツツジ",
+    "translation": "ツツジ"
+  },
+  {
+    "index": 102,
+    "key": "ORAS_Game_0123_0102",
+    "original": "トウキ",
+    "translation": "トウキ"
+  },
+  {
+    "index": 103,
+    "key": "ORAS_Game_0123_0103",
+    "original": "テッセン",
+    "translation": "テッセン"
+  },
+  {
+    "index": 104,
+    "key": "ORAS_Game_0123_0104",
+    "original": "アスナ",
+    "translation": "アスナ"
+  },
+  {
+    "index": 105,
+    "key": "ORAS_Game_0123_0105",
+    "original": "センリ",
+    "translation": "センリ"
+  },
+  {
+    "index": 106,
+    "key": "ORAS_Game_0123_0106",
+    "original": "ナギ",
+    "translation": "ナギ"
+  },
+  {
+    "index": 107,
+    "key": "ORAS_Game_0123_0107",
+    "original": "フウとラン",
+    "translation": "フウとラン"
+  },
+  {
+    "index": 108,
+    "key": "ORAS_Game_0123_0108",
+    "original": "ミクリ",
+    "translation": "ミクリ"
+  },
+  {
+    "index": 109,
+    "key": "ORAS_Game_0123_0109",
+    "original": "でんどういり　おめでとう！",
+    "translation": "でんどういり　おめでとう！"
+  },
+  {
+    "index": 110,
+    "key": "ORAS_Game_0123_0110",
+    "original": "おめでとう！",
+    "translation": "おめでとう！"
+  },
+  {
+    "index": 111,
+    "key": "ORAS_Game_0123_0111",
+    "original": "ポケモンリーグ　チャンピオン　おめでとう！",
+    "translation": "ポケモンリーグ　チャンピオン　おめでとう！"
+  },
+  {
+    "index": 112,
+    "key": "ORAS_Game_0123_0112",
+    "original": "ポケモンリーグ　チャンピオン　おめでとう！",
+    "translation": "ポケモンリーグ　チャンピオン　おめでとう！"
+  },
+  {
+    "index": 113,
+    "key": "ORAS_Game_0123_0113",
+    "original": "PUSH START BUTTON",
+    "translation": "PUSH START BUTTON"
+  },
+  {
+    "index": 114,
+    "key": "ORAS_Game_0123_0114",
+    "original": "Game Set",
+    "translation": "Game Set"
+  },
+  {
+    "index": 115,
+    "key": "ORAS_Game_0123_0115",
+    "original": "Command Time",
+    "translation": "Command Time"
+  },
+  {
+    "index": 116,
+    "key": "ORAS_Game_0123_0116",
+    "original": "アピールしんさ　かいし",
+    "translation": "アピールしんさ　かいし"
+  },
+  {
+    "index": 117,
+    "key": "ORAS_Game_0123_0117",
+    "original": "アピールしんさ　おわり",
+    "translation": "アピールしんさ　おわり"
+  },
+  {
+    "index": 118,
+    "key": "ORAS_Game_0123_0118",
+    "original": "ノーマルランク",
+    "translation": "ノーマルランク"
+  },
+  {
+    "index": 119,
+    "key": "ORAS_Game_0123_0119",
+    "original": "スーパーランク",
+    "translation": "スーパーランク"
+  },
+  {
+    "index": 120,
+    "key": "ORAS_Game_0123_0120",
+    "original": "ハイパーランク",
+    "translation": "ハイパーランク"
+  },
+  {
+    "index": 121,
+    "key": "ORAS_Game_0123_0121",
+    "original": "マスターランク",
+    "translation": "マスターランク"
+  },
+  {
+    "index": 122,
+    "key": "ORAS_Game_0123_0122",
+    "trash": true
+  },
+  {
+    "index": 123,
+    "key": "ORAS_Game_0123_0123",
+    "trash": true
+  },
+  {
+    "index": 124,
+    "key": "ORAS_Game_0123_0124",
+    "trash": true
+  },
+  {
+    "index": 125,
+    "key": "ORAS_Game_0123_0125",
+    "trash": true
+  },
+  {
+    "index": 126,
+    "key": "ORAS_Game_0123_0126",
+    "trash": true
+  },
+  {
+    "index": 127,
+    "key": "ORAS_Game_0123_0127",
+    "original": "おめでとう!!",
+    "translation": "おめでとう!!"
+  },
+  {
+    "index": 128,
+    "key": "ORAS_Game_0123_0128",
+    "original": "けっかはっぴょう",
+    "translation": "けっかはっぴょう"
+  },
+  {
+    "index": 129,
+    "key": "ORAS_Game_0123_0129",
+    "original": "かっこよさ",
+    "translation": "かっこよさ"
+  },
+  {
+    "index": 130,
+    "key": "ORAS_Game_0123_0130",
+    "original": "うつくしさ",
+    "translation": "うつくしさ"
+  },
+  {
+    "index": 131,
+    "key": "ORAS_Game_0123_0131",
+    "original": "かわいさ",
+    "translation": "かわいさ"
+  },
+  {
+    "index": 132,
+    "key": "ORAS_Game_0123_0132",
+    "original": "かしこさ",
+    "translation": "かしこさ"
+  },
+  {
+    "index": 133,
+    "key": "ORAS_Game_0123_0133",
+    "original": "たくましさ",
+    "translation": "たくましさ"
+  },
+  {
+    "index": 134,
+    "key": "ORAS_Game_0123_0134",
+    "trash": true
+  },
+  {
+    "index": 135,
+    "key": "ORAS_Game_0123_0135",
+    "trash": true
+  },
+  {
+    "index": 136,
+    "key": "ORAS_Game_0123_0136",
+    "trash": true
+  },
+  {
+    "index": 137,
+    "key": "ORAS_Game_0123_0137",
+    "trash": true
+  },
+  {
+    "index": 138,
+    "key": "ORAS_Game_0123_0138",
+    "trash": true
+  },
+  {
+    "index": 139,
+    "key": "ORAS_Game_0123_0139",
+    "original": "マップナビ",
+    "translation": "マップナビ"
+  },
+  {
+    "index": 140,
+    "key": "ORAS_Game_0123_0140",
+    "original": "プレイナビ",
+    "translation": "プレイナビ"
+  },
+  {
+    "index": 141,
+    "key": "ORAS_Game_0123_0141",
+    "original": "テレビナビ",
+    "translation": "テレビナビ"
+  },
+  {
+    "index": 142,
+    "key": "ORAS_Game_0123_0142",
+    "original": "ずかんナビ",
+    "translation": "ずかんナビ"
+  },
+  {
+    "index": 143,
+    "key": "ORAS_Game_0123_0143",
+    "original": "マップ",
+    "translation": "マップ"
+  },
+  {
+    "index": 144,
+    "key": "ORAS_Game_0123_0144",
+    "original": "ぶんぷ",
+    "translation": "ぶんぷ"
+  },
+  {
+    "index": 145,
+    "key": "ORAS_Game_0123_0145",
+    "original": "トレーナーアイ",
+    "translation": "トレーナーアイ"
+  },
+  {
+    "index": 146,
+    "key": "ORAS_Game_0123_0146",
+    "original": "ひみつきち",
+    "translation": "ひみつきち"
+  },
+  {
+    "index": 147,
+    "key": "ORAS_Game_0123_0147",
+    "original": "きのみ",
+    "translation": "きのみ"
+  },
+  {
+    "index": 148,
+    "key": "ORAS_Game_0123_0148",
+    "original": "the big four",
+    "translation": "the big four"
+  },
+  {
+    "index": 149,
+    "key": "ORAS_Game_0123_0149",
+    "original": "かっこよさ\nコンテスト",
+    "translation": "かっこよさ\nコンテスト"
+  },
+  {
+    "index": 150,
+    "key": "ORAS_Game_0123_0150",
+    "original": "うつくしさ\nコンテスト",
+    "translation": "うつくしさ\nコンテスト"
+  },
+  {
+    "index": 151,
+    "key": "ORAS_Game_0123_0151",
+    "original": "かわいさ\nコンテスト",
+    "translation": "かわいさ\nコンテスト"
+  },
+  {
+    "index": 152,
+    "key": "ORAS_Game_0123_0152",
+    "original": "かしこさ\nコンテスト",
+    "translation": "かしこさ\nコンテスト"
+  },
+  {
+    "index": 153,
+    "key": "ORAS_Game_0123_0153",
+    "original": "たくましさ\nコンテスト",
+    "translation": "たくましさ\nコンテスト"
+  }
+]

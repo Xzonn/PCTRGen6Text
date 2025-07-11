@@ -1,0 +1,420 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Story_0218_0000",
+    "original": "まって♪\nいっしょに　いこっ！\\c\nいっしょだと　なんだか\nわくわく　しそうなんだもん♪",
+    "translation": "Wait up! ♪\nLet’s walk together!\\c\nI feel like something exciting\nwill happen if I stay by you! ♪"
+  },
+  {
+    "index": 1,
+    "key": "XY_Story_0218_0001",
+    "original": "まつのも　たのしみ♪\nんじゃ　いっしょに　いこっ！",
+    "translation": "Waiting can be kinda fun, too. ♪\nOK, let’s get going!"
+  },
+  {
+    "index": 2,
+    "key": "XY_Story_0218_0002",
+    "original": "あれ？　どっか　いくの？\\c\nじゃ　あたし\nここで　まってる♪",
+    "translation": "Hey? Are you going somewhere else?\\c\nI’ll wait for you here! ♪"
+  },
+  {
+    "index": 3,
+    "key": "XY_Story_0218_0003",
+    "original": "[VAR 0189(0001)]の　ポケモン\nげんきに　しよっか？",
+    "translation": "Want me to heal your Pokémon, [VAR 0189(0001)]?"
+  },
+  {
+    "index": 4,
+    "key": "XY_Story_0218_0004",
+    "original": "オッケー！\nあたしに　まかせて♪",
+    "translation": "OK! I’m on it! ♪"
+  },
+  {
+    "index": 5,
+    "key": "XY_Story_0218_0005",
+    "original": "うん　わかった！\nだけど　ムリしないでね",
+    "translation": "OK! Got it!\nTake it easy, though."
+  },
+  {
+    "index": 6,
+    "key": "XY_Story_0218_0006",
+    "trash": true
+  },
+  {
+    "index": 7,
+    "key": "XY_Story_0218_0007",
+    "original": "はかせ　って\nどんな　ひと　かな？",
+    "translation": "I wonder what the professor’s like."
+  },
+  {
+    "index": 8,
+    "key": "XY_Story_0218_0008",
+    "trash": true
+  },
+  {
+    "index": 9,
+    "key": "XY_Story_0218_0009",
+    "original": "[VAR 0189(0001)]の　ママって\nサイホーンレーサー　だよね",
+    "translation": "Your mom’s a Rhyhorn racer,\nright, [VAR 0189(0001)]?"
+  },
+  {
+    "index": 10,
+    "key": "XY_Story_0218_0010",
+    "original": "ポケモンたち\nでておいでよー♪",
+    "translation": "Come out, come out, little Pokémon,\nwherever you are! ♪"
+  },
+  {
+    "index": 11,
+    "key": "XY_Story_0218_0011",
+    "trash": true
+  },
+  {
+    "index": 12,
+    "key": "XY_Story_0218_0012",
+    "trash": true
+  },
+  {
+    "index": 13,
+    "key": "XY_Story_0218_0013",
+    "original": "ほら　[VAR 0189(0001)]！\nこれ　あなたに　あげるよ\\c\nサナね　パズルが　すきだからね\nいがいと　ちゅういぶかいの♪",
+    "translation": "Look what I found, [VAR 0189(0001)]!\nI’ll give it to you!\\c\nI love puzzles, so I watch everything\nmore closely than you might think! ♪"
+  },
+  {
+    "index": 14,
+    "key": "XY_Story_0218_0014",
+    "original": "ほら　[VAR 0189(0001)]！\nこれこれ！",
+    "translation": "Look what I found, [VAR 0189(0001)]!\nHere, for you!"
+  },
+  {
+    "index": 15,
+    "key": "XY_Story_0218_0015",
+    "original": "あっ\nポケモン　ふえてる！",
+    "translation": "Oh!\nYou have some more Pokémon!"
+  },
+  {
+    "index": 16,
+    "key": "XY_Story_0218_0016",
+    "original": "あっ\nポケモン　いっぱーい！",
+    "translation": "Oh!\nYou have so many Pokémon!"
+  },
+  {
+    "index": 17,
+    "key": "XY_Story_0218_0017",
+    "original": "すごーい！\nピカチュウ　つかまえたんだ！",
+    "translation": "Wow!\nYou caught a Pikachu!"
+  },
+  {
+    "index": 18,
+    "key": "XY_Story_0218_0018",
+    "original": "ピカチュウ　つかまえたいのに\nちっとも　であわないの……",
+    "translation": "I really want to catch a Pikachu,\nbut I haven’t run into a single one..."
+  },
+  {
+    "index": 19,
+    "key": "XY_Story_0218_0019",
+    "original": "やせいの　ポケモンだけど\nよわっているほど　つかまえやすいの",
+    "translation": "The weaker a wild Pokémon is,\nthe easier it is to catch."
+  },
+  {
+    "index": 20,
+    "key": "XY_Story_0218_0020",
+    "trash": true
+  },
+  {
+    "index": 21,
+    "key": "XY_Story_0218_0021",
+    "original": "やせいの　ポケモンは\nよわっているほど　つかまえやすいよ",
+    "translation": "The weaker a wild Pokémon is,\nthe easier it is to catch."
+  },
+  {
+    "index": 22,
+    "key": "XY_Story_0218_0022",
+    "trash": true
+  },
+  {
+    "index": 23,
+    "key": "XY_Story_0218_0023",
+    "original": "ハクダンのもり　ね\nうでだめしに　いいかも",
+    "translation": "Santalune Forest, huh?\nMight be a good place to test my skills."
+  },
+  {
+    "index": 24,
+    "key": "XY_Story_0218_0024",
+    "original": "この　もりを　ぬけるぐらい\nオレには　あさめしまえ　だね",
+    "translation": "I could make my way through\na forest like this in my sleep."
+  },
+  {
+    "index": 25,
+    "key": "XY_Story_0218_0025",
+    "original": "モンスターボールは　あるの？",
+    "translation": "Do you have any Poké Balls?"
+  },
+  {
+    "index": 26,
+    "key": "XY_Story_0218_0026",
+    "original": "はい",
+    "translation": "Here you go."
+  },
+  {
+    "index": 27,
+    "key": "XY_Story_0218_0027",
+    "original": "えんりょ　しなくていいのに",
+    "translation": "No need to be shy or anything."
+  },
+  {
+    "index": 28,
+    "key": "XY_Story_0218_0028",
+    "trash": true
+  },
+  {
+    "index": 29,
+    "key": "XY_Story_0218_0029",
+    "original": "モンスターボール　いる？",
+    "translation": "Do you need any Poké Balls?"
+  },
+  {
+    "index": 30,
+    "key": "XY_Story_0218_0030",
+    "original": "ほら",
+    "translation": "Here."
+  },
+  {
+    "index": 31,
+    "key": "XY_Story_0218_0031",
+    "original": "そっか",
+    "translation": "Oh. OK."
+  },
+  {
+    "index": 32,
+    "key": "XY_Story_0218_0032",
+    "trash": true
+  },
+  {
+    "index": 33,
+    "key": "XY_Story_0218_0033",
+    "trash": true
+  },
+  {
+    "index": 34,
+    "key": "XY_Story_0218_0034",
+    "original": "サナさんに　[VAR 0189(0001)]さん\nアドバイス　してあげます\\c\nポケモンが　どくを　うけると\nたたかいのとき　ＨＰが　へります\\c\nですから　どくけしを　つかって\nなおしてあげて　くださいね",
+    "translation": "Hi, Shauna. Hello, [VAR 0189(0001)].\nI’ll give you two a little advice.\\c\nWhen Pokémon are poisoned,\nthey lose HP when you battle.\\c\nSo be sure to use Antidotes\nand make them better!"
+  },
+  {
+    "index": 35,
+    "key": "XY_Story_0218_0035",
+    "trash": true
+  },
+  {
+    "index": 36,
+    "key": "XY_Story_0218_0036",
+    "original": "たんぱんクンに　いどまれた\nポケモンしょうぶ　うけてたつよお",
+    "translation": "This Youngster challenged me\nto a Pokémon battle! Let’s go!"
+  },
+  {
+    "index": 37,
+    "key": "XY_Story_0218_0037",
+    "original": "しょうぶなの！？",
+    "translation": "A battle?!"
+  },
+  {
+    "index": 38,
+    "key": "XY_Story_0218_0038",
+    "original": "えっと　やせいの　ポケモンは\nくさむらから　とびだす　っと",
+    "translation": "Um, wild Pokémon are found\nin the tall grass..."
+  },
+  {
+    "index": 39,
+    "key": "XY_Story_0218_0039",
+    "trash": true
+  },
+  {
+    "index": 40,
+    "key": "XY_Story_0218_0040",
+    "original": "ポケモンが　よわったら\nキズぐすりを　つかってあげないと",
+    "translation": "If your Pokémon are weak,\nyou should use a Potion."
+  },
+  {
+    "index": 41,
+    "key": "XY_Story_0218_0041",
+    "original": "まずは　かんさつ！",
+    "translation": "First, I’ll observe."
+  },
+  {
+    "index": 42,
+    "key": "XY_Story_0218_0042",
+    "original": "いざ　くさむら！",
+    "translation": "Now, into the tall grass!"
+  },
+  {
+    "index": 43,
+    "key": "XY_Story_0218_0043",
+    "original": "ポケモンとの　ダンスチーム\nどんな　ダンスが　いいかなあ",
+    "translation": "I wonder what kind of dance works\nbest for a crew with Pokémon in it."
+  },
+  {
+    "index": 44,
+    "key": "XY_Story_0218_0044",
+    "original": "[VAR 0100(0000)]さん\nずかんを　チェックしていますか？\\c\nポケモンを　つかまえると　くわしい\nせつめいが　よめるんです",
+    "translation": "[VAR 0100(0000)], are you\nchecking your Pokédex diligently?\\c\nWhen you capture a Pokémon, you can\nread detailed information about it there."
+  },
+  {
+    "index": 45,
+    "key": "XY_Story_0218_0045",
+    "original": "いちばんのりは　アナタ　なんだ\\c\nすごい　さいのうの　もちぬしが\nおとなりさんに　なったみたいね",
+    "translation": "So, you’re the first to arrive.\\c\nLooks like my new neighbor is\nsomeone with a lot of potential."
+  },
+  {
+    "index": 46,
+    "key": "XY_Story_0218_0046",
+    "original": "いちばんのりは　キミか\\c\nすごい　さいのうの　もちぬしが\nおとなりさんに　なったようだね",
+    "translation": "So, you got here first.\\c\nSeems like I’m neighbors with someone\nwho has a lot of potential."
+  },
+  {
+    "index": 47,
+    "key": "XY_Story_0218_0047",
+    "original": "ポケモンの　うごきって　ユニーク！\nもっと　ダンスに　とりいれたいよねえ",
+    "translation": "The way Pokémon move--it’s just incredible!\nI want to show off some of that spirit when I dance!"
+  },
+  {
+    "index": 48,
+    "key": "XY_Story_0218_0048",
+    "original": "ティエルノさん\\c\nポケモンの　うごきに\nみとれすぎ　なんですよ……！",
+    "translation": "Tierno...\\c\nCould you think about something besides\nhow Pokémon move for once?"
+  },
+  {
+    "index": 49,
+    "key": "XY_Story_0218_0049",
+    "original": "みんな　そろったね！\nハクダンシティに　いこっ♪",
+    "translation": "We’re all here!\nLet’s go to Santalune City! ♪"
+  },
+  {
+    "index": 50,
+    "key": "XY_Story_0218_0050",
+    "trash": true
+  },
+  {
+    "index": 51,
+    "key": "XY_Story_0218_0051",
+    "original": "こっちは　いきどまりか……　よし！\nこれまでのことを　わすれないように\\r\nレポートを　かいて　きろく　っと！",
+    "translation": "This way leads to a dead end, huh?\nAll right! I guess I’ll just have to save my\\r\nprogress so I don’t forget what I’ve done so far!"
+  },
+  {
+    "index": 52,
+    "key": "XY_Story_0218_0052",
+    "trash": true
+  },
+  {
+    "index": 53,
+    "key": "XY_Story_0218_0053",
+    "original": "ここは　ハクダンのもり\nおとしものに　ちゅうい！",
+    "translation": "This is Santalune Forest.\nKeep an eye out for dropped items!"
+  },
+  {
+    "index": 54,
+    "key": "XY_Story_0218_0054",
+    "trash": true
+  },
+  {
+    "index": 55,
+    "key": "XY_Story_0218_0055",
+    "trash": true
+  },
+  {
+    "index": 56,
+    "key": "XY_Story_0218_0056",
+    "trash": true
+  },
+  {
+    "index": 57,
+    "key": "XY_Story_0218_0057",
+    "trash": true
+  },
+  {
+    "index": 58,
+    "key": "XY_Story_0218_0058",
+    "trash": true
+  },
+  {
+    "index": 59,
+    "key": "XY_Story_0218_0059",
+    "trash": true
+  },
+  {
+    "index": 60,
+    "key": "XY_Story_0218_0060",
+    "trash": true
+  },
+  {
+    "index": 61,
+    "key": "XY_Story_0218_0061",
+    "trash": true
+  },
+  {
+    "index": 62,
+    "key": "XY_Story_0218_0062",
+    "trash": true
+  },
+  {
+    "index": 63,
+    "key": "XY_Story_0218_0063",
+    "trash": true
+  },
+  {
+    "index": 64,
+    "key": "XY_Story_0218_0064",
+    "trash": true
+  },
+  {
+    "index": 65,
+    "key": "XY_Story_0218_0065",
+    "trash": true
+  },
+  {
+    "index": 66,
+    "key": "XY_Story_0218_0066",
+    "trash": true
+  },
+  {
+    "index": 67,
+    "key": "XY_Story_0218_0067",
+    "trash": true
+  },
+  {
+    "index": 68,
+    "key": "XY_Story_0218_0068",
+    "trash": true
+  },
+  {
+    "index": 69,
+    "key": "XY_Story_0218_0069",
+    "trash": true
+  },
+  {
+    "index": 70,
+    "key": "XY_Story_0218_0070",
+    "original": "たたかえば　パートナーの\nポケモンのこと　わかるっしょ！",
+    "translation": "If you battle, you learn more\nabout your Pokémon partner!"
+  },
+  {
+    "index": 71,
+    "key": "XY_Story_0218_0071",
+    "trash": true
+  },
+  {
+    "index": 72,
+    "key": "XY_Story_0218_0072",
+    "trash": true
+  },
+  {
+    "index": 73,
+    "key": "XY_Story_0218_0073",
+    "trash": true
+  },
+  {
+    "index": 74,
+    "key": "XY_Story_0218_0074",
+    "original": "あっ！　[VAR 0100(0000)]\nちょっと　まってて♪",
+    "translation": "Oh! Hang on one second, [VAR 0100(0000)]! ♪"
+  }
+]

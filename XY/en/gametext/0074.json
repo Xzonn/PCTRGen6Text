@@ -1,0 +1,241 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Game_0074_0000",
+    "original": "[VAR 0100(0000)]は\nパソコンの　スイッチを　いれた！\\c",
+    "translation": "[VAR 0100(0000)] booted up the PC!\\c"
+  },
+  {
+    "index": 1,
+    "key": "XY_Game_0074_0001",
+    "original": "どこの　パソコンに　せつぞくして\nつうしんを　しますか？",
+    "translation": "Which PC should be accessed?"
+  },
+  {
+    "index": 2,
+    "key": "XY_Game_0074_0002",
+    "original": "だれかのパソコン",
+    "translation": "Someone’s PC"
+  },
+  {
+    "index": 3,
+    "key": "XY_Game_0074_0003",
+    "original": "クロケアのパソコン",
+    "translation": "Cassius’s PC"
+  },
+  {
+    "index": 4,
+    "key": "XY_Game_0074_0004",
+    "original": "きろくをみる",
+    "translation": "Records"
+  },
+  {
+    "index": 5,
+    "key": "XY_Game_0074_0005",
+    "original": "トレーナープロモ",
+    "translation": "Trainer PR Videos"
+  },
+  {
+    "index": 6,
+    "key": "XY_Game_0074_0006",
+    "original": "はかせのパソコン",
+    "translation": "Professor’s PC"
+  },
+  {
+    "index": 7,
+    "key": "XY_Game_0074_0007",
+    "original": "スイッチをきる",
+    "translation": "Power Off"
+  },
+  {
+    "index": 8,
+    "key": "XY_Game_0074_0008",
+    "original": "ポケモンを　あずける",
+    "translation": "Deposit Pokémon"
+  },
+  {
+    "index": 9,
+    "key": "XY_Game_0074_0009",
+    "original": "ポケモンを　つれていく",
+    "translation": "Withdraw Pokémon"
+  },
+  {
+    "index": 10,
+    "key": "XY_Game_0074_0010",
+    "original": "ボックスを　せいりする",
+    "translation": "Organize Boxes"
+  },
+  {
+    "index": 11,
+    "key": "XY_Game_0074_0011",
+    "original": "もちものを　せいりする",
+    "translation": "Organize Items"
+  },
+  {
+    "index": 12,
+    "key": "XY_Game_0074_0012",
+    "original": "さようなら",
+    "translation": "Log Out"
+  },
+  {
+    "index": 13,
+    "key": "XY_Game_0074_0013",
+    "original": "てもち　ポケモンを\nボックスに　あずけることが　できます",
+    "translation": "Store Pokémon from your party in the storage\nsystem’s Boxes."
+  },
+  {
+    "index": 14,
+    "key": "XY_Game_0074_0014",
+    "original": "ボックスに　あずけている　ポケモンを\nてもちに　くわえることが　できます",
+    "translation": "Add Pokémon from your Boxes to your party."
+  },
+  {
+    "index": 15,
+    "key": "XY_Game_0074_0015",
+    "original": "ボックスに　あずけている　ポケモンや\nてもちのポケモンを　せいり　できます",
+    "translation": "Organize the Pokémon in your Boxes and in your party."
+  },
+  {
+    "index": 16,
+    "key": "XY_Game_0074_0016",
+    "original": "ポケモンが　もっている　どうぐを\nせいり　できます",
+    "translation": "Organize the items held by Pokémon in your Boxes and\nin your party."
+  },
+  {
+    "index": 17,
+    "key": "XY_Game_0074_0017",
+    "original": "ボックスへの\nつうしんを　せつだん　します",
+    "translation": "Disconnect from the storage system."
+  },
+  {
+    "index": 18,
+    "key": "XY_Game_0074_0018",
+    "original": "おめでとうございます！\\c\nはじめて　クリアした　きねんとして\nかべがみが　ついか　されました！[VAR BE05(0000)][VAR BE05(0001)]\\c",
+    "translation": "Congratulations!\\c\nWallpapers were added to commemorate your first time\nclearing the game.[VAR BE05(0000)][VAR BE05(0001)]\\c"
+  },
+  {
+    "index": 19,
+    "key": "XY_Game_0074_0019",
+    "trash": true
+  },
+  {
+    "index": 20,
+    "key": "XY_Game_0074_0020",
+    "original": "はじめてのクリア",
+    "translation": "First Game Clear"
+  },
+  {
+    "index": 21,
+    "key": "XY_Game_0074_0021",
+    "original": "しゃしんをみる",
+    "translation": "View Latest Photo"
+  },
+  {
+    "index": 22,
+    "key": "XY_Game_0074_0022",
+    "original": "でんどういり",
+    "translation": "Hall of Fame"
+  },
+  {
+    "index": 23,
+    "key": "XY_Game_0074_0023",
+    "original": "せつぞくを　きる",
+    "translation": "Log Out"
+  },
+  {
+    "index": 24,
+    "key": "XY_Game_0074_0024",
+    "original": "はじめて　クリアしたときの\nメンバーを　みることが　できます",
+    "translation": "See the team that was with you when\nyou cleared the game the first time."
+  },
+  {
+    "index": 25,
+    "key": "XY_Game_0074_0025",
+    "original": "さつえいした　しゃしんを\nみることが　できます",
+    "translation": "View the latest photo that you have taken on\nyour journey."
+  },
+  {
+    "index": 26,
+    "key": "XY_Game_0074_0026",
+    "original": "でんどういり　したときの\nメンバーを　みることが　できます",
+    "translation": "See the team that was with you when\nyou entered the Hall of Fame."
+  },
+  {
+    "index": 27,
+    "key": "XY_Game_0074_0027",
+    "original": "きろくシステム　への\nつうしんを　せつだん　します",
+    "translation": "Disconnect from the records system."
+  },
+  {
+    "index": 28,
+    "key": "XY_Game_0074_0028",
+    "original": "でんどういりの\nデータが　こわれています\\c\nもういちど　でんどういり　すれば\nだいじょうぶ　です\\c",
+    "translation": "Your Hall of Fame data is corrupted.\\c\nIt will be fixed if you enter the\nHall of Fame again.\\c"
+  },
+  {
+    "index": 29,
+    "key": "XY_Game_0074_0029",
+    "original": "セントラルカロスの　ひょうか",
+    "translation": "Central Kalos Pokédex"
+  },
+  {
+    "index": 30,
+    "key": "XY_Game_0074_0030",
+    "original": "コーストカロスの　ひょうか",
+    "translation": "Coastal Kalos Pokédex"
+  },
+  {
+    "index": 31,
+    "key": "XY_Game_0074_0031",
+    "original": "マウンテンカロスの　ひょうか",
+    "translation": "Mountain Kalos Pokédex"
+  },
+  {
+    "index": 32,
+    "key": "XY_Game_0074_0032",
+    "original": "ぜんこくずかんの　ひょうか",
+    "translation": "National Pokédex"
+  },
+  {
+    "index": 33,
+    "key": "XY_Game_0074_0033",
+    "original": "さようなら",
+    "translation": "Log Out"
+  },
+  {
+    "index": 34,
+    "key": "XY_Game_0074_0034",
+    "original": "セントラルカロスの　ずかんを\nはかせに　ひょうか　してもらえます",
+    "translation": "Have the professor evaluate your progress\non the Central Kalos Pokédex."
+  },
+  {
+    "index": 35,
+    "key": "XY_Game_0074_0035",
+    "original": "コーストカロスの　ずかんを\nはかせに　ひょうか　してもらえます",
+    "translation": "Have the professor evaluate your progress\non the Coastal Kalos Pokédex."
+  },
+  {
+    "index": 36,
+    "key": "XY_Game_0074_0036",
+    "original": "マウンテンカロスの　ずかんを\nはかせに　ひょうか　してもらえます",
+    "translation": "Have the professor evaluate your progress\non the Mountain Kalos Pokédex."
+  },
+  {
+    "index": 37,
+    "key": "XY_Game_0074_0037",
+    "original": "カロスちほうの　ぜんこくずかんを\nはかせに　ひょうか　してもらえます",
+    "translation": "Have the professor evaluate your progress\non the National Pokédex of the Kalos region."
+  },
+  {
+    "index": 38,
+    "key": "XY_Game_0074_0038",
+    "original": "はかせのパソコンへの\nつうしんを　せつだん　します",
+    "translation": "Log out of the professor’s PC."
+  },
+  {
+    "index": 39,
+    "key": "XY_Game_0074_0039",
+    "original": "ほかの　ずかんも　ひょうか　する？",
+    "translation": "Check another Pokédex?"
+  }
+]

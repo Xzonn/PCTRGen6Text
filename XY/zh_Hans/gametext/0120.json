@@ -1,0 +1,242 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Game_0120_0000",
+    "original": "はい",
+    "translation": "想"
+  },
+  {
+    "index": 1,
+    "key": "XY_Game_0120_0001",
+    "original": "いいえ",
+    "translation": "不想"
+  },
+  {
+    "index": 2,
+    "key": "XY_Game_0120_0002",
+    "original": "ちゅうだん　しますか？",
+    "translation": "您想要退出吗？"
+  },
+  {
+    "index": 3,
+    "key": "XY_Game_0120_0003",
+    "original": "シングルバトル",
+    "translation": "单打对战"
+  },
+  {
+    "index": 4,
+    "key": "XY_Game_0120_0004",
+    "original": "ダブルバトル",
+    "translation": "双打对战"
+  },
+  {
+    "index": 5,
+    "key": "XY_Game_0120_0005",
+    "original": "トリプルバトル",
+    "translation": "三打对战"
+  },
+  {
+    "index": 6,
+    "key": "XY_Game_0120_0006",
+    "original": "ローテーションバトル",
+    "translation": "轮盘对战"
+  },
+  {
+    "index": 7,
+    "key": "XY_Game_0120_0007",
+    "original": "マルチバトル",
+    "translation": "多人对战"
+  },
+  {
+    "index": 8,
+    "key": "XY_Game_0120_0008",
+    "original": "ノーマルルール",
+    "translation": "普通规则"
+  },
+  {
+    "index": 9,
+    "key": "XY_Game_0120_0009",
+    "original": "フラットルール",
+    "translation": "标准规则"
+  },
+  {
+    "index": 10,
+    "key": "XY_Game_0120_0010",
+    "original": "せいげんなし",
+    "translation": "没有限制"
+  },
+  {
+    "index": 11,
+    "key": "XY_Game_0120_0011",
+    "original": "コロシアム",
+    "translation": "竞技场"
+  },
+  {
+    "index": 12,
+    "key": "XY_Game_0120_0012",
+    "original": "たたかうポケモン",
+    "translation": "参战的宝可梦"
+  },
+  {
+    "index": 13,
+    "key": "XY_Game_0120_0013",
+    "original": "バトルボックス",
+    "translation": "对战盒子"
+  },
+  {
+    "index": 14,
+    "key": "XY_Game_0120_0014",
+    "original": "てもちポケモン",
+    "translation": "队伍中的宝可梦"
+  },
+  {
+    "index": 15,
+    "key": "XY_Game_0120_0015",
+    "original": "[VAR FF00(0002)]♂[VAR FF00(0000)]",
+    "translation": "[VAR FF00(0002)]♂[VAR FF00(0000)]"
+  },
+  {
+    "index": 16,
+    "key": "XY_Game_0120_0016",
+    "original": "[VAR FF00(0001)]♀[VAR FF00(0000)]",
+    "translation": "[VAR FF00(0001)]♀[VAR FF00(0000)]"
+  },
+  {
+    "index": 17,
+    "key": "XY_Game_0120_0017",
+    "trash": true
+  },
+  {
+    "index": 18,
+    "key": "XY_Game_0120_0018",
+    "original": "L",
+    "translation": "L"
+  },
+  {
+    "index": 19,
+    "key": "XY_Game_0120_0019",
+    "original": "[VAR 0202(0000)]",
+    "translation": "[VAR 0202(0000)]",
+    "trash": true
+  },
+  {
+    "index": 20,
+    "key": "XY_Game_0120_0020",
+    "original": "たたかうばしょ",
+    "translation": "对战场所"
+  },
+  {
+    "index": 21,
+    "key": "XY_Game_0120_0021",
+    "original": "１ばん",
+    "translation": "一号"
+  },
+  {
+    "index": 22,
+    "key": "XY_Game_0120_0022",
+    "original": "２ばん",
+    "translation": "二号"
+  },
+  {
+    "index": 23,
+    "key": "XY_Game_0120_0023",
+    "original": "３ばん",
+    "translation": "三号"
+  },
+  {
+    "index": 24,
+    "key": "XY_Game_0120_0024",
+    "original": "４ばん",
+    "translation": "四号"
+  },
+  {
+    "index": 25,
+    "key": "XY_Game_0120_0025",
+    "original": "？？？",
+    "translation": "？？？"
+  },
+  {
+    "index": 26,
+    "key": "XY_Game_0120_0026",
+    "original": "ポケモンリスト",
+    "translation": "宝可梦列表"
+  },
+  {
+    "index": 27,
+    "key": "XY_Game_0120_0027",
+    "original": "バッグ",
+    "translation": "包包"
+  },
+  {
+    "index": 28,
+    "key": "XY_Game_0120_0028",
+    "original": "しょうぶかいし！",
+    "translation": "对战开始！"
+  },
+  {
+    "index": 29,
+    "key": "XY_Game_0120_0029",
+    "original": "それでは　さんかする　ポケモンを\nえらんで　ください",
+    "translation": "请选择将要参战的宝可梦。"
+  },
+  {
+    "index": 30,
+    "key": "XY_Game_0120_0030",
+    "original": "あいての　しゅうりょうを\nまっています……",
+    "translation": "正在等待另一个玩家完成……"
+  },
+  {
+    "index": 31,
+    "key": "XY_Game_0120_0031",
+    "original": "あいての　つごうが　わるいので\nたいせんを　ちゅうし　します",
+    "translation": "出现了故障，\n对战取消。"
+  },
+  {
+    "index": 32,
+    "key": "XY_Game_0120_0032",
+    "original": "じょうけんを　みたして　いないので\nさんか　できません",
+    "translation": "您没有满足条件，\n不能参加对战。"
+  },
+  {
+    "index": 33,
+    "key": "XY_Game_0120_0033",
+    "original": "じゅんびが　できるまで\nしばらく　おまちください",
+    "translation": "在所有准备工作完成之前，\n请先耐心等待。"
+  },
+  {
+    "index": 34,
+    "key": "XY_Game_0120_0034",
+    "original": "たいせんは　つよいですか？",
+    "translation": "您在对战中表现得怎么样呢？"
+  },
+  {
+    "index": 35,
+    "key": "XY_Game_0120_0035",
+    "original": "あいてが　いなくなりました……",
+    "translation": "对手已经离开了……"
+  },
+  {
+    "index": 36,
+    "key": "XY_Game_0120_0036",
+    "original": "つよい",
+    "translation": "很强"
+  },
+  {
+    "index": 37,
+    "key": "XY_Game_0120_0037",
+    "original": "ふつう",
+    "translation": "一般"
+  },
+  {
+    "index": 38,
+    "key": "XY_Game_0120_0038",
+    "original": "よわい",
+    "translation": "很弱"
+  },
+  {
+    "index": 39,
+    "key": "XY_Game_0120_0039",
+    "original": "ばしょが　けってい　するまで\nしばらく　おまちください",
+    "translation": "在所有人就位之前，\n请先耐心等待。"
+  }
+]

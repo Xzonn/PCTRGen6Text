@@ -1,0 +1,145 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Game_0035_0000",
+    "original": "つづきから　はじめる",
+    "translation": "继续冒险"
+  },
+  {
+    "index": 1,
+    "key": "XY_Game_0035_0001",
+    "original": "バッジ",
+    "translation": "道馆徽章"
+  },
+  {
+    "index": 2,
+    "key": "XY_Game_0035_0002",
+    "original": "こ",
+    "translation": "个"
+  },
+  {
+    "index": 3,
+    "key": "XY_Game_0035_0003",
+    "original": "ずかん",
+    "translation": "图鉴"
+  },
+  {
+    "index": 4,
+    "key": "XY_Game_0035_0004",
+    "original": "ひき",
+    "translation": "页"
+  },
+  {
+    "index": 5,
+    "key": "XY_Game_0035_0005",
+    "original": "プレイじかん",
+    "translation": "游戏时间"
+  },
+  {
+    "index": 6,
+    "key": "XY_Game_0035_0006",
+    "original": ":",
+    "translation": ":"
+  },
+  {
+    "index": 7,
+    "key": "XY_Game_0035_0007",
+    "original": "[VAR 0100(0000)]",
+    "translation": "[VAR 0100(0000)]",
+    "trash": true
+  },
+  {
+    "index": 8,
+    "key": "XY_Game_0035_0008",
+    "original": "[VAR 0105(0000)]",
+    "translation": "[VAR 0105(0000)]",
+    "trash": true
+  },
+  {
+    "index": 9,
+    "key": "XY_Game_0035_0009",
+    "original": "[VAR 0200(0000)]",
+    "translation": "[VAR 0200(0000)]",
+    "trash": true
+  },
+  {
+    "index": 10,
+    "key": "XY_Game_0035_0010",
+    "original": "[VAR 0202(0000)]",
+    "translation": "[VAR 0202(0000)]",
+    "trash": true
+  },
+  {
+    "index": 11,
+    "key": "XY_Game_0035_0011",
+    "original": "[VAR 0202(0000)]",
+    "translation": "[VAR 0202(0000)]",
+    "trash": true
+  },
+  {
+    "index": 12,
+    "key": "XY_Game_0035_0012",
+    "original": "[VAR 0201(0000)]",
+    "translation": "[VAR 0201(0000)]",
+    "trash": true
+  },
+  {
+    "index": 13,
+    "key": "XY_Game_0035_0013",
+    "original": "ポケモンリンク",
+    "translation": "宝可梦链接"
+  },
+  {
+    "index": 14,
+    "key": "XY_Game_0035_0014",
+    "original": "ふしぎな　おくりもの",
+    "translation": "神秘礼物"
+  },
+  {
+    "index": 15,
+    "key": "XY_Game_0035_0015",
+    "original": "ライブたいかい",
+    "translation": "现场大赛"
+  },
+  {
+    "index": 16,
+    "key": "XY_Game_0035_0016",
+    "trash": true
+  },
+  {
+    "index": 17,
+    "key": "XY_Game_0035_0017",
+    "original": "レポートの　ないようが\nきえてしまった！",
+    "translation": "存档已删除！"
+  },
+  {
+    "index": 18,
+    "key": "XY_Game_0035_0018",
+    "original": "すべての　セーブデータエリアを\nしょうきょ　しますか？",
+    "translation": "你想要将存档完全删除吗？"
+  },
+  {
+    "index": 19,
+    "key": "XY_Game_0035_0019",
+    "original": "しょうきょした　データは\nもとに　もどせません\\c\nそれでも　セーブデータエリアを\nしょうきょ　しますか？",
+    "translation": "存档一旦删除将无法恢复，\n确定要删除存档吗？"
+  },
+  {
+    "index": 20,
+    "key": "XY_Game_0035_0020",
+    "original": "はい",
+    "translation": "要"
+  },
+  {
+    "index": 21,
+    "key": "XY_Game_0035_0021",
+    "original": "いいえ",
+    "translation": "不要"
+  },
+  {
+    "index": 22,
+    "key": "XY_Game_0035_0022",
+    "original": "Ver. 1.5",
+    "translation": "Ver. 1.5 21/9/6"
+  }
+]

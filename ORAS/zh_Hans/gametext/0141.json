@@ -1,0 +1,1479 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Game_0141_0000",
+    "original": "[VAR BD00(0008,0000,0000)][VAR 0200(0000)]かいめの　アピール！[VAR BD01]\nどの　わざを　だす？",
+    "translation": "现在是表演环节第[VAR 0200(0000)]回合[VAR BD01]，你想\n让它使用什么招式呢？"
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Game_0141_0001",
+    "original": "[VAR 0200(0000)]かいめの　アピールには\nさんか　することが　できない！",
+    "translation": "不好意思啊，它是不能在\n这个回合表演的。"
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Game_0141_0002",
+    "original": "[VAR 0102(0000)]は\n[VAR 0107(0001)]で　アピール！",
+    "translation": "[VAR 0102(0000)]打算用一招[VAR 0107(0001)]来展现\n一下自己的魅力。"
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Game_0141_0003",
+    "original": "ほかの　ポケモンは\nわざを　つかった！",
+    "translation": "其他的宝可梦已经使用过招式了。"
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Game_0141_0004",
+    "original": "[VAR 0102(0000)]には\nみんなを　ながめることしか　できない！",
+    "translation": "[VAR 0102(0000)]现在除了观看其他宝可梦\n表演以外什么都做不了。"
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Game_0141_0005",
+    "trash": true
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Game_0141_0006",
+    "trash": true
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Game_0141_0007",
+    "trash": true
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Game_0141_0008",
+    "trash": true
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Game_0141_0009",
+    "original": "だけど　じゃま　されちゃった！",
+    "translation": "然而它并没有展现出\n预期的魅力来。"
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Game_0141_0010",
+    "original": "ほかの　ポケモンに　つられちゃった！",
+    "translation": "它受到了其他宝可梦的干扰。"
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Game_0141_0011",
+    "original": "だけど　しっぱいしちゃった！",
+    "translation": "然而它并没有成功。"
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Game_0141_0012",
+    "original": "いつもより　うまく　いった！",
+    "translation": "这招比平时的效果\n还要好呢。"
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Game_0141_0013",
+    "original": "アピールの　くみあわせに　きたい　していた\nかんきゃくが　めを　そらしちゃった！",
+    "translation": "观众本来是想看连锁招式的，结果\n注意力全都被它给转移了。"
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Game_0141_0014",
+    "original": "これまでの　しっぱいを\nいかして　がんばってみた！",
+    "translation": "它从之前的失败中吸取了教训，\n这次表现得特别好。"
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Game_0141_0015",
+    "original": "これいじょう　わざを\nだせなく　なっちゃった！",
+    "translation": "它现在已经用不出\n任何招式了。"
+  },
+  {
+    "index": 16,
+    "key": "ORAS_Game_0141_0016",
+    "original": "こわいくらい　うまく　いった！",
+    "translation": "这招的效果简直是\n好得吓人啊！"
+  },
+  {
+    "index": 17,
+    "key": "ORAS_Game_0141_0017",
+    "original": "めだっている　ポケモンと\nおなじくらい　がんばった！",
+    "translation": "这招的效果和目前领先的那只\n宝可梦的招式一样好呢。"
+  },
+  {
+    "index": 18,
+    "key": "ORAS_Game_0141_0018",
+    "original": "つぎの　アピールとの　くみあわせに\nかんきゃくの　きたいが　たかまる！",
+    "translation": "观众都很想在下一回合\n看到连锁招式。"
+  },
+  {
+    "index": 19,
+    "key": "ORAS_Game_0141_0019",
+    "original": "かなり　うまく　いった！",
+    "translation": "这招的效果还可以。"
+  },
+  {
+    "index": 20,
+    "key": "ORAS_Game_0141_0020",
+    "original": "ちょっとだけ　うまく　いった！",
+    "translation": "这招比平时的效果要\n稍微好一点。"
+  },
+  {
+    "index": 21,
+    "key": "ORAS_Game_0141_0021",
+    "trash": true
+  },
+  {
+    "index": 22,
+    "key": "ORAS_Game_0141_0022",
+    "trash": true
+  },
+  {
+    "index": 23,
+    "key": "ORAS_Game_0141_0023",
+    "trash": true
+  },
+  {
+    "index": 24,
+    "key": "ORAS_Game_0141_0024",
+    "trash": true
+  },
+  {
+    "index": 25,
+    "key": "ORAS_Game_0141_0025",
+    "trash": true
+  },
+  {
+    "index": 26,
+    "key": "ORAS_Game_0141_0026",
+    "trash": true
+  },
+  {
+    "index": 27,
+    "key": "ORAS_Game_0141_0027",
+    "trash": true
+  },
+  {
+    "index": 28,
+    "key": "ORAS_Game_0141_0028",
+    "trash": true
+  },
+  {
+    "index": 29,
+    "key": "ORAS_Game_0141_0029",
+    "trash": true
+  },
+  {
+    "index": 30,
+    "key": "ORAS_Game_0141_0030",
+    "trash": true
+  },
+  {
+    "index": 31,
+    "key": "ORAS_Game_0141_0031",
+    "trash": true
+  },
+  {
+    "index": 32,
+    "key": "ORAS_Game_0141_0032",
+    "trash": true
+  },
+  {
+    "index": 33,
+    "key": "ORAS_Game_0141_0033",
+    "trash": true
+  },
+  {
+    "index": 34,
+    "key": "ORAS_Game_0141_0034",
+    "original": "みんなの　アピールを　おなじくらいに　みせた！",
+    "translation": "所有登场的宝可梦好像\n都一样有魅力呢。"
+  },
+  {
+    "index": 35,
+    "key": "ORAS_Game_0141_0035",
+    "original": "[VAR 0102(0000)]の　アピールを　ひくくみせた！",
+    "translation": "[VAR 0102(0000)]的魅力下降了一些。"
+  },
+  {
+    "index": 36,
+    "key": "ORAS_Game_0141_0036",
+    "original": "[VAR 0102(0000)]より　めだっている\nアピールを　ひくくみせた！",
+    "translation": "比[VAR 0102(0000)]更受关注的那些宝可梦\n魅力下降了一些。"
+  },
+  {
+    "index": 37,
+    "key": "ORAS_Game_0141_0037",
+    "trash": true
+  },
+  {
+    "index": 38,
+    "key": "ORAS_Game_0141_0038",
+    "original": "[VAR 0102(0000)]の　アピールを　ひくくみせた！",
+    "translation": "[VAR 0102(0000)]的魅力下降了一些。"
+  },
+  {
+    "index": 39,
+    "key": "ORAS_Game_0141_0039",
+    "original": "みんなの　アピールを　とっても　ひくくみせた！",
+    "translation": "其他所有宝可梦的魅力\n都下降了很多。"
+  },
+  {
+    "index": 40,
+    "key": "ORAS_Game_0141_0040",
+    "trash": true
+  },
+  {
+    "index": 41,
+    "key": "ORAS_Game_0141_0041",
+    "original": "[VAR 0102(0000)]より　めだっている\nアピールを　ひくく　みせた！",
+    "translation": "比[VAR 0102(0000)]更受关注的那些宝可梦\n魅力下降了一些。"
+  },
+  {
+    "index": 42,
+    "key": "ORAS_Game_0141_0042",
+    "trash": true
+  },
+  {
+    "index": 43,
+    "key": "ORAS_Game_0141_0043",
+    "original": "じぶんいがいの　アピールを\nはんぶんくらいの　よさに　みせた！",
+    "translation": "这招让其他宝可梦的魅力\n都下降了一半。"
+  },
+  {
+    "index": 44,
+    "key": "ORAS_Game_0141_0044",
+    "original": "いままで　じゃまされた\nうっぷんを　はらして　めだった！",
+    "translation": "它把之前受到了干扰的怨念都\n化为了这次的出色表现。"
+  },
+  {
+    "index": 45,
+    "key": "ORAS_Game_0141_0045",
+    "original": "もう　アピールに\nさんか　できなくなった！",
+    "translation": "它已经没法使用别的招式来\n展现自己的魅力了。"
+  },
+  {
+    "index": 46,
+    "key": "ORAS_Game_0141_0046",
+    "original": "かんきゃくの　こころに　うったえ\nすごい　アピールになった！",
+    "translation": "观众被它迷人的魅力\n所深深感染了。"
+  },
+  {
+    "index": 47,
+    "key": "ORAS_Game_0141_0047",
+    "trash": true
+  },
+  {
+    "index": 48,
+    "key": "ORAS_Game_0141_0048",
+    "trash": true
+  },
+  {
+    "index": 49,
+    "key": "ORAS_Game_0141_0049",
+    "original": "[VAR 0102(0000)]と　おなじくらい　めだった！",
+    "translation": "它和领先着的[VAR 0102(0000)]好像\n一样有魅力呢。"
+  },
+  {
+    "index": 50,
+    "key": "ORAS_Game_0141_0050",
+    "trash": true
+  },
+  {
+    "index": 51,
+    "key": "ORAS_Game_0141_0051",
+    "original": "ぜんいんの　アピールと\nおなじくらいに　みせた！",
+    "translation": "所有登场的宝可梦好像\n都一样有魅力呢。"
+  },
+  {
+    "index": 52,
+    "key": "ORAS_Game_0141_0052",
+    "trash": true
+  },
+  {
+    "index": 53,
+    "key": "ORAS_Game_0141_0053",
+    "original": "このあと　アピールする　ポケモンのことが\nきになってきた！",
+    "translation": "它开始关注那些在它之后\n登场的宝可梦了。"
+  },
+  {
+    "index": 54,
+    "key": "ORAS_Game_0141_0054",
+    "original": "[VAR 0102(0000)]は　このあと\nアピール　できなく　なっちゃった！",
+    "translation": "[VAR 0102(0000)]在用过这招之后就不能\n再使用其他的招式了。"
+  },
+  {
+    "index": 55,
+    "key": "ORAS_Game_0141_0055",
+    "original": "ちょっとだけ　きもちが　おちついた！",
+    "translation": "它现在已经镇静下来了。"
+  },
+  {
+    "index": 56,
+    "key": "ORAS_Game_0141_0056",
+    "original": "ほかの　ポケモンが\nぜんぜん　きに　ならなく　なった！",
+    "translation": "它已经对其他宝可梦的\n招式不管不顾了。"
+  },
+  {
+    "index": 57,
+    "key": "ORAS_Game_0141_0057",
+    "original": "ほかの　ポケモンを　おどろかしてみた！",
+    "translation": "它把其他的宝可梦都\n给吓了一跳。"
+  },
+  {
+    "index": 58,
+    "key": "ORAS_Game_0141_0058",
+    "original": "みんなの　めを　くらませてみた！",
+    "translation": "它吸引了一下观众的目光。"
+  },
+  {
+    "index": 59,
+    "key": "ORAS_Game_0141_0059",
+    "original": "かんきゃくは　[VAR 0102(0000)]から\nめを　そらしちゃった！",
+    "translation": "观众把目光从[VAR 0102(0000)]\n身上移开了。"
+  },
+  {
+    "index": 60,
+    "key": "ORAS_Game_0141_0060",
+    "original": "[VAR 0102(0000)]は　きんちょう　しちゃった！",
+    "translation": "[VAR 0102(0000)]开始紧张了。"
+  },
+  {
+    "index": 61,
+    "key": "ORAS_Game_0141_0061",
+    "original": "アピールが　まだの　ポケモンを\nきんちょう　させてみた！",
+    "translation": "它把还没有登场的宝可梦\n都给气了一下。"
+  },
+  {
+    "index": 62,
+    "key": "ORAS_Game_0141_0062",
+    "original": "ちょうしが　いい　ポケモンを\nからかってみた！",
+    "translation": "它把那些自信心爆棚的宝可梦\n都给嘲讽了一遍。"
+  },
+  {
+    "index": 63,
+    "key": "ORAS_Game_0141_0063",
+    "original": "[VAR 0102(0000)]の　ちょうしが\nもとに　もどっちゃった！",
+    "translation": "[VAR 0102(0000)]的自信心下降了一大截。"
+  },
+  {
+    "index": 64,
+    "key": "ORAS_Game_0141_0064",
+    "original": "めだっている　[VAR 0102(0000)]は\nさらに　はりきった！",
+    "translation": "领先着的[VAR 0102(0000)]在展现自己的\n魅力方面较劲了脑汁。"
+  },
+  {
+    "index": 65,
+    "key": "ORAS_Game_0141_0065",
+    "original": "めだっていない　[VAR 0102(0000)]は\nがんばりまくった！",
+    "translation": "[VAR 0102(0000)]并没有领先太多，不过\n它还是尽自己全力了。"
+  },
+  {
+    "index": 66,
+    "key": "ORAS_Game_0141_0066",
+    "original": "まえの　ポケモンたちに\nまけないくらい　はりきった！",
+    "translation": "它所表现出的魅力和之前登场过的\n所有宝可梦一样多呢。"
+  },
+  {
+    "index": 67,
+    "key": "ORAS_Game_0141_0067",
+    "original": "[VAR 0102(0000)]は　アピールを\nうまく　みせられなかった！",
+    "translation": "然而[VAR 0102(0000)]并没有把自己的\n魅力给展现出来。"
+  },
+  {
+    "index": 68,
+    "key": "ORAS_Game_0141_0068",
+    "original": "まえの　ポケモンと\nおなじくらい　はりきった！",
+    "translation": "它所表现出的魅力和之前刚登场的\n宝可梦一样多呢。"
+  },
+  {
+    "index": 69,
+    "key": "ORAS_Game_0141_0069",
+    "original": "[VAR 0102(0000)]の　アピールは\nうまく　みせられなかった！",
+    "translation": "然而[VAR 0102(0000)]并没有把自己的\n魅力给展现出来。"
+  },
+  {
+    "index": 70,
+    "key": "ORAS_Game_0141_0070",
+    "original": "[VAR 0102(0000)]の　アピールは\nすこし　うまく　いった！",
+    "translation": "[VAR 0102(0000)]稍微展现出了\n一点魅力来。"
+  },
+  {
+    "index": 71,
+    "key": "ORAS_Game_0141_0071",
+    "original": "[VAR 0102(0000)]の　アピールは\nまあまあ　うまく　いった！",
+    "translation": "[VAR 0102(0000)]展现出了不少魅力来。"
+  },
+  {
+    "index": 72,
+    "key": "ORAS_Game_0141_0072",
+    "original": "[VAR 0102(0000)]の　アピールは\nとても　うまく　いった！",
+    "translation": "[VAR 0102(0000)]的魅力都已经\n要爆棚了！"
+  },
+  {
+    "index": 73,
+    "key": "ORAS_Game_0141_0073",
+    "original": "[VAR 0102(0000)]の　アピールは\nあまり　うまく　いかなかった！",
+    "translation": "[VAR 0102(0000)]没怎么把魅力\n展现出来。"
+  },
+  {
+    "index": 74,
+    "key": "ORAS_Game_0141_0074",
+    "original": "[VAR 0102(0000)]の　アピールは\nすこし　うまく　いった！",
+    "translation": "[VAR 0102(0000)]稍微展现出了\n一点魅力来。"
+  },
+  {
+    "index": 75,
+    "key": "ORAS_Game_0141_0075",
+    "original": "[VAR 0102(0000)]の　アピールは\nまあまあ　うまく　いった！",
+    "translation": "[VAR 0102(0000)]展现出了不少魅力来。"
+  },
+  {
+    "index": 76,
+    "key": "ORAS_Game_0141_0076",
+    "original": "[VAR 0102(0000)]の　アピールは\nかなり　うまく　いった！",
+    "translation": "[VAR 0102(0000)]展现出了很多魅力来。"
+  },
+  {
+    "index": 77,
+    "key": "ORAS_Game_0141_0077",
+    "original": "[VAR 0102(0000)]の　アピールは\nとても　うまく　いった！",
+    "translation": "[VAR 0102(0000)]的魅力都已经\n要爆棚了！"
+  },
+  {
+    "index": 78,
+    "key": "ORAS_Game_0141_0078",
+    "original": "まえの　ポケモンと\nおなじタイプで　きにいられた！",
+    "translation": "看到了和之前同一属性的招式，\n观众都快要兴奋死了。"
+  },
+  {
+    "index": 79,
+    "key": "ORAS_Game_0141_0079",
+    "original": "まえの　ポケモンより　だいぶ　めだった！",
+    "translation": "它的魅力完全盖过了刚刚登场的\n那只宝可梦呢！"
+  },
+  {
+    "index": 80,
+    "key": "ORAS_Game_0141_0080",
+    "original": "まえの　ポケモンより　うまく　できなかった！",
+    "translation": "然而它的表现并没有超过刚刚\n登场的那只宝可梦呢……"
+  },
+  {
+    "index": 81,
+    "key": "ORAS_Game_0141_0081",
+    "original": "[VAR 0102(0000)]の　ちょうしが\nいつもより　あがった！",
+    "translation": "[VAR 0102(0000)]比平常更有自信了。"
+  },
+  {
+    "index": 82,
+    "key": "ORAS_Game_0141_0082",
+    "original": "[VAR 0102(0000)]は　ちょうしが　よくて\nぜっこうの　アピールに　なった！",
+    "translation": "[VAR 0102(0000)]充满自信的样子让它的\n表演特别得成功。"
+  },
+  {
+    "index": 83,
+    "key": "ORAS_Game_0141_0083",
+    "original": "つぎの　アピールを　はやく　しようと\nまえに　でた！",
+    "translation": "它跑到队伍前面了，下回合\n会更早登场。"
+  },
+  {
+    "index": 84,
+    "key": "ORAS_Game_0141_0084",
+    "original": "つぎの　アピールを　おそく　しようと\nいっぽ　さがった！",
+    "translation": "它跑到队伍后面了，下回合\n会更晚登场。"
+  },
+  {
+    "index": 85,
+    "key": "ORAS_Game_0141_0085",
+    "original": "つぎの　ターンの　じゅんばんを\nおかしく　した！",
+    "translation": "它把下回合的登场顺序\n都给打乱了。"
+  },
+  {
+    "index": 86,
+    "key": "ORAS_Game_0141_0086",
+    "trash": true
+  },
+  {
+    "index": 87,
+    "key": "ORAS_Game_0141_0087",
+    "original": "まえの　アピールとの　くみあわせが\nかんきゃくに　きにいって　もらえた！",
+    "translation": "这套连锁招式在观众中引起了\n很大的轰动。"
+  },
+  {
+    "index": 88,
+    "key": "ORAS_Game_0141_0088",
+    "trash": true
+  },
+  {
+    "index": 89,
+    "key": "ORAS_Game_0141_0089",
+    "trash": true
+  },
+  {
+    "index": 90,
+    "key": "ORAS_Game_0141_0090",
+    "original": "[VAR 0102(0000)]は　なんとか　めを　そらした！",
+    "translation": "[VAR 0102(0000)]避开了它的目光。"
+  },
+  {
+    "index": 91,
+    "key": "ORAS_Game_0141_0091",
+    "original": "[VAR 0102(0000)]は　そっちを　みなくて　すんだ！",
+    "translation": "[VAR 0102(0000)]成功地把它\n无视掉了。"
+  },
+  {
+    "index": 92,
+    "key": "ORAS_Game_0141_0092",
+    "trash": true
+  },
+  {
+    "index": 93,
+    "key": "ORAS_Game_0141_0093",
+    "trash": true
+  },
+  {
+    "index": 94,
+    "key": "ORAS_Game_0141_0094",
+    "trash": true
+  },
+  {
+    "index": 95,
+    "key": "ORAS_Game_0141_0095",
+    "original": "[VAR 0102(0000)]は　きを　とられて\nしたを　むいちゃった！",
+    "translation": "[VAR 0102(0000)]的注意力被转移走了，\n它把头低了下来。"
+  },
+  {
+    "index": 96,
+    "key": "ORAS_Game_0141_0096",
+    "original": "[VAR 0102(0000)]は　きを　とられて\nふりかえっちゃった！",
+    "translation": "[VAR 0102(0000)]的注意力被转移走了，\n它把身子给转过去了。"
+  },
+  {
+    "index": 97,
+    "key": "ORAS_Game_0141_0097",
+    "original": "[VAR 0102(0000)]は　おもわず\nこえを　あげちゃった！",
+    "translation": "[VAR 0102(0000)]不由自主地\n叫出来了。"
+  },
+  {
+    "index": 98,
+    "key": "ORAS_Game_0141_0098",
+    "original": "[VAR 0102(0000)]は　おもわず\nとびあがっちゃった！",
+    "translation": "[VAR 0102(0000)]不由自主地\n跳起来了。"
+  },
+  {
+    "index": 99,
+    "key": "ORAS_Game_0141_0099",
+    "original": "[VAR 0102(0000)]は　きを　とられて\nひっくりかえっちゃった！",
+    "translation": "[VAR 0102(0000)]的注意力被转移走了，\n它把自己给摔了个狗啃泥。"
+  },
+  {
+    "index": 100,
+    "key": "ORAS_Game_0141_0100",
+    "original": "[VAR 0102(0000)]は　きんちょうして\nアピールが　できなかった！",
+    "translation": "[VAR 0102(0000)]紧张得都不敢动了。"
+  },
+  {
+    "index": 101,
+    "key": "ORAS_Game_0141_0101",
+    "original": "でも　しっぱい　しちゃった！",
+    "translation": "然而它并没有成功。"
+  },
+  {
+    "index": 102,
+    "key": "ORAS_Game_0141_0102",
+    "original": "でも　きんちょう　させることが　できなかった！",
+    "translation": "然而它并没有让其他的\n宝可梦感到紧张。"
+  },
+  {
+    "index": 103,
+    "key": "ORAS_Game_0141_0103",
+    "original": "でも　だれも　きんちょう　しなかった！",
+    "translation": "然而它并没有让任何宝可梦\n感到紧张。"
+  },
+  {
+    "index": 104,
+    "key": "ORAS_Game_0141_0104",
+    "trash": true
+  },
+  {
+    "index": 105,
+    "key": "ORAS_Game_0141_0105",
+    "original": "でも　ちょうしは　あがらなかった……",
+    "translation": "然而它并没有把自信心\n给建立起来……"
+  },
+  {
+    "index": 106,
+    "key": "ORAS_Game_0141_0106",
+    "original": "ちょうしが　よく　なくて\nあまり　うまく　できなかった……",
+    "translation": "它并没有把自己的魅力充分表现出啦，\n因为它的自信有些不足……"
+  },
+  {
+    "index": 107,
+    "key": "ORAS_Game_0141_0107",
+    "original": "[VAR 0102(0000)]は　へっちゃら！",
+    "translation": "[VAR 0102(0000)]没有受到任何影响。"
+  },
+  {
+    "index": 108,
+    "key": "ORAS_Game_0141_0108",
+    "original": "[VAR 0102(0000)]は　おなじアピールを\nつづけて　がっかり　された！",
+    "translation": "观众们并不是很想看到[VAR 0102(0000)]连续两个\n回合使用同一个招式。"
+  },
+  {
+    "index": 109,
+    "key": "ORAS_Game_0141_0109",
+    "original": "[VAR 0102(0000)]の　[VAR 01A2(0002)]に\nかんきゃくが　もりあがった！",
+    "translation": "观众们都对[VAR 0102(0000)]的[VAR 01A2(0002)]\n赞赏有加。"
+  },
+  {
+    "index": 110,
+    "key": "ORAS_Game_0141_0110",
+    "original": "[VAR 0102(0000)]の　[VAR 01A2(0002)]は\nここでは　うけなかった　みたい……",
+    "translation": "然而观众们并没有感受到\n[VAR 0102(0000)]的[VAR 01A2(0002)]呢。"
+  },
+  {
+    "index": 111,
+    "key": "ORAS_Game_0141_0111",
+    "original": "[VAR 0102(0000)]の　[VAR 01A2(0002)]に\nかんきゃくは　もう　メロメロな　ふんいきだ",
+    "translation": "观众们都已经被[VAR 0102(0000)]的[VAR 01A2(0002)]\n给征服了！"
+  },
+  {
+    "index": 112,
+    "key": "ORAS_Game_0141_0112",
+    "original": "[VAR 0102(0000)]は　つぎの　アピールに\nさんか　できなくなった！",
+    "translation": "[VAR 0102(0000)]在下个回合不能使用\n任何招式了。"
+  },
+  {
+    "index": 113,
+    "key": "ORAS_Game_0141_0113",
+    "original": "かんきゃくの　ちゅうもくを　あつめて\n[VAR 01A2(0002)]に　めが　むけられないようにした！",
+    "translation": "它把观众们的目光全都吸引到自己身上来了，\n观众已经不看其他的宝可梦了。"
+  },
+  {
+    "index": 114,
+    "key": "ORAS_Game_0141_0114",
+    "original": "かんきゃくは　[VAR 0102(0000)]を\nちゅうもく　しつづけている！",
+    "translation": "观众们根本就无法把目光从\n[VAR 0102(0000)]身上移走。"
+  },
+  {
+    "index": 115,
+    "key": "ORAS_Game_0141_0115",
+    "original": "[VAR 0102(0000)]の　[VAR 01A2(0002)]には\nめが　むけられなかった……",
+    "translation": "观众们根本就没有感受到[VAR 0102(0000)]的\n[VAR 01A2(0002)]呢……"
+  },
+  {
+    "index": 116,
+    "key": "ORAS_Game_0141_0116",
+    "trash": true
+  },
+  {
+    "index": 117,
+    "key": "ORAS_Game_0141_0117",
+    "trash": true
+  },
+  {
+    "index": 118,
+    "key": "ORAS_Game_0141_0118",
+    "trash": true
+  },
+  {
+    "index": 119,
+    "key": "ORAS_Game_0141_0119",
+    "trash": true
+  },
+  {
+    "index": 120,
+    "key": "ORAS_Game_0141_0120",
+    "trash": true
+  },
+  {
+    "index": 121,
+    "key": "ORAS_Game_0141_0121",
+    "original": "かっこよさ",
+    "translation": "帅气"
+  },
+  {
+    "index": 122,
+    "key": "ORAS_Game_0141_0122",
+    "original": "うつくしさ",
+    "translation": "美丽"
+  },
+  {
+    "index": 123,
+    "key": "ORAS_Game_0141_0123",
+    "original": "かわいさ",
+    "translation": "可爱"
+  },
+  {
+    "index": 124,
+    "key": "ORAS_Game_0141_0124",
+    "original": "かしこさ",
+    "translation": "聪明"
+  },
+  {
+    "index": 125,
+    "key": "ORAS_Game_0141_0125",
+    "original": "たくましさ",
+    "translation": "强壮"
+  },
+  {
+    "index": 126,
+    "key": "ORAS_Game_0141_0126",
+    "trash": true
+  },
+  {
+    "index": 127,
+    "key": "ORAS_Game_0141_0127",
+    "trash": true
+  },
+  {
+    "index": 128,
+    "key": "ORAS_Game_0141_0128",
+    "trash": true
+  },
+  {
+    "index": 129,
+    "key": "ORAS_Game_0141_0129",
+    "trash": true
+  },
+  {
+    "index": 130,
+    "key": "ORAS_Game_0141_0130",
+    "trash": true
+  },
+  {
+    "index": 131,
+    "key": "ORAS_Game_0141_0131",
+    "trash": true
+  },
+  {
+    "index": 132,
+    "key": "ORAS_Game_0141_0132",
+    "trash": true
+  },
+  {
+    "index": 133,
+    "key": "ORAS_Game_0141_0133",
+    "trash": true
+  },
+  {
+    "index": 134,
+    "key": "ORAS_Game_0141_0134",
+    "trash": true
+  },
+  {
+    "index": 135,
+    "key": "ORAS_Game_0141_0135",
+    "trash": true
+  },
+  {
+    "index": 136,
+    "key": "ORAS_Game_0141_0136",
+    "original": "つうしん　たいきちゅう！",
+    "translation": "通信暂停中……"
+  },
+  {
+    "index": 137,
+    "key": "ORAS_Game_0141_0137",
+    "trash": true
+  },
+  {
+    "index": 138,
+    "key": "ORAS_Game_0141_0138",
+    "original": "ポケモン",
+    "translation": "宝可梦"
+  },
+  {
+    "index": 139,
+    "key": "ORAS_Game_0141_0139",
+    "original": "トレーナー",
+    "translation": "训练家"
+  },
+  {
+    "index": 140,
+    "key": "ORAS_Game_0141_0140",
+    "original": "[VAR 0102(0000)]",
+    "translation": "[VAR 0102(0000)]",
+    "trash": true
+  },
+  {
+    "index": 141,
+    "key": "ORAS_Game_0141_0141",
+    "original": "[VAR 0100(0000)]",
+    "translation": "[VAR 0100(0000)]",
+    "trash": true
+  },
+  {
+    "index": 142,
+    "key": "ORAS_Game_0141_0142",
+    "original": "[VAR 0107(0000)]",
+    "translation": "[VAR 0107(0000)]",
+    "trash": true
+  },
+  {
+    "index": 143,
+    "key": "ORAS_Game_0141_0143",
+    "original": "アピール",
+    "translation": "表演点数"
+  },
+  {
+    "index": 144,
+    "key": "ORAS_Game_0141_0144",
+    "original": "ぼうがい",
+    "translation": "妨害点数"
+  },
+  {
+    "index": 145,
+    "key": "ORAS_Game_0141_0145",
+    "trash": true
+  },
+  {
+    "index": 146,
+    "key": "ORAS_Game_0141_0146",
+    "trash": true
+  },
+  {
+    "index": 147,
+    "key": "ORAS_Game_0141_0147",
+    "trash": true
+  },
+  {
+    "index": 148,
+    "key": "ORAS_Game_0141_0148",
+    "original": "めだっている　[VAR 0102(0000)]に\nかいじょうが　もりあがった！",
+    "translation": "[VAR 0102(0000)]出众的表演都把\n观众给惊呆了！"
+  },
+  {
+    "index": 149,
+    "key": "ORAS_Game_0141_0149",
+    "original": "[VAR 0102(0000)]の　がんばりに\nかいじょうが　もりあがった！",
+    "translation": "[VAR 0102(0000)]大胆的表演都把\n观众给惊呆了！"
+  },
+  {
+    "index": 150,
+    "key": "ORAS_Game_0141_0150",
+    "original": "[VAR 0102(0000)]から　とめどない\nかっこよさが　にじみでる！",
+    "translation": "[VAR 0102(0000)]简直是帅气十足啊！"
+  },
+  {
+    "index": 151,
+    "key": "ORAS_Game_0141_0151",
+    "original": "[VAR 0102(0000)]の　やんごとない\nうつくしさが　きわだつ！",
+    "translation": "[VAR 0102(0000)]的美简直是倾国倾城啊！"
+  },
+  {
+    "index": 152,
+    "key": "ORAS_Game_0141_0152",
+    "original": "[VAR 0102(0000)]の　おさえきれない\nかわいさが　ばくはつする！",
+    "translation": "[VAR 0102(0000)]都快把观众\n给萌化了。"
+  },
+  {
+    "index": 153,
+    "key": "ORAS_Game_0141_0153",
+    "original": "[VAR 0102(0000)]から　はかりしれない\nかしこさが　あふれでる！",
+    "translation": "[VAR 0102(0000)]的智慧令观众\n佩服不已。"
+  },
+  {
+    "index": 154,
+    "key": "ORAS_Game_0141_0154",
+    "original": "[VAR 0102(0000)]から　すさまじい\nたくましさが　ほとばしる！",
+    "translation": "[VAR 0102(0000)]强壮的身姿令观众\n十分羡慕。"
+  },
+  {
+    "index": 155,
+    "key": "ORAS_Game_0141_0155",
+    "original": "いまだ！　ライブアピール",
+    "translation": "好了，展示才艺的时候到了！"
+  },
+  {
+    "index": 156,
+    "key": "ORAS_Game_0141_0156",
+    "original": "スマートシャイニーロード",
+    "translation": "潇洒闪亮之路"
+  },
+  {
+    "index": 157,
+    "key": "ORAS_Game_0141_0157",
+    "original": "グレースシャイニーロード",
+    "translation": "优雅闪亮之路"
+  },
+  {
+    "index": 158,
+    "key": "ORAS_Game_0141_0158",
+    "original": "ラブリーシャイニーロード",
+    "translation": "可爱闪亮之路"
+  },
+  {
+    "index": 159,
+    "key": "ORAS_Game_0141_0159",
+    "original": "ジニアスシャイニーロード",
+    "translation": "天才闪亮之路"
+  },
+  {
+    "index": 160,
+    "key": "ORAS_Game_0141_0160",
+    "original": "パワフルシャイニーロード",
+    "translation": "强大闪亮之路"
+  },
+  {
+    "index": 161,
+    "key": "ORAS_Game_0141_0161",
+    "original": "どうどうたるしんげき",
+    "translation": "霸气的推进"
+  },
+  {
+    "index": 162,
+    "key": "ORAS_Game_0141_0162",
+    "original": "そうごんなるよあけ",
+    "translation": "宁静的黎明"
+  },
+  {
+    "index": 163,
+    "key": "ORAS_Game_0141_0163",
+    "original": "かれんなるしょうげき",
+    "translation": "可爱的猛冲"
+  },
+  {
+    "index": 164,
+    "key": "ORAS_Game_0141_0164",
+    "original": "そうめいなるいって",
+    "translation": "聪明的一招"
+  },
+  {
+    "index": 165,
+    "key": "ORAS_Game_0141_0165",
+    "original": "くっきょうなるてっぽうだま",
+    "translation": "强大的子弹"
+  },
+  {
+    "index": 166,
+    "key": "ORAS_Game_0141_0166",
+    "original": "スマートインザスカイ",
+    "translation": "潇洒之空"
+  },
+  {
+    "index": 167,
+    "key": "ORAS_Game_0141_0167",
+    "original": "グレースインザスカイ",
+    "translation": "优雅之空"
+  },
+  {
+    "index": 168,
+    "key": "ORAS_Game_0141_0168",
+    "original": "ラブリーインザスカイ",
+    "translation": "可爱之空"
+  },
+  {
+    "index": 169,
+    "key": "ORAS_Game_0141_0169",
+    "original": "ジニアスインザスカイ",
+    "translation": "天才之空"
+  },
+  {
+    "index": 170,
+    "key": "ORAS_Game_0141_0170",
+    "original": "パワフルインザスカイ",
+    "translation": "强大之空"
+  },
+  {
+    "index": 171,
+    "key": "ORAS_Game_0141_0171",
+    "original": "ポイズンクアッドＳ",
+    "translation": "毒之四分音符S"
+  },
+  {
+    "index": 172,
+    "key": "ORAS_Game_0141_0172",
+    "original": "ベノムカルテットＧ",
+    "translation": "毒之四重奏G"
+  },
+  {
+    "index": 173,
+    "key": "ORAS_Game_0141_0173",
+    "original": "バブルサラウンドＬ",
+    "translation": "水泡缠绕L"
+  },
+  {
+    "index": 174,
+    "key": "ORAS_Game_0141_0174",
+    "original": "アシッドエレメントＧ",
+    "translation": "酸性元素G"
+  },
+  {
+    "index": 175,
+    "key": "ORAS_Game_0141_0175",
+    "original": "トキシックフォースＰ",
+    "translation": "剧毒之力P"
+  },
+  {
+    "index": 176,
+    "key": "ORAS_Game_0141_0176",
+    "original": "レイジングジアース",
+    "translation": "爆发的大地"
+  },
+  {
+    "index": 177,
+    "key": "ORAS_Game_0141_0177",
+    "original": "あらぶるだいちのいぶき",
+    "translation": "暴地的呼吸"
+  },
+  {
+    "index": 178,
+    "key": "ORAS_Game_0141_0178",
+    "original": "ぐらぐらグラウンド",
+    "translation": "颤动的大地"
+  },
+  {
+    "index": 179,
+    "key": "ORAS_Game_0141_0179",
+    "original": "プレートテクトニクス",
+    "translation": "漂移的板块"
+  },
+  {
+    "index": 180,
+    "key": "ORAS_Game_0141_0180",
+    "original": "きょうれつなたてゆれ",
+    "translation": "剧烈的摇晃"
+  },
+  {
+    "index": 181,
+    "key": "ORAS_Game_0141_0181",
+    "original": "ブレイキングザコモンズ",
+    "translation": "蒸蒸日上的校舍"
+  },
+  {
+    "index": 182,
+    "key": "ORAS_Game_0141_0182",
+    "original": "とどろきのフーガ",
+    "translation": "低吟的赋格"
+  },
+  {
+    "index": 183,
+    "key": "ORAS_Game_0141_0183",
+    "original": "やまびこボンバー",
+    "translation": "回声轰炸机"
+  },
+  {
+    "index": 184,
+    "key": "ORAS_Game_0141_0184",
+    "original": "アンビエントワールド",
+    "translation": "环绕的世界"
+  },
+  {
+    "index": 185,
+    "key": "ORAS_Game_0141_0185",
+    "original": "ロック＆プリズナー",
+    "translation": "岩壁&囚犯"
+  },
+  {
+    "index": 186,
+    "key": "ORAS_Game_0141_0186",
+    "original": "クールメタモルフォーゼ",
+    "translation": "帅气的变形"
+  },
+  {
+    "index": 187,
+    "key": "ORAS_Game_0141_0187",
+    "original": "ビューティフルアドベント",
+    "translation": "美丽的到来"
+  },
+  {
+    "index": 188,
+    "key": "ORAS_Game_0141_0188",
+    "original": "スイートバースデイ",
+    "translation": "甜美的生日"
+  },
+  {
+    "index": 189,
+    "key": "ORAS_Game_0141_0189",
+    "original": "ワイズエマージェンス",
+    "translation": "智慧的浮现"
+  },
+  {
+    "index": 190,
+    "key": "ORAS_Game_0141_0190",
+    "original": "ハードトランスフォーム",
+    "translation": "强硬的变形"
+  },
+  {
+    "index": 191,
+    "key": "ORAS_Game_0141_0191",
+    "original": "ハウスオブザカース",
+    "translation": "被诅咒的屋子"
+  },
+  {
+    "index": 192,
+    "key": "ORAS_Game_0141_0192",
+    "original": "あくむのせんれい",
+    "translation": "噩梦的洗礼"
+  },
+  {
+    "index": 193,
+    "key": "ORAS_Game_0141_0193",
+    "original": "うしみつカーニバル",
+    "translation": "三更的狂欢"
+  },
+  {
+    "index": 194,
+    "key": "ORAS_Game_0141_0194",
+    "original": "わざわいのじゅつしき",
+    "translation": "灾祸的术式"
+  },
+  {
+    "index": 195,
+    "key": "ORAS_Game_0141_0195",
+    "original": "あびきょうかんゆうぎ",
+    "translation": "哀鸣的游戏"
+  },
+  {
+    "index": 196,
+    "key": "ORAS_Game_0141_0196",
+    "original": "ふうりんかざんだん",
+    "translation": "风林火山弹"
+  },
+  {
+    "index": 197,
+    "key": "ORAS_Game_0141_0197",
+    "original": "きょくじつしょうてんだん",
+    "translation": "旭日东升弹"
+  },
+  {
+    "index": 198,
+    "key": "ORAS_Game_0141_0198",
+    "original": "ちょとつもうしんだん",
+    "translation": "一往无前弹"
+  },
+  {
+    "index": 199,
+    "key": "ORAS_Game_0141_0199",
+    "original": "しんらばんしょうだん",
+    "translation": "森罗万象弹"
+  },
+  {
+    "index": 200,
+    "key": "ORAS_Game_0141_0200",
+    "original": "しっぷうじんらいだん",
+    "translation": "疾风迅雷弹"
+  },
+  {
+    "index": 201,
+    "key": "ORAS_Game_0141_0201",
+    "original": "スマートヒートアクシス",
+    "translation": "潇洒的热轴"
+  },
+  {
+    "index": 202,
+    "key": "ORAS_Game_0141_0202",
+    "original": "グレースヒートアクシス",
+    "translation": "优雅的热轴"
+  },
+  {
+    "index": 203,
+    "key": "ORAS_Game_0141_0203",
+    "original": "ラブリーヒートアクシス",
+    "translation": "可爱的热轴"
+  },
+  {
+    "index": 204,
+    "key": "ORAS_Game_0141_0204",
+    "original": "ジニアスヒートアクシス",
+    "translation": "天才的热轴"
+  },
+  {
+    "index": 205,
+    "key": "ORAS_Game_0141_0205",
+    "original": "パワフルヒートアクシス",
+    "translation": "强大的热轴"
+  },
+  {
+    "index": 206,
+    "key": "ORAS_Game_0141_0206",
+    "original": "スマートブレッシングレイン",
+    "translation": "潇洒的好雨"
+  },
+  {
+    "index": 207,
+    "key": "ORAS_Game_0141_0207",
+    "original": "グレースブレッシングレイン",
+    "translation": "优雅的好雨"
+  },
+  {
+    "index": 208,
+    "key": "ORAS_Game_0141_0208",
+    "original": "ラブリーブレッシングレイン",
+    "translation": "可爱的好雨"
+  },
+  {
+    "index": 209,
+    "key": "ORAS_Game_0141_0209",
+    "original": "ジニアスブレッシングレイン",
+    "translation": "天才的好雨"
+  },
+  {
+    "index": 210,
+    "key": "ORAS_Game_0141_0210",
+    "original": "パワフルブレッシングレイン",
+    "translation": "强大的好雨"
+  },
+  {
+    "index": 211,
+    "key": "ORAS_Game_0141_0211",
+    "original": "スマートフラワーガーデン",
+    "translation": "潇洒的花园"
+  },
+  {
+    "index": 212,
+    "key": "ORAS_Game_0141_0212",
+    "original": "グレースフラワーガーデン",
+    "translation": "优雅的花园"
+  },
+  {
+    "index": 213,
+    "key": "ORAS_Game_0141_0213",
+    "original": "ラブリーフラワーガーデン",
+    "translation": "可爱的花园"
+  },
+  {
+    "index": 214,
+    "key": "ORAS_Game_0141_0214",
+    "original": "ジニアスフラワーガーデン",
+    "translation": "天才的花园"
+  },
+  {
+    "index": 215,
+    "key": "ORAS_Game_0141_0215",
+    "original": "パワフルフラワーガーデン",
+    "translation": "强大的花园"
+  },
+  {
+    "index": 216,
+    "key": "ORAS_Game_0141_0216",
+    "original": "せんこうのクロニクル",
+    "translation": "闪光的编年史"
+  },
+  {
+    "index": 217,
+    "key": "ORAS_Game_0141_0217",
+    "original": "でんえいのアポカリプス",
+    "translation": "电光的启示录"
+  },
+  {
+    "index": 218,
+    "key": "ORAS_Game_0141_0218",
+    "original": "きらめきのラプソディ",
+    "translation": "光辉的狂想曲"
+  },
+  {
+    "index": 219,
+    "key": "ORAS_Game_0141_0219",
+    "original": "でんかいのヒストリア",
+    "translation": "电场的史学"
+  },
+  {
+    "index": 220,
+    "key": "ORAS_Game_0141_0220",
+    "original": "ばくらいのファンタズム",
+    "translation": "水雷的幻象"
+  },
+  {
+    "index": 221,
+    "key": "ORAS_Game_0141_0221",
+    "original": "ロンド",
+    "translation": "回旋曲"
+  },
+  {
+    "index": 222,
+    "key": "ORAS_Game_0141_0222",
+    "original": "アンセム",
+    "translation": "赞美诗"
+  },
+  {
+    "index": 223,
+    "key": "ORAS_Game_0141_0223",
+    "original": "ララバイ",
+    "translation": "摇篮曲"
+  },
+  {
+    "index": 224,
+    "key": "ORAS_Game_0141_0224",
+    "original": "メヌエット",
+    "translation": "小步舞"
+  },
+  {
+    "index": 225,
+    "key": "ORAS_Game_0141_0225",
+    "original": "ブルース",
+    "translation": "布鲁斯"
+  },
+  {
+    "index": 226,
+    "key": "ORAS_Game_0141_0226",
+    "original": "フリージングスマート",
+    "translation": "严寒的潇洒"
+  },
+  {
+    "index": 227,
+    "key": "ORAS_Game_0141_0227",
+    "original": "アイシクルグレース",
+    "translation": "冰柱般的优雅"
+  },
+  {
+    "index": 228,
+    "key": "ORAS_Game_0141_0228",
+    "original": "ダイヤモンドラブリー",
+    "translation": "钻石般的可爱"
+  },
+  {
+    "index": 229,
+    "key": "ORAS_Game_0141_0229",
+    "original": "アブソリュートジニアス",
+    "translation": "绝对零度的天才"
+  },
+  {
+    "index": 230,
+    "key": "ORAS_Game_0141_0230",
+    "original": "ブリザードパワフル",
+    "translation": "暴风雪般的强大"
+  },
+  {
+    "index": 231,
+    "key": "ORAS_Game_0141_0231",
+    "original": "しゅうまつのけしん",
+    "translation": "终结的化身"
+  },
+  {
+    "index": 232,
+    "key": "ORAS_Game_0141_0232",
+    "original": "おうじゃのひんかく",
+    "translation": "帝王的品德"
+  },
+  {
+    "index": 233,
+    "key": "ORAS_Game_0141_0233",
+    "original": "じょうねつのごんげ",
+    "translation": "激情的化身"
+  },
+  {
+    "index": 234,
+    "key": "ORAS_Game_0141_0234",
+    "original": "けんじゃのしょうめい",
+    "translation": "贤者的证明"
+  },
+  {
+    "index": 235,
+    "key": "ORAS_Game_0141_0235",
+    "original": "きょういのだいこうしゃ",
+    "translation": "令人吃惊的代理人"
+  },
+  {
+    "index": 236,
+    "key": "ORAS_Game_0141_0236",
+    "original": "ゲツメイノチカイ",
+    "translation": "明月之誓"
+  },
+  {
+    "index": 237,
+    "key": "ORAS_Game_0141_0237",
+    "original": "ケイゲツノセカイ",
+    "translation": "桂月之世"
+  },
+  {
+    "index": 238,
+    "key": "ORAS_Game_0141_0238",
+    "original": "ツキヨノイザナイ",
+    "translation": "月夜之邀"
+  },
+  {
+    "index": 239,
+    "key": "ORAS_Game_0141_0239",
+    "original": "ツキヨミノシラベ",
+    "translation": "月读之审"
+  },
+  {
+    "index": 240,
+    "key": "ORAS_Game_0141_0240",
+    "original": "ツキカゲノウレイ",
+    "translation": "月影之愁"
+  },
+  {
+    "index": 241,
+    "key": "ORAS_Game_0141_0241",
+    "original": "すまーと★アドベンチャー",
+    "translation": "潇洒★冒险"
+  },
+  {
+    "index": 242,
+    "key": "ORAS_Game_0141_0242",
+    "original": "ぐれーす★ファンタジー",
+    "translation": "优雅★幻想"
+  },
+  {
+    "index": 243,
+    "key": "ORAS_Game_0141_0243",
+    "original": "らぶりー★ワンダリング",
+    "translation": "可爱★漫步"
+  },
+  {
+    "index": 244,
+    "key": "ORAS_Game_0141_0244",
+    "original": "じにあす★ムーブメント",
+    "translation": "天才★运动"
+  },
+  {
+    "index": 245,
+    "key": "ORAS_Game_0141_0245",
+    "original": "ぱわふる★ジャーニー",
+    "translation": "强大★旅程"
+  },
+  {
+    "index": 246,
+    "key": "ORAS_Game_0141_0246",
+    "original": "ライブアピールは　かいじょうを\nかんどうに　つつみこんだ……！",
+    "translation": "它出色的表演震撼了会场里\n所有的观众！"
+  },
+  {
+    "index": 247,
+    "key": "ORAS_Game_0141_0247",
+    "original": "わざの　こうかや　アピールの　ひょうかで\nアピールの　じゅんばんが　いれかわります！",
+    "translation": "下一回合的登场顺序将由参赛者的\n魅力和招式效果决定。"
+  },
+  {
+    "index": 248,
+    "key": "ORAS_Game_0141_0248",
+    "original": "ノーマルランク",
+    "translation": "普通"
+  },
+  {
+    "index": 249,
+    "key": "ORAS_Game_0141_0249",
+    "original": "スーパーランク",
+    "translation": "超级"
+  },
+  {
+    "index": 250,
+    "key": "ORAS_Game_0141_0250",
+    "original": "ハイパーランク",
+    "translation": "高级"
+  },
+  {
+    "index": 251,
+    "key": "ORAS_Game_0141_0251",
+    "original": "マスターランク",
+    "translation": "大师级"
+  },
+  {
+    "index": 252,
+    "key": "ORAS_Game_0141_0252",
+    "original": "[VAR BD00(0008,0000,0000)][VAR 0200(0000)]かいめ　さいごの　アピール！[VAR BD01]\nどの　わざを　だす？",
+    "translation": "现在是[VAR BD00(0008,0000,0000)]表演环节最后的第[VAR 0200(0000)]回合[VAR BD01]了，\n你想让它使用什么招式呢？"
+  },
+  {
+    "index": 253,
+    "key": "ORAS_Game_0141_0253",
+    "original": "トレーナー",
+    "translation": "训练家"
+  }
+]

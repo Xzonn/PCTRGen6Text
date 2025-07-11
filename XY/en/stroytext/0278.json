@@ -1,0 +1,90 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Story_0278_0000",
+    "original": "ようこそ！　このさき\n１３ばんどうろで　ございます",
+    "translation": "Hi there! You’ll find Route 13\nright through this gate!"
+  },
+  {
+    "index": 1,
+    "key": "XY_Story_0278_0001",
+    "original": "ミアレシティに　いきたいのに\nていでんで　ゲートが　とじてるの……\\c\nでも　１３ばんどうろに\nカロスはつでんしょが　あるのに\\r\nていでん　って　おかしくない？",
+    "translation": "I need to get to Lumiose City, but the gate is\nclosed due to a power outage...\\c\nHow could a power outage happen, anyway?\\c\nI mean, the Kalos Power Plant is right there\non Route 13!"
+  },
+  {
+    "index": 2,
+    "key": "XY_Story_0278_0002",
+    "original": "ポケモンが　つくった\nでんきを　うばうだなんて……\\r\nフレアだん　ひどすぎっ！！",
+    "translation": "Team Flare was stealing the energy\ncreated by Pokémon?\\r\nWhat a terrible bunch of thugs they are!"
+  },
+  {
+    "index": 3,
+    "key": "XY_Story_0278_0003",
+    "trash": true
+  },
+  {
+    "index": 4,
+    "key": "XY_Story_0278_0004",
+    "trash": true
+  },
+  {
+    "index": 5,
+    "key": "XY_Story_0278_0005",
+    "original": "オラ！\nもってけ！",
+    "translation": "Hey, yo!\nTake this!"
+  },
+  {
+    "index": 6,
+    "key": "XY_Story_0278_0006",
+    "original": "くろいヘドロは　どくタイプの\nポケモンに　もたせておけ！\\c\nそれか　トリックの　わざで\nあいての　ポケモンに\\r\nもたせるのも　ありだな！",
+    "translation": "Wanna see something awesome? Try giving\nBlack Sludge to one of your Poison-type Pokémon.\\c\nYou can also totally mess with opponents by using\nthe Trick move to force it on one of their Pokémon\\r\nthat isn’t a Poison type."
+  },
+  {
+    "index": 7,
+    "key": "XY_Story_0278_0007",
+    "original": "たたかいのとき　とくせいによって\nすがたが　かわる　ポケモンがいるんだ",
+    "translation": "Did you know that some Pokémon can change their\nappearance in battle depending on their Ability?"
+  },
+  {
+    "index": 8,
+    "key": "XY_Story_0278_0008",
+    "original": "まっていたわ！",
+    "translation": "How dare you keep us waiting!"
+  },
+  {
+    "index": 9,
+    "key": "XY_Story_0278_0009",
+    "original": "あはは！　おどろかせて　ゴメン\\c\nまっていた　わけではなくて\nプラターヌはかせに　たのまれて\\r\nはつでんしょに　いこうと　してたんだ\\c\nこのさき　１３ばんどうろと\nミアレシティを　つなぐ　ゲートが\\r\nなぞの　ていでんで　とじているからね\\r\nちょうさを　しないとね",
+    "translation": "Ha! Just kidding, Trainer!\nWe weren’t really waiting for you.\\c\nWe were on our way to the Power\nPlant at Professor Sycamore’s request.\\c\nBut the gate connecting Lumiose City\nto Route 13 has been shut by a\\r\nmysterious power outage.\\c\nWe have to investigate."
+  },
+  {
+    "index": 10,
+    "key": "XY_Story_0278_0010",
+    "original": "さて　セントラルカロス\nコーストカロス　とくれば\\r\nおつぎは　なにかしら！？",
+    "translation": "Hey! So there’s Central Kalos\nand Coastal Kalos, right?\\r\nCan you tell me what comes next?"
+  },
+  {
+    "index": 11,
+    "key": "XY_Story_0278_0011",
+    "original": "こたえを　いってしまうけれど\nマウンテンカロス　なんだよね\\c\nということで　ポケモンずかんを\nまた　パワーアップ　させますね",
+    "translation": "I’m just going to give you the answer.\nIt’s Mountain Kalos.\\c\nSo I’m going to take this opportunity\nand power up your Pokédex again."
+  },
+  {
+    "index": 12,
+    "key": "XY_Story_0278_0012",
+    "original": "[VAR 0100(0000)]の　ポケモンずかんに\nマウンテンカロスずかんが\\r\nあたらしく　ついか　された！",
+    "translation": "The Mountain Kalos Pokédex has now been added\nto [VAR 0100(0000)]’s Pokédex!"
+  },
+  {
+    "index": 13,
+    "key": "XY_Story_0278_0013",
+    "original": "ポケモンずかんの　メニューに\nマウンテンカロスずかんが　ふえたから\\r\nタッチして　えらんでみてね！",
+    "translation": "The Mountain Kalos Pokédex has been\nadded to your Pokédex menu.\\r\nJust tap it to check it out, OK?"
+  },
+  {
+    "index": 14,
+    "key": "XY_Story_0278_0014",
+    "original": "あなた……　ちょっと\nおとなの　かおに　なったかしら……？\\c\nなんてね！　それでは　おいとまするわ\nボン　ヴォヤージュ！",
+    "translation": "You know... You look different somehow.\nYour face seems more...mature?\\c\nHa ha! Just joshing with you!\nI’ll be taking my leave now! Bon voyage!"
+  }
+]

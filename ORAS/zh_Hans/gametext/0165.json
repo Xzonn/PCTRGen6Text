@@ -1,0 +1,1000 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Game_0165_0000",
+    "original": "はつどうちゅう",
+    "translation": "使用中"
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Game_0165_0001",
+    "original": "フィールドパワー",
+    "translation": "地图用O力量"
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Game_0165_0002",
+    "original": "バトルパワー",
+    "translation": "对战用O力量"
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Game_0165_0003",
+    "original": "じぶん",
+    "translation": "自己"
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Game_0165_0004",
+    "original": "あいて",
+    "translation": "别人"
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Game_0165_0005",
+    "original": "やめる",
+    "translation": "取消"
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Game_0165_0006",
+    "original": "じぶんに　つかう",
+    "translation": "对自己使用"
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Game_0165_0007",
+    "original": "あいてに　つかう",
+    "translation": "对别人使用"
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Game_0165_0008",
+    "original": "[VAR 0110(0000)]",
+    "translation": "[VAR 0110(0000)]",
+    "trash": true
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Game_0165_0009",
+    "original": "[VAR 0100(0000)]さんが　[VAR 0110(0001)]　を　はつどうちゅう！",
+    "translation": "[VAR 0100(0000)]已经在使用[VAR 0110(0001)]了。"
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Game_0165_0010",
+    "original": "[VAR 0201(0000)]:[VAR 0201(0001)]",
+    "translation": "[VAR 0201(0000)]:[VAR 0201(0001)]"
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Game_0165_0011",
+    "original": "×",
+    "translation": "×"
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Game_0165_0012",
+    "original": "[VAR 0201(0000)]",
+    "translation": "[VAR 0201(0000)]",
+    "trash": true
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Game_0165_0013",
+    "original": "ひつような　パワー",
+    "translation": "所需能量"
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Game_0165_0014",
+    "original": "あいてに　つかう\nOパワーを　えらんでください",
+    "translation": "请选择对别人使用的O力量的种类。"
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Game_0165_0015",
+    "original": "Lv.1",
+    "translation": "Lv. 1"
+  },
+  {
+    "index": 16,
+    "key": "ORAS_Game_0165_0016",
+    "original": "Lv.2",
+    "translation": "Lv. 2"
+  },
+  {
+    "index": 17,
+    "key": "ORAS_Game_0165_0017",
+    "original": "Lv.3",
+    "translation": "Lv. 3"
+  },
+  {
+    "index": 18,
+    "key": "ORAS_Game_0165_0018",
+    "original": "S",
+    "translation": "S"
+  },
+  {
+    "index": 19,
+    "key": "ORAS_Game_0165_0019",
+    "original": "MAX",
+    "translation": "MAX"
+  },
+  {
+    "index": 20,
+    "key": "ORAS_Game_0165_0020",
+    "original": "そうぐうパワー",
+    "translation": "遭遇之力"
+  },
+  {
+    "index": 21,
+    "key": "ORAS_Game_0165_0021",
+    "original": "おんみつパワー",
+    "translation": "潜入之力"
+  },
+  {
+    "index": 22,
+    "key": "ORAS_Game_0165_0022",
+    "original": "タマゴふかパワー",
+    "translation": "孵化之力"
+  },
+  {
+    "index": 23,
+    "key": "ORAS_Game_0165_0023",
+    "original": "なつきパワー",
+    "translation": "亲密之力"
+  },
+  {
+    "index": 24,
+    "key": "ORAS_Game_0165_0024",
+    "original": "やすうりパワー",
+    "translation": "减价之力"
+  },
+  {
+    "index": 25,
+    "key": "ORAS_Game_0165_0025",
+    "original": "HPかいふくパワー",
+    "translation": "HP回复之力"
+  },
+  {
+    "index": 26,
+    "key": "ORAS_Game_0165_0026",
+    "original": "PPかいふくパワー",
+    "translation": "PP回复之力"
+  },
+  {
+    "index": 27,
+    "key": "ORAS_Game_0165_0027",
+    "original": "ぜんかいパワー",
+    "translation": "全回复之力"
+  },
+  {
+    "index": 28,
+    "key": "ORAS_Game_0165_0028",
+    "original": "けいけんちパワー",
+    "translation": "经验之力"
+  },
+  {
+    "index": 29,
+    "key": "ORAS_Game_0165_0029",
+    "original": "おこづかいパワー",
+    "translation": "零花钱之力"
+  },
+  {
+    "index": 30,
+    "key": "ORAS_Game_0165_0030",
+    "original": "ほかくパワー",
+    "translation": "收服之力"
+  },
+  {
+    "index": 31,
+    "key": "ORAS_Game_0165_0031",
+    "original": "きゅうしょパワー",
+    "translation": "要害之力"
+  },
+  {
+    "index": 32,
+    "key": "ORAS_Game_0165_0032",
+    "original": "こうげきパワー",
+    "translation": "攻击之力"
+  },
+  {
+    "index": 33,
+    "key": "ORAS_Game_0165_0033",
+    "original": "ぼうぎょパワー",
+    "translation": "防御之力"
+  },
+  {
+    "index": 34,
+    "key": "ORAS_Game_0165_0034",
+    "original": "すばやさパワー",
+    "translation": "速度之力"
+  },
+  {
+    "index": 35,
+    "key": "ORAS_Game_0165_0035",
+    "original": "とくこうパワー",
+    "translation": "特攻之力"
+  },
+  {
+    "index": 36,
+    "key": "ORAS_Game_0165_0036",
+    "original": "とくぼうパワー",
+    "translation": "特防之力"
+  },
+  {
+    "index": 37,
+    "key": "ORAS_Game_0165_0037",
+    "original": "めいちゅうパワー",
+    "translation": "命中之力"
+  },
+  {
+    "index": 38,
+    "key": "ORAS_Game_0165_0038",
+    "original": "そうぐうパワー　Lv.1",
+    "translation": "遭遇之力 Lv. 1"
+  },
+  {
+    "index": 39,
+    "key": "ORAS_Game_0165_0039",
+    "original": "そうぐうパワー　Lv.2",
+    "translation": "遭遇之力 Lv. 2"
+  },
+  {
+    "index": 40,
+    "key": "ORAS_Game_0165_0040",
+    "original": "そうぐうパワー　Lv.3",
+    "translation": "遭遇之力 Lv. 3"
+  },
+  {
+    "index": 41,
+    "key": "ORAS_Game_0165_0041",
+    "original": "おんみつパワー　Lv.1",
+    "translation": "潜入之力 Lv. 1"
+  },
+  {
+    "index": 42,
+    "key": "ORAS_Game_0165_0042",
+    "original": "おんみつパワー　Lv.2",
+    "translation": "潜入之力 Lv. 2"
+  },
+  {
+    "index": 43,
+    "key": "ORAS_Game_0165_0043",
+    "original": "おんみつパワー　Lv.3",
+    "translation": "潜入之力 Lv. 3"
+  },
+  {
+    "index": 44,
+    "key": "ORAS_Game_0165_0044",
+    "original": "タマゴふかパワー　Lv.1",
+    "translation": "孵化之力 Lv. 1"
+  },
+  {
+    "index": 45,
+    "key": "ORAS_Game_0165_0045",
+    "original": "タマゴふかパワー　Lv.2",
+    "translation": "孵化之力 Lv. 2"
+  },
+  {
+    "index": 46,
+    "key": "ORAS_Game_0165_0046",
+    "original": "タマゴふかパワー　Lv.3",
+    "translation": "孵化之力 Lv. 3"
+  },
+  {
+    "index": 47,
+    "key": "ORAS_Game_0165_0047",
+    "original": "タマゴふかパワー　S",
+    "translation": "孵化之力 S"
+  },
+  {
+    "index": 48,
+    "key": "ORAS_Game_0165_0048",
+    "original": "タマゴふかパワー　MAX",
+    "translation": "孵化之力 MAX"
+  },
+  {
+    "index": 49,
+    "key": "ORAS_Game_0165_0049",
+    "original": "なつきパワー　Lv.1",
+    "translation": "亲密之力 Lv. 1"
+  },
+  {
+    "index": 50,
+    "key": "ORAS_Game_0165_0050",
+    "original": "なつきパワー　Lv.2",
+    "translation": "亲密之力 Lv. 2"
+  },
+  {
+    "index": 51,
+    "key": "ORAS_Game_0165_0051",
+    "original": "なつきパワー　Lv.3",
+    "translation": "亲密之力 Lv. 3"
+  },
+  {
+    "index": 52,
+    "key": "ORAS_Game_0165_0052",
+    "original": "なつきパワー　S",
+    "translation": "亲密之力 S"
+  },
+  {
+    "index": 53,
+    "key": "ORAS_Game_0165_0053",
+    "original": "なつきパワー　MAX",
+    "translation": "亲密之力 MAX"
+  },
+  {
+    "index": 54,
+    "key": "ORAS_Game_0165_0054",
+    "original": "やすうりパワー　Lv.1",
+    "translation": "减价之力 Lv. 1"
+  },
+  {
+    "index": 55,
+    "key": "ORAS_Game_0165_0055",
+    "original": "やすうりパワー　Lv.2",
+    "translation": "减价之力 Lv. 2"
+  },
+  {
+    "index": 56,
+    "key": "ORAS_Game_0165_0056",
+    "original": "やすうりパワー　Lv.3",
+    "translation": "减价之力 Lv. 3"
+  },
+  {
+    "index": 57,
+    "key": "ORAS_Game_0165_0057",
+    "original": "やすうりパワー　S",
+    "translation": "减价之力 S"
+  },
+  {
+    "index": 58,
+    "key": "ORAS_Game_0165_0058",
+    "original": "やすうりパワー　MAX",
+    "translation": "减价之力 MAX"
+  },
+  {
+    "index": 59,
+    "key": "ORAS_Game_0165_0059",
+    "original": "HPかいふくパワー　Lv.1",
+    "translation": "HP回复之力 Lv. 1"
+  },
+  {
+    "index": 60,
+    "key": "ORAS_Game_0165_0060",
+    "original": "HPかいふくパワー　Lv.2",
+    "translation": "HP回复之力 Lv. 2"
+  },
+  {
+    "index": 61,
+    "key": "ORAS_Game_0165_0061",
+    "original": "HPかいふくパワー　Lv.3",
+    "translation": "HP回复之力 Lv. 3"
+  },
+  {
+    "index": 62,
+    "key": "ORAS_Game_0165_0062",
+    "original": "PPかいふくパワー　Lv.1",
+    "translation": "PP回复之力 Lv. 1"
+  },
+  {
+    "index": 63,
+    "key": "ORAS_Game_0165_0063",
+    "original": "PPかいふくパワー　Lv.2",
+    "translation": "PP回复之力 Lv. 2"
+  },
+  {
+    "index": 64,
+    "key": "ORAS_Game_0165_0064",
+    "original": "PPかいふくパワー　Lv.3",
+    "translation": "PP回复之力 Lv. 3"
+  },
+  {
+    "index": 65,
+    "key": "ORAS_Game_0165_0065",
+    "original": "ぜんかいパワー",
+    "translation": "全回复之力"
+  },
+  {
+    "index": 66,
+    "key": "ORAS_Game_0165_0066",
+    "original": "けいけんちパワー　Lv.1",
+    "translation": "经验之力 Lv. 1"
+  },
+  {
+    "index": 67,
+    "key": "ORAS_Game_0165_0067",
+    "original": "けいけんちパワー　Lv.2",
+    "translation": "经验之力 Lv. 2"
+  },
+  {
+    "index": 68,
+    "key": "ORAS_Game_0165_0068",
+    "original": "けいけんちパワー　Lv.3",
+    "translation": "经验之力 Lv. 3"
+  },
+  {
+    "index": 69,
+    "key": "ORAS_Game_0165_0069",
+    "original": "けいけんちパワー　S",
+    "translation": "经验之力 S"
+  },
+  {
+    "index": 70,
+    "key": "ORAS_Game_0165_0070",
+    "original": "けいけんちパワー　MAX",
+    "translation": "经验之力 MAX"
+  },
+  {
+    "index": 71,
+    "key": "ORAS_Game_0165_0071",
+    "original": "おこづかいパワー　Lv.1",
+    "translation": "零花钱之力 Lv. 1"
+  },
+  {
+    "index": 72,
+    "key": "ORAS_Game_0165_0072",
+    "original": "おこづかいパワー　Lv.2",
+    "translation": "零花钱之力 Lv. 2"
+  },
+  {
+    "index": 73,
+    "key": "ORAS_Game_0165_0073",
+    "original": "おこづかいパワー　Lv.3",
+    "translation": "零花钱之力 Lv. 3"
+  },
+  {
+    "index": 74,
+    "key": "ORAS_Game_0165_0074",
+    "original": "おこづかいパワー　S",
+    "translation": "零花钱之力 S"
+  },
+  {
+    "index": 75,
+    "key": "ORAS_Game_0165_0075",
+    "original": "おこづかいパワー　MAX",
+    "translation": "零花钱之力 MAX"
+  },
+  {
+    "index": 76,
+    "key": "ORAS_Game_0165_0076",
+    "original": "ほかくパワー　Lv.1",
+    "translation": "收服之力 Lv. 1"
+  },
+  {
+    "index": 77,
+    "key": "ORAS_Game_0165_0077",
+    "original": "ほかくパワー　Lv.2",
+    "translation": "收服之力 Lv. 2"
+  },
+  {
+    "index": 78,
+    "key": "ORAS_Game_0165_0078",
+    "original": "ほかくパワー　Lv.3",
+    "translation": "收服之力 Lv. 3"
+  },
+  {
+    "index": 79,
+    "key": "ORAS_Game_0165_0079",
+    "original": "ほかくパワー　S",
+    "translation": "收服之力 S"
+  },
+  {
+    "index": 80,
+    "key": "ORAS_Game_0165_0080",
+    "original": "ほかくパワー　MAX",
+    "translation": "收服之力 MAX"
+  },
+  {
+    "index": 81,
+    "key": "ORAS_Game_0165_0081",
+    "original": "きゅうしょパワー　Lv.1",
+    "translation": "要害之力 Lv. 1"
+  },
+  {
+    "index": 82,
+    "key": "ORAS_Game_0165_0082",
+    "original": "きゅうしょパワー　Lv.2",
+    "translation": "要害之力 Lv. 2"
+  },
+  {
+    "index": 83,
+    "key": "ORAS_Game_0165_0083",
+    "original": "きゅうしょパワー　Lv.3",
+    "translation": "要害之力 Lv. 3"
+  },
+  {
+    "index": 84,
+    "key": "ORAS_Game_0165_0084",
+    "original": "こうげきパワー　Lv.1",
+    "translation": "攻击之力 Lv. 1"
+  },
+  {
+    "index": 85,
+    "key": "ORAS_Game_0165_0085",
+    "original": "こうげきパワー　Lv.2",
+    "translation": "攻击之力 Lv. 2"
+  },
+  {
+    "index": 86,
+    "key": "ORAS_Game_0165_0086",
+    "original": "こうげきパワー　Lv.3",
+    "translation": "攻击之力 Lv. 3"
+  },
+  {
+    "index": 87,
+    "key": "ORAS_Game_0165_0087",
+    "original": "ぼうぎょパワー　Lv.1",
+    "translation": "防御之力 Lv. 1"
+  },
+  {
+    "index": 88,
+    "key": "ORAS_Game_0165_0088",
+    "original": "ぼうぎょパワー　Lv.2",
+    "translation": "防御之力 Lv. 2"
+  },
+  {
+    "index": 89,
+    "key": "ORAS_Game_0165_0089",
+    "original": "ぼうぎょパワー　Lv.3",
+    "translation": "防御之力 Lv. 3"
+  },
+  {
+    "index": 90,
+    "key": "ORAS_Game_0165_0090",
+    "original": "すばやさパワー　Lv.1",
+    "translation": "速度之力 Lv. 1"
+  },
+  {
+    "index": 91,
+    "key": "ORAS_Game_0165_0091",
+    "original": "すばやさパワー　Lv.2",
+    "translation": "速度之力 Lv. 2"
+  },
+  {
+    "index": 92,
+    "key": "ORAS_Game_0165_0092",
+    "original": "すばやさパワー　Lv.3",
+    "translation": "速度之力 Lv. 3"
+  },
+  {
+    "index": 93,
+    "key": "ORAS_Game_0165_0093",
+    "original": "とくこうパワー　Lv.1",
+    "translation": "特攻之力 Lv. 1"
+  },
+  {
+    "index": 94,
+    "key": "ORAS_Game_0165_0094",
+    "original": "とくこうパワー　Lv.2",
+    "translation": "特攻之力 Lv. 2"
+  },
+  {
+    "index": 95,
+    "key": "ORAS_Game_0165_0095",
+    "original": "とくこうパワー　Lv.3",
+    "translation": "特攻之力 Lv. 3"
+  },
+  {
+    "index": 96,
+    "key": "ORAS_Game_0165_0096",
+    "original": "とくぼうパワー　Lv.1",
+    "translation": "特防之力 Lv. 1"
+  },
+  {
+    "index": 97,
+    "key": "ORAS_Game_0165_0097",
+    "original": "とくぼうパワー　Lv.2",
+    "translation": "特防之力 Lv. 2"
+  },
+  {
+    "index": 98,
+    "key": "ORAS_Game_0165_0098",
+    "original": "とくぼうパワー　Lv.3",
+    "translation": "特防之力 Lv. 3"
+  },
+  {
+    "index": 99,
+    "key": "ORAS_Game_0165_0099",
+    "original": "めいちゅうパワー　Lv.1",
+    "translation": "命中之力 Lv. 1"
+  },
+  {
+    "index": 100,
+    "key": "ORAS_Game_0165_0100",
+    "original": "めいちゅうパワー　Lv.2",
+    "translation": "命中之力 Lv. 2"
+  },
+  {
+    "index": 101,
+    "key": "ORAS_Game_0165_0101",
+    "original": "めいちゅうパワー　Lv.3",
+    "translation": "命中之力 Lv. 3"
+  },
+  {
+    "index": 102,
+    "key": "ORAS_Game_0165_0102",
+    "original": "やせいの　ポケモンと　すこし\nそうぐうしやすく　なります\nこうかは　3ふん　です",
+    "translation": "稍稍增加遭遇野生宝可梦的机率，\n效果持续3分钟。"
+  },
+  {
+    "index": 103,
+    "key": "ORAS_Game_0165_0103",
+    "original": "やせいの　ポケモンと　とても\nそうぐうしやすく　なります\nこうかは　3ふん　です",
+    "translation": "增加遭遇野生宝可梦的机率，\n效果持续3分钟。"
+  },
+  {
+    "index": 104,
+    "key": "ORAS_Game_0165_0104",
+    "original": "やせいの　ポケモンと　かなり\nそうぐうしやすく　なります\nこうかは　3ふん　です",
+    "translation": "大大增加遭遇野生宝可梦的机率，\n效果持续3分钟。"
+  },
+  {
+    "index": 105,
+    "key": "ORAS_Game_0165_0105",
+    "original": "やせいの　ポケモンと　すこし\nそうぐうしづらく　なります\nこうかは　3ふん　です",
+    "translation": "稍稍降低遭遇野生宝可梦的机率，\n效果持续3分钟。"
+  },
+  {
+    "index": 106,
+    "key": "ORAS_Game_0165_0106",
+    "original": "やせいの　ポケモンと　とても\nそうぐうしづらく　なります\nこうかは　3ふん　です",
+    "translation": "降低遭遇野生宝可梦的机率，\n效果持续3分钟。"
+  },
+  {
+    "index": 107,
+    "key": "ORAS_Game_0165_0107",
+    "original": "やせいの　ポケモンと　かなり\nそうぐうしづらく　なります\nこうかは　3ふん　です",
+    "translation": "大大降低遭遇野生宝可梦的机率，\n效果持续3分钟。"
+  },
+  {
+    "index": 108,
+    "key": "ORAS_Game_0165_0108",
+    "original": "あるいているときに　タマゴが\nすこし　かえりやすく　なります\nこうかは　3ふん　です",
+    "translation": "稍微加快蛋孵化的速度，\n效果持续3分钟。"
+  },
+  {
+    "index": 109,
+    "key": "ORAS_Game_0165_0109",
+    "original": "あるいているときに　タマゴが\nとても　かえりやすく　なります\nこうかは　3ふん　です",
+    "translation": "加快蛋孵化的速度，\n效果持续3分钟。"
+  },
+  {
+    "index": 110,
+    "key": "ORAS_Game_0165_0110",
+    "original": "あるいているときに　タマゴが\nかなり　かえりやすく　なります\nこうかは　3ふん　です",
+    "translation": "大大加快蛋孵化的速度，\n效果持续3分钟。"
+  },
+  {
+    "index": 111,
+    "key": "ORAS_Game_0165_0111",
+    "original": "あるいているときに　タマゴが\nかなり　かえりやすく　なります\nこうかは　8ふん　です",
+    "translation": "大大加快蛋孵化的速度，\n效果持续8分钟。"
+  },
+  {
+    "index": 112,
+    "key": "ORAS_Game_0165_0112",
+    "original": "あるいているときに　タマゴが\nかなり　かえりやすく　なります\nこうかは　60ふん　です",
+    "translation": "大大加快蛋孵化的速度，\n效果持续60分钟。"
+  },
+  {
+    "index": 113,
+    "key": "ORAS_Game_0165_0113",
+    "original": "ポケモンが　すこし\nなつきやすく　なります\nこうかは　3ふん　です",
+    "translation": "稍稍加快宝可梦亲密度增长的速度，\n效果持续3分钟。"
+  },
+  {
+    "index": 114,
+    "key": "ORAS_Game_0165_0114",
+    "original": "ポケモンが　とても\nなつきやすく　なります\nこうかは　3ふん　です",
+    "translation": "加快宝可梦亲密度增长的速度，\n效果持续3分钟。"
+  },
+  {
+    "index": 115,
+    "key": "ORAS_Game_0165_0115",
+    "original": "ポケモンが　かなり\nなつきやすく　なります\nこうかは　3ふん　です",
+    "translation": "大大加快宝可梦亲密度增长的速度，\n效果持续3分钟。"
+  },
+  {
+    "index": 116,
+    "key": "ORAS_Game_0165_0116",
+    "original": "ポケモンが　かなり\nなつきやすく　なります\nこうかは　8ふん　です",
+    "translation": "大大加快宝可梦亲密度增长的速度，\n效果持续8分钟。"
+  },
+  {
+    "index": 117,
+    "key": "ORAS_Game_0165_0117",
+    "original": "ポケモンが　かなり\nなつきやすく　なります\nこうかは　60ふん　です",
+    "translation": "大大加快宝可梦亲密度增长的速度，\n效果持续60分钟。"
+  },
+  {
+    "index": 118,
+    "key": "ORAS_Game_0165_0118",
+    "original": "フレンドリィショップが\n10％オフの　やすうりを　します\nこうかは　3ふん　です",
+    "translation": "友好商店出售的商品会打九折，\n效果持续3分钟。"
+  },
+  {
+    "index": 119,
+    "key": "ORAS_Game_0165_0119",
+    "original": "フレンドリィショップが\n25％オフの　やすうりを　します\nこうかは　3ふん　です",
+    "translation": "友好商店出售的商品会打七五折，\n效果持续3分钟。"
+  },
+  {
+    "index": 120,
+    "key": "ORAS_Game_0165_0120",
+    "original": "フレンドリィショップが\n50％オフの　やすうりを　します\nこうかは　3ふん　です",
+    "translation": "友好商店出售的商品会打五折，\n效果持续3分钟。"
+  },
+  {
+    "index": 121,
+    "key": "ORAS_Game_0165_0121",
+    "original": "フレンドリィショップが\n50％オフの　やすうりを　します\nこうかは　8ふん　です",
+    "translation": "友好商店出售的商品会打五折，\n效果持续8分钟。"
+  },
+  {
+    "index": 122,
+    "key": "ORAS_Game_0165_0122",
+    "original": "フレンドリィショップが\n50％オフの　やすうりを　します\nこうかは　60ふん　です",
+    "translation": "友好商店出售的商品会打五折，\n效果持续60分钟。"
+  },
+  {
+    "index": 123,
+    "key": "ORAS_Game_0165_0123",
+    "original": "このパワーを　つかうと\nそのばで　せんとうにいる　ポケモンの\nたいりょくが　すこし　かいふくします",
+    "translation": "立即恢复队伍中排在首位的\n宝可梦的少量HP。"
+  },
+  {
+    "index": 124,
+    "key": "ORAS_Game_0165_0124",
+    "original": "このパワーを　つかうと\nそのばで　せんとうにいる　ポケモンの\nたいりょくが　とても　かいふくします",
+    "translation": "立即恢复队伍中排在首位的\n宝可梦的中量HP。"
+  },
+  {
+    "index": 125,
+    "key": "ORAS_Game_0165_0125",
+    "original": "このパワーを　つかうと\nそのばで　せんとうにいる　ポケモンの\nたいりょくが　かなり　かいふくします",
+    "translation": "立即恢复队伍中排在首位的\n宝可梦的大量HP。"
+  },
+  {
+    "index": 126,
+    "key": "ORAS_Game_0165_0126",
+    "original": "このパワーを　つかうと\nそのばで　せんとうにいる　ポケモンの\nＰＰが　すこし　かいふくします",
+    "translation": "立即恢复队伍中排在首位的\n宝可梦的少量PP。"
+  },
+  {
+    "index": 127,
+    "key": "ORAS_Game_0165_0127",
+    "original": "このパワーを　つかうと\nそのばで　せんとうにいる　ポケモンの\nＰＰが　とても　かいふくします",
+    "translation": "立即恢复队伍中排在首位的\n宝可梦的中量PP。"
+  },
+  {
+    "index": 128,
+    "key": "ORAS_Game_0165_0128",
+    "original": "このパワーを　つかうと\nそのばで　せんとうにいる　ポケモンの\nＰＰが　かなり　かいふくします",
+    "translation": "立即恢复队伍中排在首位的\n宝可梦的大量PP。"
+  },
+  {
+    "index": 129,
+    "key": "ORAS_Game_0165_0129",
+    "original": "このパワーを　うけとると\nてもちにいる　すべての　ポケモンが\nぜんかい　します",
+    "translation": "这种O力量可以让队伍里所有的\n宝可梦恢复健康。"
+  },
+  {
+    "index": 130,
+    "key": "ORAS_Game_0165_0130",
+    "original": "せんとうご　もらえる　けいけんちが\nすこし　あがります\nこうかは　3ふん　です",
+    "translation": "稍稍增加在对战中获得的经验值，\n效果持续3分钟。"
+  },
+  {
+    "index": 131,
+    "key": "ORAS_Game_0165_0131",
+    "original": "せんとうご　もらえる　けいけんちが\nとても　あがります\nこうかは　3ふん　です",
+    "translation": "增加在对战中获得的经验值，\n效果持续3分钟。"
+  },
+  {
+    "index": 132,
+    "key": "ORAS_Game_0165_0132",
+    "original": "せんとうご　もらえる　けいけんちが\nかなり　あがります\nこうかは　3ふん　です",
+    "translation": "大大增加在对战中获得的经验值，\n效果持续3分钟。"
+  },
+  {
+    "index": 133,
+    "key": "ORAS_Game_0165_0133",
+    "original": "せんとうご　もらえる　けいけんちが\nかなり　あがります\nこうかは　8ふん　です",
+    "translation": "大大增加在对战中获得的经验值，\n效果持续8分钟。"
+  },
+  {
+    "index": 134,
+    "key": "ORAS_Game_0165_0134",
+    "original": "せんとうご　もらえる　けいけんちが\nかなり　あがります\nこうかは　60ふん　です",
+    "translation": "大大增加在对战中获得的经验值，\n效果持续60分钟。"
+  },
+  {
+    "index": 135,
+    "key": "ORAS_Game_0165_0135",
+    "original": "せんとうご　もらえる　おこづかいが\nすこし　ふえます\nこうかは　3ふん　です",
+    "translation": "稍稍增加在对战中获得的金钱，\n效果持续3分钟。"
+  },
+  {
+    "index": 136,
+    "key": "ORAS_Game_0165_0136",
+    "original": "せんとうご　もらえる　おこづかいが\nとても　ふえます\nこうかは　3ふん　です",
+    "translation": "增加在对战中获得的金钱，\n效果持续3分钟。"
+  },
+  {
+    "index": 137,
+    "key": "ORAS_Game_0165_0137",
+    "original": "せんとうご　もらえる　おこづかいが\nかなり　ふえます\nこうかは　3ふん　です",
+    "translation": "大大增加在对战中获得的金钱，\n效果持续3分钟。"
+  },
+  {
+    "index": 138,
+    "key": "ORAS_Game_0165_0138",
+    "original": "せんとうご　もらえる　おこづかいが\nかなり　ふえます\nこうかは　8ふん　です",
+    "translation": "大大增加在对战中获得的金钱，\n效果持续8分钟。"
+  },
+  {
+    "index": 139,
+    "key": "ORAS_Game_0165_0139",
+    "original": "せんとうご　もらえる　おこづかいが\nかなり　ふえます\nこうかは　60ふん　です",
+    "translation": "大大增加在对战中获得的金钱，\n效果持续60分钟。"
+  },
+  {
+    "index": 140,
+    "key": "ORAS_Game_0165_0140",
+    "original": "ポケモンを　ほかくする　かくりつが\nすこし　あがります\nこうかは　3ふん　です",
+    "translation": "稍稍增加捕获宝可梦的成功率，\n效果持续3分钟。"
+  },
+  {
+    "index": 141,
+    "key": "ORAS_Game_0165_0141",
+    "original": "ポケモンを　ほかくする　かくりつが\nとても　あがります\nこうかは　3ふん　です",
+    "translation": "增加捕获宝可梦的成功率，\n效果持续3分钟。"
+  },
+  {
+    "index": 142,
+    "key": "ORAS_Game_0165_0142",
+    "original": "ポケモンを　ほかくする　かくりつが\nかなり　あがります\nこうかは　3ふん　です",
+    "translation": "大大增加捕获宝可梦的成功率，\n效果持续3分钟。"
+  },
+  {
+    "index": 143,
+    "key": "ORAS_Game_0165_0143",
+    "original": "ポケモンを　ほかくする　かくりつが\nかなり　あがります\nこうかは　8ふん　です",
+    "translation": "大大增加捕获宝可梦的成功率，\n效果持续8分钟。"
+  },
+  {
+    "index": 144,
+    "key": "ORAS_Game_0165_0144",
+    "original": "ポケモンを　ほかくする　かくりつが\nかなり　あがります\nこうかは　60ふん　です",
+    "translation": "大大增加捕获宝可梦的成功率，\n效果持续60分钟。"
+  },
+  {
+    "index": 145,
+    "key": "ORAS_Game_0165_0145",
+    "original": "せんとうちゅう　せんとうにいる\nポケモンの　こうげきが　きゅうしょに\nすこし　あたりやすく　なります",
+    "translation": "稍稍提高在对战中第一只上场的\n宝可梦的击中要害率。"
+  },
+  {
+    "index": 146,
+    "key": "ORAS_Game_0165_0146",
+    "original": "せんとうちゅう　せんとうにいる\nポケモンの　こうげきが　きゅうしょに\nとても　あたりやすく　なります",
+    "translation": "提高在对战中第一只上场的\n宝可梦的击中要害率。"
+  },
+  {
+    "index": 147,
+    "key": "ORAS_Game_0165_0147",
+    "original": "せんとうちゅう　せんとうにいる\nポケモンの　こうげきが　きゅうしょに\nかなり　あたりやすく　なります",
+    "translation": "大大提高在对战中第一只上场的\n宝可梦的击中要害率。"
+  },
+  {
+    "index": 148,
+    "key": "ORAS_Game_0165_0148",
+    "original": "せんとうちゅう　せんとうにいる\nポケモンの　こうげきが\nすこし　あがります",
+    "translation": "稍稍提高在对战中第一只上场的\n宝可梦的攻击。"
+  },
+  {
+    "index": 149,
+    "key": "ORAS_Game_0165_0149",
+    "original": "せんとうちゅう　せんとうにいる\nポケモンの　こうげきが\nとても　あがります",
+    "translation": "提高在对战中第一只上场的\n宝可梦的攻击。"
+  },
+  {
+    "index": 150,
+    "key": "ORAS_Game_0165_0150",
+    "original": "せんとうちゅう　せんとうにいる\nポケモンの　こうげきが\nかなり　あがります",
+    "translation": "大大提高在对战中第一只上场的\n宝可梦的攻击。"
+  },
+  {
+    "index": 151,
+    "key": "ORAS_Game_0165_0151",
+    "original": "せんとうちゅう　せんとうにいる\nポケモンの　ぼうぎょが\nすこし　あがります",
+    "translation": "稍稍提高在对战中第一只上场的\n宝可梦的防御。"
+  },
+  {
+    "index": 152,
+    "key": "ORAS_Game_0165_0152",
+    "original": "せんとうちゅう　せんとうにいる\nポケモンの　ぼうぎょが\nとても　あがります",
+    "translation": "提高在对战中第一只上场的\n宝可梦的防御。"
+  },
+  {
+    "index": 153,
+    "key": "ORAS_Game_0165_0153",
+    "original": "せんとうちゅう　せんとうにいる\nポケモンの　ぼうぎょが\nかなり　あがります",
+    "translation": "大大提高在对战中第一只上场的\n宝可梦的防御。"
+  },
+  {
+    "index": 154,
+    "key": "ORAS_Game_0165_0154",
+    "original": "せんとうちゅう　せんとうにいる\nポケモンの　すばやさが\nすこし　あがります",
+    "translation": "稍稍提高在对战中第一只上场的\n宝可梦的速度。"
+  },
+  {
+    "index": 155,
+    "key": "ORAS_Game_0165_0155",
+    "original": "せんとうちゅう　せんとうにいる\nポケモンの　すばやさが\nとても　あがります",
+    "translation": "提高在对战中第一只上场的\n宝可梦的速度。"
+  },
+  {
+    "index": 156,
+    "key": "ORAS_Game_0165_0156",
+    "original": "せんとうちゅう　せんとうにいる\nポケモンの　すばやさが\nかなり　あがります",
+    "translation": "大大提高在对战中第一只上场的\n宝可梦的速度。"
+  },
+  {
+    "index": 157,
+    "key": "ORAS_Game_0165_0157",
+    "original": "せんとうちゅう　せんとうにいる\nポケモンの　とくこうが\nすこし　あがります",
+    "translation": "稍稍提高在对战中第一只上场的\n宝可梦的特攻。"
+  },
+  {
+    "index": 158,
+    "key": "ORAS_Game_0165_0158",
+    "original": "せんとうちゅう　せんとうにいる\nポケモンの　とくこうが\nとても　あがります",
+    "translation": "提高在对战中第一只上场的\n宝可梦的特攻。"
+  },
+  {
+    "index": 159,
+    "key": "ORAS_Game_0165_0159",
+    "original": "せんとうちゅう　せんとうにいる\nポケモンの　とくこうが\nかなり　あがります",
+    "translation": "大大提高在对战中第一只上场的\n宝可梦的特攻。"
+  },
+  {
+    "index": 160,
+    "key": "ORAS_Game_0165_0160",
+    "original": "せんとうちゅう　せんとうにいる\nポケモンの　とくぼうが\nすこし　あがります",
+    "translation": "稍稍提高在对战中第一只上场的\n宝可梦的特防。"
+  },
+  {
+    "index": 161,
+    "key": "ORAS_Game_0165_0161",
+    "original": "せんとうちゅう　せんとうにいる\nポケモンの　とくぼうが\nとても　あがります",
+    "translation": "提高在对战中第一只上场的\n宝可梦的特防。"
+  },
+  {
+    "index": 162,
+    "key": "ORAS_Game_0165_0162",
+    "original": "せんとうちゅう　せんとうにいる\nポケモンの　とくぼうが\nかなり　あがります",
+    "translation": "大大提高在对战中第一只上场的\n宝可梦的特防。"
+  },
+  {
+    "index": 163,
+    "key": "ORAS_Game_0165_0163",
+    "original": "せんとうちゅう　せんとうにいる\nポケモンの　めいちゅうが\nすこし　あがります",
+    "translation": "稍稍提高在对战中第一只上场的\n宝可梦的命中。"
+  },
+  {
+    "index": 164,
+    "key": "ORAS_Game_0165_0164",
+    "original": "せんとうちゅう　せんとうにいる\nポケモンの　めいちゅうが\nとても　あがります",
+    "translation": "提高在对战中第一只上场的\n宝可梦的命中。"
+  },
+  {
+    "index": 165,
+    "key": "ORAS_Game_0165_0165",
+    "original": "せんとうちゅう　せんとうにいる\nポケモンの　めいちゅうが\nかなり　あがります",
+    "translation": "大大提高在对战中第一只上场的\n宝可梦的命中。"
+  }
+]

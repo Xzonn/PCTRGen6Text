@@ -1,0 +1,536 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Game_0027_0000",
+    "original": "[VAR FF00(0002)]がんばりや[VAR FF00(0000)]な　せいかく。",
+    "translation": "Nature: [VAR FF00(0002)]Hardy[VAR FF00(0000)]"
+  },
+  {
+    "index": 1,
+    "key": "XY_Game_0027_0001",
+    "original": "[VAR FF00(0002)]さみしがり[VAR FF00(0000)]な　せいかく。",
+    "translation": "Nature: [VAR FF00(0002)]Lonely[VAR FF00(0000)]"
+  },
+  {
+    "index": 2,
+    "key": "XY_Game_0027_0002",
+    "original": "[VAR FF00(0002)]ゆうかん[VAR FF00(0000)]な　せいかく。",
+    "translation": "Nature: [VAR FF00(0002)]Brave[VAR FF00(0000)]"
+  },
+  {
+    "index": 3,
+    "key": "XY_Game_0027_0003",
+    "original": "[VAR FF00(0002)]いじっぱり[VAR FF00(0000)]な　せいかく。",
+    "translation": "Nature: [VAR FF00(0002)]Adamant[VAR FF00(0000)]"
+  },
+  {
+    "index": 4,
+    "key": "XY_Game_0027_0004",
+    "original": "[VAR FF00(0002)]やんちゃ[VAR FF00(0000)]な　せいかく。",
+    "translation": "Nature: [VAR FF00(0002)]Naughty[VAR FF00(0000)]"
+  },
+  {
+    "index": 5,
+    "key": "XY_Game_0027_0005",
+    "original": "[VAR FF00(0002)]ずぶとい[VAR FF00(0000)]　せいかく。",
+    "translation": "Nature: [VAR FF00(0002)]Bold[VAR FF00(0000)]"
+  },
+  {
+    "index": 6,
+    "key": "XY_Game_0027_0006",
+    "original": "[VAR FF00(0002)]すなお[VAR FF00(0000)]な　せいかく。",
+    "translation": "Nature: [VAR FF00(0002)]Docile[VAR FF00(0000)]"
+  },
+  {
+    "index": 7,
+    "key": "XY_Game_0027_0007",
+    "original": "[VAR FF00(0002)]のんき[VAR FF00(0000)]な　せいかく。",
+    "translation": "Nature: [VAR FF00(0002)]Relaxed[VAR FF00(0000)]"
+  },
+  {
+    "index": 8,
+    "key": "XY_Game_0027_0008",
+    "original": "[VAR FF00(0002)]わんぱく[VAR FF00(0000)]な　せいかく。",
+    "translation": "Nature: [VAR FF00(0002)]Impish[VAR FF00(0000)]"
+  },
+  {
+    "index": 9,
+    "key": "XY_Game_0027_0009",
+    "original": "[VAR FF00(0002)]のうてんき[VAR FF00(0000)]な　せいかく。",
+    "translation": "Nature: [VAR FF00(0002)]Lax[VAR FF00(0000)]"
+  },
+  {
+    "index": 10,
+    "key": "XY_Game_0027_0010",
+    "original": "[VAR FF00(0002)]おくびょう[VAR FF00(0000)]な　せいかく。",
+    "translation": "Nature: [VAR FF00(0002)]Timid[VAR FF00(0000)]"
+  },
+  {
+    "index": 11,
+    "key": "XY_Game_0027_0011",
+    "original": "[VAR FF00(0002)]せっかち[VAR FF00(0000)]な　せいかく。",
+    "translation": "Nature: [VAR FF00(0002)]Hasty[VAR FF00(0000)]"
+  },
+  {
+    "index": 12,
+    "key": "XY_Game_0027_0012",
+    "original": "[VAR FF00(0002)]まじめ[VAR FF00(0000)]な　せいかく。",
+    "translation": "Nature: [VAR FF00(0002)]Serious[VAR FF00(0000)]"
+  },
+  {
+    "index": 13,
+    "key": "XY_Game_0027_0013",
+    "original": "[VAR FF00(0002)]ようき[VAR FF00(0000)]な　せいかく。",
+    "translation": "Nature: [VAR FF00(0002)]Jolly[VAR FF00(0000)]"
+  },
+  {
+    "index": 14,
+    "key": "XY_Game_0027_0014",
+    "original": "[VAR FF00(0002)]むじゃき[VAR FF00(0000)]な　せいかく。",
+    "translation": "Nature: [VAR FF00(0002)]Naive[VAR FF00(0000)]"
+  },
+  {
+    "index": 15,
+    "key": "XY_Game_0027_0015",
+    "original": "[VAR FF00(0002)]ひかえめ[VAR FF00(0000)]な　せいかく。",
+    "translation": "Nature: [VAR FF00(0002)]Modest[VAR FF00(0000)]"
+  },
+  {
+    "index": 16,
+    "key": "XY_Game_0027_0016",
+    "original": "[VAR FF00(0002)]おっとり[VAR FF00(0000)]した　せいかく。",
+    "translation": "Nature: [VAR FF00(0002)]Mild[VAR FF00(0000)]"
+  },
+  {
+    "index": 17,
+    "key": "XY_Game_0027_0017",
+    "original": "[VAR FF00(0002)]れいせい[VAR FF00(0000)]な　せいかく。",
+    "translation": "Nature: [VAR FF00(0002)]Quiet[VAR FF00(0000)]"
+  },
+  {
+    "index": 18,
+    "key": "XY_Game_0027_0018",
+    "original": "[VAR FF00(0002)]てれや[VAR FF00(0000)]な　せいかく。",
+    "translation": "Nature: [VAR FF00(0002)]Bashful[VAR FF00(0000)]"
+  },
+  {
+    "index": 19,
+    "key": "XY_Game_0027_0019",
+    "original": "[VAR FF00(0002)]うっかりや[VAR FF00(0000)]な　せいかく。",
+    "translation": "Nature: [VAR FF00(0002)]Rash[VAR FF00(0000)]"
+  },
+  {
+    "index": 20,
+    "key": "XY_Game_0027_0020",
+    "original": "[VAR FF00(0002)]おだやか[VAR FF00(0000)]な　せいかく。",
+    "translation": "Nature: [VAR FF00(0002)]Calm[VAR FF00(0000)]"
+  },
+  {
+    "index": 21,
+    "key": "XY_Game_0027_0021",
+    "original": "[VAR FF00(0002)]おとなしい[VAR FF00(0000)]　せいかく。",
+    "translation": "Nature: [VAR FF00(0002)]Gentle[VAR FF00(0000)]"
+  },
+  {
+    "index": 22,
+    "key": "XY_Game_0027_0022",
+    "original": "[VAR FF00(0002)]なまいき[VAR FF00(0000)]な　せいかく。",
+    "translation": "Nature: [VAR FF00(0002)]Sassy[VAR FF00(0000)]"
+  },
+  {
+    "index": 23,
+    "key": "XY_Game_0027_0023",
+    "original": "[VAR FF00(0002)]しんちょう[VAR FF00(0000)]な　せいかく。",
+    "translation": "Nature: [VAR FF00(0002)]Careful[VAR FF00(0000)]"
+  },
+  {
+    "index": 24,
+    "key": "XY_Game_0027_0024",
+    "original": "[VAR FF00(0002)]きまぐれ[VAR FF00(0000)]な　せいかく。",
+    "translation": "Nature: [VAR FF00(0002)]Quirky[VAR FF00(0000)]"
+  },
+  {
+    "index": 25,
+    "key": "XY_Game_0027_0025",
+    "original": "20[VAR 0201(0000)]ねん[VAR 0201(0001)]がつ[VAR 0201(0002)]にち\n[VAR FF00(0002)][VAR 0105(0004)][VAR FF00(0000)]で\nLv.[VAR 0202(0003)]のときに\nであった。",
+    "translation": "Date Met: [VAR 0201(0001)]/[VAR 0201(0002)]/20[VAR 0201(0000)]\nWhere: [VAR FF00(0002)][VAR 0105(0004)][VAR FF00(0000)]\nLevel Met: [VAR 0202(0003)]"
+  },
+  {
+    "index": 26,
+    "key": "XY_Game_0027_0026",
+    "original": "20[VAR 0201(0000)]ねん[VAR 0201(0001)]がつ[VAR 0201(0002)]にち\n[VAR FF00(0002)][VAR 0105(0004)][VAR FF00(0000)]で\nLv.[VAR 0202(0003)]のときに\nであった　ようだ。",
+    "translation": "Date Met: [VAR 0201(0001)]/[VAR 0201(0002)]/20[VAR 0201(0000)]\nWhere: [VAR FF00(0002)][VAR 0105(0004)][VAR FF00(0000)]\nLevel Met: Apparently Lv. [VAR 0202(0003)]"
+  },
+  {
+    "index": 27,
+    "key": "XY_Game_0027_0027",
+    "original": "20[VAR 0201(0000)]ねん[VAR 0201(0001)]がつ[VAR 0201(0002)]にち\n[VAR FF00(0002)][VAR 0105(0004)][VAR FF00(0000)]で\nLv.[VAR 0202(0003)]のときに\nやってきた。",
+    "translation": "Date Arrived: [VAR 0201(0001)]/[VAR 0201(0002)]/20[VAR 0201(0000)]\nFrom: [VAR FF00(0002)][VAR 0105(0004)][VAR FF00(0000)]\nLevel Arrived: [VAR 0202(0003)]"
+  },
+  {
+    "index": 28,
+    "key": "XY_Game_0027_0028",
+    "original": "20[VAR 0201(0000)]ねん[VAR 0201(0001)]がつ[VAR 0201(0002)]にち\n[VAR FF00(0002)][VAR 0105(0004)][VAR FF00(0000)]で\nLv.[VAR 0202(0003)]のときに\nやってきた　ようだ。",
+    "translation": "Date Arrived: [VAR 0201(0001)]/[VAR 0201(0002)]/20[VAR 0201(0000)]\nFrom: [VAR FF00(0002)][VAR 0105(0004)][VAR FF00(0000)]\nLevel Arrived: Apparently Lv. [VAR 0202(0003)]"
+  },
+  {
+    "index": 29,
+    "key": "XY_Game_0027_0029",
+    "original": "20[VAR 0201(0005)]ねん[VAR 0201(0006)]がつ[VAR 0201(0007)]にち\n[VAR FF00(0002)][VAR 0105(0008)][VAR FF00(0000)]で\nてにいれた　タマゴが\n20[VAR 0201(0000)]ねん[VAR 0201(0001)]がつ[VAR 0201(0002)]にち\n[VAR FF00(0002)][VAR 0105(0004)][VAR FF00(0000)]で\nかえって　であった。",
+    "translation": "Egg Obtained: [VAR 0201(0006)]/[VAR 0201(0007)]/20[VAR 0201(0005)]\nFrom: [VAR FF00(0002)][VAR 0105(0008)][VAR FF00(0000)]\nEgg Hatched: [VAR 0201(0001)]/[VAR 0201(0002)]/20[VAR 0201(0000)]\nWhere: [VAR FF00(0002)][VAR 0105(0004)][VAR FF00(0000)]"
+  },
+  {
+    "index": 30,
+    "key": "XY_Game_0027_0030",
+    "original": "20[VAR 0201(0005)]ねん[VAR 0201(0006)]がつ[VAR 0201(0007)]にち\n[VAR FF00(0002)][VAR 0105(0008)][VAR FF00(0000)]で\nてにいれた　タマゴが\n20[VAR 0201(0000)]ねん[VAR 0201(0001)]がつ[VAR 0201(0002)]にち\n[VAR FF00(0002)][VAR 0105(0004)][VAR FF00(0000)]で\nかえり　であったようだ。",
+    "translation": "Egg Obtained: [VAR 0201(0006)]/[VAR 0201(0007)]/20[VAR 0201(0005)]\nFrom: [VAR FF00(0002)][VAR 0105(0008)][VAR FF00(0000)]\nEgg Hatched: Apparently [VAR 0201(0001)]/[VAR 0201(0002)]/20[VAR 0201(0000)]\nWhere: [VAR FF00(0002)][VAR 0105(0004)][VAR FF00(0000)]"
+  },
+  {
+    "index": 31,
+    "key": "XY_Game_0027_0031",
+    "original": "20[VAR 0201(0005)]ねん[VAR 0201(0006)]がつ[VAR 0201(0007)]にち\n[VAR FF00(0002)][VAR 0105(0008)][VAR FF00(0000)]から\nもらった　タマゴが\n20[VAR 0201(0000)]ねん[VAR 0201(0001)]がつ[VAR 0201(0002)]にち\n[VAR FF00(0002)][VAR 0105(0004)][VAR FF00(0000)]で\nかえって　であった。",
+    "translation": "Egg Received: [VAR 0201(0006)]/[VAR 0201(0007)]/20[VAR 0201(0005)]\nFrom: [VAR FF00(0002)][VAR 0105(0008)][VAR FF00(0000)]\nEgg Hatched: [VAR 0201(0001)]/[VAR 0201(0002)]/20[VAR 0201(0000)]\nWhere: [VAR FF00(0002)][VAR 0105(0004)][VAR FF00(0000)]"
+  },
+  {
+    "index": 32,
+    "key": "XY_Game_0027_0032",
+    "original": "20[VAR 0201(0005)]ねん[VAR 0201(0006)]がつ[VAR 0201(0007)]にち\n[VAR FF00(0002)][VAR 0105(0008)][VAR FF00(0000)]から\nもらった　タマゴが\n20[VAR 0201(0000)]ねん[VAR 0201(0001)]がつ[VAR 0201(0002)]にち\n[VAR FF00(0002)][VAR 0105(0004)][VAR FF00(0000)]で\nかえり　であったようだ。",
+    "translation": "Egg Received: [VAR 0201(0006)]/[VAR 0201(0007)]/20[VAR 0201(0005)]\nFrom: [VAR FF00(0002)][VAR 0105(0008)][VAR FF00(0000)]\nEgg Hatched: Apparently [VAR 0201(0001)]/[VAR 0201(0002)]/20[VAR 0201(0000)]\nWhere: [VAR FF00(0002)][VAR 0105(0004)][VAR FF00(0000)]"
+  },
+  {
+    "index": 33,
+    "key": "XY_Game_0027_0033",
+    "original": "20[VAR 0201(0000)]ねん[VAR 0201(0001)]がつ[VAR 0201(0002)]にち\n[VAR FF00(0002)][VAR 0105(0004)][VAR FF00(0000)]で\nLv.[VAR 0202(0003)]のときに\nうんめいてきな\nであいをした。",
+    "translation": "Date Met: [VAR 0201(0001)]/[VAR 0201(0002)]/20[VAR 0201(0000)]\nWhere: [VAR FF00(0002)][VAR 0105(0004)][VAR FF00(0000)]\nLevel Met: [VAR 0202(0003)]\nNote: A fateful encounter."
+  },
+  {
+    "index": 34,
+    "key": "XY_Game_0027_0034",
+    "original": "20[VAR 0201(0000)]ねん[VAR 0201(0001)]がつ[VAR 0201(0002)]にち\n[VAR FF00(0002)][VAR 0105(0004)][VAR FF00(0000)]で\nLv.[VAR 0202(0003)]のときに\nうんめいてきな\nであいをした　ようだ。",
+    "translation": "Date Met: [VAR 0201(0001)]/[VAR 0201(0002)]/20[VAR 0201(0000)]\nWhere: [VAR FF00(0002)][VAR 0105(0004)][VAR FF00(0000)]\nLevel Met: [VAR 0202(0003)]\nNote: Apparently a fateful encounter."
+  },
+  {
+    "index": 35,
+    "key": "XY_Game_0027_0035",
+    "original": "20[VAR 0201(0005)]ねん[VAR 0201(0006)]がつ[VAR 0201(0007)]にち\n[VAR FF00(0002)][VAR 0105(0008)][VAR FF00(0000)]で\nてにいれた　タマゴが\n20[VAR 0201(0000)]ねん[VAR 0201(0001)]がつ[VAR 0201(0002)]にち\n[VAR FF00(0002)][VAR 0105(0004)][VAR FF00(0000)]で\nかえって　うんめいてきな\nであいをした。",
+    "translation": "Egg Obtained: [VAR 0201(0006)]/[VAR 0201(0007)]/20[VAR 0201(0005)]\nFrom: [VAR FF00(0002)][VAR 0105(0008)][VAR FF00(0000)]\nEgg Hatched: [VAR 0201(0001)]/[VAR 0201(0002)]/20[VAR 0201(0000)]\nWhere: [VAR FF00(0002)][VAR 0105(0004)][VAR FF00(0000)]\nNote: A fateful encounter."
+  },
+  {
+    "index": 36,
+    "key": "XY_Game_0027_0036",
+    "original": "20[VAR 0201(0005)]ねん[VAR 0201(0006)]がつ[VAR 0201(0007)]にち\n[VAR FF00(0002)][VAR 0105(0008)][VAR FF00(0000)]で\nてにいれた　タマゴが\n20[VAR 0201(0000)]ねん[VAR 0201(0001)]がつ[VAR 0201(0002)]にち\n[VAR FF00(0002)][VAR 0105(0004)][VAR FF00(0000)]で\nかえって　うんめいてきな\nであいをした　ようだ。",
+    "translation": "Egg Obtained: [VAR 0201(0006)]/[VAR 0201(0007)]/20[VAR 0201(0005)]\nFrom: [VAR FF00(0002)][VAR 0105(0008)][VAR FF00(0000)]\nEgg Hatched: [VAR 0201(0001)]/[VAR 0201(0002)]/20[VAR 0201(0000)]\nWhere: [VAR FF00(0002)][VAR 0105(0004)][VAR FF00(0000)]\nNote: Apparently a fateful encounter."
+  },
+  {
+    "index": 37,
+    "key": "XY_Game_0027_0037",
+    "original": "[VAR FF00(0002)][VAR 0105(0008)][VAR FF00(0000)]から\nじかんと　くうかんを　こえて\n[VAR FF00(0002)]カロスちほう[VAR FF00(0000)]に\nはるばる　やってきた。",
+    "translation": "Traveled across both space and time in\norder to reach [VAR FF00(0002)]the Kalos region [VAR FF00(0000)]from\n[VAR FF00(0002)][VAR 0105(0008)][VAR FF00(0000)]."
+  },
+  {
+    "index": 38,
+    "key": "XY_Game_0027_0038",
+    "original": "[VAR FF00(0002)][VAR 0105(0008)][VAR FF00(0000)]から\nじかんと　くうかんを　こえて\n[VAR FF00(0002)]カロスちほう[VAR FF00(0000)]に\nはるばる　やってきたようだ。",
+    "translation": "Seems to have traveled across both space\nand time in order to reach [VAR FF00(0002)]the Kalos region\n[VAR FF00(0000)]from [VAR FF00(0002)][VAR 0105(0008)][VAR FF00(0000)]."
+  },
+  {
+    "index": 39,
+    "key": "XY_Game_0027_0039",
+    "original": "うんめいてきな　であいをした\n[VAR FF00(0002)][VAR 0105(0008)][VAR FF00(0000)]から\nじかんと　くうかんを　こえて\n[VAR FF00(0002)]カロスちほう[VAR FF00(0000)]に\nはるばる　やってきた。",
+    "translation": "A fateful encounter led it to come across\nboth space and time in order to reach [VAR FF00(0002)]the\nKalos region\n[VAR FF00(0000)]from [VAR FF00(0002)][VAR 0105(0008)][VAR FF00(0000)]."
+  },
+  {
+    "index": 40,
+    "key": "XY_Game_0027_0040",
+    "original": "うんめいてきな　であいをした\n[VAR FF00(0002)][VAR 0105(0008)][VAR FF00(0000)]から\nじかんと　くうかんを　こえて\n[VAR FF00(0002)]カロスちほう[VAR FF00(0000)]に\nはるばる　やってきたようだ。",
+    "translation": "A fateful encounter seems to have led it\nacross space and time to reach the [VAR FF00(0002)]Kalos\nregion [VAR FF00(0000)]from [VAR FF00(0002)][VAR 0105(0008)][VAR FF00(0000)]."
+  },
+  {
+    "index": 41,
+    "key": "XY_Game_0027_0041",
+    "trash": true
+  },
+  {
+    "index": 42,
+    "key": "XY_Game_0027_0042",
+    "trash": true
+  },
+  {
+    "index": 43,
+    "key": "XY_Game_0027_0043",
+    "trash": true
+  },
+  {
+    "index": 44,
+    "key": "XY_Game_0027_0044",
+    "trash": true
+  },
+  {
+    "index": 45,
+    "key": "XY_Game_0027_0045",
+    "original": "20[VAR 0201(0000)]ねん[VAR 0201(0001)]がつ[VAR 0201(0002)]にち\n[VAR FF00(0002)][VAR 0105(0004)][VAR FF00(0000)]で\nLv.[VAR 0202(0003)]のときに\nやってきた。",
+    "translation": "Date Arrived: [VAR 0201(0001)]/[VAR 0201(0002)]/20[VAR 0201(0000)]\nFrom: [VAR FF00(0002)][VAR 0105(0004)][VAR FF00(0000)]\nLevel Arrived: [VAR 0202(0003)]"
+  },
+  {
+    "index": 46,
+    "key": "XY_Game_0027_0046",
+    "original": "20[VAR 0201(0000)]ねん[VAR 0201(0001)]がつ[VAR 0201(0002)]にち\n[VAR FF00(0002)][VAR 0105(0004)][VAR FF00(0000)]で\nLv.[VAR 0202(0003)]のときに\nやってきた　ようだ。",
+    "translation": "Date Arrived: [VAR 0201(0001)]/[VAR 0201(0002)]/20[VAR 0201(0000)]\nFrom: [VAR FF00(0002)][VAR 0105(0004)][VAR FF00(0000)]\nLevel Arrived: Apparently Lv. [VAR 0202(0003)]"
+  },
+  {
+    "index": 47,
+    "key": "XY_Game_0027_0047",
+    "original": "20[VAR 0201(0005)]ねん[VAR 0201(0006)]がつ[VAR 0201(0007)]にち\n[VAR FF00(0002)][VAR 0105(0008)][VAR FF00(0000)]で\nてにいれた　タマゴが\n20[VAR 0201(0000)]ねん[VAR 0201(0001)]がつ[VAR 0201(0002)]にち\n[VAR FF00(0002)][VAR 0105(0004)][VAR FF00(0000)]で\nかえって　であった。",
+    "translation": "Egg Obtained: [VAR 0201(0006)]/[VAR 0201(0007)]/20[VAR 0201(0005)]\nFrom: [VAR FF00(0002)][VAR 0105(0008)][VAR FF00(0000)]\nEgg Hatched: [VAR 0201(0001)]/[VAR 0201(0002)]/20[VAR 0201(0000)]\nWhere: [VAR FF00(0002)][VAR 0105(0004)][VAR FF00(0000)]"
+  },
+  {
+    "index": 48,
+    "key": "XY_Game_0027_0048",
+    "original": "20[VAR 0201(0005)]ねん[VAR 0201(0006)]がつ[VAR 0201(0007)]にち\n[VAR FF00(0002)][VAR 0105(0008)][VAR FF00(0000)]で\nてにいれた　タマゴが\n20[VAR 0201(0000)]ねん[VAR 0201(0001)]がつ[VAR 0201(0002)]にち\n[VAR FF00(0002)][VAR 0105(0004)][VAR FF00(0000)]で\nかえり　であったようだ。",
+    "translation": "Egg Obtained: [VAR 0201(0006)]/[VAR 0201(0007)]/20[VAR 0201(0005)]\nFrom: [VAR FF00(0002)][VAR 0105(0008)][VAR FF00(0000)]\nEgg Hatched: Apparently [VAR 0201(0001)]/[VAR 0201(0002)]/20[VAR 0201(0000)]\nWhere: [VAR FF00(0002)][VAR 0105(0004)][VAR FF00(0000)]"
+  },
+  {
+    "index": 49,
+    "key": "XY_Game_0027_0049",
+    "original": "たべるのが　だいすき。",
+    "translation": "Characteristic: Loves to eat"
+  },
+  {
+    "index": 50,
+    "key": "XY_Game_0027_0050",
+    "original": "ひるねを　よくする。",
+    "translation": "Characteristic: Takes plenty of siestas"
+  },
+  {
+    "index": 51,
+    "key": "XY_Game_0027_0051",
+    "original": "いねむりが　おおい。",
+    "translation": "Characteristic: Nods off a lot"
+  },
+  {
+    "index": 52,
+    "key": "XY_Game_0027_0052",
+    "original": "ものを　よく　ちらかす。",
+    "translation": "Characteristic: Scatters things often"
+  },
+  {
+    "index": 53,
+    "key": "XY_Game_0027_0053",
+    "original": "のんびりするのが　すき。",
+    "translation": "Characteristic: Likes to relax"
+  },
+  {
+    "index": 54,
+    "key": "XY_Game_0027_0054",
+    "original": "ちからが　じまん。",
+    "translation": "Characteristic: Proud of its power"
+  },
+  {
+    "index": 55,
+    "key": "XY_Game_0027_0055",
+    "original": "あばれることが　すき。",
+    "translation": "Characteristic: Likes to thrash about"
+  },
+  {
+    "index": 56,
+    "key": "XY_Game_0027_0056",
+    "original": "ちょっと　おこりっぽい。",
+    "translation": "Characteristic: A little quick tempered"
+  },
+  {
+    "index": 57,
+    "key": "XY_Game_0027_0057",
+    "original": "ケンカを　するのが　すき。",
+    "translation": "Characteristic: Likes to fight"
+  },
+  {
+    "index": 58,
+    "key": "XY_Game_0027_0058",
+    "original": "ちのけが　おおい。",
+    "translation": "Characteristic: Quick tempered"
+  },
+  {
+    "index": 59,
+    "key": "XY_Game_0027_0059",
+    "original": "からだが　じょうぶ。",
+    "translation": "Characteristic: Sturdy body"
+  },
+  {
+    "index": 60,
+    "key": "XY_Game_0027_0060",
+    "original": "うたれ　づよい。",
+    "translation": "Characteristic: Capable of taking hits"
+  },
+  {
+    "index": 61,
+    "key": "XY_Game_0027_0061",
+    "original": "ねばり　づよい。",
+    "translation": "Characteristic: Highly persistent"
+  },
+  {
+    "index": 62,
+    "key": "XY_Game_0027_0062",
+    "original": "しんぼう　づよい。",
+    "translation": "Characteristic: Good endurance"
+  },
+  {
+    "index": 63,
+    "key": "XY_Game_0027_0063",
+    "original": "がまん　づよい。",
+    "translation": "Characteristic: Good perseverance"
+  },
+  {
+    "index": 64,
+    "key": "XY_Game_0027_0064",
+    "original": "かけっこが　すき。",
+    "translation": "Characteristic: Likes to run"
+  },
+  {
+    "index": 65,
+    "key": "XY_Game_0027_0065",
+    "original": "ものおとに　びんかん。",
+    "translation": "Characteristic: Alert to sounds"
+  },
+  {
+    "index": 66,
+    "key": "XY_Game_0027_0066",
+    "original": "おっちょこちょい。",
+    "translation": "Characteristic: Impetuous and silly"
+  },
+  {
+    "index": 67,
+    "key": "XY_Game_0027_0067",
+    "original": "すこし　おちょうしもの。",
+    "translation": "Characteristic: Somewhat of a clown"
+  },
+  {
+    "index": 68,
+    "key": "XY_Game_0027_0068",
+    "original": "にげるのが　はやい。",
+    "translation": "Characteristic: Quick to flee"
+  },
+  {
+    "index": 69,
+    "key": "XY_Game_0027_0069",
+    "original": "こうきしんが　つよい。",
+    "translation": "Characteristic: Highly curious"
+  },
+  {
+    "index": 70,
+    "key": "XY_Game_0027_0070",
+    "original": "イタズラが　すき。",
+    "translation": "Characteristic: Mischievous"
+  },
+  {
+    "index": 71,
+    "key": "XY_Game_0027_0071",
+    "original": "ぬけめが　ない。",
+    "translation": "Characteristic: Thoroughly cunning"
+  },
+  {
+    "index": 72,
+    "key": "XY_Game_0027_0072",
+    "original": "かんがえごとが　おおい。",
+    "translation": "Characteristic: Often lost in thought"
+  },
+  {
+    "index": 73,
+    "key": "XY_Game_0027_0073",
+    "original": "とても　きちょうめん。",
+    "translation": "Characteristic: Very finicky"
+  },
+  {
+    "index": 74,
+    "key": "XY_Game_0027_0074",
+    "original": "きが　つよい。",
+    "translation": "Characteristic: Strong willed"
+  },
+  {
+    "index": 75,
+    "key": "XY_Game_0027_0075",
+    "original": "ちょっぴり　みえっぱり。",
+    "translation": "Characteristic: Somewhat vain"
+  },
+  {
+    "index": 76,
+    "key": "XY_Game_0027_0076",
+    "original": "まけんきが　つよい。",
+    "translation": "Characteristic: Strongly defiant"
+  },
+  {
+    "index": 77,
+    "key": "XY_Game_0027_0077",
+    "original": "まけずぎらい。",
+    "translation": "Characteristic: Hates to lose"
+  },
+  {
+    "index": 78,
+    "key": "XY_Game_0027_0078",
+    "original": "ちょっぴり　ごうじょう。",
+    "translation": "Characteristic: Somewhat stubborn"
+  },
+  {
+    "index": 79,
+    "key": "XY_Game_0027_0079",
+    "original": "20[VAR 0201(0005)]ねん[VAR 0201(0006)]がつ[VAR 0201(0007)]にち\n[VAR FF00(0002)][VAR 0105(0008)][VAR FF00(0000)]から\nもらった　ふしぎな\nポケモンの　タマゴ。",
+    "translation": "A mysterious Pokémon Egg that was\nreceived from [VAR FF00(0002)][VAR 0105(0008)]\n[VAR FF00(0000)]on [VAR 0201(0006)]/[VAR 0201(0007)]/20[VAR 0201(0005)]"
+  },
+  {
+    "index": 80,
+    "key": "XY_Game_0027_0080",
+    "original": "20[VAR 0201(0000)]ねん[VAR 0201(0001)]がつ[VAR 0201(0002)]にち\n[VAR FF00(0002)][VAR 0105(0004)][VAR FF00(0000)]で\nてにいれた　ふしぎな\nポケモンの　タマゴ。",
+    "translation": "A mysterious Pokémon Egg that was\nobtained from [VAR FF00(0002)][VAR 0105(0004)]\n[VAR FF00(0000)]on [VAR 0201(0001)]/[VAR 0201(0002)]/20[VAR 0201(0000)]."
+  },
+  {
+    "index": 81,
+    "key": "XY_Game_0027_0081",
+    "original": "20[VAR 0201(0005)]ねん[VAR 0201(0006)]がつ[VAR 0201(0007)]にち\n[VAR FF00(0002)][VAR 0105(0008)][VAR FF00(0000)]で\nてにいれた　とっても\nふしぎな　ふしぎな\nポケモンの　タマゴ。",
+    "translation": "A very mysterious Pokémon Egg that was\nobtained from [VAR FF00(0002)][VAR 0105(0008)]\n[VAR FF00(0000)]on [VAR 0201(0006)]/[VAR 0201(0007)]/20[VAR 0201(0005)]."
+  },
+  {
+    "index": 82,
+    "key": "XY_Game_0027_0082",
+    "original": "20[VAR 0201(0000)]ねん[VAR 0201(0001)]がつ[VAR 0201(0002)]にち\n[VAR FF00(0002)][VAR 0105(0004)][VAR FF00(0000)]で\nてにいれた\nふしぎな　ふしぎな\nポケモンの　タマゴ。",
+    "translation": "A rather mysterious Pokémon Egg that was\nobtained from [VAR FF00(0002)][VAR 0105(0004)]\n[VAR FF00(0000)]on [VAR 0201(0001)]/[VAR 0201(0002)]/20[VAR 0201(0000)]."
+  },
+  {
+    "index": 83,
+    "key": "XY_Game_0027_0083",
+    "trash": true
+  },
+  {
+    "index": 84,
+    "key": "XY_Game_0027_0084",
+    "trash": true
+  },
+  {
+    "index": 85,
+    "key": "XY_Game_0027_0085",
+    "original": "20[VAR 0201(0005)]ねん[VAR 0201(0006)]がつ[VAR 0201(0007)]にち\n[VAR FF00(0002)][VAR 0105(0008)][VAR FF00(0000)]で\nてにいれた　ふしぎな\nポケモンの　タマゴ。",
+    "translation": "A mysterious Pokémon Egg that was\nobtained from [VAR FF00(0002)][VAR 0105(0008)]\n[VAR FF00(0000)]on [VAR 0201(0006)]/[VAR 0201(0007)]/20[VAR 0201(0005)]."
+  },
+  {
+    "index": 86,
+    "key": "XY_Game_0027_0086",
+    "original": "「タマゴのようす」\nなかから　おとが\nきこえてくる！\nもうすぐ　うまれそう！",
+    "translation": "“The Egg Watch”\nSounds can be heard coming from inside!\nThis Egg will hatch soon!"
+  },
+  {
+    "index": 87,
+    "key": "XY_Game_0027_0087",
+    "original": "「タマゴのようす」\nときどき　うごいている\nみたい。　うまれるまで\nもう　ちょっとかな？",
+    "translation": "“The Egg Watch”\nIt appears to move occasionally.\nIt may be close to hatching."
+  },
+  {
+    "index": 88,
+    "key": "XY_Game_0027_0088",
+    "original": "「タマゴのようす」\nなにが　うまれてくるのかな？\nうまれるまで　まだまだ\nじかんが　かかりそう。",
+    "translation": "“The Egg Watch”\nWhat Pokémon will hatch from this Egg?\nIt doesn’t seem close to hatching."
+  },
+  {
+    "index": 89,
+    "key": "XY_Game_0027_0089",
+    "original": "「タマゴのようす」\nこの　タマゴは\nうまれるまで　かなり\nじかんが　かかりそう。",
+    "translation": "“The Egg Watch”\nIt looks as though this Egg will take\na long time yet to hatch."
+  }
+]

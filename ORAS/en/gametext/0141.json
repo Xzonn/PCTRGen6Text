@@ -1,0 +1,1479 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Game_0141_0000",
+    "original": "[VAR BD00(0008,0000,0000)][VAR 0200(0000)]かいめの　アピール！[VAR BD01]\nどの　わざを　だす？",
+    "translation": "[VAR BD00(0008,0000,0000)]Appeal move no. [VAR 0200(0000)]![VAR BD01]\nWhich move will you use?"
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Game_0141_0001",
+    "original": "[VAR 0200(0000)]かいめの　アピールには\nさんか　することが　できない！",
+    "translation": "Oh! But you can’t participate this turn!"
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Game_0141_0002",
+    "original": "[VAR 0102(0000)]は\n[VAR 0107(0001)]で　アピール！",
+    "translation": "[VAR 0102(0000)] tried to show its appeal with\n[VAR 0107(0001)]!"
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Game_0141_0003",
+    "original": "ほかの　ポケモンは\nわざを　つかった！",
+    "translation": "The other Pokémon used their moves."
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Game_0141_0004",
+    "original": "[VAR 0102(0000)]には\nみんなを　ながめることしか　できない！",
+    "translation": "All [VAR 0102(0000)] can do is watch the others."
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Game_0141_0005",
+    "trash": true
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Game_0141_0006",
+    "trash": true
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Game_0141_0007",
+    "trash": true
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Game_0141_0008",
+    "trash": true
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Game_0141_0009",
+    "original": "だけど　じゃま　されちゃった！",
+    "translation": "But its appeal was jammed!"
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Game_0141_0010",
+    "original": "ほかの　ポケモンに　つられちゃった！",
+    "translation": "It was swept along by the other Pokémon’s move."
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Game_0141_0011",
+    "original": "だけど　しっぱいしちゃった！",
+    "translation": "But it failed!"
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Game_0141_0012",
+    "original": "いつもより　うまく　いった！",
+    "translation": "It worked even better than usual!"
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Game_0141_0013",
+    "original": "アピールの　くみあわせに　きたい　していた\nかんきゃくが　めを　そらしちゃった！",
+    "translation": "The audience, who had been looking forward to seeing\nan appeal combo, had their attention drawn away!"
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Game_0141_0014",
+    "original": "これまでの　しっぱいを\nいかして　がんばってみた！",
+    "translation": "It utilized its previous failures to do its best this time!"
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Game_0141_0015",
+    "original": "これいじょう　わざを\nだせなく　なっちゃった！",
+    "translation": "It can’t use any more moves now!"
+  },
+  {
+    "index": 16,
+    "key": "ORAS_Game_0141_0016",
+    "original": "こわいくらい　うまく　いった！",
+    "translation": "It worked frighteningly well!"
+  },
+  {
+    "index": 17,
+    "key": "ORAS_Game_0141_0017",
+    "original": "めだっている　ポケモンと\nおなじくらい　がんばった！",
+    "translation": "It worked as hard as the currently leading Pokémon!"
+  },
+  {
+    "index": 18,
+    "key": "ORAS_Game_0141_0018",
+    "original": "つぎの　アピールとの　くみあわせに\nかんきゃくの　きたいが　たかまる！",
+    "translation": "Anticipation is swelling for a combo on the next turn!"
+  },
+  {
+    "index": 19,
+    "key": "ORAS_Game_0141_0019",
+    "original": "かなり　うまく　いった！",
+    "translation": "It worked rather well!"
+  },
+  {
+    "index": 20,
+    "key": "ORAS_Game_0141_0020",
+    "original": "ちょっとだけ　うまく　いった！",
+    "translation": "It worked a little better than usual!"
+  },
+  {
+    "index": 21,
+    "key": "ORAS_Game_0141_0021",
+    "trash": true
+  },
+  {
+    "index": 22,
+    "key": "ORAS_Game_0141_0022",
+    "trash": true
+  },
+  {
+    "index": 23,
+    "key": "ORAS_Game_0141_0023",
+    "trash": true
+  },
+  {
+    "index": 24,
+    "key": "ORAS_Game_0141_0024",
+    "trash": true
+  },
+  {
+    "index": 25,
+    "key": "ORAS_Game_0141_0025",
+    "trash": true
+  },
+  {
+    "index": 26,
+    "key": "ORAS_Game_0141_0026",
+    "trash": true
+  },
+  {
+    "index": 27,
+    "key": "ORAS_Game_0141_0027",
+    "trash": true
+  },
+  {
+    "index": 28,
+    "key": "ORAS_Game_0141_0028",
+    "trash": true
+  },
+  {
+    "index": 29,
+    "key": "ORAS_Game_0141_0029",
+    "trash": true
+  },
+  {
+    "index": 30,
+    "key": "ORAS_Game_0141_0030",
+    "trash": true
+  },
+  {
+    "index": 31,
+    "key": "ORAS_Game_0141_0031",
+    "trash": true
+  },
+  {
+    "index": 32,
+    "key": "ORAS_Game_0141_0032",
+    "trash": true
+  },
+  {
+    "index": 33,
+    "key": "ORAS_Game_0141_0033",
+    "trash": true
+  },
+  {
+    "index": 34,
+    "key": "ORAS_Game_0141_0034",
+    "original": "みんなの　アピールを　おなじくらいに　みせた！",
+    "translation": "All the Pokémon look nearly equally appealing!"
+  },
+  {
+    "index": 35,
+    "key": "ORAS_Game_0141_0035",
+    "original": "[VAR 0102(0000)]の　アピールを　ひくくみせた！",
+    "translation": "[VAR 0102(0000)] has lost some of its appeal!"
+  },
+  {
+    "index": 36,
+    "key": "ORAS_Game_0141_0036",
+    "original": "[VAR 0102(0000)]より　めだっている\nアピールを　ひくくみせた！",
+    "translation": "The Pokémon that were getting more attention than\n[VAR 0102(0000)] have lost some of their appeal!"
+  },
+  {
+    "index": 37,
+    "key": "ORAS_Game_0141_0037",
+    "trash": true
+  },
+  {
+    "index": 38,
+    "key": "ORAS_Game_0141_0038",
+    "original": "[VAR 0102(0000)]の　アピールを　ひくくみせた！",
+    "translation": "[VAR 0102(0000)] has lost some of its appeal!"
+  },
+  {
+    "index": 39,
+    "key": "ORAS_Game_0141_0039",
+    "original": "みんなの　アピールを　とっても　ひくくみせた！",
+    "translation": "All the other Pokémon have lost a lot of their appeal!"
+  },
+  {
+    "index": 40,
+    "key": "ORAS_Game_0141_0040",
+    "trash": true
+  },
+  {
+    "index": 41,
+    "key": "ORAS_Game_0141_0041",
+    "original": "[VAR 0102(0000)]より　めだっている\nアピールを　ひくく　みせた！",
+    "translation": "The Pokémon that were getting more attention than\n[VAR 0102(0000)] have lost some of their appeal!"
+  },
+  {
+    "index": 42,
+    "key": "ORAS_Game_0141_0042",
+    "trash": true
+  },
+  {
+    "index": 43,
+    "key": "ORAS_Game_0141_0043",
+    "original": "じぶんいがいの　アピールを\nはんぶんくらいの　よさに　みせた！",
+    "translation": "It reduced the appeal of the other Pokémon by half!"
+  },
+  {
+    "index": 44,
+    "key": "ORAS_Game_0141_0044",
+    "original": "いままで　じゃまされた\nうっぷんを　はらして　めだった！",
+    "translation": "It used all its frustration about being jammed before\nto really stand out this time!"
+  },
+  {
+    "index": 45,
+    "key": "ORAS_Game_0141_0045",
+    "original": "もう　アピールに\nさんか　できなくなった！",
+    "translation": "It can’t use any more moves to show off its appeal!"
+  },
+  {
+    "index": 46,
+    "key": "ORAS_Game_0141_0046",
+    "original": "かんきゃくの　こころに　うったえ\nすごい　アピールになった！",
+    "translation": "Its amazing appeal has touched the audience’s heart!"
+  },
+  {
+    "index": 47,
+    "key": "ORAS_Game_0141_0047",
+    "trash": true
+  },
+  {
+    "index": 48,
+    "key": "ORAS_Game_0141_0048",
+    "trash": true
+  },
+  {
+    "index": 49,
+    "key": "ORAS_Game_0141_0049",
+    "original": "[VAR 0102(0000)]と　おなじくらい　めだった！",
+    "translation": "It stood out as much as [VAR 0102(0000)]!"
+  },
+  {
+    "index": 50,
+    "key": "ORAS_Game_0141_0050",
+    "trash": true
+  },
+  {
+    "index": 51,
+    "key": "ORAS_Game_0141_0051",
+    "original": "ぜんいんの　アピールと\nおなじくらいに　みせた！",
+    "translation": "All the Pokémon look nearly equally appealing!"
+  },
+  {
+    "index": 52,
+    "key": "ORAS_Game_0141_0052",
+    "trash": true
+  },
+  {
+    "index": 53,
+    "key": "ORAS_Game_0141_0053",
+    "original": "このあと　アピールする　ポケモンのことが\nきになってきた！",
+    "translation": "It became very aware of the Pokémon going on after it."
+  },
+  {
+    "index": 54,
+    "key": "ORAS_Game_0141_0054",
+    "original": "[VAR 0102(0000)]は　このあと\nアピール　できなく　なっちゃった！",
+    "translation": "[VAR 0102(0000)] will be unable to use any moves after this!"
+  },
+  {
+    "index": 55,
+    "key": "ORAS_Game_0141_0055",
+    "original": "ちょっとだけ　きもちが　おちついた！",
+    "translation": "It is feeling pretty calm and collected now."
+  },
+  {
+    "index": 56,
+    "key": "ORAS_Game_0141_0056",
+    "original": "ほかの　ポケモンが\nぜんぜん　きに　ならなく　なった！",
+    "translation": "It is completely oblivious to the other Pokémon’s moves."
+  },
+  {
+    "index": 57,
+    "key": "ORAS_Game_0141_0057",
+    "original": "ほかの　ポケモンを　おどろかしてみた！",
+    "translation": "It tried to startle the other Pokémon!"
+  },
+  {
+    "index": 58,
+    "key": "ORAS_Game_0141_0058",
+    "original": "みんなの　めを　くらませてみた！",
+    "translation": "It tried to dazzle the audience!"
+  },
+  {
+    "index": 59,
+    "key": "ORAS_Game_0141_0059",
+    "original": "かんきゃくは　[VAR 0102(0000)]から\nめを　そらしちゃった！",
+    "translation": "The audience looked away from [VAR 0102(0000)]!"
+  },
+  {
+    "index": 60,
+    "key": "ORAS_Game_0141_0060",
+    "original": "[VAR 0102(0000)]は　きんちょう　しちゃった！",
+    "translation": "[VAR 0102(0000)] became nervous!"
+  },
+  {
+    "index": 61,
+    "key": "ORAS_Game_0141_0061",
+    "original": "アピールが　まだの　ポケモンを\nきんちょう　させてみた！",
+    "translation": "It tried to unnerve the Pokémon waiting for their turns!"
+  },
+  {
+    "index": 62,
+    "key": "ORAS_Game_0141_0062",
+    "original": "ちょうしが　いい　ポケモンを\nからかってみた！",
+    "translation": "It tried to taunt the Pokémon that are feeling pumped up!"
+  },
+  {
+    "index": 63,
+    "key": "ORAS_Game_0141_0063",
+    "original": "[VAR 0102(0000)]の　ちょうしが\nもとに　もどっちゃった！",
+    "translation": "[VAR 0102(0000)] is no longer feeling pumped up."
+  },
+  {
+    "index": 64,
+    "key": "ORAS_Game_0141_0064",
+    "original": "めだっている　[VAR 0102(0000)]は\nさらに　はりきった！",
+    "translation": "The standout leader, [VAR 0102(0000)],\nreally tried to show off its appeal!"
+  },
+  {
+    "index": 65,
+    "key": "ORAS_Game_0141_0065",
+    "original": "めだっていない　[VAR 0102(0000)]は\nがんばりまくった！",
+    "translation": "[VAR 0102(0000)] hadn’t been standing out\nmuch, but really gave its all this time!"
+  },
+  {
+    "index": 66,
+    "key": "ORAS_Game_0141_0066",
+    "original": "まえの　ポケモンたちに\nまけないくらい　はりきった！",
+    "translation": "It made about as good a showing as\nall of the Pokémon that went before it!"
+  },
+  {
+    "index": 67,
+    "key": "ORAS_Game_0141_0067",
+    "original": "[VAR 0102(0000)]は　アピールを\nうまく　みせられなかった！",
+    "translation": "But [VAR 0102(0000)] failed to show off its appeal!"
+  },
+  {
+    "index": 68,
+    "key": "ORAS_Game_0141_0068",
+    "original": "まえの　ポケモンと\nおなじくらい　はりきった！",
+    "translation": "It made about as good a showing as the Pokémon before it!"
+  },
+  {
+    "index": 69,
+    "key": "ORAS_Game_0141_0069",
+    "original": "[VAR 0102(0000)]の　アピールは\nうまく　みせられなかった！",
+    "translation": "But [VAR 0102(0000)] failed to show off its appeal!"
+  },
+  {
+    "index": 70,
+    "key": "ORAS_Game_0141_0070",
+    "original": "[VAR 0102(0000)]の　アピールは\nすこし　うまく　いった！",
+    "translation": "[VAR 0102(0000)] showed off a little of its appeal."
+  },
+  {
+    "index": 71,
+    "key": "ORAS_Game_0141_0071",
+    "original": "[VAR 0102(0000)]の　アピールは\nまあまあ　うまく　いった！",
+    "translation": "[VAR 0102(0000)] showed off its appeal pretty well!"
+  },
+  {
+    "index": 72,
+    "key": "ORAS_Game_0141_0072",
+    "original": "[VAR 0102(0000)]の　アピールは\nとても　うまく　いった！",
+    "translation": "[VAR 0102(0000)] showed off its appeal fantastically well!"
+  },
+  {
+    "index": 73,
+    "key": "ORAS_Game_0141_0073",
+    "original": "[VAR 0102(0000)]の　アピールは\nあまり　うまく　いかなかった！",
+    "translation": "[VAR 0102(0000)] didn’t show off its appeal well."
+  },
+  {
+    "index": 74,
+    "key": "ORAS_Game_0141_0074",
+    "original": "[VAR 0102(0000)]の　アピールは\nすこし　うまく　いった！",
+    "translation": "[VAR 0102(0000)] showed off a little of its appeal."
+  },
+  {
+    "index": 75,
+    "key": "ORAS_Game_0141_0075",
+    "original": "[VAR 0102(0000)]の　アピールは\nまあまあ　うまく　いった！",
+    "translation": "[VAR 0102(0000)] showed off its appeal pretty well!"
+  },
+  {
+    "index": 76,
+    "key": "ORAS_Game_0141_0076",
+    "original": "[VAR 0102(0000)]の　アピールは\nかなり　うまく　いった！",
+    "translation": "[VAR 0102(0000)] showed off its appeal very well!"
+  },
+  {
+    "index": 77,
+    "key": "ORAS_Game_0141_0077",
+    "original": "[VAR 0102(0000)]の　アピールは\nとても　うまく　いった！",
+    "translation": "[VAR 0102(0000)] showed off its appeal fantastically well!"
+  },
+  {
+    "index": 78,
+    "key": "ORAS_Game_0141_0078",
+    "original": "まえの　ポケモンと\nおなじタイプで　きにいられた！",
+    "translation": "It was a huge hit with the audience because it was the\nsame type as the move used by the last Pokémon!"
+  },
+  {
+    "index": 79,
+    "key": "ORAS_Game_0141_0079",
+    "original": "まえの　ポケモンより　だいぶ　めだった！",
+    "translation": "It totally outshone the last Pokémon! What appeal!"
+  },
+  {
+    "index": 80,
+    "key": "ORAS_Game_0141_0080",
+    "original": "まえの　ポケモンより　うまく　できなかった！",
+    "translation": "It failed to outdo the last Pokémon. How lackluster..."
+  },
+  {
+    "index": 81,
+    "key": "ORAS_Game_0141_0081",
+    "original": "[VAR 0102(0000)]の　ちょうしが\nいつもより　あがった！",
+    "translation": "[VAR 0102(0000)] got even more pumped up than usual!"
+  },
+  {
+    "index": 82,
+    "key": "ORAS_Game_0141_0082",
+    "original": "[VAR 0102(0000)]は　ちょうしが　よくて\nぜっこうの　アピールに　なった！",
+    "translation": "[VAR 0102(0000)] was so pumped up that it showed off\nits appeal to great success!"
+  },
+  {
+    "index": 83,
+    "key": "ORAS_Game_0141_0083",
+    "original": "つぎの　アピールを　はやく　しようと\nまえに　でた！",
+    "translation": "It moved up in line so that it can go earlier next turn."
+  },
+  {
+    "index": 84,
+    "key": "ORAS_Game_0141_0084",
+    "original": "つぎの　アピールを　おそく　しようと\nいっぽ　さがった！",
+    "translation": "It moved back in line so that it can go later next turn."
+  },
+  {
+    "index": 85,
+    "key": "ORAS_Game_0141_0085",
+    "original": "つぎの　ターンの　じゅんばんを\nおかしく　した！",
+    "translation": "It scrambled up the order for the next turn."
+  },
+  {
+    "index": 86,
+    "key": "ORAS_Game_0141_0086",
+    "trash": true
+  },
+  {
+    "index": 87,
+    "key": "ORAS_Game_0141_0087",
+    "original": "まえの　アピールとの　くみあわせが\nかんきゃくに　きにいって　もらえた！",
+    "translation": "The combo went over well with the audience!"
+  },
+  {
+    "index": 88,
+    "key": "ORAS_Game_0141_0088",
+    "trash": true
+  },
+  {
+    "index": 89,
+    "key": "ORAS_Game_0141_0089",
+    "trash": true
+  },
+  {
+    "index": 90,
+    "key": "ORAS_Game_0141_0090",
+    "original": "[VAR 0102(0000)]は　なんとか　めを　そらした！",
+    "translation": "[VAR 0102(0000)] managed to avert its gaze."
+  },
+  {
+    "index": 91,
+    "key": "ORAS_Game_0141_0091",
+    "original": "[VAR 0102(0000)]は　そっちを　みなくて　すんだ！",
+    "translation": "[VAR 0102(0000)] managed to avoid seeing it."
+  },
+  {
+    "index": 92,
+    "key": "ORAS_Game_0141_0092",
+    "trash": true
+  },
+  {
+    "index": 93,
+    "key": "ORAS_Game_0141_0093",
+    "trash": true
+  },
+  {
+    "index": 94,
+    "key": "ORAS_Game_0141_0094",
+    "trash": true
+  },
+  {
+    "index": 95,
+    "key": "ORAS_Game_0141_0095",
+    "original": "[VAR 0102(0000)]は　きを　とられて\nしたを　むいちゃった！",
+    "translation": "[VAR 0102(0000)] was distracted and looking down."
+  },
+  {
+    "index": 96,
+    "key": "ORAS_Game_0141_0096",
+    "original": "[VAR 0102(0000)]は　きを　とられて\nふりかえっちゃった！",
+    "translation": "[VAR 0102(0000)] was distracted and turned away."
+  },
+  {
+    "index": 97,
+    "key": "ORAS_Game_0141_0097",
+    "original": "[VAR 0102(0000)]は　おもわず\nこえを　あげちゃった！",
+    "translation": "[VAR 0102(0000)] couldn’t help uttering a cry!"
+  },
+  {
+    "index": 98,
+    "key": "ORAS_Game_0141_0098",
+    "original": "[VAR 0102(0000)]は　おもわず\nとびあがっちゃった！",
+    "translation": "[VAR 0102(0000)] couldn’t help leaping up!"
+  },
+  {
+    "index": 99,
+    "key": "ORAS_Game_0141_0099",
+    "original": "[VAR 0102(0000)]は　きを　とられて\nひっくりかえっちゃった！",
+    "translation": "[VAR 0102(0000)] was distracted and tripped!"
+  },
+  {
+    "index": 100,
+    "key": "ORAS_Game_0141_0100",
+    "original": "[VAR 0102(0000)]は　きんちょうして\nアピールが　できなかった！",
+    "translation": "[VAR 0102(0000)] was too nervous to move!"
+  },
+  {
+    "index": 101,
+    "key": "ORAS_Game_0141_0101",
+    "original": "でも　しっぱい　しちゃった！",
+    "translation": "But it failed!"
+  },
+  {
+    "index": 102,
+    "key": "ORAS_Game_0141_0102",
+    "original": "でも　きんちょう　させることが　できなかった！",
+    "translation": "But it failed to make the other Pokémon nervous!"
+  },
+  {
+    "index": 103,
+    "key": "ORAS_Game_0141_0103",
+    "original": "でも　だれも　きんちょう　しなかった！",
+    "translation": "But it failed to make any of the other Pokémon nervous!"
+  },
+  {
+    "index": 104,
+    "key": "ORAS_Game_0141_0104",
+    "trash": true
+  },
+  {
+    "index": 105,
+    "key": "ORAS_Game_0141_0105",
+    "original": "でも　ちょうしは　あがらなかった……",
+    "translation": "But it couldn’t get pumped up..."
+  },
+  {
+    "index": 106,
+    "key": "ORAS_Game_0141_0106",
+    "original": "ちょうしが　よく　なくて\nあまり　うまく　できなかった……",
+    "translation": "It didn’t show off its appeal well, because it couldn’t get\npumped up for its move..."
+  },
+  {
+    "index": 107,
+    "key": "ORAS_Game_0141_0107",
+    "original": "[VAR 0102(0000)]は　へっちゃら！",
+    "translation": "[VAR 0102(0000)] was unaffected!"
+  },
+  {
+    "index": 108,
+    "key": "ORAS_Game_0141_0108",
+    "original": "[VAR 0102(0000)]は　おなじアピールを\nつづけて　がっかり　された！",
+    "translation": "The audience was disappointed to see [VAR 0102(0000)]\nusing the same move twice in a row."
+  },
+  {
+    "index": 109,
+    "key": "ORAS_Game_0141_0109",
+    "original": "[VAR 0102(0000)]の　[VAR 01A2(0002)]に\nかんきゃくが　もりあがった！",
+    "translation": "[VAR 0102(0000)]’s [VAR 01A2(0002)] really excited the\naudience!"
+  },
+  {
+    "index": 110,
+    "key": "ORAS_Game_0141_0110",
+    "original": "[VAR 0102(0000)]の　[VAR 01A2(0002)]は\nここでは　うけなかった　みたい……",
+    "translation": "But [VAR 0102(0000)]’s show of [VAR 01A2(0002)] didn’t go\nover very well with this audience."
+  },
+  {
+    "index": 111,
+    "key": "ORAS_Game_0141_0111",
+    "original": "[VAR 0102(0000)]の　[VAR 01A2(0002)]に\nかんきゃくは　もう　メロメロな　ふんいきだ",
+    "translation": "The audience is completely taken with\n[VAR 0102(0000)]’s [VAR 01A2(0002)]!"
+  },
+  {
+    "index": 112,
+    "key": "ORAS_Game_0141_0112",
+    "original": "[VAR 0102(0000)]は　つぎの　アピールに\nさんか　できなくなった！",
+    "translation": "[VAR 0102(0000)] won’t be able to move in the next turn!"
+  },
+  {
+    "index": 113,
+    "key": "ORAS_Game_0141_0113",
+    "original": "かんきゃくの　ちゅうもくを　あつめて\n[VAR 01A2(0002)]に　めが　むけられないようにした！",
+    "translation": "It attracted the crowd’s attention, and now no one will pay\nany attention to the other Pokémon’s [VAR 01A2(0002)]!"
+  },
+  {
+    "index": 114,
+    "key": "ORAS_Game_0141_0114",
+    "original": "かんきゃくは　[VAR 0102(0000)]を\nちゅうもく　しつづけている！",
+    "translation": "The crowd can’t tear their eyes away from [VAR 0102(0000)]!"
+  },
+  {
+    "index": 115,
+    "key": "ORAS_Game_0141_0115",
+    "original": "[VAR 0102(0000)]の　[VAR 01A2(0002)]には\nめが　むけられなかった……",
+    "translation": "[VAR 0102(0000)]’s [VAR 01A2(0002)] got no attention..."
+  },
+  {
+    "index": 116,
+    "key": "ORAS_Game_0141_0116",
+    "trash": true
+  },
+  {
+    "index": 117,
+    "key": "ORAS_Game_0141_0117",
+    "trash": true
+  },
+  {
+    "index": 118,
+    "key": "ORAS_Game_0141_0118",
+    "trash": true
+  },
+  {
+    "index": 119,
+    "key": "ORAS_Game_0141_0119",
+    "trash": true
+  },
+  {
+    "index": 120,
+    "key": "ORAS_Game_0141_0120",
+    "trash": true
+  },
+  {
+    "index": 121,
+    "key": "ORAS_Game_0141_0121",
+    "original": "かっこよさ",
+    "translation": "Coolness"
+  },
+  {
+    "index": 122,
+    "key": "ORAS_Game_0141_0122",
+    "original": "うつくしさ",
+    "translation": "Beauty"
+  },
+  {
+    "index": 123,
+    "key": "ORAS_Game_0141_0123",
+    "original": "かわいさ",
+    "translation": "Cuteness"
+  },
+  {
+    "index": 124,
+    "key": "ORAS_Game_0141_0124",
+    "original": "かしこさ",
+    "translation": "Cleverness"
+  },
+  {
+    "index": 125,
+    "key": "ORAS_Game_0141_0125",
+    "original": "たくましさ",
+    "translation": "Toughness"
+  },
+  {
+    "index": 126,
+    "key": "ORAS_Game_0141_0126",
+    "trash": true
+  },
+  {
+    "index": 127,
+    "key": "ORAS_Game_0141_0127",
+    "trash": true
+  },
+  {
+    "index": 128,
+    "key": "ORAS_Game_0141_0128",
+    "trash": true
+  },
+  {
+    "index": 129,
+    "key": "ORAS_Game_0141_0129",
+    "trash": true
+  },
+  {
+    "index": 130,
+    "key": "ORAS_Game_0141_0130",
+    "trash": true
+  },
+  {
+    "index": 131,
+    "key": "ORAS_Game_0141_0131",
+    "trash": true
+  },
+  {
+    "index": 132,
+    "key": "ORAS_Game_0141_0132",
+    "trash": true
+  },
+  {
+    "index": 133,
+    "key": "ORAS_Game_0141_0133",
+    "trash": true
+  },
+  {
+    "index": 134,
+    "key": "ORAS_Game_0141_0134",
+    "trash": true
+  },
+  {
+    "index": 135,
+    "key": "ORAS_Game_0141_0135",
+    "trash": true
+  },
+  {
+    "index": 136,
+    "key": "ORAS_Game_0141_0136",
+    "original": "つうしん　たいきちゅう！",
+    "translation": "Link standby..."
+  },
+  {
+    "index": 137,
+    "key": "ORAS_Game_0141_0137",
+    "trash": true
+  },
+  {
+    "index": 138,
+    "key": "ORAS_Game_0141_0138",
+    "original": "ポケモン",
+    "translation": "Pokémon:"
+  },
+  {
+    "index": 139,
+    "key": "ORAS_Game_0141_0139",
+    "original": "トレーナー",
+    "translation": "Trainer:"
+  },
+  {
+    "index": 140,
+    "key": "ORAS_Game_0141_0140",
+    "original": "[VAR 0102(0000)]",
+    "translation": "[VAR 0102(0000)]",
+    "trash": true
+  },
+  {
+    "index": 141,
+    "key": "ORAS_Game_0141_0141",
+    "original": "[VAR 0100(0000)]",
+    "translation": "[VAR 0100(0000)]",
+    "trash": true
+  },
+  {
+    "index": 142,
+    "key": "ORAS_Game_0141_0142",
+    "original": "[VAR 0107(0000)]",
+    "translation": "[VAR 0107(0000)]",
+    "trash": true
+  },
+  {
+    "index": 143,
+    "key": "ORAS_Game_0141_0143",
+    "original": "アピール",
+    "translation": "Appeal"
+  },
+  {
+    "index": 144,
+    "key": "ORAS_Game_0141_0144",
+    "original": "ぼうがい",
+    "translation": "Jamming"
+  },
+  {
+    "index": 145,
+    "key": "ORAS_Game_0141_0145",
+    "trash": true
+  },
+  {
+    "index": 146,
+    "key": "ORAS_Game_0141_0146",
+    "trash": true
+  },
+  {
+    "index": 147,
+    "key": "ORAS_Game_0141_0147",
+    "trash": true
+  },
+  {
+    "index": 148,
+    "key": "ORAS_Game_0141_0148",
+    "original": "めだっている　[VAR 0102(0000)]に\nかいじょうが　もりあがった！",
+    "translation": "[VAR 0102(0000)]’s outstanding performance really excited\nthe audience!"
+  },
+  {
+    "index": 149,
+    "key": "ORAS_Game_0141_0149",
+    "original": "[VAR 0102(0000)]の　がんばりに\nかいじょうが　もりあがった！",
+    "translation": "[VAR 0102(0000)]’s plucky effort really excited the audience!"
+  },
+  {
+    "index": 150,
+    "key": "ORAS_Game_0141_0150",
+    "original": "[VAR 0102(0000)]から　とめどない\nかっこよさが　にじみでる！",
+    "translation": "Coolness is radiating from [VAR 0102(0000)] nonstop!"
+  },
+  {
+    "index": 151,
+    "key": "ORAS_Game_0141_0151",
+    "original": "[VAR 0102(0000)]の　やんごとない\nうつくしさが　きわだつ！",
+    "translation": "[VAR 0102(0000)]’s exquisite beauty is standing out!"
+  },
+  {
+    "index": 152,
+    "key": "ORAS_Game_0141_0152",
+    "original": "[VAR 0102(0000)]の　おさえきれない\nかわいさが　ばくはつする！",
+    "translation": "[VAR 0102(0000)]’s irrepressible cuteness is exploding!"
+  },
+  {
+    "index": 153,
+    "key": "ORAS_Game_0141_0153",
+    "original": "[VAR 0102(0000)]から　はかりしれない\nかしこさが　あふれでる！",
+    "translation": "Extraordinary cleverness is pouring from [VAR 0102(0000)]!"
+  },
+  {
+    "index": 154,
+    "key": "ORAS_Game_0141_0154",
+    "original": "[VAR 0102(0000)]から　すさまじい\nたくましさが　ほとばしる！",
+    "translation": "[VAR 0102(0000)] is exhibiting tremendous toughness!"
+  },
+  {
+    "index": 155,
+    "key": "ORAS_Game_0141_0155",
+    "original": "いまだ！　ライブアピール",
+    "translation": "This is it! Time for a Spectacular Talent!"
+  },
+  {
+    "index": 156,
+    "key": "ORAS_Game_0141_0156",
+    "original": "スマートシャイニーロード",
+    "translation": "Incredible Shining Road"
+  },
+  {
+    "index": 157,
+    "key": "ORAS_Game_0141_0157",
+    "original": "グレースシャイニーロード",
+    "translation": "Graceful Shining Road"
+  },
+  {
+    "index": 158,
+    "key": "ORAS_Game_0141_0158",
+    "original": "ラブリーシャイニーロード",
+    "translation": "Pretty Shining Road"
+  },
+  {
+    "index": 159,
+    "key": "ORAS_Game_0141_0159",
+    "original": "ジニアスシャイニーロード",
+    "translation": "Bright Shining Road"
+  },
+  {
+    "index": 160,
+    "key": "ORAS_Game_0141_0160",
+    "original": "パワフルシャイニーロード",
+    "translation": "Strong Shining Road"
+  },
+  {
+    "index": 161,
+    "key": "ORAS_Game_0141_0161",
+    "original": "どうどうたるしんげき",
+    "translation": "Grand Advance"
+  },
+  {
+    "index": 162,
+    "key": "ORAS_Game_0141_0162",
+    "original": "そうごんなるよあけ",
+    "translation": "Uplifting Dawn"
+  },
+  {
+    "index": 163,
+    "key": "ORAS_Game_0141_0163",
+    "original": "かれんなるしょうげき",
+    "translation": "Charming Onslaught"
+  },
+  {
+    "index": 164,
+    "key": "ORAS_Game_0141_0164",
+    "original": "そうめいなるいって",
+    "translation": "Tactical Approach"
+  },
+  {
+    "index": 165,
+    "key": "ORAS_Game_0141_0165",
+    "original": "くっきょうなるてっぽうだま",
+    "translation": "Ballistic Bullet"
+  },
+  {
+    "index": 166,
+    "key": "ORAS_Game_0141_0166",
+    "original": "スマートインザスカイ",
+    "translation": "Glorious Skies"
+  },
+  {
+    "index": 167,
+    "key": "ORAS_Game_0141_0167",
+    "original": "グレースインザスカイ",
+    "translation": "Celestial Skies"
+  },
+  {
+    "index": 168,
+    "key": "ORAS_Game_0141_0168",
+    "original": "ラブリーインザスカイ",
+    "translation": "Pleasant Skies"
+  },
+  {
+    "index": 169,
+    "key": "ORAS_Game_0141_0169",
+    "original": "ジニアスインザスカイ",
+    "translation": "Keen Skies"
+  },
+  {
+    "index": 170,
+    "key": "ORAS_Game_0141_0170",
+    "original": "パワフルインザスカイ",
+    "translation": "Intrepid Skies"
+  },
+  {
+    "index": 171,
+    "key": "ORAS_Game_0141_0171",
+    "original": "ポイズンクアッドＳ",
+    "translation": "Toxiquad CL"
+  },
+  {
+    "index": 172,
+    "key": "ORAS_Game_0141_0172",
+    "original": "ベノムカルテットＧ",
+    "translation": "Venin Quartet BT"
+  },
+  {
+    "index": 173,
+    "key": "ORAS_Game_0141_0173",
+    "original": "バブルサラウンドＬ",
+    "translation": "Poison Orbit CN"
+  },
+  {
+    "index": 174,
+    "key": "ORAS_Game_0141_0174",
+    "original": "アシッドエレメントＧ",
+    "translation": "Vitriolic Division CV"
+  },
+  {
+    "index": 175,
+    "key": "ORAS_Game_0141_0175",
+    "original": "トキシックフォースＰ",
+    "translation": "Blighted Force TG"
+  },
+  {
+    "index": 176,
+    "key": "ORAS_Game_0141_0176",
+    "original": "レイジングジアース",
+    "translation": "Planet Burst"
+  },
+  {
+    "index": 177,
+    "key": "ORAS_Game_0141_0177",
+    "original": "あらぶるだいちのいぶき",
+    "translation": "Global Shuddering"
+  },
+  {
+    "index": 178,
+    "key": "ORAS_Game_0141_0178",
+    "original": "ぐらぐらグラウンド",
+    "translation": "Shaky Ground"
+  },
+  {
+    "index": 179,
+    "key": "ORAS_Game_0141_0179",
+    "original": "プレートテクトニクス",
+    "translation": "Tectonic Shift"
+  },
+  {
+    "index": 180,
+    "key": "ORAS_Game_0141_0180",
+    "original": "きょうれつなたてゆれ",
+    "translation": "Supershear Quake"
+  },
+  {
+    "index": 181,
+    "key": "ORAS_Game_0141_0181",
+    "original": "ブレイキングザコモンズ",
+    "translation": "Rising Above"
+  },
+  {
+    "index": 182,
+    "key": "ORAS_Game_0141_0182",
+    "original": "とどろきのフーガ",
+    "translation": "Roaring Fantasia"
+  },
+  {
+    "index": 183,
+    "key": "ORAS_Game_0141_0183",
+    "original": "やまびこボンバー",
+    "translation": "Echo Ridge"
+  },
+  {
+    "index": 184,
+    "key": "ORAS_Game_0141_0184",
+    "original": "アンビエントワールド",
+    "translation": "Ambient World"
+  },
+  {
+    "index": 185,
+    "key": "ORAS_Game_0141_0185",
+    "original": "ロック＆プリズナー",
+    "translation": "These Stone Walls"
+  },
+  {
+    "index": 186,
+    "key": "ORAS_Game_0141_0186",
+    "original": "クールメタモルフォーゼ",
+    "translation": "Cool Chrysalis"
+  },
+  {
+    "index": 187,
+    "key": "ORAS_Game_0141_0187",
+    "original": "ビューティフルアドベント",
+    "translation": "Radiant Emergence"
+  },
+  {
+    "index": 188,
+    "key": "ORAS_Game_0141_0188",
+    "original": "スイートバースデイ",
+    "translation": "Sweet Unfurling"
+  },
+  {
+    "index": 189,
+    "key": "ORAS_Game_0141_0189",
+    "original": "ワイズエマージェンス",
+    "translation": "Intellectual Awakening"
+  },
+  {
+    "index": 190,
+    "key": "ORAS_Game_0141_0190",
+    "original": "ハードトランスフォーム",
+    "translation": "Bold Transformation"
+  },
+  {
+    "index": 191,
+    "key": "ORAS_Game_0141_0191",
+    "original": "ハウスオブザカース",
+    "translation": "Accursed House"
+  },
+  {
+    "index": 192,
+    "key": "ORAS_Game_0141_0192",
+    "original": "あくむのせんれい",
+    "translation": "Nightmare Dawn"
+  },
+  {
+    "index": 193,
+    "key": "ORAS_Game_0141_0193",
+    "original": "うしみつカーニバル",
+    "translation": "Midnight Revels"
+  },
+  {
+    "index": 194,
+    "key": "ORAS_Game_0141_0194",
+    "original": "わざわいのじゅつしき",
+    "translation": "Evil Rituals"
+  },
+  {
+    "index": 195,
+    "key": "ORAS_Game_0141_0195",
+    "original": "あびきょうかんゆうぎ",
+    "translation": "Agony Theater"
+  },
+  {
+    "index": 196,
+    "key": "ORAS_Game_0141_0196",
+    "original": "ふうりんかざんだん",
+    "translation": "Clarior E Tenebris"
+  },
+  {
+    "index": 197,
+    "key": "ORAS_Game_0141_0197",
+    "original": "きょくじつしょうてんだん",
+    "translation": "Luceat Lux Vestra"
+  },
+  {
+    "index": 198,
+    "key": "ORAS_Game_0141_0198",
+    "original": "ちょとつもうしんだん",
+    "translation": "Amor Vincit Omnia"
+  },
+  {
+    "index": 199,
+    "key": "ORAS_Game_0141_0199",
+    "original": "しんらばんしょうだん",
+    "translation": "Scientia Potentia Est"
+  },
+  {
+    "index": 200,
+    "key": "ORAS_Game_0141_0200",
+    "original": "しっぷうじんらいだん",
+    "translation": "Audaces Fortuna Iuvat"
+  },
+  {
+    "index": 201,
+    "key": "ORAS_Game_0141_0201",
+    "original": "スマートヒートアクシス",
+    "translation": "Splendid Inferno"
+  },
+  {
+    "index": 202,
+    "key": "ORAS_Game_0141_0202",
+    "original": "グレースヒートアクシス",
+    "translation": "Exquisite Inferno"
+  },
+  {
+    "index": 203,
+    "key": "ORAS_Game_0141_0203",
+    "original": "ラブリーヒートアクシス",
+    "translation": "Scintillating Inferno"
+  },
+  {
+    "index": 204,
+    "key": "ORAS_Game_0141_0204",
+    "original": "ジニアスヒートアクシス",
+    "translation": "Philosophical Inferno"
+  },
+  {
+    "index": 205,
+    "key": "ORAS_Game_0141_0205",
+    "original": "パワフルヒートアクシス",
+    "translation": "Devouring Inferno"
+  },
+  {
+    "index": 206,
+    "key": "ORAS_Game_0141_0206",
+    "original": "スマートブレッシングレイン",
+    "translation": "Amazing Blessed Rain"
+  },
+  {
+    "index": 207,
+    "key": "ORAS_Game_0141_0207",
+    "original": "グレースブレッシングレイン",
+    "translation": "Serene Blessed Rain"
+  },
+  {
+    "index": 208,
+    "key": "ORAS_Game_0141_0208",
+    "original": "ラブリーブレッシングレイン",
+    "translation": "Pattering Blessed Rain"
+  },
+  {
+    "index": 209,
+    "key": "ORAS_Game_0141_0209",
+    "original": "ジニアスブレッシングレイン",
+    "translation": "Clear Blessed Rain"
+  },
+  {
+    "index": 210,
+    "key": "ORAS_Game_0141_0210",
+    "original": "パワフルブレッシングレイン",
+    "translation": "Soaking Blessed Rain"
+  },
+  {
+    "index": 211,
+    "key": "ORAS_Game_0141_0211",
+    "original": "スマートフラワーガーデン",
+    "translation": "Fresh Flower Garden"
+  },
+  {
+    "index": 212,
+    "key": "ORAS_Game_0141_0212",
+    "original": "グレースフラワーガーデン",
+    "translation": "Cultured Flower Garden"
+  },
+  {
+    "index": 213,
+    "key": "ORAS_Game_0141_0213",
+    "original": "ラブリーフラワーガーデン",
+    "translation": "Enchanting Flower Garden"
+  },
+  {
+    "index": 214,
+    "key": "ORAS_Game_0141_0214",
+    "original": "ジニアスフラワーガーデン",
+    "translation": "Blooming Flower Garden"
+  },
+  {
+    "index": 215,
+    "key": "ORAS_Game_0141_0215",
+    "original": "パワフルフラワーガーデン",
+    "translation": "Impressive Flower Garden"
+  },
+  {
+    "index": 216,
+    "key": "ORAS_Game_0141_0216",
+    "original": "せんこうのクロニクル",
+    "translation": "Striking Chronicles"
+  },
+  {
+    "index": 217,
+    "key": "ORAS_Game_0141_0217",
+    "original": "でんえいのアポカリプス",
+    "translation": "Lightning Dazzle"
+  },
+  {
+    "index": 218,
+    "key": "ORAS_Game_0141_0218",
+    "original": "きらめきのラプソディ",
+    "translation": "Glittering Rhapsody"
+  },
+  {
+    "index": 219,
+    "key": "ORAS_Game_0141_0219",
+    "original": "でんかいのヒストリア",
+    "translation": "Electrodynamic Archives"
+  },
+  {
+    "index": 220,
+    "key": "ORAS_Game_0141_0220",
+    "original": "ばくらいのファンタズム",
+    "translation": "Thunderbolt Aftershock"
+  },
+  {
+    "index": 221,
+    "key": "ORAS_Game_0141_0221",
+    "original": "ロンド",
+    "translation": "Techno"
+  },
+  {
+    "index": 222,
+    "key": "ORAS_Game_0141_0222",
+    "original": "アンセム",
+    "translation": "Serenade"
+  },
+  {
+    "index": 223,
+    "key": "ORAS_Game_0141_0223",
+    "original": "ララバイ",
+    "translation": "Lullaby"
+  },
+  {
+    "index": 224,
+    "key": "ORAS_Game_0141_0224",
+    "original": "メヌエット",
+    "translation": "Madrigal"
+  },
+  {
+    "index": 225,
+    "key": "ORAS_Game_0141_0225",
+    "original": "ブルース",
+    "translation": "Anthem"
+  },
+  {
+    "index": 226,
+    "key": "ORAS_Game_0141_0226",
+    "original": "フリージングスマート",
+    "translation": "Sublime Iceberg"
+  },
+  {
+    "index": 227,
+    "key": "ORAS_Game_0141_0227",
+    "original": "アイシクルグレース",
+    "translation": "Glistening Icicles"
+  },
+  {
+    "index": 228,
+    "key": "ORAS_Game_0141_0228",
+    "original": "ダイヤモンドラブリー",
+    "translation": "Twinkling Diamonds"
+  },
+  {
+    "index": 229,
+    "key": "ORAS_Game_0141_0229",
+    "original": "アブソリュートジニアス",
+    "translation": "Acute Frost"
+  },
+  {
+    "index": 230,
+    "key": "ORAS_Game_0141_0230",
+    "original": "ブリザードパワフル",
+    "translation": "Powerful Blizzard"
+  },
+  {
+    "index": 231,
+    "key": "ORAS_Game_0141_0231",
+    "original": "しゅうまつのけしん",
+    "translation": "Doom Incarnate"
+  },
+  {
+    "index": 232,
+    "key": "ORAS_Game_0141_0232",
+    "original": "おうじゃのひんかく",
+    "translation": "Regal Courtesy"
+  },
+  {
+    "index": 233,
+    "key": "ORAS_Game_0141_0233",
+    "original": "じょうねつのごんげ",
+    "translation": "Passionate Archetype"
+  },
+  {
+    "index": 234,
+    "key": "ORAS_Game_0141_0234",
+    "original": "けんじゃのしょうめい",
+    "translation": "Proven Sagacity"
+  },
+  {
+    "index": 235,
+    "key": "ORAS_Game_0141_0235",
+    "original": "きょういのだいこうしゃ",
+    "translation": "Agent of Divinity"
+  },
+  {
+    "index": 236,
+    "key": "ORAS_Game_0141_0236",
+    "original": "ゲツメイノチカイ",
+    "translation": "Moonlit Pledge"
+  },
+  {
+    "index": 237,
+    "key": "ORAS_Game_0141_0237",
+    "original": "ケイゲツノセカイ",
+    "translation": "Moonscape Reflection"
+  },
+  {
+    "index": 238,
+    "key": "ORAS_Game_0141_0238",
+    "original": "ツキヨノイザナイ",
+    "translation": "Moonrise Beckoning"
+  },
+  {
+    "index": 239,
+    "key": "ORAS_Game_0141_0239",
+    "original": "ツキヨミノシラベ",
+    "translation": "Moonbright Vision"
+  },
+  {
+    "index": 240,
+    "key": "ORAS_Game_0141_0240",
+    "original": "ツキカゲノウレイ",
+    "translation": "Moonshadow Sorrow"
+  },
+  {
+    "index": 241,
+    "key": "ORAS_Game_0141_0241",
+    "original": "すまーと★アドベンチャー",
+    "translation": "Awesome ★ Adventure"
+  },
+  {
+    "index": 242,
+    "key": "ORAS_Game_0141_0242",
+    "original": "ぐれーす★ファンタジー",
+    "translation": "Elegant ★ Outing"
+  },
+  {
+    "index": 243,
+    "key": "ORAS_Game_0141_0243",
+    "original": "らぶりー★ワンダリング",
+    "translation": "Delightful ★ Wandering"
+  },
+  {
+    "index": 244,
+    "key": "ORAS_Game_0141_0244",
+    "original": "じにあす★ムーブメント",
+    "translation": "Intelligent ★ Expedition"
+  },
+  {
+    "index": 245,
+    "key": "ORAS_Game_0141_0245",
+    "original": "ぱわふる★ジャーニー",
+    "translation": "Heroic ★ Journey"
+  },
+  {
+    "index": 246,
+    "key": "ORAS_Game_0141_0246",
+    "original": "ライブアピールは　かいじょうを\nかんどうに　つつみこんだ……！",
+    "translation": "Its Spectacular Talent moved the entire audience\nin the hall!"
+  },
+  {
+    "index": 247,
+    "key": "ORAS_Game_0141_0247",
+    "original": "わざの　こうかや　アピールの　ひょうかで\nアピールの　じゅんばんが　いれかわります！",
+    "translation": "The order for the next turn will now be decided based on\nthe contestants’ appeal and the effects of their moves."
+  },
+  {
+    "index": 248,
+    "key": "ORAS_Game_0141_0248",
+    "original": "ノーマルランク",
+    "translation": "Normal Rank"
+  },
+  {
+    "index": 249,
+    "key": "ORAS_Game_0141_0249",
+    "original": "スーパーランク",
+    "translation": "Super Rank"
+  },
+  {
+    "index": 250,
+    "key": "ORAS_Game_0141_0250",
+    "original": "ハイパーランク",
+    "translation": "Hyper Rank"
+  },
+  {
+    "index": 251,
+    "key": "ORAS_Game_0141_0251",
+    "original": "マスターランク",
+    "translation": "Master Rank"
+  },
+  {
+    "index": 252,
+    "key": "ORAS_Game_0141_0252",
+    "original": "[VAR BD00(0008,0000,0000)][VAR 0200(0000)]かいめ　さいごの　アピール！[VAR BD01]\nどの　わざを　だす？",
+    "translation": "[VAR BD00(0008,0000,0000)]Appeal move no. [VAR 0200(0000)]. It’s the last move![VAR BD01]\nWhich move will you use?"
+  },
+  {
+    "index": 253,
+    "key": "ORAS_Game_0141_0253",
+    "original": "トレーナー",
+    "translation": "Trainer:"
+  }
+]

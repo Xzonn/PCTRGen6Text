@@ -1,0 +1,75 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Game_0130_0000",
+    "original": "ほんたいフレンドリストに　とうろくする\nあいてを　タッチして　ください",
+    "translation": "Tap the player’s icon below if you wish to add\nthe player to your Nintendo 3DS friend list."
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Game_0130_0001",
+    "original": "[VAR 0100(0000)]さんの\nフレンドコードを　とうろくしました！",
+    "translation": "[VAR 0100(0000)]’s friend code\nhas been registered!"
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Game_0130_0002",
+    "original": "あいての　へんじを　まっています\nしばらく　おまち　ください",
+    "translation": "Waiting for the other person’s decision..."
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Game_0130_0003",
+    "original": "[VAR 0100(0000)]さんは\nとうろく　できませんでした",
+    "translation": "[VAR 0100(0000)] could not be registered."
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Game_0130_0004",
+    "original": "しばらく　おまち　ください",
+    "translation": "Please wait a moment."
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Game_0130_0005",
+    "original": "ほんたいの　フレンドリストが\nいっぱいで　とうろく　できません",
+    "translation": "The friend list on your Nintendo 3DS is full.\nYou cannot register a new Friend."
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Game_0130_0006",
+    "original": "ほごしゃによる　しようせいげんのため\nともだちを　とうろく　できません",
+    "translation": "Your Friend cannot be registered to your list\ndue to your Parental Controls."
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Game_0130_0007",
+    "original": "あいての　つごうにより\nともだちを　とうろく　できません",
+    "translation": "Your Friend cannot be registered to your list\ndue to his or her settings."
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Game_0130_0008",
+    "original": "[VAR 0100(0000)]",
+    "translation": "[VAR 0100(0000)]",
+    "trash": true
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Game_0130_0009",
+    "original": "つぎへ　すすむ",
+    "translation": "Do not register"
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Game_0130_0010",
+    "original": "とうろく　する",
+    "translation": "Register"
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Game_0130_0011",
+    "original": "フレンドコードが　ないので\nともだちを　とうろく　できません",
+    "translation": "You do not have a friend code, so you cannot\nregister any Friends."
+  }
+]

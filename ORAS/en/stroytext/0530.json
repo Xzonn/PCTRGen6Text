@@ -1,0 +1,98 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Story_0530_0000",
+    "original": "ぼくは　ゲームディレクター\\c\nポケモンずかん　あつめるの\nたのしい　でしょ！\\c\nもし　ずかんが　うまったら\nぼくに　みせに　きてねー！",
+    "translation": "I’m the Game Director.\\c\nIt sure is fun filling in the\nPokédex, isn’t it?\\c\nIf you do complete yours,\ncome and show me!"
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Story_0530_0001",
+    "original": "ぼくは　ゲームディレクター\nどれどれ　きみの　ずかんは……\\c\nおおーっ！　ホウエンのポケモン\nぜんぶ　あつまってる！\\c\nやったー！　これは　すごい！\nひょうしょう　させて　ください！",
+    "translation": "I’m the Game Director.\nOh, let me see your Pokédex...\\c\nWhoa ho! You’ve registered all\nof Hoenn’s Pokémon!\\c\nYou did it! This is spectacular!\nYou have to let me reward you!"
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Story_0530_0002",
+    "original": "ぼくは　ゲームディレクター\nどれどれ　きみの　ずかんは……\\c\nうおおお！　すげーっ！\nずかんが　かんせい　している！\\c\nこんなに　たくさんの　ポケモンを\nすべて　あつめて　くれたなんて\\r\nぼく　ほんとに　うれしいです\\c\nひょうしょう　させて　ください！",
+    "translation": "I’m the Game Director.\nOh, let me see your Pokédex...\\c\nWhoa ho! Unbelievable! You’ve\ncompleted the Pokédex!\\c\nTo think that you would actually\nbother to catch them all...\\r\nI’m just so delighted!\\c\nYou have to let me reward you!"
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Story_0530_0003",
+    "original": "ぼくは　ゲームディレクター\nえーっと　きみの　ずかんは\\r\n……って　あれっ！？\\c\nこっ　これは！\\c\nもしかして　この　[VAR 0101(0000)]は！\nすごく　ながい　たびを\\r\nしてきた　ポケモンでは！？\\c\n……きみは　その　[VAR 0101(0000)]を\nとっても　だいじに\\r\nおもって　くれているの　かもね！\\c\nそんな　きずなに　かんどうしました\nひょうしょう　させて　ください！",
+    "translation": "I’m the Game Director.\nNow, let’s see your Pokédex...\\r\nWha—\\c\nWh-what is this?!\\c\nThis [VAR 0101(0000)] here!\nIt has had quite the long journey\\r\nto make it here, hasn’t it?\\c\nYou must really care deeply for\nthis [VAR 0101(0000)], huh?\\c\nI’m moved by such powerful bonds.\nYou have to let me reward you!"
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Story_0530_0004",
+    "original": "この　ひょうしょうじょうは\nきみの　ひみつのパソコンに\\r\nおくって　おくからね！\\c\nぜひ　ひみつきちに　かざってね！",
+    "translation": "I’ll send this special certificate to your\nSecret PC for you!\\c\nPut it on the wall in your Secret Base!"
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Story_0530_0005",
+    "original": "ぼくは　ゲームディレクター\\c\nやー　こんにちは！\nそして　びっくり！\\c\nきょうも　ながい　たびをした　ポケモンを\nつれてきて　くれたんだね！\\c\nきみと　きみの[VAR 0101(0000)]\nひょうしょう　しようか？",
+    "translation": "I’m the Game Director.\\c\nWhy, hello again!\nAnd what a surprise!\\c\nHere you are again today, with yet\nanother well-traveled Pokémon!\\c\nShall I reward you and [VAR 0101(0000)]\nfor your loyal relationship?"
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Story_0530_0006",
+    "original": "そっか　じゃあ\nみせに　きてくれたんだね\\c\nありがとう！\n[VAR 0101(0000)]と　なかよくね",
+    "translation": "Oh, yes?\nSo you just came to show me, did you?\\c\nWell, thank you for that kindness!\nYou take care of that [VAR 0101(0000)]!"
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Story_0530_0007",
+    "original": "ぼくは　ゲームディレクター\\c\n……おっ！\nきみは　ずかんマスター！\\c\nずかんを　ぜんぶ　あつめても\nまだ　まだ　あそんで　くれてるんだね\\r\nどうも　ありがとう！",
+    "translation": "I’m the Game Director.\\c\nOh!\nYou’re a real Pokédex master!\\c\nYou’ve completed the whole thing,\nand you’re still out there playing!\\c\nThank you so much!"
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Story_0530_0008",
+    "original": "ぼく　プログラマー　ですー\\c\nよし！　こんかいの\nがめんふっきは　はやく　できたな！",
+    "translation": "I’m a programmer!\\c\nThat’s right! I managed to make the screen\nloading a bit quicker this time around!"
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Story_0530_0009",
+    "original": "やあ　ぼくは　プランナー　ですよ！\\c\nフフフ……　おもしろい　きかくが\nたくさん　はいったぜ！",
+    "translation": "Hey! I’m the game planner!\\c\nHehehe... We put lots of fun\nnew stuff in this one for you!"
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Story_0530_0010",
+    "original": "わたし　グラフィックデザイナー　です！\\c\nホウエンの　だいしぜんを\nすきな　ポケモンと　まんきつして　くださいね！",
+    "translation": "I’m a graphic designer!\\c\nPlease fully enjoy the great natural beauty\nof Hoenn with your favorite Pokémon!"
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Story_0530_0011",
+    "original": "わんわん　きゅーん！",
+    "translation": "Raff raff! Whiiine..."
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Story_0530_0012",
+    "original": "うきわガール　かわいい　でしょ！\nうきわガールと　しょうぶ　なんて……\\c\nくー！　たまらんー！\\c\nふたごちゃん　かわいい　でしょ！\nふたごちゃんと　２たい２　なんて……\\c\nくー！　たまらんー！",
+    "translation": "The girl Tubers are cute, hey?\nTo battle against a cute Tuber...\\c\nWhoop! It drives me wild!\\c\nAnd the Twins! Aren’t they cute?\nA two-on-two battle with Twins...\\c\nWhoop! It’s unbearably fun!"
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Story_0530_0013",
+    "original": "ゲームフリークの　みんなで\nしゃいん　りょこうに　きてるんですよー\\c\nしおかぜが　こころを　くすぐって\nとっても　きもち　いいですね！",
+    "translation": "All of us GAME FREAK staff came\nhere for a little company getaway.\\c\nThe sea breeze really tickles my heart.\nIt feels just wonderful here!"
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Story_0530_0014",
+    "original": "どこから　どうみても　きんこ　だ！",
+    "translation": "No matter how you look at it, it has got to be a safe!"
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Story_0530_0015",
+    "original": "ゆうめいな　しょどうか　によって\nしたためられた　かけじく　だ！\\c\nなんて　かいてあるのか\nイマイチ　よくわからない！",
+    "translation": "It’s a hanging scroll with the art\nof a famous calligrapher on it!\\c\nYou can’t even begin to guess\nwhat it’s supposed to say!"
+  }
+]

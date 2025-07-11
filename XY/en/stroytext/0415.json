@@ -1,0 +1,128 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Story_0415_0000",
+    "original": "カロスちほうで　もらえる\nかずかずの　ジムバッジ！\\r\nせつめいを　ききたい？",
+    "translation": "There are so many great Gym Badges to be earned\nhere in the Kalos region!\\r\nDo you want to hear about them?"
+  },
+  {
+    "index": 1,
+    "key": "XY_Story_0415_0001",
+    "original": "ほいほい\nしりたくなったら　またきてね！",
+    "translation": "Well, you’re the boss.\nBut if you want to know, just come see me again."
+  },
+  {
+    "index": 2,
+    "key": "XY_Story_0415_0002",
+    "original": "バグバッジを　もっていると\nレベル30までの　ポケモンが\\r\nすなおに　めいれいを　きいてくれるよ",
+    "translation": "If you have a Bug Badge, then Pokémon\nup to Lv. 30 will obey you without question."
+  },
+  {
+    "index": 3,
+    "key": "XY_Story_0415_0003",
+    "original": "ウォールバッジを　もっていると\nレベル40までの　ポケモンが\\r\nすなおに　めいれいを　きいてくれるよ",
+    "translation": "If you have a Cliff Badge, then Pokémon\nup to Lv. 40 will obey you without question."
+  },
+  {
+    "index": 4,
+    "key": "XY_Story_0415_0004",
+    "original": "ファイトバッジを　もっていると\nレベル50までの　ポケモンが\\r\nすなおに　めいれいを　きいてくれるよ",
+    "translation": "If you have a Rumble Badge, then Pokémon\nup to Lv. 50 will obey you without question."
+  },
+  {
+    "index": 5,
+    "key": "XY_Story_0415_0005",
+    "original": "プラントバッジを　もっていると\nレベル60までの　ポケモンが\\r\nすなおに　めいれいを　きいてくれるよ",
+    "translation": "If you have a Plant Badge, then Pokémon\nup to Lv. 60 will obey you without question."
+  },
+  {
+    "index": 6,
+    "key": "XY_Story_0415_0006",
+    "original": "ボルテージバッジを　もっていると\nレベル70までの　ポケモンが\\r\nすなおに　めいれいを　きいてくれるよ",
+    "translation": "If you have a Voltage Badge, then Pokémon\nup to Lv. 70 will obey you without question."
+  },
+  {
+    "index": 7,
+    "key": "XY_Story_0415_0007",
+    "original": "フェアリーバッジを　もっていると\nレベル80までの　ポケモンが\\r\nすなおに　めいれいを　きいてくれるよ",
+    "translation": "If you have a Fairy Badge, then Pokémon\nup to Lv. 80 will obey you without question."
+  },
+  {
+    "index": 8,
+    "key": "XY_Story_0415_0008",
+    "original": "サイキックバッジを　もっていると\nレベル90までの　ポケモンが\\r\nすなおに　めいれいを　きいてくれるよ",
+    "translation": "If you have a Psychic Badge, then Pokémon\nup to Lv. 90 will obey you without question."
+  },
+  {
+    "index": 9,
+    "key": "XY_Story_0415_0009",
+    "original": "アイスバーグバッジを　もっていると\nすべての　ポケモンが\\r\nすなおに　めいれいを　きいてくれるよ",
+    "translation": "If you have an Iceberg Badge, then all Pokémon\nwill obey you without question."
+  },
+  {
+    "index": 10,
+    "key": "XY_Story_0415_0010",
+    "original": "どの　バッジの\nせつめいを　ききたい？",
+    "translation": "Which Badge would you like to hear about?"
+  },
+  {
+    "index": 11,
+    "key": "XY_Story_0415_0011",
+    "original": "バグバッジ",
+    "translation": "Bug Badge"
+  },
+  {
+    "index": 12,
+    "key": "XY_Story_0415_0012",
+    "original": "ウォールバッジ",
+    "translation": "Cliff Badge"
+  },
+  {
+    "index": 13,
+    "key": "XY_Story_0415_0013",
+    "original": "ファイトバッジ",
+    "translation": "Rumble Badge"
+  },
+  {
+    "index": 14,
+    "key": "XY_Story_0415_0014",
+    "original": "プラントバッジ",
+    "translation": "Plant Badge"
+  },
+  {
+    "index": 15,
+    "key": "XY_Story_0415_0015",
+    "original": "ボルテージバッジ",
+    "translation": "Voltage Badge"
+  },
+  {
+    "index": 16,
+    "key": "XY_Story_0415_0016",
+    "original": "フェアリーバッジ",
+    "translation": "Fairy Badge"
+  },
+  {
+    "index": 17,
+    "key": "XY_Story_0415_0017",
+    "original": "サイキックバッジ",
+    "translation": "Psychic Badge"
+  },
+  {
+    "index": 18,
+    "key": "XY_Story_0415_0018",
+    "original": "アイスバーグバッジ",
+    "translation": "Iceberg Badge"
+  },
+  {
+    "index": 19,
+    "key": "XY_Story_0415_0019",
+    "original": "やめる",
+    "translation": "See ya!"
+  },
+  {
+    "index": 20,
+    "key": "XY_Story_0415_0020",
+    "original": "この　まちの　ジムリーダー\nビオラさんは　カメラマン　なんだ！\\c\nポケモンジムに　ポケモンの\nしゃしんを　かざってもらうため\\r\nむしタイプの　ポケモンを　さがすのさ",
+    "translation": "The Gym Leader in this city is the\nfantastic photographer--Viola!\\c\nI’ll have to go find some Bug-type\nPokémon if I want to have any of\\r\nmy pictures displayed in the Gym!"
+  }
+]

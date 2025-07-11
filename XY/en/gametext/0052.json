@@ -1,0 +1,152 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Game_0052_0000",
+    "original": "バッジ",
+    "translation": "Gym Badges:"
+  },
+  {
+    "index": 1,
+    "key": "XY_Game_0052_0001",
+    "original": "こ",
+    "translation": ""
+  },
+  {
+    "index": 2,
+    "key": "XY_Game_0052_0002",
+    "original": "[VAR 0200(0000)]",
+    "translation": "[VAR 0200(0000)]",
+    "trash": true
+  },
+  {
+    "index": 3,
+    "key": "XY_Game_0052_0003",
+    "original": "ずかん",
+    "translation": "Pokédex:"
+  },
+  {
+    "index": 4,
+    "key": "XY_Game_0052_0004",
+    "original": "ひき",
+    "translation": ""
+  },
+  {
+    "index": 5,
+    "key": "XY_Game_0052_0005",
+    "original": "[VAR 0202(0000)]",
+    "translation": "[VAR 0202(0000)]",
+    "trash": true
+  },
+  {
+    "index": 6,
+    "key": "XY_Game_0052_0006",
+    "original": "プレイじかん",
+    "translation": "Time:"
+  },
+  {
+    "index": 7,
+    "key": "XY_Game_0052_0007",
+    "original": "[VAR 0202(0000)]",
+    "translation": "[VAR 0202(0000)]",
+    "trash": true
+  },
+  {
+    "index": 8,
+    "key": "XY_Game_0052_0008",
+    "original": "[VAR 0201(0000)]",
+    "translation": "[VAR 0201(0000)]",
+    "trash": true
+  },
+  {
+    "index": 9,
+    "key": "XY_Game_0052_0009",
+    "original": "ぜんかいのレポート",
+    "translation": "Last saved on"
+  },
+  {
+    "index": 10,
+    "key": "XY_Game_0052_0010",
+    "original": ":",
+    "translation": ":"
+  },
+  {
+    "index": 11,
+    "key": "XY_Game_0052_0011",
+    "original": "[VAR 0203(0000,0000)]/[VAR 0201(0001)]/[VAR 0201(0002)]",
+    "translation": "[VAR 0201(0001)]/[VAR 0201(0002)]/[VAR 0203(0000,0000)]"
+  },
+  {
+    "index": 12,
+    "key": "XY_Game_0052_0012",
+    "original": "[VAR 0201(0000)]",
+    "translation": "[VAR 0201(0000)]",
+    "trash": true
+  },
+  {
+    "index": 13,
+    "key": "XY_Game_0052_0013",
+    "original": "[VAR 0201(0000)]",
+    "translation": "[VAR 0201(0000)]",
+    "trash": true
+  },
+  {
+    "index": 14,
+    "key": "XY_Game_0052_0014",
+    "original": "[VAR 0105(0000)]",
+    "translation": "[VAR 0105(0000)]",
+    "trash": true
+  },
+  {
+    "index": 15,
+    "key": "XY_Game_0052_0015",
+    "original": "ここまでの　ぼうけんを\nレポートに　きろくしますか？",
+    "translation": "Would you like to save your adventure so far?"
+  },
+  {
+    "index": 16,
+    "key": "XY_Game_0052_0016",
+    "original": "レポートを　かきこんでいます\nでんげんを　きらないでください",
+    "translation": "Now saving your adventure...\nDon’t turn off the power."
+  },
+  {
+    "index": 17,
+    "key": "XY_Game_0052_0017",
+    "original": "[VAR 0100(0000)]は\nレポートを　しっかり　かきのこした",
+    "translation": "[VAR 0100(0000)] saved the game."
+  },
+  {
+    "index": 18,
+    "key": "XY_Game_0052_0018",
+    "original": "すでに　べつの　ポケモンレポートが\nかかれていますので\\r\nレポートが　かけません\\c\nくわしくは　とりあつかい\nせつめいしょを　ごらんください",
+    "translation": "There’s already a saved game file,\nso you can’t save now.\\c\nRefer to the electronic manual for details."
+  },
+  {
+    "index": 19,
+    "key": "XY_Game_0052_0019",
+    "original": "レポートの　きろくに\nしっぱいしました",
+    "translation": "Failed to save the game."
+  },
+  {
+    "index": 20,
+    "key": "XY_Game_0052_0020",
+    "original": "ゲームシンクちゅうです\nでんげんを　きらないでください",
+    "translation": "Game Sync is in progress...\nDon’t turn off the power."
+  },
+  {
+    "index": 21,
+    "key": "XY_Game_0052_0021",
+    "original": "サーバーが　こみあっています……\nゲームシンクを　ちゅうし　します……",
+    "translation": "The server is busy.\nQuitting Game Sync..."
+  },
+  {
+    "index": 22,
+    "key": "XY_Game_0052_0022",
+    "trash": true
+  },
+  {
+    "index": 23,
+    "key": "XY_Game_0052_0023",
+    "original": "インターネットの　せつぞくに\nひつような　データを　うけとりました\\c\nここまでの　ぼうけんを\nレポートに　きろくしますか？",
+    "translation": "The data necessary for the Internet connection\nhas been obtained.\\c\nWould you like to save the game?\n"
+  }
+]

@@ -1,0 +1,182 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Story_0257_0000",
+    "original": "わたしは\nジムバッジに　こめられた　おもい……\\c\nあなたと　いっしょに　たたかった\nポケモンが　わかるのです\\c\nあなたの　もっている\nジムバッジを　みても　いいですか？",
+    "translation": "Every Gym Badge tells the story of a hard-\nwon victory against a worthy opponent.\\c\nI can look at a Badge and tell you which\nPokémon were with you when you won it.\\c\nCan I see one of your Gym Badges?"
+  },
+  {
+    "index": 1,
+    "key": "XY_Story_0257_0001",
+    "original": "……わたしが　みなくても\nきちんと　おぼえているのですね",
+    "translation": "OK. Ask me anytime you want to relive\nthe glories of winning your Badges!"
+  },
+  {
+    "index": 2,
+    "key": "XY_Story_0257_0002",
+    "original": "どの　ジムバッジに\nこめられた　おもいを　みましょうか？",
+    "translation": "Which Badge’s story would you like to hear?"
+  },
+  {
+    "index": 3,
+    "key": "XY_Story_0257_0003",
+    "original": "あなたが　バグバッジを\nてにしたときの　ポケモンは……",
+    "translation": "OK. You got the Bug Badge with..."
+  },
+  {
+    "index": 4,
+    "key": "XY_Story_0257_0004",
+    "original": "あなたが　ウォールバッジを\nてにしたときの　ポケモンは……",
+    "translation": "OK. You got the Cliff Badge with..."
+  },
+  {
+    "index": 5,
+    "key": "XY_Story_0257_0005",
+    "original": "あなたが　ファイトバッジを\nてにしたときの　ポケモンは……",
+    "translation": "OK. You got the Rumble Badge with..."
+  },
+  {
+    "index": 6,
+    "key": "XY_Story_0257_0006",
+    "original": "あなたが　プラントバッジを\nてにしたときの　ポケモンは……",
+    "translation": "OK. You got the Plant Badge with..."
+  },
+  {
+    "index": 7,
+    "key": "XY_Story_0257_0007",
+    "original": "あなたが　ボルテージバッジを\nてにしたときの　ポケモンは……",
+    "translation": "OK. You got the Voltage Badge with..."
+  },
+  {
+    "index": 8,
+    "key": "XY_Story_0257_0008",
+    "original": "あなたが　フェアリーバッジを\nてにしたときの　ポケモンは……",
+    "translation": "OK. You got the Fairy Badge with..."
+  },
+  {
+    "index": 9,
+    "key": "XY_Story_0257_0009",
+    "original": "あなたが　サイキックバッジを\nてにしたときの　ポケモンは……",
+    "translation": "OK. You got the Psychic Badge with..."
+  },
+  {
+    "index": 10,
+    "key": "XY_Story_0257_0010",
+    "original": "あなたが　アイスバーグバッジを\nてにしたときの　ポケモンは……",
+    "translation": "OK. You got the Iceberg Badge with..."
+  },
+  {
+    "index": 11,
+    "key": "XY_Story_0257_0011",
+    "original": "[VAR 0101(0000)]　ですね",
+    "translation": "Just [VAR 0101(0000)], wasn’t it?"
+  },
+  {
+    "index": 12,
+    "key": "XY_Story_0257_0012",
+    "original": "[VAR 0101(0000)]　[VAR 0101(0001)]　ですね",
+    "translation": "[VAR 0101(0000)] and [VAR 0101(0001)], wasn’t it?"
+  },
+  {
+    "index": 13,
+    "key": "XY_Story_0257_0013",
+    "original": "[VAR 0101(0000)]　[VAR 0101(0001)]\n[VAR 0101(0002)]　ですね",
+    "translation": "[VAR 0101(0000)], [VAR 0101(0001)], and\nyour [VAR 0101(0002)], right?"
+  },
+  {
+    "index": 14,
+    "key": "XY_Story_0257_0014",
+    "original": "[VAR 0101(0000)]　[VAR 0101(0001)]\n[VAR 0101(0002)]　[VAR 0101(0003)]　ですね",
+    "translation": "Your [VAR 0101(0000)], [VAR 0101(0001)],\n[VAR 0101(0002)], and [VAR 0101(0003)], right?"
+  },
+  {
+    "index": 15,
+    "key": "XY_Story_0257_0015",
+    "original": "[VAR 0101(0000)]　[VAR 0101(0001)]\n[VAR 0101(0002)]　[VAR 0101(0003)]\\r\n[VAR 0101(0004)]　ですね",
+    "translation": "Wow! Your [VAR 0101(0000)] and [VAR 0101(0001)]\nand [VAR 0101(0002)] and [VAR 0101(0003)]...\\r\nAND [VAR 0101(0004)]!"
+  },
+  {
+    "index": 16,
+    "key": "XY_Story_0257_0016",
+    "original": "[VAR 0101(0000)]　[VAR 0101(0001)]\n[VAR 0101(0002)]　[VAR 0101(0003)]\\r\n[VAR 0101(0004)]　[VAR 0101(0005)]　ですね",
+    "translation": "Let’s see... [VAR 0101(0000)] and [VAR 0101(0001)]...\nAnd [VAR 0101(0002)] and [VAR 0101(0003)]...\\r\nAnd [VAR 0101(0004)]...and [VAR 0101(0005)]!\\r\nA whole team! You were ready for anything."
+  },
+  {
+    "index": 17,
+    "key": "XY_Story_0257_0017",
+    "original": "ほかの　ジムバッジも　みましょうか？",
+    "translation": "Want to show me another Gym Badge?"
+  },
+  {
+    "index": 18,
+    "key": "XY_Story_0257_0018",
+    "original": "バグバッジ",
+    "translation": "Bug Badge"
+  },
+  {
+    "index": 19,
+    "key": "XY_Story_0257_0019",
+    "original": "ウォールバッジ",
+    "translation": "Cliff Badge"
+  },
+  {
+    "index": 20,
+    "key": "XY_Story_0257_0020",
+    "original": "ファイトバッジ",
+    "translation": "Rumble Badge"
+  },
+  {
+    "index": 21,
+    "key": "XY_Story_0257_0021",
+    "original": "プラントバッジ",
+    "translation": "Plant Badge"
+  },
+  {
+    "index": 22,
+    "key": "XY_Story_0257_0022",
+    "original": "ボルテージバッジ",
+    "translation": "Voltage Badge"
+  },
+  {
+    "index": 23,
+    "key": "XY_Story_0257_0023",
+    "original": "フェアリーバッジ",
+    "translation": "Fairy Badge"
+  },
+  {
+    "index": 24,
+    "key": "XY_Story_0257_0024",
+    "original": "サイキックバッジ",
+    "translation": "Psychic Badge"
+  },
+  {
+    "index": 25,
+    "key": "XY_Story_0257_0025",
+    "original": "アイスバーグバッジ",
+    "translation": "Iceberg Badge"
+  },
+  {
+    "index": 26,
+    "key": "XY_Story_0257_0026",
+    "original": "やめる",
+    "translation": "See ya!"
+  },
+  {
+    "index": 27,
+    "key": "XY_Story_0257_0027",
+    "original": "えっ？　その　ジムバッジは\nまだ　もってないでしょ……？",
+    "translation": "Huh? But you don’t even have that Badge yet..."
+  },
+  {
+    "index": 28,
+    "key": "XY_Story_0257_0028",
+    "original": "ひょひょーい♪",
+    "translation": "Chiiirrup! ♪"
+  },
+  {
+    "index": 29,
+    "key": "XY_Story_0257_0029",
+    "original": "むかし　ひとと　ポケモンは\nおなじ　そんざいだったと　いう\\c\nケロマツが　うつくしい　ひとになる\nそんな　むかしばなしも　あったしな",
+    "translation": "They say that in the ancient days,\nman and Pokémon were the same.\\c\nThere’s even that old story where a\nFroakie turned into a human, right?"
+  }
+]

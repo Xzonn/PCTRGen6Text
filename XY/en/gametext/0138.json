@@ -1,0 +1,51 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Game_0138_0000",
+    "original": "だれと　いっしょに　たたかう？",
+    "translation": "Who do you want to battle with?"
+  },
+  {
+    "index": 1,
+    "key": "XY_Game_0138_0001",
+    "original": "このひとと　いっしょに　たたかう？",
+    "translation": "Is this person OK?"
+  },
+  {
+    "index": 2,
+    "key": "XY_Game_0138_0002",
+    "original": "はい",
+    "translation": "YES"
+  },
+  {
+    "index": 3,
+    "key": "XY_Game_0138_0003",
+    "original": "いいえ",
+    "translation": "NO"
+  },
+  {
+    "index": 4,
+    "key": "XY_Game_0138_0004",
+    "original": "[VAR 0101(0000)]",
+    "translation": "[VAR 0101(0000)]",
+    "trash": true
+  },
+  {
+    "index": 5,
+    "key": "XY_Game_0138_0005",
+    "original": "サナ",
+    "translation": "Shauna"
+  },
+  {
+    "index": 6,
+    "key": "XY_Game_0138_0006",
+    "original": "ティエルノ",
+    "translation": "Tierno"
+  },
+  {
+    "index": 7,
+    "key": "XY_Game_0138_0007",
+    "original": "トロバ",
+    "translation": "Trevor"
+  }
+]

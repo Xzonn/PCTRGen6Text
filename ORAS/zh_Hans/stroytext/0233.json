@@ -1,0 +1,314 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Story_0233_0000",
+    "original": "えーと……\nそうじゃ　わし　わすれじいさん\\c\nポケモンの　わざを\nわすれさせる　ことが　できるんじゃ！",
+    "translation": "那个……\\c\n对了，我就是遗忘爷爷了。\\c\n我可以让宝可梦忘记它们\n曾经学过的招式。"
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Story_0233_0001",
+    "original": "おぬし　ポケモンの　わざを\nわすれさせに　きたのじゃな？",
+    "translation": "你是来找我帮你的宝可梦\n忘记招式的吗？"
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Story_0233_0002",
+    "original": "どの　ポケモンに　するんじゃ？",
+    "translation": "那你想让哪只宝可梦\n忘记招式呢？"
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Story_0233_0003",
+    "original": "わすれさせたい　わざが　あったら\nまた　くるのじゃぞ！",
+    "translation": "想让宝可梦忘记招式的话，\n就请随时过来找我吧。"
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Story_0233_0004",
+    "original": "おぬしの　ポケモンは　わざを　１つしか\nおぼえていない　ようじゃ……",
+    "translation": "那个，你那只宝可梦好像\n只会一个招式啊。\\c\n那我就不能帮它忘掉\n这个招式了……"
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Story_0233_0005",
+    "original": "なぬ！？　タマゴは\nわざを　おぼえていない　ようじゃが……？",
+    "translation": "哦？\\c\n我记着蛋应该一个招式\n也学不会吧。"
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Story_0233_0006",
+    "original": "どの　わざを\nわすれ　させるんじゃ？",
+    "translation": "那你想让我帮它忘记\n哪一个招式呢？"
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Story_0233_0007",
+    "original": "むむ！\n[VAR 0107(0000)]じゃな？",
+    "translation": "哦，是[VAR 0107(0000)]吗？"
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Story_0233_0008",
+    "original": "だいせいこう　じゃ！\\c\nおぬしの　ポケモンは　[VAR 0107(0000)]を\nわすれた　ようじゃ！",
+    "translation": "大功告成！\\c\n你的宝可梦已经完全想不起来该\n怎么使用[VAR 0107(0000)]了。"
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Story_0233_0009",
+    "original": "[VAR 0102(0000)]に\nどの　わざを　おぼえさせる？",
+    "translation": "那你想让[VAR 0102(0000)]忘记\n哪一个招式呢？"
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Story_0233_0010",
+    "original": "[VAR 0107(0001)]　を\nおぼえさせますか？",
+    "translation": "你想让它学会[VAR 0107(0001)]吗？"
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Story_0233_0011",
+    "original": "[VAR 0102(0000)]に　わざを\nおぼえさせるのを　あきらめますか？",
+    "translation": "你想放弃让[VAR 0102(0000)]学会\n这个招式了吗？"
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Story_0233_0012",
+    "original": "[VAR 0102(0000)]は　あたらしく\n[VAR 0107(0001)]を　おぼえた！",
+    "translation": "[VAR 0102(0000)]学会了[VAR 0107(0001)]！"
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Story_0233_0013",
+    "original": "[VAR 0102(0000)]は　あたらしく\n[VAR 0107(0001)]を　おぼえたい……\\c\nしかし　[VAR 0102(0000)]は　わざを　４つ\nおぼえるので　せいいっぱいだ！\\c\n[VAR 0107(0001)]の　かわりに\nほかの　わざを　わすれさせますか？",
+    "translation": "[VAR 0101(0000)]想要学会[VAR 0107(0001)]，不过\n它最多只能学会四个招式。\\c\n要不要让它忘掉一个别的招式\n来学会[VAR 0107(0001)]呢？"
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Story_0233_0014",
+    "original": "１[WAIT 20]　２の[WAIT 20]…[WAIT 20]…[WAIT 20]　ポカン！[VAR BE05(0003)][VAR BE05(0006)]\\c\n[VAR 0102(0000)]は　[VAR 0107(0001)]の\nつかいかたを　きれいにわすれた！\\c\nそして……！",
+    "translation": "1，[WAIT 20]2……[WAIT 20]\\c\n……[WAIT 20] ……[WAIT 20] ……\\c\n当当！[VAR BE05(0003)][VAR BE05(0006)]\\c\n[VAR 0102(0000)]把[VAR 0107(0001)]给忘掉了。\\c\n然后……"
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Story_0233_0015",
+    "original": "[VAR 0102(0000)]は　あたらしく\n[VAR 0107(0001)]を　おぼえた！",
+    "translation": "[VAR 0102(0000)]学会了[VAR 0107(0001)]！"
+  },
+  {
+    "index": 16,
+    "key": "ORAS_Story_0233_0016",
+    "original": "それでは……　[VAR 0107(0001)]を\nおぼえるのを　あきらめますか？",
+    "translation": "你想放弃让它学会[VAR 0107(0001)]吗？"
+  },
+  {
+    "index": 17,
+    "key": "ORAS_Story_0233_0017",
+    "original": "[VAR 0102(0000)]は　[VAR 0107(0001)]を\nおぼえずに　おわった！",
+    "translation": "[VAR 0102(0000)]并没有学会[VAR 0107(0001)]。"
+  },
+  {
+    "index": 18,
+    "key": "ORAS_Story_0233_0018",
+    "original": "[VAR 0100(0002)]は　おれいに\nハートのウロコを　１まい　あげた！",
+    "translation": "[VAR 0100(0002)]交出了一个\n心之鳞片。"
+  },
+  {
+    "index": 19,
+    "key": "ORAS_Story_0233_0019",
+    "original": "[VAR 0107(0000)]を\nわすれさせて　よろしいですね？",
+    "translation": "你确定要让它忘记[VAR 0107(0000)]吗？"
+  },
+  {
+    "index": 20,
+    "key": "ORAS_Story_0233_0020",
+    "original": "[VAR 0102(0000)]に\nどの　わざを　おもいださせる？",
+    "translation": "你想让[VAR 0102(0000)]回忆起\n哪个招式呢？"
+  },
+  {
+    "index": 21,
+    "key": "ORAS_Story_0233_0021",
+    "original": "[VAR 0107(0001)]　を\nおもいだしますか？",
+    "translation": "你确定要让它回忆起\n[VAR 0107(0001)]吗？"
+  },
+  {
+    "index": 22,
+    "key": "ORAS_Story_0233_0022",
+    "original": "[VAR 0102(0000)]に　わざを\nおもいださせるのを　あきらめますか？",
+    "translation": "你想放弃让[VAR 0102(0000)]回忆\n招式了吗？"
+  },
+  {
+    "index": 23,
+    "key": "ORAS_Story_0233_0023",
+    "original": "[VAR 0102(0000)]は　わすれていた\n[VAR 0107(0001)]を　おもいだした！",
+    "translation": "[VAR 0102(0000)]记起来该怎么使用\n[VAR 0107(0001)]了。"
+  },
+  {
+    "index": 24,
+    "key": "ORAS_Story_0233_0024",
+    "original": "[VAR 0102(0000)]は\n[VAR 0107(0001)]を　おもいだしたい…\\c\nしかし　[VAR 0102(0000)]は　わざを　４つ\nおぼえるので　せいいっぱいだ！\\c\n[VAR 0107(0001)]の　かわりに\nほかの　わざを　わすれさせますか？",
+    "translation": "[VAR 0102(0000)]想要记起来该怎么使用[VAR 0107(0001)]，\n不过它最多只能学会四个招式。\\c\n要不要让它忘掉一个别的招式\n来记住[VAR 0107(0001)]呢？"
+  },
+  {
+    "index": 25,
+    "key": "ORAS_Story_0233_0025",
+    "original": "１[WAIT 20]　２の[WAIT 20]…[WAIT 20]…[WAIT 20]　ポカン！[VAR BE05(0003)][VAR BE05(0005)]\\c\n[VAR 0102(0000)]は　[VAR 0107(0001)]の\nつかいかたを　きれいにわすれた！\\c\nそして……！",
+    "translation": "1，[WAIT 20]2……[WAIT 20]\\c\n……[WAIT 20] ……[WAIT 20] ……\\c\n当当！[VAR BE05(0003)][VAR BE05(0005)]\\c\n[VAR 0102(0000)]把[VAR 0107(0001)]给忘掉了。\\c\n然后……"
+  },
+  {
+    "index": 26,
+    "key": "ORAS_Story_0233_0026",
+    "original": "[VAR 0102(0000)]は　わすれていた\n[VAR 0107(0001)]を　おもいだした！",
+    "translation": "[VAR 0102(0000)]记起来该怎么使用\n[VAR 0107(0001)]了。"
+  },
+  {
+    "index": 27,
+    "key": "ORAS_Story_0233_0027",
+    "original": "それでは……　[VAR 0107(0001)]を\nおもいだすのを　あきらめますか？",
+    "translation": "你想放弃让这只宝可梦回忆起\n[VAR 0107(0001)]了吗？"
+  },
+  {
+    "index": 28,
+    "key": "ORAS_Story_0233_0028",
+    "original": "[VAR 0102(0000)]は　[VAR 0107(0001)]を\nおもいださずに　おわった！",
+    "translation": "[VAR 0102(0000)]并没有回忆起\n[VAR 0107(0001)]来。"
+  },
+  {
+    "index": 29,
+    "key": "ORAS_Story_0233_0029",
+    "original": "[VAR 0100(0000)]は　おれいに\nハートのウロコを　１まい　あげた！",
+    "translation": "[VAR 0100(0000)]交出了一个\n心之鳞片。"
+  },
+  {
+    "index": 30,
+    "key": "ORAS_Story_0233_0030",
+    "original": "[VAR 0107(0000)]を\nわすれさせて　よろしいですね？",
+    "translation": "你确定要让它忘记[VAR 0107(0000)]吗？"
+  },
+  {
+    "index": 31,
+    "key": "ORAS_Story_0233_0031",
+    "original": "ぼく　ポケモン　わざマニア\\c\nポケモンが　せいちょうして　おぼえていく\nわざを　すべて　しっていて\\r\nポケモンに　おしえることが　できるんだ！\\c\nぼくが　いま　あつめている\nハートのウロコを　くれたら\\r\nしってる　わざを　おしえてあげるよ！",
+    "translation": "我就是宝可梦招式\n教学狂了。\\c\n我对宝可梦所有通过升级学会的\n招式都很了解。\\c\n我还能让它们把这些招式\n给回想起来呢。\\c\n最近我对收集心之鳞片\n特别感兴趣。\\c\n你只要给我个心之鳞片，我就可以让你的\n宝可梦回想起一个招式来了。"
+  },
+  {
+    "index": 32,
+    "key": "ORAS_Story_0233_0032",
+    "original": "おおっ！\nそれは　まさしく　ハートのウロコ！\\c\nわざを　おもいださせたいんだね？",
+    "translation": "哇，你把心之鳞片\n给带过来啦！\\c\n你想不想让我给你的宝可梦\n传授招式呢？"
+  },
+  {
+    "index": 33,
+    "key": "ORAS_Story_0233_0033",
+    "original": "どの　ポケモンに　するんだい？",
+    "translation": "那你想让我给你的哪一只\n宝可梦传授招式呢？"
+  },
+  {
+    "index": 34,
+    "key": "ORAS_Story_0233_0034",
+    "original": "ポケモンに　おもいださせたい\nわざが　あったら\\r\nハートのウロコを　もってきてね！",
+    "translation": "想让宝可梦回忆招式，就给我\n带点心之鳞片来吧。"
+  },
+  {
+    "index": 35,
+    "key": "ORAS_Story_0233_0035",
+    "original": "えっ？\nタマゴに　おしえられる　わざは　ないよ",
+    "translation": "哦？\\c\n我还真不知道蛋可以学会\n什么招式呢。"
+  },
+  {
+    "index": 36,
+    "key": "ORAS_Story_0233_0036",
+    "original": "ごめんね……\\c\nぼくが　その　ポケモンに\nおしえられる　わざは　ないみたいだよ",
+    "translation": "不好意思，这只宝可梦我还真\n不知道该教它什么招式。"
+  },
+  {
+    "index": 37,
+    "key": "ORAS_Story_0233_0037",
+    "trash": true
+  },
+  {
+    "index": 38,
+    "key": "ORAS_Story_0233_0038",
+    "trash": true
+  },
+  {
+    "index": 39,
+    "key": "ORAS_Story_0233_0039",
+    "trash": true
+  },
+  {
+    "index": 40,
+    "key": "ORAS_Story_0233_0040",
+    "trash": true
+  },
+  {
+    "index": 41,
+    "key": "ORAS_Story_0233_0041",
+    "trash": true
+  },
+  {
+    "index": 42,
+    "key": "ORAS_Story_0233_0042",
+    "trash": true
+  },
+  {
+    "index": 43,
+    "key": "ORAS_Story_0233_0043",
+    "trash": true
+  },
+  {
+    "index": 44,
+    "key": "ORAS_Story_0233_0044",
+    "trash": true
+  },
+  {
+    "index": 45,
+    "key": "ORAS_Story_0233_0045",
+    "trash": true
+  },
+  {
+    "index": 46,
+    "key": "ORAS_Story_0233_0046",
+    "trash": true
+  },
+  {
+    "index": 47,
+    "key": "ORAS_Story_0233_0047",
+    "trash": true
+  },
+  {
+    "index": 48,
+    "key": "ORAS_Story_0233_0048",
+    "trash": true
+  },
+  {
+    "index": 49,
+    "key": "ORAS_Story_0233_0049",
+    "trash": true
+  },
+  {
+    "index": 50,
+    "key": "ORAS_Story_0233_0050",
+    "trash": true
+  },
+  {
+    "index": 51,
+    "key": "ORAS_Story_0233_0051",
+    "trash": true
+  },
+  {
+    "index": 52,
+    "key": "ORAS_Story_0233_0052",
+    "trash": true
+  },
+  {
+    "index": 53,
+    "key": "ORAS_Story_0233_0053",
+    "trash": true
+  },
+  {
+    "index": 54,
+    "key": "ORAS_Story_0233_0054",
+    "trash": true
+  }
+]

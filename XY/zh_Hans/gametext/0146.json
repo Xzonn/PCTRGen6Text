@@ -1,0 +1,626 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Game_0146_0000",
+    "original": "カノチェ",
+    "translation": "妇人帽"
+  },
+  {
+    "index": 1,
+    "key": "XY_Game_0146_0001",
+    "original": "ストローハット",
+    "translation": "船工草帽"
+  },
+  {
+    "index": 2,
+    "key": "XY_Game_0146_0002",
+    "original": "キャスケット",
+    "translation": "鸭舌帽"
+  },
+  {
+    "index": 3,
+    "key": "XY_Game_0146_0003",
+    "original": "エスニックキャスケット",
+    "translation": "民族鸭舌帽"
+  },
+  {
+    "index": 4,
+    "key": "XY_Game_0146_0004",
+    "original": "カラフルキャップ",
+    "translation": "彩色帽子"
+  },
+  {
+    "index": 5,
+    "key": "XY_Game_0146_0005",
+    "original": "ロゴいりキャップ",
+    "translation": "带标志的太阳帽"
+  },
+  {
+    "index": 6,
+    "key": "XY_Game_0146_0006",
+    "original": "なかおれハット",
+    "translation": "中折礼帽"
+  },
+  {
+    "index": 7,
+    "key": "XY_Game_0146_0007",
+    "original": "エスニックカットソー",
+    "translation": "民族针织衫"
+  },
+  {
+    "index": 8,
+    "key": "XY_Game_0146_0008",
+    "original": "フリルキャミソール",
+    "translation": "荷叶边吊带背心"
+  },
+  {
+    "index": 9,
+    "key": "XY_Game_0146_0009",
+    "original": "フリルタンクトップ",
+    "translation": "荷叶边背心"
+  },
+  {
+    "index": 10,
+    "key": "XY_Game_0146_0010",
+    "original": "ボーダータンクトップ",
+    "translation": "条纹背心"
+  },
+  {
+    "index": 11,
+    "key": "XY_Game_0146_0011",
+    "original": "ミニキャミソール",
+    "translation": "迷你吊带背心"
+  },
+  {
+    "index": 12,
+    "key": "XY_Game_0146_0012",
+    "original": "ノースリーブニット",
+    "translation": "无袖编制衫"
+  },
+  {
+    "index": 13,
+    "key": "XY_Game_0146_0013",
+    "original": "リボンつきプルオーバー",
+    "translation": "带领结的宽松女上衣"
+  },
+  {
+    "index": 14,
+    "key": "XY_Game_0146_0014",
+    "original": "マイクロたけパーカー",
+    "translation": "小型风雪大衣"
+  },
+  {
+    "index": 15,
+    "key": "XY_Game_0146_0015",
+    "original": "リボンタイつきブラウス",
+    "translation": "带领结的宽松女上衣"
+  },
+  {
+    "index": 16,
+    "key": "XY_Game_0146_0016",
+    "original": "ネクタイつきシャツ",
+    "translation": "带领带的衬衫"
+  },
+  {
+    "index": 17,
+    "key": "XY_Game_0146_0017",
+    "original": "ボールロゴＴシャツ",
+    "translation": "球形标志T恤"
+  },
+  {
+    "index": 18,
+    "key": "XY_Game_0146_0018",
+    "original": "ストールつきカットソー",
+    "translation": "带披肩的针织衫"
+  },
+  {
+    "index": 19,
+    "key": "XY_Game_0146_0019",
+    "original": "ハデストールカットソー",
+    "translation": "华丽披肩针织衫"
+  },
+  {
+    "index": 20,
+    "key": "XY_Game_0146_0020",
+    "original": "デニムミニスカート",
+    "translation": "牛仔迷你裙"
+  },
+  {
+    "index": 21,
+    "key": "XY_Game_0146_0021",
+    "original": "すそフリルスカート",
+    "translation": "荷叶边迷你裙"
+  },
+  {
+    "index": 22,
+    "key": "XY_Game_0146_0022",
+    "original": "フリルティアードスカート",
+    "translation": "多层荷叶裙"
+  },
+  {
+    "index": 23,
+    "key": "XY_Game_0146_0023",
+    "original": "サテンティアードスカート",
+    "translation": "多层缎裙"
+  },
+  {
+    "index": 24,
+    "key": "XY_Game_0146_0024",
+    "original": "プリーツスカート",
+    "translation": "百褶裙"
+  },
+  {
+    "index": 25,
+    "key": "XY_Game_0146_0025",
+    "original": "スイートプリーツスカート",
+    "translation": "甜美百褶裙"
+  },
+  {
+    "index": 26,
+    "key": "XY_Game_0146_0026",
+    "original": "チェックプリーツスカート",
+    "translation": "棋盘百褶裙"
+  },
+  {
+    "index": 27,
+    "key": "XY_Game_0146_0027",
+    "original": "デニムショートパンツ",
+    "translation": "牛仔短裤"
+  },
+  {
+    "index": 28,
+    "key": "XY_Game_0146_0028",
+    "original": "ダメージショートパンツ",
+    "translation": "破洞紧身牛仔短裤"
+  },
+  {
+    "index": 29,
+    "key": "XY_Game_0146_0029",
+    "original": "クロスステッチパンツ",
+    "translation": "交叉针织裤"
+  },
+  {
+    "index": 30,
+    "key": "XY_Game_0146_0030",
+    "original": "スキニージーンズ",
+    "translation": "紧身牛仔裤"
+  },
+  {
+    "index": 31,
+    "key": "XY_Game_0146_0031",
+    "original": "ダメージスキニージーンズ",
+    "translation": "破洞紧身牛仔裤"
+  },
+  {
+    "index": 32,
+    "key": "XY_Game_0146_0032",
+    "original": "ツートンカラージーンズ",
+    "translation": "双色牛仔裤"
+  },
+  {
+    "index": 33,
+    "key": "XY_Game_0146_0033",
+    "original": "ボールドラインパンツ",
+    "translation": "宽线裤子"
+  },
+  {
+    "index": 34,
+    "key": "XY_Game_0146_0034",
+    "original": "ガールズコートワンピース",
+    "translation": "女生外套连衣裙"
+  },
+  {
+    "index": 35,
+    "key": "XY_Game_0146_0035",
+    "original": "ダブルコートワンピース",
+    "translation": "双排扣外套连衣裙"
+  },
+  {
+    "index": 36,
+    "key": "XY_Game_0146_0036",
+    "original": "トレンチコートワンピース",
+    "translation": "风衣连衣裙"
+  },
+  {
+    "index": 37,
+    "key": "XY_Game_0146_0037",
+    "original": "レースフリルワンピース",
+    "translation": "蕾丝荷叶边连衣裙"
+  },
+  {
+    "index": 38,
+    "key": "XY_Game_0146_0038",
+    "original": "ラメボレロワンピース",
+    "translation": "无扣上衣连衣裙"
+  },
+  {
+    "index": 39,
+    "key": "XY_Game_0146_0039",
+    "original": "ミニブラックドレス",
+    "translation": "迷你黑裙"
+  },
+  {
+    "index": 40,
+    "key": "XY_Game_0146_0040",
+    "original": "スイーツドレス",
+    "translation": "甜美裙子"
+  },
+  {
+    "index": 41,
+    "key": "XY_Game_0146_0041",
+    "original": "ハイウェストアンサンブル",
+    "translation": "高腰女士套装"
+  },
+  {
+    "index": 42,
+    "key": "XY_Game_0146_0042",
+    "original": "ハイソックス",
+    "translation": "及膝袜"
+  },
+  {
+    "index": 43,
+    "key": "XY_Game_0146_0043",
+    "original": "オーバーニーソックス",
+    "translation": "过膝袜"
+  },
+  {
+    "index": 44,
+    "key": "XY_Game_0146_0044",
+    "original": "１ラインオーバーニー",
+    "translation": "单条纹过膝袜"
+  },
+  {
+    "index": 45,
+    "key": "XY_Game_0146_0045",
+    "original": "ボーダーオーバーニー",
+    "translation": "宽条纹过膝袜"
+  },
+  {
+    "index": 46,
+    "key": "XY_Game_0146_0046",
+    "original": "パンクオーバーニー",
+    "translation": "朋克过膝袜"
+  },
+  {
+    "index": 47,
+    "key": "XY_Game_0146_0047",
+    "original": "サファリがらオーバーニー",
+    "translation": "迷彩过膝袜"
+  },
+  {
+    "index": 48,
+    "key": "XY_Game_0146_0048",
+    "original": "レギンス",
+    "translation": "打底裤"
+  },
+  {
+    "index": 49,
+    "key": "XY_Game_0146_0049",
+    "original": "タイツ",
+    "translation": "裤袜"
+  },
+  {
+    "index": 50,
+    "key": "XY_Game_0146_0050",
+    "original": "ミニリボンローファー",
+    "translation": "小缎带浅口鞋"
+  },
+  {
+    "index": 51,
+    "key": "XY_Game_0146_0051",
+    "original": "ジェントルマンシューズ",
+    "translation": "绅士鞋"
+  },
+  {
+    "index": 52,
+    "key": "XY_Game_0146_0052",
+    "original": "ストラップパンプス",
+    "translation": "皮带坡跟鞋"
+  },
+  {
+    "index": 53,
+    "key": "XY_Game_0146_0053",
+    "original": "ハイカットスニーカー",
+    "translation": "高帮运动鞋"
+  },
+  {
+    "index": 54,
+    "key": "XY_Game_0146_0054",
+    "original": "ジョッキーロングブーツ",
+    "translation": "骑士马靴"
+  },
+  {
+    "index": 55,
+    "key": "XY_Game_0146_0055",
+    "original": "あみあげロングブーツ",
+    "translation": "编织长靴"
+  },
+  {
+    "index": 56,
+    "key": "XY_Game_0146_0056",
+    "original": "サイドジップロングブーツ",
+    "translation": "侧拉链长靴"
+  },
+  {
+    "index": 57,
+    "key": "XY_Game_0146_0057",
+    "original": "トートバッグ",
+    "translation": "女士提包"
+  },
+  {
+    "index": 58,
+    "key": "XY_Game_0146_0058",
+    "original": "エナメルボーダーバッグ",
+    "translation": "漆皮条纹包"
+  },
+  {
+    "index": 59,
+    "key": "XY_Game_0146_0059",
+    "original": "リボンモチーフバッグ",
+    "translation": "缎带主题包"
+  },
+  {
+    "index": 60,
+    "key": "XY_Game_0146_0060",
+    "original": "ベルトアクセントバッグ",
+    "translation": "皮带装饰包"
+  },
+  {
+    "index": 61,
+    "key": "XY_Game_0146_0061",
+    "original": "フリンジタッセルバッグ",
+    "translation": "流苏背包"
+  },
+  {
+    "index": 62,
+    "key": "XY_Game_0146_0062",
+    "original": "ぼうしようリボン",
+    "translation": "帽子用缎带"
+  },
+  {
+    "index": 63,
+    "key": "XY_Game_0146_0063",
+    "original": "フェイクフラワーピンズ",
+    "translation": "花朵徽章"
+  },
+  {
+    "index": 64,
+    "key": "XY_Game_0146_0064",
+    "original": "ワイドフレームサングラス",
+    "translation": "宽边太阳镜"
+  },
+  {
+    "index": 65,
+    "key": "XY_Game_0146_0065",
+    "original": "メタルワークピンズ",
+    "translation": "金属工章"
+  },
+  {
+    "index": 66,
+    "key": "XY_Game_0146_0066",
+    "original": "はねかざり",
+    "translation": "羽饰"
+  },
+  {
+    "index": 67,
+    "key": "XY_Game_0146_0067",
+    "original": "カラフルボタンピンズ",
+    "translation": "彩色纽扣徽章"
+  },
+  {
+    "index": 68,
+    "key": "XY_Game_0146_0068",
+    "original": "ハンチング",
+    "translation": "狩猎帽"
+  },
+  {
+    "index": 69,
+    "key": "XY_Game_0146_0069",
+    "original": "ロゴいりキャップ",
+    "translation": "带标志的太阳帽"
+  },
+  {
+    "index": 70,
+    "key": "XY_Game_0146_0070",
+    "original": "ニットぼう",
+    "translation": "绒帽"
+  },
+  {
+    "index": 71,
+    "key": "XY_Game_0146_0071",
+    "original": "サファリがらニットぼう",
+    "translation": "迷彩绒帽"
+  },
+  {
+    "index": 72,
+    "key": "XY_Game_0146_0072",
+    "original": "なかおれハット",
+    "translation": "中折礼帽"
+  },
+  {
+    "index": 73,
+    "key": "XY_Game_0146_0073",
+    "original": "チェッカーがらハット",
+    "translation": "格子礼帽"
+  },
+  {
+    "index": 74,
+    "key": "XY_Game_0146_0074",
+    "original": "バンブーつきハット",
+    "translation": "竹子礼帽"
+  },
+  {
+    "index": 75,
+    "key": "XY_Game_0146_0075",
+    "original": "フルジップジャケット",
+    "translation": "开衫夹克"
+  },
+  {
+    "index": 76,
+    "key": "XY_Game_0146_0076",
+    "original": "カラフルボーダーシャツ",
+    "translation": "彩色条纹衬衫"
+  },
+  {
+    "index": 77,
+    "key": "XY_Game_0146_0077",
+    "original": "チェックがらシャツ",
+    "translation": "格子衬衫"
+  },
+  {
+    "index": 78,
+    "key": "XY_Game_0146_0078",
+    "original": "ジップつきシャツ",
+    "translation": "拉链衬衫"
+  },
+  {
+    "index": 79,
+    "key": "XY_Game_0146_0079",
+    "original": "フードつきパーカ",
+    "translation": "连帽衫"
+  },
+  {
+    "index": 80,
+    "key": "XY_Game_0146_0080",
+    "original": "VネックTシャツ",
+    "translation": "V领T恤"
+  },
+  {
+    "index": 81,
+    "key": "XY_Game_0146_0081",
+    "original": "センターロゴTシャツ",
+    "translation": "带标志的T恤"
+  },
+  {
+    "index": 82,
+    "key": "XY_Game_0146_0082",
+    "original": "ペイントTシャツ",
+    "translation": "艺术T恤"
+  },
+  {
+    "index": 83,
+    "key": "XY_Game_0146_0083",
+    "original": "おうじゃのＴシャツ",
+    "translation": "王者T恤"
+  },
+  {
+    "index": 84,
+    "key": "XY_Game_0146_0084",
+    "original": "おそろいＴシャツ",
+    "translation": "同款T恤"
+  },
+  {
+    "index": 85,
+    "key": "XY_Game_0146_0085",
+    "original": "ダウンジャケット",
+    "translation": "羽绒夹克"
+  },
+  {
+    "index": 86,
+    "key": "XY_Game_0146_0086",
+    "original": "スキニージーンズ",
+    "translation": "紧身牛仔裤"
+  },
+  {
+    "index": 87,
+    "key": "XY_Game_0146_0087",
+    "original": "サファリがらパンツ",
+    "translation": "迷彩裤"
+  },
+  {
+    "index": 88,
+    "key": "XY_Game_0146_0088",
+    "original": "チノパンツ",
+    "translation": "斜纹棉布裤"
+  },
+  {
+    "index": 89,
+    "key": "XY_Game_0146_0089",
+    "original": "チェックがらパンツ",
+    "translation": "格子裤子"
+  },
+  {
+    "index": 90,
+    "key": "XY_Game_0146_0090",
+    "original": "ロールアップジーンズ",
+    "translation": "卷边牛仔裤"
+  },
+  {
+    "index": 91,
+    "key": "XY_Game_0146_0091",
+    "original": "ダメージジーンズ",
+    "translation": "破洞牛仔裤"
+  },
+  {
+    "index": 92,
+    "key": "XY_Game_0146_0092",
+    "original": "コーティングパンツ",
+    "translation": "紧身牛仔裤"
+  },
+  {
+    "index": 93,
+    "key": "XY_Game_0146_0093",
+    "original": "ショートカーゴパンツ",
+    "translation": "短工装裤"
+  },
+  {
+    "index": 94,
+    "key": "XY_Game_0146_0094",
+    "original": "くるぶしソックス",
+    "translation": "过踝袜"
+  },
+  {
+    "index": 95,
+    "key": "XY_Game_0146_0095",
+    "original": "ローファー",
+    "translation": "休闲鞋"
+  },
+  {
+    "index": 96,
+    "key": "XY_Game_0146_0096",
+    "original": "スニーカー",
+    "translation": "运动鞋"
+  },
+  {
+    "index": 97,
+    "key": "XY_Game_0146_0097",
+    "original": "ショートブーツ",
+    "translation": "短靴"
+  },
+  {
+    "index": 98,
+    "key": "XY_Game_0146_0098",
+    "original": "ツートンカラーバッグ",
+    "translation": "双色背包"
+  },
+  {
+    "index": 99,
+    "key": "XY_Game_0146_0099",
+    "original": "コーティングジップバッグ",
+    "translation": "斜挎包"
+  },
+  {
+    "index": 100,
+    "key": "XY_Game_0146_0100",
+    "original": "ワイドフレームサングラス",
+    "translation": "宽边太阳镜"
+  },
+  {
+    "index": 101,
+    "key": "XY_Game_0146_0101",
+    "original": "メタルワークピンズ",
+    "translation": "金属工章"
+  },
+  {
+    "index": 102,
+    "key": "XY_Game_0146_0102",
+    "original": "はねかざり",
+    "translation": "羽饰"
+  },
+  {
+    "index": 103,
+    "key": "XY_Game_0146_0103",
+    "original": "カラフルボタンピンズ",
+    "translation": "彩色纽扣徽章"
+  }
+]

@@ -1,0 +1,152 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Story_0398_0000",
+    "original": "おはつに　おめに　かかります\\c\nわたくし　ベッドメイク　たんとうの\nシェルジと　もうします\\r\nいご　おみしりおきを\\c\nさっそくで　ございますが\nこの　フロア　すべての　ベッドの\\r\nシーツを　こうかん　してくださいませ\\c\nベッドメイクは　じかんこそが　いのち\\c\nこの　フロアですと\n[VAR 0202(0000)]びょう　いないに\\r\nシーツこうかんを　おねがいいたします",
+    "translation": "What a pleasure it is to make your acquaintance.\\c\nI am Ward, and I am in charge of keeping the bed\nlinens in this hotel fresh and pristine.\\c\nShall we get straight to business? You’ll soon learn\nthat time is precious in housekeeping.\\c\nAll of the beds on this floor need their sheets\nchanged. I’ll be asking for your help with this.\\c\nPlease make up all of the beds on this floor\nwithin [VAR 0202(0000)] second[VAR 1101(0000,0100)]s."
+  },
+  {
+    "index": 1,
+    "key": "XY_Story_0398_0001",
+    "original": "おまちしておりました\\c\nこの　フロアですが\n[VAR 0202(0000)]びょう　いないに\\r\nシーツこうかんを　おねがいいたします",
+    "translation": "I’ve been waiting for you.\\c\nI must ask you to make all of the beds\non this floor within [VAR 0202(0000)] second[VAR 1101(0000,0100)]s."
+  },
+  {
+    "index": 2,
+    "key": "XY_Story_0398_0002",
+    "original": "これは　[VAR 0100(0000)]さん\\c\nなれることは　しっぱいの\nいちぶ　であると　もうします\\c\nそれはさておき　この　フロアですが\n[VAR 0202(0001)]びょう　いないに\\r\nシーツこうかんを　おねがいいたします",
+    "translation": "Well, if it isn’t M[VAR 1100(00FF,0305)]asteriss [VAR 0100(0000)].\\c\nYou know, it’s said that people learn little from\nsuccess, but much from failure.\\c\nI suppose that’s neither here nor there, though.\\c\nI’d like you to please make all of the beds on this\nfloor within [VAR 0202(0001)] second[VAR 1101(0001,0100)]s."
+  },
+  {
+    "index": 3,
+    "key": "XY_Story_0398_0003",
+    "original": "それでは\nスタートで　ございます",
+    "translation": "Please get to work at once."
+  },
+  {
+    "index": 4,
+    "key": "XY_Story_0398_0004",
+    "original": "いかが　なされました\nもしや　おやめに　なられるとか？",
+    "translation": "Is there some sort of problem?\nAre you giving up on your assignment already?"
+  },
+  {
+    "index": 5,
+    "key": "XY_Story_0398_0005",
+    "original": "わかりました\\c\nしはいにんには\nそう　つたえて　おきます\\c\nでは　しつれい　いたします",
+    "translation": "I see.\\c\nI will have to report this to the manager.\\c\nPlease excuse me."
+  },
+  {
+    "index": 6,
+    "key": "XY_Story_0398_0006",
+    "original": "この　フロアですが\n[VAR 0202(0000)]びょう　いないに\\r\nシーツこうかんを　おねがいいたします\\c\nベッドメイクは　じかんこそが　いのち\\c\nてばやい　しごとが　よゆうを　うみ\nよゆうが　いい　しごとに　なるのです",
+    "translation": "Then you should make all of the beds on this floor\nwithin [VAR 0202(0000)] second[VAR 1101(0000,0100)]s.\\c\nRemember that time is precious in housekeeping!\\c\nQuick work creates a surplus of time,\nand extra time creates better work."
+  },
+  {
+    "index": 7,
+    "key": "XY_Story_0398_0007",
+    "original": "ひとの　ねていた　あとが\nまだ　のこっている　ベッド……",
+    "translation": "The bed still shows signs that\nsomeone was sleeping in it..."
+  },
+  {
+    "index": 8,
+    "key": "XY_Story_0398_0008",
+    "original": "ポケモンの　けがついた　ベッド……",
+    "translation": "The bed is full of Pokémon dander..."
+  },
+  {
+    "index": 9,
+    "key": "XY_Story_0398_0009",
+    "original": "ミックスオレが　こぼれた　ベッド……",
+    "translation": "The bed has had Lemonade spilled on it..."
+  },
+  {
+    "index": 10,
+    "key": "XY_Story_0398_0010",
+    "original": "あしもとに　まくらがある　ベッド……",
+    "translation": "The pillow is at the foot of\nthis bed for some reason..."
+  },
+  {
+    "index": 11,
+    "key": "XY_Story_0398_0011",
+    "original": "こうすいが　しみついた　ベッド……",
+    "translation": "The bed reeks of perfume..."
+  },
+  {
+    "index": 12,
+    "key": "XY_Story_0398_0012",
+    "original": "まだ　ぬくもりがのこる　ベッド……",
+    "translation": "The bed still feels warm..."
+  },
+  {
+    "index": 13,
+    "key": "XY_Story_0398_0013",
+    "original": "ポケモンの　あしあとが\nのこっている　ベッド……",
+    "translation": "The bed is covered with Pokémon footprints..."
+  },
+  {
+    "index": 14,
+    "key": "XY_Story_0398_0014",
+    "original": "かみつかれた　あとのある　ベッド……",
+    "translation": "The bed appears to have been chewed on..."
+  },
+  {
+    "index": 15,
+    "key": "XY_Story_0398_0015",
+    "original": "ひかる　りんぷんが\nこびりついた　ベッド……",
+    "translation": "The bed is littered with glittering scales..."
+  },
+  {
+    "index": 16,
+    "key": "XY_Story_0398_0016",
+    "original": "シーツが　ぬれている　ベッド……",
+    "translation": "The sheets are wet on this bed..."
+  },
+  {
+    "index": 17,
+    "key": "XY_Story_0398_0017",
+    "original": "かみちぎられて　あなの　あいた\nシーツが　かかった　ベッド……",
+    "translation": "Something has chewed a hole\nthrough the sheets on this bed..."
+  },
+  {
+    "index": 18,
+    "key": "XY_Story_0398_0018",
+    "original": "まあたらしい　シーツに　かえて\nシワ　ひとつない　ベッドに　なった！",
+    "translation": "The bed has brand-new sheets\nand nary a wrinkle to be seen!"
+  },
+  {
+    "index": 19,
+    "key": "XY_Story_0398_0019",
+    "original": "シワ　ひとつない　ベッド！",
+    "translation": "A perfectly made bed!\nYou could bounce a coin off it!"
+  },
+  {
+    "index": 20,
+    "key": "XY_Story_0398_0020",
+    "original": "この　フロア　すべての\nベッドメイクが　おわった！",
+    "translation": "You have finished making\nall the beds on this floor!"
+  },
+  {
+    "index": 21,
+    "key": "XY_Story_0398_0021",
+    "original": "おつかれさまで　ございます\\c\nベッドメイクに　ようされた\nおじかんは　[VAR 0202(0000)]びょう……",
+    "translation": "Thank you for your hard work!\\c\nIt took you more than [VAR 0202(0000)] second[VAR 1101(0000,0100)]s\nto make all these beds. That is..."
+  },
+  {
+    "index": 22,
+    "key": "XY_Story_0398_0022",
+    "original": "パーフェクト！！\nわたくし　うれしなきで　ございます",
+    "translation": "Absolutely perfect!\nI am so happy, I could cry!"
+  },
+  {
+    "index": 23,
+    "key": "XY_Story_0398_0023",
+    "original": "さすがで　ございます\\c\nですが　つぎは　あなたさまの\nほんきを　みたいものです",
+    "translation": "No less than I would expect.\\c\nBut...I suspect you are capable of more.\nNext time, your absolute utmost efforts, please."
+  },
+  {
+    "index": 24,
+    "key": "XY_Story_0398_0024",
+    "original": "おやおや？　わたくしとしたことが\nじかんを　はかりまちがえましたか？\\c\nよろしいでしょうか\\c\nベッドメイクは　じかんこそが　いのち\n1びょうを　むだに　することは\\r\n1びょう　しんだと　おなじなのです",
+    "translation": "Oh? What’s this?\nCould I have mistaken your time?\\c\nCertainly not. Should I remind you again?\nTime is precious when it comes to housekeeping.\\c\nWasting even one moment is just\nas bad as wasting an entire day."
+  }
+]

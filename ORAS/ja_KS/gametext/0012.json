@@ -1,0 +1,502 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Game_0012_0000",
+    "original": "[VAR 0102(0000)]に\nどのわざを　おぼえさせる？",
+    "translation": "[VAR 0102(0000)]に\nどの技を　覚えさせる？"
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Game_0012_0001",
+    "trash": true
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Game_0012_0002",
+    "trash": true
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Game_0012_0003",
+    "original": "[VAR 0102(0000)]は　あたらしく\n[VAR 0107(0001)]を　おぼえた！",
+    "translation": "[VAR 0102(0000)]は　新しく\n[VAR 0107(0001)]を　覚えた！"
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Game_0012_0004",
+    "original": "[VAR 0102(0000)]は　あたらしく\n[VAR 0107(0001)]を　おぼえたい……\\c\nしかし　[VAR 0102(0000)]は　わざを　４つ\nおぼえるので　せいいっぱいだ！\\c\n[VAR 0107(0001)]の　かわりに\nほかの　わざを　わすれさせますか？",
+    "translation": "[VAR 0102(0000)]は　新しく\n[VAR 0107(0001)]を　覚えたい……\\c\nしかし　[VAR 0102(0000)]は　技を　４つ\n覚えるので　せいいっぱいだ！\\c\n[VAR 0107(0001)]の　代わりに\n他の　技を　忘れさせますか？"
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Game_0012_0005",
+    "original": "１[WAIT 20]　２の[WAIT 20]…[WAIT 20]…[WAIT 20]　ポカン！[VAR BE05(0003)][VAR BE05(0005)][VAR BE04]\\c\n[VAR 0102(0000)]は　[VAR 0107(0001)]の\nつかいかたを　きれいにわすれた！\\c\nそして……！\\c",
+    "translation": "１[WAIT 20]　２の[WAIT 20]…[WAIT 20]…[WAIT 20]　ポカン！[VAR BE05(0003)][VAR BE05(0005)][VAR BE04]\\c\n[VAR 0102(0000)]は　[VAR 0107(0001)]の\n使い方を　きれいに忘れた！\\c\nそして……！\\c"
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Game_0012_0006",
+    "trash": true
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Game_0012_0007",
+    "original": "それでは……　[VAR 0107(0001)]を\nおぼえるのを　あきらめますか？",
+    "translation": "それでは……　[VAR 0107(0001)]を\n覚えるのを　あきらめますか？"
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Game_0012_0008",
+    "original": "[VAR 0102(0000)]は　[VAR 0107(0001)]を\nおぼえずに　おわった！\\c",
+    "translation": "[VAR 0102(0000)]は　[VAR 0107(0001)]を\n覚えずに　おわった！\\c"
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Game_0012_0009",
+    "trash": true
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Game_0012_0010",
+    "trash": true
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Game_0012_0011",
+    "trash": true
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Game_0012_0012",
+    "trash": true
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Game_0012_0013",
+    "trash": true
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Game_0012_0014",
+    "trash": true
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Game_0012_0015",
+    "trash": true
+  },
+  {
+    "index": 16,
+    "key": "ORAS_Game_0012_0016",
+    "trash": true
+  },
+  {
+    "index": 17,
+    "key": "ORAS_Game_0012_0017",
+    "trash": true
+  },
+  {
+    "index": 18,
+    "key": "ORAS_Game_0012_0018",
+    "trash": true
+  },
+  {
+    "index": 19,
+    "key": "ORAS_Game_0012_0019",
+    "trash": true
+  },
+  {
+    "index": 20,
+    "key": "ORAS_Game_0012_0020",
+    "trash": true
+  },
+  {
+    "index": 21,
+    "key": "ORAS_Game_0012_0021",
+    "trash": true
+  },
+  {
+    "index": 22,
+    "key": "ORAS_Game_0012_0022",
+    "trash": true
+  },
+  {
+    "index": 23,
+    "key": "ORAS_Game_0012_0023",
+    "trash": true
+  },
+  {
+    "index": 24,
+    "key": "ORAS_Game_0012_0024",
+    "trash": true
+  },
+  {
+    "index": 25,
+    "key": "ORAS_Game_0012_0025",
+    "trash": true
+  },
+  {
+    "index": 26,
+    "key": "ORAS_Game_0012_0026",
+    "trash": true
+  },
+  {
+    "index": 27,
+    "key": "ORAS_Game_0012_0027",
+    "original": "PP",
+    "translation": "PP"
+  },
+  {
+    "index": 28,
+    "key": "ORAS_Game_0012_0028",
+    "original": "[VAR 0201(0000)]",
+    "translation": "[VAR 0201(0000)]",
+    "trash": true
+  },
+  {
+    "index": 29,
+    "key": "ORAS_Game_0012_0029",
+    "original": "[VAR 0201(0000)]",
+    "translation": "[VAR 0201(0000)]",
+    "trash": true
+  },
+  {
+    "index": 30,
+    "key": "ORAS_Game_0012_0030",
+    "original": "/",
+    "translation": "/"
+  },
+  {
+    "index": 31,
+    "key": "ORAS_Game_0012_0031",
+    "trash": true
+  },
+  {
+    "index": 32,
+    "key": "ORAS_Game_0012_0032",
+    "trash": true
+  },
+  {
+    "index": 33,
+    "key": "ORAS_Game_0012_0033",
+    "trash": true
+  },
+  {
+    "index": 34,
+    "key": "ORAS_Game_0012_0034",
+    "trash": true
+  },
+  {
+    "index": 35,
+    "key": "ORAS_Game_0012_0035",
+    "trash": true
+  },
+  {
+    "index": 36,
+    "key": "ORAS_Game_0012_0036",
+    "original": "わすれさせる！",
+    "translation": "わすれさせる！"
+  },
+  {
+    "index": 37,
+    "key": "ORAS_Game_0012_0037",
+    "original": "たいせつな　わざです！\nわすれることは　できません！",
+    "translation": "大切な　技です！\n忘れることは　できません！"
+  },
+  {
+    "index": 38,
+    "key": "ORAS_Game_0012_0038",
+    "trash": true
+  },
+  {
+    "index": 39,
+    "key": "ORAS_Game_0012_0039",
+    "original": "ずかんNo.",
+    "translation": "図鑑No."
+  },
+  {
+    "index": 40,
+    "key": "ORAS_Game_0012_0040",
+    "original": "[VAR 0202(0000)]",
+    "translation": "[VAR 0202(0000)]",
+    "trash": true
+  },
+  {
+    "index": 41,
+    "key": "ORAS_Game_0012_0041",
+    "original": "なまえ",
+    "translation": "名前"
+  },
+  {
+    "index": 42,
+    "key": "ORAS_Game_0012_0042",
+    "original": "タイプ",
+    "translation": "タイプ"
+  },
+  {
+    "index": 43,
+    "key": "ORAS_Game_0012_0043",
+    "original": "ぶんるい",
+    "translation": "ぶんるい"
+  },
+  {
+    "index": 44,
+    "key": "ORAS_Game_0012_0044",
+    "original": "めいちゅう",
+    "translation": "めいちゅう"
+  },
+  {
+    "index": 45,
+    "key": "ORAS_Game_0012_0045",
+    "original": "[VAR 0202(0000)]",
+    "translation": "[VAR 0202(0000)]",
+    "trash": true
+  },
+  {
+    "index": 46,
+    "key": "ORAS_Game_0012_0046",
+    "original": "いりょく",
+    "translation": "いりょく"
+  },
+  {
+    "index": 47,
+    "key": "ORAS_Game_0012_0047",
+    "original": "[VAR 0202(0000)]",
+    "translation": "[VAR 0202(0000)]",
+    "trash": true
+  },
+  {
+    "index": 48,
+    "key": "ORAS_Game_0012_0048",
+    "original": "HP",
+    "translation": "HP"
+  },
+  {
+    "index": 49,
+    "key": "ORAS_Game_0012_0049",
+    "original": "[VAR 0202(0000)]",
+    "translation": "[VAR 0202(0000)]",
+    "trash": true
+  },
+  {
+    "index": 50,
+    "key": "ORAS_Game_0012_0050",
+    "original": "[VAR 0202(0000)]",
+    "translation": "[VAR 0202(0000)]",
+    "trash": true
+  },
+  {
+    "index": 51,
+    "key": "ORAS_Game_0012_0051",
+    "original": "こうげき",
+    "translation": "こうげき"
+  },
+  {
+    "index": 52,
+    "key": "ORAS_Game_0012_0052",
+    "original": "[VAR 0202(0000)]",
+    "translation": "[VAR 0202(0000)]",
+    "trash": true
+  },
+  {
+    "index": 53,
+    "key": "ORAS_Game_0012_0053",
+    "original": "ぼうぎょ",
+    "translation": "ぼうぎょ"
+  },
+  {
+    "index": 54,
+    "key": "ORAS_Game_0012_0054",
+    "original": "[VAR 0202(0000)]",
+    "translation": "[VAR 0202(0000)]",
+    "trash": true
+  },
+  {
+    "index": 55,
+    "key": "ORAS_Game_0012_0055",
+    "original": "とくこう",
+    "translation": "とくこう"
+  },
+  {
+    "index": 56,
+    "key": "ORAS_Game_0012_0056",
+    "original": "[VAR 0202(0000)]",
+    "translation": "[VAR 0202(0000)]",
+    "trash": true
+  },
+  {
+    "index": 57,
+    "key": "ORAS_Game_0012_0057",
+    "original": "とくぼう",
+    "translation": "とくぼう"
+  },
+  {
+    "index": 58,
+    "key": "ORAS_Game_0012_0058",
+    "original": "[VAR 0202(0000)]",
+    "translation": "[VAR 0202(0000)]",
+    "trash": true
+  },
+  {
+    "index": 59,
+    "key": "ORAS_Game_0012_0059",
+    "original": "すばやさ",
+    "translation": "すばやさ"
+  },
+  {
+    "index": 60,
+    "key": "ORAS_Game_0012_0060",
+    "original": "[VAR 0202(0000)]",
+    "translation": "[VAR 0202(0000)]",
+    "trash": true
+  },
+  {
+    "index": 61,
+    "key": "ORAS_Game_0012_0061",
+    "trash": true
+  },
+  {
+    "index": 62,
+    "key": "ORAS_Game_0012_0062",
+    "original": "[VAR FF00(0002)]♂[VAR FF00(0000)]",
+    "translation": "[VAR FF00(0002)]♂[VAR FF00(0000)]"
+  },
+  {
+    "index": 63,
+    "key": "ORAS_Game_0012_0063",
+    "original": "[VAR FF00(0001)]♀[VAR FF00(0000)]",
+    "translation": "[VAR FF00(0001)]♀[VAR FF00(0000)]"
+  },
+  {
+    "index": 64,
+    "key": "ORAS_Game_0012_0064",
+    "original": "？",
+    "translation": "？"
+  },
+  {
+    "index": 65,
+    "key": "ORAS_Game_0012_0065",
+    "trash": true
+  },
+  {
+    "index": 66,
+    "key": "ORAS_Game_0012_0066",
+    "trash": true
+  },
+  {
+    "index": 67,
+    "key": "ORAS_Game_0012_0067",
+    "trash": true
+  },
+  {
+    "index": 68,
+    "key": "ORAS_Game_0012_0068",
+    "trash": true
+  },
+  {
+    "index": 69,
+    "key": "ORAS_Game_0012_0069",
+    "trash": true
+  },
+  {
+    "index": 70,
+    "key": "ORAS_Game_0012_0070",
+    "original": "[VAR 0202(0000)]",
+    "translation": "[VAR 0202(0000)]",
+    "trash": true
+  },
+  {
+    "index": 71,
+    "key": "ORAS_Game_0012_0071",
+    "original": "???",
+    "translation": "???"
+  },
+  {
+    "index": 72,
+    "key": "ORAS_Game_0012_0072",
+    "trash": true
+  },
+  {
+    "index": 73,
+    "key": "ORAS_Game_0012_0073",
+    "trash": true
+  },
+  {
+    "index": 74,
+    "key": "ORAS_Game_0012_0074",
+    "trash": true
+  },
+  {
+    "index": 75,
+    "key": "ORAS_Game_0012_0075",
+    "original": "－",
+    "translation": "－"
+  },
+  {
+    "index": 76,
+    "key": "ORAS_Game_0012_0076",
+    "original": "－",
+    "translation": "－"
+  },
+  {
+    "index": 77,
+    "key": "ORAS_Game_0012_0077",
+    "original": "Lv.",
+    "translation": "Lv."
+  },
+  {
+    "index": 78,
+    "key": "ORAS_Game_0012_0078",
+    "trash": true
+  },
+  {
+    "index": 79,
+    "key": "ORAS_Game_0012_0079",
+    "trash": true
+  },
+  {
+    "index": 80,
+    "key": "ORAS_Game_0012_0080",
+    "trash": true
+  },
+  {
+    "index": 81,
+    "key": "ORAS_Game_0012_0081",
+    "trash": true
+  },
+  {
+    "index": 82,
+    "key": "ORAS_Game_0012_0082",
+    "trash": true
+  },
+  {
+    "index": 83,
+    "key": "ORAS_Game_0012_0083",
+    "original": "こうか",
+    "translation": "こうか"
+  },
+  {
+    "index": 84,
+    "key": "ORAS_Game_0012_0084",
+    "original": "アピール",
+    "translation": "アピール"
+  },
+  {
+    "index": 85,
+    "key": "ORAS_Game_0012_0085",
+    "original": "ぼうがい",
+    "translation": "ぼうがい"
+  },
+  {
+    "index": 86,
+    "key": "ORAS_Game_0012_0086",
+    "original": "コンテストわざ",
+    "translation": "コンテストわざ"
+  },
+  {
+    "index": 87,
+    "key": "ORAS_Game_0012_0087",
+    "original": "たたかうわざ",
+    "translation": "たたかうわざ"
+  }
+]

@@ -1,0 +1,351 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Game_0106_0000",
+    "original": "HIGH SCORE",
+    "translation": "HIGH SCORE: "
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Game_0106_0001",
+    "original": "[VAR 0203(0000,0000)]",
+    "translation": "[VAR 0203(0000,002C)]",
+    "trash": true
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Game_0106_0002",
+    "original": "のこり",
+    "translation": "Chances:"
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Game_0106_0003",
+    "original": "のこりじかん[VAR 0202(0000)]",
+    "translation": "Time Left: [VAR 0202(0000)]"
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Game_0106_0004",
+    "trash": true
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Game_0106_0005",
+    "original": "[VAR 0202(0000)]",
+    "translation": "[VAR 0202(0000)]",
+    "trash": true
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Game_0106_0006",
+    "original": "FEVER",
+    "translation": "FEVER"
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Game_0106_0007",
+    "trash": true
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Game_0106_0008",
+    "original": "ミス！",
+    "translation": "MISS!"
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Game_0106_0009",
+    "original": "ミス！",
+    "translation": "MISS!"
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Game_0106_0010",
+    "original": "ミス！",
+    "translation": "MISS!"
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Game_0106_0011",
+    "original": "[VAR 0202(0000)]",
+    "translation": "[VAR 0202(0000)]",
+    "trash": true
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Game_0106_0012",
+    "trash": true
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Game_0106_0013",
+    "original": "SCORE",
+    "translation": "SCORE:"
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Game_0106_0014",
+    "original": "ヘディング　ポイント",
+    "translation": "Heading Points"
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Game_0106_0015",
+    "original": "BONUS",
+    "translation": "BONUS:"
+  },
+  {
+    "index": 16,
+    "key": "ORAS_Game_0106_0016",
+    "original": "さいこう　コンボすう",
+    "translation": "Last Combo Record"
+  },
+  {
+    "index": 17,
+    "key": "ORAS_Game_0106_0017",
+    "original": "きょだい　ボーナス",
+    "translation": "Big Yarn Bonus"
+  },
+  {
+    "index": 18,
+    "key": "ORAS_Game_0106_0018",
+    "original": "[VAR 0202(0000)]",
+    "translation": "[VAR 0202(0000)]",
+    "trash": true
+  },
+  {
+    "index": 19,
+    "key": "ORAS_Game_0106_0019",
+    "original": "[VAR 0202(0000)]COMBO",
+    "translation": "[VAR 0202(0000)]-HIT COMBO"
+  },
+  {
+    "index": 20,
+    "key": "ORAS_Game_0106_0020",
+    "original": "[VAR 0202(0000)]",
+    "translation": "[VAR 0202(0000)]",
+    "trash": true
+  },
+  {
+    "index": 21,
+    "key": "ORAS_Game_0106_0021",
+    "original": "もういちど",
+    "translation": "Play Again"
+  },
+  {
+    "index": 22,
+    "key": "ORAS_Game_0106_0022",
+    "original": "やめる",
+    "translation": "Quit"
+  },
+  {
+    "index": 23,
+    "key": "ORAS_Game_0106_0023",
+    "original": "ヘディング　アマチュア",
+    "translation": "Header Amateur"
+  },
+  {
+    "index": 24,
+    "key": "ORAS_Game_0106_0024",
+    "trash": true
+  },
+  {
+    "index": 25,
+    "key": "ORAS_Game_0106_0025",
+    "trash": true
+  },
+  {
+    "index": 26,
+    "key": "ORAS_Game_0106_0026",
+    "trash": true
+  },
+  {
+    "index": 27,
+    "key": "ORAS_Game_0106_0027",
+    "trash": true
+  },
+  {
+    "index": 28,
+    "key": "ORAS_Game_0106_0028",
+    "trash": true
+  },
+  {
+    "index": 29,
+    "key": "ORAS_Game_0106_0029",
+    "original": "ヘディング　ハイパーマスター",
+    "translation": "Header Hyper Master"
+  },
+  {
+    "index": 30,
+    "key": "ORAS_Game_0106_0030",
+    "original": "ヘディング　セミプロ",
+    "translation": "Header Semipro"
+  },
+  {
+    "index": 31,
+    "key": "ORAS_Game_0106_0031",
+    "trash": true
+  },
+  {
+    "index": 32,
+    "key": "ORAS_Game_0106_0032",
+    "trash": true
+  },
+  {
+    "index": 33,
+    "key": "ORAS_Game_0106_0033",
+    "trash": true
+  },
+  {
+    "index": 34,
+    "key": "ORAS_Game_0106_0034",
+    "trash": true
+  },
+  {
+    "index": 35,
+    "key": "ORAS_Game_0106_0035",
+    "trash": true
+  },
+  {
+    "index": 36,
+    "key": "ORAS_Game_0106_0036",
+    "original": "ヘディング　エキセントリックマスター",
+    "translation": "Eccentric Header Master"
+  },
+  {
+    "index": 37,
+    "key": "ORAS_Game_0106_0037",
+    "original": "ヘディング　プロ",
+    "translation": "Header Pro"
+  },
+  {
+    "index": 38,
+    "key": "ORAS_Game_0106_0038",
+    "trash": true
+  },
+  {
+    "index": 39,
+    "key": "ORAS_Game_0106_0039",
+    "trash": true
+  },
+  {
+    "index": 40,
+    "key": "ORAS_Game_0106_0040",
+    "trash": true
+  },
+  {
+    "index": 41,
+    "key": "ORAS_Game_0106_0041",
+    "trash": true
+  },
+  {
+    "index": 42,
+    "key": "ORAS_Game_0106_0042",
+    "trash": true
+  },
+  {
+    "index": 43,
+    "key": "ORAS_Game_0106_0043",
+    "original": "ヘディング　アンビリバボーマスター",
+    "translation": "Unbelievable Header Master"
+  },
+  {
+    "index": 44,
+    "key": "ORAS_Game_0106_0044",
+    "original": "ヘディング　エリート",
+    "translation": "Header Elite"
+  },
+  {
+    "index": 45,
+    "key": "ORAS_Game_0106_0045",
+    "trash": true
+  },
+  {
+    "index": 46,
+    "key": "ORAS_Game_0106_0046",
+    "trash": true
+  },
+  {
+    "index": 47,
+    "key": "ORAS_Game_0106_0047",
+    "trash": true
+  },
+  {
+    "index": 48,
+    "key": "ORAS_Game_0106_0048",
+    "trash": true
+  },
+  {
+    "index": 49,
+    "key": "ORAS_Game_0106_0049",
+    "trash": true
+  },
+  {
+    "index": 50,
+    "key": "ORAS_Game_0106_0050",
+    "original": "ヘディング　アルティメットマスター",
+    "translation": "Ultimate Header Master"
+  },
+  {
+    "index": 51,
+    "key": "ORAS_Game_0106_0051",
+    "original": "ポケモンを　タッチして\nおちてきた　けいとを　はねかえそう！",
+    "translation": "Tap Pokémon to knock back\nthe balls of yarn!"
+  },
+  {
+    "index": 52,
+    "key": "ORAS_Game_0106_0052",
+    "original": "たくさん　ヘディング　しよう！\nミスは　３かい　まで！",
+    "translation": "Miss three balls of yarn,\nand it’s game over!"
+  },
+  {
+    "index": 53,
+    "key": "ORAS_Game_0106_0053",
+    "original": "ごうけい",
+    "translation": "TOTAL:"
+  },
+  {
+    "index": 54,
+    "key": "ORAS_Game_0106_0054",
+    "original": "READY",
+    "translation": "READY"
+  },
+  {
+    "index": 55,
+    "key": "ORAS_Game_0106_0055",
+    "original": "START!",
+    "translation": "START!"
+  },
+  {
+    "index": 56,
+    "key": "ORAS_Game_0106_0056",
+    "original": "ポフレを　てにいれました！",
+    "translation": "Poké Puff received!"
+  },
+  {
+    "index": 57,
+    "key": "ORAS_Game_0106_0057",
+    "original": "ポフレを　てにいれました！",
+    "translation": "Poké Puffs received!"
+  },
+  {
+    "index": 58,
+    "key": "ORAS_Game_0106_0058",
+    "original": "つぎの　ランクで　あそべるよ！",
+    "translation": "You can now access the next rank!"
+  },
+  {
+    "index": 59,
+    "key": "ORAS_Game_0106_0059",
+    "original": "[VAR 0202(0000)]",
+    "translation": "[VAR 0202(0000)]",
+    "trash": true
+  },
+  {
+    "index": 60,
+    "key": "ORAS_Game_0106_0060",
+    "original": "ポフレが　いっぱいに　なったよ！",
+    "translation": "You can’t carry any more Poké Puffs!"
+  }
+]

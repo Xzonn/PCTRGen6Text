@@ -1,0 +1,50 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Story_0356_0000",
+    "original": "ポケモンが　だす　かいでんぱ……\nどんな　かいでんぱ　なのかしら？",
+    "translation": "The Eerie Impulse that some Pokémon can emit...\nI wonder what about it is all that eerie."
+  },
+  {
+    "index": 1,
+    "key": "XY_Story_0356_0001",
+    "original": "あら　かいでんぱを　おぼえた\n[VAR 0101(0000)]と　いっしょ　なのね\\c\nおねがい！　ちょっと\nかいでんぱを　だしてみてくれる",
+    "translation": "Well, would you look at that!\nYour [VAR 0101(0000)] there knows Eerie Impulse!\\c\nPlease! Won’t you have it show me its\nEerie Impulse move? Just once?"
+  },
+  {
+    "index": 2,
+    "key": "XY_Story_0356_0002",
+    "original": "[VAR 0101(0000)]は\nかいでんぱを　つかった！",
+    "translation": "[VAR 0101(0000)] used Eerie Impulse!"
+  },
+  {
+    "index": 3,
+    "key": "XY_Story_0356_0003",
+    "original": "へえ　その　しゅうはすう　なんだ……\nなるほど　そういうことね\\c\nありがとう\nたすかったわ！",
+    "translation": "Aha! So it’s the frequency of the wave!\nI understand completely now.\\c\nThank you! You’ve been a great help!"
+  },
+  {
+    "index": 4,
+    "key": "XY_Story_0356_0004",
+    "original": "ポケモンの　だす　かいでんぱは\nしゅうはすうに　よって　あいての\\r\nとくこうを　さげてしまうようね！",
+    "translation": "It seems that the Eerie Impulse that some Pokémon\ncan emit lowers the Sp. Attack stat of targets with\\r\nthe peculiar frequency of the impulse’s wavelength!"
+  },
+  {
+    "index": 5,
+    "key": "XY_Story_0356_0005",
+    "original": "パパも　ママも　あたしら\nほったらかしで　せかいいっしゅう\\r\nポケモンしゅぎょうの　たび！\\c\nだから　おとうと……\nトロバって　なまえ　だけど\\c\nあいつも　ポケモンずかん　かたてに\nカロスを　たびするのに　あこがれてね",
+    "translation": "Mom and Dad left us behind to travel around\nthe world. All to train their Pokémon.\\c\nThat’s why my little brother, Trevor, has always\ndreamed of traveling all over Kalos with a\\r\nPokédex of his own..."
+  },
+  {
+    "index": 6,
+    "key": "XY_Story_0356_0006",
+    "original": "くふっ",
+    "translation": "Mew-phoo!"
+  },
+  {
+    "index": 7,
+    "key": "XY_Story_0356_0007",
+    "original": "ぷっぷぷう！",
+    "translation": "Pu-puppu!"
+  }
+]

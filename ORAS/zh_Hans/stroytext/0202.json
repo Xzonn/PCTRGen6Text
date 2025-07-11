@@ -1,0 +1,476 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Story_0202_0000",
+    "original": "とびらには　カギが　かかっている！\\c\n……よくみると　とびらに　もじが　かいてある\n「ここに　あいことばを　かきつけよ」",
+    "translation": "这扇门已经被人给锁上了，门上的\n卷轴上写着这样的一段话：\\c\n请把暗号写在这里。"
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Story_0202_0001",
+    "original": "[VAR 0100(0000)]は　あいことばを\nとびらに　かきつけた！\\c\n「カラクリだいおう　さま　だきしめたい」\\c\n……　……　……\\c\nとびらの　カギが　はずれた！",
+    "translation": "[VAR 0100(0000)]在这个卷轴上写下了暗号：\n我想抱抱戏法大王。\\c\n……\\c\n门锁被打开了。"
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Story_0202_0002",
+    "original": "[VAR 0100(0000)]は　まきものを　みつけた！",
+    "translation": "[VAR 0100(0000)]发现了一个卷轴！"
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Story_0202_0003",
+    "original": "[VAR 0100(0000)]は　まきものに　かいてある\nあいことばを　おぼえた！",
+    "translation": "[VAR 0100(0000)]记下了卷轴上的暗号。"
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Story_0202_0004",
+    "original": "あいことばが　かいてある",
+    "translation": "卷轴上写着一个暗号呢。"
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Story_0202_0005",
+    "original": "カタカタ…\nワガハイ　ハ　からくりニンギョウ　１ゴウ！\\c\nからくりニンギョウ　５ゴウノ　トコロマデ\nツヅケテ　くいずニ　セイカイ　スレバ\\r\nあいことばニ　タドリツケルゾ！",
+    "translation": "滴滴答答……\\c\n我是1号机关人偶。\\c\n你只要能答对我们五个机关人偶的问题，\n就能从我们这里获得暗号了。"
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Story_0202_0006",
+    "original": "からくりニンギョウ　１ゴウ　くいず！\\c\nこのなかで　１０３ばんどうろに\nいない　ポケモンは　どれ？",
+    "translation": "1号机关人偶的问题\\c\n以下的几种宝可梦中有一种是\n在103号道路上找不到的。\\c\n请问这是哪一种\n宝可梦呢？"
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Story_0202_0007",
+    "original": "ジグザグマ",
+    "translation": "蛇纹熊"
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Story_0202_0008",
+    "original": "ツチニン",
+    "translation": "土居忍士"
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Story_0202_0009",
+    "original": "ポチエナ",
+    "translation": "土狼犬"
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Story_0202_0010",
+    "original": "からくりニンギョウ　１ゴウ　くいず！\\c\nこのなかで　くさタイプが　はいっていない\nポケモンは　どれ？",
+    "translation": "1号机关人偶的问题\\c\n以下的几种宝可梦中有一种\n不是草属性的。\\c\n请问这是哪一种\n宝可梦呢？"
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Story_0202_0011",
+    "original": "ツチニン",
+    "translation": "土居忍士"
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Story_0202_0012",
+    "original": "ハスボー",
+    "translation": "莲叶童子"
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Story_0202_0013",
+    "original": "ロゼリア",
+    "translation": "毒蔷薇"
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Story_0202_0014",
+    "original": "からくりニンギョウ　１ゴウ　くいず！\\c\nこのなかで　ひっかくを\nつかう　ポケモンは　どれ？",
+    "translation": "1号机关人偶的问题\\c\n以下的几种宝可梦中有一种\n会使用“抓”。\\c\n请问这是哪一种\n宝可梦呢？"
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Story_0202_0015",
+    "original": "キノココ",
+    "translation": "蘑蘑菇"
+  },
+  {
+    "index": 16,
+    "key": "ORAS_Story_0202_0016",
+    "original": "ツチニン",
+    "translation": "土居忍士"
+  },
+  {
+    "index": 17,
+    "key": "ORAS_Story_0202_0017",
+    "original": "アメタマ",
+    "translation": "溜溜糖球"
+  },
+  {
+    "index": 18,
+    "key": "ORAS_Story_0202_0018",
+    "original": "オメデトウ　セイカイ　デース！\nオクヘ　ドウゾ！",
+    "translation": "恭喜你答对了！\\c\n你就请继续前进吧。"
+  },
+  {
+    "index": 19,
+    "key": "ORAS_Story_0202_0019",
+    "original": "ザンネン！\nマチガイ　デーーース！",
+    "translation": "滋滋，回答错误。\\c\n真是可惜。"
+  },
+  {
+    "index": 20,
+    "key": "ORAS_Story_0202_0020",
+    "original": "ワハハハハ！　ワハハハハ！　カタカタ！",
+    "translation": "哈哈哈哈，哈哈哈哈！\\c\n滴滴答答。"
+  },
+  {
+    "index": 21,
+    "key": "ORAS_Story_0202_0021",
+    "original": "マタノ　ちゃれんじ　オマチシテマース！",
+    "translation": "下次别忘了再来挑战哦！"
+  },
+  {
+    "index": 22,
+    "key": "ORAS_Story_0202_0022",
+    "original": "カタカタ……\nワガハイ　ハ　からくりニンギョウ　２ゴウ！\\r\n１ゴウノ　くいずハ　ヤサシスギルヨ！",
+    "translation": "滴滴答答……\\c\n我是2号机关人偶。\\c\n1号机关人偶的问题出得\n也太简单了吧。"
+  },
+  {
+    "index": 23,
+    "key": "ORAS_Story_0202_0023",
+    "original": "からくりニンギョウ　２ゴウ　くいず！\\c\nオダマキはかせの　かばんの\nいちばん　みぎの　ポケモンは　なんだった？",
+    "translation": "2号机关人偶的问题\\c\n小田卷博士的包包里有三只宝可梦，\n其中最右边那只是什么？"
+  },
+  {
+    "index": 24,
+    "key": "ORAS_Story_0202_0024",
+    "original": "キモリ",
+    "translation": "木守宫"
+  },
+  {
+    "index": 25,
+    "key": "ORAS_Story_0202_0025",
+    "original": "アチャモ",
+    "translation": "火稚鸡"
+  },
+  {
+    "index": 26,
+    "key": "ORAS_Story_0202_0026",
+    "original": "ミズゴロウ",
+    "translation": "水跃鱼"
+  },
+  {
+    "index": 27,
+    "key": "ORAS_Story_0202_0027",
+    "original": "からくりニンギョウ　２ゴウ　くいず！\\c\nポケモン　トレーナーズ　スクールで\nこうかん　していた　ポケモンは？",
+    "translation": "2号机关人偶的问题\\c\n训练家学校里有个人会用哪只\n宝可梦跟你交换呢？"
+  },
+  {
+    "index": 28,
+    "key": "ORAS_Story_0202_0028",
+    "original": "タネボー",
+    "translation": "橡实果"
+  },
+  {
+    "index": 29,
+    "key": "ORAS_Story_0202_0029",
+    "original": "キノココ",
+    "translation": "蘑蘑菇"
+  },
+  {
+    "index": 30,
+    "key": "ORAS_Story_0202_0030",
+    "original": "パッチール",
+    "translation": "晃晃斑"
+  },
+  {
+    "index": 31,
+    "key": "ORAS_Story_0202_0031",
+    "original": "からくりニンギョウ　２ゴウ　くいず！\\c\nトウカのもりで　デボンの　しゃいんが\nさがしていた　ポケモンは　なんだった？",
+    "translation": "2号机关人偶的问题\\c\n得文的研究员在橙华森林里寻找的\n是哪一种宝可梦呢？"
+  },
+  {
+    "index": 32,
+    "key": "ORAS_Story_0202_0032",
+    "original": "キノココ",
+    "translation": "蘑蘑菇"
+  },
+  {
+    "index": 33,
+    "key": "ORAS_Story_0202_0033",
+    "original": "ジグザグマ",
+    "translation": "蛇纹熊"
+  },
+  {
+    "index": 34,
+    "key": "ORAS_Story_0202_0034",
+    "original": "ケムッソ",
+    "translation": "刺尾虫"
+  },
+  {
+    "index": 35,
+    "key": "ORAS_Story_0202_0035",
+    "original": "オメデトウ　セイカイ　デース！\nオクヘ　ドウゾ！",
+    "translation": "恭喜你答对了！\\c\n你就请继续前进吧。"
+  },
+  {
+    "index": 36,
+    "key": "ORAS_Story_0202_0036",
+    "original": "カタカタ……\nワガハイ　ハ　からくりニンギョウ　３ゴウ！\\r\nオカネニハ　ウルサイノダ！",
+    "translation": "滴滴答答……\\c\n我是3号机关人偶。\\c\n我只对跟钱有关的\n问题感兴趣。"
+  },
+  {
+    "index": 37,
+    "key": "ORAS_Story_0202_0037",
+    "original": "からくりニンギョウ　３ゴウ　くいず！\\c\nモンスターボール　３つ　かうのと\nいいキズぐすり　１つ　かうのと\\r\nどっちが　たかい？",
+    "translation": "3号机关人偶的问题\\c\n3个精灵球和1个好伤药比起来，\n哪一组更贵一些呢？"
+  },
+  {
+    "index": 38,
+    "key": "ORAS_Story_0202_0038",
+    "original": "モンスターボール",
+    "translation": "3个精灵球"
+  },
+  {
+    "index": 39,
+    "key": "ORAS_Story_0202_0039",
+    "original": "いいキズぐすり",
+    "translation": "1个好伤药"
+  },
+  {
+    "index": 40,
+    "key": "ORAS_Story_0202_0040",
+    "original": "おなじねだん",
+    "translation": "价格相同"
+  },
+  {
+    "index": 41,
+    "key": "ORAS_Story_0202_0041",
+    "original": "からくりニンギョウ　３ゴウ　くいず！\\c\nあなぬけのヒモを　うって\nどくけしを　かうと　いくら　のこる？",
+    "translation": "3号机关人偶的问题\\c\n在卖出了一个离洞绳并买入了\n一剂解毒药之后。\\c\n你净赚了多少钱呢？"
+  },
+  {
+    "index": 42,
+    "key": "ORAS_Story_0202_0042",
+    "original": "１３５えん",
+    "translation": "135元"
+  },
+  {
+    "index": 43,
+    "key": "ORAS_Story_0202_0043",
+    "original": "１５５えん",
+    "translation": "155元"
+  },
+  {
+    "index": 44,
+    "key": "ORAS_Story_0202_0044",
+    "original": "１７５えん",
+    "translation": "175元"
+  },
+  {
+    "index": 45,
+    "key": "ORAS_Story_0202_0045",
+    "original": "からくりニンギョウ　３ゴウ　くいず！\\c\nなんでもなおし　と　スーパーボールを　かうと\nげんきのかけら　より　たかくなる？",
+    "translation": "3号机关人偶的问题\\c\n1个万灵药加上1个超级球和\n1个活力碎片比起来。\\c\n哪一组更贵一些呢？"
+  },
+  {
+    "index": 46,
+    "key": "ORAS_Story_0202_0046",
+    "original": "たかくなる",
+    "translation": "1个万灵药加上1个超级球"
+  },
+  {
+    "index": 47,
+    "key": "ORAS_Story_0202_0047",
+    "original": "やすくなる",
+    "translation": "1个活力碎片"
+  },
+  {
+    "index": 48,
+    "key": "ORAS_Story_0202_0048",
+    "original": "おなじねだん",
+    "translation": "价格相同"
+  },
+  {
+    "index": 49,
+    "key": "ORAS_Story_0202_0049",
+    "original": "オメデトウ　セイカイ　デース！\nコレ　ゴホウビ　デース！",
+    "translation": "恭喜你答对了！\\c\n这个就送给你啦。"
+  },
+  {
+    "index": 50,
+    "key": "ORAS_Story_0202_0050",
+    "original": "オメデトウ　セイカイ　デース！\nオクヘ　ドウゾ！",
+    "translation": "恭喜你答对了！\\c\n你就请继续前进吧。"
+  },
+  {
+    "index": 51,
+    "key": "ORAS_Story_0202_0051",
+    "original": "カタカタ……\nからくりニンギョウ　４ゴウ　ヨーン！\\r\nウツクシイ　ワタシノ　くいず　イクワヨ！",
+    "translation": "滴滴答答……\\c\n我是4号机关人偶。\\c\n我问的问题都是跟性别\n有关系的。"
+  },
+  {
+    "index": 52,
+    "key": "ORAS_Story_0202_0052",
+    "original": "からくりニンギョウ　４ゴウ　くいずヨ！\\c\nカナズミジムリーダー　ツツジの　ポケモン\nイシツブテは　メス　オス　どっち？",
+    "translation": "4号机关人偶的问题\\c\n卡那兹道馆的馆主杜娟使用的小拳石\n是雌性的还是雄性的呢？"
+  },
+  {
+    "index": 53,
+    "key": "ORAS_Story_0202_0053",
+    "original": "メス",
+    "translation": "雌性的"
+  },
+  {
+    "index": 54,
+    "key": "ORAS_Story_0202_0054",
+    "original": "オス",
+    "translation": "雄性的"
+  },
+  {
+    "index": 55,
+    "key": "ORAS_Story_0202_0055",
+    "original": "どっちでもない",
+    "translation": "都不是"
+  },
+  {
+    "index": 56,
+    "key": "ORAS_Story_0202_0056",
+    "original": "からくりニンギョウ　４ゴウ　くいずヨ！\\c\nムロタウンの　しゅうかいじょでは\nだんせい　じょせい　どっちが　おおい？",
+    "translation": "4号机关人偶的问题\\c\n武斗集会处是男人多\n还是女人多呢？"
+  },
+  {
+    "index": 57,
+    "key": "ORAS_Story_0202_0057",
+    "original": "だんせい",
+    "translation": "男人多"
+  },
+  {
+    "index": 58,
+    "key": "ORAS_Story_0202_0058",
+    "original": "じょせい",
+    "translation": "女人多"
+  },
+  {
+    "index": 59,
+    "key": "ORAS_Story_0202_0059",
+    "original": "おなじかず",
+    "translation": "一样多"
+  },
+  {
+    "index": 60,
+    "key": "ORAS_Story_0202_0060",
+    "original": "からくりニンギョウ　４ゴウ　くいずヨ！\\c\nムロタウンの　ジムで　さいしょに　たたかう\nトレーナーは　だんせい？　じょせい？",
+    "translation": "4号机关人偶的问题\\c\n武斗道馆离门最近的那个训练家\n是男的还是女的呢？"
+  },
+  {
+    "index": 61,
+    "key": "ORAS_Story_0202_0061",
+    "original": "だんせい",
+    "translation": "男的"
+  },
+  {
+    "index": 62,
+    "key": "ORAS_Story_0202_0062",
+    "original": "じょせい",
+    "translation": "女的"
+  },
+  {
+    "index": 63,
+    "key": "ORAS_Story_0202_0063",
+    "original": "きまってない",
+    "translation": "不一定"
+  },
+  {
+    "index": 64,
+    "key": "ORAS_Story_0202_0064",
+    "original": "オメデトウ　セイカイ　ヨー！\nウフッ　オクヘ　ドウゾ！",
+    "translation": "恭喜你答对了！\\c\n你就请继续前进吧。"
+  },
+  {
+    "index": 65,
+    "key": "ORAS_Story_0202_0065",
+    "original": "カタカタ……\nワガハイ　ハ　からくりニンギョウ　５ゴウ！\\r\nダイオウノ　サイコウ　ケッサク！",
+    "translation": "滴滴答答……\\c\n我是5号机关人偶。\\c\n我就是戏法大王最得意的\n机关人偶了。"
+  },
+  {
+    "index": 66,
+    "key": "ORAS_Story_0202_0066",
+    "original": "からくりニンギョウ　５ゴウ　くいず！\\c\nミスターカゼノが　おもてに\nかざっている　じてんしゃは　なんだい？",
+    "translation": "5号机关人偶的问题\\c\n风野在他的自行车店外摆放了\n多少辆自行车样品呢？"
+  },
+  {
+    "index": 67,
+    "key": "ORAS_Story_0202_0067",
+    "original": "１だい",
+    "translation": "一辆"
+  },
+  {
+    "index": 68,
+    "key": "ORAS_Story_0202_0068",
+    "original": "２だい",
+    "translation": "两辆"
+  },
+  {
+    "index": 69,
+    "key": "ORAS_Story_0202_0069",
+    "original": "３だい",
+    "translation": "三辆"
+  },
+  {
+    "index": 70,
+    "key": "ORAS_Story_0202_0070",
+    "original": "からくりニンギョウ　５ゴウ　くいず！\\c\nフラワーショップ　サン・トウカで\nきのみを　くれるのは　なんにん？",
+    "translation": "5号机关人偶的问题\\c\n花店圣橙华有多少人\n会给你树果呢？"
+  },
+  {
+    "index": 71,
+    "key": "ORAS_Story_0202_0071",
+    "original": "ひとり",
+    "translation": "一个人"
+  },
+  {
+    "index": 72,
+    "key": "ORAS_Story_0202_0072",
+    "original": "ふたり",
+    "translation": "两个人"
+  },
+  {
+    "index": 73,
+    "key": "ORAS_Story_0202_0073",
+    "original": "さんにん",
+    "translation": "三个人"
+  },
+  {
+    "index": 74,
+    "key": "ORAS_Story_0202_0074",
+    "original": "からくりニンギョウ　５ゴウ　くいず！\\c\nミナモシティに　かんばんは　いくつ　ある？",
+    "translation": "5号机关人偶的问题\\c\n水静市有多少块\n告示牌呢？"
+  },
+  {
+    "index": 75,
+    "key": "ORAS_Story_0202_0075",
+    "original": "６つ",
+    "translation": "六块"
+  },
+  {
+    "index": 76,
+    "key": "ORAS_Story_0202_0076",
+    "original": "７つ",
+    "translation": "七块"
+  },
+  {
+    "index": 77,
+    "key": "ORAS_Story_0202_0077",
+    "original": "８つ",
+    "translation": "八块"
+  },
+  {
+    "index": 78,
+    "key": "ORAS_Story_0202_0078",
+    "original": "オメデトウ　セイカイ　デース！\nオクヘ　ドウゾ！",
+    "translation": "恭喜你答对了！\\c\n你就请继续前进吧。"
+  }
+]

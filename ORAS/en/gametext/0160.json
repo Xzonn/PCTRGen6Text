@@ -1,0 +1,366 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Game_0160_0000",
+    "original": "バトルビデオが　ありません\n\nつうしんたいせん　などで\nバトルビデオを\nろくが　することが　できます",
+    "translation": "No Battle Videos have been recorded yet.\n\nYou can record Battle Videos in Link Battles\nand other types of battles."
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Game_0160_0001",
+    "original": "この　バトルビデオを\nさくじょ　しますか？",
+    "translation": "Do you want to delete this Battle Video?"
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Game_0160_0002",
+    "original": "バトルビデオを　さくじょ　しています\nでんげんを　きらないでください",
+    "translation": "Deleting the Battle Video...\nDon’t turn off the power."
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Game_0160_0003",
+    "original": "バトルビデオの　さくじょが\nしゅうりょう　しました",
+    "translation": "The Battle Video has been deleted."
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Game_0160_0004",
+    "original": "サーバーを　かくにん　しています\nでんげんを　きらないで　ください",
+    "translation": "Checking the server...\nDon’t turn off the power."
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Game_0160_0005",
+    "original": "この　バトルビデオの\nこうかいを　とりけしますか？",
+    "translation": "Do you want to remove this Battle Video from\npublic view?"
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Game_0160_0006",
+    "original": "バトルビデオの　こうかいを\nとりけしました",
+    "translation": "The Battle Video has been removed from\npublic view."
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Game_0160_0007",
+    "original": "バトルビデオが　みつかりませんでした",
+    "translation": "The Battle Video couldn’t be found."
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Game_0160_0008",
+    "original": "この　バトルビデオは\nさいせい　できません",
+    "translation": "This Battle Video can’t be played."
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Game_0160_0009",
+    "original": "こうかい　した　バトルビデオは\nあしたまで　とりけすことができません\\c\nこのバトルビデオを　インターネットで\nこうかい　しますか？",
+    "translation": "After you make a Battle Video public, you\nwon’t be able to withdraw it until the next day.\\c\nDo you want to make this Battle Video public\non the Internet?"
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Game_0160_0010",
+    "original": "バトルビデオを　インターネットで\nこうかい　しました",
+    "translation": "The Battle Video has been made public on\nthe Internet."
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Game_0160_0011",
+    "original": "この　バトルビデオは\nこうかい　することが　できません",
+    "translation": "This Battle Video cannot be made public."
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Game_0160_0012",
+    "original": "どちらの　トレーナーと\nもぎせんを　しますか？",
+    "translation": "Which Trainer would you like to have a\nmock battle against?"
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Game_0160_0013",
+    "original": "どちらの　ポケモンで\nもぎせんを　しますか？",
+    "translation": "Which group of Pokémon would you like to\nuse in your mock battle?"
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Game_0160_0014",
+    "original": "もぎせんに　ひつような\nポケモンの　かずが　たりません！",
+    "translation": "You don’t have enough Pokémon for a\nmock battle!"
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Game_0160_0015",
+    "original": "もぎせんを　はじめますか？",
+    "translation": "Do you want to start a mock battle?"
+  },
+  {
+    "index": 16,
+    "key": "ORAS_Game_0160_0016",
+    "original": "バトルビデオを　そうしんちゅう　です\nでんげんを　きらないで　ください",
+    "translation": "Sending the Battle Video...\nDon’t turn off the power."
+  },
+  {
+    "index": 17,
+    "key": "ORAS_Game_0160_0017",
+    "original": "こうかいを　とりけし　しています\nでんげんを　きらないで　ください",
+    "translation": "Removing it from public viewing...\nDon’t turn off the power."
+  },
+  {
+    "index": 18,
+    "key": "ORAS_Game_0160_0018",
+    "original": "こうかいする　バトルビデオを\nえらんでください",
+    "translation": "Please choose a Battle Video you want to\nmake public."
+  },
+  {
+    "index": 19,
+    "key": "ORAS_Game_0160_0019",
+    "original": "さいせいの　じゅんびを　しています…",
+    "translation": "Preparing to play the Battle Video..."
+  },
+  {
+    "index": 20,
+    "key": "ORAS_Game_0160_0020",
+    "original": "この　バトルビデオの　こうかいは\nあしたまで　とりけすことができません",
+    "translation": "This Battle Video can’t be withdrawn\nuntil tomorrow."
+  },
+  {
+    "index": 21,
+    "key": "ORAS_Game_0160_0021",
+    "original": "マルチバトルの　バトルビデオは\nもぎせんが　できません",
+    "translation": "You cannot attempt a mock battle using\nthe Battle Video from a Multi Battle."
+  },
+  {
+    "index": 22,
+    "key": "ORAS_Game_0160_0022",
+    "original": "バトルレコーダーを　ごりよう\nいただき　ありがとう　ございます\\c\nPSSで　インターネットに　つなげて\nバトルレコーダーを　つかうと\\c\nろくが　した　バトルビデオを\nアップロード　することが　できます\\c\nアップロードした　バトルビデオの\nコードを　おともだちに　おしえると\\c\nとおく　はなれた　おともだちも\nインターネットから　ダウンロードして\\r\nバトルビデオを　みることが　できます\\c\nバトルレコーダーと　バトルビデオを\nぜひ　ごかつよう　ください！",
+    "translation": "Thank you for using the Vs. Recorder.\\c\nConnect to the Internet via the PSS\nand use the Vs. Recorder, and you can\\r\nupload the Battle Video you recorded.\\c\nGive your friends the code for your uploaded\nBattle Video, and they can download the\\r\nBattle Video from the Internet and watch it.\\c\nHave fun using the Vs. Recorder and\nsharing Battle Videos!"
+  },
+  {
+    "index": 23,
+    "key": "ORAS_Game_0160_0023",
+    "original": "バトルビデオを　さがしています",
+    "translation": "Searching for the Battle Video..."
+  },
+  {
+    "index": 24,
+    "key": "ORAS_Game_0160_0024",
+    "original": "さいせい",
+    "translation": "Played:"
+  },
+  {
+    "index": 25,
+    "key": "ORAS_Game_0160_0025",
+    "trash": true
+  },
+  {
+    "index": 26,
+    "key": "ORAS_Game_0160_0026",
+    "original": "SDカードを　かくにん　しています\nでんげんを　きらないで　ください",
+    "translation": "Checking the SD Card.\nPlease don’t turn off the power."
+  },
+  {
+    "index": 27,
+    "key": "ORAS_Game_0160_0027",
+    "original": "こわれている　バトルビデオを\nさくじょ　しました",
+    "translation": "Corrupted Battle Videos have been deleted."
+  },
+  {
+    "index": 28,
+    "key": "ORAS_Game_0160_0028",
+    "original": "コードで　さがす",
+    "translation": "Search by code"
+  },
+  {
+    "index": 29,
+    "key": "ORAS_Game_0160_0029",
+    "original": "[VAR 0202(0000)]/[VAR 0202(0001)]",
+    "translation": "[VAR 0202(0000)]/[VAR 0202(0001)]"
+  },
+  {
+    "index": 30,
+    "key": "ORAS_Game_0160_0030",
+    "trash": true
+  },
+  {
+    "index": 31,
+    "key": "ORAS_Game_0160_0031",
+    "original": "てもち",
+    "translation": "In Party"
+  },
+  {
+    "index": 32,
+    "key": "ORAS_Game_0160_0032",
+    "original": "バトルボックス",
+    "translation": "Battle Box"
+  },
+  {
+    "index": 33,
+    "key": "ORAS_Game_0160_0033",
+    "original": "やめる",
+    "translation": "Quit"
+  },
+  {
+    "index": 34,
+    "key": "ORAS_Game_0160_0034",
+    "original": "[VAR 0100(0000)]",
+    "translation": "[VAR 0100(0000)]",
+    "trash": true
+  },
+  {
+    "index": 35,
+    "key": "ORAS_Game_0160_0035",
+    "original": "とうろく",
+    "translation": "Registered"
+  },
+  {
+    "index": 36,
+    "key": "ORAS_Game_0160_0036",
+    "original": "[VAR 0203(0000,0000)]/[VAR 0201(0001)]/[VAR 0201(0002)]",
+    "translation": "[VAR 0201(0001)]/[VAR 0201(0002)]/[VAR 0203(0000,0000)]"
+  },
+  {
+    "index": 37,
+    "key": "ORAS_Game_0160_0037",
+    "original": "さいせい",
+    "translation": "Played:"
+  },
+  {
+    "index": 38,
+    "key": "ORAS_Game_0160_0038",
+    "original": "[VAR 0206(0000,0000)]",
+    "translation": "[VAR 0206(0000,002C)]",
+    "trash": true
+  },
+  {
+    "index": 39,
+    "key": "ORAS_Game_0160_0039",
+    "original": "[VAR 0203(0000,0000)]せんめ",
+    "translation": "No. [VAR 0203(0000,002C)]"
+  },
+  {
+    "index": 40,
+    "key": "ORAS_Game_0160_0040",
+    "original": "せんめ",
+    "translation": ""
+  },
+  {
+    "index": 41,
+    "key": "ORAS_Game_0160_0041",
+    "original": "さかさバトル",
+    "translation": "Inverse Battle"
+  },
+  {
+    "index": 42,
+    "key": "ORAS_Game_0160_0042",
+    "original": "シングル",
+    "translation": "Single Battle"
+  },
+  {
+    "index": 43,
+    "key": "ORAS_Game_0160_0043",
+    "original": "ダブル",
+    "translation": "Double Battle"
+  },
+  {
+    "index": 44,
+    "key": "ORAS_Game_0160_0044",
+    "original": "トリプル",
+    "translation": "Triple Battle"
+  },
+  {
+    "index": 45,
+    "key": "ORAS_Game_0160_0045",
+    "original": "ローテーション",
+    "translation": "Rotation Battle"
+  },
+  {
+    "index": 46,
+    "key": "ORAS_Game_0160_0046",
+    "original": "マルチ",
+    "translation": "Multi Battle"
+  },
+  {
+    "index": 47,
+    "key": "ORAS_Game_0160_0047",
+    "trash": true
+  },
+  {
+    "index": 48,
+    "key": "ORAS_Game_0160_0048",
+    "original": "つうしん　たいせん",
+    "translation": "Link Battle"
+  },
+  {
+    "index": 49,
+    "key": "ORAS_Game_0160_0049",
+    "original": "バトルハウス",
+    "translation": "Battle Maison"
+  },
+  {
+    "index": 50,
+    "key": "ORAS_Game_0160_0050",
+    "original": "スーパーシングル",
+    "translation": "Super Single Battle"
+  },
+  {
+    "index": 51,
+    "key": "ORAS_Game_0160_0051",
+    "original": "スーパーダブル",
+    "translation": "Super Double Battle"
+  },
+  {
+    "index": 52,
+    "key": "ORAS_Game_0160_0052",
+    "original": "スーパートリプル",
+    "translation": "Super Triple Battle"
+  },
+  {
+    "index": 53,
+    "key": "ORAS_Game_0160_0053",
+    "original": "スーパーローテーション",
+    "translation": "Super Rotation Battle"
+  },
+  {
+    "index": 54,
+    "key": "ORAS_Game_0160_0054",
+    "original": "スーパーマルチ",
+    "translation": "Super Multi Battle"
+  },
+  {
+    "index": 55,
+    "key": "ORAS_Game_0160_0055",
+    "original": "バトルスポット",
+    "translation": "Battle Spot"
+  },
+  {
+    "index": 56,
+    "key": "ORAS_Game_0160_0056",
+    "original": "フリー",
+    "translation": "Free Battle"
+  },
+  {
+    "index": 57,
+    "key": "ORAS_Game_0160_0057",
+    "original": "レーティング",
+    "translation": "Rating Battle"
+  },
+  {
+    "index": 58,
+    "key": "ORAS_Game_0160_0058",
+    "original": "スペシャル",
+    "translation": "Special Battle"
+  },
+  {
+    "index": 59,
+    "key": "ORAS_Game_0160_0059",
+    "original": "つうしんエラーが　はっせい　しました\nさいしょから　やりなおして　ください",
+    "translation": "Communication error.\nPlease start again from the beginning."
+  },
+  {
+    "index": 60,
+    "key": "ORAS_Game_0160_0060",
+    "trash": true
+  }
+]

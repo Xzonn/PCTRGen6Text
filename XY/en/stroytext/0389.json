@@ -1,0 +1,383 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Story_0389_0000",
+    "original": "よーし\nこっちに　おいで！",
+    "translation": "Fantastic! You’re here!\nCome this way, won’t you?"
+  },
+  {
+    "index": 1,
+    "key": "XY_Story_0389_0001",
+    "original": "アサメタウン　から\nえんろ　はるばる　こんにちは！",
+    "translation": "Many thanks for coming all\nthe way from Vaniville Town!"
+  },
+  {
+    "index": 2,
+    "key": "XY_Story_0389_0002",
+    "original": "ボクが　プラターヌ！\\c\nポケモンとの　たびは　たのしいかい？\nいろんな　ポケモンに　であった？\\c\nよーし！　それでは　さっそく　キミの\nずかんを　チェック　しちゃうよー！",
+    "translation": "I’m Professor Sycamore!\nIt’s a pleasure to finally meet you!\\c\nHow is your Pokémon journey going so far?\nHave you met many different Pokémon?\\c\nFantastic! Let me have a quick look\nat your Pokédex and see!"
+  },
+  {
+    "index": 3,
+    "key": "XY_Story_0389_0003",
+    "trash": true
+  },
+  {
+    "index": 4,
+    "key": "XY_Story_0389_0004",
+    "trash": true
+  },
+  {
+    "index": 5,
+    "key": "XY_Story_0389_0005",
+    "original": "キミには　キラメキが　ある！\nとにかく　いい　かんじー！",
+    "translation": "Well now, you DO have a certain\nje ne sais quoi!\\c\nI have a good feeling about you!"
+  },
+  {
+    "index": 6,
+    "key": "XY_Story_0389_0006",
+    "original": "ポケモンを　たくす\nメンバーを　えらぶに　あたって\\c\nひとつの　まちから　ひとりずつ……\nそう　かんがえて　いたんだよね\\c\nアサメタウンなら　しりあいの\nベテラントレーナーさんの　おこさん",
+    "translation": "At first, I was thinking of choosing\nonly one child from a town when I was\\r\ndeciding who to give a Pokémon to.\\c\nIn Vaniville Town, it was going to be\nthe child of a Veteran Trainer I know."
+  },
+  {
+    "index": 7,
+    "key": "XY_Story_0389_0007",
+    "original": "そのとき　しった　サイホーンレーサー\nサキさん　おやこの　ひっこし\\c\nそう！　きみは\nカロスちほうを　しらない……\\c\nそれが　グッときた\nつまり　グッド　ポイント　なわけ！",
+    "translation": "About then, I learned that the Rhyhorn racer\nGrace and her [VAR 1100(00FF,0803)]sondaughter were moving here.\\c\nHere in the Kalos region, you’re far away\nfrom everything you used to know...\\c\nThat really hit me right here...\\c\nThen it hit me--I should give you a Pokémon\nand have you travel around Kalos!"
+  },
+  {
+    "index": 8,
+    "key": "XY_Story_0389_0008",
+    "original": "はかせー\nサナ　です♪",
+    "translation": "Hi, Professor!\nIt’s Shauna. ♪"
+  },
+  {
+    "index": 9,
+    "key": "XY_Story_0389_0009",
+    "original": "おまたせしました",
+    "translation": "Sorry to have kept you waiting."
+  },
+  {
+    "index": 10,
+    "key": "XY_Story_0389_0010",
+    "original": "おそくなりました",
+    "translation": "Sorry to have kept you waiting."
+  },
+  {
+    "index": 11,
+    "key": "XY_Story_0389_0011",
+    "original": "よーし！　みんなで\nポケモンしょうぶ　だよ！",
+    "translation": "Fantastic! Now, let’s all have\na Pokémon battle!"
+  },
+  {
+    "index": 12,
+    "key": "XY_Story_0389_0012",
+    "original": "キミの　あいては\nこの　プラターヌが　するよー",
+    "translation": "Your opponent shall be me!"
+  },
+  {
+    "index": 13,
+    "key": "XY_Story_0389_0013",
+    "original": "けんきゅうじょで\nポケモンしょうぶ……？",
+    "translation": "A Pokémon battle in the lab?"
+  },
+  {
+    "index": 14,
+    "key": "XY_Story_0389_0014",
+    "original": "ポケモンしょうぶ　ね\nいいわ　はじめましょ",
+    "translation": "A Pokémon battle, huh?\nSounds good. Let’s get started."
+  },
+  {
+    "index": 15,
+    "key": "XY_Story_0389_0015",
+    "original": "どうして　キミの　あいてが\nプラターヌはかせ　なんだよ？",
+    "translation": "Why are you the one who gets\nto battle the professor?"
+  },
+  {
+    "index": 16,
+    "key": "XY_Story_0389_0016",
+    "original": "ポケモンしょうぶ\nはじめちゃうかい？",
+    "translation": "Shall we start the battle?"
+  },
+  {
+    "index": 17,
+    "key": "XY_Story_0389_0017",
+    "original": "いっておくけど\nボク　つよくないからねー！",
+    "translation": "Just so you know,\nI’m not that tough!"
+  },
+  {
+    "index": 18,
+    "key": "XY_Story_0389_0018",
+    "original": "いいよー　まつまつ\nいつまでも　まっちゃうよー！",
+    "translation": "No problem at all! I’ll wait!\nI’ll wait as long as I must!"
+  },
+  {
+    "index": 19,
+    "key": "XY_Story_0389_0019",
+    "original": "だいたい　わかった！",
+    "translation": "I think I’ve about figured it out!"
+  },
+  {
+    "index": 20,
+    "key": "XY_Story_0389_0020",
+    "original": "なにがですか？",
+    "translation": "Figured what out?"
+  },
+  {
+    "index": 21,
+    "key": "XY_Story_0389_0021",
+    "original": "[VAR 0100(0000)]！　キミは\nおもしろい　ポケモントレーナーだね！",
+    "translation": "[VAR 0100(0000)]! You are an interesting\nPokémon Trainer indeed!"
+  },
+  {
+    "index": 22,
+    "key": "XY_Story_0389_0022",
+    "original": "よし！　もういっぴき\nポケモンを　つれていくと　いいよー！",
+    "translation": "It’d be fantastic if you took\nanother Pokémon with you!"
+  },
+  {
+    "index": 23,
+    "key": "XY_Story_0389_0023",
+    "original": "ほら！\nえらんじゃってよー！",
+    "translation": "Here!\nPick one!"
+  },
+  {
+    "index": 24,
+    "key": "XY_Story_0389_0024",
+    "trash": true
+  },
+  {
+    "index": 25,
+    "key": "XY_Story_0389_0025",
+    "original": "おなじ　タイプの　ポケモンを\nそろえてみようかなー？",
+    "translation": "Maybe I’ll try collecting Pokémon\nof the same type."
+  },
+  {
+    "index": 26,
+    "key": "XY_Story_0389_0026",
+    "original": "タイプの　あいしょうを　おぎなう\nポケモンが　オススメよ",
+    "translation": "I recommend picking a Pokémon\ntype that complements your team."
+  },
+  {
+    "index": 27,
+    "key": "XY_Story_0389_0027",
+    "original": "えらぶなら　タイプの　あいしょうを\nおぎなえる　ポケモン　かな",
+    "translation": "I guess I’ll pick a Pokémon with a type that\ncompensates for my team’s weaknesses."
+  },
+  {
+    "index": 28,
+    "key": "XY_Story_0389_0028",
+    "original": "[VAR 0101(0002)]　かー！\nなるほど　いいねー　いいよー！",
+    "translation": "You picked [VAR 0101(0002)], then!\nI see. That’s simply wonderful!"
+  },
+  {
+    "index": 29,
+    "key": "XY_Story_0389_0029",
+    "original": "えらんだ　ポケモンに\nニックネームを　つけるかい？",
+    "translation": "Would you like to give your Pokémon\na nickname?"
+  },
+  {
+    "index": 30,
+    "key": "XY_Story_0389_0030",
+    "original": "ニックネームは\n[VAR 0102(0005)]で　きまりかな？",
+    "translation": "So, you’ve decided its nickname\nwill be [VAR 0102(0005)]?"
+  },
+  {
+    "index": 31,
+    "key": "XY_Story_0389_0031",
+    "original": "なるほど……\nニックネームは　つけないんだね",
+    "translation": "Oh, I see. You’re not going to give\nyour Pokémon a nickname, then."
+  },
+  {
+    "index": 32,
+    "key": "XY_Story_0389_0032",
+    "original": "フシギダネを　えらんだのなら\nこの　メガストーンも　わたしておくよ",
+    "translation": "Since you chose Bulbasaur,\nI’ll give you this Mega Stone."
+  },
+  {
+    "index": 33,
+    "key": "XY_Story_0389_0033",
+    "original": "ヒトカゲを　えらんだのなら\nこの　メガストーンも　わたしておくよ",
+    "translation": "Since you chose Charmander,\nI’ll give you this Mega Stone."
+  },
+  {
+    "index": 34,
+    "key": "XY_Story_0389_0034",
+    "original": "ゼニガメを　えらんだのなら\nこの　メガストーンも　わたしておくよ",
+    "translation": "Since you chose Squirtle,\nI’ll give you this Mega Stone."
+  },
+  {
+    "index": 35,
+    "key": "XY_Story_0389_0035",
+    "original": "ほらほら！　キミたちも\nなかよく　えらぶと　いいよー！",
+    "translation": "Come now, you two.\nPick your Pokémon."
+  },
+  {
+    "index": 36,
+    "key": "XY_Story_0389_0036",
+    "original": "えー\nまようー",
+    "translation": "I don’t know which one to pick!\nIt’s so difficult!"
+  },
+  {
+    "index": 37,
+    "key": "XY_Story_0389_0037",
+    "original": "これから　ながいあいだ\nいっしょに　いるのだから\\r\nゆっくり　きめれば　いいわ",
+    "translation": "You’ll be together\nfor a long time,\\r\nso just take your time."
+  },
+  {
+    "index": 38,
+    "key": "XY_Story_0389_0038",
+    "original": "ゆっくり　きめなよ",
+    "translation": "It’s OK. Take your time."
+  },
+  {
+    "index": 39,
+    "key": "XY_Story_0389_0039",
+    "original": "さてと　ボクの　よみでは\nそろそろ　みんなが　そろうね！",
+    "translation": "Well, I’ve got a feeling everyone\nelse will show up soon."
+  },
+  {
+    "index": 40,
+    "key": "XY_Story_0389_0040",
+    "original": "プラターヌはかせ",
+    "translation": "Hi, Professor Sycamore."
+  },
+  {
+    "index": 41,
+    "key": "XY_Story_0389_0041",
+    "original": "あれ？　みなさん\nもう　いらしてたのですか？",
+    "translation": "What’s this? Everyone is already here."
+  },
+  {
+    "index": 42,
+    "key": "XY_Story_0389_0042",
+    "original": "ねっ",
+    "translation": "See."
+  },
+  {
+    "index": 43,
+    "key": "XY_Story_0389_0043",
+    "original": "よーし！\nみんな　そろったね",
+    "translation": "Wonderful!\nEveryone’s all here!"
+  },
+  {
+    "index": 44,
+    "key": "XY_Story_0389_0044",
+    "original": "それでは\nあらためて　みんなに！",
+    "translation": "So now that we’re all here,\nI’d like to say a few words."
+  },
+  {
+    "index": 45,
+    "key": "XY_Story_0389_0045",
+    "original": "さいこうの　トレーナー　めざし\nポケモンとの　たびを　たのしんでよ！\\c\nそして　カロスちほうの\nポケモン　さいだいの　なぞ！\\c\nあらたな　しんかの　かのうせい！\nメガシンカの　ひみつを　ときあかそう\\c\nそう！　さきほど　わたした\nメガストーンは　たたかいでの\\r\nあらたな　すがた！　メガシンカの\\r\nひみつの　てがかり　なんだよ！",
+    "translation": "Be the best Trainer you can be!\\c\nAt the same time, remember to have\nfun traveling with your Pokémon!\\c\nAlso, I want to ask for your help in solving the\nKalos region’s biggest Pokémon mystery:\\r\nthe secret and potential of Mega Evolution,\\r\na new kind of Evolution that occurs in battle!\\c\nThat’s why I gave you that Mega Stone just now.\nIt’s an important clue!"
+  },
+  {
+    "index": 46,
+    "key": "XY_Story_0389_0046",
+    "original": "メガシンカ……？\nポケモンずかんは　どうするんですか？",
+    "translation": "Mega Evolution?\nWhat should we do about the Pokédex?"
+  },
+  {
+    "index": 47,
+    "key": "XY_Story_0389_0047",
+    "original": "それが　トロバくんの　かんがえる\nさいこうの　トレーナーなら\\r\nぜひとも　かんせい　させようよ！",
+    "translation": "Trevor, my lad, if that’s what “best Trainer”\nmeans to you, then I want you to go out there\\r\nand complete that Pokédex!"
+  },
+  {
+    "index": 48,
+    "key": "XY_Story_0389_0048",
+    "original": "サナは　メガシンカ\nきに　なります♪",
+    "translation": "Mega Evolution sounds really interesting! ♪"
+  },
+  {
+    "index": 49,
+    "key": "XY_Story_0389_0049",
+    "original": "メガシンカに　ついて　しらべるなら\nコボクタウンは　どうかなー！\\c\nあそこは　れきしのある　まち\nなにか　ヒントが　あるかもしれないね",
+    "translation": "If you’re investigating Mega Evolution,\nwhy don’t you check out Camphrier Town?\\c\nThat town has a lot of history--you might\nfind a hint there!"
+  },
+  {
+    "index": 50,
+    "key": "XY_Story_0389_0050",
+    "original": "いいかい？\\c\nポケモンずかんを　うめるため\nいろんな　ところに　いけば\\c\nさまざまな　いきかたの　ポケモン\nさまざまな　かんがえの　ひとと\\r\nであうことに　なるだろう！\\c\nときとして　ぶつかる　いきかた\nかんがえかたを　まず　うけいれ\\c\nなにが　だいじかを　かんがえることで\nきみたちの　せかいは　ひろがるんだ！",
+    "translation": "Now listen.\\c\nIf you visit many different places to complete the\nPokédex, you will probably see Pokémon\\r\nwith many ways of living and meet\\r\npeople with many ways of thinking.\\c\nFirst, accept the ways of living and thinking\nthat sometimes conflict with your own.\\c\nAnd think about what’s really important--this\nwill truly broaden your horizons."
+  },
+  {
+    "index": 51,
+    "key": "XY_Story_0389_0051",
+    "original": "どれだけ　ひとと　ちがうかが\nアタシの　かちだと　おもうの\\c\nそういう　いみで　アタシ\nメガシンカを　つかいこなしたい",
+    "translation": "I feel that being different from others\nmakes me special.\\c\nMastering Mega Evolution will definitely\nset me apart from other Trainers!"
+  },
+  {
+    "index": 52,
+    "key": "XY_Story_0389_0052",
+    "original": "どれだけ　ひとと　ちがうかが\nオレの　かちだと　おもう\\c\nそういう　いみで　オレは\nメガシンカを　つかいこなしたい",
+    "translation": "I think being different from others\nis part of what makes me special.\\c\nMastering Mega Evolution will definitely\nset me apart from other Trainers!"
+  },
+  {
+    "index": 53,
+    "key": "XY_Story_0389_0053",
+    "original": "んー　あたしは\nおもいでづくり　かなー？",
+    "translation": "Hmm... I guess I want to make\nlots and lots of good memories."
+  },
+  {
+    "index": 54,
+    "key": "XY_Story_0389_0054",
+    "original": "さいこうの　トレーナーかあ\\c\nダンスだったら　じぶんも\nさいこうの　トレーナーに　なれるかも",
+    "translation": "The best Trainer...\\c\nIf being the best Trainer had\nmore to do with dancing,\\r\nthen I might have a chance."
+  },
+  {
+    "index": 55,
+    "key": "XY_Story_0389_0055",
+    "original": "ぼっ　ぼくは　ポケモンずかんを\nかんせい　させますっ！",
+    "translation": "Oh! Uh, I’ll complete the Pokédex, then!"
+  },
+  {
+    "index": 56,
+    "key": "XY_Story_0389_0056",
+    "original": "セントラルカロスで　あなたが\nであった　ポケモンの　かずは……\\c\n[VAR 0202(0000)]ひき！",
+    "translation": "The number of Pokémon you’ve encountered\nin the Central Kalos Pokédex is...\\c\n[VAR 0202(0000)]!"
+  },
+  {
+    "index": 57,
+    "key": "XY_Story_0389_0057",
+    "original": "20ぴき　いじょうの\nポケモンと　であったら　おしえてね\\r\nすてきな　どうぐを　あげますから",
+    "translation": "Tell me when you encounter\n20 or more!\\r\nI’ll give you something nice."
+  },
+  {
+    "index": 58,
+    "key": "XY_Story_0389_0058",
+    "original": "もっと　たくさんの　ポケモンと\nおともだちに　なるための　すてきな\\r\nどうぐを　プレゼント　いたしますね！",
+    "translation": "I’ll give you this item so you can\nbefriend even more Pokémon!"
+  },
+  {
+    "index": 59,
+    "key": "XY_Story_0389_0059",
+    "original": "みねうちは\nあいての　ＨＰを　かならず\\r\n1　のこす　わざ　です\\c\nポケモンを　つかまえるとき\nやくに　たつでしょう",
+    "translation": "The move False Swipe leaves\na Pokémon with 1 HP instead\\r\nof making it faint.\\c\nIt’s super useful when you’re\ntrying to catch Pokémon!"
+  },
+  {
+    "index": 60,
+    "key": "XY_Story_0389_0060",
+    "original": "てもちの　ポケモンが　いっぱいです！\\c\nボックスに　おくる\nポケモンを　えらんでください",
+    "translation": "Your party is full!\\c\nPlease choose a Pokémon to send to the PC Box."
+  },
+  {
+    "index": 61,
+    "key": "XY_Story_0389_0061",
+    "original": "いまは　うけとらないんだね\\c\nボックスを　せいり　してから\nポケモンを　うけとりに　おいでよ！",
+    "translation": "Oh! So you don’t want it right now?\\c\nCome back and get your Pokémon\nonce you’ve organized your PC Boxes."
+  },
+  {
+    "index": 62,
+    "key": "XY_Story_0389_0062",
+    "original": "……と　おもったら\nボックスが　いっぱい　みたいだね！\\c\nボックスを　せいり　してから\nポケモンを　うけとりに　おいでよ！",
+    "translation": "Oh! But it looks like your Boxes\nare all full, aren’t they?\\c\nCome back and get your Pokémon\nonce you’ve organized your PC Boxes."
+  },
+  {
+    "index": 63,
+    "key": "XY_Story_0389_0063",
+    "original": "やー\nよく　きたね！\\c\nきみが　えらんだ　[VAR 0101(0000)]だ！\nだいじに　そだてるんだよー",
+    "translation": "Why hello!\nNice to see you!\\c\nHere’s the [VAR 0101(0000)] you chose!\nTake good care of it, OK?"
+  }
+]

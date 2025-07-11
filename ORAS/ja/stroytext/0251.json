@@ -1,0 +1,597 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Story_0251_0000",
+    "original": "すばらしい！　すばらしいよ！\nポケモンずかん　かんせい　おめでとう！",
+    "translation": "すばらしい！　すばらしいよ！\nポケモンずかん　かんせい　おめでとう！"
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Story_0251_0001",
+    "original": "ポケモンずかんの　ようすを\nみせて　くれるのかい？",
+    "translation": "ポケモンずかんの　ようすを\nみせて　くれるのかい？"
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Story_0251_0002",
+    "original": "ホウエンずかん",
+    "translation": "ホウエンずかん"
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Story_0251_0003",
+    "trash": true
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Story_0251_0004",
+    "trash": true
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Story_0251_0005",
+    "original": "ぜんこくずかん",
+    "translation": "ぜんこくずかん"
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Story_0251_0006",
+    "original": "やめる",
+    "translation": "やめる"
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Story_0251_0007",
+    "original": "きみと　ポケモンたちの\nたびの　おもいでが\\r\nたくさん　つまった　ポケモンずかん！\\c\nいつまでも　いつまでも\nたいせつにして　ほしいな！",
+    "translation": "きみと　ポケモンたちの\nたびの　おもいでが\\r\nたくさん　つまった　ポケモンずかん！\\c\nいつまでも　いつまでも\nたいせつにして　ほしいな！"
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Story_0251_0008",
+    "original": "なんと！　おどろいた！\\c\nホウエンずかん\nすでに　かんせい　してるじゃないか！",
+    "translation": "なんと！　おどろいた！\\c\nホウエンずかん\nすでに　かんせい　してるじゃないか！"
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Story_0251_0009",
+    "trash": true
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Story_0251_0010",
+    "trash": true
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Story_0251_0011",
+    "trash": true
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Story_0251_0012",
+    "original": "なんと！　びっくりだ！\\c\nぜんこくずかん\nすでに　かんせい　してるじゃないか！",
+    "translation": "なんと！　びっくりだ！\\c\nぜんこくずかん\nすでに　かんせい　してるじゃないか！"
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Story_0251_0013",
+    "original": "ふむほう！　ホウエンちほうで\nみつけた　ポケモンは　[VAR 0202(0000)]ひきだね",
+    "translation": "ふむほう！　ホウエンちほうで\nみつけた　ポケモンは　[VAR 0202(0000)]ひきだね"
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Story_0251_0014",
+    "trash": true
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Story_0251_0015",
+    "trash": true
+  },
+  {
+    "index": 16,
+    "key": "ORAS_Story_0251_0016",
+    "trash": true
+  },
+  {
+    "index": 17,
+    "key": "ORAS_Story_0251_0017",
+    "original": "つかまえた　ポケモンは\nぜんぶで　[VAR 0202(0000)]ひき！　すごいねえ！",
+    "translation": "つかまえた　ポケモンは\nぜんぶで　[VAR 0202(0000)]ひき！　すごいねえ！"
+  },
+  {
+    "index": 18,
+    "key": "ORAS_Story_0251_0018",
+    "original": "でもって　そのうち\nホウエンずかんの　つかまえた　ポケモンは\\r\n[VAR 0202(0001)]ひき　なんだな！",
+    "translation": "でもって　そのうち\nホウエンずかんの　つかまえた　ポケモンは\\r\n[VAR 0202(0001)]ひき　なんだな！"
+  },
+  {
+    "index": 19,
+    "key": "ORAS_Story_0251_0019",
+    "original": "おお！　おお！\nなんと　すばらしいこと　だろう！！\\c\nホウエンちほうの　ポケモンを\nすべて　つかまえたとは！",
+    "translation": "おお！　おお！\nなんと　すばらしいこと　だろう！！\\c\nホウエンちほうの　ポケモンを\nすべて　つかまえたとは！"
+  },
+  {
+    "index": 20,
+    "key": "ORAS_Story_0251_0020",
+    "trash": true
+  },
+  {
+    "index": 21,
+    "key": "ORAS_Story_0251_0021",
+    "trash": true
+  },
+  {
+    "index": 22,
+    "key": "ORAS_Story_0251_0022",
+    "trash": true
+  },
+  {
+    "index": 23,
+    "key": "ORAS_Story_0251_0023",
+    "original": "なんと！　ホウエンずかん\nみごと　かんせいだね！　すばらしい！",
+    "translation": "なんと！　ホウエンずかん\nみごと　かんせいだね！　すばらしい！"
+  },
+  {
+    "index": 24,
+    "key": "ORAS_Story_0251_0024",
+    "original": "もっと　くさむらに　はいって\nポケモンを　さがしてみると　いいな！",
+    "translation": "もっと　くさむらに　はいって\nポケモンを　さがしてみると　いいな！"
+  },
+  {
+    "index": 25,
+    "key": "ORAS_Story_0251_0025",
+    "original": "ちょうしが　でてきた　みたいだね\nでも　これからが　たいへん　なんだぞ！",
+    "translation": "ちょうしが　でてきた　みたいだね\nでも　これからが　たいへん　なんだぞ！"
+  },
+  {
+    "index": 26,
+    "key": "ORAS_Story_0251_0026",
+    "original": "きまった　ばしょでしか　みつからない\nポケモンは　しつこく　さがすしか　ないぞ！",
+    "translation": "きまった　ばしょでしか　みつからない\nポケモンは　しつこく　さがすしか　ないぞ！"
+  },
+  {
+    "index": 27,
+    "key": "ORAS_Story_0251_0027",
+    "original": "ボリュームは　まだまだ　だけど\nすこしは　ポケモンずかん　らしく　なったぞ",
+    "translation": "ボリュームは　まだまだ　だけど\nすこしは　ポケモンずかん　らしく　なったぞ"
+  },
+  {
+    "index": 28,
+    "key": "ORAS_Story_0251_0028",
+    "original": "なかなか　いい　かんじ　だな！\nこの　ちょうしで　がんばって　くれよ",
+    "translation": "なかなか　いい　かんじ　だな！\nこの　ちょうしで　がんばって　くれよ"
+  },
+  {
+    "index": 29,
+    "key": "ORAS_Story_0251_0029",
+    "original": "つりざおは　つかって　いるかな？\nうみにも　ポケモンは　たくさん　いるからな",
+    "translation": "つりざおは　つかって　いるかな？\nうみにも　ポケモンは　たくさん　いるからな"
+  },
+  {
+    "index": 30,
+    "key": "ORAS_Story_0251_0030",
+    "original": "ポケモンを　つかまえる　だけでなく\nしんか　させるのは　どうだい？",
+    "translation": "ポケモンを　つかまえる　だけでなく\nしんか　させるのは　どうだい？"
+  },
+  {
+    "index": 31,
+    "key": "ORAS_Story_0251_0031",
+    "original": "おめでとう！\\c\nホウエンずかんに　のっている\nすべての　ポケモンに　であったね！",
+    "translation": "おめでとう！\\c\nホウエンずかんに　のっている\nすべての　ポケモンに　であったね！"
+  },
+  {
+    "index": 32,
+    "key": "ORAS_Story_0251_0032",
+    "trash": true
+  },
+  {
+    "index": 33,
+    "key": "ORAS_Story_0251_0033",
+    "trash": true
+  },
+  {
+    "index": 34,
+    "key": "ORAS_Story_0251_0034",
+    "trash": true
+  },
+  {
+    "index": 35,
+    "key": "ORAS_Story_0251_0035",
+    "trash": true
+  },
+  {
+    "index": 36,
+    "key": "ORAS_Story_0251_0036",
+    "trash": true
+  },
+  {
+    "index": 37,
+    "key": "ORAS_Story_0251_0037",
+    "trash": true
+  },
+  {
+    "index": 38,
+    "key": "ORAS_Story_0251_0038",
+    "trash": true
+  },
+  {
+    "index": 39,
+    "key": "ORAS_Story_0251_0039",
+    "trash": true
+  },
+  {
+    "index": 40,
+    "key": "ORAS_Story_0251_0040",
+    "trash": true
+  },
+  {
+    "index": 41,
+    "key": "ORAS_Story_0251_0041",
+    "trash": true
+  },
+  {
+    "index": 42,
+    "key": "ORAS_Story_0251_0042",
+    "trash": true
+  },
+  {
+    "index": 43,
+    "key": "ORAS_Story_0251_0043",
+    "trash": true
+  },
+  {
+    "index": 44,
+    "key": "ORAS_Story_0251_0044",
+    "trash": true
+  },
+  {
+    "index": 45,
+    "key": "ORAS_Story_0251_0045",
+    "trash": true
+  },
+  {
+    "index": 46,
+    "key": "ORAS_Story_0251_0046",
+    "trash": true
+  },
+  {
+    "index": 47,
+    "key": "ORAS_Story_0251_0047",
+    "trash": true
+  },
+  {
+    "index": 48,
+    "key": "ORAS_Story_0251_0048",
+    "trash": true
+  },
+  {
+    "index": 49,
+    "key": "ORAS_Story_0251_0049",
+    "trash": true
+  },
+  {
+    "index": 50,
+    "key": "ORAS_Story_0251_0050",
+    "trash": true
+  },
+  {
+    "index": 51,
+    "key": "ORAS_Story_0251_0051",
+    "trash": true
+  },
+  {
+    "index": 52,
+    "key": "ORAS_Story_0251_0052",
+    "trash": true
+  },
+  {
+    "index": 53,
+    "key": "ORAS_Story_0251_0053",
+    "trash": true
+  },
+  {
+    "index": 54,
+    "key": "ORAS_Story_0251_0054",
+    "trash": true
+  },
+  {
+    "index": 55,
+    "key": "ORAS_Story_0251_0055",
+    "trash": true
+  },
+  {
+    "index": 56,
+    "key": "ORAS_Story_0251_0056",
+    "original": "あらたな　ホウエンを　めぐることで\nさらなる　であいを　たのしんで　ほしいぞ！",
+    "translation": "あらたな　ホウエンを　めぐることで\nさらなる　であいを　たのしんで　ほしいぞ！"
+  },
+  {
+    "index": 57,
+    "key": "ORAS_Story_0251_0057",
+    "original": "すばらしい　ポケモンずかんに　なりそうだ\nそんな　よかんが　して　たまらないね！",
+    "translation": "すばらしい　ポケモンずかんに　なりそうだ\nそんな　よかんが　して　たまらないね！"
+  },
+  {
+    "index": 58,
+    "key": "ORAS_Story_0251_0058",
+    "original": "ここまで　あつめるとは……\nきみの　さいのうは　たいした　ものだな！",
+    "translation": "ここまで　あつめるとは……\nきみの　さいのうは　たいした　ものだな！"
+  },
+  {
+    "index": 59,
+    "key": "ORAS_Story_0251_0059",
+    "original": "ポケモンの　しんかには\nいくつもの　かのうせいが　あったと\\r\nいわれているんだ",
+    "translation": "ポケモンの　しんかには\nいくつもの　かのうせいが　あったと\\r\nいわれているんだ"
+  },
+  {
+    "index": 60,
+    "key": "ORAS_Story_0251_0060",
+    "original": "サファリゾーンには　いったかい？\nあそこでしか　つかまえられない\\r\nポケモンも　いるって　はなし　だぞ！",
+    "translation": "サファリゾーンには　いったかい？\nあそこでしか　つかまえられない\\r\nポケモンも　いるって　はなし　だぞ！"
+  },
+  {
+    "index": 61,
+    "key": "ORAS_Story_0251_0061",
+    "original": "とうとう　３００しゅるい　こえたのか！\nポケモンずかん　として　みごとな　もんだ！",
+    "translation": "とうとう　３００しゅるい　こえたのか！\nポケモンずかん　として　みごとな　もんだ！"
+  },
+  {
+    "index": 62,
+    "key": "ORAS_Story_0251_0062",
+    "original": "……そういえば　いわくだきを　つかうことで\nみつかる　ポケモンも　いたっけなあ",
+    "translation": "……そういえば　いわくだきを　つかうことで\nみつかる　ポケモンも　いたっけなあ"
+  },
+  {
+    "index": 63,
+    "key": "ORAS_Story_0251_0063",
+    "original": "ポケモンこうかん　すれば\nもっと　あつまるかも　しれないな",
+    "translation": "ポケモンこうかん　すれば\nもっと　あつまるかも　しれないな"
+  },
+  {
+    "index": 64,
+    "key": "ORAS_Story_0251_0064",
+    "original": "なんでも　なついていると\nしんか　する　ポケモンも　いるそうだぞ！",
+    "translation": "なんでも　なついていると\nしんか　する　ポケモンも　いるそうだぞ！"
+  },
+  {
+    "index": 65,
+    "key": "ORAS_Story_0251_0065",
+    "original": "メガシンカ……\nゲンシカイキ……\\c\nそして　れきしには　のこらなかった\nさまざまな　しんかの　かたち……\\c\nこの　せかいに\nポケモンが　たんじょう　してから\\r\nいくつもの　しんかの　かのうせいが\\r\nうまれては　きえていったと　されているんだ",
+    "translation": "メガシンカ……\nゲンシカイキ……\\c\nそして　れきしには　のこらなかった\nさまざまな　しんかの　かたち……\\c\nこの　せかいに\nポケモンが　たんじょう　してから\\r\nいくつもの　しんかの　かのうせいが\\r\nうまれては　きえていったと　されているんだ"
+  },
+  {
+    "index": 66,
+    "key": "ORAS_Story_0251_0066",
+    "original": "おなじ　じだいに　いきる\nポケモンたちとの　であい……\\c\nポケモンずかんを　うめているとね\nその　きせきを　かんじずには\\r\nおられないんだよな！",
+    "translation": "おなじ　じだいに　いきる\nポケモンたちとの　であい……\\c\nポケモンずかんを　うめているとね\nその　きせきを　かんじずには\\r\nおられないんだよな！"
+  },
+  {
+    "index": 67,
+    "key": "ORAS_Story_0251_0067",
+    "original": "きみの　ずかんを　みれば\nこの　せかいの　ポケモンの\\r\nすべてが　わかるようだ！",
+    "translation": "きみの　ずかんを　みれば\nこの　せかいの　ポケモンの\\r\nすべてが　わかるようだ！"
+  },
+  {
+    "index": 68,
+    "key": "ORAS_Story_0251_0068",
+    "original": "ＧＴＳを　使えるなら\nりよう　するのも　こうかてき　だろうな！",
+    "translation": "ＧＴＳを　使えるなら\nりよう　するのも　こうかてき　だろうな！"
+  },
+  {
+    "index": 69,
+    "key": "ORAS_Story_0251_0069",
+    "original": "ともだちと　ポケモンを\nこうかん　するのも　いいと　おもうぞ！",
+    "translation": "ともだちと　ポケモンを\nこうかん　するのも　いいと　おもうぞ！"
+  },
+  {
+    "index": 70,
+    "key": "ORAS_Story_0251_0070",
+    "original": "きみは　ポケモンはかせ　としても\nゆうしゅう　なんだな",
+    "translation": "きみは　ポケモンはかせ　としても\nゆうしゅう　なんだな"
+  },
+  {
+    "index": 71,
+    "key": "ORAS_Story_0251_0071",
+    "original": "ここまで　ずかんが　できたら\nもはや　プロフェッショナル　だぞ！",
+    "translation": "ここまで　ずかんが　できたら\nもはや　プロフェッショナル　だぞ！"
+  },
+  {
+    "index": 72,
+    "key": "ORAS_Story_0251_0072",
+    "original": "すごい！　ポケモンほかくを\nきわめるまで　あと　ちょっとだ！",
+    "translation": "すごい！　ポケモンほかくを\nきわめるまで　あと　ちょっとだ！"
+  },
+  {
+    "index": 73,
+    "key": "ORAS_Story_0251_0073",
+    "original": "もうすぐ　７００……\nあと　ひといきだ！　がんばってくれ！",
+    "translation": "もうすぐ　７００……\nあと　ひといきだ！　がんばってくれ！"
+  },
+  {
+    "index": 74,
+    "key": "ORAS_Story_0251_0074",
+    "original": "いよいよ　かんせいに　ちかづいてきた！\nそんな　よかんが　してきたぞ！",
+    "translation": "いよいよ　かんせいに　ちかづいてきた！\nそんな　よかんが　してきたぞ！"
+  },
+  {
+    "index": 75,
+    "key": "ORAS_Story_0251_0075",
+    "original": "おめでとう！！\nポケモンずかんの　かんせい　だ！！\\c\nわたしは　いま　かんどう　している……\\c\nきみに　ポケモンずかんを　たくして\nほんとうに　よかった！！\\c\nきみが　かんせい　させた　ずかんは\nポケモントレーナーとしての\\r\nきみの　あせと　どりょく……\\c\nきみを　ささえてくれた\nおおくの　ひとびとの　おもい……\\c\nそして　ポケモンとの　きずなが　つまった\nきみだけの　たからもの　だよ！",
+    "translation": "おめでとう！！\nポケモンずかんの　かんせい　だ！！\\c\nわたしは　いま　かんどう　している……\\c\nきみに　ポケモンずかんを　たくして\nほんとうに　よかった！！\\c\nきみが　かんせい　させた　ずかんは\nポケモントレーナーとしての\\r\nきみの　あせと　どりょく……\\c\nきみを　ささえてくれた\nおおくの　ひとびとの　おもい……\\c\nそして　ポケモンとの　きずなが　つまった\nきみだけの　たからもの　だよ！"
+  },
+  {
+    "index": 76,
+    "key": "ORAS_Story_0251_0076",
+    "original": "よい　ペースで\nポケモンと　であえている　ようだね！\\c\nプレゼントしたい　ものが　あるから\nけんきゅうじょに　よってほしいな",
+    "translation": "よい　ペースで\nポケモンと　であえている　ようだね！\\c\nプレゼントしたい　ものが　あるから\nけんきゅうじょに　よってほしいな"
+  },
+  {
+    "index": 77,
+    "key": "ORAS_Story_0251_0077",
+    "original": "よい　ペースで\nポケモンと　であえている　ようだね！\\c\nきみの　がんばりを　おうえんして\nこれを　プレゼントしよう！",
+    "translation": "よい　ペースで\nポケモンと　であえている　ようだね！\\c\nきみの　がんばりを　おうえんして\nこれを　プレゼントしよう！"
+  },
+  {
+    "index": 78,
+    "key": "ORAS_Story_0251_0078",
+    "original": "まるいおまもりを　もっているとだね\nそだてやさんで　ポケモンの　タマゴが\\r\nいつもより　はっけん　されやすいんだよ",
+    "translation": "まるいおまもりを　もっているとだね\nそだてやさんで　ポケモンの　タマゴが\\r\nいつもより　はっけん　されやすいんだよ"
+  },
+  {
+    "index": 79,
+    "key": "ORAS_Story_0251_0079",
+    "original": "ひかるおまもりを　もっているとだね\nいろちがいの　ポケモンと\\r\nいつもより　であいやすく　なるんだよ",
+    "translation": "ひかるおまもりを　もっているとだね\nいろちがいの　ポケモンと\\r\nいつもより　であいやすく　なるんだよ"
+  },
+  {
+    "index": 80,
+    "key": "ORAS_Story_0251_0080",
+    "trash": true
+  },
+  {
+    "index": 81,
+    "key": "ORAS_Story_0251_0081",
+    "trash": true
+  },
+  {
+    "index": 82,
+    "key": "ORAS_Story_0251_0082",
+    "trash": true
+  },
+  {
+    "index": 83,
+    "key": "ORAS_Story_0251_0083",
+    "trash": true
+  },
+  {
+    "index": 84,
+    "key": "ORAS_Story_0251_0084",
+    "trash": true
+  },
+  {
+    "index": 85,
+    "key": "ORAS_Story_0251_0085",
+    "trash": true
+  },
+  {
+    "index": 86,
+    "key": "ORAS_Story_0251_0086",
+    "trash": true
+  },
+  {
+    "index": 87,
+    "key": "ORAS_Story_0251_0087",
+    "trash": true
+  },
+  {
+    "index": 88,
+    "key": "ORAS_Story_0251_0088",
+    "trash": true
+  },
+  {
+    "index": 89,
+    "key": "ORAS_Story_0251_0089",
+    "trash": true
+  },
+  {
+    "index": 90,
+    "key": "ORAS_Story_0251_0090",
+    "trash": true
+  },
+  {
+    "index": 91,
+    "key": "ORAS_Story_0251_0091",
+    "trash": true
+  },
+  {
+    "index": 92,
+    "key": "ORAS_Story_0251_0092",
+    "trash": true
+  },
+  {
+    "index": 93,
+    "key": "ORAS_Story_0251_0093",
+    "trash": true
+  },
+  {
+    "index": 94,
+    "key": "ORAS_Story_0251_0094",
+    "trash": true
+  },
+  {
+    "index": 95,
+    "key": "ORAS_Story_0251_0095",
+    "trash": true
+  },
+  {
+    "index": 96,
+    "key": "ORAS_Story_0251_0096",
+    "trash": true
+  },
+  {
+    "index": 97,
+    "key": "ORAS_Story_0251_0097",
+    "trash": true
+  },
+  {
+    "index": 98,
+    "key": "ORAS_Story_0251_0098",
+    "trash": true
+  },
+  {
+    "index": 99,
+    "key": "ORAS_Story_0251_0099",
+    "trash": true
+  },
+  {
+    "index": 100,
+    "key": "ORAS_Story_0251_0100",
+    "trash": true
+  },
+  {
+    "index": 101,
+    "key": "ORAS_Story_0251_0101",
+    "trash": true
+  },
+  {
+    "index": 102,
+    "key": "ORAS_Story_0251_0102",
+    "trash": true
+  },
+  {
+    "index": 103,
+    "key": "ORAS_Story_0251_0103",
+    "trash": true
+  },
+  {
+    "index": 104,
+    "key": "ORAS_Story_0251_0104",
+    "trash": true
+  },
+  {
+    "index": 105,
+    "key": "ORAS_Story_0251_0105",
+    "trash": true
+  },
+  {
+    "index": 106,
+    "key": "ORAS_Story_0251_0106",
+    "trash": true
+  },
+  {
+    "index": 107,
+    "key": "ORAS_Story_0251_0107",
+    "trash": true
+  },
+  {
+    "index": 108,
+    "key": "ORAS_Story_0251_0108",
+    "trash": true
+  },
+  {
+    "index": 109,
+    "key": "ORAS_Story_0251_0109",
+    "trash": true
+  }
+]

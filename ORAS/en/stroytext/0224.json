@@ -1,0 +1,168 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Story_0224_0000",
+    "original": "えーと　１０３ばん　どうろに　いる\nポケモンは　あのコと　あのコね……",
+    "translation": "Let’s see...\nOn Route 103, I found this Pokémon...\\r\nand this one...and this one, too..."
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Story_0224_0001",
+    "original": "あら　[VAR 0100(0000)]くん！",
+    "translation": "Oh! Hey, [VAR 0100(0000)]!"
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Story_0224_0002",
+    "original": "……そうか！　おとうさん　から\nポケモンを　プレゼントして　もらったのね！",
+    "translation": "What’s that? Oh! My dad gave you a Pokémon\nas a gift, huh?"
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Story_0224_0003",
+    "original": "せっかくだから　ちょっと\nポケモンしょうぶ　しようよ！\\c\nトレーナーって　どんな　ものか\nあたしが　おしえて　あげるから！",
+    "translation": "Well then, why don’t we go ahead and have a\nquick battle?\\c\nI’ll give you a taste of what being a Trainer is\nreally like!"
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Story_0224_0004",
+    "trash": true
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Story_0224_0005",
+    "trash": true
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Story_0224_0006",
+    "original": "あたし　おとうさんが\nあなたの　ことを　ちゅうもく　するのも\\r\nわかるような　きが　する！\\c\nだって　もらって　すぐの　ポケモンが\nもう　あなたに　なついているもの！",
+    "translation": "Wow... I think I know why my dad has his eye on\nyou now.\\c\nI mean, you just got that Pokémon, and you’ve already\ngot that strong of a bond."
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Story_0224_0007",
+    "original": "あなたなら　どんな　ポケモンとでも\nなかよく　なれるかも！",
+    "translation": "I bet you could probably befriend any kind of\nPokémon you meet!"
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Story_0224_0008",
+    "original": "ちょうさも　ひととおり　おわったし\nけんきゅうじょに　もどろうかな\\c\nね！\nあなたも　いっしょに　かえろっ！",
+    "translation": "Phew...\nI guess I’d better head back to the lab!"
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Story_0224_0009",
+    "original": "そうか　あいつと　あいつが\n１０３ばん　どうろに　いる　ポケモンか……",
+    "translation": "OK, so it’s this one and that\none that live on Route 103..."
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Story_0224_0010",
+    "original": "おや？　[VAR 0100(0000)]！",
+    "translation": "Huh?\\c\nHey, [VAR 0100(0000)]!"
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Story_0224_0011",
+    "original": "……そうか　とうさん　から\nポケモンを　もらったのか\\c\nじゃあ　ついでだ\nポケモンしょうぶ　してやろうか？",
+    "translation": "Ohhh. So you finally got a\nPokémon from my dad?\\c\nThen how about a little battle?\nSince we’re here and all!"
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Story_0224_0012",
+    "original": "トレーナーって　どんな　ものか\nオレが　おしえてやるよ！",
+    "translation": "I’m going to teach you what\nbeing a Trainer’s all about!"
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Story_0224_0013",
+    "trash": true
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Story_0224_0014",
+    "original": "とうさんが\n[VAR 0100(0000)]の　ことを　ちゅうもく　するのも\\r\nわかったような　きが　する……",
+    "translation": "I think I know why my dad\nhad his eye on you now."
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Story_0224_0015",
+    "original": "もらって　すぐの　ポケモンが\nもう　なついているよ\\c\n[VAR 0100(0000)]なら　どんな　ポケモンとでも\nなかよく　なれるかも　しれないな",
+    "translation": "Look, you just got your Pokémon, right?\nAnd you already have that strong of a bond?\\c\nI get the feeling that you could befriend any\nPokémon, [VAR 0100(0000)]. No doubt."
+  },
+  {
+    "index": 16,
+    "key": "ORAS_Story_0224_0016",
+    "original": "……さてと\nちょうさも　ひととおり　おわったし\\r\nけんきゅうじょに　もどるかな\\c\n[VAR 0100(0000)]も　いっしょに　かえろうぜ",
+    "translation": "Well, I’ve got some good data here,\nso I guess it’s time I got back to the lab.\\r\nYou should head back, too, [VAR 0100(0000)]!"
+  },
+  {
+    "index": 17,
+    "key": "ORAS_Story_0224_0017",
+    "original": "『スライドパッドを　ゆっくり　たおせば\nしのびあしで　あるけます』\\c\n『しのびあしで　あるいている　あいだは\nポケモンに　みつかりにくく　なります』\\c\nオダマキはかせの　かいた\n『フィールドワークの　いろは』って　ほんに\\r\nかいて　あったんだ！",
+    "translation": "“Press the Circle Pad slowly\nto sneak close to Pokémon.”\\c\n“Pokémon are less likely to find you\nwhile you’re sneaking up on them.”\\c\nThe book Professor Birch wrote—\n“The Fieldwork 101” said so!"
+  },
+  {
+    "index": 18,
+    "key": "ORAS_Story_0224_0018",
+    "trash": true
+  },
+  {
+    "index": 19,
+    "key": "ORAS_Story_0224_0019",
+    "trash": true
+  },
+  {
+    "index": 20,
+    "key": "ORAS_Story_0224_0020",
+    "trash": true
+  },
+  {
+    "index": 21,
+    "key": "ORAS_Story_0224_0021",
+    "trash": true
+  },
+  {
+    "index": 22,
+    "key": "ORAS_Story_0224_0022",
+    "trash": true
+  },
+  {
+    "index": 23,
+    "key": "ORAS_Story_0224_0023",
+    "original": "ぼくの　ポケモンも\n『なみのり』　つかえたらなあ\\r\nキンセツシティまで　あっというま　なのに",
+    "translation": "If only my Pokémon could use Surf, too,\nI could get to Mauville City in no time at all."
+  },
+  {
+    "index": 24,
+    "key": "ORAS_Story_0224_0024",
+    "original": "ここから　うみを　わたっていけば\nコトキタウンまで　ちかみちが　できるぞ！\\c\nふふふ　おとくな　じょうほう　だろ？",
+    "translation": "If you cross the sea from here,\nit’ll be a shortcut to Oldale Town.\\c\nFufufu, that’s useful, isn’t it?"
+  },
+  {
+    "index": 25,
+    "key": "ORAS_Story_0224_0025",
+    "original": "ここは　１０３ばん　どうろ\n↓　コトキタウン",
+    "translation": "Route 103\n↓ Oldale Town"
+  },
+  {
+    "index": 26,
+    "key": "ORAS_Story_0224_0026",
+    "original": "いいしょうぶ　だったね\nありがとう\\c\nおたがいの　ポケモン\nげんきにして　あげとこうね",
+    "translation": "It was a good battle.\nThanks!\\c\nLet me heal up both our\nparties real quick."
+  },
+  {
+    "index": 27,
+    "key": "ORAS_Story_0224_0027",
+    "original": "いいしょうぶ　だったよ\nありがとうな\\c\nよしっ　おたがいの　ポケモン\nげんきにして　あげとこうか",
+    "translation": "It was a good battle.\nThanks!\\c\nHere! Lemme heal up both\nour parties real quick."
+  },
+  {
+    "index": 28,
+    "key": "ORAS_Story_0224_0028",
+    "original": "ポケモンを　かいふく　してもらった！",
+    "translation": "Your team’s health was restored!"
+  }
+]

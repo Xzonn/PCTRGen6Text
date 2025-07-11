@@ -1,0 +1,113 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Game_0091_0000",
+    "original": "かべがみか　グッズを　えらんでね",
+    "translation": "かべがみか　グッズを　えらんでね"
+  },
+  {
+    "index": 1,
+    "key": "XY_Game_0091_0001",
+    "original": "グッズを　どうする？",
+    "translation": "グッズを　どうする？"
+  },
+  {
+    "index": 2,
+    "key": "XY_Game_0091_0002",
+    "original": "グッズを　すきなところに　おいてね",
+    "translation": "グッズを　すきなところに　おいてね"
+  },
+  {
+    "index": 3,
+    "key": "XY_Game_0091_0003",
+    "original": "[VAR 018C(0000)]",
+    "translation": "[VAR 018C(0000)]",
+    "trash": true
+  },
+  {
+    "index": 4,
+    "key": "XY_Game_0091_0004",
+    "original": "[VAR 0201(0000)]",
+    "translation": "[VAR 0201(0000)]",
+    "trash": true
+  },
+  {
+    "index": 5,
+    "key": "XY_Game_0091_0005",
+    "original": "グッズ",
+    "translation": "グッズ"
+  },
+  {
+    "index": 6,
+    "key": "XY_Game_0091_0006",
+    "original": "インテリア",
+    "translation": "インテリア"
+  },
+  {
+    "index": 7,
+    "key": "XY_Game_0091_0007",
+    "original": "ポフレ",
+    "translation": "ポフレ"
+  },
+  {
+    "index": 8,
+    "key": "XY_Game_0091_0008",
+    "original": "グッズか　ポフレを　えらんでね",
+    "translation": "グッズか　ポフレを　えらんでね"
+  },
+  {
+    "index": 9,
+    "key": "XY_Game_0091_0009",
+    "original": "ポフレを　おきますか？",
+    "translation": "ポフレを　おきますか？"
+  },
+  {
+    "index": 10,
+    "key": "XY_Game_0091_0010",
+    "original": "つかった　ポフレは　なくなります",
+    "translation": "つかった　ポフレは　なくなります"
+  },
+  {
+    "index": 11,
+    "key": "XY_Game_0091_0011",
+    "original": "ポフレを　たなに　もどしますか？",
+    "translation": "ポフレを　たなに　もどしますか？"
+  },
+  {
+    "index": 12,
+    "key": "XY_Game_0091_0012",
+    "original": "つかった　ポフレは　もどせません",
+    "translation": "つかった　ポフレは　もどせません"
+  },
+  {
+    "index": 13,
+    "key": "XY_Game_0091_0013",
+    "original": "ポケモンが　あそびにきてるので\nもどせません",
+    "translation": "ポケモンが　あそびにきてるので\nもどせません"
+  },
+  {
+    "index": 14,
+    "key": "XY_Game_0091_0014",
+    "original": "これいじょう　グッズを　おけません",
+    "translation": "これいじょう　グッズを　おけません"
+  },
+  {
+    "index": 15,
+    "key": "XY_Game_0091_0015",
+    "original": "ポフレのいれかえ",
+    "translation": "ポフレのいれかえ"
+  },
+  {
+    "index": 16,
+    "key": "XY_Game_0091_0016",
+    "original": "ポフレを　いれかえると\nちかくにいる　ポケモンが\nいなくなりますが　いいですか？",
+    "translation": "ポフレを　いれかえると\nちかくにいる　ポケモンが\nいなくなりますが　いいですか？"
+  },
+  {
+    "index": 17,
+    "key": "XY_Game_0091_0017",
+    "original": "[VAR 01A0(0000)]",
+    "translation": "[VAR 01A0(0000)]",
+    "trash": true
+  }
+]

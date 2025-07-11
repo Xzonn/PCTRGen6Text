@@ -1,0 +1,1154 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Game_0083_0000",
+    "original": "ホウエンニュース",
+    "translation": "Hoenn News Network"
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Game_0083_0001",
+    "original": "きょうの　かいものじょうず",
+    "translation": "Today’s Smart Shopper"
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Game_0083_0002",
+    "original": "せいめい　はんだん",
+    "translation": "The Name Rater Show"
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Game_0083_0003",
+    "original": "トレンドシュート！",
+    "translation": "Trend Shoot!"
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Game_0083_0004",
+    "original": "サーチでキャッチ！",
+    "translation": "Search2Catch"
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Game_0083_0005",
+    "original": "ねむれる　わざマシン",
+    "translation": "TM Treasures"
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Game_0083_0006",
+    "original": "トレーナーラブ！",
+    "translation": "Trainer × Trainer"
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Game_0083_0007",
+    "original": "とつげき！　ひみつきち",
+    "translation": "Secret Base Crashers!"
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Game_0083_0008",
+    "original": "てにいれろ！　ハタゲッター",
+    "translation": "The Great Flag Hunter"
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Game_0083_0009",
+    "original": "シャル　ウィ　ダウジング",
+    "translation": "Shall We Dowse?"
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Game_0083_0010",
+    "original": "ぼくポケ！",
+    "translation": "Poké Fans!"
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Game_0083_0011",
+    "original": "さいきんの　できごと",
+    "translation": "Talk of the Town"
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Game_0083_0012",
+    "original": "ドキドキ☆コンテストライブ",
+    "translation": "Special ☆ Spectaculars"
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Game_0083_0013",
+    "original": "トレーナーを　もとめて",
+    "translation": "Seeking Trainers"
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Game_0083_0014",
+    "original": "ハッピーハッピーバースデー",
+    "translation": "Happy, Happy Birthday!"
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Game_0083_0015",
+    "original": "マボロシ　たんけんたい",
+    "translation": "Mirage Detection Unit"
+  },
+  {
+    "index": 16,
+    "key": "ORAS_Game_0083_0016",
+    "original": "ミラクルワールドトレーダー",
+    "translation": "Wonder Trade"
+  },
+  {
+    "index": 17,
+    "key": "ORAS_Game_0083_0017",
+    "original": "ＣＭ　ポケモンニュース",
+    "translation": "Pokémon News"
+  },
+  {
+    "index": 18,
+    "key": "ORAS_Game_0083_0018",
+    "original": "[VAR BE05(0001)]ホウエンニュースそくほう！[WAIT 60]\nせんじつ　はっせいした[WAIT 5]\n『ピーコちゃん　ゆうかいじけん』が[WAIT 5]\nわかきトレーナーの　かつやくによって[WAIT 5]\nかいけつした　もようです！[WAIT 60]\nハギさん（７２さい）に　よりますと[WAIT 5]\n「いやいや　あのコは\nたいした　もんじゃ！[WAIT 5]\nちかい　しょうらい\nビッグな　トレーナーに[WAIT 5]\nなること　じゃろうて！」……とのこと[WAIT 60]\nわかきヒーローの　かつやく　から[WAIT 5]\nこんごも　めが　はなせませんね！",
+    "translation": "[VAR BE05(0001)]This is an HNN special report.[WAIT 60]\nThe “Peeko-napping” incident that[WAIT 5]\nbecame a top headline not long ago[WAIT 5]\nhas been resolved thanks to the[WAIT 5]\nbrave actions of one young Trainer.[WAIT 60]\nPeeko’s Trainer, a Mr. Briney,[WAIT 5]\naged 72, responded to inquiries[WAIT 5]\nthat the Trainer in question is a “real[WAIT 5]\ncatch,” stating that he expects this[WAIT 5]\nprecocious do-gooder to become a[WAIT 5]\nbig hit in the future.[WAIT 60]\nI’m sure we at HNN will be[WAIT 5]\nkeeping our eyes on[WAIT 5]\nthis young hero’s future!"
+  },
+  {
+    "index": 19,
+    "key": "ORAS_Game_0083_0019",
+    "original": "[VAR BE05(0001)]ホウエンニュースそくほう！[WAIT 60]\nうみのかがくはくぶつかん　の[WAIT 5]\nかんちょう[WAIT 5]\nクスノキさん（５７さい）が[WAIT 5]\nなぞの　しゅうだんに[WAIT 5]\nおそわれた　じけん　ですが[WAIT 5]\nつい　さきほど　かいけつ　されたとの[WAIT 5]\nじょうほうが　はいって　きました！[WAIT 60]\nクスノキさんに　よりますと[WAIT 30]\n「いやもう　とつぜん[WAIT 5]\nよくわからん　ヤツらに　おそわれて[WAIT 5]\nどうなることやらと　おもいましたが[WAIT 5]\nほんとうに　たすかりました！[WAIT 60]\nすばらしい　ボールさばき　でね[WAIT 5]\nポケモンたちと　いっしょに[WAIT 5]\nすぱぱぱぱーって[WAIT 5]\nあくとう　たちを[WAIT 5]\nやっつけて　くれましたよ！」[WAIT 5]\n……とのこと[WAIT 60]\nちょうさに　よりますと　どうやら[WAIT 5]\n『ピーコちゃん　ゆうかいじけん』を[WAIT 5]\nかいけつしたのと[WAIT 5]\nおなじ　じんぶつに　よって[WAIT 5]\nじけんは　かいけつされた　もようです[WAIT 60]\nこの　ばんぐみでは　ひきつづき[WAIT 5]\nわかきヒーローの　ゆくえを[WAIT 5]\nおってまいります！",
+    "translation": "[VAR BE05(0001)]This is an HNN special report.[WAIT 60]\nWe have a new update regarding the[WAIT 5]\nstrange attack on the Oceanic[WAIT 5]\nMuseum’s director, Captain Stern,[WAIT 5]\naged 57, by parties unknown.[WAIT 5]\nWe are just now getting reports[WAIT 5]\nthat the situation has been[WAIT 5]\nresolved peacefully.[WAIT 60]\nCaptain Stern had this to say about[WAIT 5]\nbeing suddenly set upon by a[WAIT 5]\ngroup unknown to him.[WAIT 30]\n“Just when I thought things might[WAIT 5]\nbe over for me, that young [VAR 1100(00FF,0403)]boygirl ran[WAIT 5]\ninto the fray, showing amazing[WAIT 5]\nPoké Ball technique.[WAIT 5]\n[VAR 1100(00FF,0201)]HShe got into the thick of it with[WAIT 5]\nh[VAR 1100(00FF,0202)]iser team, putting those criminals, or[WAIT 5]\nwhoever they were, on the run.”[WAIT 60]\nThis was Captain Stern’s description[WAIT 5]\nof his savior, who we have learned[WAIT 5]\nis in fact the very same Trainer[WAIT 5]\nwho we reported on previously[WAIT 5]\nduring the Peeko case.[WAIT 60]\nWe will be sure not to lose sight of[WAIT 5]\nthis hot young hero here at HNN!"
+  },
+  {
+    "index": 20,
+    "key": "ORAS_Game_0083_0020",
+    "original": "[VAR BE05(0001)]ホウエンニュース　そくほう！[WAIT 5]\nホウエンかくちで　だいにんきの[WAIT 5]\nポケモンコンテストライブ！[WAIT 30]\nナンバー１アイドルの　ルチアさんより[WAIT 5]\nスカウトされた　みらいの[WAIT 5]\nスターこうほの　じょうほうを[WAIT 5]\nにゅうしゅ　しました！[WAIT 30]\nルチアさん（ねんれい　ひみつ）に[WAIT 5]\nよりますと[WAIT 5]\n「こんかい　スカウトしたのは[WAIT 5]\nミシロタウンしゅっしんの　おとこのこ[WAIT 5]\n[VAR 0100(0000)]くん！[WAIT 5]\nひとめ　みたときから[WAIT 5]\n[VAR 0100(0000)]くんと[WAIT 5]\nポケモンの　ユニットなら[WAIT 5]\nすごい　スターに[WAIT 5]\nなれるんじゃないかなって[WAIT 5]\nそんな　よかんが[WAIT 5]\nビシバシ　きちゃったの！」[WAIT 30]\n……とのこと[WAIT 5]\nこんごの　かつやくに[WAIT 5]\nきたいどMAXです！",
+    "translation": "[VAR BE05(0001)]This is an HNN special report.[WAIT 5]\nEveryone in the Hoenn region[WAIT 5]\nknows and loves our[WAIT 5]\nPokémon Contest Spectaculars.[WAIT 30]\nToday, we have information[WAIT 5]\nabout the latest contest newcomer[WAIT 5]\nsingled out by the top idol, Lisia,[WAIT 5]\nas a potential new star.[WAIT 30]\nLisia selected a young Trainer[WAIT 5]\nhailing from Littleroot[WAIT 5]\nnamed [VAR 0100(0000)].[WAIT 5]\nShe went on the record to say...[WAIT 5]\n“From the moment I saw[WAIT 5]\n[VAR 0100(0000)], I knew...[WAIT 5]\nHe and his Pokémon have what it[WAIT 5]\ntakes to become real contest stars.[WAIT 5]\nIt just hit me, as if my Ali[WAIT 5]\nhad got me with Astonish!”[WAIT 30]\nWell, I don’t know how you feel,[WAIT 5]\nbut my excitement level[WAIT 5]\nis definitely set to max!"
+  },
+  {
+    "index": 21,
+    "key": "ORAS_Game_0083_0021",
+    "original": "[VAR BE05(0001)]ホウエンニュース　そくほう！[WAIT 5]\nホウエンかくちで　だいにんきの[WAIT 5]\nポケモンコンテストライブ！[WAIT 30]\nナンバー１アイドルの　ルチアさんに[WAIT 5]\nスカウトされた　みらいの[WAIT 5]\nスターこうほの　じょうほうを[WAIT 5]\nにゅうしゅ　しました！[WAIT 30]\nルチアさん（ねんれい　ひみつ）に[WAIT 5]\nよりますと[WAIT 5]\n「こんかい　スカウトしたのは[WAIT 5]\nミシロタウンしゅっしんの　おんなのこ[WAIT 5]\n[VAR 0100(0000)]ちゃん！[WAIT 5]\nひとめ　みたときから[WAIT 5]\n[VAR 0100(0000)]ちゃんと[WAIT 5]\nポケモンの　ユニットなら[WAIT 5]\nすごい　スターに[WAIT 5]\nなれるんじゃないかなって[WAIT 5]\nそんな　よかんが[WAIT 5]\nビシバシ　きちゃったの！」[WAIT 30]\n……とのこと[WAIT 5]\nこんごの　かつやくに[WAIT 5]\nきたいどMAXです！",
+    "translation": "[VAR BE05(0001)]This is an HNN special report.[WAIT 5]\nEveryone in the Hoenn region[WAIT 5]\nknows and loves our[WAIT 5]\nPokémon Contest Spectaculars.[WAIT 30]\nToday, we have information[WAIT 5]\nabout the latest contest newcomer[WAIT 5]\nsingled out by the top idol, Lisia,[WAIT 5]\nas a potential new star.[WAIT 30]\nLisia selected a young Trainer[WAIT 5]\nhailing from Littleroot[WAIT 5]\nnamed [VAR 0100(0000)].[WAIT 5]\nShe went on the record to say...[WAIT 5]\n“From the moment I saw[WAIT 5]\n[VAR 0100(0000)], I knew.[WAIT 5]\nShe and her Pokémon have what it[WAIT 5]\ntakes to become real contest stars.[WAIT 5]\nIt just hit me, as if my Ali[WAIT 5]\nhad got me with Astonish!”[WAIT 30]\nWell, I don’t know how you feel,[WAIT 5]\nbut my excitement level[WAIT 5]\nis definitely set to max!"
+  },
+  {
+    "index": 22,
+    "key": "ORAS_Game_0083_0022",
+    "original": "[VAR BE05(0001)]ホウエンニュースそくほう！[WAIT 60]\nゆうかいじけんの　ニュースです[WAIT 30]\nいんせき　けんきゅうで　ゆうめいな[WAIT 5]\nハジツゲタウンの\nソライシはかせ（４０さい）が[WAIT 5]\nなにものかに　ゆうかいされた　もよう[WAIT 60]\nはかせの　じょしゅを　つとめる[WAIT 5]\nじょせい（ねんれい　ふしょう）に[WAIT 5]\nよりますと[WAIT 5]\n「はかせったら[WAIT 5]\nいんせきのことに　なると[WAIT 5]\nだれにでも　ホイホイ[WAIT 5]\nついて　いっちゃうから[WAIT 5]\nあたし　しんぱいで　しんぱいで……」[WAIT 5]\n……とのこと[WAIT 60]\nはかせの　あんぴが　きになります",
+    "translation": "[VAR BE05(0001)]This is an HNN special report.[WAIT 60]\nWe have breaking news about a[WAIT 5]\nkidnapping case now unfolding.[WAIT 30]\nNoted meteorite researcher[WAIT 5]\nProfessor Cozmo, 40, of[WAIT 5]\nFallarbor Town, has been abducted[WAIT 5]\nby unknown parties, according to[WAIT 5]\nbreaking reports.[WAIT 60]\nA woman working as the professor’s[WAIT 5]\nassistant says that the professor[WAIT 5]\nhas a habit of acting recklessly[WAIT 5]\nwhen it comes to his pursuit of[WAIT 5]\nmeteorites, and she has expressed[WAIT 5]\nfears that he may have been tricked[WAIT 5]\nby some criminal element.[WAIT 60]\nWe, too, are concerned[WAIT 5]\nfor the professor’s safety."
+  },
+  {
+    "index": 23,
+    "key": "ORAS_Game_0083_0023",
+    "original": "[VAR BE05(0001)]ホウエンニュースそくほう！[WAIT 60]\nゆうかいじけんの　ぞくほうです[WAIT 60]\nせんじつ　おつたえした[WAIT 5]\n『ソライシはかせ　ゆうかいじけん』[WAIT 5]\nですが[WAIT 5]\nしょうねん　と　しょうじょ[WAIT 5]\nふたりの　トレーナーの[WAIT 5]\nかつやくによって　ぶじに[WAIT 5]\nかいけつされた　との　ことです！[WAIT 60]\nソライシはかせ（４０さい）に[WAIT 5]\nよりますと[WAIT 5]\nじけんを　かいけつした[WAIT 5]\nふたりの　うち　ひとりは[WAIT 5]\nさいきん　かつやくちゅうの[WAIT 5]\nわかきヒーローと　かんがえて[WAIT 5]\nまちがいない　もよう[WAIT 60]\nばんぐみでは　ひきつづき[WAIT 5]\nその　うごきを　おって　まいります！",
+    "translation": "[VAR BE05(0001)]This is an HNN special report.[WAIT 60]\nWe have breaking news about an[WAIT 5]\nongoing kidnapping case.[WAIT 60]\nRegarding the abduction of[WAIT 5]\nProfessor Cozmo, we have now[WAIT 5]\nlearned that two young Trainers are[WAIT 5]\nto thank for saving the professor[WAIT 5]\nfrom his predicament.[WAIT 60]\nProfessor Cozmo, 40, has[WAIT 5]\nrevealed to us that one of the two[WAIT 5]\nTrainers was in fact the same young[WAIT 5]\nhero who has often been appearing[WAIT 5]\nin so many of our news stories.[WAIT 60]\nLet’s continue to watch over[WAIT 5]\nthis young star’s rise to greatness!\n"
+  },
+  {
+    "index": 24,
+    "key": "ORAS_Game_0083_0024",
+    "original": "[VAR BE05(0001)]ホウエンニュースそくほう！[WAIT 60]\nかくちの　ポケモンジムを[WAIT 5]\nつぎつぎと　かちすすむ[WAIT 5]\nしょうねんトレーナーの　じょうほうが[WAIT 5]\nはいって　まいりました[WAIT 60]\nしょうねんの　なまえは　ミツルくん！[WAIT 5]\nトウカシティ　しゅっしんの[WAIT 5]\n１０さいの　おとこのこ　です[WAIT 60]\nパートナーの　キルリアたちと[WAIT 5]\nいっしょに[WAIT 5]\nあつめたバッジの　かずは　６つ！[WAIT 60]\nさいきん　たくさんの　じけんを[WAIT 5]\nかいけつ　している[WAIT 5]\nわかきヒーローに　つづく[WAIT 5]\nあらたな　ホープの　とうじょうに[WAIT 5]\nわれわれ　きたいを　かくせません！",
+    "translation": "[VAR BE05(0001)]This is an HNN special report.[WAIT 60]\nWe’ve had word of a special young[WAIT 5]\nman who has been defeating Gym[WAIT 5]\nafter Gym around the Hoenn region.[WAIT 60]\nThis remarkable 10-year-old Trainer[WAIT 5]\nis originally from Petalburg City[WAIT 5]\nand is known to his friends[WAIT 5]\nand family as Wally.[WAIT 60]\nHe has already collected six Badges[WAIT 5]\nwith his partner Kirlia[WAIT 5]\nand the rest of his team.[WAIT 60]\nAfter the news we’ve been hearing[WAIT 5]\nlately about another heroic young[WAIT 5]\nTrainer, it is beginning to look like[WAIT 5]\nthis will really be a generation[WAIT 5]\nto watch out for![WAIT 5]\nAnd I for one cannot hide[WAIT 5]\nhow excited I am about that!"
+  },
+  {
+    "index": 25,
+    "key": "ORAS_Game_0083_0025",
+    "original": "[VAR BE05(0001)]ホウエンニュースそくほう！[WAIT 5]\nポケモンけんきゅうの[WAIT 5]\nだいいちにんしゃ[WAIT 5]\nオダマキはかせ（３５さい）が[WAIT 5]\nポケモンの　せいたいに　ついて[WAIT 5]\nあらたな　かのうせいを[WAIT 5]\nはっぴょう　されました[WAIT 30]\nオダマキはかせに　よりますと[WAIT 5]\n『むすめに　てつだって　もらいながら[WAIT 5]\nフィールドワークした　けっか[WAIT 5]\nどうやら　１０００ねん――[WAIT 30]\nいや　３０００ねん　いじょうまえの[WAIT 5]\nホウエンちほうには　いまよりも[WAIT 5]\nもっと　さまざまな　ポケモンが[WAIT 5]\nくらしていた　ことが　わかりましてね[WAIT 5]\nむかしの　ホウエンちほうは[WAIT 5]\nいまよりも　もっと[WAIT 5]\nポケモンにとって　くらしやすい[WAIT 5]\nせかいだった　ようなのです』[WAIT 30]\n……とのこと[WAIT 5]\n３０００ねんまえ……[WAIT 5]\nこの　ちほうには　どれだけの[WAIT 5]\nポケモンが　くらしていたのでしょう？[WAIT 5]\nオダマキはかせの　さらなる[WAIT 5]\nちょうさに　きたいが　かかります",
+    "translation": "[VAR BE05(0001)]This is an HNN special report.[WAIT 5]\nProfessor Birch, aged 35, the[WAIT 5]\nleading figure in Pokémon research,[WAIT 5]\nhas announced a new theory[WAIT 5]\nregarding Pokémon diversity.[WAIT 30]\nBirch: “Thanks to the fieldwork that[WAIT 5]\nI conduct with the aid of my young[WAIT 5]\ndaughter, we can say with some[WAIT 5]\ncertainty that Hoenn’s Pokémon[WAIT 5]\npopulation was more diverse over[WAIT 5]\n1,000—no, 3,000—[WAIT 5]\nyears ago than it is today.[WAIT 5]\nIt seems that the Hoenn region[WAIT 5]\nwas a more hospitable environment[WAIT 5]\nfor Pokémon long ago.”[WAIT 30]\nHm, 3,000 years ago...[WAIT 5]\nJust how many Pokémon[WAIT 5]\ndid live in this region?[WAIT 5]\nWe have high hopes that Professor[WAIT 5]\nBirch’s continuing research[WAIT 5]\nwill provide the answers."
+  },
+  {
+    "index": 26,
+    "key": "ORAS_Game_0083_0026",
+    "original": "[VAR BE05(0001)]ホウエンニュースそくほう！[WAIT 5]\nポケモンけんきゅうの[WAIT 5]\nだいいちにんしゃ[WAIT 5]\nオダマキはかせ（３５さい）が[WAIT 5]\nポケモンの　せいたいに　ついて[WAIT 5]\nあらたな　かのうせいを[WAIT 5]\nはっぴょう　されました[WAIT 30]\nオダマキはかせに　よりますと[WAIT 5]\n『むすこに　てつだって　もらいながら[WAIT 5]\nフィールドワークした　けっか[WAIT 5]\nどうやら　１０００ねん――[WAIT 30]\nいや　３０００ねん　いじょうまえの[WAIT 5]\nホウエンちほうには　いまよりも[WAIT 5]\nもっと　さまざまな　ポケモンが[WAIT 5]\nくらしていた　ことが　わかりましてね[WAIT 5]\nむかしの　ホウエンちほうは[WAIT 5]\nいまよりも　もっと[WAIT 5]\nポケモンにとって　くらしやすい[WAIT 5]\nせかいだった　ようなのです』[WAIT 30]\n……とのこと[WAIT 5]\n３０００ねんまえ……[WAIT 5]\nこの　ちほうには　どれだけの[WAIT 5]\nポケモンが　くらしていたのでしょう？[WAIT 5]\nオダマキはかせの　さらなる[WAIT 5]\nちょうさに　きたいが　かかります",
+    "translation": "[VAR BE05(0001)]This is an HNN special report.[WAIT 5]\nProfessor Birch, aged 35, the[WAIT 5]\nleading figure in Pokémon research,[WAIT 5]\nhas announced a new theory[WAIT 5]\nregarding Pokémon diversity.[WAIT 30]\nBirch: “Thanks to the fieldwork that[WAIT 5]\nI conduct with the aid of my young[WAIT 5]\nson, we can now say with some[WAIT 5]\ncertainty that Hoenn’s Pokémon[WAIT 5]\npopulation was more diverse over[WAIT 5]\n1,000—no, 3,000—[WAIT 5]\nyears ago than it is today.[WAIT 5]\nIt seems that the Hoenn region[WAIT 5]\nwas a more hospitable environment[WAIT 5]\nfor Pokémon long ago.”[WAIT 30]\nHm, 3,000 years ago...[WAIT 5]\nJust how many Pokémon[WAIT 5]\ndid live in this region?[WAIT 5]\nWe have high hopes that Professor[WAIT 5]\nBirch’s continuing research[WAIT 5]\nwill provide the answers."
+  },
+  {
+    "index": 27,
+    "key": "ORAS_Game_0083_0027",
+    "original": "[VAR BE05(0001)]ホウエンニュースそくほう！[WAIT 30]\nあかい　いしょうに　みをつつんだ[WAIT 5]\nなぞの　しゅうだんに　よる[WAIT 5]\n『てんきけんきゅうじょ[WAIT 5]\n　たてこもり　じけん』が[WAIT 5]\nさきほど　ぶじに　かいけつしたとの[WAIT 5]\nじょうほうが　はいりました！[WAIT 30]\nけんきゅうじょの[WAIT 5]\nうけつけ　じょせい（２９さい）に[WAIT 5]\nよりますと[WAIT 5]\n『ウヒョウヒョ　わらう[WAIT 5]\nぽっちゃりした　おとこの　ひとを[WAIT 5]\nせんとうに　おおぜいの　ひとが[WAIT 5]\nとつぜん　やってきて……[WAIT 5]\nなにやら　２かいにある[WAIT 5]\nけんきゅうけっかを[WAIT 5]\nどうたら　こうたら[WAIT 5]\nいっていましたけれど……[WAIT 5]\nわたしは　プロ[WAIT 5]\nどうじませんでしたわ』[WAIT 30]\n……とのこと[WAIT 5]\nぶじに　ほんじつの[WAIT 5]\nてんきよほうも　はっぴょう　され[WAIT 5]\nひとあんしん　です[WAIT 30]\nちなみに　まもなく　かいさい　される[WAIT 5]\nトクサネてんたいショー　とうじつの[WAIT 5]\nおてんきは　はれ　とのことです！",
+    "translation": "[VAR BE05(0001)]This is an HNN special report.[WAIT 30]\nWe have received word that the[WAIT 5]\noccupation of the Weather Institute[WAIT 5]\nby a mysterious group dressed[WAIT 5]\nin red outfits has come to[WAIT 5]\na peaceful conclusion.[WAIT 30]\nA woman, aged 29, a receptionist[WAIT 5]\nat the institute, had this to say...[WAIT 5]\n“A chubby man with a strange laugh[WAIT 5]\nsuddenly came storming in with[WAIT 5]\na large group of people.[WAIT 5]\nThey kept saying[WAIT 5]\nsomething about the research[WAIT 5]\nresults on the second floor,[WAIT 5]\nbut I’m a pro, so I wasn’t rattled.”[WAIT 30]\nWe can all relax now that today’s[WAIT 5]\nforecast has been safely delivered.[WAIT 30]\nOn a related note, the weather[WAIT 5]\nwill be clear for the upcoming[WAIT 5]\nMossdeep star show."
+  },
+  {
+    "index": 28,
+    "key": "ORAS_Game_0083_0028",
+    "original": "[VAR BE05(0001)]ホウエンニュースそくほう！[WAIT 30]\nあおい　いしょうに　みをつつんだ[WAIT 5]\nなぞの　しゅうだんに　よる[WAIT 5]\n『てんきけんきゅうじょ[WAIT 5]\n　たてこもり　じけん』が[WAIT 5]\nさきほど　ぶじに　かいけつしたとの[WAIT 5]\nじょうほうが　はいってきました！[WAIT 30]\nけんきゅうじょの[WAIT 5]\nうけつけ　じょせい（２９さい）に[WAIT 5]\nよりますと[WAIT 5]\n『バッチリ　メイクな[WAIT 5]\nオトナの　おんなの　ひとを[WAIT 5]\nせんとうに　おおぜいの　ひとが[WAIT 5]\nとつぜん　やってきて……[WAIT 5]\nなにやら　２かいにある[WAIT 5]\nけんきゅうけっかを[WAIT 5]\nどうたら　こうたら[WAIT 5]\nいっていましたけれど……[WAIT 5]\nわたしは　プロ[WAIT 5]\nどうじませんでしたわ』[WAIT 30]\n……とのこと[WAIT 5]\nぶじに　ほんじつの[WAIT 5]\nてんきよほうも　はっぴょう　され[WAIT 5]\nひとあんしん　です[WAIT 30]\nちなみに　まもなく　かいさい　される[WAIT 5]\nトクサネてんたいショー　とうじつの[WAIT 5]\nおてんきは　はれ　とのことです！",
+    "translation": "[VAR BE05(0001)]This is an HNN special report.[WAIT 30]\nWe have received word that the[WAIT 5]\noccupation of the Weather Institute[WAIT 5]\nby a mysterious group all dressed[WAIT 5]\nin blue outfits has come to[WAIT 5]\na peaceful conclusion.[WAIT 30]\nA woman, 29, who is a receptionist[WAIT 5]\nat the institute, had this to say:[WAIT 5]\n“A woman wearing[WAIT 5]\nway too much makeup[WAIT 5]\nsuddenly came storming in with[WAIT 5]\na large group of people.[WAIT 5]\nThey kept saying[WAIT 5]\nsomething about the research[WAIT 5]\nresults on the second floor,[WAIT 5]\nbut I’m a pro, so I wasn’t rattled.”[WAIT 30]\nWe can all relax now that today’s[WAIT 5]\nforecast has been safely delivered.[WAIT 30]\nOn a related note, the weather[WAIT 5]\nwill be clear for the upcoming[WAIT 5]\nMossdeep star show."
+  },
+  {
+    "index": 29,
+    "key": "ORAS_Game_0083_0029",
+    "original": "[VAR BE05(0001)]ホウエンニュースそくほう！[WAIT 5]\nおどろきの　じけんが[WAIT 5]\nはっせいしました[WAIT 30]\nカイナシティの　ふなつきば　にて[WAIT 5]\nしゅっこう　ちょくぜん　だった[WAIT 5]\nせんすいてい『かいえん１ごう』が[WAIT 5]\nマグマだん　と　なのる[WAIT 5]\nあかいふくを　きた　しゅうだんに[WAIT 5]\nごうだつ　されたとの　ことです[WAIT 30]\nさいきん　ホウエンを　さわがす[WAIT 5]\nかれらの　もくてきは[WAIT 5]\nいったい　なんなのでしょうか……？[WAIT 30]\nほんばんぐみ　では　ひきつづき[WAIT 5]\nその　どうこうを　おって　まいります",
+    "translation": "[VAR BE05(0001)]This is an HNN special report.[WAIT 5]\nWe’re receiving reports of[WAIT 5]\nan astonishing incident![WAIT 30]\nThe submarine known as[WAIT 5]\nSubmarine Explorer 1 has apparently[WAIT 5]\nbeen hijacked at Slateport Harbor,[WAIT 5]\njust before it was to set sail,[WAIT 5]\nby a group dressed in red and[WAIT 5]\ncalling themselves Team Magma.[WAIT 30]\nJust what is the goal of this group[WAIT 5]\nthat has been causing disturbances[WAIT 5]\nall across Hoenn?[WAIT 30]\nWe’ll be keeping a close eye on[WAIT 5]\nfuture developments here[WAIT 5]\non this program."
+  },
+  {
+    "index": 30,
+    "key": "ORAS_Game_0083_0030",
+    "original": "[VAR BE05(0001)]ホウエンニュースそくほう！[WAIT 5]\nおどろきの　じけんが[WAIT 5]\nはっせいしました[WAIT 30]\nカイナシティの　ふなつきば　にて[WAIT 5]\nしゅっこう　ちょくぜん　だった[WAIT 5]\nせんすいてい『かいえん１ごう』が[WAIT 5]\nアクアだん　と　なのる[WAIT 5]\nあおいふくを　きた　しゅうだんに[WAIT 5]\nごうだつ　されたとの　ことです[WAIT 30]\nさいきん　ホウエンを　さわがす[WAIT 5]\nかれらの　もくてきは[WAIT 5]\nいったい　なんなのでしょうか……？[WAIT 30]\nほんばんぐみ　では　ひきつづき[WAIT 5]\nその　どうこうを　おって　まいります",
+    "translation": "[VAR BE05(0001)]This is an HNN special report.[WAIT 5]\nWe’re receiving reports of[WAIT 5]\nan astonishing incident.[WAIT 30]\nThe submarine known as[WAIT 5]\nSubmarine Explorer 1 has apparently[WAIT 5]\nbeen hijacked at Slateport Harbor,[WAIT 5]\njust before it was to set sail,[WAIT 5]\nby a group dressed in blue and[WAIT 5]\ncalling themselves Team Aqua.[WAIT 30]\nJust what is the goal of this group[WAIT 5]\nthat has been causing disturbances[WAIT 5]\nall across Hoenn?[WAIT 30]\nWe’ll be keeping a close eye on[WAIT 5]\nfuture developments here[WAIT 5]\non this program."
+  },
+  {
+    "index": 31,
+    "key": "ORAS_Game_0083_0031",
+    "original": "[VAR BE05(0001)]ホウエンニュースそくほう！[WAIT 60]\nさきほど　ホウエンちほう　なんとうで[WAIT 5]\nおおきな　ゆれが[WAIT 5]\nかんそく　されました[WAIT 60]\nしんげんちは　１２８ばんすいどう　で[WAIT 5]\nしんげんの　ふかさは[WAIT 5]\nやく　１０キロメートル[WAIT 5]\nおおきな　ひがいは[WAIT 5]\nほうこく　されていません[WAIT 60]\nてんきけんきゅうじょ　では[WAIT 5]\nゆれと　どうじに[WAIT 5]\nかいていから　あらわれた[WAIT 5]\nひかりの　はしらとの[WAIT 5]\nかんけいせいを　ふくめ[WAIT 5]\nちょうさを　けいぞく　していく[WAIT 5]\nとのことです",
+    "translation": "[VAR BE05(0001)]This is an HNN special report.[WAIT 60]\nLarge tremors have just been[WAIT 5]\nobserved in southeastern Hoenn.[WAIT 60]\nThe hypocenter of the quake was[WAIT 5]\napproximately 10 miles[WAIT 5]\nbeneath Route 128.[WAIT 5]\nNo serious injuries or damage[WAIT 5]\nhave been reported at this time.[WAIT 60]\nInvestigations as to whether the[WAIT 5]\npillar of light that rose from the[WAIT 5]\nseafloor near Route 128 at the[WAIT 5]\nsame time as the tremors is related[WAIT 5]\nin any way are ongoing."
+  },
+  {
+    "index": 32,
+    "key": "ORAS_Game_0083_0032",
+    "original": "[VAR BE05(0001)]りんじニュースです[WAIT 60]\nさきほど　ルネシティの[WAIT 5]\nじょうくうに　あらわれた[WAIT 5]\nきょだいな　しゃくねつの　かたまりは[WAIT 5]\nその　せいりょくを　ひろげてゆき[WAIT 60]\nげんざい　ルネシティ　しゅうへんに[WAIT 5]\nはげしい　ひでりが[WAIT 5]\nはっせい　しています[WAIT 60]\n……あ！[WAIT 5]\nげんちの　レポーターと[WAIT 5]\nちゅうけいが　つながりました！[WAIT 60]\nレポーター『わたし……は……[WAIT 5]\nル…ネシティに　きて……ハァ…ます…[WAIT 5]\nもっ…すご…ハァ…すごいぃ…あつぃ…[WAIT 5]\nもう…こんな…あついの……\nはじめて…ぇ……[WAIT 5]\nたえられ…ない…こんなの…ムリぃ…[WAIT 60]\n……　……ザー……ザザ……！』[WAIT 60]\nちょ…ちょっと！？[WAIT 60]\n……もうしわけ　ありません[WAIT 5]\nちゅうけいが[WAIT 5]\nきれて　しまいました……[WAIT 30]\nみなさん……！[WAIT 5]\nそとは　とても　きけんです……！[WAIT 5]\nくれぐれも　がいしゅつは[WAIT 5]\nひかえて　ください……！",
+    "translation": "[VAR BE05(0001)]This is an HNN news bulletin.[WAIT 60]\nThe giant mass of incandescent heat[WAIT 5]\nthat just appeared in the skies[WAIT 5]\nover Sootopolis City is currently[WAIT 5]\nspreading to surrounding areas,[WAIT 5]\nbringing with it an intense drought.[WAIT 60]\nOh![WAIT 5]\nWe have a live report from[WAIT 5]\na reporter on the scene![WAIT 60]\nReporter: “I’m here...in...bzzz...[WAIT 5]\nSootopolis City. It’s...bzzz...so...[WAIT 5]\nbzzz...bzzz...hot! I’ve...never...[WAIT 5][WAIT 5]\nbzzz...experienced...heat...bzzz...[WAIT 5]\nlike this. It’s...unbearable...[WAIT 5]\nI...can’t...bzzz...BZZZ!”[WAIT 60]\nH-hello?![WAIT 60]\nWe apologize, but we seem[WAIT 5]\nto have lost our live feed.[WAIT 30]\nIt’s very dangerous outside,[WAIT 5]\nso we’d like to remind all our[WAIT 5]\nviewers to please remain indoors."
+  },
+  {
+    "index": 33,
+    "key": "ORAS_Game_0083_0033",
+    "original": "[VAR BE05(0001)]りんじニュースです[WAIT 60]\nさきほど　ルネシティ　じょうくうに[WAIT 5]\nとつぜん　あらわれた　くろくもは[WAIT 5]\nその　せいりょくを　ひろげてゆき[WAIT 60]\nルネシティと　その　しゅうへんに[WAIT 5]\nはげしい　あめと[WAIT 5]\nかみなりが　はっせい　しています[WAIT 60]\n……あ！[WAIT 5]\nげんちの　レポーターと[WAIT 5]\nちゅうけいが　つながりました！[WAIT 60]\nレポーター『わた……　わたしは……[WAIT 5]\nルネシティににに……きゃっ！？[WAIT 5]\nもっ…すご……すごいぃ……かぜっ！[WAIT 5]\nあめもっ！　すごいっ！[WAIT 5]\nあめっ　すごいっ！[WAIT 5]\nもうっ　わたしっ！[WAIT 5]\nこんなっ　あめっ　ムリぃっ！[WAIT 5]\nとてもっ　たえららららららら……！！[WAIT 60]\n……　……ザー……ザザ……！』[WAIT 60]\nちょ…ちょっと！？[WAIT 30]\n……もうしわけ　ありません[WAIT 5]\nちゅうけいが[WAIT 5]\nきれて　しまいました……[WAIT 60]\nみなさん……！[WAIT 5]\nそとは　とても　きけんです……！[WAIT 5]\nくれぐれも　がいしゅつは[WAIT 5]\nひかえて　ください……！",
+    "translation": "[VAR BE05(0001)]This is an HNN news bulletin.[WAIT 60]\nThe dark clouds that suddenly[WAIT 5]\nappeared in the skies[WAIT 5]\nover Sootopolis City are currently[WAIT 5]\nspreading to surrounding areas,[WAIT 5]\nbringing with them intense[WAIT 5]\nrain and thunder.[WAIT 60]\nOh![WAIT 5]\nWe have a live report from[WAIT 5]\na reporter on the scene![WAIT 60]\nReporter: “I’m here...in...bzzz...[WAIT 5]\nSootopolis City. It’s...bzzz...so...[WAIT 5]\nbzzz...bzzz...windy! And...the...[WAIT 5][WAIT 5]\nbzzz...rain! So...much...bzzz...[WAIT 5]\nrain... It’s...unbearable...[WAIT 5]\nI...can’t...bzzz...BZZZ!”[WAIT 60]\nH-hello?![WAIT 60]\nWe apologize, but we seem[WAIT 5]\nto have lost our live feed...[WAIT 30]\nIt’s very dangerous outside,[WAIT 5]\nso we’d like to remind all our[WAIT 5]\nviewers to please remain indoors."
+  },
+  {
+    "index": 34,
+    "key": "ORAS_Game_0083_0034",
+    "original": "[VAR BE05(0001)]ホウエンニュースそくほう！[WAIT 60]\nルネシティを　ちゅうしん　とする[WAIT 5]\nいじょうきしょうが[WAIT 5]\nかくちを　おそうなか[WAIT 5]\nマグマだんと　アクアだんが[WAIT 5]\nきょうりょくして[WAIT 5]\nひとびとを　たすけて[WAIT 5]\nくれている　との　ほうこくが[WAIT 5]\nかくちから　よせられています！[WAIT 60]\nこれまで　たいりつ　していた[WAIT 5]\nふたつの　そしきが[WAIT 5]\nチカラを　あわせて[WAIT 5]\nせかいの　ききに[WAIT 5]\nたちむかっている　ようです！",
+    "translation": "[VAR BE05(0001)]This is an HNN special report.[WAIT 60]\nAs the extreme weather centered[WAIT 5]\non Sootopolis City continues[WAIT 5]\nto assault every surrounding area,[WAIT 5]\nwe’re receiving reports that[WAIT 5]\nthe members of Team Magma[WAIT 5]\nand Team Aqua are cooperating[WAIT 5]\nto rescue people![WAIT 60]\nIt seems that the two organizations[WAIT 5]\nthat had opposed each other[WAIT 5]\nuntil now are combining[WAIT 5]\ntheir efforts in the face of[WAIT 5]\nthis worldwide crisis."
+  },
+  {
+    "index": 35,
+    "key": "ORAS_Game_0083_0035",
+    "original": "[VAR BE05(0001)]ホウエンニュースそくほう！[WAIT 60]\nホウエンちほうを　おそう　なぞの[WAIT 5]\nいじょうきしょうの　えいきょうで[WAIT 5]\nかくちの　ひがいが　ひろがる　なか[WAIT 60]\nさきほど　ミナモシティで[WAIT 5]\nゆくえふめいに　なっていた[WAIT 5]\nおんなのこが[WAIT 5]\nしょうじょトレーナーの[WAIT 5]\nかつやくに　よって[WAIT 5]\nぶじ　きゅうしゅつ　されました！[WAIT 60]\nしょうじょの　なまえは[WAIT 5]\nハルカさん（１２さい）[WAIT 5]\nミシロタウンしゅっしんの[WAIT 5]\nポケモントレーナーです！[WAIT 60]\nいじょうきしょうの　えいきょうは[WAIT 5]\nつよさをます　ばかり　ですが[WAIT 5]\nハルカさんを　はじめとする[WAIT 5]\nおおくの　ポケモントレーナーが[WAIT 5]\nひとびとを[WAIT 5]\nきけんから　すくってくれています！",
+    "translation": "[VAR BE05(0001)]This is an HNN special report.[WAIT 60]\nAs the damage due to the effects[WAIT 5]\nof the mysterious, extreme weather[WAIT 5]\nassaulting all areas of the Hoenn[WAIT 5]\nregion continues to spread, a little[WAIT 60]\ngirl who had gone missing in[WAIT 5]\nLilycove City was safely rescued[WAIT 5]\nthanks to the efforts[WAIT 5]\nof one young Trainer.[WAIT 60]\nHer name is May, aged 12, a[WAIT 5]\nTrainer from Littleroot Town.[WAIT 60]\nWhile the extreme weather only[WAIT 5]\ncontinues to grow more powerful,[WAIT 5]\nmany Pokémon Trainers are out[WAIT 5]\nsaving people from danger,[WAIT 5]\nstarting with Trainers like May!"
+  },
+  {
+    "index": 36,
+    "key": "ORAS_Game_0083_0036",
+    "original": "[VAR BE05(0001)]ホウエンニュースそくほう！[WAIT 60]\nホウエンちほうを　おそう　なぞの[WAIT 5]\nいじょうきしょうの　えいきょうで[WAIT 5]\nかくちの　ひがいが　ひろがる　なか[WAIT 60]\nさきほど　ミナモシティで[WAIT 5]\nゆくえふめいに　なっていた[WAIT 5]\nおんなのこが[WAIT 5]\nしょうねんトレーナーの[WAIT 5]\nかつやくに　よって[WAIT 5]\nぶじ　きゅうしゅつ　されました！[WAIT 60]\nしょうねんの　なまえは[WAIT 5]\nユウキくん（１２さい）[WAIT 5]\nミシロタウンしゅっしんの[WAIT 5]\nポケモントレーナーです！[WAIT 60]\nいじょうきしょうの　えいきょうは[WAIT 5]\nつよさをます　ばかり　ですが[WAIT 5]\nユウキくんを　はじめとする[WAIT 5]\nおおくの　ポケモントレーナーが[WAIT 5]\nひとびとを[WAIT 5]\nきけんから　すくってくれています！",
+    "translation": "[VAR BE05(0001)]This is an HNN special report.[WAIT 60]\nAs the damage due to the effects[WAIT 5]\nof the mysterious, extreme weather[WAIT 5]\nassaulting all areas of the Hoenn[WAIT 5]\nregion continues to spread,[WAIT 60]\na little girl who had gone missing in[WAIT 5]\nLilycove City was safely rescued[WAIT 5]\nthanks to the efforts[WAIT 5]\nof one young Trainer...[WAIT 60]\nBrendan, 12, a Pokémon[WAIT 5]\nTrainer from Littleroot Town.[WAIT 60]\nWhile the extreme weather only[WAIT 5]\ncontinues to grow more powerful,[WAIT 5]\nstarting with Trainers like Brendan,[WAIT 5]\nmany Pokémon Trainers are out[WAIT 5]\nsaving people from danger!"
+  },
+  {
+    "index": 37,
+    "key": "ORAS_Game_0083_0037",
+    "original": "[VAR BE05(0001)]ホウエンニュースそくほう！[WAIT 60]\nますます　その　せいりょくを　ます[WAIT 5]\nなぞの　いじょうきしょう　から[WAIT 5]\nひとびとを　まもる　ために[WAIT 60]\nツワブキ・ダイゴさん（２５さい）と[WAIT 5]\nかくちの　ジムリーダーが[WAIT 5]\nたちあがりました！[WAIT 60]\nみなさんは　それぞれの　ジムの[WAIT 5]\nジムトレーナーや　ポケモンたち[WAIT 5]\nまちの　ひとびとと　きょうりょくして[WAIT 5]\nひがいが　でている　ばしょに　むかい[WAIT 5]\nきゅうえん　かつどうを[WAIT 5]\nおこなっています！[WAIT 60]\n……それにしても　ダイゴさん[WAIT 5]\nジムリーダーを　まとめる　カリスマの[WAIT 5]\nもちぬしで　ある　かれの[WAIT 5]\nしょうたいは　いったい……！？",
+    "translation": "[VAR BE05(0001)]This is an HNN special report.[WAIT 60]\nIn order to protect people from[WAIT 5]\nthe extreme weather, which is only[WAIT 5]\ngrowing more powerful,[WAIT 60]\nSteven Stone, aged 25, and the[WAIT 5]\nGym Leaders from all over[WAIT 5]\nare making a stand![WAIT 60]\nEach of them is working together[WAIT 5]\nwith their respective Gym’s Trainers[WAIT 5]\nand Pokémon, as well as with the[WAIT 5]\ntownspeople, to carry out relief[WAIT 5]\nefforts in the places that have been[WAIT 5]\nhardest hit. Having said that,[WAIT 60]\nwho exactly is this individual with[WAIT 5]\nthe charisma to gather all the[WAIT 5]\nGym Leaders together?!"
+  },
+  {
+    "index": 38,
+    "key": "ORAS_Game_0083_0038",
+    "original": "[VAR BE05(0001)]ホウエンニュースそくほう！[WAIT 5]\nチャンピオンロードに[WAIT 5]\nチャレンジちゅうの[WAIT 5]\nほんばんぐみ　イチオシ　トレーナー[WAIT 5]\n[VAR 0100(0000)]くん！[WAIT 5]\nばんぐみでは　[VAR 0100(0000)]くん　への[WAIT 5]\nおうえんメッセージを[WAIT 5]\nおとどけします！[WAIT 30]\nママ『[VAR 0100(0000)]　きこえてるー？[WAIT 5]\nとっても　がんばってるみたいね[WAIT 5]\nでもね　あんまり[WAIT 5]\nがんばり　すぎても　ダメよ！[WAIT 5]\nつかれた　ときは[WAIT 5]\nしっかり　やすんでね！』[WAIT 30]\nパパ『[VAR 0100(0000)][WAIT 5]\nついに　チャンピオンロードまで……[WAIT 5]\nおまえと　ポケモンたちの　ことを[WAIT 5]\nおやとして　ほこりに　おもうよ[WAIT 5]\nもはや　わたしから[WAIT 5]\nつたえられることは　なにもない[WAIT 20]\nじぶんたちを　しんじて[WAIT 5]\nつきすすみなさい！[WAIT 20]\nポケモンリーグの[WAIT 5]\nちょうてんを　めざして！[WAIT 5]\nけんとうを　いのる！』[WAIT 30]\n[VAR 0100(0000)]くんに　とどけ！[WAIT 5]\nごりょうしんの　あつい　メッセージ！",
+    "translation": "[VAR BE05(0001)]This is an HNN special report.[WAIT 5]\nCurrently making his way along[WAIT 5]\nVictory Road is a Trainer who’s[WAIT 5]\na longtime friend of the show,[WAIT 5]\n[VAR 0100(0000)]![WAIT 5]\nOn today’s program, we’ll be[WAIT 5]\ndelivering messages of[WAIT 5]\nencouragement to [VAR 0100(0000)]![WAIT 30]\nMom: “[VAR 0100(0000)], can you[WAIT 5]\nhear me? It sounds like you’re[WAIT 5]\nreally working hard.[WAIT 5]\nDon’t work too hard, though![WAIT 5]\nMake sure you get plenty of rest[WAIT 5]\nwhen you feel tired!”[WAIT 30]\nDad: “[VAR 0100(0000)]...[WAIT 5]\nAt last you’ve made it[WAIT 5]\nto Victory Road.[WAIT 5]\nAs a parent, I’m proud of you[WAIT 5]\nand your Pokémon.[WAIT 5]\nThere’s nothing left[WAIT 5]\nfor me to teach you.[WAIT 20]\nBelieve in yourself and keep[WAIT 5]\ncharging ahead until you’re[WAIT 5]\nthe Pokémon League Champion![WAIT 20]\nBest of luck!”[WAIT 30]\nThose were some inspiring[WAIT 5]\nmessages from[WAIT 5]\n[VAR 0100(0000)]’s proud parents!"
+  },
+  {
+    "index": 39,
+    "key": "ORAS_Game_0083_0039",
+    "original": "[VAR BE05(0001)]ホウエンニュースそくほう！[WAIT 5]\nチャンピオンロードに[WAIT 5]\nチャレンジちゅうの[WAIT 5]\nほんばんぐみ　イチオシ　トレーナー[WAIT 5]\n[VAR 0100(0000)]ちゃん！[WAIT 5]\nばんぐみでは　[VAR 0100(0000)]ちゃんへの[WAIT 5]\nおうえんメッセージを[WAIT 5]\nおとどけします！[WAIT 30]\nママ『[VAR 0100(0000)]　きこえてるー？[WAIT 5]\nとっても　がんばってるみたいね[WAIT 5]\nでもね　あんまり[WAIT 5]\nがんばり　すぎても　ダメよ！[WAIT 5]\nつかれた　ときは[WAIT 5]\nしっかり　やすんでね！』[WAIT 30]\nパパ『[VAR 0100(0000)][WAIT 5]\nついに　チャンピオンロードまで……[WAIT 5]\nおまえと　ポケモンたちの　ことを[WAIT 5]\nおやとして　ほこりに　おもうよ[WAIT 5]\nもはや　わたしから[WAIT 5]\nつたえられることは　なにもない[WAIT 20]\nじぶんたちを　しんじて[WAIT 5]\nつきすすみなさい！[WAIT 20]\nポケモンリーグの[WAIT 5]\nちょうてんを　めざして！[WAIT 5]\nけんとうを　いのる！』[WAIT 30]\n[VAR 0100(0000)]ちゃんに　とどけ！[WAIT 5]\nごりょうしんの　あつい　メッセージ！",
+    "translation": "[VAR BE05(0001)]This is an HNN special report.[WAIT 5]\nCurrently making her way along[WAIT 5]\nVictory Road is a Trainer who’s[WAIT 5]\na longtime friend of the show,[WAIT 5]\n[VAR 0100(0000)]![WAIT 5]\nOn today’s program, we’ll be[WAIT 5]\ndelivering messages of[WAIT 5]\nencouragement to [VAR 0100(0000)]![WAIT 30]\nMom: “[VAR 0100(0000)], can you[WAIT 5]\nhear me? It sounds like you’re[WAIT 5]\nreally working hard.[WAIT 5]\nDon’t work too hard, though![WAIT 5]\nMake sure you get plenty of rest[WAIT 5]\nwhen you feel tired!”[WAIT 30]\nDad: “[VAR 0100(0000)]...[WAIT 5]\nAt last you’ve made it[WAIT 5]\nto Victory Road.[WAIT 5]\nAs a parent, I’m proud of you[WAIT 5]\nand your Pokémon.[WAIT 5]\nThere’s nothing left[WAIT 5]\nfor me to teach you.[WAIT 20]\nBelieve in yourself and keep[WAIT 5]\ncharging ahead until you’re[WAIT 5]\nthe Pokémon League Champion![WAIT 20]\nBest of luck!”[WAIT 30]\nThose were some inspiring[WAIT 5]\nmessages from[WAIT 5]\n[VAR 0100(0000)]’s proud parents!"
+  },
+  {
+    "index": 40,
+    "key": "ORAS_Game_0083_0040",
+    "original": "[VAR BE05(0001)]ホウエンニュースそくほう！[WAIT 30]\nホウエン　ポケモンリーグに[WAIT 5]\nあらたな　チャンピオンが[WAIT 5]\nたんじょう　しました！[WAIT 30]\nチャンピオンの　なまえは[WAIT 5]\n[VAR 0100(0000)]くん！[WAIT 30]\n……そうです！[WAIT 5]\nかずかずの　じけんを　かいけつし[WAIT 5]\nいじょうきしょう　から[WAIT 5]\nせかいを　すくったとも　ウワサされる[WAIT 5]\nあの　[VAR 0100(0000)]くん　です！[WAIT 30]\nあらたなる　チャンピオンの[WAIT 5]\nたんじょうに[WAIT 5]\n[VAR 0100(0000)]くんの　じもと[WAIT 5]\nミシロタウンは[WAIT 5]\nよろこびに　わいて　います！[WAIT 30]\nばんぐみでは　[VAR 0100(0000)]くんに[WAIT 5]\nはじめての　ポケモンを　わたし[WAIT 5]\nぼうけんに　みちびいた[WAIT 5]\nオダマキはかせ（３５さい）に[WAIT 5]\nどくせん　インタビュー！[WAIT 30]\nオダマキ『[VAR 0100(0000)]くん　とは[WAIT 5]\nかぞくどうしの　つきあい　でしてね[WAIT 5]\nあのコの　おしめも　よく　かえて[WAIT 5]\nあげて　いたんですよ！[WAIT 5]\nそのときから　ほかの　こどもたちとは[WAIT 5]\nどこか　ちがう[WAIT 5]\nかがやきを　はなっていましたねえ！[WAIT 5]\nええ！[WAIT 5]\nわたしには　わかっていましたよ！[WAIT 5]\nなにせ　かれの　さいのうを[WAIT 5]\nはじめて　みぬいたのは[WAIT 5]\nこの　わたし―――[WAIT 5]\n……ザ……ザザザザー……………』[WAIT 30]\n……えいぞうに[WAIT 5]\nふぐあいが　あったようです[WAIT 30]\nとにもかくにも　[VAR 0100(0000)]くん[WAIT 5]\nおめでとうございます！[WAIT 5]\nこんごの　かつやくにも[WAIT 5]\nきたい　しています",
+    "translation": "[VAR BE05(0001)]This is an HNN special report.[WAIT 30]\nAs of today, the Hoenn Pokémon[WAIT 5]\nLeague has a new Champion![WAIT 30]\nThe Champion’s name[WAIT 5]\nis [VAR 0100(0000)]![WAIT 30]\nThat’s right![WAIT 5]\nIt’s the very same [VAR 0100(0000)][WAIT 5]\nthat everyone’s been talking about[WAIT 5]\nsince he solved countless problems[WAIT 5]\nand saved the world from[WAIT 5]\nthat extreme weather.[WAIT 30]\n[VAR 0100(0000)]’s hometown of[WAIT 5]\nLittleroot is overjoyed at the[WAIT 5]\nappearance of the new Champion![WAIT 30]\nHere on the program we have[WAIT 5]\nan exclusive interview with[WAIT 5]\nProfessor Birch, aged 35, who[WAIT 5]\ngave [VAR 0100(0000)] his first[WAIT 5]\nPokémon, leading to his adventures![WAIT 30]\nBirch: “[VAR 0100(0000)] is just[WAIT 5]\nlike family to me. Why, I used to[WAIT 5]\nchange his diapers all the time![WAIT 5]\nEven back then he gave off a[WAIT 5]\ndifferent vibe than the other kids.[WAIT 5]\nYes, I knew all along! At any rate,[WAIT 5]\nthe first one to recognize his talent[WAIT 5]\nwas m...bzz...bzz...BZZ...”[WAIT 30]\nWe seem to be experiencing[WAIT 5]\nsome technical difficulties[WAIT 5]\nwith our video.[WAIT 30]\nIn any event, congratulations,[WAIT 5]\n[VAR 0100(0000)]![WAIT 5]\nWe’ll be looking out for more big[WAIT 5]\nthings from you in the future!"
+  },
+  {
+    "index": 41,
+    "key": "ORAS_Game_0083_0041",
+    "original": "[VAR BE05(0001)]ホウエンニュースそくほう！[WAIT 30]\nホウエン　ポケモンリーグに[WAIT 5]\nあらたな　チャンピオンが[WAIT 5]\nたんじょう　しました！[WAIT 30]\nチャンピオンの　なまえは[WAIT 5]\n[VAR 0100(0000)]さん！[WAIT 30]\n……そうです！[WAIT 5]\nかずかずの　じけんを　かいけつし[WAIT 5]\nいじょうきしょう　から[WAIT 5]\nせかいを　すくったとも　ウワサされる[WAIT 5]\nあの　[VAR 0100(0000)]さん　です！[WAIT 30]\nあらたなる　チャンピオンの[WAIT 5]\nたんじょうに[WAIT 5]\n[VAR 0100(0000)]さんの　じもと[WAIT 5]\nミシロタウンは[WAIT 5]\nよろこびに　わいて　います！[WAIT 30]\nばんぐみでは　[VAR 0100(0000)]さんに[WAIT 5]\nはじめての　ポケモンを　わたし[WAIT 5]\nぼうけんに　みちびいた[WAIT 5]\nオダマキはかせ（３５さい）に[WAIT 5]\nどくせん　インタビュー！[WAIT 30]\nオダマキ『[VAR 0100(0000)]ちゃん　とは[WAIT 5]\nかぞくどうしの　つきあい　でしてね[WAIT 5]\nあのコの　おしめも　よく　かえて[WAIT 5]\nあげて　いたんですよ！[WAIT 5]\nそのときから　ほかの　こどもたちとは[WAIT 5]\nどこか　ちがう[WAIT 5]\nかがやきを　はなっていましたねえ！[WAIT 5]\nええ！[WAIT 5]\nわたしには　わかっていましたよ！[WAIT 5]\nなにせ　かのじょの　さいのうを[WAIT 5]\nはじめて　みぬいたのは[WAIT 5]\nこの　わたし―――[WAIT 5]\n……ザ……ザザザザー……………』[WAIT 30]\n……えいぞうに[WAIT 5]\nふぐあいが　あったようです[WAIT 30]\nとにもかくにも　[VAR 0100(0000)]さん[WAIT 5]\nおめでとうございます！[WAIT 5]\nこんごの　かつやくにも[WAIT 5]\nきたい　しています",
+    "translation": "[VAR BE05(0001)]This is an HNN special report.[WAIT 30]\nAs of today, the Hoenn Pokémon[WAIT 5]\nLeague has a new Champion![WAIT 30]\nThe Champion’s name[WAIT 5]\nis [VAR 0100(0000)]![WAIT 30]\nThat’s right![WAIT 5]\nIt’s the very same [VAR 0100(0000)][WAIT 5]\nthat everyone’s been talking about[WAIT 5]\nsince she solved countless problems[WAIT 5]\nand saved the world from[WAIT 5]\nthat extreme weather.[WAIT 30]\n[VAR 0100(0000)]’s hometown of[WAIT 5]\nLittleroot is overjoyed at the[WAIT 5]\nappearance of the new Champion![WAIT 30]\nHere on the program we have[WAIT 5]\nan exclusive interview with[WAIT 5]\nProfessor Birch, aged 35, who gave[WAIT 5]\n[VAR 0100(0000)] her first Pokémon[WAIT 5]\nthat led to all her adventures![WAIT 30]\nBirch: “[VAR 0100(0000)] is just[WAIT 5]\nlike family to me. Why, I used to[WAIT 5]\nchange her diapers all the time![WAIT 5]\nEven back then she gave off a[WAIT 5]\ndifferent vibe than the other kids.[WAIT 5]\nYes, I knew all along! At any rate,[WAIT 5]\nthe first one to recognize her talent[WAIT 5]\nwas m...bzz...bzz...BZZ...”[WAIT 30]\nWe seem to be experiencing[WAIT 5]\nsome technical difficulties[WAIT 5]\nwith our video.[WAIT 30]\nIn any event, congratulations,[WAIT 5]\n[VAR 0100(0000)]![WAIT 5]\nWe’ll be looking out for more big[WAIT 5]\nthings from you in the future!"
+  },
+  {
+    "index": 42,
+    "key": "ORAS_Game_0083_0042",
+    "original": "[VAR BE05(0001)]ホウエンニュースそくほう！[WAIT 30]\nほんじつみめい[WAIT 5]\nトクサネうちゅうセンターは[WAIT 5]\nまもなく　かんそくが[WAIT 5]\nよてい　されていた　てんたいショーの[WAIT 5]\nちゅうしを　はっぴょう　しました[WAIT 30]\nくわしい　りゆうは[WAIT 5]\nこうひょう　されていません[WAIT 5]\nとつぜんの　ちゅうし　はっぴょうに[WAIT 5]\nショーを　たのしみに　していた[WAIT 5]\nひとびとから　ふまんの　こえが[WAIT 5]\nあがっている　もようです……",
+    "translation": "[VAR BE05(0001)]This is an HNN special report.[WAIT 30]\nThis morning, before dawn,[WAIT 5]\nthe Mossdeep Space Center[WAIT 5]\nannounced the cancellation of the[WAIT 5]\nstar show that was about[WAIT 5]\nto be opened to the public.[WAIT 30]\nDetails surrounding why the show[WAIT 5]\nwas canceled have not[WAIT 5]\nbeen made public.[WAIT 5]\nThose who had been looking[WAIT 5]\nforward to the show have been[WAIT 5]\nvoicing their dissatisfaction with[WAIT 5]\nthis sudden cancellation."
+  },
+  {
+    "index": 43,
+    "key": "ORAS_Game_0083_0043",
+    "original": "[VAR BE05(0001)]ホウエンニュースそくほう！[WAIT 30]\nかんそくが　あやぶまれていた[WAIT 5]\nてんたいショーですが[WAIT 5]\nせんじつ　ぶじに[WAIT 5]\nホウエンちほうの　かくちで[WAIT 5]\nかんそく　されました！[WAIT 30]\nほしぞらを　いろどる[WAIT 5]\nシシコざ　りゅうせいぐんの[WAIT 5]\nうつくしさに[WAIT 5]\nてんもんマニア　のみならず[WAIT 5]\nおおくの　ひとびと　から[WAIT 5]\nよろこびの　こえが　あがっています！[WAIT 30]\nせんねんに　いちどの　きぼと　される[WAIT 5]\nこんかいの　てんたいショー[WAIT 5]\nおおくの　ひとびとの[WAIT 5]\nこころの　アルバムに[WAIT 5]\nしまわれた　ことでしょう！[WAIT 5]",
+    "translation": "[VAR BE05(0001)]This is an HNN special report.[WAIT 30]\nYesterday, the astronomical event[WAIT 5]\nthat everyone was apprehensive[WAIT 5]\nabout was safely observed[WAIT 5]\nall across the Hoenn region.[WAIT 30]\nWe’ve been hearing from[WAIT 5]\nmany people, and not just[WAIT 5]\nastronomy buffs, that they were[WAIT 5]\nvery happy to be able to[WAIT 5]\nexperience the beauty of[WAIT 5]\nthe Litleonid meteor shower[WAIT 5]\nlighting up the starry night sky.[WAIT 30]\nSurely there are many people who[WAIT 5]\nwill keep a snapshot of that star[WAIT 5]\nshow, which is said to come once[WAIT 5]\nevery thousand years, in the[WAIT 5]\nphoto album in their hearts."
+  },
+  {
+    "index": 44,
+    "key": "ORAS_Game_0083_0044",
+    "original": "[VAR BE05(0001)]インタビュアー「みなさん[WAIT 5]\nおげんきですか？[WAIT 5]\n『きょうの　かいもの　じょうず』の[WAIT 5]\nじかん　です[WAIT 30]\nきょうは　[VAR 0105(0001)]の[WAIT 5]\nおみせに　きています[WAIT 5]\nさいきん　なにが　うれているのか[WAIT 5]\nチェック　してみましょう！[WAIT 30]\nそれでは　てんいんさんに[WAIT 5]\nインタビュー　してみましょう[WAIT 5]\nどうですか　うれて　いますか？」",
+    "translation": "[VAR BE05(0001)]Interviewer: Greetings![WAIT 5] How are all[WAIT 5]\nour viewers doing out there? It’s[WAIT 5]\ntime for Today’s Smart Shopper![WAIT 30]\nToday, I’ve come to this great shop[WAIT 5]\nin [VAR 0105(0001)] to[WAIT 5]\nask which items have been[WAIT 5]\nflying off the shelves lately.[WAIT 30]\nLet’s ask one of the staff right now![WAIT 30]\nSo, what’s your number-one seller?"
+  },
+  {
+    "index": 45,
+    "key": "ORAS_Game_0083_0045",
+    "original": "[VAR BE05(0002)]てんいん「はい　おかげさまで[WAIT 5]\nとくに　[VAR 0109(0002)]が[WAIT 5]\nうれて　いるんですよ[WAIT 30]\nこのまえも　[VAR 0100(0000)]さん[WAIT 5]\nという　かたが[WAIT 5]\n[VAR 0203(0003,0000)]こも[WAIT 5]\nかって　いかれました」",
+    "translation": "Clerk: Well, thank you for asking.[WAIT 5]\nI’d say that [VAR 1001][VAR 0109(0002)][WAIT 5]\nhave been selling really well lately.[WAIT 30]\nI even had this one Trainer named[WAIT 5]\n[VAR 0100(0000)] come in the other[WAIT 5]\nday to buy [VAR 0203(0003,002C)] of them!"
+  },
+  {
+    "index": 46,
+    "key": "ORAS_Game_0083_0046",
+    "original": "[VAR BE05(0001)]インタビュアー「[VAR 0109(0002)]を[WAIT 5]\n[VAR 0203(0003,0000)]こも　かうなんて[WAIT 5]\nすごいですね！[WAIT 5]\nもしかしたら[WAIT 5]\n[VAR 0100(0000)]さん　は[WAIT 5]\nたびじたくを　していたのかも[WAIT 5]\nしれませんね[WAIT 30]\nやっぱり　たびには[WAIT 5]\n[VAR 0109(0002)]ですね！」",
+    "translation": "Interviewer: Phew! It takes some[WAIT 5]\ndeep pockets to buy up [VAR 0203(0003,0000)][WAIT 5]\n[VAR 1001][VAR 0109(0002)] at once![WAIT 30]\nI bet that [VAR 0100(0000)] of yours[WAIT 5]\nwas getting ready for an adventure![WAIT 30]\nI know I always want to have [VAR 1302(0002)][WAIT 5]\n[VAR 0109(0002)] or [VAR 0203(0003,002C)] for[WAIT 5]\nany journey that I’m on!"
+  },
+  {
+    "index": 47,
+    "key": "ORAS_Game_0083_0047",
+    "original": "[VAR BE05(0001)]インタビュアー「あ！[WAIT 5]\n[VAR 0109(0002)]　といえば[WAIT 5]\nわたしも　このまえ[WAIT 5]\nかいましたよ！[WAIT 5]\n[VAR 0109(0002)]って[WAIT 5]\nべんりで　すばらしくて[WAIT 30]\n……えーっと[WAIT 5]\nいいですよね！」",
+    "translation": "Interviewer: Oh, that reminds me![WAIT 5]\nSpeaking of [VAR 1001][VAR 0109(0002)],[WAIT 5]\nI bought one myself the other day.[WAIT 5]\n[VAR 1001][VAR 0109(0002)] are handy[WAIT 5]\nand wonderful and, well...[WAIT 5]\nThey’re just great to have on you!"
+  },
+  {
+    "index": 48,
+    "key": "ORAS_Game_0083_0048",
+    "original": "[VAR BE05(0001)]インタビュアー「え！[WAIT 5]\n[VAR 0109(0002)]を！！[WAIT 5]\n[VAR 0203(0003,0000)]こも！？[WAIT 30]\n……そんなに　かうひとが[WAIT 5]\nいるなんて　しらなかったわ[WAIT 5]\nわたしなんて[WAIT 5]\n１こか　２こしか　かわないから……」",
+    "translation": "Interviewer: Really?[WAIT 5]\n[VAR 1001][VAR 0109(0002)]?[WAIT 5]\nAnd [VAR 0203(0003,002C)] of them?![WAIT 5]\nI never even imagined that anyone[WAIT 5]\nwould buy so many at once.[WAIT 5]\nI never buy more than one or two at[WAIT 5]\na time myself.[WAIT 5]"
+  },
+  {
+    "index": 49,
+    "key": "ORAS_Game_0083_0049",
+    "original": "[VAR BE05(0001)]インタビュアー「むかし[WAIT 5]\nわたしも　[VAR 0109(0002)]を[WAIT 5]\nたくさん　かったんですけど[WAIT 5]\nあまって　こうかい　したわ……[WAIT 5]\nそれからは　ひつような　ぶんだけ[WAIT 5]\nかうように　してるの……[WAIT 30]\nおっと！[WAIT 5]\nわたしの　ことを　はなしても[WAIT 5]\nしょうがない　ですね！」",
+    "translation": "Interviewer: I remember one time,[WAIT 5]\nway back when, I bought a whole[WAIT 5]\nlot of [VAR 1001][VAR 0109(0002)], too.[WAIT 5]\nBut I had so many left over that I[WAIT 5]\nended up with real buyer’s regret.[WAIT 5]\nNow I just try to buy what I need.[WAIT 5]\nOops! But I guess talking about[WAIT 5]\nmyself doesn’t really help!"
+  },
+  {
+    "index": 50,
+    "key": "ORAS_Game_0083_0050",
+    "original": "[VAR BE05(0002)]てんいん「しかも[WAIT 5]\nおおやすうりの　とき　ですから[WAIT 5]\nさすが　ですよね！」",
+    "translation": "Clerk: Well, it was a really great[WAIT 5]\nsale, so I guess it’s natural to want[WAIT 5]\nto stock up!"
+  },
+  {
+    "index": 51,
+    "key": "ORAS_Game_0083_0051",
+    "original": "[VAR BE05(0001)]インタビュアー「うーん……[WAIT 5]\n[VAR 0100(0000)]さんって　かなり[WAIT 5]\nかいものじょうずかも　しれませんね！[WAIT 30]\nこれで　ごうけいは……[WAIT 5]\n[VAR 0209(0004,0000)]えん！？[WAIT 5]\nさすが　ですね！[WAIT 5]\nおっと　それでは　またじかいの[WAIT 5]\nほうそうで　おあい　しましょう！[WAIT 5]\nさよならー！」",
+    "translation": "[VAR BE05(0001)]Interviewer: Hmm, hmmm...[WAIT 5]\nI guess that [VAR 0100(0000)] must[WAIT 5]\nreally know how to spot a deal.[WAIT 30]\nLet’s see, the total for that purchase[WAIT 5]\nwas...[WAIT 5]\nJust $[VAR 0209(0004,002C)]?![WAIT 5]\nWhoa! That really was a great deal![WAIT 5]\nWell, that’s all we have time for[WAIT 5]\ntoday, but catch us again for more[WAIT 5]\nof the best deals![WAIT 5]\nBye for now, bargain hunters!"
+  },
+  {
+    "index": 52,
+    "key": "ORAS_Game_0083_0052",
+    "original": "[VAR BE05(0001)]『せいめい　はんだん』の[WAIT 5]\nじかんが　やって　まいりました[WAIT 5]\nあなたの　つけた　ニックネームから[WAIT 5]\nポケモンの　うんせいを　うらないます[WAIT 30]\nきょうは　[VAR 0100(0000)]さんの[WAIT 5]\n[VAR 0101(0001)]の　ニックネーム[WAIT 5]\n[VAR 0102(0002)]を　うらないますかな[WAIT 30]\nふむふむ……[WAIT 5]\nうーむ[WAIT 5]\nこの　ニックネームは……",
+    "translation": "[VAR BE05(0001)]The time has come for the latest[WAIT 5]\nepisode of The Name Rater Show![WAIT 5]\nUsing the nickname bestowed[WAIT 5]\non a Pokémon, I will tell its fortune![WAIT 30]\nToday’s guest is [VAR 0100(0000)],[WAIT 5]\nwith [VAR 1302(0001)][VAR 0101(0001)] nicknamed[WAIT 5]\n[VAR 0102(0002)]! Now let me see...[WAIT 30]\nMm-hmm...[WAIT 5]\nOh, yes. Hmm...[WAIT 5]\nThis Pokémon’s nickname tells me..."
+  },
+  {
+    "index": 53,
+    "key": "ORAS_Game_0083_0053",
+    "original": "[VAR BE05(0001)]たたかいを　もりあげる　さいのうに[WAIT 5]\nあふれた　ニックネームですなあ！[WAIT 5]\nまけそう！　とおもっても[WAIT 5]\nあきらめない　ことですな[WAIT 5]\nきっと　あいての　わざが[WAIT 5]\nはずれるでしょう[WAIT 30]\n[VAR 0102(0002)]　という　ひびきに[WAIT 5]\nあいては　ビビッて　しまうのですな",
+    "translation": "[VAR BE05(0001)]That this Pokémon has a great[WAIT 5]\npenchant for battle! Indeed![WAIT 5]\nEven when you think it might lose,[WAIT 5]\nthis Pokémon won’t give up![WAIT 5]\nIt’ll strike fear into opponents with a[WAIT 5]\nvibe that says, “You’re gonna miss!”[WAIT 30]"
+  },
+  {
+    "index": 54,
+    "key": "ORAS_Game_0083_0054",
+    "original": "[VAR BE05(0001)]あまえんぼな　ポケモンになる[WAIT 5]\nニックネームですなあ！[WAIT 5]\nどんなときも　[VAR 0100(0000)]さんに[WAIT 5]\nかまって　ほしいんですな[WAIT 30]\n……それにしても　この[WAIT 5]\n[VAR 0102(0002)]　という　ひびき[WAIT 5]\nポケパルレを　れんそう　させますな[WAIT 5]\nぜひ　メチャメチャに[WAIT 5]\nかわいがって　あげると　いいですな",
+    "translation": "[VAR BE05(0001)]That this Pokémon will be very[WAIT 5]\nspoiled by its Trainer! What a life![WAIT 5]\nIt always wants [VAR 0100(0000)] to[WAIT 5]\nfuss over it and care for it.[WAIT 30]\nAnd yet I also get the feeling that...[WAIT 5]\nYes, the sounds of [VAR 0102(0002)][WAIT 5]\ntell me that you should definitely[WAIT 5]\ngive this Pokémon a lot of love in[WAIT 5]\nPokémon-Amie!"
+  },
+  {
+    "index": 55,
+    "key": "ORAS_Game_0083_0055",
+    "original": "[VAR BE05(0001)]なんというか　しあわせを[WAIT 5]\nよびよせる　ニックネームですなあ[WAIT 5]\nたたかいで　かみなりを　うてば[WAIT 5]\n７かい　あたって[WAIT 5]\n３かい　はずれるでしょう[WAIT 30]\n……　……　そうです[WAIT 5]\nふつう　なんですな[WAIT 5]\n[VAR 0102(0002)]は　ふつうの[WAIT 5]\nニックネーム　なんですなぁ[WAIT 5]\nなんだかんだで　ふつうってのは[WAIT 5]\nしあわせだと　おもうんですなあ",
+    "translation": "[VAR BE05(0001)]That this Pokémon has quite a bit[WAIT 5]\nof happiness waiting for it![WAIT 5]\nIf it uses Thunder in battle,[WAIT 5]\nit’ll succeed about 70 percent[WAIT 5]\nof the time![WAIT 5]\nYes... That’s right.[WAIT 5]\nIt’s quite average, isn’t it?[WAIT 5]\n[VAR 0102(0002)] is a pretty average[WAIT 5]\nnickname, after all.[WAIT 5]\nWhat it all boils down to is that[WAIT 5]\nbeing average is no bad thing!"
+  },
+  {
+    "index": 56,
+    "key": "ORAS_Game_0083_0056",
+    "original": "[VAR BE05(0001)]おもいやりのある　ポケモンになる[WAIT 5]\nニックネーム　ですなあ[WAIT 30]\nコンテストに　しゅつじょうすれば[WAIT 5]\nなぜか　わかりませんが[WAIT 5]\nかいじょうが　ちょうど　さいだいに[WAIT 5]\nエキサイトする　タイミングで[WAIT 5]\nアピールできますなあ[WAIT 5]\n[VAR 0102(0002)]　という　ひびきは[WAIT 5]\nそんな　くうきがよめる[WAIT 5]\nよい　ふうふのような[WAIT 5]\nいんしょうが　ありますな",
+    "translation": "[VAR BE05(0001)]That it is one thoughtful Pokémon![WAIT 5]\nThat’s what kind of name it has.[WAIT 30]\nIf you put this one in a contest,[WAIT 5]\nI don’t know why exactly, but I think[WAIT 5]\nit could show off its appeal at just[WAIT 5]\nthe right time to excite the crowd.[WAIT 5]\nYup, that’s what “[VAR 0102(0002)]”[WAIT 5]\nsuggests to me anyhow.[WAIT 5]\nIt makes me think of an old couple."
+  },
+  {
+    "index": 57,
+    "key": "ORAS_Game_0083_0057",
+    "original": "[VAR BE05(0001)]やまあり　たにありの　うんせい！[WAIT 5]\nそんな　ニックネームですなあ[WAIT 30]\nへいぼんと　かけはなれた[WAIT 5]\nうんせいに　なるでしょうな[WAIT 5]\nいろちがいの[WAIT 5]\nポケモンに　であった！[WAIT 30]\nとおもったら[WAIT 5]\nきゅうしょで　たおしちゃった！[WAIT 30]\n[VAR 0102(0002)]　という[WAIT 5]\nニックネームの　ひびきは[WAIT 5]\nそんな　はらんばんじょう　な[WAIT 5]\nうんめいを　よかんさせますな",
+    "translation": "[VAR BE05(0001)]That this Pokémon is destined to[WAIT 5]\nhave some ups and downs in life![WAIT 30]\nI’d say that the future in store[WAIT 5]\nfor it will be anything but mediocre![WAIT 5]\nThis name is like when you finally[WAIT 5]\nmeet a Shiny Pokémon in the wild—[WAIT 30]\nand then you knock it out with a[WAIT 5]\ncritical hit! Arrrghhh![WAIT 30]\nYup, that’s what “[VAR 0102(0002)]”[WAIT 5]\nsounds like to my ears.[WAIT 5]\nI see lots of drama for this one."
+  },
+  {
+    "index": 58,
+    "key": "ORAS_Game_0083_0058",
+    "original": "[VAR BE05(0001)]この　[VAR 0102(0002)]　という[WAIT 5]\nニックネームは[WAIT 5]\n[VAR 0100(0000)]さん　と[WAIT 5]\nあいしょうが　もういっぽ　ですなぁ[WAIT 30]\n……おたがい　わかりあうには[WAIT 5]\nいっそのこと　[VAR 0101(0001)]に[WAIT 5]\n[VAR 0100(0000)]　という[WAIT 5]\nニックネームを　つけてはどうかな[WAIT 30]\nまるで　じぶんのように[WAIT 5]\nポケモンのことが　わかるはずですなぁ",
+    "translation": "[VAR BE05(0001)]The name “[VAR 0102(0002)].”[WAIT 5]\nWell, [VAR 0100(0000)], I have to say[WAIT 5]\nthat nickname seems a bit lacking in[WAIT 5]\nthe love department, you know?[WAIT 30]\nIf you want to understand your[WAIT 5]\n[VAR 0101(0001)] a bit better,[WAIT 5]\nhow about renaming it[WAIT 5]\n“[VAR 0100(0000)]”?[WAIT 30]\nWith the same name, maybe you’d[WAIT 5]\nunderstand your Pokémon as much[WAIT 5]\nas you understand yourself!"
+  },
+  {
+    "index": 59,
+    "key": "ORAS_Game_0083_0059",
+    "original": "[VAR BE05(0001)]この　[VAR 0102(0002)]　という[WAIT 5]\nニックネームは[WAIT 5]\n[VAR 0100(0000)]さんと[WAIT 5]\nあいしょう　ばつぐん　ですなあ！[WAIT 30]\n……もう[WAIT 5]\nなんと　いいますか[WAIT 5]\n[VAR 0100(0000)]　と　[VAR 0102(0002)]が[WAIT 5]\nおぎないあって　いるといいますか[WAIT 5]\n[VAR 0102(0002)]　が　[VAR 0100(0000)]を[WAIT 5]\nささえていると　いいますか[WAIT 5]\n……わかりますかな！？[WAIT 5]\nわかって　くだされ！",
+    "translation": "[VAR BE05(0001)]The name “[VAR 0102(0002)]” really[WAIT 5]\ncaptures the love you have for your[WAIT 5]\nPokémon, [VAR 0100(0000)]![WAIT 30]\nMy, my...[WAIT 5]\nHow can I say this?[WAIT 5]\nIt’s like... It’s like, [VAR 0100(0000)],[WAIT 5]\n[VAR 0102(0002)] completes you.[WAIT 5]\n[VAR 0102(0002)] supports you a lot,[WAIT 5]\ndoesn’t it?[WAIT 5]\nYou have noticed that, right?[WAIT 5]\nYou’d better notice it!"
+  },
+  {
+    "index": 60,
+    "key": "ORAS_Game_0083_0060",
+    "original": "[VAR BE05(0001)]……この　ニックネームを[WAIT 5]\nきめるまでに　かんがえた　じかんは[WAIT 5]\nなんと　「[VAR 0203(0003,0000)]」びょう！[WAIT 30]\n[VAR 0100(0000)]さんは[WAIT 5]\nしんけんに　かんがえてましたなぁ",
+    "translation": "[VAR BE05(0001)]This nickname, well...[WAIT 5]\nYou did spend [VAR 0203(0003,002C)] second[VAR 1101(0003,0100)]s on[WAIT 5]\ndeciding it, so I guess that tells you[WAIT 5]\nall you need to know![WAIT 5]\n[VAR 0100(0000)], you really put a lot[WAIT 5]\ninto that name, didn’t you?"
+  },
+  {
+    "index": 61,
+    "key": "ORAS_Game_0083_0061",
+    "original": "[VAR BE05(0001)]それにしても　[VAR 0100(0000)]さんは[WAIT 5]\nなかなか　よいニックネームを[WAIT 5]\nおもいつき　ますな[WAIT 5]\nこれからも　[VAR 0102(0002)]を[WAIT 5]\nたいせつにして　ほしいですなあ[WAIT 30]\nそれでは　また[WAIT 5]\nごえんが　あれば",
+    "translation": "[VAR BE05(0001)]But you know, [VAR 0100(0000)], I’ve[WAIT 5]\ngot to say that you pick some fine[WAIT 5]\nnicknames for your Pokémon.[WAIT 5]\nI hope you’ll continue looking after[WAIT 5]\n[VAR 0102(0002)] with as much care[WAIT 5]\nas you clearly put into its name.[WAIT 30]\nI hope fate has it in store for us to[WAIT 5]\nmeet again!"
+  },
+  {
+    "index": 62,
+    "key": "ORAS_Game_0083_0062",
+    "original": "[VAR BE05(0001)]おにいさん「トレンドシュート！[WAIT 5]\nきょうも　りゅうこうの[WAIT 5]\nさいせんたんに　きりこむよ！",
+    "translation": "[VAR BE05(0001)]Li’l MC: Yo, everybody![WAIT 5]\nWelcome to Trend Shoot![WAIT 5]\nToday we’re gonna surf out again[WAIT 5]\non the new wave of what’s trending!"
+  },
+  {
+    "index": 63,
+    "key": "ORAS_Game_0083_0063",
+    "original": "[VAR BE05(0002)]おじさん「それはそれは[WAIT 5]\nなんとも　たのしみ　だなあ",
+    "translation": "[VAR BE05(0002)]Vet MC: Now that does sound like[WAIT 5]\nquite the fun trip! Let’s go!"
+  },
+  {
+    "index": 64,
+    "key": "ORAS_Game_0083_0064",
+    "original": "[VAR BE05(0001)]おにいさん「オーケッ！[WAIT 5]\nさぁ　いくぞー！[WAIT 30]\nどこの　トレンドを[WAIT 5]\nチェック　しちゃおうかな？",
+    "translation": "[VAR BE05(0001)]Li’l MC: OK![WAIT 5]\nOff we go![WAIT 30]\nHmm, where should we go[WAIT 5]\nto check the latest trends?"
+  },
+  {
+    "index": 65,
+    "key": "ORAS_Game_0083_0065",
+    "original": "[VAR BE05(0002)]おじさん「そうだなぁ[WAIT 5]\n[VAR 010E(0002)]　の　なかで[WAIT 5]\nなにが　はやってるか　しりたいなぁ",
+    "translation": "[VAR BE05(0002)]Vet MC: Good question.[WAIT 5]\nLet’s start by asking what has been[WAIT 5]\ntrending with the typical kind of[WAIT 5]\n[VAR 010E(0002)] we[WAIT 5]\nsee around Hoenn."
+  },
+  {
+    "index": 66,
+    "key": "ORAS_Game_0083_0066",
+    "original": "[VAR BE05(0001)]おにいさん「オーケッ！　オーケッ！[WAIT 5]\n[VAR 010E(0002)]と　いえば[WAIT 30]\n……そう！[WAIT 5]\nいわずとしれた　ゆうめいじん！[WAIT 5]\n[VAR 0100(0000)]　だよねー！[WAIT 5]\n[VAR 0100(0000)]に　きけば[WAIT 5]\nオール　バッチリさ！！",
+    "translation": "[VAR BE05(0001)]Li’l MC: OK, OK![WAIT 5]\nLet’s see. When I think of a typical[WAIT 5]\n[VAR 010E(0002)]...[WAIT 30]\nThat’s it![WAIT 5]\nOf course!\nThe one Trainer we all thought of,[WAIT 5]\nright? It’s gotta be [VAR 0100(0000)]![WAIT 5]\nIf we ask [VAR 0100(0000)], I’m sure[WAIT 5]\nwe’ll be on the real cusp of cool!"
+  },
+  {
+    "index": 67,
+    "key": "ORAS_Game_0083_0067",
+    "original": "[VAR BE05(0002)]おじさん「ほーう[WAIT 5]\nさすが　だな！",
+    "translation": "[VAR BE05(0002)]Vet MC: Ohhh![WAIT 5]\nWhat a hip idea!"
+  },
+  {
+    "index": 68,
+    "key": "ORAS_Game_0083_0068",
+    "original": "[VAR BE05(0001)]おにいさん「てなわけで[WAIT 5]\nさっそく　きいて　みたら……[WAIT 5]\n[VAR 0109(0003)]　スクールが　いま[WAIT 5]\nわだい　らしいんだよねー",
+    "translation": "[VAR BE05(0001)]Li’l MC: So then, lemme see...[WAIT 5]\nI went right ahead and asked, and...[WAIT 5]\nIt seems like[WAIT 5]\n[VAR 0109(0003)] schools are[WAIT 5]\nthe hottest thing around!"
+  },
+  {
+    "index": 69,
+    "key": "ORAS_Game_0083_0069",
+    "original": "[VAR BE05(0001)]おにいさん「てなわけで[WAIT 5]\nさっそく　きいて　みたら……[WAIT 5]\n[VAR 0109(0003)]　パーティが　いま[WAIT 5]\nアツイ　らしいんだよねー",
+    "translation": "[VAR BE05(0001)]Li’l MC: So then, lemme see...[WAIT 5]\nI went right ahead and asked, and...[WAIT 5]\nIt seems like[WAIT 5]\n[VAR 0109(0003)] parties are[WAIT 5]\nabsolutely on fire!"
+  },
+  {
+    "index": 70,
+    "key": "ORAS_Game_0083_0070",
+    "original": "[VAR BE05(0001)]おにいさん「てなわけで[WAIT 5]\nさっそく　きいて　みたら……[WAIT 5]\n[VAR 0109(0003)]　マスターが　いま[WAIT 5]\nみんなの　あこがれ　らしいんだよねー",
+    "translation": "[VAR BE05(0001)]Li’l MC: So then, lemme see...[WAIT 5]\nI went right ahead and asked, and...[WAIT 5]\nIt seems like[WAIT 5]\n[VAR 0109(0003)] masters are[WAIT 5]\nwhat everyone’s into now!"
+  },
+  {
+    "index": 71,
+    "key": "ORAS_Game_0083_0071",
+    "original": "[VAR BE05(0001)]おにいさん「てなわけで[WAIT 5]\nさっそく　きいて　みたら……[WAIT 5]\n[VAR 0109(0003)]　まつりが　いま[WAIT 5]\nもりあがってる　らしいんだよねー",
+    "translation": "[VAR BE05(0001)]Li’l MC: So then, lemme see...[WAIT 5]\nI went right ahead and asked, and...[WAIT 5]\nIt seems like[WAIT 5]\n[VAR 0109(0003)] festivals are[WAIT 5]\nwhat’s getting people pumped!"
+  },
+  {
+    "index": 72,
+    "key": "ORAS_Game_0083_0072",
+    "original": "[VAR BE05(0001)]おにいさん「てなわけで[WAIT 5]\nさっそく　きいて　みたら……[WAIT 5]\n[VAR 0109(0003)]　ダンスが　いま[WAIT 5]\nクール　らしいんだよねー",
+    "translation": "[VAR BE05(0001)]Li’l MC: So then, lemme see...[WAIT 5]\nI went right ahead and asked, and...[WAIT 5]\nIt seems like[WAIT 5]\n[VAR 0109(0003)] dances are[WAIT 5]\nthe real cool thing right now!"
+  },
+  {
+    "index": 73,
+    "key": "ORAS_Game_0083_0073",
+    "original": "[VAR BE05(0001)]おにいさん「てなわけで[WAIT 5]\nさっそく　きいて　みたら……[WAIT 5]\n[VAR 0109(0003)]　ソングが　いま[WAIT 5]\nランキング　１い　らしいんだよねー",
+    "translation": "[VAR BE05(0001)]Li’l MC: So then, lemme see...[WAIT 5]\nI went right ahead and asked, and...[WAIT 5]\nIt seems like [WAIT 5]\n[VAR 0109(0003)] songs[WAIT 5]\nare definitely number one!"
+  },
+  {
+    "index": 74,
+    "key": "ORAS_Game_0083_0074",
+    "original": "[VAR BE05(0001)]おにいさん「てなわけで[WAIT 5]\nさっそく　きいて　みたら……[WAIT 5]\n[VAR 0109(0003)]　コレクションが[WAIT 5]\nいま　ブーム　らしいんだよねー",
+    "translation": "[VAR BE05(0001)]Li’l MC: So then, lemme see...[WAIT 5]\nI went right ahead and asked, and...[WAIT 5]\nIt seems like[WAIT 5]\n[VAR 0109(0003)] collections[WAIT 5]\nare having a real boom right now!"
+  },
+  {
+    "index": 75,
+    "key": "ORAS_Game_0083_0075",
+    "original": "[VAR BE05(0001)]おにいさん「てなわけで[WAIT 5]\nさっそく　きいて　みたら……[WAIT 5]\n[VAR 0109(0003)]　クオリティを[WAIT 5]\nきわめるのが　いま[WAIT 5]\nシブい　らしいんだよねー",
+    "translation": "[VAR BE05(0001)]Li’l MC: So then, lemme see...[WAIT 5]\nI went right ahead and asked, and...[WAIT 5]\nIt seems like[WAIT 5]\n[VAR 0109(0003)] qualities are[WAIT 5]\nwhat’s real chill these days!"
+  },
+  {
+    "index": 76,
+    "key": "ORAS_Game_0083_0076",
+    "original": "[VAR BE05(0001)]おにいさん「てなわけで[WAIT 5]\nさっそく　きいて　みたら……[WAIT 5]\n[VAR 0109(0003)]　ハウスに　すむのが[WAIT 5]\nいま　ステータス　らしいんだよねー",
+    "translation": "[VAR BE05(0001)]Li’l MC: So then, lemme see...[WAIT 5]\nI went right ahead and asked, and...[WAIT 5]\nIt seems like living in[WAIT 5]\n[VAR 0109(0003)] houses[WAIT 5]\nis the best symbol of status!"
+  },
+  {
+    "index": 77,
+    "key": "ORAS_Game_0083_0077",
+    "original": "[VAR BE05(0001)]おにいさん「てなわけで[WAIT 5]\nさっそく　きいて　みたら……[WAIT 5]\n[VAR 0109(0003)]　ずかんを[WAIT 5]\nつくるのが　いま[WAIT 5]\nイケてる　らしいんだよねー",
+    "translation": "[VAR BE05(0001)]Li’l MC: So then, lemme see...[WAIT 5]\nI went right ahead and asked, and...[WAIT 5]\nIt seems like making[WAIT 5]\n[VAR 0109(0003)]-dexes[WAIT 5]\nis what’s really on fire!"
+  },
+  {
+    "index": 78,
+    "key": "ORAS_Game_0083_0078",
+    "original": "[VAR BE05(0002)]おじさん「ほほう[WAIT 5]\nおれも　その　スクール[WAIT 5]\nかよって　みるかな！[WAIT 30]\nところで　どんな　スクールなの",
+    "translation": "[VAR BE05(0002)]Vet MC: Ho ho![WAIT 5]\nMaybe I’ll check out one of those[WAIT 5]\nschools for myself![WAIT 30]\nBut what kind of schools are they?"
+  },
+  {
+    "index": 79,
+    "key": "ORAS_Game_0083_0079",
+    "original": "[VAR BE05(0002)]おじさん「ほほう[WAIT 5]\nおれも　その　パーティ[WAIT 5]\nひらいて　みるかな！[WAIT 30]\nところで　どんな　パーティなの",
+    "translation": "[VAR BE05(0002)]Vet MC: Ho ho![WAIT 5]\nMaybe I’ll have to hold one of those[WAIT 5]\nparties for myself![WAIT 30]\nBut what kind of parties are they?"
+  },
+  {
+    "index": 80,
+    "key": "ORAS_Game_0083_0080",
+    "original": "[VAR BE05(0002)]おじさん「ほほう[WAIT 5]\nおれも　その　マスター[WAIT 5]\nめざして　みるかな！[WAIT 30]\nところで　どんな　マスターなの",
+    "translation": "[VAR BE05(0002)]Vet MC: Ho ho![WAIT 5]\nMaybe I’ll try to become one of[WAIT 5]\nthose masters myself![WAIT 30]\nBut a master of what exactly?"
+  },
+  {
+    "index": 81,
+    "key": "ORAS_Game_0083_0081",
+    "original": "[VAR BE05(0002)]おじさん「ほほう[WAIT 5]\nおれも　その　まつりに[WAIT 5]\nでかけて　みるかな！[WAIT 30]\nところで　どんな　おまつりなの",
+    "translation": "[VAR BE05(0002)]Vet MC: Ho ho![WAIT 5]\nMaybe I’ll head out to visit one of[WAIT 5]\nthose festivals myself![WAIT 30]\nBut what kind of festivals are they?"
+  },
+  {
+    "index": 82,
+    "key": "ORAS_Game_0083_0082",
+    "original": "[VAR BE05(0002)]おじさん「ほほう[WAIT 5]\nおれも　その　ダンス[WAIT 5]\nおどって　みるかな！[WAIT 30]\nところで　どんな　ダンスなの",
+    "translation": "[VAR BE05(0002)]Vet MC: Ho ho![WAIT 5]\nMaybe I’ll try out some moves for[WAIT 5]\nmyself![WAIT 30]\nBut what kind of dances are they?"
+  },
+  {
+    "index": 83,
+    "key": "ORAS_Game_0083_0083",
+    "original": "[VAR BE05(0002)]おじさん「ほほう[WAIT 5]\nおれも　その　ソング[WAIT 5]\nうたって　みるかな！[WAIT 30]\nところで　どんな　うたなの",
+    "translation": "[VAR BE05(0002)]Vet MC: Ho ho![WAIT 5]\nMaybe I’ll try my own hand at one[WAIT 5]\nof those songs![WAIT 30]\nBut what kind of songs are they?"
+  },
+  {
+    "index": 84,
+    "key": "ORAS_Game_0083_0084",
+    "original": "[VAR BE05(0002)]おじさん「ほほう[WAIT 5]\nおれも　その　コレクション[WAIT 5]\nはじめて　みるかな！[WAIT 30]\nところで　コレクションして　どうするの",
+    "translation": "[VAR BE05(0002)]Vet MC: Ho ho![WAIT 5]\nMaybe I’ll start one of those trendy[WAIT 5]\ncollections for myself![WAIT 30]\nBut what are they collecting for?"
+  },
+  {
+    "index": 85,
+    "key": "ORAS_Game_0083_0085",
+    "original": "[VAR BE05(0002)]おじさん「ほほう[WAIT 5]\nおれも　その　クオリティ[WAIT 5]\nおいもとめて　みるかな！[WAIT 30]\nところで　どんな　クオリティなの",
+    "translation": "[VAR BE05(0002)]Vet MC: Ho ho![WAIT 5]\nMaybe I’ll pursue that kind of quality[WAIT 5]\nfor myself![WAIT 30]\nBut what kind of quality is it?"
+  },
+  {
+    "index": 86,
+    "key": "ORAS_Game_0083_0086",
+    "original": "[VAR BE05(0002)]おじさん「ほほう[WAIT 5]\nおれも　その　ハウスに[WAIT 5]\nリフォームして　みるかな！[WAIT 30]\nところで　どんな　ハウスなの",
+    "translation": "[VAR BE05(0002)]Vet MC: Ho ho![WAIT 5]\nMaybe I’ll try renovating one of[WAIT 5]\nthose houses myself![WAIT 30]\nBut what kind of houses are they?"
+  },
+  {
+    "index": 87,
+    "key": "ORAS_Game_0083_0087",
+    "original": "[VAR BE05(0002)]おじさん「ほほう[WAIT 5]\nポケモンずかんで　なしに？[WAIT 5]\nおれも　その　ずかんを[WAIT 5]\nあつめて　みるかな！[WAIT 30]\nところで　どういう　ずかんなの",
+    "translation": "[VAR BE05(0002)]Vet MC: Ho ho![WAIT 5]\nMaybe I’ll try to compile a dex like[WAIT 5]\nthat for myself![WAIT 30]\nBut what kind of dex is it?"
+  },
+  {
+    "index": 88,
+    "key": "ORAS_Game_0083_0088",
+    "original": "[VAR BE05(0001)]おにいさん「それは　やっぱり[WAIT 5]\nじぶんじしんの　めで[WAIT 5]\nたしかめて　みないとね！[WAIT 30]\nじゃあ　これから　ふたりで[WAIT 5]\nりゅうこう　スポットの[WAIT 5]\nムロタウンに　いって　みますか！",
+    "translation": "[VAR BE05(0001)]Li’l MC: That’s what I want to[WAIT 5]\nknow, too! Let’s see for ourselves![WAIT 30]\nWe’re off for that trendy town of[WAIT 5]\nDewford to find out more!"
+  },
+  {
+    "index": 89,
+    "key": "ORAS_Game_0083_0089",
+    "original": "[VAR BE05(0002)]おじさん「おお！[WAIT 5]\nこれで　おれも　[VAR 0100(0000)]の[WAIT 5]\nわだいに　ついて　いけちゃうな！",
+    "translation": "[VAR BE05(0002)]Vet MC: All right![WAIT 5]\nNow I’ll finally be able to be as cool[WAIT 5]\nas [VAR 0100(0000)], too!"
+  },
+  {
+    "index": 90,
+    "key": "ORAS_Game_0083_0090",
+    "original": "[VAR BE05(0001)]おにいさん「うーーん！[WAIT 5]\nトレンドシューット！[WAIT 30]\nこれを　みている　キミも[WAIT 5]\nりゅうこうの　ビッグウェーブに[WAIT 5]\nのりおくれるな！　バーイ！",
+    "translation": "[VAR BE05(0001)]Li’l MC: Sure you can![WAIT 5]\nThis has been Trend Shoot![WAIT 30]\nI hope none of you watching miss[WAIT 5]\nout on the next big wave of trends![WAIT 5]\nSee ya on the other side!"
+  },
+  {
+    "index": 91,
+    "key": "ORAS_Game_0083_0091",
+    "original": "[VAR BE05(0001)]『サーチでキャッチ！』[WAIT 5]\nポケモンと　トレーナーの　ステキな[WAIT 5]\nであいを　おはなし　しちゃうわ[WAIT 30]\nトレーナーの　[VAR 0100(0000)]さんは[WAIT 5]\n[VAR 0105(0001)]で\nかくれている　ポケモンを　みつけたの",
+    "translation": "[VAR BE05(0001)]“Search2Catch”![WAIT 5]\nIt’s the program where we cover[WAIT 5]\nthe amazing encounters that[WAIT 5]\nbring Pokémon to their Trainers![WAIT 30]\nA Trainer named [VAR 0100(0000)][WAIT 5]\nfound a hidden Pokémon[WAIT 5]\nin [VAR 0105(0001)]."
+  },
+  {
+    "index": 92,
+    "key": "ORAS_Game_0083_0092",
+    "original": "あたし　とっさに　おうえんしたわ！[WAIT 30]\n[VAR 0100(0000)]！[WAIT 5]\nあなたの　めのまえに[WAIT 5]\nかわいい　ポケモンが　いるわ！[WAIT 5]\nがんばって！[WAIT 5]\nであいは　もう　すぐそこよ！って……",
+    "translation": "I had my fingers crossed for h[VAR 1100(0000,0202)]imer![WAIT 30]\n[VAR 0100(0000)]![WAIT 5]\nThere’s a cute Pokémon right there[WAIT 5]\nin front of you! Do your best![WAIT 5]\nYour fated encounter is waiting!"
+  },
+  {
+    "index": 93,
+    "key": "ORAS_Game_0083_0093",
+    "original": "あたし　とっさに　おうえんしたわ！[WAIT 30]\n[VAR 0100(0000)]！[WAIT 5]\nあなたの　めのまえに[WAIT 5]\nステキな　ポケモンが　いるわ！[WAIT 5]\nがんばって！[WAIT 5]\nであいは　もう　すぐそこよ！って……",
+    "translation": "I had my fingers crossed for h[VAR 1100(0000,0202)]imer![WAIT 30]\n[VAR 0100(0000)]![WAIT 5]\nThere’s a lovely Pokémon right in[WAIT 5]\nfront of you! Do your best![WAIT 5]\nYour fated encounter is waiting!"
+  },
+  {
+    "index": 94,
+    "key": "ORAS_Game_0083_0094",
+    "original": "あたし　とっさに　おうえんしたわ！[WAIT 30]\n[VAR 0100(0000)]！[WAIT 5]\nあなたの　めのまえに[WAIT 5]\nすばらしい　ポケモンが　いるわ！[WAIT 5]\nがんばって！[WAIT 5]\nであいは　もう　すぐそこよ！って……",
+    "translation": "I had my fingers crossed for h[VAR 1100(0000,0202)]imer![WAIT 30]\n[VAR 0100(0000)]![WAIT 5]\nThere’s a great Pokémon right there[WAIT 5]\nin front of you! Do your best![WAIT 5]\nYour fated encounter is waiting!"
+  },
+  {
+    "index": 95,
+    "key": "ORAS_Game_0083_0095",
+    "original": "あたし　とっさに　おうえんしたわ！[WAIT 30]\n[VAR 0100(0000)]！[WAIT 5]\nあなたの　めのまえに[WAIT 5]\nレジェンドな　ポケモンが　いるわ！[WAIT 5]\nがんばって！[WAIT 5]\nであいは　もう　すぐそこよ！って……",
+    "translation": "I had my fingers crossed for h[VAR 1100(0000,0202)]imer![WAIT 30]\n[VAR 0100(0000)]![WAIT 5]\nThere’s an epic Pokémon right there[WAIT 5]\nin front of you! Do your best![WAIT 5]\nYour fated encounter is waiting!"
+  },
+  {
+    "index": 96,
+    "key": "ORAS_Game_0083_0096",
+    "original": "[VAR BE05(0001)][VAR 0100(0000)]さんの　しのびあしは[WAIT 5]\nうつくしく　かろやか　なの[WAIT 5]\nポケモンに　であうまで[WAIT 5]\n[VAR 0201(0004)]びょう　だった　かしら",
+    "translation": "[VAR BE05(0001)][VAR 0100(0000)]’s sneaky steps[WAIT 5]\nwere beautiful and light![WAIT 5]\nI think it only took [VAR 0201(0004)] second[VAR 1101(0004,0100)]s[WAIT 5]\nto reach that Pokémon!"
+  },
+  {
+    "index": 97,
+    "key": "ORAS_Game_0083_0097",
+    "original": "[VAR 0100(0000)]さんって　けっこう[WAIT 5]\nしんちょうな　タイプね[WAIT 30]\nゆーっくり　じかんを　かけて[WAIT 5]\nちかづいて　いったわ……",
+    "translation": "[VAR 0100(0000)] is quite the[WAIT 5]\ncautious one.[WAIT 30]\n[VAR 1100(0000,0201)]HShe’s taking h[VAR 1100(0000,0202)]iser time[WAIT 5]\nto approach slowly."
+  },
+  {
+    "index": 98,
+    "key": "ORAS_Game_0083_0098",
+    "original": "[VAR BE05(0001)]だけどね　[VAR 0100(0000)]さんたら[WAIT 5]\nそのまま　どこか　いっちゃったの！[WAIT 5]\n[VAR 0100(0000)]！[WAIT 5]\nああ　[VAR 0100(0000)]！[WAIT 5]\nなんて　あなたは　どんかんなの！[WAIT 5]\nしかいに　はいってたわよね？[WAIT 5]\nあの　キュートな[WAIT 5]\n[VAR 0101(0002)]の　すがた！[WAIT 5]\nあなたみたいな　トレーナーにかぎって[WAIT 5]\nであいが　ないとか　いうのだわ！[WAIT 5]\nあたし　ガッカリよ！",
+    "translation": "[VAR BE05(0001)]But then...[WAIT 5]\n[VAR 0100(0000)] walked right on by![WAIT 5]\n[VAR 0100(0000)]![WAIT 5]\nOh, [VAR 0100(0000)]![WAIT 5]\nHow blind are you?![WAIT 5]\nWasn’t it in your field of vision?[WAIT 5]\nCouldn’t you see[WAIT 5]\nthat cute [VAR 0101(0002)]?![WAIT 5]\nI bet you’re just the kind of Trainer[WAIT 5]\nwho complains about how they[WAIT 5]\ncan never meet new Pokémon![WAIT 5]\nI’m so disappointed!"
+  },
+  {
+    "index": 99,
+    "key": "ORAS_Game_0083_0099",
+    "original": "[VAR BE05(0001)]そしたらね　[VAR 0100(0000)]さん[WAIT 5]\nものすごーく[WAIT 5]\nゆっくり　あるくの！[WAIT 5]\nいっぽ　また　いっぽ……[WAIT 30]\n[VAR 0100(0000)]！[WAIT 5]\nしんちょう　すぎるわ！[WAIT 30]\n……だからよ[WAIT 5]\nだから！[WAIT 30]\nにげられちゃったの！[WAIT 5]\n[VAR 0101(0002)]の　うしろすがたを[WAIT 5]\nみおくる　[VAR 0100(0000)]さん……[WAIT 5]\nちょっと　かなしそう　だったわ",
+    "translation": "[VAR BE05(0001)]And so [VAR 0100(0000)][WAIT 5]\nwalked on[WAIT 5]\nincredibly slowly![WAIT 30]\nOne step...and then another...[WAIT 30]\n[VAR 0100(0000)][WAIT 5]\nis being so careful![WAIT 5]\nAnd that’s why...[WAIT 5]\nThat’s why...[WAIT 30]\nit got away![WAIT 5]\n[VAR 0100(0000)] looked a bit sad[WAIT 5]\nas [VAR 1100(0000,0100)]she watched the [VAR 0101(0002)][WAIT 5]\nfade into the distance."
+  },
+  {
+    "index": 100,
+    "key": "ORAS_Game_0083_0100",
+    "original": "[VAR BE05(0001)]そこで　Ｌｖ[VAR 0202(0003)]の[WAIT 5]\n[VAR 0101(0002)]と　であうのだけど……[WAIT 5]\nきょうれつな　アタックで[WAIT 5]\n[VAR 0101(0002)]を　おいはらったわ[WAIT 30]\nつよいトレーナーって　ステキだけど[WAIT 5]\nあいてに　もとめる　ハードルが[WAIT 5]\nあがっちゃうのよねー[WAIT 30]\nいつか　うんめいの　ポケモンと[WAIT 5]\nであえると　いいわね！",
+    "translation": "[VAR BE05(0001)]Then a Lv. [VAR 0202(0003)] [VAR 0101(0002)][WAIT 5]\nwas encountered...[WAIT 5]\nThe [VAR 0101(0002)] was driven[WAIT 5]\nback by a powerful attack, though![WAIT 30]\nBeing a strong Trainer is lovely,[WAIT 5]\nbut you end up expecting more[WAIT 5]\nfrom your opponents.[WAIT 30]\nHopefully we can all find that one[WAIT 5]\nspecial Pokémon someday!"
+  },
+  {
+    "index": 101,
+    "key": "ORAS_Game_0083_0101",
+    "original": "[VAR BE05(0001)]そこで　[VAR 0100(0000)]さんは[WAIT 5]\nＬｖ[VAR 0202(0003)]の　[VAR 0101(0002)]と[WAIT 5]\nうんめいの　であいを　するの！[WAIT 5]\nであった　しゅんかん[WAIT 5]\nおたがいが　もうメロメロ！[WAIT 30]\nボールにはいる　[VAR 0101(0002)]！[WAIT 5]\nとても　うれしそう　だったわ！",
+    "translation": "[VAR BE05(0001)]Then [VAR 0100(0000)] finally found[WAIT 5]\nthat one special[WAIT 5]\nLv. [VAR 0202(0003)] [VAR 0101(0002)]![WAIT 5]\nThey fell for each other[WAIT 5]\nthe moment they met![WAIT 30]\nThe [VAR 0101(0002)] looked so[WAIT 5]\nhappy going into the Poké Ball!"
+  },
+  {
+    "index": 102,
+    "key": "ORAS_Game_0083_0102",
+    "original": "[VAR BE05(0001)]そこで　Ｌｖ[VAR 0202(0003)]の[WAIT 5]\n[VAR 0101(0002)]と　であうのだけど……[WAIT 5]\nねつれつな　アタックに[WAIT 5]\nぎゃくに　やられちゃった　みたいね[WAIT 30]\nポケモンセンターに　むかって[WAIT 5]\nはしる　[VAR 0100(0000)]さん……[WAIT 5]\nちょっと　かなしそう　だったわ",
+    "translation": "[VAR BE05(0001)]Then [VAR 0100(0000)] met a[WAIT 5]\nLv. [VAR 0202(0003)] [VAR 0101(0002)].[WAIT 5]\nIt looks like our fearless Trainer[WAIT 5]\nwas driven back by a fierce attack![WAIT 30]\nSeeing [VAR 0100(0000)] run for the[WAIT 5]\nPokémon Center was a bit sad."
+  },
+  {
+    "index": 103,
+    "key": "ORAS_Game_0083_0103",
+    "original": "[VAR BE05(0001)]そこで[WAIT 5]\nＬｖ[VAR 0202(0003)]の　[VAR 0101(0002)]と[WAIT 5]\nであうの　だけど……！[WAIT 5]\n[VAR 0100(0000)]さん　にげちゃったの！[WAIT 30]\nあたし　がっかりだわ！[WAIT 5]\nポケモンは　けして　こわくない！[WAIT 5]\nあなたの　アタックを　まってるのよ！",
+    "translation": "[VAR BE05(0001)]Then [VAR 0100(0000)] finally found[WAIT 5]\nthat one special[WAIT 5]\nlevel [VAR 0202(0003)] [VAR 0101(0002)]![WAIT 5]\n[VAR 0100(0000)] ran away, though![WAIT 30]\nI was so disappointed![WAIT 5]\nPokémon are nothing to be scared[WAIT 5]\nof! They’re just waiting for you[WAIT 5]\nto approach them!"
+  },
+  {
+    "index": 104,
+    "key": "ORAS_Game_0083_0104",
+    "original": "[VAR BE05(0001)]そこで　[VAR 0100(0000)]さんは[WAIT 5]\nＬｖ[VAR 0202(0003)]の　[VAR 0101(0002)]と[WAIT 5]\nうんめいの　であいを　するの！[WAIT 5]\n……とはいえ　そう　おもったのは[WAIT 5]\n[VAR 0100(0000)]さん　だけ　だったのか[WAIT 5]\n[VAR 0101(0002)]と　きたら[WAIT 5]\nあっというまに　にげちゃったのよ！[WAIT 30]\nあたし　さすがに　かわいそうすぎて[WAIT 5]\nかけることばも　なかったわ……！[WAIT 5]",
+    "translation": "[VAR BE05(0001)]Then [VAR 0100(0000)] finally found[WAIT 5]\nthat one special[WAIT 5]\nLv. [VAR 0202(0003)] [VAR 0101(0002)]![WAIT 5]\nAlthough the only one who[WAIT 5]\nthought so might[WAIT 5]\nhave been [VAR 0100(0000)]![WAIT 5]\nThat [VAR 0101(0002)][WAIT 5]\nran away in flash![WAIT 30]\nOf course, I just felt so sorry for[WAIT 5]\nh[VAR 1100(0000,0202)]imer that I couldn’t find[WAIT 5]\nthe words to say."
+  },
+  {
+    "index": 105,
+    "key": "ORAS_Game_0083_0105",
+    "original": "[VAR BE05(0001)]というのが　ほんじつの[WAIT 5]\nであいの　おはなし……[WAIT 30]\nにちじょうに　かくれている[WAIT 5]\nステキな　であい[WAIT 5]\nあなたも　「ずかんナビ」で[WAIT 5]\nあらたな　であいを",
+    "translation": "[VAR BE05(0001)]That’s all for today’s stories[WAIT 5]\nof new encounters.[WAIT 30]\nBe sure to use the DexNav for[WAIT 5]\nmore lovely new encounters that[WAIT 5]\nare hiding in your everyday life."
+  },
+  {
+    "index": 106,
+    "key": "ORAS_Game_0083_0106",
+    "original": "[VAR BE05(0001)]『ねむれる　わざマシン』[WAIT 5]\nこの　ばんぐみは[WAIT 5]\nフレンドリィショップの　ていきょうで[WAIT 5]\nおおくりしますよ[WAIT 30]\n……さて　きょうの[WAIT 5]\nねむれる　わざマシンは[WAIT 60]\n……みえます[WAIT 5]\n……あの　えんばんの　かたち！[WAIT 5]\n「[VAR 0109(0001)]」！[WAIT 5]\nまだ　いちども　つかわれていない[WAIT 5]\n「[VAR 0109(0001)]」[WAIT 5]\n……これは[WAIT 5]\n[VAR 0100(0000)]さんの　バッグ？[WAIT 5]\nそのなかで　ねむっています[WAIT 5]\n「[VAR 0107(0003)]」の　わざマシンが[WAIT 5]\nめざめのときを　まっています[WAIT 30]\n「[VAR 0109(0002)]」……[WAIT 5]\n「[VAR 0107(0004)]」の　わざマシンは[WAIT 5]\nつかって　いるのに　なぜに？[WAIT 5]\nわざマシンは　なんかい[WAIT 5]\nつかっても　なくならないのに[WAIT 30]\n……では　さいごに[WAIT 5]\nめざめのことばを　おつたえします！",
+    "translation": "[VAR BE05(0001)]This episode of TM Treasures[WAIT 5]\nis brought to you by Poké Mart.[WAIT 30]\nToday’s TM Treasure is...[WAIT 60]\nThere it is![WAIT 5]\nThat disc shape![WAIT 5]\nIt’s [VAR 0109(0001)]![WAIT 5]\nIt hasn’t even been used once.[WAIT 5]\n[VAR 0109(0001)]...[WAIT 5]\nIs this [VAR 0100(0000)]’s Bag?[WAIT 5]\nThe TM for [VAR 0107(0003)][WAIT 5]\nslumbers inside the Bag[WAIT 5]\njust waiting to be awakened.[WAIT 30]\n[VAR 0109(0002)], the TM for[WAIT 5]\n[VAR 0107(0004)], has been[WAIT 5]\nused though, so why?![WAIT 5]\nTMs can be used as many times[WAIT 5]\nas you like![WAIT 30]\nBefore we go, we’ll teach you[WAIT 5]\nthe words to wake it up!"
+  },
+  {
+    "index": 107,
+    "key": "ORAS_Game_0083_0107",
+    "original": "[VAR BE05(0001)]「わざマシンは……[WAIT 5]\n　かざりじゃ　ないのよ！」[WAIT 30]\nそれでは……",
+    "translation": "[VAR BE05(0001)]TMs...[WAIT 5]\naren’t just for show![WAIT 30]\nThank you."
+  },
+  {
+    "index": 108,
+    "key": "ORAS_Game_0083_0108",
+    "original": "[VAR BE05(0001)]「わざマシンはね……[WAIT 5]\n　つかって　なんぼよ！」[WAIT 30]\nそれでは……",
+    "translation": "[VAR BE05(0001)]TMs...[WAIT 5]\nare worthless if you don’t use them![WAIT 30]\nThank you."
+  },
+  {
+    "index": 109,
+    "key": "ORAS_Game_0083_0109",
+    "original": "[VAR BE05(0001)]「つかわない　わざマシンは……[WAIT 5]\n　ただの　いたきれよ！」[WAIT 30]\nそれでは……",
+    "translation": "[VAR BE05(0001)]TMs you don’t use...[WAIT 5]\nare just like scrap wood![WAIT 30]\nThank you."
+  },
+  {
+    "index": 110,
+    "key": "ORAS_Game_0083_0110",
+    "original": "[VAR BE05(0001)]「あなたの　わざマシン……[WAIT 5]\n　ないてるわ！」[WAIT 30]\nそれでは……",
+    "translation": "[VAR BE05(0001)]Your TMs...[WAIT 5]\nare crying![WAIT 30]\nThank you."
+  },
+  {
+    "index": 111,
+    "key": "ORAS_Game_0083_0111",
+    "original": "[VAR BE05(0001)]「つかわにゃ　ソン　ソン！[WAIT 5]\n　わざマシン！」[WAIT 30]\nそれでは……",
+    "translation": "[VAR BE05(0001)]TMs...[WAIT 5]\nYou’re missing out[WAIT 5]\nif you don’t use ’em![WAIT 30]\nThank you."
+  },
+  {
+    "index": 112,
+    "key": "ORAS_Game_0083_0112",
+    "original": "[VAR BE05(0001)]みんなぁー！　トレーナーを[WAIT 5]\nあいして　いるかーい！[WAIT 5]\n『トレーナーラブ！』はじまるぜーっ！[WAIT 5]\nじゃあ　オレが　みつけた[WAIT 5]\nトレーナーラバーを　きょうも[WAIT 5]\nしょうかい　するぜーっ！[WAIT 5]\nきょう　しょうかい　するのは[WAIT 5]\n[VAR 0100(0000)]さん！[WAIT 5]\nトレーナーアイを　つかって[WAIT 5]\n[VAR 0203(0001,0000)]かいも[WAIT 5]\nおんなじ　トレーナーと[WAIT 5]\nたたかってるん　だぜー！[WAIT 5]\nそのあいてとはー！[WAIT 5]\n……[WAIT 30]\n[VAR 010E(0002)]の[WAIT 5]\n[VAR 0100(0003)]だー！[WAIT 5]\nしかし　[VAR 0100(0000)]さん　よー！[WAIT 5]\nなんで　このトレーナーを[WAIT 5]\nあいてに　えらんだんだい？[WAIT 30]\nやっぱり　それは[WAIT 30]\nラブ！！[WAIT 60]\nだよな！[WAIT 5]\nみんなも　どんどん[WAIT 5]\nマップナビを　つかって[WAIT 5]\nトレーナーを[WAIT 5]\nアイしちゃってくれよ！",
+    "translation": "[VAR BE05(0001)]Everybody out there,[WAIT 5]\nget excited if you love Trainers![WAIT 5]\nTrainer × Trainer starts now![WAIT 5]\nToday, I’m bringing you another[WAIT 5]\nTrainer lover I found recently![WAIT 5]\nSo without further ado,[WAIT 5]\nhere’s [VAR 0100(0000)]![WAIT 5]\n[VAR 1100(0000,0201)]HShe has used Trainer’s Eye[WAIT 5]\nto battle the same Trainer[WAIT 5]\n[VAR 0203(0001,002C)] time[VAR 1101(0001,0100)]s![WAIT 5]\nJust who was that opponent?![WAIT 30]\nThe [VAR 010E(0002)][WAIT 5]\n[VAR 0100(0003)]![WAIT 5]\nBut why this Trainer?[WAIT 30]\nYou know what it must be...[WAIT 30]\nLove![WAIT 60]\nIt’s gotta be![WAIT 5]\nEverybody out there, keep on usin’[WAIT 5]\nthat AreaNav to love those Trainers!"
+  },
+  {
+    "index": 113,
+    "key": "ORAS_Game_0083_0113",
+    "original": "[VAR BE05(0001)]みんなぁー！　トレーナーを[WAIT 5]\nあいして　いるかーい！[WAIT 5]\n『トレーナーラブ！』はじまるぜーっ！[WAIT 5]\nじゃあ　オレが　みつけた[WAIT 5]\nトレーナーラバーを　きょうも[WAIT 5]\nしょうかい　するぜーっ！[WAIT 5]\nきょう　しょうかい　するのは[WAIT 5]\n[VAR 0100(0000)]さん！[WAIT 5]\nトレーナーアイを　つかって[WAIT 5]\n[VAR 0203(0001,0000)]かいも[WAIT 5]\nおんなじ　トレーナーと[WAIT 5]\nたたかってるん　だぜー！[WAIT 5]\nそのあいてとはー！[WAIT 5]\n……[WAIT 30]\n[VAR 010E(0002)]の[WAIT 5]\n[VAR 0100(0003)]だー！[WAIT 5]\nしかし　[VAR 0100(0000)]さん　よー！[WAIT 5]\nなんで　このトレーナーを[WAIT 5]\nあいてに　えらんだんだい？[WAIT 30]\nやっぱり　それは[WAIT 30]\nラブ！！[WAIT 60]\nだよな！[WAIT 5]\nみんなも　どんどん[WAIT 5]\nマップナビを　つかって[WAIT 5]\nトレーナーを[WAIT 5]\nアイしちゃってくれよ！",
+    "translation": "[VAR BE05(0001)]Everybody out there,[WAIT 5]\nget excited if you love Trainers![WAIT 5]\nTrainer × Trainer starts now![WAIT 5]\nToday, I’m bringing you another[WAIT 5]\nlover of Trainers I found recently![WAIT 5]\nSo without further ado,[WAIT 5]\nhere’s [VAR 0100(0000)]![WAIT 5]\n[VAR 1100(0000,0201)]HShe has used Trainer’s Eye[WAIT 5]\nto battle the same Trainer[WAIT 5]\n[VAR 0203(0001,002C)] time[VAR 1101(0001,0100)]s![WAIT 5]\nJust who was that opponent?![WAIT 30]\nThe [VAR 010E(0002)][WAIT 5]\n[VAR 0100(0003)]![WAIT 5]\nBut why this Trainer?[WAIT 30]\nYou know what it must be...[WAIT 30]\nLove![WAIT 60]\nIt’s gotta be![WAIT 5]\nEverybody out there, keep on usin’[WAIT 5]\nthat AreaNav to love those Trainers!"
+  },
+  {
+    "index": 114,
+    "key": "ORAS_Game_0083_0114",
+    "original": "[VAR BE05(0001)]たとえ　ひのなか　みずのなか……[WAIT 30]\n『とつげき　ひみつきち！』[WAIT 5]\nの　じかんです！[WAIT 5]\nこんかい　ひみつきちを[WAIT 5]\nみつけたのはー……[WAIT 30]\n[VAR 0105(0001)]！[WAIT 5]\nあの　がけに　できた　あな[WAIT 5]\nどこから　どうみても[WAIT 5]\nひ・み・つ・き・ち！[WAIT 5]\nさっそく　とつげきっ！[WAIT 5]\nこんにちは！[WAIT 5]\nお！　でてきたのは[WAIT 5]\n[VAR 0100(0000)]さん！[WAIT 5]\nさっそくですが　インタビュー！[WAIT 30]\n……なるほど　なるほど！[WAIT 5]\n……それで　ひみつきちを[WAIT 5]\n……ひとことで　あらわすなら！[WAIT 30]\n「[VAR 01A9(0002)]」！[WAIT 5]\nかっこいいー！！[WAIT 30]\n……おーっと[WAIT 5]\nもうこんな　じかんっ！[WAIT 5]\nわたしの　マップナビが　あらたな[WAIT 5]\nひみつきちを　キャッチしたわ！[WAIT 5]\nあなたも　[VAR 0105(0001)]の[WAIT 5]\n[VAR 0100(0000)]さんの　きちへ[WAIT 5]\nとつげき！　とつげき！",
+    "translation": "[VAR BE05(0001)]There’s no mountain too high[WAIT 5]\nnor river too wide to stop us on[WAIT 30]\nSecret Base Crashers![WAIT 5]\nToday’s Secret Base was found in...[WAIT 30]\n[VAR 0105(0001)]![WAIT 5]\nThat hole in the cliff over there,[WAIT 5]\nno matter how you look at it,[WAIT 5]\nmust be a Secret Base![WAIT 5]\nLet’s go ahead and crash it![WAIT 5]\nHello![WAIT 5]\nOh! Someone’s coming out.[WAIT 5]\nIt’s [VAR 0100(0000)]![WAIT 5]\nLet’s jump right into our interview![WAIT 30]\nI see. I see.[WAIT 5]\nAnd if you were to sum up[WAIT 5]\nyour Secret Base in one phrase...[WAIT 30]\n[VAR 01A9(0002)]?![WAIT 5]\nThat’s so cool![WAIT 30]\nOh my![WAIT 5]\nWould you look at the time?[WAIT 5]\nMy AreaNav found a new[WAIT 5]\nSecret Base![WAIT 5]\nWhy don’t you come crash[WAIT 5]\n[VAR 0100(0000)]’s base by[WAIT 5]\n[VAR 0105(0001)], too?!"
+  },
+  {
+    "index": 115,
+    "key": "ORAS_Game_0083_0115",
+    "original": "[VAR BE05(0001)]たとえ　ひのなか　みずのなか……[WAIT 30]\n『とつげき　ひみつきち！』[WAIT 5]\nの　じかんです！[WAIT 5]\nこんかい　ひみつきちを[WAIT 5]\nみつけたのはー……[WAIT 30]\n[VAR 0105(0001)]！[WAIT 5]\nあの　きから　たれた　ツル[WAIT 5]\nどこから　どうみても[WAIT 5]\nひ・み・つ・き・ち！[WAIT 5]\nさっそく　とつげきっ！[WAIT 5]\nこんにちは！[WAIT 5]\nお！　でてきたのは[WAIT 5]\n[VAR 0100(0000)]さん！[WAIT 5]\nさっそくですが　インタビュー！[WAIT 30]\n……なるほど　なるほど！[WAIT 5]\n……それで　ひみつきちを[WAIT 5]\n……ひとことで　あらわすなら！[WAIT 30]\n「[VAR 01A9(0002)]」！[WAIT 5]\nかっこいいー！！[WAIT 30]\n……おーっと[WAIT 5]\nもうこんな　じかんっ！[WAIT 5]\nわたしの　マップナビが　あらたな[WAIT 5]\nひみつきちを　キャッチしたわ！[WAIT 5]\nあなたも　[VAR 0105(0001)]の[WAIT 5]\n[VAR 0100(0000)]さんの　きちへ[WAIT 5]\nとつげき！　とつげき！",
+    "translation": "[VAR BE05(0001)]There’s no mountain too high,[WAIT 5]\nnor river too wide, to stop us on[WAIT 30]\nSecret Base Crashers![WAIT 5]\nToday’s Secret Base was found in...[WAIT 30]\n[VAR 0105(0001)]![WAIT 5]\nThose vines hanging from[WAIT 5]\nthat tree over there...[WAIT 5]\nNo matter how you see this scene,[WAIT 5]\nit must be a Secret Base![WAIT 5]\nLet’s go ahead and crash it![WAIT 5]\nHello![WAIT 5]\nOh! Someone’s coming out.[WAIT 5]\nIt’s [VAR 0100(0000)]![WAIT 5]\nLet’s jump right into our interview![WAIT 30]\nI see. I see.[WAIT 5]\nAnd if you were to sum up[WAIT 5]\nyour Secret Base in one phrase...[WAIT 30]\n[VAR 01A9(0002)]?![WAIT 5]\nThat’s so cool![WAIT 30]\nOh my![WAIT 5]\nWould you look at the time?[WAIT 5]\nMy AreaNav found a new[WAIT 5]\nSecret Base![WAIT 5]\nWhy don’t you come crash[WAIT 5]\n[VAR 0100(0000)]’s base by[WAIT 5]\n[VAR 0105(0001)], too?!"
+  },
+  {
+    "index": 116,
+    "key": "ORAS_Game_0083_0116",
+    "original": "[VAR BE05(0001)]たとえ　ひのなか　みずのなか……[WAIT 30]\n『とつげき　ひみつきち！』[WAIT 5]\nの　じかんです！[WAIT 5]\nこんかい　ひみつきちを[WAIT 5]\nみつけたのはー……[WAIT 30]\n[VAR 0105(0001)]！[WAIT 5]\nあの　くさに　あいた　あな[WAIT 5]\nどこから　どうみても[WAIT 5]\nひ・み・つ・き・ち！[WAIT 5]\nさっそく　とつげきっ！[WAIT 5]\nこんにちは！[WAIT 5]\nお！　でてきたのは[WAIT 5]\n[VAR 0100(0000)]さん！[WAIT 5]\nさっそくですが　インタビュー！[WAIT 30]\n……なるほど　なるほど！[WAIT 5]\n……それで　ひみつきちを[WAIT 5]\n……ひとことで　あらわすなら！[WAIT 30]\n「[VAR 01A9(0002)]」！[WAIT 5]\nかっこいいー！！[WAIT 30]\n……おーっと[WAIT 5]\nもうこんな　じかんっ！[WAIT 5]\nわたしの　マップナビが　あらたな[WAIT 5]\nひみつきちを　キャッチしたわ！[WAIT 5]\nあなたも　[VAR 0105(0001)]の[WAIT 5]\n[VAR 0100(0000)]さんの　きちへ[WAIT 5]\nとつげき！　とつげき！",
+    "translation": "[VAR BE05(0001)]There’s no mountain too high,[WAIT 5]\nnor river too wide, to stop us on[WAIT 30]\nSecret Base Crashers![WAIT 5]\nToday’s Secret Base was found in...[WAIT 30]\n[VAR 0105(0001)]![WAIT 5]\nThat clump of grass over there...[WAIT 5]\nNo matter how you look at it,[WAIT 5]\nit must be a Secret Base![WAIT 5]\nLet’s go ahead and crash it![WAIT 5]\nHello![WAIT 5]\nOh! Someone’s coming out.[WAIT 5]\nIt’s [VAR 0100(0000)]![WAIT 5]\nLet’s jump right into our interview![WAIT 30]\nI see. I see.[WAIT 5]\nAnd if you were to sum up[WAIT 5]\nyour Secret Base in one phrase...[WAIT 30]\n[VAR 01A9(0002)]?![WAIT 5]\nThat’s so cool![WAIT 30]\nOh my![WAIT 5]\nWould you look at the time?[WAIT 5]\nMy AreaNav found a new[WAIT 5]\nSecret Base![WAIT 5]\nWhy don’t you come crash[WAIT 5]\n[VAR 0100(0000)]’s base by[WAIT 5]\n[VAR 0105(0001)], too?!"
+  },
+  {
+    "index": 117,
+    "key": "ORAS_Game_0083_0117",
+    "original": "[VAR BE05(0001)]しかい「さー　はじまりました[WAIT 5]\n『てにいれろ！　ハタゲッター』[WAIT 30]\nホウエンで　いちだいブームを[WAIT 5]\nまきおこしている　ハタゲッター！[WAIT 5]\nみなが　ハタマスターを　めざし[WAIT 5]\nきょうも　きそいあって　います！",
+    "translation": "[VAR BE05(0001)]Host: It’s once again time for[WAIT 5]\nThe Great Flag Hunter![WAIT 30]\nFlag hunting is creating quite a[WAIT 5]\nsensation here in Hoenn.[WAIT 5]\nEveryone’s competing again today[WAIT 5]\nto be the Flag Master!"
+  },
+  {
+    "index": 118,
+    "key": "ORAS_Game_0083_0118",
+    "original": "[VAR BE05(0002)]かいせつしゃ「いやー[WAIT 5]\nハタ　あつめたいですねー",
+    "translation": "[VAR BE05(0002)]Commentator: I sure would like[WAIT 5]\nto collect some flags."
+  },
+  {
+    "index": 119,
+    "key": "ORAS_Game_0083_0119",
+    "original": "[VAR BE05(0001)]しかい「……さーて[WAIT 5]\nきょうの　ハタゲッターは[WAIT 5]\nおっと　いままさに　だれかの[WAIT 5]\nひみつきちに　はいろうとする……[WAIT 5]\n[VAR 0100(0000)]さんだー！",
+    "translation": "[VAR BE05(0001)]Host: Very well then![WAIT 5]\nToday’s flag hunter is just about[WAIT 5]\nto actually enter someone’s[WAIT 5]\nSecret Base.[WAIT 5]\nIt’s [VAR 0100(0000)]!"
+  },
+  {
+    "index": 120,
+    "key": "ORAS_Game_0083_0120",
+    "original": "[VAR BE05(0002)]かいせつしゃ「いいですよー",
+    "translation": "[VAR BE05(0002)]Commentator: This is nice."
+  },
+  {
+    "index": 121,
+    "key": "ORAS_Game_0083_0121",
+    "original": "[VAR BE05(0001)]しかい「お！　[VAR 0100(0000)]さん[WAIT 5]\n[VAR 0100(0001)]さんの　きちに[WAIT 5]\nいま　はいったー！[WAIT 5]\nカウント　かいし！[WAIT 30]\n……[WAIT 5]\n……　……　……[WAIT 5]\n……　……　とった！？[WAIT 5]\nいま　ハタを　とりましたー！",
+    "translation": "[VAR BE05(0001)]Host: Oh! [VAR 0100(0000)][WAIT 5]\njust went inside [VAR 0100(0001)]’s[WAIT 5]\nSecret Base![WAIT 5]\nStart the timer![WAIT 30]\n...[WAIT 5]\nDid [VAR 1100(0000,0100)]she get it?![WAIT 5]\n[VAR 1100(0000,0201)]HShe just got the flag!"
+  },
+  {
+    "index": 122,
+    "key": "ORAS_Game_0083_0122",
+    "original": "[VAR BE05(0002)]かいせつしゃ「とりましたねー",
+    "translation": "[VAR BE05(0002)]Commentator: Yes indeed."
+  },
+  {
+    "index": 123,
+    "key": "ORAS_Game_0083_0123",
+    "original": "[VAR BE05(0001)]しかい「ハタとりタイムは[WAIT 5]\nなんと　[VAR 0203(0002,0000)]びょう！",
+    "translation": "[VAR BE05(0001)]Host: That flag was taken in an[WAIT 5]\nunbelievable time: [VAR 0203(0002,002C)] second[VAR 1101(0002,0100)]s!"
+  },
+  {
+    "index": 124,
+    "key": "ORAS_Game_0083_0124",
+    "original": "[VAR BE05(0002)]とちゅう　[VAR 0201(0003)]かいも[WAIT 5]\nまわりに　きを　とられて[WAIT 5]\nじかんが　たって　しまったのは[WAIT 5]\nおしかったですねー",
+    "translation": "[VAR BE05(0002)]Our Trainer was distracted[WAIT 5]\nby the surroundings [VAR 0201(0003)] time[VAR 1101(0003,0100)]s,[WAIT 5]\nresulting in an unfortunate time loss."
+  },
+  {
+    "index": 125,
+    "key": "ORAS_Game_0083_0125",
+    "original": "[VAR BE05(0002)]トレーナーも　[VAR 0201(0004)]かい[WAIT 5]\nたおしてました　からねー",
+    "translation": "[VAR BE05(0002)][VAR 0201(0004)] Trainer[VAR 1101(0004,0604)] wass were defeated[WAIT 5]\nalong the way."
+  },
+  {
+    "index": 126,
+    "key": "ORAS_Game_0083_0126",
+    "original": "[VAR BE05(0001)]いやー　[VAR 0100(0000)]さん[WAIT 5]\nみせてくれました！[WAIT 5]\nみなさんも　ぜひ！　ひみつきちで[WAIT 5]\nハタゲッター　してみてくださいね！",
+    "translation": "[VAR BE05(0001)]Well, [VAR 0100(0000)] really[WAIT 5]\nput on a show for us today![WAIT 5]\nEveryone at home, how about trying[WAIT 5]\nto be the next to be called[WAIT 5]\nthe Great Flag Hunter?"
+  },
+  {
+    "index": 127,
+    "key": "ORAS_Game_0083_0127",
+    "original": "[VAR BE05(0002)]かいせつしゃ「いやー[WAIT 5]\nハタ　あつめたいですねー",
+    "translation": "[VAR BE05(0002)]Commentator: I sure would like[WAIT 5]\nto collect some flags."
+  },
+  {
+    "index": 128,
+    "key": "ORAS_Game_0083_0128",
+    "original": "[VAR BE05(0001)]しかい「ダウジングで　みつける[WAIT 5]\nちいさな　しあわせ……[WAIT 30]\n『シャル　ウィ　ダウジング』の[WAIT 5]\nおじかんが　やって　まいりました",
+    "translation": "[VAR BE05(0001)]Host: It’s time once again to find[WAIT 5]\nthat little bit of happiness on...[WAIT 30]\nShall We Dowse?"
+  },
+  {
+    "index": 129,
+    "key": "ORAS_Game_0083_0129",
+    "original": "[VAR BE05(0000)]かんきゃく「パチパチ　パチパチ",
+    "translation": "[VAR BE05(0000)]Audience: (Applause)"
+  },
+  {
+    "index": 130,
+    "key": "ORAS_Game_0083_0130",
+    "original": "[VAR BE05(0001)]しかい「きょうも　きてますよ！[WAIT 5]\nダウジングたいけん！[WAIT 5]\n[VAR 0100(0000)]さんはね[WAIT 5]\nダウジングマシンを　もう[WAIT 5]\n[VAR 0204(0002,0000)]かいもね[WAIT 5]\nおつかいなんですが[WAIT 5]\nこないだ　なんと　[VAR 0109(0001)]を[WAIT 5]\nみつけた　らしいんですよ！",
+    "translation": "[VAR BE05(0001)]Host: Today, we’re bringing you[WAIT 5]\nyet another Dowsing experience![WAIT 5]\n[VAR 0100(0000)] has used h[VAR 1100(0000,0202)]iser[WAIT 5]\nDowsing Machine [VAR 0204(0002,002C)] time[VAR 1101(0002,0100)]s![WAIT 5]\nAmazingly [VAR 1100(0000,0100)]she recently found[WAIT 5]\n[VAR 1302(0001)][VAR 0109(0001)]!"
+  },
+  {
+    "index": 131,
+    "key": "ORAS_Game_0083_0131",
+    "original": "[VAR BE05(0000)]かんきゃく「ほー！[WAIT 5]\nかんきゃく「すごいな",
+    "translation": "[VAR BE05(0000)]Audience member: Oh![WAIT 5]\nAudience member: Awesome!"
+  },
+  {
+    "index": 132,
+    "key": "ORAS_Game_0083_0132",
+    "original": "[VAR BE05(0001)]しかい「しかも　[VAR 0100(0000)]さん！[WAIT 5]\nそのあと　すぐに　こいびとが[WAIT 5]\nできちゃった　らしいんです！",
+    "translation": "[VAR BE05(0001)]Host: What’s more, just after that[WAIT 5]\n[VAR 0100(0000)] found a [VAR 1100(0000,0304)]girlboyfriend!"
+  },
+  {
+    "index": 133,
+    "key": "ORAS_Game_0083_0133",
+    "original": "[VAR BE05(0001)]しかい「しかも　[VAR 0100(0000)]さん！[WAIT 5]\nそのひから　なんだか[WAIT 5]\nからだの　ちょうしが[WAIT 5]\nいい　みたいなんですよね！",
+    "translation": "[VAR BE05(0001)]Host: What’s more, from that day[WAIT 5]\non, apparently [VAR 0100(0000)]’s[WAIT 5]\nhealth greatly improved!"
+  },
+  {
+    "index": 134,
+    "key": "ORAS_Game_0083_0134",
+    "original": "[VAR BE05(0001)]しかい「しかも　[VAR 0100(0000)]さん！[WAIT 5]\nそのときから　なぜか[WAIT 5]\nきゅうに　モテモテに　なっちゃって[WAIT 5]\nたいへんみたい！",
+    "translation": "[VAR BE05(0001)]Host: What’s more, from then on[WAIT 5]\n[VAR 0100(0000)] became so popular[WAIT 5]\nwith the [VAR 1100(0000,0505)]ladiefellas that it[WAIT 5]\nhas become a problem!"
+  },
+  {
+    "index": 135,
+    "key": "ORAS_Game_0083_0135",
+    "original": "[VAR BE05(0000)]かんきゃく「ざわ　ざわ[WAIT 5]\nかんきゃく「えーっ！　そんな！？",
+    "translation": "[VAR BE05(0000)]Audience member: (Murmur murmur)[WAIT 5]\nAudience member: Just like that?!"
+  },
+  {
+    "index": 136,
+    "key": "ORAS_Game_0083_0136",
+    "original": "[VAR BE05(0001)]しかい「いやあ　うらやましい！[WAIT 5]\nこれも　ダウジングの　おかげですね！",
+    "translation": "[VAR BE05(0001)]Host: Well I, for one, am jealous![WAIT 5]\nThis, too, is all thanks[WAIT 5]\nto the Dowsing Machine!"
+  },
+  {
+    "index": 137,
+    "key": "ORAS_Game_0083_0137",
+    "original": "[VAR BE05(0000)]かんきゃく「わー　わー[WAIT 5]\nかんきゃく「おれも　やるぞ！",
+    "translation": "[VAR BE05(0000)]Audience member: Wow! Wow![WAIT 5]\nAudience member: I’ll do that, too![WAIT 5]"
+  },
+  {
+    "index": 138,
+    "key": "ORAS_Game_0083_0138",
+    "original": "[VAR BE05(0001)]しかい「テレビを　ごらんのあなた！[WAIT 5]\nあなたも　ちいさな　しあわせ[WAIT 5]\nダウジングで　みつけて　みませんか？[WAIT 30]\nそれでは　また！",
+    "translation": "[VAR BE05(0001)]Host: All of you[WAIT 5]\nout there in TV land,[WAIT 5]\nwouldn’t you like to find[WAIT 5]\na little happiness of your own[WAIT 5]\nwith a Dowsing Machine?[WAIT 30]\nSee you next time!"
+  },
+  {
+    "index": 139,
+    "key": "ORAS_Game_0083_0139",
+    "original": "[VAR BE05(0001)]ぼくたち！[WAIT 5]\nポケモン　だいすきクラブ！[WAIT 5]\nりゃくして『ぼくポケ！』[WAIT 30]\nはい　はじまりました！[WAIT 5]\nじゃあ　きょうは[WAIT 5]\nポケモンアンケートの　コーナーから！[WAIT 5]\nきょうは　どんな　はなしが[WAIT 5]\nとびだして　くるのでしょうか！？[WAIT 30]\nさて　きょうの　はなしは？[WAIT 30]\n……これだ！[WAIT 5]\n[VAR 0101(0001)]に　ついて[WAIT 5]\n[VAR 0100(0000)]さんの　おてがみだー[WAIT 5]\nどれだけ　[VAR 0101(0001)]への[WAIT 5]\nあつい　おもいが　かいてあるか[WAIT 5]\nよませて　もらいましょう！[WAIT 5]\nえーと……[WAIT 60]\n[VAR 01AB(0003)][WAIT 60]\nおー！　なんて[WAIT 5]\nすばらしい　てがみなんだ！[WAIT 5]\nきにいったから　もういちど！[WAIT 30]\n[VAR 01AB(0003)][WAIT 30]\nグッと　こころに[WAIT 5]\nつたわってくるね！[WAIT 5]\n……この　てがみ[WAIT 5]\nじぶんてきには[WAIT 5]\n[VAR 0201(0004)]てん[WAIT 5]\nていう　かんじかなー！[WAIT 30]\nつぎも　いい　てがみをよろしく[WAIT 5]\n[VAR 0100(0000)]さん！[WAIT 5]\nおっと　もう　こんなじかんだ！[WAIT 5]\nそれでは　また　じかい[WAIT 5]\nみなさま　おあい　しましょう！",
+    "translation": "[VAR BE05(0001)]We’re the Pokémon Fan Club,[WAIT 5]\notherwise known as the Poké Fans![WAIT 30]\nOK, let’s get started![WAIT 5]\nToday, we have responses to our[WAIT 5]\nrecent Pokémon survey[WAIT 5]\nfrom you, the viewers![WAIT 5]\nJust what sorts of stories[WAIT 5]\nwill we hear today?![WAIT 30]\nLet’s see what we’ve got![WAIT 30]\nThis is the one! It’s an[WAIT 5]\ninterview from [VAR 0100(0000)][WAIT 5]\nabout [VAR 0101(0001)]![WAIT 5]\nLet’s learn just how[WAIT 5]\npassionate [VAR 0100(0000)] is[WAIT 5]\nabout [VAR 0101(0001)]![WAIT 5]\nLet’s see here...[WAIT 60]\n“[VAR 01AB(0003)].”[WAIT 60]\nWow, what a wonderful interview![WAIT 5]\nWhy, it’s so nice[WAIT 5]\nI’ll watch it twice![WAIT 30]\n“[VAR 01AB(0003)]”![WAIT 30]\nIt really touches you[WAIT 5]\ndeep down inside![WAIT 5]\nI guess you could say[WAIT 5]\nthat, as far as I’m concerned,[WAIT 5]\nthis interview gets [VAR 0201(0004)] point[VAR 1101(0004,0100)]s![WAIT 30]\nWe look forward to another[WAIT 5]\ninterview, [VAR 0100(0000)]![WAIT 5]\nWell, we’re already out of time![WAIT 5]\nSee you again, next time,[WAIT 5]\nhere on Poké Fans!"
+  },
+  {
+    "index": 140,
+    "key": "ORAS_Game_0083_0140",
+    "original": "[VAR BE05(0001)]ぼくたち！[WAIT 5]\nポケモン　だいすきクラブ！[WAIT 5]\nりゃくして『ぼくポケ！』[WAIT 30]\nはい　はじまりました！[WAIT 5]\nこのばんぐみは　みなさんの[WAIT 5]\nいけんを　このわたしが[WAIT 5]\nかわりに　さけんで　しまおう！[WAIT 5]\nという　すごい　ばんぐみ！！[WAIT 5]\nきょうは　ポケモンだいすきクラブに[WAIT 5]\nいって　みました[WAIT 5]\nさて　きょうの[WAIT 5]\nポケモンだいすき　にんげんは？[WAIT 5]\nんー……[WAIT 30]\n[VAR 0100(0000)]さん　だー！！[WAIT 5]\nそれでは　ごじぶんの　ポケモン[WAIT 5]\n[VAR 0101(0001)]の　「[VAR 0102(0002)]」に[WAIT 5]\nついての　あつい　きもちを[WAIT 5]\nうー！！[WAIT 5]\nレッツ　シャウト！！！",
+    "translation": "[VAR BE05(0001)]We’re the Pokémon Fan Club,[WAIT 5]\notherwise known as the Poké Fans![WAIT 30]\nOK, let’s get started![WAIT 5]\nHere on this show, I’ll shout[WAIT 5]\nthe opinions of you, the viewer,[WAIT 5]\nfrom the hilltops![WAIT 5]\nIt’s truly an amazing show![WAIT 5]\nToday, we paid a visit to[WAIT 5]\nthe Pokémon Fan Club.[WAIT 5]\nLet’s see who will be[WAIT 5]\nour Poké Fan today![WAIT 5]\nHmm...[WAIT 30]\nIt’s [VAR 0100(0000)]![WAIT 5]\nPlease share with us your passion[WAIT 5]\nfor your [VAR 0101(0001)] that[WAIT 5]\nyou call “[VAR 0102(0002)],”[WAIT 5]\nso we can shout it out!"
+  },
+  {
+    "index": 141,
+    "key": "ORAS_Game_0083_0141",
+    "original": "[VAR BE05(0001)]さて　[VAR 0100(0000)]さんが[WAIT 5]\nはじめて　[VAR 0101(0001)]と[WAIT 5]\nあったとき　おもった　ことは……[WAIT 5]\n……　……　……[WAIT 60]\n「[VAR 01A9(0003)]」！[WAIT 60]\nんー　いい　さけびだ！[WAIT 5]\nまるで　そのときの　おもいでが[WAIT 5]\nよみがえる　ようだー！！",
+    "translation": "[VAR BE05(0001)]Well, [VAR 0100(0000)], what did you[WAIT 5]\nthink when you first met[WAIT 5]\nyour [VAR 0101(0001)]?[WAIT 5]\n...[WAIT 60]\n“[VAR 01A9(0003)]!”[WAIT 60]\nThat is a nice thing to shout![WAIT 5]\nIt’s as if your feelings at that time[WAIT 5]\nhave come back to life!"
+  },
+  {
+    "index": 142,
+    "key": "ORAS_Game_0083_0142",
+    "original": "[VAR BE05(0001)]さて　[VAR 0100(0000)]さんが[WAIT 5]\n[VAR 0101(0001)]に[WAIT 5]\nひかれた　りゆうは……[WAIT 5]\n……　……　……[WAIT 30]\n「[VAR 01A9(0003)]」！[WAIT 60]\nすんばらしい　さけびだー！[WAIT 5]\n[VAR 0101(0001)]への　あいが[WAIT 5]\nビンビン　つたわって　くるねー！",
+    "translation": "[VAR BE05(0001)]Well, [VAR 0100(0000)], what was it[WAIT 5]\nthat drew you to [VAR 0101(0001)]?[WAIT 5]\n...[WAIT 30]\n“[VAR 01A9(0003)]”![WAIT 60]\nWhat a wondrous thing to shout![WAIT 5]\nWe can really feel your love[WAIT 5]\nfor [VAR 0101(0001)]!"
+  },
+  {
+    "index": 143,
+    "key": "ORAS_Game_0083_0143",
+    "original": "[VAR BE05(0001)]さて　[VAR 0100(0000)]さんが[WAIT 5]\n[VAR 0101(0001)]を[WAIT 5]\nなにかに　たとえると　したら[WAIT 5]\n……　……　……[WAIT 60]\n「[VAR 01A9(0003)]！」[WAIT 60]\nんー　すごい　はっそうだ！！[WAIT 5]\n[VAR 0101(0001)]への　おもいが[WAIT 5]\nかんじられるねー！",
+    "translation": "[VAR BE05(0001)]Well, [VAR 0100(0000)],[WAIT 5]\nif you were to liken your[WAIT 5]\n[VAR 0101(0001)] to something,[WAIT 5]\nwhat would it be?[WAIT 5]\n...[WAIT 60]\n“[VAR 01A9(0003)]!”[WAIT 60]\nOoh, such originality![WAIT 5]\nWe can really tell how you[WAIT 5]\nfeel about [VAR 0101(0001)]!"
+  },
+  {
+    "index": 144,
+    "key": "ORAS_Game_0083_0144",
+    "original": "[VAR BE05(0001)]「[VAR 01A9(0003)]」！[WAIT 30]\nなんども　さけびたくなる[WAIT 5]\nことばだねー！[WAIT 5]\nそれでは　いいさけびと[WAIT 5]\nであった　ところで[WAIT 5]\nまた　じかい　おあいしましょう！[WAIT 5]\nさいごに　もういちど[WAIT 5]\nみんなで　さけびましょう！[WAIT 30]\n「[VAR 01A9(0003)]」！",
+    "translation": "[VAR BE05(0001)]“[VAR 01A9(0003)]”![WAIT 30]\nHearing that makes me want to[WAIT 5]\nshout it out, over and over again![WAIT 5]\nAnd, just as we’ve found something[WAIT 5]\nnew to shout, it’s time for us to go.[WAIT 5]\nBefore we do, though, one last[WAIT 5]\ntime, all together now...[WAIT 30]\n“[VAR 01A9(0003)]”!"
+  },
+  {
+    "index": 145,
+    "key": "ORAS_Game_0083_0145",
+    "original": "[VAR BE05(0001)]『さいきんの　できごと』[WAIT 30]\nポケモントレーナーに　とって[WAIT 5]\nまいにちが　ものがたりです[WAIT 5]\nその　ものがたりを　しょうかい[WAIT 5]\nできたら　うれしいですね[WAIT 5]\nさて　きょうの　しゅやくは[WAIT 5]\n[VAR 0100(0000)]さん[WAIT 30]\n[VAR 0100(0000)]さん　さいきん[WAIT 5]\nなにが　あったんで　しょうか？[WAIT 5]\nさっそく　きいてみましょう[WAIT 5]\nえーと……[WAIT 60]\n「[VAR 01AB(0001)]」[WAIT 60]\nなるほど　[VAR 0100(0000)]さんの[WAIT 5]\nできごと　が[WAIT 5]\nてに　とるように　わかりますね[WAIT 5]\nそのとき　つれていた[WAIT 5]\n[VAR 0101(0002)]も　きっと……[WAIT 5]\nこの　できごとを　いっしょに[WAIT 5]\nたいけん　したの　でしょうね[WAIT 5]\n[VAR 0100(0000)]さんは　よい[WAIT 5]\nおはなしを　きかせて　くれました[WAIT 30]\nこれで　あなたの　こころにも[WAIT 5]\n[VAR 0100(0000)]さん　という[WAIT 5]\nストーリーが　きざまれましたよ[WAIT 30]\nそれでは　また　じかいの[WAIT 5]\nほうそうで　おあいしましょう",
+    "translation": "[VAR BE05(0001)]Welcome to Talk of the Town.[WAIT 30]\nFor Pokémon Trainers,[WAIT 5]\neach day is a new tale to be told.[WAIT 5]\nHere at Talk of the Town,[WAIT 5]\nwe’re delighted to be able[WAIT 5]\nto introduce those tales to you.[WAIT 5]\nThe leading role in today’s tale[WAIT 5]\nwill be played by[WAIT 5]\nnone other than [VAR 0100(0000)].[WAIT 30]\nWhat’s new in [VAR 0100(0000)]’s[WAIT 5]\nworld lately?[WAIT 5]\nLet’s find out right away![WAIT 5]\nHmm...[WAIT 60]\n“[VAR 01AB(0001)].”[WAIT 60]\nI see. Now I can understand[WAIT 5]\nwhat’s been happening[WAIT 5]\nwith [VAR 0100(0000)] lately.[WAIT 5]\nI’m sure that [VAR 0100(0000)]’s[WAIT 5]\n[VAR 0101(0002)] went through that[WAIT 5]\ntoo, right?[WAIT 5]\n[VAR 0100(0000)] shared[WAIT 5]\na pleasant story with us today.[WAIT 30]\nAnd now you, too, can hold[WAIT 5]\nin your heart a little story[WAIT 5]\ncalled “[VAR 0100(0000)].”[WAIT 30]\nPlease join us again[WAIT 5]\nfor our next broadcast."
+  },
+  {
+    "index": 146,
+    "key": "ORAS_Game_0083_0146",
+    "original": "[VAR BE05(0001)]はあい！　おまちかね[WAIT 5]\n『ドキドキ☆コンテストライブ』[WAIT 5]\nきょうも　おおくり　しちゃいまーす！[WAIT 5]\nさあ　わたくし　さっそく[WAIT 5]\nライブかいじょうに　つきましたあ……[WAIT 30]\nおお！　ちょうど　やってますねー[WAIT 5]\n[VAR 01A2(0003)]コンテスト！[WAIT 5]\n[VAR 01A4(0004)]　ですね！[WAIT 5]\n[VAR 0100(0000)]さんの　ポケモン[WAIT 5]\n[VAR 0101(0001)]の　とうじょうに[WAIT 5]\nかいじょうは　もりもり　エキサイト！[WAIT 5]\nニックネームは　[VAR 0102(0002)]　です！",
+    "translation": "[VAR BE05(0001)]Once again, we’re bringing[WAIT 5]\nyou the Special ☆ Spectaculars[WAIT 5]\nyou’ve been waiting for![WAIT 5]\nI’m already here[WAIT 5]\nat the Contest Hall.[WAIT 30]\nOh! The contest is[WAIT 5]\nunderway as I speak![WAIT 5]\nIt’s the [VAR 01A2(0003)] Contest![WAIT 5]\nAnd it’s [VAR 01A4(0004)]![WAIT 5]\n[VAR 0100(0000)]’s [VAR 0101(0001)][WAIT 5]\nthat [VAR 1100(0000,0100)]she calls [VAR 0102(0002)] has[WAIT 5]\nwhipped the crowd into a frenzy!"
+  },
+  {
+    "index": 147,
+    "key": "ORAS_Game_0083_0147",
+    "original": "[VAR BE05(0001)]さあ　この　コンテストライブ[WAIT 5]\nいったい　どういう　てんかいに[WAIT 5]\nなって　いくのか……[WAIT 30]\nあ！　きゃーっ　でました！[WAIT 5]\n[VAR 01A8(0005)]！[WAIT 5]\n[VAR 0100(0000)]さんの　[VAR 0102(0002)]が！[WAIT 5]\nみせてくれました！！",
+    "translation": "[VAR BE05(0001)]Let’s have a look and see how this[WAIT 5]\nContest Spectacular turns out.[WAIT 30]\nWhoa! That was quite a[WAIT 5]\nshriek from the crowd![WAIT 5]\n[VAR 0100(0000)]’s [VAR 0102(0002)][WAIT 5]\nperformed[WAIT 5]\n[VAR 01A8(0005)]!"
+  },
+  {
+    "index": 148,
+    "key": "ORAS_Game_0083_0148",
+    "original": "[VAR BE05(0001)]こんかいの　コンテストライブは[WAIT 5]\nはでさ　は　ないものの[WAIT 5]\nどの　ポケモンも　じっくり[WAIT 5]\nわざを　みせて　くれています！[WAIT 5]\n[VAR 0100(0000)]さんの　[VAR 0102(0002)]も[WAIT 5]\nおもむろに　わざを　だしました！",
+    "translation": "[VAR BE05(0001)]While today’s Contest Spectacular[WAIT 5]\nwas not the most exciting,[WAIT 5]\neach and every Pokémon carefully[WAIT 5]\ndisplayed its moves for us![WAIT 5]\n[VAR 0100(0000)]’s [VAR 0102(0002)][WAIT 5]\nperformed patiently, too!"
+  },
+  {
+    "index": 149,
+    "key": "ORAS_Game_0083_0149",
+    "original": "[VAR BE05(0001)]いやーん　これは[WAIT 5]\nかっこいい　ですね！　すてきぃ！",
+    "translation": "[VAR BE05(0001)]Wow, that sure is[WAIT 5]\ncool! How lovely!"
+  },
+  {
+    "index": 150,
+    "key": "ORAS_Game_0083_0150",
+    "original": "[VAR BE05(0001)]ああん！　これは　もお[WAIT 5]\nかわかわ　めちゃかわ　ですねえ！",
+    "translation": "[VAR BE05(0001)]Whoa, that is so[WAIT 5]\ntotally cute!"
+  },
+  {
+    "index": 151,
+    "key": "ORAS_Game_0083_0151",
+    "original": "[VAR BE05(0001)]はあ……　これは　ほんとに[WAIT 5]\nうつくしいです……！　ビュリホー！",
+    "translation": "[VAR BE05(0001)]Oh, that really is[WAIT 5]\nbeautiful. Bellissima!"
+  },
+  {
+    "index": 152,
+    "key": "ORAS_Game_0083_0152",
+    "original": "[VAR BE05(0001)]むひょー　これは[WAIT 5]\nたくましい　っすね！　たまらん！",
+    "translation": "[VAR BE05(0001)]Would you look at[WAIT 5]\nhow tough that is? It’s great!"
+  },
+  {
+    "index": 153,
+    "key": "ORAS_Game_0083_0153",
+    "original": "[VAR BE05(0001)]ふむふむ　これは　まったく[WAIT 5]\nかしこそう　ですね！　スマートっ！",
+    "translation": "[VAR BE05(0001)]Hahaha, that certainly[WAIT 5]\ndoes look clever!"
+  },
+  {
+    "index": 154,
+    "key": "ORAS_Game_0083_0154",
+    "original": "[VAR BE05(0001)]……さあ　おおいに[WAIT 5]\nもりあがった　コンテスト[WAIT 5]\nいよいよ　けっかはっぴょう！[WAIT 30]\nはい！　もちろん　そうです！[WAIT 5]\n[VAR 0100(0000)]さん　もちろん！[WAIT 5]\n[VAR 01A2(0003)]コンテスト[WAIT 5]\n[VAR 01A4(0004)]　ゆうしょうです！[WAIT 5]\nおめでとうございますう！[WAIT 5]\nないて　よろこんでいますう！[WAIT 5]\nドキドキ☆コンテストライブ！[WAIT 5]\nみんなに　ドキドキ　つたわったかな？[WAIT 5]\nそれでは　また　あいましょうねえ！",
+    "translation": "[VAR BE05(0001)]And now, at last, the time[WAIT 5]\nhas come to present the results[WAIT 5]\nof our thrilling contest![WAIT 30]\nYes, that’s right![WAIT 5]\nOf course the winner of the[WAIT 5]\n[VAR 01A4(0004)] of the[WAIT 5]\n[VAR 01A2(0003)] Contest[WAIT 5]\nis [VAR 0100(0000)]![WAIT 5]\nCongratulations![WAIT 5]\nLook at those tears of joy![WAIT 5]\nWe hope you, too, could feel[WAIT 5]\nthe excitement of our[WAIT 5]\nContest Spectacular![WAIT 5]\nSee you again next time!"
+  },
+  {
+    "index": 155,
+    "key": "ORAS_Game_0083_0155",
+    "original": "[VAR BE05(0001)]……さあ　おおいに[WAIT 5]\nもりあがった　コンテスト[WAIT 5]\nいよいよ　けっかはっぴょう！[WAIT 30]\nああ！　わたくしが　ちゅうもく[WAIT 5]\nしてた　[VAR 0100(0000)]さん[WAIT 5]\nおしくも…ッ　ゆうしょうを[WAIT 5]\nのがして　しまいました……！[WAIT 5]\nざんねん　ですう！[WAIT 5]\nないて　くやしがって　いますう……[WAIT 5]\nドキドキ☆コンテストライブ！[WAIT 5]\nみんなに　ドキドキ　つたわったかな？[WAIT 5]\nそれでは　また　あいましょうねえ！",
+    "translation": "[VAR BE05(0001)]And now, at last, the time[WAIT 5]\nhas come to present the results[WAIT 5]\nof our thrilling contest![WAIT 30]\nI had my eye on [VAR 0100(0000)],[WAIT 5]\nbut unfortunately [VAR 1100(0000,0100)]she narrowly[WAIT 5]\nmissed out on victory![WAIT 5]\nWhat a shame![WAIT 5]\n[VAR 1100(0000,0201)]HShe’s crying[WAIT 5]\ntears of disappointment![WAIT 5]\nWe hope you, too, could feel[WAIT 5]\nthe excitement of our[WAIT 5]\nContest Spectacular![WAIT 5]\nSee you again next time!"
+  },
+  {
+    "index": 156,
+    "key": "ORAS_Game_0083_0156",
+    "original": "[VAR BE05(0001)]『トレーナーを　もとめて』[WAIT 5]\nマリ『はーい　わたしは　いま[WAIT 5]\n[VAR 0105(0005)]に　きています！[WAIT 5]\nきょうは　ここで[WAIT 5]\nすばらしい　さいのうを[WAIT 5]\nはっくつ　しようと　おもいます！[WAIT 5]\nきょう　わたしが　ちゅうもく　した[WAIT 5]\nトレーナーは　[VAR 0100(0000)]さん！",
+    "translation": "[VAR BE05(0001)]“Seeking Trainers”[WAIT 5]\nGabby: I’m coming to you today[WAIT 5]\nfrom [VAR 0105(0005)]![WAIT 5]\nWe’re here today to[WAIT 5]\nscout a wonderful talent.[WAIT 5]\nThe Trainer I’ve got my eye on[WAIT 5]\ntoday is [VAR 0100(0000)]!"
+  },
+  {
+    "index": 157,
+    "key": "ORAS_Game_0083_0157",
+    "original": "[VAR BE05(0001)]わたしは　この　トレーナーに[WAIT 5]\nなにかを　かんじます！[WAIT 5]\nさて　トレーナーの[WAIT 5]\nじつりょくを　みるには……[WAIT 5]\nたたかって　みるのが[WAIT 5]\nいちばん　はやい！[WAIT 5]\nさっそく　ちょうさを[WAIT 5]\nかいし　します！[WAIT 5]\n……[WAIT 60]\nと　いうわけで[WAIT 5]\nたたかって　みたの　ですが[WAIT 5]\nみごとに　ボコボコに　されました！[WAIT 5]\n[VAR 0100(0000)]さん[WAIT 5]\nやたら　つよいですね……[WAIT 5]\nで　たたかった　かんそうを[WAIT 5]\nいわせて　もらいますと",
+    "translation": "[VAR BE05(0001)]I have a feeling about this Trainer![WAIT 5]\nWell, the fastest way[WAIT 5]\nto check a Trainer’s abilities[WAIT 5]\nis to battle![WAIT 5]\nWe’ll begin our investigation[WAIT 5]\nright away![WAIT 5]\n...[WAIT 60]\nSo we battled, but Ty and I suffered[WAIT 5]\na spectacularly crushing defeat![WAIT 5]\n[VAR 0100(0000)] is[WAIT 5]\nexceedingly strong.[WAIT 5]\nNow to share my[WAIT 5]\nthoughts on our battle..."
+  },
+  {
+    "index": 158,
+    "key": "ORAS_Game_0083_0158",
+    "original": "[VAR BE05(0001)][VAR 0100(0000)]さんとは　まえに[WAIT 5]\nたたかった　ことが　あるのですが[WAIT 5]\nかくじつに　まえより　つよく[WAIT 5]\nなっている　かんじが　します！[WAIT 5]\nさっすが　わたしの[WAIT 5]\nちゅうもく　した　トレーナー！[WAIT 5]\nさて　トレーナーの　じつりょくを[WAIT 5]\nみるには……[WAIT 5]\nたたかって　みるのが[WAIT 5]\nいちばん　はやい！[WAIT 5]\nさっそく　ちょうさを[WAIT 5]\nかいし　します！[WAIT 5]\n……[WAIT 60]\nと　いうわけで[WAIT 5]\nたたかって　みたの　ですが[WAIT 5]\nみごとに　ボコボコに　されました！[WAIT 5]\n[VAR 0100(0000)]さん[WAIT 5]\nやたら　つよいですね……[WAIT 5]\nで　たたかった　かんそうを[WAIT 5]\nいわせて　もらいますと",
+    "translation": "[VAR BE05(0001)]I may have battled [VAR 0100(0000)][WAIT 5]\nbefore, but [VAR 1100(0000,0100)]she certainly seems[WAIT 5]\nto have gotten stronger.[WAIT 5]\nI expected no less from[WAIT 5]\na Trainer who I had my eye on![WAIT 5]\nWell, the fastest way[WAIT 5]\nto check a Trainer’s abilities[WAIT 5]\nis to battle![WAIT 5]\nWe’ll begin our investigation[WAIT 5]\nright away![WAIT 5]\n...[WAIT 60]\nSo we battled, but Ty and I suffered[WAIT 5]\na spectacularly crushing defeat![WAIT 5]\n[VAR 0100(0000)] is[WAIT 5]\nexceedingly strong.[WAIT 5]\nNow to share my[WAIT 5]\nthoughts on our battle..."
+  },
+  {
+    "index": 159,
+    "key": "ORAS_Game_0083_0159",
+    "original": "[VAR BE05(0001)]とっても　かんどうしました！[WAIT 5]\nなぜって　なんと！[WAIT 5]\n[VAR 0101(0006)]が　メガシンカを[WAIT 5]\nみせてくれたんです！[WAIT 30]\nわたし　こうふん　しちゃって[WAIT 5]\nしょうぶ　どころでは[WAIT 5]\nなくなって　しまいました！",
+    "translation": "[VAR BE05(0001)]That was so moving![WAIT 5]\n[VAR 0101(0006)] showed off its[WAIT 5]\nMega Evolution for us![WAIT 30]\nI got so excited that I was[WAIT 5]\nin no condition to battle!"
+  },
+  {
+    "index": 160,
+    "key": "ORAS_Game_0083_0160",
+    "original": "[VAR BE05(0001)][VAR 0101(0001)]と　[VAR 0101(0002)]との[WAIT 5]\nコンビが　さいこう　でしたね！[WAIT 5]\n２ひき　たすけあって[WAIT 5]\nたたかう　すがた……[WAIT 30]\nなんて　すばらしいんでしょう！[WAIT 5]\nしょうぶの　さいごに　つかった[WAIT 5]\n[VAR 0107(0003)]も[WAIT 5]\n[VAR 0101(0001)]と　[VAR 0101(0002)]の！[WAIT 5]\nゆうじょうの　[VAR 0107(0003)]！[WAIT 5]\nなんですね！",
+    "translation": "[VAR BE05(0001)]The team of [VAR 0101(0001)][WAIT 5]\nand [VAR 0101(0002)] was the best![WAIT 5]\nSeeing those two help each other[WAIT 5]\nout during the battle was wonderful![WAIT 30]\nThat [VAR 0107(0003)] came[WAIT 5]\nfrom the friendship between[WAIT 5]\n[VAR 0101(0001)][WAIT 5]\nand [VAR 0101(0002)]!"
+  },
+  {
+    "index": 161,
+    "key": "ORAS_Game_0083_0161",
+    "original": "[VAR BE05(0001)]たいせん　のあと[WAIT 5]\nかんそうを　きくと[WAIT 5]\n「[VAR 01A9(0004)]」って[WAIT 5]\nこたえて　くれました[WAIT 5]\n[VAR 0101(0001)]　と　[VAR 0101(0002)][WAIT 5]\nそして　「[VAR 01A9(0004)]」……[WAIT 5]\nんー！！[WAIT 5]\nなんか　いみのふかい　ことば　よね！[WAIT 5]\nやはり　いい　トレーナーは[WAIT 5]\nいいことを　いって　くれますね[WAIT 5]\nさて　それじゃあ　また[WAIT 5]\nじかいの　ほうそうで　あいましょう！",
+    "translation": "[VAR BE05(0001)]The victorious Trainer[WAIT 5]\nhad this to say about the battle:[WAIT 5]\n“[VAR 01A9(0004)].”[WAIT 5]\n[VAR 0101(0001)], [VAR 0101(0002)],[WAIT 5]\nand [VAR 01A9(0004)].[WAIT 5]\nThere’s something deep[WAIT 5]\nabout those words.[WAIT 5]\nGood Trainers sure do[WAIT 5]\nhave good things to say![WAIT 5]\nWe’ll see you again[WAIT 5]\non our next broadcast!"
+  },
+  {
+    "index": 162,
+    "key": "ORAS_Game_0083_0162",
+    "original": "[VAR BE05(0001)]ハッピーハッピーバースデー！[WAIT 5]\nさー　きょうも　いってみよう！[WAIT 5]\nさいきん　おたんじょうびを　むかえた[WAIT 5]\nトレーナーさんは……？[WAIT 60]\n[VAR 0100(0000)]さんだ！[WAIT 5]\nいやっほぉぉう[WAIT 5]\n[VAR 0100(0000)]さん！　おめでとう！[WAIT 5]\nいやー　めでたいね！[WAIT 5]\nポケセンで　おいわい　されて[WAIT 5]\nとっても　うれしそう　だったね！[WAIT 5]\n[VAR 0100(0000)]さんが　いつも[WAIT 5]\nかわいがっている　[VAR 0101(0001)]も[WAIT 5]\n[VAR 0100(0000)]さんに　おいわいの[WAIT 5]\nスマイルを　おくっていたよ！[WAIT 5]\nそれにしても　[VAR 0100(0000)]さん[WAIT 5]\nなんさいに　なったんでしょうね！？[WAIT 5]\nいくつに　なっても　ポケモンと[WAIT 5]\nしあわせに　くらして　ほしいね！[WAIT 5]\nそれでは　さいごに　もういちど！[WAIT 5]\n[VAR 0100(0000)]さん！[WAIT 5]\nハッピーバースデー！",
+    "translation": "[VAR BE05(0001)]“Happy, Happy Birthday!”[WAIT 5]\nJust who is the Trainer that[WAIT 5]\ncelebrated their birthday recently?[WAIT 5]\n...[WAIT 60]\nIt’s [VAR 0100(0000)]![WAIT 5]\nWoo-hoo![WAIT 5]\nHappy birthday, [VAR 0100(0000)]![WAIT 5]\nWhat a joyous occasion![WAIT 5]\n[VAR 0100(0000)] looked so happy[WAIT 5]\nto celebrate h[VAR 1100(0000,0202)]iser birthday at[WAIT 5]\nthe Pokémon Center.[WAIT 5]\nThe [VAR 0101(0001)] that[WAIT 5]\n[VAR 0100(0000)] always takes such[WAIT 5]\ngood care of was saying “happy[WAIT 5]\nbirthday,” with a smile, too![WAIT 5]\nI wonder how old [VAR 0100(0000)][WAIT 5]\nis now...[WAIT 5]\nI hope that no matter how old[WAIT 5]\n[VAR 0100(0000)] gets,[WAIT 5]\n[VAR 1100(0000,0100)]she keeps on living[WAIT 5]\nthe good life with Pokémon![WAIT 5]\nOne last time before we go—[WAIT 5]\nhappy birthday, [VAR 0100(0000)]!"
+  },
+  {
+    "index": 163,
+    "key": "ORAS_Game_0083_0163",
+    "original": "[VAR BE05(0001)]『マボロシ　たんけんたい』[WAIT 5]\nナレーター「マボロシのばしょ……[WAIT 5]\nそれは[WAIT 5]\nおとこのロマン　おんなのユメ……[WAIT 5]\nわれわれ　しゅざいはんは[WAIT 5]\nでんせつの　たんけんかの[WAIT 5]\nインタビューに　せいこうした[WAIT 5]\nかれは　しずかに　かたった……」\n",
+    "translation": "[VAR BE05(0001)]“MDU: Mirage Detection Unit”[WAIT 5]\nNarrator: Mirage spots.[WAIT 5]\nFinding one is every man’s dream[WAIT 5]\nand every woman’s goal.[WAIT 5]\nWe’ve been lucky enough[WAIT 5]\nto obtain an interview[WAIT 5]\nwith a legendary explorer.[WAIT 5]\nThis is what he had to say..."
+  },
+  {
+    "index": 164,
+    "key": "ORAS_Game_0083_0164",
+    "original": "[VAR BE05(0002)]たんけんか「わたしは……[WAIT 5]\n[VAR 0100(0000)]　から[WAIT 5]\nやっとの　おもいで　てにいれた[WAIT 5]\nすくないヒントを　たよりに[WAIT 5]\nホウエンの　おくちへと　むかった……[WAIT 5]\nわれわれは　おいしげる[WAIT 5]\nみどりを　ひっしに　かきわけ[WAIT 5]\nみち　なき　みちを　すすみ……[WAIT 30]\nそう　そして……　そこで[WAIT 5]\nついに　であったのだ！[WAIT 5]\nくうそうの　せいぶつだと　ばかり[WAIT 5]\nおもわれていた　あの！[WAIT 30]\n……あの……[WAIT 5]\n……えーと[WAIT 5]\nほら　なんだったか……」",
+    "translation": "[VAR BE05(0002)]Explorer: After obtaining[WAIT 5]\nwhat few hints I could[WAIT 5]\nfrom [VAR 0100(0000)][WAIT 5]\nwith great difficulty,[WAIT 5]\nI headed for[WAIT 5]\nHoenn’s back country.[WAIT 5]\nWe pushed our way[WAIT 5]\ndesperately through trackless,[WAIT 5]\novergrown vegetation.[WAIT 30]\nThat’s when it happened![WAIT 5]\nAt last we encountered the[WAIT 5]\nlife form which had[WAIT 5]\npreviously lived only[WAIT 5]\nin our imaginations![WAIT 30]\nIt was...a...[WAIT 5]\nUmm.[WAIT 5]\nHey, what was it called again?!"
+  },
+  {
+    "index": 165,
+    "key": "ORAS_Game_0083_0165",
+    "original": "[VAR BE05(0002)]たんけんか「わたしは……[WAIT 5]\n[VAR 0100(0000)]　から[WAIT 5]\nやっとの　おもいで　てにいれた[WAIT 5]\nすくないヒントを　たよりに[WAIT 5]\nホウエンの　おくちへと　むかった……[WAIT 5]\nわれわれは　ひんやりとした[WAIT 5]\nくらい　あなを　はいずり……[WAIT 30]\nそう　そして……　そこで[WAIT 5]\nついに　みつけたのだ！[WAIT 5]\nそう　まばゆい　ばかりの[WAIT 5]\nりょうて　いっぱいの　あの！[WAIT 30]\n……あの……[WAIT 5]\n……えーと[WAIT 5]\nほら　なんだったか……」",
+    "translation": "[VAR BE05(0002)]Explorer: After obtaining[WAIT 5]\nwhat few hints I could[WAIT 5]\nfrom [VAR 0100(0000)][WAIT 5]\nwith great difficulty,[WAIT 5]\nI headed for[WAIT 5]\nHoenn’s back country.[WAIT 5]\nWe dragged ourselves crawling[WAIT 5]\nthrough a cold, dark cave.[WAIT 30]\nThat’s when we found it at last![WAIT 5]\nYes, it was all dazzling[WAIT 5]\nand had both hands full.[WAIT 30]\nIt was...a...[WAIT 5]\nUmm.[WAIT 5]\nHey, what was it called again?!"
+  },
+  {
+    "index": 166,
+    "key": "ORAS_Game_0083_0166",
+    "original": "[VAR BE05(0002)]たんけんか「わたしは……[WAIT 5]\n[VAR 0100(0000)]　から[WAIT 5]\nやっとの　おもいで　てにいれた[WAIT 5]\nすくないヒントを　たよりに[WAIT 5]\nホウエンの　おくちへと　むかった……[WAIT 5]\nわれわれは　ひっそりと[WAIT 5]\nたたずむ　しまに　おりたち[WAIT 5]\nほうこうも　わからず　さまよい……[WAIT 30]\nそう　そして……　そこで[WAIT 5]\nついに　たどりついた！[WAIT 5]\nかぎられた　にんげんしか[WAIT 5]\nはいれない　はずの　あの！[WAIT 30]\n……あの……[WAIT 5]\n……えーと[WAIT 5]\nほら　なんだったか……」",
+    "translation": "[VAR BE05(0002)]Explorer: After obtaining[WAIT 5]\nwhat few hints I could[WAIT 5]\nfrom [VAR 0100(0000)][WAIT 5]\nwith great difficulty,[WAIT 5]\nI headed for[WAIT 5]\nHoenn’s back country.[WAIT 5]\nWe found ourselves on an[WAIT 5]\nisland that sits silent,[WAIT 5]\nnot knowing east from west,[WAIT 5]\nwandering.[WAIT 30]\nThat’s when we arrived at last![WAIT 5]\nIt was a place that only[WAIT 5]\na few humans have entered.[WAIT 30]\nIt was...a...[WAIT 5]\nUmm.[WAIT 5]\nHey, what was it called again?!\n"
+  },
+  {
+    "index": 167,
+    "key": "ORAS_Game_0083_0167",
+    "original": "[VAR BE05(0002)]たんけんか「わたしは……[WAIT 5]\n[VAR 0100(0000)]　から[WAIT 5]\nやっとの　おもいで　てにいれた[WAIT 5]\nすくないヒントを　たよりに[WAIT 5]\nわれわれは　あしばも[WAIT 5]\nろくに　ない　あれたとちを[WAIT 5]\nいのち　からがら　すすみ……[WAIT 30]\nそう　そして……　そこで[WAIT 5]\nついに　みいだしたのだ！[WAIT 5]\n１ねんに　いちどだけ　すがたを[WAIT 5]\nあらわすと　いわれている　あの！[WAIT 30]\n……あの……[WAIT 5]\n……えーと[WAIT 5]\nほら　なんだったか……」",
+    "translation": "[VAR BE05(0002)]Explorer: After obtaining[WAIT 5]\nwhat few hints I could[WAIT 5]\nfrom [VAR 0100(0000)][WAIT 5]\nwith great difficulty,[WAIT 5]\nwe made our way through[WAIT 5]\na wasteland, barely escaping with[WAIT 5]\nour lives as we struggled[WAIT 5]\nto find our footing.[WAIT 30]\nThat’s when we finally discovered it![WAIT 5]\nIt’s been said that it only[WAIT 5]\nreveals itself once a year![WAIT 30]\nIt was...a...[WAIT 5]\nUmm.[WAIT 5]\nHey, what was it called again?!"
+  },
+  {
+    "index": 168,
+    "key": "ORAS_Game_0083_0168",
+    "original": "[VAR BE05(0001)]ナレーター「ざんねんながら[WAIT 5]\nたいちょうは　たんけんちゅうに[WAIT 5]\nたきのぼりに　しっぱいし[WAIT 5]\nたきつぼに　おちた　ショックで[WAIT 5]\nかんじんの　ぶぶんを[WAIT 5]\nすっかり　わすれて　しまっていた！[WAIT 5]\nしかし　マボロシのばしょは[WAIT 5]\nかならず　そんざいするのだ！[WAIT 30]\n……ああ　もし[WAIT 5]\nこの　おおぞらを　とべるなら！[WAIT 5]\nわたしも　さがしに　いきたい！[WAIT 5]\nではでは　このつづきは[WAIT 5]\nあなた　じしんの　ちからで！」",
+    "translation": "[VAR BE05(0001)]Narrator: Unfortunately, our explorer[WAIT 5]\nfailed when using Waterfall and[WAIT 5]\nwas injured by the ensuing fall.[WAIT 5]\nThe injury caused him to completely[WAIT 5]\nforget the most important part![WAIT 5]\nBut Mirage spots definitely exist![WAIT 5]\nOh, if only I could Soar,[WAIT 5]\nI would go looking, too![WAIT 5]\nWhat comes next in this story is[WAIT 5]\nall up to you and your own abilities!"
+  },
+  {
+    "index": 169,
+    "key": "ORAS_Game_0083_0169",
+    "original": "[VAR BE05(0001)]ナレーター「ざんねんながら[WAIT 5]\nたいちょうは　たんけんちゅうに[WAIT 5]\nいあいぎりに　しっぱいし[WAIT 5]\nきに　つまづいた　ショックで[WAIT 5]\nかんじんの　ぶぶんを[WAIT 5]\nすっかり　わすれて　しまっていた！[WAIT 5]\nしかし　マボロシのばしょは[WAIT 5]\nかならず　そんざいするのだ！[WAIT 30]\n……ああ　もし[WAIT 5]\nこの　おおぞらを　とべるなら！[WAIT 5]\nわたしも　さがしに　いきたい！[WAIT 5]\nではでは　このつづきは[WAIT 5]\nあなた　じしんの　ちからで！」",
+    "translation": "[VAR BE05(0001)]Narrator: Unfortunately our explorer[WAIT 5]\nfailed when using Cut and[WAIT 5]\nwas shocked when[WAIT 5]\nhe tripped over a tree.[WAIT 5]\nThe injury caused him to completely[WAIT 5]\nforget the most important part![WAIT 5]\nBut Mirage spots definitely do exist![WAIT 5]\nOh, if only I could Soar,[WAIT 5]\nI would go looking, too![WAIT 5]\nWhat comes next in this story is[WAIT 5]\nall up to you and your own abilities!"
+  },
+  {
+    "index": 170,
+    "key": "ORAS_Game_0083_0170",
+    "original": "[VAR BE05(0001)]ナレーター「ざんねんながら[WAIT 5]\nたいちょうは　たんけんちゅうに[WAIT 5]\nいわくだきに　しっぱいし[WAIT 5]\nあたまに　いしが　おちた　ショックで[WAIT 5]\nかんじんの　ぶぶんを[WAIT 5]\nすっかり　わすれて　しまっていた！[WAIT 5]\nしかし　マボロシのばしょは[WAIT 5]\nかならず　そんざいするのだ！[WAIT 30]\n……ああ　もし[WAIT 5]\nこの　おおぞらを　とべるなら！[WAIT 5]\nわたしも　さがしに　いきたい！[WAIT 5]\nではでは　このつづきは[WAIT 5]\nあなた　じしんの　ちからで！」",
+    "translation": "[VAR BE05(0001)]Narrator: Unfortunately our explorer[WAIT 5]\nfailed when using Rock Smash[WAIT 5]\nand was surprised when a rock[WAIT 5]\nstruck him on the head.[WAIT 5]\nThe injury caused him to completely[WAIT 5]\nforget the most important part![WAIT 5]\nBut Mirage spots definitely exist![WAIT 5]\nOh, if only I could Soar,[WAIT 5]\nI would go looking, too![WAIT 5]\nWhat comes next in this story is[WAIT 5]\nall up to you and your own abilities!"
+  },
+  {
+    "index": 171,
+    "key": "ORAS_Game_0083_0171",
+    "original": "[VAR BE05(0001)]イェアッ！　ハラハラドキドキの[WAIT 5]\nミラクルこうかんを　チィエーッック！[WAIT 5]\nさあ！　トゥディズ[WAIT 5]\nミラクルワールドトレーダーはッ！？[WAIT 5]\nイエス！　[VAR 0100(0000)]！[WAIT 5]\nきょうも　たのしませて　くれるよな！[WAIT 5]\nよし……　[VAR 0100(0000)]が[WAIT 5]\nミラクルこうかんに　だすのは？[WAIT 5]\nおーっと！　[VAR 0101(0002)]だ！",
+    "translation": "[VAR BE05(0001)]Yee-haw! It’s that time again![WAIT 5]\nTime to check out the latest heart-[WAIT 5]\nracing, breathtaking Wonder Trades![WAIT 5]\nAnd who is today’s[WAIT 5]\nWorldwide Wonder Trader?[WAIT 5]\nLook, here to entertain us[WAIT 5]\nis [VAR 0100(0000)]! Welcome![WAIT 5]\nAll righty then,[WAIT 5]\n[VAR 0100(0000)], what will you be[WAIT 5]\noffering for your Wonder Trade?[WAIT 5]\nOh! Would you look at that![WAIT 5]\n[VAR 1303(0002)][VAR 0101(0002)]!"
+  },
+  {
+    "index": 172,
+    "key": "ORAS_Game_0083_0172",
+    "original": "[VAR BE05(0001)][VAR 0101(0002)]の　[VAR 0102(0003)]！[WAIT 5]\nこうかん　あいての　しあわせを[WAIT 5]\nねがう　ナーィス　ネーミングゥ！",
+    "translation": "[VAR BE05(0001)]OK, it’s the [VAR 0101(0002)] that’s[WAIT 5]\nbeen named [VAR 0102(0003)]![WAIT 5]\nLet’s hope that name brings a little[WAIT 5]\njoy to its new Trainer, too!"
+  },
+  {
+    "index": 173,
+    "key": "ORAS_Game_0083_0173",
+    "original": "[VAR BE05(0001)][VAR 0101(0002)]とは　おどろいたね！[WAIT 5]\nみんなが　ほしがる　ポケモンを[WAIT 5]\nごぞんじって　ワケだ！",
+    "translation": "[VAR BE05(0001)][VAR 0101(0002)], you shocker, you![WAIT 5]\nYou sure know the Pokémon that[WAIT 5]\neveryone wants, don’t you?"
+  },
+  {
+    "index": 174,
+    "key": "ORAS_Game_0083_0174",
+    "original": "[VAR BE05(0001)]まさに　いま……[WAIT 5]\n[VAR 0101(0002)]が……[WAIT 5]\nおくられて　いくぅー！[WAIT 5]\nヒアウィゴー　ヒアウィゴォッ[WAIT 5]\nげんきでなっ　[VAR 0101(0002)]！[WAIT 5]\nおまえなら　うまく　やれるさ！[WAIT 5]\nそして！　そして！[WAIT 5]\nかわりに　やってきたのはぁ……[WAIT 5]\nワァオ！　ミラクルぅ！[WAIT 5]\nなんと　[VAR 0101(0005)]だぁあーッ！",
+    "translation": "[VAR BE05(0001)]And now’s the moment[WAIT 5]\nwe watch as [VAR 0101(0002)] is...[WAIT 5]\nsent![WAIT 5]\nIt’s been sent! We have send-off![WAIT 5]\nHere we go! HERE WE GO-O-O![WAIT 5]\nHave fun, little [VAR 0101(0002)]![WAIT 5]\nI’m sure you’ll be loved![WAIT 5]\nAnd now! Oh! Oh! Here it comes![WAIT 5]\nWho has come to us from beyond?[WAIT 5]\nWhoa! Will wonders never cease?![WAIT 5]\nIt’s [VAR 1302(0005)][VAR 0101(0005)]!"
+  },
+  {
+    "index": 175,
+    "key": "ORAS_Game_0083_0175",
+    "original": "[VAR BE05(0001)][VAR 0100(0004)]の[WAIT 5]\nおくりだした　[VAR 0101(0005)]！[WAIT 5]\n[VAR 0109(0006)]を　だいじに[WAIT 5]\nにぎりしめて　いるゥ！",
+    "translation": "[VAR BE05(0001)][VAR 1303(0005)][VAR 0101(0005)], sent all the[WAIT 5]\nway from [VAR 0100(0004)]![WAIT 5]\nAnd what’s it clutching like[WAIT 5]\nthere’s no tomorrow?[WAIT 5]\n[VAR 1303(0006)][VAR 0109(0006)]!"
+  },
+  {
+    "index": 176,
+    "key": "ORAS_Game_0083_0176",
+    "original": "[VAR BE05(0001)][VAR 0100(0004)]のおくりだした[WAIT 5]\n[VAR 0101(0005)]が　やってきたぁーッ！",
+    "translation": "[VAR BE05(0001)][VAR 1303(0005)][VAR 0101(0005)], and it’s been[WAIT 5]\nsent from [VAR 0100(0004)]!"
+  },
+  {
+    "index": 177,
+    "key": "ORAS_Game_0083_0177",
+    "original": "[VAR BE05(0001)]そうこう　してる　うちに[WAIT 5]\nミラクルこうかんは　ぶじに[WAIT 5]\nしゅう！　りょう！[WAIT 5]\n[VAR 0100(0000)]と　[VAR 0100(0004)]！[WAIT 5]\nミラクルな　トレード[WAIT 5]\nドキドキさせて　もらったぜぇ！",
+    "translation": "[VAR BE05(0001)]And that’s another Wonder Trade[WAIT 5]\ngone off without a hitch![WAIT 5]\nWhat a rush![WAIT 5]\nAnd our thanks to [VAR 0100(0000)]\nand [VAR 0100(0004)]![WAIT 5]\nThat Wonder Trade was—[WAIT 5]\nheart racing! Breathtaking!"
+  },
+  {
+    "index": 178,
+    "key": "ORAS_Game_0083_0178",
+    "original": "[VAR BE05(0001)]フュウ！　まったく……　これが[WAIT 5]\nはじめての　ミラクルこうかん[WAIT 5]\nだって　いうんだからな[WAIT 5]\nハハ　たいした　やつだよ[WAIT 5]\n[VAR 0100(0000)]は！[WAIT 5]\nきみも　ＰＳＳから[WAIT 5]\nミラクルこうかん　してみないか！？[WAIT 5]\nそれじゃ　またな！",
+    "translation": "[VAR BE05(0001)]Phew![WAIT 5]\nAnd to think that this was your first[WAIT 5]\nWonder Trade, [VAR 0100(0000)]![WAIT 5]\nHaha, you are some sort of Trainer![WAIT 5]\nOK, viewers, isn’t it time YOU tried a[WAIT 5]\nlittle Wonder Trade of your own[WAIT 5]\nwith the PSS? See you next time!"
+  },
+  {
+    "index": 179,
+    "key": "ORAS_Game_0083_0179",
+    "original": "[VAR BE05(0001)]きねんすべき　[VAR 0204(0001,0000)]かいめの[WAIT 5]\nミラクルこうかんに　ぴったりの[WAIT 5]\nトレードを　キメたな！[WAIT 5]\nまったく　たいした　やつだよ[WAIT 5]\n[VAR 0100(0000)]は！[WAIT 5]\nきみも　ＰＳＳから[WAIT 5]\nミラクルこうかん　してみないか！？[WAIT 5]\nそれじゃ　またな！",
+    "translation": "[VAR BE05(0001)]The perfect Pokémon to memorialize[WAIT 5]\n[VAR 0204(0001,002C)] successful Wonder Trades![WAIT 5]\nYou sure are some kind of trader,[WAIT 5]\n[VAR 0100(0000)]![WAIT 5]\nOK, viewers, isn’t it time YOU tried a[WAIT 5]\nlittle Wonder Trade of your own[WAIT 5]\nwith the PSS? See you next time!"
+  },
+  {
+    "index": 180,
+    "key": "ORAS_Game_0083_0180",
+    "original": "[VAR BE05(0001)]こんにちは[WAIT 5]\n『ポケモンニュース』の　じかんです[WAIT 20]\nカイナいちばの　にんきもの[WAIT 5]\nがんばりやさんが　あと[WAIT 5]\n[VAR 0200(0000)]にち　したら[WAIT 5]\nものすごく　がんばるそうです！[WAIT 20]\nなにを　がんばるのか[WAIT 5]\nわかっていませんが[WAIT 5]\nがんばりやさん　が　いうには[WAIT 5]\nおかねを　ためておくと[WAIT 5]\nいい！　とのことです[WAIT 20]\nきになる　ひとは　とうじつ[WAIT 5]\nカイナシティに　どうぞ！[WAIT 5]\nいじょう[WAIT 5]\n『ポケモンニュース』でした",
+    "translation": "[VAR BE05(0001)]Hello! It’s time for Pokémon News![WAIT 5]\nThe wildly popular Energy Guru of[WAIT 5]\nSlateport Market is pouring energy[WAIT 5]\ninto a special promotion in [VAR 0200(0000)] day[VAR 1101(0000,0100)]s.[WAIT 5]\nWe don’t yet know the details of[WAIT 5]\nwhat this might entail, but the good[WAIT 5]\nguru was kind enough to tell us that[WAIT 5]\nit might make us want to break open[WAIT 5]\nour Pidgey banks! If you are half as[WAIT 5]\ncurious as I know I am, come out to[WAIT 5]\nSlateport City on the big day![WAIT 5]\nPokémon News signing off for now!"
+  },
+  {
+    "index": 181,
+    "key": "ORAS_Game_0083_0181",
+    "original": "[VAR BE05(0001)]こんにちは[WAIT 5]\n『ポケモンニュース』の　じかんです[WAIT 20]\nおまたせ　しました！[WAIT 5]\nカイナシティの　がんばりやさんが[WAIT 5]\nいちばで　ものすごく[WAIT 5]\nがんばっています！[WAIT 20]\nいまなら　タウリンや　リゾチウムが[WAIT 5]\nいつもより　やすく　かえるそうです！[WAIT 5]\nあなたも　カイナシティに　いって[WAIT 5]\nおもう　ぞんぶん　かいものを[WAIT 5]\nたのしまれては　いかがでしょうか？[WAIT 20]\nいじょう[WAIT 5]\n『ポケモン　ニュース』でした",
+    "translation": "[VAR BE05(0001)]Hello! It’s time for Pokémon News![WAIT 5]\nWell, the wait is over, at last![WAIT 5]\nSlateport’s Energy Guru is putting[WAIT 5]\nall of his energy into making his stall[WAIT 5]\nat the market a smashing success![WAIT 5]\nRight now, buy your Proteins and[WAIT 5]\nCalciums and all at a deep discount![WAIT 5]\nHow about taking a little jaunt to[WAIT 5]\nSlateport to shop till you drop?[WAIT 5]\nThat’s what I plan to be doing soon![WAIT 5]\nPokémon News signing off for now!"
+  },
+  {
+    "index": 182,
+    "key": "ORAS_Game_0083_0182",
+    "original": "[VAR BE05(0001)]こんにちは[WAIT 5]\n『ポケモンニュース』の　じかんです[WAIT 20]\nミナモシティの　デパートから[WAIT 5]\nステキな　おしらせ　です[WAIT 5]\nあと　[VAR 0200(0000)]にちで　デパートで[WAIT 5]\nほりだしものいちが　はじまります！[WAIT 5]\nあなたの　ほしかった[WAIT 5]\nあんなものや　こんなものが[WAIT 5]\nみつかる　かも　しれません！[WAIT 20]\nいじょう[WAIT 5]\n『ポケモン　ニュース』でした",
+    "translation": "[VAR BE05(0001)]Hello! It’s time for Pokémon News![WAIT 5]\nI have some juicy news to report[WAIT 5]\nfrom the Lilycove Department Store![WAIT 5]\nIn just [VAR 0200(0000)] short day[VAR 1101(0000,0100)]s, the store will[WAIT 5]\nbegin its regular Clearance Sale![WAIT 5]\nBe sure you come and check it out,[WAIT 5]\nand you might just spot the deal[WAIT 5]\nyou’ve been waiting for![WAIT 5]\nPokémon News signing off for now!"
+  },
+  {
+    "index": 183,
+    "key": "ORAS_Game_0083_0183",
+    "original": "[VAR BE05(0001)]こんにちは[WAIT 5]\n『ポケモンニュース』の　じかんです[WAIT 20]\nおまたせ　しました！[WAIT 5]\nほりだしものいち　かいさいびです！[WAIT 5]\nあなたが　ゆめにまで　みた[WAIT 5]\nあんなものや　こんなもの　との[WAIT 5]\nうんめいの　であいが[WAIT 5]\nまっているかも　しれませんよ！[WAIT 20]\nミナモデパートの　おくじょうに[WAIT 5]\nいますぐ　レッツゴー！[WAIT 5]\nいじょう[WAIT 5]\n『ポケモン　ニュース』でした",
+    "translation": "[VAR BE05(0001)]Hello! It’s time for Pokémon News![WAIT 20]\nThe big day is here! It’s the Lilycove[WAIT 5]\nDepartment Store’s huge Clearance[WAIT 5]\nSale! Here among the racks, you[WAIT 5]\nmight discover that perfect find[WAIT 5]\nyou’ve been dreaming of![WAIT 20]\nHurry to the roof of the Lilycove[WAIT 5]\nDepartment Store before this[WAIT 5]\nchance passes you by![WAIT 5]\nPokémon News signing off for now!"
+  },
+  {
+    "index": 184,
+    "key": "ORAS_Game_0083_0184",
+    "original": "[VAR BE05(0003)]たいせつ　なのは[WAIT 5]\nポケモンへの　ラブ！[WAIT 20]\nひつよう　なのは[WAIT 5]\nちょっとの　ゆうき！[WAIT 20]\nあなたと　あなたの　ポケモンの[WAIT 5]\nゴージャスな　はれぶたい[WAIT 5]\nポケモンコンテストライブ！[WAIT 5]\nエブリデー　かい・さい・ちゅう！[WAIT 20]\nいま　スグ　さんかしよう！",
+    "translation": "[VAR BE05(0003)]All we need is love for Pokémon![WAIT 5]\nAll you need is a bit of courage![WAIT 20]\nPokémon Contest Spectaculars: the[WAIT 5]\nstage where you and your gorgeous[WAIT 5]\nPokémon will storm the world![WAIT 5]\nNew contests are held every day,[WAIT 5]\nso don’t miss your chance to shine!"
+  },
+  {
+    "index": 185,
+    "key": "ORAS_Game_0083_0185",
+    "original": "[VAR BE05(0003)]グッズ　いっぱい！[WAIT 5]\nドキドキ　いっぱい！[WAIT 5]\nなにかが　みつかる[WAIT 5]\nステキなところ[WAIT 5]\nおかいものなら　ミナモデパートで！[WAIT 20]\nルチア「わたしも　かってまーす！」",
+    "translation": "[VAR BE05(0003)]Aisles full of goods![WAIT 5]\nFloors full of excitement![WAIT 5]\nThere’s something for everyone to[WAIT 5]\ndiscover in this shopping dreamland![WAIT 5]\nIf you’re in the market for anything,[WAIT 5]\nanything at all, then you need the[WAIT 5]\nLilycove Department Store![WAIT 5]\nLisia: “It’s where I do my shopping!”"
+  },
+  {
+    "index": 186,
+    "key": "ORAS_Game_0083_0186",
+    "original": "[VAR BE05(0003)]ふつふつと　わきあがる[WAIT 5]\nえがおの　みなもと……[WAIT 20]\nフエンおんせん",
+    "translation": "[VAR BE05(0003)]The Lavaridge Hot Springs[WAIT 20]\nWhere smiles come welling up[WAIT 5]\nas warmly as our volcanic waters."
+  },
+  {
+    "index": 187,
+    "key": "ORAS_Game_0083_0187",
+    "original": "[VAR BE05(0003)]この　ばんぐみは[WAIT 5]\nトレーナーの　きぼうの　ほし[WAIT 20]\nデボンコーポレーションの[WAIT 5]\nていきょうで　おおくりしました",
+    "translation": "[VAR BE05(0003)]This program is brought to you by[WAIT 5]\nour sponsor, the Devon Corporation.[WAIT 20]\nThe Devon Corporation: a guiding[WAIT 5]\nstar of hope for all Trainers."
+  },
+  {
+    "index": 188,
+    "key": "ORAS_Game_0083_0188",
+    "original": "[VAR BE05(0003)]あなたの　だいじな　ポケモン[WAIT 5]\nあいじょう　こめて　そだてます！[WAIT 5]\nけんじつな　ポケモンの　いくせいは[WAIT 5]\nそだてや　そだてやへ",
+    "translation": "[VAR BE05(0003)]We raise your precious Pokémon[WAIT 5]\nwith all the love they find at home![WAIT 5]\nWhen you want reliable care for[WAIT 5]\nyour precious Pokémon, come to[WAIT 5]\nthe Pokémon Day Care."
+  },
+  {
+    "index": 189,
+    "key": "ORAS_Game_0083_0189",
+    "original": "[VAR BE05(0003)]うまそーっ[WAIT 5]\nはやく　たべたいなー！[WAIT 20]\nえっ？　しょうぶ　なの！？[WAIT 20]\nくうか　くわれるか！[WAIT 5]\nウマすぎ　メニューと[WAIT 5]\nアツすぎ　しょうぶ！[WAIT 20]\nキンセツキッチン[WAIT 5]\nまいにち　えいぎょう！",
+    "translation": "Oh, it looks so GOOOOOOD![WAIT 5]\nI wanna dig in right this second![WAIT 20]\nWha—? You want a battle? Now?![WAIT 20]\nOK, it’s time to eat or be eaten![WAIT 5]\nOur menu’s stocked with dishes too[WAIT 5]\ngood to miss, and our food court’s[WAIT 5]\npacked with Trainers too good[WAIT 5]\nto pass up![WAIT 5]\nThe Mauville Food Court is open for[WAIT 5]\nbattle EVERY DAY OF THE WEEK!"
+  },
+  {
+    "index": 190,
+    "key": "ORAS_Game_0083_0190",
+    "original": "[VAR BE05(0001)]ホウエンニュースそくほう！[WAIT 60]\nほんじつ　デボンコーポレーションは[WAIT 5]\nまったく　あたらしい[WAIT 5]\nエネルギーせいせいマシンの[WAIT 5]\nかいはつに　せいこう　したと[WAIT 5]\nはっぴょう　しました[WAIT 60]\nツワブキ・ムクゲしゃちょう[WAIT 5]\n（５２さい）に　よりますと[WAIT 5]\n『この　マシンを　つかえば[WAIT 5]\nちてい　おくふかくに　ねむる[WAIT 5]\nマグマなどを　げんりょうに[WAIT 5]\nわれわれの　せいかつを[WAIT 5]\nささえる　さまざまな[WAIT 5]\nエネルギーを　うみだすことが[WAIT 5]\nかのうに　なるのです！[WAIT 5]\nむっほっほっほ！』[WAIT 5]\n……とのこと[WAIT 60]\nこんご　デボンコーポレーションでは[WAIT 5]\nこのマシンを　ひろく　いっぱんにも[WAIT 5]\nていきょう　していく　そうです[WAIT 5]\nホウエンの　さんぎょうを[WAIT 5]\nリードする　どうしゃの　うごきから[WAIT 5]\nこんごも　めが　はなせません",
+    "translation": "[VAR BE05(0001)]This is an HNN special report.[WAIT 60]\nToday the Devon Corporation[WAIT 5]\nannounced that it has succeeded in[WAIT 5]\ndeveloping an entirely new[WAIT 5]\nenergy-generating machine.[WAIT 60]\nThe president of the company,[WAIT 5]\nJoseph Stone, 52, had this to say.[WAIT 5]\n“If we use this machine, it will be[WAIT 5]\npossible to create various kinds of[WAIT 5]\nenergy to support our way of life[WAIT 5]\nusing magma and substances from[WAIT 5]\ndeep beneath the surface.[WAIT 5]\nWahahaha!”[WAIT 60]\nThe Devon Corporation has plans[WAIT 5]\nto offer this machine to[WAIT 5]\nthe general public as well.[WAIT 60]\nWe can’t take our eyes off of this[WAIT 5]\nleader of industry here in Hoenn."
+  },
+  {
+    "index": 191,
+    "key": "ORAS_Game_0083_0191",
+    "original": "[VAR BE05(0001)]ホウエンニュースそくほう！[WAIT 60]\nルネシティを　ちゅうしんに[WAIT 5]\nはっせい　していた[WAIT 5]\nいじょうきしょうが　おさまりました！[WAIT 60]\nおおくの　ひとびと　そして[WAIT 5]\nポケモンの　きょうりょくに　よって[WAIT 5]\nあおぞらを　とりもどせました！[WAIT 5]\nみなさん！　もう　あんしんです！",
+    "translation": "[VAR BE05(0001)]This is an HNN special report.[WAIT 60]\nThe extreme weather that[WAIT 5]\nformed around Sootopolis[WAIT 5]\nCity has subsided![WAIT 60]\nThanks to the cooperation of many[WAIT 5]\npeople, not to mention Pokémon,[WAIT 5]\nwe’ve been able to take[WAIT 5]\nback our blue skies![WAIT 60]\nTo all of our viewers:[WAIT 5]\nyou can relax now!"
+  }
+]

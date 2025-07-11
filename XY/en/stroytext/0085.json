@@ -1,0 +1,35 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Story_0085_0000",
+    "original": "パレのなみきみち　は\nふたつの　かおを　もっているんだ\\c\nひとつは　あるきやすい　この　みち\nもうひとつは……　きゅうでん　からの\\r\nかえりみちに　すると　いいかもね",
+    "translation": "This Palais Lane actually has\ntwo very different faces.\\c\nOne is this easy stroll here,\nand the other is... Well...\\c\nI guess you’ll find out about that\non your way back from the palace."
+  },
+  {
+    "index": 1,
+    "key": "XY_Story_0085_0001",
+    "original": "トレーナーさん！　あなたにも\nオレンのみ　わけたげるね！",
+    "translation": "Hey, Trainer! Yes, you there, young [VAR 1100(00FF,0403)]manlady!\nI’ll share an Oran Berry with you."
+  },
+  {
+    "index": 2,
+    "key": "XY_Story_0085_0002",
+    "original": "オレンのみを　ポケモンに　あげると\nたいりょく　かいふく！\\c\nそれに　ポケモンに　もたせておくと\nしょうぶの　とき　じぶんで\\r\nオレンのみを　たべてくれるのよ！",
+    "translation": "If you feed an Oran Berry to your Pokémon,\nit will recover some strength!\\c\nAnd if you let your Pokémon hold an Oran Berry,\nit can eat the Berry during battle!"
+  },
+  {
+    "index": 3,
+    "key": "XY_Story_0085_0003",
+    "trash": true
+  },
+  {
+    "index": 4,
+    "key": "XY_Story_0085_0004",
+    "trash": true
+  },
+  {
+    "index": 5,
+    "key": "XY_Story_0085_0005",
+    "trash": true
+  }
+]

@@ -1,0 +1,907 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Story_0253_0000",
+    "original": "ほら　[VAR 0100(0000)]！\nおうちの　なかも　すてき　でしょ！",
+    "translation": "See, [VAR 0100(0000)]?\nIsn’t it nice in here, too?"
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Story_0253_0001",
+    "original": "おうちの　かたづけは\nひっこしやさんの　ポケモンが\\r\nてつだって　くれるから　らくちんね！",
+    "translation": "The moving company’s Pokémon even\nhelp with the unpacking and cleanup.\\r\nThey really make moving a cinch!"
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Story_0253_0002",
+    "original": "[VAR 0100(0000)]\\c\nじぶんの　へやを　みてこないの？",
+    "translation": "Well, [VAR 0100(0000)]?\\c\nDon’t you want to go\nsee your new room?"
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Story_0253_0003",
+    "original": "[VAR 0100(0000)]\nおへやの　とけい　あわせてきて\\c\nとけいは　あなたの　つくえと\nかべに　はってある　ちずの　あいだに\\r\nかけて　おいたからね",
+    "translation": "[VAR 0100(0000)], go set the clock\nin your room, honey.\\c\nI hung it on the wall, right between\nyour desk and that big map."
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Story_0253_0004",
+    "original": "……あ！　[VAR 0100(0000)]！　[VAR 0100(0000)]！\nはやく　こっちに　いらっしゃい！",
+    "translation": "Oh! [VAR 0100(0000)]! [VAR 0100(0000)]!!!\nQuick! Come quickly!"
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Story_0253_0005",
+    "original": "トウカの　ジムが　うつってるわ\nパパが　でるかもよ！！",
+    "translation": "It’s the Petalburg Gym!\nMaybe Dad will be on TV!"
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Story_0253_0006",
+    "original": "インタビュアー『……　……",
+    "translation": "Interviewer: ..."
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Story_0253_0007",
+    "original": "インタビュアー『いじょう！\nトウカジムの　まえ　からでした！\\c\nつづいては　いよいよ　かいさい　する\nてんたいショーの　おしらせ―――",
+    "translation": "Interviewer: We brought you this report live from\nin front of Petalburg Gym.\\c\nNext up, a special look at a long-awaited meteor shower\nin the next star show..."
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Story_0253_0008",
+    "original": "あらら……　おわっちゃった\\c\nパパが　でてたみたい　だったのに\nざんねんね",
+    "translation": "Oh... It’s already ended.\\c\nLooks like your dad was on, but we missed his part.\\c\nWhat a shame."
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Story_0253_0009",
+    "original": "……あ　そうそう！　このまち　には\n[VAR FF00(0002)]オダマキはかせ　[VAR FF00(0000)]っていう\\r\nパパの　おともだちが　いるの\\c\n[VAR FF00(0002)]はかせの　いえは　おとなり[VAR FF00(0000)]　だから\nきちんと　あいさつ　してくると　いいわ！",
+    "translation": "But that reminds me...\nOne of Dad’s friends lives in this town.\\c\n[VAR FF00(0002)]Professor Birch[VAR FF00(0000)] is his name.\\c\nHe lives [VAR FF00(0002)]right next door[VAR FF00(0000)], so you should go over and\nintroduce yourself."
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Story_0253_0010",
+    "original": "[VAR FF00(0002)]オダマキはかせの　いえは　おとなりよ[VAR FF00(0000)]\nちゃんと　あいさつ　してきてね！\\r\nいってらっしゃい！",
+    "translation": "[VAR FF00(0002)]Professor Birch lives right next door[VAR FF00(0000)].\nYour dad would want you to go say hi.\\r\nGo stop by while I clean up around here."
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Story_0253_0011",
+    "original": "あら？　ちゃんと\nオダマキはかせ　には　あえたの？",
+    "translation": "Did you get to meet Professor Birch?"
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Story_0253_0012",
+    "original": "どう？　[VAR 0100(0000)]\nすこし　つかれたんじゃ　ないかしら？\\c\nおうちで　やすんでいくと　いいわ",
+    "translation": "You feeling OK, [VAR 0100(0000)]?\nYou look a little tired.\\c\nI think you should rest a bit."
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Story_0253_0013",
+    "original": "じゃあ　きをつけてね！",
+    "translation": "Now take care out there, honey!"
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Story_0253_0014",
+    "original": "あら　その　バッジ\nパパから　もらったの！？\\c\nじゃあ　ママも　これ　あげようかな",
+    "translation": "Oh? Did Dad give you that Badge?!\\c\nThen here’s something from your mom!"
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Story_0253_0015",
+    "original": "いっしょうけんめい　がんばるのも　すてきだけど\nあんまり　むりは　しないでね\\c\nなにか　あったら\nいつでも　かえってくれば　いいんだからね",
+    "translation": "It’s a wonderful thing to try hard at your passion,\nbut don’t push yourself too hard, dear.\\c\nYou can always come home if you need to.\nGood luck, honey!"
+  },
+  {
+    "index": 16,
+    "key": "ORAS_Story_0253_0016",
+    "original": "ぎゃお　ぎゃお　ぎゃお……",
+    "translation": "Graoh, graoh, graoh..."
+  },
+  {
+    "index": 17,
+    "key": "ORAS_Story_0253_0017",
+    "original": "ぐわっ　ぐわっ　ぐわっ……",
+    "translation": "Gwagwah gwah..."
+  },
+  {
+    "index": 18,
+    "key": "ORAS_Story_0253_0018",
+    "original": "テレビで　えいがを　やってる！\\c\nおとなと　こどもが　ふたり　ならんで\nおおきな　ピアノの　うえで　おどってる！\\c\nもう　いかなきゃ！",
+    "translation": "A movie is on TV.\\c\nTwo men are dancing\non a big piano keyboard.\\c\nBetter get going!"
+  },
+  {
+    "index": 19,
+    "key": "ORAS_Story_0253_0019",
+    "trash": true
+  },
+  {
+    "index": 20,
+    "key": "ORAS_Story_0253_0020",
+    "trash": true
+  },
+  {
+    "index": 21,
+    "key": "ORAS_Story_0253_0021",
+    "trash": true
+  },
+  {
+    "index": 22,
+    "key": "ORAS_Story_0253_0022",
+    "trash": true
+  },
+  {
+    "index": 23,
+    "key": "ORAS_Story_0253_0023",
+    "trash": true
+  },
+  {
+    "index": 24,
+    "key": "ORAS_Story_0253_0024",
+    "original": "えーと　どなた　かしら？\\c\n……　……　……　……\n……　……　……　……\\c\nそうか　あなたが　おとなりに\nひっこしてきた　[VAR 0100(0000)]くんね！\\c\nうちにも　あなたと　おなじ　としごろの\nむすめが　いるのよ！\\c\n「あたらしい　おともだちが　できる！」\nなんて　とても　たのしみに　してたの\\c\n[VAR FF00(0002)]２かいの　へや[VAR FF00(0000)]に　いると　おもうから\nおともだちに　なってくれると　うれしいわ！",
+    "translation": "Oh, hello. And you are?\\c\n...\\c\nOh, you’re [VAR 0100(0000)],\nour new next-door neighbor! Welcome!\\c\nWe have a daughter about the same age as you.\\c\nShe has been so excited about making a new friend.\\c\nShe should be in [VAR FF00(0002)]her room upstairs[VAR FF00(0000)].\nI hope you’ll go and introduce yourself!"
+  },
+  {
+    "index": 25,
+    "key": "ORAS_Story_0253_0025",
+    "original": "えーと　どなた　かしら？\\c\n……　……　……　……\n……　……　……　……\\c\nそうか　あなたが　おとなりに\nひっこしてきた　[VAR 0100(0000)]ちゃんね！\\c\nうちにも　あなたと　おなじ　としごろの\nむすこが　いるのよ！\\c\n「あたらしい　おともだちが　できる！」\nなんて　とても　たのしみに　してたのよ\\c\n[VAR FF00(0002)]２かいの　へや[VAR FF00(0000)]に　いると　おもうから\nおともだちに　なってくれると　うれしいわ！",
+    "translation": "Oh, hello. And you are?\\c\n...\\c\nOh, you’re [VAR 0100(0000)],\nour new next-door neighbor! Welcome!\\c\nWe have a son who is just about the same age as you.\\c\nHe has been so excited about making a new friend.\\c\nHe should be in [VAR FF00(0002)]his room upstairs[VAR FF00(0000)].\nI hope you’ll go and introduce yourself!"
+  },
+  {
+    "index": 26,
+    "key": "ORAS_Story_0253_0026",
+    "original": "ウチのこ　と\nおともだちに　なってくれると　うれしいな\\c\n２かいの　へやに　いると　おもうから\nゆっくり　あそんでいってね",
+    "translation": "I do hope you’ll be\nfriends with my [VAR 1100(00FF,0308)]daughterson.\\c\n[VAR 1100(00FF,0102)]ShHe should be upstairs.\nGo on up and say hi."
+  },
+  {
+    "index": 27,
+    "key": "ORAS_Story_0253_0027",
+    "original": "おとうさん　ったら　どこかしら？\nせっかく　[VAR 0100(0000)]くんが\\r\nあいさつに　きてくれたのに……",
+    "translation": "Where is that husband of mine?\nIt was so good of you to visit, [VAR 0100(0000)],\\r\nand yet he’s nowhere to be found!"
+  },
+  {
+    "index": 28,
+    "key": "ORAS_Story_0253_0028",
+    "original": "おとうさん　ったら　どこかしら？\nせっかく　[VAR 0100(0000)]ちゃんが\\r\nあいさつに　きてくれたのに……",
+    "translation": "Where is that husband of mine?\nIt was so good of you to visit, [VAR 0100(0000)],\\r\nand yet he’s nowhere to be found!"
+  },
+  {
+    "index": 29,
+    "key": "ORAS_Story_0253_0029",
+    "original": "あら　ハルカ　だったら\nどこかへ　でかけて　いったわよ！\\c\nまったく　おとうさんに　にて\nおうちで　じっとして　いられないのよね",
+    "translation": "Oh? If it’s May you’re wanting,\nshe’s gone off somewhere again.\\c\nThat child is just like her father!\nCan’t stay in the house for five minutes!"
+  },
+  {
+    "index": 30,
+    "key": "ORAS_Story_0253_0030",
+    "original": "あら　ユウキ　だったら\nどこかへ　でかけて　いったわよ！\\c\nまったく　おとうさんに　にて\nおうちで　じっとして　いられないのよね",
+    "translation": "Oh? If it’s Brendan you’re wanting,\nhe’s gone off somewhere again.\\c\nThat child is just like his father!\nCan’t stay in the house for five minutes!"
+  },
+  {
+    "index": 31,
+    "key": "ORAS_Story_0253_0031",
+    "original": "ポケモンと　いっしょに\nぼうけん　するのも　いいけど\\c\nたまには　おうちに　かえって　おかあさんに\nげんきな　かおを　みせてあげてね！\\c\nこころの　なかでは　きっと\n[VAR 0100(0000)]くんの　こと\\r\nしんぱい　してる　はずだから……",
+    "translation": "It’s all well and good to want to\nadventure with your Pokémon...\\c\nBut kids should at least stop by\nhome from time to time!\\c\nYou should drop by to reassure\nyour mother that you’re fine.\\c\nI’m sure your mother worries\nabout you as well, [VAR 0100(0000)]."
+  },
+  {
+    "index": 32,
+    "key": "ORAS_Story_0253_0032",
+    "original": "ポケモンと　いっしょに\nぼうけん　するのも　いいけど\\c\nたまには　おうちに　かえって　おかあさんに\nげんきな　かおを　みせてあげてね！\\c\nこころの　なかでは　きっと\n[VAR 0100(0000)]ちゃんの　こと\\r\nしんぱい　してる　はずだから……",
+    "translation": "It’s all well and good to want to\nadventure with your Pokémon...\\c\nBut kids should at least stop by\nhome from time to time!\\c\nYou should drop by to reassure\nyour mother that you’re fine.\\c\nI’m sure your mother worries\nabout you as well, [VAR 0100(0000)]."
+  },
+  {
+    "index": 33,
+    "key": "ORAS_Story_0253_0033",
+    "trash": true
+  },
+  {
+    "index": 34,
+    "key": "ORAS_Story_0253_0034",
+    "original": "かべの　とけいが　とまっている……\\c\nじかんを　あわせて　おかなくちゃ！",
+    "translation": "The clock on the wall isn’t moving...\\c\nYou’ve got to set the time!"
+  },
+  {
+    "index": 35,
+    "key": "ORAS_Story_0253_0035",
+    "original": "かべの　とけいは　ばっちり　うごいている！",
+    "translation": "Now the hands are moving right on time!"
+  },
+  {
+    "index": 36,
+    "key": "ORAS_Story_0253_0036",
+    "original": "ちょっと　かっこいい　かんじの\nかべがけ　どけい　だ！",
+    "translation": "It’s a pretty cool wall clock!"
+  },
+  {
+    "index": 37,
+    "key": "ORAS_Story_0253_0037",
+    "original": "ちょっと　かわいらしい　かんじの\nかべがけ　どけい　だ！",
+    "translation": "It’s a pretty cute wall clock!"
+  },
+  {
+    "index": 38,
+    "key": "ORAS_Story_0253_0038",
+    "original": "[VAR 0100(0000)]\nどう　あたらしい　へやは？\\c\nうん！　きれいに　かたづいてるわね！\nしたのへやも　もう　かたづいたわ\\c\nポケモンたちが　てつだって　くれると\nほんとうに　たすかるわね！\\c\nそうだ！　つくえの　うえの　ものも\nだいじょうぶか　みておいてね",
+    "translation": "How do you like your new room, [VAR 0100(0000)]?\\c\nGood! Everything’s put away neatly!\\c\nThey finished moving everything in downstairs, too.\\c\nIt really is so nice having Pokémon around to help us!\\c\nOh, but you should make sure that everything’s all there\non your desk."
+  },
+  {
+    "index": 39,
+    "key": "ORAS_Story_0253_0039",
+    "trash": true
+  },
+  {
+    "index": 40,
+    "key": "ORAS_Story_0253_0040",
+    "trash": true
+  },
+  {
+    "index": 41,
+    "key": "ORAS_Story_0253_0041",
+    "original": "[VAR 0100(0000)]の　ノートには\nたんけん　こころえ　が　メモしてある！\\c\nたんけんの　こころえ　その１\nＸボタンで　メニューが　ひらく！\\c\nたんけんの　こころえ　その２\nレポートを　えらぶと　きろく　できる！",
+    "translation": "[VAR 0100(0000)]’s notebook is full of\nadventure rules [VAR 1100(0000,0100)]she jotted down!\\c\nADVENTURE RULE NO. 1\nOpen the menu with the X Button.\\c\nADVENTURE RULE NO. 2\nRecord your progress with Save."
+  },
+  {
+    "index": 42,
+    "key": "ORAS_Story_0253_0042",
+    "original": "[VAR 0100(0000)]は　ホウエンちほうの\nタウンマップに　かおを　ちかづけた！",
+    "translation": "[VAR 0100(0000)] peered closely at\nthe Hoenn region’s Town Map!"
+  },
+  {
+    "index": 43,
+    "key": "ORAS_Story_0253_0043",
+    "original": "Ｗｉｉ Ｕが　ある！\nがめんつきの　ゲームパッドだ！",
+    "translation": "It’s a Wii U!\nIt has a GamePad with a screen!"
+  },
+  {
+    "index": 44,
+    "key": "ORAS_Story_0253_0044",
+    "original": "ポケモンは　たいりょく　まんたん！\nどうぐも　これで　よし……と！",
+    "translation": "Pokémon fully restored,\nitems all ready, and..."
+  },
+  {
+    "index": 45,
+    "key": "ORAS_Story_0253_0045",
+    "original": "えっ……！？\nあなた　だれ……　なの？",
+    "translation": "Huh?!\\c\nWho...are you?"
+  },
+  {
+    "index": 46,
+    "key": "ORAS_Story_0253_0046",
+    "original": "……　……　……　……\n……　……　……　……",
+    "translation": "..."
+  },
+  {
+    "index": 47,
+    "key": "ORAS_Story_0253_0047",
+    "original": "あなたが　[VAR 0100(0000)]くん……\nそうか　きょう　ひっこし　だったんだ……",
+    "translation": "Oh! You must be [VAR 0100(0000)]!\nYour move was today, huh?"
+  },
+  {
+    "index": 48,
+    "key": "ORAS_Story_0253_0048",
+    "original": "あっ　あたし　ハルカ！\nよ　よろしくね",
+    "translation": "Well, I’m May!\nGlad to meet you!"
+  },
+  {
+    "index": 49,
+    "key": "ORAS_Story_0253_0049",
+    "original": "あたし……\nせかいじゅうの　ポケモンと\\r\nともだちに　なるのが　ゆめ　なの……",
+    "translation": "I...I actually have this dream of becoming\nfriends with Pokémon all over the world."
+  },
+  {
+    "index": 50,
+    "key": "ORAS_Story_0253_0050",
+    "original": "で　でね\nおとうさん……　オダマキはかせ　から\\r\n[VAR 0100(0000)]くんの　おなはし　きいて\\c\nあたし　[VAR 0100(0000)]くん　とも\nおともだちに　なれたらなあ……\\r\nなんて　おもってたの……",
+    "translation": "And then when Dad—oh, I mean Professor Birch—\ntold me about you moving here, [VAR 0100(0000)]...\\c\nWell, I was hoping you would be nice\nand we could be friends."
+  },
+  {
+    "index": 51,
+    "key": "ORAS_Story_0253_0051",
+    "original": "あっ　あたしったら　[VAR 0100(0000)]くんと\nはじめて　おはなし　してるのに\\r\nなに　いってんだろ……",
+    "translation": "...B-but that’s just silly, isn’t it?\\c\nI’ve just met you. Right, [VAR 0100(0000)]?\\c\nSo what am I talking about..."
+  },
+  {
+    "index": 52,
+    "key": "ORAS_Story_0253_0052",
+    "original": "てへへ……",
+    "translation": "Hee hee..."
+  },
+  {
+    "index": 53,
+    "key": "ORAS_Story_0253_0053",
+    "original": "あっ　いけない！\\c\nあたし　おとうさんの　おてつだいで\nやせいの　ポケモン\\r\nつかまえに　いくところ　だったんだ！",
+    "translation": "Oh no! I forgot!\\c\nI was supposed to be going out to\nhelp Dad catch some wild Pokémon!"
+  },
+  {
+    "index": 54,
+    "key": "ORAS_Story_0253_0054",
+    "original": "[VAR 0100(0000)]くん\nまっ　また　あとでね！",
+    "translation": "[VAR 0100(0000)], I’ll see you later!"
+  },
+  {
+    "index": 55,
+    "key": "ORAS_Story_0253_0055",
+    "original": "[VAR 0100(0000)]くん！\\c\nあたし　いまね\nポケモンずかんを　ながめていたの\\c\nみつけた　だけで\nつかまえていない　ポケモンや\\r\nしんか　しそうな　ポケモン\\r\nまだまだ　いっぱい　いるんだよね\\c\nこんどは　どこに\nポケモン　つかまえに　いこうかな？",
+    "translation": "[VAR 0100(0000)]!\\c\nI was just checking my Pokédex.\\c\nThere’s still a lot of Pokémon that\nI’ve seen but haven’t caught.\\c\nAnd there are plenty more that\nI think can still evolve further.\\c\nI wonder where I should go\nnext to catch more Pokémon..."
+  },
+  {
+    "index": 56,
+    "key": "ORAS_Story_0253_0056",
+    "original": "こんどは　どこに\nポケモン　つかまえに　いこうかな？\\c\nいった　さきで　また\n[VAR 0100(0000)]くんと　であったりして！？",
+    "translation": "I wonder where I should go\nnext to catch more Pokémon...\\c\nHopefully somewhere that I might\nrun into you again, [VAR 0100(0000)]!"
+  },
+  {
+    "index": 57,
+    "key": "ORAS_Story_0253_0057",
+    "original": "ポケモンは　たいりょく　まんたん\nどうぐも　これで　だいじょうぶ　……か",
+    "translation": "Pokémon fully restored...\nItems all packed, and..."
+  },
+  {
+    "index": 58,
+    "key": "ORAS_Story_0253_0058",
+    "original": "おまえ……\\c\nだれ？",
+    "translation": "Y-you...\\c\nWho are you?"
+  },
+  {
+    "index": 59,
+    "key": "ORAS_Story_0253_0059",
+    "original": "あっ　おまえが　となりに\nひっこして　きた　[VAR 0100(0000)]か……",
+    "translation": "[VAR 0100(0000)]?\\c\nOh, you’re the new kid who just moved in next door?!"
+  },
+  {
+    "index": 60,
+    "key": "ORAS_Story_0253_0060",
+    "original": "ふうん\nおんなのこ　だったんだ……",
+    "translation": "Huh...\nI didn’t know that you’d be a girl."
+  },
+  {
+    "index": 61,
+    "key": "ORAS_Story_0253_0061",
+    "original": "とうさん……　オダマキはかせ　から\nとなりに　ひっこして　くるのは\\r\nジムリーダーの　こども　って　きいてたから\\r\nかってに　おとこ　だと　おもってたよ",
+    "translation": "Dad—I mean, Professor Birch—told me\nyou were the kid of a Gym Leader,\\r\nand I sort of hoped you’d be a guy."
+  },
+  {
+    "index": 62,
+    "key": "ORAS_Story_0253_0062",
+    "original": "オレは　ユウキ\nまあ　おとなりさんに　なったことだし\\r\nこれから　よろしくな",
+    "translation": "My name’s Brendan.\nWell, I guess we are still neighbors, so...\\r\nNice to meet you! Let’s be friends, OK?"
+  },
+  {
+    "index": 63,
+    "key": "ORAS_Story_0253_0063",
+    "original": "おや？　[VAR 0100(0000)]は\nポケモン　もってないのか？\\c\nよかったら　オレが\nつかまえてきて　やろうか？",
+    "translation": "Huh? Hey, [VAR 0100(0000)]...\nDon’t you have any Pokémon?\\c\nIf you want, I can go catch you one."
+  },
+  {
+    "index": 64,
+    "key": "ORAS_Story_0253_0064",
+    "original": "って　わすれてた……\\c\nオレ　とうさんの　てつだいで\nやせいの　ポケモン\\r\nつかまえに　いく　ところ　だったんだ",
+    "translation": "Aw, wait, I forgot...\\c\nI’m supposed to be going out to help my dad catch\nsome wild Pokémon."
+  },
+  {
+    "index": 65,
+    "key": "ORAS_Story_0253_0065",
+    "original": "また　こんどな！",
+    "translation": "Some other time, OK?"
+  },
+  {
+    "index": 66,
+    "key": "ORAS_Story_0253_0066",
+    "original": "[VAR 0100(0000)]か\\c\nいま　ポケモンずかんを\nチェック　してたんだ\\c\nまだまだ　つかまえていない\nポケモンも　いるけど\\r\nかなり　いい　かんじだろ？\\c\nこうして　ずかんを　みていると\nまた　ぼうけんに　いきたくなるな",
+    "translation": "Oh! Hey, [VAR 0100(0000)]!\\c\nI was just checking out my Pokédex.\\c\nI know there are even more Pokémon I need\nto catch, but it’s still pretty impressive, right?\\c\nChecking this Pokédex out gives me the urge\nto hit the road again on another adventure..."
+  },
+  {
+    "index": 67,
+    "key": "ORAS_Story_0253_0067",
+    "original": "こんどは　どこで\nポケモン　つかまえるか　なやむな……\\c\nもし　ポケモン　つかまえているとき\n[VAR 0100(0000)]と　であったら\\r\nしょうぶ　してくれると　うれしいよ",
+    "translation": "I’m having a hard time deciding where\nI should go to catch Pokémon next...\\c\nBut, hey, if I run into you while I’m out\nthere catching Pokémon, [VAR 0100(0000)],\\r\nI can pitch you a battle if you want."
+  },
+  {
+    "index": 68,
+    "key": "ORAS_Story_0253_0068",
+    "trash": true
+  },
+  {
+    "index": 69,
+    "key": "ORAS_Story_0253_0069",
+    "trash": true
+  },
+  {
+    "index": 70,
+    "key": "ORAS_Story_0253_0070",
+    "original": "ノートには　まるっこい　もじで\nメモがき　が　のこされている！\\c\n～テストに　でるので　チェック！～\\c\n『ポケモンが　おぼえられる　わざは　４つ！\nどんな　わざを　おぼえさせるかで\\r\nトレーナーの　じつりょくが　とわれます！』",
+    "translation": "There are some notes on the page,\nwritten in cute, round script.\\c\n“★ This will be on the next test! ★\\c\nEach Pokémon can learn up to four moves!\nWhich moves you teach a Pokémon will\\r\nshow how good of a Trainer you are!”"
+  },
+  {
+    "index": 71,
+    "key": "ORAS_Story_0253_0071",
+    "original": "ノートには　かくかくした　もじで\nメモがき　が　のこされている！\\c\n～テストに　でるので　チェック！～\\c\n『ポケモンが　おぼえられる　わざは　４つ！\nどんな　わざを　おぼえさせるかで\\r\nトレーナーの　じつりょくが　とわれます！』",
+    "translation": "There are some notes on the page,\nwritten in spare, angular script.\\c\n“This’ll be on the test! Don’t forget!\\c\nEach Pokémon can learn up to four moves!\nWhich moves you teach a Pokémon will\\r\nshow how good of a Trainer you are!”"
+  },
+  {
+    "index": 72,
+    "key": "ORAS_Story_0253_0072",
+    "original": "おつかれさま！\nひっこしやさん！",
+    "translation": "Thanks for all the hard work!\nWe really appreciate it!"
+  },
+  {
+    "index": 73,
+    "key": "ORAS_Story_0253_0073",
+    "original": "[VAR 0100(0000)]も　２かいに　ある\nじぶんの　おへやに　いってごらん！\\c\nパパが　ひっこしの　おいわいに\nかってくれた　とけいが　あるから\\r\nじかんを　あわせて　おきなさいよ",
+    "translation": "You should go and see your new\nroom upstairs, [VAR 0100(0000)]!\\c\nDad even bought a new clock for\nit to help celebrate the big move.\\r\nYou’ll need to set the time, though!"
+  },
+  {
+    "index": 74,
+    "key": "ORAS_Story_0253_0074",
+    "original": "[VAR 0201(0000)]じ　[VAR 0201(0001)]ふん　に\nとけいを　あわせた！",
+    "translation": "The hour hand was set to [VAR 0201(0000)]\nand the minute hand to [VAR 0201(0001)]!"
+  },
+  {
+    "index": 75,
+    "key": "ORAS_Story_0253_0075",
+    "original": "ん？",
+    "translation": "Hm?"
+  },
+  {
+    "index": 76,
+    "key": "ORAS_Story_0253_0076",
+    "original": "[VAR 0100(0000)]じゃ　ないか！\\c\nひさしぶりに　かおを　みたが\nどこか　たくましくなった……\\r\nそんな　かんじ　だな",
+    "translation": "Why, if it isn’t [VAR 0100(0000)]!\\c\nIt’s been some time since I last saw you,\nbut you look...stronger, somehow.\\r\nThat’s the impression I get."
+  },
+  {
+    "index": 77,
+    "key": "ORAS_Story_0253_0077",
+    "original": "だが　まだまだ\nわたしも　まけていないぞ",
+    "translation": "But your old man hasn’t given up yet!"
+  },
+  {
+    "index": 78,
+    "key": "ORAS_Story_0253_0078",
+    "original": "……おっと　そうだった\nこれを　おまえに　わたそうと　おもってたのだ",
+    "translation": "Oh, and before I forget...\nI was thinking of giving these to you."
+  },
+  {
+    "index": 79,
+    "key": "ORAS_Story_0253_0079",
+    "original": "トクサネの　うちゅうセンターで　ひらかれる\nてんたいショーの　チケットだよ\\c\nほんとうは　ママと　ふたりで　いこうと\nおもって　いたんだが……",
+    "translation": "They’re tickets to the star show that’s\nbeing held at the Mossdeep Space Center.\\c\nI was really planning to go with your mom, but..."
+  },
+  {
+    "index": 80,
+    "key": "ORAS_Story_0253_0080",
+    "original": "あいにく　トウカの　ジムに\nもどらなくては　いけなくなってね",
+    "translation": "It looks like I’ve got to rush back to the Gym\nin Petalburg."
+  },
+  {
+    "index": 81,
+    "key": "ORAS_Story_0253_0081",
+    "original": "そうだな\nせっかくの　ペアチケットだし……",
+    "translation": "Oh! Hmm.\nYou know, it is a pair of tickets..."
+  },
+  {
+    "index": 82,
+    "key": "ORAS_Story_0253_0082",
+    "original": "おとなりの　ハルカちゃん　を\nさそってみては　どうだい？",
+    "translation": "Why don’t you invite that little cutie May from next door\nto come along?"
+  },
+  {
+    "index": 83,
+    "key": "ORAS_Story_0253_0083",
+    "original": "おとなりの　ユウキくん　を\nさそってみては　どうだい？",
+    "translation": "Why don’t you invite that Brendan boy from next door\nto come along?"
+  },
+  {
+    "index": 84,
+    "key": "ORAS_Story_0253_0084",
+    "original": "では　そろそろ　いくよ\nまたな　[VAR 0100(0000)]",
+    "translation": "Now I’d better be heading back to the Gym."
+  },
+  {
+    "index": 85,
+    "key": "ORAS_Story_0253_0085",
+    "original": "ママ\nいえのこと　たのんだよ",
+    "translation": "Thanks for looking after the house while I’m away, dear."
+  },
+  {
+    "index": 86,
+    "key": "ORAS_Story_0253_0086",
+    "original": "はいはい\nいってらっしゃい",
+    "translation": "Of course, dear. You have a safe trip."
+  },
+  {
+    "index": 87,
+    "key": "ORAS_Story_0253_0087",
+    "original": "パパったら\nひさしぶりに　かえって　きたのに\\r\nポケモンの　はなし　ばっかり！\\c\nもっと　ゆっくり　すれば　いいのにね！",
+    "translation": "Ohhh, that dad of yours!\nHe comes home for the first time in ages,\\r\nand all he talks about is Pokémon!\\c\nWhy can’t he ever just let go and relax?"
+  },
+  {
+    "index": 88,
+    "key": "ORAS_Story_0253_0088",
+    "original": "テレビ『……つづいて\nいよいよ　あすから　かいさい！\\r\nてんたいショーの　ニュースです！",
+    "translation": "Television: ...And tomorrow the long-\nawaited star show will finally begin!\\r\nWe’ve got all the latest news and updates!"
+  },
+  {
+    "index": 89,
+    "key": "ORAS_Story_0253_0089",
+    "original": "あら？　ウワサをすれば……\\c\nほらほら　[VAR 0100(0000)]",
+    "translation": "Oh? Well, and just like that...\\c\nLook at this, [VAR 0100(0000)]!"
+  },
+  {
+    "index": 90,
+    "key": "ORAS_Story_0253_0090",
+    "original": "キャスター『まもなく\nホウエンの　よぞらを　いろどる\\r\nシシコざ　りゅうせいぐん！\\c\nてんたいショーの　ひらかれる\nトクサネうちゅうセンター　では\\c\nながれぼしが　もっとも\nうつくしく　みえる\\r\nてんぼうだいを　ごようい　しました！\\c\nみなさまの　おこしを　おま―――",
+    "translation": "Newscaster: At last the Litleonid meteor\nshower returns to illuminate Hoenn’s night sky!\\c\nThe star show held at the Mossdeep Space\nCenter will provide the best view of the shooting\\r\nstars from the center’s lofty viewing deck!\\c\nWe hope you all will take the chance to join..."
+  },
+  {
+    "index": 91,
+    "key": "ORAS_Story_0253_0091",
+    "original": "あらあ　いいわねえ！",
+    "translation": "Oh! It sounds lovely!"
+  },
+  {
+    "index": 92,
+    "key": "ORAS_Story_0253_0092",
+    "original": "シシコざ　りゅうせいぐん　かあ……\\c\n１２ねんまえ　パパと　いっしょに\nみにいったのを　おもいだすわ！",
+    "translation": "The Litleonids, hmm?\\c\nI remember going to see them with your dad\n11 years ago when they last passed by!"
+  },
+  {
+    "index": 93,
+    "key": "ORAS_Story_0253_0093",
+    "original": "ほらほら　はやく\nおとなりさんを　さそって　いらっしゃいな\\c\nパパに　もらった　ペアチケット\nむだに　しちゃ　ダメよ！",
+    "translation": "You should march right over to invite that\nneighbor [VAR 1100(00FF,0304)]girlboy you’re friends with.\\c\nYou can’t let that pair of tickets you got from Dad go\nto waste—so take h[VAR 1100(00FF,0202)]erim along!"
+  },
+  {
+    "index": 94,
+    "key": "ORAS_Story_0253_0094",
+    "original": "トクサネてんたいショーの\nコマーシャルが　ながれている\\c\n……………………………………\\c\nさきを　いそがなきゃ！",
+    "translation": "It’s an advertisement for the\nspace show in Mossdeep.\\c\n...\\c\nBetter get going!"
+  },
+  {
+    "index": 95,
+    "key": "ORAS_Story_0253_0095",
+    "original": "いてて……",
+    "translation": "Ughhh..."
+  },
+  {
+    "index": 96,
+    "key": "ORAS_Story_0253_0096",
+    "original": "あたたた……",
+    "translation": "Owwww..."
+  },
+  {
+    "index": 97,
+    "key": "ORAS_Story_0253_0097",
+    "original": "ハルカ　だいじょうぶ！？\\c\nどうしましょ！？\nどうしましょ！？　オロオロ……",
+    "translation": "May, are you OK?!\\c\nOh, what should I do!\nWhat should I do?! Oh, wibble..."
+  },
+  {
+    "index": 98,
+    "key": "ORAS_Story_0253_0098",
+    "original": "ユウキ　だいじょうぶ！？\\c\nどうしましょ！？\nどうしましょ！？　オロオロ……",
+    "translation": "Brendan, are you OK?!\\c\nOh, what should I do!\nWhat should I do?! Oh, wibble..."
+  },
+  {
+    "index": 99,
+    "key": "ORAS_Story_0253_0099",
+    "original": "しんぱいしないで　おかあさん\nちょっと　つきとばされた　くらい……\\r\n……いたたっ",
+    "translation": "It’s not that big of a deal, Mom.\nShe just knocked me down a bit...\\r\nYowch! That stings!"
+  },
+  {
+    "index": 100,
+    "key": "ORAS_Story_0253_0100",
+    "original": "おおげさだよ　かあさん\nちょっと　つきとばされた　くらいで……\\r\n……いつっ",
+    "translation": "It’s not that big of a deal, Mom.\nShe just knocked me down a bit...\\r\nYowch! That stings!"
+  },
+  {
+    "index": 101,
+    "key": "ORAS_Story_0253_0101",
+    "original": "……！\\c\n[VAR 0100(0000)]くん！",
+    "translation": "...\\c\nOh! [VAR 0100(0000)]!"
+  },
+  {
+    "index": 102,
+    "key": "ORAS_Story_0253_0102",
+    "original": "……！\\c\n[VAR 0100(0000)]！",
+    "translation": "...\\c\nOh! H-hey, [VAR 0100(0000)]!"
+  },
+  {
+    "index": 103,
+    "key": "ORAS_Story_0253_0103",
+    "original": "[VAR 0100(0000)]くんは……\nへいき　みたいだね\\r\n……よかった",
+    "translation": "[VAR 0100(0000)], you...\nYou’re all right, huh?\\r\n...That’s a relief."
+  },
+  {
+    "index": 104,
+    "key": "ORAS_Story_0253_0104",
+    "original": "……[VAR 0100(0000)]は\nなんにも　されてない　みたいだな\\r\nよかった",
+    "translation": "Looks like she didn’t get you, huh?\nThat’s a relief."
+  },
+  {
+    "index": 105,
+    "key": "ORAS_Story_0253_0105",
+    "original": "あたしも　いきなりだったから\nよく　わからなかったんだけど……\\c\nいきなり　２かいの　まどから\nしらない　おんなの　ひとが　はいってきてね\\c\nあたしの　キーストーン……\nむりやり　もっていかれちゃったの……",
+    "translation": "It all happened so fast that I couldn’t do a thing, but...\\c\nSome strange woman came in my window, upstairs...\\c\nAnd then she... She took my Key Stone from me..."
+  },
+  {
+    "index": 106,
+    "key": "ORAS_Story_0253_0106",
+    "original": "オレも　とっさの　ことで\nよく　わからなかったんだけど……\\c\nいきなり　２かいの　まどから\nしらない　おんなの　ひとが　はいってきて\\c\nオレの　キーストーン……\nうばっていったんだ……",
+    "translation": "Everything happened so fast that I couldn’t\ndo a thing, but...\\c\nSome strange woman came in my window, upstairs...\\c\nAnd then she...\nShe stole my Key Stone..."
+  },
+  {
+    "index": 107,
+    "key": "ORAS_Story_0253_0107",
+    "original": "ポケモンたちと　いっしょに\nたたかったんだけど……\\r\nすごく　つよくて……\\c\nぜんぜん　かなわなかったよ……",
+    "translation": "I tried to fight her off with my team, but...\nShe was really strong...\\c\nI didn’t stand a chance..."
+  },
+  {
+    "index": 108,
+    "key": "ORAS_Story_0253_0108",
+    "original": "ポケモンたちと　いっしょに\nたたかったんだけど……\\r\nつよかった　すごく……\\c\nかなわなかったよ……",
+    "translation": "I tried to fight her off with my team, but...\nShe was unstoppable...\\c\nI didn’t stand a chance..."
+  },
+  {
+    "index": 109,
+    "key": "ORAS_Story_0253_0109",
+    "original": "あのひと\n『[VAR FF00(0002)]つぎは　トウカ[VAR FF00(0000)]……』とか\\r\nつぶやいていた　きがする……\\c\n[VAR 0100(0000)]くん\nきを　つけてね……",
+    "translation": "I think I heard her muttering under\nher breath as she left, though...\\r\nSomething like “[VAR FF00(0002)]Petalburg’s next[VAR FF00(0000)]...”\\c\n[VAR 0100(0000)]...be careful."
+  },
+  {
+    "index": 110,
+    "key": "ORAS_Story_0253_0110",
+    "original": "あのひと\n『[VAR FF00(0002)]つぎは　トウカ[VAR FF00(0000)]……』とか\\r\nつぶやいていた　きがする……\\c\n[VAR 0100(0000)]も\nきを　つけてな……",
+    "translation": "I think I heard her muttering under\nher breath when she left, though...\\r\nSomething like “[VAR FF00(0002)]Petalburg’s next[VAR FF00(0000)]...”\\c\n...You be careful, [VAR 0100(0000)]."
+  },
+  {
+    "index": 111,
+    "key": "ORAS_Story_0253_0111",
+    "original": "せっかく　あそびに　きてくれたのに\nごめんね……\\r\nしばらく　ウチで　おやすみするね……",
+    "translation": "I’m really happy you came to visit\nme, but...I’m sorry...\\r\nI think I’ll have to sit this one out."
+  },
+  {
+    "index": 112,
+    "key": "ORAS_Story_0253_0112",
+    "original": "せっかく　あそびに　きてくれたのに\nごめんな……\\r\nしばらく　ウチで　やすむよ……",
+    "translation": "Um, it’s really cool that you\ncame to visit me, but...sorry...\\r\nI think I gotta sit this one out..."
+  },
+  {
+    "index": 113,
+    "key": "ORAS_Story_0253_0113",
+    "original": "いったい　だれが\nウチのこ　に　こんなこと……",
+    "translation": "Who could have done such\na thing to my sweet [VAR 1100(00FF,0304)]girlboy..."
+  },
+  {
+    "index": 114,
+    "key": "ORAS_Story_0253_0114",
+    "original": "あら　いらっしゃい\nゆっくり　していってね",
+    "translation": "Oh, hello, sweetie.\nFeel free to stay awhile."
+  },
+  {
+    "index": 115,
+    "key": "ORAS_Story_0253_0115",
+    "trash": true
+  },
+  {
+    "index": 116,
+    "key": "ORAS_Story_0253_0116",
+    "trash": true
+  },
+  {
+    "index": 117,
+    "key": "ORAS_Story_0253_0117",
+    "trash": true
+  },
+  {
+    "index": 118,
+    "key": "ORAS_Story_0253_0118",
+    "original": "ん？",
+    "translation": "Hm?"
+  },
+  {
+    "index": 119,
+    "key": "ORAS_Story_0253_0119",
+    "original": "おはよう　[VAR 0100(0000)]",
+    "translation": "Morning, [VAR 0100(0000)]."
+  },
+  {
+    "index": 120,
+    "key": "ORAS_Story_0253_0120",
+    "original": "よほど　つかれて　いたんだろう\nぐっすり　ねていたね",
+    "translation": "You must’ve been bushed.\nYou slept like a log."
+  },
+  {
+    "index": 121,
+    "key": "ORAS_Story_0253_0121",
+    "original": "おっと　そうだった\nハギという　ひとから　おまえあてに\\r\nこれが　とどいていたぞ！",
+    "translation": "Oh, but before I forget...\\c\nThis came for you.\nIt’s from someone named Briney."
+  },
+  {
+    "index": 122,
+    "key": "ORAS_Story_0253_0122",
+    "original": "ふねのチケットか……",
+    "translation": "Hm, so it was a ferry ticket, was it?"
+  },
+  {
+    "index": 123,
+    "key": "ORAS_Story_0253_0123",
+    "original": "たしか　ふねに　のるなら\nカイナか　ミナモに　ふねのりばが　あったな",
+    "translation": "As I recall, you can catch the ferry\nfrom the ports in Slateport and Lilycove."
+  },
+  {
+    "index": 124,
+    "key": "ORAS_Story_0253_0124",
+    "original": "[VAR 0100(0000)]！\\c\nもっと　つよくなりたいなら\nその　ふねの　ゆくさき……\\r\n[VAR FF00(0002)]バトルリゾート[VAR FF00(0000)]に　いってみると　いい\\c\nトレーナーの　しゅぎょうに\nおわりが　ないことを　しるだろう",
+    "translation": "[VAR 0100(0000)]!\\c\nIf you have ambition as a Trainer, I want you to take that\nferry to the [VAR FF00(0002)]Battle Resort[VAR FF00(0000)].\\c\nI think it will teach you that there is no end to a\nTrainer’s chosen path."
+  },
+  {
+    "index": 125,
+    "key": "ORAS_Story_0253_0125",
+    "original": "では　わたしは\nトウカの　ジムに　もどるよ\\c\nママ\nあとのことは　よろしく",
+    "translation": "I’d better be heading back to the Petalburg Gym, then.\\c\nThanks for looking after the house while I’m away, honey."
+  },
+  {
+    "index": 126,
+    "key": "ORAS_Story_0253_0126",
+    "original": "パパったら　もう　ほんとうに\nしごとにんげん　なんだから……\\c\nたまには　うちで\nゆっくり　してくれると　うれしいのに……\\r\n……なんてね！",
+    "translation": "Ohhh, that dad of yours!\nCan’t he ever forget about work?\\c\nI wish he could just switch it off\nand take it easy sometimes!\\c\nBut I love him just the way he is..."
+  },
+  {
+    "index": 127,
+    "key": "ORAS_Story_0253_0127",
+    "original": "ハルカも　[VAR 0100(0000)]くんも\nそろそろ　ついたころ　ですかねえ",
+    "translation": "I suppose May and [VAR 0100(0000)] have probably\narrived by now..."
+  },
+  {
+    "index": 128,
+    "key": "ORAS_Story_0253_0128",
+    "original": "ユウキも　[VAR 0100(0000)]ちゃんも\nそろそろ　ついたころ　ですかねえ",
+    "translation": "I suppose Brendan and [VAR 0100(0000)] have probably\narrived by now..."
+  },
+  {
+    "index": 129,
+    "key": "ORAS_Story_0253_0129",
+    "original": "そうね",
+    "translation": "I imagine so."
+  },
+  {
+    "index": 130,
+    "key": "ORAS_Story_0253_0130",
+    "original": "きょうは　おてんきも　いいし\nきれいな　ほしが　みられるでしょうね",
+    "translation": "The weather is good today.\nThey should get a good view of the stars."
+  },
+  {
+    "index": 131,
+    "key": "ORAS_Story_0253_0131",
+    "original": "しかし　ほんとうに　ジョウトから\nこの　まちに　ひっこしてきて　よかった",
+    "translation": "But you know...I really am glad we moved here\nfrom Johto."
+  },
+  {
+    "index": 132,
+    "key": "ORAS_Story_0253_0132",
+    "original": "[VAR 0100(0000)]の　じんせいの　なかで\nオダマキさんや　おくさま\\r\nハルカちゃん　との　であいは\\c\nとても　おおきな　いみを\nもっていると　おもうんです",
+    "translation": "I think that meeting you, Birch, and Mrs. Birch and\nlittle May, has had a huge impact on\\r\n[VAR 0100(0000)]’s life."
+  },
+  {
+    "index": 133,
+    "key": "ORAS_Story_0253_0133",
+    "original": "[VAR 0100(0000)]の　じんせいの　なかで\nオダマキさんや　おくさま\\r\nユウキくん　との　であいは\\c\nとても　おおきな　いみを\nもっていると　おもうんです",
+    "translation": "I think that meeting you, Birch, and\nMrs. Birch and your boy, has had a\\r\nhuge impact on [VAR 0100(0000)]’s life."
+  },
+  {
+    "index": 134,
+    "key": "ORAS_Story_0253_0134",
+    "original": "それは　ウチのこ　にしたって　そうですわ",
+    "translation": "Oh, it’s just the same for our [VAR 1100(00FF,0703)]MayBrendan."
+  },
+  {
+    "index": 135,
+    "key": "ORAS_Story_0253_0135",
+    "original": "ねえ？　あなた",
+    "translation": "Don’t you agree, dear?"
+  },
+  {
+    "index": 136,
+    "key": "ORAS_Story_0253_0136",
+    "original": "もちろんだよ",
+    "translation": "Of course!"
+  },
+  {
+    "index": 137,
+    "key": "ORAS_Story_0253_0137",
+    "original": "ときどき　ウチに　かえってきても\nハルカが　はなすのは　ポケモンと\\r\n[VAR 0100(0000)]くんの　ことばかり",
+    "translation": "Whenever she does make it home, all May has to talk\nabout is Pokémon and her precious friend\\r\n[VAR 0100(0000)]."
+  },
+  {
+    "index": 138,
+    "key": "ORAS_Story_0253_0138",
+    "original": "ときどき　ウチに　かえってきても\nユウキが　はなすのは　ポケモンと\\r\n[VAR 0100(0000)]ちゃんの　ことばかり",
+    "translation": "Whenever he does make it home, all Brendan has to talk\nabout is Pokémon and his pal [VAR 0100(0000)]."
+  },
+  {
+    "index": 139,
+    "key": "ORAS_Story_0253_0139",
+    "original": "よっぽど　こんかいの　たびと\nなかの　よい　ともだちが\\r\nできたことが　うれしいんでしょうな",
+    "translation": "I think [VAR 1100(00FF,0001)]she’s over the moon about this\nadventure and the great friend [VAR 1100(00FF,0001)]she’s found."
+  },
+  {
+    "index": 140,
+    "key": "ORAS_Story_0253_0140",
+    "original": "ウチのコも　きっと　そうだと　おもいます\nいつも　ほんとうに　たのしそう　ですもの",
+    "translation": "I think our [VAR 1100(00FF,0403)]boygirl is just the same.\n[VAR 1100(00FF,0201)]HShe always looks so happy these days."
+  },
+  {
+    "index": 141,
+    "key": "ORAS_Story_0253_0141",
+    "original": "これからも　[VAR 0100(0000)]　ともども\nすえながい　おつきあいを　おねがい　します",
+    "translation": "I hope you’ll continue to look after our\n[VAR 0100(0000)] for many more years to come."
+  },
+  {
+    "index": 142,
+    "key": "ORAS_Story_0253_0142",
+    "original": "なにを　いまさら　みずくさい！\nあたりまえ　じゃないですか！\\r\nはっはっは！",
+    "translation": "Bwahahaha! Why, Norman!\nYou don’t even have to ask...\\r\nNothing could make me happier!"
+  },
+  {
+    "index": 143,
+    "key": "ORAS_Story_0253_0143",
+    "original": "ははは\nありがとうございます",
+    "translation": "Hahahaha...\nThanks, old friend."
+  },
+  {
+    "index": 144,
+    "key": "ORAS_Story_0253_0144",
+    "original": "……それじゃあ　あなた\nそろそろ　おいとま　しましょうか\\r\nばんごはんの　じゅんびを　しなきゃ",
+    "translation": "...Well then, dear, isn’t it about time we were headed\nback home?\\r\nI should get supper started..."
+  },
+  {
+    "index": 145,
+    "key": "ORAS_Story_0253_0145",
+    "original": "うんうん！　きっと　こどもたちも\nおなかを　すかせて　かえってくるだろうしね",
+    "translation": "Oh, yes! Those kids’ll probably be starving when\nthey get home!"
+  },
+  {
+    "index": 146,
+    "key": "ORAS_Story_0253_0146",
+    "original": "うーん　ウチは　なにに　しようかしら？\nねえ　パパ？",
+    "translation": "Oh, I didn’t make any plans yet for dinner...\nWhat do you think we should have, dear?"
+  },
+  {
+    "index": 147,
+    "key": "ORAS_Story_0253_0147",
+    "original": "そうだね\nあのこの　すきな―――",
+    "translation": "Hmm.\nHow about our little [VAR 1100(00FF,0403)]boygirl’s favorite?"
+  },
+  {
+    "index": 148,
+    "key": "ORAS_Story_0253_0148",
+    "original": "……あ！",
+    "translation": "...Oh!"
+  },
+  {
+    "index": 149,
+    "key": "ORAS_Story_0253_0149",
+    "original": "そうだわ！\nこれこれ！\\c\nこれを　[VAR 0100(0000)]に\nわたさなきゃって　おもってたのよ",
+    "translation": "That reminds me!\nHere!\\c\nI’ve been thinking I should\ngive you this, [VAR 0100(0000)]..."
+  },
+  {
+    "index": 150,
+    "key": "ORAS_Story_0253_0150",
+    "original": "このあいだ　てんたいショーが　あったじゃない？\\c\nあの　つぎのひにね\nうちの　まえの　くさむらで　みつけたの\\c\nなないろに　ひかっていて\nとっても　すてき　よね！",
+    "translation": "Remember the night you went to see the star show?\\c\nWell, I found this in the grass out front the next morning!\\c\nIsn’t it pretty, the way it sparkles?\nIt’s like a rainbow!"
+  },
+  {
+    "index": 151,
+    "key": "ORAS_Story_0253_0151",
+    "original": "ママの　メモだ！\nきょうの　こんだてに　ついて　かかれている！",
+    "translation": "Looks like Mom jotted something down!\nThere are notes about tonight’s dinner plans!"
+  },
+  {
+    "index": 152,
+    "key": "ORAS_Story_0253_0152",
+    "original": "いっしゅうかんの　こんだてに　ついて\nかかれた　メモだ！",
+    "translation": "There are plans for a whole week’s worth of meals!"
+  }
+]

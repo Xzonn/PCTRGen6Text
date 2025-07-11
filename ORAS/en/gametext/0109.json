@@ -1,0 +1,113 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Game_0109_0000",
+    "original": "かべがみか　グッズを　えらんでね",
+    "translation": "Pick a wallpaper or some Décor!"
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Game_0109_0001",
+    "original": "グッズを　どうする？",
+    "translation": "What do you want to do with your Décor?"
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Game_0109_0002",
+    "original": "グッズを　すきなところに　おいてね",
+    "translation": "Put it wherever you’d like!"
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Game_0109_0003",
+    "original": "[VAR 018C(0000)]",
+    "translation": "[VAR 018C(0000)]",
+    "trash": true
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Game_0109_0004",
+    "original": "[VAR 0201(0000)]",
+    "translation": "[VAR 0201(0000)]",
+    "trash": true
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Game_0109_0005",
+    "original": "グッズ",
+    "translation": "Décor"
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Game_0109_0006",
+    "original": "インテリア",
+    "translation": "Interior Items"
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Game_0109_0007",
+    "original": "ポフレ",
+    "translation": "Poké Puffs"
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Game_0109_0008",
+    "original": "グッズか　ポフレを　えらんでね",
+    "translation": "Choose a Poké Puff or a Décor item!"
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Game_0109_0009",
+    "original": "ポフレを　おきますか？",
+    "translation": "Do you want to set down a Poké Puff?"
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Game_0109_0010",
+    "original": "つかった　ポフレは　なくなります",
+    "translation": "Once you use a Poké Puff, it’ll disappear!"
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Game_0109_0011",
+    "original": "ポフレを　たなに　もどしますか？",
+    "translation": "Want to return your Poké Puff to the shelf?"
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Game_0109_0012",
+    "original": "つかった　ポフレは　もどせません",
+    "translation": "Used Poké Puffs can’t be put back."
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Game_0109_0013",
+    "original": "ポケモンが　あそびにきてるので\nもどせません",
+    "translation": "A visiting Pokémon has come to play, so you\ncannot put it back now!"
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Game_0109_0014",
+    "original": "これいじょう　グッズを　おけません",
+    "translation": "You cannot put out any more Décor!"
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Game_0109_0015",
+    "original": "ポフレのいれかえ",
+    "translation": "Poké Puffs"
+  },
+  {
+    "index": 16,
+    "key": "ORAS_Game_0109_0016",
+    "original": "ポフレを　いれかえると\nちかくにいる　ポケモンが\nいなくなりますが　いいですか？",
+    "translation": "If you place, swap, or remove Poké Puffs, the\nPokémon visiting from nearby games will leave.\nWould you still like to proceed?"
+  },
+  {
+    "index": 17,
+    "key": "ORAS_Game_0109_0017",
+    "original": "[VAR 01A0(0000)]",
+    "translation": "[VAR 01A0(0000)]",
+    "trash": true
+  }
+]

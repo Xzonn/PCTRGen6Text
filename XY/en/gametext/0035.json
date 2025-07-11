@@ -1,0 +1,145 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Game_0035_0000",
+    "original": "つづきから　はじめる",
+    "translation": "CONTINUE"
+  },
+  {
+    "index": 1,
+    "key": "XY_Game_0035_0001",
+    "original": "バッジ",
+    "translation": "Badges:"
+  },
+  {
+    "index": 2,
+    "key": "XY_Game_0035_0002",
+    "original": "こ",
+    "translation": ""
+  },
+  {
+    "index": 3,
+    "key": "XY_Game_0035_0003",
+    "original": "ずかん",
+    "translation": "Pokédex:"
+  },
+  {
+    "index": 4,
+    "key": "XY_Game_0035_0004",
+    "original": "ひき",
+    "translation": ""
+  },
+  {
+    "index": 5,
+    "key": "XY_Game_0035_0005",
+    "original": "プレイじかん",
+    "translation": "Time:"
+  },
+  {
+    "index": 6,
+    "key": "XY_Game_0035_0006",
+    "original": ":",
+    "translation": ":"
+  },
+  {
+    "index": 7,
+    "key": "XY_Game_0035_0007",
+    "original": "[VAR 0100(0000)]",
+    "translation": "[VAR 0100(0000)]",
+    "trash": true
+  },
+  {
+    "index": 8,
+    "key": "XY_Game_0035_0008",
+    "original": "[VAR 0105(0000)]",
+    "translation": "[VAR 0105(0000)]",
+    "trash": true
+  },
+  {
+    "index": 9,
+    "key": "XY_Game_0035_0009",
+    "original": "[VAR 0200(0000)]",
+    "translation": "[VAR 0200(0000)]",
+    "trash": true
+  },
+  {
+    "index": 10,
+    "key": "XY_Game_0035_0010",
+    "original": "[VAR 0202(0000)]",
+    "translation": "[VAR 0202(0000)]",
+    "trash": true
+  },
+  {
+    "index": 11,
+    "key": "XY_Game_0035_0011",
+    "original": "[VAR 0202(0000)]",
+    "translation": "[VAR 0202(0000)]",
+    "trash": true
+  },
+  {
+    "index": 12,
+    "key": "XY_Game_0035_0012",
+    "original": "[VAR 0201(0000)]",
+    "translation": "[VAR 0201(0000)]",
+    "trash": true
+  },
+  {
+    "index": 13,
+    "key": "XY_Game_0035_0013",
+    "original": "ポケモンリンク",
+    "translation": "POKÉMON LINK"
+  },
+  {
+    "index": 14,
+    "key": "XY_Game_0035_0014",
+    "original": "ふしぎな　おくりもの",
+    "translation": "MYSTERY GIFT"
+  },
+  {
+    "index": 15,
+    "key": "XY_Game_0035_0015",
+    "original": "ライブたいかい",
+    "translation": "LIVE COMPETITION"
+  },
+  {
+    "index": 16,
+    "key": "XY_Game_0035_0016",
+    "trash": true
+  },
+  {
+    "index": 17,
+    "key": "XY_Game_0035_0017",
+    "original": "レポートの　ないようが\nきえてしまった！",
+    "translation": "The saved data was erased!"
+  },
+  {
+    "index": 18,
+    "key": "XY_Game_0035_0018",
+    "original": "すべての　セーブデータエリアを\nしょうきょ　しますか？",
+    "translation": "Delete all saved data?"
+  },
+  {
+    "index": 19,
+    "key": "XY_Game_0035_0019",
+    "original": "しょうきょした　データは\nもとに　もどせません\\c\nそれでも　セーブデータエリアを\nしょうきょ　しますか？",
+    "translation": "Once the data has been deleted,\nthere is no way to recover it.\\c\nIs it really OK to delete this saved data?"
+  },
+  {
+    "index": 20,
+    "key": "XY_Game_0035_0020",
+    "original": "はい",
+    "translation": "YES"
+  },
+  {
+    "index": 21,
+    "key": "XY_Game_0035_0021",
+    "original": "いいえ",
+    "translation": "NO"
+  },
+  {
+    "index": 22,
+    "key": "XY_Game_0035_0022",
+    "original": "Ver. 1.5",
+    "translation": "Ver. 1.5"
+  }
+]

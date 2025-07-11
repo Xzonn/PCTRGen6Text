@@ -1,0 +1,20 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Story_0255_0000",
+    "original": "こちら　１７ばんどうろに　つながる\nゲートで　ございます",
+    "translation": "Greetings, [VAR 1100(00FF,0403)]sirmiss. This is the gate to Route 17."
+  },
+  {
+    "index": 1,
+    "key": "XY_Story_0255_0001",
+    "original": "ヒャッコクの　ひどけいの　まわりに\nキマワリが　いたら　いいのに\\c\nたいようの　かげをきざむ　ひどけい\nたいようを　おいかける　ポケモン……",
+    "translation": "I sure wish there were Sunflora\naround Anistar’s sundial.\\c\nPokémon that keep their faces to the sun, and\na sundial that keeps time by the sun’s travel...\\r\nSunlight and shadow at play is sweet to see."
+  },
+  {
+    "index": 2,
+    "key": "XY_Story_0255_0002",
+    "original": "どれだけ　かがくが　はったつしても\nむかしのことが　すべて　わかるとは\\r\nかぎらない　ってのが　おもしろいよね",
+    "translation": "You know what I find interesting?\\c\nNo matter how much scientific progress we make,\nwe may never fully understand everything that\\r\nhappened in the past."
+  }
+]

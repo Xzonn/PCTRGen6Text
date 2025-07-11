@@ -1,0 +1,720 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Game_0087_0000",
+    "original": "あそびかた",
+    "translation": "How to Play"
+  },
+  {
+    "index": 1,
+    "key": "XY_Game_0087_0001",
+    "original": "パネルを　ふたつ　タッチすると\nパネルが　いれかわるよ",
+    "translation": "Tap two tiles to swap their positions."
+  },
+  {
+    "index": 2,
+    "key": "XY_Game_0087_0002",
+    "original": "Bボタン　：　やめる",
+    "translation": "Press the B Button to quit."
+  },
+  {
+    "index": 3,
+    "key": "XY_Game_0087_0003",
+    "trash": true
+  },
+  {
+    "index": 4,
+    "key": "XY_Game_0087_0004",
+    "original": "タイム",
+    "translation": "Time:"
+  },
+  {
+    "index": 5,
+    "key": "XY_Game_0087_0005",
+    "original": "[VAR 0201(0000)]:[VAR 0201(0001)]",
+    "translation": "[VAR 0201(0000)]:[VAR 0201(0001)]"
+  },
+  {
+    "index": 6,
+    "key": "XY_Game_0087_0006",
+    "trash": true
+  },
+  {
+    "index": 7,
+    "key": "XY_Game_0087_0007",
+    "trash": true
+  },
+  {
+    "index": 8,
+    "key": "XY_Game_0087_0008",
+    "trash": true
+  },
+  {
+    "index": 9,
+    "key": "XY_Game_0087_0009",
+    "original": "HIGH SCORE",
+    "translation": "HIGH SCORE"
+  },
+  {
+    "index": 10,
+    "key": "XY_Game_0087_0010",
+    "original": "1.",
+    "translation": "1."
+  },
+  {
+    "index": 11,
+    "key": "XY_Game_0087_0011",
+    "original": "2.",
+    "translation": "2."
+  },
+  {
+    "index": 12,
+    "key": "XY_Game_0087_0012",
+    "original": "3.",
+    "translation": "3."
+  },
+  {
+    "index": 13,
+    "key": "XY_Game_0087_0013",
+    "original": "4.",
+    "translation": "4."
+  },
+  {
+    "index": 14,
+    "key": "XY_Game_0087_0014",
+    "original": "5.",
+    "translation": "5."
+  },
+  {
+    "index": 15,
+    "key": "XY_Game_0087_0015",
+    "original": "NEW",
+    "translation": "NEW"
+  },
+  {
+    "index": 16,
+    "key": "XY_Game_0087_0016",
+    "original": "[VAR 0204(0000,0000)]ポイント",
+    "translation": "[VAR 0204(0000,0000)] Point[VAR 1101(0000,0100)]s"
+  },
+  {
+    "index": 17,
+    "key": "XY_Game_0087_0017",
+    "original": "[VAR 0204(0000,0000)]ポイント",
+    "translation": "[VAR 0204(0000,0000)] Point[VAR 1101(0000,0100)]s"
+  },
+  {
+    "index": 18,
+    "key": "XY_Game_0087_0018",
+    "original": "[VAR 0204(0000,0000)]ポイント",
+    "translation": "[VAR 0204(0000,0000)] Point[VAR 1101(0000,0100)]s"
+  },
+  {
+    "index": 19,
+    "key": "XY_Game_0087_0019",
+    "original": "[VAR 0204(0000,0000)]ポイント",
+    "translation": "[VAR 0204(0000,0000)] Point[VAR 1101(0000,0100)]s"
+  },
+  {
+    "index": 20,
+    "key": "XY_Game_0087_0020",
+    "original": "[VAR 0204(0000,0000)]ポイント",
+    "translation": "[VAR 0204(0000,0000)] Point[VAR 1101(0000,0100)]s"
+  },
+  {
+    "index": 21,
+    "key": "XY_Game_0087_0021",
+    "original": "[VAR 0204(0000,0000)]ポイント",
+    "translation": "[VAR 0204(0000,0000)] Point[VAR 1101(0000,0100)]s"
+  },
+  {
+    "index": 22,
+    "key": "XY_Game_0087_0022",
+    "trash": true
+  },
+  {
+    "index": 23,
+    "key": "XY_Game_0087_0023",
+    "trash": true
+  },
+  {
+    "index": 24,
+    "key": "XY_Game_0087_0024",
+    "trash": true
+  },
+  {
+    "index": 25,
+    "key": "XY_Game_0087_0025",
+    "trash": true
+  },
+  {
+    "index": 26,
+    "key": "XY_Game_0087_0026",
+    "trash": true
+  },
+  {
+    "index": 27,
+    "key": "XY_Game_0087_0027",
+    "trash": true
+  },
+  {
+    "index": 28,
+    "key": "XY_Game_0087_0028",
+    "original": "1.",
+    "translation": "1."
+  },
+  {
+    "index": 29,
+    "key": "XY_Game_0087_0029",
+    "original": "2.",
+    "translation": "2."
+  },
+  {
+    "index": 30,
+    "key": "XY_Game_0087_0030",
+    "original": "3.",
+    "translation": "3."
+  },
+  {
+    "index": 31,
+    "key": "XY_Game_0087_0031",
+    "original": "4.",
+    "translation": "4."
+  },
+  {
+    "index": 32,
+    "key": "XY_Game_0087_0032",
+    "original": "5.",
+    "translation": "5."
+  },
+  {
+    "index": 33,
+    "key": "XY_Game_0087_0033",
+    "original": "NEW",
+    "translation": "NEW"
+  },
+  {
+    "index": 34,
+    "key": "XY_Game_0087_0034",
+    "original": "[VAR 0201(0000)]:[VAR 0201(0001)]",
+    "translation": "[VAR 0201(0000)]:[VAR 0201(0001)]"
+  },
+  {
+    "index": 35,
+    "key": "XY_Game_0087_0035",
+    "original": "[VAR 0201(0000)]:[VAR 0201(0001)]",
+    "translation": "[VAR 0201(0000)]:[VAR 0201(0001)]"
+  },
+  {
+    "index": 36,
+    "key": "XY_Game_0087_0036",
+    "original": "[VAR 0201(0000)]:[VAR 0201(0001)]",
+    "translation": "[VAR 0201(0000)]:[VAR 0201(0001)]"
+  },
+  {
+    "index": 37,
+    "key": "XY_Game_0087_0037",
+    "original": "[VAR 0201(0000)]:[VAR 0201(0001)]",
+    "translation": "[VAR 0201(0000)]:[VAR 0201(0001)]"
+  },
+  {
+    "index": 38,
+    "key": "XY_Game_0087_0038",
+    "original": "[VAR 0201(0000)]:[VAR 0201(0001)]",
+    "translation": "[VAR 0201(0000)]:[VAR 0201(0001)]"
+  },
+  {
+    "index": 39,
+    "key": "XY_Game_0087_0039",
+    "original": "[VAR 0201(0000)]:[VAR 0201(0001)]",
+    "translation": "[VAR 0201(0000)]:[VAR 0201(0001)]"
+  },
+  {
+    "index": 40,
+    "key": "XY_Game_0087_0040",
+    "trash": true
+  },
+  {
+    "index": 41,
+    "key": "XY_Game_0087_0041",
+    "trash": true
+  },
+  {
+    "index": 42,
+    "key": "XY_Game_0087_0042",
+    "trash": true
+  },
+  {
+    "index": 43,
+    "key": "XY_Game_0087_0043",
+    "trash": true
+  },
+  {
+    "index": 44,
+    "key": "XY_Game_0087_0044",
+    "trash": true
+  },
+  {
+    "index": 45,
+    "key": "XY_Game_0087_0045",
+    "trash": true
+  },
+  {
+    "index": 46,
+    "key": "XY_Game_0087_0046",
+    "trash": true
+  },
+  {
+    "index": 47,
+    "key": "XY_Game_0087_0047",
+    "trash": true
+  },
+  {
+    "index": 48,
+    "key": "XY_Game_0087_0048",
+    "trash": true
+  },
+  {
+    "index": 49,
+    "key": "XY_Game_0087_0049",
+    "trash": true
+  },
+  {
+    "index": 50,
+    "key": "XY_Game_0087_0050",
+    "trash": true
+  },
+  {
+    "index": 51,
+    "key": "XY_Game_0087_0051",
+    "trash": true
+  },
+  {
+    "index": 52,
+    "key": "XY_Game_0087_0052",
+    "trash": true
+  },
+  {
+    "index": 53,
+    "key": "XY_Game_0087_0053",
+    "trash": true
+  },
+  {
+    "index": 54,
+    "key": "XY_Game_0087_0054",
+    "trash": true
+  },
+  {
+    "index": 55,
+    "key": "XY_Game_0087_0055",
+    "trash": true
+  },
+  {
+    "index": 56,
+    "key": "XY_Game_0087_0056",
+    "trash": true
+  },
+  {
+    "index": 57,
+    "key": "XY_Game_0087_0057",
+    "trash": true
+  },
+  {
+    "index": 58,
+    "key": "XY_Game_0087_0058",
+    "original": "パズルを　やめますか？",
+    "translation": "Quit the puzzle?"
+  },
+  {
+    "index": 59,
+    "key": "XY_Game_0087_0059",
+    "original": "はい",
+    "translation": "Yes"
+  },
+  {
+    "index": 60,
+    "key": "XY_Game_0087_0060",
+    "original": "いいえ",
+    "translation": "No"
+  },
+  {
+    "index": 61,
+    "key": "XY_Game_0087_0061",
+    "original": "はじめる",
+    "translation": "Begin"
+  },
+  {
+    "index": 62,
+    "key": "XY_Game_0087_0062",
+    "original": "START!",
+    "translation": "START!"
+  },
+  {
+    "index": 63,
+    "key": "XY_Game_0087_0063",
+    "original": "パズルを　みる",
+    "translation": "View Picture"
+  },
+  {
+    "index": 64,
+    "key": "XY_Game_0087_0064",
+    "original": "もういっかい",
+    "translation": "Play Again"
+  },
+  {
+    "index": 65,
+    "key": "XY_Game_0087_0065",
+    "original": "やめる",
+    "translation": "Quit"
+  },
+  {
+    "index": 66,
+    "key": "XY_Game_0087_0066",
+    "trash": true
+  },
+  {
+    "index": 67,
+    "key": "XY_Game_0087_0067",
+    "trash": true
+  },
+  {
+    "index": 68,
+    "key": "XY_Game_0087_0068",
+    "trash": true
+  },
+  {
+    "index": 69,
+    "key": "XY_Game_0087_0069",
+    "trash": true
+  },
+  {
+    "index": 70,
+    "key": "XY_Game_0087_0070",
+    "original": "NEXT!",
+    "translation": "NEXT!"
+  },
+  {
+    "index": 71,
+    "key": "XY_Game_0087_0071",
+    "original": "FINISH!",
+    "translation": "FINISHED!"
+  },
+  {
+    "index": 72,
+    "key": "XY_Game_0087_0072",
+    "original": "のこりじかん",
+    "translation": "Time Remaining:"
+  },
+  {
+    "index": 73,
+    "key": "XY_Game_0087_0073",
+    "original": "[VAR 0201(0000)]:[VAR 0201(0001)]",
+    "translation": "[VAR 0201(0000)]:[VAR 0201(0001)]"
+  },
+  {
+    "index": 74,
+    "key": "XY_Game_0087_0074",
+    "original": "[VAR 0204(0000,0000)]ポイント",
+    "translation": "[VAR 0204(0000,0000)] Point[VAR 1101(0000,0100)]s"
+  },
+  {
+    "index": 75,
+    "key": "XY_Game_0087_0075",
+    "trash": true
+  },
+  {
+    "index": 76,
+    "key": "XY_Game_0087_0076",
+    "original": "＋",
+    "translation": "+"
+  },
+  {
+    "index": 77,
+    "key": "XY_Game_0087_0077",
+    "original": "[VAR 0204(0000,0000)]Pt",
+    "translation": "[VAR 0204(0000,0000)] Point[VAR 1101(0000,0100)]s"
+  },
+  {
+    "index": 78,
+    "key": "XY_Game_0087_0078",
+    "trash": true
+  },
+  {
+    "index": 79,
+    "key": "XY_Game_0087_0079",
+    "original": "＋",
+    "translation": "+"
+  },
+  {
+    "index": 80,
+    "key": "XY_Game_0087_0080",
+    "original": "[VAR 0202(0000)]びょう",
+    "translation": "[VAR 0202(0000)] Second[VAR 1101(0000,0100)]s"
+  },
+  {
+    "index": 81,
+    "key": "XY_Game_0087_0081",
+    "trash": true
+  },
+  {
+    "index": 82,
+    "key": "XY_Game_0087_0082",
+    "trash": true
+  },
+  {
+    "index": 83,
+    "key": "XY_Game_0087_0083",
+    "original": "[VAR 0201(0000)]まい",
+    "translation": "[VAR 0201(0000)] Puzzle[VAR 1101(0000,0100)]s"
+  },
+  {
+    "index": 84,
+    "key": "XY_Game_0087_0084",
+    "original": "[VAR 0201(0000)]まい",
+    "translation": "[VAR 0201(0000)] Puzzle[VAR 1101(0000,0100)]s"
+  },
+  {
+    "index": 85,
+    "key": "XY_Game_0087_0085",
+    "original": "[VAR 0201(0000)]まい",
+    "translation": "[VAR 0201(0000)] Puzzle[VAR 1101(0000,0100)]s"
+  },
+  {
+    "index": 86,
+    "key": "XY_Game_0087_0086",
+    "original": "[VAR 0201(0000)]まい",
+    "translation": "[VAR 0201(0000)] Puzzle[VAR 1101(0000,0100)]s"
+  },
+  {
+    "index": 87,
+    "key": "XY_Game_0087_0087",
+    "original": "[VAR 0201(0000)]まい",
+    "translation": "[VAR 0201(0000)] Puzzle[VAR 1101(0000,0100)]s"
+  },
+  {
+    "index": 88,
+    "key": "XY_Game_0087_0088",
+    "trash": true
+  },
+  {
+    "index": 89,
+    "key": "XY_Game_0087_0089",
+    "trash": true
+  },
+  {
+    "index": 90,
+    "key": "XY_Game_0087_0090",
+    "trash": true
+  },
+  {
+    "index": 91,
+    "key": "XY_Game_0087_0091",
+    "trash": true
+  },
+  {
+    "index": 92,
+    "key": "XY_Game_0087_0092",
+    "trash": true
+  },
+  {
+    "index": 93,
+    "key": "XY_Game_0087_0093",
+    "original": "[VAR 0201(0000)]まいめ",
+    "translation": "Puzzle No. [VAR 0201(0000)]"
+  },
+  {
+    "index": 94,
+    "key": "XY_Game_0087_0094",
+    "trash": true
+  },
+  {
+    "index": 95,
+    "key": "XY_Game_0087_0095",
+    "original": "TIME UP!",
+    "translation": "TIME’S UP!"
+  },
+  {
+    "index": 96,
+    "key": "XY_Game_0087_0096",
+    "original": "パズル　アマチュア",
+    "translation": "Puzzle Amateur"
+  },
+  {
+    "index": 97,
+    "key": "XY_Game_0087_0097",
+    "trash": true
+  },
+  {
+    "index": 98,
+    "key": "XY_Game_0087_0098",
+    "trash": true
+  },
+  {
+    "index": 99,
+    "key": "XY_Game_0087_0099",
+    "trash": true
+  },
+  {
+    "index": 100,
+    "key": "XY_Game_0087_0100",
+    "trash": true
+  },
+  {
+    "index": 101,
+    "key": "XY_Game_0087_0101",
+    "trash": true
+  },
+  {
+    "index": 102,
+    "key": "XY_Game_0087_0102",
+    "original": "パズル　スター",
+    "translation": "Puzzle Wizard"
+  },
+  {
+    "index": 103,
+    "key": "XY_Game_0087_0103",
+    "original": "パズル　セミプロ",
+    "translation": "Puzzle Semipro"
+  },
+  {
+    "index": 104,
+    "key": "XY_Game_0087_0104",
+    "trash": true
+  },
+  {
+    "index": 105,
+    "key": "XY_Game_0087_0105",
+    "trash": true
+  },
+  {
+    "index": 106,
+    "key": "XY_Game_0087_0106",
+    "trash": true
+  },
+  {
+    "index": 107,
+    "key": "XY_Game_0087_0107",
+    "trash": true
+  },
+  {
+    "index": 108,
+    "key": "XY_Game_0087_0108",
+    "trash": true
+  },
+  {
+    "index": 109,
+    "key": "XY_Game_0087_0109",
+    "original": "パズル　チャンピオン",
+    "translation": "Puzzle Champion"
+  },
+  {
+    "index": 110,
+    "key": "XY_Game_0087_0110",
+    "original": "パズル　プロ",
+    "translation": "Puzzle Pro"
+  },
+  {
+    "index": 111,
+    "key": "XY_Game_0087_0111",
+    "trash": true
+  },
+  {
+    "index": 112,
+    "key": "XY_Game_0087_0112",
+    "trash": true
+  },
+  {
+    "index": 113,
+    "key": "XY_Game_0087_0113",
+    "trash": true
+  },
+  {
+    "index": 114,
+    "key": "XY_Game_0087_0114",
+    "trash": true
+  },
+  {
+    "index": 115,
+    "key": "XY_Game_0087_0115",
+    "trash": true
+  },
+  {
+    "index": 116,
+    "key": "XY_Game_0087_0116",
+    "original": "パズル　ヒーロー",
+    "translation": "Puzzle Hotshot"
+  },
+  {
+    "index": 117,
+    "key": "XY_Game_0087_0117",
+    "original": "パズル　エリート",
+    "translation": "Puzzle Elite"
+  },
+  {
+    "index": 118,
+    "key": "XY_Game_0087_0118",
+    "trash": true
+  },
+  {
+    "index": 119,
+    "key": "XY_Game_0087_0119",
+    "trash": true
+  },
+  {
+    "index": 120,
+    "key": "XY_Game_0087_0120",
+    "trash": true
+  },
+  {
+    "index": 121,
+    "key": "XY_Game_0087_0121",
+    "trash": true
+  },
+  {
+    "index": 122,
+    "key": "XY_Game_0087_0122",
+    "trash": true
+  },
+  {
+    "index": 123,
+    "key": "XY_Game_0087_0123",
+    "original": "パズル　レジェンド",
+    "translation": "Puzzle Legend"
+  },
+  {
+    "index": 124,
+    "key": "XY_Game_0087_0124",
+    "original": "タッチで　パネルを　いれかえて\nしゃしんを　かんせい　させよう！",
+    "translation": "Tap tiles to swap their positions\nand complete the picture!"
+  },
+  {
+    "index": 125,
+    "key": "XY_Game_0087_0125",
+    "original": "せいげんじかん　いないに\nパズルを　かんせい　させよう！",
+    "translation": "Complete the picture within the time limit!"
+  },
+  {
+    "index": 126,
+    "key": "XY_Game_0087_0126",
+    "original": "ポフレを　てにいれました！",
+    "translation": "Poké Puff Received!"
+  },
+  {
+    "index": 127,
+    "key": "XY_Game_0087_0127",
+    "original": "ポフレを　てにいれました！",
+    "translation": "Poké Puffs Received!"
+  },
+  {
+    "index": 128,
+    "key": "XY_Game_0087_0128",
+    "original": "つぎの　ランクで　あそべるよ！",
+    "translation": "You can now access the next rank!"
+  },
+  {
+    "index": 129,
+    "key": "XY_Game_0087_0129",
+    "original": "ポフレが　いっぱいに　なったよ！",
+    "translation": "You can’t carry any more Poké Puffs!"
+  }
+]

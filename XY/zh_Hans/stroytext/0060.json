@@ -1,0 +1,544 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Story_0060_0000",
+    "original": "かいに　きた",
+    "translation": "购买商品"
+  },
+  {
+    "index": 1,
+    "key": "XY_Story_0060_0001",
+    "original": "うりに　きた",
+    "translation": "卖出商品"
+  },
+  {
+    "index": 2,
+    "key": "XY_Story_0060_0002",
+    "original": "なんでも　ないです",
+    "translation": "先算了吧"
+  },
+  {
+    "index": 3,
+    "key": "XY_Story_0060_0003",
+    "original": "ようこそ　フレンドリィショップへ！\nおかいもの　ですね？",
+    "translation": "欢迎来到友好商店，您想要\n买点什么东西吗？"
+  },
+  {
+    "index": 4,
+    "key": "XY_Story_0060_0004",
+    "original": "また　どうぞ！",
+    "translation": "希望您下次再来！"
+  },
+  {
+    "index": 5,
+    "key": "XY_Story_0060_0005",
+    "original": "その　ほかに　わたしどもで\nなにか　おちからに　なれることは？",
+    "translation": "您还需要些别的什么吗？"
+  },
+  {
+    "index": 6,
+    "key": "XY_Story_0060_0006",
+    "original": "おこづかい",
+    "translation": "零花钱"
+  },
+  {
+    "index": 7,
+    "key": "XY_Story_0060_0007",
+    "original": "PMポイント",
+    "translation": "宝可梦里程"
+  },
+  {
+    "index": 8,
+    "key": "XY_Story_0060_0008",
+    "original": "バトルポイント",
+    "translation": "对战点数"
+  },
+  {
+    "index": 9,
+    "key": "XY_Story_0060_0009",
+    "original": "[VAR 0206(0000,0000)]円",
+    "translation": "[VAR 0206(0000,0000)]元"
+  },
+  {
+    "index": 10,
+    "key": "XY_Story_0060_0010",
+    "original": "[VAR 0204(0000,0000)]円",
+    "translation": "[VAR 0204(0000,0000)]元"
+  },
+  {
+    "index": 11,
+    "key": "XY_Story_0060_0011",
+    "trash": true
+  },
+  {
+    "index": 12,
+    "key": "XY_Story_0060_0012",
+    "original": "－－－",
+    "translation": "---"
+  },
+  {
+    "index": 13,
+    "key": "XY_Story_0060_0013",
+    "original": "[VAR 0206(0000,0000)]P",
+    "translation": "[VAR 0206(0000,0000)]分"
+  },
+  {
+    "index": 14,
+    "key": "XY_Story_0060_0014",
+    "original": "[VAR 0204(0000,0000)]P",
+    "translation": "[VAR 0205(0000,0000)]点"
+  },
+  {
+    "index": 15,
+    "key": "XY_Story_0060_0015",
+    "original": "やめる",
+    "translation": "离开"
+  },
+  {
+    "index": 16,
+    "key": "XY_Story_0060_0016",
+    "original": "[VAR 0109(0000)]",
+    "translation": "[VAR 0109(0000)]",
+    "trash": true
+  },
+  {
+    "index": 17,
+    "key": "XY_Story_0060_0017",
+    "original": "もっているかず",
+    "translation": "已持有："
+  },
+  {
+    "index": 18,
+    "key": "XY_Story_0060_0018",
+    "original": "[VAR 0202(0000)]",
+    "translation": "[VAR 0202(0000)]",
+    "trash": true
+  },
+  {
+    "index": 19,
+    "key": "XY_Story_0060_0019",
+    "original": "コ",
+    "translation": "个"
+  },
+  {
+    "index": 20,
+    "key": "XY_Story_0060_0020",
+    "original": "コ",
+    "translation": "个"
+  },
+  {
+    "index": 21,
+    "key": "XY_Story_0060_0021",
+    "original": "×",
+    "translation": "×"
+  },
+  {
+    "index": 22,
+    "key": "XY_Story_0060_0022",
+    "original": "[VAR 0201(0000)]",
+    "translation": "[VAR 0201(0000)]",
+    "trash": true
+  },
+  {
+    "index": 23,
+    "key": "XY_Story_0060_0023",
+    "original": "[VAR 0109(0000)]を\nいくつ　おかいあげに　なりますか？",
+    "translation": "您想买几个[VAR 0109(0000)]呢？"
+  },
+  {
+    "index": 24,
+    "key": "XY_Story_0060_0024",
+    "original": "おかねが　たりないですよ！",
+    "translation": "您的钱好像没有带够呢。"
+  },
+  {
+    "index": 25,
+    "key": "XY_Story_0060_0025",
+    "original": "[VAR 0109(0000)]　ですね\n[VAR 0201(0001)]コで　[VAR 0206(0002,0000)]円に　なりますが？",
+    "translation": "[VAR 0201(0001)]个[VAR 0109(0000)]的话总共是[VAR 0206(0002,0000)]元，\n确定要买吗？"
+  },
+  {
+    "index": 26,
+    "key": "XY_Story_0060_0026",
+    "original": "[VAR 0109(0000)]　ですね\n[VAR 0201(0001)]コで　[VAR 0206(0002,0000)]円に　なりますが？",
+    "translation": "[VAR 0201(0001)]个[VAR 0109(0000)]的话总共是[VAR 0206(0002,0000)]元，\n确定要买吗？"
+  },
+  {
+    "index": 27,
+    "key": "XY_Story_0060_0027",
+    "original": "はい",
+    "translation": "我要买"
+  },
+  {
+    "index": 28,
+    "key": "XY_Story_0060_0028",
+    "original": "いいえ",
+    "translation": "算了吧"
+  },
+  {
+    "index": 29,
+    "key": "XY_Story_0060_0029",
+    "original": "はい　どうぞ\nまいど　ありがとう　ございます",
+    "translation": "请拿好，谢谢您的惠顾。"
+  },
+  {
+    "index": 30,
+    "key": "XY_Story_0060_0030",
+    "original": "[VAR 0109(0000)]を\n[VAR 0112(0001)]ポケットに　しまった",
+    "translation": "[VAR 0109(0000)]已经被放进[VAR 0112(0001)]\n口袋中了。"
+  },
+  {
+    "index": 31,
+    "key": "XY_Story_0060_0031",
+    "original": "それ　いじょう\nもちきれないですよ！",
+    "translation": "不好意思，这个道具你已经\n拿不了更多了。"
+  },
+  {
+    "index": 32,
+    "key": "XY_Story_0060_0032",
+    "original": "プレミアボール　1コ\nおまけ　しておきますね！",
+    "translation": "店员还赠送了你一个纪念球。"
+  },
+  {
+    "index": 33,
+    "key": "XY_Story_0060_0033",
+    "original": "わざマシン　うりばへ　ようこそ！\nおかいもの　ですね？",
+    "translation": "欢迎光临招式学习器专卖店，\n您想要买点什么东西吗？"
+  },
+  {
+    "index": 34,
+    "key": "XY_Story_0060_0034",
+    "original": "すでに　もっています！",
+    "translation": "这个招式学习器您已经有了。"
+  },
+  {
+    "index": 35,
+    "key": "XY_Story_0060_0035",
+    "original": "No.[VAR 0202(0000)]「[VAR 0107(0001)]」は\n[VAR 0206(0002,0000)]円に　なりますが？",
+    "translation": "招式学习器[VAR 0202(0000)] [VAR 0107(0001)]的价格\n是[VAR 0206(0002,0000)]元。\\c\n确定要买吗？"
+  },
+  {
+    "index": 36,
+    "key": "XY_Story_0060_0036",
+    "original": "[VAR 0107(0000)]を\n[VAR 0112(0001)]ポケットに　しまった\\c",
+    "translation": "[VAR 0107(0000)]的招式学习器被放进了\n[VAR 0112(0001)]口袋里。"
+  },
+  {
+    "index": 37,
+    "key": "XY_Story_0060_0037",
+    "original": "ポケモンが　げんきになる\nがいこくゆらいの　かんぽうやく　ヨ！\\r\nさあさ　かっていくと　よい！",
+    "translation": "这些草药是从外国进口的，它们\n有调理宝可梦身体的功效。\\c\n就来买上一些吧！"
+  },
+  {
+    "index": 38,
+    "key": "XY_Story_0060_0038",
+    "original": "また　くると　よい！\nありがとうネ！",
+    "translation": "感谢您的惠顾，希望您\n下次再来！"
+  },
+  {
+    "index": 39,
+    "key": "XY_Story_0060_0039",
+    "original": "ほかにも　なにか　かっていくカ？",
+    "translation": "您还需要些别的什么吗？"
+  },
+  {
+    "index": 40,
+    "key": "XY_Story_0060_0040",
+    "original": "[VAR 0109(0000)]を\nいくつ　かっていくカ？",
+    "translation": "您想买多少个[VAR 0109(0000)]呢？"
+  },
+  {
+    "index": 41,
+    "key": "XY_Story_0060_0041",
+    "original": "[VAR 0109(0000)]ネ！\n[VAR 0201(0001)]コで　[VAR 0206(0002,0000)]円に　なるヨ？",
+    "translation": "[VAR 0201(0001)]个[VAR 0109(0000)]的话总共是[VAR 0206(0002,0000)]元。"
+  },
+  {
+    "index": 42,
+    "key": "XY_Story_0060_0042",
+    "original": "[VAR 0109(0000)]ネ！\n[VAR 0201(0001)]コで　[VAR 0206(0002,0000)]円に　なるヨ？",
+    "translation": "[VAR 0201(0001)]个[VAR 0109(0000)]的话总共是[VAR 0206(0002,0000)]元。"
+  },
+  {
+    "index": 43,
+    "key": "XY_Story_0060_0043",
+    "original": "はいな！　あなた　かったヨ！\nいつも　ありがとうネ！",
+    "translation": "请拿好，这是您的东西。\\c\n谢谢您的惠顾！"
+  },
+  {
+    "index": 44,
+    "key": "XY_Story_0060_0044",
+    "original": "それ　いじょう\nもちきれない　のことヨ！",
+    "translation": "这个道具您已经拿不了\n更多了呢。"
+  },
+  {
+    "index": 45,
+    "key": "XY_Story_0060_0045",
+    "original": "おかねが　たりない　のことヨ！",
+    "translation": "您的钱没有带够呢。"
+  },
+  {
+    "index": 46,
+    "key": "XY_Story_0060_0046",
+    "original": "いろんな　いしを　うる　おみせ\nいしやへ　ようこそ",
+    "translation": "欢迎来石头馆，我们这里\n卖各种各样的石头。"
+  },
+  {
+    "index": 47,
+    "key": "XY_Story_0060_0047",
+    "original": "また　ごひいきに　おねがいしますね",
+    "translation": "感谢您的惠顾，希望您\n下次再来！"
+  },
+  {
+    "index": 48,
+    "key": "XY_Story_0060_0048",
+    "original": "ほかに　ひつような\nストーンは　ございませんか？",
+    "translation": "您还需要些别的什么吗？"
+  },
+  {
+    "index": 49,
+    "key": "XY_Story_0060_0049",
+    "original": "[VAR 0109(0000)]　ですね\nいくつ　ごいりよう　でしょうか？",
+    "translation": "您想买多少个[VAR 0109(0000)]呢？"
+  },
+  {
+    "index": 50,
+    "key": "XY_Story_0060_0050",
+    "original": "[VAR 0201(0001)]コで　[VAR 0206(0002,0000)]円に\nなります　よろしいですか？",
+    "translation": "[VAR 0201(0001)]个的话总共是[VAR 0206(0002,0000)]元，\n您觉着可以吗？"
+  },
+  {
+    "index": 51,
+    "key": "XY_Story_0060_0051",
+    "original": "[VAR 0201(0001)]コで　[VAR 0206(0002,0000)]円に\nなります　よろしいですか？",
+    "translation": "[VAR 0201(0001)]个的话总共是[VAR 0206(0002,0000)]元，\n您觉着可以吗？"
+  },
+  {
+    "index": 52,
+    "key": "XY_Story_0060_0052",
+    "original": "ストーン　ストン！　と\nはい　どうぞ！",
+    "translation": "请拿好，我们所有的石头都\n是“货真价石”的。"
+  },
+  {
+    "index": 53,
+    "key": "XY_Story_0060_0053",
+    "original": "まぁ！　もちきれない　ぐらいの\nストーンを　おもちですね",
+    "translation": "抱歉，您已经拿不了\n更多的石头了。"
+  },
+  {
+    "index": 54,
+    "key": "XY_Story_0060_0054",
+    "original": "おきゃくさま　もうしわけありませんが\nおかねが　たりないみたいです",
+    "translation": "不好意思，您的钱好像\n没有带够呢。"
+  },
+  {
+    "index": 55,
+    "key": "XY_Story_0060_0055",
+    "original": "ボールせんもんてん\nたまや　へ　ようこそ！",
+    "translation": "欢迎来到精灵球馆，我们这里\n是一家精灵球专卖店。"
+  },
+  {
+    "index": 56,
+    "key": "XY_Story_0060_0056",
+    "original": "さようなら\nよい　たびを！",
+    "translation": "再见啦，祝您旅途顺利！"
+  },
+  {
+    "index": 57,
+    "key": "XY_Story_0060_0057",
+    "original": "ほかにも　なにか\nかって　いかない？",
+    "translation": "您还需要些别的什么吗？"
+  },
+  {
+    "index": 58,
+    "key": "XY_Story_0060_0058",
+    "original": "おおめに　かっておくと　いいわよ！\nいくつ　いる？",
+    "translation": "你就多买点精灵球吧，它们\n一定会派上用场的。\\c\n您想要买多少个呢？"
+  },
+  {
+    "index": 59,
+    "key": "XY_Story_0060_0059",
+    "original": "はーい　[VAR 0201(0001)]コで\n[VAR 0206(0002,0000)]円ね！",
+    "translation": "好的，[VAR 0201(0001)]个的话总共是[VAR 0206(0002,0000)]元。"
+  },
+  {
+    "index": 60,
+    "key": "XY_Story_0060_0060",
+    "original": "はい！　すてきな　ポケモン\nつかまると　いいわね",
+    "translation": "好的，希望您能用它们\n抓到不错的精灵。"
+  },
+  {
+    "index": 61,
+    "key": "XY_Story_0060_0061",
+    "original": "そんなに　もてないわよ　あなた！\\c\nあ　いや　あなたが\nモテないんじゃなくて　ボールをよ？",
+    "translation": "您的包包也太满了吧，里面已经\n装不下更多的精灵球了。"
+  },
+  {
+    "index": 62,
+    "key": "XY_Story_0060_0062",
+    "original": "わるいけど\nおかね　たりない　みたいよ？",
+    "translation": "抱歉，您的钱没有带够呢。"
+  },
+  {
+    "index": 63,
+    "key": "XY_Story_0060_0063",
+    "original": "いらっしゃいませ！　えらびぬいた\nキズぐすり　ばかり　そろえています！",
+    "translation": "欢迎光临，我们这里只卖\n最上乘的伤药。"
+  },
+  {
+    "index": 64,
+    "key": "XY_Story_0060_0064",
+    "original": "ようこそ！　モンスターボールだけを\nはんばいする　こだわりの　みせです",
+    "translation": "欢迎光临，我们这里是一家\n精灵球专卖店。"
+  },
+  {
+    "index": 65,
+    "key": "XY_Story_0060_0065",
+    "original": "せかいかくちを　めぐりめぐって\nいろんな　おこうを　あつめました！",
+    "translation": "我在周游列国的途中收集了\n各种各样的熏香。"
+  },
+  {
+    "index": 66,
+    "key": "XY_Story_0060_0066",
+    "original": "ポケマイルポイントが　たりないですよ",
+    "translation": "您的宝可梦里程不够呢。"
+  },
+  {
+    "index": 67,
+    "key": "XY_Story_0060_0067",
+    "original": "バトルポイントが　たりないですよ",
+    "translation": "您的对战点数不够呢。"
+  },
+  {
+    "index": 68,
+    "key": "XY_Story_0060_0068",
+    "original": "[VAR 0109(0000)]を\nいくつ　こうかん　しますか？",
+    "translation": "您想用您的宝可梦里程交换多少个\n[VAR 0109(0000)]呢？"
+  },
+  {
+    "index": 69,
+    "key": "XY_Story_0060_0069",
+    "original": "[VAR 0109(0000)]を\nいくつ　こうかん　しますか？",
+    "translation": "您想用您的对战点数交换多少个\n[VAR 0109(0000)]呢？"
+  },
+  {
+    "index": 70,
+    "key": "XY_Story_0060_0070",
+    "original": "[VAR 0109(0000)]　ですね\n[VAR 0201(0001)]コで　[VAR 0206(0002,0000)]Pに　なりますが？",
+    "translation": "[VAR 0201(0001)]个[VAR 0109(0000)]需要您用[VAR 0206(0002,0000)]分宝可梦里程来换，\n确定要交换吗？"
+  },
+  {
+    "index": 71,
+    "key": "XY_Story_0060_0071",
+    "original": "[VAR 0109(0000)]　ですね\n[VAR 0201(0001)]コで　[VAR 0206(0002,0000)]Pに　なりますが？",
+    "translation": "[VAR 0201(0001)]个[VAR 0109(0000)]需要您用[VAR 0206(0002,0000)]点对战点数来换，\n确定要交换吗？"
+  },
+  {
+    "index": 72,
+    "key": "XY_Story_0060_0072",
+    "original": "[VAR 0109(0000)]　ですね\n[VAR 0201(0001)]コで　[VAR 0206(0002,0000)]Pに　なりますが？",
+    "translation": "[VAR 0201(0001)]个[VAR 0109(0000)]需要您用[VAR 0206(0002,0000)]分宝可梦里程来换，\n确定要交换吗？"
+  },
+  {
+    "index": 73,
+    "key": "XY_Story_0060_0073",
+    "original": "[VAR 0109(0000)]　ですね\n[VAR 0201(0001)]コで　[VAR 0206(0002,0000)]Pに　なりますが？",
+    "translation": "[VAR 0201(0001)]个[VAR 0109(0000)]需要您用[VAR 0206(0002,0000)]点对战点数来换，\n确定要交换吗？"
+  },
+  {
+    "index": 74,
+    "key": "XY_Story_0060_0074",
+    "original": "はい　どうぞ\nありがとうございます",
+    "translation": "请拿好您的东西，感谢\n您的惠顾。"
+  },
+  {
+    "index": 75,
+    "key": "XY_Story_0060_0075",
+    "original": "はい　どうぞ\nありがとうございます",
+    "translation": "请拿好您的东西，感谢\n您的惠顾。"
+  },
+  {
+    "index": 76,
+    "key": "XY_Story_0060_0076",
+    "original": "それいじょう\nもちきれないですよ",
+    "translation": "这个道具您已经拿不了\n更多了呢。"
+  },
+  {
+    "index": 77,
+    "key": "XY_Story_0060_0077",
+    "original": "それいじょう\nもちきれないですよ",
+    "translation": "这个道具您已经拿不了\n更多了呢。"
+  },
+  {
+    "index": 78,
+    "key": "XY_Story_0060_0078",
+    "original": "No.[VAR 0202(0000)]「[VAR 0107(0001)]」は\n[VAR 0206(0002,0000)]Pに　なりますが？",
+    "translation": "招式学习器[VAR 0202(0000)] [VAR 0107(0001)]需要您\n用[VAR 0206(0002,0000)]分宝可梦里程来换。\\c\n确定要交换吗？"
+  },
+  {
+    "index": 79,
+    "key": "XY_Story_0060_0079",
+    "original": "No.[VAR 0202(0000)]「[VAR 0107(0001)]」は\n[VAR 0206(0002,0000)]Pに　なりますが？",
+    "translation": "招式学习器[VAR 0202(0000)] [VAR 0107(0001)]需要您\n用[VAR 0206(0002,0000)]点对战点数来换。\\c\n确定要交换吗？"
+  },
+  {
+    "index": 80,
+    "key": "XY_Story_0060_0080",
+    "original": "ポケマイルポイントと　けいひんを\nこうかん　しますか？",
+    "translation": "您想用宝可梦里程\n换点奖品吗？"
+  },
+  {
+    "index": 81,
+    "key": "XY_Story_0060_0081",
+    "original": "ポケマイルポイントは\nポケモンこうかんを　したり\\c\nすれちがいつうしんで\nだれかと　すれちがったときに\\r\nポイントが　たまる　サービスです\\c\nニンテンドー3DSほんたいに\nとうろく　している\\r\nちいきの　きょりによって\\r\nもらえる　ポイントは　かわります\\c\nまた　カロスちほうを　あるくことでも\nちょっぴり　たまります\\c\nげんざい　ためている　ポイントは\nトレーナーカードにある\\r\nポケマイルポイントを　みてくださいね",
+    "translation": "宝可梦里程这种服务可以让您在和其他玩家\n交换宝可梦或是擦身而过的时候\\r\n收集到一些分数。\\c\n分数的多少取决于两人在任天堂\n3DS设备里注册的距离。\\c\n就算身边没有其他的玩家……\\c\n您也可以在漫步卡洛斯地区的\n同时收集到一些。\\c\n想查看当前分数的话，去看看\n训练家卡片就可以了。"
+  },
+  {
+    "index": 82,
+    "key": "XY_Story_0060_0082",
+    "original": "ポケマイルポイントを　ためて\nまた　おこしください",
+    "translation": "您先去再收集一些宝可梦里程吧！"
+  },
+  {
+    "index": 83,
+    "key": "XY_Story_0060_0083",
+    "original": "いらっしゃいませ！\\c\nようこそ！\nバトルポイント　ひきかえ　コーナーへ\\c\nバトルポイントと　けいひんを\nこうかん　しますか？",
+    "translation": "您好，欢迎来到交换\n奖品服务站！\\c\n您想用对战点数换点\n不错的奖品吗？"
+  },
+  {
+    "index": 84,
+    "key": "XY_Story_0060_0084",
+    "original": "バトルポイントを　ためて\nまた　おこしくださいね！",
+    "translation": "好的，那您就再去收集\n一些对战点数吧。"
+  },
+  {
+    "index": 85,
+    "key": "XY_Story_0060_0085",
+    "original": "はい",
+    "translation": "换一些吧"
+  },
+  {
+    "index": 86,
+    "key": "XY_Story_0060_0086",
+    "original": "いいえ",
+    "translation": "先算了吧"
+  },
+  {
+    "index": 87,
+    "key": "XY_Story_0060_0087",
+    "original": "せつめいをきく",
+    "translation": "介绍一下"
+  },
+  {
+    "index": 88,
+    "key": "XY_Story_0060_0088",
+    "original": "あら！　イケてる　トレーナーさん！\nたっくさん　ボール　かっていってね！",
+    "translation": "您好啊，您要不要来\n买点精灵球呢？"
+  },
+  {
+    "index": 89,
+    "key": "XY_Story_0060_0089",
+    "original": "はーい　[VAR 0201(0001)]コで\n[VAR 0206(0002,0000)]円ね！",
+    "translation": "[VAR 0201(0001)]个的话总共是[VAR 0206(0002,0000)]元。"
+  }
+]

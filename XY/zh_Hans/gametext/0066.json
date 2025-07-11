@@ -1,0 +1,1189 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Game_0066_0000",
+    "original": "けってい",
+    "translation": "确认"
+  },
+  {
+    "index": 1,
+    "key": "XY_Game_0066_0001",
+    "original": "もどる",
+    "translation": "返回"
+  },
+  {
+    "index": 2,
+    "key": "XY_Game_0066_0002",
+    "original": "L",
+    "translation": "L"
+  },
+  {
+    "index": 3,
+    "key": "XY_Game_0066_0003",
+    "original": "[VAR 0202(0000)]",
+    "translation": "[VAR 0202(0000)]",
+    "trash": true
+  },
+  {
+    "index": 4,
+    "key": "XY_Game_0066_0004",
+    "original": "つよさをみる",
+    "translation": "查看能力"
+  },
+  {
+    "index": 5,
+    "key": "XY_Game_0066_0005",
+    "original": "わざをつかう",
+    "translation": "使用招式"
+  },
+  {
+    "index": 6,
+    "key": "XY_Game_0066_0006",
+    "original": "かいふくする",
+    "translation": "回复"
+  },
+  {
+    "index": 7,
+    "key": "XY_Game_0066_0007",
+    "original": "もちもの",
+    "translation": "持有物"
+  },
+  {
+    "index": 8,
+    "key": "XY_Game_0066_0008",
+    "original": "ならびかえ",
+    "translation": "调整队伍"
+  },
+  {
+    "index": 9,
+    "key": "XY_Game_0066_0009",
+    "original": "つかう／もたせる",
+    "translation": "使用/给予"
+  },
+  {
+    "index": 10,
+    "key": "XY_Game_0066_0010",
+    "original": "[VAR 0102(0000)]",
+    "translation": "[VAR 0102(0000)]",
+    "trash": true
+  },
+  {
+    "index": 11,
+    "key": "XY_Game_0066_0011",
+    "original": "[VAR 0202(0000)]",
+    "translation": "[VAR 0202(0000)]",
+    "trash": true
+  },
+  {
+    "index": 12,
+    "key": "XY_Game_0066_0012",
+    "original": "[VAR 0202(0000)]",
+    "translation": "[VAR 0202(0000)]",
+    "trash": true
+  },
+  {
+    "index": 13,
+    "key": "XY_Game_0066_0013",
+    "original": "／",
+    "translation": "/"
+  },
+  {
+    "index": 14,
+    "key": "XY_Game_0066_0014",
+    "original": "[VAR FF00(0002)]♂[VAR FF00(0000)]",
+    "translation": "[VAR FF00(0002)]♂[VAR FF00(0000)]"
+  },
+  {
+    "index": 15,
+    "key": "XY_Game_0066_0015",
+    "original": "[VAR FF00(0001)]♀[VAR FF00(0000)]",
+    "translation": "[VAR FF00(0001)]♀[VAR FF00(0000)]"
+  },
+  {
+    "index": 16,
+    "key": "XY_Game_0066_0016",
+    "original": "ポケモンを　えらんでください",
+    "translation": "请选择一只宝可梦。"
+  },
+  {
+    "index": 17,
+    "key": "XY_Game_0066_0017",
+    "original": "ポケモンを　えらんでください",
+    "translation": "请选择一只宝可梦。"
+  },
+  {
+    "index": 18,
+    "key": "XY_Game_0066_0018",
+    "original": "どのポケモンを　いどうする？",
+    "translation": "要移动哪只宝可梦呢？"
+  },
+  {
+    "index": 19,
+    "key": "XY_Game_0066_0019",
+    "original": "どの　もちものを　いどうする？",
+    "translation": "要移动哪个道具呢？"
+  },
+  {
+    "index": 20,
+    "key": "XY_Game_0066_0020",
+    "original": "どこと　いれかえる？",
+    "translation": "要把它移动到哪里呢？"
+  },
+  {
+    "index": 21,
+    "key": "XY_Game_0066_0021",
+    "original": "どこと　いれかえる？",
+    "translation": "要把它移动到哪里呢？"
+  },
+  {
+    "index": 22,
+    "key": "XY_Game_0066_0022",
+    "original": "どのポケモンに　もたせる？",
+    "translation": "要让哪只宝可梦携带呢？"
+  },
+  {
+    "index": 23,
+    "key": "XY_Game_0066_0023",
+    "original": "どのポケモンに　つかう？",
+    "translation": "要对哪只宝可梦使用呢？"
+  },
+  {
+    "index": 24,
+    "key": "XY_Game_0066_0024",
+    "original": "どのポケモンに　おしえる？",
+    "translation": "要教给哪只宝可梦呢？"
+  },
+  {
+    "index": 25,
+    "key": "XY_Game_0066_0025",
+    "original": "ポケモンをえらんで　けってい",
+    "translation": "请选择一只宝可梦并确定。"
+  },
+  {
+    "index": 26,
+    "key": "XY_Game_0066_0026",
+    "original": "どのポケモンを　あずける？",
+    "translation": "要存放哪只宝可梦呢？"
+  },
+  {
+    "index": 27,
+    "key": "XY_Game_0066_0027",
+    "original": "どのポケモンに　つかう？",
+    "translation": "要对哪只宝可梦使用呢？"
+  },
+  {
+    "index": 28,
+    "key": "XY_Game_0066_0028",
+    "trash": true
+  },
+  {
+    "index": 29,
+    "key": "XY_Game_0066_0029",
+    "original": "[VAR 0102(0000)]を\nどうする？",
+    "translation": "你想让[VAR 0102(0000)]做什么呢？"
+  },
+  {
+    "index": 30,
+    "key": "XY_Game_0066_0030",
+    "original": "[VAR 0102(0000)]は\nどのわざを　つかう？",
+    "translation": "你想让[VAR 0102(0000)]使用哪个招式呢？"
+  },
+  {
+    "index": 31,
+    "key": "XY_Game_0066_0031",
+    "trash": true
+  },
+  {
+    "index": 32,
+    "key": "XY_Game_0066_0032",
+    "trash": true
+  },
+  {
+    "index": 33,
+    "key": "XY_Game_0066_0033",
+    "original": "どのわざを\nかいふくする？",
+    "translation": "要恢复哪个招式的PP呢？"
+  },
+  {
+    "index": 34,
+    "key": "XY_Game_0066_0034",
+    "original": "どのわざを\nふやす？",
+    "translation": "要提高哪个招式的PP呢？"
+  },
+  {
+    "index": 35,
+    "key": "XY_Game_0066_0035",
+    "original": "バッグから　どうぐを　えらんで\nつかったり　もたせたり　できます",
+    "translation": "你可以选择包包中的一个道具，\n来让宝可梦使用或者携带。"
+  },
+  {
+    "index": 36,
+    "key": "XY_Game_0066_0036",
+    "original": "ポケモンが　もっている　どうぐを\nバッグに　もどします",
+    "translation": "你可以将宝可梦正在携带的\n道具放回包包中。"
+  },
+  {
+    "index": 37,
+    "key": "XY_Game_0066_0037",
+    "original": "ポケモンが　もっている　どうぐを\nいどうすることが　できます",
+    "translation": "你可以移动宝可梦\n正在携带的道具。"
+  },
+  {
+    "index": 38,
+    "key": "XY_Game_0066_0038",
+    "trash": true
+  },
+  {
+    "index": 39,
+    "key": "XY_Game_0066_0039",
+    "trash": true
+  },
+  {
+    "index": 40,
+    "key": "XY_Game_0066_0040",
+    "trash": true
+  },
+  {
+    "index": 41,
+    "key": "XY_Game_0066_0041",
+    "trash": true
+  },
+  {
+    "index": 42,
+    "key": "XY_Game_0066_0042",
+    "trash": true
+  },
+  {
+    "index": 43,
+    "key": "XY_Game_0066_0043",
+    "trash": true
+  },
+  {
+    "index": 44,
+    "key": "XY_Game_0066_0044",
+    "trash": true
+  },
+  {
+    "index": 45,
+    "key": "XY_Game_0066_0045",
+    "trash": true
+  },
+  {
+    "index": 46,
+    "key": "XY_Game_0066_0046",
+    "trash": true
+  },
+  {
+    "index": 47,
+    "key": "XY_Game_0066_0047",
+    "trash": true
+  },
+  {
+    "index": 48,
+    "key": "XY_Game_0066_0048",
+    "trash": true
+  },
+  {
+    "index": 49,
+    "key": "XY_Game_0066_0049",
+    "trash": true
+  },
+  {
+    "index": 50,
+    "key": "XY_Game_0066_0050",
+    "trash": true
+  },
+  {
+    "index": 51,
+    "key": "XY_Game_0066_0051",
+    "trash": true
+  },
+  {
+    "index": 52,
+    "key": "XY_Game_0066_0052",
+    "trash": true
+  },
+  {
+    "index": 53,
+    "key": "XY_Game_0066_0053",
+    "trash": true
+  },
+  {
+    "index": 54,
+    "key": "XY_Game_0066_0054",
+    "trash": true
+  },
+  {
+    "index": 55,
+    "key": "XY_Game_0066_0055",
+    "trash": true
+  },
+  {
+    "index": 56,
+    "key": "XY_Game_0066_0056",
+    "trash": true
+  },
+  {
+    "index": 57,
+    "key": "XY_Game_0066_0057",
+    "trash": true
+  },
+  {
+    "index": 58,
+    "key": "XY_Game_0066_0058",
+    "trash": true
+  },
+  {
+    "index": 59,
+    "key": "XY_Game_0066_0059",
+    "original": "[VAR 0102(0000)]の　たいりょくが\n[VAR 0202(0001)]　かいふくした！",
+    "translation": "[VAR 0102(0000)]的HP回复了\n[VAR 0202(0001)]点。"
+  },
+  {
+    "index": 60,
+    "key": "XY_Game_0066_0060",
+    "trash": true
+  },
+  {
+    "index": 61,
+    "key": "XY_Game_0066_0061",
+    "trash": true
+  },
+  {
+    "index": 62,
+    "key": "XY_Game_0066_0062",
+    "trash": true
+  },
+  {
+    "index": 63,
+    "key": "XY_Game_0066_0063",
+    "trash": true
+  },
+  {
+    "index": 64,
+    "key": "XY_Game_0066_0064",
+    "trash": true
+  },
+  {
+    "index": 65,
+    "key": "XY_Game_0066_0065",
+    "trash": true
+  },
+  {
+    "index": 66,
+    "key": "XY_Game_0066_0066",
+    "trash": true
+  },
+  {
+    "index": 67,
+    "key": "XY_Game_0066_0067",
+    "trash": true
+  },
+  {
+    "index": 68,
+    "key": "XY_Game_0066_0068",
+    "trash": true
+  },
+  {
+    "index": 69,
+    "key": "XY_Game_0066_0069",
+    "trash": true
+  },
+  {
+    "index": 70,
+    "key": "XY_Game_0066_0070",
+    "trash": true
+  },
+  {
+    "index": 71,
+    "key": "XY_Game_0066_0071",
+    "original": "あたらしい　バッジを　てにするまで\nまだ　つかえません",
+    "translation": "这个招式在获得新的道馆徽章之前\n是不能在对战外使用的。"
+  },
+  {
+    "index": 72,
+    "key": "XY_Game_0066_0072",
+    "trash": true
+  },
+  {
+    "index": 73,
+    "key": "XY_Game_0066_0073",
+    "trash": true
+  },
+  {
+    "index": 74,
+    "key": "XY_Game_0066_0074",
+    "trash": true
+  },
+  {
+    "index": 75,
+    "key": "XY_Game_0066_0075",
+    "trash": true
+  },
+  {
+    "index": 76,
+    "key": "XY_Game_0066_0076",
+    "original": "[VAR 0102(0000)]は　どうぐを\nなにも　もっていません！",
+    "translation": "[VAR 0102(0000)]并没有携带任何道具。"
+  },
+  {
+    "index": 77,
+    "key": "XY_Game_0066_0077",
+    "original": "[VAR 0102(0000)]から\n[VAR 0109(0001)]を　あずかりました！",
+    "translation": "你从[VAR 0102(0000)]那里\n拿走了[VAR 0109(0001)]"
+  },
+  {
+    "index": 78,
+    "key": "XY_Game_0066_0078",
+    "original": "バッグが　いっぱいで\nどうぐを　うけとれません！",
+    "translation": "这个道具你已经拿不了更多了。"
+  },
+  {
+    "index": 79,
+    "key": "XY_Game_0066_0079",
+    "original": "[VAR 0109(0001)]を　あずかり\n[VAR 0109(0002)]を　もたせました！",
+    "translation": "[VAR 0109(0001)]被换成[VAR 0109(0002)]了。"
+  },
+  {
+    "index": 80,
+    "key": "XY_Game_0066_0080",
+    "trash": true
+  },
+  {
+    "index": 81,
+    "key": "XY_Game_0066_0081",
+    "trash": true
+  },
+  {
+    "index": 82,
+    "key": "XY_Game_0066_0082",
+    "trash": true
+  },
+  {
+    "index": 83,
+    "key": "XY_Game_0066_0083",
+    "original": "ちょうせんを　やめますか？",
+    "translation": "要取消挑战吗？"
+  },
+  {
+    "index": 84,
+    "key": "XY_Game_0066_0084",
+    "original": "はい",
+    "translation": "要"
+  },
+  {
+    "index": 85,
+    "key": "XY_Game_0066_0085",
+    "original": "いいえ",
+    "translation": "不要"
+  },
+  {
+    "index": 86,
+    "key": "XY_Game_0066_0086",
+    "trash": true
+  },
+  {
+    "index": 87,
+    "key": "XY_Game_0066_0087",
+    "trash": true
+  },
+  {
+    "index": 88,
+    "key": "XY_Game_0066_0088",
+    "original": "はい",
+    "translation": "要"
+  },
+  {
+    "index": 89,
+    "key": "XY_Game_0066_0089",
+    "original": "いいえ",
+    "translation": "不要"
+  },
+  {
+    "index": 90,
+    "key": "XY_Game_0066_0090",
+    "trash": true
+  },
+  {
+    "index": 91,
+    "key": "XY_Game_0066_0091",
+    "original": "はい",
+    "translation": "要"
+  },
+  {
+    "index": 92,
+    "key": "XY_Game_0066_0092",
+    "original": "いいえ",
+    "translation": "不要"
+  },
+  {
+    "index": 93,
+    "key": "XY_Game_0066_0093",
+    "original": "さんか　できる　ポケモンは\n２ひき　まで　です！",
+    "translation": "参赛的宝可梦最多只能有两只。"
+  },
+  {
+    "index": 94,
+    "key": "XY_Game_0066_0094",
+    "original": "すでに　なみのり　しています",
+    "translation": "它已经在冲浪中了。"
+  },
+  {
+    "index": 95,
+    "key": "XY_Game_0066_0095",
+    "original": "ここでは　つかえません",
+    "translation": "这个招式在这里是\n不能使用的。"
+  },
+  {
+    "index": 96,
+    "key": "XY_Game_0066_0096",
+    "original": "つかっても　こうかがないよ",
+    "translation": "然而并没有什么效果。"
+  },
+  {
+    "index": 97,
+    "key": "XY_Game_0066_0097",
+    "original": "ひんしの　ポケモンには\nつかえません",
+    "translation": "它对濒死的宝可梦是无效的。"
+  },
+  {
+    "index": 98,
+    "key": "XY_Game_0066_0098",
+    "original": "てもちが　いっぱい　なので\nぶんり　できません",
+    "translation": "队伍里已经没有空间\n让它解除合体了。"
+  },
+  {
+    "index": 99,
+    "key": "XY_Game_0066_0099",
+    "original": "その　ポケモンとは\nがったい　できません",
+    "translation": "那只宝可梦是不能\n进行合体的。"
+  },
+  {
+    "index": 100,
+    "key": "XY_Game_0066_0100",
+    "original": "ひんしの　ポケモンとは\nがったい　できません",
+    "translation": "濒死的宝可梦是不能\n进行合体的。"
+  },
+  {
+    "index": 101,
+    "key": "XY_Game_0066_0101",
+    "original": "タマゴとは\nがったい　できません",
+    "translation": "蛋是不能进行合体的。"
+  },
+  {
+    "index": 102,
+    "key": "XY_Game_0066_0102",
+    "original": "２ひき　そろってません！",
+    "translation": "合体是需要2只宝可梦的。"
+  },
+  {
+    "index": 103,
+    "key": "XY_Game_0066_0103",
+    "trash": true
+  },
+  {
+    "index": 104,
+    "key": "XY_Game_0066_0104",
+    "trash": true
+  },
+  {
+    "index": 105,
+    "key": "XY_Game_0066_0105",
+    "trash": true
+  },
+  {
+    "index": 106,
+    "key": "XY_Game_0066_0106",
+    "trash": true
+  },
+  {
+    "index": 107,
+    "key": "XY_Game_0066_0107",
+    "trash": true
+  },
+  {
+    "index": 108,
+    "key": "XY_Game_0066_0108",
+    "original": "はっきんだまを　ギラティナには\nわたせない！",
+    "translation": "骑拉帝纳是不能携带\n白金宝珠的。"
+  },
+  {
+    "index": 109,
+    "key": "XY_Game_0066_0109",
+    "original": "ポケモンを　えらんでください",
+    "translation": "请选择一只宝可梦。"
+  },
+  {
+    "index": 110,
+    "key": "XY_Game_0066_0110",
+    "original": "２ひき　そろってません！",
+    "translation": "请选择两只宝可梦。"
+  },
+  {
+    "index": 111,
+    "key": "XY_Game_0066_0111",
+    "original": "３ひき　そろってません！",
+    "translation": "请选择三只宝可梦。"
+  },
+  {
+    "index": 112,
+    "key": "XY_Game_0066_0112",
+    "original": "４ひき　そろってません！",
+    "translation": "请选择四只宝可梦。"
+  },
+  {
+    "index": 113,
+    "key": "XY_Game_0066_0113",
+    "original": "５ひき　そろってません！",
+    "translation": "请选择五只宝可梦。"
+  },
+  {
+    "index": 114,
+    "key": "XY_Game_0066_0114",
+    "original": "６ひき　そろってません！",
+    "translation": "请选择六只宝可梦。"
+  },
+  {
+    "index": 115,
+    "key": "XY_Game_0066_0115",
+    "original": "さんか　できる　ポケモンは\n１ひき　です！",
+    "translation": "你最多只能带一只宝可梦参加。"
+  },
+  {
+    "index": 116,
+    "key": "XY_Game_0066_0116",
+    "original": "さんか　できる　ポケモンは\n２ひき　まで　です！",
+    "translation": "你最多只能带两只宝可梦参加。"
+  },
+  {
+    "index": 117,
+    "key": "XY_Game_0066_0117",
+    "original": "さんか　できる　ポケモンは\n３ひき　まで　です！",
+    "translation": "你最多只能带三只宝可梦参加。"
+  },
+  {
+    "index": 118,
+    "key": "XY_Game_0066_0118",
+    "original": "さんか　できる　ポケモンは\n４ひき　まで　です！",
+    "translation": "你最多只能带四只宝可梦参加。"
+  },
+  {
+    "index": 119,
+    "key": "XY_Game_0066_0119",
+    "original": "さんか　できる　ポケモンは\n５ひき　まで　です！",
+    "translation": "你最多只能带五只宝可梦参加。"
+  },
+  {
+    "index": 120,
+    "key": "XY_Game_0066_0120",
+    "trash": true
+  },
+  {
+    "index": 121,
+    "key": "XY_Game_0066_0121",
+    "trash": true
+  },
+  {
+    "index": 122,
+    "key": "XY_Game_0066_0122",
+    "original": "そのポケモンには\nつかえません",
+    "translation": "这个道具是不能使用在这只\n宝可梦身上的。"
+  },
+  {
+    "index": 123,
+    "key": "XY_Game_0066_0123",
+    "trash": true
+  },
+  {
+    "index": 124,
+    "key": "XY_Game_0066_0124",
+    "original": "はい",
+    "translation": "是的"
+  },
+  {
+    "index": 125,
+    "key": "XY_Game_0066_0125",
+    "original": "いいえ",
+    "translation": "不是"
+  },
+  {
+    "index": 126,
+    "key": "XY_Game_0066_0126",
+    "trash": true
+  },
+  {
+    "index": 127,
+    "key": "XY_Game_0066_0127",
+    "original": "はい",
+    "translation": "是的"
+  },
+  {
+    "index": 128,
+    "key": "XY_Game_0066_0128",
+    "original": "いいえ",
+    "translation": "不是"
+  },
+  {
+    "index": 129,
+    "key": "XY_Game_0066_0129",
+    "original": "たいりょくが　たりません……",
+    "translation": "这只宝可梦的HP已经不够了……"
+  },
+  {
+    "index": 130,
+    "key": "XY_Game_0066_0130",
+    "trash": true
+  },
+  {
+    "index": 131,
+    "key": "XY_Game_0066_0131",
+    "trash": true
+  },
+  {
+    "index": 132,
+    "key": "XY_Game_0066_0132",
+    "trash": true
+  },
+  {
+    "index": 133,
+    "key": "XY_Game_0066_0133",
+    "trash": true
+  },
+  {
+    "index": 134,
+    "key": "XY_Game_0066_0134",
+    "trash": true
+  },
+  {
+    "index": 135,
+    "key": "XY_Game_0066_0135",
+    "trash": true
+  },
+  {
+    "index": 136,
+    "key": "XY_Game_0066_0136",
+    "original": "あずける",
+    "translation": "寄存"
+  },
+  {
+    "index": 137,
+    "key": "XY_Game_0066_0137",
+    "original": "やめる",
+    "translation": "返回"
+  },
+  {
+    "index": 138,
+    "key": "XY_Game_0066_0138",
+    "original": "いれかえる",
+    "translation": "替换"
+  },
+  {
+    "index": 139,
+    "key": "XY_Game_0066_0139",
+    "original": "さんかする",
+    "translation": "参战"
+  },
+  {
+    "index": 140,
+    "key": "XY_Game_0066_0140",
+    "original": "さんかしない",
+    "translation": "不参战"
+  },
+  {
+    "index": 141,
+    "key": "XY_Game_0066_0141",
+    "original": "[VAR 0107(0000)]",
+    "translation": "[VAR 0107(0000)]",
+    "trash": true
+  },
+  {
+    "index": 142,
+    "key": "XY_Game_0066_0142",
+    "original": "[VAR 0107(0000)]",
+    "translation": "[VAR 0107(0000)]",
+    "trash": true
+  },
+  {
+    "index": 143,
+    "key": "XY_Game_0066_0143",
+    "original": "[VAR 0107(0000)]",
+    "translation": "[VAR 0107(0000)]",
+    "trash": true
+  },
+  {
+    "index": 144,
+    "key": "XY_Game_0066_0144",
+    "original": "[VAR 0107(0000)]",
+    "translation": "[VAR 0107(0000)]",
+    "trash": true
+  },
+  {
+    "index": 145,
+    "key": "XY_Game_0066_0145",
+    "original": "もたせる",
+    "translation": "给予"
+  },
+  {
+    "index": 146,
+    "key": "XY_Game_0066_0146",
+    "original": "あずかる",
+    "translation": "拿走"
+  },
+  {
+    "index": 147,
+    "key": "XY_Game_0066_0147",
+    "original": "[VAR 0107(0000)]",
+    "translation": "[VAR 0107(0000)]",
+    "trash": true
+  },
+  {
+    "index": 148,
+    "key": "XY_Game_0066_0148",
+    "original": "[VAR 0107(0000)]",
+    "translation": "[VAR 0107(0000)]",
+    "trash": true
+  },
+  {
+    "index": 149,
+    "key": "XY_Game_0066_0149",
+    "original": "[VAR 0107(0000)]",
+    "translation": "[VAR 0107(0000)]",
+    "trash": true
+  },
+  {
+    "index": 150,
+    "key": "XY_Game_0066_0150",
+    "original": "[VAR 0107(0000)]",
+    "translation": "[VAR 0107(0000)]",
+    "trash": true
+  },
+  {
+    "index": 151,
+    "key": "XY_Game_0066_0151",
+    "original": "わたす",
+    "translation": "移动"
+  },
+  {
+    "index": 152,
+    "key": "XY_Game_0066_0152",
+    "original": "さんかしない",
+    "translation": "不参战"
+  },
+  {
+    "index": 153,
+    "key": "XY_Game_0066_0153",
+    "original": "でられません",
+    "translation": "禁止参战"
+  },
+  {
+    "index": 154,
+    "key": "XY_Game_0066_0154",
+    "original": "[VAR FF00(0002)]１ばんめ[VAR FF00(0000)]",
+    "translation": "[VAR FF00(0002)]第一个登场[VAR FF00(0000)]"
+  },
+  {
+    "index": 155,
+    "key": "XY_Game_0066_0155",
+    "original": "[VAR FF00(0002)]２ばんめ[VAR FF00(0000)]",
+    "translation": "[VAR FF00(0002)]第二个登场[VAR FF00(0000)]"
+  },
+  {
+    "index": 156,
+    "key": "XY_Game_0066_0156",
+    "original": "[VAR FF00(0002)]３ばんめ[VAR FF00(0000)]",
+    "translation": "[VAR FF00(0002)]第三个登场[VAR FF00(0000)]"
+  },
+  {
+    "index": 157,
+    "key": "XY_Game_0066_0157",
+    "original": "[VAR FF00(0002)]４ばんめ[VAR FF00(0000)]",
+    "translation": "[VAR FF00(0002)]第四个登场[VAR FF00(0000)]"
+  },
+  {
+    "index": 158,
+    "key": "XY_Game_0066_0158",
+    "original": "[VAR FF00(0002)]５ばんめ[VAR FF00(0000)]",
+    "translation": "[VAR FF00(0002)]第五个登场[VAR FF00(0000)]"
+  },
+  {
+    "index": 159,
+    "key": "XY_Game_0066_0159",
+    "original": "[VAR FF00(0002)]６ばんめ[VAR FF00(0000)]",
+    "translation": "[VAR FF00(0002)]第六个登场[VAR FF00(0000)]"
+  },
+  {
+    "index": 160,
+    "key": "XY_Game_0066_0160",
+    "original": "おぼえられる！",
+    "translation": "可以记住！"
+  },
+  {
+    "index": 161,
+    "key": "XY_Game_0066_0161",
+    "original": "おぼえられない",
+    "translation": "无法记住！"
+  },
+  {
+    "index": 162,
+    "key": "XY_Game_0066_0162",
+    "original": "おぼえている",
+    "translation": "已记住"
+  },
+  {
+    "index": 163,
+    "key": "XY_Game_0066_0163",
+    "trash": true
+  },
+  {
+    "index": 164,
+    "key": "XY_Game_0066_0164",
+    "trash": true
+  },
+  {
+    "index": 165,
+    "key": "XY_Game_0066_0165",
+    "trash": true
+  },
+  {
+    "index": 166,
+    "key": "XY_Game_0066_0166",
+    "trash": true
+  },
+  {
+    "index": 167,
+    "key": "XY_Game_0066_0167",
+    "original": "おなじ　ポケモンが　います",
+    "translation": "同一种宝可梦你只能\n携带一只。"
+  },
+  {
+    "index": 168,
+    "key": "XY_Game_0066_0168",
+    "original": "どうぐが　おなじ　ポケモンが　います",
+    "translation": "每只宝可梦携带的道具\n都是不能相同的。"
+  },
+  {
+    "index": 169,
+    "key": "XY_Game_0066_0169",
+    "original": "ポケモンの　レベルの　ごうけいが\n[VAR 0202(0000)]を　こえています",
+    "translation": "队伍里宝可梦的等级总和\n已经超过[VAR 0202(0000)]级了。"
+  },
+  {
+    "index": 170,
+    "key": "XY_Game_0066_0170",
+    "original": "でんせつの　ポケモンが\n３ひき　いじょう　います",
+    "translation": "你不能带着三只以上的\n传说的宝可梦。"
+  },
+  {
+    "index": 171,
+    "key": "XY_Game_0066_0171",
+    "original": "さんか　しなければ　ならない\nポケモンが　えらばれていません",
+    "translation": "你还有些必须参战的宝可梦\n没有选择呢。"
+  },
+  {
+    "index": 172,
+    "key": "XY_Game_0066_0172",
+    "trash": true
+  },
+  {
+    "index": 173,
+    "key": "XY_Game_0066_0173",
+    "trash": true
+  },
+  {
+    "index": 174,
+    "key": "XY_Game_0066_0174",
+    "trash": true
+  },
+  {
+    "index": 175,
+    "key": "XY_Game_0066_0175",
+    "trash": true
+  },
+  {
+    "index": 176,
+    "key": "XY_Game_0066_0176",
+    "trash": true
+  },
+  {
+    "index": 177,
+    "key": "XY_Game_0066_0177",
+    "trash": true
+  },
+  {
+    "index": 178,
+    "key": "XY_Game_0066_0178",
+    "trash": true
+  },
+  {
+    "index": 179,
+    "key": "XY_Game_0066_0179",
+    "trash": true
+  },
+  {
+    "index": 180,
+    "key": "XY_Game_0066_0180",
+    "trash": true
+  },
+  {
+    "index": 181,
+    "key": "XY_Game_0066_0181",
+    "trash": true
+  },
+  {
+    "index": 182,
+    "key": "XY_Game_0066_0182",
+    "trash": true
+  },
+  {
+    "index": 183,
+    "key": "XY_Game_0066_0183",
+    "trash": true
+  },
+  {
+    "index": 184,
+    "key": "XY_Game_0066_0184",
+    "trash": true
+  },
+  {
+    "index": 185,
+    "key": "XY_Game_0066_0185",
+    "trash": true
+  },
+  {
+    "index": 186,
+    "key": "XY_Game_0066_0186",
+    "trash": true
+  },
+  {
+    "index": 187,
+    "key": "XY_Game_0066_0187",
+    "trash": true
+  },
+  {
+    "index": 188,
+    "key": "XY_Game_0066_0188",
+    "trash": true
+  },
+  {
+    "index": 189,
+    "key": "XY_Game_0066_0189",
+    "original": "[VAR 0101(0000)]は\nべつの　すがたに　へんかした",
+    "translation": "[VAR 0101(0000)]的形态改变了！"
+  },
+  {
+    "index": 190,
+    "key": "XY_Game_0066_0190",
+    "original": "[VAR 0102(0000)]は　[VAR 0109(0001)]を\nもつことが　できない！",
+    "translation": "[VAR 0102(0000)]是不能携带\n[VAR 0109(0001)]的！"
+  },
+  {
+    "index": 191,
+    "key": "XY_Game_0066_0191",
+    "trash": true
+  },
+  {
+    "index": 192,
+    "key": "XY_Game_0066_0192",
+    "trash": true
+  },
+  {
+    "index": 193,
+    "key": "XY_Game_0066_0193",
+    "trash": true
+  },
+  {
+    "index": 194,
+    "key": "XY_Game_0066_0194",
+    "trash": true
+  },
+  {
+    "index": 195,
+    "key": "XY_Game_0066_0195",
+    "trash": true
+  },
+  {
+    "index": 196,
+    "key": "XY_Game_0066_0196",
+    "original": "SELECT TIME",
+    "translation": "剩余时间："
+  },
+  {
+    "index": 197,
+    "key": "XY_Game_0066_0197",
+    "original": "[VAR 0201(0000)]:[VAR 0201(0001)]",
+    "translation": "[VAR 0201(0000)]:[VAR 0201(0001)]"
+  },
+  {
+    "index": 198,
+    "key": "XY_Game_0066_0198",
+    "original": "[VAR 0201(0001)]",
+    "translation": "[VAR 0201(0001)]",
+    "trash": true
+  },
+  {
+    "index": 199,
+    "key": "XY_Game_0066_0199",
+    "original": "つうしんたいきちゅう",
+    "translation": "通信中，请稍等……"
+  },
+  {
+    "index": 200,
+    "key": "XY_Game_0066_0200",
+    "original": "たいきちゅう",
+    "translation": "待机中……"
+  },
+  {
+    "index": 201,
+    "key": "XY_Game_0066_0201",
+    "original": "はい",
+    "translation": "是的"
+  },
+  {
+    "index": 202,
+    "key": "XY_Game_0066_0202",
+    "original": "いいえ",
+    "translation": "不是"
+  },
+  {
+    "index": 203,
+    "key": "XY_Game_0066_0203",
+    "trash": true
+  },
+  {
+    "index": 204,
+    "key": "XY_Game_0066_0204",
+    "original": "ハンデ",
+    "translation": "让分"
+  },
+  {
+    "index": 205,
+    "key": "XY_Game_0066_0205",
+    "original": "[VAR 0100(0000)]",
+    "translation": "[VAR 0100(0000)]",
+    "trash": true
+  },
+  {
+    "index": 206,
+    "key": "XY_Game_0066_0206",
+    "original": "[VAR 0200(0000)]ひき",
+    "translation": "[VAR 0200(0000)]"
+  },
+  {
+    "index": 207,
+    "key": "XY_Game_0066_0207",
+    "original": "[VAR 0200(0000)]ひき",
+    "translation": "[VAR 0200(0000)]"
+  },
+  {
+    "index": 208,
+    "key": "XY_Game_0066_0208",
+    "original": "プロモにだす",
+    "translation": "宣传"
+  },
+  {
+    "index": 209,
+    "key": "XY_Game_0066_0209",
+    "original": "とくべつな　ポケモンの\nかずが　オーバー　しています",
+    "translation": "特殊宝可梦的数量\n超过限制了。"
+  }
+]

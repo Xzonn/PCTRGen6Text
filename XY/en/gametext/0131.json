@@ -1,0 +1,740 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Game_0131_0000",
+    "original": "イチロウタ",
+    "translation": "Owen"
+  },
+  {
+    "index": 1,
+    "key": "XY_Game_0131_0001",
+    "original": "ロンドン",
+    "translation": "Ryan"
+  },
+  {
+    "index": 2,
+    "key": "XY_Game_0131_0002",
+    "original": "モモジ",
+    "translation": "Pascal"
+  },
+  {
+    "index": 3,
+    "key": "XY_Game_0131_0003",
+    "original": "スミス",
+    "translation": "Isaac"
+  },
+  {
+    "index": 4,
+    "key": "XY_Game_0131_0004",
+    "original": "アニョー",
+    "translation": "Viviane"
+  },
+  {
+    "index": 5,
+    "key": "XY_Game_0131_0005",
+    "original": "クルベット",
+    "translation": "Ernestine"
+  },
+  {
+    "index": 6,
+    "key": "XY_Game_0131_0006",
+    "original": "シヅ",
+    "translation": "Chloe"
+  },
+  {
+    "index": 7,
+    "key": "XY_Game_0131_0007",
+    "original": "クワン",
+    "translation": "Ruth"
+  },
+  {
+    "index": 8,
+    "key": "XY_Game_0131_0008",
+    "original": "ムラマサ",
+    "translation": "Powell"
+  },
+  {
+    "index": 9,
+    "key": "XY_Game_0131_0009",
+    "original": "セミマル",
+    "translation": "Declan"
+  },
+  {
+    "index": 10,
+    "key": "XY_Game_0131_0010",
+    "original": "イチモンジ",
+    "translation": "Ronald"
+  },
+  {
+    "index": 11,
+    "key": "XY_Game_0131_0011",
+    "original": "ケビン",
+    "translation": "Kevin"
+  },
+  {
+    "index": 12,
+    "key": "XY_Game_0131_0012",
+    "original": "ハツ",
+    "translation": "Sophie"
+  },
+  {
+    "index": 13,
+    "key": "XY_Game_0131_0013",
+    "original": "チュチュ",
+    "translation": "Dominique"
+  },
+  {
+    "index": 14,
+    "key": "XY_Game_0131_0014",
+    "original": "モンモ",
+    "translation": "Pauline"
+  },
+  {
+    "index": 15,
+    "key": "XY_Game_0131_0015",
+    "original": "ウメチヨ",
+    "translation": "Eloise"
+  },
+  {
+    "index": 16,
+    "key": "XY_Game_0131_0016",
+    "original": "ポンド",
+    "translation": "Kip"
+  },
+  {
+    "index": 17,
+    "key": "XY_Game_0131_0017",
+    "original": "ルピー",
+    "translation": "Franc"
+  },
+  {
+    "index": 18,
+    "key": "XY_Game_0131_0018",
+    "original": "ドル",
+    "translation": "Gulden"
+  },
+  {
+    "index": 19,
+    "key": "XY_Game_0131_0019",
+    "original": "ルーティ",
+    "translation": "Sol"
+  },
+  {
+    "index": 20,
+    "key": "XY_Game_0131_0020",
+    "original": "ウォン",
+    "translation": "Genevoise"
+  },
+  {
+    "index": 21,
+    "key": "XY_Game_0131_0021",
+    "original": "ペソ",
+    "translation": "Lira"
+  },
+  {
+    "index": 22,
+    "key": "XY_Game_0131_0022",
+    "original": "クローネ",
+    "translation": "Penny"
+  },
+  {
+    "index": 23,
+    "key": "XY_Game_0131_0023",
+    "original": "レアル",
+    "translation": "Krona"
+  },
+  {
+    "index": 24,
+    "key": "XY_Game_0131_0024",
+    "original": "ノブナガ",
+    "translation": "Felix"
+  },
+  {
+    "index": 25,
+    "key": "XY_Game_0131_0025",
+    "original": "ノブヒデ",
+    "translation": "Noam"
+  },
+  {
+    "index": 26,
+    "key": "XY_Game_0131_0026",
+    "original": "ノブヤス",
+    "translation": "Marcel"
+  },
+  {
+    "index": 27,
+    "key": "XY_Game_0131_0027",
+    "original": "ノブタダ",
+    "translation": "Zak"
+  },
+  {
+    "index": 28,
+    "key": "XY_Game_0131_0028",
+    "original": "エマニエル",
+    "translation": "Olivia"
+  },
+  {
+    "index": 29,
+    "key": "XY_Game_0131_0029",
+    "original": "ドミニカ",
+    "translation": "Caroline"
+  },
+  {
+    "index": 30,
+    "key": "XY_Game_0131_0030",
+    "original": "モンロー",
+    "translation": "Juliette"
+  },
+  {
+    "index": 31,
+    "key": "XY_Game_0131_0031",
+    "original": "サンレイ",
+    "translation": "Jocelyne"
+  },
+  {
+    "index": 32,
+    "key": "XY_Game_0131_0032",
+    "original": "ゲンナイ",
+    "translation": "Einar"
+  },
+  {
+    "index": 33,
+    "key": "XY_Game_0131_0033",
+    "original": "アナンダ",
+    "translation": "Anand"
+  },
+  {
+    "index": 34,
+    "key": "XY_Game_0131_0034",
+    "original": "セルジブデ",
+    "translation": "Claude"
+  },
+  {
+    "index": 35,
+    "key": "XY_Game_0131_0035",
+    "original": "フッケン",
+    "translation": "Mallorca"
+  },
+  {
+    "index": 36,
+    "key": "XY_Game_0131_0036",
+    "original": "ウンナン",
+    "translation": "Martine"
+  },
+  {
+    "index": 37,
+    "key": "XY_Game_0131_0037",
+    "original": "リョウネイ",
+    "translation": "Antalya"
+  },
+  {
+    "index": 38,
+    "key": "XY_Game_0131_0038",
+    "original": "ゴウジン",
+    "translation": "Donaven"
+  },
+  {
+    "index": 39,
+    "key": "XY_Game_0131_0039",
+    "original": "アブドゥル",
+    "translation": "Liam"
+  },
+  {
+    "index": 40,
+    "key": "XY_Game_0131_0040",
+    "original": "ジムジロウ",
+    "translation": "Cole"
+  },
+  {
+    "index": 41,
+    "key": "XY_Game_0131_0041",
+    "original": "アオヤギ",
+    "translation": "Ayu"
+  },
+  {
+    "index": 42,
+    "key": "XY_Game_0131_0042",
+    "original": "シャコ",
+    "translation": "Barb"
+  },
+  {
+    "index": 43,
+    "key": "XY_Game_0131_0043",
+    "original": "イサキ",
+    "translation": "Catla"
+  },
+  {
+    "index": 44,
+    "key": "XY_Game_0131_0044",
+    "original": "フツ",
+    "translation": "Orpheus"
+  },
+  {
+    "index": 45,
+    "key": "XY_Game_0131_0045",
+    "original": "ムラクモ",
+    "translation": "Albert"
+  },
+  {
+    "index": 46,
+    "key": "XY_Game_0131_0046",
+    "original": "トツカ",
+    "translation": "Tristan"
+  },
+  {
+    "index": 47,
+    "key": "XY_Game_0131_0047",
+    "original": "アマナツ",
+    "translation": "Delilah"
+  },
+  {
+    "index": 48,
+    "key": "XY_Game_0131_0048",
+    "original": "カレルレン",
+    "translation": "Medea"
+  },
+  {
+    "index": 49,
+    "key": "XY_Game_0131_0049",
+    "original": "ファルナ",
+    "translation": "Elaine"
+  },
+  {
+    "index": 50,
+    "key": "XY_Game_0131_0050",
+    "original": "ガスパール",
+    "translation": "Bight"
+  },
+  {
+    "index": 51,
+    "key": "XY_Game_0131_0051",
+    "original": "ツルギ",
+    "translation": "Adze"
+  },
+  {
+    "index": 52,
+    "key": "XY_Game_0131_0052",
+    "original": "ディミトリ",
+    "translation": "Heywood"
+  },
+  {
+    "index": 53,
+    "key": "XY_Game_0131_0053",
+    "original": "リュシー",
+    "translation": "Jacqueline"
+  },
+  {
+    "index": 54,
+    "key": "XY_Game_0131_0054",
+    "original": "ココミ",
+    "translation": "Rosanella"
+  },
+  {
+    "index": 55,
+    "key": "XY_Game_0131_0055",
+    "original": "サクラン",
+    "translation": "Blondine"
+  },
+  {
+    "index": 56,
+    "key": "XY_Game_0131_0056",
+    "original": "アイノ",
+    "translation": "Abricotine"
+  },
+  {
+    "index": 57,
+    "key": "XY_Game_0131_0057",
+    "original": "ティウ",
+    "translation": "Phobos"
+  },
+  {
+    "index": 58,
+    "key": "XY_Game_0131_0058",
+    "original": "アトラス",
+    "translation": "Atlas"
+  },
+  {
+    "index": 59,
+    "key": "XY_Game_0131_0059",
+    "original": "カリスト",
+    "translation": "Janus"
+  },
+  {
+    "index": 60,
+    "key": "XY_Game_0131_0060",
+    "original": "ゾエ",
+    "translation": "Io"
+  },
+  {
+    "index": 61,
+    "key": "XY_Game_0131_0061",
+    "original": "ペシリテ",
+    "translation": "Callisto"
+  },
+  {
+    "index": 62,
+    "key": "XY_Game_0131_0062",
+    "original": "スュザンヌ",
+    "translation": "Tethys"
+  },
+  {
+    "index": 63,
+    "key": "XY_Game_0131_0063",
+    "original": "パリゴロウ",
+    "translation": "Gougère"
+  },
+  {
+    "index": 64,
+    "key": "XY_Game_0131_0064",
+    "original": "パリノスケ",
+    "translation": "Fricassé"
+  },
+  {
+    "index": 65,
+    "key": "XY_Game_0131_0065",
+    "original": "パリマサ",
+    "translation": "Brunoise"
+  },
+  {
+    "index": 66,
+    "key": "XY_Game_0131_0066",
+    "original": "チボー",
+    "translation": "Matias"
+  },
+  {
+    "index": 67,
+    "key": "XY_Game_0131_0067",
+    "original": "ブノワ",
+    "translation": "Thibault"
+  },
+  {
+    "index": 68,
+    "key": "XY_Game_0131_0068",
+    "original": "シャンタル",
+    "translation": "Emilia"
+  },
+  {
+    "index": 69,
+    "key": "XY_Game_0131_0069",
+    "original": "エリーズ",
+    "translation": "Elysia"
+  },
+  {
+    "index": 70,
+    "key": "XY_Game_0131_0070",
+    "original": "ダンキチ",
+    "translation": "Samvel"
+  },
+  {
+    "index": 71,
+    "key": "XY_Game_0131_0071",
+    "original": "トラジロウ",
+    "translation": "Wooster"
+  },
+  {
+    "index": 72,
+    "key": "XY_Game_0131_0072",
+    "original": "タイベエ",
+    "translation": "Faron"
+  },
+  {
+    "index": 73,
+    "key": "XY_Game_0131_0073",
+    "original": "ナヨギク",
+    "translation": "Gisela"
+  },
+  {
+    "index": 74,
+    "key": "XY_Game_0131_0074",
+    "original": "ヒグラシ",
+    "translation": "Taylor"
+  },
+  {
+    "index": 75,
+    "key": "XY_Game_0131_0075",
+    "original": "アイリーン",
+    "translation": "Angeline"
+  },
+  {
+    "index": 76,
+    "key": "XY_Game_0131_0076",
+    "original": "クリノスケ",
+    "translation": "Rusty"
+  },
+  {
+    "index": 77,
+    "key": "XY_Game_0131_0077",
+    "original": "カキエモン",
+    "translation": "Slate"
+  },
+  {
+    "index": 78,
+    "key": "XY_Game_0131_0078",
+    "original": "モモタロウ",
+    "translation": "Rudy"
+  },
+  {
+    "index": 79,
+    "key": "XY_Game_0131_0079",
+    "original": "マソオ",
+    "translation": "Jade"
+  },
+  {
+    "index": 80,
+    "key": "XY_Game_0131_0080",
+    "original": "コイネズ",
+    "translation": "Olive"
+  },
+  {
+    "index": 81,
+    "key": "XY_Game_0131_0081",
+    "original": "クリウメ",
+    "translation": "Blanche"
+  },
+  {
+    "index": 82,
+    "key": "XY_Game_0131_0082",
+    "original": "メルセデス",
+    "translation": "Conan"
+  },
+  {
+    "index": 83,
+    "key": "XY_Game_0131_0083",
+    "original": "ファビアン",
+    "translation": "Toshi"
+  },
+  {
+    "index": 84,
+    "key": "XY_Game_0131_0084",
+    "original": "ネタロウ",
+    "translation": "Nika"
+  },
+  {
+    "index": 85,
+    "key": "XY_Game_0131_0085",
+    "original": "ピアジェ",
+    "translation": "Brodie"
+  },
+  {
+    "index": 86,
+    "key": "XY_Game_0131_0086",
+    "original": "ゼット",
+    "translation": "Sofian"
+  },
+  {
+    "index": 87,
+    "key": "XY_Game_0131_0087",
+    "original": "シーマ",
+    "translation": "Hjalmar"
+  },
+  {
+    "index": 88,
+    "key": "XY_Game_0131_0088",
+    "original": "オデッセイ",
+    "translation": "Mercedes"
+  },
+  {
+    "index": 89,
+    "key": "XY_Game_0131_0089",
+    "original": "ミゼット",
+    "translation": "Astra"
+  },
+  {
+    "index": 90,
+    "key": "XY_Game_0131_0090",
+    "original": "イナバゴウ",
+    "translation": "Logan"
+  },
+  {
+    "index": 91,
+    "key": "XY_Game_0131_0091",
+    "original": "ヒザマル",
+    "translation": "Dara"
+  },
+  {
+    "index": 92,
+    "key": "XY_Game_0131_0092",
+    "original": "シルク",
+    "translation": "Mario"
+  },
+  {
+    "index": 93,
+    "key": "XY_Game_0131_0093",
+    "original": "レーザー",
+    "translation": "Neve"
+  },
+  {
+    "index": 94,
+    "key": "XY_Game_0131_0094",
+    "original": "アーテー",
+    "translation": "Domino"
+  },
+  {
+    "index": 95,
+    "key": "XY_Game_0131_0095",
+    "original": "タウロース",
+    "translation": "Aric"
+  },
+  {
+    "index": 96,
+    "key": "XY_Game_0131_0096",
+    "original": "カナール",
+    "translation": "Maeve"
+  },
+  {
+    "index": 97,
+    "key": "XY_Game_0131_0097",
+    "original": "サングリエ",
+    "translation": "Nova"
+  },
+  {
+    "index": 98,
+    "key": "XY_Game_0131_0098",
+    "original": "カガミマル",
+    "translation": "Chitose"
+  },
+  {
+    "index": 99,
+    "key": "XY_Game_0131_0099",
+    "original": "タゴサク",
+    "translation": "Gatwick"
+  },
+  {
+    "index": 100,
+    "key": "XY_Game_0131_0100",
+    "original": "ポハン",
+    "translation": "Adelaide"
+  },
+  {
+    "index": 101,
+    "key": "XY_Game_0131_0101",
+    "original": "マダケ",
+    "translation": "Paris"
+  },
+  {
+    "index": 102,
+    "key": "XY_Game_0131_0102",
+    "original": "シンタロウ",
+    "translation": "Thierry"
+  },
+  {
+    "index": 103,
+    "key": "XY_Game_0131_0103",
+    "original": "エンゾウ",
+    "translation": "Rodrigo"
+  },
+  {
+    "index": 104,
+    "key": "XY_Game_0131_0104",
+    "original": "ディオーネ",
+    "translation": "Dione"
+  },
+  {
+    "index": 105,
+    "key": "XY_Game_0131_0105",
+    "original": "ネレイド",
+    "translation": "Nereid"
+  },
+  {
+    "index": 106,
+    "key": "XY_Game_0131_0106",
+    "original": "アックン",
+    "translation": "Avi"
+  },
+  {
+    "index": 107,
+    "key": "XY_Game_0131_0107",
+    "original": "カックン",
+    "translation": "Bram"
+  },
+  {
+    "index": 108,
+    "key": "XY_Game_0131_0108",
+    "original": "ロアン",
+    "translation": "Maia"
+  },
+  {
+    "index": 109,
+    "key": "XY_Game_0131_0109",
+    "original": "クロヒメ",
+    "translation": "Tera"
+  },
+  {
+    "index": 110,
+    "key": "XY_Game_0131_0110",
+    "original": "サナ",
+    "translation": "Shauna"
+  },
+  {
+    "index": 111,
+    "key": "XY_Game_0131_0111",
+    "original": "ティエルノ",
+    "translation": "Tierno"
+  },
+  {
+    "index": 112,
+    "key": "XY_Game_0131_0112",
+    "original": "トロバ",
+    "translation": "Trevor"
+  },
+  {
+    "index": 113,
+    "key": "XY_Game_0131_0113",
+    "original": "カルム",
+    "translation": "Calem"
+  },
+  {
+    "index": 114,
+    "key": "XY_Game_0131_0114",
+    "original": "セレナ",
+    "translation": "Serena"
+  },
+  {
+    "index": 115,
+    "key": "XY_Game_0131_0115",
+    "original": "ラニュイ",
+    "translation": "Nita"
+  },
+  {
+    "index": 116,
+    "key": "XY_Game_0131_0116",
+    "original": "ルスワール",
+    "translation": "Evelyn"
+  },
+  {
+    "index": 117,
+    "key": "XY_Game_0131_0117",
+    "original": "ラジュルネ",
+    "translation": "Dana"
+  },
+  {
+    "index": 118,
+    "key": "XY_Game_0131_0118",
+    "original": "ルミタン",
+    "translation": "Morgan"
+  },
+  {
+    "index": 119,
+    "key": "XY_Game_0131_0119",
+    "original": "ラジュルネ",
+    "translation": "Dana"
+  },
+  {
+    "index": 120,
+    "key": "XY_Game_0131_0120",
+    "original": "ルスワール",
+    "translation": "Evelyn"
+  },
+  {
+    "index": 121,
+    "key": "XY_Game_0131_0121",
+    "original": "ルスワール",
+    "translation": "Evelyn"
+  },
+  {
+    "index": 122,
+    "key": "XY_Game_0131_0122",
+    "original": "ルミタン",
+    "translation": "Morgan"
+  }
+]

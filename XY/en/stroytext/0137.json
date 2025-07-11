@@ -1,0 +1,769 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Story_0137_0000",
+    "original": "あっ！\nいらっしゃーい！",
+    "translation": "Oh! You actually showed up!"
+  },
+  {
+    "index": 1,
+    "key": "XY_Story_0137_0001",
+    "original": "ねえ　[VAR 0100(0000)]\nハンサムおじさん　は？\\c\nあたし　さいきん　いそがしくて\nここに　かえって　これなかったの\\c\nだからね　あいたいんだけど\nどこに　いったか　しらないかな？",
+    "translation": "Hey, [VAR 0100(0000)], I was\nhoping to find Mr. Looker.\\c\nI’ve been so busy lately that\nI’m hardly ever here anymore.\\c\nDo you have any idea where he is?"
+  },
+  {
+    "index": 2,
+    "key": "XY_Story_0137_0002",
+    "original": "えっ……\nびょういんに　いるの？\\c\nどうしたんだろう……\nしんぱい 　だな……\\c\nそれに……\\c\nびょういんに　いくんだったら\nますます　おかねが　いるよ……",
+    "translation": "Wha...?\nHe’s in the hospital?!\\c\nWhat’s wrong with him?\nNow I’m even more\\r\nworried than before!\\c\nB-but...\\c\nI’d need more money\nto get to the hospital..."
+  },
+  {
+    "index": 3,
+    "key": "XY_Story_0137_0003",
+    "original": "あーっ！　いっけない！\nもう　じかん　だあー！！\\c\nいってくるね！　もこお！\nまたね　[VAR 0100(0000)]！",
+    "translation": "Ah! Is that the time?!\nI’m gonna be late!\\c\nI gotta go, Mimi!\nWe’ll talk later, [VAR 0100(0000)]!"
+  },
+  {
+    "index": 4,
+    "key": "XY_Story_0137_0004",
+    "original": "ふんにゃにゃにゃー",
+    "translation": "Murrr-murrrawr!"
+  },
+  {
+    "index": 5,
+    "key": "XY_Story_0137_0005",
+    "original": "しつれい　いたします……\\c\nここが　ハンサムハウス\nそして　あなたさまは\\r\n[VAR 0100(0000)]さま　ですな？",
+    "translation": "Please pardon my intrusion...\\c\nWould I be correct to assume that\nthis is the Looker Bureau and that\\r\nyou might be M[VAR 1100(0000,0305)]asteriss [VAR 0100(0000)]?"
+  },
+  {
+    "index": 6,
+    "key": "XY_Story_0137_0006",
+    "original": "まことに　とつぜんで　ございますが\nおねがいが　ございます\\c\n[VAR 0100(0000)]さまの　おちから\nためさせて　いただけませんか",
+    "translation": "I am terribly sorry to intrude upon\nyou, but I have a request. But\\c\nbefore we discuss the reason for\nmy visit today, would you allow me\\r\nto verify your strength, M[VAR 1100(0000,0305)]asteriss [VAR 0100(0000)]?"
+  },
+  {
+    "index": 7,
+    "key": "XY_Story_0137_0007",
+    "original": "さすが　チャンピオンとも　なりますと\nじしんが　ちがいますな\\c\nそれでは　えんりょ　なく\nいかせて　いただきますぞ！",
+    "translation": "As expected, the confidence\nof a Champion is unshakable.\\c\nPlease allow me to begin\nthe battle at once!"
+  },
+  {
+    "index": 8,
+    "key": "XY_Story_0137_0008",
+    "original": "チャンピオンと　いえど\nごじゅんびが　ひつよう　ですか？\\c\nでは　ここで　またせて　いただきます\nどうか　おいそぎ　くださいませ",
+    "translation": "Oh? Does even a Champion\nneed time to prepare?\\c\nI shall wait here until you\nare ready. Please do hurry."
+  },
+  {
+    "index": 9,
+    "key": "XY_Story_0137_0009",
+    "original": "……さすがで　ございますな\\c\nやはり　[VAR 0100(0000)]さまの\nじつりょくは　てんかいっぴん……\\c\nもとフレアだん　かんぶで　ある\nわたくしが　かなわないの　ですから\\c\n……さて　いきなりの\nごぶれいを　おゆるし　ください\\c\nわたくしは　あるじの　めいを　うけ\nこちらに　まいった　つかいの　もの\\c\nわが　あるじは　おっしゃいました\nあなたさまの　ちからを　はかれ　と\\c\nそして　じゅうぶんな　ちから　あらば\nじぶんの　もとへ　つれてこい　と",
+    "translation": "Yes, as I suspected...\\c\nYour abilities and strength are\nwithout peer, M[VAR 1100(0000,0305)]asteriss [VAR 0100(0000)].\\c\nEven I, a former admin of Team Flare,\nhad no chance against you.\\c\nPlease forgive me for testing you.\nI am a mere servant, sent here\\r\nby order of my mistress.\\c\nShe told me to measure your skill,\nand to proceed only if\\r\nI judged you to be able."
+  },
+  {
+    "index": 10,
+    "key": "XY_Story_0137_0010",
+    "original": "おお！　もう　こんな　じかん！\\c\nあるじは　きが　みじかい　おかた！\nあまり　おまたせしますと　わたくし\\r\nきびしい　ばつを　うけてしまいます！\\c\nさあ！　[VAR 0100(0000)]さま！\nグランドホテル　シュールリッシュの\\r\nロイヤル　スィートルームに\\r\nいそいで　むかって　くださいませ！！",
+    "translation": "Oh goodness! Look at the time!\\c\nMy mistress is not a patient woman!\nIf she is made to wait too long,\\r\nthe consequences will be severe.\\c\nPlease, M[VAR 1100(0000,0305)]asteriss [VAR 0100(0000)]!\nYou must hurry to Hotel Richissime’s\\r\nRoyal Suite at once!"
+  },
+  {
+    "index": 11,
+    "key": "XY_Story_0137_0011",
+    "original": "ハンサム　シークレットファイル\\c\nぼうがつ　ぼうじつ\\c\nじょうほうていきょうしゃ　との\nコンタクトに　せいこう\\c\nせいかくてきに　ひじょうに\nてごわい　あいての　もよう\\c\nほんにんの　げんざいの　たちばと\nじゆうの　ほしょうを　こうしょうの\\r\nざいりょうと　するべき　だろうか？",
+    "translation": "LOOKER’S TOP-SECRET JOURNAL\n･ The XXth day of the XXth month...\\c\nI have at last succeeded in\napproaching the detestable contact.\\c\nIt must be said that the personality\nof this contact is formidable.\\r\nThis will not be an easy task.\\c\nI may have to give a promise of amnesty\nto secure help from such a vile individual."
+  },
+  {
+    "index": 12,
+    "key": "XY_Story_0137_0012",
+    "original": "……おそかったわね\n[VAR 0100(0000)]\\c\nとりひき　とはいえ\nこの　わたくしが　わざわざ\\r\nじかんを　さいて　いるのに……！",
+    "translation": "Took you long enough, [VAR 0100(0000)].\\c\nIt may happen that I have need of your\nservices, but I expect you to keep in\\r\nmind how valuable my time is!"
+  },
+  {
+    "index": 13,
+    "key": "XY_Story_0137_0013",
+    "original": "まあ　いいわ\nあなた　しょうぶを　なさい\\c\nハートに　ひが　ついたままでは\nおはなし　なんて　できませんから！！",
+    "translation": "Oh, never mind! Just fight me!\\c\nI can’t possibly have a reasonable discussion\nwhen my emotions are so inflamed!"
+  },
+  {
+    "index": 14,
+    "key": "XY_Story_0137_0014",
+    "original": "こころのなか　フツフツと\nもえあがっているの！！",
+    "translation": "I’m burning up with rage!"
+  },
+  {
+    "index": 15,
+    "key": "XY_Story_0137_0015",
+    "original": "……はやく　じゅんびを　なさい",
+    "translation": "You’re only adding fuel to the fire!"
+  },
+  {
+    "index": 16,
+    "key": "XY_Story_0137_0016",
+    "original": "……よろしいでしょう\\c\nでは　ようけんに　うつります\\c\nまずは　エスプリと　なのる\nトレーナーの　しょうたい　です\\c\n「かのじょ」は\nイクスパンションスーツ　という\\r\nとくしゅな　スーツを　きこんだ\\r\nマチエールと　いう　しょうじょ\\c\n……そして　イクスパンションスーツを\nかいはつ　したのは\\r\nドクター……　クセロシキ\\c\nそう　あなたは　しっているわね\nかれが　フレアだんの　かがくしゃだと",
+    "translation": "Enough for now.\\c\nI brought you here for a reason.\\c\nThe first issue is the identity\nof the Trainer called Essentia.\\c\nIn truth, she is simply a young\ngirl called Emma, wearing\\r\na piece of special technology\\r\ndubbed the Expansion Suit.\\c\nThe Expansion Suit was\ncreated by Dr. Xerosic.\\c\nI can see that name means\nsomething to you.\\c\nYou remember him, I take it.\n...One of Team Flare’s scientists."
+  },
+  {
+    "index": 17,
+    "key": "XY_Story_0137_0017",
+    "original": "……さて\nここからが　ほんだい　です\\c\n……ほうほうは　といません\\c\nあなたに　ドクター　クセロシキを\nしょぶん　してきて　いただきたいの\\c\nりゆうは……　しいていうなら\nフレアだんの　プライドを　まもるため\\c\nあなたとは　あいいれなかったけれど\nこちらにも　せいぎは　あったのよ\\r\nいまさら　けがされたくないわ\\c\nそれに　マチエールって　しょうじょが\nエスプリとして　はんざいに\\r\nてを　そめるのは　のぞまないはず……\\c\nかのじょを　たすけたいのならば\nクセロシキを　とめるしか　ない\\c\nかれらが　いる　ばしょ　までは\nわたくしが　あんない　します",
+    "translation": "This brings me to my request, young [VAR 1100(00FF,0403)]manlady.\nMake sure Xerosic disappears.\\c\nI don’t care how. If you need a reason,\ncall it honor among thieves...\\c\nEven we in Team Flare\nhad our sense of pride.\\c\nYou may have disagreed with us, but\nwe were doing what we thought right.\\r\nI won’t let him sully our honor now.\\c\nThe hero of Kalos would hardly wish\nfor that girl Emma to keep staining her\\r\nhands with these crimes as Essentia.\\c\nIf you want to help the girl, you\nneed to put a stop to Xerosic.\\c\nAnd that I can help you with!"
+  },
+  {
+    "index": 18,
+    "key": "XY_Story_0137_0018",
+    "original": "さあ　いますぐ\nフラダリカフェへ　いきなさい\\c\nしぬかも　しれないという　かくご　と\nいきるための　じゅんびを　して",
+    "translation": "If we leave now, we should find him at\nLysandre Café. Don’t dawdle.\\c\nBe ready to face death if you go.\nPrepare well if you want a shot at surviving."
+  },
+  {
+    "index": 19,
+    "key": "XY_Story_0137_0019",
+    "original": "あら　はやかったのね\\c\nいい　こころがけ　よ\nわたくし　またされるの　キライだもの\\c\nでは　いきましょう\nさっさと　ついてきなさい",
+    "translation": "Oh my. Aren’t you a speedy one?\\c\nScore one for you.\nI do so hate to be kept waiting.\\c\nCome on. I’ll show you the way."
+  },
+  {
+    "index": 20,
+    "key": "XY_Story_0137_0020",
+    "original": "クセロシキは　ラボの\nかくされた　フロアに　います\\c\nひとにぎりの　かんぶ　だけが\nそんざいを　しる　うらフロア　に",
+    "translation": "You’ll find Xerosic in the lab.\\c\nIt’s a secret floor that only\ncertain admins know about."
+  },
+  {
+    "index": 21,
+    "key": "XY_Story_0137_0021",
+    "original": "エレベータ……\\c\nこの　パネルに　とくしゅな\nパスワードを　にゅうりょく……",
+    "translation": "You’ll need to take the elevator.\\c\nI’ll just enter the special password\non this panel here..."
+  },
+  {
+    "index": 22,
+    "key": "XY_Story_0137_0022",
+    "original": "これで　いいわ……\\c\nフラダリラボの　うらフロアへ\nしんにゅう　できるように　なりました\\c\nそこに　クセロシキ……\nそして　エスプリも　いるでしょう\\c\nでは　わたくしは　これで\\c\n……うらフロアは　ここと\nおなじ　こうぞうに　なっています\\c\nフレアだんに　たちむかった\nあなたなら　まよわない　はず\\c\n……あらためて　いっておきます\\c\nクセロシキの　しょぶんを\\c\n……それと\nあなたの　あいぼう……\\c\nにても　やいても　くえない\nあいつに　つたえて　おいて\\c\n……わたくしは　やくそくを　はたした\\c\nあなたが　やくそくを　やぶれば\nどうなるか　わかるでしょ……　と\\c\nでは　しつれい",
+    "translation": "And voilà!\\c\nNow you have access to the\nsecret floor of Lysandre Labs.\\c\nYou should find Xerosic\nand his Essentia there.\\c\nThe rest I leave to you.\\c\nThe secret floor has the\nsame layout as this one.\\c\nYou defeated Team Flare\nonce, right? Then this should\\r\nbe a piece of cake.\\c\nOh. And one last thing...\\c\nTell that partner of yours...\\c\nTell that infuriating man...\\c\nYes, tell him I fulfilled my\nend of the bargain.\\c\nAnd he should keep in mind\nwhat will happen to him if\\r\nhe doesn’t do the same.\\c\nGood day."
+  },
+  {
+    "index": 23,
+    "key": "XY_Story_0137_0023",
+    "original": "しょうがいぶつで　ふさがれている",
+    "translation": "There are obstacles blocking the way."
+  },
+  {
+    "index": 24,
+    "key": "XY_Story_0137_0024",
+    "original": "おー！　だれかと　おもったら\n[VAR 0100(0000)]さん！\\r\nこんなとこで　なに　してんです？\\c\nえ？　オレっすか？\nオレはですね　ここで　けいびの\\r\nアルバイト　してんですよ\\c\nマチエールがさ　ここの　ボスに\nオレたち　しょうかい　してくれて\\c\nでも　けいび　って　いっても\nこんなとこ　だれも　こねーし\\r\nぶっちゃけ　たいくつ　してて……",
+    "translation": "If it ain’t [VAR 0100(0000)]!\nWhat’s cookin’?\\c\nEh? That’s yer line? Heh.\nWell, I got onto a part-time\\r\njob as a security guard. See?\\c\nEmma got us in with the\nboss of here. But I dunno\\r\nwhy they want a guard.\\c\nAin’t seen hide nor hair o’ nothin’!\nRight bored, I am."
+  },
+  {
+    "index": 25,
+    "key": "XY_Story_0137_0025",
+    "original": "つーわけで　ヒマつぶしに\nしょうぶ　つきあって　くださいよ？",
+    "translation": "Hey, how ’bout we have a little\nbattle to keep me on my toes?"
+  },
+  {
+    "index": 26,
+    "key": "XY_Story_0137_0026",
+    "original": "よっしゃ！　いくぜー！！\\c\nミアレステーションの　とき\nみてえには　いきませんよ！",
+    "translation": "Right! I’ll give it my all!\nYer better not expect another\\r\neasy win like that time at the station!"
+  },
+  {
+    "index": 27,
+    "key": "XY_Story_0137_0027",
+    "original": "ちょっと　ちょっと　つれないなー\nここ　マジ　ひま　なんですって\\c\nオレに　かったら　イイこと\nおしえますから　たのんますよー",
+    "translation": "Oi, seriously, mate? Lame.\\c\nI’m that bored. Look ’ere, if yer win,\nI’ll tell yer somethin’ epic."
+  },
+  {
+    "index": 28,
+    "key": "XY_Story_0137_0028",
+    "original": "あっという　まに　まけちまった！！\nやっぱ　あんた　つえーよなー\\c\nしかし　ちっとは　ヒマ　つぶせたけど\nバイトの　あがり　まで\\r\nまだ　じかん　あんだよな……",
+    "translation": "Man, I lost in no time flat!\nYer somethin’, that’s for true.\\c\nIt was fun while it lasted, but\nit’s still a long grind till my\\r\nshift ends, y’know?"
+  },
+  {
+    "index": 29,
+    "key": "XY_Story_0137_0029",
+    "original": "へへ！　そうだ！！\nちょっと　こっち　きてくださいよ！",
+    "translation": "Allow as I’ve an idea...\nC’mere a sec!"
+  },
+  {
+    "index": 30,
+    "key": "XY_Story_0137_0030",
+    "original": "じゃん！　じゃじゃーん！！\\c\nこの　へや　なんすけど\nふだん　だれも　いれるな　って\\r\nきびしく　いわれてんですよ\\c\nつまり　スゲーもん　が\nしまってある　ってこと　でしょ？\\c\nオレも　ヒマで　やることも　ねーし\nちょっと　へやのなか　しらべて\\r\nたからさがし　でも　しましょうや！",
+    "translation": "’Ere we are, yo!\\c\nNobody’s supposed to be allowed\nin, y’know?\\c\nWhich makes yer think there’s bound\nto be somethin’ epic locked up\\r\nin ’ere, eh? Stands to reason.\\c\nI ain’t got nothin’ goin’ on at the moment,\nso let’s be havin’ us a little look-see\\r\nfor stacks of treasures."
+  },
+  {
+    "index": 31,
+    "key": "XY_Story_0137_0031",
+    "original": "……どうすか　どうすか？\nなんか　いいもん　ありました？\\c\nほんだな　とか　なんか\nかくれてんじゃないすか？\\c\nここは　ひとつ　めんどう　でも\nしらみつぶしと　いっときましょうよ！",
+    "translation": "What’s good, my friend?\nFind anythin’ yet?\\c\nMaybe hidden on those\nbookshelves or suchlike?\\c\nThere’s gotta be somethin’!\nCheck out every corner!"
+  },
+  {
+    "index": 32,
+    "key": "XY_Story_0137_0032",
+    "trash": true
+  },
+  {
+    "index": 33,
+    "key": "XY_Story_0137_0033",
+    "original": "ちょっと　まってくださいよー！\\c\nもうすこし　オレに　つきあって\nくれたって　いいでしょ～",
+    "translation": "Hi, where’s the hurry?\\c\nKeep me company, c’mon.\nIt gets so borin’ down here!"
+  },
+  {
+    "index": 34,
+    "key": "XY_Story_0137_0034",
+    "original": "……そうっすか\\c\nあるのは　ボールと\nしょるい　だけっすか\\c\nでも　ちらばってる\nモンスターボールは　とうぜん\\r\nだれかの　ボール　でしょ？\\c\nハンサムの　おじきと\nやくそく　したし\\c\nオレは　もう　ひとの　ボールは\nぬすんだり　できねえからなー",
+    "translation": "Ermh...\\c\nSo there’s just Poké Balls\nan’ papers, like?\\c\nThose Poké Balls got to belong\nto somebody, stands to reason.\\c\nI promised Mr. Looker, an’\nwhat’s more, I meant it.\\c\nI won’t never take Poké Balls\nthat aren’t mine!"
+  },
+  {
+    "index": 35,
+    "key": "XY_Story_0137_0035",
+    "original": "お！　バイト　おわり　じゃん！\nじゃあ　オレ　もう　かえります！\\c\n[VAR 0100(0000)]さん\nそれじゃ　おさき　っす！",
+    "translation": "Waugh, my shift’s finally endin’!\nI’m out, see? Later, [VAR 1100(00FF,0102)]brluv!\\c\nBe sure an’ shut the place\nwhen you go, [VAR 0100(0000)]!"
+  },
+  {
+    "index": 36,
+    "key": "XY_Story_0137_0036",
+    "original": "イクスパンションスーツ　しよう\\c\n1．トレーナーきょうか\\c\nスーツがた　きょうかきんにく　により\nちゃくようしゃの\\r\nうんどうのうりょくを　ぼうちょうさせ\\r\nひきあげる　きのう\\c\n2．ボールジャック\\c\nけいぶに　そうび　した\nハッキング・ジャックに　より\\r\nモンスターボール　ないぶに\\r\nコンピュータウィルスを　おくりこみ\\r\nボールを　ジャックする　きのう\\c\nこれにより　ボールないの　ポケモンを\nじざいに　コントロール　かのう\\c\nまた　ウィルスに　より　ボールないの\nポケモンが　もつ　パワーを\\r\nぼうちょうさせ　ひきあげ　かのう",
+    "translation": "EXPANSION SUIT SPECS\n1. Physical Enhancement\\c\nHeightens physical abilities of the wearer\nwith built-in muscle-enhancing technology.\\c\n2. Poké Ball Jack\\c\nA hacking cable on the neck piece allows\nthe wearer to upload a computer virus to\\r\nPoké Balls and override their systems.\\c\nThis provides access to control the Pokémon.\\c\nThe virus also magnifies the Pokémon’s power."
+  },
+  {
+    "index": 37,
+    "key": "XY_Story_0137_0037",
+    "original": "3．スニーキング\\c\nカクレオン　および　メタモンの\nにくたいそしき　げんりを\\r\nおうよう　した\\r\nこうがくしき　へんしん　のうりょく\\c\n4．リモートコントロール\\c\nちゃくようしゃの\nぼうそうや　はんこうを\\r\nふせぐため　スーツ　じたいを\\r\nえんかく　コントロールする　きのう\\c\nいっぱんてきな　トレーナーを　もした\nかそうじんかくAI　さいせいきのう\\c\nなお　リモートコントロールか　に\nおいて　ちゃくようしゃの　いしきは\\r\nこんすいレベルまで　ていか　する",
+    "translation": "3. Surface Texturing\\c\nOptically disguises the wearer, based on\nthe current understanding of Kecleon and\\r\nDitto’s physical transformations.\\c\n4. Remote Control\\c\nRemote control of the suit protects against\nthe risk of its wearer going renegade.\\c\nAI personalities are preprogrammed,\nmodeled on common Trainer types.\\c\nWhen the suit is controlled remotely,\nthe wearer’s consciousness is suppressed.\\r\nThe wearer experiences a coma-like state."
+  },
+  {
+    "index": 38,
+    "key": "XY_Story_0137_0038",
+    "original": "イクスパンションスーツ\nりんしょうテスト\\r\nシークレット　きろくノート　その1\\c\nぼうがつ　ぼうじつ\\c\nりんしょうテストの　ひけんしゃを\nつのるため　フラダリカフェに\\r\nバイトぼしゅう　こくちを　はりだす\\c\nイクスパンションスーツは\nどんな　ぼんじん　も　ちょうじんてき\\r\nトレーナーに　かえる　スーツ……\\c\nわたしの　けんきゅうじんせいの\nこたえ　かつ　しゅうたいせい　である\\c\nテストに　しっぱいは　ゆるされない\\c\nわかく　けんこうで　いよくてきな\nひけんしゃが　あらわれることを　いのる",
+    "translation": "Expansion Suit Field Trials\nSecret Records: Volume 1\\c\nThe XXth day of the XXth month...\\c\nPosted an advertisement for part-time\nwork at the Lysandre Café to recruit\\r\na test subject for the suit’s field trials.\\c\nThe Expansion Suit should make even\nan average Trainer into a superhuman\\r\nforce, a force to be reckoned with...\\c\nIt is the ultimate result of my life’s study--\nmy magnum opus.\\c\nThe trials must be a success!\\c\nI wait on the appearance of a young,\nhealthy, and ambitious test subject."
+  },
+  {
+    "index": 39,
+    "key": "XY_Story_0137_0039",
+    "original": "イクスパンションスーツ\nりんしょうテスト\\r\nシークレット　きろくノート　その2\\c\nぼうがつ　ぼうじつ\\c\nアルバイト　おうぼしゃ　が\nついに　あらわれる\\c\nおうぼしゃは　マチエールと　なのる\n１６さいの　しょうじょ　である\\c\nテストの　しゅしを　せつめい　するも\nまるで　りかい　できなかった　もよう\\c\nただ　わたしが　スーツに　かける\nじょうねつは　つうじたらしく\\r\nとうにんの　やるきは　じゅうぶん\\c\nフレアだん　なき　いま　わたしに\nのこされた　よさんは　あとわずか",
+    "translation": "Expansion Suit Field Trials\nSecret Records: Volume 2\\c\nThe XXth day of the XXth month...\\c\nAt long last, a response came to my\nadvertisement for part-time work.\\c\nThe subject’s name is Emma.\nShe is a healthy girl, 16 years of age.\\c\nWhen I attempted to explain the intent\nof my research, she gave little sign\\r\nof understanding.\\c\nShe does appear to understand the passion\nI have put into the suit research, and she\\r\nshowed interest in continuing with the trials.\\c\nNow that Team Flare has been disbanded,\nmy funds are running severely low."
+  },
+  {
+    "index": 40,
+    "key": "XY_Story_0137_0040",
+    "original": "そくさいよう　し　りんしょうテストの\nひけんしゃ　を　けってい　する\\c\nさっそく　テストに　たえうるか\nマチエールの　しんたい　および\\r\nちのう　の　チェックを　おこなう\\c\nぼうがつ　ぼうじつ\\c\nマチエールの　たいけいに　あわせ\nスーツ　いちぶを　カスタマイズする\\c\nぼうがつ　ぼうじつ\\c\nスーツを　ちゃくようした\nマチエールを\\r\nテストコード　エスプリ　と　めいめい",
+    "translation": "I hired her on the spot.\nThe trials must proceed with no time lost.\\c\nFirst, I’ll measure Emma’s physical and mental\nabilities to ensure she can complete the trials.\\c\nThe XXth day of the XXth month...\\c\nI have customized the suit to better\nfit Emma’s frame.\\c\nThe XXth day of the XXth month...\\c\nI have designated the code name Essentia\nto be used when Emma is wearing the\\r\nExpansion Suit."
+  },
+  {
+    "index": 41,
+    "key": "XY_Story_0137_0041",
+    "original": "イクスパンションスーツ\nりんしょうテスト\\r\nシークレット　きろくノート　その3\\c\nぼうがつ　ぼうじつ\\c\nいよいよ　りんしょうテスト\nかいしと　いう　だんかいで\\r\nトラブル　はっせい\\c\nマチエールが　トレーナーでは\nなかったことが　はんめい　する\\c\nやむなく　マチエールに\nトレーナーとしての　きそを\\r\nレクチャー　することに　する",
+    "translation": "Expansion Suit Field Trials\nSecret Records: Volume 3\\c\nThe XXth day of the XXth month...\\c\nAs we make final preparations for the trials,\na new trouble strikes.\\c\nI have learned that Emma has no\nexperience as a Pokémon Trainer!\\c\nWith little other choice, I am forced\nto instruct the girl on all the basics."
+  },
+  {
+    "index": 42,
+    "key": "XY_Story_0137_0042",
+    "original": "ぼうがつ　ぼうじつ\\c\nわたしの　ポケモンを　かしあたえ\nマチエールに　トレーナーの\\r\nぎじゅつを　レクチャー　する\\c\nだが　ポケモンは　マチエールに\nなつくばかりで　たたかおうとしない\\c\nわたしの　ポケモンが　なつくことも\nたたかわないことも　よそうがい\\c\nきょうみぶかいが　じかんも　ない\nリモートコントロールきのうを　つかい\\r\nテストを　おこなうことに　する",
+    "translation": "The XXth day of the XXth month...\\c\nI have lent Emma my own Pokémon\nand am instructing her on the skills\\r\nneeded in a Pokémon Trainer.\\c\nHowever, my Pokémon seem only\nto wish to play with the girl.\\c\nThey show no desire to engage in battle.\nTheir behavior is most puzzling.\\c\nThey have never shown signs of being\nparticularly friendly nor reluctant to battle.\\c\nTheir playfulness is a detriment to the trials.\nI will have to control the suit remotely in order\\r\nto have any chance of starting the trials in time."
+  },
+  {
+    "index": 43,
+    "key": "XY_Story_0137_0043",
+    "original": "イクスパンションスーツ\nりんしょうテスト\\r\nシークレット　きろくノート　その4\\c\nぼうがつ　ぼうじつ\\c\nついに　りんしょうテスト　かいし\\c\nまずは　スーツの　うんどうきのうの\nチェックを　ちゅうしんに　おこなう\\c\nけいびが　げんじゅうな\nミアレびじゅつかん　に\\r\nスニーキングきのう　で　せんにゅう\\c\nれきしある　へきがに　せんにゅうの\nあかしを　きざむことに　せいこう",
+    "translation": "Expansion Suit Field Trials\nSecret Records: Volume 4\\c\nThe XXth day of the XXth month...\\c\nFinally, the trials are underway.\\c\nThe first trial is designed to test\nthe suit’s physical capabilities.\\c\nUsing the texturing function,\nthe subject has infiltrated the\\r\nclosely guarded art museum and\\r\nleft an insignia on a historical mural."
+  },
+  {
+    "index": 44,
+    "key": "XY_Story_0137_0044",
+    "original": "また　リモートコントロール　きのうも\nきわめて　りょうこうに　きのう　する\\c\nスーツ　ちゃくようしゃ　マチエールの\nしんしんに　いじょう　もんだいナシ\\c\nスーツちゃくようじの　きおくも　なく\nぐっすり　ねむっていたと　しょうげん\\c\nこの　テストの　せいこうを　しゅくし\nマチエールへの　ギャラを　はずむ",
+    "translation": "The remote-control function has worked\nwithout complications thus far.\\c\nEmma shows no ill effects from her\ntime in the suit. Her memory is blank.\\c\nWhen questioned, she describes her\nexperience as “taking a nap.”\\c\nPerhaps I will give her a bonus in\ncelebration of this successful trial."
+  },
+  {
+    "index": 45,
+    "key": "XY_Story_0137_0045",
+    "original": "イクスパンションスーツ\nりんしょうテスト\\r\nシークレット　きろく　ノート　その5\\c\nぼうがつ　ぼうじつ\\c\nイクスパンションスーツの　かなめ\nボールジャックきのう　の\\r\nテストを　かいし　する\\c\nスニーキングきのうを　つかって\nトレーナーに　しょうぶを　いどむ\\c\nはいぼくした　トレーナー　より\nモンスターボールを　かいしゅう\\r\nボールジャックきのうを　テストする\\c\nテストけっか　じたいは　りょうこう\\c\nしかし　トラブルが　はっせい\\c\nマチエールの　ちじん　と　おぼしき\nれんちゅうより　ぼうがいを　うける",
+    "translation": "Expansion Suit Field Trials\nSecret Records: Volume 5\\c\nThe XXth day of the XXth month...\\c\nTrials begin of a key part of the Expansion Suit:\nthe hacking cable I’ve called the Poké Ball Jack.\\c\nWith the texturing function enabled, the\nsubject battles Trainers around the city.\\c\nShe then collects the Poké Balls from Trainers she\ndefeats, so that we may use them in our tests.\\c\nThe results of the tests have been\nquite favorable thus far.\\c\nHowever, these trials have not\nbeen entirely free from incident.\\c\nSome apparent acquaintances of Emma’s\nare proving to be a hindrance to our progress."
+  },
+  {
+    "index": 46,
+    "key": "XY_Story_0137_0046",
+    "original": "そのなかには　チャンピオン　らしき\nじんぶつも　みえたが　せいかくな\\r\nかくにん　まで　いたらず\\c\nまた　リモートコントロールきのう　に\nつうしんトラブル　はっせい\\r\nいちじ　せいぎょふのうと　なる\\c\nマチエールへの　えいきょう　を\nかんがえ　テストを　ちゅうだん\\c\nうらアジトに　きかん　した　のち\nマチエールの　しんしんを　けんさ\\c\nとくに　いじょうは　みうけられず\nスーツちゃくようじの　きおくも　なし\\c\nただ　とても　こわい　ゆめを　みたと\nしょうげん　する",
+    "translation": "Among these acquaintances is a [VAR 1100(00FF,0403)]boygirl\nwho appears to be the new Champion,\\r\nbut this is not yet confirmed.\\c\nWe encountered a glitch in the remote-control\nprogramming, and I lost control for a brief period.\\c\nFearing possible effects on Emma,\nI suspended the trials temporarily.\\c\nWhen we returned to the secret base,\nI examined the girl for signs of damage,\\r\nbut she appeared to be unharmed.\\c\nShe still retains no memories from\nher intervals in the suit.\\c\nThe one thing she admitted was experiencing\n“a frightful dream.”"
+  },
+  {
+    "index": 47,
+    "key": "XY_Story_0137_0047",
+    "original": "だれかの\nモンスターボールだ",
+    "translation": "It’s someone’s Poké Ball."
+  },
+  {
+    "index": 48,
+    "key": "XY_Story_0137_0048",
+    "original": "ヌー\\c\nなにゆえ　あのとき\nリモートコントロールきのうに\\r\nいじょうが　おこったのだ！？",
+    "translation": "Hmm...\\c\nWhy did the remote control\nmalfunction only that one time?"
+  },
+  {
+    "index": 49,
+    "key": "XY_Story_0137_0049",
+    "original": "……ねむらせるのでは　なく\nせいしんをも　コントロールすべきか？\\c\nだが　それでは　マチエールに\nふたんが　かかりすぎるゾ……",
+    "translation": "Do I need to do more than simply\nput her in a state of sleep?\\r\nMust I subdue her spirit, too?\\c\nNo, no. Doing that would put far too\ngreat a strain upon Emma’s mind..."
+  },
+  {
+    "index": 50,
+    "key": "XY_Story_0137_0050",
+    "original": "おおー！\nオマエは　あのときの！\\c\nなるほど　ジャマを　したのは\nオマエだったのか！　わかったゾ！\\c\nよーし！\nオマエで　じっけん　だゾ！\\c\nイクスパンションスーツを　きた\nエスプリが　オマエを　たおせば\\c\nワタシの　かがくりょくの\nすごさを　しょうめい　できるゾ！\\c\nよし　くるのだ\nエスプリ！！",
+    "translation": "Oho ho ho!\nYou’re the [VAR 1100(00FF,0403)]boygirl from the glitched trial!\\c\nYou’ve been interfering with my research!\\c\nVery well. You will be the next\nsubject for my trials!\\c\nIf Essentia can defeat you in the\nExpansion Suit, that is all the proof\\r\nnecessary to show that my research\\r\nhas been correct from the start!\\c\nCome, Essentia!"
+  },
+  {
+    "index": 51,
+    "key": "XY_Story_0137_0051",
+    "original": "……",
+    "translation": "... ... ..."
+  },
+  {
+    "index": 52,
+    "key": "XY_Story_0137_0052",
+    "original": "さあ！　たたかえ\nエスプリと　たたかうのだ！",
+    "translation": "Now, battle!\nBattle, my Essentia!"
+  },
+  {
+    "index": 53,
+    "key": "XY_Story_0137_0053",
+    "original": "……ボールジャック　スタート\n……ウィルス　イクスパンション",
+    "translation": "POKÉ BALL JACK FUNCTION INITIATED.\nVIRUS POTENCY SET TO 60 PERCENT."
+  },
+  {
+    "index": 54,
+    "key": "XY_Story_0137_0054",
+    "original": "すごいな　オマエ！\nすごいぞ　オマエ！\\c\nだが　エスプリの　のうりょく\nこんな　ていどでは　ないゾ！\\c\nさあ！　たたかえ\nエスプリと　たたかうのだ！",
+    "translation": "Astonishing!\nMore than satisfactory!\\c\nBut Essentia’s skills\ngo far beyond this!\\c\nNow, battle!\nBattle on, my Essentia!"
+  },
+  {
+    "index": 55,
+    "key": "XY_Story_0137_0055",
+    "original": "……ボールジャック　スタート\n……ウィルス　イクスパンション",
+    "translation": "POKÉ BALL JACK FUNCTION INITIATED.\nVIRUS POTENCY SET TO 70 PERCENT."
+  },
+  {
+    "index": 56,
+    "key": "XY_Story_0137_0056",
+    "original": "すごいな　オマエ！\nすごいぞ　オマエ！\\c\nだが　エスプリも\nまだまだ　たたかえるゾ！\\c\nさあ！　たたかえ\nエスプリと　たたかうのだ！",
+    "translation": "Wonderful!\nMagnificent!\\c\nBut Essentia is only\ngetting started!\\c\nNow, battle!\nBattle on, my Essentia!"
+  },
+  {
+    "index": 57,
+    "key": "XY_Story_0137_0057",
+    "original": "……ボールジャック　スタート\n……ウィルス　イクスパンション",
+    "translation": "POKÉ BALL JACK FUNCTION INITIATED.\nVIRUS POTENCY SET TO 80 PERCENT."
+  },
+  {
+    "index": 58,
+    "key": "XY_Story_0137_0058",
+    "original": "ほらほら　まだまだ　つづけるゾ！\nそれとも　オマエ　つかれたのか？\\c\nだが　ワタシが　かいはつした\nイクスパンションスーツを　きこんだ\\c\nエスプリの　にくたいは　もちろん\nせいしんも　げんかいは　ないのだゾ！\\c\nさあ！　たたかえ\nエスプリと　たたかうのだ！",
+    "translation": "Come, come, we can still go on!\nOr are you worn out?\\c\nToo bad that Essentia will never\nexperience physical or mental\\c\nfatigue as long as she wears the\nExpansion Suit that I designed!\\c\nNow, battle!\nBattle on, my Essentia!"
+  },
+  {
+    "index": 59,
+    "key": "XY_Story_0137_0059",
+    "original": "ふんにゃーっ！！",
+    "translation": "Mrrraaawwwrrr!!"
+  },
+  {
+    "index": 60,
+    "key": "XY_Story_0137_0060",
+    "original": "ヌッ！？",
+    "translation": "Wha--?!"
+  },
+  {
+    "index": 61,
+    "key": "XY_Story_0137_0061",
+    "original": "……そこまでだ",
+    "translation": "That is enough."
+  },
+  {
+    "index": 62,
+    "key": "XY_Story_0137_0062",
+    "original": "ヌヌッ！？",
+    "translation": "What?!"
+  },
+  {
+    "index": 63,
+    "key": "XY_Story_0137_0063",
+    "original": "なんだ　オマエたちは！\nなにゆえ　ここに　きたのだ？",
+    "translation": "Who are you two?\nWhy are you here?"
+  },
+  {
+    "index": 64,
+    "key": "XY_Story_0137_0064",
+    "original": "もこおは\nエスパーな　ポケモンだ\\c\nこころ　かよわせる　マチエールの\nいばしょ　など　わかって　とうぜん……",
+    "translation": "Mimi is a Psychic-type Pokémon.\\c\nIt is only natural that it could find the\nfriend to whom it has opened its heart."
+  },
+  {
+    "index": 65,
+    "key": "XY_Story_0137_0065",
+    "original": "かってに　はいってくるなんて\nオマエたち　はんざい　だゾ！！",
+    "translation": "You can’t just barge into a private\nresidence like this! This is a crime!"
+  },
+  {
+    "index": 66,
+    "key": "XY_Story_0137_0066",
+    "original": "……ほんらいは　そうなのだろう\\c\nだが　わたしたちは　ごく　ふつうに\nエレベータに　のってきたのだ\\c\n[VAR 0100(0000)]クンは\nわたしの　たいせつな　バディ！\\c\nピンチと　あらば　のをこえ　やまこえ\nうみこえて　かけつける！",
+    "translation": "That may have been true had we\nforced our way onto the property.\\c\nHowever, all we did was step\ninto a wide-open elevator.\\c\nNotwithstanding that, [VAR 0100(0000)] is\nthe partner of the great Looker!\\c\nWere [VAR 1100(00FF,0100)]she in trouble, I would follow to the\nhighest heights and the fathomless depths!"
+  },
+  {
+    "index": 67,
+    "key": "XY_Story_0137_0067",
+    "original": "グヌヌ……\\c\nだが　ワタシは　つかまらないゾ\\c\nいけ！　エスプリ！\nみんなを　やっつけるのだゾ！！",
+    "translation": "Grrr...\\c\nStill, you will not capture me!\\c\nGo, Essentia! Get them all!"
+  },
+  {
+    "index": 68,
+    "key": "XY_Story_0137_0068",
+    "original": "……　……　……",
+    "translation": "... ... ..."
+  },
+  {
+    "index": 69,
+    "key": "XY_Story_0137_0069",
+    "original": "やめろ！\nマチエール！！",
+    "translation": "Stop this, Emma!"
+  },
+  {
+    "index": 70,
+    "key": "XY_Story_0137_0070",
+    "original": "ふんにゃー！！",
+    "translation": "Mrrrrrrawr!"
+  },
+  {
+    "index": 71,
+    "key": "XY_Story_0137_0071",
+    "original": "ムダ　ムダ！\\c\nなにを　いっても　ムダだ！\nマチエールには　とどかないゾ\\c\nスーツを　コントロール　しているのは\nこの　ワタシ　なんだゾ！",
+    "translation": "It’s useless, you fools!\\c\nNothing you try will work!\nEmma cannot hear you!\\c\nThe one in control of Essentia\nis not Emma, but me!"
+  },
+  {
+    "index": 72,
+    "key": "XY_Story_0137_0072",
+    "original": "きこえるか！！\nマチエール！！\\c\nおまえが　めざめれば\nきっと　スーツの　コントロールから\\r\nじゆうに　なれる！\\c\nだから　おきろ！　おきてくれっ！！\nマチエール！　マチエール！！",
+    "translation": "Can you hear me, Emma?!\\c\nIf you can wake yourself, I know\nyou can break free of that suit!\\c\nAwaken! Open your eyes!\\c\nEmma! EMMA!!"
+  },
+  {
+    "index": 73,
+    "key": "XY_Story_0137_0073",
+    "original": "……　……　……",
+    "translation": "... ... ..."
+  },
+  {
+    "index": 74,
+    "key": "XY_Story_0137_0074",
+    "original": "かがくの　ちからは　すごいのだゾ！\nきこえるわけ　ないのだ！！",
+    "translation": "Isn’t the power of science amazing?\nThere’s no way she will hear you now!"
+  },
+  {
+    "index": 75,
+    "key": "XY_Story_0137_0075",
+    "original": "ふんにゃーにゃにゃ！！\nふんにゃーにゃにゃ！！",
+    "translation": "Murrr-mrrraaawr!!\nMurrr-mrrraaawr!!"
+  },
+  {
+    "index": 76,
+    "key": "XY_Story_0137_0076",
+    "original": "もこお！\nさがるんだっ！！",
+    "translation": "Mimi! Get back!"
+  },
+  {
+    "index": 77,
+    "key": "XY_Story_0137_0077",
+    "original": "ふんにゃ！？",
+    "translation": "Mrawr?!"
+  },
+  {
+    "index": 78,
+    "key": "XY_Story_0137_0078",
+    "original": "……グッ",
+    "translation": "... ... ...Ugh!"
+  },
+  {
+    "index": 79,
+    "key": "XY_Story_0137_0079",
+    "original": "グワアアアアアアアアアッ！！",
+    "translation": "UWAAAUUUGGGHHH!!"
+  },
+  {
+    "index": 80,
+    "key": "XY_Story_0137_0080",
+    "original": "グヌウウ……　なぜだ……\nなぜ　こんなことが　おこるのだ……？\\c\nええい\nこうしてやるゾ！！\\c\nリモートコントロールきのう\nせいぎょモード　パワー　マックス！！",
+    "translation": "What?! How can this be happening?\\c\nNot a problem, though. Watch this!\\c\nRemote-control function...\nSet to maximum output!"
+  },
+  {
+    "index": 81,
+    "key": "XY_Story_0137_0081",
+    "original": "くっ！　[VAR 0100(0000)]クン！\nいけ！　いくんだっ！！\\r\nマチエールを　とめてくれっ！！",
+    "translation": "Ugh! [VAR 0100(0000)]! You must go!\\c\nStop Emma for me!"
+  },
+  {
+    "index": 82,
+    "key": "XY_Story_0137_0082",
+    "original": "マチエールを　とめてくれっ！\\c\nわたしには　こんなこと　しか\nできないが　たのむ！",
+    "translation": "Stop Emma for me!\\c\nThis is all I am able to do!\nPlease aid me!"
+  },
+  {
+    "index": 83,
+    "key": "XY_Story_0137_0083",
+    "original": "ふんにゃーにゃにゃ！！",
+    "translation": "Mrrraaawwwrrr-rawr!"
+  },
+  {
+    "index": 84,
+    "key": "XY_Story_0137_0084",
+    "original": "……グワアッ！！",
+    "translation": "Uwaugh!!!"
+  },
+  {
+    "index": 85,
+    "key": "XY_Story_0137_0085",
+    "original": "……　……グワワッ\\c\nグワアアアアアアアアッーーーー！！",
+    "translation": "... ... ...Ngh!\\c\nGAAAAAHHH!!"
+  },
+  {
+    "index": 86,
+    "key": "XY_Story_0137_0086",
+    "original": "もう　モンスターボールは　ないぞ！！\nたたかいを　やめろ！　マチエール！！",
+    "translation": "There are no more Poké Balls!\nYou must stop fighting!! EMMA!!!"
+  },
+  {
+    "index": 87,
+    "key": "XY_Story_0137_0087",
+    "original": "……　……　……",
+    "translation": "... ... ..."
+  },
+  {
+    "index": 88,
+    "key": "XY_Story_0137_0088",
+    "original": "グアアアッ！！\nグアアアアアッ！！！",
+    "translation": "GRAAAUUUGGGHHH! AUUUGGGHHH!!"
+  },
+  {
+    "index": 89,
+    "key": "XY_Story_0137_0089",
+    "original": "くっ……　マチエール……\nどうすれば　いいんだ……",
+    "translation": "No... Emma!\nWhat can I do?!"
+  },
+  {
+    "index": 90,
+    "key": "XY_Story_0137_0090",
+    "original": "……　……　……",
+    "translation": "... ... ..."
+  },
+  {
+    "index": 91,
+    "key": "XY_Story_0137_0091",
+    "original": "グワアアアアアアアアッーーーー！！",
+    "translation": "AAAUUUGGGHHHHH!!"
+  },
+  {
+    "index": 92,
+    "key": "XY_Story_0137_0092",
+    "original": "……リモートコントロールきのう\nせいぎょモード　オールストップ　だゾ",
+    "translation": "Remote control...\nPower down. Deactivate."
+  },
+  {
+    "index": 93,
+    "key": "XY_Story_0137_0093",
+    "original": "グワアアッ！！",
+    "translation": "GAAAHHH!!"
+  },
+  {
+    "index": 94,
+    "key": "XY_Story_0137_0094",
+    "original": "……　……　……",
+    "translation": "... ... ..."
+  },
+  {
+    "index": 95,
+    "key": "XY_Story_0137_0095",
+    "original": "おい！　マチエール！！\nだいじょうぶ　かっ！？",
+    "translation": "E-Emma!!\nAre you all right?!"
+  },
+  {
+    "index": 96,
+    "key": "XY_Story_0137_0096",
+    "original": "……　……うう",
+    "translation": "... ... ..."
+  },
+  {
+    "index": 97,
+    "key": "XY_Story_0137_0097",
+    "original": "リモートコントロールきのうを\nオフに　しただけだ\\c\nなんの　もんだいも　ないゾ",
+    "translation": "All I did was turn off the\nremote-control capability.\\c\nThere was never any\ndanger to the girl."
+  },
+  {
+    "index": 98,
+    "key": "XY_Story_0137_0098",
+    "original": "なに！？",
+    "translation": "What?!"
+  },
+  {
+    "index": 99,
+    "key": "XY_Story_0137_0099",
+    "original": "うう……\\c\nうーん……　むにゃむにゃ……\\c\nふわあーっ……\\c\nふああ……　んん……\nんん……　クセロシキおじさん……\\r\nもう　きょうの　テストは　おしまい？",
+    "translation": "Mmh...\\c\nMmm... Yawwwn!\\c\nHm?\\c\nOh, Dr. Xerosic...\\c\nAre we all done for today?"
+  },
+  {
+    "index": 100,
+    "key": "XY_Story_0137_0100",
+    "original": "ああ……　オシマイだゾ……\nごくろうだった　マチエール\\c\nこれで　テストは　すべて　オシマイ\nオマエの　アルバイトも　オシマイだゾ",
+    "translation": "Yes, my girl... We’re done...\nYou did a good job, Emma.\\c\nThe trials are now complete.\nI’m afraid your job is all over."
+  },
+  {
+    "index": 101,
+    "key": "XY_Story_0137_0101",
+    "original": "ふーん　そっかあ……\\c\nそれじゃあ　また　なんか\nあたらしい　おしごと\\r\nさがさないと　いけないな……",
+    "translation": "Yawwwn! Oh, really?\\c\nThen I guess I’ve got to start\nlooking for a new job again."
+  },
+  {
+    "index": 102,
+    "key": "XY_Story_0137_0102",
+    "original": "って　あれれ？\nなんで　みんな　いるのー？\\c\nここで　アルバイト　してること\nみんなに　ナイショ　だったのに？",
+    "translation": "Huh? Wait?\nWhy is everyone here?\\c\nI thought it was a secret\nthat I was working here!"
+  },
+  {
+    "index": 103,
+    "key": "XY_Story_0137_0103",
+    "original": "おい……　マチエール……\nおまえ　だいじょうぶ　か……？",
+    "translation": "E-Emma...\nAre you...all right?"
+  },
+  {
+    "index": 104,
+    "key": "XY_Story_0137_0104",
+    "original": "ん？　だいじょうぶ　って　なんで？\nあたし　ずっと　ねてただけ　だよ\\c\nここの　おしごとは　この　スーツを\nきて　ねるだけの　おしごと　なの",
+    "translation": "Hm? What do you mean?\nI’ve just been taking a nap.\\c\nMy job here was really easy.\nAll I had to do was wear this\\r\nsuit while I snoozed away."
+  },
+  {
+    "index": 105,
+    "key": "XY_Story_0137_0105",
+    "original": "……って\nハンサムおじさん？\\c\nなんで　ここに　いるの？\nびょういん　じゃなかったの？",
+    "translation": "What are you doing here, Mr. Looker?\nI thought you were in the hospital!"
+  },
+  {
+    "index": 106,
+    "key": "XY_Story_0137_0106",
+    "original": "あっ　ああ……　いや……\\c\nアレだな……　きょうだけ　とくべつに\nがいしゅつの　きょかが　おりたのだな\\c\nそうしたらだ　マチエールの　かおが\nどうしても　みたくなって　しまってな\\c\nアルバイトさきを　さがして\nついつい　きてしまったのだよ！",
+    "translation": "Uh... Ahem. N-no...\\c\nYou see...I got, uh, special permission\nto check myself out of the...hospital...\\c\nI had to make sure you were OK, Emma.\\c\nI had to see you, so I found out where\nyou worked and came to find you."
+  },
+  {
+    "index": 107,
+    "key": "XY_Story_0137_0107",
+    "original": "ふーん……\nそっかあ……\\c\nかってに　おしごと　はじめちゃったし\nおこられちゃう　と　おもったから\\r\nナイショに　してたのに……\\c\nやっぱり　ハンサムおじさん　って\nすごい　たんていさん　なんだね",
+    "translation": "Oh, I see.\nI was afraid you might be mad because\\r\nI started working without telling you.\\r\nI kept it a secret all this time...\\c\nYou really are a great detective, aren’t you,\nMr. Looker? You found me anyway!"
+  },
+  {
+    "index": 108,
+    "key": "XY_Story_0137_0108",
+    "original": "……いっ　いかにも　だ！\\c\nえっ　ええと　では　マチエール！\nしょくじの　かいだしを　たのむ！\\c\nわたしは　これから　クセロシキさんと\nやや　アダルトな　はなしが　あるのだ！",
+    "translation": "Naturally!\\c\nNow, Emma, how about you\ngo and get some dinner?\\c\nI need to have a little grown-up\ntalk with Dr. Xerosic here!"
+  },
+  {
+    "index": 109,
+    "key": "XY_Story_0137_0109",
+    "original": "はーい　わかったー！\nそれじゃあ　さきに　かえってるね！\\c\nじゃあ　みんなも\nいっしょに　かえろ！\\r\n[VAR 0100(0000)]！　もこお！",
+    "translation": "Oh, sure. No problem!\nWe’ll head out now!\\c\nLet’s all go together! Mimi!\nAnd you, too, [VAR 0100(0000)]!"
+  },
+  {
+    "index": 110,
+    "key": "XY_Story_0137_0110",
+    "original": "では　すこし　はなしを　しましょうか\nドクター　クセロシキ……",
+    "translation": "That may be that...but...\\c\nI think it’s time you and I have\na little chat, Dr. Xerosic."
+  },
+  {
+    "index": 111,
+    "key": "XY_Story_0137_0111",
+    "original": "ああ　かまわないゾ\nハンサムと　よばれる　おとこ",
+    "translation": "Of course. Why would I mind\nhaving a chat with you...“Looker,”\\r\nor so you’re apparently called."
+  },
+  {
+    "index": 112,
+    "key": "XY_Story_0137_0112",
+    "original": "マチエールが　しょくじの\nかいだしを　しているうちに\\r\nはなしを　おわらせたい\\c\nドクター　クセロシキよ……\nいまいちど　かくにん　させてもらう\\c\nこんかいの　そうどうの　はんにん……\nあなたで　まちがい　ないんだな？",
+    "translation": "Ahem. Let us get down to it.\\c\nI would like to straighten this out\nbefore Emma returns.\\c\nDr. Xerosic, could you please\nconfirm one small thing for me?\\c\nThe criminal mastermind behind all\nthese incidents was--you yourself?"
+  },
+  {
+    "index": 113,
+    "key": "XY_Story_0137_0113",
+    "original": "ああ　そうだゾ\\c\nへきがを　よごしたのも\nモンスターボールを　ぬすんだのも\\c\nリモートコントロールきのうを　つかい\nエスプリを　そうさした\\r\nワタシの　しわざ\\c\nマチエールは　スーツの　なかで\nなにもしらず　ねていた　だけだゾ\\c\nはんこうには　いっさい　むかんけい\nおまえが　うたがう　ひつよう　なし",
+    "translation": "Oho. Right enough.\\c\nThe graffiti in the art museum and\nthe theft of the Trainers’ Poké Balls?\\c\nAll me, controlling Essentia\nremotely with the Expansion Suit!\\c\nEmma was clinically unconscious\nin the suit. Her mind had no clue\\r\nwhat her body was doing.\\c\nShe has zero responsibility for any of\nthe crimes. You need not doubt her."
+  },
+  {
+    "index": 114,
+    "key": "XY_Story_0137_0114",
+    "original": "そうか……",
+    "translation": "That’s how it is?"
+  },
+  {
+    "index": 115,
+    "key": "XY_Story_0137_0115",
+    "original": "だから　おまえが　とらえるのは\nワタシだけで　いいのだゾ",
+    "translation": "If you’re apprehending anyone,\nit should be me alone."
+  },
+  {
+    "index": 116,
+    "key": "XY_Story_0137_0116",
+    "original": "……けっこう\nあなたの　しょうげんを　しんじよう",
+    "translation": "Ahem. For a minute, let’s say\nI believe your statements--"
+  },
+  {
+    "index": 117,
+    "key": "XY_Story_0137_0117",
+    "original": "マチエールは　よい　むすめ　だ\\c\nバカだが　からだは　じょうぶ\nそして　こころが　じゅんすい\\c\nじゅんすい……\\c\nひとつの　ことに　うちこむ　ちからは\nあらゆる　けんきゅうを　せいこうに\\r\nみちびくための　ひつようじょうけん\\c\n……ワタシの　ひがん　である\nイクスパンションスーツの　かいはつは\\r\nマチエールに　よって　せいこう　したゾ\\r\nイコール　おもいのこすことは　ないのだ\\c\nさあ　ワタシを　つれてゆけ",
+    "translation": "You had better believe it.\\c\nEmma is a fine person.\nShe may be a bit foolish, but\\r\nshe’s strong and clear in purpose.\\c\nYes, clarity...\\c\nIt is required when one dedicates\noneself to a single pursuit.\\c\nClarity of heart and of purpose is needed\nif work such as my research is to succeed.\\c\nThe Expansion Suit that I dreamed\nof could have only been created thanks\\r\nto the clear dedication of that girl’s heart.\\c\nWhen you add that all up, it means...\nThat I have no regrets.\\c\nTake me away, Officer."
+  },
+  {
+    "index": 118,
+    "key": "XY_Story_0137_0118",
+    "original": "……わかった\\c\nじゅんび　が　ととのい　しだい\nしょ　まで　どうこう　ねがおう\\c\n……さて\\c\nこくさいけいさつ　としての　わたしの\nはなしは　ここで　おわりだ\\c\n……いまからは　マチエールの\nほごしゃがわりの　ハンサムとして\\r\nあなたと　はなしを　させてほしい",
+    "translation": "I hear you.\\c\nOnce I have everything in order, I will\nask you to accompany me to the station.\\c\nAnd that is all I have to say to you as\nLooker of the International Police.\\c\nWhat I say to you now, I say as simply\nMr. Looker, young Emma’s guardian..."
+  },
+  {
+    "index": 119,
+    "key": "XY_Story_0137_0119",
+    "original": "ヌ？",
+    "translation": "Hm?"
+  },
+  {
+    "index": 120,
+    "key": "XY_Story_0137_0120",
+    "original": "……きょうは　もう　しばらく\nマチエールや　わたしと　ともに\\r\nすごして　いただけませんか？\\c\n……かのじょは　どういうわけか\nあなたの　ことを　したっています\\c\nこのあとの　みんなでの　しょくじも\nたのしみに　している　ようだ……\\c\nだから……\\c\nことの　しんそうを　つたえるのは\nしあわせな　じかんを　すごした\\r\nあすに　して　やりたいのです",
+    "translation": "Would you care to stay and visit a\nwhile longer with Emma and me?\\c\nShe seems to have grown\nquite fond of you, you know.\\c\nWe are about to have dinner together,\nand she was hoping you would join us.\\c\nAhem...\\c\nI would like to wait until tomorrow, after\nshe has enjoyed a last cheerful night,\\r\nbefore I must tell her the truth."
+  },
+  {
+    "index": 121,
+    "key": "XY_Story_0137_0121",
+    "original": "……",
+    "translation": "... ... ..."
+  },
+  {
+    "index": 122,
+    "key": "XY_Story_0137_0122",
+    "original": "ドクター　クセロシキ……\n",
+    "translation": "Dr. Xerosic..."
+  },
+  {
+    "index": 123,
+    "key": "XY_Story_0137_0123",
+    "original": "……　……　……\n……　……　……\\c\n……ハンサムとやら\n……おまえは　おろか　だな\\r\n……だが　かんしゃ　するゾ",
+    "translation": "... ... ...\n... ... ...\\r\nLooker--or whatever your name truly is--\\r\nyour soft words are unexpected...\\c\nBut not unappreciated. Th-thanks."
+  },
+  {
+    "index": 124,
+    "key": "XY_Story_0137_0124",
+    "original": "あーあ……\nハンサムおじさん　ね\\c\nまだ　ふくつうが　おさまらんので\nたいいん　できないのだ！　って……\\c\nどこの　びょういんに　いるのかも\nおしえて　くれないから\\r\nおみまい　にも　いけないし……\\c\nなんか　クセロシキおじさん　も\nけいさつに　つかまる　じゅんびで\\r\nいそがしいゾ！　って　いってたし\\c\nなんだか　さみしいな……",
+    "translation": "Um-hm... That Mr. Looker!\\c\nHe said his stomach is still paining\nhim too much to check out yet!\\c\nI wonder if this time he’ll tell me\nwhich hospital he’s at.\\c\nI’ve never even visited him once!\\c\nAnd it seems like Mr. Xerosic\nis busy, too, what with getting\\r\nready for his big arrest and all.\\c\nI gotta say it’s a bit, well, lonesome\naround here at the office, really..."
+  },
+  {
+    "index": 125,
+    "key": "XY_Story_0137_0125",
+    "original": "ふんにゃあ\nふんにゃあ！",
+    "translation": "Mrawwr Mrrrawrrr!"
+  },
+  {
+    "index": 126,
+    "key": "XY_Story_0137_0126",
+    "original": "ハンサム　シークレットファイル\\c\nぼうがつ　ぼうじつ\\c\nカロスの　ヤマは　おわった\nたびだち　まで　あとわずか",
+    "translation": "LOOKER’S TOP-SECRET JOURNAL\n･ The XXth day of the XXth month...\\c\nThe Kalos case has been closed.\nIt will soon be time to move on."
+  },
+  {
+    "index": 127,
+    "key": "XY_Story_0137_0127",
+    "original": "ホロキャスターが\nメッセージを　じゅしんした！",
+    "translation": "You got a message on your Holo Caster!"
+  }
+]

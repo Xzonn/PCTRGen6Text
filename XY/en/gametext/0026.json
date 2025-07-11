@@ -1,0 +1,587 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Game_0026_0000",
+    "original": "[VAR 0102(0000)]",
+    "translation": "[VAR 0102(0000)]",
+    "trash": true
+  },
+  {
+    "index": 1,
+    "key": "XY_Game_0026_0001",
+    "original": "きそポイント",
+    "translation": "Base Stat"
+  },
+  {
+    "index": 2,
+    "key": "XY_Game_0026_0002",
+    "original": "MAX！",
+    "translation": "MAX!"
+  },
+  {
+    "index": 3,
+    "key": "XY_Game_0026_0003",
+    "original": "[VAR 0202(0000)]",
+    "translation": "[VAR 0202(0000)]",
+    "trash": true
+  },
+  {
+    "index": 4,
+    "key": "XY_Game_0026_0004",
+    "original": "＋[VAR 0202(0000)]",
+    "translation": "+[VAR 0202(0000)]"
+  },
+  {
+    "index": 5,
+    "key": "XY_Game_0026_0005",
+    "original": "－[VAR 0202(0000)]",
+    "translation": "-[VAR 0202(0000)]"
+  },
+  {
+    "index": 6,
+    "key": "XY_Game_0026_0006",
+    "original": "[VAR 0102(0000)]は\n[VAR 010A(0001)]を　みつけました！[WAIT 30]",
+    "translation": "Whoa! Your [VAR 0102(0000)] managed to find\n[VAR 1302(0001)][VAR 010A(0001)]![WAIT 30]"
+  },
+  {
+    "index": 7,
+    "key": "XY_Game_0026_0007",
+    "original": "[VAR 0102(0000)]に\n[VAR 010A(0001)]を\nつかいますか？",
+    "translation": "Do you want to use the [VAR 010A(0001)]\nfor your [VAR 0102(0000)]?"
+  },
+  {
+    "index": 8,
+    "key": "XY_Game_0026_0008",
+    "original": "[VAR 010A(0000)]を\nすてますか？",
+    "translation": "Discard this [VAR 010A(0000)]?"
+  },
+  {
+    "index": 9,
+    "key": "XY_Game_0026_0009",
+    "original": "[VAR 0102(0000)]は\nすでに　[VAR 010A(0001)]の\nこうかを　うけています\n[VAR 010A(0002)]を　つかうと\nうけている　[VAR 010A(0001)]の\nこうかが　なくなって　しまいますが\n[VAR 010A(0002)]を　つかいますか？",
+    "translation": "[VAR 0102(0000)] is enjoying the effects of the\n[VAR 010A(0001)] it worked out on.\nIf you switch to a new [VAR 010A(0002)]\nnow, the effects it gained from the previous\n[VAR 010A(0001)] will disappear.\nAre you sure you want to use the new\n[VAR 010A(0002)]?"
+  },
+  {
+    "index": 10,
+    "key": "XY_Game_0026_0010",
+    "original": "[VAR 0102(0000)]は\nすでに　[VAR 010A(0001)]を　つかって\nベーストレーニングを　しています\n[VAR 010A(0002)]を　つかうと\nふるい　[VAR 010A(0001)]は\nすてられて　しまいますが\n[VAR 010A(0002)]を　つかいますか？",
+    "translation": "[VAR 0102(0000)] is doing Core Training\nusing [VAR 1302(0001)][VAR 010A(0001)].\nSwitching to the new [VAR 010A(0002)]\nnow will require you to discard the old\n[VAR 010A(0001)] it’s been using.\nAre you sure you want to throw it away to\nuse the new [VAR 010A(0002)]?"
+  },
+  {
+    "index": 11,
+    "key": "XY_Game_0026_0011",
+    "original": "[VAR 0102(0000)]は　ベーストレーニングを\nやりたくない　ようです\\c\nもっと　げんきが　あるときに\nサンドバッグを\\r\nつかって　あげましょう",
+    "translation": "[VAR 0102(0000)] doesn’t seem to want to do\nany Core Training.\\c\nMaybe you should try using a training bag\nwith it when it’s feeling a bit more energetic."
+  },
+  {
+    "index": 12,
+    "key": "XY_Game_0026_0012",
+    "original": "[VAR 0102(0000)]は\nちょっと　やすんでいた　ようです\\c\nリフレッシュ　して\nやるき　マンマンに　なりました！",
+    "translation": "[VAR 0102(0000)] seems to have rested a bit,\nand now it’s refreshed and ready for action!"
+  },
+  {
+    "index": 13,
+    "key": "XY_Game_0026_0013",
+    "original": "つかう",
+    "translation": "Use"
+  },
+  {
+    "index": 14,
+    "key": "XY_Game_0026_0014",
+    "original": "すてる",
+    "translation": "Discard"
+  },
+  {
+    "index": 15,
+    "key": "XY_Game_0026_0015",
+    "original": "もどる",
+    "translation": "Back"
+  },
+  {
+    "index": 16,
+    "key": "XY_Game_0026_0016",
+    "original": "はい",
+    "translation": "Yes"
+  },
+  {
+    "index": 17,
+    "key": "XY_Game_0026_0017",
+    "original": "いいえ",
+    "translation": "No"
+  },
+  {
+    "index": 18,
+    "key": "XY_Game_0026_0018",
+    "original": "",
+    "translation": "",
+    "trash": true
+  },
+  {
+    "index": 19,
+    "key": "XY_Game_0026_0019",
+    "original": "◆[VAR 010A(0000)]\nHPの　きそポイントを\nすこし　きたえる。\nすぐに　おわる\nベーストレーニング。",
+    "translation": "◆ [VAR 010A(0000)]\nTrains HP stat slightly.\nCore Training will take no\ntime at all to complete."
+  },
+  {
+    "index": 20,
+    "key": "XY_Game_0026_0020",
+    "original": "◆[VAR 010A(0000)]\nHPの　きそポイントを\nそこそこ　きたえる。\nへいきんてきな\nベーストレーニング。",
+    "translation": "◆ [VAR 010A(0000)]\nTrains HP stat a fair amount.\nCore Training will probably\ntake some time to complete."
+  },
+  {
+    "index": 21,
+    "key": "XY_Game_0026_0021",
+    "original": "◆[VAR 010A(0000)]\nHPの　きそポイントを\nかなり　きたえる。\nやや　ヘビーな\nベーストレーニング。",
+    "translation": "◆ [VAR 010A(0000)]\nTrains HP stat quite a lot.\nCore Training will take\nreal time and dedication."
+  },
+  {
+    "index": 22,
+    "key": "XY_Game_0026_0022",
+    "original": "◆[VAR 010A(0000)]\nこうげき　きそポイントを\nすこし　きたえる。\nすぐに　おわる\nベーストレーニング。",
+    "translation": "◆ [VAR 010A(0000)]\nTrains Attack stat slightly.\nCore Training will take no\ntime at all to complete."
+  },
+  {
+    "index": 23,
+    "key": "XY_Game_0026_0023",
+    "original": "◆[VAR 010A(0000)]\nこうげき　きそポイントを\nそこそこ　きたえる。\nへいきんてきな\nベーストレーニング。",
+    "translation": "◆ [VAR 010A(0000)]\nTrains Attack stat a fair amount.\nCore Training will probably\ntake some time to complete."
+  },
+  {
+    "index": 24,
+    "key": "XY_Game_0026_0024",
+    "original": "◆[VAR 010A(0000)]\nこうげき　きそポイントを\nかなり　きたえる。\nやや　ヘビーな\nベーストレーニング。",
+    "translation": "◆ [VAR 010A(0000)]\nTrains Attack stat quite a lot.\nCore Training will take\nreal time and dedication."
+  },
+  {
+    "index": 25,
+    "key": "XY_Game_0026_0025",
+    "original": "◆[VAR 010A(0000)]\nぼうぎょ　きそポイントを\nすこし　きたえる。\nすぐに　おわる\nベーストレーニング。",
+    "translation": "◆ [VAR 010A(0000)]\nTrains Defense stat slightly.\nCore Training will take no\ntime at all to complete."
+  },
+  {
+    "index": 26,
+    "key": "XY_Game_0026_0026",
+    "original": "◆[VAR 010A(0000)]\nぼうぎょ　きそポイントを\nそこそこ　きたえる。\nへいきんてきな\nベーストレーニング。",
+    "translation": "◆ [VAR 010A(0000)]\nTrains Defense stat a fair amount.\nCore Training will probably\ntake some time to complete."
+  },
+  {
+    "index": 27,
+    "key": "XY_Game_0026_0027",
+    "original": "◆[VAR 010A(0000)]\nぼうぎょ　きそポイントを\nかなり　きたえる。\nやや　ヘビーな\nベーストレーニング。",
+    "translation": "◆ [VAR 010A(0000)]\nTrains Defense stat quite a lot.\nCore Training will take\nreal time and dedication."
+  },
+  {
+    "index": 28,
+    "key": "XY_Game_0026_0028",
+    "original": "◆[VAR 010A(0000)]\nとくこう　きそポイントを\nすこし　きたえる。\nすぐに　おわる\nベーストレーニング。",
+    "translation": "◆ [VAR 010A(0000)]\nTrains Sp. Atk stat slightly.\nCore Training will take no\ntime at all to complete."
+  },
+  {
+    "index": 29,
+    "key": "XY_Game_0026_0029",
+    "original": "◆[VAR 010A(0000)]\nとくこう　きそポイントを\nそこそこ　きたえる。\nへいきんてきな\nベーストレーニング。",
+    "translation": "◆ [VAR 010A(0000)]\nTrains Sp. Atk stat a fair amount.\nCore Training will probably\ntake some time to complete."
+  },
+  {
+    "index": 30,
+    "key": "XY_Game_0026_0030",
+    "original": "◆[VAR 010A(0000)]\nとくこう　きそポイントを\nかなり　きたえる。\nやや　ヘビーな\nベーストレーニング。",
+    "translation": "◆ [VAR 010A(0000)]\nTrains Sp. Atk stat quite a lot.\nCore Training will take\nreal time and dedication."
+  },
+  {
+    "index": 31,
+    "key": "XY_Game_0026_0031",
+    "original": "◆[VAR 010A(0000)]\nとくぼう　きそポイントを\nすこし　きたえる。\nすぐに　おわる\nベーストレーニング。",
+    "translation": "◆ [VAR 010A(0000)]\nTrains Sp. Def stat slightly.\nCore Training will take no\ntime at all to complete."
+  },
+  {
+    "index": 32,
+    "key": "XY_Game_0026_0032",
+    "original": "◆[VAR 010A(0000)]\nとくぼう　きそポイントを\nそこそこ　きたえる。\nへいきんてきな\nベーストレーニング。",
+    "translation": "◆ [VAR 010A(0000)]\nTrains Sp. Def stat a fair amount.\nCore Training will probably\ntake some time to complete."
+  },
+  {
+    "index": 33,
+    "key": "XY_Game_0026_0033",
+    "original": "◆[VAR 010A(0000)]\nとくぼう　きそポイントを\nかなり　きたえる。\nやや　ヘビーな\nベーストレーニング。",
+    "translation": "◆ [VAR 010A(0000)]\nTrains Sp. Def stat quite a lot.\nCore Training will take\nreal time and dedication."
+  },
+  {
+    "index": 34,
+    "key": "XY_Game_0026_0034",
+    "original": "◆[VAR 010A(0000)]\nすばやさ　きそポイントを\nすこし　きたえる。\nすぐに　おわる\nベーストレーニング。",
+    "translation": "◆ [VAR 010A(0000)]\nTrains Speed stat slightly.\nCore Training will take no\ntime at all to complete."
+  },
+  {
+    "index": 35,
+    "key": "XY_Game_0026_0035",
+    "original": "◆[VAR 010A(0000)]\nすばやさ　きそポイントを\nそこそこ　きたえる。\nへいきんてきな\nベーストレーニング。",
+    "translation": "◆ [VAR 010A(0000)]\nTrains Speed stat a fair amount.\nCore Training will probably\ntake some time to complete."
+  },
+  {
+    "index": 36,
+    "key": "XY_Game_0026_0036",
+    "original": "◆[VAR 010A(0000)]\nすばやさ　きそポイントを\nかなり　きたえる。\nやや　ヘビーな\nベーストレーニング。",
+    "translation": "◆ [VAR 010A(0000)]\nTrains Speed stat quite a lot.\nCore Training will take\nreal time and dedication."
+  },
+  {
+    "index": 37,
+    "key": "XY_Game_0026_0037",
+    "original": "◆[VAR 010A(0000)]\nつぎに　ちょうせんする\nスーパートレーニングで\nうつ　シュートの\nとくてんが　たかくなる。",
+    "translation": "◆ [VAR 010A(0000)]\nSuccessful shots will award more\npoints in the Pokémon’s next\nSuper-Training Regimen."
+  },
+  {
+    "index": 38,
+    "key": "XY_Game_0026_0038",
+    "original": "◆[VAR 010A(0000)]\nつぎに　ちょうせんする\nスーパートレーニングで\nバルーンに　うばわれる\nとくてんが　へる。",
+    "translation": "◆ [VAR 010A(0000)]\nMakes Balloon Bots’ shots less\neffective in the Pokémon’s next\nSuper-Training Regimen."
+  },
+  {
+    "index": 39,
+    "key": "XY_Game_0026_0039",
+    "original": "◆[VAR 010A(0000)]\nつぎに　ちょうせんする\nスーパートレーニングで\nはやく　うごける。",
+    "translation": "◆ [VAR 010A(0000)]\nMakes the Pokémon quicker the\nnext time the Pokémon takes on\na Super-Training Regimen."
+  },
+  {
+    "index": 40,
+    "key": "XY_Game_0026_0040",
+    "original": "◆[VAR 010A(0000)]\nつぎに　ちょうせんする\nスーパートレーニングで\nうつ　シュートの\nサイズが　おおきくなる。",
+    "translation": "◆ [VAR 010A(0000)]\nMakes shots more likely to hit\nthe goals in the Pokémon’s next\nSuper-Training Regimen."
+  },
+  {
+    "index": 41,
+    "key": "XY_Game_0026_0041",
+    "original": "◆[VAR 010A(0000)]\nつぎに　ちょうせんする\nスーパートレーニングで\nもらえる　きそポイントが\n2ばいに　なる。",
+    "translation": "◆ [VAR 010A(0000)]\nDoubles base-stat increases the\nnext time the Pokémon takes on\na Super-Training Regimen."
+  },
+  {
+    "index": 42,
+    "key": "XY_Game_0026_0042",
+    "original": "◆[VAR 010A(0000)]\nフレアだんの\nロゴマークつき。\nふっとばすと\nスカッとする。",
+    "translation": "◆ [VAR 010A(0000)]\nFor some reason, knocking the\nstuffing out of this Team Flare-\nthemed bag just feels so good."
+  },
+  {
+    "index": 43,
+    "key": "XY_Game_0026_0043",
+    "original": "◆[VAR 010A(0000)]\nポケモンの\nきそポイントを　すべて\nまっさらに　してしまう。",
+    "translation": "◆ [VAR 010A(0000)]\nCompletely resets all of the base\nstats of a Pokémon."
+  },
+  {
+    "index": 44,
+    "key": "XY_Game_0026_0044",
+    "original": "◆[VAR 010A(0000)]\nポケモンが\nトレーナーに　すこし\nなつくように　なる。",
+    "translation": "◆ [VAR 010A(0000)]\nMakes a Pokémon slightly\nfriendlier toward its Trainer."
+  },
+  {
+    "index": 45,
+    "key": "XY_Game_0026_0045",
+    "original": "こんじょう　です！\nこんじょうを　みせるのです！",
+    "translation": "Spirit! Show everyone your spirit!"
+  },
+  {
+    "index": 46,
+    "key": "XY_Game_0026_0046",
+    "original": "1に　たいりょく\n2に　たいりょく　です！",
+    "translation": "1, 2, punch! 1, 2, strength!\n1, 2, punch! 1, 2, strength!"
+  },
+  {
+    "index": 47,
+    "key": "XY_Game_0026_0047",
+    "original": "3　4　が　なくて\n5に　たいりょく　ですよ！",
+    "translation": "Float like a Butterfree, sting like a Beedrill!"
+  },
+  {
+    "index": 48,
+    "key": "XY_Game_0026_0048",
+    "original": "もっと　です！　きんにくが\nひめいを　あげる　ほどに！",
+    "translation": "Don’t stop now! Keep going till your muscles\nscream for you to stop!"
+  },
+  {
+    "index": 49,
+    "key": "XY_Game_0026_0049",
+    "original": "ちからこそ　パワー　なのです！",
+    "translation": "Strength is power!"
+  },
+  {
+    "index": 50,
+    "key": "XY_Game_0026_0050",
+    "original": "こうげき　こそが\nさいだいの　ぼうぎょ　なのです！",
+    "translation": "Attacking is the best defense! Do it!"
+  },
+  {
+    "index": 51,
+    "key": "XY_Game_0026_0051",
+    "original": "うつべし！　うつべし！\nうつべし　でーす！",
+    "translation": "Hit it! Hit it! You’ve gotta hit it!!!"
+  },
+  {
+    "index": 52,
+    "key": "XY_Game_0026_0052",
+    "original": "ながれた　あせが\nあなたを　つよくします！",
+    "translation": "Your sweat will only make you stronger!"
+  },
+  {
+    "index": 53,
+    "key": "XY_Game_0026_0053",
+    "original": "ぼうぎょ　こそが\nさいだいの　こうげき　なのです！",
+    "translation": "Defending is the best attack! Do it!"
+  },
+  {
+    "index": 54,
+    "key": "XY_Game_0026_0054",
+    "original": "すばやさの　むこうがわへ！\nぶっちぎるのです！",
+    "translation": "Faster! Faster! FASTER! Bust right through,\nand come out on the other side of speed!"
+  },
+  {
+    "index": 55,
+    "key": "XY_Game_0026_0055",
+    "original": "ひかりの　はやさで\nラッシュ　なのでーす！",
+    "translation": "Rush it at the speed of light!"
+  },
+  {
+    "index": 56,
+    "key": "XY_Game_0026_0056",
+    "original": "はやさこそ　スピード　なのです！",
+    "translation": "Speed creates speed!"
+  },
+  {
+    "index": 57,
+    "key": "XY_Game_0026_0057",
+    "original": "2ばい\n2ばーい　なのでーす！",
+    "translation": "Double it!\nDouble it allllllllll!!"
+  },
+  {
+    "index": 58,
+    "key": "XY_Game_0026_0058",
+    "original": "エネルギー　じゅうでん\n200パーセント　でーす！",
+    "translation": "Charge up that energy!\nGive it 200 percent!"
+  },
+  {
+    "index": 59,
+    "key": "XY_Game_0026_0059",
+    "original": "2ばいに　なるからには　ごほうびが\nおおい　トレーニングを　しましょう！",
+    "translation": "If you want twice the reward, you’ve got\nto do twice the work! Now let’s work out!"
+  },
+  {
+    "index": 60,
+    "key": "XY_Game_0026_0060",
+    "original": "いいぞ！　やれ　やれ\nもっと　やるのでーす！",
+    "translation": "That’s it! Do it! Do it!\nDon’t stop now!"
+  },
+  {
+    "index": 61,
+    "key": "XY_Game_0026_0061",
+    "original": "カロリーを　もやすのです！\nたいよう　フレアの　ように！",
+    "translation": "Feel the burn!\nYou’re as hot as a solar flare!"
+  },
+  {
+    "index": 62,
+    "key": "XY_Game_0026_0062",
+    "original": "せいぎの　パンチを\nおみまい　するのでーす！",
+    "translation": "You’re gonna see the iron fist of justice!"
+  },
+  {
+    "index": 63,
+    "key": "XY_Game_0026_0063",
+    "original": "いいんですか！？\nほんとうに！？",
+    "translation": "That’s it?!\nIs that really all you’ve got?!"
+  },
+  {
+    "index": 64,
+    "key": "XY_Game_0026_0064",
+    "original": "いままでの　どりょく！\nけっして　ムダでは　ありません！",
+    "translation": "Don’t give up, kid!\nIt’ll be worth it. I promise!"
+  },
+  {
+    "index": 65,
+    "key": "XY_Game_0026_0065",
+    "original": "あえて　イバラの　みちを\nいくと　いうのですか……！？",
+    "translation": "Sometimes you’ve just gotta tread on some\nthorns before you come up roses!"
+  },
+  {
+    "index": 66,
+    "key": "XY_Game_0026_0066",
+    "original": "こぶしで　かたるのです！\nあいと　ゆうじょう！",
+    "translation": "These fists tell a story!\nAnd it’s a story of love and friendship!"
+  },
+  {
+    "index": 67,
+    "key": "XY_Game_0026_0067",
+    "original": "さあ　めばえるのです！\nきんにくの　きずな！",
+    "translation": "It’s time to bloom!\nLet’s boost our bonds--with MUSCLES!"
+  },
+  {
+    "index": 68,
+    "key": "XY_Game_0026_0068",
+    "original": "そう！　しんらいを　えるには\nどりょくが　ひつよう　なのです！",
+    "translation": "That’s it! Win that trust!\nWin it with your effort and your sweat!"
+  },
+  {
+    "index": 69,
+    "key": "XY_Game_0026_0069",
+    "original": "[VAR 0102(0000)]の\nHP　きそポイント　アップです！",
+    "translation": "[VAR 0102(0000)]’s base HP stat went up!"
+  },
+  {
+    "index": 70,
+    "key": "XY_Game_0026_0070",
+    "original": "[VAR 0102(0000)]の\nこうげき　きそポイント　アップです！",
+    "translation": "[VAR 0102(0000)]’s base Attack stat went up!"
+  },
+  {
+    "index": 71,
+    "key": "XY_Game_0026_0071",
+    "original": "[VAR 0102(0000)]の\nぼうぎょ　きそポイント　アップです！",
+    "translation": "[VAR 0102(0000)]’s base Defense stat went up!"
+  },
+  {
+    "index": 72,
+    "key": "XY_Game_0026_0072",
+    "original": "[VAR 0102(0000)]の\nとくこう　きそポイント　アップです！",
+    "translation": "[VAR 0102(0000)]’s base Sp. Atk stat went up!"
+  },
+  {
+    "index": 73,
+    "key": "XY_Game_0026_0073",
+    "original": "[VAR 0102(0000)]の\nとくぼう　きそポイント　アップです！",
+    "translation": "[VAR 0102(0000)]’s base Sp. Def stat went up!"
+  },
+  {
+    "index": 74,
+    "key": "XY_Game_0026_0074",
+    "original": "[VAR 0102(0000)]の\nすばやさの　きそポイント　アップ！",
+    "translation": "[VAR 0102(0000)]’s base Speed stat went up!"
+  },
+  {
+    "index": 75,
+    "key": "XY_Game_0026_0075",
+    "original": "つぎの　スーパートレーニングで　うつ\nシュートの　とくてん　アップです！",
+    "translation": "[VAR 0102(0000)]’s shots will get it more points\nthe next time it does Super Training!"
+  },
+  {
+    "index": 76,
+    "key": "XY_Game_0026_0076",
+    "original": "つぎの　スーパートレーニングで\nうばわれる　とくてんが　へります！",
+    "translation": "[VAR 0102(0000)] will lose fewer points from\nhits the next time it does Super Training!"
+  },
+  {
+    "index": 77,
+    "key": "XY_Game_0026_0077",
+    "original": "つぎの　スーパートレーニングで\nうごくのが　はやくなります！",
+    "translation": "[VAR 0102(0000)] will move more quickly the\nnext time it does Super Training!"
+  },
+  {
+    "index": 78,
+    "key": "XY_Game_0026_0078",
+    "original": "つぎの　スーパートレーニングで　うつ\nシュートが　おおきくなります！",
+    "translation": "[VAR 0102(0000)]’s shots will be more likely to\nhit goals the next time it does Super Training!"
+  },
+  {
+    "index": 79,
+    "key": "XY_Game_0026_0079",
+    "original": "つぎのスーパートレーニングでもらえる\nきそポイントが　2ばいに　なります！",
+    "translation": "[VAR 0102(0000)] gets twice the stat increases\nthe next time it does Super Training!"
+  },
+  {
+    "index": 80,
+    "key": "XY_Game_0026_0080",
+    "original": "[VAR 0102(0000)]は\nやるきマンマンに　なりました！",
+    "translation": "[VAR 0102(0000)] is bursting with energy!"
+  },
+  {
+    "index": 81,
+    "key": "XY_Game_0026_0081",
+    "original": "[VAR 0102(0000)]の　きそポイントが\nすべて　まっさらに　なりました……！",
+    "translation": "[VAR 0102(0000)]’s base stats have been reset!"
+  },
+  {
+    "index": 82,
+    "key": "XY_Game_0026_0082",
+    "original": "[VAR 0102(0000)]は　[VAR 0100(0001)]に\nすこし　なつきました！",
+    "translation": "[VAR 0102(0000)] became a bit friendlier\ntoward [VAR 0100(0001)]!"
+  },
+  {
+    "index": 83,
+    "key": "XY_Game_0026_0083",
+    "original": "いまこそ　きんにくが\nみらいを　きりひらく　とき！",
+    "translation": "This is it!\nThe muscles that will make the future bright!"
+  },
+  {
+    "index": 84,
+    "key": "XY_Game_0026_0084",
+    "original": "こ　これが　ポケモンの\nうごき　なのですかッ！？",
+    "translation": "Can Pokémon even move like this?!"
+  },
+  {
+    "index": 85,
+    "key": "XY_Game_0026_0085",
+    "original": "ででで　でました！\nちょう　ひっさつわざーっ！",
+    "translation": "He-e-e-e-ere it comes!\nThe ultimate move!"
+  },
+  {
+    "index": 86,
+    "key": "XY_Game_0026_0086",
+    "original": "スパトレへ　ようこそ！\\c\nたくさん　とっくんして\nパーフェクトポケモンを\\r\nめざしましょう！\\c\nまずは　ひだりしたの\nスーパートレーニングボタン　を\\r\nタッチ　してください！",
+    "translation": "Welcome to S.T.!\\c\nDo some special training to bring out your\nPokémon’s best...as Fully Trained Pokémon!\\c\nLet’s start with that button in the lower-left\ncorner: the Super-Training button."
+  },
+  {
+    "index": 87,
+    "key": "XY_Game_0026_0087",
+    "original": "まずは　ひだりしたの\nスーパートレーニングボタンを\\r\nタッチ　してください！",
+    "translation": "Start by tapping the button in the lower-left\ncorner. It’s the Super-Training button."
+  },
+  {
+    "index": 88,
+    "key": "XY_Game_0026_0088",
+    "original": "それでは　サンドバッグを\nつかいましょう！\\c\nみぎしたの　ボタンを\nタッチ　してください！",
+    "translation": "Let’s do some work on the training bag!\nTap that button in the lower-right corner!"
+  },
+  {
+    "index": 89,
+    "key": "XY_Game_0026_0089",
+    "original": "みぎしたの　ボタンを\nタッチ　してください！",
+    "translation": "Tap that button in the lower-right corner!"
+  },
+  {
+    "index": 90,
+    "key": "XY_Game_0026_0090",
+    "original": "ひだりがわの　リストから\nサンドバッグを　えらんで\\r\nタッチ　してください！",
+    "translation": "Pick a training bag from the list on the left,\nand tap on it!"
+  },
+  {
+    "index": 91,
+    "key": "XY_Game_0026_0091",
+    "original": "これが　サンドバッグです！\\c\nポケモンに　つかって\nタッチして　うちまくると\\r\nおトクな　ことが　おきますよ！\\c\nちなみに　ほうっておいても\nポケモンは　だいたい　1ぷんごとに\\r\nサンドバッグを　うってくれます",
+    "translation": "That’s right! This here is a training bag!\nUse it with your Pokémon to train ’em up!\\c\nKeep on tappin’ the screen till you knock the\nstuffin’ out of it--something good will happen!\\c\nIf you leave your Pokémon to train on its own,\nit will hit the bag once a minute."
+  },
+  {
+    "index": 92,
+    "key": "XY_Game_0026_0092",
+    "original": "[VAR 0102(0000)]の　[VAR 010D(0001)]の\nきそポイントは　もう　あがらないので\\c\n[VAR 010A(0002)]を\nつかうことは　できません",
+    "translation": "[VAR 0102(0000)]’s base [VAR 010D(0001)]\ncan’t go any higher!\\c\nIt can’t use the [VAR 010A(0002)]!"
+  },
+  {
+    "index": 93,
+    "key": "XY_Game_0026_0093",
+    "original": "[VAR 0102(0000)]の　[VAR 010D(0001)]の\nきそポイントは　もう　あがりません！\\c\nオーケイ！　イッツ　ア\n[VAR 010D(0001)]マスター　です！",
+    "translation": "[VAR 0102(0000)]’s base [VAR 010D(0001)]\ncan’t go any higher than it already is!\\c\nIt’s a master of [VAR 010D(0001)]!"
+  },
+  {
+    "index": 94,
+    "key": "XY_Game_0026_0094",
+    "original": "[VAR 0102(0000)]の\nきそポイントは　もう　あがらないので\\c\n[VAR 010A(0002)]を\nつかうことは　できません",
+    "translation": "[VAR 0102(0000)]’s base stats can’t go higher!\nIt can’t use the [VAR 010A(0002)]!"
+  },
+  {
+    "index": 95,
+    "key": "XY_Game_0026_0095",
+    "original": "[VAR 0102(0000)]はスーパートレーニングを\nやりたくない　ようです\\c\nもっと　げんきが　あるときに\nスーパートレーニングに\\r\nちょうせん　しましょう",
+    "translation": "[VAR 0102(0000)] doesn’t seem to want to do\nany Super Training.\\c\nMaybe you should try to do Super Training\nwith it when it’s feeling a bit more energetic."
+  },
+  {
+    "index": 96,
+    "key": "XY_Game_0026_0096",
+    "original": "[VAR 0102(0000)]の\nきそポイントは　もう　あがりません！",
+    "translation": "[VAR 0102(0000)]’s base stats cannot be\nincreased any further!"
+  }
+]

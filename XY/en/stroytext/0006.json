@@ -1,0 +1,54 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Story_0006_0000",
+    "original": "あたし　きいたこと　あるよ！\\c\nポケモンしょうぶの　とちゅうで\nしんかする　ポケモンが　いるんでしょ",
+    "translation": "Hi! Guess what!\\c\nI heard that some Pokémon can evolve\nduring a battle! Did you know that?"
+  },
+  {
+    "index": 1,
+    "key": "XY_Story_0006_0001",
+    "original": "ポケモンの　ちからを　ひきだす\nふしぎな　いしは　おおい\\c\nそして　カロスちほうは\nいしの　おおい　とちがら　です\\r\nなにがおきても　ふしぎでは　ない",
+    "translation": "There are lots of stones that can bring out\nnew power in Pokémon.\\c\nThe Kalos region just so happens to have\na lot of stones. That makes me think that\\r\nanything could happen here."
+  },
+  {
+    "index": 2,
+    "key": "XY_Story_0006_0002",
+    "trash": true
+  },
+  {
+    "index": 3,
+    "key": "XY_Story_0006_0003",
+    "original": "あたしね　ポケモンの\nすばやさに　こだわっているの！",
+    "translation": "I’m very particular about the Speed of Pokémon!"
+  },
+  {
+    "index": 4,
+    "key": "XY_Story_0006_0004",
+    "original": "そういうわけで　あなた！\\c\n[VAR 0202(0001)]より　すばやい\nポケモンを　つれていないかしら？",
+    "translation": "That’s why I’m wondering if you have any Pokémon\nwith a Speed of [VAR 0202(0001)] or greater with you!"
+  },
+  {
+    "index": 5,
+    "key": "XY_Story_0006_0005",
+    "original": "あなたの　[VAR 0101(0000)]！\nあたし　ごのみの　すばやさね！\\c\nうれしくなったから　これを　あげる！",
+    "translation": "Your [VAR 0101(0000)] is fast!\nJust like I like them!\\c\nThat makes me really happy, so I’ll give you this!"
+  },
+  {
+    "index": 6,
+    "key": "XY_Story_0006_0006",
+    "trash": true
+  },
+  {
+    "index": 7,
+    "key": "XY_Story_0006_0007",
+    "original": "いろんな　すばやさの\nいろんな　ポケモン♪\\c\nあなた　よければ\nまた　あしたも　あそびに　きてね！",
+    "translation": "There are many different Pokémon\nwith many different Speeds! ♪\\c\nIf you’d like, please come\nvisit me again tomorrow, OK?"
+  },
+  {
+    "index": 8,
+    "key": "XY_Story_0006_0008",
+    "original": "いいのよ！　ポケモンの　よさは\nすばやさ　だけじゃないもん\\c\nでも　きょうは　なんだか\nすばやさが　[VAR 0202(0001)]より\\r\nたかい　ポケモンが　みたいな",
+    "translation": "Worry not! There’s more to Pokémon than Speed.\\c\nBut what I’d really like to see today is a Pokémon\nwith Speed greater than [VAR 0202(0001)]!"
+  }
+]

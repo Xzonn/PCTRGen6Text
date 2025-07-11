@@ -1,0 +1,56 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Story_0230_0000",
+    "original": "ふむ……　ガリョウテンセイを\nおしえて　ほしいのかね？",
+    "translation": "Hmm... Do you want me to teach\nDragon Ascent to your Pokémon?"
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Story_0230_0001",
+    "original": "ふむ……　ガリョウテンセイを\nおぼえられる　レックウザが　いないようじゃ",
+    "translation": "Hmm... Only Rayquaza can learn Dragon Ascent.\nYou don’t seem to have one."
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Story_0230_0002",
+    "original": "ふむ……　そうかね\\c\nわしの　ちからが　ひつように　なったら\nいつでも　おいで",
+    "translation": "Hmm... I see.\nCome back anytime you need my help."
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Story_0230_0003",
+    "original": "どの　ポケモンに\nわざを　おぼえさせるのかの？",
+    "translation": "Which Pokémon do you want\nme to teach the move?"
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Story_0230_0004",
+    "original": "その　ポケモンは\nガリョウテンセイを　おぼえられんな\\c\nこの　わざを　おぼえられるのは\nレックウザだけ　じゃぞ",
+    "translation": "That Pokémon can’t learn Dragon Ascent.\nOnly Rayquaza can learn the move."
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Story_0230_0005",
+    "original": "ほっほ！\nタマゴに　わざを　おしえるとは！\\r\nヤングな　ジョークは　ファニーじゃのう！",
+    "translation": "Ohoho!\nDo you want me to teach the move to the Egg?\\r\nYou youngsters sure know how to joke."
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Story_0230_0006",
+    "original": "その　レックウザは　すでに\nガリョウテンセイを　おぼえているようじゃの",
+    "translation": "That Rayquaza has already\nlearned Dragon Ascent."
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Story_0230_0007",
+    "original": "[VAR 0101(0000)]に　[VAR 0107(0001)]を\nおぼえさせるのかね？",
+    "translation": "Do you want me to teach [VAR 0107(0001)]\nto the [VAR 0101(0000)]?"
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Story_0230_0008",
+    "original": "ガリョウテンセイは\nレックウザのみが　つかうことができる\\r\nきょうりょくな　わざ\\c\nその　いりょくは　いちげきで\nきょだいな　いんせきをも\\r\nこなごなに　するほどと　いわれておる\\c\nまあ　おぬしが　いちばん\nその　すさまじさを\\r\nわかっていると　おもうがの",
+    "translation": "Dragon Ascent is a powerful move\nthat only Rayquaza can use.\\c\nThey say its power is so strong that\neven a huge meteoroid can be broken\\r\ninto pieces with one attack.\\c\nWell, you must know best\nabout how fierce it is, though."
+  }
+]

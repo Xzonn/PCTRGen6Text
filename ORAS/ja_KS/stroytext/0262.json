@@ -1,0 +1,98 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Story_0262_0000",
+    "original": "ふかふかの　つちだ",
+    "translation": "ふかふかの　土だ"
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Story_0262_0001",
+    "original": "きのみを　うめよう！",
+    "translation": "きのみを　埋めよう！"
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Story_0262_0002",
+    "original": "[VAR 0109(0001)]を　うめた！",
+    "translation": "[VAR 0109(0001)]を　埋めた！"
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Story_0262_0003",
+    "original": "[VAR 0109(0001)]を　うめた　ばしょだ！",
+    "translation": "[VAR 0109(0001)]を　埋めた　場所だ！"
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Story_0262_0004",
+    "original": "[VAR 018E(0007)]の　めが　でてきた！",
+    "translation": "[VAR 018E(0007)]の芽が　でてきた！"
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Story_0262_0005",
+    "original": "[VAR 018E(0007)]の　みきが\nおおきく　なってきた！",
+    "translation": "[VAR 018E(0007)]の　幹が\n大きく　なってきた！"
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Story_0262_0006",
+    "original": "[VAR 018E(0007)]の\nはなが　さいている！",
+    "translation": "[VAR 018E(0007)]の\n花が　咲いている！"
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Story_0262_0007",
+    "original": "つちは　しっとり　している\nこのままでも　だいじょうぶそうだ",
+    "translation": "土は　しっとり　している\nこのままでも　大丈夫そうだ"
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Story_0262_0008",
+    "original": "つちが　かんそう　している……\nみずを　あげますか？",
+    "translation": "土が　乾燥している……\n水を　あげますか？"
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Story_0262_0009",
+    "original": "みずを　あげて\nつちが　うるおった！",
+    "translation": "水を　あげて\n土が　うるおった！"
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Story_0262_0010",
+    "original": "[VAR 0109(0001)]が\n[VAR 0201(0003)]こ　できている！",
+    "translation": "[VAR 0109(0001)]が\n[VAR 0201(0003)]個　できている！"
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Story_0262_0011",
+    "original": "[VAR 0109(0001)]を\n[VAR 0201(0003)]こ　とった！",
+    "translation": "[VAR 0109(0001)]を\n[VAR 0201(0003)]個　採った！"
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Story_0262_0012",
+    "original": "バッグは　いっぱい　だった\n[VAR 0109(0001)]を　あきらめた",
+    "translation": "バッグは　一杯だった\n[VAR 0109(0001)]を　あきらめた"
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Story_0262_0013",
+    "original": "[VAR 0109(0001)]を　バッグにしまった！\nふかふかの　つちに　もどった",
+    "translation": "[VAR 0109(0001)]を　バッグにしまった！\nふかふかの　土に　もどった"
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Story_0262_0014",
+    "original": "つちが　かんそう　している……",
+    "translation": "土が　乾燥している……"
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Story_0262_0015",
+    "original": "[VAR 018E(0007)]の　きは\nかれてしまった……\\c\n……おや？\nかれはの　したから　めが　でている！",
+    "translation": "[VAR 018E(0007)]の木は　枯れてしまった……\\c\n……おや？\n枯れ葉の　下から　芽がでている！"
+  }
+]

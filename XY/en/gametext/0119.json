@@ -1,0 +1,62 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Game_0119_0000",
+    "original": "つうしん　しています\nしばらく　おまち　ください",
+    "translation": "Communicating...\nPlease wait a moment."
+  },
+  {
+    "index": 1,
+    "key": "XY_Game_0119_0001",
+    "original": "つうしんに　しっぱいしました",
+    "translation": "Communication failed."
+  },
+  {
+    "index": 2,
+    "key": "XY_Game_0119_0002",
+    "original": "しゃしんアイコンを　ほぞんしています\nでんげんを　きらないで　ください……",
+    "translation": "Saving photo icon...\nPlease don’t turn off the power."
+  },
+  {
+    "index": 3,
+    "key": "XY_Game_0119_0003",
+    "original": "SDカードの ファイルに\nはそんが　みつかりました……",
+    "translation": "SD Card data is corrupted..."
+  },
+  {
+    "index": 4,
+    "key": "XY_Game_0119_0004",
+    "original": "データを　けしています\nSDカードを　ぬかないで　ください……",
+    "translation": "Erasing data...\nPlease do not remove the SD Card."
+  },
+  {
+    "index": 5,
+    "key": "XY_Game_0119_0005",
+    "original": "SDカードのようりょうが　たりないため\nほぞん　できませんでした……",
+    "translation": "Unable to save. Not enough\nfree space on the SD Card."
+  },
+  {
+    "index": 6,
+    "key": "XY_Game_0119_0006",
+    "original": "ともだちと　たいせんや　こうかんを　すると\nがぞうを　うけとることが　あります。\nPSSの　ともだちの　プロフィールで\nうけとった　がぞうは　ひょうじ　されます。",
+    "translation": "When you trade or battle with a Friend, you will\nsometimes receive his or her profile image,\nwhich will be displayed in his or her PSS profile."
+  },
+  {
+    "index": 7,
+    "key": "XY_Game_0119_0007",
+    "original": "あいての　もっている　ポケモンと\nたいせんが　できません",
+    "translation": "You cannot battle against\nthe other party’s Pokémon."
+  },
+  {
+    "index": 8,
+    "key": "XY_Game_0119_0008",
+    "original": "あいての　つごうが\nわるいようです",
+    "translation": "The other party isn’t available."
+  },
+  {
+    "index": 9,
+    "key": "XY_Game_0119_0009",
+    "original": "アッパーのテストメッセージ",
+    "translation": "アッパーのテストメッセージ"
+  }
+]

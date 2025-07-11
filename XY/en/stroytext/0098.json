@@ -1,0 +1,127 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Story_0098_0000",
+    "original": "またれよ\nそこの　おかた",
+    "translation": "Please wait, [VAR 1100(00FF,0403)]sirmiss."
+  },
+  {
+    "index": 1,
+    "key": "XY_Story_0098_0001",
+    "original": "とつぜんに　およびとめして\nもうしわけ　ございません\\c\nいま　あなたさまが\nおうけとりに　なったのは\\c\nまぎれもなく　まぼろしの\nポケモン　ディアンシー　ですね",
+    "translation": "I apologize for stopping you suddenly.\\c\nBut the Pokémon you just received is surely\nthe Mythical Pokémon Diancie, isn’t it?"
+  },
+  {
+    "index": 2,
+    "key": "XY_Story_0098_0002",
+    "original": "ディアンシー……\nポケモン　メレシーの　とつぜんへんい\\c\nたんじょうの　かくりつも\nその　メカニズムも\\c\nいまだ　すべてが　なぞに　つつまれた\nそんざいに　ございます",
+    "translation": "Diancie...\nA sudden mutation of a Carbink.\\c\nThe probability and mechanism of its\norigin are still veiled in mystery."
+  },
+  {
+    "index": 3,
+    "key": "XY_Story_0098_0003",
+    "original": "ディアンシーは　うつくしさの\nだいめいし　たる　ポケモン\\c\nその　からだは\nきゅうきょくの　バランスで\\r\nひかりを　きゅうしゅうし\\c\nこのよの　きせきと　よばれるほどの\nかがやきを　はなつと　いわれます",
+    "translation": "The Pokémon Diancie is synonymous with beauty.\\c\nIts body absorbs light with a perfect balance and\ngives off a radiance that looks like nothing in\\r\nthis world."
+  },
+  {
+    "index": 4,
+    "key": "XY_Story_0098_0004",
+    "original": "わたくしどもの　だんなさまは\nその　うつくしさを　もとめ\\c\nながねんを　かけて　ディアンシーを\nさがしつづけて　こられました\\c\nわたくしども　としても\nそんな　だんなさまの　もとへ\\r\nディアンシーを　つれてかえりたい……\\c\nその　いっしんで　さがしあるき\nここへ　たどりついたのです",
+    "translation": "In order to see that beauty, our master has been\nlooking for Diancie for a long time.\\c\nWe are also very keen on taking Diancie to\nour master...\\c\nThat desire kept us going and led us here."
+  },
+  {
+    "index": 5,
+    "key": "XY_Story_0098_0005",
+    "trash": true
+  },
+  {
+    "index": 6,
+    "key": "XY_Story_0098_0006",
+    "original": "……たんとう　ちょくにゅうに\nおねがい　いたしましょう\\c\nあなたさまの　ディアンシーを\nおゆずり　いただけませんか？",
+    "translation": "Let me get straight to the point.\\c\nWould you kindly give us your Diancie?"
+  },
+  {
+    "index": 7,
+    "key": "XY_Story_0098_0007",
+    "original": "ダメ！",
+    "translation": "No way!"
+  },
+  {
+    "index": 8,
+    "key": "XY_Story_0098_0008",
+    "original": "わかりました",
+    "translation": "All right..."
+  },
+  {
+    "index": 9,
+    "key": "XY_Story_0098_0009",
+    "original": "どうしても……\nで　ございますか？",
+    "translation": "Is there some way we can persuade you?"
+  },
+  {
+    "index": 10,
+    "key": "XY_Story_0098_0010",
+    "original": "むううう……\nそこを　なんとか……",
+    "translation": "Hmmm...\nIs there any way..."
+  },
+  {
+    "index": 11,
+    "key": "XY_Story_0098_0011",
+    "original": "おお……！\\c\nはなしの　わかる　かたで\nたすかりました　では……",
+    "translation": "Oh!\\c\nI’m so glad you’re so understanding.\nThen..."
+  },
+  {
+    "index": 12,
+    "key": "XY_Story_0098_0012",
+    "original": "……まて",
+    "translation": "Wait."
+  },
+  {
+    "index": 13,
+    "key": "XY_Story_0098_0013",
+    "original": "だんなさま！？",
+    "translation": "M-master?!"
+  },
+  {
+    "index": 14,
+    "key": "XY_Story_0098_0014",
+    "original": "めいわくを　かけて　すまなかったね",
+    "translation": "I’m sorry for troubling you."
+  },
+  {
+    "index": 15,
+    "key": "XY_Story_0098_0015",
+    "original": "おまえたち……\\c\nボクのために　ディアンシーを\nさがしまわって　くれた　ことは\\r\nとても　うれしいよ\\c\n……だがね\nかんちがいを　しては　いけない",
+    "translation": "You...\\c\nI truly appreciate your efforts\nin seeking Diancie for me.\\c\nBut..."
+  },
+  {
+    "index": 16,
+    "key": "XY_Story_0098_0016",
+    "original": "じぶんに　とって\nほんとうに　たいせつな　ものは\\c\nだれかの　つながりを　たちきって\nてにいれられる　わけ　ではない\\c\nみずからの　こうどう　によって\nどりょく　によって\\r\nときには　うん　によって\\c\nてにいれるからこそ　そこに\nしんの　かちが　うまれるのだから",
+    "translation": "What you can truly value is not something you can\nget by depriving somebody of a relationship.\\c\nYou should get it by your own actions, by your own\nefforts, or sometimes simply by your own luck.\\c\nThen it will have true value."
+  },
+  {
+    "index": 17,
+    "key": "XY_Story_0098_0017",
+    "original": "しょうじきな　ところ\nボクは　アナタが　うらやましい\\c\nだが　それ　いじょうに\nアナタと　ディアンシーが　であい\\c\nともに　たび　する　パートナーと\nなった　ことを　しゅくふくしたい\\r\nおめでとう",
+    "translation": "To be honest with you, I envy you.\\c\nBut more importantly, I’d like to congratulate\nyou on meeting Diancie and becoming\\r\ntravel partners.\\c\nCongratulations."
+  },
+  {
+    "index": 18,
+    "key": "XY_Story_0098_0018",
+    "original": "ディアンシーには　たびの　なかまを\nじこや　びょうきから　まもる　という\\r\nいいつたえ　が　あるそうだよ\\c\nアナタ　たちが　いつまでも　げんきに\nたびを　つづけられる　こと\\r\nこころより　いのっています",
+    "translation": "Legend has it that Diancie protects its travel\npartners from accidents and illnesses.\\c\nI wish you good luck and hope you can keep\ntraveling together."
+  },
+  {
+    "index": 19,
+    "key": "XY_Story_0098_0019",
+    "original": "おまえたち　せわを　かけるが\nこれからも　ディアンシーさがしの\\r\nてつだいを　よろしく　たのむよ",
+    "translation": "You two... Sorry, I shouldn’t keep relying on you,\nbut please help me find my Diancie."
+  },
+  {
+    "index": 20,
+    "key": "XY_Story_0098_0020",
+    "original": "もちろん　ですとも",
+    "translation": "My pleasure, sir."
+  }
+]

@@ -1,0 +1,800 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Story_0139_0000",
+    "original": "きてくれたか　[VAR 0100(0000)]クン\nちょっと　そうだんが　あるんだ\\c\nマチエールの　こと　なんだがな\nここで　くらしはじめたことで\\r\nストレスを　かかえているのではと\\r\nじゃっかん　しんぱい　なのだよ\\c\nどうだろう　[VAR 0100(0000)]クン\nこころあたりは　ないだろうか？",
+    "translation": "You’re here, [VAR 0100(0000)]! That is good.\nI need 30 seconds of your time, no more.\\c\nIt is about our new friend, Emma.\\c\nEver since she started living here at the office,\nI have detected some signs of stress in her.\\c\nThis has caused me to worry.\\c\nWhat do you think, [VAR 0100(0000)]?\nCould it be that there is something wrong?"
+  },
+  {
+    "index": 1,
+    "key": "XY_Story_0139_0001",
+    "original": "フム……　そうか……\nきみには　なにか　はなしているか\\c\nやはり　[VAR 0100(0000)]クンは\nたよりに　なるからな……\\c\n……わたしはな　マチエールを\nここに　すまわせると　きめたとき\\c\nかのじょの　ほごしゃの　ような\nたちばに　なろうと　ちかったのだ\\c\n……そんな　わたしの　おもいが\nかのじょに　おもくなければ　いいが",
+    "translation": "Interesting, interesting...\nSo, has she confided in you?\\c\nOr did you use some of the brilliant\ndetective skills you learned from my class?\\c\nYou’re an approachable person, [VAR 0100(0000)],\nwhich encourages others to open up to you.\\c\nYou know, when I first invited Emma\nto live here, my intention was to\\r\nbecome a guardian to her.\\c\nI promised to do everything for her as\na parent would.\\c\nI...I do hope my feelings of responsibility\nare not burdening her."
+  },
+  {
+    "index": 2,
+    "key": "XY_Story_0139_0002",
+    "original": "……そうか！　そうだな！\\c\nバディが　そういうなら\nしんぱい　することは　ない！\\c\nなれない　ばしょの　くらしや\nべんきょうを　おしえているのが\\c\nストレスに　なっているのではと\nしんぱい　だったのだが！\\c\nハハハ！　ちゅうねんの\nおもいすごし　ということか！",
+    "translation": "Of course, of course!\\c\nIf my partner says nothing is wrong,\nthen, indeed, nothing could be wrong.\\c\nI was a little worried that living in a\nstrange place and studying all day\\r\nmight be causing her stress...\\c\nHah! But my concerns prove untrue.\\c\nIt is just like a grim detective such as\nmyself to see mysteries in everything."
+  },
+  {
+    "index": 3,
+    "key": "XY_Story_0139_0003",
+    "original": "Please! You must help me!\nMy precious Pokémon was stolen!",
+    "translation": "おねがいです！　たすけてください！\\c\nたいせつな　ポケモンちゃんが\nぬすまれて　しまったんです！"
+  },
+  {
+    "index": 4,
+    "key": "XY_Story_0139_0004",
+    "original": "おお！　これは　これは！！\nミアレめいぶつ　かんこうきゃく！\\c\nとおい　いこくの　ち　からの\nおきゃくさま　ですな！\\c\nわたしの　なは　ハンサム\nレディ？　どうなされましたか？",
+    "translation": "Oho! What have we here?\nOne of our fair city’s famous tourists!\\c\nFrom your manner of speaking, madame,\nI deduce that you have traveled far indeed!\\c\nI am...Looker. What may I do for you?"
+  },
+  {
+    "index": 5,
+    "key": "XY_Story_0139_0005",
+    "original": "Oh, thank goodness,\nyou can understand me!\\c\nI can follow some of the language here,\nbut I can’t speak a word!\\c\nPlease, you must listen.\\c\nMy precious Pokémon was\nstolen from me at the station.\\c\nI heard that this place is a detective\nagency, so I rushed right over!\\c\nPlease find my beloved Pokémon\nand get it back for me immediately!",
+    "translation": "わたしの　ことばが　わかるんですね\nああ　よかった！　たすかります！\\c\nわたし　このくにの　ことばは\nヒアリングしか　できなくて！\\c\nじつは　えきで　わたしの　たいせつな\nポケモンちゃんたちが　ぬすまれて！\\c\nそれで　ここが　たんていじむしょ　だって\nきいたから　うかがったんですよ！\\c\nどうか　おねがいします！\\c\nいますぐ　わたしの　ポケモンちゃんを\nとりかえして　いただけませんか？"
+  },
+  {
+    "index": 6,
+    "key": "XY_Story_0139_0006",
+    "original": "コホン\\c\nレディ……　たいへん　しつれいですが\nもうすこし　ゆっくりと\\r\nおしゃべり　いただけますか？",
+    "translation": "Ahem...\\c\nMy dear lady... I am so terribly sorry,\nbut could you speak a bit less quickly?"
+  },
+  {
+    "index": 7,
+    "key": "XY_Story_0139_0007",
+    "original": "I’m sorry to be so abrupt.\nBut I’m in a terrible hurry!\\c\nI can’t return to my home country\nwithout my darling Pokémon!\\r\nAnd my flight is about to depart!",
+    "translation": "すっ　すいません……\nでも　いそいでるんですよ！\\c\nたいせつな　ポケモンちゃんを\nとりかえさないと　そこく　に\\r\nかえることも　できません！\\c\nひこうきの　じかん　だって\nせまって　きているんですよ！"
+  },
+  {
+    "index": 8,
+    "key": "XY_Story_0139_0008",
+    "original": "……コホン\\c\nどうやら　こちらの　レディは\nごりっぷくの　ごようす……\\c\nそれは　なぜだか　わかるかね？\n[VAR 0100(0000)]クン？\\c\nせかいを　またに　かけてきた\nわたしの　ヒアリングに　よるとだ……\\c\nおきゃくさまが　きたというのに\nティーの　いっぱいも　ださぬとは\\r\nぶれい　きわまる！\\c\nそう　おっしゃっているのは　あきらか",
+    "translation": "Ahem...\\c\nFrom what I can gather, it seems that\nthis lady has been given sore offense.\\c\nAnd do you know why that would be,\n[VAR 0100(0000)], my friend?\\c\nWell, thanks to my gift for languages--\nI’ve traveled all over the world, you know...\\c\nIt seems she is highly offended that she has come\nas a guest and not yet been offered tea!\\c\nYes! Case closed!"
+  },
+  {
+    "index": 9,
+    "key": "XY_Story_0139_0009",
+    "original": "というわけだ　[VAR 0100(0000)]クン！\nわたしは　ティーを　かってくる！！\\c\nもどってくるまで　おきゃくさまの\nおあいてを　よろしく　たのんだぞ！",
+    "translation": "Which means, my friend, I must make\nhaste to obtain the requisite tea!\\c\n[VAR 0100(0000)], please keep our guest\ncompany until my return from this vital mission."
+  },
+  {
+    "index": 10,
+    "key": "XY_Story_0139_0010",
+    "original": "What’s wrong with that man?!\nHe hasn’t understood\\r\na single thing I’ve said!\\c\nI didn’t come here to\ndrink tea and chat!\\r\nI want my Pokémon back, NOW!",
+    "translation": "ちょっと　なんなのよ！　あの　ひと！！\nぜんぜん　わかってないじゃない！\\c\nわたしは　のんきに　おちゃ　なんて\nのんでる　ばあいでは　ないんです！\\c\nはやく　ポケモンちゃんを　たすけて！"
+  },
+  {
+    "index": 11,
+    "key": "XY_Story_0139_0011",
+    "original": "たっだいまー",
+    "translation": "I’m home, Mr. Looker!"
+  },
+  {
+    "index": 12,
+    "key": "XY_Story_0139_0012",
+    "original": "ふんにゃにゃにゃー",
+    "translation": "Mrrrawwrrr!"
+  },
+  {
+    "index": 13,
+    "key": "XY_Story_0139_0013",
+    "original": "あ　[VAR 0100(0000)]\nいらっしゃい！\\c\nハンサムおじさん　おでかけ？\nそれに　この　おばさんは？",
+    "translation": "Oh! [VAR 0100(0000)]!\nWelcome back!\\c\nIs Mr. Looker out?\nAnd who’s this old lady?"
+  },
+  {
+    "index": 14,
+    "key": "XY_Story_0139_0014",
+    "original": "What’s wrong with this girl?!\nShe just called me an\\r\nold woman! How rude!\\c\nWhat do you know,\npeople with foul looks\\r\nhave foul mouths as well!\\c\nI’ll bet she’s the daughter of that\nuseless detective, Handsome!",
+    "translation": "ちょっと　なんなの　この　こ！\\c\nオバサンなんて　しつれいねっ！！\nみなりが　きたない　にんげんは\\r\nことば　まで　けがれているわね！\\c\nさっき　でていった　ルッカー　とかいう\nバカな　おとこの　こども　かしら？"
+  },
+  {
+    "index": 15,
+    "key": "XY_Story_0139_0015",
+    "original": "...Hey, old lady! Watch your mouth!\\c\nYou can say all you want about me,\nbut I won’t let you insult Mr. Handsome!\\c\nAnd I’m not his kid, I’ll have you know.\nYou’re being very rude to him yourself.",
+    "translation": "……ちょっと　オバサン\nなんて　こと　いうの……？\\c\nあたしのことは　どうでも　いい……\\c\nけど　ルッカーおじさん　のこと\nわるく　いうのは　ゆるさない……\\c\n……それにさ　あたしが\nおじさんの　こどもの　わけ　ないよ\\c\n……おじさんに　しつれい　だよ"
+  },
+  {
+    "index": 16,
+    "key": "XY_Story_0139_0016",
+    "original": "O-oh?\nYou understood me?",
+    "translation": "まっ！？\\c\nあなた　わたしの　ことばが　わかるの？"
+  },
+  {
+    "index": 17,
+    "key": "XY_Story_0139_0017",
+    "original": "More or less.\\c\nYou get to hear all kinds of languages\non the streets of this city.\\c\nGrowing up on these streets, I naturally\npicked up some bits and pieces.",
+    "translation": "うん……　まあね……\nだいたいで　なんとなく　だけど\\c\nこのまち　って　おそとに　いると\nいろんな　くにの　ことばで\\r\nおはなし　してるのが　きこえるから\\c\nいつのまにか　おぼえちゃったの"
+  },
+  {
+    "index": 18,
+    "key": "XY_Story_0139_0018",
+    "original": "うーん……\\c\nこのまま　おはなし　つづけても\n[VAR 0100(0000)]が\\r\nわかんないかも　しれないし……\\c\nそれに　また　おばさんと\nいいあいに　なるのも　いやだな……",
+    "translation": "Hmm...\\c\nIf we keep going like this, then [VAR 0100(0000)]\nis gonna be totally lost...\\c\nAnd I don’t feel like opening up the\ntrash talk with this old lady again..."
+  },
+  {
+    "index": 19,
+    "key": "XY_Story_0139_0019",
+    "original": "ねえねえ　もこお！\\c\nもこおの　ちからで\nなんとか　なったりしない？",
+    "translation": "Hey, Mimi!\\c\nHow about it? Do you think you\ncan help us out with your power?"
+  },
+  {
+    "index": 20,
+    "key": "XY_Story_0139_0020",
+    "original": "ふんにゃー！",
+    "translation": "Mrrrawwwr!"
+  },
+  {
+    "index": 21,
+    "key": "XY_Story_0139_0021",
+    "original": "Oh good. At least, there’s someone\nwho can understand me.\\c\nPlease forgive my hasty words earlier.\nI’ve been in a panic.\\c\nMy darling Pokémon is more\nimportant to me than anything\\r\nelse in the world!\\c\nI just can’t hold myself together\nwhen it’s missing like this...",
+    "translation": "ああ……　よかったわ……\nことばが　つうじる　ひとが　いて\\c\nさっきの　しつれいな　はつげんは\nどうか　ゆるしてください……\\r\nきもちに　よゆうが　なかったんです\\c\nいのちより　だいじな　ポケモンちゃんを\nぬすまれて　こんらん　してしまって……"
+  },
+  {
+    "index": 22,
+    "key": "XY_Story_0139_0022",
+    "original": "もこおの　パワー　だろうか……\\c\nおんなの　ひとの　かんがえが\nあたまに　うかんでくる……\\c\n……　……　……\n……　……　……\\c\n……おんなの　ひとは　ハンサムと\nマチエールに　たいして\\c\nしつれいな　ことを　いったことを\nもうしわけないと　かんじているようだ\\c\n……　……　……\n……　……　……\\c\n……おんなの　ひとは　ポケモンを\nぬすまれて　こまっているらしい",
+    "translation": "Is this Mimi’s mystical power?\\c\nSomehow you can hear the strange\nwoman’s thoughts in your head...\\c\n... ... ...\\c\nIt seems she feels sorry for saying\nrude things about Looker and Emma.\\c\n... ... ...\\c\nAnd the real reason she is so troubled is\nthat her precious Pokémon were stolen!"
+  },
+  {
+    "index": 23,
+    "key": "XY_Story_0139_0023",
+    "original": "Hmm...\nAnything else? Where was it stolen?",
+    "translation": "ふーん……\nで？　どこで　ぬすまれたの？"
+  },
+  {
+    "index": 24,
+    "key": "XY_Story_0139_0024",
+    "original": "もこおの　パワー　だろうか……\\c\nマチエールの　かんがえが\nあたまに　うかんでくる……\\c\n……　……　……\n……　……　……\\c\n……マチエールは　ハンサムを\nバカにした　おんなの　ひとを\\r\nよく　おもっていないようだ\\c\n……　……　……\n……　……　……\\c\n……マチエールは　ぬすまれた\nポケモンを　しんぱい　しているようだ",
+    "translation": "Is this Mimi’s mystical power?\\c\nSomehow you can hear Emma’s\nthoughts in your head...\\c\n... ... ...\\c\nShe doesn’t think highly of the\ninsulting woman, that’s for sure.\\c\n... ... ...\\c\nIt seems she is still worried\nabout the stolen Pokémon."
+  },
+  {
+    "index": 25,
+    "key": "XY_Story_0139_0025",
+    "original": "At the town train station!\\c\nI was approached by a ruffian,\nand the next thing I knew,\\r\nmy Bag was gone--\\r\nand my Poké Balls with it!",
+    "translation": "このまちの　えきで！\\c\nガラの　わるい　れんちゅうが\nあゆみよったら　つぎの　しゅんかんに\\r\nバッグと　なかに　いれた\\r\nボールが　ぬすまれました！"
+  },
+  {
+    "index": 26,
+    "key": "XY_Story_0139_0026",
+    "original": "もこおの　パワー　だろうか……\\c\nおんなの　ひとの　かんがえが\nあたまに　うかんでくる……\\c\n……えきを　あるく　おんなの　ひと\nその　うしろに　ひとりの　おとこ……\\c\n……　……　……\n……　……　……\\c\n……おとこは　おんなの　ひとの\nもっている　バッグを　ひったくる……\\c\n……　……　……\n……　……　……\\c\nおいかける　おんなの　ひとを\nふりきって　にげていく　おとこ……",
+    "translation": "Is this Mimi’s mystical power?\\c\nSomehow you can hear the strange\nwoman’s thoughts in your head...\\c\nShe was walking through the\ntrain station when it happened...\\c\n... ... ...\\c\nA man sneaked up behind her,\nand then he stole her Bag.\\c\n... ... ...\\c\nThe woman did her best to chase him,\nbut he got away..."
+  },
+  {
+    "index": 27,
+    "key": "XY_Story_0139_0027",
+    "original": "A ruffian...at the station...\nThat’s who it must have been…",
+    "translation": "……えき\\c\n……ガラの　わるい　れんちゅう\\c\nもしかして……　あのこ　たち　かな？"
+  },
+  {
+    "index": 28,
+    "key": "XY_Story_0139_0028",
+    "original": "もこおの　パワー　だろうか……\\c\nマチエールの　かんがえが\nあたまに　うかんでくる……\\c\n……　……　……\n……　……　……\\c\n……マチエールは　おとこの　ことを\nなにか　しっているようだ……",
+    "translation": "Is this Mimi’s mystical power?\\c\nSomehow you can hear Emma’s\nthoughts in your head...\\c\n... ... ...\\c\nIt seems that Emma has some idea\nof who the man might have been..."
+  },
+  {
+    "index": 29,
+    "key": "XY_Story_0139_0029",
+    "original": "ただいま　もどったぞ！\\c\nおそくなって　もうしわけない！\nレディが　おきに　めすような\\r\nティーが　みつからなくてな！",
+    "translation": "I return! My apologies for the delay.\\c\nI have obtained the finest quality tea,\nsince our guest obviously has exquisite taste!"
+  },
+  {
+    "index": 30,
+    "key": "XY_Story_0139_0030",
+    "original": "マチエールと　もこおも\nかえって　きていたんだな！\\c\nふたりとも　こちらの　おきゃくさまに\nごあいさつは　すませたのかな？",
+    "translation": "Oho! Emma and Mimi are back as well!\nYes. Excellent timing all round.\\c\nEmma, have you introduced yourself\nto our visitor from a faraway land?"
+  },
+  {
+    "index": 31,
+    "key": "XY_Story_0139_0031",
+    "original": "ふんにゃにゃ～♪",
+    "translation": "Murrrr-mrrrawwwr. ♪"
+  },
+  {
+    "index": 32,
+    "key": "XY_Story_0139_0032",
+    "original": "あたまの　なかに　うかんでいた\nおんなの　ひとと　マチエールの\\r\nかんがえが　きえた……\\c\nもこおの　パワーが　きれたようだ……",
+    "translation": "Your link to the others’ thoughts\nsuddenly disappears.\\c\nIt seems Mimi’s mysterious power\nwas somehow interrupted."
+  },
+  {
+    "index": 33,
+    "key": "XY_Story_0139_0033",
+    "original": "おー！　どうした！　もこお！\nわたしが　かえってきて　うれしいか？\\c\nようやく　もこおも\nなついてくれたかな！　ハハハ！",
+    "translation": "Oh! What have we here? Mimi! Are you\nhappy to see me come home, too?\\c\nWhy... I wondered if it would ever happen.\nI have won over the hard-boiled Mimi!"
+  },
+  {
+    "index": 34,
+    "key": "XY_Story_0139_0034",
+    "original": "……ねえ\nハンサムの　おじさん\\c\nこの　おばさんね　ポケモン\nとられて　こまってるんだって\\c\nぬすんだ　ひとたちは　たぶん\nミアレステーションに　いるよ……",
+    "translation": "Um, Mr. Looker?\\c\nThis old lady here says her Pokémon were stolen.\\c\nI’d guess the thieves are still in Lumiose Station..."
+  },
+  {
+    "index": 35,
+    "key": "XY_Story_0139_0035",
+    "original": "な……　なんだとっ！？\nティーでは　なかったのか！！\\c\nなんてことだ……\nたかかったのに……\\c\nいや！　いやいや！　そんなことより\nいちだいじ　ではないかっ！！\\r\nただちに　しゅつどう　せねば！",
+    "translation": "What’s that? What’s that you’re saying?\nThen it wasn’t tea that she was after?\\r\nBut I bought this...fancy...expensive...\\c\nNo! Hah! Never mind that!\nLet us focus on what is most important now!\\c\nCome, my friends! We have a case!"
+  },
+  {
+    "index": 36,
+    "key": "XY_Story_0139_0036",
+    "original": "……ちょっと　まって",
+    "translation": "Just a minute, Mr. Looker."
+  },
+  {
+    "index": 37,
+    "key": "XY_Story_0139_0037",
+    "original": "どうした\nマチエール！？\\c\nポケモンが　ぬすまれるなんて\nだいじけん　なんだぞ！！\\c\nすぐに　とりかえしに　むかわねば！",
+    "translation": "What is it, Emma? Didn’t you hear?\nHer Pokémon have been stolen!\\c\nWe must get them back at once!"
+  },
+  {
+    "index": 38,
+    "key": "XY_Story_0139_0038",
+    "original": "おばさんの\nポケモン　ぬすんだの……\\c\nたぶん\nミアレギャングの　コたち……\\c\nあのこたち　とっても\nらんぼう　だから　いったら\\r\nきっと　ケンカに　なっちゃうよ",
+    "translation": "I’d bet anything that the guy who\nstole this old lady’s Pokémon\\r\nwas part of the Lumiose Gang.\\c\nThey’re rough types, you know?\\c\nIf we stick our noses in, that means a\nbattle for sure..."
+  },
+  {
+    "index": 39,
+    "key": "XY_Story_0139_0039",
+    "original": "なに……\nミアレギャング　だと……",
+    "translation": "Pardon? Whom?\nThe Lumiose Gang?"
+  },
+  {
+    "index": 40,
+    "key": "XY_Story_0139_0040",
+    "original": "そうだよ……\nだから　ほっとこ……\\c\n……それにね　おばさん\nさっき　ハンサムおじさんの　こと\\r\nバカにした　いやな　ひと　だもん……\\c\nそんな　ひとの　ことなんか\nほっとけば　いいよ……",
+    "translation": "Yeah. So let’s drop it, OK?\\c\nYou know, that old lady was talking\ntrash about you while you were out.\\c\nShe ain’t nice. It’s not worth having a\ngreat big fight to help a person like her."
+  },
+  {
+    "index": 41,
+    "key": "XY_Story_0139_0041",
+    "original": "Oh, please! You must help!",
+    "translation": "そっ　そんな！！"
+  },
+  {
+    "index": 42,
+    "key": "XY_Story_0139_0042",
+    "original": "……マチエール",
+    "translation": "No, Emma."
+  },
+  {
+    "index": 43,
+    "key": "XY_Story_0139_0043",
+    "original": "それは　ちがう",
+    "translation": "That is not on!"
+  },
+  {
+    "index": 44,
+    "key": "XY_Story_0139_0044",
+    "original": "そこに　こまっている　ひとが\nいれば　たすける！\\c\nそこに　こまっている　ポケモンが\nいれば　たすける！\\c\nそれが　ハンサムの　ポリシーだっ！！\\c\nこの　レディが\nわたしを　ののしったとしても\\r\nそれは　かわらん！\\c\nここで　まっていなさい！　わたしは\nミアレステーションに　いく！！",
+    "translation": "If you see someone in trouble, give help.\nIf you see a Pokémon in distress, you help!\\c\nThat is the policy of the Looker Bureau!\nAnd it does not change!\\c\nNo matter what this person may have said\nabout me, it does not change what we do!\\c\nNow, wait here, please.\nI must go to Lumiose Station."
+  },
+  {
+    "index": 45,
+    "key": "XY_Story_0139_0045",
+    "original": "……おじさん",
+    "translation": "Mr. L-L-Looker...\\c\n... ... ..."
+  },
+  {
+    "index": 46,
+    "key": "XY_Story_0139_0046",
+    "original": "[VAR 0100(0000)]……\nハンサムおじさんを　たすけて\\c\nあたし　おじさんに　きいたんだ……\nおじさんも　ポケモン　もってないの\\c\nずっと　いっしょに　いた　ポケモンが\nおしごとの　ときに　しんじゃって……",
+    "translation": "[VAR 0100(0000)], help Mr. Looker! Please!\nHe doesn’t even have a Pokémon!\\c\nH-he once said something...\nA long time ago, he had a Pokémon.\\c\nA partner that was always with him...\nBut...\\c\nThey were on a case...and...and...\nI don’t know what happened, but...\\r\nhis partner didn’t make it..."
+  },
+  {
+    "index": 47,
+    "key": "XY_Story_0139_0047",
+    "original": "じぶんの　ポケモン　もってないのに\nミアレギャングの　とこに　いったら\\r\nぜったい　いじめられちゃうよ……\\c\nだから　おねがい……",
+    "translation": "If he tries to stand up to the Lumiose Gang\nwithout a single Pokémon on his side,\\r\nhe doesn’t have a chance!\\c\nOh, please! Oh, please. Go help him!"
+  },
+  {
+    "index": 48,
+    "key": "XY_Story_0139_0048",
+    "original": "ハンサムおじさんを　たすけて！\nおじさんの　ばでぃ　なんでしょ！？",
+    "translation": "You’re his partner now, aren’t you?\nDon’t let him go alone!"
+  },
+  {
+    "index": 49,
+    "key": "XY_Story_0139_0049",
+    "original": "ありがと……\\c\nミアレギャングの　コたちは\nノースサイド　ストリートに　ある\\r\nミアレステーションの\\r\nホームの　とこに　いるはずだよ\\c\n[VAR 0100(0000)]なら\nだいじょうぶ　だと　おもうけど\\r\nちゃんと　じゅんび　して　いってね",
+    "translation": "Oh, [VAR 0100(0000)]. Thank...you...\\c\nThe Lumiose Gang is always somewhere\non the platforms at Lumiose Station,\\r\nup on North Boulevard...\\c\nI think you’re powerful enough\nto face them, [VAR 0100(0000)]...\\r\nBut be ready for anything! Just in case!"
+  },
+  {
+    "index": 50,
+    "key": "XY_Story_0139_0050",
+    "original": "そんな……\\c\nハンサムおじさん　はね\n[VAR 0100(0000)]の　こと\\r\nすっごく　しんじてるんだよ！！\\c\n[VAR 0100(0000)]クンを　みてると\nしんじゃった　ポケモンの　こと\\r\nおもいだすんだ　って　いってたもん！\\c\nなんだか　アイツと　かおも　にてるし\nしんよう　できるんだ　って……",
+    "translation": "Don’t say that!\\c\nMr. Looker has faith in you,\n[VAR 0100(0000)]! He truly does!\\c\nHe...he said that when he looks at you,\nit almost makes him feel like he has\\r\nhis lost Pokémon partner back again!\\c\nHe...he said there’s something\nin your eyes, somehow the same look...\\r\nSo he felt he could trust you..."
+  },
+  {
+    "index": 51,
+    "key": "XY_Story_0139_0051",
+    "original": "I beg you--please!\nPlease find my precious Pokémon!",
+    "translation": "どうか　おねがい　します！！\\c\nあたしの　ポケモンちゃんを\nとりかえして　きて　ください！！"
+  },
+  {
+    "index": 52,
+    "key": "XY_Story_0139_0052",
+    "original": "ふんにゃにゃっ！！",
+    "translation": "Mrrrawwwrrr!"
+  },
+  {
+    "index": 53,
+    "key": "XY_Story_0139_0053",
+    "original": "ハンサム　シークレットファイル\\c\nぼうがつ　ぼうじつ\\c\nマチエールが　ひととおりの\nよみ　かき　そろばんを\\r\nしゅうとく　する\\c\nこの　けっかは　しどうしゃ……\nすなわち　わたしの\\r\nねっけつしどうに　よるところ　では\\r\nない　といえば　ウソに　なるだろう\\c\n……が　それにまして　マチエールの\nべんきょうへの　きょうみと\\r\nしゅうちゅうりょくの　たまもの　だ",
+    "translation": "LOOKER’S TOP-SECRET JOURNAL\n･ The XXth day of the XXth month...\\c\nI am happy to report that Emma has learned\nto read and write and do basic arithmetic.\\c\nI must be truthful and say that\nher progress is due to the diligence\\r\nof her brilliant instructor. Ha ha.\\c\nEmma’s intelligence and keen focus on her\nstudies have ensured her steady progress."
+  },
+  {
+    "index": 54,
+    "key": "XY_Story_0139_0054",
+    "original": "ぼうがつ　ぼうじつ\\c\nようやく　もこおと\nうちとけて　これたようだ\\c\nいぜんのように　あたまを　なでても\nひっかき　まわされなくなった\\c\nまた　わたしが　ホテルへ　かえるとき\nさびしげな　こえで　ないてくれる\\c\nだが　みしらぬ　おとなと\nすれちがうと　けいかい　するのは\\r\nあいかわらず……\\c\nもこおと　おとなとの　あいだに\nどんな　かこが　あるのだろうか？\\c\n……せんさくは　たとえ　ポケモンが\nあいてで　あろうと　ヤボと　いうもの\\c\nわたしは　ただ　もこおと　きずなを\nふかめられるよう　どりょく　するのみ",
+    "translation": "LOOKER’S TOP-SECRET JOURNAL\n･ The XXth day of the XXth month...\\c\nRecently, I have begun to be\naccepted by the Pokémon Mimi.\\c\nWhen I pat its head, it barely lashes out.\\c\nWhen I leave for the evening to go home\nto my room at the hotel, it cries sadly.\\c\nIt remains cautious when meeting strange adults,\nbut this is evidence to me of trauma in its past.\\c\nI wonder what happened, but prying into\nanother’s secrets is not good manners,\\r\nwhether person or Pokémon.\\c\nI simply continue my effort to\ndeepen my bonds with Mimi."
+  },
+  {
+    "index": 55,
+    "key": "XY_Story_0139_0055",
+    "original": "ようようよう！\nオッサン　よう！\\c\nオレらに　ケンカ　うるとかよ\nマジあたま　あったけー　ヤツだな！",
+    "translation": "Hey, hey, hey!\nWotcher doin’ here, old man?\\c\nYou wander in here by mistake or what?\\c\n’Cause you’d hafter be off yer trolley\nto come alone an’ pick a fight with us."
+  },
+  {
+    "index": 56,
+    "key": "XY_Story_0139_0056",
+    "original": "ちょっと　まってくれないか！\\c\nわたしはな　きみたちと\nケンカしに　きたわけでは　ない！\\c\nただ　かんこうきゃく　から　ぬすんだ\nポケモンを　かえしてほしいだけだ！",
+    "translation": "Indeed. Hold that thought.\\c\nI am not here to pick a fight.\nInstead, I have a simple request.\\c\nReturn that tourist’s stolen Pokémon!"
+  },
+  {
+    "index": 57,
+    "key": "XY_Story_0139_0057",
+    "original": "あー！　うっせえ！　マジうっせえ！\nそれが　ケンカ　うってるんだって！\\c\nかえしなさい　って　いわれてよ\nハイ　どうぞ　って　いうくらいなら\\r\nわざわざ　ぬすむわけ　ねえだろっ！",
+    "translation": "Yer jokin’, right?\\c\nIf we just give ’em back wit’\na pretty please and thank-you, sir,\\r\nwhy’d we bother stealin’ sumfink?!"
+  },
+  {
+    "index": 58,
+    "key": "XY_Story_0139_0058",
+    "original": "……ねえ　オジサンさ\nあんた　ハンサムって　いうんでしょ？\\c\nウチら　ミアレギャング　はね\nアンタの　こと　いけすかないのッ！\\c\nアンタんとこで　くらすように　なって\nマチエールさん　ぜんぜん　ウチらと\\r\nツルんで　くれなく　なったしッ！",
+    "translation": "Lookee, old man...\nYer that Looker whatsisface, eh?\\c\nWho we are is the Lumiose Gang, and\nwe can’t stand the sight of you, got it?\\c\nEver since Emma went to live at yours,\nshe ain’t never come round to hang with us!"
+  },
+  {
+    "index": 59,
+    "key": "XY_Story_0139_0059",
+    "original": "なんだと……",
+    "translation": "What do you mean?"
+  },
+  {
+    "index": 60,
+    "key": "XY_Story_0139_0060",
+    "original": "そうよ！\nきに　いらねえんだよ！\\c\nだからよ　ポケモン　ぬすんで\nアンタを　おびきだしたんだよっ！\\c\nようようよう！\nオッサン！！\\c\nオレらと　ポケモンしょうぶ　しろよ！\nアンタが　かてば　ぬすんだポケモン\\r\nかえして　やっからよ！\\c\nでもよ\nアンタが　まけたら　マチエールと\\r\nかかわるの　やめてくれよな！！",
+    "translation": "Y’hear me? It’s just not on!\\c\nWhy did we nab these lame Pokémon,\ndid y’ask yerself?\\c\nIt were just to get yer into our manor,\nweren’t it?\\c\nSo yer done, old man!\nGet yer Pokémon out for battle!\\c\nIf yer win, yer take the Pokémon!\nBut... If yer lose, yer got nothin’\\r\nmore to do with our Emma!"
+  },
+  {
+    "index": 61,
+    "key": "XY_Story_0139_0061",
+    "original": "……それは　できない",
+    "translation": "I cannot accept your challenge."
+  },
+  {
+    "index": 62,
+    "key": "XY_Story_0139_0062",
+    "original": "ちょっと　おじけづいてんの？\nだっせー！　マジだっせー！\\c\nそれとも　アンタ　いいトシ　して\nポケモン　いっぴき　もってないとか？",
+    "translation": "Oo-er! Yer too scared to fight?\\c\nOr are yer givin’ it that yer don’t have\neven a single Pokémon to stand by yer?"
+  },
+  {
+    "index": 63,
+    "key": "XY_Story_0139_0063",
+    "original": "ああ……\nそうだ……",
+    "translation": "You...er...“got it in one.”"
+  },
+  {
+    "index": 64,
+    "key": "XY_Story_0139_0064",
+    "original": "ヒャハハハッ！！\nマジなのッ！？\\c\nもう　いいって！\nでなおしてきなって！！",
+    "translation": "Nyahahaha! Yer not havin’ us on?\\c\nFine, we’ll give yer a shot to ready yerself!\nGo find some tall grass or somethin’...\\r\nThen come back an’ get yer hat handed to yer!"
+  },
+  {
+    "index": 65,
+    "key": "XY_Story_0139_0065",
+    "original": "くっ……\nはなしあいに　ならん……\\c\nここは\nでなおすしか　ないか……",
+    "translation": "Argh. Words are no use here.\nI’ll have to go. Later, I’ll return, and--"
+  },
+  {
+    "index": 66,
+    "key": "XY_Story_0139_0066",
+    "original": "[VAR 0100(0000)]クン！",
+    "translation": "Oh! [VAR 0100(0000)]!"
+  },
+  {
+    "index": 67,
+    "key": "XY_Story_0139_0067",
+    "original": "ハハハ……　なさけない\nすがたを　みられたようだな\\c\nかれらの　いうように\nこの　ハンサム\\r\nポケモンを　つれていないんだ……\\c\nこれでは　レディの　ポケモンを\nとりかえすことも　できん……",
+    "translation": "Ahaha...ahem. You’ve caught me\nmaking an enormous fool of myself.\\c\nIt is as they say. The great Looker\nhas no Pokémon of his own...\\c\nI can do nothing to restore the\nstolen Pokémon to that tourist..."
+  },
+  {
+    "index": 68,
+    "key": "XY_Story_0139_0068",
+    "original": "あん？　なんだ？　テメーはよ？\nテメー　オッサンの　ツレか？\\c\nだったら　オッサンの　かわりに\nオレらと　ポケモンしょうぶ　するか？\\c\nオレらに　かったら　ポケモン\nかえして　やっからよ！",
+    "translation": "Oi, mouth! Who are ya?\nYer with this old man, eh?\\c\nNaw then. Yer can take his place, like.\nYer win, an’ we hand over the Pokémon.\\c\nHow do ya like yer chances, eh?! Nyahaha!"
+  },
+  {
+    "index": 69,
+    "key": "XY_Story_0139_0069",
+    "original": "すまん\n[VAR 0100(0000)]クン……\\c\nわたしには\nこんなことしか　できないが……",
+    "translation": "[VAR 0100(0000)], my friend...\nI’m afraid this is all I can do for you."
+  },
+  {
+    "index": 70,
+    "key": "XY_Story_0139_0070",
+    "original": "オジサンの　なかま　だなんて\nアンタも　きに　いらないねえ！\\c\nポケモン　もってる　みたいだし\nウチらと　しょうぶ　するわけ？",
+    "translation": "If yer mates with that old geezer,\nthen yer ain’t no friend to me!\\c\nAt least yer got Pokémon...\nA punch-up? Let’s be havin’ yer!"
+  },
+  {
+    "index": 71,
+    "key": "XY_Story_0139_0071",
+    "original": "マチエールさんの　ためだ！！\nアンタ　ブッつぶしてやるよッ！！",
+    "translation": "For Emma, anything!\nFor you, a knuckle sandwich!"
+  },
+  {
+    "index": 72,
+    "key": "XY_Story_0139_0072",
+    "original": "だったら　さっさと　きえな！\nガキに　ようは　ないんだよッ！",
+    "translation": "Ah, get lost! I got nothin’ to\nsay to a pillock like you."
+  },
+  {
+    "index": 73,
+    "key": "XY_Story_0139_0073",
+    "original": "わっ　わわわ……\\c\nなんなんすか　アンタ……\nちょっと　つよすぎるんですけど……",
+    "translation": "Wh-wh-what’s with you?\\c\nGah! You’re too strong..."
+  },
+  {
+    "index": 74,
+    "key": "XY_Story_0139_0074",
+    "original": "むかつく！　マジむかつくな！　オイ！\nつぎは　あたいが　やってやるよ！！",
+    "translation": "Guess it’s down to me to teach\nyou what’s what. Easy peasy!"
+  },
+  {
+    "index": 75,
+    "key": "XY_Story_0139_0075",
+    "original": "うらみは　ねえが　かんけい　ねえ！\nこれも　マチエールさんの　ため！！",
+    "translation": "Don’t mind if I do, ’cause\nI’m gonna do it for Emma!"
+  },
+  {
+    "index": 76,
+    "key": "XY_Story_0139_0076",
+    "original": "なさけねえ！　マジなさけねえ！！\nビビッてんじゃ　ないわよ！！",
+    "translation": "Aw, yer a bit of a lightweight, incha?\nYer all of a tremble... Poor ickle thing."
+  },
+  {
+    "index": 77,
+    "key": "XY_Story_0139_0077",
+    "original": "つええ……　マジつええ……\nアンタ　なにもん　だよ……",
+    "translation": "Well now... Yer stronger than you look,\nyou cheeky thing."
+  },
+  {
+    "index": 78,
+    "key": "XY_Story_0139_0078",
+    "original": "ようようよう！　なめんなよ！\nオレに　かてると　おもってんのか？",
+    "translation": "Hey, hey, hey! Stop yer messin’ about!\nBeat me? Yer not serious!"
+  },
+  {
+    "index": 79,
+    "key": "XY_Story_0139_0079",
+    "original": "そうかよ！　そうかよ！\nなら　やってやる！　やってやるぞ！！\\c\nオレらにはなあ　マチエールが\nマジ　ひつよう　なんだよっ！！",
+    "translation": "Yer wut now? Yer wut?!\nLet’s do this!\\c\nWe need Emma here with us, got it?!"
+  },
+  {
+    "index": 80,
+    "key": "XY_Story_0139_0080",
+    "original": "ダハハ！　わかってんじゃねえか！\nゆるしてやるから　きえちまいな！",
+    "translation": "Nyahaha! Rubbish in a bin.\nRun along home, an’ I’ll let yer go."
+  },
+  {
+    "index": 81,
+    "key": "XY_Story_0139_0081",
+    "original": "くっそ……　ムカつく　ヤツだ……\nこうなったら……",
+    "translation": "Whazza... What a pain...\nRight, then! I’ll just have yer..."
+  },
+  {
+    "index": 82,
+    "key": "XY_Story_0139_0082",
+    "original": "……もう　やめなよ",
+    "translation": "Stop it, all of you!"
+  },
+  {
+    "index": 83,
+    "key": "XY_Story_0139_0083",
+    "original": "マチエール！！",
+    "translation": "Emma!"
+  },
+  {
+    "index": 84,
+    "key": "XY_Story_0139_0084",
+    "original": "だからね\nもう　こんなこと　やめてって\\c\nぬすんだ　ボール\nかえしてあげてよ",
+    "translation": "Stop it! I mean it!\nAnd return those stolen Pokémon!"
+  },
+  {
+    "index": 85,
+    "key": "XY_Story_0139_0085",
+    "original": "うっ　うっせえ！\nマチエール！！\\c\nオマエが　ミアレギャングの\nギャングかつどうに　こねーのが\\r\nわるいんじゃ　ねえかよ！\\c\nチームのヘッドの　オマエが　こねえで\nオレたちだけ　あつまったってよ\\r\nさびしくて　むなしいんだよ！！\\c\nオッサンどもと　ツルみやがって！\nオレたちのこと　みすてるつもりか！",
+    "translation": "Well, if that don’t take the biscuit!\nThis is down to you, Emma.\\c\nYer just couldn’t be bothered with us no more.\\c\nWhat’s the point of us if yer don’t show up?\\c\nYer the boss of this gang!\nDid yer think how we missed yer?\\c\nGoin’ off with this bad news and never a thought to\nyer old mates.\\c\nThanks for nothin’!"
+  },
+  {
+    "index": 86,
+    "key": "XY_Story_0139_0086",
+    "original": "もお……\\c\nだから　かってに\nギャングの　なかまに　しないでって\\r\nいってるのに……\\c\nヘッド　とか　いわれても\nあたし　こまっちゃうよ……\\c\nあんまり　しつこいと　あたし\nまた　おこっちゃうかも　だよ……",
+    "translation": "Oh, put a sock in it!\nI said up front--don’t count me in.\\c\nYou went ahead and called me boss\nwithout even asking what I wanted.\\c\nI decide for myself!\\c\nNow, back off before I really lose it!"
+  },
+  {
+    "index": 87,
+    "key": "XY_Story_0139_0087",
+    "original": "イっ　イヤイヤイヤイヤ……\\c\nわかった！　わかったよ！！\nヘッドに　ならなくても　いいよ！！\\c\nただ　オマエと　ツルめなくて\nさみしかったのは　マジなんだ！！\\c\nぬすんだ　モンスターボール　だって\nかえすから　かんべん　してくれって！",
+    "translation": "N-no! N-n-not that!\\c\nWe got it, boss! We got it!\nYer don’t have to be the boss!\\c\nWe’ve just been missing yer since yer\nstopped comin’ round!\\c\nHere, we’ll give yer back the Poké Balls,\nso forgive us--aight?!"
+  },
+  {
+    "index": 88,
+    "key": "XY_Story_0139_0088",
+    "original": "うん　わかったよ\nゆるして　あげる\\c\nけど　ボール　ぬすんだ　おばさん……\\c\nそれに　ハンサムの　おじさんに\nごめんなさい　って　あやまって！",
+    "translation": "Right. Well, enough said.\nI’ll let it go this time, but...\\c\nYou need to say sorry to the lady\nyou stole from.\\c\nAnd to Mr. Looker, too!"
+  },
+  {
+    "index": 89,
+    "key": "XY_Story_0139_0089",
+    "original": "ウス！\\c\nしつれいな　くち　きいて\nどうも　すんませんでした！！",
+    "translation": "Yes, ma’am! I will!\\c\nI’m awful sorry for nickin’ the Pokémon.\nYer got me bang to rights. Forgive me?"
+  },
+  {
+    "index": 90,
+    "key": "XY_Story_0139_0090",
+    "original": "あっ　ああ……\nかまわんぞ\\c\nボールも　かえってくるなら\nおおめに　みよう",
+    "translation": "Ahem. Of course.\\c\nThe Pokémon shall be safely restored,\nso let’s call it water under the bridge."
+  },
+  {
+    "index": 91,
+    "key": "XY_Story_0139_0091",
+    "original": "……いっけん　らくちゃく　か\\c\nでは　[VAR 0100(0000)]クン！\nマチエール！\\r\nハンサムハウスに　かえると　しよう！",
+    "translation": "A-a-a-a-and...case closed!\\c\nCheers, [VAR 0100(0000)], Emma!\nLet’s head back to the Looker Bureau!"
+  },
+  {
+    "index": 92,
+    "key": "XY_Story_0139_0092",
+    "original": "うん！",
+    "translation": "OK!"
+  },
+  {
+    "index": 93,
+    "key": "XY_Story_0139_0093",
+    "original": "……そうだ\\c\nちょっと　まってくれ！\nわすれる　ところ　だった！",
+    "translation": "Oh, I forgot something...\\c\nWait. Thirty seconds!"
+  },
+  {
+    "index": 94,
+    "key": "XY_Story_0139_0094",
+    "original": "おい！\nわかもの　たち！！",
+    "translation": "Hey, folks!"
+  },
+  {
+    "index": 95,
+    "key": "XY_Story_0139_0095",
+    "original": "……ハイ？",
+    "translation": "...Eh?"
+  },
+  {
+    "index": 96,
+    "key": "XY_Story_0139_0096",
+    "original": "きみたちは　マチエールと\nなかよくしたいと　おもってるんだな？",
+    "translation": "It’s your wish to be friends with Emma,\nis that correct?"
+  },
+  {
+    "index": 97,
+    "key": "XY_Story_0139_0097",
+    "original": "えっ……？\nそりゃ　もちろん……",
+    "translation": "Yer sussed that out, eh?"
+  },
+  {
+    "index": 98,
+    "key": "XY_Story_0139_0098",
+    "original": "わたしは　きみたちの　ような\nあくじを　はたらく　れんちゅうは\\r\nけして　ゆるすことは　できん……\\c\nまして　トレーナーの　たいせつな\nパートナーで　ある　ポケモンを\\r\nぬすむ　など　という　さいていの\\r\nこういなど　もっての　ほかだ……",
+    "translation": "When people behave with evil intentions,\nI cannot turn away and lightly forgive such.\\c\nEspecially people who do cruel and\nthoughtless things. For example, stealing\\r\nthe beloved Pokémon of other Trainers..."
+  },
+  {
+    "index": 99,
+    "key": "XY_Story_0139_0099",
+    "original": "……だが\nわたしは　しんじている……\\r\nいや……　しっているんだ……\\c\nどんな　にんげんも　ポケモンのように\nしんか　することが　できると……\\c\nだから……\\c\nきみたちが　もう　にどと　あくじを\nはたらかないと　やくそく　するなら\\r\nいつでも　ハンサムハウスに　きたまえ\\c\nマチエールの　ともだち　として\nだいかんげい　しよう！",
+    "translation": "However...\nI believe...\\c\nNo. Not just believe. I KNOW...\nPeople and Pokémon are both\\r\ncapable of...evolving.\\c\nAnd so...\\c\nIf you give your word of honor not\nto ever lift a hand in cruelty again,\\r\nthen you may come by the Looker Bureau\\r\nanytime to visit Emma...as her friends."
+  },
+  {
+    "index": 100,
+    "key": "XY_Story_0139_0100",
+    "original": "……ハンサムおじさん",
+    "translation": "Mr. L-L-Looker..."
+  },
+  {
+    "index": 101,
+    "key": "XY_Story_0139_0101",
+    "original": "……ハンサムの　おっさん",
+    "translation": "Sir..."
+  },
+  {
+    "index": 102,
+    "key": "XY_Story_0139_0102",
+    "original": "では　かえろうか！\nわれらが　ハンサムハウスへ！",
+    "translation": "Let us now return!\nBack once more to the Looker Bureau!"
+  },
+  {
+    "index": 103,
+    "key": "XY_Story_0139_0103",
+    "original": "ハンサムおじさん……\nさっきは　ごめんなさい……\\c\nあの　おばさん　がね　おじさんの\nわるくち　いったのが　ゆるせなくて……",
+    "translation": "Mr. Looker... I’m really sorry about what\nhappened earlier...\\c\nWhen that woman insulted you, I just saw\nred and I... I..."
+  },
+  {
+    "index": 104,
+    "key": "XY_Story_0139_0104",
+    "original": "わかってくれれば　いいんだ\\c\nそれにしても　マチエール！\nおまえが　ギャングのメンバー　なんて\\r\nはすっぱな　しょうじょ　だったとは\\r\nしょうじき　おどろき　だったぞ！",
+    "translation": "If you learned something from it,\nthat is all I need to hear, Emma.\\c\nBut that is not what concerns me now.\\c\nImagine how I felt to discover that\nyou were the boss of that gang!"
+  },
+  {
+    "index": 105,
+    "key": "XY_Story_0139_0105",
+    "original": "もー！　おじさん　たら！\nあたし　ギャングじゃないよー！\\c\nまえにね　ちょっと　あのこ　たちと\nケンカに　なったことが　あったの！\\c\nそれでね　ケンカが　おわったら\nきゅうに　ヘッドに　なってくれ！\\r\nって　いわれた　だけだもん……",
+    "translation": "Oh, it’s just silly.\nI wasn’t in the gang for real!\\c\nI had a big fight with them one time, and after I\ntook them down, they figured I was their boss.\\c\nIt was all their idea, not mine!"
+  },
+  {
+    "index": 106,
+    "key": "XY_Story_0139_0106",
+    "original": "……かわいい　なり　してる　くせに\nマジつよいんですぜ　マチエールは\\c\nハンサムの　おじきに\n[VAR 0100(0000)]さん",
+    "translation": "She may look like a cute kid, but Emma is\ncrazy strong!\\c\nSh-she really is, Looker, sir.\nAnd M[VAR 1100(0000,0302)]r.iss [VAR 0100(0000)]!"
+  },
+  {
+    "index": 107,
+    "key": "XY_Story_0139_0107",
+    "original": "おお！　ギャングの　しょうねん！\nさっそく　あそびに　きたのか？\\c\n……しかし　いったい　なんだ？\nその　おじきと　いうのは？",
+    "translation": "Well, it’s the lad from the gang.\nYou’re here for a visit already? Good.\\c\nAhem. You can drop that “sir” business.\nCall me Looker."
+  },
+  {
+    "index": 108,
+    "key": "XY_Story_0139_0108",
+    "original": "まあ　んなこと　いいじゃないすか！\\c\nんなこと　よりも　おじきに\nきいて　ほしいこと　あるんすよ！\\c\nオレたち　ミアレギャングの　メンバー\nたった　いまから　しんか　します！\\c\nつまんねえ　わるさ　なんか　やめて\nバイト　さがすことに　しました！\\c\nなんで　これからも　マチエールと\nダチこうで　いさせて　ください！",
+    "translation": "As yer say, sir. ...Looker.\nHere’s the thing, see.\\c\nUs in the Lumiose Gang are gonna evolve,\njust like yer said!\\c\nWe’re all done wi’ chorin’ an’ cheatin’.\nWe’re lookin’ for honest work.\\c\nSo please let us come round an’ see\nour Emma, won’t yer?"
+  },
+  {
+    "index": 109,
+    "key": "XY_Story_0139_0109",
+    "original": "……",
+    "translation": "... ... ..."
+  },
+  {
+    "index": 110,
+    "key": "XY_Story_0139_0110",
+    "original": "おお！　そうか！\\c\nそれは　メガシンカの　ごとき\nすばらしい　けつだん　だ！\\c\nそうだ！　にんげん　たるもの\nろうどうに　あせ　して　なんぼ！\\c\nはたらかざるして　くうべからず！\nはたらける　わかものは\\r\nはたらかねば　いかん！",
+    "translation": "That’s excellent.\\c\nDeciding to change your course in life is more\nthan an Evolution!\\r\nIt is a Mega Evolution!\\c\nThere is no substitute for honest work if you want\nto make a difference in this world."
+  },
+  {
+    "index": 111,
+    "key": "XY_Story_0139_0111",
+    "original": "んじゃ　そういう　ことで！！\nまたな！　マチエール！！",
+    "translation": "Yeah, that’s right, then.\nSee yer later, eh, Emma?"
+  },
+  {
+    "index": 112,
+    "key": "XY_Story_0139_0112",
+    "original": "……ねえ\nハンサムおじさん",
+    "translation": "Hey, Mr. Looker?"
+  },
+  {
+    "index": 113,
+    "key": "XY_Story_0139_0113",
+    "original": "ん？　どうした？\nマチエール？",
+    "translation": "Hm? What is it, Emma?"
+  },
+  {
+    "index": 114,
+    "key": "XY_Story_0139_0114",
+    "original": "ねえ　ハンサムおじさん……\\c\nはたらける　わかものは\nはたらかないと　ダメなんでしょ？\\c\nでも　あたし\nなんにも　してない……\\c\n……まえに　おじさんは　あたしに\nじょしゅだ　って　いってくれたよね\\c\nだけど　あたし　なんにも\nおしごと　してないよ……\\c\nまいにち　おじさんに　おべんきょう\nおしえて　もらってるだけ……\\c\nそんな　なのに　いいの？\nここに　いても　いいの？",
+    "translation": "Mr. Looker...\\c\nYou said there is no substitute for honest work if\nyou want to make a difference in this world.\\c\nBut I don’t do any work at all...\\c\nYou asked me to be your assistant.\nBut I’ve never done any work the whole time I’ve\\r\nbeen staying here.\\c\nAll I’ve done is learn things from you...\nIs that really enough?\\c\nIs it really OK for me to be here?"
+  },
+  {
+    "index": 115,
+    "key": "XY_Story_0139_0115",
+    "original": "しんぱい　するな　マチエール\\c\nおまえは　ここに　きてから\nいつも　べんきょう　しているだろう？\\c\nべんきょうも　また　わかもの　の\nたいせつな　しごと　なんだぞ！",
+    "translation": "These are good questions, Emma.\\c\nYou have been learning nonstop\nsince you came here, have you not?\\c\nLearning is very important work at\nany age, and especially for you now.\\c\nContinue to pour your heart into your\nstudies. You have no need to worry."
+  },
+  {
+    "index": 116,
+    "key": "XY_Story_0139_0116",
+    "original": "でも……\\c\nいつも　ハンサムハウスに　いるけど\nぜーんぜん　おきゃくさん　こない……\\c\nそれで　おじさんの\nおしごとは　だいじょうぶ……？\\c\nさっき　だって　おばさんが　おれいを\nうけとってください　って　いうのに\\r\nもらわなかったし……\\c\n……ハンサムおじさん\\c\nあたしと　もこおが　ここにいて\nおかね　だいじょうぶ　なの……？",
+    "translation": "But, Mr. Looker...\\c\nWe’re always here in the Looker Bureau.\nAnd there’s almost never any clients!\\c\nAre Mimi and I just getting in your way?\\c\nI mean, you went and turned down\ntaking money from that tourist lady.\\c\nBe straight with me, Mr. Looker.\\c\nI’m asking, really, if it’s really OK for\nMimi and I to stay here...moneywise?"
+  },
+  {
+    "index": 117,
+    "key": "XY_Story_0139_0117",
+    "original": "そっ　そんなことは\nしんぱい　するな！\\c\nなにより　この　ハンサムには\nたくわえ　という　ものが　ある！\\c\nその　よきんがく　たるや　シンオウに\nそびえる　テンガンざんの　ごとしだ！\\c\nおっと！　テンガンざんに　たとえても\nマチエールには　わからんか？\\c\nハッ……\nハハハッ！\\c\nまあ　とにかくだ！\nおかねの　ことを　しんぱい　するより\\c\nわたしの　じょしゅ　として\nかつやく　するために\\r\nしっかり　べんきょうだ！",
+    "translation": "Y-you have no need to worry!\\c\nOne would expect that a hard-boiled\ndetective has savings set aside, indeed!\\c\nYes, indeed, Looker’s savings are as\nlofty as Sinnoh’s own Mt. Coronet!\\c\nHm. Perhaps you have not met up with\nMt. Coronet in your studies yet, Emma?\\c\nHa...hahaha!\nI ask you to leave such worries to me.\\c\nYour part is to study hard, so you can\nbecome my trusted assistant. Deal? Good."
+  },
+  {
+    "index": 118,
+    "key": "XY_Story_0139_0118",
+    "original": "……ねえ　もこお",
+    "translation": "Hey, Mimi..."
+  },
+  {
+    "index": 119,
+    "key": "XY_Story_0139_0119",
+    "original": "ふんにゃ～？",
+    "translation": "Mrawr?"
+  },
+  {
+    "index": 120,
+    "key": "XY_Story_0139_0120",
+    "original": "……さっき　ハンサムおじさんは\nしんぱい　するな　って　いってたね\\c\n……でも　このまま　おじさんに\nあまえてちゃ　ダメだと　おもうの\\c\nただで　ここに　すませて　もらって\nごはん　だって　たべさせて　もらって",
+    "translation": "Mr. Looker said we didn’t need\nto worry about anything, y’know?\\c\nBut I just don’t feel like we can keep\ndepending on him like this forever.\\c\nHe lets us stay here for free and\npays for all the food we eat..."
+  },
+  {
+    "index": 121,
+    "key": "XY_Story_0139_0121",
+    "original": "ふんにゃ　ふんにゃ",
+    "translation": "Mrrrawr mrawr..."
+  },
+  {
+    "index": 122,
+    "key": "XY_Story_0139_0122",
+    "original": "だからね　あたし……\nなんか　しなくちゃって　おもう",
+    "translation": "So I think I need to do something."
+  },
+  {
+    "index": 123,
+    "key": "XY_Story_0139_0123",
+    "original": "ふんにゃにゃ！",
+    "translation": "Mrrr-mrrrawr!"
+  },
+  {
+    "index": 124,
+    "key": "XY_Story_0139_0124",
+    "original": "あたし　おじさんの　おかげで\nじが　よめるように　なったでしょ\\c\nこのまえ　おさんぽ　したとき\nバイトぼしゅう　って　かいてある\\r\nはりがみ　みつけたんだ",
+    "translation": "Thanks to Mr. Looker, I can read now, right?\\c\nAnd I’ve seen signs around town for part-time work."
+  },
+  {
+    "index": 125,
+    "key": "XY_Story_0139_0125",
+    "original": "ふんにゃ？",
+    "translation": "Murrr?"
+  },
+  {
+    "index": 126,
+    "key": "XY_Story_0139_0126",
+    "original": "だれにでも　できる　かんたんな\nおしごと　って　かいてあったから\\r\nあたしでも　できるかも　しれないよね\\c\n……だから　そこに　いって\nバイト　させてください！　って\\r\nおねがいに　いこうと　おもうの\\c\nね　どうかな？\nもこお？",
+    "translation": "The signs say it’s easy work and anyone\ncan learn it.\\r\nMaybe even I can do it, then!\\c\nI’m going over there right now to ask them\nfor a job!\\c\nWhat do you think, Mimi?"
+  },
+  {
+    "index": 127,
+    "key": "XY_Story_0139_0127",
+    "original": "ふんにゃにゃ～ん♪",
+    "translation": "Murrr-murrrawr! ♪"
+  },
+  {
+    "index": 128,
+    "key": "XY_Story_0139_0128",
+    "original": "へへへ……\nそっか",
+    "translation": "Hee hee hee, really?"
+  },
+  {
+    "index": 129,
+    "key": "XY_Story_0139_0129",
+    "original": "おお　[VAR 0100(0000)]クン\nマチエールを　みていないか？\\c\nさいきん　いつの　まにか\nでかけていることが　おおくてな\\c\nわけを　きいても　こたえてくれんし\nすこし　しんぱい　なんだ……\\c\nもし　みかけることが　あったら\nこえを　かけておいて　くれないか",
+    "translation": "Oh, [VAR 0100(0000)]!\nHave you seen Emma?\\c\nShe always seems to be out and about\nthese days.\\c\nWhen I ask for details, she has nothing to say...\\c\nI’m a bit worried. If you see her, would you let\nher know that?"
+  },
+  {
+    "index": 130,
+    "key": "XY_Story_0139_0130",
+    "original": "ふんにゃーん",
+    "translation": "Mrrrawwwr..."
+  },
+  {
+    "index": 131,
+    "key": "XY_Story_0139_0131",
+    "original": "ハンサム　シークレットファイル\\c\nぼうがつ　ぼうじつ\\c\nさいきん　マチエールの　がいしゅつが\nふえ　やや　しんぱい　である\\c\nこれが　おやごころ　というやつか\\c\nぼうがつ　ぼうじつ\\c\nミアレギャングたちが　おとずれる\\c\nアルバイトさきが　きまったことを\nわざわざ　ほうこくに　きてくれたのだ\\c\nわたしは　せいかつあんぜんか　に\nはいぞく　されたことは　ないが\\r\nせいしょうねんが　こうせい　するのは\\r\nなかなか　かんどうてき　である",
+    "translation": "LOOKER’S TOP-SECRET JOURNAL\n･ The XXth day of the XXth month...\\c\nEmma has been going out more and more often.\nI find it worrying, not knowing where she goes.\\r\nIs this perhaps how a father feels?\\c\n･ The XXth day of the XXth month...\\c\nThe young people from the gang came by to tell\nus that they had secured part-time work.\\c\nI’ve never worked within the Community Safety\nDepartment, but even I do feel quite moved to\\r\nsee young people turning their lives around."
+  },
+  {
+    "index": 132,
+    "key": "XY_Story_0139_0132",
+    "original": "ホロキャスターが\nメッセージを　じゅしんした！",
+    "translation": "You got a message on your Holo Caster!"
+  }
+]

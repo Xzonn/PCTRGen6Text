@@ -1,0 +1,830 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Story_0445_0000",
+    "original": "ゲンキ",
+    "translation": "Micah"
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Story_0445_0001",
+    "original": "スミエ",
+    "translation": "Shannon"
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Story_0445_0002",
+    "original": "トキヤ",
+    "translation": "Mateo"
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Story_0445_0003",
+    "original": "ナヅナ",
+    "translation": "Jordyn"
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Story_0445_0004",
+    "original": "エミカ",
+    "translation": "Gianna"
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Story_0445_0005",
+    "original": "レン",
+    "translation": "Declan"
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Story_0445_0006",
+    "original": "マサユキ",
+    "translation": "Carlton"
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Story_0445_0007",
+    "original": "ユイカ",
+    "translation": "Adeline"
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Story_0445_0008",
+    "original": "ヒトキ",
+    "translation": "Asher"
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Story_0445_0009",
+    "original": "ミキヨ",
+    "translation": "Lauren"
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Story_0445_0010",
+    "original": "アキヒロ",
+    "translation": "Jeremiah"
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Story_0445_0011",
+    "original": "アオバ",
+    "translation": "Molly"
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Story_0445_0012",
+    "original": "トオル",
+    "translation": "Martinus"
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Story_0445_0013",
+    "original": "ユウナ",
+    "translation": "Liliana"
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Story_0445_0014",
+    "original": "ノブヒロ",
+    "translation": "Camden"
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Story_0445_0015",
+    "original": "モモエ",
+    "translation": "Keira"
+  },
+  {
+    "index": 16,
+    "key": "ORAS_Story_0445_0016",
+    "original": "ジンパチ",
+    "translation": "Bentley"
+  },
+  {
+    "index": 17,
+    "key": "ORAS_Story_0445_0017",
+    "original": "コウメ",
+    "translation": "Plum"
+  },
+  {
+    "index": 18,
+    "key": "ORAS_Story_0445_0018",
+    "original": "ノリオ",
+    "translation": "Zachary"
+  },
+  {
+    "index": 19,
+    "key": "ORAS_Story_0445_0019",
+    "original": "ワカバ",
+    "translation": "Alyssa"
+  },
+  {
+    "index": 20,
+    "key": "ORAS_Story_0445_0020",
+    "original": "ヒロヒコ",
+    "translation": "Brody"
+  },
+  {
+    "index": 21,
+    "key": "ORAS_Story_0445_0021",
+    "original": "マオ",
+    "translation": "Mila"
+  },
+  {
+    "index": 22,
+    "key": "ORAS_Story_0445_0022",
+    "original": "シュウジ",
+    "translation": "Rohan"
+  },
+  {
+    "index": 23,
+    "key": "ORAS_Story_0445_0023",
+    "original": "サワコ",
+    "translation": "Alaina"
+  },
+  {
+    "index": 24,
+    "key": "ORAS_Story_0445_0024",
+    "original": "ノブユキ",
+    "translation": "Levi"
+  },
+  {
+    "index": 25,
+    "key": "ORAS_Story_0445_0025",
+    "original": "キョウカ",
+    "translation": "Gabriella"
+  },
+  {
+    "index": 26,
+    "key": "ORAS_Story_0445_0026",
+    "original": "コンタ",
+    "translation": "Dominic"
+  },
+  {
+    "index": 27,
+    "key": "ORAS_Story_0445_0027",
+    "original": "ミノリ",
+    "translation": "Kaitlyn"
+  },
+  {
+    "index": 28,
+    "key": "ORAS_Story_0445_0028",
+    "original": "ジュンタ",
+    "translation": "Tyler"
+  },
+  {
+    "index": 29,
+    "key": "ORAS_Story_0445_0029",
+    "original": "マイコ",
+    "translation": "Adalyn"
+  },
+  {
+    "index": 30,
+    "key": "ORAS_Story_0445_0030",
+    "original": "カズラ",
+    "translation": "Chaz"
+  },
+  {
+    "index": 31,
+    "key": "ORAS_Story_0445_0031",
+    "original": "キミタカ",
+    "translation": "Landon"
+  },
+  {
+    "index": 32,
+    "key": "ORAS_Story_0445_0032",
+    "original": "ヒナコ",
+    "translation": "Mckenzie"
+  },
+  {
+    "index": 33,
+    "key": "ORAS_Story_0445_0033",
+    "original": "カンタロウ",
+    "translation": "Nelson"
+  },
+  {
+    "index": 34,
+    "key": "ORAS_Story_0445_0034",
+    "original": "ハツミ",
+    "translation": "Riley"
+  },
+  {
+    "index": 35,
+    "key": "ORAS_Story_0445_0035",
+    "original": "ハルト",
+    "translation": "Nathan"
+  },
+  {
+    "index": 36,
+    "key": "ORAS_Story_0445_0036",
+    "original": "ヒトネ",
+    "translation": "Twyla"
+  },
+  {
+    "index": 37,
+    "key": "ORAS_Story_0445_0037",
+    "original": "フミアキ",
+    "translation": "Gavin"
+  },
+  {
+    "index": 38,
+    "key": "ORAS_Story_0445_0038",
+    "original": "サヤ",
+    "translation": "Lily"
+  },
+  {
+    "index": 39,
+    "key": "ORAS_Story_0445_0039",
+    "original": "ハジメ",
+    "translation": "Primo"
+  },
+  {
+    "index": 40,
+    "key": "ORAS_Story_0445_0040",
+    "original": "シズル",
+    "translation": "Alejandra"
+  },
+  {
+    "index": 41,
+    "key": "ORAS_Story_0445_0041",
+    "original": "ヨシナリ",
+    "translation": "Yoshinari"
+  },
+  {
+    "index": 42,
+    "key": "ORAS_Story_0445_0042",
+    "original": "エイミ",
+    "translation": "Lacy"
+  },
+  {
+    "index": 43,
+    "key": "ORAS_Story_0445_0043",
+    "original": "リキ",
+    "translation": "Owen"
+  },
+  {
+    "index": 44,
+    "key": "ORAS_Story_0445_0044",
+    "original": "カナミ",
+    "translation": "Addison"
+  },
+  {
+    "index": 45,
+    "key": "ORAS_Story_0445_0045",
+    "original": "スエオ",
+    "translation": "Jayce"
+  },
+  {
+    "index": 46,
+    "key": "ORAS_Story_0445_0046",
+    "original": "カズラ",
+    "translation": "Chaz"
+  },
+  {
+    "index": 47,
+    "key": "ORAS_Story_0445_0047",
+    "original": "リョウコ",
+    "translation": "Yoko"
+  },
+  {
+    "index": 48,
+    "key": "ORAS_Story_0445_0048",
+    "original": "タツヒロ",
+    "translation": "Jeff"
+  },
+  {
+    "index": 49,
+    "key": "ORAS_Story_0445_0049",
+    "original": "アキナ",
+    "translation": "Elsie"
+  },
+  {
+    "index": 50,
+    "key": "ORAS_Story_0445_0050",
+    "original": "イサミ",
+    "translation": "Jaylon"
+  },
+  {
+    "index": 51,
+    "key": "ORAS_Story_0445_0051",
+    "original": "マスミ",
+    "translation": "Layla"
+  },
+  {
+    "index": 52,
+    "key": "ORAS_Story_0445_0052",
+    "original": "トラジ",
+    "translation": "Ruslan"
+  },
+  {
+    "index": 53,
+    "key": "ORAS_Story_0445_0053",
+    "original": "アロミ",
+    "translation": "Lilias"
+  },
+  {
+    "index": 54,
+    "key": "ORAS_Story_0445_0054",
+    "original": "キヨハル",
+    "translation": "Aiden"
+  },
+  {
+    "index": 55,
+    "key": "ORAS_Story_0445_0055",
+    "original": "ミレイ",
+    "translation": "Madelyn"
+  },
+  {
+    "index": 56,
+    "key": "ORAS_Story_0445_0056",
+    "original": "キョウスケ",
+    "translation": "Elijah"
+  },
+  {
+    "index": 57,
+    "key": "ORAS_Story_0445_0057",
+    "original": "キリコ",
+    "translation": "Hailey"
+  },
+  {
+    "index": 58,
+    "key": "ORAS_Story_0445_0058",
+    "original": "アツシ",
+    "translation": "Clayton"
+  },
+  {
+    "index": 59,
+    "key": "ORAS_Story_0445_0059",
+    "original": "ナノハ",
+    "translation": "Audrey"
+  },
+  {
+    "index": 60,
+    "key": "ORAS_Story_0445_0060",
+    "original": "シンタ",
+    "translation": "Evan"
+  },
+  {
+    "index": 61,
+    "key": "ORAS_Story_0445_0061",
+    "original": "ミラ",
+    "translation": "Julia"
+  },
+  {
+    "index": 62,
+    "key": "ORAS_Story_0445_0062",
+    "original": "カズラ",
+    "translation": "Chaz"
+  },
+  {
+    "index": 63,
+    "key": "ORAS_Story_0445_0063",
+    "original": "ルチア",
+    "translation": "Lisia"
+  },
+  {
+    "index": 64,
+    "key": "ORAS_Story_0445_0064",
+    "original": "ルチア",
+    "translation": "Lisia"
+  },
+  {
+    "index": 65,
+    "key": "ORAS_Story_0445_0065",
+    "original": "ルチア",
+    "translation": "Lisia"
+  },
+  {
+    "index": 66,
+    "key": "ORAS_Story_0445_0066",
+    "original": "ルチア",
+    "translation": "Lisia"
+  },
+  {
+    "index": 67,
+    "key": "ORAS_Story_0445_0067",
+    "original": "ルチア",
+    "translation": "Lisia"
+  },
+  {
+    "index": 68,
+    "key": "ORAS_Story_0445_0068",
+    "original": "ミクリ",
+    "translation": "Wallace"
+  },
+  {
+    "index": 69,
+    "key": "ORAS_Story_0445_0069",
+    "original": "ぽち",
+    "translation": "Poochin"
+  },
+  {
+    "index": 70,
+    "key": "ORAS_Story_0445_0070",
+    "original": "ぐーま",
+    "translation": "Gonzer"
+  },
+  {
+    "index": 71,
+    "key": "ORAS_Story_0445_0071",
+    "original": "ゲイル",
+    "translation": "Nox"
+  },
+  {
+    "index": 72,
+    "key": "ORAS_Story_0445_0072",
+    "original": "たねぼん",
+    "translation": "Seedottie"
+  },
+  {
+    "index": 73,
+    "key": "ORAS_Story_0445_0073",
+    "original": "すばろう",
+    "translation": "Tailster"
+  },
+  {
+    "index": 74,
+    "key": "ORAS_Story_0445_0074",
+    "original": "ツッチー",
+    "translation": "Ninny"
+  },
+  {
+    "index": 75,
+    "key": "ORAS_Story_0445_0075",
+    "original": "ココ",
+    "translation": "Shrewmish"
+  },
+  {
+    "index": 76,
+    "key": "ORAS_Story_0445_0076",
+    "original": "ウミニャー",
+    "translation": "Win"
+  },
+  {
+    "index": 77,
+    "key": "ORAS_Story_0445_0077",
+    "original": "マケマケ",
+    "translation": "Visikoth"
+  },
+  {
+    "index": 78,
+    "key": "ORAS_Story_0445_0078",
+    "original": "ニョニョ",
+    "translation": "Whizz"
+  },
+  {
+    "index": 79,
+    "key": "ORAS_Story_0445_0079",
+    "original": "プンプン",
+    "translation": "Makuwaku"
+  },
+  {
+    "index": 80,
+    "key": "ORAS_Story_0445_0080",
+    "original": "ドラちゃん",
+    "translation": "Ronnie"
+  },
+  {
+    "index": 81,
+    "key": "ORAS_Story_0445_0081",
+    "original": "ズババ",
+    "translation": "Zoonby"
+  },
+  {
+    "index": 82,
+    "key": "ORAS_Story_0445_0082",
+    "original": "ぱくもー",
+    "translation": "Guligan"
+  },
+  {
+    "index": 83,
+    "key": "ORAS_Story_0445_0083",
+    "original": "ライガン",
+    "translation": "Bolt"
+  },
+  {
+    "index": 84,
+    "key": "ORAS_Story_0445_0084",
+    "original": "ロザリー",
+    "translation": "Rosalie"
+  },
+  {
+    "index": 85,
+    "key": "ORAS_Story_0445_0085",
+    "original": "ドードン",
+    "translation": "Dodon’t"
+  },
+  {
+    "index": 86,
+    "key": "ORAS_Story_0445_0086",
+    "original": "クララ",
+    "translation": "Tracy"
+  },
+  {
+    "index": 87,
+    "key": "ORAS_Story_0445_0087",
+    "original": "ボンチー",
+    "translation": "Succulus"
+  },
+  {
+    "index": 88,
+    "key": "ORAS_Story_0445_0088",
+    "original": "どさんこ",
+    "translation": "Sandyclaws"
+  },
+  {
+    "index": 89,
+    "key": "ORAS_Story_0445_0089",
+    "original": "ヤジロー",
+    "translation": "Baltop"
+  },
+  {
+    "index": 90,
+    "key": "ORAS_Story_0445_0090",
+    "original": "メル",
+    "translation": "Mel"
+  },
+  {
+    "index": 91,
+    "key": "ORAS_Story_0445_0091",
+    "original": "パッチーノ",
+    "translation": "Spinmaster"
+  },
+  {
+    "index": 92,
+    "key": "ORAS_Story_0445_0092",
+    "original": "ピュルリ",
+    "translation": "Swellbell"
+  },
+  {
+    "index": 93,
+    "key": "ORAS_Story_0445_0093",
+    "original": "ヒデン",
+    "translation": "Noone"
+  },
+  {
+    "index": 94,
+    "key": "ORAS_Story_0445_0094",
+    "original": "レオニー",
+    "translation": "Leon"
+  },
+  {
+    "index": 95,
+    "key": "ORAS_Story_0445_0095",
+    "original": "チョキ",
+    "translation": "Snip"
+  },
+  {
+    "index": 96,
+    "key": "ORAS_Story_0445_0096",
+    "original": "ドジョンヌ",
+    "translation": "Barbra"
+  },
+  {
+    "index": 97,
+    "key": "ORAS_Story_0445_0097",
+    "original": "パール",
+    "translation": "Spearl"
+  },
+  {
+    "index": 98,
+    "key": "ORAS_Story_0445_0098",
+    "original": "ぼっち",
+    "translation": "Tad"
+  },
+  {
+    "index": 99,
+    "key": "ORAS_Story_0445_0099",
+    "original": "ゴルコ",
+    "translation": "Macherie"
+  },
+  {
+    "index": 100,
+    "key": "ORAS_Story_0445_0100",
+    "original": "ドラくん",
+    "translation": "Wonwon"
+  },
+  {
+    "index": 101,
+    "key": "ORAS_Story_0445_0101",
+    "original": "ぼうや",
+    "translation": "Nuzlad"
+  },
+  {
+    "index": 102,
+    "key": "ORAS_Story_0445_0102",
+    "original": "シノビ",
+    "translation": "Ninjackie"
+  },
+  {
+    "index": 103,
+    "key": "ORAS_Story_0445_0103",
+    "original": "ハエーナ",
+    "translation": "Wollew"
+  },
+  {
+    "index": 104,
+    "key": "ORAS_Story_0445_0104",
+    "original": "グラン",
+    "translation": "Mighty"
+  },
+  {
+    "index": 105,
+    "key": "ORAS_Story_0445_0105",
+    "original": "アゲハ",
+    "translation": "Papi"
+  },
+  {
+    "index": 106,
+    "key": "ORAS_Story_0445_0106",
+    "original": "まおう",
+    "translation": "The King"
+  },
+  {
+    "index": 107,
+    "key": "ORAS_Story_0445_0107",
+    "original": "バクー",
+    "translation": "Camelot"
+  },
+  {
+    "index": 108,
+    "key": "ORAS_Story_0445_0108",
+    "original": "カイワン",
+    "translation": "Chopchop"
+  },
+  {
+    "index": 109,
+    "key": "ORAS_Story_0445_0109",
+    "original": "ブレロ",
+    "translation": "Nombre"
+  },
+  {
+    "index": 110,
+    "key": "ORAS_Story_0445_0110",
+    "original": "スネーキー",
+    "translation": "Crawly"
+  },
+  {
+    "index": 111,
+    "key": "ORAS_Story_0445_0111",
+    "original": "ぷかぷか",
+    "translation": "Bobble"
+  },
+  {
+    "index": 112,
+    "key": "ORAS_Story_0445_0112",
+    "original": "キング",
+    "translation": "Magi"
+  },
+  {
+    "index": 113,
+    "key": "ORAS_Story_0445_0113",
+    "original": "ミカリン",
+    "translation": "Moony"
+  },
+  {
+    "index": 114,
+    "key": "ORAS_Story_0445_0114",
+    "original": "ペーター",
+    "translation": "Piper"
+  },
+  {
+    "index": 115,
+    "key": "ORAS_Story_0445_0115",
+    "original": "ゴルコ",
+    "translation": "Macherie"
+  },
+  {
+    "index": 116,
+    "key": "ORAS_Story_0445_0116",
+    "original": "ギャラクシー",
+    "translation": "Gyalaxy"
+  },
+  {
+    "index": 117,
+    "key": "ORAS_Story_0445_0117",
+    "original": "ごんきち",
+    "translation": "Louduff"
+  },
+  {
+    "index": 118,
+    "key": "ORAS_Story_0445_0118",
+    "original": "ミャオーネ",
+    "translation": "Mione"
+  },
+  {
+    "index": 119,
+    "key": "ORAS_Story_0445_0119",
+    "original": "ジャイン",
+    "translation": "Slacker"
+  },
+  {
+    "index": 120,
+    "key": "ORAS_Story_0445_0120",
+    "original": "トロピカ",
+    "translation": "Gorflir"
+  },
+  {
+    "index": 121,
+    "key": "ORAS_Story_0445_0121",
+    "original": "キルキル",
+    "translation": "Lia"
+  },
+  {
+    "index": 122,
+    "key": "ORAS_Story_0445_0122",
+    "original": "レシアーン",
+    "translation": "Plumette"
+  },
+  {
+    "index": 123,
+    "key": "ORAS_Story_0445_0123",
+    "original": "ワルべえ",
+    "translation": "Topclops"
+  },
+  {
+    "index": 124,
+    "key": "ORAS_Story_0445_0124",
+    "original": "ヒメ",
+    "translation": "Princess"
+  },
+  {
+    "index": 125,
+    "key": "ORAS_Story_0445_0125",
+    "original": "シャクろう",
+    "translation": "Shargob"
+  },
+  {
+    "index": 126,
+    "key": "ORAS_Story_0445_0126",
+    "original": "ラブリーナ",
+    "translation": "Lovelynn"
+  },
+  {
+    "index": 127,
+    "key": "ORAS_Story_0445_0127",
+    "original": "クロすけ",
+    "translation": "Heracles"
+  },
+  {
+    "index": 128,
+    "key": "ORAS_Story_0445_0128",
+    "original": "まいん",
+    "translation": "Trode"
+  },
+  {
+    "index": 129,
+    "key": "ORAS_Story_0445_0129",
+    "original": "チュラガーン",
+    "translation": "Pinchurlink"
+  },
+  {
+    "index": 130,
+    "key": "ORAS_Story_0445_0130",
+    "original": "エリザベス",
+    "translation": "Elizabeth"
+  },
+  {
+    "index": 131,
+    "key": "ORAS_Story_0445_0131",
+    "original": "ゴルコ",
+    "translation": "Macherie"
+  },
+  {
+    "index": 132,
+    "key": "ORAS_Story_0445_0132",
+    "original": "チルル",
+    "translation": "Ali"
+  },
+  {
+    "index": 133,
+    "key": "ORAS_Story_0445_0133",
+    "original": "チルル",
+    "translation": "Ali"
+  },
+  {
+    "index": 134,
+    "key": "ORAS_Story_0445_0134",
+    "original": "チルル",
+    "translation": "Ali"
+  },
+  {
+    "index": 135,
+    "key": "ORAS_Story_0445_0135",
+    "original": "チルル",
+    "translation": "Ali"
+  },
+  {
+    "index": 136,
+    "key": "ORAS_Story_0445_0136",
+    "original": "チルル",
+    "translation": "Ali"
+  },
+  {
+    "index": 137,
+    "key": "ORAS_Story_0445_0137",
+    "original": "ミロカロス",
+    "translation": "Milotic"
+  }
+]

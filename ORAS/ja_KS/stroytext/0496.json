@@ -1,0 +1,188 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Story_0496_0000",
+    "original": "わたしは\nジムバッジに　こめられた　おもい……\\c\nあなたと　いっしょに　たたかった\nポケモンが　わかるのです\\c\nあなたの　もっている\nジムバッジを　みても　いいですか？",
+    "translation": "わたしは\nジムバッジに　こめられた　想い……\\c\nあなたと　一緒に　戦った\nポケモンが　わかるのです\\c\nあなたの　持っている\nジムバッジを　みても　いいですか？"
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Story_0496_0001",
+    "original": "……わたしが　みなくても\nきちんと　おぼえているのですね",
+    "translation": "……わたしが　みなくても\nきちんと　覚えているのですね"
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Story_0496_0002",
+    "original": "どの　ジムバッジに\nこめられた　おもいを　みましょうか？",
+    "translation": "どの　ジムバッジに\nこめられた　想いを　みましょうか？"
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Story_0496_0003",
+    "original": "あなたが　ストーンバッジを\nてにしたときの　ポケモンは……",
+    "translation": "あなたが　ストーンバッジを\n手にしたときの　ポケモンは……"
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Story_0496_0004",
+    "original": "あなたが　ナックルバッジを\nてにしたときの　ポケモンは……",
+    "translation": "あなたが　ナックルバッジを\n手にしたときの　ポケモンは……"
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Story_0496_0005",
+    "original": "あなたが　ダイナモバッジを\nてにしたときの　ポケモンは……",
+    "translation": "あなたが　ダイナモバッジを\n手にしたときの　ポケモンは……"
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Story_0496_0006",
+    "original": "あなたが　ヒートバッジを\nてにしたときの　ポケモンは……",
+    "translation": "あなたが　ヒートバッジを\n手にしたときの　ポケモンは……"
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Story_0496_0007",
+    "original": "あなたが　バランスバッジを\nてにしたときの　ポケモンは……",
+    "translation": "あなたが　バランスバッジを\n手にしたときの　ポケモンは……"
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Story_0496_0008",
+    "original": "あなたが　フェザーバッジを\nてにしたときの　ポケモンは……",
+    "translation": "あなたが　フェザーバッジを\n手にしたときの　ポケモンは……"
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Story_0496_0009",
+    "original": "あなたが　マインドバッジを\nてにしたときの　ポケモンは……",
+    "translation": "あなたが　マインドバッジを\n手にしたときの　ポケモンは……"
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Story_0496_0010",
+    "original": "あなたが　レインバッジを\nてにしたときの　ポケモンは……",
+    "translation": "あなたが　レインバッジを\n手にしたときの　ポケモンは……"
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Story_0496_0011",
+    "original": "[VAR 0101(0000)]　ですね",
+    "translation": "[VAR 0101(0000)]　ですね"
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Story_0496_0012",
+    "original": "[VAR 0101(0000)]　[VAR 0101(0001)]　ですね",
+    "translation": "[VAR 0101(0000)]　[VAR 0101(0001)]　ですね"
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Story_0496_0013",
+    "original": "[VAR 0101(0000)]　[VAR 0101(0001)]\n[VAR 0101(0002)]　ですね",
+    "translation": "[VAR 0101(0000)]　[VAR 0101(0001)]\n[VAR 0101(0002)]　ですね"
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Story_0496_0014",
+    "original": "[VAR 0101(0000)]　[VAR 0101(0001)]\n[VAR 0101(0002)]　[VAR 0101(0003)]　ですね",
+    "translation": "[VAR 0101(0000)]　[VAR 0101(0001)]\n[VAR 0101(0002)]　[VAR 0101(0003)]　ですね"
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Story_0496_0015",
+    "original": "[VAR 0101(0000)]　[VAR 0101(0001)]\n[VAR 0101(0002)]　[VAR 0101(0003)]\\r\n[VAR 0101(0004)]　ですね",
+    "translation": "[VAR 0101(0000)]　[VAR 0101(0001)]\n[VAR 0101(0002)]　[VAR 0101(0003)]\\r\n[VAR 0101(0004)]　ですね"
+  },
+  {
+    "index": 16,
+    "key": "ORAS_Story_0496_0016",
+    "original": "[VAR 0101(0000)]　[VAR 0101(0001)]\n[VAR 0101(0002)]　[VAR 0101(0003)]\\r\n[VAR 0101(0004)]　[VAR 0101(0005)]　ですね",
+    "translation": "[VAR 0101(0000)]　[VAR 0101(0001)]\n[VAR 0101(0002)]　[VAR 0101(0003)]\\r\n[VAR 0101(0004)]　[VAR 0101(0005)]　ですね"
+  },
+  {
+    "index": 17,
+    "key": "ORAS_Story_0496_0017",
+    "original": "ほかの　ジムバッジも　みましょうか？",
+    "translation": "他の　ジムバッジも　みましょうか？"
+  },
+  {
+    "index": 18,
+    "key": "ORAS_Story_0496_0018",
+    "original": "ストーンバッジ",
+    "translation": "ストーンバッジ"
+  },
+  {
+    "index": 19,
+    "key": "ORAS_Story_0496_0019",
+    "original": "ナックルバッジ",
+    "translation": "ナックルバッジ"
+  },
+  {
+    "index": 20,
+    "key": "ORAS_Story_0496_0020",
+    "original": "ダイナモバッジ",
+    "translation": "ダイナモバッジ"
+  },
+  {
+    "index": 21,
+    "key": "ORAS_Story_0496_0021",
+    "original": "ヒートバッジ",
+    "translation": "ヒートバッジ"
+  },
+  {
+    "index": 22,
+    "key": "ORAS_Story_0496_0022",
+    "original": "バランスバッジ",
+    "translation": "バランスバッジ"
+  },
+  {
+    "index": 23,
+    "key": "ORAS_Story_0496_0023",
+    "original": "フェザーバッジ",
+    "translation": "フェザーバッジ"
+  },
+  {
+    "index": 24,
+    "key": "ORAS_Story_0496_0024",
+    "original": "マインドバッジ",
+    "translation": "マインドバッジ"
+  },
+  {
+    "index": 25,
+    "key": "ORAS_Story_0496_0025",
+    "original": "レインバッジ",
+    "translation": "レインバッジ"
+  },
+  {
+    "index": 26,
+    "key": "ORAS_Story_0496_0026",
+    "original": "やめる",
+    "translation": "やめる"
+  },
+  {
+    "index": 27,
+    "key": "ORAS_Story_0496_0027",
+    "original": "えっ？　その　ジムバッジは\nまだ　もってないでしょ……？",
+    "translation": "えっ？　その　ジムバッジは\nまだ　持ってないでしょ……？"
+  },
+  {
+    "index": 28,
+    "key": "ORAS_Story_0496_0028",
+    "original": "……おさないころ　から　ほとんど\nだれとも　くちを　きかなかった　あねは\\r\nいつしか　もの　の　こえが\\r\nきこえるように　なったのです",
+    "translation": "……幼いころから　ほとんど\n誰とも　口を　利かなかった　姉は\\r\nいつしか　物の　声が\\r\n聞こえるように　なったのです"
+  },
+  {
+    "index": 29,
+    "key": "ORAS_Story_0496_0029",
+    "original": "ぬきあし……　さしあし……\nポケモンには　やさしく　しのびあし",
+    "translation": "抜き足……　差し足……\nポケモンには　優しく　忍び足"
+  },
+  {
+    "index": 30,
+    "key": "ORAS_Story_0496_0030",
+    "original": "くききっ",
+    "translation": "くききっ"
+  }
+]

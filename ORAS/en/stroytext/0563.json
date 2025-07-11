@@ -1,0 +1,193 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Story_0563_0000",
+    "original": "げんき　しとぉや！！\\c\nいきなり　だが　きみぃ！\nチャンピオンを　めざして　みないか！\\c\nぼくは　トレーナー　じゃないけど\nかつ　ために　ばっちり\\r\nアドバイス　できる！",
+    "translation": "Yo, how’s it going?\\c\nListen, my friend! Would you\nlike to become the Champion?\\c\nI’m no Trainer, not me, but I can\nsure give you winning advice."
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Story_0563_0001",
+    "original": "よし　きまった！　いっしょに\nポケモン　チャンピオン　めざそう！\\c\nトレーナーの　もくてき　といえば\nジムバッジを　あつめること　だろう\\r\nだが　ジムリーダーは　てごわい！\\c\nそこで　ぼくの　でばん　というわけだ！\nきみに　ばっちり　アドバイス　するよ！",
+    "translation": "That’s settled, then! We’ll aim for the\nPokémon Championship together!\\c\nIt’s your job as a Trainer to collect\nGym Badges, am I right?\\c\nBut Gym Leaders aren’t pushovers!\\c\nAnd that’s where I come in!\nI’m here to provide expert advice!"
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Story_0563_0002",
+    "original": "ここの　ジムリーダー　ツツジは\nいわタイプの　ポケモンの　つかいて！\\c\nいわタイプは　がんじょう　だけど\nみずタイプや　くさタイプの\\r\nこうげきは　にがて　なんだよ！\\c\nジムリーダーに　かてたら\nまた　ぼくに　はなしかけて　くれよ！\\c\nじゃ　きばってこォー！！",
+    "translation": "Roxanne, the Gym Leader here, is a user of\nRock-type Pokémon.\\c\nThe Rock type is very durable, but it can’t stand\nWater-type and Grass-type moves.\\c\nCome see me afterward if you beat the Gym Leader.\\c\nWell, go for it!"
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Story_0563_0003",
+    "original": "うおォ！　みごとな　しょうり！！\nぼくの　おうえんが　よかったのか！？\\c\nよし！　きみの\nトレーナーカードを　みたまえ！\\c\nさっき　てにいれた　ストーンバッジが\nきちんと　きろく　されている　だろう\\c\nつまり……\\c\nきみは　チャンピオンへの　かいだんを\nいっぽ　のぼったんだ！\\c\nごったましィー！！",
+    "translation": "Whoa! What a breathtaking victory!\nMy cheering must have worked!\\c\nGreat!\nCheck your Trainer Card.\\c\nThe Stone Badge you got should be\nrecorded on it.\\c\nIn other words...\\c\nYou’ve climbed the first step on\nthe stairs to the Championship!\\c\nVery promising!"
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Story_0563_0004",
+    "trash": true
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Story_0563_0005",
+    "trash": true
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Story_0563_0006",
+    "trash": true
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Story_0563_0007",
+    "trash": true
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Story_0563_0008",
+    "trash": true
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Story_0563_0009",
+    "trash": true
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Story_0563_0010",
+    "original": "やはり……\\c\nあなたがた　ならば\nここまで　いらっしゃるんじゃないかって\\r\nそんな　よかんが　してましたわ\\c\nどのような　ポケモンで\nどんなふうに　たたかうのか\\r\nわたくしに　おしえて　くださるかしら？",
+    "translation": "Just as I expected...\\c\nI knew you and your Pokémon\nwould be able to get this far.\\c\nNow, would you kindly demonstrate\nhow you battle with your Pokémon?"
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Story_0563_0011",
+    "trash": true
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Story_0563_0012",
+    "original": "わかりましたわ\\c\nポケモンリーグの　きまりでは\nジムリーダーに　かった　トレーナーに\\r\nこれを　おわたし　することに　なっています\\c\nどうぞ　ポケモンリーグ　こうにんの\nストーンバッジ　うけとって　ください",
+    "translation": "I understand.\\c\nThe Pokémon League’s rules state that Trainers\nreceive this if they defeat a Gym Leader.\\c\nPlease accept the official Pokémon League Stone Badge."
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Story_0563_0013",
+    "original": "[VAR 0100(0000)]は　ツツジから\nストーンバッジを　もらった！",
+    "translation": "[VAR 0100(0000)] received the Stone Badge\nfrom Roxanne."
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Story_0563_0014",
+    "original": "ストーンバッジを　もっていると\nひでんわざの　『いあいぎり』が\\r\nつかえるように　なります\\c\nそれに　だれかから　いただいた\nポケモンも　レベル２０までなら\\r\nいうことを　きいてくれますわ\\c\nそれから……\nこれも　おもちに　なってください",
+    "translation": "The Stone Badge enables Pokémon to use the HM move\nCut outside of battle.\\c\nAll Pokémon up to Level 20, even those you get\nin trades, will also obey you.\\c\nAnd...\nPlease take this with you, too."
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Story_0563_0015",
+    "original": "『がんせきふうじ』は　あいてに　むかって\nいわを　おとすことで　ダメージを　あたえ\\c\nさらには　あいての　すばやさまでも\nさげてしまう　わざ　ですの\\c\nわざマシンを　つかえば　ポケモンに\nいっしゅんで　わざを　おしえられます\\c\nなんどでも　つかうことが　できますから\nぜひ　いろいろ　おためし　くださいね",
+    "translation": "The move Rock Tomb not only\ninflicts damage by dropping rocks,\\r\nit also lowers the target’s Speed.\\c\nIf you use a TM, it instantly teaches\nthe move to a Pokémon.\\c\nYou can use a TM as many times\nas you want, so please try it out!"
+  },
+  {
+    "index": 16,
+    "key": "ORAS_Story_0563_0016",
+    "original": "それだけ　つよいなら\nほかの　ポケモンジムにも\\r\nちょうせん　したら　いかがかしら？\\c\nおおくの　トレーナーと　しょうぶを　することで\nさまざまなこと　まなべる　はずですわ",
+    "translation": "Since you are so strong, you should\nchallenge other Gym Leaders, too.\\c\nBy battling many Trainers, you’ll likely\nlearn many things."
+  },
+  {
+    "index": 17,
+    "key": "ORAS_Story_0563_0017",
+    "original": "カナズミシティ　ポケモンジム",
+    "translation": "Rustboro City Pokémon Gym"
+  },
+  {
+    "index": 18,
+    "key": "ORAS_Story_0563_0018",
+    "original": "カナズミシティ　ポケモンジム\\c\nツツジ　にんてい　トレーナー！\n[VAR 0100(0000)]",
+    "translation": "Rustboro City Pokémon Gym\\c\nRoxanne’s Certified Trainers:\n[VAR 0100(0000)]"
+  },
+  {
+    "index": 19,
+    "key": "ORAS_Story_0563_0019",
+    "original": "あら　こんにちは\\c\nあたらしい　ちょうせんしゃの　かた　ですね",
+    "translation": "Hello.\\c\nYou must be a new challenger."
+  },
+  {
+    "index": 20,
+    "key": "ORAS_Story_0563_0020",
+    "original": "わたくし　カナズミシティ　ポケモンジム\nジムリーダーの　ツツジ　と　もうします",
+    "translation": "I am Roxanne, the Rustboro City Pokémon Gym Leader."
+  },
+  {
+    "index": 21,
+    "key": "ORAS_Story_0563_0021",
+    "original": "トレーナーズ　スクールで　まなんだこと\nしょうぶに　いかしたくて\\r\nジムリーダーに　なりましたの",
+    "translation": "I became a Gym Leader so that I may apply in battle\nall that I’ve learned at the Pokémon Trainers’ School."
+  },
+  {
+    "index": 22,
+    "key": "ORAS_Story_0563_0022",
+    "original": "わたくしに　ポケモンしょうぶで\nしょうり　なさった　あかつきには\\c\nつよき　トレーナーの　あかし　として\nジムバッジを　さしあげます\\r\nぜひ　チャレンジなさって　くださいね",
+    "translation": "If you defeat me in a Pokémon battle, I’ll present you\nwith a Gym Badge as proof of your strength as a Trainer.\\c\nPlease take up the challenge."
+  },
+  {
+    "index": 23,
+    "key": "ORAS_Story_0563_0023",
+    "original": "ちょうせんしゃ　としての　あなたがたと\nおあいできる　ときを　たのしみに　していますわ\\c\nそれでは　ごきげんよう……",
+    "translation": "I look forward to seeing you as a challenger.\\c\nUntil then, farewell."
+  },
+  {
+    "index": 24,
+    "key": "ORAS_Story_0563_0024",
+    "original": "いろいろな　かせきが\nならべられてる！",
+    "translation": "A lot of Fossils are displayed."
+  },
+  {
+    "index": 25,
+    "key": "ORAS_Story_0563_0025",
+    "original": "「けいかぼく」と　プレートに　かかれた\nかせきが　てんじ　されてる！\\c\nきが　かせきに　なったもの　らしい",
+    "translation": "A Fossil is displayed with the description,\n“Petrified wood.”\\c\nTrees can become fossilized..."
+  },
+  {
+    "index": 26,
+    "key": "ORAS_Story_0563_0026",
+    "original": "かせきの　さいくつに　つかう\nどうぐが　ならべられてる！",
+    "translation": "Tools for excavating Fossils are displayed."
+  },
+  {
+    "index": 27,
+    "key": "ORAS_Story_0563_0027",
+    "original": "きれいな　コハクだ！",
+    "translation": "They are beautiful pieces of amber!"
+  },
+  {
+    "index": 28,
+    "key": "ORAS_Story_0563_0028",
+    "original": "「カロスの　いし」と　プレートに　かかれた\nいしが　てんじ　されてる！\\c\nかがやきのどうくつ　という\nばしょで　さいくつ　されたらしい",
+    "translation": "A stone is displayed with the description,\n“A Kalos stone.”\\c\nThe stone was apparently excavated from\na location known as Glittering Cave."
+  },
+  {
+    "index": 29,
+    "key": "ORAS_Story_0563_0029",
+    "original": "チャンピオンに　なられたとのこと\nおめでとうございます\\c\nあなたに　ストーンバッジを\nおわたしした　あのひ　のこと\\r\nときどき　おもいだしますの\\c\nあのときの　しょうぶで　かんじた\nこうようかん……\\c\nいつのひか　また\nおてあわせ　できると　うれしいですわ",
+    "translation": "Congratulations on becoming\nthe Champion.\\c\nI sometimes remember the day\nI handed you the Stone Badge.\\c\nI felt so uplifted from our battle!\nIt would make me happy if we\\r\ncould battle again someday."
+  },
+  {
+    "index": 30,
+    "key": "ORAS_Story_0563_0030",
+    "original": "わたくしの　いしとも　に\nダイゴさんという　かたが\\r\nいるんですが……\\c\nめずらしい　いし　や\nはがねポケモンのことに　なると\\r\nめのいろが　かわると　いうか……\\r\nいきが　あらくなると　いうか……\\c\nいつもの　かれとは　ちがって\nとっても　みりょくてきな\\r\nひょうじょうを　なさるんです",
+    "translation": "I have a friend who shares my keen interest\nin collecting stones. His name’s Steven.\\c\nHe’s known for his serious expression,\nbut when it comes to rare stones or\\r\nSteel-type Pokémon, his eyes light up.\\c\nHe gets animated, and his expression changes,\nshowing an unexpected charming side."
+  },
+  {
+    "index": 31,
+    "key": "ORAS_Story_0563_0031",
+    "original": "カナズミシティ　ポケモンジム\\c\nツツジ　にんてい　トレーナー！\n[VAR 0100(0000)]　ミツル",
+    "translation": "Rustboro City Pokémon Gym\\c\nRoxanne’s Certified Trainers:\n[VAR 0100(0000)], Wally"
+  },
+  {
+    "index": 32,
+    "key": "ORAS_Story_0563_0032",
+    "original": "「ハジツゲ　きんこうの　ちそう」と\nプレートに　かかれた　もけいが　ある！\\c\nハジツゲしゅうへん　には　ホウエンゆうすうの\nかせきそうが　あります　と　せつめいが　ある",
+    "translation": "A model is displayed with the description,\n“A stratum near Fallarbor.\\c\nThere are a few of the Hoenn’s best\nfossiliferous strata around Fallarbor.”"
+  }
+]

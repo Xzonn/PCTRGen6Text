@@ -1,0 +1,98 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Story_0144_0000",
+    "original": "スプレーの　こうかが　きれた！",
+    "translation": "Repel’s effect wore off!"
+  },
+  {
+    "index": 1,
+    "key": "XY_Story_0144_0001",
+    "original": "スプレーの　こうかが　きれた！\nつづけて　つかいますか？",
+    "translation": "Repel’s effect wore off!\nUse another?"
+  },
+  {
+    "index": 2,
+    "key": "XY_Story_0144_0002",
+    "original": "[VAR 0100(0000)]は\n[VAR 0109(0001)]を　つかった！",
+    "translation": "[VAR 0100(0000)] used [VAR 1302(0001)][VAR 0109(0001)]."
+  },
+  {
+    "index": 3,
+    "key": "XY_Story_0144_0003",
+    "original": "[VAR 0109(0000)]が\nメッセージを　じゅしんした！",
+    "translation": "You got a message on your [VAR 0109(0000)]!"
+  },
+  {
+    "index": 4,
+    "key": "XY_Story_0144_0004",
+    "original": "[VAR 0110(0000)]　の\nこうかが　きれた",
+    "translation": "[VAR 0110(0000)]’s effects wore off!"
+  },
+  {
+    "index": 5,
+    "key": "XY_Story_0144_0005",
+    "original": "あれ？　ポケモンは\nいないみたいだ……",
+    "translation": "Huh? But there don’t seem to be any\nPokémon around..."
+  },
+  {
+    "index": 6,
+    "key": "XY_Story_0144_0006",
+    "original": "げんざいの　エネルギー　[VAR 0201(0000)]\nあるいて　エネルギーを　ためよう！",
+    "translation": "Current battery level: [VAR 0201(0000)]\nWalk around to charge the battery!"
+  },
+  {
+    "index": 7,
+    "key": "XY_Story_0144_0007",
+    "original": "ここには　なにも\nいないようだ……",
+    "translation": "There doesn’t seem to be anything here..."
+  },
+  {
+    "index": 8,
+    "key": "XY_Story_0144_0008",
+    "original": "なぜだか\nあまいかおりは　きえてしまった……",
+    "translation": "The sweet scent faded for some reason..."
+  },
+  {
+    "index": 9,
+    "key": "XY_Story_0144_0009",
+    "original": "タイミングが　はやすぎた！",
+    "translation": "No! You reeled it in too fast!"
+  },
+  {
+    "index": 10,
+    "key": "XY_Story_0144_0010",
+    "original": "タイミングが　おそすぎた！",
+    "translation": "No! You reeled it in too slow!"
+  },
+  {
+    "index": 11,
+    "key": "XY_Story_0144_0011",
+    "original": "つれないなぁ……",
+    "translation": "Nothing seems to be biting..."
+  },
+  {
+    "index": 12,
+    "key": "XY_Story_0144_0012",
+    "original": "もうすこし　うしろからなら　つれそう",
+    "translation": "It seems like you might get a bite\nif you move back a bit..."
+  },
+  {
+    "index": 13,
+    "key": "XY_Story_0144_0013",
+    "original": "[VAR 0100(0000)]は\n[VAR 0109(0001)]を　ひらいた！",
+    "translation": "[VAR 0100(0000)] opened\nh[VAR 1100(0000,0202)]iser [VAR 0109(0001)]!"
+  },
+  {
+    "index": 14,
+    "key": "XY_Story_0144_0014",
+    "original": "たんけんの　こころえ　その1\nＸボタンで　メニューが　ひらく！\\c\nたんけんの　こころえ　その2\nレポートを　えらぶと　きろくできる！\\c\nたんけんの　こころえ　その3\nボールを　なげて　ポケモン　ほかく！\\c\nたんけんの　こころえ　その4\nほかくのときは　よわらせると　いい！\\c\nたんけんの　こころえ　その5\nポケモンは　たたかわせて　そだてる！\\c\nたんけんの　こころえ　その6\nポケモンセンターで　かいふく！\\c\nたんけんの　こころえ　その7\nどうぐは　おおめに　かっておく！！\\c\nたんけんの　こころえ　その8\nいろんな　ひとに　はなしかける！\\c\nたんけんの　こころえ　その9\nまよったら　タウンマップを　みる！\\c\nたんけんの　こころえ　その10\nポケモンとの　たびを　たのしむ！",
+    "translation": "Adventure Rule No. 1\nOpen the menu with the X Button!\\c\nAdventure Rule No. 2\nRecord your progress with SAVE!\\c\nAdventure Rule No. 3\nThrow Poké Balls to catch Pokémon!\\c\nAdventure Rule No. 4\nWeaken Pokémon you want to catch!\\c\nAdventure Rule No. 5\nUse battles to help your Pokémon grow!\\c\nAdventure Rule No. 6\nHeal your Pokémon at Pokémon Centers!\\c\nAdventure Rule No. 7\nBuy more items than you think you need!\\c\nAdventure Rule No. 8\nTalk to everyone you meet for information!\\c\nAdventure Rule No. 9\nWhen you get lost, check your Town Map!\\c\nAdventure Rule No. 10\nEnjoy your journey with your Pokémon!"
+  },
+  {
+    "index": 15,
+    "key": "XY_Story_0144_0015",
+    "original": "[VAR 0110(0000)]　の\nこうかが　きれた\\c",
+    "translation": "[VAR 0110(0000)]’s effects wore off!\\c"
+  }
+]

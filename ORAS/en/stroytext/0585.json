@@ -1,0 +1,872 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Story_0585_0000",
+    "trash": true
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Story_0585_0001",
+    "original": "おじさん　おねがい　だから！",
+    "translation": "Uncle, I’m begging you!"
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Story_0585_0002",
+    "original": "じぶんが　どれくらい　つよくなったか\nこのジムで　ためして　みたいんです！",
+    "translation": "I want to challenge this Gym to see\nhow much stronger I’ve become!"
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Story_0585_0003",
+    "original": "ね　ね　いいでしょう！？",
+    "translation": "Please! You’ll let me, won’t you?"
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Story_0585_0004",
+    "original": "まあまあ　ミツルくん！",
+    "translation": "Now hold on, Wally..."
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Story_0585_0005",
+    "original": "たしかに　ポケモンと　いっしょに\nくらすように　なってから\\r\nきみは　ずいぶん　げんきに　なった！\\c\nだからって　いきなり　ポケモンジムに\nちょうせん　なんて　むり　してないかい？",
+    "translation": "It’s certainly true that you’ve grown quite\na lot stronger alongside your Pokémon.\\c\nBut don’t you think that jumping right into\nchallenging a Gym might be pushing it?"
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Story_0585_0006",
+    "original": "むり　なんか　してません\\c\nぼくと　ラルトスが　ちからを　あわせれば\nだれにだって　かてる　はずです！",
+    "translation": "I’m not pushing it!\\c\nIf it’s me and my Ralts,\nwe can beat anyone!"
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Story_0585_0007",
+    "original": "あっ！　[VAR 0100(0000)]さん！",
+    "translation": "Ah! [VAR 0100(0000)]!"
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Story_0585_0008",
+    "original": "ぼく　あれから　つよくなったんだ！\nラルトスと　いっしょに！",
+    "translation": "Ralts and I have gotten a lot stronger\nsince we first met. Growing together!"
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Story_0585_0009",
+    "original": "それを　[VAR 0100(0000)]さんにも\nおじさんにも　わかって　もらいたいんです！",
+    "translation": "I want to prove that to you\nand my uncle both, [VAR 0100(0000)]."
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Story_0585_0010",
+    "original": "[VAR 0100(0000)]さん　おねがいです！\nぼくと　ポケモンしょうぶ　してください",
+    "translation": "Please...help me once more...\\c\nAnd have a battle with me!"
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Story_0585_0011",
+    "original": "[VAR 0100(0000)]さんが\nぼくと　しょうぶ　してくれないと……\\c\nおじさんに　ぼくが　つよくなったこと\nわかって　もらえないよ……",
+    "translation": "But if you won’t battle against\nme, [VAR 0100(0000)]...\\c\nI don’t think my uncle will believe\nthat I’ve really gotten stronger."
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Story_0585_0012",
+    "original": "きみ……\n[VAR 0100(0000)]くんと　いったかね？",
+    "translation": "Young man...\nYour name is [VAR 0100(0000)], isn’t it?"
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Story_0585_0013",
+    "original": "きみ……\n[VAR 0100(0000)]ちゃんと　いったかね？",
+    "translation": "Young lady...\nYour name is [VAR 0100(0000)], isn’t it?"
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Story_0585_0014",
+    "original": "わるいけど　ミツルくんと\nしょうぶ　してあげて　くれないかな？\\c\nこのままだと　なにを　いっても\nきいて　もらえそうに　ないよ……",
+    "translation": "I do apologize for asking, but do you think\nyou could battle Wally just this once?\\r\nFor his own sake?\\c\nIt doesn’t seem like he’ll listen to reason\nthe way he is now..."
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Story_0585_0015",
+    "original": "[VAR 0100(0000)]さん　おねがいです！\nぼくと　しょうぶ　してください",
+    "translation": "[VAR 0100(0000)], please!\nBattle with me!"
+  },
+  {
+    "index": 16,
+    "key": "ORAS_Story_0585_0016",
+    "original": "ありがとう　[VAR 0100(0000)]さん\\c\nそれでは……　いきますね！",
+    "translation": "Thank you, [VAR 0100(0000)].\\c\nOK. Here we go!"
+  },
+  {
+    "index": 17,
+    "key": "ORAS_Story_0585_0017",
+    "original": "……ぜったい　かとうね！\nラルトス！",
+    "translation": "We’re going to win this, Ralts!\nWe have to!"
+  },
+  {
+    "index": 18,
+    "key": "ORAS_Story_0585_0018",
+    "trash": true
+  },
+  {
+    "index": 19,
+    "key": "ORAS_Story_0585_0019",
+    "original": "おじさん……\nぼく　シダケに　もどります",
+    "translation": "Uncle...\nI’ll go back to Verdanturf..."
+  },
+  {
+    "index": 20,
+    "key": "ORAS_Story_0585_0020",
+    "original": "[VAR 0100(0000)]さん　ありがとう\nやっぱり　トレーナーって　すごいんですね",
+    "translation": "[VAR 0100(0000)], thank you...\nBeing a Trainer is tough, isn’t it?"
+  },
+  {
+    "index": 21,
+    "key": "ORAS_Story_0585_0021",
+    "original": "ただ　ポケモンと　いっしょに\nたたかう　だけじゃ　ダメなんだ……\\c\nほんとうの　いみで\nトレーナーには　なれないんだ……",
+    "translation": "It’s not enough just to battle\nwith your Pokémon.\\c\nI can’t become a true Trainer\nlike that... Not really..."
+  },
+  {
+    "index": 22,
+    "key": "ORAS_Story_0585_0022",
+    "original": "ミツルくん\nそんなに　しょげることは　ないよ\\c\nこれから　もっともっと\nつよくなれば　いいじゃないか！",
+    "translation": "Wally, there’s no need to\nget so down on yourself.\\c\nWhy, what’s keeping you\nfrom becoming stronger?\\c\nNothing is! All you need\nto do is keep growing."
+  },
+  {
+    "index": 23,
+    "key": "ORAS_Story_0585_0023",
+    "original": "……　……　……",
+    "translation": "..."
+  },
+  {
+    "index": 24,
+    "key": "ORAS_Story_0585_0024",
+    "original": "さあ　うちに　かえろう\nみんな　まってるよ",
+    "translation": "Come on, let’s go home.\nEveryone’s waiting for you."
+  },
+  {
+    "index": 25,
+    "key": "ORAS_Story_0585_0025",
+    "original": "……　……　……はい",
+    "translation": "...Yes, Uncle."
+  },
+  {
+    "index": 26,
+    "key": "ORAS_Story_0585_0026",
+    "original": "[VAR 0100(0000)]さん",
+    "translation": "[VAR 0100(0000)]..."
+  },
+  {
+    "index": 27,
+    "key": "ORAS_Story_0585_0027",
+    "original": "ぼく……\nきっと　もっと……\\c\nずっと　ずーっと　つよくなります",
+    "translation": "I...\nI’m definitely...\\c\nI’m going to get stronger.\nMuch, much stronger!"
+  },
+  {
+    "index": 28,
+    "key": "ORAS_Story_0585_0028",
+    "original": "たった　いちどの　ポケモンしょうぶ　で\nじぶんの　げんかい　ラルトスの　げんかい……\\r\nいろんなこと　わかりはじめた　きがするから……",
+    "translation": "I feel like I learned a lot from just\none Pokémon battle with you...\\r\nAbout my own limits...and Ralts’s..."
+  },
+  {
+    "index": 29,
+    "key": "ORAS_Story_0585_0029",
+    "original": "あの……　それで　その……\\c\n[VAR 0100(0000)]さん\nできたら　あなたの　ことを",
+    "translation": "So...um... That’s why...\\c\n[VAR 0100(0000)]...\nIf it’s all right... Could I..."
+  },
+  {
+    "index": 30,
+    "key": "ORAS_Story_0585_0030",
+    "original": "ぼくの　ライ……",
+    "translation": "Could I call you...my r-riv—"
+  },
+  {
+    "index": 31,
+    "key": "ORAS_Story_0585_0031",
+    "original": "……あっ　いやっ\nごっ　ごめんなさい！\\c\nなんでも　ないです！\nいまのは　わすれてください！",
+    "translation": "Ah, never mind!\nS-sorry!\\c\nIt was nothing!\nPlease forget about it!"
+  },
+  {
+    "index": 32,
+    "key": "ORAS_Story_0585_0032",
+    "original": "さ　さようならっ！",
+    "translation": "Guh...good-bye!"
+  },
+  {
+    "index": 33,
+    "key": "ORAS_Story_0585_0033",
+    "original": "なるほど　ミツルくんが　ポケモンを\nつかまえるのを　みまもって　くれたのは\\c\n[VAR 0100(0000)]くん！\nきみ　だったんだね",
+    "translation": "It just dawned on me that you must be\nthe young man who kept an eye out for\\r\nWally when he caught his Pokémon."
+  },
+  {
+    "index": 34,
+    "key": "ORAS_Story_0585_0034",
+    "original": "なるほど　ミツルくんが　ポケモンを\nつかまえるのを　みまもって　くれたのは\\c\n[VAR 0100(0000)]ちゃん！\nきみ　だったんだね",
+    "translation": "It just dawned on me that you must be\nthe young lady who kept an eye out for\\r\nWally when he caught his Pokémon."
+  },
+  {
+    "index": 35,
+    "key": "ORAS_Story_0585_0035",
+    "original": "ミツルくんが　あれだけ\nまえむきに　なれたのも　きみの　おかげだよ\\r\nありがとう",
+    "translation": "So it’s you we have to thank for Wally\nbecoming so positive about the future.\\c\nThank you."
+  },
+  {
+    "index": 36,
+    "key": "ORAS_Story_0585_0036",
+    "original": "……そうだ！\\c\nおれいと　いっては　なんだけれど\nこれを　さしあげよう",
+    "translation": "...Ah, here! Take this.\\c\nI want you to have it,\nas a bit of a thank-you."
+  },
+  {
+    "index": 37,
+    "key": "ORAS_Story_0585_0037",
+    "original": "きみの　ゆくてを　おおいわが　ふさいでも\n『いわくだき』を　つかえば\\r\nくだいて　しまえる　はずだよ",
+    "translation": "Even if there are obstacles in your path,\nI think you’ll be able to break through them.\\r\nEspecially if you use Rock Smash there!"
+  },
+  {
+    "index": 38,
+    "key": "ORAS_Story_0585_0038",
+    "original": "……それでは　このへんで\\c\nじかんが　できたら　シダケタウンにある\nわがやへ　あそびに　きてくれると　うれしいな\\r\nミツルくん　きっと　よろこぶから\\c\nではね",
+    "translation": "We should head back now, but...\\c\nIf you ever have the time, I’d love it if\nyou’d stop by our home in Verdanturf.\\r\nI’m sure Wally would enjoy it, too.\\c\nWe’ll look forward to seeing you!"
+  },
+  {
+    "index": 39,
+    "key": "ORAS_Story_0585_0039",
+    "trash": true
+  },
+  {
+    "index": 40,
+    "key": "ORAS_Story_0585_0040",
+    "trash": true
+  },
+  {
+    "index": 41,
+    "key": "ORAS_Story_0585_0041",
+    "trash": true
+  },
+  {
+    "index": 42,
+    "key": "ORAS_Story_0585_0042",
+    "trash": true
+  },
+  {
+    "index": 43,
+    "key": "ORAS_Story_0585_0043",
+    "original": "ポケモンしょうぶを　するのも　いいけど\\c\nもしも　じぶんの　ポケモンが\nたたかいで　きずついたり　したなら\\r\nやさしく　いたわって　あげなきゃね！",
+    "translation": "You know, it’s cool to have\nPokémon battles and stuff...\\c\nBut if your Pokémon gets hurt,\nyou have to nurse it back to health."
+  },
+  {
+    "index": 44,
+    "key": "ORAS_Story_0585_0044",
+    "original": "この　まちは　とうざい　なんぼく　に\nみちが　つうじて　いるから\\r\nいろんな　ひとが　やってきます！",
+    "translation": "The roads of this town stretch north\nand south, and east and west.\\c\nBecause of that, we get all sorts of\npeople coming through."
+  },
+  {
+    "index": 45,
+    "key": "ORAS_Story_0585_0045",
+    "original": "あなた　サイクルショップ　には\nもう　いってみた？\\c\nあそこの　ごしゅじんの　カゼノさんは\nすごく　きまえが　いいのよね！",
+    "translation": "Have you been to Rydel’s Cycles yet?\\c\nRydel, the owner, is a very generous man."
+  },
+  {
+    "index": 46,
+    "key": "ORAS_Story_0585_0046",
+    "original": "じてんしゃに　のっていても\nやせいの　ポケモンは　とびだしてくるよ！",
+    "translation": "Even if you’re riding a Bike,\nwild Pokémon could jump you."
+  },
+  {
+    "index": 47,
+    "key": "ORAS_Story_0585_0047",
+    "original": "ここは　キンセツシティ\nあかるく　かがやく　たのしい　まち\\c\n↑　キンセツシティジム\n→↑　サイクルショップ　カゼノ",
+    "translation": "Mauville City\nThe bright and shiny city of fun!\\c\n↑Mauville City Gym\n→↑Rydel’s Cycles"
+  },
+  {
+    "index": 48,
+    "key": "ORAS_Story_0585_0048",
+    "original": "キンセツシティ　ポケモンジム\nリーダー　テッセン\\r\nあっかるい　でんげき　オヤジ！",
+    "translation": "Mauville City Pokémon Gym\nLeader: Wattson\\r\nThe cheerfully electrifying man!"
+  },
+  {
+    "index": 49,
+    "key": "ORAS_Story_0585_0049",
+    "original": "じゃりみち　はしれば　こころも　はずむ！\n「サイクルショップ　カゼノ」",
+    "translation": "“Ride in Gravel and Shake Up Your Soul!”\nRydel’s Cycles"
+  },
+  {
+    "index": 50,
+    "key": "ORAS_Story_0585_0050",
+    "trash": true
+  },
+  {
+    "index": 51,
+    "key": "ORAS_Story_0585_0051",
+    "original": "ねえ　きみ\nテレビナビって　チェック　してるかい？\\c\nさいきんに　なって　おもしろい\nばんぐみが　きゅうに　ふえたんだぜ！",
+    "translation": "Hi, do you check out BuzzNav at all?\\c\nThey’ve added a bunch of cool new\nshows recently."
+  },
+  {
+    "index": 52,
+    "key": "ORAS_Story_0585_0052",
+    "original": "いいよね　テレビナビって！\\c\nいきなり　ともだちの　ことが\nしょうかい　されたり\\c\nしらない　うちに　じぶんが\nばんぐみに　でていたり　するんだよ",
+    "translation": "BuzzNav is so cool. I’ve seen my friends\non BuzzNav just out of the blue.\\c\nSometimes, they even put you on\na program without telling you."
+  },
+  {
+    "index": 53,
+    "key": "ORAS_Story_0585_0053",
+    "original": "いつか　ぼくも\nばんぐみに　でたいなー\\c\nきみも　こまめに　チェックを　してみなよ！",
+    "translation": "Someday I want to be on a BuzzNav program.\nAnyway, check out BuzzNav often!"
+  },
+  {
+    "index": 54,
+    "key": "ORAS_Story_0585_0054",
+    "original": "やあ！\nテレビナビ　ちゃんと　チェック　してる？",
+    "translation": "Hi, have you been checking out BuzzNav?"
+  },
+  {
+    "index": 55,
+    "key": "ORAS_Story_0585_0055",
+    "original": "つぎの　もくてきち―――\\c\nどこだっけ？",
+    "translation": "Where are we supposed to be, um...\\c\nWhere are we going, again?"
+  },
+  {
+    "index": 56,
+    "key": "ORAS_Story_0585_0056",
+    "original": "えんとつやま　だよ！\\c\nボケっと　してると\nまた　ホムラたいちょうに　ドヤされるぞ！",
+    "translation": "It’s Mt. Chimney!\\c\nStay spaced out, and you’ll get scolded\nby Maxie!"
+  },
+  {
+    "index": 57,
+    "key": "ORAS_Story_0585_0057",
+    "original": "えんとつやま……\\c\n１１２ばんどうろ　を　ぬけるとなると\nちょっと　あるくなあ……\\r\nおやつ　かってくれば　よかったよ……",
+    "translation": "Mt. Chimney...\\c\nIt’ll be a long walk going along Route 112\nto get there.\\r\nI wish I’d brought some snacks..."
+  },
+  {
+    "index": 58,
+    "key": "ORAS_Story_0585_0058",
+    "original": "つぎの　もくてきち―――\\c\nどこだっけ？",
+    "translation": "Where are we supposed to be, um...\\c\nWhere are we going, again?"
+  },
+  {
+    "index": 59,
+    "key": "ORAS_Story_0585_0059",
+    "original": "えんとつやま　だよ！\\c\nボケっと　してると\nまた　ウシオたいちょうに　ドヤされるぞ！",
+    "translation": "It’s Mt. Chimney!\\c\nStay spaced out, and you’ll get scolded\nby Archie!"
+  },
+  {
+    "index": 60,
+    "key": "ORAS_Story_0585_0060",
+    "original": "えんとつやま……\\c\n１１２ばんどうろ　を　ぬけるとなると\nちょっと　きょり　あるなあ……\\c\nおなか　すきそうだから\nおべんとう　かって　いこうかなあ……",
+    "translation": "Mt. Chimney...\\c\nIt’ll be a long walk going along Route 112\nto get there.\\r\nI wonder if I should buy lunch first..."
+  },
+  {
+    "index": 61,
+    "key": "ORAS_Story_0585_0061",
+    "trash": true
+  },
+  {
+    "index": 62,
+    "key": "ORAS_Story_0585_0062",
+    "trash": true
+  },
+  {
+    "index": 63,
+    "key": "ORAS_Story_0585_0063",
+    "trash": true
+  },
+  {
+    "index": 64,
+    "key": "ORAS_Story_0585_0064",
+    "trash": true
+  },
+  {
+    "index": 65,
+    "key": "ORAS_Story_0585_0065",
+    "original": "あら　いらっしゃい！\\c\nここは　かがみだけを　トクベツに\nとりあつかう　せんもんてん　なのよー\\c\nって　いっても\nダンナが　あつめた　よくわかんないモノの\\r\nてんじを　しているだけで\\r\nうりものは　ないに　ひとしいのよね……\\c\nたとえば　ここにある　このかがみは\nトルネロス\\r\nボルトロス\\r\nランドロス……\\r\nって　ポケモンに　つかうための\\r\nかがみ　なんですって\\c\nうーん……　ホントかしらねー？",
+    "translation": "Hi there. Welcome!\nThis is a specialty mirror store.\\c\nBasically, we deal in mirrors\nand mirrors alone.\\c\nWe only exhibit and sell\nmirrors my husband collects\\r\nfrom who knows where.\\r\nSo we don’t have very many for sale.\\c\nThis mirror, by the way, is said to be\nused with Tornadus, Thundurus,\\r\nand Landorus.\\c\nI have no idea if that’s true."
+  },
+  {
+    "index": 66,
+    "key": "ORAS_Story_0585_0066",
+    "original": "あら　いらっしゃい！\\c\n……もしかして\nアナタが　つれてる　そのポケモン……\\r\n[VAR 0101(0000)]　かしら？\\c\nすごい　すごーい！！\\c\nこの　かがみ……\nうつしかがみ　って　いうらしいんだけど\\r\n[VAR 0101(0000)]　のための\\r\nかがみ　なんですって！\\c\nあげるから　よかったら　つかってみて！\n……ウチの　しゅじんには　ナイショよ？",
+    "translation": "Hi, there. Welcome!\\c\nWait a sec! Don’t tell me that you are with\n[VAR 0101(0000)]!\\c\nOh, my! That’s awesome!\\c\nThis mirror is called Reveal Glass\nand it’s said to be for\\r\n[VAR 0101(0000)]!\\c\nYou can have it. Feel free to use it!\nBut don’t tell my husband about it, okay?"
+  },
+  {
+    "index": 67,
+    "key": "ORAS_Story_0585_0067",
+    "original": "アナタに　あげた　かがみ\nもう　ためしてみた？\\c\nダンナには　わるいけど\nどんな　どうぐも　やっぱり　つかってこそよね！\\c\nウフフ……\nがんばってね　トレーナーさん！",
+    "translation": "Have you tried the\nmirror I gave you yet?\\c\nI feel a bit bad for my husband, but items\nare useless unless you use them, right?\\c\nTee hee!\nTrainer, I’m cheering for you!"
+  },
+  {
+    "index": 68,
+    "key": "ORAS_Story_0585_0068",
+    "original": "あら　いらっしゃい　よくきたわね\\c\nここは　リフレクソロジー……\nというか　マッサージ　するところなの\\r\nポケモンのね\\c\nおきゃくさんの　[VAR 0101(0000)]\nマッサージ していく？",
+    "translation": "Welcome, young one.\nHave you ever heard of “reflexology”?\\c\nThis is where Pokémon can receive\na massage treatment.\\c\nWould you like me to give\nyour [VAR 0101(0000)] a treatment?"
+  },
+  {
+    "index": 69,
+    "key": "ORAS_Story_0585_0069",
+    "original": "あらそう　やめとくのね\nきがむいたら　また　いらっしゃいな",
+    "translation": "Sure enough.\nIf you change your mind, I’ll be here!"
+  },
+  {
+    "index": 70,
+    "key": "ORAS_Story_0585_0070",
+    "original": "はいはい　わかったわ\nじゃあ　ひとつ　もみもみ　しちゃおうかな",
+    "translation": "OK, then!\nGuess I’ll get started on that massage!"
+  },
+  {
+    "index": 71,
+    "key": "ORAS_Story_0585_0071",
+    "trash": true
+  },
+  {
+    "index": 72,
+    "key": "ORAS_Story_0585_0072",
+    "original": "はいはーい　おわったわよ！\\c\nこのコ　とても　なついたようね\nいまの　マッサージで　あなたに",
+    "translation": "That’s it. I’m all done here!\\c\nThe massage made your Pokémon\nmuch more friendly toward you, it seems!"
+  },
+  {
+    "index": 73,
+    "key": "ORAS_Story_0585_0073",
+    "original": "はいはーい　おわったわよ！\\c\nこのコ　なかなか　なついたようね\nいまの　マッサージで　あなたに",
+    "translation": "That’s it. I’m all done here!\\c\nThe massage made your Pokémon\nsomewhat more friendly toward you, it seems!"
+  },
+  {
+    "index": 74,
+    "key": "ORAS_Story_0585_0074",
+    "original": "はいはーい　おわったわよ！\\c\nこのコ　ちょっと　なついたようね\nいまの　マッサージで　あなたに",
+    "translation": "That’s it. I’m all done here!\\c\nThe massage made your Pokémon\na little bit more friendly toward you, it seems!"
+  },
+  {
+    "index": 75,
+    "key": "ORAS_Story_0585_0075",
+    "original": "……あら？\nさっきの　おきゃくさん\\c\nウチの　マッサージってば\nとても　エネルギー　つかう　からさ\\c\n１にち　１かいが　げんかい　なの\nあたしの　からだが……ね\\c\nもっと　マッサージ　うけたいなら\nまた　あした　きてちょうだいな！",
+    "translation": "Oh, it’s you again.\\c\nThat massage I provided used\na lot of my energy, you see.\\r\nI can only do that once a day...\\c\nIf you’d like another massage for your\nPokémon, come back tomorrow!"
+  },
+  {
+    "index": 76,
+    "key": "ORAS_Story_0585_0076",
+    "trash": true
+  },
+  {
+    "index": 77,
+    "key": "ORAS_Story_0585_0077",
+    "trash": true
+  },
+  {
+    "index": 78,
+    "key": "ORAS_Story_0585_0078",
+    "original": "ワンランクうえを　めざす　ポケモンへ\n「リボンショップ　タカスギ」",
+    "translation": "“For Pokémon That Aim for a Higher Rank”\nRitzy Ribbon Retail"
+  },
+  {
+    "index": 79,
+    "key": "ORAS_Story_0585_0079",
+    "original": "こころを　こめた　モミモミ　リフレ\n「ポケモンリフレ アンマ・アンマ」",
+    "translation": "“Massage for Body and Spirit”\nPokémon Reflexology Services"
+  },
+  {
+    "index": 80,
+    "key": "ORAS_Story_0585_0080",
+    "original": "マイルを　ためて　スマイルに！\n「ポケマイル　センター」",
+    "translation": "“Collect Miles and Turn Them into Smiles”\nPokéMileage Center"
+  },
+  {
+    "index": 81,
+    "key": "ORAS_Story_0585_0081",
+    "original": "かがみの　ことなら　オマカセ\n「ミラーショップ　なるしす」",
+    "translation": "“We See Eye to Eye”\nNarcissus Mirror Shop"
+  },
+  {
+    "index": 82,
+    "key": "ORAS_Story_0585_0082",
+    "original": "ながらくの　ごあいこ　ありがとうございました\n「キンセツゲームコーナー」　てんしゅ",
+    "translation": "“Thank you for your support over the years. Good game!”\nMauville Game Corner Owner"
+  },
+  {
+    "index": 83,
+    "key": "ORAS_Story_0585_0083",
+    "original": "あなたと　コーヒーと　おんがくと\n「じゅんきっさ　うたごえ」",
+    "translation": "“A Mellow Blend of Coffee & Music”\nCrooner’s Café"
+  },
+  {
+    "index": 84,
+    "key": "ORAS_Story_0585_0084",
+    "original": "バトルけんてい　かいさいちゅう！！\n「トライアルハウス　ホウエン」",
+    "translation": "“Test Your Battle Mettle!”\nBattle Institute Hoenn"
+  },
+  {
+    "index": 85,
+    "key": "ORAS_Story_0585_0085",
+    "original": "ふだんの　バトルに　あきたら　コチラ\n「バトルサービス　さかさ」",
+    "translation": "“Same Old Battles Got You Down? Turn It Up!”\nInverse Battle Stop"
+  },
+  {
+    "index": 86,
+    "key": "ORAS_Story_0585_0086",
+    "original": "いつでも　レッスンせい　ぼしゅうちゅう\n「わざおしえスタジオ　アルティメット」",
+    "translation": "“Open to Anyone Anytime”\nUltimate Move Studio"
+  },
+  {
+    "index": 87,
+    "key": "ORAS_Story_0585_0087",
+    "original": "ただいま　もんかせい　ぼしゅうちゅう\n「わざおしえどうじょう　チカイ」",
+    "translation": "“Looking for Apprentices”\nPledge Move Dojo"
+  },
+  {
+    "index": 88,
+    "key": "ORAS_Story_0585_0088",
+    "original": "ぜっさん　じゅくせい　ぼしゅうちゅう！\n「わざおしえじゅく　うたとつるぎ」",
+    "translation": "“Students Wanted”\nSong and Sword Move Academy"
+  },
+  {
+    "index": 89,
+    "key": "ORAS_Story_0585_0089",
+    "original": "ホウエン　ゆいいつの　ほうそうきょく\n「テレビ　キンセツ」",
+    "translation": "“Hoenn’s One and Only TV Network”\nTV Mauville"
+  },
+  {
+    "index": 90,
+    "key": "ORAS_Story_0585_0090",
+    "original": "またの　なは　バトルフードコート\n「キンセツ　キッチン」",
+    "translation": "“Known as the Battle Food Court”\nMauville Food Court"
+  },
+  {
+    "index": 91,
+    "key": "ORAS_Story_0585_0091",
+    "original": "むかし　ここで　あきない　してたんだが\nいろいろあって　みせを　たたんでねえ\\c\nそのころの　けいひんが　あまってるんだが\nよかったら　もらって　やってくれんか",
+    "translation": "I used to run a business here, but I had to\nclose it for reasons you don’t need to know.\\c\nAnyway, I still have some prizes left.\nDo you think you can take care of them?"
+  },
+  {
+    "index": 92,
+    "key": "ORAS_Story_0585_0092",
+    "original": "……おお　ありがとうよ\nそいつらも　よろこんで　くれる",
+    "translation": "Thank you, thank you!\nI can tell they are happy, too!"
+  },
+  {
+    "index": 93,
+    "key": "ORAS_Story_0585_0093",
+    "original": "……そうか　いらんかね\nすまんかったな　それでは",
+    "translation": "No? Oh, OK.\nSorry to have bothered you."
+  },
+  {
+    "index": 94,
+    "key": "ORAS_Story_0585_0094",
+    "original": "……いつも　おきゃくが　おしよせて\nちまなこに　なって　あそんでたんだがなあ\\c\nこれも　じだい　という　やつかねえ",
+    "translation": "People used to come to my place and\nplay games like crazy. Good times.\\c\nSigh...\nTimes change."
+  },
+  {
+    "index": 95,
+    "key": "ORAS_Story_0585_0095",
+    "original": "リボンショップ　タカスギへ　ようこそ\nほんじつは　どちらに　いたしましょう？",
+    "translation": "Welcome to Ritzy Ribbon Retail.\nWhat would you like today?"
+  },
+  {
+    "index": 96,
+    "key": "ORAS_Story_0585_0096",
+    "original": "あら　ゴージャスリボン　ですね？\nさすが　おめが　たかいですわ\\c\nそちらは　おもとめ　やすい　かかくで\nよく　でてる　しょうひん　なんですよ\\c\nこちら　おかいけいの　ほうが\n10000円に　なります",
+    "translation": "Oh, you’d like a Gorgeous Ribbon?\nYou have good eyes.\\c\nIt’s actually a popular item\nat a very reasonable price.\\c\nThat’ll be $10,000."
+  },
+  {
+    "index": 97,
+    "key": "ORAS_Story_0585_0097",
+    "original": "あら　ロイヤルリボン　ですね？\nさすが　おめが　たかいですわ\\c\nそちらは　デザインと　おねだんの\nバランスが　じまんの　しょうひん　なんです\\c\nこちら　おかいけいの　ほうが\n100000円に　なります",
+    "translation": "You’d like a Royal Ribbon?\nYou have good eyes.\\c\nWe are proud to be able to price it\nexactly according to its value.\\c\nThat will be $100,000, please."
+  },
+  {
+    "index": 98,
+    "key": "ORAS_Story_0585_0098",
+    "original": "あら　ゴージャスロイヤルリボン　ですね？\nさすが　おめが　たかいですわ\\c\nそちらは　リボンのほんば　シンオウちほうの\nにんげんこくほう　リボンしょくにんが\\r\nてづくりした　ワン＆オンリーな\\r\nげんてい　しょうひん　なんです\\c\nこちら　おかいけいの　ほうが\n999999円に　なります",
+    "translation": "You’d like a Gorgeous Royal Ribbon?\nYou have good eyes.\\c\nIt’s handmade by a\nliving national treasure\\r\nfrom the Sinnoh region,\\r\nand it is one of a kind.\\c\nThat will be $999,999, please."
+  },
+  {
+    "index": 99,
+    "key": "ORAS_Story_0585_0099",
+    "trash": true
+  },
+  {
+    "index": 100,
+    "key": "ORAS_Story_0585_0100",
+    "original": "あら　おきゃくさまの　ポケモンちゃん\nそのリボンを　おめしに　なってますわ",
+    "translation": "Oh, your Pokémon is already\nwearing this Ribbon."
+  },
+  {
+    "index": 101,
+    "key": "ORAS_Story_0585_0101",
+    "original": "しつれい　ですけれど\nおてもちの　ほうが……",
+    "translation": "I’m afraid you don’t seem\nto have sufficient funds."
+  },
+  {
+    "index": 102,
+    "key": "ORAS_Story_0585_0102",
+    "original": "おかいあげ　ありがとう　ございます\nまたの　ごらいてん　おまちして　おりますわ",
+    "translation": "Thank you so much for your purchase!"
+  },
+  {
+    "index": 103,
+    "key": "ORAS_Story_0585_0103",
+    "original": "[VAR 0100(0000)]は　[VAR 0102(0001)]に\nリボンを　つけて　あげた！",
+    "translation": "[VAR 0100(0000)] put the Ribbon\non h[VAR 1100(00FF,0202)]iser [VAR 0102(0001)]!"
+  },
+  {
+    "index": 104,
+    "key": "ORAS_Story_0585_0104",
+    "original": "またの　ごらいてんを\nおまちして　おりますわ",
+    "translation": "We are looking forward to your next visit."
+  },
+  {
+    "index": 105,
+    "key": "ORAS_Story_0585_0105",
+    "original": "はらう",
+    "translation": "Pay"
+  },
+  {
+    "index": 106,
+    "key": "ORAS_Story_0585_0106",
+    "original": "やめる",
+    "translation": "No thanks"
+  },
+  {
+    "index": 107,
+    "key": "ORAS_Story_0585_0107",
+    "original": "ゴージャスリボン",
+    "translation": "Gorgeous Ribbon"
+  },
+  {
+    "index": 108,
+    "key": "ORAS_Story_0585_0108",
+    "original": "ロイヤルリボン",
+    "translation": "Royal Ribbon"
+  },
+  {
+    "index": 109,
+    "key": "ORAS_Story_0585_0109",
+    "original": "ゴージャスロイヤルリボン",
+    "translation": "Gorgeous Royal Ribbon"
+  },
+  {
+    "index": 110,
+    "key": "ORAS_Story_0585_0110",
+    "original": "いりません",
+    "translation": "No, thank you."
+  },
+  {
+    "index": 111,
+    "key": "ORAS_Story_0585_0111",
+    "original": "ハアイ！　うちのスタジオの　レッスンを\nうけられる　ポケモンを　ごしょうかい！\\c\nもえる　ほのおの　ポケモン\n　リザードン　バクフーン\\r\n　バシャーモ　ゴウカザル\\r\n　エンブオー　マフォクシー\\c\nたゆたう　みずの　ポケモン\n　カメックス　オーダイル\\r\n　ラグラージ　エンペルト\\r\n　ダイケンキ　ゲッコウガ\\c\nしずかな　くさの　ポケモン\n　フシギバナ　メガニウム\\r\n　ジュカイン　ドダイトス\\r\n　ジャローダ　ブリガロン\\c\nいじょうの　ポケモンが\nうちの　レッスンを　うけられるわよ！",
+    "translation": "Hi there! Let me tell you the list of Pokémon\nthat can take lessons at our studio!\\c\nThe blazing Fire-type Pokémon:\nCharizard, Typhlosion, Blaziken,\\r\nInfernape, Emboar, and Delphox!\\c\nThe restless Water-type Pokémon:\nBlastoise, Feraligatr, Swampert,\\r\nEmpoleon, Samurott, and Greninja!\\c\nThe quiet Grass-type Pokémon:\nVenusaur, Meganium, Sceptile,\\r\nTorterra, Serperior, and Chesnaught!\\c\nThose are the ones eligible for our lessons!\n"
+  },
+  {
+    "index": 112,
+    "key": "ORAS_Story_0585_0112",
+    "trash": true
+  },
+  {
+    "index": 113,
+    "key": "ORAS_Story_0585_0113",
+    "original": "キンセツは　じてんしゃのりに\nうれしい　まち　だぜ！\\c\nちゅうりんじょうも　たくさん　あるし\nサイクリングロードも　ちかいしな！",
+    "translation": "Mauville is a great city for Bikers!\\c\nThere are plenty of places to park Bikes,\nand Cycling Road is just around the corner!"
+  },
+  {
+    "index": 114,
+    "key": "ORAS_Story_0585_0114",
+    "original": "ここでー　てきとーに　ダラダラ　すごすのが\nホウエンで　いちばんの　レジャーな　わけ",
+    "translation": "Hanging around and doing nothing is,\nlike, the best leisure activity in all Hoenn."
+  },
+  {
+    "index": 115,
+    "key": "ORAS_Story_0585_0115",
+    "original": "わしは　ほうがく　よんしまい　ちょうじょ\nこのさきは　１１７ばん　どうろ\\c\nポケモンを　あずけられる\nそだてやさんが　ありますぞ",
+    "translation": "I’m the eldest of four sisters.\nRoute 117 is down this corridor to the west.\\c\nThere is a day-care center for Pokémon."
+  },
+  {
+    "index": 116,
+    "key": "ORAS_Story_0585_0116",
+    "original": "わしは　ほうがくよんしまい　じじょ\nこのさきは　１１８ばん　どうろ\\c\nなみのりを　おぼえた　ポケモンが\nおらんと　さきには　すすめんよ",
+    "translation": "I’m the second eldest of four sisters.\nRoute 118 is down this corridor to the east.\\c\nYou’ll need a Pokémon\nthat has learned Surf."
+  },
+  {
+    "index": 117,
+    "key": "ORAS_Story_0585_0117",
+    "original": "わしは　ほうがくよんしまい　さんじょ\nこのさきは　１１１ばん　どうろ\\c\nえんとつやまを　めざすなら\nまずは　こっちへ　すすむと　ええ",
+    "translation": "I’m third eldest of four sisters.\nRoute 111 is down this corridor to the north.\\c\nIf you want to go to Mt. Chimney,\nyou’ll need to take this route."
+  },
+  {
+    "index": 118,
+    "key": "ORAS_Story_0585_0118",
+    "original": "わしは　ほうがくよんしまい　よんじょ\nこのさきは　１１０ばん　どうろ\\c\nサイクリングロードやら　カラクリやしきが\nある　かわった　どうろ　じゃ",
+    "translation": "I’m the youngest of four sisters.\nRoute 110 is down that corridor to the south.\\c\nIt’s a unique route where you’ll find\nCycling Road and the Trick House."
+  },
+  {
+    "index": 119,
+    "key": "ORAS_Story_0585_0119",
+    "original": "ここの　２かいは　マンションフロア　だけど\nどうやったら　はいれるんだろう？\\c\nふつうに　かんがえると　しりあい　とか\nいないと　マンションには　はいれないけど",
+    "translation": "I know that the second floor here is used for apartments,\nbut I have no idea how to get there.\\c\nNormally, you’d need to know one of the\npeople who live there to get in..."
+  },
+  {
+    "index": 120,
+    "key": "ORAS_Story_0585_0120",
+    "trash": true
+  },
+  {
+    "index": 121,
+    "key": "ORAS_Story_0585_0121",
+    "original": "ばあさんの　ポケモンにと　おもったが……\\c\nここの　みせの　りぼんは\nどれも　これも　たかいねえ",
+    "translation": "I’m here to buy my wife’s Pokémon a Ribbon...\\c\nBut all these ribbons are\nway too expensive."
+  },
+  {
+    "index": 122,
+    "key": "ORAS_Story_0585_0122",
+    "trash": true
+  },
+  {
+    "index": 123,
+    "key": "ORAS_Story_0585_0123",
+    "trash": true
+  },
+  {
+    "index": 124,
+    "key": "ORAS_Story_0585_0124",
+    "trash": true
+  },
+  {
+    "index": 125,
+    "key": "ORAS_Story_0585_0125",
+    "trash": true
+  },
+  {
+    "index": 126,
+    "key": "ORAS_Story_0585_0126",
+    "trash": true
+  },
+  {
+    "index": 127,
+    "key": "ORAS_Story_0585_0127",
+    "trash": true
+  },
+  {
+    "index": 128,
+    "key": "ORAS_Story_0585_0128",
+    "trash": true
+  },
+  {
+    "index": 129,
+    "key": "ORAS_Story_0585_0129",
+    "trash": true
+  },
+  {
+    "index": 130,
+    "key": "ORAS_Story_0585_0130",
+    "trash": true
+  },
+  {
+    "index": 131,
+    "key": "ORAS_Story_0585_0131",
+    "trash": true
+  },
+  {
+    "index": 132,
+    "key": "ORAS_Story_0585_0132",
+    "trash": true
+  },
+  {
+    "index": 133,
+    "key": "ORAS_Story_0585_0133",
+    "trash": true
+  },
+  {
+    "index": 134,
+    "key": "ORAS_Story_0585_0134",
+    "original": "わあ！\nここが　キンセツシティ！",
+    "translation": "Wow!\nSo this is Mauville City!"
+  },
+  {
+    "index": 135,
+    "key": "ORAS_Story_0585_0135",
+    "original": "ははは　ミツルくん　たのしそうだね\\c\nどうする？　キンセツキッチンに\nごはんでも　たべに　いくかい？\\c\nそれとも　サイクルショップ　カゼノに\nじてんしゃを　かいに　いこうか\\r\nけんこうの　ために　いいと　おもうんだよ",
+    "translation": "Hahaha! You sure seem to be enjoying it, Wally.\\c\nSo what would you like to do? Do you want to\ngrab a bite to eat at the Mauville Food Court?\\c\nOr maybe we should get you a Bike of your\nown at Rydel’s Cycles. Would you like that?\\r\nI bet the exercise would be good for your health."
+  },
+  {
+    "index": 136,
+    "key": "ORAS_Story_0585_0136",
+    "original": "いえ！\nまずは　ジムに　ちょうせん　します！",
+    "translation": "No, thank you!\nI want to challenge the Gym right away!"
+  },
+  {
+    "index": 137,
+    "key": "ORAS_Story_0585_0137",
+    "original": "へ？",
+    "translation": "What?"
+  },
+  {
+    "index": 138,
+    "key": "ORAS_Story_0585_0138",
+    "original": "えっと……\nジムの　ばしょは―――",
+    "translation": "Let me see...\nI’m pretty sure the Gym is..."
+  },
+  {
+    "index": 139,
+    "key": "ORAS_Story_0585_0139",
+    "original": "このまま　まっすぐ！\nなかにわを　とおりぬけた　さき　ですね！",
+    "translation": "Yup! Straight ahead this way!\nJust through the inner courtyard!"
+  },
+  {
+    "index": 140,
+    "key": "ORAS_Story_0585_0140",
+    "original": "えっ！？\nちょっ！？",
+    "translation": "What?\nHey! Wait!"
+  },
+  {
+    "index": 141,
+    "key": "ORAS_Story_0585_0141",
+    "original": "ミツルくーん！？",
+    "translation": "Wally?!"
+  },
+  {
+    "index": 142,
+    "key": "ORAS_Story_0585_0142",
+    "original": "ちゅうりんじょうの　けんばいき　だ！",
+    "translation": "It’s the ticket vending machine\nfor parking Bikes!"
+  },
+  {
+    "index": 143,
+    "key": "ORAS_Story_0585_0143",
+    "original": "ふぅ……\\c\nけっこう　とおかったですね\nキンセツシティ",
+    "translation": "Phew...\\c\nIt’s actually pretty far, isn’t it?\nAll the way here to Mauville..."
+  },
+  {
+    "index": 144,
+    "key": "ORAS_Story_0585_0144",
+    "original": "あっちが　１１８ばんどうろ\\c\nどんな　ポケモンと　であえるんだろう……\nたのしみだな！",
+    "translation": "So that must be Route 118 ahead...\\c\nI wonder what kind of Pokémon I’ll meet there.\nI can’t wait to find out!"
+  },
+  {
+    "index": 145,
+    "key": "ORAS_Story_0585_0145",
+    "original": "じゃあ　[VAR 0100(0000)]さん\nぼく　さきに　いきますね\\c\nつぎに　あったときには\nぜったい　ポケモンしょうぶ　しましょうね\\r\nぜったい！\\c\nぜったいの　やくそくですよ！",
+    "translation": "I’ll see you later, [VAR 0100(0000)]!\nI’m going straight to Route 118!\\c\nLet’s definitely have a battle\nnext time we meet!\\r\nIt’s a promise, OK?\\c\nAnd you can’t break a promise!"
+  },
+  {
+    "index": 146,
+    "key": "ORAS_Story_0585_0146",
+    "original": "ここは　キンセツシティ\nあかるく　かがやく　たのしい　まち\\c\n←　キンセツシティジム\n→↓　サイクルショップ　カゼノ",
+    "translation": "Mauville City\nThe bright and shiny city of fun!\\c\n←Mauville City Gym\n→↓Rydel’s Cycles"
+  },
+  {
+    "index": 147,
+    "key": "ORAS_Story_0585_0147",
+    "trash": true
+  },
+  {
+    "index": 148,
+    "key": "ORAS_Story_0585_0148",
+    "original": "ここは　キンセツシティ\nあかるく　かがやく　たのしい　まち\\c\n↑←　キンセツシティジム\nすぐ→　サイクルショップ　カゼノ",
+    "translation": "Mauville City\nThe bright and shiny city of fun!\\c\n↑←Mauville City Gym\n→Rydel’s Cycles"
+  },
+  {
+    "index": 149,
+    "key": "ORAS_Story_0585_0149",
+    "original": "ここは　キンセツシティ\nあかるく　かがやく　たのしい　まち\\c\n↑→　キンセツシティジム\n→　サイクルショップ　カゼノ",
+    "translation": "Mauville City\nThe bright and shiny city of fun!\\c\n↑→Mauville City Gym\n→Rydel’s Cycles"
+  }
+]

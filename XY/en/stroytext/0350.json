@@ -1,0 +1,815 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Story_0350_0000",
+    "original": "いらっしゃいませー！",
+    "translation": "Welcome!"
+  },
+  {
+    "index": 1,
+    "key": "XY_Story_0350_0001",
+    "original": "とうてんでは　おきゃくさまの\nおこのみに　あわせた\\c\nヘアスタイルや　カラーリングを\nていあん　させて　いただきます！",
+    "translation": "Tell us what you’d like, and we’ll come up\nwith the perfect hairstyle and color for you!"
+  },
+  {
+    "index": 2,
+    "key": "XY_Story_0350_0002",
+    "original": "いらっしゃいませ！\n……あら！\\c\nおひさしぶりですね！\n[VAR 0100(0000)]さん",
+    "translation": "Welcome!\n...Oh!\\c\nIt’s been a long time,\n[VAR 0100(0000)]!"
+  },
+  {
+    "index": 3,
+    "key": "XY_Story_0350_0003",
+    "original": "いらっしゃ……\\c\n………………\n………はっ！\\c\nご　ごめんなさい！\nやだ……　あたしったら……！\\c\nあんまり　[VAR 0100(0000)]さんが\nステキで……　みとれちゃって……！\\c\n……コホン！\nでは　きをとりなおして……",
+    "translation": "Hello...\\c\n...\n...Oh!\\c\nS-sorry!\nOh... Silly me...\\c\n[VAR 0100(0000)], you look so great...\nI was mesmerized by you...\\c\nAhem...\nLet me collect myself first..."
+  },
+  {
+    "index": 4,
+    "key": "XY_Story_0350_0004",
+    "original": "ほんじつは　どうなさいますか？",
+    "translation": "What would you like to do today?"
+  },
+  {
+    "index": 5,
+    "key": "XY_Story_0350_0005",
+    "original": "ぜんたいてきに　アレンジなさいます？\nそれとも　まえがみ　だけでしょうか？",
+    "translation": "Would you like me to style all\nof your hair or just the front?"
+  },
+  {
+    "index": 6,
+    "key": "XY_Story_0350_0006",
+    "original": "かしこまりました！",
+    "translation": "Of course, [VAR 1100(00FF,0403)]sirmiss!"
+  },
+  {
+    "index": 7,
+    "key": "XY_Story_0350_0007",
+    "original": "ヘアアレンジと　カラーコースで\nぜんたいを　アレンジ　ですね\\c\nりょうきんは　[VAR 0204(0000,0000)]円に\nなりますが　よろしいですか？",
+    "translation": "For a full style and color,\nthe total will be $[VAR 0204(0000,002C)].\\c\nDoes that sound all right to you?"
+  },
+  {
+    "index": 8,
+    "key": "XY_Story_0350_0008",
+    "original": "ヘアアレンジと　カラーコースで\nまえがみを　アレンジ　ですね\\c\nりょうきんは　[VAR 0204(0000,0000)]円に\nなりますが　よろしいですか？",
+    "translation": "For a front style and color,\nthe total will be $[VAR 0204(0000,002C)].\\c\nDoes that sound all right to you?"
+  },
+  {
+    "index": 9,
+    "key": "XY_Story_0350_0009",
+    "original": "ぜんたいの　ヘアアレンジ　ですね\\c\nりょうきんは　[VAR 0204(0000,0000)]円に\nなりますが　よろしいですか？",
+    "translation": "For styling all of your hair,\nthe total will be $[VAR 0204(0000,002C)].\\c\nDoes that sound all right to you?"
+  },
+  {
+    "index": 10,
+    "key": "XY_Story_0350_0010",
+    "original": "カラーリング　ですね\\c\nりょうきんは　[VAR 0204(0000,0000)]円に\nなりますが　よろしいですか？",
+    "translation": "For just a color,\nthe total will be $[VAR 0204(0000,002C)].\\c\nDoes that sound all right to you?"
+  },
+  {
+    "index": 11,
+    "key": "XY_Story_0350_0011",
+    "original": "まえがみの　アレンジ　ですね\\c\nりょうきんは　[VAR 0204(0000,0000)]円に\nなりますが　よろしいですか？",
+    "translation": "For styling just the front,\nthe total will be $[VAR 0204(0000,002C)].\\c\nDoes that sound all right to you?"
+  },
+  {
+    "index": 12,
+    "key": "XY_Story_0350_0012",
+    "original": "あ……　もうしわけ　ありません……\nおかねが　たりない　みたいです……",
+    "translation": "Oh, I’m sorry, [VAR 1100(00FF,0403)]sirmiss.\nYou don’t seem to have enough money."
+  },
+  {
+    "index": 13,
+    "key": "XY_Story_0350_0013",
+    "original": "はい　それでは\nおせきに　ごあんない　します\\c\nぼうしは　おあずかり　しますね！",
+    "translation": "All right. Let me show you to a chair.\nI’ll take your hat and stow it away for now."
+  },
+  {
+    "index": 14,
+    "key": "XY_Story_0350_0014",
+    "original": "おきまりに　なりましたら\nおこえがけ　くださいね",
+    "translation": "Let me know when you decide."
+  },
+  {
+    "index": 15,
+    "key": "XY_Story_0350_0015",
+    "original": "ヘアアレンジとカラー",
+    "translation": "Styling and color"
+  },
+  {
+    "index": 16,
+    "key": "XY_Story_0350_0016",
+    "original": "ヘアアレンジ",
+    "translation": "Styling"
+  },
+  {
+    "index": 17,
+    "key": "XY_Story_0350_0017",
+    "original": "カラー",
+    "translation": "Color"
+  },
+  {
+    "index": 18,
+    "key": "XY_Story_0350_0018",
+    "original": "なんでもない",
+    "translation": "Quit"
+  },
+  {
+    "index": 19,
+    "key": "XY_Story_0350_0019",
+    "original": "ぜんたいてきに",
+    "translation": "All over"
+  },
+  {
+    "index": 20,
+    "key": "XY_Story_0350_0020",
+    "original": "まえがみだけ",
+    "translation": "Just the front"
+  },
+  {
+    "index": 21,
+    "key": "XY_Story_0350_0021",
+    "original": "やっぱりやめる",
+    "translation": "Quit"
+  },
+  {
+    "index": 22,
+    "key": "XY_Story_0350_0022",
+    "original": "どんな　イメージで\nアレンジを　ごきぼうですか？",
+    "translation": "What kind of style would you like?"
+  },
+  {
+    "index": 23,
+    "key": "XY_Story_0350_0023",
+    "original": "そうそう！　[VAR 0100(0000)]さまに\nおにあいの　アレンジを\\r\nとくべつに　ごようい　しましたよ！\\c\nどんな　イメージで\nアレンジ　いたしましょう？",
+    "translation": "Oh! I have special styles that suit you\nperfectly, [VAR 0100(0000)].\\c\nWhat kind of style would you like?"
+  },
+  {
+    "index": 24,
+    "key": "XY_Story_0350_0024",
+    "original": "ショート",
+    "translation": "Short"
+  },
+  {
+    "index": 25,
+    "key": "XY_Story_0350_0025",
+    "original": "ボブ",
+    "translation": "Bobbed"
+  },
+  {
+    "index": 26,
+    "key": "XY_Story_0350_0026",
+    "original": "ミディアム",
+    "translation": "Medium"
+  },
+  {
+    "index": 27,
+    "key": "XY_Story_0350_0027",
+    "original": "ロング",
+    "translation": "Long"
+  },
+  {
+    "index": 28,
+    "key": "XY_Story_0350_0028",
+    "original": "おまかせで！",
+    "translation": "Surprise me!"
+  },
+  {
+    "index": 29,
+    "key": "XY_Story_0350_0029",
+    "original": "つぎへ",
+    "translation": "Next"
+  },
+  {
+    "index": 30,
+    "key": "XY_Story_0350_0030",
+    "original": "もどる",
+    "translation": "Back"
+  },
+  {
+    "index": 31,
+    "key": "XY_Story_0350_0031",
+    "original": "ベリーショート",
+    "translation": "Very short"
+  },
+  {
+    "index": 32,
+    "key": "XY_Story_0350_0032",
+    "original": "ショート",
+    "translation": "Short"
+  },
+  {
+    "index": 33,
+    "key": "XY_Story_0350_0033",
+    "original": "ミディアム",
+    "translation": "Medium"
+  },
+  {
+    "index": 34,
+    "key": "XY_Story_0350_0034",
+    "original": "ミディアムパーマ",
+    "translation": "Medium perm"
+  },
+  {
+    "index": 35,
+    "key": "XY_Story_0350_0035",
+    "original": "ポニーテール",
+    "translation": "Ponytail"
+  },
+  {
+    "index": 36,
+    "key": "XY_Story_0350_0036",
+    "original": "ツインテール",
+    "translation": "Pigtails"
+  },
+  {
+    "index": 37,
+    "key": "XY_Story_0350_0037",
+    "original": "かしこまりました\nショート　ですね",
+    "translation": "Certainly.\nShort it is."
+  },
+  {
+    "index": 38,
+    "key": "XY_Story_0350_0038",
+    "original": "かしこまりました\nボブ　ですね",
+    "translation": "Certainly.\nA bob it is."
+  },
+  {
+    "index": 39,
+    "key": "XY_Story_0350_0039",
+    "original": "かしこまりました\nミディアム　ですね",
+    "translation": "Certainly.\nMedium length it is."
+  },
+  {
+    "index": 40,
+    "key": "XY_Story_0350_0040",
+    "original": "かしこまりました\nロング　ですね",
+    "translation": "Certainly.\nLong it is."
+  },
+  {
+    "index": 41,
+    "key": "XY_Story_0350_0041",
+    "original": "かしこまりました！\nおまかせください！！",
+    "translation": "Certainly!\nLeave it up to me!"
+  },
+  {
+    "index": 42,
+    "key": "XY_Story_0350_0042",
+    "original": "ふんいきが　いまと　あまり\nかわりませんが　よろしいですか？",
+    "translation": "You won’t look very different.\nIs that all right?"
+  },
+  {
+    "index": 43,
+    "key": "XY_Story_0350_0043",
+    "original": "かしこまりました\\c\nでは　けさきを\nととのえて　おきますね",
+    "translation": "Certainly.\nI’ll just trim the ends."
+  },
+  {
+    "index": 44,
+    "key": "XY_Story_0350_0044",
+    "original": "かしこまりました\nベリーショート　ですね",
+    "translation": "Certainly.\nVery short it is."
+  },
+  {
+    "index": 45,
+    "key": "XY_Story_0350_0045",
+    "original": "かしこまりました\nショート　ですね",
+    "translation": "Certainly.\nShort it is."
+  },
+  {
+    "index": 46,
+    "key": "XY_Story_0350_0046",
+    "original": "かしこまりました\nミディアム　ですね",
+    "translation": "Certainly.\nMedium length it is."
+  },
+  {
+    "index": 47,
+    "key": "XY_Story_0350_0047",
+    "original": "かしこまりました\nミディアムパーマ　ですね",
+    "translation": "Certainly.\nMedium perm it is."
+  },
+  {
+    "index": 48,
+    "key": "XY_Story_0350_0048",
+    "original": "かしこまりました\nポニーテール　ですね",
+    "translation": "Certainly.\nPonytail it is."
+  },
+  {
+    "index": 49,
+    "key": "XY_Story_0350_0049",
+    "original": "かしこまりました\nツインテール　ですね",
+    "translation": "Certainly.\nPigtails it is."
+  },
+  {
+    "index": 50,
+    "key": "XY_Story_0350_0050",
+    "original": "カラーは　どうしましょう？\nごきぼうの　イメージは　ありますか？",
+    "translation": "What kind of color would you like?\nDo you have any idea?"
+  },
+  {
+    "index": 51,
+    "key": "XY_Story_0350_0051",
+    "original": "いまより　あかるい　いろ",
+    "translation": "Something lighter"
+  },
+  {
+    "index": 52,
+    "key": "XY_Story_0350_0052",
+    "original": "いまより　くらい　いろ",
+    "translation": "Something darker"
+  },
+  {
+    "index": 53,
+    "key": "XY_Story_0350_0053",
+    "original": "いまと　おなじで",
+    "translation": "Same as now"
+  },
+  {
+    "index": 54,
+    "key": "XY_Story_0350_0054",
+    "original": "きんいろ",
+    "translation": "Blond[VAR 1100(00FF,0100)]e"
+  },
+  {
+    "index": 55,
+    "key": "XY_Story_0350_0055",
+    "original": "オレンジ",
+    "translation": "Orange"
+  },
+  {
+    "index": 56,
+    "key": "XY_Story_0350_0056",
+    "original": "オーク",
+    "translation": "Honey"
+  },
+  {
+    "index": 57,
+    "key": "XY_Story_0350_0057",
+    "original": "ちゃいろ",
+    "translation": "Brown"
+  },
+  {
+    "index": 58,
+    "key": "XY_Story_0350_0058",
+    "original": "くろ",
+    "translation": "Black"
+  },
+  {
+    "index": 59,
+    "key": "XY_Story_0350_0059",
+    "original": "きんいろ　ですね\nかしこまりました",
+    "translation": "Well, it’s said that blond[VAR 1100(00FF,0100)]es have more fun!\nBlond[VAR 1100(00FF,0100)]e it is, then!"
+  },
+  {
+    "index": 60,
+    "key": "XY_Story_0350_0060",
+    "original": "オレンジ　ですね\nかしこまりました",
+    "translation": "A nice vibrant orange, hmm?\nThat’s what we’ll do, then!"
+  },
+  {
+    "index": 61,
+    "key": "XY_Story_0350_0061",
+    "original": "オーク　ですね\nかしこまりました",
+    "translation": "A lovely dark honey...\nThat’s what we’ll do, then!"
+  },
+  {
+    "index": 62,
+    "key": "XY_Story_0350_0062",
+    "original": "ちゃいろ　ですね\nかしこまりました",
+    "translation": "So you want to go brown?\nI can handle brunette!"
+  },
+  {
+    "index": 63,
+    "key": "XY_Story_0350_0063",
+    "original": "くろ　ですね\nかしこまりました",
+    "translation": "All the way to black, is it?\nI can handle that!"
+  },
+  {
+    "index": 64,
+    "key": "XY_Story_0350_0064",
+    "original": "おまかせ　いただけるんですね\nありがとうございます！",
+    "translation": "You’ll leave it up to me?\nThank you!"
+  },
+  {
+    "index": 65,
+    "key": "XY_Story_0350_0065",
+    "original": "かしこまりました\\c\nいまの　おいろを　たもてるよう\nごようい　しますね",
+    "translation": "Certainly.\\c\nThen I’ll mix something up that will just\nhelp you keep your current color."
+  },
+  {
+    "index": 66,
+    "key": "XY_Story_0350_0066",
+    "original": "……ええと　まえがみの　つくりかた\nごきぼう　ありますか？",
+    "translation": "Do you have any preference\nabout how to style the front?"
+  },
+  {
+    "index": 67,
+    "key": "XY_Story_0350_0067",
+    "original": "いまの　つくりかたの　ままで\nよろしいですか？",
+    "translation": "Do you want to keep the\nfront looking the same?"
+  },
+  {
+    "index": 68,
+    "key": "XY_Story_0350_0068",
+    "original": "かしこまりました\nいいかんじに　ながして　おきますね",
+    "translation": "Certainly.\nI’ll sweep the front to the side."
+  },
+  {
+    "index": 69,
+    "key": "XY_Story_0350_0069",
+    "original": "かしこまりました\nいいかんじに　おろして　おきますね",
+    "translation": "Certainly.\nI’ll snip some bangs in the front."
+  },
+  {
+    "index": 70,
+    "key": "XY_Story_0350_0070",
+    "original": "かしこまりました！\nイイかんじに　そろえて　おきますね",
+    "translation": "Certainly!\nI’ll part your hair to suit you."
+  },
+  {
+    "index": 71,
+    "key": "XY_Story_0350_0071",
+    "original": "ながす",
+    "translation": "Sideswept"
+  },
+  {
+    "index": 72,
+    "key": "XY_Story_0350_0072",
+    "original": "おろす",
+    "translation": "Bangs"
+  },
+  {
+    "index": 73,
+    "key": "XY_Story_0350_0073",
+    "original": "はーい！\nおつかれさまでした！",
+    "translation": "All right!\nIt’s all done!"
+  },
+  {
+    "index": 74,
+    "key": "XY_Story_0350_0074",
+    "original": "あたらしい　ヘアスタイル\nとっても　おにあいですよ！",
+    "translation": "The new hairstyle suits you very well!"
+  },
+  {
+    "index": 75,
+    "key": "XY_Story_0350_0075",
+    "original": "では　ヘアアレンジと　カラーコースで\nぜんたいを　アレンジされたので\\r\nおかいけい　[VAR 0204(0000,0000)]円に　なります",
+    "translation": "For a full style and color, that will be $[VAR 0204(0000,002C)]."
+  },
+  {
+    "index": 76,
+    "key": "XY_Story_0350_0076",
+    "original": "では　ヘアアレンジと　カラーコースで\nまえがみを　アレンジされたので\\r\nおかいけい　[VAR 0204(0000,0000)]円に　なります",
+    "translation": "For a front style and color, that will be $[VAR 0204(0000,002C)]."
+  },
+  {
+    "index": 77,
+    "key": "XY_Story_0350_0077",
+    "original": "それでは　ぜんたいの　ヘアアレンジで\nおかいけい　[VAR 0204(0000,0000)]円に　なります",
+    "translation": "For styling all your hair, that will be $[VAR 0204(0000,002C)]."
+  },
+  {
+    "index": 78,
+    "key": "XY_Story_0350_0078",
+    "original": "それでは　まえがみの　ヘアアレンジで\nおかいけい　[VAR 0204(0000,0000)]円に　なります",
+    "translation": "For styling the front, that will be $[VAR 0204(0000,002C)]."
+  },
+  {
+    "index": 79,
+    "key": "XY_Story_0350_0079",
+    "original": "それでは　カラーコースで\nおかいけい　[VAR 0204(0000,0000)]円に　なります",
+    "translation": "For the color, that will be $[VAR 0204(0000,002C)]."
+  },
+  {
+    "index": 80,
+    "key": "XY_Story_0350_0080",
+    "original": "ほんじつは　ありがとうございました\\c\nきぶんを　かえたくなった　ときには\nいつでも　いらして　くださいね！",
+    "translation": "Thank you very much for coming today.\\c\nNext time you want a change,\nvisit us anytime!"
+  },
+  {
+    "index": 81,
+    "key": "XY_Story_0350_0081",
+    "original": "あたらしい　ヘアスタイル\nとっても　おにあいですよ！\\c\nまたの　おこしを\nおまちしております！",
+    "translation": "The new hairstyle suits you very well!\nPlease come again!"
+  },
+  {
+    "index": 82,
+    "key": "XY_Story_0350_0082",
+    "original": "こんかい　カラーを\nかなり　あかるくしたので\\c\nトリートメントを\nきちんと　してあげて　くださいね！",
+    "translation": "I brightened your color significantly this time.\\c\nPlease don’t forget to use conditioner!"
+  },
+  {
+    "index": 83,
+    "key": "XY_Story_0350_0083",
+    "original": "うん！　オレンジいろ\nよく　おにあいですよ！\\c\nこういう　あかるい　いろって\nげんきが　わいてきますよね！",
+    "translation": "Yes! The orange color suits you very well!\\c\nSuch a bright color makes you feel energetic,\ndoesn’t it?"
+  },
+  {
+    "index": 84,
+    "key": "XY_Story_0350_0084",
+    "original": "こんかいの　かみいろ\nイイ　かんじに　しあがってます！\\c\nやわらかくて　やさしい　かんじが\nとっても　すてきですよ！",
+    "translation": "The hair color turned out very nice!\\c\nIt gives you a soft and gentle look.\nIt looks really great!"
+  },
+  {
+    "index": 85,
+    "key": "XY_Story_0350_0085",
+    "original": "かみの　おいろ\nおきゃくさまに　にあってますね！\\c\nナチュラルな　かんじが\nみりょくてき　です！",
+    "translation": "The hair color suits you very well!\nThe natural look is very attractive!"
+  },
+  {
+    "index": 86,
+    "key": "XY_Story_0350_0086",
+    "original": "つややかな　くろいかみ\nほんとうに　すてきです！\\c\nあざやかな　いろの\nおようふくが　にあいそうですね！",
+    "translation": "Shiny black hair is really nice!\\c\nClothes with bright colors\nshould go well with that hair!"
+  },
+  {
+    "index": 87,
+    "key": "XY_Story_0350_0087",
+    "original": "ロングヘア　いいですね！\nうんうん！　よく　おにあい　ですよ！",
+    "translation": "The long hair looks great on you!\nYes, yes! It suits you very well!"
+  },
+  {
+    "index": 88,
+    "key": "XY_Story_0350_0088",
+    "original": "そのくらいの　ながさの\nかみがたも　ステキですね！",
+    "translation": "The length like that looks amazing, too!"
+  },
+  {
+    "index": 89,
+    "key": "XY_Story_0350_0089",
+    "original": "あたらしい　ヘアスタイル\nとっても　おにあい　ですよ！",
+    "translation": "The new hairstyle suits you very well!"
+  },
+  {
+    "index": 90,
+    "key": "XY_Story_0350_0090",
+    "original": "さわやかな　ふんいきで\nすごく　ステキですよ！",
+    "translation": "It’s a very pleasant look.\nVery nice!"
+  },
+  {
+    "index": 91,
+    "key": "XY_Story_0350_0091",
+    "original": "いいですね！　うん！\nさっぱりした　まえがみも！",
+    "translation": "It looks great! Wow!\nSo does the neatly trimmed front!"
+  },
+  {
+    "index": 92,
+    "key": "XY_Story_0350_0092",
+    "original": "まえがみ　とっても　かわいいです！\nバッチリ　にあってますよ！",
+    "translation": "The front looks very cute!\nIt’s perfect on you!"
+  },
+  {
+    "index": 93,
+    "key": "XY_Story_0350_0093",
+    "original": "さいきんですね　わたし\nどっぷり　カフェに　はまっちゃって\\c\nおなじ　しゅみの　ひとたちが\nあつまる　カフェが　あるんですけど\\r\nびっくりするほど　もりあがって！\\c\nミアレは　ほんと\nカフェの　まち　なんで\\c\n[VAR 0100(0000)]さんにも\nオススメ　しちゃいます",
+    "translation": "I’m so into café culture lately.\\c\nThere are several cafés where people\nwith the same interests can gather.\\r\nPeople are having such a blast!\\c\nLumiose is a city of cafés.\\c\nI’ll recommend some cafés to you,\n[VAR 0100(0000)]."
+  },
+  {
+    "index": 94,
+    "key": "XY_Story_0350_0094",
+    "original": "そうそう　このあいだ\nカフェを　かいたく　しちゃいまして！\\c\nトリミアンずきが　あつまる\nそのなも　カフェ・トウトウ！\\c\nトリミアン　フリークス　ばかりで\nほんと　すごかったですよ",
+    "translation": "Oh, I found an interesting café the other day!\\c\nIt’s the café where Furfrou fans gather.\nThe name is Café Woof!\\c\nThey’re more than fans.\nAll of them are Furfrou freaks.\\c\nIt was amazing."
+  },
+  {
+    "index": 95,
+    "key": "XY_Story_0350_0095",
+    "original": "そうそう　せっかく\nヘアスタイルも　かえるわけですし\\c\nあとで　トレーナープロモスタジオに\nぶらり　よってみるのも　アリかも！\\c\nいちど　いったら\nぜったい　ハマると　おもいますよー\\r\nかくいう　わたしが　そうなんで！",
+    "translation": "Since you’re changing your hairstyle,\nyou may want to drop by the PR Video Studio later!\\c\nOnce you go there, you’ll be hooked!\nI’m hooked, too!"
+  },
+  {
+    "index": 96,
+    "key": "XY_Story_0350_0096",
+    "original": "あのですね　じつはですね\n[VAR 0100(0000)]さんに　オススメしたら\\c\nなんかもう　ひさしぶりに\nプロモ　つくりたくなっちゃって！\\r\nこないだ　いってみたんですよ！\\c\nポケモンと　いっしょに\nポーズを　きめまくって　きました！\\c\nなんかこう　オンリーワンな\nプロモ　つくれて　たのしかったなあ",
+    "translation": "To tell you the truth, [VAR 0100(0000)],\nafter I recommended the studio to you,\\r\nI had an urge to make a PR Video.\\c\nIt’s been a while since I made\nmy last video, so I went there!\\c\nI struck a lot of great\nposes with my Pokémon!\\c\nI was able to create a unique\nPR Video. That was so much fun."
+  },
+  {
+    "index": 97,
+    "key": "XY_Story_0350_0097",
+    "original": "さいきん　ヘンな　オジサマが\nあたりを　ウロウロ　してるんですよね\\c\nなにが　ヘンなのかって\nうまく　いえないんですけど……\\c\nなんちゃらパワーが　うんたらとか\nよく　わからないこと　いってきて\\c\nその　あげくに　パッ！　って\nどっかに　きえちゃって……",
+    "translation": "Lately, a strange man has\nbeen wandering around here.\\c\nI can’t describe what’s\nstrange about him, but...\\c\nHe said something I couldn’t understand,\n“Some power is something...something.”\\c\nAnd then he suddenly\ndisappeared into thin air..."
+  },
+  {
+    "index": 98,
+    "key": "XY_Story_0350_0098",
+    "original": "そうそう！　こないだ　おはなし　した\nヘンな　オジサマ　おぼえてます？\\c\nあのあと　また　あっちゃって！\nそれで　ですよ！\\c\nついつい　はなしを　きいてたら\nわたし　なんとかパワー　つかえるように\\r\nなっちゃいまして！\\c\nいや　もう　ほんと\nいまだに　よく　わからないけど\\r\nなんだか　とくした　きぶん！",
+    "translation": "Oh! Do you remember the strange\nman I told you about the other day?\\c\nI bumped into him again after that.\nAnd I tell you what!\\c\nI listened to his explanation,\nand I managed to be able to use\\r\nthat something-or-another power!\\c\nI still don’t know what it is\nexactly, but I felt really lucky!"
+  },
+  {
+    "index": 99,
+    "key": "XY_Story_0350_0099",
+    "trash": true
+  },
+  {
+    "index": 100,
+    "key": "XY_Story_0350_0100",
+    "trash": true
+  },
+  {
+    "index": 101,
+    "key": "XY_Story_0350_0101",
+    "original": "そうそう　しってます？\nトリミアンの　カットせんもんてん！\\c\nこんど　ウチのコを　つれて\nいこうと　おもってるんですけど\\c\nカットの　しゅるいが\nけっこう　いろいろ　あるみたいで\\c\nどんな　かんじに　しようか\nぜんっぜん　きまらないんですよねえ",
+    "translation": "Oh, do you know there’s a grooming\nsalon specifically for Furfrou?\\c\nI’d like to take my Furfrou next time, but it seems\nthere are a lot of different grooming styles,\\r\nand I can’t make up my mind\\r\nwhat my Furfrou should look like."
+  },
+  {
+    "index": 102,
+    "key": "XY_Story_0350_0102",
+    "original": "きのう　いってきちゃいました！\nトリミアンの　カットやさん！\\c\nなやみに　なやんだ　けっか\nハートカットに　してみたんですけど\\c\nそれが　すっごく　よくて！　でも\nほかの　カットも　チャーミングで……\\c\nなんでも　じょうれんだけが　えらべる\nカットとかも　あるみたいなんですよ\\c\nもう　きになって　きになって……\nつぎは　いつ　いこうかしら……！",
+    "translation": "I went to the grooming salon\nfor Furfrou yesterday!\\c\nI thought and thought and finally\ndecided to go for the Heart Trim.\\c\nIt looks so great!\nBut other cuts are also very charming...\\c\nI hear that there are cuts only regular\ncustomers can choose.\\c\nI’m so curious...\nWhen should I go again?"
+  },
+  {
+    "index": 103,
+    "key": "XY_Story_0350_0103",
+    "trash": true
+  },
+  {
+    "index": 104,
+    "key": "XY_Story_0350_0104",
+    "trash": true
+  },
+  {
+    "index": 105,
+    "key": "XY_Story_0350_0105",
+    "trash": true
+  },
+  {
+    "index": 106,
+    "key": "XY_Story_0350_0106",
+    "trash": true
+  },
+  {
+    "index": 107,
+    "key": "XY_Story_0350_0107",
+    "trash": true
+  },
+  {
+    "index": 108,
+    "key": "XY_Story_0350_0108",
+    "trash": true
+  },
+  {
+    "index": 109,
+    "key": "XY_Story_0350_0109",
+    "trash": true
+  },
+  {
+    "index": 110,
+    "key": "XY_Story_0350_0110",
+    "trash": true
+  },
+  {
+    "index": 111,
+    "key": "XY_Story_0350_0111",
+    "trash": true
+  },
+  {
+    "index": 112,
+    "key": "XY_Story_0350_0112",
+    "trash": true
+  },
+  {
+    "index": 113,
+    "key": "XY_Story_0350_0113",
+    "original": "[VAR 0100(0000)]さんの　コーデ\nすっごく　にあってますね！\\r\nなんだか　ドキッと　しちゃいました！",
+    "translation": "Oh, [VAR 0100(0000)].\nYour coordination is really cool!\\r\nMy heart skipped a beat!"
+  },
+  {
+    "index": 114,
+    "key": "XY_Story_0350_0114",
+    "original": "[VAR 0100(0000)]さんの　コーデ\nすっごく　にあってますね！\\c\nじょうずに　きこなして　いらして\nうらやましいです！",
+    "translation": "Oh, [VAR 0100(0000)].\nYour coordination suits you very well!\\c\nYou wear everything very nicely.\nI envy you!"
+  },
+  {
+    "index": 115,
+    "key": "XY_Story_0350_0115",
+    "original": "いや　もう　ぜんぜん　かんけいない\nはなしに　なっちゃうんですけど\\c\nきょうの　[VAR 0100(0000)]さんの　コーデ\nわたし　すっごい　このみなんです！\\c\nどこで　うっているのか\nさっきから　もう　きになって……\\c\nあとで　ちょっと　ブティックの　なまえ\nおしえて　いただけます？\\c\nつぎの　おやすみの　ときに\nダンナと　とつげき　するんで！",
+    "translation": "Sorry I’m totally changing the subject, but...\\c\n[VAR 0100(0000)], I really like your\ncoordination today!\\c\nI’m so curious about where I can buy those...\\c\nWill you tell me the name of the boutique later?\\c\nI’ll go to the shop with my husband\non my next day off!"
+  },
+  {
+    "index": 116,
+    "key": "XY_Story_0350_0116",
+    "original": "いや　もう　ぜんぜん　かんけいない\nはなしに　なっちゃうんですけど\\c\nきょうの　[VAR 0100(0000)]さんの　コーデ\nわたし　すっごい　このみなんです！\\c\nどこで　うっているのか\nさっきから　もう　きになって……\\c\nあとで　ちょっと　ブティックの　なまえ\nおしえて　いただけます？\\c\nつぎの　おやすみに\nとつげき　しちゃうんで！",
+    "translation": "Sorry I’m totally changing the subject, but...\\c\n[VAR 0100(0000)], I really like your\ncoordination today!\\c\nI’m so curious about where I can buy those...\\c\nWill you tell me the name of the boutique later?\nI’ll go to the shop on my next day off."
+  },
+  {
+    "index": 117,
+    "key": "XY_Story_0350_0117",
+    "original": "そうそう！　まえに\nおしえて　いただいた　ブティック！\\r\nとつげき　しちゃいましたよ\\c\nいやあ　やっぱり　ステキでしたねえ\nもう　めうつり　しちゃって\\c\nダンナむけに　イイかんじの\nラインナップも　そろってたんで\\c\nあのひとに　ひさしぶりの\nおしゃれ　させたげちゃいました！",
+    "translation": "Oh! The boutique you told me\nabout the other day...\\c\nI went there! It was really nice, but\nI couldn’t decide what to buy.\\c\nI found some great stuff for my husband,\nso I let him dress up for the first time in ages!"
+  },
+  {
+    "index": 118,
+    "key": "XY_Story_0350_0118",
+    "original": "そうそう！　まえに\nおしえて　いただいた　ブティック！\\r\nとつげき　しちゃいましたよ\\c\nいやあ　やっぱり　ステキでしたねえ\nもう　めうつり　しちゃって\\c\nわたしくらいの　としでも　きられる\nようふくも　ちゃんと　そろっていて\\c\nひさしぶりに　めちゃめちゃ\nかいこんじゃいました！",
+    "translation": "Oh! The boutique you told me about\nthe other day.\\c\nI went there!\nIt was really nice.\\c\nI was unable to decide what to buy.\\c\nSince I couldn’t make up my mind,\nI just bought everything I saw!\\r\nIt’s been ages since my last spree!"
+  },
+  {
+    "index": 119,
+    "key": "XY_Story_0350_0119",
+    "original": "わあ！　[VAR 0100(0001)]さん\n[VAR 0101(0000)]　つかまえてるんですね！\\c\nまぼろしも　まぼろし\nキング　オブ　まぼろし　ポケモンって\\r\nダンナが　つぶやいていて……\\c\nとっても　めずらしい\nポケモンなのは　しってたんですけど\\c\nやっぱり　[VAR 0100(0001)]さんは\nすごい　トレーナー　なんですねえ",
+    "translation": "Wow! [VAR 0100(0001)].\nYou’ve caught [VAR 0101(0000)]!\\c\nMy husband was murmuring...\\c\n“Very, very Mythical.\nIt’s the king of Mythical Pokémon...”\\c\nI knew it was a very rare Pokémon.\\c\n[VAR 0100(0001)], as I expected,\nyou’re a great Trainer."
+  },
+  {
+    "index": 120,
+    "key": "XY_Story_0350_0120",
+    "trash": true
+  },
+  {
+    "index": 121,
+    "key": "XY_Story_0350_0121",
+    "original": "そうだ　そうだ！\n[VAR 0100(0000)]さん！\\c\nチャンピオン！\nポケモンリーグ　せいは　されたって！\\c\nこのあいだの　パレード　みましたよ！\nほんとうに　おめでとうございます！\\c\nたんとうしている　おきゃくさまが\nチャンピオンだなんて　こうえいです！",
+    "translation": "Oh, oh!\n[VAR 0100(0000)]!\\c\nThe Champion!\nI heard that you won at the Pokémon League!\\c\nI was there at your parade the other day!\nCongratulations!\\c\nI’m so honored that my customer is the Champion!"
+  },
+  {
+    "index": 122,
+    "key": "XY_Story_0350_0122",
+    "original": "……あ！　そういえば！\\c\n[VAR 0100(0000)]さん\nきょう　おたんじょうび　ですよね！\\r\nおめでとうございます！\\c\nきねん　すべき　いちにちを\nすてきに　いろどれるよう\\c\nいつもいじょうに　きあいを　いれて\nスタイリング　させて　いただきます！",
+    "translation": "Oh! I remember!\n[VAR 0100(0000)].\\c\nToday is your birthday!\nHappy birthday!\\c\nI’ll psych myself up\nand style your hair perfectly\\r\nso that it will brighten up\\r\nyour special day!"
+  },
+  {
+    "index": 123,
+    "key": "XY_Story_0350_0123",
+    "original": "スタイリストと　おきゃくさま……\\c\nそれだけと　いってしまえば\nそれだけの　かんけいなんですけど\\c\nわたしは　[VAR 0100(0000)]さんとの\nそんな　かんけいに\\r\nとても　えんを　かんじてるんです\\c\nあらためて　こんなこと　いうのも\nちょっと　はずかしいんですけど\\c\nこれからも　どうぞ\nよろしく　おねがいしますね！",
+    "translation": "Just a hairstylist and a customer...\\c\nIf you say so, I guess that’s what\nwe are, but I feel a strong connection\\r\nwith you, [VAR 0100(0000)].\\c\nIt’s a bit embarrassing to say\nthis now, but I appreciate\\r\nthe connection with you!"
+  },
+  {
+    "index": 124,
+    "key": "XY_Story_0350_0124",
+    "trash": true
+  },
+  {
+    "index": 125,
+    "key": "XY_Story_0350_0125",
+    "trash": true
+  },
+  {
+    "index": 126,
+    "key": "XY_Story_0350_0126",
+    "trash": true
+  },
+  {
+    "index": 127,
+    "key": "XY_Story_0350_0127",
+    "trash": true
+  },
+  {
+    "index": 128,
+    "key": "XY_Story_0350_0128",
+    "trash": true
+  },
+  {
+    "index": 129,
+    "key": "XY_Story_0350_0129",
+    "trash": true
+  },
+  {
+    "index": 130,
+    "key": "XY_Story_0350_0130",
+    "trash": true
+  },
+  {
+    "index": 131,
+    "key": "XY_Story_0350_0131",
+    "trash": true
+  },
+  {
+    "index": 132,
+    "key": "XY_Story_0350_0132",
+    "trash": true
+  },
+  {
+    "index": 133,
+    "key": "XY_Story_0350_0133",
+    "trash": true
+  },
+  {
+    "index": 134,
+    "key": "XY_Story_0350_0134",
+    "trash": true
+  },
+  {
+    "index": 135,
+    "key": "XY_Story_0350_0135",
+    "trash": true
+  },
+  {
+    "index": 136,
+    "key": "XY_Story_0350_0136",
+    "trash": true
+  },
+  {
+    "index": 137,
+    "key": "XY_Story_0350_0137",
+    "trash": true
+  },
+  {
+    "index": 138,
+    "key": "XY_Story_0350_0138",
+    "original": "だめ！　どれだけ　イメチェンしても\nぜんぶ　あたしに　にあいすぎてるの！",
+    "translation": "No! No matter how many times I change\nmy look, it all looks too good!"
+  },
+  {
+    "index": 139,
+    "key": "XY_Story_0350_0139",
+    "original": "すべての　ポケモンを\nかみがたで　ひょうげん　するのが\\r\nわたしの　ドリーム　なのです",
+    "translation": "It’s my dream to express\nall Pokémon by hairstyle."
+  }
+]

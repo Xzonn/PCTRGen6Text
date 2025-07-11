@@ -1,0 +1,597 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Story_0251_0000",
+    "original": "すばらしい！　すばらしいよ！\nポケモンずかん　かんせい　おめでとう！",
+    "translation": "哇，你真是太了不起了！\\c\n你把整个图鉴都给\n完成了呢。"
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Story_0251_0001",
+    "original": "ポケモンずかんの　ようすを\nみせて　くれるのかい？",
+    "translation": "欢迎来到我的研究所，你是想\n给我展示哪一个图鉴呢？"
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Story_0251_0002",
+    "original": "ホウエンずかん",
+    "translation": "丰缘图鉴"
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Story_0251_0003",
+    "trash": true
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Story_0251_0004",
+    "trash": true
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Story_0251_0005",
+    "original": "ぜんこくずかん",
+    "translation": "全国图鉴"
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Story_0251_0006",
+    "original": "やめる",
+    "translation": "算了吧"
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Story_0251_0007",
+    "original": "きみと　ポケモンたちの\nたびの　おもいでが\\r\nたくさん　つまった　ポケモンずかん！\\c\nいつまでも　いつまでも\nたいせつにして　ほしいな！",
+    "translation": "图鉴这种东西清晰地记录了\n你的整段旅程……\\c\n你可一定要好好\n珍惜它啊。"
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Story_0251_0008",
+    "original": "なんと！　おどろいた！\\c\nホウエンずかん\nすでに　かんせい　してるじゃないか！",
+    "translation": "这是？！\\c\n哇，你竟然已经把丰缘\n图鉴给完成了呢！"
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Story_0251_0009",
+    "trash": true
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Story_0251_0010",
+    "trash": true
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Story_0251_0011",
+    "trash": true
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Story_0251_0012",
+    "original": "なんと！　びっくりだ！\\c\nぜんこくずかん\nすでに　かんせい　してるじゃないか！",
+    "translation": "我的天呐！\\c\n你竟然把全国图鉴\n全都给完成了！"
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Story_0251_0013",
+    "original": "ふむほう！　ホウエンちほうで\nみつけた　ポケモンは　[VAR 0202(0000)]ひきだね",
+    "translation": "嗯，你好像已经在丰缘见到[VAR 0202(0000)]种\n不同种类的宝可梦了。"
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Story_0251_0014",
+    "trash": true
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Story_0251_0015",
+    "trash": true
+  },
+  {
+    "index": 16,
+    "key": "ORAS_Story_0251_0016",
+    "trash": true
+  },
+  {
+    "index": 17,
+    "key": "ORAS_Story_0251_0017",
+    "original": "つかまえた　ポケモンは\nぜんぶで　[VAR 0202(0000)]ひき！　すごいねえ！",
+    "translation": "你已经抓到[VAR 0202(0000)]种宝可梦了呢，\n真是太棒了！"
+  },
+  {
+    "index": 18,
+    "key": "ORAS_Story_0251_0018",
+    "original": "でもって　そのうち\nホウエンずかんの　つかまえた　ポケモンは\\r\n[VAR 0202(0001)]ひき　なんだな！",
+    "translation": "其中[VAR 0202(0001)]只宝可梦是在丰缘\n图鉴上有记录的呢。"
+  },
+  {
+    "index": 19,
+    "key": "ORAS_Story_0251_0019",
+    "original": "おお！　おお！\nなんと　すばらしいこと　だろう！！\\c\nホウエンちほうの　ポケモンを\nすべて　つかまえたとは！",
+    "translation": "啊，这是？\\c\n你竟然已经把丰缘地区所有种类的\n宝可梦都给抓住了呢。\\c\n你这也太厉害了吧！"
+  },
+  {
+    "index": 20,
+    "key": "ORAS_Story_0251_0020",
+    "trash": true
+  },
+  {
+    "index": 21,
+    "key": "ORAS_Story_0251_0021",
+    "trash": true
+  },
+  {
+    "index": 22,
+    "key": "ORAS_Story_0251_0022",
+    "trash": true
+  },
+  {
+    "index": 23,
+    "key": "ORAS_Story_0251_0023",
+    "original": "なんと！　ホウエンずかん\nみごと　かんせいだね！　すばらしい！",
+    "translation": "哇，你竟然已经把整个丰缘\n图鉴都给完成了呢！\\c\n干得漂亮！"
+  },
+  {
+    "index": 24,
+    "key": "ORAS_Story_0251_0024",
+    "original": "もっと　くさむらに　はいって\nポケモンを　さがしてみると　いいな！",
+    "translation": "在草丛里做实地考察应该\n会对你有所帮助。"
+  },
+  {
+    "index": 25,
+    "key": "ORAS_Story_0251_0025",
+    "original": "ちょうしが　でてきた　みたいだね\nでも　これからが　たいへん　なんだぞ！",
+    "translation": "看样子你已经明白该怎么当训练家了啊，\n不过你的冒险才刚刚开始呢。"
+  },
+  {
+    "index": 26,
+    "key": "ORAS_Story_0251_0026",
+    "original": "きまった　ばしょでしか　みつからない\nポケモンは　しつこく　さがすしか　ないぞ！",
+    "translation": "有一件事我一定要\n提醒你一下。\\c\n当你得知某种宝可梦只会出现在\n某一特定地点的时候。\\c\n你就只能去耐下心来在\n那个地方寻找了。"
+  },
+  {
+    "index": 27,
+    "key": "ORAS_Story_0251_0027",
+    "original": "ボリュームは　まだまだ　だけど\nすこしは　ポケモンずかん　らしく　なったぞ",
+    "translation": "虽然说还有不少提升的空间，不过你的\n图鉴多少已经有点图鉴的样子了。"
+  },
+  {
+    "index": 28,
+    "key": "ORAS_Story_0251_0028",
+    "original": "なかなか　いい　かんじ　だな！\nこの　ちょうしで　がんばって　くれよ",
+    "translation": "你的图鉴看起来很不错嘛，就保持\n这个劲头继续努力吧！"
+  },
+  {
+    "index": 29,
+    "key": "ORAS_Story_0251_0029",
+    "original": "つりざおは　つかって　いるかな？\nうみにも　ポケモンは　たくさん　いるからな",
+    "translation": "你有没有使用过钓竿呢？\\c\n宝可梦在海洋中也是\n有不少分布的。"
+  },
+  {
+    "index": 30,
+    "key": "ORAS_Story_0251_0030",
+    "original": "ポケモンを　つかまえる　だけでなく\nしんか　させるのは　どうだい？",
+    "translation": "你在捕捉新的宝可梦的同时，有没有\n去试过让现有的宝可梦进化呢？"
+  },
+  {
+    "index": 31,
+    "key": "ORAS_Story_0251_0031",
+    "original": "おめでとう！\\c\nホウエンずかんに　のっている\nすべての　ポケモンに　であったね！",
+    "translation": "你竟然已经见过丰缘图鉴中所记录的\n全部宝可梦了呢。\\c\n恭喜你啦！"
+  },
+  {
+    "index": 32,
+    "key": "ORAS_Story_0251_0032",
+    "trash": true
+  },
+  {
+    "index": 33,
+    "key": "ORAS_Story_0251_0033",
+    "trash": true
+  },
+  {
+    "index": 34,
+    "key": "ORAS_Story_0251_0034",
+    "trash": true
+  },
+  {
+    "index": 35,
+    "key": "ORAS_Story_0251_0035",
+    "trash": true
+  },
+  {
+    "index": 36,
+    "key": "ORAS_Story_0251_0036",
+    "trash": true
+  },
+  {
+    "index": 37,
+    "key": "ORAS_Story_0251_0037",
+    "trash": true
+  },
+  {
+    "index": 38,
+    "key": "ORAS_Story_0251_0038",
+    "trash": true
+  },
+  {
+    "index": 39,
+    "key": "ORAS_Story_0251_0039",
+    "trash": true
+  },
+  {
+    "index": 40,
+    "key": "ORAS_Story_0251_0040",
+    "trash": true
+  },
+  {
+    "index": 41,
+    "key": "ORAS_Story_0251_0041",
+    "trash": true
+  },
+  {
+    "index": 42,
+    "key": "ORAS_Story_0251_0042",
+    "trash": true
+  },
+  {
+    "index": 43,
+    "key": "ORAS_Story_0251_0043",
+    "trash": true
+  },
+  {
+    "index": 44,
+    "key": "ORAS_Story_0251_0044",
+    "trash": true
+  },
+  {
+    "index": 45,
+    "key": "ORAS_Story_0251_0045",
+    "trash": true
+  },
+  {
+    "index": 46,
+    "key": "ORAS_Story_0251_0046",
+    "trash": true
+  },
+  {
+    "index": 47,
+    "key": "ORAS_Story_0251_0047",
+    "trash": true
+  },
+  {
+    "index": 48,
+    "key": "ORAS_Story_0251_0048",
+    "trash": true
+  },
+  {
+    "index": 49,
+    "key": "ORAS_Story_0251_0049",
+    "trash": true
+  },
+  {
+    "index": 50,
+    "key": "ORAS_Story_0251_0050",
+    "trash": true
+  },
+  {
+    "index": 51,
+    "key": "ORAS_Story_0251_0051",
+    "trash": true
+  },
+  {
+    "index": 52,
+    "key": "ORAS_Story_0251_0052",
+    "trash": true
+  },
+  {
+    "index": 53,
+    "key": "ORAS_Story_0251_0053",
+    "trash": true
+  },
+  {
+    "index": 54,
+    "key": "ORAS_Story_0251_0054",
+    "trash": true
+  },
+  {
+    "index": 55,
+    "key": "ORAS_Story_0251_0055",
+    "trash": true
+  },
+  {
+    "index": 56,
+    "key": "ORAS_Story_0251_0056",
+    "original": "あらたな　ホウエンを　めぐることで\nさらなる　であいを　たのしんで　ほしいぞ！",
+    "translation": "丰缘还有很多地方在等待着\n你去探索呢。\\c\n在那些地方你一定会遇见以前\n从来没见过的宝可梦的。"
+  },
+  {
+    "index": 57,
+    "key": "ORAS_Story_0251_0057",
+    "original": "すばらしい　ポケモンずかんに　なりそうだ\nそんな　よかんが　して　たまらないね！",
+    "translation": "你一定可以把这个图鉴给\n完成得漂漂亮亮的。\\c\n就不要再担心啦。"
+  },
+  {
+    "index": 58,
+    "key": "ORAS_Story_0251_0058",
+    "original": "ここまで　あつめるとは……\nきみの　さいのうは　たいした　ものだな！",
+    "translation": "没想到你都捕捉到这么多\n宝可梦了啊……\\c\n你还真挺有天赋的呢！"
+  },
+  {
+    "index": 59,
+    "key": "ORAS_Story_0251_0059",
+    "original": "ポケモンの　しんかには\nいくつもの　かのうせいが　あったと\\r\nいわれているんだ",
+    "translation": "据说宝可梦的进化还有很多\n东西可以挖掘呢。"
+  },
+  {
+    "index": 60,
+    "key": "ORAS_Story_0251_0060",
+    "original": "サファリゾーンには　いったかい？\nあそこでしか　つかまえられない\\r\nポケモンも　いるって　はなし　だぞ！",
+    "translation": "你去没去过狩猎地带啊？\\c\n我听说有些丰缘的宝可梦只有\n在那里可以捉得到呢。"
+  },
+  {
+    "index": 61,
+    "key": "ORAS_Story_0251_0061",
+    "original": "とうとう　３００しゅるい　こえたのか！\nポケモンずかん　として　みごとな　もんだ！",
+    "translation": "你的图鉴终于突破300页了，\n恭喜你啦！"
+  },
+  {
+    "index": 62,
+    "key": "ORAS_Story_0251_0062",
+    "original": "……そういえば　いわくだきを　つかうことで\nみつかる　ポケモンも　いたっけなあ",
+    "translation": "说起来……\\c\n有些宝可梦你得用“碎岩”\n才能找到……"
+  },
+  {
+    "index": 63,
+    "key": "ORAS_Story_0251_0063",
+    "original": "ポケモンこうかん　すれば\nもっと　あつまるかも　しれないな",
+    "translation": "你可以去试着跟其他人\n交换一下宝可梦。\\c\n这样你说不定就能完成\n一部分图鉴了。"
+  },
+  {
+    "index": 64,
+    "key": "ORAS_Story_0251_0064",
+    "original": "なんでも　なついていると\nしんか　する　ポケモンも　いるそうだぞ！",
+    "translation": "你知不知道有些宝可梦只有在和你\n亲近的时候才会进化呢？"
+  },
+  {
+    "index": 65,
+    "key": "ORAS_Story_0251_0065",
+    "original": "メガシンカ……\nゲンシカイキ……\\c\nそして　れきしには　のこらなかった\nさまざまな　しんかの　かたち……\\c\nこの　せかいに\nポケモンが　たんじょう　してから\\r\nいくつもの　しんかの　かのうせいが\\r\nうまれては　きえていったと　されているんだ",
+    "translation": "我们已经知道有超级进化和原始\n回归这两种进化形式了……\\c\n不过我们谁也不知道究竟有多少种进化形式\n已经消失在历史的进程中了……"
+  },
+  {
+    "index": 66,
+    "key": "ORAS_Story_0251_0066",
+    "original": "おなじ　じだいに　いきる\nポケモンたちとの　であい……\\c\nポケモンずかんを　うめているとね\nその　きせきを　かんじずには\\r\nおられないんだよな！",
+    "translation": "在短暂的一生中与彼此相逢\n本来就是一种缘分……\\c\n如果你这么想的话，收集图鉴这种事\n好像就变得特别神圣了。"
+  },
+  {
+    "index": 67,
+    "key": "ORAS_Story_0251_0067",
+    "original": "きみの　ずかんを　みれば\nこの　せかいの　ポケモンの\\r\nすべてが　わかるようだ！",
+    "translation": "如果有人想要了解丰缘的宝可梦的话，\n他就只要翻翻你的图鉴就好了。"
+  },
+  {
+    "index": 68,
+    "key": "ORAS_Story_0251_0068",
+    "original": "ＧＴＳを　使えるなら\nりよう　するのも　こうかてき　だろうな！",
+    "translation": "全球贸易中心也是一个用来完成\n图鉴的不错的手段。\\c\n有空别忘了去试试哦！"
+  },
+  {
+    "index": 69,
+    "key": "ORAS_Story_0251_0069",
+    "original": "ともだちと　ポケモンを\nこうかん　するのも　いいと　おもうぞ！",
+    "translation": "你就去多和朋友交换\n一下宝可梦吧。"
+  },
+  {
+    "index": 70,
+    "key": "ORAS_Story_0251_0070",
+    "original": "きみは　ポケモンはかせ　としても\nゆうしゅう　なんだな",
+    "translation": "我必须得说，你要是做宝可梦\n博士的话肯定差不了的。"
+  },
+  {
+    "index": 71,
+    "key": "ORAS_Story_0251_0071",
+    "original": "ここまで　ずかんが　できたら\nもはや　プロフェッショナル　だぞ！",
+    "translation": "能把图鉴完成到这个程度，\n你已经挺专业的啦。"
+  },
+  {
+    "index": 72,
+    "key": "ORAS_Story_0251_0072",
+    "original": "すごい！　ポケモンほかくを\nきわめるまで　あと　ちょっとだ！",
+    "translation": "哇，你基本上已经可以说是宝可梦\n捕捉方面的大师了呢。"
+  },
+  {
+    "index": 73,
+    "key": "ORAS_Story_0251_0073",
+    "original": "もうすぐ　７００……\nあと　ひといきだ！　がんばってくれ！",
+    "translation": "已经接近700页了……\\c\n还差最后一点点了，坚持\n下去就是胜利！"
+  },
+  {
+    "index": 74,
+    "key": "ORAS_Story_0251_0074",
+    "original": "いよいよ　かんせいに　ちかづいてきた！\nそんな　よかんが　してきたぞ！",
+    "translation": "哇，你都已经快把全国\n图鉴给完成了啊。\\c\n其实我早就很看好你了。"
+  },
+  {
+    "index": 75,
+    "key": "ORAS_Story_0251_0075",
+    "original": "おめでとう！！\nポケモンずかんの　かんせい　だ！！\\c\nわたしは　いま　かんどう　している……\\c\nきみに　ポケモンずかんを　たくして\nほんとうに　よかった！！\\c\nきみが　かんせい　させた　ずかんは\nポケモントレーナーとしての\\r\nきみの　あせと　どりょく……\\c\nきみを　ささえてくれた\nおおくの　ひとびとの　おもい……\\c\nそして　ポケモンとの　きずなが　つまった\nきみだけの　たからもの　だよ！",
+    "translation": "恭喜你完成了宝可梦图鉴！\\c\n呜呜……\\c\n不好意思，我有点失态了。\\c\n我当时给你宝可梦图鉴的决定\n真是一点都没有错啊。\\c\n这个图鉴不仅包含了你的\n勤奋努力……\\c\n也包含了那些支持你的人们\n给予你的帮助……\\c\n还包含了你在旅途中和宝可梦\n所形成的牵绊。\\c\n对你来说，这个图鉴已经可以\n算是一份无价之宝了。"
+  },
+  {
+    "index": 76,
+    "key": "ORAS_Story_0251_0076",
+    "original": "よい　ペースで\nポケモンと　であえている　ようだね！\\c\nプレゼントしたい　ものが　あるから\nけんきゅうじょに　よってほしいな",
+    "translation": "你邂逅新的宝可梦的\n速度真是挺快的。\\c\n我有个东西想送给你，有空的时候\n就到我研究所来一趟吧。"
+  },
+  {
+    "index": 77,
+    "key": "ORAS_Story_0251_0077",
+    "original": "よい　ペースで\nポケモンと　であえている　ようだね！\\c\nきみの　がんばりを　おうえんして\nこれを　プレゼントしよう！",
+    "translation": "你邂逅新的宝可梦的\n速度真是挺快的。\\c\n那我就把这个给你吧，这是我给你的\n一个小小的奖励。"
+  },
+  {
+    "index": 78,
+    "key": "ORAS_Story_0251_0078",
+    "original": "まるいおまもりを　もっているとだね\nそだてやさんで　ポケモンの　タマゴが\\r\nいつもより　はっけん　されやすいんだよ",
+    "translation": "持有这个圆形护符的宝可梦更容易\n在培育屋生出蛋来。"
+  },
+  {
+    "index": 79,
+    "key": "ORAS_Story_0251_0079",
+    "original": "ひかるおまもりを　もっているとだね\nいろちがいの　ポケモンと\\r\nいつもより　であいやすく　なるんだよ",
+    "translation": "这个闪耀护符可以让你更容易\n遇到异色的宝可梦。"
+  },
+  {
+    "index": 80,
+    "key": "ORAS_Story_0251_0080",
+    "trash": true
+  },
+  {
+    "index": 81,
+    "key": "ORAS_Story_0251_0081",
+    "trash": true
+  },
+  {
+    "index": 82,
+    "key": "ORAS_Story_0251_0082",
+    "trash": true
+  },
+  {
+    "index": 83,
+    "key": "ORAS_Story_0251_0083",
+    "trash": true
+  },
+  {
+    "index": 84,
+    "key": "ORAS_Story_0251_0084",
+    "trash": true
+  },
+  {
+    "index": 85,
+    "key": "ORAS_Story_0251_0085",
+    "trash": true
+  },
+  {
+    "index": 86,
+    "key": "ORAS_Story_0251_0086",
+    "trash": true
+  },
+  {
+    "index": 87,
+    "key": "ORAS_Story_0251_0087",
+    "trash": true
+  },
+  {
+    "index": 88,
+    "key": "ORAS_Story_0251_0088",
+    "trash": true
+  },
+  {
+    "index": 89,
+    "key": "ORAS_Story_0251_0089",
+    "trash": true
+  },
+  {
+    "index": 90,
+    "key": "ORAS_Story_0251_0090",
+    "trash": true
+  },
+  {
+    "index": 91,
+    "key": "ORAS_Story_0251_0091",
+    "trash": true
+  },
+  {
+    "index": 92,
+    "key": "ORAS_Story_0251_0092",
+    "trash": true
+  },
+  {
+    "index": 93,
+    "key": "ORAS_Story_0251_0093",
+    "trash": true
+  },
+  {
+    "index": 94,
+    "key": "ORAS_Story_0251_0094",
+    "trash": true
+  },
+  {
+    "index": 95,
+    "key": "ORAS_Story_0251_0095",
+    "trash": true
+  },
+  {
+    "index": 96,
+    "key": "ORAS_Story_0251_0096",
+    "trash": true
+  },
+  {
+    "index": 97,
+    "key": "ORAS_Story_0251_0097",
+    "trash": true
+  },
+  {
+    "index": 98,
+    "key": "ORAS_Story_0251_0098",
+    "trash": true
+  },
+  {
+    "index": 99,
+    "key": "ORAS_Story_0251_0099",
+    "trash": true
+  },
+  {
+    "index": 100,
+    "key": "ORAS_Story_0251_0100",
+    "trash": true
+  },
+  {
+    "index": 101,
+    "key": "ORAS_Story_0251_0101",
+    "trash": true
+  },
+  {
+    "index": 102,
+    "key": "ORAS_Story_0251_0102",
+    "trash": true
+  },
+  {
+    "index": 103,
+    "key": "ORAS_Story_0251_0103",
+    "trash": true
+  },
+  {
+    "index": 104,
+    "key": "ORAS_Story_0251_0104",
+    "trash": true
+  },
+  {
+    "index": 105,
+    "key": "ORAS_Story_0251_0105",
+    "trash": true
+  },
+  {
+    "index": 106,
+    "key": "ORAS_Story_0251_0106",
+    "trash": true
+  },
+  {
+    "index": 107,
+    "key": "ORAS_Story_0251_0107",
+    "trash": true
+  },
+  {
+    "index": 108,
+    "key": "ORAS_Story_0251_0108",
+    "trash": true
+  },
+  {
+    "index": 109,
+    "key": "ORAS_Story_0251_0109",
+    "trash": true
+  }
+]

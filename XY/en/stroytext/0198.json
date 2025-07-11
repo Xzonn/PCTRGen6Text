@@ -1,0 +1,43 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Story_0198_0000",
+    "original": "[VAR 0189(0000)]",
+    "translation": "Hey, [VAR 0189(0000)]!",
+    "trash": true
+  },
+  {
+    "index": 1,
+    "key": "XY_Story_0198_0001",
+    "original": "フラッシュの　わざを　つかうとね\nやせいの　ポケモンが\\r\nあまり　でてこなく　なるんだよ",
+    "translation": "If you use the move Flash, not as many\nwild Pokémon will turn up."
+  },
+  {
+    "index": 2,
+    "key": "XY_Story_0198_0002",
+    "original": "じぶんは　フラッシュ　つかうよ\\c\nうまく　たたかえないから\nいっつも　ピンチに　なっちゃうんだ\\c\n[VAR 0189(0000)]みたいに　つよいのって\nじぶん　あこがれちゃうなあ",
+    "translation": "I kinda depend on Flash.\\c\nI’m still not very good at battling,\nso I keep running into trouble...\\c\nI sure wish I could be as good as you."
+  },
+  {
+    "index": 3,
+    "key": "XY_Story_0198_0003",
+    "original": "いくか　もどるか　まよったら\nポケモンの　ようすを　みてあげてね",
+    "translation": "Check the condition of your Pokémon before\ndeciding whether to go back or press onward."
+  },
+  {
+    "index": 4,
+    "key": "XY_Story_0198_0004",
+    "original": "げんきなら　どんどん　すすめるけど\nそうでないなら　やすむよね！",
+    "translation": "If your Pokémon are in good health, press onward.\nIf they’re not, it’s time to rest and recover!"
+  },
+  {
+    "index": 5,
+    "key": "XY_Story_0198_0005",
+    "trash": true
+  },
+  {
+    "index": 6,
+    "key": "XY_Story_0198_0006",
+    "trash": true
+  }
+]

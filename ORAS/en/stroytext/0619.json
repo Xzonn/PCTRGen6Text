@@ -1,0 +1,1066 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Story_0619_0000",
+    "original": "ようこそ　おこしくださいました\nこちら　バトルハウスうけつけ　です",
+    "translation": "Welcome to the Battle Maison.\nI’m the receptionist."
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Story_0619_0001",
+    "original": "ほんじつは　どうなさいますか？",
+    "translation": "What would you like to do today?"
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Story_0619_0002",
+    "original": "では　どちらに　ついて\nごせつめい　いたしましょうか？",
+    "translation": "What would you like to hear about?"
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Story_0619_0003",
+    "original": "こちら　バトルハウス　では\nたくさんの　トレーナーとの\\r\nさまざまな　しゅるいの　バトルを\\r\nごていきょう　しております\\c\nえらべる　ルールは\\c\nシングル　ダブル　トリプル\nローテーション　マルチと\\r\nなって　おります\\c\nおきゃくさま　には　たたかいつづけ\nいったい　なんにん　かちぬけるかを\\r\nきそって　いただいております\\c\nいちどでも　まけてしまいますと\nれんしょうは　そこで　ストップ\\c\n0からの　スタートと　なってしまうので\nごちゅうい　くださいませ\\c\nなお　トレーナーに　かつたびに\nＢＰと　よばれる　ポイントを\\r\nプレゼントさせて　いただいております\\c\nなお　ＢＰは　れんしょう　するほど\nおおく　さしあげますので\\r\nがんばって　くださいませね",
+    "translation": "This Battle Maison provides various\nbattles with many Trainers.\\c\nYou can choose from the following\nbattle formats:\\c\nSingle, Double, Triple, Rotation, or\nMulti Battles.\\c\nYou’ll keep battling until you lose,\nand compete based on how many\\r\npeople you can defeat.\\c\nPlease note that if you lose even\nonce, your winning streak will end,\\r\nand you’ll start from zero again.\\c\nEvery time you defeat a Trainer,\nwe’ll give you points called BP.\\c\nYou’ll earn more BP as you keep\nwinning, so do your best!"
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Story_0619_0004",
+    "original": "ここ　バトルハウスを　たのしんで\nいただくため　ごちゅういが　ございます\\c\nまず　ここのバトルに　さんか　している\nあいだは　レベル50を　こえている\\r\nポケモンも　すべて　レベル50まで\\r\nひきさげられますので　ごちゅういを\\c\nつぎに　チャレンジに　ひつような\nポケモンの　かずに　ごちゅういを\\c\nシングルバトルでは　3ひき\\c\nダブルバトルでは　4ひき\\c\nトリプルバトルでは　6ひき\\c\nローテーションバトルでは　4ひき\\c\nマルチバトルでは　トレーナー\nひとりにつき　2ひき　ずつが\\r\nチャレンジに　ひつよう　です\\c\nそして　さいごの　ごちゅうい　です\\c\nチャレンジ　させる　ポケモン\nおよび　どうぐは　すべて　ちがう\\r\nしゅるいに　して　くださいませね\\c\nただし　マルチバトルでは\nおたがいの　ポケモンや　どうぐが\\r\nいっしょでも　もんだい　ごさいません",
+    "translation": "Please note the following three points\nwhen you battle in the Battle Maison.\\c\nFirst, while you participate in battles here,\nPokémon at levels higher than 50\\r\nwill be reduced temporarily to Lv. 50.\\c\nSecond, please note the number of\nPokémon you need for a challenge.\\c\nYou need three Pokémon for\nSingle Battles,\\r\nfour Pokémon for Double Battles,\\r\nsix Pokémon for Triple Battles, and\\r\nfour Pokémon for Rotation Battles.\\c\nFor Multi Battles, each Trainer needs\ntwo Pokémon.\\c\nThird and last, all Pokémon and their items\nshould be different.\\c\nBut for Multi Battles, it’s OK for two players\nto have the same Pokémon or item."
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Story_0619_0005",
+    "original": "それでは　またの　ごりようを\nおまちして　おります",
+    "translation": "We hope to see you again."
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Story_0619_0006",
+    "original": "どちらの　ルールで\nチャレンジ　なさいますか？",
+    "translation": "Which battle format do you want?"
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Story_0619_0007",
+    "original": "げんざい　[VAR 0100(0000)]さまは\n[VAR 0203(0001,0000)]れんしょうちゅう　です",
+    "translation": "Your record currently stands at\n[VAR 0203(0001,002C)] [VAR 1101(0001,0D03)]winstraight wins, young m[VAR 1100(00FF,0305)]asteriss [VAR 0100(0000)]."
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Story_0619_0008",
+    "original": "シングル　バトルに\nチャレンジ　なさいますか？",
+    "translation": "So you want to try the\nSingle Battle challenge?"
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Story_0619_0009",
+    "original": "スーパーシングル　バトルに\nチャレンジ　なさいますか？",
+    "translation": "So you want to try the\nSuper Single Battle challenge?"
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Story_0619_0010",
+    "original": "ダブル　バトルに\nチャレンジ　なさいますか？",
+    "translation": "So you want to try the\nDouble Battle challenge?"
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Story_0619_0011",
+    "original": "スーパーダブル　バトルに\nチャレンジ　なさいますか？",
+    "translation": "So you want to try the\nSuper Double Battle challenge?"
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Story_0619_0012",
+    "original": "トリプル　バトルに\nチャレンジ　なさいますか？",
+    "translation": "So you want to try the\nTriple Battle challenge?"
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Story_0619_0013",
+    "original": "スーパートリプル　バトルに\nチャレンジ　なさいますか？",
+    "translation": "So you want to try the\nSuper Triple Battle challenge?"
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Story_0619_0014",
+    "original": "ローテーション　バトルに\nチャレンジ　なさいますか？",
+    "translation": "So you want to try the\nRotation Battle challenge?"
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Story_0619_0015",
+    "original": "スーパーローテーション　バトルに\nチャレンジ　なさいますか？",
+    "translation": "So you want to try the\nSuper Rotation Battle challenge?"
+  },
+  {
+    "index": 16,
+    "key": "ORAS_Story_0619_0016",
+    "original": "マルチ　バトルに\nチャレンジ　なさいますか？",
+    "translation": "So you want to try the\nMulti Battle challenge?"
+  },
+  {
+    "index": 17,
+    "key": "ORAS_Story_0619_0017",
+    "original": "スーパーマルチ　バトルに\nチャレンジ　なさいますか？",
+    "translation": "So you want to try the\nSuper Multi Battle challenge?"
+  },
+  {
+    "index": 18,
+    "key": "ORAS_Story_0619_0018",
+    "original": "つうしんで　おともだちと　いっしょに\nチャレンジ　なさいますか？",
+    "translation": "Do you want to communicate with another player\nand take this challenge together?"
+  },
+  {
+    "index": 19,
+    "key": "ORAS_Story_0619_0019",
+    "original": "おともだちと　えらんだ\nルールが　ちがって　います\\c\nおともだちと　ごそうだん　してから\nあらためて　おこしくださいませ",
+    "translation": "You and the other player have\nchosen different battle formats.\\c\nPlease discuss with the other player\nbefore you return."
+  },
+  {
+    "index": 20,
+    "key": "ORAS_Story_0619_0020",
+    "original": "パートナーとなる　トレーナーを\nおえらび　くださいませ",
+    "translation": "Please choose a Trainer\nto serve as your partner."
+  },
+  {
+    "index": 21,
+    "key": "ORAS_Story_0619_0021",
+    "original": "それでは　れんぞくバトル\nシングルの　スタートです",
+    "translation": "All right. Let the consecutive\nSingle Battle challenge begin."
+  },
+  {
+    "index": 22,
+    "key": "ORAS_Story_0619_0022",
+    "original": "それでは　れんぞくバトル\nスーパーシングルを　スタートします",
+    "translation": "All right. Let the consecutive\nSuper Single Battle challenge begin."
+  },
+  {
+    "index": 23,
+    "key": "ORAS_Story_0619_0023",
+    "original": "それでは　れんぞくバトル\nダブルの　スタートです",
+    "translation": "All right. Let the consecutive\nDouble Battle challenge begin."
+  },
+  {
+    "index": 24,
+    "key": "ORAS_Story_0619_0024",
+    "original": "それでは　れんぞくバトル\nスーパーダブルを　スタートします",
+    "translation": "All right. Let the consecutive\nSuper Double Battle challenge begin."
+  },
+  {
+    "index": 25,
+    "key": "ORAS_Story_0619_0025",
+    "original": "それでは　れんぞくバトル\nトリプルの　スタートです",
+    "translation": "All right. Let the consecutive\nTriple Battle challenge begin."
+  },
+  {
+    "index": 26,
+    "key": "ORAS_Story_0619_0026",
+    "original": "それでは　れんぞくバトル\nスーパートリプルを　スタートします",
+    "translation": "All right. Let the consecutive\nSuper Triple Battle challenge begin."
+  },
+  {
+    "index": 27,
+    "key": "ORAS_Story_0619_0027",
+    "original": "それでは　れんぞくバトル\nローテーションの　スタートです",
+    "translation": "All right. Let the consecutive\nRotation Battle challenge begin."
+  },
+  {
+    "index": 28,
+    "key": "ORAS_Story_0619_0028",
+    "original": "それでは　れんぞくバトル\nスーパーローテーションを\\r\nスタートします",
+    "translation": "All right. Let the consecutive\nSuper Rotation Battle challenge begin."
+  },
+  {
+    "index": 29,
+    "key": "ORAS_Story_0619_0029",
+    "original": "それでは　れんぞくバトル\nマルチの　スタートです",
+    "translation": "All right. Let the consecutive\nMulti Battle challenge begin."
+  },
+  {
+    "index": 30,
+    "key": "ORAS_Story_0619_0030",
+    "original": "それでは　れんぞくバトル\nスーパーマルチを　スタートします",
+    "translation": "All right. Let the consecutive\nSuper Multi Battle challenge begin."
+  },
+  {
+    "index": 31,
+    "key": "ORAS_Story_0619_0031",
+    "original": "レポートを　かきますので\nしょうしょう　おまちください",
+    "translation": "Saving...\nPlease wait."
+  },
+  {
+    "index": 32,
+    "key": "ORAS_Story_0619_0032",
+    "original": "おめでとう　ございます！\\c\nみごと　バトルシャトレーヌを\nたおされましたので　きねんの\\r\nバトルポイントを　さしあげます！",
+    "translation": "Congratulations!\\c\nI present you with these\nBattle Points for your victory\\r\nagainst the Battle Chatelaine!"
+  },
+  {
+    "index": 33,
+    "key": "ORAS_Story_0619_0033",
+    "original": "おめでとう　ございます！！\\c\nみごと　ほんきの　バトルシャトレーヌを\nたおされましたので\\r\nきねんの　バトルポイントを　さしあげます！！",
+    "translation": "Congratulations!\\c\nI present you with these\nBattle Points for your victory\\r\nagainst the serious Battle Chatelaine!"
+  },
+  {
+    "index": 34,
+    "key": "ORAS_Story_0619_0034",
+    "original": "[VAR 0100(0000)]は　バトルポイントを\n[VAR 0201(0005)]ＢＰ　てにいれた！",
+    "translation": "[VAR 0100(0000)] received\n[VAR 0201(0005)] BP!"
+  },
+  {
+    "index": 35,
+    "key": "ORAS_Story_0619_0035",
+    "original": "そして　[VAR 0100(0000)]さまは\nれんぞくバトル\\r\nスーパーシングルに\\r\nチャレンジできるように　なりました",
+    "translation": "Now you can take on the consecutive Super Single Battle\nchallenge, young m[VAR 1100(00FF,0305)]asteriss [VAR 0100(0000)]."
+  },
+  {
+    "index": 36,
+    "key": "ORAS_Story_0619_0036",
+    "original": "そして　[VAR 0100(0000)]さまは\nれんぞくバトル\\r\nスーパーダブルに\\r\nチャレンジできるように　なりました",
+    "translation": "Now you can take on the consecutive Super Double Battle\nchallenge, young m[VAR 1100(00FF,0305)]asteriss [VAR 0100(0000)]."
+  },
+  {
+    "index": 37,
+    "key": "ORAS_Story_0619_0037",
+    "original": "そして　[VAR 0100(0000)]さまは\nれんぞくバトル\\r\nスーパートリプルに\\r\nチャレンジできるように　なりました",
+    "translation": "Now you can take on the consecutive\nSuper Triple Battle challenge,\\r\nyoung m[VAR 1100(00FF,0305)]asteriss [VAR 0100(0000)]."
+  },
+  {
+    "index": 38,
+    "key": "ORAS_Story_0619_0038",
+    "original": "そして　[VAR 0100(0000)]さまは\nれんぞくバトル\\r\nスーパーローテーションに\\r\nチャレンジできるように　なりました",
+    "translation": "Now you can take on the consecutive\nSuper Rotation Battle challenge,\\r\nyoung m[VAR 1100(00FF,0305)]asteriss [VAR 0100(0000)]."
+  },
+  {
+    "index": 39,
+    "key": "ORAS_Story_0619_0039",
+    "original": "そして　[VAR 0100(0000)]さまは\nれんぞくバトル\\r\nスーパーマルチに\\r\nチャレンジできるように　なりました",
+    "translation": "Now you can take on the consecutive\nSuper Multi Battle challenge,\\r\nyoung m[VAR 1100(00FF,0305)]asteriss [VAR 0100(0000)]."
+  },
+  {
+    "index": 40,
+    "key": "ORAS_Story_0619_0040",
+    "original": "おつかれさまで　ございました\\c\nシングルバトルの　たいせんは\nいじょうを　もって　しゅうりょうです\\c\nここから　さきの　チャレンジは\nスーパーシングル　バトルで\\r\nおたのしみ　くださいませ",
+    "translation": "Thank you for participating.\\c\nThe challenge for Single\nBattles has ended.\\c\nNext, please challenge\nSuper Single Battles."
+  },
+  {
+    "index": 41,
+    "key": "ORAS_Story_0619_0041",
+    "original": "おつかれさまで　ございました\\c\nダブルバトルの　たいせんは\nいじょうを　もって　しゅうりょうです\\c\nここから　さきの　チャレンジは\nスーパーダブル　バトルで\\r\nおたのしみ　くださいませ",
+    "translation": "Thank you for participating.\\c\nThe challenge for Double\nBattles has ended.\\c\nNext, please challenge\nSuper Double Battles."
+  },
+  {
+    "index": 42,
+    "key": "ORAS_Story_0619_0042",
+    "original": "おつかれさまで　ございました\\c\nトリプルバトルの　たいせんは\nいじょうを　もって　しゅうりょうです\\c\nここから　さきの　チャレンジは\nスーパートリプル　バトルで\\r\nおたのしみ　くださいませ",
+    "translation": "Thank you for participating.\\c\nThe challenge for Triple\nBattles has ended.\\c\nNext, please challenge\nSuper Triple Battles."
+  },
+  {
+    "index": 43,
+    "key": "ORAS_Story_0619_0043",
+    "original": "おつかれさまで　ございました\\c\nローテーションバトルの　たいせんは\nいじょうを　もって　しゅうりょうです\\c\nここから　さきの　チャレンジは\nスーパーローテーション　バトルで\\r\nおたのしみ　くださいませ",
+    "translation": "Thank you for participating.\\c\nThe challenge for Rotation\nBattles has ended.\\c\nNext, please challenge\nSuper Rotation Battles."
+  },
+  {
+    "index": 44,
+    "key": "ORAS_Story_0619_0044",
+    "original": "おつかれさまで　ございました\\c\nマルチバトルの　たいせんは\nいじょうを　もって　しゅうりょうです\\c\nここから　さきの　チャレンジは\nスーパーマルチ　バトルで\\r\nおたのしみ　くださいませ",
+    "translation": "Thank you for participating.\\c\nThe challenge for Multi\nBattles has ended.\\c\nNext, please challenge\nSuper Multi Battles."
+  },
+  {
+    "index": 45,
+    "key": "ORAS_Story_0619_0045",
+    "original": "[VAR 0100(0000)]さま！！\nなんと　ほんきの　バトルシャトレーヌを\\r\nみごとに　たおされましたね！\\c\nこの　いぎょうを　たたえ\\c\nバトルハウスに　モニュメントを\nたてさせて　いただきます！",
+    "translation": "Young m[VAR 1100(00FF,0305)]asteriss [VAR 0100(0000)]!\nYou won superbly!\\c\nTo recognize your great achievement,\nwe will erect a monument in the Battle Maison!"
+  },
+  {
+    "index": 46,
+    "key": "ORAS_Story_0619_0046",
+    "original": "つぎは　[VAR 0203(0001,0000)]せんめと　なります\nたいせんを　つづけますか？",
+    "translation": "Next is Battle No. [VAR 0203(0001,0000)].\nWould you like to keep battling?"
+  },
+  {
+    "index": 47,
+    "key": "ORAS_Story_0619_0047",
+    "original": "つぎは　[VAR 0203(0001,0000)]せんめ\nバトルシャトレーヌとの　たいせんと\\r\nなりますが　よろしいですか？",
+    "translation": "Next is Battle No. [VAR 0203(0001,0000)],\na battle against the Battle Chatelaine.\\r\nNow... Are you ready?"
+  },
+  {
+    "index": 48,
+    "key": "ORAS_Story_0619_0048",
+    "original": "ちょうせんを　いったん\nちゅうだん　なさいますか？",
+    "translation": "Would you like to put your challenge on hold?"
+  },
+  {
+    "index": 49,
+    "key": "ORAS_Story_0619_0049",
+    "original": "ちょうせんが　キャンセルされました",
+    "translation": "The challenge was interrupted."
+  },
+  {
+    "index": 50,
+    "key": "ORAS_Story_0619_0050",
+    "original": "つうしん　たいきちゅう……",
+    "translation": "Communicating. Please stand by..."
+  },
+  {
+    "index": 51,
+    "key": "ORAS_Story_0619_0051",
+    "original": "げんざいは　おんがく[VAR 0200(0000)]　です\nどの　おんがくに　しますか？",
+    "translation": "The music is currently set to Music [VAR 0200(0000)].\nWhich music would you like?"
+  },
+  {
+    "index": 52,
+    "key": "ORAS_Story_0619_0052",
+    "original": "おんがくを　セットしました",
+    "translation": "The music has been set."
+  },
+  {
+    "index": 53,
+    "key": "ORAS_Story_0619_0053",
+    "original": "ちょうせんする",
+    "translation": "Battle"
+  },
+  {
+    "index": 54,
+    "key": "ORAS_Story_0619_0054",
+    "original": "せつめいを　きく",
+    "translation": "Learn more"
+  },
+  {
+    "index": 55,
+    "key": "ORAS_Story_0619_0055",
+    "original": "やめる",
+    "translation": "Quit"
+  },
+  {
+    "index": 56,
+    "key": "ORAS_Story_0619_0056",
+    "original": "バトルハウスについて",
+    "translation": "About the Battle Maison"
+  },
+  {
+    "index": 57,
+    "key": "ORAS_Story_0619_0057",
+    "original": "ルールについて",
+    "translation": "Rules of battle"
+  },
+  {
+    "index": 58,
+    "key": "ORAS_Story_0619_0058",
+    "original": "チャレンジする",
+    "translation": "Challenge"
+  },
+  {
+    "index": 59,
+    "key": "ORAS_Story_0619_0059",
+    "original": "シングルバトル",
+    "translation": "Single Battle"
+  },
+  {
+    "index": 60,
+    "key": "ORAS_Story_0619_0060",
+    "original": "スーパーシングルバトル",
+    "translation": "Super Single Battle"
+  },
+  {
+    "index": 61,
+    "key": "ORAS_Story_0619_0061",
+    "original": "ダブルバトル",
+    "translation": "Double Battle"
+  },
+  {
+    "index": 62,
+    "key": "ORAS_Story_0619_0062",
+    "original": "スーパーダブルバトル",
+    "translation": "Super Double Battle"
+  },
+  {
+    "index": 63,
+    "key": "ORAS_Story_0619_0063",
+    "original": "トリプルバトル",
+    "translation": "Triple Battle"
+  },
+  {
+    "index": 64,
+    "key": "ORAS_Story_0619_0064",
+    "original": "スーパートリプルバトル",
+    "translation": "Super Triple Battle"
+  },
+  {
+    "index": 65,
+    "key": "ORAS_Story_0619_0065",
+    "original": "マルチバトル",
+    "translation": "Multi Battle"
+  },
+  {
+    "index": 66,
+    "key": "ORAS_Story_0619_0066",
+    "original": "スーパーマルチバトル",
+    "translation": "Super Multi Battle"
+  },
+  {
+    "index": 67,
+    "key": "ORAS_Story_0619_0067",
+    "original": "つづける",
+    "translation": "Continue battling"
+  },
+  {
+    "index": 68,
+    "key": "ORAS_Story_0619_0068",
+    "original": "きろくする",
+    "translation": "Save record"
+  },
+  {
+    "index": 69,
+    "key": "ORAS_Story_0619_0069",
+    "original": "ちゅうだんする",
+    "translation": "Take a break"
+  },
+  {
+    "index": 70,
+    "key": "ORAS_Story_0619_0070",
+    "original": "おんがく１",
+    "translation": "Music 1"
+  },
+  {
+    "index": 71,
+    "key": "ORAS_Story_0619_0071",
+    "original": "おんがく２",
+    "translation": "Music 2"
+  },
+  {
+    "index": 72,
+    "key": "ORAS_Story_0619_0072",
+    "original": "おんがく３",
+    "translation": "Music 3"
+  },
+  {
+    "index": 73,
+    "key": "ORAS_Story_0619_0073",
+    "original": "おんがく４",
+    "translation": "Music 4"
+  },
+  {
+    "index": 74,
+    "key": "ORAS_Story_0619_0074",
+    "original": "おんがくをかえる",
+    "translation": "Change music"
+  },
+  {
+    "index": 75,
+    "key": "ORAS_Story_0619_0075",
+    "trash": true
+  },
+  {
+    "index": 76,
+    "key": "ORAS_Story_0619_0076",
+    "trash": true
+  },
+  {
+    "index": 77,
+    "key": "ORAS_Story_0619_0077",
+    "trash": true
+  },
+  {
+    "index": 78,
+    "key": "ORAS_Story_0619_0078",
+    "trash": true
+  },
+  {
+    "index": 79,
+    "key": "ORAS_Story_0619_0079",
+    "trash": true
+  },
+  {
+    "index": 80,
+    "key": "ORAS_Story_0619_0080",
+    "trash": true
+  },
+  {
+    "index": 81,
+    "key": "ORAS_Story_0619_0081",
+    "trash": true
+  },
+  {
+    "index": 82,
+    "key": "ORAS_Story_0619_0082",
+    "trash": true
+  },
+  {
+    "index": 83,
+    "key": "ORAS_Story_0619_0083",
+    "trash": true
+  },
+  {
+    "index": 84,
+    "key": "ORAS_Story_0619_0084",
+    "trash": true
+  },
+  {
+    "index": 85,
+    "key": "ORAS_Story_0619_0085",
+    "trash": true
+  },
+  {
+    "index": 86,
+    "key": "ORAS_Story_0619_0086",
+    "trash": true
+  },
+  {
+    "index": 87,
+    "key": "ORAS_Story_0619_0087",
+    "trash": true
+  },
+  {
+    "index": 88,
+    "key": "ORAS_Story_0619_0088",
+    "trash": true
+  },
+  {
+    "index": 89,
+    "key": "ORAS_Story_0619_0089",
+    "trash": true
+  },
+  {
+    "index": 90,
+    "key": "ORAS_Story_0619_0090",
+    "trash": true
+  },
+  {
+    "index": 91,
+    "key": "ORAS_Story_0619_0091",
+    "trash": true
+  },
+  {
+    "index": 92,
+    "key": "ORAS_Story_0619_0092",
+    "trash": true
+  },
+  {
+    "index": 93,
+    "key": "ORAS_Story_0619_0093",
+    "trash": true
+  },
+  {
+    "index": 94,
+    "key": "ORAS_Story_0619_0094",
+    "trash": true
+  },
+  {
+    "index": 95,
+    "key": "ORAS_Story_0619_0095",
+    "trash": true
+  },
+  {
+    "index": 96,
+    "key": "ORAS_Story_0619_0096",
+    "trash": true
+  },
+  {
+    "index": 97,
+    "key": "ORAS_Story_0619_0097",
+    "trash": true
+  },
+  {
+    "index": 98,
+    "key": "ORAS_Story_0619_0098",
+    "trash": true
+  },
+  {
+    "index": 99,
+    "key": "ORAS_Story_0619_0099",
+    "trash": true
+  },
+  {
+    "index": 100,
+    "key": "ORAS_Story_0619_0100",
+    "trash": true
+  },
+  {
+    "index": 101,
+    "key": "ORAS_Story_0619_0101",
+    "trash": true
+  },
+  {
+    "index": 102,
+    "key": "ORAS_Story_0619_0102",
+    "trash": true
+  },
+  {
+    "index": 103,
+    "key": "ORAS_Story_0619_0103",
+    "trash": true
+  },
+  {
+    "index": 104,
+    "key": "ORAS_Story_0619_0104",
+    "trash": true
+  },
+  {
+    "index": 105,
+    "key": "ORAS_Story_0619_0105",
+    "trash": true
+  },
+  {
+    "index": 106,
+    "key": "ORAS_Story_0619_0106",
+    "trash": true
+  },
+  {
+    "index": 107,
+    "key": "ORAS_Story_0619_0107",
+    "original": "[VAR 0100(0000)]となら　たがいに\nいいところを　ひきだせそうな　きが　するよ\\c\nよろしくな！",
+    "translation": "When it’s you and me, [VAR 0100(0000)], I feel like\nwe can both show off our best sides!\\c\nLet’s do it!"
+  },
+  {
+    "index": 108,
+    "key": "ORAS_Story_0619_0108",
+    "original": "うーん……\nイマイチ　かみあわなかったな……\\c\n……ま\nつぎ　いっしょに　たたかうときは\\r\nがんばろうな！",
+    "translation": "Hmm...\nWe didn’t seem to have it together this time...\\c\nOh well! We’ll have to try harder next time!"
+  },
+  {
+    "index": 109,
+    "key": "ORAS_Story_0619_0109",
+    "original": "[VAR 0100(0000)]となら\nどんな　あいてにも　かてそうな　きが　するよ\\c\nまた　いっしょに　たたかおうな！",
+    "translation": "When I’m battling with you, [VAR 0100(0000)],\nI feel like I could beat absolutely anyone!\\c\nLet’s totally do it again sometime!"
+  },
+  {
+    "index": 110,
+    "key": "ORAS_Story_0619_0110",
+    "original": "そっか……\nざんねんだけど　また　こんどな",
+    "translation": "Ah. Right.\nThat’s too bad, but maybe next time!"
+  },
+  {
+    "index": 111,
+    "key": "ORAS_Story_0619_0111",
+    "original": "よろしくね！\\c\n[VAR 0100(0000)]くん　との　タッグ\nぜんりょくで　がんばっちゃうんだから！",
+    "translation": "Let’s do this!\\c\nI’m gonna give it my all, [VAR 0100(0000)]!\nWait and see!"
+  },
+  {
+    "index": 112,
+    "key": "ORAS_Story_0619_0112",
+    "original": "あちゃー……\nあいてが　つよかったね……\\c\nつぎは　まけないように　がんばろ！\nあたしも　もっと　つよくなって　おくからね！",
+    "translation": "Oops...\nBoy, they were tough, huh?\\c\nLet’s try to win next time!\nI’ll try to get stronger, too!"
+  },
+  {
+    "index": 113,
+    "key": "ORAS_Story_0619_0113",
+    "original": "やったね　[VAR 0100(0000)]くん！\\c\n[VAR 0100(0000)]くん　たちと\nあたしたちの　タッグなら\\r\nだれにも　まけない　きが　しちゃうよ！",
+    "translation": "We did it, [VAR 0100(0000)]!\\c\nYour team and mine together won’t lose to anyone!"
+  },
+  {
+    "index": 114,
+    "key": "ORAS_Story_0619_0114",
+    "original": "ざんねん　だけど　しかたないよね……\nまた　いっしょに　しょうぶ　しようね！",
+    "translation": "Aw, that’s a shame. But I get it...\nLet’s battle together again some other time!"
+  },
+  {
+    "index": 115,
+    "key": "ORAS_Story_0619_0115",
+    "original": "よろしく　おねがいします！\n[VAR 0100(0000)]さん！\\c\nチャンピオンの　たたかいぶり\nとなりで　べんきょう　させて　もらいます！",
+    "translation": "I hope you can bear with me, [VAR 0100(0000)]!\\c\nI’m going to take this chance to study\nhow a Champion fights from right up close!"
+  },
+  {
+    "index": 116,
+    "key": "ORAS_Story_0619_0116",
+    "original": "す　すみません……\\c\nぼくと　ポケモンたちが\nあしを　ひっぱっちゃった　かもです……",
+    "translation": "I’m s-sorry...\\c\nI guess me and my team\njust got in your way..."
+  },
+  {
+    "index": 117,
+    "key": "ORAS_Story_0619_0117",
+    "original": "ありがとうございました！\n[VAR 0100(0000)]さん！\\c\nとなりで　たたかわせて　もらって\nぼくも　ポケモンたちも\\r\nたくさん　えられるものが　ありました！",
+    "translation": "Thank you so much, [VAR 0100(0000)]!\\c\nMe and my Pokémon both gained a lot\nfrom being able to fight beside you!"
+  },
+  {
+    "index": 118,
+    "key": "ORAS_Story_0619_0118",
+    "original": "うーん……\nざんねんです……\\c\nまたの　きかいに\nよろしく　おねがいします",
+    "translation": "O-oh...\nThat’s too bad...\\c\nI hope you’ll ask me\nagain someday..."
+  },
+  {
+    "index": 119,
+    "key": "ORAS_Story_0619_0119",
+    "original": "ふははははっ！\nテメェと　オレの　タッグかよ！\\c\nこいつァ　もしや　ホウエンさいきょうの\nくみあわせかも　しれねぇな！",
+    "translation": "Bwahahaha!\nYou wanna team up with me?\\c\nAll right! This might be the strongest\ncombo that Hoenn’s ever seen!"
+  },
+  {
+    "index": 120,
+    "key": "ORAS_Story_0619_0120",
+    "original": "ふははははっ！\\c\nテメェと　オレが　タッグを　くもうと\nまけるときゃ　まけるってワケさな！\\c\nこういう　ドキドキが　あるから\nポケモンしょうぶは　やめられねぇよな！",
+    "translation": "Bwahahaha!\\c\nEven with a combo like you and me, looks like\nwhen you’re gonna lose, you’re gonna lose!\\c\nBut I just can’t quit Pokémon battling, not as\nlong as it sets my heart racing like this!"
+  },
+  {
+    "index": 121,
+    "key": "ORAS_Story_0619_0121",
+    "original": "ふははははっ！\\c\nテメェと　タッグを　くめた　おかげで\nオレも　ポケモンも\\r\nおもうぞんぶん　ぶちかませたぜ！\\c\nありがとうよ！\nガキンチョよう！",
+    "translation": "Bwahahahaha!\\c\nLooks like teaming up with you and your team\nreally gave us the chance to run wild out there!\\c\nThanks for the good battle, ya little scamp!"
+  },
+  {
+    "index": 122,
+    "key": "ORAS_Story_0619_0122",
+    "original": "こんかいは　このへんで\nおわりって　ワケさな\\c\nまー　また　つぎに\nやりあうときには　こえ　かけてくれや！\\r\nたのしみに　してるぜ！",
+    "translation": "So we’re going to wrap things up here today?\\c\nFair enough. But give me a shout next time\nyou want a little tussle. I’ll be waiting!"
+  },
+  {
+    "index": 123,
+    "key": "ORAS_Story_0619_0123",
+    "original": "この　マツブサと\nキミが　タッグを　くむか……\\c\nフフハ……！\nひときわ　むねが　たかなるよ……！\\r\nきょうみぶかい　しょうぶに　なりそうだ……！",
+    "translation": "So you wish for the great Maxie\nto battle alongside you...\\c\nHehehe...\nMy heart trembles in anticipation!\\r\nThis should be a fascinating battle!"
+  },
+  {
+    "index": 124,
+    "key": "ORAS_Story_0619_0124",
+    "original": "この　マツブサと\nキミが　タッグを　くんで\\r\nはいぼく　するか……\\c\n１パーセントみまんの\nかくりつで　おこった　じしょう　として\\r\nきおくに　きざんで　おくと　しよう……",
+    "translation": "So the great Maxie has fallen, even\nwhen battling alongside your team...\\c\nI shall commit this curious phenomenon\nto memory. It had less than a 1 percent\\r\nprobability of occurring, you know."
+  },
+  {
+    "index": 125,
+    "key": "ORAS_Story_0619_0125",
+    "original": "フフハフフ……！\\c\nこの　マツブサと\nキミが　タッグを　くんだのならば\\r\nこの　けっかは　ひつぜんと　いえよう\\c\nまたの　きかいに\nこの　こうようかんを　あじわえること\\r\nたのしみに　しているよ",
+    "translation": "Hehehe...hahaha!\\c\nThis result was inevitable the moment\nthe great Maxie joined hands with you!\\c\nShould another such opportunity occur,\nI anticipate a similarly beneficial outcome."
+  },
+  {
+    "index": 126,
+    "key": "ORAS_Story_0619_0126",
+    "original": "すべての　ものごとには\nすべからく　おわりが　おとずれる\\c\nつぎに　おとずれる　はじまりを\nたのしみに　しているよ",
+    "translation": "All things must inevitably\ncome to an end.\\c\nBut I look forward to the\nprospect of a new beginning."
+  },
+  {
+    "index": 127,
+    "key": "ORAS_Story_0619_0127",
+    "original": "よろしくね\\c\nきみと　いっしょに　たたかうことで\nあらたな　きづきが　うまれることを\\r\nきたい　しているよ！",
+    "translation": "I’d be honored.\\c\nI anticipate that battling together with\nyou will help me realize something new!"
+  },
+  {
+    "index": 128,
+    "key": "ORAS_Story_0619_0128",
+    "original": "……なるほど\\c\nしょうぶには　まけた　けれども\nたしかに　きづきは　あったな……\\r\nありがとう",
+    "translation": "It is what it is.\\c\nWe lost the battle, but I was\nstill able to learn something.\\r\nThank you."
+  },
+  {
+    "index": 129,
+    "key": "ORAS_Story_0619_0129",
+    "original": "……なるほど\\c\nいちばん　つよくて　すごい\nボクらが　タッグを　くめば\\r\nこの　けっかも　とうぜん　というわけか",
+    "translation": "It is what it is.\\c\nSo it is only natural that our\nChampion-level combo would win."
+  },
+  {
+    "index": 130,
+    "key": "ORAS_Story_0619_0130",
+    "original": "……なるほど\nこんかいは　ここまで　というわけだね\\c\nきみが　もてる　ちから　すべてを\nだしているとも　おもえないんだ\\r\nその　よゆうが　こわいな\\c\n……それじゃ\nまた　いっしょに　たたかえる　ときを\\r\nたのしみに　しているよ",
+    "translation": "I see.\nSo this is the end for us today?\\c\nI don’t believe you gave it\nall you have in you.\\c\nThe unplumbed depths of your\ntrue power are quite frightening.\\c\nStill, I look forward to battling\ntogether again someday."
+  },
+  {
+    "index": 131,
+    "key": "ORAS_Story_0619_0131",
+    "original": "……チューブクイーン　スカウトかんりょう\\c\nほかに　エニシダさまの\nおメガネに　かなう　トレーナーは　いるだろうか",
+    "translation": "Scouting the Pike Queen—done.\\c\nAre there any Trainers who measure\nup to Scott’s expectations?"
+  },
+  {
+    "index": 132,
+    "key": "ORAS_Story_0619_0132",
+    "original": "２かいは　たたかわん　ヤツらの\nかんらんスペースに　なっているのだ\\c\nたかい　けんぶつりょうを　とられるが\nここから　ながめる　しあいは　さいこうさ",
+    "translation": "The upper level is a viewing area\nfor folks like us who don’t battle.\\c\nThey sure fleece us for the privilege,\nbut the matches you get to see are the best!"
+  },
+  {
+    "index": 133,
+    "key": "ORAS_Story_0619_0133",
+    "original": "……あんた　なにもの？\nあたしの　ハブネークが　おびえるなんて……",
+    "translation": "Wh-who are you?\nThe sight of you set\\r\nmy Seviper shivering!"
+  },
+  {
+    "index": 134,
+    "key": "ORAS_Story_0619_0134",
+    "original": "こっから　しあいを　みとるがの\nどいつも　こいつも　ひよっこ　じゃ\\c\nじつりょくと　びじゅあるを　かねそなえ\nわしに　せまれるのは　せいぜい\\r\nばとるしゃとれーぬ　とか　ぬかしよる\\r\nはでな　こむすめ　ども　くらいかのう",
+    "translation": "I’ve been watching the matches from up here, but\nthe Trainers here are rank amateurs to the last.\\c\nThe only ones here who even begin to compare\nto me in terms of skill and beauty might be those\\r\ngaudy little girls calling themselves Battle Chatelaines."
+  },
+  {
+    "index": 135,
+    "key": "ORAS_Story_0619_0135",
+    "original": "なま～",
+    "translation": "Slaaah..."
+  },
+  {
+    "index": 136,
+    "key": "ORAS_Story_0619_0136",
+    "original": "ハァ？\nポケモン　げんきにして　って？\\c\n……あんた　ねえ\\c\nごらんの　とおり　ウチは　いま　オフやし\nかいふくマシン　ないでしょ？\\c\nウチの　つとめとる　ポケセン\nぜんぜん　やすみ　くれんのよ\\c\nいまだって　２０にちぶりの　オフなんやけん\nたのむから　ほっといて　くれんね？",
+    "translation": "Wha— You want me to restore\nyour Pokémon’s health?\\c\nHonestly, you people!\nCan ye not see I’m off duty?\\c\nDo I look like I’ve got a device to\nheal ye tucked in my skirt pocket?\\c\nThe Pokémon Center I work at\nnever gives me a day off!\\c\nThis is my first time off in 20 days.\nLeave me in peace, can ye?"
+  },
+  {
+    "index": 137,
+    "key": "ORAS_Story_0619_0137",
+    "original": "……おっ　おたくは　もう　みたかっ！？\\c\nいま　べつの　ちほうから　きている\nバトルシャトレーヌと　なのる　びじんしまい！\\c\nかのじょたちの　たたかいっぷりが　わがはいの\nハートを　いぬいて　しまいましたぞ！",
+    "translation": "Did you see them? DID YOU?!\\c\nThe stunning Battle Chatelaine sisters!\nThey’re here now!\\c\nSeeing them battle was like\nCupid’s arrow right to my heart! BAM!"
+  },
+  {
+    "index": 138,
+    "key": "ORAS_Story_0619_0138",
+    "original": "ポケモンしょうぶに　こころうばわれた\nトレーナーたちの　おわらない　うたげ……\\c\nわたしたち　しんけんしょうぶし　の\nらくえんで　あり　はかばとも　いえるわね",
+    "translation": "An endless banquet for Trainers who have had\ntheir hearts captured by Pokémon battling...\\c\nFor us serious battlers, this place is both the\nultimate dream and our worst nightmare."
+  },
+  {
+    "index": 139,
+    "key": "ORAS_Story_0619_0139",
+    "trash": true
+  },
+  {
+    "index": 140,
+    "key": "ORAS_Story_0619_0140",
+    "trash": true
+  },
+  {
+    "index": 141,
+    "key": "ORAS_Story_0619_0141",
+    "trash": true
+  },
+  {
+    "index": 142,
+    "key": "ORAS_Story_0619_0142",
+    "trash": true
+  },
+  {
+    "index": 143,
+    "key": "ORAS_Story_0619_0143",
+    "trash": true
+  },
+  {
+    "index": 144,
+    "key": "ORAS_Story_0619_0144",
+    "trash": true
+  },
+  {
+    "index": 145,
+    "key": "ORAS_Story_0619_0145",
+    "trash": true
+  },
+  {
+    "index": 146,
+    "key": "ORAS_Story_0619_0146",
+    "trash": true
+  },
+  {
+    "index": 147,
+    "key": "ORAS_Story_0619_0147",
+    "trash": true
+  },
+  {
+    "index": 148,
+    "key": "ORAS_Story_0619_0148",
+    "trash": true
+  },
+  {
+    "index": 149,
+    "key": "ORAS_Story_0619_0149",
+    "trash": true
+  },
+  {
+    "index": 150,
+    "key": "ORAS_Story_0619_0150",
+    "trash": true
+  },
+  {
+    "index": 151,
+    "key": "ORAS_Story_0619_0151",
+    "trash": true
+  },
+  {
+    "index": 152,
+    "key": "ORAS_Story_0619_0152",
+    "trash": true
+  },
+  {
+    "index": 153,
+    "key": "ORAS_Story_0619_0153",
+    "trash": true
+  },
+  {
+    "index": 154,
+    "key": "ORAS_Story_0619_0154",
+    "trash": true
+  },
+  {
+    "index": 155,
+    "key": "ORAS_Story_0619_0155",
+    "trash": true
+  },
+  {
+    "index": 156,
+    "key": "ORAS_Story_0619_0156",
+    "trash": true
+  },
+  {
+    "index": 157,
+    "key": "ORAS_Story_0619_0157",
+    "trash": true
+  },
+  {
+    "index": 158,
+    "key": "ORAS_Story_0619_0158",
+    "trash": true
+  },
+  {
+    "index": 159,
+    "key": "ORAS_Story_0619_0159",
+    "trash": true
+  },
+  {
+    "index": 160,
+    "key": "ORAS_Story_0619_0160",
+    "trash": true
+  },
+  {
+    "index": 161,
+    "key": "ORAS_Story_0619_0161",
+    "trash": true
+  },
+  {
+    "index": 162,
+    "key": "ORAS_Story_0619_0162",
+    "trash": true
+  },
+  {
+    "index": 163,
+    "key": "ORAS_Story_0619_0163",
+    "trash": true
+  },
+  {
+    "index": 164,
+    "key": "ORAS_Story_0619_0164",
+    "trash": true
+  },
+  {
+    "index": 165,
+    "key": "ORAS_Story_0619_0165",
+    "trash": true
+  },
+  {
+    "index": 166,
+    "key": "ORAS_Story_0619_0166",
+    "trash": true
+  },
+  {
+    "index": 167,
+    "key": "ORAS_Story_0619_0167",
+    "trash": true
+  },
+  {
+    "index": 168,
+    "key": "ORAS_Story_0619_0168",
+    "trash": true
+  },
+  {
+    "index": 169,
+    "key": "ORAS_Story_0619_0169",
+    "trash": true
+  },
+  {
+    "index": 170,
+    "key": "ORAS_Story_0619_0170",
+    "trash": true
+  },
+  {
+    "index": 171,
+    "key": "ORAS_Story_0619_0171",
+    "original": "バトルシャトレーヌ\nラニュイさまの　とうじょう　です！",
+    "translation": "Here she comes,\nBattle Chatelaine Nita!"
+  },
+  {
+    "index": 172,
+    "key": "ORAS_Story_0619_0172",
+    "original": "バトルシャトレーヌ\nルスワールさまの　とうじょう　です！",
+    "translation": "Here she comes,\nBattle Chatelaine Evelyn!"
+  },
+  {
+    "index": 173,
+    "key": "ORAS_Story_0619_0173",
+    "original": "バトルシャトレーヌ\nラジュルネさまの　とうじょう　です！",
+    "translation": "Here she comes,\nBattle Chatelaine Dana!"
+  },
+  {
+    "index": 174,
+    "key": "ORAS_Story_0619_0174",
+    "original": "バトルシャトレーヌ\nルミタンさまの　とうじょう　です！",
+    "translation": "Here she comes,\nBattle Chatelaine Morgan!"
+  },
+  {
+    "index": 175,
+    "key": "ORAS_Story_0619_0175",
+    "original": "バトルシャトレーヌ\nルスワールさま　＆　ラジュルネさま\\r\nコンビの　とうじょう　です！",
+    "translation": "Here they come, Battle Chatelaines\nEvelyn and Dana!"
+  },
+  {
+    "index": 176,
+    "key": "ORAS_Story_0619_0176",
+    "original": "バトルシャトレーヌ\nルミタンさま　＆　ルスワールさま\\r\nコンビの　とうじょう　です！",
+    "translation": "Here they come, Battle Chatelaines\nMorgan and Evelyn!"
+  },
+  {
+    "index": 177,
+    "key": "ORAS_Story_0619_0177",
+    "original": "バトルシャトレーヌ\nルミタンさま　＆　ラニュイさま\\r\nコンビの　とうじょう　です！",
+    "translation": "Here they come, Battle Chatelaines\nMorgan and Nita!"
+  },
+  {
+    "index": 178,
+    "key": "ORAS_Story_0619_0178",
+    "original": "バトルシャトレーヌ\nラニュイさま　＆　ラジュルネさま\\r\nコンビの　とうじょう　です！",
+    "translation": "Here they come, Battle Chatelaines\nNita and Dana!"
+  },
+  {
+    "index": 179,
+    "key": "ORAS_Story_0619_0179",
+    "original": "おきゃくさま！\\c\nぜんかい　ちゃんと　レポートをかいて\nしゅうりょう　しませんでしたね？\\c\nもうしわけ　ありませんが　そのばあい\nちょうせんは　むこうと　なります",
+    "translation": "Excuse me!\\c\nYou didn’t save before you quit your\nchallenge last time.\\c\nI am sorry, but you’ll have to start\nyour challenge over again."
+  },
+  {
+    "index": 180,
+    "key": "ORAS_Story_0619_0180",
+    "original": "わたしは　バトルハウスの　きろくがかり\nあなたの　せいせき　みてみる？",
+    "translation": "I’m keeping records in the Battle Maison.\nDo you want to see your results?"
+  },
+  {
+    "index": 181,
+    "key": "ORAS_Story_0619_0181",
+    "original": "どの　せいせきを　みてみたい？",
+    "translation": "Which result do you want to see?"
+  },
+  {
+    "index": 182,
+    "key": "ORAS_Story_0619_0182",
+    "original": "げんざい　[VAR 0203(0000,0000)]れんしょう　ちゅう\nさいこう　きろく　[VAR 0203(0001,0000)]れんしょう",
+    "translation": "Current record: [VAR 0203(0000,002C)] straight win[VAR 1101(0000,0100)]s\nBest record: [VAR 0203(0001,002C)] straight win[VAR 1101(0001,0100)]s"
+  },
+  {
+    "index": 183,
+    "key": "ORAS_Story_0619_0183",
+    "original": "ローテーションバトル",
+    "translation": "Rotation Battle"
+  },
+  {
+    "index": 184,
+    "key": "ORAS_Story_0619_0184",
+    "original": "スーパーローテーションバトル",
+    "translation": "Super Rotation Battle"
+  },
+  {
+    "index": 185,
+    "key": "ORAS_Story_0619_0185",
+    "original": "むせんつうしん　が\nOFFに　なっています\\c\nむせんつうしん　を\nONに　してください",
+    "translation": "Wireless communication is currently disabled.\nPlease turn wireless communication on."
+  },
+  {
+    "index": 186,
+    "key": "ORAS_Story_0619_0186",
+    "original": "あいての　もっている　ポケモンと\nいっしょに　たたかうことは\\r\nできません",
+    "translation": "You can’t battle together with the Pokémon\nthat the other Trainer has."
+  },
+  {
+    "index": 187,
+    "key": "ORAS_Story_0619_0187",
+    "original": "この　あいてとは　いっしょに\nたたかうことは　できません",
+    "translation": "You can’t battle together with this Trainer."
+  }
+]

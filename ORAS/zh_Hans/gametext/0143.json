@@ -1,0 +1,284 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Game_0143_0000",
+    "original": "はい",
+    "translation": "想"
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Game_0143_0001",
+    "original": "いいえ",
+    "translation": "不想"
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Game_0143_0002",
+    "original": "ちゅうだん　しますか？",
+    "translation": "您想要退出吗？"
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Game_0143_0003",
+    "original": "シングルバトル",
+    "translation": "单打对战"
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Game_0143_0004",
+    "original": "ダブルバトル",
+    "translation": "双打对战"
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Game_0143_0005",
+    "original": "トリプルバトル",
+    "translation": "三打对战"
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Game_0143_0006",
+    "original": "ローテーションバトル",
+    "translation": "轮盘对战"
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Game_0143_0007",
+    "original": "マルチバトル",
+    "translation": "多人对战"
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Game_0143_0008",
+    "original": "ノーマルルール",
+    "translation": "普通规则"
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Game_0143_0009",
+    "original": "フラットルール",
+    "translation": "标准规则"
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Game_0143_0010",
+    "original": "せいげんなし",
+    "translation": "没有限制"
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Game_0143_0011",
+    "original": "コロシアム",
+    "translation": "竞技场"
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Game_0143_0012",
+    "original": "たたかうポケモン",
+    "translation": "参战的宝可梦"
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Game_0143_0013",
+    "original": "バトルボックス",
+    "translation": "对战盒子"
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Game_0143_0014",
+    "original": "てもちポケモン",
+    "translation": "队伍中的宝可梦"
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Game_0143_0015",
+    "original": "[VAR FF00(0002)]♂[VAR FF00(0000)]",
+    "translation": "[VAR FF00(0002)]♂[VAR FF00(0000)]"
+  },
+  {
+    "index": 16,
+    "key": "ORAS_Game_0143_0016",
+    "original": "[VAR FF00(0001)]♀[VAR FF00(0000)]",
+    "translation": "[VAR FF00(0001)]♀[VAR FF00(0000)]"
+  },
+  {
+    "index": 17,
+    "key": "ORAS_Game_0143_0017",
+    "trash": true
+  },
+  {
+    "index": 18,
+    "key": "ORAS_Game_0143_0018",
+    "original": "L",
+    "translation": "L"
+  },
+  {
+    "index": 19,
+    "key": "ORAS_Game_0143_0019",
+    "original": "[VAR 0202(0000)]",
+    "translation": "[VAR 0202(0000)]",
+    "trash": true
+  },
+  {
+    "index": 20,
+    "key": "ORAS_Game_0143_0020",
+    "original": "たたかうばしょ",
+    "translation": "对战场所"
+  },
+  {
+    "index": 21,
+    "key": "ORAS_Game_0143_0021",
+    "original": "１ばん",
+    "translation": "一号"
+  },
+  {
+    "index": 22,
+    "key": "ORAS_Game_0143_0022",
+    "original": "２ばん",
+    "translation": "二号"
+  },
+  {
+    "index": 23,
+    "key": "ORAS_Game_0143_0023",
+    "original": "３ばん",
+    "translation": "三号"
+  },
+  {
+    "index": 24,
+    "key": "ORAS_Game_0143_0024",
+    "original": "４ばん",
+    "translation": "四号"
+  },
+  {
+    "index": 25,
+    "key": "ORAS_Game_0143_0025",
+    "original": "？？？",
+    "translation": "？？？"
+  },
+  {
+    "index": 26,
+    "key": "ORAS_Game_0143_0026",
+    "original": "ポケモンリスト",
+    "translation": "宝可梦列表"
+  },
+  {
+    "index": 27,
+    "key": "ORAS_Game_0143_0027",
+    "original": "バッグ",
+    "translation": "包包"
+  },
+  {
+    "index": 28,
+    "key": "ORAS_Game_0143_0028",
+    "original": "しょうぶかいし！",
+    "translation": "对战开始！"
+  },
+  {
+    "index": 29,
+    "key": "ORAS_Game_0143_0029",
+    "original": "それでは　さんかする　ポケモンを\nえらんで　ください",
+    "translation": "请选择将要参战的宝可梦。"
+  },
+  {
+    "index": 30,
+    "key": "ORAS_Game_0143_0030",
+    "original": "あいての　しゅうりょうを\nまっています……",
+    "translation": "正在等待另一个玩家完成……"
+  },
+  {
+    "index": 31,
+    "key": "ORAS_Game_0143_0031",
+    "original": "あいての　つごうが　わるいので\nたいせんを　ちゅうし　します",
+    "translation": "出现了故障，\n对战取消。"
+  },
+  {
+    "index": 32,
+    "key": "ORAS_Game_0143_0032",
+    "original": "じょうけんを　みたして　いないので\nさんか　できません",
+    "translation": "您没有满足条件，\n不能参加对战。"
+  },
+  {
+    "index": 33,
+    "key": "ORAS_Game_0143_0033",
+    "original": "じゅんびが　できるまで\nしばらく　おまちください",
+    "translation": "在所有准备工作完成之前，\n请先耐心等待。"
+  },
+  {
+    "index": 34,
+    "key": "ORAS_Game_0143_0034",
+    "original": "たいせんは　つよいですか？",
+    "translation": "您在对战中表现得怎么样呢？"
+  },
+  {
+    "index": 35,
+    "key": "ORAS_Game_0143_0035",
+    "original": "あいてが　いなくなりました……",
+    "translation": "对手已经离开了……"
+  },
+  {
+    "index": 36,
+    "key": "ORAS_Game_0143_0036",
+    "original": "つよい",
+    "translation": "很强"
+  },
+  {
+    "index": 37,
+    "key": "ORAS_Game_0143_0037",
+    "original": "ふつう",
+    "translation": "一般"
+  },
+  {
+    "index": 38,
+    "key": "ORAS_Game_0143_0038",
+    "original": "よわい",
+    "translation": "很弱"
+  },
+  {
+    "index": 39,
+    "key": "ORAS_Game_0143_0039",
+    "original": "ばしょが　けってい　するまで\nしばらく　おまちください",
+    "translation": "在所有人就位之前，\n请先耐心等待。"
+  },
+  {
+    "index": 40,
+    "key": "ORAS_Game_0143_0040",
+    "original": "カロスルールに　へんこう　されました",
+    "translation": "规则已被更换为卡洛斯规则。"
+  },
+  {
+    "index": 41,
+    "key": "ORAS_Game_0143_0041",
+    "original": "たいせんの　さんかしゃに\nポケットモンスター Ｘ・Ｙの\nプレイヤーが　います。\nポケットモンスター\nオメガルビー・アルファサファイアで\nあたらしく　ついかされた　どうぐと\nわざと　ポケモンが　つかえません",
+    "translation": "至少有一名参赛者玩的是\n精灵宝可梦X&Y。\n\n精灵宝可梦欧米伽红宝石&阿尔法蓝宝石中\n新加的道具、招式和宝可梦\n将无法使用。"
+  },
+  {
+    "index": 42,
+    "key": "ORAS_Game_0143_0042",
+    "original": "つぎへ",
+    "translation": "下一步"
+  },
+  {
+    "index": 43,
+    "key": "ORAS_Game_0143_0043",
+    "original": "くわしくみる",
+    "translation": "帮助"
+  },
+  {
+    "index": 44,
+    "key": "ORAS_Game_0143_0044",
+    "original": "さんかできない",
+    "translation": "禁止使用"
+  },
+  {
+    "index": 45,
+    "key": "ORAS_Game_0143_0045",
+    "original": "もたせられない",
+    "translation": "禁止使用"
+  },
+  {
+    "index": 46,
+    "key": "ORAS_Game_0143_0046",
+    "original": "もどる",
+    "translation": "返回"
+  }
+]

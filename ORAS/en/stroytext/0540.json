@@ -1,0 +1,50 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Story_0540_0000",
+    "original": "ねえねえ　あたし\nさがしてる　ポケモン　いるんだ\\c\n[VAR 0101(0002)]　なんだけど　もってる？\nあたしの　[VAR 0101(0001)]と\\r\nとりかえて　くれない　かしら？",
+    "translation": "Hi. There’s this Pokémon that\nI’m looking for.\\c\nI want [VAR 1302(0002)][VAR 0101(0002)].\nDo you have one?\\c\nWould you trade it for my [VAR 0101(0001)]?"
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Story_0540_0001",
+    "original": "ありがとう！！\\c\nあたし　[VAR 0101(0002)]　だいじに　するから\nあなたも　[VAR 0101(0001)]　かわいがってね！",
+    "translation": "Thank you!\\c\nI’ll be good to your [VAR 0101(0002)],\nso please be nice to my [VAR 0101(0001)]!"
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Story_0540_0002",
+    "original": "えっ！　その　ポケモン\n[VAR 0101(0002)]　と　ちがうじゃない！\\r\nなんだ　こうかん　してくれないのね",
+    "translation": "Wait!\nThat Pokémon isn’t [VAR 1302(0002)][VAR 0101(0002)].\\c\nI guess you don’t want to trade with me."
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Story_0540_0003",
+    "original": "あ　そうなんだ！\nまた　きが　かわったら　きてね\\r\nあたし　まってるから",
+    "translation": "Oh, OK. If you change your mind,\nplease come see me.\\c\nI’ll be waiting!"
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Story_0540_0004",
+    "original": "こうかん　してくれて　ありがとう！\nすごく　ほしかった　ポケモンだから\\r\nたいせつに　そだてるわ！",
+    "translation": "Thank you for trading with me!\\c\nI really wanted this Pokémon, so\nI promise to take good care of it!"
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Story_0540_0005",
+    "original": "ごめーん！\nてもちが　１ぴきの　ひととは\\r\nこうかんできないの",
+    "translation": "Sorry!\nI can’t trade with a person\\r\nwho has only one Pokémon."
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Story_0540_0006",
+    "original": "ひとと　ポケモンを　こうかん　する……\\c\nつまりは　それぞれの\nおもいでを　こうかん　しているのじゃな",
+    "translation": "Trading Pokémon with others...\\c\nIt’s as if you’re trading your own\nmemories with other people."
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Story_0540_0007",
+    "original": "ぷらんんん？",
+    "translation": "Pluuuuun?"
+  }
+]

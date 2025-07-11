@@ -1,0 +1,80 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Story_0347_0000",
+    "original": "ここは　ちょっと　まえ　まで\nあきテナント　だったの\\c\nだけど　さいきん　ようやく\nかりてが　きまってねえ\\c\nもうすこしで　かりての　かたも\nこして　くるんじゃないのかな",
+    "translation": "Until recently, this place didn’t have a tenant.\nBut somebody finally rented it.\\c\nI think the tenant will move in pretty soon."
+  },
+  {
+    "index": 1,
+    "key": "XY_Story_0347_0001",
+    "original": "あ！\n[VAR 0100(0000)]　げんき？\\c\nあたし　いま　おしごとが\nおわったとこ　なんだー\\c\nイクスパンションスーツと\nポケモンが　そろっているもん！\\r\nどんな　いらいも　だいじょうぶ！\\c\n……せっかくだから　[VAR 0100(0000)]\nあたしと　ポケモンしょうぶ　する？",
+    "translation": "Oh, [VAR 0100(0000)], how are you?\nI just finished my work.\\c\nThanks to the Expansion Suit,\nit’s easy to go anywhere,\\r\nand with the Pokémon that\\r\nXerosic gave me, I can deal\\r\nwith any kind of job request!\\c\nOh, I know!\\c\n[VAR 0100(0000)], why don’t\nwe have a Pokémon battle?"
+  },
+  {
+    "index": 2,
+    "key": "XY_Story_0347_0002",
+    "original": "わーい！　たのしみー！\nそれじゃあ　いくよー！",
+    "translation": "Great! This’ll be fun!\nHere I come!"
+  },
+  {
+    "index": 3,
+    "key": "XY_Story_0347_0003",
+    "original": "そっか……\nざんねん……",
+    "translation": "Oh, I see...\nThat’s a shame..."
+  },
+  {
+    "index": 4,
+    "key": "XY_Story_0347_0004",
+    "original": "へへへ……\nやられちゃった……",
+    "translation": "Hehehe...\nI lost..."
+  },
+  {
+    "index": 5,
+    "key": "XY_Story_0347_0005",
+    "original": "ふふふ……\nすごいね……\\c\nやっぱり　[VAR 0100(0000)]って\nポケモンしょうぶ　つよいんだ……\\c\nみんなが　チャンピオンと　いってたの\nほんと　だったんだね",
+    "translation": "Hehehe... That was great!\\c\nI knew you must be good at\nbattling, [VAR 0100(0000)]!\\c\nLooker and the others said you were a Champion.\nI guess it’s true, huh?"
+  },
+  {
+    "index": 6,
+    "key": "XY_Story_0347_0006",
+    "original": "なにも　かかれていない　ノートだ",
+    "translation": "It’s a blank notebook."
+  },
+  {
+    "index": 7,
+    "key": "XY_Story_0347_0007",
+    "original": "おとこと　あおむらさきいろ　の\nポケモンが　うつっている……",
+    "translation": "A man and a bluish-purple\nPokémon are in the photo."
+  },
+  {
+    "index": 8,
+    "key": "XY_Story_0347_0008",
+    "original": "ハンサムと　あおむらさきいろ　の\nポケモンが　うつっている……",
+    "translation": "Looker and a bluish-purple\nPokémon are in the photo."
+  },
+  {
+    "index": 9,
+    "key": "XY_Story_0347_0009",
+    "original": "ハンサムに　じぶん……\nマチエールと　もこお……\\c\nそして　クセロシキが\nいっしょに　ならんだ　しゃしん……",
+    "translation": "Looker, you, Emma, Mimi...\\c\nAnd Xerosic. You’re all standing\nside by side in the photo..."
+  },
+  {
+    "index": 10,
+    "key": "XY_Story_0347_0010",
+    "original": "チース！　[VAR 0100(0000)]さん！\nバリバリ　やってますか？\\c\nハンサムのおじき　には\nせわに　なったし\\c\nオレたち　ミアレギャングも\nしごと　てつだってるんです",
+    "translation": "Ey! [VAR 0100(0000)]!\nHow are yer gettin’ along?\\c\nMr. Looker helped us out a lot, so us in the\nLumiose Gang are all givin’ a hand in return."
+  },
+  {
+    "index": 11,
+    "key": "XY_Story_0347_0011",
+    "original": "おつかれっス！　ミアレギャングの\nビジュアル　たんとう　っス！\\c\nこうみえて　りょうり　やれるんで\nメシ　つくってるっス！",
+    "translation": "Hi! Folks reckon I’m the cute one in the gang!\\c\nI’m a really good cook, so I cook up a storm!"
+  },
+  {
+    "index": 12,
+    "key": "XY_Story_0347_0012",
+    "original": "おつかれでーす！　ミアレギャングの\nセクシー　たんとう　でーす！\\c\nあたい　こうみえて　けいさん　とか\nよゆう　なんで　けいり　やってまーす",
+    "translation": "Hi! They do say I’m the charming one in the gang!\\c\nI’m good at maths, so I keep hold of\nall the accounting and finances!"
+  }
+]

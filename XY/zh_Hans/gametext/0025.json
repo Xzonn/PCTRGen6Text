@@ -1,0 +1,253 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Game_0025_0000",
+    "original": "なまえ",
+    "translation": "名字"
+  },
+  {
+    "index": 1,
+    "key": "XY_Game_0025_0001",
+    "original": "[VAR 0100(0000)]",
+    "translation": "[VAR 0100(0000)]",
+    "trash": true
+  },
+  {
+    "index": 2,
+    "key": "XY_Game_0025_0002",
+    "original": "IDNo.",
+    "translation": "ID No."
+  },
+  {
+    "index": 3,
+    "key": "XY_Game_0025_0003",
+    "original": "[VAR 0204(0000,0000)]",
+    "translation": "[VAR 0204(0000,0000)]",
+    "trash": true
+  },
+  {
+    "index": 4,
+    "key": "XY_Game_0025_0004",
+    "original": "ずかん",
+    "translation": "图鉴"
+  },
+  {
+    "index": 5,
+    "key": "XY_Game_0025_0005",
+    "original": "[VAR 0202(0000)]",
+    "translation": "[VAR 0202(0000)]",
+    "trash": true
+  },
+  {
+    "index": 6,
+    "key": "XY_Game_0025_0006",
+    "original": "ひき",
+    "translation": "页"
+  },
+  {
+    "index": 7,
+    "key": "XY_Game_0025_0007",
+    "original": "おこづかい",
+    "translation": "零花钱"
+  },
+  {
+    "index": 8,
+    "key": "XY_Game_0025_0008",
+    "original": "[VAR 0206(0000,0000)]円",
+    "translation": "[VAR 0206(0000,0000)]元"
+  },
+  {
+    "index": 9,
+    "key": "XY_Game_0025_0009",
+    "trash": true
+  },
+  {
+    "index": 10,
+    "key": "XY_Game_0025_0010",
+    "original": "プレイじかん",
+    "translation": "游戏时间"
+  },
+  {
+    "index": 11,
+    "key": "XY_Game_0025_0011",
+    "original": "[VAR 0202(0000)]",
+    "translation": "[VAR 0202(0000)]",
+    "trash": true
+  },
+  {
+    "index": 12,
+    "key": "XY_Game_0025_0012",
+    "original": ":",
+    "translation": ":"
+  },
+  {
+    "index": 13,
+    "key": "XY_Game_0025_0013",
+    "original": "[VAR 0201(0001)]",
+    "translation": "[VAR 0201(0001)]",
+    "trash": true
+  },
+  {
+    "index": 14,
+    "key": "XY_Game_0025_0014",
+    "original": "ぼうけんをはじめたとき",
+    "translation": "开始冒险的时间"
+  },
+  {
+    "index": 15,
+    "key": "XY_Game_0025_0015",
+    "original": "[VAR 0203(0000,0000)]/[VAR 0201(0001)]/[VAR 0201(0002)]",
+    "translation": "[VAR 0203(0000,0000)]/[VAR 0201(0001)]/[VAR 0201(0002)]"
+  },
+  {
+    "index": 16,
+    "key": "XY_Game_0025_0016",
+    "original": "Trainer Information",
+    "translation": "训练家信息"
+  },
+  {
+    "index": 17,
+    "key": "XY_Game_0025_0017",
+    "trash": true
+  },
+  {
+    "index": 18,
+    "key": "XY_Game_0025_0018",
+    "trash": true
+  },
+  {
+    "index": 19,
+    "key": "XY_Game_0025_0019",
+    "trash": true
+  },
+  {
+    "index": 20,
+    "key": "XY_Game_0025_0020",
+    "trash": true
+  },
+  {
+    "index": 21,
+    "key": "XY_Game_0025_0021",
+    "trash": true
+  },
+  {
+    "index": 22,
+    "key": "XY_Game_0025_0022",
+    "trash": true
+  },
+  {
+    "index": 23,
+    "key": "XY_Game_0025_0023",
+    "original": "はじめてのでんどういり",
+    "translation": "初次进入名人堂的时间"
+  },
+  {
+    "index": 24,
+    "key": "XY_Game_0025_0024",
+    "original": "ポケマイル",
+    "translation": "宝可梦里程数"
+  },
+  {
+    "index": 25,
+    "key": "XY_Game_0025_0025",
+    "original": "[VAR 0206(0000,0000)]",
+    "translation": "[VAR 0206(0000,0000)]",
+    "trash": true
+  },
+  {
+    "index": 26,
+    "key": "XY_Game_0025_0026",
+    "original": "バグバッジ\nジムリーダー　ビオラ",
+    "translation": "虫子徽章\n道馆馆主　紫罗兰"
+  },
+  {
+    "index": 27,
+    "key": "XY_Game_0025_0027",
+    "original": "ウォールバッジ\nジムリーダー　ザクロ",
+    "translation": "岩壁徽章\n道馆馆主　查克洛"
+  },
+  {
+    "index": 28,
+    "key": "XY_Game_0025_0028",
+    "original": "ファイトバッジ\nジムリーダー　コルニ",
+    "translation": "战斗徽章\n道馆馆主　可尔妮"
+  },
+  {
+    "index": 29,
+    "key": "XY_Game_0025_0029",
+    "original": "プラントバッジ\nジムリーダー　フクジ",
+    "translation": "植物徽章\n道馆馆主　福爷"
+  },
+  {
+    "index": 30,
+    "key": "XY_Game_0025_0030",
+    "original": "ボルテージバッジ\nジムリーダー　シトロン",
+    "translation": "电压徽章\n道馆馆主　希特隆"
+  },
+  {
+    "index": 31,
+    "key": "XY_Game_0025_0031",
+    "original": "フェアリーバッジ\nジムリーダー　マーシュ",
+    "translation": "妖精徽章\n道馆馆主　玛绣"
+  },
+  {
+    "index": 32,
+    "key": "XY_Game_0025_0032",
+    "original": "サイキックバッジ\nジムリーダー　ゴジカ",
+    "translation": "灵力徽章\n道馆馆主　葛吉花"
+  },
+  {
+    "index": 33,
+    "key": "XY_Game_0025_0033",
+    "original": "アイスバーグバッジ\nジムリーダー　ウルップ",
+    "translation": "冰山徽章\n道馆馆主　得抚"
+  },
+  {
+    "index": 34,
+    "key": "XY_Game_0025_0034",
+    "original": "ジムリーダー　ビオラ",
+    "translation": "道馆馆主　紫罗兰"
+  },
+  {
+    "index": 35,
+    "key": "XY_Game_0025_0035",
+    "original": "ジムリーダー　ザクロ",
+    "translation": "道馆馆主　查克洛"
+  },
+  {
+    "index": 36,
+    "key": "XY_Game_0025_0036",
+    "original": "ジムリーダー　コルニ",
+    "translation": "道馆馆主　可尔妮"
+  },
+  {
+    "index": 37,
+    "key": "XY_Game_0025_0037",
+    "original": "ジムリーダー　フクジ",
+    "translation": "道馆馆主　福爷"
+  },
+  {
+    "index": 38,
+    "key": "XY_Game_0025_0038",
+    "original": "ジムリーダー　シトロン",
+    "translation": "道馆馆主　希特隆"
+  },
+  {
+    "index": 39,
+    "key": "XY_Game_0025_0039",
+    "original": "ジムリーダー　マーシュ",
+    "translation": "道馆馆主　玛绣"
+  },
+  {
+    "index": 40,
+    "key": "XY_Game_0025_0040",
+    "original": "ジムリーダー　ゴジカ",
+    "translation": "道馆馆主　葛吉花"
+  },
+  {
+    "index": 41,
+    "key": "XY_Game_0025_0041",
+    "original": "ジムリーダー　ウルップ",
+    "translation": "道馆馆主　得抚"
+  }
+]

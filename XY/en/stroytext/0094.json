@@ -1,0 +1,98 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Story_0094_0000",
+    "original": "きみが　のぞむなら\nきみの　ポケモンに\\r\nドラゴンタイプ　さいきょうの\\r\nわざを　おしえても　よい\\c\nさて　ポケモンに\nわざを　おぼえさせるかね？",
+    "translation": "If you wish, I can teach your Pokémon\nthe strongest Dragon-type move.\\c\nWould you like your Pokémon to learn that move?"
+  },
+  {
+    "index": 1,
+    "key": "XY_Story_0094_0001",
+    "original": "よろしい\nきが　むいたなら　また　きたまえ",
+    "translation": "Understood.\nCome again if you change your mind."
+  },
+  {
+    "index": 2,
+    "key": "XY_Story_0094_0002",
+    "original": "フム……\\c\nきみが　つれている　ポケモンは\nわざを　おぼえることは　できる\\c\nだが　その　ポケモンは　まだ\nきみに　かんぜんに　なついていない\\c\nそれでは　この　わざを\nおぼえさせる　わけには　いかない",
+    "translation": "Hmm...\\c\nThis Pokémon can learn this move, but\nyour bond of friendship is not yet\\r\nstrong enough.\\c\nThat means I cannot teach it this move."
+  },
+  {
+    "index": 3,
+    "key": "XY_Story_0094_0003",
+    "original": "なるほど……\\c\nだが　きみが　つれている　なかに\nわざを　おぼえられる\\r\nポケモンは　いないようだね",
+    "translation": "I see...\\c\nBut there are no Pokémon with\nyou right now that can learn this move."
+  },
+  {
+    "index": 4,
+    "key": "XY_Story_0094_0004",
+    "original": "どの　ポケモンに\nわざを　おぼえさせるのかね？",
+    "translation": "Which Pokémon should\nlearn this move?"
+  },
+  {
+    "index": 5,
+    "key": "XY_Story_0094_0005",
+    "original": "もうしわけないのだが……\\c\nその　ポケモンでは\nこの　わざは　おぼえられない",
+    "translation": "I’m very sorry, but...\\c\nThis Pokémon cannot learn this move."
+  },
+  {
+    "index": 6,
+    "key": "XY_Story_0094_0006",
+    "original": "フム……\\c\nタマゴに　わざを　おぼえさせるのは\nわたしにも　むずかしいな",
+    "translation": "That’s an interesting request, but...\nNot even I can teach a move to an Egg."
+  },
+  {
+    "index": 7,
+    "key": "XY_Story_0094_0007",
+    "original": "ふむ……　その　ポケモンは　すでに\n[VAR 0107(0001)]を　おぼえているが",
+    "translation": "Hmm... It looks like this Pokémon\nalready knows [VAR 0107(0001)]."
+  },
+  {
+    "index": 8,
+    "key": "XY_Story_0094_0008",
+    "original": "りゅうせいぐんの　いりょくは\nすさまじいが　つかうと　じぶんの\\r\nとくこうも　さげてしまうぞ",
+    "translation": "Draco Meteor’s power is\nexceptional, but using it lowers\\r\nthe user’s Sp. Atk stat."
+  },
+  {
+    "index": 9,
+    "key": "XY_Story_0094_0009",
+    "original": "[VAR 0101(0000)]に　わざを\nおぼえさせるのを　あきらめますか？",
+    "translation": "Give up trying to make\n[VAR 0101(0000)] learn a move?"
+  },
+  {
+    "index": 10,
+    "key": "XY_Story_0094_0010",
+    "original": "[VAR 0101(0000)]は　あたらしく\n[VAR 0107(0001)]を　おぼえた！",
+    "translation": "[VAR 0101(0000)] learned\n[VAR 0107(0001)]!"
+  },
+  {
+    "index": 11,
+    "key": "XY_Story_0094_0011",
+    "original": "[VAR 0101(0000)]は　あたらしく\n[VAR 0107(0001)]を　おぼえたい……！\\c\nしかし　[VAR 0101(0000)]は\nすでに　わざを　４つ　おぼえている！\\c\n[VAR 0107(0001)]の　かわりに\nほかの　わざを　わすれさせますか？",
+    "translation": "[VAR 0101(0000)] is trying to\nlearn [VAR 0107(0001)]!\\c\nBut [VAR 0101(0000)] can’t learn more than four\nmoves.\\c\nDelete a move to make room for\n[VAR 0107(0001)]?"
+  },
+  {
+    "index": 12,
+    "key": "XY_Story_0094_0012",
+    "original": "それでは　[VAR 0107(0001)]を\nおぼえさせるのを　あきらめますか？",
+    "translation": "Give up on learning the move\n[VAR 0107(0001)]?"
+  },
+  {
+    "index": 13,
+    "key": "XY_Story_0094_0013",
+    "original": "[VAR 0101(0000)]は　[VAR 0107(0001)]を\nおぼえずに　おわった！",
+    "translation": "[VAR 0101(0000)] did not learn\n[VAR 0107(0001)]!"
+  },
+  {
+    "index": 14,
+    "key": "XY_Story_0094_0014",
+    "original": "[VAR 0107(0002)]を\nわすれさせて　よろしいですね？",
+    "translation": "Is it OK to forget the move [VAR 0107(0002)]?"
+  },
+  {
+    "index": 15,
+    "key": "XY_Story_0094_0015",
+    "original": "１[WAIT 20]　２の[WAIT 20]…[WAIT 20]…[WAIT 20]　ポカン！[VAR BE05(0003)][VAR BE05(0006)]\\c\n[VAR 0102(0000)]は　[VAR 0107(0002)]の\nつかいかたを　きれいにわすれた！\\c\nそして……！",
+    "translation": "1, [WAIT 20]2, and[WAIT 20]... [WAIT 20]... [WAIT 20]... Ta-da![VAR BE05(0003)][VAR BE05(0006)]\\c\n[VAR 0102(0000)] forgot how to\nuse [VAR 0107(0002)].\\c\nAnd..."
+  }
+]

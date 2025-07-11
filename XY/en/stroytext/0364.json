@@ -1,0 +1,224 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Story_0364_0000",
+    "original": "バトルけんていで　あなたの\nバトルを　しんだん　しちゃいますよ！\\r\nいかが　いたしましょう？",
+    "translation": "I will judge your skill at battling with a\nBattle Test! What would you like to do?"
+  },
+  {
+    "index": 1,
+    "key": "XY_Story_0364_0001",
+    "original": "ししょう！！　バトルけんていに\nチャレンジ　しちゃう？",
+    "translation": "The master returns!\nWould you like to challenge a Battle Test?"
+  },
+  {
+    "index": 2,
+    "key": "XY_Story_0364_0002",
+    "original": "バトルけんていに　ちょうせんする",
+    "translation": "Try a Battle Test"
+  },
+  {
+    "index": 3,
+    "key": "XY_Story_0364_0003",
+    "original": "ダウンロードけんていに　ちょうせんする",
+    "translation": "Try a Download Test"
+  },
+  {
+    "index": 4,
+    "key": "XY_Story_0364_0004",
+    "original": "ダウンロードする",
+    "translation": "Download Tests"
+  },
+  {
+    "index": 5,
+    "key": "XY_Story_0364_0005",
+    "original": "せつめいをきく",
+    "translation": "Info"
+  },
+  {
+    "index": 6,
+    "key": "XY_Story_0364_0006",
+    "original": "やめる",
+    "translation": "Cancel"
+  },
+  {
+    "index": 7,
+    "key": "XY_Story_0364_0007",
+    "original": "じゃ　さっそく　はじめましょう\\c\n1ど　チャレンジすると\n5せん　れんぞくで　やすみなく\\c\nたたかうことに　なるので\nきをつけて　くださいね\\c\nそれでは　さんかする　ポケモンを\nえらんで　ちょーだいな",
+    "translation": "Then let’s begin the Battle Test at once!\\c\nPlease bear in mind that once you start,\nyou’ll face five battles without a break.\\c\nIf you’re ready for that, please choose\nthe Pokémon you’d like to battle with."
+  },
+  {
+    "index": 8,
+    "key": "XY_Story_0364_0008",
+    "original": "それでは　バトルけんてい\nシングルバトルの　スタートです！",
+    "translation": "Let the Single Battle Test begin!"
+  },
+  {
+    "index": 9,
+    "key": "XY_Story_0364_0009",
+    "original": "それでは　バトルけんてい\nダブルバトルの　スタートです！",
+    "translation": "Let the Double Battle Test begin!"
+  },
+  {
+    "index": 10,
+    "key": "XY_Story_0364_0010",
+    "original": "おつぎは　2かいせん！",
+    "translation": "Next is the second round! Start!"
+  },
+  {
+    "index": 11,
+    "key": "XY_Story_0364_0011",
+    "original": "まだまだ！　3かいせん！",
+    "translation": "We’re still just beginning!\nThird round...start!"
+  },
+  {
+    "index": 12,
+    "key": "XY_Story_0364_0012",
+    "original": "いよいよ！　4かいせん！",
+    "translation": "The end is in sight!\nFourth round...start!"
+  },
+  {
+    "index": 13,
+    "key": "XY_Story_0364_0013",
+    "original": "ついにラスト！　5かいせん！",
+    "translation": "It all comes down to this!\nFifth and final round...start!"
+  },
+  {
+    "index": 14,
+    "key": "XY_Story_0364_0014",
+    "original": "おつかれさま！\\c\nでは　さっそく　バトルけんていの\nけっかを　おつたえしますよ\\c\nあなたの　けんていけっかは……",
+    "translation": "Good effort out there. Let’s see\nthe results of your Battle Test...\\c\nBased on your results, you are..."
+  },
+  {
+    "index": 15,
+    "key": "XY_Story_0364_0015",
+    "original": "なんと　マスターランク！！！\nすばらしい！　でしに　してくださいな",
+    "translation": "Master Rank! A-a-amazing! How about\ngiving me a few pointers next time, huh?"
+  },
+  {
+    "index": 16,
+    "key": "XY_Story_0364_0016",
+    "original": "けっかは　エリートランク！！\nともだちに　じまん　できるかも！",
+    "translation": "Elite Rank! Goodness me!\nYou can definitely brag to your friends about that."
+  },
+  {
+    "index": 17,
+    "key": "XY_Story_0364_0017",
+    "original": "けっかは　ハイパーランク！\nいろいろ　けんきゅう　してますね？",
+    "translation": "Hyper Rank! That is impressive.\nYou must be practicing quite a bit."
+  },
+  {
+    "index": 18,
+    "key": "XY_Story_0364_0018",
+    "original": "けっかは　スーパーランクですよ\nなかなか　おつよい　ですね",
+    "translation": "Super Rank! You’re quite strong, aren’t you?"
+  },
+  {
+    "index": 19,
+    "key": "XY_Story_0364_0019",
+    "original": "けっかは　ノーマルランクですよ\nふつーの　つよさ　ですかね",
+    "translation": "Normal Rank!\nIt seems your abilities are about average."
+  },
+  {
+    "index": 20,
+    "key": "XY_Story_0364_0020",
+    "original": "けっかは　ノービスランクですよ\nもうすこし　がんばって　くださいな",
+    "translation": "Novice Rank... Hmm, I see.\nYou could try a bit harder."
+  },
+  {
+    "index": 21,
+    "key": "XY_Story_0364_0021",
+    "original": "けっかは　ビギナーランクですよ\nまずは　きそから　おぼえては？",
+    "translation": "Oh... Beginner Rank.\nMaybe you should brush up on your basics."
+  },
+  {
+    "index": 22,
+    "key": "XY_Story_0364_0022",
+    "original": "さいごに　けんていけっか　から\nバトルポイントと　しょうひんを\\r\nしんてい　いたしまーす！",
+    "translation": "Well, last but not least, I’ll award you with\nBP and prizes for your efforts on the test!"
+  },
+  {
+    "index": 23,
+    "key": "XY_Story_0364_0023",
+    "original": "[VAR 0100(0000)]は　バトルポイントを\n[VAR 0201(0001)]ＢＰ　てにいれた！",
+    "translation": "[VAR 0100(0000)] received [VAR 0201(0001)] BP!"
+  },
+  {
+    "index": 24,
+    "key": "XY_Story_0364_0024",
+    "original": "ごめんなさい……\\c\nあなたに　バトルけんていは\nまだ　はやい　かも\\c\nすべてのことを　おわらせて\nもっと　つよくなってから\\r\nまた　きてちょーだい",
+    "translation": "O-oh, you’d like to try? I’m sorry...\\c\nIt’s probably still too early for you\nto try any of the Battle Tests here.\\c\nPlease come back after you finish\nyour journey and grow stronger."
+  },
+  {
+    "index": 25,
+    "key": "XY_Story_0364_0025",
+    "original": "どの　せつめいを　ききますか？",
+    "translation": "What would you like me to explain?"
+  },
+  {
+    "index": 26,
+    "key": "XY_Story_0364_0026",
+    "original": "バトルけんていについて",
+    "translation": "Battle Tests"
+  },
+  {
+    "index": 27,
+    "key": "XY_Story_0364_0027",
+    "original": "ルールについて",
+    "translation": "Battle Rules"
+  },
+  {
+    "index": 28,
+    "key": "XY_Story_0364_0028",
+    "original": "ダウンロードけんていについて",
+    "translation": "Download Tests"
+  },
+  {
+    "index": 29,
+    "key": "XY_Story_0364_0029",
+    "original": "やめる",
+    "translation": "Cancel"
+  },
+  {
+    "index": 30,
+    "key": "XY_Story_0364_0030",
+    "original": "バトルけんてい　では　れんぞくで\n5にんの　トレーナーと　たたかい\\c\nその　けっかから　あなたの\nポケモンしょうぶに　ついて\\r\nひょうかを　おこないます\\c\nひょうかに　おうじて\nバトルポイント……　つまり\\r\nＢＰを　さしあげているのです！\\c\nまた　ひょうかに　おうじた　しょうひんも\nごよういして　おります！",
+    "translation": "In a Battle Test, you battle against\nfive Trainers in a row without pause.\\c\nI will evaluate your skill at Pokémon\nbattling based on those five battles.\\c\nYou can receive Battle Points--or BP\nfor short--based on how you battle!\\c\nAnd I’ve also arranged for prizes to be\nawarded based on your performance!"
+  },
+  {
+    "index": 31,
+    "key": "XY_Story_0364_0031",
+    "original": "この　しせつでは　ポケモンは　すべて\nレベル50　として　たたかいます\\c\nシングルバトルは　3ひきのポケモンで\nダブルバトルは　4ひきのポケモンで\\r\nちょうせん　してください\\c\nポケモン　および　どうぐは\nすべて　ちがう　しゅるいで\\r\nなくては　なりません",
+    "translation": "In this Battle Institute, we like to have an even\nplaying field, so all Pokémon battle at Lv. 50.\\c\nSelect three Pokémon for a Single Battle Test\nand four Pokémon for the Double Battle Test.\\c\nAll of your Pokémon and all of the items they\nhold must be different. No duplicates allowed!"
+  },
+  {
+    "index": 32,
+    "key": "XY_Story_0364_0032",
+    "original": "ダウンロードけんていは\nイベントかいじょうや　インターネットで\\c\nデータを　ダウンロードして　あそぶ\nバトルけんてい　です\\c\nつうしんには　『ローカルつうしん』と\n『インターネット』の\\r\n2しゅるいが　あります\\c\nげんざいの　かんきょうに　あわせて\nうけとりかたを　えらんでください",
+    "translation": "Download Tests are special Battle Tests that\ncan be downloaded during certain times via\\r\nthe Internet or from a special-event location.\\c\nThere are two connections you can use: a\nlocal connection or a network connection.\\c\nPlease select the appropriate connection\nbased on the environment that you are in."
+  },
+  {
+    "index": 33,
+    "key": "XY_Story_0364_0033",
+    "original": "それでは　またの　ごりようを\nおまちして　おります！",
+    "translation": "We hope to see you again!"
+  },
+  {
+    "index": 34,
+    "key": "XY_Story_0364_0034",
+    "original": "あきらめずに　がんばってね\nやっと　スーパーランクに　なれたの！",
+    "translation": "Keep trying and don’t give up!\nI finally reached Super Rank!"
+  },
+  {
+    "index": 35,
+    "key": "XY_Story_0364_0035",
+    "original": "バトルけんていを　うけるには\nチャンピオンを　うわまわる\\r\nじつりょくが　ひつよう　だゼ！",
+    "translation": "To take a Battle Test, you\nhave to be even stronger\\r\nthan the Champion, you know!"
+  },
+  {
+    "index": 36,
+    "key": "XY_Story_0364_0036",
+    "original": "……って\nあんたなら　だいじょうぶ　だゼ！",
+    "translation": "...So I guess that means\nthat you should be fine!"
+  }
+]

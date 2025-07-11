@@ -1,0 +1,166 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Story_0250_0000",
+    "original": "こちらは　ポケモンくじ\nちゅうせん　コーナーです\\c\nとうデパートに　おこし　いただいた　かたに\nもれなく　ポケモンくじを\\r\nひいて　いただいて　います！\\c\nひいた　くじの　ナンバーと\nおきゃくさまの　ポケモンの　ＩＤが\\r\nあっていましたら　すてきな　しょうひんを\\r\nプレゼント　いたします！\\c\nポケモンくじを　ひかれますか？",
+    "translation": "This is the Pokémon Lottery Corner.\\c\nAll shoppers visiting our department store\nget to draw a Pokémon Loto Ticket.\\c\nIf the Loto Ticket’s number matches\nthe ID number of any of your Pokémon,\\r\nyou will receive a fabulous gift.\\c\nWould you like to try it?"
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Story_0250_0001",
+    "original": "では　くじを　ひいて　ください\n………",
+    "translation": "Please pick a Loto Ticket.\n..."
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Story_0250_0002",
+    "original": "……[WAIT 10]　……[WAIT 10]　……",
+    "translation": "...[WAIT 10] ...[WAIT 10] ..."
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Story_0250_0003",
+    "original": "くじの　ナンバーは　[VAR 0204(0000,0000)]です！\\c\nナンバーが　あなたの　ポケモンの　ＩＤと\nあっているか　おしらべ　いたしますので\\r\nしょうしょう　おまちください",
+    "translation": "The Loto Ticket number is [VAR 0204(0000,0000)].\\c\nI need to check this number to see if it matches any\nof your Pokémon’s ID numbers. Please wait a moment."
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Story_0250_0004",
+    "original": "おめでとう　ございます！\\c\nあなたが　つれている\n[VAR 0102(0001)]ちゃんの　ＩＤが　みごと\\r\nくじの　ナンバーと　あっています！",
+    "translation": "Spectacular!\\c\nThe ID number of your team’s [VAR 0102(0001)]\nmatches your Loto Ticket number!"
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Story_0250_0005",
+    "original": "おめでとう　ございます！\\c\nパソコンに　あずけている\n[VAR 0102(0001)]ちゃんの　ＩＤが　みごと\\r\nくじの　ナンバーと　あっています！",
+    "translation": "Congratulations!\\c\nThe ID No. of the [VAR 0102(0001)] in your\nPC Box matches your Loto Ticket number!"
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Story_0250_0006",
+    "original": "なんと！　５ケタ　すべて\nあっています！\\c\nとくとうです！\nマスターボールを　さしあげます！",
+    "translation": "My goodness, all five digits matched!\\c\nYou’ve won the jackpot prize,\na Master Ball!"
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Story_0250_0007",
+    "original": "４ケタ　あっていますので\n１とうです！\\r\nふしぎなアメを　さしあげます！",
+    "translation": "Four digits matched, so you win first prize!\nYou’ve won a Rare Candy!"
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Story_0250_0008",
+    "original": "３ケタ　あっていますので\n２とうです！\\r\nポイントマックスを　さしあげます！",
+    "translation": "Three digits matched, so you\nwin second prize, a PP Max!"
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Story_0250_0009",
+    "original": "２ケタ　あっていますので\n３とうです！\\r\nポイントアップを　さしあげます！",
+    "translation": "Two digits matched, so you win third prize!\nYou’ve won a PP Up!"
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Story_0250_0010",
+    "original": "１ケタ　あっていますので\n４とうです！\\r\nモーモーミルクを　さしあげます！",
+    "translation": "One digit matched, so you win fourth prize!\nYou’ve won a Moomoo Milk!"
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Story_0250_0011",
+    "original": "ざんねんでした\nすべて　はずれの　ようです……",
+    "translation": "I’m sorry.\nNone of the numbers matched."
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Story_0250_0012",
+    "original": "それでは　またの　ごりようを\nおまち　してます！",
+    "translation": "We look forward to seeing you again soon!"
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Story_0250_0013",
+    "original": "くじは　１にち　１かいまで　です\nまたあした　おこし　くださいませ！",
+    "translation": "You can only win once per day.\nPlease come again tomorrow!"
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Story_0250_0014",
+    "trash": true
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Story_0250_0015",
+    "trash": true
+  },
+  {
+    "index": 16,
+    "key": "ORAS_Story_0250_0016",
+    "trash": true
+  },
+  {
+    "index": 17,
+    "key": "ORAS_Story_0250_0017",
+    "trash": true
+  },
+  {
+    "index": 18,
+    "key": "ORAS_Story_0250_0018",
+    "trash": true
+  },
+  {
+    "index": 19,
+    "key": "ORAS_Story_0250_0019",
+    "trash": true
+  },
+  {
+    "index": 20,
+    "key": "ORAS_Story_0250_0020",
+    "trash": true
+  },
+  {
+    "index": 21,
+    "key": "ORAS_Story_0250_0021",
+    "trash": true
+  },
+  {
+    "index": 22,
+    "key": "ORAS_Story_0250_0022",
+    "trash": true
+  },
+  {
+    "index": 23,
+    "key": "ORAS_Story_0250_0023",
+    "trash": true
+  },
+  {
+    "index": 24,
+    "key": "ORAS_Story_0250_0024",
+    "trash": true
+  },
+  {
+    "index": 25,
+    "key": "ORAS_Story_0250_0025",
+    "trash": true
+  },
+  {
+    "index": 26,
+    "key": "ORAS_Story_0250_0026",
+    "trash": true
+  },
+  {
+    "index": 27,
+    "key": "ORAS_Story_0250_0027",
+    "trash": true
+  },
+  {
+    "index": 28,
+    "key": "ORAS_Story_0250_0028",
+    "trash": true
+  },
+  {
+    "index": 29,
+    "key": "ORAS_Story_0250_0029",
+    "trash": true
+  }
+]

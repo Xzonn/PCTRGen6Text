@@ -1,0 +1,597 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Story_0251_0000",
+    "original": "すばらしい！　すばらしいよ！\nポケモンずかん　かんせい　おめでとう！",
+    "translation": "Supremely amazing!\nCongrats on completing the Pokédex!"
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Story_0251_0001",
+    "original": "ポケモンずかんの　ようすを\nみせて　くれるのかい？",
+    "translation": "Oh? Have you come to show me how\nyour Pokédex is coming along?"
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Story_0251_0002",
+    "original": "ホウエンずかん",
+    "translation": "Hoenn Pokédex"
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Story_0251_0003",
+    "trash": true
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Story_0251_0004",
+    "trash": true
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Story_0251_0005",
+    "original": "ぜんこくずかん",
+    "translation": "National Pokédex"
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Story_0251_0006",
+    "original": "やめる",
+    "translation": "Cancel"
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Story_0251_0007",
+    "original": "きみと　ポケモンたちの\nたびの　おもいでが\\r\nたくさん　つまった　ポケモンずかん！\\c\nいつまでも　いつまでも\nたいせつにして　ほしいな！",
+    "translation": "Your Pokédex must be jam-packed with\nall the memories of your journey...\\r\nI hope you treasure it always!"
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Story_0251_0008",
+    "original": "なんと！　おどろいた！\\c\nホウエンずかん\nすでに　かんせい　してるじゃないか！",
+    "translation": "What’s this?! What a surprise!\\c\nYou’ve already completed your\nHoenn Pokédex, have you?"
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Story_0251_0009",
+    "trash": true
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Story_0251_0010",
+    "trash": true
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Story_0251_0011",
+    "trash": true
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Story_0251_0012",
+    "original": "なんと！　びっくりだ！\\c\nぜんこくずかん\nすでに　かんせい　してるじゃないか！",
+    "translation": "What a shocker!\\c\nYou’ve already finished your\nentire National Pokédex!"
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Story_0251_0013",
+    "original": "ふむほう！　ホウエンちほうで\nみつけた　ポケモンは　[VAR 0202(0000)]ひきだね",
+    "translation": "Mm-hmm-hmm! It looks as though you’ve\nspotted [VAR 0202(0000)] different Pokémon here in Hoenn!"
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Story_0251_0014",
+    "trash": true
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Story_0251_0015",
+    "trash": true
+  },
+  {
+    "index": 16,
+    "key": "ORAS_Story_0251_0016",
+    "trash": true
+  },
+  {
+    "index": 17,
+    "key": "ORAS_Story_0251_0017",
+    "original": "つかまえた　ポケモンは\nぜんぶで　[VAR 0202(0000)]ひき！　すごいねえ！",
+    "translation": "You’ve caught a total of [VAR 0202(0000)] kinds\nof Pokémon! Fantastic!"
+  },
+  {
+    "index": 18,
+    "key": "ORAS_Story_0251_0018",
+    "original": "でもって　そのうち\nホウエンずかんの　つかまえた　ポケモンは\\r\n[VAR 0202(0001)]ひき　なんだな！",
+    "translation": "And [VAR 0202(0001)] of those Pokémon\nbelong in the Hoenn Pokédex!"
+  },
+  {
+    "index": 19,
+    "key": "ORAS_Story_0251_0019",
+    "original": "おお！　おお！\nなんと　すばらしいこと　だろう！！\\c\nホウエンちほうの　ポケモンを\nすべて　つかまえたとは！",
+    "translation": "Oh! What’s this?\nThis is just fantastic!\\c\nYou’ve caught every kind of\nPokémon in the Hoenn region!"
+  },
+  {
+    "index": 20,
+    "key": "ORAS_Story_0251_0020",
+    "trash": true
+  },
+  {
+    "index": 21,
+    "key": "ORAS_Story_0251_0021",
+    "trash": true
+  },
+  {
+    "index": 22,
+    "key": "ORAS_Story_0251_0022",
+    "trash": true
+  },
+  {
+    "index": 23,
+    "key": "ORAS_Story_0251_0023",
+    "original": "なんと！　ホウエンずかん\nみごと　かんせいだね！　すばらしい！",
+    "translation": "Why, look at this! You’ve finished\nthe entire Hoenn Pokédex! Fantastic!"
+  },
+  {
+    "index": 24,
+    "key": "ORAS_Story_0251_0024",
+    "original": "もっと　くさむらに　はいって\nポケモンを　さがしてみると　いいな！",
+    "translation": "I think you’d benefit from a bit more\nfieldwork out in the tall grass!"
+  },
+  {
+    "index": 25,
+    "key": "ORAS_Story_0251_0025",
+    "original": "ちょうしが　でてきた　みたいだね\nでも　これからが　たいへん　なんだぞ！",
+    "translation": "It looks like you’re getting the hang of things.\nBut the adventure has barely begun!"
+  },
+  {
+    "index": 26,
+    "key": "ORAS_Story_0251_0026",
+    "original": "きまった　ばしょでしか　みつからない\nポケモンは　しつこく　さがすしか　ないぞ！",
+    "translation": "Remember, when Pokémon appear in only one location,\nyou’ve got no choice but to keep on searching."
+  },
+  {
+    "index": 27,
+    "key": "ORAS_Story_0251_0027",
+    "original": "ボリュームは　まだまだ　だけど\nすこしは　ポケモンずかん　らしく　なったぞ",
+    "translation": "It’s still got a lot of room to grow, but\nit’s starting to look like a real Pokédex!"
+  },
+  {
+    "index": 28,
+    "key": "ORAS_Story_0251_0028",
+    "original": "なかなか　いい　かんじ　だな！\nこの　ちょうしで　がんばって　くれよ",
+    "translation": "This is really looking good!\nKeep up this kind of pace!"
+  },
+  {
+    "index": 29,
+    "key": "ORAS_Story_0251_0029",
+    "original": "つりざおは　つかって　いるかな？\nうみにも　ポケモンは　たくさん　いるからな",
+    "translation": "Have you been using any fishing rods?\nThere are plenty of Pokémon in the sea!"
+  },
+  {
+    "index": 30,
+    "key": "ORAS_Story_0251_0030",
+    "original": "ポケモンを　つかまえる　だけでなく\nしんか　させるのは　どうだい？",
+    "translation": "Have you focused on evolving the Pokémon\nyou have, as well as catching new ones?"
+  },
+  {
+    "index": 31,
+    "key": "ORAS_Story_0251_0031",
+    "original": "おめでとう！\\c\nホウエンずかんに　のっている\nすべての　ポケモンに　であったね！",
+    "translation": "Why, congratulations!\\c\nYou’ve seen all of the Pokémon\nin the Hoenn Pokédex!"
+  },
+  {
+    "index": 32,
+    "key": "ORAS_Story_0251_0032",
+    "trash": true
+  },
+  {
+    "index": 33,
+    "key": "ORAS_Story_0251_0033",
+    "trash": true
+  },
+  {
+    "index": 34,
+    "key": "ORAS_Story_0251_0034",
+    "trash": true
+  },
+  {
+    "index": 35,
+    "key": "ORAS_Story_0251_0035",
+    "trash": true
+  },
+  {
+    "index": 36,
+    "key": "ORAS_Story_0251_0036",
+    "trash": true
+  },
+  {
+    "index": 37,
+    "key": "ORAS_Story_0251_0037",
+    "trash": true
+  },
+  {
+    "index": 38,
+    "key": "ORAS_Story_0251_0038",
+    "trash": true
+  },
+  {
+    "index": 39,
+    "key": "ORAS_Story_0251_0039",
+    "trash": true
+  },
+  {
+    "index": 40,
+    "key": "ORAS_Story_0251_0040",
+    "trash": true
+  },
+  {
+    "index": 41,
+    "key": "ORAS_Story_0251_0041",
+    "trash": true
+  },
+  {
+    "index": 42,
+    "key": "ORAS_Story_0251_0042",
+    "trash": true
+  },
+  {
+    "index": 43,
+    "key": "ORAS_Story_0251_0043",
+    "trash": true
+  },
+  {
+    "index": 44,
+    "key": "ORAS_Story_0251_0044",
+    "trash": true
+  },
+  {
+    "index": 45,
+    "key": "ORAS_Story_0251_0045",
+    "trash": true
+  },
+  {
+    "index": 46,
+    "key": "ORAS_Story_0251_0046",
+    "trash": true
+  },
+  {
+    "index": 47,
+    "key": "ORAS_Story_0251_0047",
+    "trash": true
+  },
+  {
+    "index": 48,
+    "key": "ORAS_Story_0251_0048",
+    "trash": true
+  },
+  {
+    "index": 49,
+    "key": "ORAS_Story_0251_0049",
+    "trash": true
+  },
+  {
+    "index": 50,
+    "key": "ORAS_Story_0251_0050",
+    "trash": true
+  },
+  {
+    "index": 51,
+    "key": "ORAS_Story_0251_0051",
+    "trash": true
+  },
+  {
+    "index": 52,
+    "key": "ORAS_Story_0251_0052",
+    "trash": true
+  },
+  {
+    "index": 53,
+    "key": "ORAS_Story_0251_0053",
+    "trash": true
+  },
+  {
+    "index": 54,
+    "key": "ORAS_Story_0251_0054",
+    "trash": true
+  },
+  {
+    "index": 55,
+    "key": "ORAS_Story_0251_0055",
+    "trash": true
+  },
+  {
+    "index": 56,
+    "key": "ORAS_Story_0251_0056",
+    "original": "あらたな　ホウエンを　めぐることで\nさらなる　であいを　たのしんで　ほしいぞ！",
+    "translation": "Now that things are looking up for Hoenn, if you\ntravel widely, you’re sure to meet new Pokémon!"
+  },
+  {
+    "index": 57,
+    "key": "ORAS_Story_0251_0057",
+    "original": "すばらしい　ポケモンずかんに　なりそうだ\nそんな　よかんが　して　たまらないね！",
+    "translation": "I get the feeling that this is on its way\nto being a fine Pokédex. Never fear!"
+  },
+  {
+    "index": 58,
+    "key": "ORAS_Story_0251_0058",
+    "original": "ここまで　あつめるとは……\nきみの　さいのうは　たいした　ものだな！",
+    "translation": "To think you’d have caught this many Pokémon...\nYou really do have a talent for this!"
+  },
+  {
+    "index": 59,
+    "key": "ORAS_Story_0251_0059",
+    "original": "ポケモンの　しんかには\nいくつもの　かのうせいが　あったと\\r\nいわれているんだ",
+    "translation": "It’s said that there are many possibilities\nlurking in the Evolution of Pokémon."
+  },
+  {
+    "index": 60,
+    "key": "ORAS_Story_0251_0060",
+    "original": "サファリゾーンには　いったかい？\nあそこでしか　つかまえられない\\r\nポケモンも　いるって　はなし　だぞ！",
+    "translation": "Have you spent any time in the Safari Zone?\\c\nFrom what I hear, it’s the only place in Hoenn\nto catch certain Pokémon!"
+  },
+  {
+    "index": 61,
+    "key": "ORAS_Story_0251_0061",
+    "original": "とうとう　３００しゅるい　こえたのか！\nポケモンずかん　として　みごとな　もんだ！",
+    "translation": "You’ve finally broken the big 3-0-0!\nThis is a splendid Pokédex!"
+  },
+  {
+    "index": 62,
+    "key": "ORAS_Story_0251_0062",
+    "original": "……そういえば　いわくだきを　つかうことで\nみつかる　ポケモンも　いたっけなあ",
+    "translation": "Oh, that reminds me... I believe there are some\nPokémon that you can find using Rock Smash..."
+  },
+  {
+    "index": 63,
+    "key": "ORAS_Story_0251_0063",
+    "original": "ポケモンこうかん　すれば\nもっと　あつまるかも　しれないな",
+    "translation": "Maybe trading Pokémon with others will\nhelp you fill up some Pokédex entries."
+  },
+  {
+    "index": 64,
+    "key": "ORAS_Story_0251_0064",
+    "original": "なんでも　なついていると\nしんか　する　ポケモンも　いるそうだぞ！",
+    "translation": "Did you know that there are some Pokémon\nthat evolve when they feel friendly toward you?"
+  },
+  {
+    "index": 65,
+    "key": "ORAS_Story_0251_0065",
+    "original": "メガシンカ……\nゲンシカイキ……\\c\nそして　れきしには　のこらなかった\nさまざまな　しんかの　かたち……\\c\nこの　せかいに\nポケモンが　たんじょう　してから\\r\nいくつもの　しんかの　かのうせいが\\r\nうまれては　きえていったと　されているんだ",
+    "translation": "Mega Evolution...\nPrimal Reversion...\\c\nAnd who knows what other forms of Evolution that\nmay have become lost in the passage of time...\\c\nMany evolutionary possibilities may have come and\ngone since Pokémon first appeared in our world..."
+  },
+  {
+    "index": 66,
+    "key": "ORAS_Story_0251_0066",
+    "original": "おなじ　じだいに　いきる\nポケモンたちとの　であい……\\c\nポケモンずかんを　うめているとね\nその　きせきを　かんじずには\\r\nおられないんだよな！",
+    "translation": "Getting to meet the Pokémon who exist in the same\nbrief span of time as you...\\c\nWhen you think of it like that, filling in the Pokédex\nfeels like something of a miracle!"
+  },
+  {
+    "index": 67,
+    "key": "ORAS_Story_0251_0067",
+    "original": "きみの　ずかんを　みれば\nこの　せかいの　ポケモンの\\r\nすべてが　わかるようだ！",
+    "translation": "One can learn about all the Pokémon in Hoenn\nby looking through your Pokédex!"
+  },
+  {
+    "index": 68,
+    "key": "ORAS_Story_0251_0068",
+    "original": "ＧＴＳを　使えるなら\nりよう　するのも　こうかてき　だろうな！",
+    "translation": "The GTS is an effective tool for completing\nyour Pokédex! Give it a try sometime!"
+  },
+  {
+    "index": 69,
+    "key": "ORAS_Story_0251_0069",
+    "original": "ともだちと　ポケモンを\nこうかん　するのも　いいと　おもうぞ！",
+    "translation": "I’d recommend trading some\nPokémon with your friends."
+  },
+  {
+    "index": 70,
+    "key": "ORAS_Story_0251_0070",
+    "original": "きみは　ポケモンはかせ　としても\nゆうしゅう　なんだな",
+    "translation": "I must say, you wouldn’t make a\nbad Pokémon Professor yourself."
+  },
+  {
+    "index": 71,
+    "key": "ORAS_Story_0251_0071",
+    "original": "ここまで　ずかんが　できたら\nもはや　プロフェッショナル　だぞ！",
+    "translation": "Look at this Pokédex!\nYou’re like a pro now!"
+  },
+  {
+    "index": 72,
+    "key": "ORAS_Story_0251_0072",
+    "original": "すごい！　ポケモンほかくを\nきわめるまで　あと　ちょっとだ！",
+    "translation": "Amazing! You’re so close to becoming\na master of Pokémon catching!"
+  },
+  {
+    "index": 73,
+    "key": "ORAS_Story_0251_0073",
+    "original": "もうすぐ　７００……\nあと　ひといきだ！　がんばってくれ！",
+    "translation": "Almost 700...\nJust a little more! Keep going!"
+  },
+  {
+    "index": 74,
+    "key": "ORAS_Story_0251_0074",
+    "original": "いよいよ　かんせいに　ちかづいてきた！\nそんな　よかんが　してきたぞ！",
+    "translation": "How exciting! You’ve nearly completed the\nNational Pokédex! I’m absolutely sure you can do it!"
+  },
+  {
+    "index": 75,
+    "key": "ORAS_Story_0251_0075",
+    "original": "おめでとう！！\nポケモンずかんの　かんせい　だ！！\\c\nわたしは　いま　かんどう　している……\\c\nきみに　ポケモンずかんを　たくして\nほんとうに　よかった！！\\c\nきみが　かんせい　させた　ずかんは\nポケモントレーナーとしての\\r\nきみの　あせと　どりょく……\\c\nきみを　ささえてくれた\nおおくの　ひとびとの　おもい……\\c\nそして　ポケモンとの　きずなが　つまった\nきみだけの　たからもの　だよ！",
+    "translation": "Congratulations to you!\nYou’ve completed the Pokédex!\\c\nSniffle...\nI am overwhelmed.\\c\nMy decision to give you that Pokédex\nI’d ordered was wholly justified.\\c\nThis completed Pokédex is a\ntestament to your hard work...\\c\nAnd to the support of the\nmany who helped you...\\c\nAnd to the bonds you have\nbuilt with your Pokémon!\\c\nIt is a unique treasure!"
+  },
+  {
+    "index": 76,
+    "key": "ORAS_Story_0251_0076",
+    "original": "よい　ペースで\nポケモンと　であえている　ようだね！\\c\nプレゼントしたい　ものが　あるから\nけんきゅうじょに　よってほしいな",
+    "translation": "You’ve been meeting new Pokémon\nat a good clip, haven’t you?\\c\nI’ve got a little something for you, and\nI’d love it if you stopped by the lab!"
+  },
+  {
+    "index": 77,
+    "key": "ORAS_Story_0251_0077",
+    "original": "よい　ペースで\nポケモンと　であえている　ようだね！\\c\nきみの　がんばりを　おうえんして\nこれを　プレゼントしよう！",
+    "translation": "You’ve been meeting new Pokémon\nat a good clip, haven’t you?\\c\nHere, take this as a little reward\nfor all your hard work!"
+  },
+  {
+    "index": 78,
+    "key": "ORAS_Story_0251_0078",
+    "original": "まるいおまもりを　もっているとだね\nそだてやさんで　ポケモンの　タマゴが\\r\nいつもより　はっけん　されやすいんだよ",
+    "translation": "If you’re holding an Oval Charm,\nyou’ll have a better chance of finding\\r\nan Egg at the Pokémon Day Care."
+  },
+  {
+    "index": 79,
+    "key": "ORAS_Story_0251_0079",
+    "original": "ひかるおまもりを　もっているとだね\nいろちがいの　ポケモンと\\r\nいつもより　であいやすく　なるんだよ",
+    "translation": "Holding a Shiny Charm will improve your\nchances of finding a Shiny Pokémon!"
+  },
+  {
+    "index": 80,
+    "key": "ORAS_Story_0251_0080",
+    "trash": true
+  },
+  {
+    "index": 81,
+    "key": "ORAS_Story_0251_0081",
+    "trash": true
+  },
+  {
+    "index": 82,
+    "key": "ORAS_Story_0251_0082",
+    "trash": true
+  },
+  {
+    "index": 83,
+    "key": "ORAS_Story_0251_0083",
+    "trash": true
+  },
+  {
+    "index": 84,
+    "key": "ORAS_Story_0251_0084",
+    "trash": true
+  },
+  {
+    "index": 85,
+    "key": "ORAS_Story_0251_0085",
+    "trash": true
+  },
+  {
+    "index": 86,
+    "key": "ORAS_Story_0251_0086",
+    "trash": true
+  },
+  {
+    "index": 87,
+    "key": "ORAS_Story_0251_0087",
+    "trash": true
+  },
+  {
+    "index": 88,
+    "key": "ORAS_Story_0251_0088",
+    "trash": true
+  },
+  {
+    "index": 89,
+    "key": "ORAS_Story_0251_0089",
+    "trash": true
+  },
+  {
+    "index": 90,
+    "key": "ORAS_Story_0251_0090",
+    "trash": true
+  },
+  {
+    "index": 91,
+    "key": "ORAS_Story_0251_0091",
+    "trash": true
+  },
+  {
+    "index": 92,
+    "key": "ORAS_Story_0251_0092",
+    "trash": true
+  },
+  {
+    "index": 93,
+    "key": "ORAS_Story_0251_0093",
+    "trash": true
+  },
+  {
+    "index": 94,
+    "key": "ORAS_Story_0251_0094",
+    "trash": true
+  },
+  {
+    "index": 95,
+    "key": "ORAS_Story_0251_0095",
+    "trash": true
+  },
+  {
+    "index": 96,
+    "key": "ORAS_Story_0251_0096",
+    "trash": true
+  },
+  {
+    "index": 97,
+    "key": "ORAS_Story_0251_0097",
+    "trash": true
+  },
+  {
+    "index": 98,
+    "key": "ORAS_Story_0251_0098",
+    "trash": true
+  },
+  {
+    "index": 99,
+    "key": "ORAS_Story_0251_0099",
+    "trash": true
+  },
+  {
+    "index": 100,
+    "key": "ORAS_Story_0251_0100",
+    "trash": true
+  },
+  {
+    "index": 101,
+    "key": "ORAS_Story_0251_0101",
+    "trash": true
+  },
+  {
+    "index": 102,
+    "key": "ORAS_Story_0251_0102",
+    "trash": true
+  },
+  {
+    "index": 103,
+    "key": "ORAS_Story_0251_0103",
+    "trash": true
+  },
+  {
+    "index": 104,
+    "key": "ORAS_Story_0251_0104",
+    "trash": true
+  },
+  {
+    "index": 105,
+    "key": "ORAS_Story_0251_0105",
+    "trash": true
+  },
+  {
+    "index": 106,
+    "key": "ORAS_Story_0251_0106",
+    "trash": true
+  },
+  {
+    "index": 107,
+    "key": "ORAS_Story_0251_0107",
+    "trash": true
+  },
+  {
+    "index": 108,
+    "key": "ORAS_Story_0251_0108",
+    "trash": true
+  },
+  {
+    "index": 109,
+    "key": "ORAS_Story_0251_0109",
+    "trash": true
+  }
+]

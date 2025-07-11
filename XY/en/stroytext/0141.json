@@ -1,0 +1,188 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Story_0141_0000",
+    "original": "……よく　きてくれた",
+    "translation": "It was good of you to come."
+  },
+  {
+    "index": 1,
+    "key": "XY_Story_0141_0001",
+    "original": "……いきなりだが\n[VAR 0100(0000)]クン\\r\nきみについて　しらべさせて　もらった\\c\nカロスの　チャンピオンで　あること\\c\nフレアだんと　よばれる　そしきから\nせかいを　すくったことをね……",
+    "translation": "Yes... I need 30 seconds of your time.\nOr--three minutes only. Thirty minutes, maybe.\\c\nFirst, you must know that I have taken the\nliberty of investigating you, [VAR 0100(0000)].\\c\nFor example, I can say that you’re the\nnewest Champion of the Kalos region.\\c\nAlso, I can say that you were the one to save\nour world from the group known as Team Flare.\\c\nGood. Very good."
+  },
+  {
+    "index": 2,
+    "key": "XY_Story_0141_0002",
+    "original": "じこしょうかいが\nおくれてしまったね\\c\nわたしの　コード……\nではない　なまえは　ハンサム\\c\nこの　まちで　たんていを　いとなむ\nシブい　ちゅうねん　だよ\\c\n……でだ　[VAR 0100(0000)]クン\nほんだいに　はいらせてくれ\\c\nなぜ　わたしが　きみの　ことを\nしらべ　ここに　よんだかを……",
+    "translation": "I have delayed in giving my introduction.\\c\nMy code name is--no! Hah!\nI mean to say, my name is Looker.\\c\nI’m no more than a grim, middle-aged man\nwho works in this town as a detective.\\c\nAnd now, let us approach the real subject,\n[VAR 0100(0000)], my friend.\\c\nI investigated you, yes. I called you here today,\nyes. The reasons for these actions? Listen well..."
+  },
+  {
+    "index": 3,
+    "key": "XY_Story_0141_0003",
+    "original": "ミアレシティは　せかいに\nなだたる　かんこうの　まち……\\c\nさまざまな　ひとが　くらすだけでなく\nおおくの　ひとびとが　おとずれる……\\c\nそして　ひとが　あつまる　ところ\nトラブルは　つきもの　だ……\\c\nそう……　トラブルに　さそわれ\nたんていじむしょを　かまえたんだよ",
+    "translation": "Lumiose City... It is a tourist destination\nwhose name is known all over the world.\\c\nMany kinds of people live here, and even\nmore come to visit and enjoy the atmosphere.\\c\nThe fact is, wherever there are so many\npeople in one place, trouble is never far behind.\\c\nTrouble beckons me. Yes.\nTrouble troubles me.\\c\nAnd so I arrive, and so I open this agency."
+  },
+  {
+    "index": 4,
+    "key": "XY_Story_0141_0004",
+    "original": "たんてい　という　しごとは\nじつに　ハードボイルド　だ……\\c\nこどくに　たえる　ハートも\nときには　くじけ　つぶされそうになる\\c\n……そこで　きみに\nそうだん　したい\\c\nきみに　わたしの　じょしゅ……\nいや……　バディに　なってほしい！\\c\nチャンピオンで　ある　きみと\nわたしが　くめば　ミアレの\\r\nへいわは　やくそく　される！！",
+    "translation": "Being a detective and doing such work\nrequires a person with a hard-boiled heart.\\c\nBut even a heart that embraces the loneliness\ncan sometimes stumble, falter, doubt.\\c\nAnd that’s where you come in, kid.\nI want you to be my assistant.\\c\nNo, more than that!\nI want you to be my partner.\\c\nIf a Champion like you and an\niron-jawed detective like me join forces,\\r\nI promise we can bring peace to Lumiose City!"
+  },
+  {
+    "index": 5,
+    "key": "XY_Story_0141_0005",
+    "original": "どうだ！　[VAR 0100(0000)]クン\nわたしの　バディに　なってくれないか",
+    "translation": "What does your heart say, [VAR 0100(0000)]?\nWill you partner with me and fight crime?"
+  },
+  {
+    "index": 6,
+    "key": "XY_Story_0141_0006",
+    "original": "ノーだ！　[VAR 0100(0000)]クン！\nそんな　へんじは　きこえないんだ！\\c\nこの　ミアレの　へいわを　まもるため\nきみという　バディが　ひつよう　だ！\\c\nどうだ！　[VAR 0100(0000)]クン\nわたしの　バディに　なってくれないか",
+    "translation": "No? [VAR 0100(0000)], my friend!\nThis answer surprises me. It is not what I expected.\\c\nI need a partner like you in order\nto protect the peace of this city.\\c\nReconsider, [VAR 0100(0000)]. The city needs you.\nI need you. Will you not be my partner?"
+  },
+  {
+    "index": 7,
+    "key": "XY_Story_0141_0007",
+    "original": "ありがとう！　[VAR 0100(0000)]クン！\nこれで　ミアレの　へいわは\\r\nやくそく　された！\\c\n……と　いいたい　ところ　だが\nきみは　チャンピオンとは　いえ\\r\nたんてい　としては　ルーキーだ\\c\nそこで　きみには\nわたしが　こうあん　した\\c\n『ハンサム　メソッド　だれでも\nたんてい　トレーニング　こうざ』を\\r\nじゅこう　して　もらいたい！\\c\nじゅんびが　できたら　あらためて\nはなしかけて　くれたまえ！！",
+    "translation": "For your brave answer, I thank you.\nLumiose City will regain its tranquillity!\\c\nWell, I wish it could be that easy.\\c\nBecause even though you are Champion, you’re\nstill a rookie when it comes to detective work.\\c\nAnd that’s why I must ask you to enroll in\nmy class in detective and espionage skills:\\c\n“The Looker Method: Yes, even YOU can\nbecome a detective in five easy steps!”\\c\nWhen you’re ready to learn the meaning of\n“hard-boiled,” just come and talk to me again."
+  },
+  {
+    "index": 8,
+    "key": "XY_Story_0141_0008",
+    "original": "おお！　じゅんびは　いいな？\n[VAR 0100(0000)]クン！\\c\nでは　トレーニングの　ないようを\nせつめい　するぞ！\\c\nミアレの　まちに　まかれた\nハンサムチケット　5まいを　あつめ\\r\nわたしの　ところに　もってくる！\\c\nいじょう！　それだけだ！\\c\nハンサムチケットは　キラキラかがやく\nスプレーを　ふきつけて　あるので\\r\nそれを　めじるしに　さがしてくれ！\\c\nさらに　こんかいは　サービスだ！\\c\nチケットの　ありかに　ついての\nヒントを　おしえようじゃないか！\\c\nつくえの　うえに　ある　わたしの\nノートを　しらべて　みてくれ！",
+    "translation": "Oh, you’re ready for adventure now?\nAllow me to explain what you will be doing.\\c\nYou will need to find five Looker Tickets that\nhave been sprinkled about Lumiose City,\\r\nand then bring them back to me!\\c\nThere’s nothing more to it! Simple as can be!\\c\nThe Looker Tickets will be sure to catch\nyour eye with their glitter and sparkles.\\c\nI want you to succeed, so I have left some hints\nin my notebook about where to find the tickets!"
+  },
+  {
+    "index": 9,
+    "key": "XY_Story_0141_0009",
+    "original": "さあ　[VAR 0100(0000)]クン！\nトレーニングを　はじめよう！\\r\nきみの　けんとうを　いのる！",
+    "translation": "Ah ha, so then, it is time.\nAway with you to begin your training!\\r\nI trust you’ll live up to my hopes!"
+  },
+  {
+    "index": 10,
+    "key": "XY_Story_0141_0010",
+    "original": "どうした　[VAR 0100(0000)]クン\nトレーニングに　いきづまったのか？\\c\nきみが　あつめた　チケットは\nげんざい　[VAR 0201(0001)]まいだ！\\c\nがんばれ！　[VAR 0100(0000)]クン！\nミアレの　まちを　かけぬけろ！",
+    "translation": "What is it, [VAR 0100(0000)]? Are you feeling\na bit stuck with your training?\\c\nWell, you’ve found [VAR 0201(0001)] ticket[VAR 1101(0001,0100)]s so far.\\c\nDon’t give up, my friend! Dive back into\nLumiose City, and find those tickets!"
+  },
+  {
+    "index": 11,
+    "key": "XY_Story_0141_0011",
+    "original": "ハンサムメモ\nハンサムチケットの　ありか\\c\n1．ローズひろば　そばにある\nポケモンセンターの　なか\\c\n2．メディオプラザに　そびえる\nミアレ　てらす　とうの　なか\\c\n3．プランタンアベニュー　にある\nくすりの　せんもんてんの　なか\\c\n4．ノースサイドストリート　にある\nひとびとが　やすむ　ばしょ　1F\\c\n5．ノースサイドストリート　にある\nげいじゅつ　の　ほうこ　1F",
+    "translation": "LOOKER’S NOTEBOOK\nLooker Ticket Locations\\c\n1. In the Pokémon Center\nnext to Magenta Plaza\\c\n2. In Centrico Plaza, in the\ntower illuminating the city\\c\n3. On Vernal Avenue, at\na shop selling medicines\\c\n4. On North Boulevard, 1F,\nin a place where people rest\\c\n5. On North Boulevard, 1F,\nin a place filled with art"
+  },
+  {
+    "index": 12,
+    "key": "XY_Story_0141_0012",
+    "original": "ひい　ふう　みい　よ……\\c\nうむ！　ハンサムチケット　5まい！\\c\nおめでとう！　[VAR 0100(0000)]クン！\\c\n『ハンサム　メソッド　だれでも\nたんてい　トレーニング　こうざ』の\\r\nじゅこう　しゅうりょう　だ！\\c\nこれで　きょうから　きみも\nたんていの　なかまいり　だな！",
+    "translation": "Ein, tvo, tri, fjore...\\c\nFif! Five Looker Tickets!\\c\nCongratulations, [VAR 0100(0000)]!\\c\nYou have completed your training\nusing my patented course, “The Looker Method:\\c\nYes, even YOU can become\na detective in five easy steps!”\\c\nFrom this day onward, you are a\nfully fledged, completely boiled detective!"
+  },
+  {
+    "index": 13,
+    "key": "XY_Story_0141_0013",
+    "original": "……コホン\\c\nというわけで　あらためて　たのむ！\nわたしの　バディに　なってくれ！",
+    "translation": "...Ahem! With that accomplished,\nlet me issue my request once more.\\c\n[VAR 0100(0000)], be my crime-fighting partner?"
+  },
+  {
+    "index": 14,
+    "key": "XY_Story_0141_0014",
+    "original": "ありがとう！\n[VAR 0100(0000)]クン！\\c\nたった　いまから　きみは\nハンサムハウスの　いちいん！\\r\nそして　この　ハンサムの　バディだ！\\c\nこんご　しごとの　いらいが　あれば\nホロキャスターに　メールするよ！",
+    "translation": "Excellent. It will be an honor for you to serve as\nan official member of the Looker Bureau! And...\\r\nas partner to the one and only Looker!\\c\nI’ll send you a message on your Holo Caster\nwhenever we have a job to do!"
+  },
+  {
+    "index": 15,
+    "key": "XY_Story_0141_0015",
+    "original": "ノーだ！　[VAR 0100(0000)]クン！\nそんな　へんじは　きこえないんだ！\\c\nミアレの　へいわを　まもるため\nきみという　バディが　ひつよう　なんだ！",
+    "translation": "Pardon? No?\n...\\c\nListen, [VAR 0100(0000)].\nThis answer is not acceptable.\\c\nI need a partner like you in order to fight\ncrime and protect the peace of this city!"
+  },
+  {
+    "index": 16,
+    "key": "XY_Story_0141_0016",
+    "original": "……　……　……\n……　……　……\\c\n『ハンサム　メソッド　だれでも\nたんてい　トレーニング　こうざ』を\\r\nいとも　たやすく　クリアするとは……\\c\n[VAR 0100(0000)]クン！　じつに\nすばらしい　トレーナーだ……\\c\nこんかいの　ヤマ……\nこれで　きっと　うまくいく……\\c\n……よ　オマエの　ぶんまで\nわたしは　せいぎを　つらぬくぞ……",
+    "translation": "... ... ...\\c\nTo complete my patented training course,\n“The Looker Method: Yes, even YOU can\\r\nbecome a detective in five easy steps!”\\r\nin so little time and with such ease...\\c\n[VAR 0100(0000)], you truly are a masterful Trainer.\\c\nThe big case on which I have been at work...\nIt is a certainty. We will crack this case together.\\c\nAnd, as for what is past, old friend, be patient.\nJustice will be served--enough for all!"
+  },
+  {
+    "index": 17,
+    "key": "XY_Story_0141_0017",
+    "original": "おお！　[VAR 0100(0000)]クン！\\c\nハンサムハウスには　なんの\nいらいも　きておらん！\\c\nつまり　ミアレは　へいわ……\nもっとも　おまんまは　くいあげだがな\\c\nしごとの　いらいが　きたときには\nホロキャスターに　メールする！\\c\nそのときは　よろしく　たのむぞ！",
+    "translation": "Ah! It is my partner, [VAR 0100(0000)]!\\c\nWe have not had a single case come to\nus here at the Looker Bureau!\\c\nIn other words, Lumiose City is at peace...\nAnd I’m out of a job and a paycheck!\\c\nI’ll send you a message just as soon as\nwe get a case. Watch your Holo Caster!\\c\nI’m looking forward to your help once\nwe get a big case to crack!"
+  },
+  {
+    "index": 18,
+    "key": "XY_Story_0141_0018",
+    "original": "ハンサム　シークレットファイル\\c\nぼうがつ　ぼうじつ\\c\nついに　この　カロスの　ちで\nパートナーと　めぐりあう",
+    "translation": "LOOKER’S MOST SECRET DIARY\\c\nThe XXth day of the XXth month...\\c\nI have finally had the great fortune\nto find a partner in this Kalos region."
+  },
+  {
+    "index": 19,
+    "key": "XY_Story_0141_0019",
+    "original": "はい",
+    "translation": "Yes"
+  },
+  {
+    "index": 20,
+    "key": "XY_Story_0141_0020",
+    "original": "いいえ",
+    "translation": "No"
+  },
+  {
+    "index": 21,
+    "key": "XY_Story_0141_0021",
+    "original": "[VAR 0100(0000)]は\n[VAR FF00(0002)]ハンサムチケット[VAR FF00(0000)]を　てにいれた！",
+    "translation": "[VAR 0100(0000)] found a [VAR FF00(0002)]Looker Ticket[VAR FF00(0000)]!"
+  },
+  {
+    "index": 22,
+    "key": "XY_Story_0141_0022",
+    "original": "[VAR 0100(0000)]は　ハンサムチケットを\n[VAR FF00(0002)]たいせつなものポケット[VAR FF00(0000)]に　しまった！",
+    "translation": "[VAR 0100(0000)] put the\nLooker Ticket in h[VAR 1100(0000,0202)]iser [VAR FF00(0002)]KEY ITEMS Pocket[VAR FF00(0000)]!"
+  },
+  {
+    "index": 23,
+    "key": "XY_Story_0141_0023",
+    "original": "ハンサムチケット……\nのこり　[VAR FF00(0002)][VAR 0201(0001)][VAR FF00(0000)]まい！",
+    "translation": "You found a Looker Ticket!\\c\nLooker Tickets remaining: [VAR FF00(0002)][VAR 0201(0001)][VAR FF00(0000)]/5"
+  },
+  {
+    "index": 24,
+    "key": "XY_Story_0141_0024",
+    "original": "ホロキャスターが\nメッセージを　じゅしんした！",
+    "translation": "Incoming message on your Holo Caster!"
+  },
+  {
+    "index": 25,
+    "key": "XY_Story_0141_0025",
+    "original": "チケットの　うらに\nなにか　かかれている……",
+    "translation": "There is something written on\nthe reverse side of the ticket..."
+  },
+  {
+    "index": 26,
+    "key": "XY_Story_0141_0026",
+    "original": "おめでとう！　チケット　かくとく　だ！\\c\nこれで　きみも　たんていへの\nだいいっぽを　ふみだしたぞ！",
+    "translation": "Congratulations! You’ve found a ticket!\\c\nYour brilliant deduction has brought you\none step closer to becoming a detective!"
+  },
+  {
+    "index": 27,
+    "key": "XY_Story_0141_0027",
+    "original": "チケット　かくとく　おめでとう！\\c\nさすがは　[VAR 0100(0000)]クン！\nいけ！　ガッツだ！\\r\nまちを　かけぬけろ！",
+    "translation": "Congratulations! You’ve found a ticket!\\c\nJust as I would expect of my colleague-to-be,\n[VAR 0100(0000)]! March on! March on!\\r\nDive deep into Lumiose City!"
+  },
+  {
+    "index": 28,
+    "key": "XY_Story_0141_0028",
+    "original": "チケット　かくとく　おめでとう！\nトレーニングは　じゅんちょう　だな！\\c\n……わたしの　すいりに　よると\nきみが　あつめた　チケットは\\c\nこれを　ふくめて\n3まいでは　ないかね？\\c\nだとすれば　この　トレーニングも\nおりかえし　ちてんを　こえたぞ！\\r\nミアレは　ひろいが　がんばってくれ！！",
+    "translation": "Congratulations! You’ve found a ticket!\nYour training is coming along smoothly!\\c\nIf my deductions are correct, I would say that\nthis is the third ticket you’ve tracked down.\\c\nWhich would mean you are now more than\nhalfway through your training!\\r\nLumiose is an imposing city, but do your best!"
+  },
+  {
+    "index": 29,
+    "key": "XY_Story_0141_0029",
+    "original": "チケット　かくとく　おめでとう！\\c\n……さて　ここで　ふたたび\nわたしの　すいりを　ひろう　しよう！\\c\nきみが　みつけた　この　チケット……\n4まいめ　では　ないかね……？\\c\n……なぜ\nそんなことが　わかるのか？\\c\nそれは　もちろん！\nわたしが　たんてい　だからだ！",
+    "translation": "Congratulations! You’ve found a ticket!\nShall I share my diagnostics with you again?\\r\nThis ticket must be...\\r\nyour fourth ticket. Correct, yes?\\c\nI imagine you are consumed with curiosity.\nHow could I possibly know this?\\c\nThe answer to that is simply--\nI am a hard-boiled detective, after all!"
+  },
+  {
+    "index": 30,
+    "key": "XY_Story_0141_0030",
+    "original": "チケット　かくとく　おめでとう！\\c\n5まいの　チケットを　あつめたら\nハンサムハウスに　ちょっこう　だよ！\\c\nかえってくるまでが　トレーニングだ！\nわすれないでくれ　[VAR 0100(0000)]クン！",
+    "translation": "Congratulations! You’ve found a ticket!\\c\nIf you have gathered all five tickets, make\nyour way straight to the Looker Bureau!\\c\nYour training continues until we meet again!\nRemember that, brave [VAR 0100(0000)]!"
+  }
+]

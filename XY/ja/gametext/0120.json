@@ -1,0 +1,242 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Game_0120_0000",
+    "original": "はい",
+    "translation": "はい"
+  },
+  {
+    "index": 1,
+    "key": "XY_Game_0120_0001",
+    "original": "いいえ",
+    "translation": "いいえ"
+  },
+  {
+    "index": 2,
+    "key": "XY_Game_0120_0002",
+    "original": "ちゅうだん　しますか？",
+    "translation": "ちゅうだん　しますか？"
+  },
+  {
+    "index": 3,
+    "key": "XY_Game_0120_0003",
+    "original": "シングルバトル",
+    "translation": "シングルバトル"
+  },
+  {
+    "index": 4,
+    "key": "XY_Game_0120_0004",
+    "original": "ダブルバトル",
+    "translation": "ダブルバトル"
+  },
+  {
+    "index": 5,
+    "key": "XY_Game_0120_0005",
+    "original": "トリプルバトル",
+    "translation": "トリプルバトル"
+  },
+  {
+    "index": 6,
+    "key": "XY_Game_0120_0006",
+    "original": "ローテーションバトル",
+    "translation": "ローテーションバトル"
+  },
+  {
+    "index": 7,
+    "key": "XY_Game_0120_0007",
+    "original": "マルチバトル",
+    "translation": "マルチバトル"
+  },
+  {
+    "index": 8,
+    "key": "XY_Game_0120_0008",
+    "original": "ノーマルルール",
+    "translation": "ノーマルルール"
+  },
+  {
+    "index": 9,
+    "key": "XY_Game_0120_0009",
+    "original": "フラットルール",
+    "translation": "フラットルール"
+  },
+  {
+    "index": 10,
+    "key": "XY_Game_0120_0010",
+    "original": "せいげんなし",
+    "translation": "せいげんなし"
+  },
+  {
+    "index": 11,
+    "key": "XY_Game_0120_0011",
+    "original": "コロシアム",
+    "translation": "コロシアム"
+  },
+  {
+    "index": 12,
+    "key": "XY_Game_0120_0012",
+    "original": "たたかうポケモン",
+    "translation": "たたかうポケモン"
+  },
+  {
+    "index": 13,
+    "key": "XY_Game_0120_0013",
+    "original": "バトルボックス",
+    "translation": "バトルボックス"
+  },
+  {
+    "index": 14,
+    "key": "XY_Game_0120_0014",
+    "original": "てもちポケモン",
+    "translation": "てもちポケモン"
+  },
+  {
+    "index": 15,
+    "key": "XY_Game_0120_0015",
+    "original": "[VAR FF00(0002)]♂[VAR FF00(0000)]",
+    "translation": "[VAR FF00(0002)]♂[VAR FF00(0000)]"
+  },
+  {
+    "index": 16,
+    "key": "XY_Game_0120_0016",
+    "original": "[VAR FF00(0001)]♀[VAR FF00(0000)]",
+    "translation": "[VAR FF00(0001)]♀[VAR FF00(0000)]"
+  },
+  {
+    "index": 17,
+    "key": "XY_Game_0120_0017",
+    "trash": true
+  },
+  {
+    "index": 18,
+    "key": "XY_Game_0120_0018",
+    "original": "L",
+    "translation": "L"
+  },
+  {
+    "index": 19,
+    "key": "XY_Game_0120_0019",
+    "original": "[VAR 0202(0000)]",
+    "translation": "[VAR 0202(0000)]",
+    "trash": true
+  },
+  {
+    "index": 20,
+    "key": "XY_Game_0120_0020",
+    "original": "たたかうばしょ",
+    "translation": "たたかうばしょ"
+  },
+  {
+    "index": 21,
+    "key": "XY_Game_0120_0021",
+    "original": "１ばん",
+    "translation": "１ばん"
+  },
+  {
+    "index": 22,
+    "key": "XY_Game_0120_0022",
+    "original": "２ばん",
+    "translation": "２ばん"
+  },
+  {
+    "index": 23,
+    "key": "XY_Game_0120_0023",
+    "original": "３ばん",
+    "translation": "３ばん"
+  },
+  {
+    "index": 24,
+    "key": "XY_Game_0120_0024",
+    "original": "４ばん",
+    "translation": "４ばん"
+  },
+  {
+    "index": 25,
+    "key": "XY_Game_0120_0025",
+    "original": "？？？",
+    "translation": "？？？"
+  },
+  {
+    "index": 26,
+    "key": "XY_Game_0120_0026",
+    "original": "ポケモンリスト",
+    "translation": "ポケモンリスト"
+  },
+  {
+    "index": 27,
+    "key": "XY_Game_0120_0027",
+    "original": "バッグ",
+    "translation": "バッグ"
+  },
+  {
+    "index": 28,
+    "key": "XY_Game_0120_0028",
+    "original": "しょうぶかいし！",
+    "translation": "しょうぶかいし！"
+  },
+  {
+    "index": 29,
+    "key": "XY_Game_0120_0029",
+    "original": "それでは　さんかする　ポケモンを\nえらんで　ください",
+    "translation": "それでは　さんかする　ポケモンを\nえらんで　ください"
+  },
+  {
+    "index": 30,
+    "key": "XY_Game_0120_0030",
+    "original": "あいての　しゅうりょうを\nまっています……",
+    "translation": "あいての　しゅうりょうを\nまっています……"
+  },
+  {
+    "index": 31,
+    "key": "XY_Game_0120_0031",
+    "original": "あいての　つごうが　わるいので\nたいせんを　ちゅうし　します",
+    "translation": "あいての　つごうが　わるいので\nたいせんを　ちゅうし　します"
+  },
+  {
+    "index": 32,
+    "key": "XY_Game_0120_0032",
+    "original": "じょうけんを　みたして　いないので\nさんか　できません",
+    "translation": "じょうけんを　みたして　いないので\nさんか　できません"
+  },
+  {
+    "index": 33,
+    "key": "XY_Game_0120_0033",
+    "original": "じゅんびが　できるまで\nしばらく　おまちください",
+    "translation": "じゅんびが　できるまで\nしばらく　おまちください"
+  },
+  {
+    "index": 34,
+    "key": "XY_Game_0120_0034",
+    "original": "たいせんは　つよいですか？",
+    "translation": "たいせんは　つよいですか？"
+  },
+  {
+    "index": 35,
+    "key": "XY_Game_0120_0035",
+    "original": "あいてが　いなくなりました……",
+    "translation": "あいてが　いなくなりました……"
+  },
+  {
+    "index": 36,
+    "key": "XY_Game_0120_0036",
+    "original": "つよい",
+    "translation": "つよい"
+  },
+  {
+    "index": 37,
+    "key": "XY_Game_0120_0037",
+    "original": "ふつう",
+    "translation": "ふつう"
+  },
+  {
+    "index": 38,
+    "key": "XY_Game_0120_0038",
+    "original": "よわい",
+    "translation": "よわい"
+  },
+  {
+    "index": 39,
+    "key": "XY_Game_0120_0039",
+    "original": "ばしょが　けってい　するまで\nしばらく　おまちください",
+    "translation": "ばしょが　けってい　するまで\nしばらく　おまちください"
+  }
+]

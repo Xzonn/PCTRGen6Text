@@ -1,0 +1,182 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Story_0007_0000",
+    "original": "ようこそ！\\c\nカセキの　ロマンに　みちびかれた\nがっきゅうのと　たちよ！",
+    "translation": "Welcome, future archaeologists!\\c\nYou were drawn here by the\nmystique of Fossils no doubt!"
+  },
+  {
+    "index": 1,
+    "key": "XY_Story_0007_0001",
+    "original": "ほら",
+    "translation": "Wait for me."
+  },
+  {
+    "index": 2,
+    "key": "XY_Story_0007_0002",
+    "original": "ほら",
+    "translation": "Wait for me."
+  },
+  {
+    "index": 3,
+    "key": "XY_Story_0007_0003",
+    "original": "アタシは　セレナ\nこちらは　[VAR 0100(0000)]　です\\c\nいきなりですが　メガシンカ　について\nなにか　ごぞんじ　でしょうか？",
+    "translation": "My name is Serena, and this is [VAR 0100(0000)].\\c\nWe’re researching Mega Evolution, and we were\nwondering if you know anything about it."
+  },
+  {
+    "index": 4,
+    "key": "XY_Story_0007_0004",
+    "original": "オレは　カルム\nこちらは　[VAR 0100(0000)]\\c\nいきなりですが　メガシンカ　について\nなにか　ごぞんじ　ですか？",
+    "translation": "I’m Calem, and this is [VAR 0100(0000)].\\c\nWe’re researching Mega Evolution.\nDo you know anything about it?"
+  },
+  {
+    "index": 5,
+    "key": "XY_Story_0007_0005",
+    "original": "おお！　きみたちが\nプラターヌはかせの！　きいてますぞ\\c\nメガシンカねえ……　ざんねんだが\nふしぎな　いしが　かんけいする……\\r\nそれぐらいしか　わかっていないのです\\c\nだが　きみたち！　かれの　でしなら\nポケモンの　カセキは　しってるかね？",
+    "translation": "Oho! So you’re Professor Sycamore’s students!\nI’ve heard about you!\\c\nMega Evolution, you say...\nI’m sorry, but all I know is that it has\\r\nsomething to do with mysterious stones...\\c\nStill, since you’re students of the professor,\nyou must know about Pokémon Fossils, correct?"
+  },
+  {
+    "index": 6,
+    "key": "XY_Story_0007_0006",
+    "original": "すばらしい！　さすが\nプラターヌはかせの　でし　ですなあ！\\c\nそうなのです！　カセキとは\nおおむかしの　ポケモンの　なごり！\\c\nげんぶつを　みるため\nさいくつじょうに　いくべきですぞ！",
+    "translation": "Wonderful! I expect no less from\nProfessor Sycamore’s students!\\c\nThat’s right! Fossils are the legacy\nof prehistoric Pokémon!\\c\nYou should really go to the dig site\nand see the real thing firsthand."
+  },
+  {
+    "index": 7,
+    "key": "XY_Story_0007_0007",
+    "original": "おやおや？　プラターヌはかせの\nでしにしては　ふべんきょう　ですなあ\\c\nいいですか？　カセキとは\nおおむかしの　ポケモンの　なごり！\\c\nげんぶつを　みるため\nさいくつじょうに　いくべきですぞ！",
+    "translation": "How unexpected! I would have thought Professor\nSycamore’s students would know the basics.\\c\nListen well. Fossils are the legacy of Pokémon\nfrom the distant past!\\c\nI think you should definitely go to the dig site\nand see the real thing!"
+  },
+  {
+    "index": 8,
+    "key": "XY_Story_0007_0008",
+    "original": "じょしゅクン　だけどね\nカセキの　はっくつが　だいすきでね\\c\nほっているときは　まわりで\nなにが　おきても　きづかないのです",
+    "translation": "My assistant loves excavating Fossils!\\c\nWhen he’s hard at work digging,\nhe loses sight of all else."
+  },
+  {
+    "index": 9,
+    "key": "XY_Story_0007_0009",
+    "original": "ほら！　カセキを　もってきたら\nポケモンに　ふくげん　するよ\\c\nちなみに　カセキは　いわくだきで\nこわせる　いわから　みつかるのです！\\c\nさあ　がんばれ！\nプラターヌはかせの　でし　たち！",
+    "translation": "Now, if you bring us Pokémon Fossils,\nwe will be happy to restore them for you!\\c\nOh, and did you know, sometimes you will find\nFossils in rocks you can break with Rock Smash!\\c\nDo your best out there, and make\nProfessor Sycamore proud!"
+  },
+  {
+    "index": 10,
+    "key": "XY_Story_0007_0010",
+    "original": "じょしゅクンが　もどってきたのは\nきみたちの　おかげ　だってね\\c\nありがとう　ありがとう！\nこれを　もっていきなさい",
+    "translation": "I hear I have you two to thank\nfor my assistant’s return.\\c\nThank you very much!\nTake this as my thanks!"
+  },
+  {
+    "index": 11,
+    "key": "XY_Story_0007_0011",
+    "original": "カセキを　はっくつ　したとき\nそれも　みつけたのを　わすれていたよ\\c\nちなみに　プテラという　ポケモンは\nひみつのコハクから　ふくげん　するよ\\c\nつづけて　ちなみに　ひみつのコハクは\nいわくだきの　わざで　こわせる\\r\nいわから　みつかることも　あるよ",
+    "translation": "I had completely forgotten that we also\nfound that when we were digging up Fossils.\\c\nBy the way, did you know that the Pokémon\nAerodactyl can be restored from Old Amber?\\c\nSometimes you can find Old Amber when you\nbreak a rock with Rock Smash."
+  },
+  {
+    "index": 12,
+    "key": "XY_Story_0007_0012",
+    "original": "そうですか\nメガシンカのことは　わからないと……",
+    "translation": "Oh. I see.\\c\nWell, if you don’t know anything\nabout Mega Evolution, then..."
+  },
+  {
+    "index": 13,
+    "key": "XY_Story_0007_0013",
+    "original": "そうですか\nメガシンカの　てがかりは　ないと……",
+    "translation": "Is that so?\\c\nWell, if you don’t know\nanything about Mega Evolution..."
+  },
+  {
+    "index": 14,
+    "key": "XY_Story_0007_0014",
+    "original": "あら！　カセキから　ふくげん　できる\nポケモンが　その　メガシンカに\\r\nかかわっている　かのうせいも　あるわ\\c\nカセキの　ふくげんなら\nかがやきのどうくつに　いる\\r\nじょしゅクンなら　くわしいわよ！",
+    "translation": "Hold on! Pokémon that can be restored\nfrom Fossils just might have something\\r\nto do with Mega Evolution.\\c\nThe assistant in Glittering Cave\nright now might know about that!"
+  },
+  {
+    "index": 15,
+    "key": "XY_Story_0007_0015",
+    "original": "どうしよう……　せっかくだし\nその　じょしゅさんに　あおうかな……",
+    "translation": "What should I do? Well, since I’m already here,\nmaybe I should go talk to that assistant..."
+  },
+  {
+    "index": 16,
+    "key": "XY_Story_0007_0016",
+    "original": "[VAR 0189(0001)]\nかがやきのどうくつに　いくの？",
+    "translation": "Are you going to Glittering Cave, [VAR 0189(0001)]?"
+  },
+  {
+    "index": 17,
+    "key": "XY_Story_0007_0017",
+    "original": "うーん……　せっかくだから\nその　じょしゅさんに　あっていくか",
+    "translation": "Well... As long as I’m here, I guess\nI’ll go see that assistant."
+  },
+  {
+    "index": 18,
+    "key": "XY_Story_0007_0018",
+    "original": "[VAR 0189(0001)]\nかがやきのどうくつに　いくのか？",
+    "translation": "Heading to Glittering Cave, [VAR 0189(0001)]?"
+  },
+  {
+    "index": 19,
+    "key": "XY_Story_0007_0019",
+    "original": "みつけた　カセキを　ポケモンに\nふくげんする　マシンなんだけど\\r\nじょしゅクンしか　つかえないのよね",
+    "translation": "We have a machine that restores Fossils\nand turns them back into Pokémon.\\c\nBut only the assistant in Glittering\nCave knows how to use it."
+  },
+  {
+    "index": 20,
+    "key": "XY_Story_0007_0020",
+    "original": "じょしゅクンに　カセキを　みせたら\nポケモンに　ふくげん　してくれるわ！",
+    "translation": "If you show the assistant a Fossil,\nhe will turn it back into a Pokémon."
+  },
+  {
+    "index": 21,
+    "key": "XY_Story_0007_0021",
+    "original": "カセキけんきゅうじょに　きたのは\nカセキが　すきだからでしょう！",
+    "translation": "You must have come to the Fossil Lab\nbecause you like Fossils."
+  },
+  {
+    "index": 22,
+    "key": "XY_Story_0007_0022",
+    "original": "きみ……　サイホーンに\nすかれそうな　かおを　してるね",
+    "translation": "Now you...have the kind of face\na Rhyhorn will like."
+  },
+  {
+    "index": 23,
+    "key": "XY_Story_0007_0023",
+    "original": "９ばんどうろの　サイホーンは\nレースを　していたからね\\r\nひとを　のせるのが　だいすきなんだ！",
+    "translation": "The Rhyhorn on Route 9 used to race,\nso it loves having people ride on it."
+  },
+  {
+    "index": 24,
+    "key": "XY_Story_0007_0024",
+    "original": "きみきみ　ゲノセクト　って\nポケモン　つれていたら　おしえてよ",
+    "translation": "If you have a Pokémon called Genesect\nwith you, please let me know, all right?"
+  },
+  {
+    "index": 25,
+    "key": "XY_Story_0007_0025",
+    "original": "きみが　つれている　その　ポケモンが\nゲノセクト！？\\c\nでは　この　4つの　カセットを\nきみに　わたすことに　しちゃいましょう",
+    "translation": "Is that Pokémon with you...\nGenesect?!\\c\nWell then, why don’t I give you\nthese four drives?"
+  },
+  {
+    "index": 26,
+    "key": "XY_Story_0007_0026",
+    "original": "イッシュちほうの　しりあいに\nわたされた　せっけいず\\c\nそれを　もとに　つくったのが\nアクアカセット　イナズマカセット\\r\nブレイズカセット　フリーズカセットの\\r\n4つの　カセット　なんだよね",
+    "translation": "An acquaintance in the Unova region\ngave me these plans.\\c\nBased on them, I made these four drives:\nthe Douse Drive, Shock Drive,\\r\nBurn Drive, and Chill Drive."
+  },
+  {
+    "index": 27,
+    "key": "XY_Story_0007_0027",
+    "original": "ゲノセクトは　かがやきのどうくつで\nみつかったとも　ウワサされている……\\r\nあくまで　ウワサ　だけどね",
+    "translation": "Genesect is also rumored to have\nbeen found in Glittering Cave...\\r\nIt’s only a rumor though."
+  },
+  {
+    "index": 28,
+    "key": "XY_Story_0007_0028",
+    "original": "ほんだなには　けんきゅうしりょうが\nごちゃごちゃと　つめこまれている",
+    "translation": "The bookshelf is packed\nwith research materials."
+  },
+  {
+    "index": 29,
+    "key": "XY_Story_0007_0029",
+    "original": "ラックには　はっくつ　された\nカセキなどが　ならべられている",
+    "translation": "Excavated Fossils are lined\nup on the shelves."
+  }
+]

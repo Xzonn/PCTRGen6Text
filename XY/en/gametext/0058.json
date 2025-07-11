@@ -1,0 +1,193 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Game_0058_0000",
+    "original": "ともだちの　[VAR 0100(0000)]さんが　たいせんを　もうしこんで　きました！",
+    "translation": "Your Friend [VAR 0100(0000)] is challenging you to a battle!"
+  },
+  {
+    "index": 1,
+    "key": "XY_Game_0058_0001",
+    "original": "ともだちの　[VAR 0100(0000)]さんが　たいせんあいてを　ぼしゅう　しています！",
+    "translation": "Your Friend [VAR 0100(0000)] is looking for someone to battle!"
+  },
+  {
+    "index": 2,
+    "key": "XY_Game_0058_0002",
+    "original": "しりあいの　[VAR 0100(0000)]さんが　たいせんあいてを　ぼしゅう　しています！",
+    "translation": "Your Acquaintance [VAR 0100(0000)] is looking for someone to battle!"
+  },
+  {
+    "index": 3,
+    "key": "XY_Game_0058_0003",
+    "original": "しりあいの　[VAR 0100(0000)]さんが　たいせんを　もうしこんで　きました！",
+    "translation": "Your Acquaintance [VAR 0100(0000)] is challenging you to battle!"
+  },
+  {
+    "index": 4,
+    "key": "XY_Game_0058_0004",
+    "original": "とおりすがりの　[VAR 0100(0000)]さんが　たいせんを　もうしこんで　きました！",
+    "translation": "Passerby [VAR 0100(0000)] is challenging you to battle!"
+  },
+  {
+    "index": 5,
+    "key": "XY_Game_0058_0005",
+    "original": "ともだちの　[VAR 0100(0000)]さんが　こうかんを　もうしこんで　きました！",
+    "translation": "Your Friend [VAR 0100(0000)] wants to trade Pokémon with you!"
+  },
+  {
+    "index": 6,
+    "key": "XY_Game_0058_0006",
+    "original": "ともだちの　[VAR 0100(0000)]さんが　こうかんあいてを　ぼしゅう　しています！",
+    "translation": "Your Friend [VAR 0100(0000)] is looking for a trading partner!"
+  },
+  {
+    "index": 7,
+    "key": "XY_Game_0058_0007",
+    "original": "しりあいの　[VAR 0100(0000)]さんが　こうかんあいてを　ぼしゅう　しています！",
+    "translation": "Your Acquaintance [VAR 0100(0000)] is looking for a trading partner!"
+  },
+  {
+    "index": 8,
+    "key": "XY_Game_0058_0008",
+    "original": "しりあいの　[VAR 0100(0000)]さんが　こうかんを　もうしこんで　きました！",
+    "translation": "Your Acquaintance [VAR 0100(0000)] wants to trade Pokémon with you!"
+  },
+  {
+    "index": 9,
+    "key": "XY_Game_0058_0009",
+    "original": "とおりすがりの　[VAR 0100(0000)]さんが　こうかんを　もうしこんで　きました！",
+    "translation": "Passerby [VAR 0100(0000)] wants to trade with you!"
+  },
+  {
+    "index": 10,
+    "key": "XY_Game_0058_0010",
+    "trash": true
+  },
+  {
+    "index": 11,
+    "key": "XY_Game_0058_0011",
+    "original": "ともだちの　[VAR 0100(0000)]さんが　ボイスチャットを　もうしこんで　きました！",
+    "translation": "Your Friend [VAR 0100(0000)] wants to chat with you!"
+  },
+  {
+    "index": 12,
+    "key": "XY_Game_0058_0012",
+    "original": "ともだちの　[VAR 0100(0000)]さんが　トレーナープロモを　みたいと　いっています！",
+    "translation": "Your Friend [VAR 0100(0000)] wants to see your Trainer PR Video!"
+  },
+  {
+    "index": 13,
+    "key": "XY_Game_0058_0013",
+    "original": "しりあいの　[VAR 0100(0000)]さんが　トレーナープロモを　みたいと　いっています！",
+    "translation": "Your Acquaintance [VAR 0100(0000)] wants to see your Trainer PR Video!"
+  },
+  {
+    "index": 14,
+    "key": "XY_Game_0058_0014",
+    "original": "とおりすがりの　[VAR 0100(0000)]さんが　トレーナープロモを　みたいと　いっています！",
+    "translation": "Passerby [VAR 0100(0000)] wants to see your Trainer PR Video!"
+  },
+  {
+    "index": 15,
+    "key": "XY_Game_0058_0015",
+    "original": "ともだちの　[VAR 0100(0000)]さんが　ちかくに　います！",
+    "translation": "Your Friend [VAR 0100(0000)] is nearby!"
+  },
+  {
+    "index": 16,
+    "key": "XY_Game_0058_0016",
+    "original": "ともだちの　[VAR 0100(0000)]さんが　オンラインになりました！",
+    "translation": "Your Friend [VAR 0100(0000)] is online!"
+  },
+  {
+    "index": 17,
+    "key": "XY_Game_0058_0017",
+    "original": "きょうは　ともだちの　[VAR 0100(0000)]さんの　おたんじょうびです！",
+    "translation": "Today is your Friend [VAR 0100(0000)]’s birthday!"
+  },
+  {
+    "index": 18,
+    "key": "XY_Game_0058_0018",
+    "original": "きょうは　しりあいの　[VAR 0100(0000)]さんの　おたんじょうびです！",
+    "translation": "Today is your Acquaintance [VAR 0100(0000)]’s birthday!"
+  },
+  {
+    "index": 19,
+    "key": "XY_Game_0058_0019",
+    "original": "ともだちの　[VAR 0100(0000)]さんが　ナイス！を　おしてくれました！",
+    "translation": "Your Friend [VAR 0100(0000)] gave you a “Nice!”"
+  },
+  {
+    "index": 20,
+    "key": "XY_Game_0058_0020",
+    "original": "しりあいの　[VAR 0100(0000)]さんが　ナイス！を　おしてくれました！",
+    "translation": "Your Acquaintance [VAR 0100(0000)] gave you a “Nice!”"
+  },
+  {
+    "index": 21,
+    "key": "XY_Game_0058_0021",
+    "original": "とおりすがりの　[VAR 0100(0000)]さんが　ナイス！を　おしてくれました！",
+    "translation": "Passerby [VAR 0100(0000)] gave you a “Nice!”"
+  },
+  {
+    "index": 22,
+    "key": "XY_Game_0058_0022",
+    "original": "ともだちの　[VAR 0100(0000)]さんが　おたんじょうびを　いわって　くれました！",
+    "translation": "Your Friend [VAR 0100(0000)] has sent you birthday wishes!"
+  },
+  {
+    "index": 23,
+    "key": "XY_Game_0058_0023",
+    "original": "しりあいの　[VAR 0100(0000)]さんが　おたんじょうびを　いわって　くれました！",
+    "translation": "Your Acquaintance [VAR 0100(0000)] has sent you birthday wishes!"
+  },
+  {
+    "index": 24,
+    "key": "XY_Game_0058_0024",
+    "original": "とおりすがりの　[VAR 0100(0000)]さんが　おたんじょうびを　いわって　くれました！",
+    "translation": "Passerby [VAR 0100(0000)] has sent you birthday wishes!"
+  },
+  {
+    "index": 25,
+    "key": "XY_Game_0058_0025",
+    "original": "ともだちの　[VAR 0100(0000)]さんが　Ｏパワーを　はつどうちゅうです！",
+    "translation": "Your Friend [VAR 0100(0000)] is using an O-Power!"
+  },
+  {
+    "index": 26,
+    "key": "XY_Game_0058_0026",
+    "original": "しりあいの　[VAR 0100(0000)]さんが　Ｏパワーを　はつどうちゅうです！",
+    "translation": "Your Acquaintance [VAR 0100(0000)] is using an O-Power!"
+  },
+  {
+    "index": 27,
+    "key": "XY_Game_0058_0027",
+    "original": "とおりすがりの　[VAR 0100(0000)]さんが　Ｏパワーを　はつどうちゅうです！",
+    "translation": "Passerby [VAR 0100(0000)] is using an O-Power!"
+  },
+  {
+    "index": 28,
+    "key": "XY_Game_0058_0028",
+    "original": "ともだちの　[VAR 0100(0000)]さんから　[VAR 0110(0001)]を　もらった！",
+    "translation": "Your Friend [VAR 0100(0000)] gave you [VAR 1302(0001)][VAR 0110(0001)]!"
+  },
+  {
+    "index": 29,
+    "key": "XY_Game_0058_0029",
+    "original": "しりあいの　[VAR 0100(0000)]さんから　[VAR 0110(0001)]を　もらった！",
+    "translation": "Your Acquaintance [VAR 0100(0000)] gave you [VAR 1302(0001)][VAR 0110(0001)]!"
+  },
+  {
+    "index": 30,
+    "key": "XY_Game_0058_0030",
+    "original": "とおりすがりの　[VAR 0100(0000)]さんから　[VAR 0110(0001)]を　もらった！",
+    "translation": "Passerby [VAR 0100(0000)] gave you [VAR 1302(0001)][VAR 0110(0001)]!"
+  },
+  {
+    "index": 31,
+    "key": "XY_Game_0058_0031",
+    "original": "おきにいりの　[VAR 0100(0000)]さんが　やってきました！",
+    "translation": "Your favorite Friend [VAR 0100(0000)] has appeared!"
+  }
+]

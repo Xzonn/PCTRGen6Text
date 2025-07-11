@@ -1,0 +1,97 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Story_0264_0000",
+    "original": "なんかいに　いきますか？",
+    "translation": "你想去哪一层呢？"
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Story_0264_0001",
+    "original": "やめる",
+    "translation": "哪一层都不去"
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Story_0264_0002",
+    "original": "１かい",
+    "translation": "去1层"
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Story_0264_0003",
+    "original": "２かい",
+    "translation": "去2层"
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Story_0264_0004",
+    "original": "３かい",
+    "translation": "去3层"
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Story_0264_0005",
+    "original": "４かい",
+    "translation": "去4层"
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Story_0264_0006",
+    "original": "５かい",
+    "translation": "去5层"
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Story_0264_0007",
+    "trash": true
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Story_0264_0008",
+    "trash": true
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Story_0264_0009",
+    "trash": true
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Story_0264_0010",
+    "trash": true
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Story_0264_0011",
+    "trash": true
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Story_0264_0012",
+    "trash": true
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Story_0264_0013",
+    "trash": true
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Story_0264_0014",
+    "original": "コンピュータ『……ニンショウ　エラー\nコチラハ　キンセツヒルズ　ニュウキョシャ\\r\nセンヨウ　ノ　エレベーター　ト　ナリマス",
+    "translation": "电脑：……身份验证错误。\\c\n本电梯是仅供紫堇山\n住户使用的。"
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Story_0264_0015",
+    "original": "コンピュータ『……[VAR 0100(0000)]サマ　デスネ\nニンショウ　ヲ　カンリョウ　シテオリマス\\c\nヨウコソ　キンセツヒルズ　へ\nエレベーター　ニ　オノリクダサイ",
+    "translation": "电脑：……身份验证通过。\\c\n[VAR 0100(0000)]，欢迎来到紫堇山，\n请进入电梯。"
+  },
+  {
+    "index": 16,
+    "key": "ORAS_Story_0264_0016",
+    "original": "ヨウコソ　キンセツヒルズ　へ\nエレベーター　ニ　オノリクダサイ",
+    "translation": "欢迎来到紫堇山，\n请进入电梯。"
+  }
+]

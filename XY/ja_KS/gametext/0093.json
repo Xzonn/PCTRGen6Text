@@ -1,0 +1,117 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Game_0093_0000",
+    "original": "[VAR 0100(0000)]の\n[VAR 0101(0001)]",
+    "translation": "[VAR 0100(0000)]の\n[VAR 0101(0001)]"
+  },
+  {
+    "index": 1,
+    "key": "XY_Game_0093_0001",
+    "trash": true
+  },
+  {
+    "index": 2,
+    "key": "XY_Game_0093_0002",
+    "original": "「[VAR 0100(0000)]」\n「[VAR 0100(0001)]」\n「[VAR 0100(0002)]」から\n[VAR FF00(0002)][VAR 018C(0003)][VAR FF00(0000)]を\nもらいました！",
+    "translation": "「[VAR 0100(0000)]」\n「[VAR 0100(0001)]」\n「[VAR 0100(0002)]」から\n[VAR FF00(0002)][VAR 018C(0003)][VAR FF00(0000)]を\nもらいました！"
+  },
+  {
+    "index": 3,
+    "key": "XY_Game_0093_0003",
+    "original": "あそびたい　ポケモンを　えらんでね",
+    "translation": "遊びたい　ポケモンを　選んでね"
+  },
+  {
+    "index": 4,
+    "key": "XY_Game_0093_0004",
+    "original": "タマゴとは　あそべません",
+    "translation": "タマゴとは　遊べません"
+  },
+  {
+    "index": 5,
+    "key": "XY_Game_0093_0005",
+    "original": "ポケモンの　いれかえ",
+    "translation": "ポケモンの　いれかえ"
+  },
+  {
+    "index": 6,
+    "key": "XY_Game_0093_0006",
+    "trash": true
+  },
+  {
+    "index": 7,
+    "key": "XY_Game_0093_0007",
+    "trash": true
+  },
+  {
+    "index": 8,
+    "key": "XY_Game_0093_0008",
+    "trash": true
+  },
+  {
+    "index": 9,
+    "key": "XY_Game_0093_0009",
+    "trash": true
+  },
+  {
+    "index": 10,
+    "key": "XY_Game_0093_0010",
+    "original": "[VAR 0102(0000)]と　たくさん　あそんだ！\n[VAR FF00(0002)][VAR 018C(0001)][VAR FF00(0000)]を\nみつけたよ！",
+    "translation": "[VAR 0102(0000)]と　たくさん　遊んだ！\n[VAR 018C(0001)]を\nみつけたよ！"
+  },
+  {
+    "index": 11,
+    "key": "XY_Game_0093_0011",
+    "original": "[VAR 0102(0000)]と　いいかんじ！\n[VAR FF00(0002)][VAR 018C(0001)][VAR FF00(0000)]を\nみつけたよ！",
+    "translation": "[VAR 0102(0000)]と　いい感じ！\n[VAR 018C(0001)]を\nみつけたよ！"
+  },
+  {
+    "index": 12,
+    "key": "XY_Game_0093_0012",
+    "trash": true
+  },
+  {
+    "index": 13,
+    "key": "XY_Game_0093_0013",
+    "original": "[VAR 0102(0000)]",
+    "translation": "[VAR 0102(0000)]",
+    "trash": true
+  },
+  {
+    "index": 14,
+    "key": "XY_Game_0093_0014",
+    "original": "なかよし",
+    "translation": "なかよし"
+  },
+  {
+    "index": 15,
+    "key": "XY_Game_0093_0015",
+    "original": "おなか",
+    "translation": "おなか"
+  },
+  {
+    "index": 16,
+    "key": "XY_Game_0093_0016",
+    "original": "あそび",
+    "translation": "あそび"
+  },
+  {
+    "index": 17,
+    "key": "XY_Game_0093_0017",
+    "original": "ポケモンを　いれかえる",
+    "translation": "ポケモンを　いれかえる"
+  },
+  {
+    "index": 18,
+    "key": "XY_Game_0093_0018",
+    "original": "「[VAR 0100(0000)]」\n「[VAR 0100(0001)]」\n「[VAR 0100(0002)]」から\n[VAR FF00(0002)][VAR 01A0(0003)][VAR FF00(0000)]を\nもらいました！",
+    "translation": "「[VAR 0100(0000)]」\n「[VAR 0100(0001)]」\n「[VAR 0100(0002)]」から\n[VAR FF00(0002)][VAR 01A0(0003)][VAR FF00(0000)]を\nもらいました！"
+  },
+  {
+    "index": 19,
+    "key": "XY_Game_0093_0019",
+    "original": "[VAR 0102(0000)]と　ずっと　ともだち！\n[VAR FF00(0002)][VAR 018C(0001)][VAR FF00(0000)]を\nみつけたよ！",
+    "translation": "[VAR 0102(0000)]と　ずっと　友達！\n[VAR FF00(0002)][VAR 018C(0001)][VAR FF00(0000)]を\nみつけたよ！"
+  }
+]

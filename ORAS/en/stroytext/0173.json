@@ -1,0 +1,367 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Story_0173_0000",
+    "trash": true
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Story_0173_0001",
+    "original": "やあ！",
+    "translation": "Why, hello."
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Story_0173_0002",
+    "original": "ひさしぶり\nいしのどうくつ　で　あったよね",
+    "translation": "We met in Granite Cave, didn’t we?"
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Story_0173_0003",
+    "original": "たしか……\n[VAR 0100(0000)]くん　だったかな？\\c\nげんきに　たびを\nつづけられているようで　なによりだよ",
+    "translation": "No, I remember it.\nIt’s [VAR 0100(0000)]...\\r\nRight?\\c\nIt’s good to see that your\njourney is going well."
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Story_0173_0004",
+    "original": "たしか……\n[VAR 0100(0000)]ちゃん　だったかな？\\c\nげんきに　たびを\nつづけられているようで　なによりだよ",
+    "translation": "No, I remember it.\nIt’s [VAR 0100(0000)]...\\r\nRight?\\c\nIt’s good to see that your\njourney is going well."
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Story_0173_0005",
+    "original": "あのね　[VAR 0100(0000)]くん",
+    "translation": "You know, [VAR 0100(0000)]..."
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Story_0173_0006",
+    "original": "あのね　[VAR 0100(0000)]ちゃん",
+    "translation": "You know, [VAR 0100(0000)]..."
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Story_0173_0007",
+    "original": "この　ひろい　せかいには\nさまざまな　ポケモンがいる\\r\nそれぞれ　さまざまな　タイプを　もっている",
+    "translation": "In this vast world, there are many kinds\nof Pokémon.\\r\nThey come in many types."
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Story_0173_0008",
+    "original": "いろんな　タイプの　ポケモンを　そだてるか\nそれとも　すきな　タイプの\\r\nポケモンばかり　そだてるか……",
+    "translation": "Should you raise different types?\nOr will you only raise Pokémon of a certain type\\r\nyou like?"
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Story_0173_0009",
+    "original": "きみは　ポケモン　トレーナーとして\nどう　かんがえてる？",
+    "translation": "I wonder what you think, as a Pokémon Trainer?"
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Story_0173_0010",
+    "original": "……まあ　ボクが\nきにすることでも　ないんだけど\\c\nなんだか　ほうって　おけない\nそんざい　なんだよね　きみは",
+    "translation": "Not that it’s anything I should be concerning\nmyself with...\\c\nBut somehow I find myself wanting to know what\nyou think."
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Story_0173_0011",
+    "original": "……じゃあ\nまた　あえると　いいね",
+    "translation": "I suppose I should be going.\nI hope to see you again though."
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Story_0173_0012",
+    "original": "……ん？",
+    "translation": "...Hm?"
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Story_0173_0013",
+    "original": "ひゅああーん！",
+    "translation": "Hyahhn!"
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Story_0173_0014",
+    "original": "しゅわーん！",
+    "translation": "Shwahhn!"
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Story_0173_0015",
+    "original": "ラティアス！",
+    "translation": "Latias!"
+  },
+  {
+    "index": 16,
+    "key": "ORAS_Story_0173_0016",
+    "original": "ラティオス！",
+    "translation": "Latios!"
+  },
+  {
+    "index": 17,
+    "key": "ORAS_Story_0173_0017",
+    "original": "ひゅあぁぁぁ……！",
+    "translation": "Hyaahh!"
+  },
+  {
+    "index": 18,
+    "key": "ORAS_Story_0173_0018",
+    "original": "しゅわぁぁぁ……ッ！",
+    "translation": "Shwaahh!"
+  },
+  {
+    "index": 19,
+    "key": "ORAS_Story_0173_0019",
+    "original": "ボクたちに\nのれって　いっているのか……？",
+    "translation": "Do you...want us to soar\nsomewhere with you?"
+  },
+  {
+    "index": 20,
+    "key": "ORAS_Story_0173_0020",
+    "original": "[VAR 0100(0000)]くん",
+    "translation": "[VAR 0100(0000)]."
+  },
+  {
+    "index": 21,
+    "key": "ORAS_Story_0173_0021",
+    "original": "[VAR 0100(0000)]ちゃん",
+    "translation": "[VAR 0100(0000)]."
+  },
+  {
+    "index": 22,
+    "key": "ORAS_Story_0173_0022",
+    "original": "きみも　いっしょに　きてくれ",
+    "translation": "Come with me."
+  },
+  {
+    "index": 23,
+    "key": "ORAS_Story_0173_0023",
+    "original": "ラティアス……\nたすけを　もとめている　みたいだ",
+    "translation": "Latias...\nI believe that it sought us out for help."
+  },
+  {
+    "index": 24,
+    "key": "ORAS_Story_0173_0024",
+    "original": "ラティオス……\nたすけを　もとめている　みたいだ",
+    "translation": "Latios...\nI believe that it sought us out for help."
+  },
+  {
+    "index": 25,
+    "key": "ORAS_Story_0173_0025",
+    "original": "……よし　いこう！",
+    "translation": "If that’s the case, let’s go!"
+  },
+  {
+    "index": 26,
+    "key": "ORAS_Story_0173_0026",
+    "original": "ひとまず　もどってきて　しまったね\\c\nみなみのことうへ　いきたい　ときには\nボクに　こえを　かけて　おくれね",
+    "translation": "So we’ve come back here...\\c\nWhen you’re ready to return to\nSouthern Island, come tell me."
+  },
+  {
+    "index": 27,
+    "key": "ORAS_Story_0173_0027",
+    "original": "じゅんびが　ととのったのかな？",
+    "translation": "Are your preparations complete?"
+  },
+  {
+    "index": 28,
+    "key": "ORAS_Story_0173_0028",
+    "original": "わかった\nここで　まっているよ",
+    "translation": "I see.\nI’ll be waiting here."
+  },
+  {
+    "index": 29,
+    "key": "ORAS_Story_0173_0029",
+    "original": "おつかれさま\n[VAR 0100(0000)]くん",
+    "translation": "Thank you for your help, [VAR 0100(0000)]."
+  },
+  {
+    "index": 30,
+    "key": "ORAS_Story_0173_0030",
+    "original": "おつかれさま\n[VAR 0100(0000)]ちゃん",
+    "translation": "Thank you for your help, [VAR 0100(0000)]."
+  },
+  {
+    "index": 31,
+    "key": "ORAS_Story_0173_0031",
+    "original": "ひゅあんっ！",
+    "translation": "Hyan!"
+  },
+  {
+    "index": 32,
+    "key": "ORAS_Story_0173_0032",
+    "original": "しゅわんっ！",
+    "translation": "Shwan!"
+  },
+  {
+    "index": 33,
+    "key": "ORAS_Story_0173_0033",
+    "original": "ラティオスの　こと\nよろしくって　いっているのかもね",
+    "translation": "Perhaps it’s trying to tell you\nto take good care of Latios."
+  },
+  {
+    "index": 34,
+    "key": "ORAS_Story_0173_0034",
+    "original": "ラティアスの　こと\nよろしくって　いっているのかもね",
+    "translation": "Perhaps it’s trying to tell you\nto take good care of Latias."
+  },
+  {
+    "index": 35,
+    "key": "ORAS_Story_0173_0035",
+    "original": "ひゅあああーん！",
+    "translation": "Hyaahhn!"
+  },
+  {
+    "index": 36,
+    "key": "ORAS_Story_0173_0036",
+    "original": "しゅわわわーん！",
+    "translation": "Shwaahhn!"
+  },
+  {
+    "index": 37,
+    "key": "ORAS_Story_0173_0037",
+    "original": "こんかいの　きみの　かつやく\nきたい　いじょう　だったよ",
+    "translation": "In the end, you were a far greater help than I\nexpected you might be."
+  },
+  {
+    "index": 38,
+    "key": "ORAS_Story_0173_0038",
+    "original": "きみたちの　ちからが　あれば\nこの　さきに　つづく\\r\n１１９ばんどうろ　も\\c\nさらに　そのさきにある\nヒワマキシティの　ジムだって\\r\nのりこえられる　かもしれないな",
+    "translation": "I expect that you and your team will be able to best both\nRoute 119 ahead and even the Fortree Gym beyond that."
+  },
+  {
+    "index": 39,
+    "key": "ORAS_Story_0173_0039",
+    "original": "つぎに　あったときの　きみは\nどれだけ　せいちょう　しているんだろう……\\r\nとっても　たのしみだよ",
+    "translation": "I’ll be curious to see how much stronger you might\ngrow by the next time we meet."
+  },
+  {
+    "index": 40,
+    "key": "ORAS_Story_0173_0040",
+    "original": "じゃ　またね\n[VAR 0100(0000)]くん",
+    "translation": "Until then, [VAR 0100(0000)]."
+  },
+  {
+    "index": 41,
+    "key": "ORAS_Story_0173_0041",
+    "original": "じゃ　またね\n[VAR 0100(0000)]ちゃん",
+    "translation": "Until then, [VAR 0100(0000)]."
+  },
+  {
+    "index": 42,
+    "key": "ORAS_Story_0173_0042",
+    "original": "どこへ　いくんだい？\nきみと　ボクには　やるべきことが　あるはずだよ",
+    "translation": "Where are you going?\nI don’t think we can walk away from this."
+  },
+  {
+    "index": 43,
+    "key": "ORAS_Story_0173_0043",
+    "original": "ひゅあぁぁぁ……！",
+    "translation": "Hyaahh!"
+  },
+  {
+    "index": 44,
+    "key": "ORAS_Story_0173_0044",
+    "original": "しゅわぁぁぁ……ッ！",
+    "translation": "Shwaahh!"
+  },
+  {
+    "index": 45,
+    "key": "ORAS_Story_0173_0045",
+    "original": "うむ！\nいいつりざおは　ほんとうに　いいよ！\\c\nきみも　そう　おもうでしょ？",
+    "translation": "Hmm!\nA Good Rod is really good!\\c\nWouldn’t you agree?"
+  },
+  {
+    "index": 46,
+    "key": "ORAS_Story_0173_0046",
+    "original": "うむ！\nきみとは　きが　あうよ！\\c\nうむ！\nいいつりざおを　あげよう！",
+    "translation": "Hmm!\nWe’re of identical minds!\\c\nHmm!\nTake this Good Rod!"
+  },
+  {
+    "index": 47,
+    "key": "ORAS_Story_0173_0047",
+    "original": "みずの　ある　ところなら\nどこでも　つりを　すると　いいよ！",
+    "translation": "Wherever there’s water, try your luck\nat fishing."
+  },
+  {
+    "index": 48,
+    "key": "ORAS_Story_0173_0048",
+    "original": "つりは　きらい　かい？",
+    "translation": "Don’t you like to fish?"
+  },
+  {
+    "index": 49,
+    "key": "ORAS_Story_0173_0049",
+    "original": "いいつりざおで\nいろんな　ポケモンを　つると　いいよ！",
+    "translation": "Try catching all sorts of Pokémon\nwith your Good Rod."
+  },
+  {
+    "index": 50,
+    "key": "ORAS_Story_0173_0050",
+    "original": "ふねを　もって　いなくても\nなみのりを　おぼえた　ポケモンが　いれば\\r\nうみや　かわを　わたって　いけちゃうの！\\c\nポケモンって　たのもしーい！",
+    "translation": "Even if there isn’t a boat, you can\ncross rivers and the sea if you have\\r\na Pokémon that knows Surf.\\c\nPokémon can be counted on to do\nso much!"
+  },
+  {
+    "index": 51,
+    "key": "ORAS_Story_0173_0051",
+    "original": "ここは　１１８ばん　どうろ\n←　キンセツシティ",
+    "translation": "Route 118\n← Mauville City"
+  },
+  {
+    "index": 52,
+    "key": "ORAS_Story_0173_0052",
+    "original": "ここは　１１８ばん　どうろ\n↑　１１９ばん　どうろ",
+    "translation": "Route 118\n↑ Route 119"
+  },
+  {
+    "index": 53,
+    "key": "ORAS_Story_0173_0053",
+    "original": "ギリー　っちゅう　ヤツの　おかげで　ワシも\nひみつきちの　ロマンに　めざめたんじゃ\\c\nヤツは　ひみつきちギルドで　まっちょると\nいうとったが　ヒワマキシティは　とおいのう",
+    "translation": "Thanks to that Aarune dude, I’ve been awakened\nto the adventure that is building a Secret Base.\\c\nHe said he would be waiting for me with the\nSecret Base Guild, but Fortree City is far away."
+  },
+  {
+    "index": 54,
+    "key": "ORAS_Story_0173_0054",
+    "original": "……と　おもったけど\nなんだろうか……\\r\nなにか　むなさわぎが　するな……",
+    "translation": "Hmm...but...\nI’m not sure what it is, but...\\r\nBut I just have this feeling..."
+  },
+  {
+    "index": 55,
+    "key": "ORAS_Story_0173_0055",
+    "original": "ボクの　よかんは　よく　あたるんだ\\c\nわるいことは　いわない\n[VAR FF00(0002)]ボックスせいり　[VAR FF00(0000)]してくることを\\r\nおすすめ　するよ",
+    "translation": "My intuition has often proved correct.\nAnd now it is telling me that...\\c\nYou may wish to [VAR FF00(0002)]make some space in your PC Boxes[VAR FF00(0000)]\nbefore we set out. Just trust me on this."
+  },
+  {
+    "index": 56,
+    "key": "ORAS_Story_0173_0056",
+    "original": "こうだいな　うみを\nゆうがに　およぐ　ポケモン！\\r\nいいよな！\\c\nなみのり　という　わざが　あれば\nポケモンと　いっしょに\\r\nうみを　およげるのさ",
+    "translation": "Pokémon that swim with elegance\nin the vast ocean are nice.\\c\nIf you have the move called Surf,\nyou can swim with the Pokémon, too!"
+  },
+  {
+    "index": 57,
+    "key": "ORAS_Story_0173_0057",
+    "original": "みずの　なかにも　ポケモンが\nかくれている　ことが　あるよ\\c\nうまく　であう　コツ！\nおしえて　あげよっか？",
+    "translation": "Sometimes Pokémon hide underwater, too.\nDo you want me to show the trick to finding them?"
+  },
+  {
+    "index": 58,
+    "key": "ORAS_Story_0173_0058",
+    "original": "いいよ　いいよー\nドンドン　おしえちゃうよ！\\c\nあんまり　じかんが　たつと\nポケモンが　にげちゃうからね\\r\nのんびり　してちゃ　だめだよ\\c\n……　……\\c\n……　ああ　どうしよう！\nとくべつに　すごい　テクニック\\r\nおしえちゃおうかな！",
+    "translation": "All right, all right.\nI’ll teach you everything I know!\\c\nIf you take too much time, they’ll\nrun away, so you can’t dawdle!\\c\n...\nOh, should I do it?\\c\nShould I give away the most\nextraordinary technique I know?!"
+  },
+  {
+    "index": 59,
+    "key": "ORAS_Story_0173_0059",
+    "original": "よしきた！\nとっておきの　テクニックだよ？\\c\n……　ずばり！\nポケモンを　よく　みること！\\c\nみずに　かくれた　ポケモンは\nすいめんの　おきにいりの　ところに\\r\nじゅんばんに　かおを　だして\\r\nあそんでいる　みたい　なんだよね\\c\nだから　どのあたりに　どのタイミングで\nすいめんに　でてくるか……\\c\nしっかりと　みきわめるのが\nさいだいの　テクニックさ！",
+    "translation": "All right then!\nThis is my most treasured technique.\\c\nIt’s about watching the Pokémon closely!\\c\nPokémon hiding underwater seem\nto play by coming to the surface\\r\nin the places they like in order.\\c\nJust when and where they will\ncome to the surface...\\c\nBeing able to figure that out is the\nmost important technique of all!"
+  },
+  {
+    "index": 60,
+    "key": "ORAS_Story_0173_0060",
+    "original": "……おっと！\nこれは　しつれい！\\c\nそんなこと　とっくに　しってるよ！\n……って　かお　してますね！",
+    "translation": "Oh dear!\nHow rude of me!\\c\nYou’ve got a look on your face that\nsays, “I’ve known that for a long time!”"
+  }
+]

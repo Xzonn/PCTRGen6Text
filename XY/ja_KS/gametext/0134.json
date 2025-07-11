@@ -1,0 +1,109 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Game_0134_0000",
+    "original": "あいてを　まっています\nしばらく　おまち　ください！",
+    "translation": "相手を　待っています\nしばらく　お待ちください！"
+  },
+  {
+    "index": 1,
+    "key": "XY_Game_0134_0001",
+    "original": "この　しょうぶは\nろくが　できません",
+    "translation": "この勝負は\n録画できません"
+  },
+  {
+    "index": 2,
+    "key": "XY_Game_0134_0002",
+    "original": "いまの　しょうぶを\nバトルビデオに　きろく　しますか？",
+    "translation": "いまの　勝負を\nバトルビデオに　記録しますか？"
+  },
+  {
+    "index": 3,
+    "key": "XY_Game_0134_0003",
+    "original": "しょうぶの　きろくは　きえますが\nよろしいですか？",
+    "translation": "勝負の　記録は　消えますが\nよろしいですか？"
+  },
+  {
+    "index": 4,
+    "key": "XY_Game_0134_0004",
+    "original": "きろくちゅう　です！\nしばらく　おまち　ください！",
+    "translation": "記録中です！\nしばらく　お待ちください！"
+  },
+  {
+    "index": 5,
+    "key": "XY_Game_0134_0005",
+    "original": "たたかいが　きろく　されました！",
+    "translation": "戦いが　記録されました！"
+  },
+  {
+    "index": 6,
+    "key": "XY_Game_0134_0006",
+    "original": "バトルビデオの　きろくが\nいっぱいに　なりました！",
+    "translation": "バトルビデオの　記録が\nいっぱいに　なりました！"
+  },
+  {
+    "index": 7,
+    "key": "XY_Game_0134_0007",
+    "original": "これ　いじょうは　ほぞん　できません\nごちゅうい　ください！",
+    "translation": "これ以上は　保存できません\nご注意ください！"
+  },
+  {
+    "index": 8,
+    "key": "XY_Game_0134_0008",
+    "original": "ふぐあいに　より\nきろく　できませんでした",
+    "translation": "不具合により\n記録できませんでした"
+  },
+  {
+    "index": 9,
+    "key": "XY_Game_0134_0009",
+    "trash": true
+  },
+  {
+    "index": 10,
+    "key": "XY_Game_0134_0010",
+    "original": "この　あいてとは　ろくが　できません\nしばらく　おまち　ください！",
+    "translation": "この相手とは　録画できません\nしばらく　お待ちください！"
+  },
+  {
+    "index": 11,
+    "key": "XY_Game_0134_0011",
+    "original": "この　あいてとは　ろくが　できません",
+    "translation": "この相手とは　録画できません"
+  },
+  {
+    "index": 12,
+    "key": "XY_Game_0134_0012",
+    "original": "はい",
+    "translation": "はい"
+  },
+  {
+    "index": 13,
+    "key": "XY_Game_0134_0013",
+    "original": "いいえ",
+    "translation": "いいえ"
+  },
+  {
+    "index": 14,
+    "key": "XY_Game_0134_0014",
+    "original": "SELECT TIME",
+    "translation": "SELECT TIME"
+  },
+  {
+    "index": 15,
+    "key": "XY_Game_0134_0015",
+    "original": "[VAR 0201(0000)]:[VAR 0201(0001)]",
+    "translation": "[VAR 0201(0000)]:[VAR 0201(0001)]"
+  },
+  {
+    "index": 16,
+    "key": "XY_Game_0134_0016",
+    "original": "バトルビデオの　きろくが　いっぱいで\nほぞんすることは　できません",
+    "translation": "バトルビデオの　記録が　いっぱいで\n保存することは　できません"
+  },
+  {
+    "index": 17,
+    "key": "XY_Game_0134_0017",
+    "original": "SDカードが　いっぱいで\nほぞんすることが　できません",
+    "translation": "SDカードが　いっぱいで\n保存することが　できません"
+  }
+]

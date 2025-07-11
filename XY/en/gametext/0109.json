@@ -1,0 +1,434 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Game_0109_0000",
+    "original": "ふしぎな　おくりもの　へ　ようこそ！",
+    "translation": "Welcome to Mystery Gift!"
+  },
+  {
+    "index": 1,
+    "key": "XY_Game_0109_0001",
+    "original": "おくりものを　うけとる",
+    "translation": "RECEIVE GIFT"
+  },
+  {
+    "index": 2,
+    "key": "XY_Game_0109_0002",
+    "original": "カードアルバムを　みる",
+    "translation": "CHECK THE CARD ALBUM"
+  },
+  {
+    "index": 3,
+    "key": "XY_Game_0109_0003",
+    "original": "せつめいを　きく",
+    "translation": "INFO"
+  },
+  {
+    "index": 4,
+    "key": "XY_Game_0109_0004",
+    "original": "やめる",
+    "translation": "QUIT"
+  },
+  {
+    "index": 5,
+    "key": "XY_Game_0109_0005",
+    "original": "ローカルつうしんで　うけとる",
+    "translation": "GET VIA LOCAL WIRELESS"
+  },
+  {
+    "index": 6,
+    "key": "XY_Game_0109_0006",
+    "original": "インターネットで　うけとる",
+    "translation": "GET VIA INTERNET"
+  },
+  {
+    "index": 7,
+    "key": "XY_Game_0109_0007",
+    "original": "せきがいせんで　うけとる",
+    "translation": "GET VIA INFRARED"
+  },
+  {
+    "index": 8,
+    "key": "XY_Game_0109_0008",
+    "original": "シリアルコードで　うけとる",
+    "translation": "GET WITH CODE"
+  },
+  {
+    "index": 9,
+    "key": "XY_Game_0109_0009",
+    "original": "もどる",
+    "translation": "BACK"
+  },
+  {
+    "index": 10,
+    "key": "XY_Game_0109_0010",
+    "original": "ふしぎな　おくりもの　に　ついて",
+    "translation": "ABOUT MYSTERY GIFT"
+  },
+  {
+    "index": 11,
+    "key": "XY_Game_0109_0011",
+    "original": "カードアルバム　について",
+    "translation": "ABOUT THE CARD ALBUM"
+  },
+  {
+    "index": 12,
+    "key": "XY_Game_0109_0012",
+    "original": "アルバムが　いっぱいのとき",
+    "translation": "WHEN THE ALBUM IS FULL"
+  },
+  {
+    "index": 13,
+    "key": "XY_Game_0109_0013",
+    "original": "つうしんを　かいしします\nよろしいですか？",
+    "translation": "The communication channel must be opened.\nIs that OK?"
+  },
+  {
+    "index": 14,
+    "key": "XY_Game_0109_0014",
+    "original": "おくりものの　うけとりかたを\nえらんで　ください",
+    "translation": "Please choose how you want\nto receive your gift."
+  },
+  {
+    "index": 15,
+    "key": "XY_Game_0109_0015",
+    "original": "ローカルつうしん　を\nかいし　します",
+    "translation": "Launch local wireless communication?"
+  },
+  {
+    "index": 16,
+    "key": "XY_Game_0109_0016",
+    "original": "せきがいせん　つうしんを\nかいし　します\\c\nじぶんと　あいての\nニンテンドー3DSほんたいを\\r\nむきあわせて\\r\nAボタンを　おしてください",
+    "translation": "Infrared communications will\nbe launched.\\c\nPlease face your Nintendo 3DS system\ntoward the other person’s, and press the\\r\nA Button."
+  },
+  {
+    "index": 17,
+    "key": "XY_Game_0109_0017",
+    "original": "おくりものを　さがしています\nしばらく　おまちください……",
+    "translation": "Searching for a gift.\nPlease wait..."
+  },
+  {
+    "index": 18,
+    "key": "XY_Game_0109_0018",
+    "trash": true
+  },
+  {
+    "index": 19,
+    "key": "XY_Game_0109_0019",
+    "trash": true
+  },
+  {
+    "index": 20,
+    "key": "XY_Game_0109_0020",
+    "original": "この　おくりものを\nじゅしん　しますか？",
+    "translation": "Receive this gift?"
+  },
+  {
+    "index": 21,
+    "key": "XY_Game_0109_0021",
+    "original": "おくりものを　じゅしんちゅうです\nでんげんを　きらないで　ください",
+    "translation": "Receiving your gift...\nDon’t turn off the power."
+  },
+  {
+    "index": 22,
+    "key": "XY_Game_0109_0022",
+    "original": "おくりものを　うけとりました！\\c\nポケモンセンターに　いる\nはいたついんから　うけとってね！",
+    "translation": "The gift has been received!\\c\nPlease pick up your gift from the\ndelivery girl in any Pokémon Center."
+  },
+  {
+    "index": 23,
+    "key": "XY_Game_0109_0023",
+    "original": "おくりものが　いっぱいです！",
+    "translation": "You are out of room for gifts."
+  },
+  {
+    "index": 24,
+    "key": "XY_Game_0109_0024",
+    "original": "ふしぎなカードが　いっぱいで\nおくりものを　じゅしん　できません！\\c\nふしぎなカードを\nせいり　しますか？",
+    "translation": "You are out of room for Wonder Cards.\\c\nYou may not accept another gift until you\nthrow away one or more Wonder Cards."
+  },
+  {
+    "index": 25,
+    "key": "XY_Game_0109_0025",
+    "original": "いらないカードを　1まい　えらんで\nすててください",
+    "translation": "Please throw away one card you no longer\nneed to keep."
+  },
+  {
+    "index": 26,
+    "key": "XY_Game_0109_0026",
+    "original": "カードを　すてないと\nおくりものを　もらえません\\r\nよろしいですか？",
+    "translation": "You must throw away one card\nto receive a Mystery Gift.\\r\nIs that OK?"
+  },
+  {
+    "index": 27,
+    "key": "XY_Game_0109_0027",
+    "trash": true
+  },
+  {
+    "index": 28,
+    "key": "XY_Game_0109_0028",
+    "original": "おくりものが\nみつかりませんでした",
+    "translation": "There were no gifts to be found..."
+  },
+  {
+    "index": 29,
+    "key": "XY_Game_0109_0029",
+    "original": "おくりものを　うけとるのに\nしっぱい　しました",
+    "translation": "There was a problem\nwith receiving the gift."
+  },
+  {
+    "index": 30,
+    "key": "XY_Game_0109_0030",
+    "original": "おくりものを　みつけましたが\nげんざい　あそんでいる　ソフトでは\\r\nうけとることが　できません",
+    "translation": "A gift has been found, but it cannot\nbe received using this game."
+  },
+  {
+    "index": 31,
+    "key": "XY_Game_0109_0031",
+    "original": "このおくりものは\nすでに　うけとっています\\c\nもういちど\nうけとることは　できません",
+    "translation": "You’ve received this gift before.\nYou cannot get another one."
+  },
+  {
+    "index": 32,
+    "key": "XY_Game_0109_0032",
+    "original": "おくりものが\nありませんでした",
+    "translation": "The gift was not there..."
+  },
+  {
+    "index": 33,
+    "key": "XY_Game_0109_0033",
+    "original": "むせんつうしん　が\nOFFに　なっています\\c\nむせんつうしん　を\nONに　してください",
+    "translation": "Wireless communication is currently disabled.\\c\nPlease push the wireless switch to enable\nwireless communication."
+  },
+  {
+    "index": 34,
+    "key": "XY_Game_0109_0034",
+    "original": "ふしぎなカード",
+    "translation": "Wonder Card"
+  },
+  {
+    "index": 35,
+    "key": "XY_Game_0109_0035",
+    "original": "じゅしんしたひ",
+    "translation": "Date received"
+  },
+  {
+    "index": 36,
+    "key": "XY_Game_0109_0036",
+    "original": "A：おわる",
+    "translation": "A Button: Done"
+  },
+  {
+    "index": 37,
+    "key": "XY_Game_0109_0037",
+    "original": "A：せいりする",
+    "translation": "A Button: Sort"
+  },
+  {
+    "index": 38,
+    "key": "XY_Game_0109_0038",
+    "original": "カードアルバム",
+    "translation": "CARD ALBUM"
+  },
+  {
+    "index": 39,
+    "key": "XY_Game_0109_0039",
+    "original": "20[VAR 0201(0000)]/[VAR 0201(0001)]/[VAR 0201(0002)]",
+    "translation": "[VAR 0201(0001)]/[VAR 0201(0002)]/20[VAR 0201(0000)]"
+  },
+  {
+    "index": 40,
+    "key": "XY_Game_0109_0040",
+    "original": "[VAR 0200(0003)]/[VAR 0200(0004)]",
+    "translation": "[VAR 0200(0003)]/[VAR 0200(0004)]"
+  },
+  {
+    "index": 41,
+    "key": "XY_Game_0109_0041",
+    "original": "ふしぎなカードを　どうしますか？",
+    "translation": "What would you like to do with this\nWonder Card?"
+  },
+  {
+    "index": 42,
+    "key": "XY_Game_0109_0042",
+    "original": "おくりものを　もらっていないので\nすてることは　できません！",
+    "translation": "This card cannot be thrown away, because\nyou have not picked up your gift yet."
+  },
+  {
+    "index": 43,
+    "key": "XY_Game_0109_0043",
+    "original": "このカードを　すてても\nよろしいですか？",
+    "translation": "Is it OK to throw away this card?"
+  },
+  {
+    "index": 44,
+    "key": "XY_Game_0109_0044",
+    "original": "いれかえるカードを　えらんでください",
+    "translation": "Please select a card to swap with."
+  },
+  {
+    "index": 45,
+    "key": "XY_Game_0109_0045",
+    "original": "アルバムを　ほぞんしています……\nでんげんを　きらないでください",
+    "translation": "Saving your Card Album...\nDon’t turn off the power."
+  },
+  {
+    "index": 46,
+    "key": "XY_Game_0109_0046",
+    "original": "いれかえる",
+    "translation": "Swap"
+  },
+  {
+    "index": 47,
+    "key": "XY_Game_0109_0047",
+    "original": "カードをすてる",
+    "translation": "Discard"
+  },
+  {
+    "index": 48,
+    "key": "XY_Game_0109_0048",
+    "original": "どの　せつめいを　ききますか？",
+    "translation": "What would you like to know about?"
+  },
+  {
+    "index": 49,
+    "key": "XY_Game_0109_0049",
+    "original": "ふしぎな　おくりものでは\nつうしんを　つかって\\c\nすてきな　おくりものを\nうけとることが　できます\\c\nぶじ　おくりものを　うけとれたら\nポケモンセンターにいる\\r\nはいたついんから　もらってください",
+    "translation": "Mystery Gift allows you to receive great gifts\nthrough various communication modes.\\c\nOnce you have received a gift,\nplease go to any Pokémon Center and\\r\npick it up from the delivery girl."
+  },
+  {
+    "index": 50,
+    "key": "XY_Game_0109_0050",
+    "original": "カードアルバムには\nふしぎな　おくりものを　うけとると\\r\nふしぎなカードが　かざられていきます\\c\nはいたついんから\nおくりものを　もらった　カードには\\r\nスタンプが　おされます\\c\nスタンプが　おされていない\nおくりものを　うけとってください\\c\nアルバムに　ほぞんできる　カードは\nさいだい　24まい　です\\c\n24まい　いっぱいに　なると\nつうしんを　つかって\\c\nおくりものが　うけとれなく　なるので\nカードを　せいり　してください",
+    "translation": "When you’ve received a Mystery Gift,\nyour Wonder Card will be displayed\\r\nin the Card Album.\\c\nWhen you’ve picked up the gift from a\ndelivery girl, the card will have a stamp on it.\\c\nMake sure to pick up gifts\nwhen the cards aren’t stamped.\\c\nThere is a limit to how many\ncards you can save in the Album.\\c\nYou can store up to 24 cards.\\c\nWhen the card slots are full, you will\nnot be able to receive any more.\\c\nPlease delete some from the Album."
+  },
+  {
+    "index": 51,
+    "key": "XY_Game_0109_0051",
+    "original": "おくりものを　うけとれないときは\nカードアルバムを　みてください\\c\nふしぎなカードが　24まい　あって\nいっぱいの　ときは\\c\nはいたついんから\nおくりものを　うけとった\\r\nカードを　えらび　Ａボタンを　おして\\r\nせいり　してください\\c\nまた　アルバムに　ある　すべての\nおくりものを　もらっていないときは\\c\nぼうけんを　さいかいして\nポケモンセンターに　いる\\r\nはいたついんの　ところへ\\r\nうけとりに　いってください",
+    "translation": "When you cannot receive new cards,\nplease check the Card Album.\\c\nIf it’s full with 24 Wonder Cards, choose a\nWonder Card from a gift you’ve already picked\\r\nup and press the A Button to throw it away.\\c\nIf you have gifts waiting, go to any Pokémon\nCenter and pick them up from the delivery girl."
+  },
+  {
+    "index": 52,
+    "key": "XY_Game_0109_0052",
+    "original": "インターネットに　せつぞくします\nよろしいですか？",
+    "translation": "You will be connected to the Internet.\nWould you like to continue?"
+  },
+  {
+    "index": 53,
+    "key": "XY_Game_0109_0053",
+    "original": "せつぞく　しています\nしばらく　おまちください……",
+    "translation": "Connecting to the Internet.\nPlease stand by..."
+  },
+  {
+    "index": 54,
+    "key": "XY_Game_0109_0054",
+    "original": "シリアルコードの　にゅうりょくに\nつづけて　しっぱい　したため\\r\nにゅうりょく　できません\\c\nしばらく　じかんが　たってから\nおこしください\\c",
+    "translation": "You failed to enter the correct code,\nso you can’t try reentering the code\\r\nfor a while. Please try again later.\\c"
+  },
+  {
+    "index": 55,
+    "key": "XY_Game_0109_0055",
+    "original": "おてもちの　シリアルコードを\nにゅうりょく　してください\\c",
+    "translation": "Please enter the code.\\c"
+  },
+  {
+    "index": 56,
+    "key": "XY_Game_0109_0056",
+    "original": "シリアルコードを　かくにんちゅう\nでんげんを　きらないでください……",
+    "translation": "Verifying the code.\nDon’t turn off the power."
+  },
+  {
+    "index": 57,
+    "key": "XY_Game_0109_0057",
+    "trash": true
+  },
+  {
+    "index": 58,
+    "key": "XY_Game_0109_0058",
+    "original": "レポートを　かいています\nでんげんを　きらないでください……",
+    "translation": "Saving...\nDon’t turn off the power."
+  },
+  {
+    "index": 59,
+    "key": "XY_Game_0109_0059",
+    "original": "シリアルコードが　まちがっています\\c\nシリアルコードを\nごかくにん　ください\\c",
+    "translation": "The code is incorrect.\nPlease check your code.\\c"
+  },
+  {
+    "index": 60,
+    "key": "XY_Game_0109_0060",
+    "original": "もういちど\nシリアルコードを　いれますか？",
+    "translation": "Do you want to try entering the code again?"
+  },
+  {
+    "index": 61,
+    "key": "XY_Game_0109_0061",
+    "original": "ごちゅうい！\\c\nシリアルコードで\nおくりものを　うけとっている　とき\\c\nニンテンドー3DSの\nでんげんが　きれると\\c\nおなじ　シリアルコードで\nうけとることが　できなくなります\\c\n3DSの　バッテリーの　ざんりょうを\nごかくにん　ください\\c\nシリアルコードで　おくりものを\nうけとりますか？",
+    "translation": "Attention!\\c\nIf your battery runs out while you are receiving\na gift with a code, you will no longer be able\\r\nto receive the gift using the same code.\\c\nPlease check the Nintendo 3DS Battery.\nWould you like to receive a gift with a code?"
+  },
+  {
+    "index": 62,
+    "key": "XY_Game_0109_0062",
+    "original": "シリアルコードが　まちがっています\\c\nシリアルコードを\nごかくにん　ください\\c",
+    "translation": "The code is incorrect.\nPlease check your code.\\c"
+  },
+  {
+    "index": 63,
+    "key": "XY_Game_0109_0063",
+    "original": "この　シリアルコードの\nおくりものは\\c\nおてもちの　ソフトでは\nうけとることが　できません\\c",
+    "translation": "Your Game Card cannot receive the gift\nprovided by this code.\\c"
+  },
+  {
+    "index": 64,
+    "key": "XY_Game_0109_0064",
+    "trash": true
+  },
+  {
+    "index": 65,
+    "key": "XY_Game_0109_0065",
+    "original": "この　シリアルコードの\nおくりものは\\c\nおてもちの　ソフトでは\nうけとることが　できません\\c",
+    "translation": "Your Game Card cannot receive the gift\nprovided by this code.\\c"
+  },
+  {
+    "index": 66,
+    "key": "XY_Game_0109_0066",
+    "original": "この　おくりものは\nすでに　うけとられています\\c",
+    "translation": "This gift has already been received.\\c"
+  },
+  {
+    "index": 67,
+    "key": "XY_Game_0109_0067",
+    "original": "この　おくりものは\nすでに　うけとっています\\c",
+    "translation": "You have already received this gift.\\c"
+  },
+  {
+    "index": 68,
+    "key": "XY_Game_0109_0068",
+    "trash": true
+  },
+  {
+    "index": 69,
+    "key": "XY_Game_0109_0069",
+    "original": "この　おくりものは\nうけとることが　できません\\c",
+    "translation": "You cannot receive this gift.\\c"
+  },
+  {
+    "index": 70,
+    "key": "XY_Game_0109_0070",
+    "original": "このシリアルコードの　おくりものは\nまだ　うけとることが　できません\\c",
+    "translation": "You cannot yet receive the gift\nprovided by this code.\\c"
+  },
+  {
+    "index": 71,
+    "key": "XY_Game_0109_0071",
+    "original": "このシリアルコードの　おくりものは\nゆうこうきげんが　すぎています\\c",
+    "translation": "The code has expired.\nYou cannot receive the gift.\\c"
+  },
+  {
+    "index": 72,
+    "key": "XY_Game_0109_0072",
+    "original": "シリアルコードの　こうしんに\nしっぱい　しました\\c\nこのシリアルコードの　おくりものは\nうけとることが　できません\\c",
+    "translation": "The code update failed...\\c\nYou cannot receive the gift\nprovided by this code.\\c"
+  }
+]

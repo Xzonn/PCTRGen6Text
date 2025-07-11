@@ -1,0 +1,62 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Story_0201_0000",
+    "original": "とびらには　カギが　かかっている！\\c\n……よくみると　とびらに　もじが　かいてある\n「ここに　あいことばを　かきつけよ」",
+    "translation": "The door is locked.\\c\nA message is written on the scroll on the door:\n“Write the secret code here.”"
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Story_0201_0001",
+    "original": "[VAR 0100(0000)]は　あいことばを\nとびらに　かきつけた！\\c\n「カラクリだいおう　さま　あいしてる」\\c\n……　……　……\\c\nとびらの　カギが　はずれた！",
+    "translation": "[VAR 0100(0000)] wrote the secret code on the scroll!\\c\n“I love Trick Master.”\\c\n...\\c\nThe door was unlocked!"
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Story_0201_0002",
+    "original": "[VAR 0100(0000)]は　まきものを　みつけた！",
+    "translation": "[VAR 0100(0000)] found a scroll!"
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Story_0201_0003",
+    "original": "[VAR 0100(0000)]は　まきものに　かいてある\nあいことばを　おぼえた！",
+    "translation": "[VAR 0100(0000)] memorized the secret code\nwritten on the scroll."
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Story_0201_0004",
+    "original": "あいことばが　かいてある",
+    "translation": "A secret code is written on it."
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Story_0201_0005",
+    "original": "カタカタ……\nワガハイ　ハ　からくりニンギョウ　３ゴウ！\\c\nアナタ　ジシン　アリマスカ？\nあなぬけのヒモ　５５０エン\\r\nカッタ　ホウガ　イイヨ！",
+    "translation": "CLICKETY-CLACK...\nMECHADOLL 3 AM I!\\c\nDO YOU FEEL CONFIDENT?\nAN ESCAPE ROPE, $550!\\r\nYOU’D BETTER BUY ONE!"
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Story_0201_0006",
+    "original": "カタカタ！　マイドアリー！",
+    "translation": "CLICKETY-CLACK...\nNICE DOING BUSINESS WITH YOU!"
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Story_0201_0007",
+    "original": "オカネ　タリナイ　ミタイヨ",
+    "translation": "YOU DON’T HAVE ENOUGH MONEY."
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Story_0201_0008",
+    "original": "カッタ　ホウガ　イイノニ……",
+    "translation": "YOU SHOULD BUY ONE..."
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Story_0201_0009",
+    "original": "カワナクテモ　タクサン\nモッテルジャン",
+    "translation": "YOU HAVE PLENTY.\nNO NEED TO BUY."
+  }
+]

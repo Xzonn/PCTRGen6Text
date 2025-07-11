@@ -1,0 +1,82 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Game_0054_0000",
+    "original": "インターネットに　せつぞくちゅう！\nしばらく　おまち　ください……",
+    "translation": "Connecting to the Internet...\nPlease wait a moment."
+  },
+  {
+    "index": 1,
+    "key": "XY_Game_0054_0001",
+    "original": "インターネットへの　せつぞくを\nかいし　しますが　よろしいですか？",
+    "translation": "Is it OK to begin connecting\nto the Internet?"
+  },
+  {
+    "index": 2,
+    "key": "XY_Game_0054_0002",
+    "original": "インターネットせつぞくを　やめます\nよろしいですか？",
+    "translation": "Is it OK to disconnect\nfrom the Internet?"
+  },
+  {
+    "index": 3,
+    "key": "XY_Game_0054_0003",
+    "original": "はい",
+    "translation": "Yes"
+  },
+  {
+    "index": 4,
+    "key": "XY_Game_0054_0004",
+    "original": "いいえ",
+    "translation": "No"
+  },
+  {
+    "index": 5,
+    "key": "XY_Game_0054_0005",
+    "original": "インターネットに　せつぞく　しました",
+    "translation": "Successfully connected\nto the Internet."
+  },
+  {
+    "index": 6,
+    "key": "XY_Game_0054_0006",
+    "original": "インターネットから　せつだんちゅう！\nしばらく　おまち　ください……",
+    "translation": "Disconnecting from the Internet...\nPlease wait a moment."
+  },
+  {
+    "index": 7,
+    "key": "XY_Game_0054_0007",
+    "original": "インターネットを　せつだん　しました",
+    "translation": "Successfully disconnected\nfrom the Internet."
+  },
+  {
+    "index": 8,
+    "key": "XY_Game_0054_0008",
+    "trash": true
+  },
+  {
+    "index": 9,
+    "key": "XY_Game_0054_0009",
+    "trash": true
+  },
+  {
+    "index": 10,
+    "key": "XY_Game_0054_0010",
+    "trash": true
+  },
+  {
+    "index": 11,
+    "key": "XY_Game_0054_0011",
+    "trash": true
+  },
+  {
+    "index": 12,
+    "key": "XY_Game_0054_0012",
+    "original": "ほごしゃによる　しようせいげんのため\nインターネットに　せつぞくできません",
+    "translation": "Cannot connect to the Internet\ndue to Parental Control settings."
+  },
+  {
+    "index": 13,
+    "key": "XY_Game_0054_0013",
+    "original": "このソフトの　ゲームシンクIDコード\n[VAR 01A1(0000)]",
+    "translation": "This game’s Game Sync ID Code:\n[VAR 01A1(0000)]"
+  }
+]

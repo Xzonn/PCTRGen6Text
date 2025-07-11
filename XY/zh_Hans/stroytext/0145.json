@@ -1,0 +1,86 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Story_0145_0000",
+    "original": "なんかいに　いきますか？",
+    "translation": "你想去哪一层呢？"
+  },
+  {
+    "index": 1,
+    "key": "XY_Story_0145_0001",
+    "original": "やめる",
+    "translation": "哪一层都不去"
+  },
+  {
+    "index": 2,
+    "key": "XY_Story_0145_0002",
+    "original": "1かい",
+    "translation": "去1层"
+  },
+  {
+    "index": 3,
+    "key": "XY_Story_0145_0003",
+    "original": "2かい",
+    "translation": "去2层"
+  },
+  {
+    "index": 4,
+    "key": "XY_Story_0145_0004",
+    "original": "3かい",
+    "translation": "去3层"
+  },
+  {
+    "index": 5,
+    "key": "XY_Story_0145_0005",
+    "original": "4かい",
+    "translation": "去4层"
+  },
+  {
+    "index": 6,
+    "key": "XY_Story_0145_0006",
+    "original": "5かい",
+    "translation": "去5层"
+  },
+  {
+    "index": 7,
+    "key": "XY_Story_0145_0007",
+    "original": "ちか1かい",
+    "translation": "去地下1层"
+  },
+  {
+    "index": 8,
+    "key": "XY_Story_0145_0008",
+    "original": "ちか2かい",
+    "translation": "去地下2层"
+  },
+  {
+    "index": 9,
+    "key": "XY_Story_0145_0009",
+    "original": "ちか3かい",
+    "translation": "去地下3层"
+  },
+  {
+    "index": 10,
+    "key": "XY_Story_0145_0010",
+    "original": "かくしフロア",
+    "translation": "去隐藏楼层"
+  },
+  {
+    "index": 11,
+    "key": "XY_Story_0145_0011",
+    "original": "エレベータのキーが　ないと\nうごかせないようだ……",
+    "translation": "没有电梯钥匙，电梯\n是不会运行的。"
+  },
+  {
+    "index": 12,
+    "key": "XY_Story_0145_0012",
+    "original": "[VAR 0100(0000)]は\nエレベータのキーを　つかった！",
+    "translation": "[VAR 0100(0000)]使用了电梯钥匙。"
+  },
+  {
+    "index": 13,
+    "key": "XY_Story_0145_0013",
+    "original": "しごとちゅうに　ぬけだす\nわけには　いかない！",
+    "translation": "电梯运行的时候是绝对\n不能出去的。"
+  }
+]

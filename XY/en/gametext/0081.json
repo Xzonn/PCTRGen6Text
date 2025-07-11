@@ -1,0 +1,114 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Game_0081_0000",
+    "original": "ミラクルこうかん",
+    "translation": "Wonder Trade"
+  },
+  {
+    "index": 1,
+    "key": "XY_Game_0081_0001",
+    "original": "ミラクルこうかん　では\nせかいじゅうの　だれとでも\nかんたんに　ポケモンを　こうかん　できます",
+    "translation": "With Wonder Trade, you can quickly\nand easily trade your Pokémon with\nanyone from anywhere in the world!"
+  },
+  {
+    "index": 2,
+    "key": "XY_Game_0081_0002",
+    "original": "ミラクルこうかんを\nかいし　しますか？",
+    "translation": "Do you want to start a Wonder Trade?"
+  },
+  {
+    "index": 3,
+    "key": "XY_Game_0081_0003",
+    "original": "[VAR 0102(0000)]を\nこうかんに　だしますか？",
+    "translation": "Would you like to offer up\n[VAR 0102(0000)] for a trade?"
+  },
+  {
+    "index": 4,
+    "key": "XY_Game_0081_0004",
+    "original": "こうかんあいてを　さがしています\nしばらく　おまちください",
+    "translation": "Searching for a trade partner...\nPlease wait a moment."
+  },
+  {
+    "index": 5,
+    "key": "XY_Game_0081_0005",
+    "original": "こうかんあいてが　みつかりました！\nしばらく　おまちください",
+    "translation": "We’ve found you a trade partner!\nPlease wait a moment."
+  },
+  {
+    "index": 6,
+    "key": "XY_Game_0081_0006",
+    "original": "こうかんあいてが\nみつかりませんでした\\c\nじかんを　あけてから\nもういちど　ためしてください",
+    "translation": "We could not find a trade partner for you...\\c\nPlease wait a little while, and then try again!"
+  },
+  {
+    "index": 7,
+    "key": "XY_Game_0081_0007",
+    "original": "つうしんを　せつだん　しています\nしばらく　おまちください",
+    "translation": "Ending communication.\nPlease wait."
+  },
+  {
+    "index": 8,
+    "key": "XY_Game_0081_0008",
+    "original": "はい",
+    "translation": "Yes"
+  },
+  {
+    "index": 9,
+    "key": "XY_Game_0081_0009",
+    "original": "いいえ",
+    "translation": "No"
+  },
+  {
+    "index": 10,
+    "key": "XY_Game_0081_0010",
+    "original": "この　ポケモンを\nこうかんに　だすことは　できません",
+    "translation": "This Pokémon cannot be offered for trade!"
+  },
+  {
+    "index": 11,
+    "key": "XY_Game_0081_0011",
+    "original": "[VAR 0202(0000)]",
+    "translation": "[VAR 0202(0000)]",
+    "trash": true
+  },
+  {
+    "index": 12,
+    "key": "XY_Game_0081_0012",
+    "original": "[VAR 0109(0001)]",
+    "translation": "[VAR 0109(0001)]",
+    "trash": true
+  },
+  {
+    "index": 13,
+    "key": "XY_Game_0081_0013",
+    "original": "[VAR 0102(0002)]",
+    "translation": "[VAR 0102(0002)]",
+    "trash": true
+  },
+  {
+    "index": 14,
+    "key": "XY_Game_0081_0014",
+    "original": "[VAR 0100(0004)]",
+    "translation": "[VAR 0100(0004)]",
+    "trash": true
+  },
+  {
+    "index": 15,
+    "key": "XY_Game_0081_0015",
+    "original": "Lv.",
+    "translation": "Lv."
+  },
+  {
+    "index": 16,
+    "key": "XY_Game_0081_0016",
+    "original": "[VAR FF00(0002)]♂[VAR FF00(0000)]",
+    "translation": "[VAR FF00(0002)]\uE08E[VAR FF00(0000)]"
+  },
+  {
+    "index": 17,
+    "key": "XY_Game_0081_0017",
+    "original": "[VAR FF00(0001)]♀[VAR FF00(0000)]",
+    "translation": "[VAR FF00(0001)]\uE08F[VAR FF00(0000)]"
+  }
+]

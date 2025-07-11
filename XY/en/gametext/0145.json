@@ -1,0 +1,626 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Game_0145_0000",
+    "original": "カノチェ",
+    "translation": "Felt Hat"
+  },
+  {
+    "index": 1,
+    "key": "XY_Game_0145_0001",
+    "original": "ストローハット",
+    "translation": "Boater"
+  },
+  {
+    "index": 2,
+    "key": "XY_Game_0145_0002",
+    "original": "キャスケット",
+    "translation": "Cycling Cap"
+  },
+  {
+    "index": 3,
+    "key": "XY_Game_0145_0003",
+    "original": "エスニックキャスケット",
+    "translation": "Exotic Cap"
+  },
+  {
+    "index": 4,
+    "key": "XY_Game_0145_0004",
+    "original": "カラフルキャップ",
+    "translation": "Sports Cap"
+  },
+  {
+    "index": 5,
+    "key": "XY_Game_0145_0005",
+    "original": "ロゴいりキャップ",
+    "translation": "Logo Cap"
+  },
+  {
+    "index": 6,
+    "key": "XY_Game_0145_0006",
+    "original": "なかおれハット",
+    "translation": "Fedora"
+  },
+  {
+    "index": 7,
+    "key": "XY_Game_0145_0007",
+    "original": "エスニックカットソー",
+    "translation": "Exotic Top"
+  },
+  {
+    "index": 8,
+    "key": "XY_Game_0145_0008",
+    "original": "フリルキャミソール",
+    "translation": "Ruffled Camisole"
+  },
+  {
+    "index": 9,
+    "key": "XY_Game_0145_0009",
+    "original": "フリルタンクトップ",
+    "translation": "Ruffled Tank Top"
+  },
+  {
+    "index": 10,
+    "key": "XY_Game_0145_0010",
+    "original": "ボーダータンクトップ",
+    "translation": "Striped Tank Top"
+  },
+  {
+    "index": 11,
+    "key": "XY_Game_0145_0011",
+    "original": "ミニキャミソール",
+    "translation": "Midriff Halter Top"
+  },
+  {
+    "index": 12,
+    "key": "XY_Game_0145_0012",
+    "original": "ノースリーブニット",
+    "translation": "Sleeveless Turtleneck"
+  },
+  {
+    "index": 13,
+    "key": "XY_Game_0145_0013",
+    "original": "リボンつきプルオーバー",
+    "translation": "Ribbon Smock Top"
+  },
+  {
+    "index": 14,
+    "key": "XY_Game_0145_0014",
+    "original": "マイクロたけパーカー",
+    "translation": "Short Parka"
+  },
+  {
+    "index": 15,
+    "key": "XY_Game_0145_0015",
+    "original": "リボンタイつきブラウス",
+    "translation": "Tie-Neck Blouse"
+  },
+  {
+    "index": 16,
+    "key": "XY_Game_0145_0016",
+    "original": "ネクタイつきシャツ",
+    "translation": "Shirt and Tie"
+  },
+  {
+    "index": 17,
+    "key": "XY_Game_0145_0017",
+    "original": "ボールロゴＴシャツ",
+    "translation": "Poké Ball Baby Doll Tee"
+  },
+  {
+    "index": 18,
+    "key": "XY_Game_0145_0018",
+    "original": "ストールつきカットソー",
+    "translation": "Scarf Top"
+  },
+  {
+    "index": 19,
+    "key": "XY_Game_0145_0019",
+    "original": "ハデストールカットソー",
+    "translation": "Glitzy Scarf Top"
+  },
+  {
+    "index": 20,
+    "key": "XY_Game_0145_0020",
+    "original": "デニムミニスカート",
+    "translation": "Denim Miniskirt"
+  },
+  {
+    "index": 21,
+    "key": "XY_Game_0145_0021",
+    "original": "すそフリルスカート",
+    "translation": "Scalloped Skirt"
+  },
+  {
+    "index": 22,
+    "key": "XY_Game_0145_0022",
+    "original": "フリルティアードスカート",
+    "translation": "Scalloped Tiered Skirt"
+  },
+  {
+    "index": 23,
+    "key": "XY_Game_0145_0023",
+    "original": "サテンティアードスカート",
+    "translation": "Tiered Satin Skirt"
+  },
+  {
+    "index": 24,
+    "key": "XY_Game_0145_0024",
+    "original": "プリーツスカート",
+    "translation": "Pleated Skirt"
+  },
+  {
+    "index": 25,
+    "key": "XY_Game_0145_0025",
+    "original": "スイートプリーツスカート",
+    "translation": "Striped Pleated Skirt"
+  },
+  {
+    "index": 26,
+    "key": "XY_Game_0145_0026",
+    "original": "チェックプリーツスカート",
+    "translation": "Pleated Kilt Skirt"
+  },
+  {
+    "index": 27,
+    "key": "XY_Game_0145_0027",
+    "original": "デニムショートパンツ",
+    "translation": "Jean Shorts"
+  },
+  {
+    "index": 28,
+    "key": "XY_Game_0145_0028",
+    "original": "ダメージショートパンツ",
+    "translation": "Damaged Jean Shorts"
+  },
+  {
+    "index": 29,
+    "key": "XY_Game_0145_0029",
+    "original": "クロスステッチパンツ",
+    "translation": "Cross-Laced Shorts"
+  },
+  {
+    "index": 30,
+    "key": "XY_Game_0145_0030",
+    "original": "スキニージーンズ",
+    "translation": "Skinny Jeans"
+  },
+  {
+    "index": 31,
+    "key": "XY_Game_0145_0031",
+    "original": "ダメージスキニージーンズ",
+    "translation": "Damaged Skinny Jeans"
+  },
+  {
+    "index": 32,
+    "key": "XY_Game_0145_0032",
+    "original": "ツートンカラージーンズ",
+    "translation": "Accented Jeans"
+  },
+  {
+    "index": 33,
+    "key": "XY_Game_0145_0033",
+    "original": "ボールドラインパンツ",
+    "translation": "Bold Striped Pants"
+  },
+  {
+    "index": 34,
+    "key": "XY_Game_0145_0034",
+    "original": "ガールズコートワンピース",
+    "translation": "Single-Front Coat Dress"
+  },
+  {
+    "index": 35,
+    "key": "XY_Game_0145_0035",
+    "original": "ダブルコートワンピース",
+    "translation": "Double-Front Coat Dress"
+  },
+  {
+    "index": 36,
+    "key": "XY_Game_0145_0036",
+    "original": "トレンチコートワンピース",
+    "translation": "Trench Coat Dress"
+  },
+  {
+    "index": 37,
+    "key": "XY_Game_0145_0037",
+    "original": "レースフリルワンピース",
+    "translation": "Frilly Dress"
+  },
+  {
+    "index": 38,
+    "key": "XY_Game_0145_0038",
+    "original": "ラメボレロワンピース",
+    "translation": "Sparkly Bolero Dress"
+  },
+  {
+    "index": 39,
+    "key": "XY_Game_0145_0039",
+    "original": "ミニブラックドレス",
+    "translation": "Little Black Dress"
+  },
+  {
+    "index": 40,
+    "key": "XY_Game_0145_0040",
+    "original": "スイーツドレス",
+    "translation": "Sundae Dress"
+  },
+  {
+    "index": 41,
+    "key": "XY_Game_0145_0041",
+    "original": "ハイウェストアンサンブル",
+    "translation": "High-Waisted Outfit"
+  },
+  {
+    "index": 42,
+    "key": "XY_Game_0145_0042",
+    "original": "ハイソックス",
+    "translation": "Knee Socks"
+  },
+  {
+    "index": 43,
+    "key": "XY_Game_0145_0043",
+    "original": "オーバーニーソックス",
+    "translation": "OTK Socks"
+  },
+  {
+    "index": 44,
+    "key": "XY_Game_0145_0044",
+    "original": "ワンラインオーバーニー",
+    "translation": "Single-Stripe OTK Socks"
+  },
+  {
+    "index": 45,
+    "key": "XY_Game_0145_0045",
+    "original": "ボーダーオーバーニー",
+    "translation": "Wide-Stripe OTK Socks"
+  },
+  {
+    "index": 46,
+    "key": "XY_Game_0145_0046",
+    "original": "パンクオーバーニー",
+    "translation": "Punk OTK Socks"
+  },
+  {
+    "index": 47,
+    "key": "XY_Game_0145_0047",
+    "original": "サファリがらオーバーニー",
+    "translation": "Camo OTK Socks"
+  },
+  {
+    "index": 48,
+    "key": "XY_Game_0145_0048",
+    "original": "レギンス",
+    "translation": "Leggings"
+  },
+  {
+    "index": 49,
+    "key": "XY_Game_0145_0049",
+    "original": "タイツ",
+    "translation": "Tights"
+  },
+  {
+    "index": 50,
+    "key": "XY_Game_0145_0050",
+    "original": "ミニリボンローファー",
+    "translation": "Bow Shoes"
+  },
+  {
+    "index": 51,
+    "key": "XY_Game_0145_0051",
+    "original": "ジェントルマンシューズ",
+    "translation": "Saddle Shoes"
+  },
+  {
+    "index": 52,
+    "key": "XY_Game_0145_0052",
+    "original": "ストラップパンプス",
+    "translation": "Mary Janes"
+  },
+  {
+    "index": 53,
+    "key": "XY_Game_0145_0053",
+    "original": "ハイカットスニーカー",
+    "translation": "High Tops"
+  },
+  {
+    "index": 54,
+    "key": "XY_Game_0145_0054",
+    "original": "ジョッキーロングブーツ",
+    "translation": "Riding Boots"
+  },
+  {
+    "index": 55,
+    "key": "XY_Game_0145_0055",
+    "original": "あみあげロングブーツ",
+    "translation": "Laced Boots"
+  },
+  {
+    "index": 56,
+    "key": "XY_Game_0145_0056",
+    "original": "サイドジップロングブーツ",
+    "translation": "Zipped Boots"
+  },
+  {
+    "index": 57,
+    "key": "XY_Game_0145_0057",
+    "original": "トートバッグ",
+    "translation": "Tote Bag"
+  },
+  {
+    "index": 58,
+    "key": "XY_Game_0145_0058",
+    "original": "エナメルボーダーバッグ",
+    "translation": "Enamel-Striped Purse"
+  },
+  {
+    "index": 59,
+    "key": "XY_Game_0145_0059",
+    "original": "リボンモチーフバッグ",
+    "translation": "Ribbon Purse"
+  },
+  {
+    "index": 60,
+    "key": "XY_Game_0145_0060",
+    "original": "ベルトアクセントバッグ",
+    "translation": "Strappy Purse"
+  },
+  {
+    "index": 61,
+    "key": "XY_Game_0145_0061",
+    "original": "フリンジタッセルバッグ",
+    "translation": "Tassel Purse"
+  },
+  {
+    "index": 62,
+    "key": "XY_Game_0145_0062",
+    "original": "ぼうしようリボン",
+    "translation": "Hat Ribbon Accessory"
+  },
+  {
+    "index": 63,
+    "key": "XY_Game_0145_0063",
+    "original": "フェイクフラワーピンズ",
+    "translation": "Artificial Flower Pin"
+  },
+  {
+    "index": 64,
+    "key": "XY_Game_0145_0064",
+    "original": "ワイドフレームサングラス",
+    "translation": "Wide-Frame Sunglasses"
+  },
+  {
+    "index": 65,
+    "key": "XY_Game_0145_0065",
+    "original": "メタルワークピンズ",
+    "translation": "Metal Pin"
+  },
+  {
+    "index": 66,
+    "key": "XY_Game_0145_0066",
+    "original": "はねかざり",
+    "translation": "Feather Accessory"
+  },
+  {
+    "index": 67,
+    "key": "XY_Game_0145_0067",
+    "original": "カラフルボタンピンズ",
+    "translation": "Button Accessory"
+  },
+  {
+    "index": 68,
+    "key": "XY_Game_0145_0068",
+    "original": "ハンチング",
+    "translation": "Outdoors Cap"
+  },
+  {
+    "index": 69,
+    "key": "XY_Game_0145_0069",
+    "original": "ロゴいりキャップ",
+    "translation": "Logo Cap"
+  },
+  {
+    "index": 70,
+    "key": "XY_Game_0145_0070",
+    "original": "ニットぼう",
+    "translation": "Knit Cap"
+  },
+  {
+    "index": 71,
+    "key": "XY_Game_0145_0071",
+    "original": "サファリがらニットぼう",
+    "translation": "Camo Cap"
+  },
+  {
+    "index": 72,
+    "key": "XY_Game_0145_0072",
+    "original": "なかおれハット",
+    "translation": "Fedora"
+  },
+  {
+    "index": 73,
+    "key": "XY_Game_0145_0073",
+    "original": "チェッカーがらハット",
+    "translation": "Checkered Fedora"
+  },
+  {
+    "index": 74,
+    "key": "XY_Game_0145_0074",
+    "original": "バンブーつきハット",
+    "translation": "Bamboo Sprig Hat"
+  },
+  {
+    "index": 75,
+    "key": "XY_Game_0145_0075",
+    "original": "フルジップジャケット",
+    "translation": "Zipped Jacket"
+  },
+  {
+    "index": 76,
+    "key": "XY_Game_0145_0076",
+    "original": "カラフルボーダーシャツ",
+    "translation": "Striped Shirt Combo"
+  },
+  {
+    "index": 77,
+    "key": "XY_Game_0145_0077",
+    "original": "チェックがらシャツ",
+    "translation": "Plaid Shirt Combo"
+  },
+  {
+    "index": 78,
+    "key": "XY_Game_0145_0078",
+    "original": "ジップつきシャツ",
+    "translation": "Zipped Shirt Combo"
+  },
+  {
+    "index": 79,
+    "key": "XY_Game_0145_0079",
+    "original": "フードつきパーカ",
+    "translation": "Hoodie"
+  },
+  {
+    "index": 80,
+    "key": "XY_Game_0145_0080",
+    "original": "ブイネックTシャツ",
+    "translation": "V-Neck T-Shirt"
+  },
+  {
+    "index": 81,
+    "key": "XY_Game_0145_0081",
+    "original": "センターロゴTシャツ",
+    "translation": "Logo T-Shirt"
+  },
+  {
+    "index": 82,
+    "key": "XY_Game_0145_0082",
+    "original": "ペイントTシャツ",
+    "translation": "Splatter Paint T-Shirt"
+  },
+  {
+    "index": 83,
+    "key": "XY_Game_0145_0083",
+    "original": "おうじゃのＴシャツ",
+    "translation": "King T-Shirt"
+  },
+  {
+    "index": 84,
+    "key": "XY_Game_0145_0084",
+    "original": "おそろいＴシャツ",
+    "translation": "Twin T-Shirt"
+  },
+  {
+    "index": 85,
+    "key": "XY_Game_0145_0085",
+    "original": "ダウンジャケット",
+    "translation": "Down Jacket"
+  },
+  {
+    "index": 86,
+    "key": "XY_Game_0145_0086",
+    "original": "スキニージーンズ",
+    "translation": "Skinny Jeans"
+  },
+  {
+    "index": 87,
+    "key": "XY_Game_0145_0087",
+    "original": "サファリがらパンツ",
+    "translation": "Camo Pants"
+  },
+  {
+    "index": 88,
+    "key": "XY_Game_0145_0088",
+    "original": "チノパンツ",
+    "translation": "Chinos"
+  },
+  {
+    "index": 89,
+    "key": "XY_Game_0145_0089",
+    "original": "チェックがらパンツ",
+    "translation": "Checked Pants"
+  },
+  {
+    "index": 90,
+    "key": "XY_Game_0145_0090",
+    "original": "ロールアップジーンズ",
+    "translation": "Cuffed Jeans"
+  },
+  {
+    "index": 91,
+    "key": "XY_Game_0145_0091",
+    "original": "ダメージジーンズ",
+    "translation": "Damaged Jeans"
+  },
+  {
+    "index": 92,
+    "key": "XY_Game_0145_0092",
+    "original": "コーティングパンツ",
+    "translation": "Vinyl Pants"
+  },
+  {
+    "index": 93,
+    "key": "XY_Game_0145_0093",
+    "original": "ショートカーゴパンツ",
+    "translation": "Short Cargo Pants"
+  },
+  {
+    "index": 94,
+    "key": "XY_Game_0145_0094",
+    "original": "くるぶしソックス",
+    "translation": "Ankle Socks"
+  },
+  {
+    "index": 95,
+    "key": "XY_Game_0145_0095",
+    "original": "ローファー",
+    "translation": "Loafers"
+  },
+  {
+    "index": 96,
+    "key": "XY_Game_0145_0096",
+    "original": "スニーカー",
+    "translation": "Sneakers"
+  },
+  {
+    "index": 97,
+    "key": "XY_Game_0145_0097",
+    "original": "ショートブーツ",
+    "translation": "Short Boots"
+  },
+  {
+    "index": 98,
+    "key": "XY_Game_0145_0098",
+    "original": "ツートンカラーバッグ",
+    "translation": "Two-Tone Bag"
+  },
+  {
+    "index": 99,
+    "key": "XY_Game_0145_0099",
+    "original": "コーティングジップバッグ",
+    "translation": "Vinyl Messenger Bag"
+  },
+  {
+    "index": 100,
+    "key": "XY_Game_0145_0100",
+    "original": "ワイドフレームサングラス",
+    "translation": "Wide-Frame Sunglasses"
+  },
+  {
+    "index": 101,
+    "key": "XY_Game_0145_0101",
+    "original": "メタルワークピンズ",
+    "translation": "Metal Pin"
+  },
+  {
+    "index": 102,
+    "key": "XY_Game_0145_0102",
+    "original": "はねかざり",
+    "translation": "Feather Accessory"
+  },
+  {
+    "index": 103,
+    "key": "XY_Game_0145_0103",
+    "original": "カラフルボタンピンズ",
+    "translation": "Button Accessory"
+  }
+]

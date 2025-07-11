@@ -1,0 +1,493 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Game_0127_0000",
+    "original": "PP",
+    "translation": "PP"
+  },
+  {
+    "index": 1,
+    "key": "XY_Game_0127_0001",
+    "original": "Lv.",
+    "translation": "Lv."
+  },
+  {
+    "index": 2,
+    "key": "XY_Game_0127_0002",
+    "original": "つぎのレベルまで",
+    "translation": "NEXT LV."
+  },
+  {
+    "index": 3,
+    "key": "XY_Game_0127_0003",
+    "original": "HP",
+    "translation": "HP"
+  },
+  {
+    "index": 4,
+    "key": "XY_Game_0127_0004",
+    "original": "こうげき",
+    "translation": "ATTACK"
+  },
+  {
+    "index": 5,
+    "key": "XY_Game_0127_0005",
+    "original": "ぼうぎょ",
+    "translation": "DEFENSE"
+  },
+  {
+    "index": 6,
+    "key": "XY_Game_0127_0006",
+    "original": "とくこう",
+    "translation": "SP. ATK"
+  },
+  {
+    "index": 7,
+    "key": "XY_Game_0127_0007",
+    "original": "とくぼう",
+    "translation": "SP. DEF"
+  },
+  {
+    "index": 8,
+    "key": "XY_Game_0127_0008",
+    "original": "すばやさ",
+    "translation": "SPEED"
+  },
+  {
+    "index": 9,
+    "key": "XY_Game_0127_0009",
+    "original": "[VAR FF00(0002)]♂[VAR FF00(0000)]",
+    "translation": "[VAR FF00(0002)]\uE08E[VAR FF00(0000)]"
+  },
+  {
+    "index": 10,
+    "key": "XY_Game_0127_0010",
+    "original": "[VAR FF00(0001)]♀[VAR FF00(0000)]",
+    "translation": "[VAR FF00(0001)]\uE08F[VAR FF00(0000)]"
+  },
+  {
+    "index": 11,
+    "key": "XY_Game_0127_0011",
+    "trash": true
+  },
+  {
+    "index": 12,
+    "key": "XY_Game_0127_0012",
+    "original": "つよさをみる",
+    "translation": "SUMMARY"
+  },
+  {
+    "index": 13,
+    "key": "XY_Game_0127_0013",
+    "original": "わざをみる",
+    "translation": "CHECK MOVES"
+  },
+  {
+    "index": 14,
+    "key": "XY_Game_0127_0014",
+    "original": "ぶんるい",
+    "translation": "CATEGORY"
+  },
+  {
+    "index": 15,
+    "key": "XY_Game_0127_0015",
+    "original": "いりょく",
+    "translation": "POWER"
+  },
+  {
+    "index": 16,
+    "key": "XY_Game_0127_0016",
+    "original": "めいちゅう",
+    "translation": "ACCURACY"
+  },
+  {
+    "index": 17,
+    "key": "XY_Game_0127_0017",
+    "original": "へんか",
+    "translation": "STATUS"
+  },
+  {
+    "index": 18,
+    "key": "XY_Game_0127_0018",
+    "original": "ぶつり",
+    "translation": "PHYSICAL"
+  },
+  {
+    "index": 19,
+    "key": "XY_Game_0127_0019",
+    "original": "とくしゅ",
+    "translation": "SPECIAL"
+  },
+  {
+    "index": 20,
+    "key": "XY_Game_0127_0020",
+    "original": "ポケモンを　えらんでください",
+    "translation": "Choose a Pokémon."
+  },
+  {
+    "index": 21,
+    "key": "XY_Game_0127_0021",
+    "original": "どの　ポケモンに　つかう？",
+    "translation": "Use on which Pokémon?"
+  },
+  {
+    "index": 22,
+    "key": "XY_Game_0127_0022",
+    "original": "どの　ポケモンで　たたかう？",
+    "translation": "Battle using which Pokémon?"
+  },
+  {
+    "index": 23,
+    "key": "XY_Game_0127_0023",
+    "original": "いれかえる",
+    "translation": "SWITCH"
+  },
+  {
+    "index": 24,
+    "key": "XY_Game_0127_0024",
+    "original": "せんとうちゅう",
+    "translation": "IN BATTLE"
+  },
+  {
+    "index": 25,
+    "key": "XY_Game_0127_0025",
+    "original": "たたかえない",
+    "translation": "CANNOT BATTLE"
+  },
+  {
+    "index": 26,
+    "key": "XY_Game_0127_0026",
+    "original": "パートナー",
+    "translation": "PARTNER’S"
+  },
+  {
+    "index": 27,
+    "key": "XY_Game_0127_0027",
+    "original": "かいふくする",
+    "translation": "RESTORE"
+  },
+  {
+    "index": 28,
+    "key": "XY_Game_0127_0028",
+    "original": "つよさをみる",
+    "translation": "SUMMARY"
+  },
+  {
+    "index": 29,
+    "key": "XY_Game_0127_0029",
+    "original": "わざをみる",
+    "translation": "CHECK MOVES"
+  },
+  {
+    "index": 30,
+    "key": "XY_Game_0127_0030",
+    "original": "[VAR 0102(0001)]は\nすでに　せんとうに　でています",
+    "translation": "[VAR 0102(0001)] is already in battle!"
+  },
+  {
+    "index": 31,
+    "key": "XY_Game_0127_0031",
+    "original": "[VAR 0102(0001)]は　たたかうための\nげんきが　のこっていません！",
+    "translation": "[VAR 0102(0001)] has no energy left to battle!"
+  },
+  {
+    "index": 32,
+    "key": "XY_Game_0127_0032",
+    "original": "タマゴを\nせんとうに　だすことは　できません",
+    "translation": "An Egg can’t battle!"
+  },
+  {
+    "index": 33,
+    "key": "XY_Game_0127_0033",
+    "original": "パートナーの　ポケモンを\nえらぶことは　できません！",
+    "translation": "You cannot decide for your partner!"
+  },
+  {
+    "index": 34,
+    "key": "XY_Game_0127_0034",
+    "original": "[VAR 0102(0001)]を\nもどすことが　できない！",
+    "translation": "[VAR 0102(0001)] can’t be switched out!"
+  },
+  {
+    "index": 35,
+    "key": "XY_Game_0127_0035",
+    "original": "HP/PPを　かいふくする",
+    "translation": "RESTORE HP/PP"
+  },
+  {
+    "index": 36,
+    "key": "XY_Game_0127_0036",
+    "original": "じょうたいを　かいふくする",
+    "translation": "RESTORE STATUS"
+  },
+  {
+    "index": 37,
+    "key": "XY_Game_0127_0037",
+    "original": "どれを　かいふくする？",
+    "translation": "Restore which move?"
+  },
+  {
+    "index": 38,
+    "key": "XY_Game_0127_0038",
+    "trash": true
+  },
+  {
+    "index": 39,
+    "key": "XY_Game_0127_0039",
+    "trash": true
+  },
+  {
+    "index": 40,
+    "key": "XY_Game_0127_0040",
+    "original": "HP/PP\nかいふく",
+    "translation": "HP/PP\nRESTORE"
+  },
+  {
+    "index": 41,
+    "key": "XY_Game_0127_0041",
+    "original": "じょうたい\nかいふく",
+    "translation": "STATUS\nRESTORE"
+  },
+  {
+    "index": 42,
+    "key": "XY_Game_0127_0042",
+    "trash": true
+  },
+  {
+    "index": 43,
+    "key": "XY_Game_0127_0043",
+    "original": "ボール",
+    "translation": "POKÉ BALLS"
+  },
+  {
+    "index": 44,
+    "key": "XY_Game_0127_0044",
+    "original": "せんとうよう",
+    "translation": "BATTLE ITEMS"
+  },
+  {
+    "index": 45,
+    "key": "XY_Game_0127_0045",
+    "original": "さいごにつかったどうぐ",
+    "translation": "LAST USED ITEM"
+  },
+  {
+    "index": 46,
+    "key": "XY_Game_0127_0046",
+    "original": "つかう",
+    "translation": "USE"
+  },
+  {
+    "index": 47,
+    "key": "XY_Game_0127_0047",
+    "trash": true
+  },
+  {
+    "index": 48,
+    "key": "XY_Game_0127_0048",
+    "original": "だめだ！　１ぴき　じゃないと\nねらいが　さだまらない……！",
+    "translation": "It’s no good! It’s impossible to aim\nunless there is only one Pokémon!"
+  },
+  {
+    "index": 49,
+    "key": "XY_Game_0127_0049",
+    "original": "ボックスが　いっぱいです！",
+    "translation": "There is no room left in the PC!"
+  },
+  {
+    "index": 50,
+    "key": "XY_Game_0127_0050",
+    "original": "だめだ！　ポケモンが　みえなくて\nねらいが　さだまらない……！",
+    "translation": "It’s no good! It’s impossible to aim\nat a Pokémon that’s not in sight!"
+  },
+  {
+    "index": 51,
+    "key": "XY_Game_0127_0051",
+    "original": "しゅうちゅう　しないと\nボールは　じょうずに　なげられない！",
+    "translation": "It’s impossible to aim without being focused!"
+  },
+  {
+    "index": 52,
+    "key": "XY_Game_0127_0052",
+    "original": "[VAR 0107(0001)]の　こうかで\n[VAR 0102(0000)]には　つかえません！",
+    "translation": "[VAR 0107(0001)]’s effect prevents the\nitem’s use on [VAR 0102(0000)]!"
+  },
+  {
+    "index": 53,
+    "key": "XY_Game_0127_0053",
+    "original": "はい",
+    "translation": "YES"
+  },
+  {
+    "index": 54,
+    "key": "XY_Game_0127_0054",
+    "original": "いいえ",
+    "translation": "NO"
+  },
+  {
+    "index": 55,
+    "key": "XY_Game_0127_0055",
+    "original": "つぎの　ポケモンを　つかう",
+    "translation": "USE NEXT POKÉMON"
+  },
+  {
+    "index": 56,
+    "key": "XY_Game_0127_0056",
+    "original": "にげる",
+    "translation": "RUN"
+  },
+  {
+    "index": 57,
+    "key": "XY_Game_0127_0057",
+    "original": "わすれさせる！",
+    "translation": "FORGET"
+  },
+  {
+    "index": 58,
+    "key": "XY_Game_0127_0058",
+    "original": "わすれさせない",
+    "translation": "KEEP OLD MOVES!"
+  },
+  {
+    "index": 59,
+    "key": "XY_Game_0127_0059",
+    "original": "ポケモンを　いれかえる",
+    "translation": "SWITCH POKÉMON"
+  },
+  {
+    "index": 60,
+    "key": "XY_Game_0127_0060",
+    "original": "そのまま　たたかう",
+    "translation": "KEEP BATTLING"
+  },
+  {
+    "index": 61,
+    "key": "XY_Game_0127_0061",
+    "original": "どの　ばしょに　だす？",
+    "translation": "Use it where?"
+  },
+  {
+    "index": 62,
+    "key": "XY_Game_0127_0062",
+    "original": "どの　わざを　かいふくする？",
+    "translation": "Restore which move?"
+  },
+  {
+    "index": 63,
+    "key": "XY_Game_0127_0063",
+    "original": "つかっても　こうかが　ないよ！",
+    "translation": "It won’t have any effect."
+  },
+  {
+    "index": 64,
+    "key": "XY_Game_0127_0064",
+    "original": "たいせつな　わざです！\nわすれることは　できません！",
+    "translation": "HM moves can’t be forgotten now."
+  },
+  {
+    "index": 65,
+    "key": "XY_Game_0127_0065",
+    "original": "やめる",
+    "translation": "QUIT"
+  },
+  {
+    "index": 66,
+    "key": "XY_Game_0127_0066",
+    "trash": true
+  },
+  {
+    "index": 67,
+    "key": "XY_Game_0127_0067",
+    "trash": true
+  },
+  {
+    "index": 68,
+    "key": "XY_Game_0127_0068",
+    "trash": true
+  },
+  {
+    "index": 69,
+    "key": "XY_Game_0127_0069",
+    "trash": true
+  },
+  {
+    "index": 70,
+    "key": "XY_Game_0127_0070",
+    "original": "[VAR 0202(0000)]",
+    "translation": "[VAR 0202(0000)]",
+    "trash": true
+  },
+  {
+    "index": 71,
+    "key": "XY_Game_0127_0071",
+    "original": "×",
+    "translation": "×"
+  },
+  {
+    "index": 72,
+    "key": "XY_Game_0127_0072",
+    "original": "/",
+    "translation": "/"
+  },
+  {
+    "index": 73,
+    "key": "XY_Game_0127_0073",
+    "original": "/",
+    "translation": "/"
+  },
+  {
+    "index": 74,
+    "key": "XY_Game_0127_0074",
+    "original": "L",
+    "translation": "L"
+  },
+  {
+    "index": 75,
+    "key": "XY_Game_0127_0075",
+    "original": "Right",
+    "translation": "Right"
+  },
+  {
+    "index": 76,
+    "key": "XY_Game_0127_0076",
+    "original": "Left",
+    "translation": "Left"
+  },
+  {
+    "index": 77,
+    "key": "XY_Game_0127_0077",
+    "original": "Center",
+    "translation": "Center"
+  },
+  {
+    "index": 78,
+    "key": "XY_Game_0127_0078",
+    "original": "[VAR 0204(0000,0000)]",
+    "translation": "[VAR 0204(0000,002C)]",
+    "trash": true
+  },
+  {
+    "index": 79,
+    "key": "XY_Game_0127_0079",
+    "original": "-",
+    "translation": "-"
+  },
+  {
+    "index": 80,
+    "key": "XY_Game_0127_0080",
+    "original": "たいきちゅう",
+    "translation": "Standing by"
+  },
+  {
+    "index": 81,
+    "key": "XY_Game_0127_0081",
+    "original": "[VAR 0102(0001)]は\nすでに　せんたく　されています",
+    "translation": "[VAR 0102(0001)] has already been selected."
+  },
+  {
+    "index": 82,
+    "key": "XY_Game_0127_0082",
+    "original": "プラターヌの　ことば……\nあらゆる　もの　には\\r\nつかいどきが　あるんだよ！",
+    "translation": "Sycamore’s words echoed...\nThere’s a time and place for everything,\\r\nbut not now."
+  }
+]

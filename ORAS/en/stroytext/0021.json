@@ -1,0 +1,49 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Story_0021_0000",
+    "original": "トレーナーさん！　よかったら\nポケモンを　こうかん　して　くださいな\\c\nキナギだけに　いると　つかまえられる\nポケモンが　かぎられるのよね！\\c\nあなた　[VAR 0101(0002)]　もってない？\nあたしは　[VAR 0101(0001)]を　あげるわ！",
+    "translation": "Hello, Trainer. Would you do me a favor\nand trade Pokémon with me?\\c\nLiving in Pacifidlog, I can only catch\ncertain kinds of Pokémon.\\c\nDo you have [VAR 1302(0002)][VAR 0101(0002)]?\nI’ll trade you my [VAR 0101(0001)] for it."
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Story_0021_0001",
+    "original": "わあ！\n[VAR 0101(0002)]　って　ふわふわ　してるのね！\\c\nこうやって　ポケモン　こうかん　したら\nあなたと　あたし　もう　ともだち　よね！",
+    "translation": "Wow!\nThis [VAR 0101(0002)] is so fluffy!\\c\nSince we traded, you and me,\nwe’re friends, aren’t we?"
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Story_0021_0002",
+    "original": "それ　[VAR 0101(0002)]　と　ちがうわよ",
+    "translation": "That’s not [VAR 1302(0002)][VAR 0101(0002)]."
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Story_0021_0003",
+    "original": "ちょっと　がっかり……",
+    "translation": "I’m a little disappointed..."
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Story_0021_0004",
+    "original": "じゃあ　こうかん　しよっか！",
+    "translation": "All right! Let’s trade!"
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Story_0021_0005",
+    "original": "あら！　てもちが　１ぴき　だけだと\nこうかん　できないわ",
+    "translation": "Oh! I can’t trade with you because you\nhave only one Pokémon."
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Story_0021_0006",
+    "trash": true
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Story_0021_0007",
+    "original": "それって　ポケモンずかん？\\c\nそれって　あなた　たくさんの\nポケモンと　であった　ってこと？\\c\nそれって　すっごい　うらやましい！",
+    "translation": "Is that a Pokédex?\\c\nDid you get to meet a lot of\ndifferent Pokémon?\\c\nI wish I was like you."
+  }
+]

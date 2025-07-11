@@ -1,0 +1,164 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Story_0230_0000",
+    "original": "ちょっと　いいかい！？\\c\nなんだか　とっても　ポケモンに\nくわしそうな　そこの　キミ！\\r\nボクに　ちえを　かしてくれないか？",
+    "translation": "’Scuse me! Got a minute?\\c\nYou look like you know a lot about Pokémon.\nCould you use your knowledge to help me out?"
+  },
+  {
+    "index": 1,
+    "key": "XY_Story_0230_0001",
+    "original": "おお！　ありがとう\\c\nさっそくだけど\nなやみを　きいてくれ！\\c\nボク　とくせい　ふゆう　の\nポケモンに　じめんタイプの\\r\nわざを　あてたいんだ！\\c\nでも　どうしても\nほうほうが　おもいつかなくって……\\c\nいくつか　アイデアは　あるけど\nきめられなくて……\\c\nそこで　キミの　いけんを\nきかせて　ほしいんだ！",
+    "translation": "Hey, thanks!\nHere’s what I’m wondering about.\\c\nUsually, Ground-type moves can’t hit a Pokémon\nwith the Levitate Ability.\\c\nBut I’m sure there’s some way to do it.\nI just can’t for the life of me figure out how...\\c\nI have several ideas, but I can’t decide which\none to try.\\c\nThat’s why I want your opinion on the matter!"
+  },
+  {
+    "index": 2,
+    "key": "XY_Story_0230_0002",
+    "original": "そうか……　しかたない\\c\nもし　きが　むいたら\nちえを　かしてくれよ……",
+    "translation": "Oh... Well, can’t be helped.\\c\nIf you ever change your mind, I’d still like to\npick your brain..."
+  },
+  {
+    "index": 3,
+    "key": "XY_Story_0230_0003",
+    "original": "まずは　どうぐ　について\nアドバイスを　もらいたい\\c\nとくせい　ふゆう　の　ポケモンに\nトリックや　すりかえ　などで\\r\nどうぐを　わたす　ことで\\c\nじめんタイプの　わざが\nあたるように　したいんだ！\\c\nどんな　どうぐを　わたそうか\nかんがえた　すえ\\c\nくろいてっきゅう　が　いいと\nおもってるんだけど\\r\nじしんが　ないんだ……\\c\nどうかな？　くろいてっきゅう\nいい　アイデア　かな？",
+    "translation": "First, I’d like some advice about items.\\c\nSee, I want to use Trick or Switcheroo to give\nan item to a Pokémon that has the Levitate\\r\nAbility so I can hit it with Ground-type moves!\\c\nAfter wondering about what item I should give,\nI thought an Iron Ball might work.\\r\nI’m not sure, though...\\c\nWhat do you think?\nIs an Iron Ball a good idea?"
+  },
+  {
+    "index": 4,
+    "key": "XY_Story_0230_0004",
+    "original": "いい",
+    "translation": "That’s fine"
+  },
+  {
+    "index": 5,
+    "key": "XY_Story_0230_0005",
+    "original": "ＯＫ",
+    "translation": "OK"
+  },
+  {
+    "index": 6,
+    "key": "XY_Story_0230_0006",
+    "original": "だいじょうぶ",
+    "translation": "All right"
+  },
+  {
+    "index": 7,
+    "key": "XY_Story_0230_0007",
+    "original": "おお！　やっぱり！？\\c\nなんだか　キミに　いわれると\nいちだんと　じしんが　もてるよ！\\c\nふゆう　ポケモンに\nくろいてっきゅう　を　わたせば\\r\nじめんタイプの　わざも　あたる！\\c\nありがとう！",
+    "translation": "Oh! I knew it!\\c\nBut hearing you say it makes me feel much more\nconfident!\\c\nSo passing an Iron Ball to a Pokémon with Levitate\nmeans Ground-type moves can hit it!\\c\nThanks!"
+  },
+  {
+    "index": 8,
+    "key": "XY_Story_0230_0008",
+    "original": "また　キミの　ちえを\nかして　ほしいんだ！\\r\nおねがい　できるかな？",
+    "translation": "I’d like to pick your brain again.\nIs that OK?"
+  },
+  {
+    "index": 9,
+    "key": "XY_Story_0230_0009",
+    "original": "こんどは　わざに　ついて\nアドバイスを　もらいたい\\c\nとくせい　ふゆうの　ポケモンに\nじめんタイプの　わざを　つかうまえに\\c\nつかっておくと　いい　わざを\nさがして　いるんだけど……\\c\nうちおとす　じゅうりょく　いえき\nこの　３つの　わざの　うち\\r\nどれを　つかうと　いいかな？",
+    "translation": "I’d like to get your advice on moves.\\c\nIf I use a certain move on a Pokémon with the\nLevitate Ability and then use a Ground-type\\r\nmove on it, I think it could work.\\c\nWhich move should I choose:\nSmack Down, Gravity, or Gastro Acid?"
+  },
+  {
+    "index": 10,
+    "key": "XY_Story_0230_0010",
+    "original": "うちおとす",
+    "translation": "Smack Down"
+  },
+  {
+    "index": 11,
+    "key": "XY_Story_0230_0011",
+    "original": "じゅうりょく",
+    "translation": "Gravity"
+  },
+  {
+    "index": 12,
+    "key": "XY_Story_0230_0012",
+    "original": "いえき",
+    "translation": "Gastro Acid"
+  },
+  {
+    "index": 13,
+    "key": "XY_Story_0230_0013",
+    "original": "そうか　うちおとす　か！\\c\nたしかに　うちおとす　を\nうけた　ポケモンは\\c\nふゆうの　とくせいや\nひこうタイプを　もっていても\\c\nじめんタイプの　わざが\nあたるように　なる！\\c\nふゆう　ポケモンには\nうちおとすを　あててから\\r\nじめんタイプの　わざを　つかう！\\c\nなるほど　ありがとう！",
+    "translation": "Of course! Smack Down!\\c\nIt will knock a Flying-type Pokémon, or a Pokémon\nwith Levitate, out of the air, so Ground-type moves\\r\nwill work on it!\\c\nSo if I use Smack Down and then use a Ground-\ntype move...\\c\nYes! I get it now! Thanks!"
+  },
+  {
+    "index": 14,
+    "key": "XY_Story_0230_0014",
+    "original": "そうか　じゅうりょく　か！\\c\nたしかに　じゅうりょくを　つかうと\nじゅうりょくが　つよくなって\\c\nふゆうの　とくせいや\nひこうタイプを　もっていても\\r\nじめんタイプの　わざが\\r\nあたるように　なる！\\c\nふゆう　ポケモンには\nじゅうりょくを　つかってから\\r\nじめんタイプの　わざを　つかう！\\c\nなるほど　ありがとう！",
+    "translation": "That’s it! Gravity!\\c\nThe move Gravity makes gravity stronger, so any\nGround-type moves will work on Pokémon with\\r\nthe Levitate Ability or Flying-type Pokémon.\\c\nSo if I use Gravity and then a Ground-type move...\\c\nYes! I get it now! Thanks!"
+  },
+  {
+    "index": 15,
+    "key": "XY_Story_0230_0015",
+    "original": "そうか　いえき　か！\\c\nたしかに　いえき　を\nうけた　ポケモンは\\r\nとくせいを　けされてしまう！\\c\nふゆうの　とくせいも\nこうかを　はっき　しないから\\c\nじめんタイプの　わざが\nあたるように　なる！\\c\nふゆう　ポケモンには\nいえきを　あててから\\r\nじめんタイプの　わざを　つかう！\\c\nなるほど　ありがとう！",
+    "translation": "I see! Gastro Acid!\\c\nThat’s right--Gastro Acid eliminates the effects\nof Abilities.\\c\nThat means Levitate won’t work anymore!\\c\nSo if I use Gastro Acid and then use a Ground-\ntype move...\\c\nYes! I get it now! Thanks!"
+  },
+  {
+    "index": 16,
+    "key": "XY_Story_0230_0016",
+    "original": "さいごは　とくせいに　ついて\nアドバイスを　もらいたい\\c\nとくせい　ふゆうの　ポケモンに\nじめんタイプの　わざを\\r\nあてられる　とくせいが　あるらしい\\c\n……だけど\nサッパリ　けんとうが　つかない！\\c\nなんとなく　かたやぶり\nテラボルテージ　ターボブレイズ\\r\nあたりが　あやしいな……と\\c\nふんでいるんだけど\nきめてが　なくて……\\c\nああ！　キミが　きめてくれ！",
+    "translation": "I promise, this is the last time!\nBut I’d like a little advice about Abilities.\\c\nApparently some Abilities let you hit Pokémon\nthat have Levitate with Ground-type moves!\\c\nBut...\nI’m not sure which one to use!\\c\nMold Breaker, Teravolt, and Turboblaze all seem\nlike pretty good choices...\\c\nI’m close, but I can’t decide.\\c\nHelp! Please decide for me!"
+  },
+  {
+    "index": 17,
+    "key": "XY_Story_0230_0017",
+    "original": "かたやぶり",
+    "translation": "Mold Breaker"
+  },
+  {
+    "index": 18,
+    "key": "XY_Story_0230_0018",
+    "original": "テラボルテージ",
+    "translation": "Teravolt"
+  },
+  {
+    "index": 19,
+    "key": "XY_Story_0230_0019",
+    "original": "ターボブレイズ",
+    "translation": "Turboblaze"
+  },
+  {
+    "index": 20,
+    "key": "XY_Story_0230_0020",
+    "original": "やっぱり　かたやぶり　かあ！\\c\nそうだよね　かたやぶり　は\nあいての　とくせいに　かんけいなく\\r\nわざを　だせる　とくせい！\\c\nふゆうだって　なんのそので\nじめんタイプの　わざを\\r\nガンガン　あてほうだい　だね！\\c\nかたやぶり　カッコイイぜ！\nビバ　かたやぶり！",
+    "translation": "So you’d say Mold Breaker, then?\\c\nThat’s right, huh? Mold Breaker lets you use\nmoves regardless of the target’s Ability.\\c\nLevitate won’t matter, so you can land hit after\nhit with Ground-type moves!\\c\nMan, Mold Breaker’s so cool! Viva Mold Breaker!"
+  },
+  {
+    "index": 21,
+    "key": "XY_Story_0230_0021",
+    "original": "やっぱり　テラボルテージ　かあ！\\c\nそうだよね　テラボルテージ　は\nあいての　とくせいに　かんけいなく\\r\nわざを　だせる　とくせい！\\c\nふゆうだって　なんのそので\nじめんタイプの　わざを\\r\nガンガン　あてほうだい　だね！\\c\nテラボルテージ　カッコイイぜ！\nビバ　テラボルテージ！",
+    "translation": "Oh, you say Teravolt?!\\c\nYou’re totally right! Teravolt lets you use moves\nregardless of the target’s Ability!\\c\nLevitate won’t matter, so you can land hit after\nhit with Ground-type moves!\\c\nMan, Teravolt’s so cool! Viva Teravolt!"
+  },
+  {
+    "index": 22,
+    "key": "XY_Story_0230_0022",
+    "original": "やっぱり　ターボブレイズ　かあ！\\c\nそうだよね　ターボブレイズ　は\nあいての　とくせいに　かんけいなく\\r\nわざを　だせる　とくせい！\\c\nふゆうだって　なんのそので\nじめんタイプの　わざを\\r\nガンガン　あてほうだい　だね！\\c\nターボブレイズ　カッコイイぜ！\nビバ　ターボブレイズ！",
+    "translation": "So you say Turboblaze?!\\c\nOf course! Duh! Turboblaze lets you use moves\nregardless of the target’s Ability!\\c\nLevitate won’t matter, so you can land hit after hit\nwith Ground-type moves!\\c\nMan, Turboblaze is so cool! Viva Turboblaze!"
+  },
+  {
+    "index": 23,
+    "key": "XY_Story_0230_0023",
+    "original": "ありがとう！　キミの　おかげで\nふゆう　たいさくは　バッチリ！\\c\nさらに　ふゆう　たいさくの\nたいさくも　バッチリだ！\\c\nフフフ……\\c\nこれで　どんな　ポケモンを\nあいてに　しても\\c\nボクの　ふゆう　ポケモンは\nぜったい　まけない！",
+    "translation": "Thanks! Because of you, I’m prepared for Levitate!\\c\nAnd more importantly, I’m prepared for any and\nall anti-Levitate tactics!\\c\nHeh heh heh...\\c\nNow, no matter which Pokémon I face, victory\nis assured for my levitating Pokémon!"
+  },
+  {
+    "index": 24,
+    "key": "XY_Story_0230_0024",
+    "original": "さあ！　ボクの　むてきの\nふゆう　ポケモンと　たたかうかい？",
+    "translation": "Well! Do you dare battle my invincible Pokémon\nwith the Levitate Ability?"
+  },
+  {
+    "index": 25,
+    "key": "XY_Story_0230_0025",
+    "original": "うーん……\\c\nふゆう　たいさくの　たいさく\nバッチリだった　はずなのに……\\c\nいざ　じっせんに　なると\nうまいこと　いかないなあ……\\c\nそれだけ　キミが\nつよかった！　って　ことか",
+    "translation": "Hmm...\\c\nI thought I was completely prepared for anti-\nLevitate tactics...\\c\nBut in real battles, things never seem to go quite\nas smoothly as you expect.\\c\nOr maybe you’re just that good!"
+  },
+  {
+    "index": 26,
+    "key": "XY_Story_0230_0026",
+    "original": "ボクと　たたかうなら　また　きてくれ\nいつでも　うけてたつよ！",
+    "translation": "If you want to battle, come talk to me again!\nI’ll take you on anytime!"
+  }
+]

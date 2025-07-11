@@ -1,0 +1,117 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Game_0093_0000",
+    "original": "[VAR 0100(0000)]の\n[VAR 0101(0001)]",
+    "translation": "[VAR 0100(0000)]的[VAR 0101(0001)]"
+  },
+  {
+    "index": 1,
+    "key": "XY_Game_0093_0001",
+    "trash": true
+  },
+  {
+    "index": 2,
+    "key": "XY_Game_0093_0002",
+    "original": "「[VAR 0100(0000)]」\n「[VAR 0100(0001)]」\n「[VAR 0100(0002)]」から\n[VAR FF00(0002)][VAR 018C(0003)][VAR FF00(0000)]を\nもらいました！",
+    "translation": "您从[VAR 0100(0000)]、[VAR 0100(0001)]和\n[VAR 0100(0002)]那里获得了[VAR FF00(0002)][VAR 018C(0003)][VAR FF00(0000)]！"
+  },
+  {
+    "index": 3,
+    "key": "XY_Game_0093_0003",
+    "original": "あそびたい　ポケモンを　えらんでね",
+    "translation": "请选择一只要一起玩的宝可梦。"
+  },
+  {
+    "index": 4,
+    "key": "XY_Game_0093_0004",
+    "original": "タマゴとは　あそべません",
+    "translation": "傻瓜，您是不能和蛋玩的。"
+  },
+  {
+    "index": 5,
+    "key": "XY_Game_0093_0005",
+    "original": "ポケモンの　いれかえ",
+    "translation": "交换宝可梦"
+  },
+  {
+    "index": 6,
+    "key": "XY_Game_0093_0006",
+    "trash": true
+  },
+  {
+    "index": 7,
+    "key": "XY_Game_0093_0007",
+    "trash": true
+  },
+  {
+    "index": 8,
+    "key": "XY_Game_0093_0008",
+    "trash": true
+  },
+  {
+    "index": 9,
+    "key": "XY_Game_0093_0009",
+    "trash": true
+  },
+  {
+    "index": 10,
+    "key": "XY_Game_0093_0010",
+    "original": "[VAR 0102(0000)]と　たくさん　あそんだ！\n[VAR FF00(0002)][VAR 018C(0001)][VAR FF00(0000)]を\nみつけたよ！",
+    "translation": "在和[VAR 0102(0000)]玩了很久以后，\n您发现了[VAR 018C(0001)]！"
+  },
+  {
+    "index": 11,
+    "key": "XY_Game_0093_0011",
+    "original": "[VAR 0102(0000)]と　いいかんじ！\n[VAR FF00(0002)][VAR 018C(0001)][VAR FF00(0000)]を\nみつけたよ！",
+    "translation": "您和[VAR 0102(0000)]看起来好亲密啊！\\c\n您发现了[VAR 018C(0001)]！"
+  },
+  {
+    "index": 12,
+    "key": "XY_Game_0093_0012",
+    "trash": true
+  },
+  {
+    "index": 13,
+    "key": "XY_Game_0093_0013",
+    "original": "[VAR 0102(0000)]",
+    "translation": "[VAR 0102(0000)]",
+    "trash": true
+  },
+  {
+    "index": 14,
+    "key": "XY_Game_0093_0014",
+    "original": "なかよし",
+    "translation": "友谊"
+  },
+  {
+    "index": 15,
+    "key": "XY_Game_0093_0015",
+    "original": "おなか",
+    "translation": "饱腹感"
+  },
+  {
+    "index": 16,
+    "key": "XY_Game_0093_0016",
+    "original": "あそび",
+    "translation": "心情"
+  },
+  {
+    "index": 17,
+    "key": "XY_Game_0093_0017",
+    "original": "ポケモンを　いれかえる",
+    "translation": "就选这只了！"
+  },
+  {
+    "index": 18,
+    "key": "XY_Game_0093_0018",
+    "original": "「[VAR 0100(0000)]」\n「[VAR 0100(0001)]」\n「[VAR 0100(0002)]」から\n[VAR FF00(0002)][VAR 01A0(0003)][VAR FF00(0000)]を\nもらいました！",
+    "translation": "您从[VAR 0100(0000)]、[VAR 0100(0001)]和\n[VAR 0100(0002)]那里获得了[VAR FF00(0002)][VAR 01A0(0003)][VAR FF00(0000)]！"
+  },
+  {
+    "index": 19,
+    "key": "XY_Game_0093_0019",
+    "original": "[VAR 0102(0000)]と　ずっと　ともだち！\n[VAR FF00(0002)][VAR 018C(0001)][VAR FF00(0000)]を\nみつけたよ！",
+    "translation": "您和[VAR 0102(0000)]决定当一辈子的朋友！\\c\n您发现了[VAR FF00(0002)][VAR 018C(0001)][VAR FF00(0000)]！"
+  }
+]

@@ -1,0 +1,237 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Game_0011_0000",
+    "original": "[VAR 0102(0000)]",
+    "translation": "[VAR 0102(0000)]",
+    "trash": true
+  },
+  {
+    "index": 1,
+    "key": "XY_Game_0011_0001",
+    "original": "[VAR 0109(0000)]",
+    "translation": "[VAR 0109(0000)]",
+    "trash": true
+  },
+  {
+    "index": 2,
+    "key": "XY_Game_0011_0002",
+    "original": "[VAR 0107(0000)]",
+    "translation": "[VAR 0107(0000)]",
+    "trash": true
+  },
+  {
+    "index": 3,
+    "key": "XY_Game_0011_0003",
+    "original": "PP",
+    "translation": "PP"
+  },
+  {
+    "index": 4,
+    "key": "XY_Game_0011_0004",
+    "original": "[VAR 0202(0000)]",
+    "translation": "[VAR 0202(0000)]",
+    "trash": true
+  },
+  {
+    "index": 5,
+    "key": "XY_Game_0011_0005",
+    "original": "/",
+    "translation": "/"
+  },
+  {
+    "index": 6,
+    "key": "XY_Game_0011_0006",
+    "original": "[VAR 0202(0000)]",
+    "translation": "[VAR 0202(0000)]",
+    "trash": true
+  },
+  {
+    "index": 7,
+    "key": "XY_Game_0011_0007",
+    "original": "HP",
+    "translation": "HP"
+  },
+  {
+    "index": 8,
+    "key": "XY_Game_0011_0008",
+    "original": "[VAR 0202(0000)]",
+    "translation": "[VAR 0202(0000)]",
+    "trash": true
+  },
+  {
+    "index": 9,
+    "key": "XY_Game_0011_0009",
+    "original": "/",
+    "translation": "/"
+  },
+  {
+    "index": 10,
+    "key": "XY_Game_0011_0010",
+    "original": "[VAR 0202(0000)]",
+    "translation": "[VAR 0202(0000)]",
+    "trash": true
+  },
+  {
+    "index": 11,
+    "key": "XY_Game_0011_0011",
+    "original": "こうげき",
+    "translation": "攻击"
+  },
+  {
+    "index": 12,
+    "key": "XY_Game_0011_0012",
+    "original": "[VAR 0202(0000)]",
+    "translation": "[VAR 0202(0000)]",
+    "trash": true
+  },
+  {
+    "index": 13,
+    "key": "XY_Game_0011_0013",
+    "original": "ぼうぎょ",
+    "translation": "防御"
+  },
+  {
+    "index": 14,
+    "key": "XY_Game_0011_0014",
+    "original": "[VAR 0202(0000)]",
+    "translation": "[VAR 0202(0000)]",
+    "trash": true
+  },
+  {
+    "index": 15,
+    "key": "XY_Game_0011_0015",
+    "original": "とくこう",
+    "translation": "特攻"
+  },
+  {
+    "index": 16,
+    "key": "XY_Game_0011_0016",
+    "original": "[VAR 0202(0000)]",
+    "translation": "[VAR 0202(0000)]",
+    "trash": true
+  },
+  {
+    "index": 17,
+    "key": "XY_Game_0011_0017",
+    "original": "とくぼう",
+    "translation": "特防"
+  },
+  {
+    "index": 18,
+    "key": "XY_Game_0011_0018",
+    "original": "[VAR 0202(0000)]",
+    "translation": "[VAR 0202(0000)]",
+    "trash": true
+  },
+  {
+    "index": 19,
+    "key": "XY_Game_0011_0019",
+    "original": "すばやさ",
+    "translation": "速度"
+  },
+  {
+    "index": 20,
+    "key": "XY_Game_0011_0020",
+    "original": "[VAR 0202(0000)]",
+    "translation": "[VAR 0202(0000)]",
+    "trash": true
+  },
+  {
+    "index": 21,
+    "key": "XY_Game_0011_0021",
+    "original": "[VAR 0106(0000)]",
+    "translation": "[VAR 0106(0000)]",
+    "trash": true
+  },
+  {
+    "index": 22,
+    "key": "XY_Game_0011_0022",
+    "original": "いりょく",
+    "translation": "威力"
+  },
+  {
+    "index": 23,
+    "key": "XY_Game_0011_0023",
+    "original": "[VAR 0202(0000)]",
+    "translation": "[VAR 0202(0000)]",
+    "trash": true
+  },
+  {
+    "index": 24,
+    "key": "XY_Game_0011_0024",
+    "original": "-",
+    "translation": "-"
+  },
+  {
+    "index": 25,
+    "key": "XY_Game_0011_0025",
+    "original": "めいちゅう",
+    "translation": "命中"
+  },
+  {
+    "index": 26,
+    "key": "XY_Game_0011_0026",
+    "original": "[VAR 0202(0000)]",
+    "translation": "[VAR 0202(0000)]",
+    "trash": true
+  },
+  {
+    "index": 27,
+    "key": "XY_Game_0011_0027",
+    "original": "-",
+    "translation": "-"
+  },
+  {
+    "index": 28,
+    "key": "XY_Game_0011_0028",
+    "original": "[VAR 0107(0000)]を\nおもいだしますか？",
+    "translation": "要不要让它回忆起[VAR 0107(0000)]呢？"
+  },
+  {
+    "index": 29,
+    "key": "XY_Game_0011_0029",
+    "trash": true
+  },
+  {
+    "index": 30,
+    "key": "XY_Game_0011_0030",
+    "trash": true
+  },
+  {
+    "index": 31,
+    "key": "XY_Game_0011_0031",
+    "original": "[VAR 0102(0000)]に　わざを\nおもいださせるのを　あきらめますか？",
+    "translation": "你想放弃让[VAR 0102(0000)]回忆招式了吗？"
+  },
+  {
+    "index": 32,
+    "key": "XY_Game_0011_0032",
+    "original": "[VAR 0102(0000)]は　わすれていた\n[VAR 0107(0001)]を　おもいだした！[VAR BE05(0004)][VAR BE05(0006)]",
+    "translation": "[VAR 0102(0000)]记起来[VAR 0107(0001)]该怎么用了！[VAR BE05(0004)][VAR BE05(0006)]"
+  },
+  {
+    "index": 33,
+    "key": "XY_Game_0011_0033",
+    "original": "[VAR 0102(0000)]は　わすれていた\n[VAR 0107(0001)]を　おもいだしたい！\\c\nしかし　[VAR 0102(0000)]は\nすでに　わざを　４つ　おぼえている！\\c\n[VAR 0107(0001)]の　かわりに\nほかの　わざを　わすれさせますか？",
+    "translation": "[VAR 0102(0000)]想记起来[VAR 0107(0001)]的用法，不过\n它最多只能记住四个招式。\\c\n要不要忘掉一个现有的招式\n来记住[VAR 0107(0001)]呢？"
+  },
+  {
+    "index": 34,
+    "key": "XY_Game_0011_0034",
+    "original": "[VAR 0107(0000)]を\nわすれさせて　よろしいですね？",
+    "translation": "要忘掉[VAR 0107(0000)]这个招式吗？"
+  },
+  {
+    "index": 35,
+    "key": "XY_Game_0011_0035",
+    "original": "１[WAIT 20]　２の[WAIT 20]　…[WAIT 20]…[WAIT 20]　ポカン！[VAR BE05(0003)][VAR BE05(0005)]\\c\n[VAR 0102(0000)]は　[VAR 0107(0002)]の\nつかいかたを　きれいにわすれた！\\c\nそして……！\\c\n[VAR 0102(0000)]は　わすれていた\n[VAR 0107(0001)]を　おもいだした！[VAR BE05(0004)][VAR BE05(0006)]",
+    "translation": "1，[WAIT 20]2，[WAIT 20]……\\c\n[WAIT 20]…… [WAIT 20]……\\c\n当当！[VAR BE05(0003)][VAR BE05(0005)][VAR 0102(0000)]把[VAR 0107(0001)]给忘掉了，\n然后……\\c\n[VAR 0102(0000)]记起来了[VAR 0107(0001)]的使用方法！[VAR BE05(0004)][VAR BE05(0006)]"
+  },
+  {
+    "index": 36,
+    "key": "XY_Game_0011_0036",
+    "original": "[VAR 0102(0000)]は　[VAR 0107(0001)]を\nおもいださずに　おわった！",
+    "translation": "[VAR 0102(0000)]没有记起来[VAR 0107(0001)]的使用方法。"
+  }
+]

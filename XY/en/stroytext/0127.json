@@ -1,0 +1,458 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Story_0127_0000",
+    "original": "ふかふかの　つちだ",
+    "translation": "It’s soft soil."
+  },
+  {
+    "index": 1,
+    "key": "XY_Story_0127_0001",
+    "original": "ふかふかの　つちだ\nどうする？",
+    "translation": "It’s soft soil.\nWhat do you want to do?"
+  },
+  {
+    "index": 2,
+    "key": "XY_Story_0127_0002",
+    "original": "[VAR 0109(0006)]が　まいてある！",
+    "translation": "[VAR 0109(0006)] has been used!"
+  },
+  {
+    "index": 3,
+    "key": "XY_Story_0127_0003",
+    "original": "どの　こやしを　まきますか？",
+    "translation": "Which Mulch will you use?"
+  },
+  {
+    "index": 4,
+    "key": "XY_Story_0127_0004",
+    "original": "こやしをまく",
+    "translation": "Use Mulch"
+  },
+  {
+    "index": 5,
+    "key": "XY_Story_0127_0005",
+    "original": "きのみをうめる",
+    "translation": "Plant a Berry"
+  },
+  {
+    "index": 6,
+    "key": "XY_Story_0127_0006",
+    "original": "なにもしない",
+    "translation": "Nothing"
+  },
+  {
+    "index": 7,
+    "key": "XY_Story_0127_0007",
+    "original": "こやしを　まきますか？",
+    "translation": "Use Mulch?"
+  },
+  {
+    "index": 8,
+    "key": "XY_Story_0127_0008",
+    "original": "やっぱりやめる",
+    "translation": "Quit"
+  },
+  {
+    "index": 9,
+    "key": "XY_Story_0127_0009",
+    "original": "きのみを　うめますか？",
+    "translation": "Plant a Berry?"
+  },
+  {
+    "index": 10,
+    "key": "XY_Story_0127_0010",
+    "original": "[VAR 0109(0006)]を\nつちに　まいた",
+    "translation": "Used [VAR 0109(0006)] on the soil."
+  },
+  {
+    "index": 11,
+    "key": "XY_Story_0127_0011",
+    "original": "[VAR 0109(0001)]を　うめた！",
+    "translation": "Planted [VAR 1302(0001)][VAR 0109(0001)]!"
+  },
+  {
+    "index": 12,
+    "key": "XY_Story_0127_0012",
+    "original": "ポケモンが　とびだしてきた！",
+    "translation": "A Pokémon appeared!"
+  },
+  {
+    "index": 13,
+    "key": "XY_Story_0127_0013",
+    "original": "つちに　ざっそうが　はえている\nざっそうを　ぬきますか？",
+    "translation": "A weed is growing here.\nDo you want to pull it out?"
+  },
+  {
+    "index": 14,
+    "key": "XY_Story_0127_0014",
+    "original": "[VAR 018E(0007)]の　きは\nだいじょうぶそうだ！",
+    "translation": "The [VAR 018E(0007)] tree seems fine!"
+  },
+  {
+    "index": 15,
+    "key": "XY_Story_0127_0015",
+    "original": "[VAR 018E(0007)]の　つぼみは\nだいじょうぶそうだ！",
+    "translation": "The [VAR 018E(0007)]’s buds seem fine!"
+  },
+  {
+    "index": 16,
+    "key": "XY_Story_0127_0016",
+    "original": "[VAR 018E(0007)]の　はなは\nだいじょうぶそうだ！",
+    "translation": "The [VAR 018E(0007)]’s flowers seem fine!"
+  },
+  {
+    "index": 17,
+    "key": "XY_Story_0127_0017",
+    "original": "[VAR 0100(0005)]は\nざっそうを　ぬいた！",
+    "translation": "[VAR 0100(0005)] pulled out the weed!"
+  },
+  {
+    "index": 18,
+    "key": "XY_Story_0127_0018",
+    "original": "[VAR 0109(0001)]を　うめた　ばしょだ！",
+    "translation": "This is where you planted\nthe [VAR 0109(0001)]!"
+  },
+  {
+    "index": 19,
+    "key": "XY_Story_0127_0019",
+    "original": "[VAR 018E(0007)]のめが　でてきた！",
+    "translation": "The [VAR 018E(0007)] is sprouting!"
+  },
+  {
+    "index": 20,
+    "key": "XY_Story_0127_0020",
+    "original": "[VAR 018E(0007)]の　なえは\nすくすく　そだってる！",
+    "translation": "The [VAR 018E(0007)]’s seedling is growing well!"
+  },
+  {
+    "index": 21,
+    "key": "XY_Story_0127_0021",
+    "original": "[VAR 018E(0007)]の　みきが\nおおきく　なってきた！",
+    "translation": "The [VAR 018E(0007)]’s trunk is getting bigger!"
+  },
+  {
+    "index": 22,
+    "key": "XY_Story_0127_0022",
+    "original": "[VAR 018E(0007)]の\nつぼみが　ついている！",
+    "translation": "The [VAR 018E(0007)] tree has buds!"
+  },
+  {
+    "index": 23,
+    "key": "XY_Story_0127_0023",
+    "original": "[VAR 018E(0007)]の\nはなが　さいている！",
+    "translation": "The [VAR 018E(0007)] tree is in bloom!"
+  },
+  {
+    "index": 24,
+    "key": "XY_Story_0127_0024",
+    "original": "つちが　かんそう　している……\nじょうろで　みずを　あげないと！",
+    "translation": "The soil is dry...\nWater it with a watering can!"
+  },
+  {
+    "index": 25,
+    "key": "XY_Story_0127_0025",
+    "original": "つちは　しっとり　している\nこのままでも　だいじょうぶそうだ",
+    "translation": "The soil is moist.\nYou don’t have to water it."
+  },
+  {
+    "index": 26,
+    "key": "XY_Story_0127_0026",
+    "original": "つちが　かんそう　している……\nみずを　あげますか？",
+    "translation": "The soil is dry...\nWould you like to water it?"
+  },
+  {
+    "index": 27,
+    "key": "XY_Story_0127_0027",
+    "trash": true
+  },
+  {
+    "index": 28,
+    "key": "XY_Story_0127_0028",
+    "original": "みずを あげて つちがうるおった！",
+    "translation": "You watered the soil, and now it’s nice and moist."
+  },
+  {
+    "index": 29,
+    "key": "XY_Story_0127_0029",
+    "original": "[VAR 0109(0001)]が\n[VAR 0201(0003)]こ　できている！",
+    "translation": "The [VAR 1000][VAR 0109(0001)] tree has [VAR 0201(0003)] Berr[VAR 1101(0003,0301)]yies!"
+  },
+  {
+    "index": 30,
+    "key": "XY_Story_0127_0030",
+    "original": "きのみを　とりますか？",
+    "translation": "Will you harvest the crop?"
+  },
+  {
+    "index": 31,
+    "key": "XY_Story_0127_0031",
+    "original": "[VAR 0109(0001)]を\n[VAR 0201(0003)]こ　とった！",
+    "translation": "Harvested [VAR 0201(0003)] Berr[VAR 1101(0003,0301)]yies from the\n[VAR 1000][VAR 0109(0001)] tree!"
+  },
+  {
+    "index": 32,
+    "key": "XY_Story_0127_0032",
+    "original": "[VAR 0100(0005)]は　[VAR 0109(0001)]を\nそのままに　しておいた",
+    "translation": "[VAR 0100(0005)] didn’t harvest the\n[VAR 1000][VAR 0109(0001)] crop."
+  },
+  {
+    "index": 33,
+    "key": "XY_Story_0127_0033",
+    "original": "バッグは　いっぱい　だった\n[VAR 0109(0001)]を　あきらめた",
+    "translation": "The Bag was full. You gave up the\n[VAR 1000][VAR 0109(0001)] crop."
+  },
+  {
+    "index": 34,
+    "key": "XY_Story_0127_0034",
+    "original": "[VAR 0109(0001)]を　バッグにしまった！\nふかふかの　つちに　もどった",
+    "translation": "Put the [VAR 1000][VAR 0109(0001)] crop in the Bag!\nThe soil is ready to be planted again."
+  },
+  {
+    "index": 35,
+    "key": "XY_Story_0127_0035",
+    "original": "[VAR 018E(0007)]のきは　かれてしまった……\\c\n……おや？\nかれはの　したから　めがでている！",
+    "translation": "The [VAR 018E(0007)] tree has withered...\\c\n...Oh?\nA new sprout is growing among the dead leaves!"
+  },
+  {
+    "index": 36,
+    "key": "XY_Story_0127_0036",
+    "original": "とつぜんへんいで　ちがう　しゅるいの\nきのみも　なっている！\\c\n[VAR 0109(0001)]が　[VAR 0201(0003)]こ\n[VAR 0109(0002)]が　[VAR 0201(0004)]こ　できている！",
+    "translation": "The tree also has a Berry crop caused by a sudden\nmutation! They are:\\c\n[VAR 0109(0001)]: [VAR 0201(0003)]\n[VAR 0109(0002)]: [VAR 0201(0004)]"
+  },
+  {
+    "index": 37,
+    "key": "XY_Story_0127_0037",
+    "original": "バッグは　いっぱい　だった\nきのみを　とるのを　あきらめた",
+    "translation": "The Bag is full.\nYou gave up harvesting the crop."
+  },
+  {
+    "index": 38,
+    "key": "XY_Story_0127_0038",
+    "original": "[VAR 0100(0005)]は　きのみを\nそのままに　しておいた",
+    "translation": "[VAR 0100(0005)] didn’t harvest the crop."
+  },
+  {
+    "index": 39,
+    "key": "XY_Story_0127_0039",
+    "original": "[VAR 0109(0001)]を　[VAR 0201(0003)]こ\n[VAR 0109(0002)]を　[VAR 0201(0004)]こ　とった！",
+    "translation": "Today’s harvest:\\c\n[VAR 1001][VAR 0109(0001)]: [VAR 0201(0003)]\n[VAR 1001][VAR 0109(0002)]: [VAR 0201(0004)]"
+  },
+  {
+    "index": 40,
+    "key": "XY_Story_0127_0040",
+    "original": "[VAR 0109(0001)]と\n[VAR 0109(0002)]を\\r\nバッグに　しまった！\\c\nふかふかの　つちに　もどった",
+    "translation": "Put the [VAR 1000][VAR 0109(0001)] and\n[VAR 1000][VAR 0109(0002)] crop in the Bag!\\c\nThe soil is ready to be planted again."
+  },
+  {
+    "index": 41,
+    "key": "XY_Story_0127_0041",
+    "original": "[VAR 0109(0006)]",
+    "translation": "[VAR 0109(0006)]",
+    "trash": true
+  },
+  {
+    "index": 42,
+    "key": "XY_Story_0127_0042",
+    "original": "コンポスタが　ある！\nフタに　せつめいが　かかれている……\\c\n『きのみを　3こ　いれると\nこやしを　つくることができます\\c\nこやしは　きのみを　うめるまえの\nつちに　まくことで　きのみの\\r\nせいちょうの　てだすけを　します\\c\n……　……　……\n……　……　……\\c\nきのみを　いれて\nこやしを　つくりますか？",
+    "translation": "It’s a composter!\nThe instructions are written on the lid...\\c\nPut three Berries in, and you can make Mulch.\\c\nUsing Mulch on the soil before planting a\nBerry helps the Berries grow.\\c\nDo you want to compost some\nBerries to make Mulch?"
+  },
+  {
+    "index": 43,
+    "key": "XY_Story_0127_0043",
+    "original": "コンポスタが　ある\\c\nきのみを　いれて\nこやしを　つくりますか？",
+    "translation": "It’s a composter.\nWill you compost some Berries to make Mulch?"
+  },
+  {
+    "index": 44,
+    "key": "XY_Story_0127_0044",
+    "original": "コンポスタの　フタに\nせつめいが　かかれている！\\c\nこやしを　つくるには\nきのみが　3こ　ひつようです",
+    "translation": "The instructions are on the lid of the composter!\nYou need three Berries to make Mulch."
+  },
+  {
+    "index": 45,
+    "key": "XY_Story_0127_0045",
+    "original": "1つめの　きのみを\nえらんでください",
+    "translation": "Please choose the first Berry."
+  },
+  {
+    "index": 46,
+    "key": "XY_Story_0127_0046",
+    "original": "2つめの　きのみを\nえらんでください",
+    "translation": "Please choose the second Berry."
+  },
+  {
+    "index": 47,
+    "key": "XY_Story_0127_0047",
+    "original": "3つめの　きのみを\nえらんでください",
+    "translation": "Please choose the third Berry."
+  },
+  {
+    "index": 48,
+    "key": "XY_Story_0127_0048",
+    "original": "[VAR 0100(0005)]は\n[VAR 0109(0000)]　[VAR 0109(0001)]\\r\n[VAR 0109(0002)]を　いれた！",
+    "translation": "[VAR 0100(0005)] put [VAR 1302(0000)][VAR 0109(0000)],\n[VAR 1302(0001)][VAR 0109(0001)], and\\r\n[VAR 1302(0002)][VAR 0109(0002)] into the composter!"
+  },
+  {
+    "index": 49,
+    "key": "XY_Story_0127_0049",
+    "original": "……　……　……\n……　……　……",
+    "translation": "..."
+  },
+  {
+    "index": 50,
+    "key": "XY_Story_0127_0050",
+    "original": "[VAR 0100(0005)]は\n[VAR 0109(0006)]を　[VAR 0201(0003)]こ　てにいれた！",
+    "translation": "[VAR 0100(0005)] got\n[VAR 0201(0003)] bag[VAR 1101(0003,0100)]s of [VAR 0109(0006)]!"
+  },
+  {
+    "index": 51,
+    "key": "XY_Story_0127_0051",
+    "original": "いどが　ある",
+    "translation": "It’s a well."
+  },
+  {
+    "index": 52,
+    "key": "XY_Story_0127_0052",
+    "original": "あっ　おにいさん……\nこっち　こっち！",
+    "translation": "Hey, mister...\nThis way, this way!"
+  },
+  {
+    "index": 53,
+    "key": "XY_Story_0127_0053",
+    "original": "あっ　おねえさん……\nこっち　こっち！",
+    "translation": "Hey, miss...\nThis way, this way!"
+  },
+  {
+    "index": 54,
+    "key": "XY_Story_0127_0054",
+    "original": "おじいちゃん！　この　ひとの\nポケモン　すごいよー！！",
+    "translation": "Grandpa! H[VAR 1100(00FF,0202)]iser Pokémon is cool!"
+  },
+  {
+    "index": 55,
+    "key": "XY_Story_0127_0055",
+    "original": "おまえさん！\\c\nとつぜんじゃが　きのみばたけの\nせわを　おねがい　します！\\c\nきのみは　いいですぞ！\n0から　1を　うみだせる……！\\c\nおまえさんは　きっと\nはたけしごとを　すきになる！",
+    "translation": "You!\\c\nI know this is an unexpected request, but\nI need you to take care of my Berry field!\\c\nBerries are great!\nOne Berry can produce more Berries!\\c\nI assure you that you’ll love field work!"
+  },
+  {
+    "index": 56,
+    "key": "XY_Story_0127_0056",
+    "original": "いやいやいや　きのみばたけの\nせわを　おねがい　します！",
+    "translation": "Oh, come on.\nPlease take care of the field for me?"
+  },
+  {
+    "index": 57,
+    "key": "XY_Story_0127_0057",
+    "original": "どうか！　きのみばたけの\nせわを　おねがい　します！",
+    "translation": "Please! Please take care of the field!"
+  },
+  {
+    "index": 58,
+    "key": "XY_Story_0127_0058",
+    "original": "おお　そうか！\nえーと……　[VAR 0100(0000)]さんというのか\\r\n[VAR 0100(0000)]さん　ありがとう！",
+    "translation": "Oh, great!\nEr...oh, your name is [VAR 0100(0000)].\\r\nThank you, [VAR 0100(0000)]!"
+  },
+  {
+    "index": 59,
+    "key": "XY_Story_0127_0059",
+    "original": "わーい！\nおじいちゃん　よかったね！",
+    "translation": "Hooray!\nThat’s great, Grandpa!"
+  },
+  {
+    "index": 60,
+    "key": "XY_Story_0127_0060",
+    "original": "さっそく　そだてかたを　おしえよう！\nちょっと　ついてきてくれるかのう",
+    "translation": "I must teach you how to take care of the field\nright away! Follow me, please."
+  },
+  {
+    "index": 61,
+    "key": "XY_Story_0127_0061",
+    "original": "この　ふかふかの　つちに\nきのみを　うめるんじゃよ！\\c\nうめたい　ばしょを　しらべ\nバッグの　なかの　きのみを　えらぶ！\\c\nおっと！　うめる\nきのみを　おわけ　しましょう",
+    "translation": "Plant a Berry in this soft soil!\\c\nCheck the soil you want to plant a Berry in,\nand choose a Berry from your Bag.\\c\nOh, I know!\nI should give you some Berries to plant!"
+  },
+  {
+    "index": 62,
+    "key": "XY_Story_0127_0062",
+    "original": "おっきな　きのまえに　おちてる\nきのみは　ここに　うめるといいよー！",
+    "translation": "If you find a Berry in front of a huge tree,\ncome here and plant it!"
+  },
+  {
+    "index": 63,
+    "key": "XY_Story_0127_0063",
+    "original": "きのみを　うめたら\nつぎは　みずやり　じゃな\\c\nおまえさんに　これを　わたそう！",
+    "translation": "Once you plant a Berry, the next step is watering.\nHere! This is for you!"
+  },
+  {
+    "index": 64,
+    "key": "XY_Story_0127_0064",
+    "original": "きのみを　うめた　つちを　しらべ\nかわいていたら　みずを　やるんじゃ！\\c\nこまめに　せわを　すると\nきのみは　たくさん　とれるのじゃ！",
+    "translation": "Check the soil where you planted a Berry,\nand if it’s dry, water it!\\c\nTake good care of it, and you’ll get more Berries!"
+  },
+  {
+    "index": 65,
+    "key": "XY_Story_0127_0065",
+    "original": "それじゃあ　[VAR 0100(0000)]さん\nきのみばたけを　たのみますよ\\c\nいやあ　よかった\nわしの　こしの　ばくだん……\\r\nばくはつ　せんで　すみそうです",
+    "translation": "Well, [VAR 0100(0000)].\nPlease take good care of the field!\\c\nI’m so relieved.\nMy back has been killing me lately,\\r\nand I just can’t garden like I used to."
+  },
+  {
+    "index": 66,
+    "key": "XY_Story_0127_0066",
+    "original": "あたしたち　はたけの　すみっこの\nおうちで　くらしてるんだよー！",
+    "translation": "We live in the house at the corner of the field!"
+  },
+  {
+    "index": 67,
+    "key": "XY_Story_0127_0067",
+    "original": "[VAR 0100(0000)]は\n[VAR 0109(0001)]を　てにいれた！",
+    "translation": "[VAR 0100(0000)] received a [VAR 0109(0001)]!"
+  },
+  {
+    "index": 68,
+    "key": "XY_Story_0127_0068",
+    "original": "はじめまして！\nあなたが　ここの オーナーさん？",
+    "translation": "Nice to meet you!\nAre you the owner of this place?"
+  },
+  {
+    "index": 69,
+    "key": "XY_Story_0127_0069",
+    "original": "まあ！\nおあいできて　こうえい　ですわ！\\c\nわたくしは　きのみの\nとつぜんへんい　について\\r\nけんきゅう　しております\\c\nあなた　とつぜんへんいを　みつけたら\nおうちに　いらしてくださいね！",
+    "translation": "Oh my!\nIt’s such an honor to meet you.\\c\nI’m researching sudden mutations of Berries!\\c\nIf you find a sudden mutation,\nplease come to the house!"
+  },
+  {
+    "index": 70,
+    "key": "XY_Story_0127_0070",
+    "original": "じゃあ　はたけの　せわを\nまかされている　かた　なのね！\\c\nわたくしは　きのみの\nとつぜんへんい　について\\r\nけんきゅう　しております\\c\nあなた　とつぜんへんいを　みつけたら\nおうちに　いらしてくださいね！",
+    "translation": "I see. You’re the one who’s responsible\nfor taking care of this field!\\c\nI’m researching sudden mutations of Berries!\\c\nIf you find a sudden mutation,\nplease come to the house!"
+  },
+  {
+    "index": 71,
+    "key": "XY_Story_0127_0071",
+    "original": "やったー！\n[VAR 0109(0006)]が　[VAR 0201(0003)]こ　できた！",
+    "translation": "Yay!\nYou got [VAR 0201(0003)] bag[VAR 1101(0003,0100)]s of [VAR 0109(0006)]!"
+  },
+  {
+    "index": 72,
+    "key": "XY_Story_0127_0072",
+    "original": "ざんねん！　[VAR 0109(0006)]は\nいっぱいで　これいじょう　もてない！",
+    "translation": "Too bad! There is no more room for\n[VAR 1001][VAR 0109(0006)]!"
+  },
+  {
+    "index": 73,
+    "key": "XY_Story_0127_0073",
+    "original": "きのみを　いれるのを　やめた",
+    "translation": "You gave up on making Mulch."
+  },
+  {
+    "index": 74,
+    "key": "XY_Story_0127_0074",
+    "original": "はっ！　そこの　あなた！\nおまちくださいまし！",
+    "translation": "Gasp! [VAR 1100(00FF,0403)]SirMiss! Over there!\nPlease wait!"
+  },
+  {
+    "index": 75,
+    "key": "XY_Story_0127_0075",
+    "original": "うむ！　せっかくだから\nこの　きのみも　やろう！",
+    "translation": "Well, I might as well give you these Berries, too."
+  }
+]

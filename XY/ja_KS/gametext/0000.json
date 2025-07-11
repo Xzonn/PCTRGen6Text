@@ -1,0 +1,374 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Game_0000_0000",
+    "original": "どこか",
+    "translation": "どこか"
+  },
+  {
+    "index": 1,
+    "key": "XY_Game_0000_0001",
+    "original": "さいしょのまち",
+    "translation": "最初の町"
+  },
+  {
+    "index": 2,
+    "key": "XY_Game_0000_0002",
+    "original": "うち",
+    "translation": "うち"
+  },
+  {
+    "index": 3,
+    "key": "XY_Game_0000_0003",
+    "original": "ともだちのいえ",
+    "translation": "友達の家"
+  },
+  {
+    "index": 4,
+    "key": "XY_Game_0000_0004",
+    "original": "ひとのうち",
+    "translation": "人の家"
+  },
+  {
+    "index": 5,
+    "key": "XY_Game_0000_0005",
+    "original": "にぎやかなまち",
+    "translation": "にぎやかな町"
+  },
+  {
+    "index": 6,
+    "key": "XY_Game_0000_0006",
+    "original": "ブティック",
+    "translation": "ブティック"
+  },
+  {
+    "index": 7,
+    "key": "XY_Game_0000_0007",
+    "original": "ショップ",
+    "translation": "ショップ"
+  },
+  {
+    "index": 8,
+    "key": "XY_Game_0000_0008",
+    "original": "そぼくなまち",
+    "translation": "そぼくな町"
+  },
+  {
+    "index": 9,
+    "key": "XY_Game_0000_0009",
+    "original": "ポケモンセンター",
+    "translation": "ポケモンセンター"
+  },
+  {
+    "index": 10,
+    "key": "XY_Game_0000_0010",
+    "original": "おしろ",
+    "translation": "お城"
+  },
+  {
+    "index": 11,
+    "key": "XY_Game_0000_0011",
+    "original": "ホテル",
+    "translation": "ホテル"
+  },
+  {
+    "index": 12,
+    "key": "XY_Game_0000_0012",
+    "original": "ふしぎなふんいきのまち",
+    "translation": "不思議な雰囲気の町"
+  },
+  {
+    "index": 13,
+    "key": "XY_Game_0000_0013",
+    "original": "かぜのふくまち",
+    "translation": "風の吹く町"
+  },
+  {
+    "index": 14,
+    "key": "XY_Game_0000_0014",
+    "original": "ゲート",
+    "translation": "ゲート"
+  },
+  {
+    "index": 15,
+    "key": "XY_Game_0000_0015",
+    "original": "かわべりのまち",
+    "translation": "川べりの町"
+  },
+  {
+    "index": 16,
+    "key": "XY_Game_0000_0016",
+    "original": "けんきゅうじょ",
+    "translation": "研究所"
+  },
+  {
+    "index": 17,
+    "key": "XY_Game_0000_0017",
+    "original": "すいぞくかん",
+    "translation": "水族館"
+  },
+  {
+    "index": 18,
+    "key": "XY_Game_0000_0018",
+    "original": "がけにあるまち",
+    "translation": "崖にある町"
+  },
+  {
+    "index": 19,
+    "key": "XY_Game_0000_0019",
+    "original": "はなやかなまち",
+    "translation": "華やかな街"
+  },
+  {
+    "index": 20,
+    "key": "XY_Game_0000_0020",
+    "original": "ポケモンジム",
+    "translation": "ポケモンジム"
+  },
+  {
+    "index": 21,
+    "key": "XY_Game_0000_0021",
+    "original": "がっこう",
+    "translation": "学校"
+  },
+  {
+    "index": 22,
+    "key": "XY_Game_0000_0022",
+    "original": "きょだいなまち",
+    "translation": "巨大な街"
+  },
+  {
+    "index": 23,
+    "key": "XY_Game_0000_0023",
+    "original": "ビル",
+    "translation": "ビル"
+  },
+  {
+    "index": 24,
+    "key": "XY_Game_0000_0024",
+    "original": "オシャレなカフェ",
+    "translation": "オシャレなカフェ"
+  },
+  {
+    "index": 25,
+    "key": "XY_Game_0000_0025",
+    "original": "アジト",
+    "translation": "アジト"
+  },
+  {
+    "index": 26,
+    "key": "XY_Game_0000_0026",
+    "original": "びじゅつかん",
+    "translation": "美術館"
+  },
+  {
+    "index": 27,
+    "key": "XY_Game_0000_0027",
+    "original": "スタジオ",
+    "translation": "スタジオ"
+  },
+  {
+    "index": 28,
+    "key": "XY_Game_0000_0028",
+    "original": "えき",
+    "translation": "駅"
+  },
+  {
+    "index": 29,
+    "key": "XY_Game_0000_0029",
+    "original": "たたかいのば",
+    "translation": "戦いの場"
+  },
+  {
+    "index": 30,
+    "key": "XY_Game_0000_0030",
+    "original": "びようしつ",
+    "translation": "美容室"
+  },
+  {
+    "index": 31,
+    "key": "XY_Game_0000_0031",
+    "original": "レストラン",
+    "translation": "レストラン"
+  },
+  {
+    "index": 32,
+    "key": "XY_Game_0000_0032",
+    "original": "こうきゅうレストラン",
+    "translation": "高級レストラン"
+  },
+  {
+    "index": 33,
+    "key": "XY_Game_0000_0033",
+    "original": "うみべのまち",
+    "translation": "海辺の街"
+  },
+  {
+    "index": 34,
+    "key": "XY_Game_0000_0034",
+    "original": "たかいたてもののなか",
+    "translation": "高い建物の中"
+  },
+  {
+    "index": 35,
+    "key": "XY_Game_0000_0035",
+    "original": "ふしぎなふんいきのまち",
+    "translation": "不思議な雰囲気の街"
+  },
+  {
+    "index": 36,
+    "key": "XY_Game_0000_0036",
+    "original": "かわぞいのまち",
+    "translation": "川沿いの街"
+  },
+  {
+    "index": 37,
+    "key": "XY_Game_0000_0037",
+    "original": "ゆきのふりつもるまち",
+    "translation": "雪の降り積もる街"
+  },
+  {
+    "index": 38,
+    "key": "XY_Game_0000_0038",
+    "original": "ポケモンリーグ",
+    "translation": "ポケモンリーグ"
+  },
+  {
+    "index": 39,
+    "key": "XY_Game_0000_0039",
+    "original": "きゅうでん",
+    "translation": "宮殿"
+  },
+  {
+    "index": 40,
+    "key": "XY_Game_0000_0040",
+    "original": "どうくつ",
+    "translation": "洞窟"
+  },
+  {
+    "index": 41,
+    "key": "XY_Game_0000_0041",
+    "original": "もり",
+    "translation": "森"
+  },
+  {
+    "index": 42,
+    "key": "XY_Game_0000_0042",
+    "original": "がいろじゅのつづくみち",
+    "translation": "街路樹の続く道"
+  },
+  {
+    "index": 43,
+    "key": "XY_Game_0000_0043",
+    "original": "かわぞいのみち",
+    "translation": "川沿いの道"
+  },
+  {
+    "index": 44,
+    "key": "XY_Game_0000_0044",
+    "original": "のどかなみち",
+    "translation": "のどかな道"
+  },
+  {
+    "index": 45,
+    "key": "XY_Game_0000_0045",
+    "original": "はなさくみち",
+    "translation": "花咲く道"
+  },
+  {
+    "index": 46,
+    "key": "XY_Game_0000_0046",
+    "original": "そだてや",
+    "translation": "育て屋"
+  },
+  {
+    "index": 47,
+    "key": "XY_Game_0000_0047",
+    "original": "けわしいやまみち",
+    "translation": "けわしい山道"
+  },
+  {
+    "index": 48,
+    "key": "XY_Game_0000_0048",
+    "original": "いしのたちならぶばしょ",
+    "translation": "石の立ち並ぶ場所"
+  },
+  {
+    "index": 49,
+    "key": "XY_Game_0000_0049",
+    "original": "うみのみえるみち",
+    "translation": "海のみえる道"
+  },
+  {
+    "index": 50,
+    "key": "XY_Game_0000_0050",
+    "original": "ぬかるんだみち",
+    "translation": "ぬかるんだ道"
+  },
+  {
+    "index": 51,
+    "key": "XY_Game_0000_0051",
+    "original": "すなのふきあれるみち",
+    "translation": "砂の吹き荒れる道"
+  },
+  {
+    "index": 52,
+    "key": "XY_Game_0000_0052",
+    "original": "おちばみち",
+    "translation": "落ち葉道"
+  },
+  {
+    "index": 53,
+    "key": "XY_Game_0000_0053",
+    "original": "ゆきみち",
+    "translation": "雪道"
+  },
+  {
+    "index": 54,
+    "key": "XY_Game_0000_0054",
+    "original": "こうじょう",
+    "translation": "工場"
+  },
+  {
+    "index": 55,
+    "key": "XY_Game_0000_0055",
+    "original": "チャンピオンロード",
+    "translation": "チャンピオンロード"
+  },
+  {
+    "index": 56,
+    "key": "XY_Game_0000_0056",
+    "original": "ゆきやま",
+    "translation": "雪山"
+  },
+  {
+    "index": 57,
+    "key": "XY_Game_0000_0057",
+    "original": "はつでんしょ",
+    "translation": "発電所"
+  },
+  {
+    "index": 58,
+    "key": "XY_Game_0000_0058",
+    "original": "はたけ",
+    "translation": "畑"
+  },
+  {
+    "index": 59,
+    "key": "XY_Game_0000_0059",
+    "original": "はいきょ",
+    "translation": "廃虚"
+  },
+  {
+    "index": 60,
+    "key": "XY_Game_0000_0060",
+    "original": "すいどう",
+    "translation": "水道"
+  },
+  {
+    "index": 61,
+    "key": "XY_Game_0000_0061",
+    "original": "サファリ",
+    "translation": "サファリ"
+  }
+]

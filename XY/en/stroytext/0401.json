@@ -1,0 +1,146 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Story_0401_0000",
+    "original": "もんだい！",
+    "translation": "Quiz time!"
+  },
+  {
+    "index": 1,
+    "key": "XY_Story_0401_0001",
+    "original": "ポケモン　ビビヨンは\nなんばんめ　でしょーか！？\\c\n１ばんめ　２ばんめ　３ばんめ",
+    "translation": "Which one is Vivillon?\nIs it No. 1, is it No. 2, or is it No. 3?"
+  },
+  {
+    "index": 2,
+    "key": "XY_Story_0401_0002",
+    "original": "では　こたえと　おもう　ばんごうの\nトレーナーに　はなしかけてね！",
+    "translation": "Go talk to the Trainer who’s the\nsame number as the right answer!"
+  },
+  {
+    "index": 3,
+    "key": "XY_Story_0401_0003",
+    "original": "ぶぶー！\\c\nざんねん！\nふせいかい　です\\c\nほかの　トレーナーさんと\nたたかって　くださいね！",
+    "translation": "Buzz! Too bad, so sad!\nThat was obviously the wrong answer!\\c\nI guess you’ll have to fight another Trainer."
+  },
+  {
+    "index": 4,
+    "key": "XY_Story_0401_0004",
+    "original": "せいかーい！\nあなた　すごいよ！！",
+    "translation": "Ding-ding-ding! You’re correct!\nWell, aren’t you a clever one!"
+  },
+  {
+    "index": 5,
+    "key": "XY_Story_0401_0005",
+    "original": "かいとうせきに\nたってくださーい！",
+    "translation": "Please stand in the answering area!"
+  },
+  {
+    "index": 6,
+    "key": "XY_Story_0401_0006",
+    "original": "それでは\nエレベータへ　どうぞです！",
+    "translation": "Then step into the elevator!"
+  },
+  {
+    "index": 7,
+    "key": "XY_Story_0401_0007",
+    "original": "もういちど　もんだいを　きくなら\nしろい　パネルに　のってください",
+    "translation": "If you want to hear the question\nagain, step on the small panel!"
+  },
+  {
+    "index": 8,
+    "key": "XY_Story_0401_0008",
+    "original": "１ばんめ　なの？",
+    "translation": "No. 1? Really?"
+  },
+  {
+    "index": 9,
+    "key": "XY_Story_0401_0009",
+    "original": "１ばんめ　かな？\n１ばんめ　じゃないかな？",
+    "translation": "Is it really No. 1?\nOr is it not No. 1?"
+  },
+  {
+    "index": 10,
+    "key": "XY_Story_0401_0010",
+    "original": "ゆっくり　かんがえてください",
+    "translation": "Take your time, then."
+  },
+  {
+    "index": 11,
+    "key": "XY_Story_0401_0011",
+    "original": "１ばんめの　ポケモンは\nバタフリーだと　おもうのよね",
+    "translation": "I think that No. 1 is\nreally Butterfree, you know."
+  },
+  {
+    "index": 12,
+    "key": "XY_Story_0401_0012",
+    "original": "へえ　あなた\n２ばんめ　を　えらぶのね？",
+    "translation": "Wow, you’re seriously\ngoing to pick No. 2?"
+  },
+  {
+    "index": 13,
+    "key": "XY_Story_0401_0013",
+    "original": "では　あっているか\nたしかめましょうか！",
+    "translation": "Then let’s see if\nyou were right!"
+  },
+  {
+    "index": 14,
+    "key": "XY_Story_0401_0014",
+    "original": "うん！　あたしも\nこの　クイズ　なやむもん",
+    "translation": "Yeah. I’m not too sure\nabout this one, either."
+  },
+  {
+    "index": 15,
+    "key": "XY_Story_0401_0015",
+    "original": "そういえば　ここの　クイズ\nだれが　もんだい　つくってるの？",
+    "translation": "Who do you think even\nwrote these questions?"
+  },
+  {
+    "index": 16,
+    "key": "XY_Story_0401_0016",
+    "original": "３ばんめ　で　いいの？",
+    "translation": "You sure you want No. 3?"
+  },
+  {
+    "index": 17,
+    "key": "XY_Story_0401_0017",
+    "original": "こたえあわせの　まえに　しょうぶ！\nじんせいは　きびしいのよ！",
+    "translation": "We’ll have to battle before you find\nout who’s right! Life is harsh like that!"
+  },
+  {
+    "index": 18,
+    "key": "XY_Story_0401_0018",
+    "original": "なやんじゃってねー！",
+    "translation": "Don’t second-guess yourself!"
+  },
+  {
+    "index": 19,
+    "key": "XY_Story_0401_0019",
+    "original": "ああ　なんてこと！\nじんせいって　きびしいのね",
+    "translation": "Ahhh, what a blow!\nLife is harsh like that!"
+  },
+  {
+    "index": 20,
+    "key": "XY_Story_0401_0020",
+    "original": "なんかいに　いきますか？",
+    "translation": "Which floor would you like to go to?"
+  },
+  {
+    "index": 21,
+    "key": "XY_Story_0401_0021",
+    "original": "１Ｆ",
+    "translation": "1F"
+  },
+  {
+    "index": 22,
+    "key": "XY_Story_0401_0022",
+    "original": "４Ｆ",
+    "translation": "4F"
+  },
+  {
+    "index": 23,
+    "key": "XY_Story_0401_0023",
+    "original": "やめる",
+    "translation": "Cancel"
+  }
+]

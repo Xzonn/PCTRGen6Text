@@ -1,0 +1,250 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Game_0052_0000",
+    "original": "ひみつきちを　さがす",
+    "translation": "ひみつきちを探す"
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Game_0052_0001",
+    "original": "ひみつきちを　おしえる",
+    "translation": "ひみつきちを教える"
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Game_0052_0002",
+    "original": "みんなへの　ひとこと",
+    "translation": "みんなへの一言"
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Game_0052_0003",
+    "original": "SDカードに　ほぞん",
+    "translation": "SDカードに保存"
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Game_0052_0004",
+    "original": "ひみつきちの　QRコードを\nよみこむ　ことができます\\c\nQRコードを　よみこむと　ほかのひとが\nつくった　ひみつきちの　レイアウトや\\r\nにゅうりょくした　フリーワードを\\r\nうけとることに　なりますが\\r\nよろしい　ですか？",
+    "translation": "ひみつきちの　QRコードを\n読み込む　ことができます\\c\nQRコードを　読み込むと　他の人が\nつくった　ひみつきちの　レイアウトや\\r\n入力した　フリーワードを\\r\n受け取ることに　なりますが\\r\nよろしい　ですか？"
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Game_0052_0005",
+    "original": "じぶんの　ひみつきちの　QRコードを\nさくせい　できます\\c\nQRコードには　じぶんの　ひみつきちの\nレイアウトや　にゅうりょくした\\r\nフリーワードが　ふくまれます\\c\nさくせいした　QRコードは\nニンテンドー3DS　ほんたいの\\r\nSDカードに　ほぞん　できます",
+    "translation": "自分の　ひみつきちの　QRコードを\n作成できます\\c\nQRコードには　自分の　ひみつきちの\nレイアウトや　入力した\\r\nフリーワードが　含まれます\\c\n作成した　QRコードは\nニンテンドー3DS　本体の\\r\nSDカードに　保存できます"
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Game_0052_0006",
+    "original": "カメラを　きどう　します",
+    "translation": "カメラを　起動します"
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Game_0052_0007",
+    "original": "うえがめんの　みどりいろの　しかくに\nQRコードを　あわせて\nAボタンを　おしてください",
+    "translation": "上画面の　緑色の　四角に\nQRコードを　合わせて\nAボタンを　押してください"
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Game_0052_0008",
+    "original": "データを　よみこんで　います……",
+    "translation": "データを　読み込んで　います……"
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Game_0052_0009",
+    "original": "データを　よみとりました",
+    "translation": "データを　読み取りました"
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Game_0052_0010",
+    "original": "データを　ただしく\nよみとれ　ませんでした",
+    "translation": "データを　正しく\n読み取れませんでした"
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Game_0052_0011",
+    "original": "おきにいりの　[VAR 0100(0000)]　さんの\nひみつきちと　おなじ　ばしょ　のため\\c\nデータを　よみこむことが\nできませんでした",
+    "translation": "おきにいりの　[VAR 0100(0000)]　さんの\nひみつきちと　同じ場所のため\\c\nデータを　読み込むことが\nできませんでした"
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Game_0052_0012",
+    "original": "おきにいりの　とうろく　けんすうが\nいっぱいの　ため\\r\nデータを　よみこむことが　できません\\c\nおきにいりを　かいじょして\nとうろく　けんすうを\\r\nへらして　ください",
+    "translation": "おきにいりの　登録件数が\nいっぱいの　ため\\r\nデータを　読み込むことが　できません\\c\nおきにいりを　解除して　登録件数を\n減らして　ください"
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Game_0052_0013",
+    "original": "じぶんの　ひみつきちの　QRコードは\nよみこむことが　できません",
+    "translation": "自分の　ひみつきちの　QRコードは\n読み込むことが　できません"
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Game_0052_0014",
+    "original": "QRコードを　さくせい　しています……",
+    "translation": "QRコードを　作成しています……"
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Game_0052_0015",
+    "original": "QRコードが　かんせい　しました",
+    "translation": "QRコードが　完成しました"
+  },
+  {
+    "index": 16,
+    "key": "ORAS_Game_0052_0016",
+    "original": "QRコードが　ただしく\nつくれませんでした\\c\nもういちど　やりなおして　ください",
+    "translation": "QRコードが　正しく\n作れませんでした\\c\nもう一度　やり直して　ください"
+  },
+  {
+    "index": 17,
+    "key": "ORAS_Game_0052_0017",
+    "original": "SDカードに　ほぞん　しています……",
+    "translation": "SDカードに　保存しています……"
+  },
+  {
+    "index": 18,
+    "key": "ORAS_Game_0052_0018",
+    "original": "SDカードに　ほぞん　しました",
+    "translation": "SDカードに　保存しました"
+  },
+  {
+    "index": 19,
+    "key": "ORAS_Game_0052_0019",
+    "original": "SDカードが　いっぱいで\nほぞん　できませんでした",
+    "translation": "SDカードが　いっぱいで\n保存　できませんでした"
+  },
+  {
+    "index": 20,
+    "key": "ORAS_Game_0052_0020",
+    "trash": true
+  },
+  {
+    "index": 21,
+    "key": "ORAS_Game_0052_0021",
+    "original": "ポケットモンスター\nオメガルビー",
+    "translation": "ポケットモンスター\nオメガルビー"
+  },
+  {
+    "index": 22,
+    "key": "ORAS_Game_0052_0022",
+    "original": "ポケットモンスター\nアルファサファイア",
+    "translation": "ポケットモンスター\nアルファサファイア"
+  },
+  {
+    "index": 23,
+    "key": "ORAS_Game_0052_0023",
+    "original": "[VAR 0100(0001)]",
+    "translation": "[VAR 0100(0001)]",
+    "trash": true
+  },
+  {
+    "index": 24,
+    "key": "ORAS_Game_0052_0024",
+    "original": "[VAR 0205(0002,0000)]",
+    "translation": "[VAR 0205(0002,0000)]",
+    "trash": true
+  },
+  {
+    "index": 25,
+    "key": "ORAS_Game_0052_0025",
+    "original": "[VAR 0100(0003)]　きち",
+    "translation": "[VAR 0100(0003)]　きち"
+  },
+  {
+    "index": 26,
+    "key": "ORAS_Game_0052_0026",
+    "original": "わたしの　きちに　あそびにきて！",
+    "translation": "わたしの　きちに　あそびにきて！"
+  },
+  {
+    "index": 27,
+    "key": "ORAS_Game_0052_0027",
+    "original": "[VAR 01AB(0004)]",
+    "translation": "[VAR 01AB(0004)]",
+    "trash": true
+  },
+  {
+    "index": 28,
+    "key": "ORAS_Game_0052_0028",
+    "original": "QRコードを　よみこむ",
+    "translation": "QRコードを　読み込む"
+  },
+  {
+    "index": 29,
+    "key": "ORAS_Game_0052_0029",
+    "original": "QRコードの　よみこみに\nしっぱいしました\nもういちど　やりなおして　ください",
+    "translation": "QRコードの　読み込みに\n失敗しました\nもう一度　やり直して　ください"
+  },
+  {
+    "index": 30,
+    "key": "ORAS_Game_0052_0030",
+    "original": "なにを　しますか？",
+    "translation": "なにを　しますか？"
+  },
+  {
+    "index": 31,
+    "key": "ORAS_Game_0052_0031",
+    "original": "みんなへの　ひとことを　きめて\nQRコードを　ほぞん　しよう！",
+    "translation": "みんなへの　一言を　決めて\nQRコードを　保存しよう！"
+  },
+  {
+    "index": 32,
+    "key": "ORAS_Game_0052_0032",
+    "original": "[VAR 01AA(0000)]　きち",
+    "translation": "[VAR 01AA(0000)]　きち"
+  },
+  {
+    "index": 33,
+    "key": "ORAS_Game_0052_0033",
+    "original": "QRコードの　ひみつきちは　じどうで\nおきにいりに　とうろく　されます\\c\nおきにいりの　とうろく　けんすうが\nいっぱいの　ばあい\\c\nQRコードを　よみこむことが\nできませんので　ごちゅういください",
+    "translation": "QRコードの　ひみつきちは　自動で\nおきにいりに　登録されます\\c\nおきにいりの　登録件数が\nいっぱいの　場合\\c\nQRコードを　読み込むことが\nできませんので　ご注意ください"
+  },
+  {
+    "index": 34,
+    "key": "ORAS_Game_0052_0034",
+    "original": "ひみつのなかま\n[VAR 0100(0000)]　さんの\\r\nひみつきちと　おなじ　ばしょ　のため\\r\nデータを　よみこむことが\\r\nできませんでした",
+    "translation": "ひみつのなかま\n[VAR 0100(0000)]　さんの\\r\nひみつきちと　同じ場所のため\\r\nデータを　読み込むことが\\r\nできませんでした"
+  },
+  {
+    "index": 35,
+    "key": "ORAS_Game_0052_0035",
+    "original": "じぶんの　ひみつきちと\nおなじ　ばしょ　のため\\r\nデータを　よみこむ　ことが\\r\nできませんでした",
+    "translation": "自分の　ひみつきちと\n同じ場所のため\\r\nデータを　読みこむ　ことが\\r\nできませんでした"
+  },
+  {
+    "index": 36,
+    "key": "ORAS_Game_0052_0036",
+    "original": "はい",
+    "translation": "はい"
+  },
+  {
+    "index": 37,
+    "key": "ORAS_Game_0052_0037",
+    "original": "いいえ",
+    "translation": "いいえ"
+  },
+  {
+    "index": 38,
+    "key": "ORAS_Game_0052_0038",
+    "original": "ニンテンドー3DSカメラの　しゃしんが\nいっぱいで　ほぞん　できませんでした",
+    "translation": "ニンテンドー3DSカメラの　写真が\nいっぱいで　保存できませんでした"
+  },
+  {
+    "index": 39,
+    "key": "ORAS_Game_0052_0039",
+    "original": "QRコードを　ほぞん　できませんでした",
+    "translation": "QRコードを　保存できませんでした"
+  },
+  {
+    "index": 40,
+    "key": "ORAS_Game_0052_0040",
+    "original": "ひみつきちの　けんすうが　いっぱいで\nデータを　よみこむことが　できません\\c\nひみつきちを　さくじょして\nけんすうを　へらして　ください",
+    "translation": "ひみつきちの　けんすうが　いっぱいで\nデータを　よみこむことが　できません\\c\nひみつきちを　さくじょして\nけんすうを　へらして　ください"
+  }
+]

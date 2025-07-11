@@ -1,0 +1,262 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Story_0249_0000",
+    "original": "きみ　その　[VAR 0101(0000)]と\nとても　なかが　よさそうね\\c\nそうだ！　いま　わたし\nテレビの　しゅざいで\\c\nいろんな　ポケモンの　はなしを\nきいて　まわってるんだけど\\c\nよかったら　きみの　[VAR 0101(0000)]の\nはなしを　きかせて　くれないかな？",
+    "translation": "Hi. You seem to be very close\nto your [VAR 0101(0000)].\\c\nDo you know what?\nI’m a TV reporter.\\c\nI travel around interviewing people\nabout Pokémon.\\c\nI’m wondering if you’d be willing to tell\nme a little about your [VAR 0101(0000)]?"
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Story_0249_0001",
+    "original": "わあ！\nありがとう！\\c\nじゃあ　[VAR 0101(0000)]の　はなし\nなんでも　いいので　きかせてよ！",
+    "translation": "Wow, thank you!\\c\nOK, then, please tell me anything\nyou like about your [VAR 0101(0000)]."
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Story_0249_0002",
+    "original": "へー……\nおもしろい　はなし　だね！\\c\nきみは　ほんとうに　[VAR 0101(0000)]と\nなかが　いいんだね\\c\nうーん　なんか　このはなしで\nいい　ばんぐみが　できそうな　よかん！\\c\nきっと　おもしろい　ばんぐみに\nするから　たのしみに　まっててね\\c\nじゃあ　ありがとうね\nバイバイ！",
+    "translation": "Wow...\nThat’s an interesting account.\\c\nYou really are tight with [VAR 0101(0000)],\naren’t you?\\c\nI get the feeling that your account\nwill make a great BuzzNav story.\\c\nI promise I’ll turn this into\nan entertaining show!\\r\nKeep your eye out for it.\\c\nOK, that’s all.\nBye-bye!"
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Story_0249_0003",
+    "original": "そっか……\\c\nじゃあ　また　ポケモンの　ことを\nはなしたく　なったら　いつでも　きてね",
+    "translation": "Oh, OK...\\c\nWell, if you get the urge to tell me\nabout Pokémon, I’ll be here!"
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Story_0249_0004",
+    "original": "ここに　いると　いろんな　ポケモンの\nはなしが　きけるから　おもしろいわ",
+    "translation": "I enjoy this job—you get to learn so\nmuch about Pokémon by doing\\r\ninterviews."
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Story_0249_0005",
+    "original": "わあ！\\c\nきみ　その　[VAR 0101(0000)]を　とても\nだいじに　している　みたいね！\\c\n[VAR 010C(0001)]　って　いうんだ……\\c\nそうだ！\\c\nいま　わたし　テレビの　しゅざいで\nポケモンの　アンケートを　してるんだけど\\c\nすこしだけ　しつもんに\nこたえて　くれないかな？",
+    "translation": "Wow!\\c\nIt’s plain to see that you lavish\nyour love on your [VAR 0101(0000)].\\c\nOK, it’s named [VAR 010C(0001)].\\c\nMay I ask you a favor?\\c\nI’m a TV reporter, and I’m\nrunning a survey on Pokémon.\\c\nWould you be willing to answer\na simple question for me?"
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Story_0249_0006",
+    "original": "ありがとう！\\c\nじゃあ　きくね\nずばり　ひとことで　こたえて！",
+    "translation": "Great! Thank you!\\c\nOK, here goes.\nI just need a quick answer, OK?"
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Story_0249_0007",
+    "original": "きみが　[VAR 0101(0000)]と\nであったときって\\c\nなにか　かんじた？\nどう　おもったか　おしえて！",
+    "translation": "When you first met [VAR 0101(0000)], what\ndid you feel?\\c\nHow would you describe your feelings\nat the time?"
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Story_0249_0008",
+    "original": "きみの　かわいがってる　[VAR 0101(0000)]！\\c\nもし　なにか　すきなものに　たとえると\nすれば　なんだと　おもう？",
+    "translation": "Your [VAR 0101(0000)] is lovingly cared for.\\c\nIf you were to compare it to something\nyou like, what would it be?"
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Story_0249_0009",
+    "original": "きみの　かわいがってる　[VAR 0101(0000)]！\\c\nきみは　[VAR 0101(0000)]の　どこに\nひかれたの？",
+    "translation": "This question also relates to your\nbeloved [VAR 0101(0000)].\\c\nWhat was it about [VAR 0101(0000)] that\nattracted you?"
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Story_0249_0010",
+    "trash": true
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Story_0249_0011",
+    "original": "なるほどー！\\c\nふむふむ……\\c\nあ！\nきょうりょく　ありがとうね！\\c\nいろいろ　はなしが　きけて\nおもしろ　かったよ\\c\nこのはなし　もしかしたら　テレビナビで\nながすかも　しれないから　きたい　しててね\\c\nじゃあね\nバイバイ！",
+    "translation": "I see!\\c\nHmm.\\c\nOK!\nThanks for helping me out.\\c\nChatting with you was fun\nand enlightening.\\c\nCould be our interview will air\non BuzzNav. Tune in and check!\\c\nOK, that’s all.\nBye-bye!"
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Story_0249_0012",
+    "original": "そっか……\\c\nじゃあ　ポケモンの　ことを\nはなしたく　なったら　いつでも　きてね",
+    "translation": "Oh, OK.\\c\nWell, if you get the urge to tell me\nabout Pokémon, I’ll be here!"
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Story_0249_0013",
+    "original": "ここに　いると　いろんな　ポケモンの\nはなしが　きけるから　おもしろいわ",
+    "translation": "I enjoy this job—you get to learn so\nmuch about Pokémon by doing\\r\ninterviews."
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Story_0249_0014",
+    "original": "おや？\nあなたも　ポケモンのことが　おすきで？\\c\nわたくし　テレビきょくの　もので\nさいきん　おきた\\r\nトレーナーと　ポケモンの　できごとを\\r\nきいて　まわって　いるのです\\c\nもし　よければ　なにか\nはなしを　きかせて　くれませんかね？",
+    "translation": "Oh?\nDo you perhaps like Pokémon?\\c\nI’m on assignment with the TV network.\\c\nI’m gathering current stories on\nPokémon and Trainers.\\c\nIf you don’t mind, could you tell me\nsomething about yourself?"
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Story_0249_0015",
+    "original": "さいきん　おきた\nトレーナーと　ポケモンの　できごとを\\r\nきいて　まわって　いるのですが\\c\nもし　よければ　なにか\nはなしを　きかせて　くれませんかね？",
+    "translation": "I’m gathering current stories on\nPokémon and Trainers.\\c\nIf you don’t mind, could you tell me\nsomething about yourself?"
+  },
+  {
+    "index": 16,
+    "key": "ORAS_Story_0249_0016",
+    "original": "おお　きかせて　くれますか！\nありがとう　ございます\\c\nでは　さいきん　おきたこと　なら\nなんでも　よいので\\r\nはなしを　きかせて　ください！",
+    "translation": "Oh, you will?\nThank you!\\c\nThen, please, tell me anything of\ninterest that you experienced recently\\r\ninvolving Pokémon."
+  },
+  {
+    "index": 17,
+    "key": "ORAS_Story_0249_0017",
+    "original": "そうですか……\\c\nでは　また　なにか　おもしろい　はなしが\nあったら　きかせて　くださいね",
+    "translation": "Oh, I see.\\c\nWell, if you do have an interesting\nstory to tell, please let me know."
+  },
+  {
+    "index": 18,
+    "key": "ORAS_Story_0249_0018",
+    "original": "……おお\nなんて　いいはなしだ！\\c\nこのはなし　つかわせて　いただきます！\\c\nいつか　テレビナビで\nほうそう　するかも　しれないので\\r\nたのしみに　まっていて　くださいね",
+    "translation": "What an uplifting story!\\c\nI’ll definitely get your story on BuzzNav,\nso please look forward to it when it airs!"
+  },
+  {
+    "index": 19,
+    "key": "ORAS_Story_0249_0019",
+    "original": "うーん\nいい　テレビばんぐみが　できそうだ！\\c\nいそいで　まとめないと！",
+    "translation": "Hmm.\nI have a good story for a BuzzNav program.\\c\nI’d better write it up in a hurry!"
+  },
+  {
+    "index": 20,
+    "key": "ORAS_Story_0249_0020",
+    "original": "おっ　こんなところに\nつよそうな　トレーナー　はっけん！\\c\nよーし　カメラを　まわして\nインタビュー　かいしよ！",
+    "translation": "Oh! We’ve just spotted a tough-looking\nTrainer—here of all places!\\c\nOK, roll camera!\nLet’s get this interview."
+  },
+  {
+    "index": 21,
+    "key": "ORAS_Story_0249_0021",
+    "original": "あ！　あなたは\nこのあいだの　[VAR 0100(0000)]さん！\\c\nよーし　どのくらい　つよく　なったか\nさっそく　インタビュー　かいしよ！",
+    "translation": "Oh! You’re [VAR 0100(0000)]! Hi!\nDo you remember us from last time?\\c\nCan you show us how much stronger\nyou’ve become? OK, cue interview!"
+  },
+  {
+    "index": 22,
+    "key": "ORAS_Story_0249_0022",
+    "original": "ポケモンを　いっぱい　つれてる\nつよい　トレーナーって　いない　かしら？",
+    "translation": "Is there a strong Trainer anywhere?\nOne with a lot of Pokémon?"
+  },
+  {
+    "index": 23,
+    "key": "ORAS_Story_0249_0023",
+    "trash": true
+  },
+  {
+    "index": 24,
+    "key": "ORAS_Story_0249_0024",
+    "original": "すごい！　すごい！\nあなた　いったい　なにもの！？\\c\nさすが　わたしたちが\nめを　つけただけ　あるわ！\\c\n……あっ　じつは　わたしたち\nいろんな　ばしょの　いろんな　トレーナーを\\r\nインタビューして　まわっているのよ\\c\nだから　すこしだけ\nインタビュー　させて　もらえないかな？",
+    "translation": "Awesome! Awesome!\nWho are you?!\\c\nI knew we were onto something wild\nwhen we spotted you!\\c\nOh, please let me explain.\nWe travel around everywhere,\\r\ninterviewing all sorts of Trainers.\\c\nCare to give us a bit of your time\nfor an interview?"
+  },
+  {
+    "index": 25,
+    "key": "ORAS_Story_0249_0025",
+    "original": "「[VAR 01A9(0001)]！」\\c\nおぼえてる？　まえに　たたかった　とき\nあなたが　いった　きめゼリフよ\\c\nわたしたち　ちゃーんと\nおぼえてるん　だからね！",
+    "translation": "“[VAR 01A9(0001)]!”\\c\nDo you remember? That’s the quote you\ngave us as the battle clincher last time.\\c\nI never, ever forget stuff like that!"
+  },
+  {
+    "index": 26,
+    "key": "ORAS_Story_0249_0026",
+    "trash": true
+  },
+  {
+    "index": 27,
+    "key": "ORAS_Story_0249_0027",
+    "trash": true
+  },
+  {
+    "index": 28,
+    "key": "ORAS_Story_0249_0028",
+    "trash": true
+  },
+  {
+    "index": 29,
+    "key": "ORAS_Story_0249_0029",
+    "trash": true
+  },
+  {
+    "index": 30,
+    "key": "ORAS_Story_0249_0030",
+    "original": "ところで　どう？\nまた　インタビュー　うけてみる？",
+    "translation": "Anyway, what do you think?\nDo you want to be interviewed again?"
+  },
+  {
+    "index": 31,
+    "key": "ORAS_Story_0249_0031",
+    "original": "ほんと！？\nありがとう！\\c\nじゃあ　たたかいの　あとの\nかんそうを　ビシッと　ひとことで\\r\nどうぞ！",
+    "translation": "You will?\nThank you!\\c\nOK, I need you to describe your\nfeelings about our battle, but it\\r\nhas to be short and sweet. Go!"
+  },
+  {
+    "index": 32,
+    "key": "ORAS_Story_0249_0032",
+    "original": "んー！\nさいこうの　きめゼリフね\\c\nなんか　いい　テレビばんぐみが\nできそうな　よかん！\\c\nもしかしたら　このことを　テレビナビで\nほうそうするかも　しれないから\\r\nテレビナビの　チェックを　わすれないでね！\\c\nそれじゃあ\nまた　どこかで！",
+    "translation": "Mmm, yeah!\nThat’s the perfect clincher!\\c\nI get the feeling that this will make\na great TV show.\\c\nThere’s a chance that they’ll air this\non BuzzNav, so make sure to look for us!\\c\nOkay!\nWe’ll be seeing you!"
+  },
+  {
+    "index": 33,
+    "key": "ORAS_Story_0249_0033",
+    "original": "そう……\\c\nでも　これからも　がんばってね！\nあなたのこと　ちゅうもく　してるわ！",
+    "translation": "Oh...\nOK, but don’t give up!\\c\nWe’ll be keeping an eye out for you!"
+  },
+  {
+    "index": 34,
+    "key": "ORAS_Story_0249_0034",
+    "original": "あなたの　こと\nちゅうもく　してるわ！",
+    "translation": "We’ll be keeping an eye out for you!"
+  },
+  {
+    "index": 35,
+    "key": "ORAS_Story_0249_0035",
+    "original": "やっぱり　インタビュー　おねがい\nできないかしら？",
+    "translation": "Well, could we trouble you\nfor an interview, after all?"
+  },
+  {
+    "index": 36,
+    "key": "ORAS_Story_0249_0036",
+    "trash": true
+  },
+  {
+    "index": 37,
+    "key": "ORAS_Story_0249_0037",
+    "trash": true
+  },
+  {
+    "index": 38,
+    "key": "ORAS_Story_0249_0038",
+    "original": "おっ　こんなところに\nつよそうな　トレーナー　はっけん！\\r\nさっそく　ろくが　かいしだ！",
+    "translation": "Hey, lookee here! A tough-looking\nTrainer here, of all places!\\r\nCamera’s rolling!"
+  },
+  {
+    "index": 39,
+    "key": "ORAS_Story_0249_0039",
+    "original": "きみは　このあいだの！\\c\nよーし　この　たたかいを\nすべて　カメラに　おさめてやる",
+    "translation": "Hey, lookee here!\nI remember you!\\c\nI’ll get this battle down on\nthis here camera!"
+  },
+  {
+    "index": 40,
+    "key": "ORAS_Story_0249_0040",
+    "original": "きみは　１ぴきしか　ポケモンを\nもって　ないのかい？\\c\nポケモンが　いっぱい　いたほうが\nいい　えいぞうに　なるんだが……",
+    "translation": "Do you only have the one Pokémon,\nand that’s it?\\c\nIf you had more Pokémon, it’d make for\nbetter footage."
+  },
+  {
+    "index": 41,
+    "key": "ORAS_Story_0249_0041",
+    "trash": true
+  },
+  {
+    "index": 42,
+    "key": "ORAS_Story_0249_0042",
+    "original": "さすがだな！\nいい　えいぞうを　とることが　できたよ！\\c\nところで　よかったら　マリの\nインタビューを　うけて　やってくれよ",
+    "translation": "You’re a natural!\nGot me some prime footage right here!\\c\nBy the way, if it’s all right, let Gabby interview you."
+  },
+  {
+    "index": 43,
+    "key": "ORAS_Story_0249_0043",
+    "original": "さすがだな！\nいい　えいぞうを　とることが　できたよ！",
+    "translation": "You’re a natural!\nGot me some prime footage right here!"
+  },
+  {
+    "index": 44,
+    "key": "ORAS_Story_0249_0044",
+    "trash": true
+  }
+]

@@ -1,0 +1,489 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Game_0077_0000",
+    "original": "クラボ",
+    "translation": "樱子果"
+  },
+  {
+    "index": 1,
+    "key": "XY_Game_0077_0001",
+    "original": "カゴ",
+    "translation": "零余果"
+  },
+  {
+    "index": 2,
+    "key": "XY_Game_0077_0002",
+    "original": "モモン",
+    "translation": "桃桃果"
+  },
+  {
+    "index": 3,
+    "key": "XY_Game_0077_0003",
+    "original": "チーゴ",
+    "translation": "莓莓果"
+  },
+  {
+    "index": 4,
+    "key": "XY_Game_0077_0004",
+    "original": "ナナシ",
+    "translation": "利木果"
+  },
+  {
+    "index": 5,
+    "key": "XY_Game_0077_0005",
+    "original": "ヒメリ",
+    "translation": "苹野果"
+  },
+  {
+    "index": 6,
+    "key": "XY_Game_0077_0006",
+    "original": "オレン",
+    "translation": "橙橙果"
+  },
+  {
+    "index": 7,
+    "key": "XY_Game_0077_0007",
+    "original": "キー",
+    "translation": "柿仔果"
+  },
+  {
+    "index": 8,
+    "key": "XY_Game_0077_0008",
+    "original": "ラム",
+    "translation": "木子果"
+  },
+  {
+    "index": 9,
+    "key": "XY_Game_0077_0009",
+    "original": "オボン",
+    "translation": "文柚果"
+  },
+  {
+    "index": 10,
+    "key": "XY_Game_0077_0010",
+    "original": "フィラ",
+    "translation": "勿花果"
+  },
+  {
+    "index": 11,
+    "key": "XY_Game_0077_0011",
+    "original": "ウイ",
+    "translation": "异奇果"
+  },
+  {
+    "index": 12,
+    "key": "XY_Game_0077_0012",
+    "original": "マゴ",
+    "translation": "芒芒果"
+  },
+  {
+    "index": 13,
+    "key": "XY_Game_0077_0013",
+    "original": "バンジ",
+    "translation": "乐芭果"
+  },
+  {
+    "index": 14,
+    "key": "XY_Game_0077_0014",
+    "original": "イア",
+    "translation": "芭亚果"
+  },
+  {
+    "index": 15,
+    "key": "XY_Game_0077_0015",
+    "original": "ズリ",
+    "translation": "蔓莓果"
+  },
+  {
+    "index": 16,
+    "key": "XY_Game_0077_0016",
+    "original": "ブリー",
+    "translation": "墨莓果"
+  },
+  {
+    "index": 17,
+    "key": "XY_Game_0077_0017",
+    "original": "ナナ",
+    "translation": "蕉香果"
+  },
+  {
+    "index": 18,
+    "key": "XY_Game_0077_0018",
+    "original": "セシナ",
+    "translation": "西梨果"
+  },
+  {
+    "index": 19,
+    "key": "XY_Game_0077_0019",
+    "original": "パイル",
+    "translation": "凰梨果"
+  },
+  {
+    "index": 20,
+    "key": "XY_Game_0077_0020",
+    "original": "ザロク",
+    "translation": "榴石果"
+  },
+  {
+    "index": 21,
+    "key": "XY_Game_0077_0021",
+    "original": "ネコブ",
+    "translation": "藻根果"
+  },
+  {
+    "index": 22,
+    "key": "XY_Game_0077_0022",
+    "original": "タポル",
+    "translation": "比巴果"
+  },
+  {
+    "index": 23,
+    "key": "XY_Game_0077_0023",
+    "original": "ロメ",
+    "translation": "哈密果"
+  },
+  {
+    "index": 24,
+    "key": "XY_Game_0077_0024",
+    "original": "ウブ",
+    "translation": "萄葡果"
+  },
+  {
+    "index": 25,
+    "key": "XY_Game_0077_0025",
+    "original": "マトマ",
+    "translation": "茄番果"
+  },
+  {
+    "index": 26,
+    "key": "XY_Game_0077_0026",
+    "original": "モコシ",
+    "translation": "玉黍果"
+  },
+  {
+    "index": 27,
+    "key": "XY_Game_0077_0027",
+    "original": "ゴス",
+    "translation": "岳竹果"
+  },
+  {
+    "index": 28,
+    "key": "XY_Game_0077_0028",
+    "original": "ラブタ",
+    "translation": "茸丹果"
+  },
+  {
+    "index": 29,
+    "key": "XY_Game_0077_0029",
+    "original": "ノメル",
+    "translation": "檬柠果"
+  },
+  {
+    "index": 30,
+    "key": "XY_Game_0077_0030",
+    "original": "ノワキ",
+    "translation": "刺角果"
+  },
+  {
+    "index": 31,
+    "key": "XY_Game_0077_0031",
+    "original": "シーヤ",
+    "translation": "椰木果"
+  },
+  {
+    "index": 32,
+    "key": "XY_Game_0077_0032",
+    "original": "カイス",
+    "translation": "瓜西果"
+  },
+  {
+    "index": 33,
+    "key": "XY_Game_0077_0033",
+    "original": "ドリ",
+    "translation": "金枕果"
+  },
+  {
+    "index": 34,
+    "key": "XY_Game_0077_0034",
+    "original": "ベリブ",
+    "translation": "靛莓果"
+  },
+  {
+    "index": 35,
+    "key": "XY_Game_0077_0035",
+    "original": "オッカ",
+    "translation": "巧可果"
+  },
+  {
+    "index": 36,
+    "key": "XY_Game_0077_0036",
+    "original": "イトケ",
+    "translation": "千香果"
+  },
+  {
+    "index": 37,
+    "key": "XY_Game_0077_0037",
+    "original": "ソクノ",
+    "translation": "烛木果"
+  },
+  {
+    "index": 38,
+    "key": "XY_Game_0077_0038",
+    "original": "リンド",
+    "translation": "罗子果"
+  },
+  {
+    "index": 39,
+    "key": "XY_Game_0077_0039",
+    "original": "ヤチェ",
+    "translation": "番荔果"
+  },
+  {
+    "index": 40,
+    "key": "XY_Game_0077_0040",
+    "original": "ヨプ",
+    "translation": "莲蒲果"
+  },
+  {
+    "index": 41,
+    "key": "XY_Game_0077_0041",
+    "original": "ビアー",
+    "translation": "通通果"
+  },
+  {
+    "index": 42,
+    "key": "XY_Game_0077_0042",
+    "original": "シュカ",
+    "translation": "腰木果"
+  },
+  {
+    "index": 43,
+    "key": "XY_Game_0077_0043",
+    "original": "バコウ",
+    "translation": "棱瓜果"
+  },
+  {
+    "index": 44,
+    "key": "XY_Game_0077_0044",
+    "original": "ウタン",
+    "translation": "福禄果"
+  },
+  {
+    "index": 45,
+    "key": "XY_Game_0077_0045",
+    "original": "タンガ",
+    "translation": "扁樱果"
+  },
+  {
+    "index": 46,
+    "key": "XY_Game_0077_0046",
+    "original": "ヨロギ",
+    "translation": "草蚕果"
+  },
+  {
+    "index": 47,
+    "key": "XY_Game_0077_0047",
+    "original": "カシブ",
+    "translation": "佛柑果"
+  },
+  {
+    "index": 48,
+    "key": "XY_Game_0077_0048",
+    "original": "ハバン",
+    "translation": "莓榴果"
+  },
+  {
+    "index": 49,
+    "key": "XY_Game_0077_0049",
+    "original": "ナモ",
+    "translation": "刺耳果"
+  },
+  {
+    "index": 50,
+    "key": "XY_Game_0077_0050",
+    "original": "リリバ",
+    "translation": "霹霹果"
+  },
+  {
+    "index": 51,
+    "key": "XY_Game_0077_0051",
+    "original": "ホズ",
+    "translation": "灯浆果"
+  },
+  {
+    "index": 52,
+    "key": "XY_Game_0077_0052",
+    "original": "チイラ",
+    "translation": "枝荔果"
+  },
+  {
+    "index": 53,
+    "key": "XY_Game_0077_0053",
+    "original": "リュガ",
+    "translation": "龙睛果"
+  },
+  {
+    "index": 54,
+    "key": "XY_Game_0077_0054",
+    "original": "カムラ",
+    "translation": "沙鳞果"
+  },
+  {
+    "index": 55,
+    "key": "XY_Game_0077_0055",
+    "original": "ヤタピ",
+    "translation": "龙火果"
+  },
+  {
+    "index": 56,
+    "key": "XY_Game_0077_0056",
+    "original": "ズア",
+    "translation": "杏仔果"
+  },
+  {
+    "index": 57,
+    "key": "XY_Game_0077_0057",
+    "original": "サン",
+    "translation": "兰萨果"
+  },
+  {
+    "index": 58,
+    "key": "XY_Game_0077_0058",
+    "original": "スター",
+    "translation": "星桃果"
+  },
+  {
+    "index": 59,
+    "key": "XY_Game_0077_0059",
+    "original": "ナゾ",
+    "translation": "谜芝果"
+  },
+  {
+    "index": 60,
+    "key": "XY_Game_0077_0060",
+    "original": "ミクル",
+    "translation": "奇秘果"
+  },
+  {
+    "index": 61,
+    "key": "XY_Game_0077_0061",
+    "original": "イバン",
+    "translation": "释陀果"
+  },
+  {
+    "index": 62,
+    "key": "XY_Game_0077_0062",
+    "original": "ジャポ",
+    "translation": "嘉珍果"
+  },
+  {
+    "index": 63,
+    "key": "XY_Game_0077_0063",
+    "original": "レンブ",
+    "translation": "雾莲果"
+  },
+  {
+    "index": 64,
+    "key": "XY_Game_0077_0064",
+    "original": "ロゼル",
+    "translation": "洛玫果"
+  },
+  {
+    "index": 65,
+    "key": "XY_Game_0077_0065",
+    "original": "アッキ",
+    "translation": "亚开果"
+  },
+  {
+    "index": 66,
+    "key": "XY_Game_0077_0066",
+    "original": "タラプ",
+    "translation": "香罗果"
+  },
+  {
+    "index": 67,
+    "key": "XY_Game_0077_0067",
+    "trash": true
+  },
+  {
+    "index": 68,
+    "key": "XY_Game_0077_0068",
+    "trash": true
+  },
+  {
+    "index": 69,
+    "key": "XY_Game_0077_0069",
+    "trash": true
+  },
+  {
+    "index": 70,
+    "key": "XY_Game_0077_0070",
+    "trash": true
+  },
+  {
+    "index": 71,
+    "key": "XY_Game_0077_0071",
+    "trash": true
+  },
+  {
+    "index": 72,
+    "key": "XY_Game_0077_0072",
+    "trash": true
+  },
+  {
+    "index": 73,
+    "key": "XY_Game_0077_0073",
+    "trash": true
+  },
+  {
+    "index": 74,
+    "key": "XY_Game_0077_0074",
+    "trash": true
+  },
+  {
+    "index": 75,
+    "key": "XY_Game_0077_0075",
+    "trash": true
+  },
+  {
+    "index": 76,
+    "key": "XY_Game_0077_0076",
+    "trash": true
+  },
+  {
+    "index": 77,
+    "key": "XY_Game_0077_0077",
+    "trash": true
+  },
+  {
+    "index": 78,
+    "key": "XY_Game_0077_0078",
+    "trash": true
+  },
+  {
+    "index": 79,
+    "key": "XY_Game_0077_0079",
+    "trash": true
+  },
+  {
+    "index": 80,
+    "key": "XY_Game_0077_0080",
+    "trash": true
+  },
+  {
+    "index": 81,
+    "key": "XY_Game_0077_0081",
+    "trash": true
+  },
+  {
+    "index": 82,
+    "key": "XY_Game_0077_0082",
+    "trash": true
+  },
+  {
+    "index": 83,
+    "key": "XY_Game_0077_0083",
+    "trash": true
+  }
+]

@@ -1,0 +1,1006 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Game_0042_0000",
+    "original": "おためしスーパートレーニング",
+    "translation": "Super-Training Tutorial"
+  },
+  {
+    "index": 1,
+    "key": "XY_Game_0042_0001",
+    "original": "Lv.1スーパートレーニング",
+    "translation": "Super Training Lv. 1"
+  },
+  {
+    "index": 2,
+    "key": "XY_Game_0042_0002",
+    "original": "Lv.2スーパートレーニング",
+    "translation": "Super Training Lv. 2"
+  },
+  {
+    "index": 3,
+    "key": "XY_Game_0042_0003",
+    "original": "Lv.3スーパートレーニング",
+    "translation": "Super Training Lv. 3"
+  },
+  {
+    "index": 4,
+    "key": "XY_Game_0042_0004",
+    "original": "うらスーパートレーニングその1",
+    "translation": "Secret Super Training Lv. 1"
+  },
+  {
+    "index": 5,
+    "key": "XY_Game_0042_0005",
+    "original": "うらスーパートレーニングその2",
+    "translation": "Secret Super Training Lv. 2"
+  },
+  {
+    "index": 6,
+    "key": "XY_Game_0042_0006",
+    "original": "はいしんスーパートレーニング",
+    "translation": "Distribution Super Training"
+  },
+  {
+    "index": 7,
+    "key": "XY_Game_0042_0007",
+    "original": "[VAR 0200(0000)]/[VAR 0200(0001)]",
+    "translation": "[VAR 0200(0000)]/[VAR 0200(0001)]"
+  },
+  {
+    "index": 8,
+    "key": "XY_Game_0042_0008",
+    "original": "×[VAR 0201(0000)]",
+    "translation": "x [VAR 0201(0000)]"
+  },
+  {
+    "index": 9,
+    "key": "XY_Game_0042_0009",
+    "original": "Lv.?",
+    "translation": "Lv. ?"
+  },
+  {
+    "index": 10,
+    "key": "XY_Game_0042_0010",
+    "original": "Lv.1",
+    "translation": "Lv. 1"
+  },
+  {
+    "index": 11,
+    "key": "XY_Game_0042_0011",
+    "original": "Lv.2",
+    "translation": "Lv. 2"
+  },
+  {
+    "index": 12,
+    "key": "XY_Game_0042_0012",
+    "original": "Lv.3",
+    "translation": "Lv. 3"
+  },
+  {
+    "index": 13,
+    "key": "XY_Game_0042_0013",
+    "original": "Lv.4",
+    "translation": "Lv. 4"
+  },
+  {
+    "index": 14,
+    "key": "XY_Game_0042_0014",
+    "original": "Lv.5",
+    "translation": "Lv. 5"
+  },
+  {
+    "index": 15,
+    "key": "XY_Game_0042_0015",
+    "original": "Lv.6",
+    "translation": "Lv. 6"
+  },
+  {
+    "index": 16,
+    "key": "XY_Game_0042_0016",
+    "original": "Lv.7",
+    "translation": "Lv. 7"
+  },
+  {
+    "index": 17,
+    "key": "XY_Game_0042_0017",
+    "original": "Lv.8",
+    "translation": "Lv. 8"
+  },
+  {
+    "index": 18,
+    "key": "XY_Game_0042_0018",
+    "original": "Lv.9",
+    "translation": "Lv. 9"
+  },
+  {
+    "index": 19,
+    "key": "XY_Game_0042_0019",
+    "original": "Lv.X",
+    "translation": "Lv. X"
+  },
+  {
+    "index": 20,
+    "key": "XY_Game_0042_0020",
+    "original": "おためしトレーニング！　コフキムシ",
+    "translation": "Practice against Scatterbug!"
+  },
+  {
+    "index": 21,
+    "key": "XY_Game_0042_0021",
+    "original": "コフーライ！　きめろ　ガッツシュート",
+    "translation": "Get Spewpa with an Energy Shot!"
+  },
+  {
+    "index": 22,
+    "key": "XY_Game_0042_0022",
+    "original": "とくこうトレーニング　VSコイル",
+    "translation": "Hone Sp. Atk with Magnemite!"
+  },
+  {
+    "index": 23,
+    "key": "XY_Game_0042_0023",
+    "original": "HPトレーニング　VSホエルコ",
+    "translation": "Raise Your HP with Wailmer!"
+  },
+  {
+    "index": 24,
+    "key": "XY_Game_0042_0024",
+    "original": "こうげきトレーニング　VSキバゴ",
+    "translation": "Boost Attack with Axew!"
+  },
+  {
+    "index": 25,
+    "key": "XY_Game_0042_0025",
+    "original": "とくぼうトレーニング　VSメノクラゲ",
+    "translation": "Build Up Sp. Def with Tentacool!"
+  },
+  {
+    "index": 26,
+    "key": "XY_Game_0042_0026",
+    "original": "すばやさトレーニング　VSオンバット",
+    "translation": "Speed Up with the Noibat Regimen!"
+  },
+  {
+    "index": 27,
+    "key": "XY_Game_0042_0027",
+    "original": "ぼうぎょトレーニング　VSイシツブテ",
+    "translation": "Strengthen Defense with Geodude!"
+  },
+  {
+    "index": 28,
+    "key": "XY_Game_0042_0028",
+    "original": "ついびシュート！　レアコイル",
+    "translation": "Home In on Magneton!"
+  },
+  {
+    "index": 29,
+    "key": "XY_Game_0042_0029",
+    "original": "ジーランスの　チャンスゴール！",
+    "translation": "Hit Relicanth’s Weak Points!"
+  },
+  {
+    "index": 30,
+    "key": "XY_Game_0042_0030",
+    "original": "ばらまきシュート！　オノンド",
+    "translation": "Let Loose to Get Fraxure!"
+  },
+  {
+    "index": 31,
+    "key": "XY_Game_0042_0031",
+    "original": "ドククラゲと　ビットバルーン！",
+    "translation": "Watch Out for Tentacruel’s Bitbots!"
+  },
+  {
+    "index": 32,
+    "key": "XY_Game_0042_0032",
+    "original": "こうそくシュート！　プテラ",
+    "translation": "Hammer Aerodactyl with High-Speed Shots!"
+  },
+  {
+    "index": 33,
+    "key": "XY_Game_0042_0033",
+    "original": "ゴローンの　ブロックを　くずせ！",
+    "translation": "Break Down Graveler’s Barrier!"
+  },
+  {
+    "index": 34,
+    "key": "XY_Game_0042_0034",
+    "original": "ふりきれ！　まきゅうの　ジバコイル",
+    "translation": "Shake Off That Uncanny Magnezone!"
+  },
+  {
+    "index": 35,
+    "key": "XY_Game_0042_0035",
+    "original": "むかえうて！　きょだい　ホエルオー",
+    "translation": "Shoot Back! Get the Giant Wailord!"
+  },
+  {
+    "index": 36,
+    "key": "XY_Game_0042_0036",
+    "original": "みきれ！　もうこうの　オノノクス",
+    "translation": "Catch ’Em! Haxorus’s Furious Attacks!"
+  },
+  {
+    "index": 37,
+    "key": "XY_Game_0042_0037",
+    "original": "けちらせ！　ドラミドロ　ぐんだん",
+    "translation": "Kick Out! Get the Dragalge Corps!"
+  },
+  {
+    "index": 38,
+    "key": "XY_Game_0042_0038",
+    "original": "とらえろ！　はやての　オンバーン",
+    "translation": "Catch It! Noivern’s Wild Wind!"
+  },
+  {
+    "index": 39,
+    "key": "XY_Game_0042_0039",
+    "original": "やぶれ！　ゴローニャ　ぼうえいライン",
+    "translation": "Break It! Golem’s Defensive Line!"
+  },
+  {
+    "index": 40,
+    "key": "XY_Game_0042_0040",
+    "original": "いちなん　さって　また　いちなん！？",
+    "translation": "The Troubles Keep On Coming?!"
+  },
+  {
+    "index": 41,
+    "key": "XY_Game_0042_0041",
+    "original": "いっとう　しょうひん　リーフのいし！",
+    "translation": "The Leaf Stone Cup Begins!"
+  },
+  {
+    "index": 42,
+    "key": "XY_Game_0042_0042",
+    "original": "いっとう　しょうひん　ほのおのいし！",
+    "translation": "The Fire Stone Cup Begins!"
+  },
+  {
+    "index": 43,
+    "key": "XY_Game_0042_0043",
+    "original": "いっとう　しょうひん　みずのいし！",
+    "translation": "The Water Stone Cup Begins!"
+  },
+  {
+    "index": 44,
+    "key": "XY_Game_0042_0044",
+    "original": "にげる　ゴールを　おえ！",
+    "translation": "Follow Those Fleeing Goals!"
+  },
+  {
+    "index": 45,
+    "key": "XY_Game_0042_0045",
+    "original": "はんげきの　こうはんせん！",
+    "translation": "Watch Out! That’s One Tricky Second Half!"
+  },
+  {
+    "index": 46,
+    "key": "XY_Game_0042_0046",
+    "original": "そっこうの　ぜんはんせん！",
+    "translation": "An Opening of Lightning-Quick Attacks!"
+  },
+  {
+    "index": 47,
+    "key": "XY_Game_0042_0047",
+    "original": "じゅうおう　むじん　ロングシュート！",
+    "translation": "Those Long Shots Are No Long Shot!"
+  },
+  {
+    "index": 48,
+    "key": "XY_Game_0042_0048",
+    "original": "ぎゃくしゅうの　コフキムシ！",
+    "translation": "Scatterbug Lugs Back!"
+  },
+  {
+    "index": 49,
+    "key": "XY_Game_0042_0049",
+    "original": "だんまく　だんまく　ビットバルーン！",
+    "translation": "A Barrage of Bitbots!"
+  },
+  {
+    "index": 50,
+    "key": "XY_Game_0042_0050",
+    "original": "サドンデス　サザンドラ！",
+    "translation": "Drag Down Hydreigon!"
+  },
+  {
+    "index": 51,
+    "key": "XY_Game_0042_0051",
+    "original": "さいきょう　けってい！　Xバージョン",
+    "translation": "The Battle for the Best: Version X!"
+  },
+  {
+    "index": 52,
+    "key": "XY_Game_0042_0052",
+    "original": "きょうふ！　おおアゴ　ツインテール",
+    "translation": "Fearsome! Twin Tales of Jutting Jaws!"
+  },
+  {
+    "index": 53,
+    "key": "XY_Game_0042_0053",
+    "original": "ひらかれる　きんだんの　ジッパー！",
+    "translation": "Danger Zipped Up Tight!"
+  },
+  {
+    "index": 54,
+    "key": "XY_Game_0042_0054",
+    "original": "てつわん　ごうわん　ハサミうち！",
+    "translation": "Stuck between the Strong and the Strong!"
+  },
+  {
+    "index": 55,
+    "key": "XY_Game_0042_0055",
+    "original": "ねんりき！　スプーン　らんぶ",
+    "translation": "Dazzling! A Dizzying Dance of Spoons!"
+  },
+  {
+    "index": 56,
+    "key": "XY_Game_0042_0056",
+    "original": "なりあがり！　しゅっせ　コイキング",
+    "translation": "What an Upstart! Magikarp Is Moving Up!"
+  },
+  {
+    "index": 57,
+    "key": "XY_Game_0042_0057",
+    "original": "きょうい！　れんぞく　メガシンカ！",
+    "translation": "Watch It! Multiple Mega Evolutions!"
+  },
+  {
+    "index": 58,
+    "key": "XY_Game_0042_0058",
+    "original": "さいきょう　けってい！　Yバージョン",
+    "translation": "The Battle for the Best: Version Y!"
+  },
+  {
+    "index": 59,
+    "key": "XY_Game_0042_0059",
+    "original": "もらえる　きそポイント",
+    "translation": "Possible base stat increase:"
+  },
+  {
+    "index": 60,
+    "key": "XY_Game_0042_0060",
+    "original": "もらった　きそポイント",
+    "translation": "Base stat increase:"
+  },
+  {
+    "index": 61,
+    "key": "XY_Game_0042_0061",
+    "original": "もらった　サンドバッグ",
+    "translation": "Training bags received:"
+  },
+  {
+    "index": 62,
+    "key": "XY_Game_0042_0062",
+    "original": "もらった　どうぐ",
+    "translation": "Items received:"
+  },
+  {
+    "index": 63,
+    "key": "XY_Game_0042_0063",
+    "original": "[VAR 010A(0003)]",
+    "translation": "[VAR 010A(0003)]",
+    "trash": true
+  },
+  {
+    "index": 64,
+    "key": "XY_Game_0042_0064",
+    "original": "[VAR 0109(0003)]",
+    "translation": "[VAR 0109(0003)]",
+    "trash": true
+  },
+  {
+    "index": 65,
+    "key": "XY_Game_0042_0065",
+    "original": "HP",
+    "translation": "HP"
+  },
+  {
+    "index": 66,
+    "key": "XY_Game_0042_0066",
+    "original": "こうげき",
+    "translation": "Attack"
+  },
+  {
+    "index": 67,
+    "key": "XY_Game_0042_0067",
+    "original": "ぼうぎょ",
+    "translation": "Defense"
+  },
+  {
+    "index": 68,
+    "key": "XY_Game_0042_0068",
+    "original": "とくこう",
+    "translation": "Sp. Atk"
+  },
+  {
+    "index": 69,
+    "key": "XY_Game_0042_0069",
+    "original": "とくぼう",
+    "translation": "Sp. Def"
+  },
+  {
+    "index": 70,
+    "key": "XY_Game_0042_0070",
+    "original": "すばやさ",
+    "translation": "Speed"
+  },
+  {
+    "index": 71,
+    "key": "XY_Game_0042_0071",
+    "original": "+[VAR 0201(0000)]",
+    "translation": "+[VAR 0201(0000)]"
+  },
+  {
+    "index": 72,
+    "key": "XY_Game_0042_0072",
+    "original": "もくひょうきろく",
+    "translation": "Target Time Remaining:"
+  },
+  {
+    "index": 73,
+    "key": "XY_Game_0042_0073",
+    "original": "さいこうきろく",
+    "translation": "Best Time:"
+  },
+  {
+    "index": 74,
+    "key": "XY_Game_0042_0074",
+    "original": "[VAR 0200(0000)]:[VAR 0201(0001)].[VAR 0200(0002)]",
+    "translation": "[VAR 0200(0000)]:[VAR 0201(0001)].[VAR 0200(0002)]"
+  },
+  {
+    "index": 75,
+    "key": "XY_Game_0042_0075",
+    "original": "スーパートレーニングの\nきそを　まなぶのです！\nバルーンロボの　ゴールに　シュート！",
+    "translation": "Get your feet wet! Learn the ins and outs\nof a Super-Training Regimen by hitting the\ngoals that appear in front of the Balloon Bot!"
+  },
+  {
+    "index": 76,
+    "key": "XY_Game_0042_0076",
+    "original": "ガッツをためて　こうげき　です！\n『ガッツシュート』を\nうってみましょう！",
+    "translation": "Store up all your energy to attack!\nGet your timing right, then let loose on\na goal with a great Energy Shot!"
+  },
+  {
+    "index": 77,
+    "key": "XY_Game_0042_0077",
+    "original": "『とくこう』を　きたえましょう\nとくこうが　あがると\nシュートが　つよくなります！",
+    "translation": "Time to work on that Sp. Atk stat!\nAs your Sp. Atk stat increases, your shots will\nget even stronger--and get you more points!"
+  },
+  {
+    "index": 78,
+    "key": "XY_Game_0042_0078",
+    "original": "『HP』を　きたえましょう\nとくてんを　うばわれにくく\nシュートも　おおきくなります！",
+    "translation": "Time to build up that HP stat! With a higher\nHP stat, your shots get more accurate\nand you don’t lose points as easily when hit!"
+  },
+  {
+    "index": 79,
+    "key": "XY_Game_0042_0079",
+    "original": "『こうげき』を　きたえましょう\nこうげきが　あがると\nシュートが　つよくなります！",
+    "translation": "Time to work on that Attack stat!\nAs your Attack stat increases, your shots will\nget even stronger--getting you more points!"
+  },
+  {
+    "index": 80,
+    "key": "XY_Game_0042_0080",
+    "original": "『とくぼう』を　きたえましょう\nとくぼうが　あがると\nガッツが　たまりやすく　なります！",
+    "translation": "Time to work on that Sp. Def stat!\nHigher Sp. Def will make it easier for you to\nstore up energy for your Energy Shots!"
+  },
+  {
+    "index": 81,
+    "key": "XY_Game_0042_0081",
+    "original": "『すばやさ』を　きたえましょう\nはやく　いどうできるように　なり\nシュートの　そくども　あがります！",
+    "translation": "Time to work on that Speed stat!\nYou’ll be able to move more quickly. Faster\nshots means more shots, so get out there!"
+  },
+  {
+    "index": 82,
+    "key": "XY_Game_0042_0082",
+    "original": "『ぼうぎょ』を　きたえましょう\nぼうぎょが　あがると\nガッツが　たまりやすく　なります！",
+    "translation": "Time to work on that Defense stat!\nHigher Defense will make it easier for you to\nstore up energy for your Energy Shots!"
+  },
+  {
+    "index": 83,
+    "key": "XY_Game_0042_0083",
+    "original": "さゆうに　よけるか？\nじょうげに　よけるか？\nついびシュートを　かわすのです！",
+    "translation": "Should you go left? Should you go right?\nUp? Down? There’s only a moment to decide!\nDodge those tricky homing shots!"
+  },
+  {
+    "index": 84,
+    "key": "XY_Game_0042_0084",
+    "original": "あかい　チャンスゴールを　だすには\nしろい　ゴールに　のこらず\nシュートを　あてるのです！",
+    "translation": "If you want a red bonus goal to appear, then\nyou’ve got to blast away every last one of the\nregular white goals first! Grab that chance!"
+  },
+  {
+    "index": 85,
+    "key": "XY_Game_0042_0085",
+    "original": "たくさんの　シュートを\nれんぞくで　うってきます！\nすべて　ふせげる　でしょうか？",
+    "translation": "Watch out! This Balloon Bot will keep firing\nan endless barrage of shots at your Pokémon!\nDo you think you can dodge them all?!"
+  },
+  {
+    "index": 86,
+    "key": "XY_Game_0042_0086",
+    "original": "バルーンロボの　まわりに　うかぶ\nナゾの　ぶったい\n『ビットバルーン』　とは！？",
+    "translation": "What are those mysterious objects\ncalled “Bitbots” that float around the\nBalloon Bots like that?!"
+  },
+  {
+    "index": 87,
+    "key": "XY_Game_0042_0087",
+    "original": "そらを　はばたく　バルーンロボ！\nあせらず　おちついて\nよく　ねらって　うちましょう！",
+    "translation": "A Balloon Bot that soars up in the sky!\nCalm down and take careful aim if you want\neven a chance to hit this wily target!"
+  },
+  {
+    "index": 88,
+    "key": "XY_Game_0042_0088",
+    "original": "シュートが　はじかれて　しまう！\nてっぺきの　ぼうぎょフィールド\n『ブロック』とは！？",
+    "translation": "A mysterious force seems to be protecting the\nBalloon Bot from any harm...\nWhat is this barrier, and how can you beat it?!"
+  },
+  {
+    "index": 89,
+    "key": "XY_Game_0042_0089",
+    "original": "たてながの　シュートは　よこに\nよこながの　シュートは　たてに\nよけると　いいですよ！",
+    "translation": "Duck sideways for vertical shots!\nSoar up or down for horizontal ones!\nYou’ve gotta dodge these tricky missiles!"
+  },
+  {
+    "index": 90,
+    "key": "XY_Game_0042_0090",
+    "original": "じぶんの　ポケモンを\nねらってくる　シュートと\nそうでない　シュートが　あります！",
+    "translation": "Some shots are headed straight for your\nPokémon--but not all of them!\nCan you tell the difference in time?!"
+  },
+  {
+    "index": 91,
+    "key": "XY_Game_0042_0091",
+    "original": "どんなに　はげしい　こうげきにも\nパターンは　あります！\nチャレンジ　あるのみ　です！",
+    "translation": "Even the most furious offense follows some\nsort of pattern! Your only chance at victory\nlies in the challenge of finding that pattern!"
+  },
+  {
+    "index": 92,
+    "key": "XY_Game_0042_0092",
+    "original": "ジャマな　ビットバルーンを\nさきに　たおすのも\nて　かも　しれませんよ！",
+    "translation": "Can you blast away the Bitbots in your way?\nYou might have to if you want to complete\nthis Super-Training Regimen in time!"
+  },
+  {
+    "index": 93,
+    "key": "XY_Game_0042_0093",
+    "original": "こうそくシュートは\nあいてが　うった　しゅんかんに\nよけるくらいの　きがまえ　です！",
+    "translation": "If you wanna dodge these high-speed shots,\nyou’ve got to be ready to move the instant the\nBalloon Bot fires ’em! Maybe even before!"
+  },
+  {
+    "index": 94,
+    "key": "XY_Game_0042_0094",
+    "original": "ブロックの　まわりを　まわっている\nきいろい　しるしに　シュートすれば\nブロックを　やぶれますよ！",
+    "translation": "Destroy the yellow marks around that pesky\nbarrier to destroy the Balloon Bot’s strong\ndefense and grasp your chance for points!"
+  },
+  {
+    "index": 95,
+    "key": "XY_Game_0042_0095",
+    "original": "バルーンロボ　1たいに\nかっても　ゆだん　できない\nれんぞく　トレーニング　です！",
+    "translation": "Don’t let your guard down just because you\nbeat one Balloon Bot! There’s a nonstop\nbarrage awaiting you in this Circuit Training!"
+  },
+  {
+    "index": 96,
+    "key": "XY_Game_0042_0096",
+    "original": "もくひょうきろくを　たっせいすると\nごほうびとして　リーフのいしが\nもらえることが　ありますよ！",
+    "translation": "Do your best to finish within the target time!\nIf you can, you might just be lucky enough to\nfind a rare prize: a Leaf Stone!"
+  },
+  {
+    "index": 97,
+    "key": "XY_Game_0042_0097",
+    "original": "もくひょうきろくを　たっせいすると\nごほうびとして　ほのおのいしが\nもらえることが　ありますよ！",
+    "translation": "Do your best to finish within the target time!\nIf you can, you might just be lucky enough to\nfind a rare prize: a Fire Stone!"
+  },
+  {
+    "index": 98,
+    "key": "XY_Game_0042_0098",
+    "original": "もくひょうきろくを　たっせいすると\nごほうびとして　みずのいしが\nもらえることが　ありますよ！",
+    "translation": "Do your best to finish within the target time!\nIf you can, you might just be lucky enough to\nfind a rare prize: a Water Stone!"
+  },
+  {
+    "index": 99,
+    "key": "XY_Game_0042_0099",
+    "original": "チカチカ　いれかわる　ゴール！\nパターンを　おぼえて\nさきよみ　して　あてましょう！",
+    "translation": "What’s with these crazy, changing goals?!\nMemorize the patterns if you hope to hit\nthe next one to appear in time!"
+  },
+  {
+    "index": 100,
+    "key": "XY_Game_0042_0100",
+    "original": "チャンスは　ピンチ　です！\nおいつめた　はずが\nおいつめられて　いた！？",
+    "translation": "Your chance for victory might just betray you!\nWhen you think you’ve got it in the bag is\nexactly when this Balloon Bot shoots back!"
+  },
+  {
+    "index": 101,
+    "key": "XY_Game_0042_0101",
+    "original": "ピンチは　チャンス　です！\nぎゃっきょうを　のりこえて\nぎゃくてん　しょうり　です！",
+    "translation": "Your crisis will become the chance for victory!\nIf you can just make it past the first hurdle,\nyou’ll have a chance to turn this one around!"
+  },
+  {
+    "index": 102,
+    "key": "XY_Game_0042_0102",
+    "original": "シュートを　よく　みて\nただしい　ほうこうに　よければ\nノーダメージも　ゆめじゃない　です！",
+    "translation": "If you keep a close eye on this Balloon Bot’s\nshots, a flawless victory isn’t out of reach!\nDodge every last shot that comes at you!"
+  },
+  {
+    "index": 103,
+    "key": "XY_Game_0042_0103",
+    "original": "ときは　みちた！\nおためしスーパートレーニングの\nリベンジを　はたすとき！",
+    "translation": "Revenge is best served cold, you know!\nThis Balloon Bot is back from the tutorial\nand ready to take back all those points!"
+  },
+  {
+    "index": 104,
+    "key": "XY_Game_0042_0104",
+    "original": "たくさんの　シュートを　よけつつ\nチカチカする　ゴールを\nせいかくに　うつのです！",
+    "translation": "Try to accurately hit these constantly moving\ngoals while dodging a merciless barrage of\nshots! Do you think you can do it?!"
+  },
+  {
+    "index": 105,
+    "key": "XY_Game_0042_0105",
+    "original": "ひとつの　ミスが　いのちとり！\nいちげき　ひっさつの　シュートに\nいちども　あたらずに　かつのです！",
+    "translation": "One wrong step will set you back to zero!\nYou’ll have to avoid every last one of this\nBalloon Bot’s nullifying shots to win!"
+  },
+  {
+    "index": 106,
+    "key": "XY_Game_0042_0106",
+    "original": "うらスーパートレーニング\nさいごの　なんかん　です！\nきゅうきょく　しこうの　とっくん！",
+    "translation": "Secret Super-Training Regimens are the\nlast hurdle for your Pokémon to overcome!\nThe ultimate training for the ultimate Pokémon!"
+  },
+  {
+    "index": 107,
+    "key": "XY_Game_0042_0107",
+    "original": "うしろを　むいた　ときに\nシュートを　うちますよ！\nこうげきに　そなえるのです！",
+    "translation": "Watch for it! When this Balloon Bot turns its\nback, the shots will fly! Be ready for a barrage\nif you hope to pull through this one!"
+  },
+  {
+    "index": 108,
+    "key": "XY_Game_0042_0108",
+    "original": "ウデの　うごきが　おちつく\nシュートを　うった　ちょくごが\nはんげきの　チャンス　ですよ！",
+    "translation": "This Balloon Bot’s arms will slow down right\nafter letting loose a shot--that’s your chance!\nUse the opening to launch your bid for points!"
+  },
+  {
+    "index": 109,
+    "key": "XY_Game_0042_0109",
+    "original": "じゅうじの　かたちの　シュートは\nナナメに　うごくと　よけやすいです！\nブロックも　つかいますよ！",
+    "translation": "The easiest way to dodge these cross-shaped\nshots is to dodge diagonally! But don’t forget\nthat you can also use a barrier in a pinch!"
+  },
+  {
+    "index": 110,
+    "key": "XY_Game_0042_0110",
+    "original": "おおきなシュートや　ついびシュートに\nきをつけながら　ビットバルーンが\nうつ　シュートにも　ちゅうい　です！",
+    "translation": "Can you dodge ’em all?! Watch out for big\nshots, homing shots, and the shots from all\nthose pesky Bitbots--all at once!"
+  },
+  {
+    "index": 111,
+    "key": "XY_Game_0042_0111",
+    "original": "ショップで　たかく　うれる\nどうぐの　ごほうびが　たくさん！\nスパトレ　なりきんに　なるのです！",
+    "translation": "Who knew that S.T. could pay so well?!\nThe rewards for this regimen are items that\ncan be sold at a high price to shops!"
+  },
+  {
+    "index": 112,
+    "key": "XY_Game_0042_0112",
+    "original": "うごきの　パターンが　まったく\nちがう　バルーンとの　れんせん！\nぜんりょくで　いどみましょう！",
+    "translation": "Take on Balloon Bot after Balloon Bot--and\neach one requires a completely different\nstrategy! Give this one everything you’ve got!"
+  },
+  {
+    "index": 113,
+    "key": "XY_Game_0042_0113",
+    "trash": true
+  },
+  {
+    "index": 114,
+    "key": "XY_Game_0042_0114",
+    "trash": true
+  },
+  {
+    "index": 115,
+    "key": "XY_Game_0042_0115",
+    "trash": true
+  },
+  {
+    "index": 116,
+    "key": "XY_Game_0042_0116",
+    "trash": true
+  },
+  {
+    "index": 117,
+    "key": "XY_Game_0042_0117",
+    "trash": true
+  },
+  {
+    "index": 118,
+    "key": "XY_Game_0042_0118",
+    "trash": true
+  },
+  {
+    "index": 119,
+    "key": "XY_Game_0042_0119",
+    "trash": true
+  },
+  {
+    "index": 120,
+    "key": "XY_Game_0042_0120",
+    "trash": true
+  },
+  {
+    "index": 121,
+    "key": "XY_Game_0042_0121",
+    "trash": true
+  },
+  {
+    "index": 122,
+    "key": "XY_Game_0042_0122",
+    "trash": true
+  },
+  {
+    "index": 123,
+    "key": "XY_Game_0042_0123",
+    "trash": true
+  },
+  {
+    "index": 124,
+    "key": "XY_Game_0042_0124",
+    "original": "うらスーパートレーニング\nさいごの　なんかん　です！\nきゅうきょく　しこうの　とっくん！",
+    "translation": "Secret Super-Training Regimens are the\nlast hurdle for your Pokémon to overcome!\nThe ultimate training for the ultimate Pokémon!"
+  },
+  {
+    "index": 125,
+    "key": "XY_Game_0042_0125",
+    "original": "オーケイ！\nトレーニング　かんりょう　です！\\r\nあたらしい　スーパートレーニング\\c\n[VAR 0197(0000)]\nが　かいほう　されました！",
+    "translation": "Great hustle out there! You’re all done!\\c\nWith that performance, you unlocked\na new Super-Training Regimen.\\c\n[VAR 0197(0000)]\nwas unlocked!"
+  },
+  {
+    "index": 126,
+    "key": "XY_Game_0042_0126",
+    "original": "オーケイ！\nトレーニング　かんりょう　です！\\r\nあたらしい　スーパートレーニング\\c\n[VAR 0197(0000)]\nほか　[VAR 0201(0001)]しゅるいの\\c\nスーパートレーニングが\nかいほう　されました！",
+    "translation": "Great hustle out there! You’re all done!\\c\nWith that performance, you unlocked\nnew Super-Training Regimens.\\c\n[VAR 0197(0000)]\nand [VAR 0201(0001)] other regimen[VAR 1101(0001,0100)]s were unlocked!"
+  },
+  {
+    "index": 127,
+    "key": "XY_Game_0042_0127",
+    "original": "スーパートレーニングに\nしっぱい　しました……",
+    "translation": "You failed to complete the Super-Training\nRegimen..."
+  },
+  {
+    "index": 128,
+    "key": "XY_Game_0042_0128",
+    "original": "スーパートレーニングを\nリタイア　しました……",
+    "translation": "You bowed out of Super Training..."
+  },
+  {
+    "index": 129,
+    "key": "XY_Game_0042_0129",
+    "original": "まだ　この　スーパートレーニングには\nちょうせん　できません",
+    "translation": "You cannot attempt that Super-Training\nRegimen just yet."
+  },
+  {
+    "index": 130,
+    "key": "XY_Game_0042_0130",
+    "original": "のこりじかん",
+    "translation": "Time Remaining:"
+  },
+  {
+    "index": 131,
+    "key": "XY_Game_0042_0131",
+    "original": "トレーニング　しっぱい　です……\nサンドバッグを　つかってから\nチャレンジすると　いいかもしれません",
+    "translation": "Looks like you couldn’t conquer this regimen.\nWhy don’t you go back to Core Training and\nwork on the training bags before trying again?"
+  },
+  {
+    "index": 132,
+    "key": "XY_Game_0042_0132",
+    "original": "トレーニング　せいこう　です！\nあなたの　ポケモンは　きたえられて\nまえよりも　つよくなった　はずです！",
+    "translation": "You did it! That’s the spirit!\nYour Pokémon is definitely stronger than it\nwas before, thanks to all that hard work!"
+  },
+  {
+    "index": 133,
+    "key": "XY_Game_0042_0133",
+    "original": "トレーニング　せいこう　です！\nむかう　ところ\nてき　なし　ですね！",
+    "translation": "Nice job! Knew you had it in you!\nYou and your Pokémon are so strong that\nI’m sure no one can stand up to you!"
+  },
+  {
+    "index": 134,
+    "key": "XY_Game_0042_0134",
+    "original": "こここ　こんなにも　はやく\nしょうり　するなんて……！\nすばらしい　さいのうです！",
+    "translation": "Spectacular! To complete a Super-Training\nRegimen in so little time!\nYou might just be a natural at this!"
+  },
+  {
+    "index": 135,
+    "key": "XY_Game_0042_0135",
+    "original": "さささっ　さいこうきろくですーッ！！\nあなたは……　まさか？　もしかして！\nてんさい？　てんさいなのですか！？",
+    "translation": "A-a-amazing! That’s a new record!\nYou... You can’t be... Or can you?!\nAre you some kind of genius?!"
+  },
+  {
+    "index": 136,
+    "key": "XY_Game_0042_0136",
+    "original": "めざせ！　もくひょうきろく",
+    "translation": "Don’t give up! Try to reach that target time!"
+  },
+  {
+    "index": 137,
+    "key": "XY_Game_0042_0137",
+    "original": "もくひょうきろく　たっせい！",
+    "translation": "You’ve achieved the target time!"
+  },
+  {
+    "index": 138,
+    "key": "XY_Game_0042_0138",
+    "original": "くんしょう　かくとく！",
+    "translation": "Award received!"
+  },
+  {
+    "index": 139,
+    "key": "XY_Game_0042_0139",
+    "original": "さいこうきろく　こうしん！",
+    "translation": "New best time!"
+  },
+  {
+    "index": 140,
+    "key": "XY_Game_0042_0140",
+    "original": "[VAR 0102(0000)]は\n[VAR 010D(0001)]が　きたえられ\\r\nうたれづよさが　アップしました！",
+    "translation": "[VAR 0102(0000)] made itself stronger against\nattacks by training its [VAR 010D(0001)] stat!"
+  },
+  {
+    "index": 141,
+    "key": "XY_Game_0042_0141",
+    "original": "[VAR 0102(0000)]は\n[VAR 010D(0001)]が　きたえられ\\r\nシュートの　とくてん　アップです！",
+    "translation": "[VAR 0102(0000)] made its shots more effective\nby training its [VAR 010D(0001)] stat!"
+  },
+  {
+    "index": 142,
+    "key": "XY_Game_0042_0142",
+    "original": "[VAR 0102(0000)]は\n[VAR 010D(0001)]が　きたえられ\\r\nガッツの　たまりやすさ　アップです！",
+    "translation": "[VAR 0102(0000)] made it easier to store up\nenergy by training its [VAR 010D(0001)] stat!"
+  },
+  {
+    "index": 143,
+    "key": "XY_Game_0042_0143",
+    "original": "[VAR 0102(0000)]は\n[VAR 010D(0001)]が　きたえられ\\r\nいどうスピードが　アップしました！",
+    "translation": "[VAR 0102(0000)] made itself even quicker than\nbefore by training its [VAR 010D(0001)] stat!"
+  },
+  {
+    "index": 144,
+    "key": "XY_Game_0042_0144",
+    "original": "[VAR 0102(0000)]は\nバランスよく　きたえられ\\r\nぜんたいてきに　つよくなりました！",
+    "translation": "[VAR 0102(0000)] trained itself in a particularly\nbalanced way, getting stronger all around!"
+  },
+  {
+    "index": 145,
+    "key": "XY_Game_0042_0145",
+    "original": "[VAR 0102(0000)]の　[VAR 010D(0001)]の\nきそポイントは　もう　あがりません！\\c\nオーケイ！　イッツ　ア\n[VAR 010D(0001)]マスター　です！",
+    "translation": "[VAR 0102(0000)]’s base [VAR 010D(0001)]\ncan’t go any higher than it already is!\\r\nIt’s a master of [VAR 010D(0001)]!"
+  },
+  {
+    "index": 146,
+    "key": "XY_Game_0042_0146",
+    "original": "[VAR 0102(0000)]の\nきそポイントは　もう　あがりません！\\c\nオーケイ！　イッツ　ア\nパーフェクトポケモン　です！",
+    "translation": "[VAR 0102(0000)]’s base stats can’t go\nany higher than they already are!\\c\nIt’s a Fully Trained Pokémon!"
+  },
+  {
+    "index": 147,
+    "key": "XY_Game_0042_0147",
+    "original": "[VAR 0102(0000)]の\nきそポイントは　もう　あがりません！\\c\nしかも　すべての　トレーニングで\nくんしょうを　かくとくしていますね！\\c\nオーケイ！！　イッツ　ア\nちょうパーフェクトポケモン　です！！",
+    "translation": "[VAR 0102(0000)]’s base stats can’t go\nany higher than they already are!\\c\nIt has received every possible\nAward for its training regimens!\\c\nWhoa! I can hardly believe it!\nIt’s a Supremely Trained Pokémon!"
+  },
+  {
+    "index": 148,
+    "key": "XY_Game_0042_0148",
+    "original": "うらスーパートレーニング　という\nなんかんでも　つよい　ままですね！",
+    "translation": "That’s a strength that won’t flag, even in the\nface of a Secret Super-Training Regimen!"
+  },
+  {
+    "index": 149,
+    "key": "XY_Game_0042_0149",
+    "original": "スパトレで　どんどん　きたえて\nめざせ　パーフェクトポケモン！",
+    "translation": "Don’t slow down now! Keep on training\nto make it a Fully Trained Pokémon!"
+  },
+  {
+    "index": 150,
+    "key": "XY_Game_0042_0150",
+    "original": "オーケイ！\\c\nきそポイントが\nいっぱいに　なりました！\\c\nパーフェクトポケモン\nたっせいです！\\c\nイッツ　ア　ビクトリー！！\nおめでとう　ございます！",
+    "translation": "Amazing!\\c\nIts base stats are all maxed!\nIt is a Fully Trained Pokémon!\\c\nCongratulations, Trainer!"
+  },
+  {
+    "index": 151,
+    "key": "XY_Game_0042_0151",
+    "original": "おみごと！　さすがは\nパーフェクトポケモン！",
+    "translation": "Fantastic! Just as would be expected from a\nFully Trained Pokémon!"
+  },
+  {
+    "index": 152,
+    "key": "XY_Game_0042_0152",
+    "original": "すべての　スーパートレーニングで\nくんしょうを　かくとくして\\c\nパーフェクトポケモンを　こえた\nさらなる　たかみ！\\c\nちょうパーフェクトポケモンを\nめざしましょう！",
+    "translation": "It’s not over yet! Try to get every possible\nAward for your Super-Training Regimens!\\c\nReach the highest possible heights!\nGo beyond a Fully Trained Pokémon!\\c\nMake your beloved Pokémon into a\nSupremely Trained Pokémon!"
+  },
+  {
+    "index": 153,
+    "key": "XY_Game_0042_0153",
+    "original": "オーケイ！！\\c\nすべての　スーパートレーニングで\nくんしょうを　かくとくしました！\\c\nちょうパーフェクトポケモン\nたっせい　です！！\\c\nイッツ　ア　ビクトリー！！\nおめでとう　ございます！",
+    "translation": "Fantastic!\\c\nYou have every last Award from your\nSuper-Training Regimens!\\c\nIt’s a Supremely Trained Pokémon!\\c\nWhat a victory! Congratulations, Trainer!"
+  },
+  {
+    "index": 154,
+    "key": "XY_Game_0042_0154",
+    "original": "おみごと！　さすがは\nちょうパーフェクトポケモン！",
+    "translation": "Fantastic! Just as would be expected from a\nSupremely Trained Pokémon!"
+  },
+  {
+    "index": 155,
+    "key": "XY_Game_0042_0155",
+    "original": "スーパートレーニングで\nポケモンを　きたえましょう！\\c\nしたがめんの　まんなかの\nディスクを　タッチして\\c\nスーパートレーニング\nパワーオン！！　です！",
+    "translation": "It’s time for some special training for\nyour Pokémon!\\c\nYes, it’s time to experience Super Training!\\c\nTap the button in the middle of your lower\nscreen to start your Super Training!"
+  },
+  {
+    "index": 156,
+    "key": "XY_Game_0042_0156",
+    "trash": true
+  },
+  {
+    "index": 157,
+    "key": "XY_Game_0042_0157",
+    "original": "おめでとう　ございます！\nナイス　スーパートレーニングです！\\c\nスーパートレーニングを　クリアすると\nきそポイントを　もらって\\r\nポケモンが　つよくなりますよ！",
+    "translation": "Good hustle! That was a fine workout!\\c\nBy clearing a Super-Training Regimen,\nyou’ll raise your Pokémon’s base stats and\\r\nmake it even stronger than before!"
+  },
+  {
+    "index": 158,
+    "key": "XY_Game_0042_0158",
+    "original": "うーん　おしい！\nあといっぽ　でしたね……\\c\nスーパートレーニングを　クリアすると\nきそポイントを　もらって\\r\nポケモンが　つよくなりますよ！",
+    "translation": "So close! You nearly had ’em!\\c\nBy clearing a Super-Training Regimen,\nyou’ll raise your Pokémon’s base stats and\\r\nmake it even stronger than before!"
+  },
+  {
+    "index": 159,
+    "key": "XY_Game_0042_0159",
+    "original": "スーパートレーニングを　すると\nサンドバッグを　もらえます！\\c\nそれでは　サンドバッグを\nつかって　ベーストレーニングです！",
+    "translation": "Clearing Super-Training Regimens will\nsometimes award you training bags!\\c\nUse those training bags in your Core Training\nto raise your Pokémon’s base stats!"
+  },
+  {
+    "index": 160,
+    "key": "XY_Game_0042_0160",
+    "original": "もらった　サンドバッグを\nポケモンに　つかって\\r\nベーストレーニング　しましょう！",
+    "translation": "Use the training bags you receive to train\nyour Pokémon in Core Training!"
+  },
+  {
+    "index": 161,
+    "key": "XY_Game_0042_0161",
+    "original": "スーパートレーニングを　したい\nきもちは　よく　わかります！\\c\nですが　いまは\nもらった　サンドバッグを\\r\nポケモンに　つかって\\r\nベーストレーニング　しましょう！",
+    "translation": "Of course you wanna dive into Super Training!\nI get it, kid. I do!\\c\nBut you’ve gotta do these things right!\\c\nStart by using the training bags you’ve got to\ntrain your Pokémon up a bit in Core Training!"
+  },
+  {
+    "index": 162,
+    "key": "XY_Game_0042_0162",
+    "original": "また　あいましたね！\nようこそ　スーパートレーニングへ！\\c\nおためしスーパートレーニングを\nおえた　あなたに\\c\nさらに　ハイレベルな\nおためしスーパートレーニングを\\r\nようい　しましたよ！\\c\nこれを　クリアして\nビギナーを　そつぎょう　しましょう！",
+    "translation": "So we meet again!\nWelcome to Super Training!\\c\nSince you’ve already sampled Super Training\nin the first Super-Training Tutorial,\\r\nI’ve prepared a little challenge!\\c\nClear this to graduate from being a beginner.\nYou’ll be ready for the big leagues!"
+  },
+  {
+    "index": 163,
+    "key": "XY_Game_0042_0163",
+    "original": "これいじょう　サンドバッグを\nもつことが　できません！",
+    "translation": "You don’t have enough space to keep any\nmore training bags."
+  },
+  {
+    "index": 164,
+    "key": "XY_Game_0042_0164",
+    "original": "これいじょう　[VAR 0109(0000)]を\nもつことが　できません！",
+    "translation": "You don’t have space for any more\n[VAR 1001][VAR 0109(0000)]."
+  },
+  {
+    "index": 165,
+    "key": "XY_Game_0042_0165",
+    "original": "スーパートレーニングに　ちょうせんし\nごほうびを　うけとりました！",
+    "translation": "You faced the challenge of a Super-Training\nRegimen and got a reward in return!"
+  },
+  {
+    "index": 166,
+    "key": "XY_Game_0042_0166",
+    "original": "けっか　はっぴょう……",
+    "translation": "And the results are..."
+  },
+  {
+    "index": 167,
+    "key": "XY_Game_0042_0167",
+    "original": "もっている　サンドバッグ\n[VAR 0201(0000)]こ",
+    "translation": "Training Bags:\n[VAR 0201(0000)]"
+  },
+  {
+    "index": 168,
+    "key": "XY_Game_0042_0168",
+    "original": "パーフェクトポケモンは\nなんかん　うらスーパートレーニングに\\r\nちょうせん　することが　できますよ！",
+    "translation": "Fully Trained Pokémon can challenge\nthemselves to attempt the difficult\\r\nSecret Super-Training Regimens!"
+  }
+]

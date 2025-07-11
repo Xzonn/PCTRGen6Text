@@ -1,0 +1,681 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Game_0079_0000",
+    "original": "",
+    "translation": "",
+    "trash": true
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Game_0079_0001",
+    "original": "",
+    "translation": "",
+    "trash": true
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Game_0079_0002",
+    "original": "おもいで　らしいよー",
+    "translation": "The Pokémon remembers"
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Game_0079_0003",
+    "original": "おもいで　らしいよー",
+    "translation": "The Pokémon remembers"
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Game_0079_0004",
+    "original": "おもいで　らしいよー",
+    "translation": "The Pokémon remembers"
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Game_0079_0005",
+    "original": "おもいで　らしいよー",
+    "translation": "The Pokémon remembers"
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Game_0079_0006",
+    "original": "こころにのこる　おもいで　らしいよ",
+    "translation": "The Pokémon still remembers"
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Game_0079_0007",
+    "original": "わすれられない　おもいで　なんだって",
+    "translation": "The Pokémon always remembers"
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Game_0079_0008",
+    "original": "さいこうの　おもいで　だってさー！",
+    "translation": "The Pokémon fondly remembers"
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Game_0079_0009",
+    "original": "",
+    "translation": "",
+    "trash": true
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Game_0079_0010",
+    "original": "うれしかった",
+    "translation": "it was happy"
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Game_0079_0011",
+    "original": "たのしかった",
+    "translation": "it had fun"
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Game_0079_0012",
+    "original": "よろこんだ",
+    "translation": "it was glad"
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Game_0079_0013",
+    "original": "ニヤニヤした",
+    "translation": "it grinned"
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Game_0079_0014",
+    "original": "たまらない　きもちになった",
+    "translation": "it got overwhelmed by emotion"
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Game_0079_0015",
+    "original": "なんともいえない　きもちだった",
+    "translation": "its feelings were indescribable"
+  },
+  {
+    "index": 16,
+    "key": "ORAS_Game_0079_0016",
+    "original": "いい　きぶんになった",
+    "translation": "it felt good"
+  },
+  {
+    "index": 17,
+    "key": "ORAS_Game_0079_0017",
+    "original": "うるうるした",
+    "translation": "it got teary eyed"
+  },
+  {
+    "index": 18,
+    "key": "ORAS_Game_0079_0018",
+    "original": "うかれてしまった",
+    "translation": "it got lighthearted"
+  },
+  {
+    "index": 19,
+    "key": "ORAS_Game_0079_0019",
+    "original": "きんちょうした",
+    "translation": "it got nervous"
+  },
+  {
+    "index": 20,
+    "key": "ORAS_Game_0079_0020",
+    "original": "きもちよかった",
+    "translation": "it felt comfortable"
+  },
+  {
+    "index": 21,
+    "key": "ORAS_Game_0079_0021",
+    "original": "もぞもぞした",
+    "translation": "it was restless"
+  },
+  {
+    "index": 22,
+    "key": "ORAS_Game_0079_0022",
+    "original": "クセになりそうに　なった",
+    "translation": "it got a bit carried away"
+  },
+  {
+    "index": 23,
+    "key": "ORAS_Game_0079_0023",
+    "original": "もうしわけない　きぶんになった",
+    "translation": "it felt sorry"
+  },
+  {
+    "index": 24,
+    "key": "ORAS_Game_0079_0024",
+    "original": "せつない　きもちになった",
+    "translation": "it got emotional"
+  },
+  {
+    "index": 25,
+    "key": "ORAS_Game_0079_0025",
+    "original": "なつかしい　きもちになった",
+    "translation": "it felt nostalgic"
+  },
+  {
+    "index": 26,
+    "key": "ORAS_Game_0079_0026",
+    "original": "てこずった",
+    "translation": "it had some difficulty"
+  },
+  {
+    "index": 27,
+    "key": "ORAS_Game_0079_0027",
+    "original": "きつかった",
+    "translation": "it felt exhausted"
+  },
+  {
+    "index": 28,
+    "key": "ORAS_Game_0079_0028",
+    "original": "すなおに　なれなかった",
+    "translation": "it couldn’t be true to its feelings"
+  },
+  {
+    "index": 29,
+    "key": "ORAS_Game_0079_0029",
+    "original": "ほこらしく　おもった",
+    "translation": "it felt proud"
+  },
+  {
+    "index": 30,
+    "key": "ORAS_Game_0079_0030",
+    "original": "けんあくな　ムードになった",
+    "translation": "they ended up in a foul mood"
+  },
+  {
+    "index": 31,
+    "key": "ORAS_Game_0079_0031",
+    "original": "おこってしまった",
+    "translation": "it got angry"
+  },
+  {
+    "index": 32,
+    "key": "ORAS_Game_0079_0032",
+    "original": "しっとした",
+    "translation": "it got jealous"
+  },
+  {
+    "index": 33,
+    "key": "ORAS_Game_0079_0033",
+    "original": "ねむくなった",
+    "translation": "it got sleepy"
+  },
+  {
+    "index": 34,
+    "key": "ORAS_Game_0079_0034",
+    "original": "",
+    "translation": "",
+    "trash": true
+  },
+  {
+    "index": 35,
+    "key": "ORAS_Game_0079_0035",
+    "original": "なにかのどうぐ",
+    "translation": "a certain item"
+  },
+  {
+    "index": 36,
+    "key": "ORAS_Game_0079_0036",
+    "original": "なにかのわざ",
+    "translation": "a certain move"
+  },
+  {
+    "index": 37,
+    "key": "ORAS_Game_0079_0037",
+    "original": "だれか",
+    "translation": "a Pokémon"
+  },
+  {
+    "index": 38,
+    "key": "ORAS_Game_0079_0038",
+    "original": "いい　おもいでが　あるようだけど\nちょっと　おもいおこせないみたい……",
+    "translation": "The Pokémon seems to have a good memory,\nbut it doesn’t seem to be able to remember..."
+  },
+  {
+    "index": 39,
+    "key": "ORAS_Game_0079_0039",
+    "original": "[VAR 0102(0000)]は　[VAR 0100(0001)]に\n[VAR 0195(0002)]で　であって\\c\nモンスターボールを　なげられてから\nいっしょに　たびする　ことになって\\c\n[VAR 018F(0003)]ことが\n[VAR 0190(0004)]",
+    "translation": "[VAR 0102(0000)] met [VAR 0100(0001)]\nat...[VAR 0195(0002)].\\c\n[VAR 0100(0001)] threw a Poké Ball at it,\nand they started to travel together.\\c\n[VAR 0190(0004)] that\n[VAR 018F(0003)]."
+  },
+  {
+    "index": 40,
+    "key": "ORAS_Game_0079_0040",
+    "original": "[VAR 0102(0000)]は\n[VAR 0195(0002)]で\\c\nタマゴの　からをやぶって　でてきたとき\nはじめて　[VAR 0100(0001)]と　であって\\c\n[VAR 018F(0003)]ことが\n[VAR 0190(0004)]",
+    "translation": "[VAR 0102(0000)] hatched from an Egg and saw\n[VAR 0100(0001)] for the first time at...\\r\n[VAR 0195(0002)].\\c\n[VAR 0190(0004)] that\n[VAR 018F(0003)]."
+  },
+  {
+    "index": 41,
+    "key": "ORAS_Game_0079_0041",
+    "original": "[VAR 0102(0000)]は　[VAR 0100(0001)]と\n[VAR 0195(0002)]で　であえて\\c\n[VAR 018F(0003)]ことが\n[VAR 0190(0004)]",
+    "translation": "[VAR 0102(0000)] met [VAR 0100(0001)] at...\n[VAR 0195(0002)].\\c\n[VAR 0190(0004)] that\n[VAR 018F(0003)]."
+  },
+  {
+    "index": 42,
+    "key": "ORAS_Game_0079_0042",
+    "original": "[VAR 0102(0000)]は\n[VAR 0195(0002)]で\\c\nポケモンこうかんで\n[VAR 0100(0001)]の　なかまになって\\c\n[VAR 018F(0003)]ことが\n[VAR 0190(0004)]",
+    "translation": "[VAR 0102(0000)] became [VAR 0100(0001)]’s\nfriend when it came through Link Trade at...\\r\n[VAR 0195(0002)].\\c\n[VAR 0190(0004)] that\n[VAR 018F(0003)]."
+  },
+  {
+    "index": 43,
+    "key": "ORAS_Game_0079_0043",
+    "original": "[VAR 0102(0000)]は　[VAR 0100(0001)]と\nフレンドリィショップに　[VAR 0109(0002)]を\\c\nかいに　いって\n[VAR 018F(0003)]ことが\\r\n[VAR 0190(0004)]",
+    "translation": "[VAR 0102(0000)] went to a Poké Mart with\n[VAR 0100(0001)] to buy [VAR 1001][VAR 0109(0002)].\\c\n[VAR 0190(0004)] that\n[VAR 018F(0003)]."
+  },
+  {
+    "index": 44,
+    "key": "ORAS_Game_0079_0044",
+    "trash": true
+  },
+  {
+    "index": 45,
+    "key": "ORAS_Game_0079_0045",
+    "original": "[VAR 0102(0000)]は　[VAR 0100(0001)]と\nいっしょに　つりをして\\c\n[VAR 0101(0002)]を\nつりあげちゃったとき\\c\n[VAR 018F(0003)]ことが\n[VAR 0190(0004)]",
+    "translation": "[VAR 0102(0000)] went fishing with [VAR 0100(0001)],\nand they caught [VAR 0101(0002)].\\c\n[VAR 0190(0004)] that\n[VAR 018F(0003)]."
+  },
+  {
+    "index": 46,
+    "key": "ORAS_Game_0079_0046",
+    "original": "[VAR 0102(0000)]は　[VAR 0100(0001)]と\nいっしょに　つりをしたとき\\c\n[VAR 0100(0001)]が　せっかく　つれた\nポケモンを　のがしてしまって\\c\n[VAR 018F(0003)]ことが\n[VAR 0190(0004)]",
+    "translation": "[VAR 0102(0000)] went fishing with [VAR 0100(0001)],\nbut the hooked Pokémon got away!\\c\n[VAR 0190(0004)] that\n[VAR 018F(0003)]."
+  },
+  {
+    "index": 47,
+    "key": "ORAS_Game_0079_0047",
+    "trash": true
+  },
+  {
+    "index": 48,
+    "key": "ORAS_Game_0079_0048",
+    "original": "[VAR 0102(0000)]は\n[VAR 0100(0001)]に\\c\nおかしを　もらって\n[VAR 018F(0003)]ことが\\r\n[VAR 0190(0004)]",
+    "translation": "[VAR 0102(0000)] got treats from\n[VAR 0100(0001)].\\c\n[VAR 0190(0004)] that\n[VAR 018F(0003)]."
+  },
+  {
+    "index": 49,
+    "key": "ORAS_Game_0079_0049",
+    "original": "[VAR 0102(0000)]は\n[VAR 0100(0001)]と\\c\nいっしょに　ようふくを　かいにいって\n[VAR 018F(0003)]ことが\\r\n[VAR 0190(0004)]",
+    "translation": "[VAR 0102(0000)] went clothes shopping with\n[VAR 0100(0001)].\\c\n[VAR 0190(0004)] that\n[VAR 018F(0003)]."
+  },
+  {
+    "index": 50,
+    "key": "ORAS_Game_0079_0050",
+    "trash": true
+  },
+  {
+    "index": 51,
+    "key": "ORAS_Game_0079_0051",
+    "original": "[VAR 0102(0000)]は　[VAR 0100(0001)]が\n[VAR 0101(0002)]の\\c\nタマゴを　かえすのを　てつだって\n[VAR 018F(0003)]ことが\\r\n[VAR 0190(0004)]",
+    "translation": "[VAR 0102(0000)] helped [VAR 0100(0001)]\nhatch [VAR 0101(0002)] from an Egg.\\c\n[VAR 0190(0004)] that\n[VAR 018F(0003)]."
+  },
+  {
+    "index": 52,
+    "key": "ORAS_Game_0079_0052",
+    "original": "[VAR 0102(0000)]は　[VAR 0100(0001)]が\n[VAR 0101(0002)]を\\c\nつかまえた　ときに\n[VAR 018F(0003)]ことが\\r\n[VAR 0190(0004)]",
+    "translation": "[VAR 0102(0000)] was with [VAR 0100(0001)]\nwhen [VAR 1100(00FF,0100)]she caught [VAR 0101(0002)].\\c\n[VAR 0190(0004)] that\n[VAR 018F(0003)]."
+  },
+  {
+    "index": 53,
+    "key": "ORAS_Game_0079_0053",
+    "original": "[VAR 0102(0000)]は\nピンチの　ときに\\c\n[VAR 0100(0001)]に\n[VAR 0109(0002)]を　つかってもらって\\c\n[VAR 018F(0003)]ことが\n[VAR 0190(0004)]",
+    "translation": "[VAR 0100(0001)] used [VAR 1001][VAR 0109(0002)]\nwhen [VAR 0102(0000)] was in trouble.\\c\n[VAR 0190(0004)] that\n[VAR 018F(0003)]."
+  },
+  {
+    "index": 54,
+    "key": "ORAS_Game_0079_0054",
+    "trash": true
+  },
+  {
+    "index": 55,
+    "key": "ORAS_Game_0079_0055",
+    "original": "[VAR 0102(0000)]は　[VAR 0100(0001)]と\nいっしょに　たたかって\\c\n[VAR 0101(0002)]を\nたおしたとき\\c\n[VAR 018F(0003)]ことが\n[VAR 0190(0004)]",
+    "translation": "[VAR 0102(0000)] battled at [VAR 0100(0001)]’s side\nand beat [VAR 0101(0002)].\\c\n[VAR 0190(0004)] that\n[VAR 018F(0003)]."
+  },
+  {
+    "index": 56,
+    "key": "ORAS_Game_0079_0056",
+    "original": "[VAR 0102(0000)]は\n[VAR 0101(0002)]との\\c\nたたかいに　まけちゃって\n[VAR 0100(0001)]と\\c\nいっしょに　にげかえったとき\n[VAR 018F(0003)]ことが\\r\n[VAR 0190(0004)]",
+    "translation": "[VAR 0102(0000)] lost to\n[VAR 0101(0002)] and [VAR 0100(0001)] ran away.\\c\n[VAR 0190(0004)] that\n[VAR 018F(0003)]."
+  },
+  {
+    "index": 57,
+    "key": "ORAS_Game_0079_0057",
+    "original": "[VAR 0102(0000)]は　[VAR 0100(0001)]に\nそだてられて\\c\n[VAR 0195(0002)]で\nしんかしたとき\\c\n[VAR 018F(0003)]ことが\n[VAR 0190(0004)]",
+    "translation": "[VAR 0102(0000)] was brought up by [VAR 0100(0001)]\nand evolved at [VAR 0195(0002)].\\c\n[VAR 0190(0004)] that\n[VAR 018F(0003)]."
+  },
+  {
+    "index": 58,
+    "key": "ORAS_Game_0079_0058",
+    "original": "[VAR 0102(0000)]は\nなみのりで　[VAR 0100(0001)]を\\c\nじぶんの　せなかに　のせて\n[VAR 018F(0003)]ことが\\r\n[VAR 0190(0004)]",
+    "translation": "[VAR 0102(0000)] surfed across the water,\ncarrying [VAR 0100(0001)] on its back.\\c\n[VAR 0190(0004)] that\n[VAR 018F(0003)]."
+  },
+  {
+    "index": 59,
+    "key": "ORAS_Game_0079_0059",
+    "trash": true
+  },
+  {
+    "index": 60,
+    "key": "ORAS_Game_0079_0060",
+    "original": "[VAR 0102(0000)]は　[VAR 0100(0001)]と\nいっしょに　たたかって\\c\nジムリーダーに　かったとき\n[VAR 018F(0003)]ことが\\r\n[VAR 0190(0004)]",
+    "translation": "[VAR 0102(0000)] battled at [VAR 0100(0001)]’s side\nand defeated a Gym Leader.\\c\n[VAR 0190(0004)] that\n[VAR 018F(0003)]."
+  },
+  {
+    "index": 61,
+    "key": "ORAS_Game_0079_0061",
+    "original": "[VAR 0102(0000)]は　[VAR 0100(0001)]が\nバトルハウスに　いどんだとき\\c\nすごく　きんちょうして\n[VAR 018F(0003)]ことが\\r\n[VAR 0190(0004)]",
+    "translation": "When [VAR 0102(0000)] challenged the Battle Maison,\n[VAR 0100(0001)] got really nervous.\\c\n[VAR 0190(0004)] that\n[VAR 018F(0003)]."
+  },
+  {
+    "index": 62,
+    "key": "ORAS_Game_0079_0062",
+    "original": "[VAR 0102(0000)]は\nそらをとぶで　[VAR 0100(0001)]を\\c\n[VAR 0195(0002)]から　はこんで\n[VAR 018F(0003)]ことが\\r\n[VAR 0190(0004)]",
+    "translation": "[VAR 0102(0000)] flew, carrying [VAR 0100(0001)]\non its back from [VAR 0195(0002)].\\c\n[VAR 0190(0004)] that\n[VAR 018F(0003)]."
+  },
+  {
+    "index": 63,
+    "key": "ORAS_Game_0079_0063",
+    "trash": true
+  },
+  {
+    "index": 64,
+    "key": "ORAS_Game_0079_0064",
+    "original": "[VAR 0102(0000)]は　[VAR 0100(0001)]が\n[VAR 0109(0002)]を　つかったのを　みて\\c\n[VAR 018F(0003)]ことが\n[VAR 0190(0004)]",
+    "translation": "[VAR 0102(0000)] saw [VAR 0100(0001)]\nusing [VAR 1001][VAR 0109(0002)].\\c\n[VAR 0190(0004)] that\n[VAR 018F(0003)]."
+  },
+  {
+    "index": 65,
+    "key": "ORAS_Game_0079_0065",
+    "original": "[VAR 0102(0000)]は　[VAR 0100(0001)]と\nいっしょに　たたかって\\c\nチャンピオンを　たおしたとき\n[VAR 018F(0003)]ことが\\r\n[VAR 0190(0004)]",
+    "translation": "[VAR 0102(0000)] battled at [VAR 0100(0001)]’s side\nand defeated the Champion.\\c\n[VAR 0190(0004)] that\n[VAR 018F(0003)]."
+  },
+  {
+    "index": 66,
+    "key": "ORAS_Game_0079_0066",
+    "original": "[VAR 0102(0000)]は　[VAR 0100(0001)]が\nポケモンずかんを　かんせい　させたとき\\c\n[VAR 018F(0003)]ことが\n[VAR 0190(0004)]",
+    "translation": "[VAR 0102(0000)] was with [VAR 0100(0001)]\nwhen [VAR 1100(0001,0100)]she completed h[VAR 1100(0001,0202)]iser Pokédex.\\c\n[VAR 0190(0004)] that\n[VAR 018F(0003)]."
+  },
+  {
+    "index": 67,
+    "key": "ORAS_Game_0079_0067",
+    "original": "[VAR 0102(0000)]は\n[VAR 0101(0002)]と　そうぐうして\\c\n[VAR 0100(0001)]と　いっしょに\n[VAR 018F(0003)]ことが\\r\n[VAR 0190(0004)]",
+    "translation": "[VAR 0102(0000)] encountered [VAR 0101(0002)]\nwhen it was with [VAR 0100(0001)].\\c\n[VAR 0190(0004)] that\n[VAR 018F(0003)]."
+  },
+  {
+    "index": 68,
+    "key": "ORAS_Game_0079_0068",
+    "original": "[VAR 0102(0000)]は　[VAR 0100(0001)]が\nバトルシャトレーヌを　たおしたとき\\c\n[VAR 018F(0003)]ことが\n[VAR 0190(0004)]",
+    "translation": "[VAR 0102(0000)] battled at [VAR 0100(0001)]’s side\nand defeated a Battle Chatelaine.\\c\n[VAR 0190(0004)] that\n[VAR 018F(0003)]."
+  },
+  {
+    "index": 69,
+    "key": "ORAS_Game_0079_0069",
+    "trash": true
+  },
+  {
+    "index": 70,
+    "key": "ORAS_Game_0079_0070",
+    "original": "[VAR 0102(0000)]は　[VAR 0100(0001)]と\n[VAR 0195(0002)]で\\c\nじてんしゃに　のって\n[VAR 018F(0003)]ことが\\r\n[VAR 0190(0004)]",
+    "translation": "[VAR 0102(0000)] rode a Bike with\n[VAR 0100(0001)] at...\\r\n[VAR 0195(0002)].\\c\n[VAR 0190(0004)] that\n[VAR 018F(0003)]."
+  },
+  {
+    "index": 71,
+    "key": "ORAS_Game_0079_0071",
+    "original": "[VAR 0102(0000)]は　[VAR 0100(0001)]と\n[VAR 0195(0002)]で\\c\nタウンマップを　つかって\nもくてきの　ばしょを　かくにんし\\c\n[VAR 018F(0003)]ことが\n[VAR 0190(0004)]",
+    "translation": "[VAR 0102(0000)] checked a destination with\n[VAR 0100(0001)] using the Town Map at...\\r\n[VAR 0195(0002)].\\c\n[VAR 0190(0004)] that\n[VAR 018F(0003)]."
+  },
+  {
+    "index": 72,
+    "key": "ORAS_Game_0079_0072",
+    "original": "[VAR 0102(0000)]は　[VAR 0100(0001)]と\n[VAR 0109(0002)]を　つちに　うめて\\c\nたくさんの　みが　なったときの\nことを　そうぞうしながら\\c\n[VAR 018F(0003)]ことが\n[VAR 0190(0004)]",
+    "translation": "[VAR 0102(0000)] planted [VAR 1001][VAR 0109(0002)]\nwith [VAR 0100(0001)] and imagined a big harvest.\\c\n[VAR 0190(0004)] that\n[VAR 018F(0003)]."
+  },
+  {
+    "index": 73,
+    "key": "ORAS_Game_0079_0073",
+    "original": "[VAR 0102(0000)]は\n[VAR 0100(0001)]に　たのまれて\\c\n[VAR 0195(0002)]で\nじまんの　かいりきを　つかって\\c\n[VAR 018F(0003)]ことが\n[VAR 0190(0004)]",
+    "translation": "[VAR 0100(0001)] asked [VAR 0102(0000)] to use\nStrength, and it proudly used the move in...\\r\n[VAR 0195(0002)].\\c\n[VAR 0190(0004)] that\n[VAR 018F(0003)]."
+  },
+  {
+    "index": 74,
+    "key": "ORAS_Game_0079_0074",
+    "original": "[VAR 0102(0000)]は\n[VAR 0100(0001)]に　たのまれて\\c\n[VAR 0195(0002)]で\nじまんの　いあいぎりを　やってみせて\\c\n[VAR 018F(0003)]ことが\n[VAR 0190(0004)]",
+    "translation": "[VAR 0100(0001)] asked [VAR 0102(0000)] to use Cut,\nand it proudly used the move in...\\r\n[VAR 0195(0002)].\\c\n[VAR 0190(0004)] that\n[VAR 018F(0003)]."
+  },
+  {
+    "index": 75,
+    "key": "ORAS_Game_0079_0075",
+    "original": "[VAR 0102(0000)]は\n[VAR 0100(0001)]に　たのまれて\\c\n[VAR 0195(0002)]で\nおもいっきり　いわを　くだいたとき\\c\n[VAR 018F(0003)]ことが\n[VAR 0190(0004)]",
+    "translation": "[VAR 0100(0001)] asked [VAR 0102(0000)] to shatter rocks,\nwhich it did to its heart’s content in...\\r\n[VAR 0195(0002)].\\c\n[VAR 0190(0004)] that\n[VAR 018F(0003)]."
+  },
+  {
+    "index": 76,
+    "key": "ORAS_Game_0079_0076",
+    "original": "[VAR 0102(0000)]は\n[VAR 0195(0002)]で\\c\n[VAR 0100(0001)]を　のせて\nたきのぼりを　つかったとき\\c\n[VAR 018F(0003)]ことが\n[VAR 0190(0004)]",
+    "translation": "[VAR 0102(0000)] used Waterfall while carrying\n[VAR 0100(0001)] on its back in...\\r\n[VAR 0195(0002)].\\c\n[VAR 0190(0004)] that\n[VAR 018F(0003)]."
+  },
+  {
+    "index": 77,
+    "key": "ORAS_Game_0079_0077",
+    "original": "[VAR 0102(0000)]は\n[VAR 0195(0002)]で\\c\n[VAR 0100(0001)]が　なにかを\nこっそり　ひろったのを　みて\\c\n[VAR 018F(0003)]ことが\n[VAR 0190(0004)]",
+    "translation": "[VAR 0102(0000)] saw [VAR 0100(0001)]\nsecretly picking up something in...\\r\n[VAR 0195(0002)].\\c\n[VAR 0190(0004)] that\n[VAR 018F(0003)]."
+  },
+  {
+    "index": 78,
+    "key": "ORAS_Game_0079_0078",
+    "original": "[VAR 0102(0000)]は\n[VAR 0100(0001)]に\\c\n[VAR 0109(0002)]を\nとつぜん　もたされて\\c\n[VAR 018F(0003)]ことが\n[VAR 0190(0004)]",
+    "translation": "[VAR 0100(0001)] had [VAR 0102(0000)]\nhold items like [VAR 1001][VAR 0109(0002)] to help\\r\nit along.\\c\n[VAR 0190(0004)] that\n[VAR 018F(0003)]."
+  },
+  {
+    "index": 79,
+    "key": "ORAS_Game_0079_0079",
+    "original": "[VAR 0102(0000)]は\n[VAR 0100(0001)]と　いっしょに\\c\nチャンピオンロードに　はいって\n[VAR 018F(0003)]ことが\\r\n[VAR 0190(0004)]",
+    "translation": "[VAR 0102(0000)] went to Victory Road with\n[VAR 0100(0001)].\\c\n[VAR 0190(0004)] that\n[VAR 018F(0003)]."
+  },
+  {
+    "index": 80,
+    "key": "ORAS_Game_0079_0080",
+    "trash": true
+  },
+  {
+    "index": 81,
+    "key": "ORAS_Game_0079_0081",
+    "original": "[VAR 0102(0000)]は\n[VAR 0100(0001)]と　いっしょに\\c\nのった　でんしゃの　スピードが\nとても　はやいことに　かんどうし\\c\n[VAR 018F(0003)]ことが\n[VAR 0190(0004)]",
+    "translation": "[VAR 0102(0000)] was impressed by the speed of\nthe train it took with [VAR 0100(0001)].\\c\n[VAR 0190(0004)] that\n[VAR 018F(0003)]."
+  },
+  {
+    "index": 82,
+    "key": "ORAS_Game_0079_0082",
+    "trash": true
+  },
+  {
+    "index": 83,
+    "key": "ORAS_Game_0079_0083",
+    "original": "[VAR 0102(0000)]は\n[VAR 0101(0002)]が　とびだしてきたとき\\c\nびっくりして　[VAR 0100(0001)]と\nいっしょに　にげだして\\c\n[VAR 018F(0003)]ことが\n[VAR 0190(0004)]",
+    "translation": "When [VAR 0101(0002)] jumped out,\n[VAR 0102(0000)] was surprised and ran away with\\r\n[VAR 0100(0001)].\\c\n[VAR 0190(0004)] that\n[VAR 018F(0003)]."
+  },
+  {
+    "index": 84,
+    "key": "ORAS_Game_0079_0084",
+    "original": "[VAR 0102(0000)]は\n[VAR 0100(0001)]と　いっしょに\\c\nチャレンジした　トライアルハウスで\nこうとくてんを　だして\\c\n[VAR 018F(0003)]ことが\n[VAR 0190(0004)]",
+    "translation": "[VAR 0102(0000)] got a high score\nat the Battle Institute where it challenged others\\r\nwith [VAR 0100(0001)].\\c\n[VAR 0190(0004)] that\n[VAR 018F(0003)]."
+  },
+  {
+    "index": 85,
+    "key": "ORAS_Game_0079_0085",
+    "original": "[VAR 0102(0000)]は\n[VAR 0100(0001)]の　しょうかいで\\c\nであった　ジャッジに\nじろじろと　みられすぎて\\c\n[VAR 018F(0003)]ことが\n[VAR 0190(0004)]",
+    "translation": "[VAR 0102(0000)] was stared at by the Judge\nwhen it met him with [VAR 0100(0001)].\\c\n[VAR 0190(0004)] that\n[VAR 018F(0003)]."
+  },
+  {
+    "index": 86,
+    "key": "ORAS_Game_0079_0086",
+    "original": "[VAR 0102(0000)]は\n[VAR 0100(0001)]の　しょうかいで\\c\nであった　わすれジイさんに\n[VAR 0107(0002)]を　わすれさせられて\\c\n[VAR 018F(0003)]ことが\n[VAR 0190(0004)]",
+    "translation": "The Move Deleter that [VAR 0102(0000)] met\nthrough [VAR 0100(0001)] made it forget\\r\n[VAR 0107(0002)].\\c\n[VAR 0190(0004)] that\n[VAR 018F(0003)]."
+  },
+  {
+    "index": 87,
+    "key": "ORAS_Game_0079_0087",
+    "original": "[VAR 0102(0000)]は\n[VAR 0100(0001)]に　たのまれて\\c\n[VAR 0107(0002)]を\nおもいだすことが　できたとき\\c\n[VAR 018F(0003)]ことが\n[VAR 0190(0004)]",
+    "translation": "[VAR 0100(0001)] asked [VAR 0102(0000)] to remember\n[VAR 0107(0002)], and it was able to remember\\r\nthe move.\\c\n[VAR 0190(0004)] that\n[VAR 018F(0003)]."
+  },
+  {
+    "index": 88,
+    "key": "ORAS_Game_0079_0088",
+    "original": "[VAR 0102(0000)]は　[VAR 0100(0001)]に\nそだてやさんへ　つれていって　もらって\\c\n[VAR 0101(0002)]と\nいっしょに　あずけられ\\c\n[VAR 018F(0003)]ことが\n[VAR 0190(0004)]",
+    "translation": "[VAR 0102(0000)] was taken to the Pokémon\nDay Care by [VAR 0100(0001)]\\c\nand left with [VAR 0101(0002)].\\c\n[VAR 0190(0004)] that\n[VAR 018F(0003)]."
+  },
+  {
+    "index": 89,
+    "key": "ORAS_Game_0079_0089",
+    "original": "[VAR 0102(0000)]は\n[VAR 0100(0001)]が\\c\nくじびきで　[VAR 0109(0002)]を\nもらったことを　うらやましく　おもって\\c\n[VAR 018F(0003)]ことが\n[VAR 0190(0004)]",
+    "translation": "[VAR 0102(0000)] was excited when\n[VAR 0100(0001)] won with h[VAR 1100(0001,0202)]iser Loto Ticket\\r\nand won prizes like [VAR 1001][VAR 0109(0002)].\\c\n[VAR 0190(0004)] that\n[VAR 018F(0003)]."
+  },
+  {
+    "index": 90,
+    "key": "ORAS_Game_0079_0090",
+    "original": "[VAR 0102(0000)]は　[VAR 0100(0001)]が\n[VAR 0195(0002)]で\\c\nむしよけスプレーを　ふりまいたとき\n[VAR 018F(0003)]ことが\\r\n[VAR 0190(0004)]",
+    "translation": "[VAR 0102(0000)] was with [VAR 0100(0001)] when\n[VAR 1100(0001,0100)]she used a repellent at...\\r\n[VAR 0195(0002)].\\c\n[VAR 0190(0004)] that\n[VAR 018F(0003)]."
+  },
+  {
+    "index": 91,
+    "key": "ORAS_Game_0079_0091",
+    "original": "[VAR 0102(0000)]は\n[VAR 0100(0001)]と　いっしょに\\c\nハードな　とっくんを　して\n[VAR 018F(0003)]ことが\\r\n[VAR 0190(0004)]",
+    "translation": "[VAR 0102(0000)] had a very hard training session\nwith [VAR 0100(0001)].\\c\n[VAR 0190(0004)] that\n[VAR 018F(0003)]."
+  },
+  {
+    "index": 92,
+    "key": "ORAS_Game_0079_0092",
+    "original": "[VAR 0102(0000)]は\n[VAR 0100(0001)]と　いっしょに\\c\nエレベータに　のって\n[VAR 018F(0003)]ことが\\r\n[VAR 0190(0004)]",
+    "translation": "[VAR 0102(0000)] took an elevator with\n[VAR 0100(0001)].\\c\n[VAR 0190(0004)] that\n[VAR 018F(0003)]."
+  },
+  {
+    "index": 93,
+    "key": "ORAS_Game_0079_0093",
+    "original": "[VAR 0102(0000)]は\n[VAR 0100(0001)]に　つれられて\\c\nせいめいはんだんし　に\nうんめいてきな　なまえを　つけてもらった　とき\\c\n[VAR 018F(0003)]ことが\n[VAR 0190(0004)]",
+    "translation": "[VAR 0102(0000)] was taken to the Name Rater\nby [VAR 0100(0001)] and given a fateful name.\\c\n[VAR 0190(0004)] that\n[VAR 018F(0003)]."
+  },
+  {
+    "index": 94,
+    "key": "ORAS_Game_0079_0094",
+    "original": "[VAR 0102(0000)]は\n[VAR 0100(0001)]と　いっしょに\\c\nブティックにいき　しちゃくしたけど\nなにも　かわずに　でてきて\\c\n[VAR 018F(0003)]ことが\n[VAR 0190(0004)]",
+    "translation": "[VAR 0102(0000)] was with [VAR 0100(0001)]\nwhen [VAR 1100(0001,0100)]she went to a boutique and tried on clothes,\\r\nbut [VAR 1100(0001,0100)]she left the boutique without buying anything.\\c\n[VAR 0190(0004)] that\n[VAR 018F(0003)]."
+  },
+  {
+    "index": 95,
+    "key": "ORAS_Game_0079_0095",
+    "original": "[VAR 0102(0000)]は\n[VAR 0100(0001)]と　いっしょに\\c\nすてきな　レストランに　いき\nおなか　いっぱい　たべて\\c\n[VAR 018F(0003)]ことが\n[VAR 0190(0004)]",
+    "translation": "[VAR 0102(0000)] went to a nice restaurant with\n[VAR 0100(0001)] and ate until it got totally full.\\c\n[VAR 0190(0004)] that\n[VAR 018F(0003)]."
+  },
+  {
+    "index": 96,
+    "key": "ORAS_Game_0079_0096",
+    "original": "[VAR 0102(0000)]は\n[VAR 0100(0001)]に　つれられて\\c\nすてきな　おねえさんに\nかわいがって　もらったとき\\c\n[VAR 018F(0003)]ことが\n[VAR 0190(0004)]",
+    "translation": "[VAR 0102(0000)] was taken to a nice lady\nby [VAR 0100(0001)] and pampered.\\c\n[VAR 0190(0004)] that\n[VAR 018F(0003)]."
+  },
+  {
+    "index": 97,
+    "key": "ORAS_Game_0079_0097",
+    "original": "[VAR 0102(0000)]は\n[VAR 0100(0001)]と　いっしょに\\c\n[VAR 0195(0002)]に　あった\nゴミばこを　あさって\\c\n[VAR 018F(0003)]ことが\n[VAR 0190(0004)]",
+    "translation": "[VAR 0102(0000)] checked a trash can with\n[VAR 0100(0001)] at...\\r\n[VAR 0195(0002)].\\c\n[VAR 0190(0004)] that\n[VAR 018F(0003)]."
+  },
+  {
+    "index": 98,
+    "key": "ORAS_Game_0079_0098",
+    "trash": true
+  },
+  {
+    "index": 99,
+    "key": "ORAS_Game_0079_0099",
+    "original": "[VAR 0102(0000)]は\n[VAR 0100(0001)]と　いっしょに\\c\nたかい　タワーの　おくじょうから\nしたを　みおろして\\c\n[VAR 018F(0003)]ことが\n[VAR 0190(0004)]",
+    "translation": "[VAR 0102(0000)] went to a tall tower with\n[VAR 0100(0001)] and looked down at the world.\\c\n[VAR 0190(0004)] that\n[VAR 018F(0003)]."
+  },
+  {
+    "index": 100,
+    "key": "ORAS_Game_0079_0100",
+    "original": "[VAR 0102(0000)]は\n[VAR 0100(0001)]と　いった\\c\nかがみの　どうくつの　なかで\nかがみに　うつった　じぶんを　みて\\c\n[VAR 018F(0003)]ことが\n[VAR 0190(0004)]",
+    "translation": "[VAR 0102(0000)] saw itself in a mirror in\na mirror cave that it explored with [VAR 0100(0001)].\\c\n[VAR 0190(0004)] that\n[VAR 018F(0003)]."
+  },
+  {
+    "index": 101,
+    "key": "ORAS_Game_0079_0101",
+    "original": "[VAR 0102(0000)]は\n[VAR 0100(0001)]と\\c\nもりの　なかを　たんさくしたとき\nまよいそうに　なって\\c\n[VAR 018F(0003)]ことが\n[VAR 0190(0004)]",
+    "translation": "[VAR 0102(0000)] almost got lost when it explored\na forest with [VAR 0100(0001)].\\c\n[VAR 0190(0004)] that\n[VAR 018F(0003)]."
+  },
+  {
+    "index": 102,
+    "key": "ORAS_Game_0079_0102",
+    "original": "[VAR 0102(0000)]は\n[VAR 0100(0001)]と　こうじょうに　いき\\c\nたくさんの　むずかしそうな　きかいを\nまのあたりにして\\c\n[VAR 018F(0003)]ことが\n[VAR 0190(0004)]",
+    "translation": "[VAR 0102(0000)] went to a factory with\n[VAR 0100(0001)] and saw a lot of machines\\r\nthat looked very complicated.\\c\n[VAR 0190(0004)] that\n[VAR 018F(0003)]."
+  },
+  {
+    "index": 103,
+    "key": "ORAS_Game_0079_0103",
+    "original": "[VAR 0102(0000)]は\n[VAR 0100(0001)]が\\r\nひみつきちを　つくったとき\\c\n[VAR 018F(0003)]ことが\n[VAR 0190(0004)]",
+    "translation": "[VAR 0102(0000)] was with [VAR 0100(0001)]\nwhen [VAR 1100(0000,0100)]she built a Secret Base.\\c\n[VAR 0190(0004)] that\n[VAR 018F(0003)]."
+  },
+  {
+    "index": 104,
+    "key": "ORAS_Game_0079_0104",
+    "original": "[VAR 0102(0000)]は\n[VAR 0100(0001)]と\\c\nコンテストに　さんかして\nたくさんの　ひとに　アピールしたとき\\c\n[VAR 018F(0003)]ことが\n[VAR 0190(0004)]",
+    "translation": "[VAR 0102(0000)] participated in a contest with\n[VAR 0100(0001)] and impressed many people.\\c\n[VAR 0190(0004)] that\n[VAR 018F(0003)]."
+  },
+  {
+    "index": 105,
+    "key": "ORAS_Game_0079_0105",
+    "original": "[VAR 0102(0000)]は\n[VAR 0100(0001)]と\\c\nコンテストに　さんかして\nみごと　ゆうしょう　したとき\\c\n[VAR 018F(0003)]ことが\n[VAR 0190(0004)]",
+    "translation": "[VAR 0102(0000)] participated in a contest with\n[VAR 0100(0001)] and won the title.\\c\n[VAR 0190(0004)] that\n[VAR 018F(0003)]."
+  },
+  {
+    "index": 106,
+    "key": "ORAS_Game_0079_0106",
+    "original": "[VAR 0102(0000)]は\n[VAR 0100(0001)]と　いっしょに\\c\nおおぞらを　とんで\nいろんなばしょに　いったとき\\c\n[VAR 018F(0003)]ことが\n[VAR 0190(0004)]",
+    "translation": "[VAR 0102(0000)] soared through the sky\nwith [VAR 0100(0001)] and went to\\r\nmany different places.\\c\n[VAR 0190(0004)] that\n[VAR 018F(0003)]."
+  },
+  {
+    "index": 107,
+    "key": "ORAS_Game_0079_0107",
+    "original": "[VAR 0102(0000)]は\n[VAR 0100(0001)]に　たのまれて\\c\nふかいうみに　もぐって\nうみのそこを　たんさくしたとき\\c\n[VAR 018F(0003)]ことが\n[VAR 0190(0004)]",
+    "translation": "[VAR 0100(0001)] asked [VAR 0102(0000)] to dive.\nDown it went, deep into the ocean, to explore the\\r\nbottom of the sea.\\c\n[VAR 0190(0004)] that\n[VAR 018F(0003)]."
+  },
+  {
+    "index": 108,
+    "key": "ORAS_Game_0079_0108",
+    "original": "",
+    "translation": "",
+    "trash": true
+  },
+  {
+    "index": 109,
+    "key": "ORAS_Game_0079_0109",
+    "original": "あたしねー　おもいでむすめ！\nポケモンの　おもいでが　わかるんだよ\\c\nあなたと　いっしょに　いる\nポケモンの　おもいで　しりたいー？",
+    "translation": "I’m the Memory Girl!\nI can read Pokémon memories.\\c\nDo you want to know the memory\nof your Pokémon?"
+  },
+  {
+    "index": 110,
+    "key": "ORAS_Game_0079_0110",
+    "original": "いいよー！\nどのコの　おもいでを　しりたいの？",
+    "translation": "OK! Which Pokémon’s memory\ndo you want to know?"
+  },
+  {
+    "index": 111,
+    "key": "ORAS_Game_0079_0111",
+    "original": "また　あそびに　きてねー！",
+    "translation": "Come back anytime!"
+  },
+  {
+    "index": 112,
+    "key": "ORAS_Game_0079_0112",
+    "original": "それとねー",
+    "translation": "And..."
+  },
+  {
+    "index": 113,
+    "key": "ORAS_Game_0079_0113",
+    "original": "ほかのコの　おもいでも　しりたいー？",
+    "translation": "Do you want to know another\nPokémon’s memory?"
+  }
+]

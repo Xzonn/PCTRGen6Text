@@ -1,0 +1,1479 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Game_0141_0000",
+    "original": "[VAR BD00(0008,0000,0000)][VAR 0200(0000)]かいめの　アピール！[VAR BD01]\nどの　わざを　だす？",
+    "translation": "[VAR BD00(0008,0000,0000)][VAR 0200(0000)]かいめの　アピール！[VAR BD01]\nどの　わざを　だす？"
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Game_0141_0001",
+    "original": "[VAR 0200(0000)]かいめの　アピールには\nさんか　することが　できない！",
+    "translation": "[VAR 0200(0000)]かいめの　アピールには\nさんか　することが　できない！"
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Game_0141_0002",
+    "original": "[VAR 0102(0000)]は\n[VAR 0107(0001)]で　アピール！",
+    "translation": "[VAR 0102(0000)]は\n[VAR 0107(0001)]で　アピール！"
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Game_0141_0003",
+    "original": "ほかの　ポケモンは\nわざを　つかった！",
+    "translation": "ほかの　ポケモンは\nわざを　つかった！"
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Game_0141_0004",
+    "original": "[VAR 0102(0000)]には\nみんなを　ながめることしか　できない！",
+    "translation": "[VAR 0102(0000)]には\nみんなを　ながめることしか　できない！"
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Game_0141_0005",
+    "trash": true
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Game_0141_0006",
+    "trash": true
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Game_0141_0007",
+    "trash": true
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Game_0141_0008",
+    "trash": true
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Game_0141_0009",
+    "original": "だけど　じゃま　されちゃった！",
+    "translation": "だけど　じゃま　されちゃった！"
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Game_0141_0010",
+    "original": "ほかの　ポケモンに　つられちゃった！",
+    "translation": "ほかの　ポケモンに　つられちゃった！"
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Game_0141_0011",
+    "original": "だけど　しっぱいしちゃった！",
+    "translation": "だけど　しっぱいしちゃった！"
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Game_0141_0012",
+    "original": "いつもより　うまく　いった！",
+    "translation": "いつもより　うまく　いった！"
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Game_0141_0013",
+    "original": "アピールの　くみあわせに　きたい　していた\nかんきゃくが　めを　そらしちゃった！",
+    "translation": "アピールの　くみあわせに　きたい　していた\nかんきゃくが　めを　そらしちゃった！"
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Game_0141_0014",
+    "original": "これまでの　しっぱいを\nいかして　がんばってみた！",
+    "translation": "これまでの　しっぱいを\nいかして　がんばってみた！"
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Game_0141_0015",
+    "original": "これいじょう　わざを\nだせなく　なっちゃった！",
+    "translation": "これいじょう　わざを\nだせなく　なっちゃった！"
+  },
+  {
+    "index": 16,
+    "key": "ORAS_Game_0141_0016",
+    "original": "こわいくらい　うまく　いった！",
+    "translation": "こわいくらい　うまく　いった！"
+  },
+  {
+    "index": 17,
+    "key": "ORAS_Game_0141_0017",
+    "original": "めだっている　ポケモンと\nおなじくらい　がんばった！",
+    "translation": "めだっている　ポケモンと\nおなじくらい　がんばった！"
+  },
+  {
+    "index": 18,
+    "key": "ORAS_Game_0141_0018",
+    "original": "つぎの　アピールとの　くみあわせに\nかんきゃくの　きたいが　たかまる！",
+    "translation": "つぎの　アピールとの　くみあわせに\nかんきゃくの　きたいが　たかまる！"
+  },
+  {
+    "index": 19,
+    "key": "ORAS_Game_0141_0019",
+    "original": "かなり　うまく　いった！",
+    "translation": "かなり　うまく　いった！"
+  },
+  {
+    "index": 20,
+    "key": "ORAS_Game_0141_0020",
+    "original": "ちょっとだけ　うまく　いった！",
+    "translation": "ちょっとだけ　うまく　いった！"
+  },
+  {
+    "index": 21,
+    "key": "ORAS_Game_0141_0021",
+    "trash": true
+  },
+  {
+    "index": 22,
+    "key": "ORAS_Game_0141_0022",
+    "trash": true
+  },
+  {
+    "index": 23,
+    "key": "ORAS_Game_0141_0023",
+    "trash": true
+  },
+  {
+    "index": 24,
+    "key": "ORAS_Game_0141_0024",
+    "trash": true
+  },
+  {
+    "index": 25,
+    "key": "ORAS_Game_0141_0025",
+    "trash": true
+  },
+  {
+    "index": 26,
+    "key": "ORAS_Game_0141_0026",
+    "trash": true
+  },
+  {
+    "index": 27,
+    "key": "ORAS_Game_0141_0027",
+    "trash": true
+  },
+  {
+    "index": 28,
+    "key": "ORAS_Game_0141_0028",
+    "trash": true
+  },
+  {
+    "index": 29,
+    "key": "ORAS_Game_0141_0029",
+    "trash": true
+  },
+  {
+    "index": 30,
+    "key": "ORAS_Game_0141_0030",
+    "trash": true
+  },
+  {
+    "index": 31,
+    "key": "ORAS_Game_0141_0031",
+    "trash": true
+  },
+  {
+    "index": 32,
+    "key": "ORAS_Game_0141_0032",
+    "trash": true
+  },
+  {
+    "index": 33,
+    "key": "ORAS_Game_0141_0033",
+    "trash": true
+  },
+  {
+    "index": 34,
+    "key": "ORAS_Game_0141_0034",
+    "original": "みんなの　アピールを　おなじくらいに　みせた！",
+    "translation": "みんなの　アピールを　おなじくらいに　みせた！"
+  },
+  {
+    "index": 35,
+    "key": "ORAS_Game_0141_0035",
+    "original": "[VAR 0102(0000)]の　アピールを　ひくくみせた！",
+    "translation": "[VAR 0102(0000)]の　アピールを　ひくくみせた！"
+  },
+  {
+    "index": 36,
+    "key": "ORAS_Game_0141_0036",
+    "original": "[VAR 0102(0000)]より　めだっている\nアピールを　ひくくみせた！",
+    "translation": "[VAR 0102(0000)]より　めだっている\nアピールを　ひくくみせた！"
+  },
+  {
+    "index": 37,
+    "key": "ORAS_Game_0141_0037",
+    "trash": true
+  },
+  {
+    "index": 38,
+    "key": "ORAS_Game_0141_0038",
+    "original": "[VAR 0102(0000)]の　アピールを　ひくくみせた！",
+    "translation": "[VAR 0102(0000)]の　アピールを　ひくくみせた！"
+  },
+  {
+    "index": 39,
+    "key": "ORAS_Game_0141_0039",
+    "original": "みんなの　アピールを　とっても　ひくくみせた！",
+    "translation": "みんなの　アピールを　とっても　ひくくみせた！"
+  },
+  {
+    "index": 40,
+    "key": "ORAS_Game_0141_0040",
+    "trash": true
+  },
+  {
+    "index": 41,
+    "key": "ORAS_Game_0141_0041",
+    "original": "[VAR 0102(0000)]より　めだっている\nアピールを　ひくく　みせた！",
+    "translation": "[VAR 0102(0000)]より　めだっている\nアピールを　ひくく　みせた！"
+  },
+  {
+    "index": 42,
+    "key": "ORAS_Game_0141_0042",
+    "trash": true
+  },
+  {
+    "index": 43,
+    "key": "ORAS_Game_0141_0043",
+    "original": "じぶんいがいの　アピールを\nはんぶんくらいの　よさに　みせた！",
+    "translation": "じぶんいがいの　アピールを\nはんぶんくらいの　よさに　みせた！"
+  },
+  {
+    "index": 44,
+    "key": "ORAS_Game_0141_0044",
+    "original": "いままで　じゃまされた\nうっぷんを　はらして　めだった！",
+    "translation": "いままで　じゃまされた\nうっぷんを　はらして　めだった！"
+  },
+  {
+    "index": 45,
+    "key": "ORAS_Game_0141_0045",
+    "original": "もう　アピールに\nさんか　できなくなった！",
+    "translation": "もう　アピールに\nさんか　できなくなった！"
+  },
+  {
+    "index": 46,
+    "key": "ORAS_Game_0141_0046",
+    "original": "かんきゃくの　こころに　うったえ\nすごい　アピールになった！",
+    "translation": "かんきゃくの　こころに　うったえ\nすごい　アピールになった！"
+  },
+  {
+    "index": 47,
+    "key": "ORAS_Game_0141_0047",
+    "trash": true
+  },
+  {
+    "index": 48,
+    "key": "ORAS_Game_0141_0048",
+    "trash": true
+  },
+  {
+    "index": 49,
+    "key": "ORAS_Game_0141_0049",
+    "original": "[VAR 0102(0000)]と　おなじくらい　めだった！",
+    "translation": "[VAR 0102(0000)]と　おなじくらい　めだった！"
+  },
+  {
+    "index": 50,
+    "key": "ORAS_Game_0141_0050",
+    "trash": true
+  },
+  {
+    "index": 51,
+    "key": "ORAS_Game_0141_0051",
+    "original": "ぜんいんの　アピールと\nおなじくらいに　みせた！",
+    "translation": "ぜんいんの　アピールと\nおなじくらいに　みせた！"
+  },
+  {
+    "index": 52,
+    "key": "ORAS_Game_0141_0052",
+    "trash": true
+  },
+  {
+    "index": 53,
+    "key": "ORAS_Game_0141_0053",
+    "original": "このあと　アピールする　ポケモンのことが\nきになってきた！",
+    "translation": "このあと　アピールする　ポケモンのことが\nきになってきた！"
+  },
+  {
+    "index": 54,
+    "key": "ORAS_Game_0141_0054",
+    "original": "[VAR 0102(0000)]は　このあと\nアピール　できなく　なっちゃった！",
+    "translation": "[VAR 0102(0000)]は　このあと\nアピール　できなく　なっちゃった！"
+  },
+  {
+    "index": 55,
+    "key": "ORAS_Game_0141_0055",
+    "original": "ちょっとだけ　きもちが　おちついた！",
+    "translation": "ちょっとだけ　きもちが　おちついた！"
+  },
+  {
+    "index": 56,
+    "key": "ORAS_Game_0141_0056",
+    "original": "ほかの　ポケモンが\nぜんぜん　きに　ならなく　なった！",
+    "translation": "ほかの　ポケモンが\nぜんぜん　きに　ならなく　なった！"
+  },
+  {
+    "index": 57,
+    "key": "ORAS_Game_0141_0057",
+    "original": "ほかの　ポケモンを　おどろかしてみた！",
+    "translation": "ほかの　ポケモンを　おどろかしてみた！"
+  },
+  {
+    "index": 58,
+    "key": "ORAS_Game_0141_0058",
+    "original": "みんなの　めを　くらませてみた！",
+    "translation": "みんなの　めを　くらませてみた！"
+  },
+  {
+    "index": 59,
+    "key": "ORAS_Game_0141_0059",
+    "original": "かんきゃくは　[VAR 0102(0000)]から\nめを　そらしちゃった！",
+    "translation": "かんきゃくは　[VAR 0102(0000)]から\nめを　そらしちゃった！"
+  },
+  {
+    "index": 60,
+    "key": "ORAS_Game_0141_0060",
+    "original": "[VAR 0102(0000)]は　きんちょう　しちゃった！",
+    "translation": "[VAR 0102(0000)]は　きんちょう　しちゃった！"
+  },
+  {
+    "index": 61,
+    "key": "ORAS_Game_0141_0061",
+    "original": "アピールが　まだの　ポケモンを\nきんちょう　させてみた！",
+    "translation": "アピールが　まだの　ポケモンを\nきんちょう　させてみた！"
+  },
+  {
+    "index": 62,
+    "key": "ORAS_Game_0141_0062",
+    "original": "ちょうしが　いい　ポケモンを\nからかってみた！",
+    "translation": "ちょうしが　いい　ポケモンを\nからかってみた！"
+  },
+  {
+    "index": 63,
+    "key": "ORAS_Game_0141_0063",
+    "original": "[VAR 0102(0000)]の　ちょうしが\nもとに　もどっちゃった！",
+    "translation": "[VAR 0102(0000)]の　ちょうしが\nもとに　もどっちゃった！"
+  },
+  {
+    "index": 64,
+    "key": "ORAS_Game_0141_0064",
+    "original": "めだっている　[VAR 0102(0000)]は\nさらに　はりきった！",
+    "translation": "めだっている　[VAR 0102(0000)]は\nさらに　はりきった！"
+  },
+  {
+    "index": 65,
+    "key": "ORAS_Game_0141_0065",
+    "original": "めだっていない　[VAR 0102(0000)]は\nがんばりまくった！",
+    "translation": "めだっていない　[VAR 0102(0000)]は\nがんばりまくった！"
+  },
+  {
+    "index": 66,
+    "key": "ORAS_Game_0141_0066",
+    "original": "まえの　ポケモンたちに\nまけないくらい　はりきった！",
+    "translation": "まえの　ポケモンたちに\nまけないくらい　はりきった！"
+  },
+  {
+    "index": 67,
+    "key": "ORAS_Game_0141_0067",
+    "original": "[VAR 0102(0000)]は　アピールを\nうまく　みせられなかった！",
+    "translation": "[VAR 0102(0000)]は　アピールを\nうまく　みせられなかった！"
+  },
+  {
+    "index": 68,
+    "key": "ORAS_Game_0141_0068",
+    "original": "まえの　ポケモンと\nおなじくらい　はりきった！",
+    "translation": "まえの　ポケモンと\nおなじくらい　はりきった！"
+  },
+  {
+    "index": 69,
+    "key": "ORAS_Game_0141_0069",
+    "original": "[VAR 0102(0000)]の　アピールは\nうまく　みせられなかった！",
+    "translation": "[VAR 0102(0000)]の　アピールは\nうまく　みせられなかった！"
+  },
+  {
+    "index": 70,
+    "key": "ORAS_Game_0141_0070",
+    "original": "[VAR 0102(0000)]の　アピールは\nすこし　うまく　いった！",
+    "translation": "[VAR 0102(0000)]の　アピールは\nすこし　うまく　いった！"
+  },
+  {
+    "index": 71,
+    "key": "ORAS_Game_0141_0071",
+    "original": "[VAR 0102(0000)]の　アピールは\nまあまあ　うまく　いった！",
+    "translation": "[VAR 0102(0000)]の　アピールは\nまあまあ　うまく　いった！"
+  },
+  {
+    "index": 72,
+    "key": "ORAS_Game_0141_0072",
+    "original": "[VAR 0102(0000)]の　アピールは\nとても　うまく　いった！",
+    "translation": "[VAR 0102(0000)]の　アピールは\nとても　うまく　いった！"
+  },
+  {
+    "index": 73,
+    "key": "ORAS_Game_0141_0073",
+    "original": "[VAR 0102(0000)]の　アピールは\nあまり　うまく　いかなかった！",
+    "translation": "[VAR 0102(0000)]の　アピールは\nあまり　うまく　いかなかった！"
+  },
+  {
+    "index": 74,
+    "key": "ORAS_Game_0141_0074",
+    "original": "[VAR 0102(0000)]の　アピールは\nすこし　うまく　いった！",
+    "translation": "[VAR 0102(0000)]の　アピールは\nすこし　うまく　いった！"
+  },
+  {
+    "index": 75,
+    "key": "ORAS_Game_0141_0075",
+    "original": "[VAR 0102(0000)]の　アピールは\nまあまあ　うまく　いった！",
+    "translation": "[VAR 0102(0000)]の　アピールは\nまあまあ　うまく　いった！"
+  },
+  {
+    "index": 76,
+    "key": "ORAS_Game_0141_0076",
+    "original": "[VAR 0102(0000)]の　アピールは\nかなり　うまく　いった！",
+    "translation": "[VAR 0102(0000)]の　アピールは\nかなり　うまく　いった！"
+  },
+  {
+    "index": 77,
+    "key": "ORAS_Game_0141_0077",
+    "original": "[VAR 0102(0000)]の　アピールは\nとても　うまく　いった！",
+    "translation": "[VAR 0102(0000)]の　アピールは\nとても　うまく　いった！"
+  },
+  {
+    "index": 78,
+    "key": "ORAS_Game_0141_0078",
+    "original": "まえの　ポケモンと\nおなじタイプで　きにいられた！",
+    "translation": "まえの　ポケモンと\nおなじタイプで　きにいられた！"
+  },
+  {
+    "index": 79,
+    "key": "ORAS_Game_0141_0079",
+    "original": "まえの　ポケモンより　だいぶ　めだった！",
+    "translation": "まえの　ポケモンより　だいぶ　めだった！"
+  },
+  {
+    "index": 80,
+    "key": "ORAS_Game_0141_0080",
+    "original": "まえの　ポケモンより　うまく　できなかった！",
+    "translation": "まえの　ポケモンより　うまく　できなかった！"
+  },
+  {
+    "index": 81,
+    "key": "ORAS_Game_0141_0081",
+    "original": "[VAR 0102(0000)]の　ちょうしが\nいつもより　あがった！",
+    "translation": "[VAR 0102(0000)]の　ちょうしが\nいつもより　あがった！"
+  },
+  {
+    "index": 82,
+    "key": "ORAS_Game_0141_0082",
+    "original": "[VAR 0102(0000)]は　ちょうしが　よくて\nぜっこうの　アピールに　なった！",
+    "translation": "[VAR 0102(0000)]は　ちょうしが　よくて\nぜっこうの　アピールに　なった！"
+  },
+  {
+    "index": 83,
+    "key": "ORAS_Game_0141_0083",
+    "original": "つぎの　アピールを　はやく　しようと\nまえに　でた！",
+    "translation": "つぎの　アピールを　はやく　しようと\nまえに　でた！"
+  },
+  {
+    "index": 84,
+    "key": "ORAS_Game_0141_0084",
+    "original": "つぎの　アピールを　おそく　しようと\nいっぽ　さがった！",
+    "translation": "つぎの　アピールを　おそく　しようと\nいっぽ　さがった！"
+  },
+  {
+    "index": 85,
+    "key": "ORAS_Game_0141_0085",
+    "original": "つぎの　ターンの　じゅんばんを\nおかしく　した！",
+    "translation": "つぎの　ターンの　じゅんばんを\nおかしく　した！"
+  },
+  {
+    "index": 86,
+    "key": "ORAS_Game_0141_0086",
+    "trash": true
+  },
+  {
+    "index": 87,
+    "key": "ORAS_Game_0141_0087",
+    "original": "まえの　アピールとの　くみあわせが\nかんきゃくに　きにいって　もらえた！",
+    "translation": "まえの　アピールとの　くみあわせが\nかんきゃくに　きにいって　もらえた！"
+  },
+  {
+    "index": 88,
+    "key": "ORAS_Game_0141_0088",
+    "trash": true
+  },
+  {
+    "index": 89,
+    "key": "ORAS_Game_0141_0089",
+    "trash": true
+  },
+  {
+    "index": 90,
+    "key": "ORAS_Game_0141_0090",
+    "original": "[VAR 0102(0000)]は　なんとか　めを　そらした！",
+    "translation": "[VAR 0102(0000)]は　なんとか　めを　そらした！"
+  },
+  {
+    "index": 91,
+    "key": "ORAS_Game_0141_0091",
+    "original": "[VAR 0102(0000)]は　そっちを　みなくて　すんだ！",
+    "translation": "[VAR 0102(0000)]は　そっちを　みなくて　すんだ！"
+  },
+  {
+    "index": 92,
+    "key": "ORAS_Game_0141_0092",
+    "trash": true
+  },
+  {
+    "index": 93,
+    "key": "ORAS_Game_0141_0093",
+    "trash": true
+  },
+  {
+    "index": 94,
+    "key": "ORAS_Game_0141_0094",
+    "trash": true
+  },
+  {
+    "index": 95,
+    "key": "ORAS_Game_0141_0095",
+    "original": "[VAR 0102(0000)]は　きを　とられて\nしたを　むいちゃった！",
+    "translation": "[VAR 0102(0000)]は　きを　とられて\nしたを　むいちゃった！"
+  },
+  {
+    "index": 96,
+    "key": "ORAS_Game_0141_0096",
+    "original": "[VAR 0102(0000)]は　きを　とられて\nふりかえっちゃった！",
+    "translation": "[VAR 0102(0000)]は　きを　とられて\nふりかえっちゃった！"
+  },
+  {
+    "index": 97,
+    "key": "ORAS_Game_0141_0097",
+    "original": "[VAR 0102(0000)]は　おもわず\nこえを　あげちゃった！",
+    "translation": "[VAR 0102(0000)]は　おもわず\nこえを　あげちゃった！"
+  },
+  {
+    "index": 98,
+    "key": "ORAS_Game_0141_0098",
+    "original": "[VAR 0102(0000)]は　おもわず\nとびあがっちゃった！",
+    "translation": "[VAR 0102(0000)]は　おもわず\nとびあがっちゃった！"
+  },
+  {
+    "index": 99,
+    "key": "ORAS_Game_0141_0099",
+    "original": "[VAR 0102(0000)]は　きを　とられて\nひっくりかえっちゃった！",
+    "translation": "[VAR 0102(0000)]は　きを　とられて\nひっくりかえっちゃった！"
+  },
+  {
+    "index": 100,
+    "key": "ORAS_Game_0141_0100",
+    "original": "[VAR 0102(0000)]は　きんちょうして\nアピールが　できなかった！",
+    "translation": "[VAR 0102(0000)]は　きんちょうして\nアピールが　できなかった！"
+  },
+  {
+    "index": 101,
+    "key": "ORAS_Game_0141_0101",
+    "original": "でも　しっぱい　しちゃった！",
+    "translation": "でも　しっぱい　しちゃった！"
+  },
+  {
+    "index": 102,
+    "key": "ORAS_Game_0141_0102",
+    "original": "でも　きんちょう　させることが　できなかった！",
+    "translation": "でも　きんちょう　させることが　できなかった！"
+  },
+  {
+    "index": 103,
+    "key": "ORAS_Game_0141_0103",
+    "original": "でも　だれも　きんちょう　しなかった！",
+    "translation": "でも　だれも　きんちょう　しなかった！"
+  },
+  {
+    "index": 104,
+    "key": "ORAS_Game_0141_0104",
+    "trash": true
+  },
+  {
+    "index": 105,
+    "key": "ORAS_Game_0141_0105",
+    "original": "でも　ちょうしは　あがらなかった……",
+    "translation": "でも　ちょうしは　あがらなかった……"
+  },
+  {
+    "index": 106,
+    "key": "ORAS_Game_0141_0106",
+    "original": "ちょうしが　よく　なくて\nあまり　うまく　できなかった……",
+    "translation": "ちょうしが　よく　なくて\nあまり　うまく　できなかった……"
+  },
+  {
+    "index": 107,
+    "key": "ORAS_Game_0141_0107",
+    "original": "[VAR 0102(0000)]は　へっちゃら！",
+    "translation": "[VAR 0102(0000)]は　へっちゃら！"
+  },
+  {
+    "index": 108,
+    "key": "ORAS_Game_0141_0108",
+    "original": "[VAR 0102(0000)]は　おなじアピールを\nつづけて　がっかり　された！",
+    "translation": "[VAR 0102(0000)]は　おなじアピールを\nつづけて　がっかり　された！"
+  },
+  {
+    "index": 109,
+    "key": "ORAS_Game_0141_0109",
+    "original": "[VAR 0102(0000)]の　[VAR 01A2(0002)]に\nかんきゃくが　もりあがった！",
+    "translation": "[VAR 0102(0000)]の　[VAR 01A2(0002)]に\nかんきゃくが　もりあがった！"
+  },
+  {
+    "index": 110,
+    "key": "ORAS_Game_0141_0110",
+    "original": "[VAR 0102(0000)]の　[VAR 01A2(0002)]は\nここでは　うけなかった　みたい……",
+    "translation": "[VAR 0102(0000)]の　[VAR 01A2(0002)]は\nここでは　うけなかった　みたい……"
+  },
+  {
+    "index": 111,
+    "key": "ORAS_Game_0141_0111",
+    "original": "[VAR 0102(0000)]の　[VAR 01A2(0002)]に\nかんきゃくは　もう　メロメロな　ふんいきだ",
+    "translation": "[VAR 0102(0000)]の　[VAR 01A2(0002)]に\nかんきゃくは　もう　メロメロな　ふんいきだ"
+  },
+  {
+    "index": 112,
+    "key": "ORAS_Game_0141_0112",
+    "original": "[VAR 0102(0000)]は　つぎの　アピールに\nさんか　できなくなった！",
+    "translation": "[VAR 0102(0000)]は　つぎの　アピールに\nさんか　できなくなった！"
+  },
+  {
+    "index": 113,
+    "key": "ORAS_Game_0141_0113",
+    "original": "かんきゃくの　ちゅうもくを　あつめて\n[VAR 01A2(0002)]に　めが　むけられないようにした！",
+    "translation": "かんきゃくの　ちゅうもくを　あつめて\n[VAR 01A2(0002)]に　めが　むけられないようにした！"
+  },
+  {
+    "index": 114,
+    "key": "ORAS_Game_0141_0114",
+    "original": "かんきゃくは　[VAR 0102(0000)]を\nちゅうもく　しつづけている！",
+    "translation": "かんきゃくは　[VAR 0102(0000)]を\nちゅうもく　しつづけている！"
+  },
+  {
+    "index": 115,
+    "key": "ORAS_Game_0141_0115",
+    "original": "[VAR 0102(0000)]の　[VAR 01A2(0002)]には\nめが　むけられなかった……",
+    "translation": "[VAR 0102(0000)]の　[VAR 01A2(0002)]には\nめが　むけられなかった……"
+  },
+  {
+    "index": 116,
+    "key": "ORAS_Game_0141_0116",
+    "trash": true
+  },
+  {
+    "index": 117,
+    "key": "ORAS_Game_0141_0117",
+    "trash": true
+  },
+  {
+    "index": 118,
+    "key": "ORAS_Game_0141_0118",
+    "trash": true
+  },
+  {
+    "index": 119,
+    "key": "ORAS_Game_0141_0119",
+    "trash": true
+  },
+  {
+    "index": 120,
+    "key": "ORAS_Game_0141_0120",
+    "trash": true
+  },
+  {
+    "index": 121,
+    "key": "ORAS_Game_0141_0121",
+    "original": "かっこよさ",
+    "translation": "かっこよさ"
+  },
+  {
+    "index": 122,
+    "key": "ORAS_Game_0141_0122",
+    "original": "うつくしさ",
+    "translation": "うつくしさ"
+  },
+  {
+    "index": 123,
+    "key": "ORAS_Game_0141_0123",
+    "original": "かわいさ",
+    "translation": "かわいさ"
+  },
+  {
+    "index": 124,
+    "key": "ORAS_Game_0141_0124",
+    "original": "かしこさ",
+    "translation": "かしこさ"
+  },
+  {
+    "index": 125,
+    "key": "ORAS_Game_0141_0125",
+    "original": "たくましさ",
+    "translation": "たくましさ"
+  },
+  {
+    "index": 126,
+    "key": "ORAS_Game_0141_0126",
+    "trash": true
+  },
+  {
+    "index": 127,
+    "key": "ORAS_Game_0141_0127",
+    "trash": true
+  },
+  {
+    "index": 128,
+    "key": "ORAS_Game_0141_0128",
+    "trash": true
+  },
+  {
+    "index": 129,
+    "key": "ORAS_Game_0141_0129",
+    "trash": true
+  },
+  {
+    "index": 130,
+    "key": "ORAS_Game_0141_0130",
+    "trash": true
+  },
+  {
+    "index": 131,
+    "key": "ORAS_Game_0141_0131",
+    "trash": true
+  },
+  {
+    "index": 132,
+    "key": "ORAS_Game_0141_0132",
+    "trash": true
+  },
+  {
+    "index": 133,
+    "key": "ORAS_Game_0141_0133",
+    "trash": true
+  },
+  {
+    "index": 134,
+    "key": "ORAS_Game_0141_0134",
+    "trash": true
+  },
+  {
+    "index": 135,
+    "key": "ORAS_Game_0141_0135",
+    "trash": true
+  },
+  {
+    "index": 136,
+    "key": "ORAS_Game_0141_0136",
+    "original": "つうしん　たいきちゅう！",
+    "translation": "つうしん　たいきちゅう！"
+  },
+  {
+    "index": 137,
+    "key": "ORAS_Game_0141_0137",
+    "trash": true
+  },
+  {
+    "index": 138,
+    "key": "ORAS_Game_0141_0138",
+    "original": "ポケモン",
+    "translation": "ポケモン"
+  },
+  {
+    "index": 139,
+    "key": "ORAS_Game_0141_0139",
+    "original": "トレーナー",
+    "translation": "トレーナー"
+  },
+  {
+    "index": 140,
+    "key": "ORAS_Game_0141_0140",
+    "original": "[VAR 0102(0000)]",
+    "translation": "[VAR 0102(0000)]",
+    "trash": true
+  },
+  {
+    "index": 141,
+    "key": "ORAS_Game_0141_0141",
+    "original": "[VAR 0100(0000)]",
+    "translation": "[VAR 0100(0000)]",
+    "trash": true
+  },
+  {
+    "index": 142,
+    "key": "ORAS_Game_0141_0142",
+    "original": "[VAR 0107(0000)]",
+    "translation": "[VAR 0107(0000)]",
+    "trash": true
+  },
+  {
+    "index": 143,
+    "key": "ORAS_Game_0141_0143",
+    "original": "アピール",
+    "translation": "アピール"
+  },
+  {
+    "index": 144,
+    "key": "ORAS_Game_0141_0144",
+    "original": "ぼうがい",
+    "translation": "ぼうがい"
+  },
+  {
+    "index": 145,
+    "key": "ORAS_Game_0141_0145",
+    "trash": true
+  },
+  {
+    "index": 146,
+    "key": "ORAS_Game_0141_0146",
+    "trash": true
+  },
+  {
+    "index": 147,
+    "key": "ORAS_Game_0141_0147",
+    "trash": true
+  },
+  {
+    "index": 148,
+    "key": "ORAS_Game_0141_0148",
+    "original": "めだっている　[VAR 0102(0000)]に\nかいじょうが　もりあがった！",
+    "translation": "めだっている　[VAR 0102(0000)]に\nかいじょうが　もりあがった！"
+  },
+  {
+    "index": 149,
+    "key": "ORAS_Game_0141_0149",
+    "original": "[VAR 0102(0000)]の　がんばりに\nかいじょうが　もりあがった！",
+    "translation": "[VAR 0102(0000)]の　がんばりに\nかいじょうが　もりあがった！"
+  },
+  {
+    "index": 150,
+    "key": "ORAS_Game_0141_0150",
+    "original": "[VAR 0102(0000)]から　とめどない\nかっこよさが　にじみでる！",
+    "translation": "[VAR 0102(0000)]から　とめどない\nかっこよさが　にじみでる！"
+  },
+  {
+    "index": 151,
+    "key": "ORAS_Game_0141_0151",
+    "original": "[VAR 0102(0000)]の　やんごとない\nうつくしさが　きわだつ！",
+    "translation": "[VAR 0102(0000)]の　やんごとない\nうつくしさが　きわだつ！"
+  },
+  {
+    "index": 152,
+    "key": "ORAS_Game_0141_0152",
+    "original": "[VAR 0102(0000)]の　おさえきれない\nかわいさが　ばくはつする！",
+    "translation": "[VAR 0102(0000)]の　おさえきれない\nかわいさが　ばくはつする！"
+  },
+  {
+    "index": 153,
+    "key": "ORAS_Game_0141_0153",
+    "original": "[VAR 0102(0000)]から　はかりしれない\nかしこさが　あふれでる！",
+    "translation": "[VAR 0102(0000)]から　はかりしれない\nかしこさが　あふれでる！"
+  },
+  {
+    "index": 154,
+    "key": "ORAS_Game_0141_0154",
+    "original": "[VAR 0102(0000)]から　すさまじい\nたくましさが　ほとばしる！",
+    "translation": "[VAR 0102(0000)]から　すさまじい\nたくましさが　ほとばしる！"
+  },
+  {
+    "index": 155,
+    "key": "ORAS_Game_0141_0155",
+    "original": "いまだ！　ライブアピール",
+    "translation": "いまだ！　ライブアピール"
+  },
+  {
+    "index": 156,
+    "key": "ORAS_Game_0141_0156",
+    "original": "スマートシャイニーロード",
+    "translation": "スマートシャイニーロード"
+  },
+  {
+    "index": 157,
+    "key": "ORAS_Game_0141_0157",
+    "original": "グレースシャイニーロード",
+    "translation": "グレースシャイニーロード"
+  },
+  {
+    "index": 158,
+    "key": "ORAS_Game_0141_0158",
+    "original": "ラブリーシャイニーロード",
+    "translation": "ラブリーシャイニーロード"
+  },
+  {
+    "index": 159,
+    "key": "ORAS_Game_0141_0159",
+    "original": "ジニアスシャイニーロード",
+    "translation": "ジニアスシャイニーロード"
+  },
+  {
+    "index": 160,
+    "key": "ORAS_Game_0141_0160",
+    "original": "パワフルシャイニーロード",
+    "translation": "パワフルシャイニーロード"
+  },
+  {
+    "index": 161,
+    "key": "ORAS_Game_0141_0161",
+    "original": "どうどうたるしんげき",
+    "translation": "どうどうたるしんげき"
+  },
+  {
+    "index": 162,
+    "key": "ORAS_Game_0141_0162",
+    "original": "そうごんなるよあけ",
+    "translation": "そうごんなるよあけ"
+  },
+  {
+    "index": 163,
+    "key": "ORAS_Game_0141_0163",
+    "original": "かれんなるしょうげき",
+    "translation": "かれんなるしょうげき"
+  },
+  {
+    "index": 164,
+    "key": "ORAS_Game_0141_0164",
+    "original": "そうめいなるいって",
+    "translation": "そうめいなるいって"
+  },
+  {
+    "index": 165,
+    "key": "ORAS_Game_0141_0165",
+    "original": "くっきょうなるてっぽうだま",
+    "translation": "くっきょうなるてっぽうだま"
+  },
+  {
+    "index": 166,
+    "key": "ORAS_Game_0141_0166",
+    "original": "スマートインザスカイ",
+    "translation": "スマートインザスカイ"
+  },
+  {
+    "index": 167,
+    "key": "ORAS_Game_0141_0167",
+    "original": "グレースインザスカイ",
+    "translation": "グレースインザスカイ"
+  },
+  {
+    "index": 168,
+    "key": "ORAS_Game_0141_0168",
+    "original": "ラブリーインザスカイ",
+    "translation": "ラブリーインザスカイ"
+  },
+  {
+    "index": 169,
+    "key": "ORAS_Game_0141_0169",
+    "original": "ジニアスインザスカイ",
+    "translation": "ジニアスインザスカイ"
+  },
+  {
+    "index": 170,
+    "key": "ORAS_Game_0141_0170",
+    "original": "パワフルインザスカイ",
+    "translation": "パワフルインザスカイ"
+  },
+  {
+    "index": 171,
+    "key": "ORAS_Game_0141_0171",
+    "original": "ポイズンクアッドＳ",
+    "translation": "ポイズンクアッドＳ"
+  },
+  {
+    "index": 172,
+    "key": "ORAS_Game_0141_0172",
+    "original": "ベノムカルテットＧ",
+    "translation": "ベノムカルテットＧ"
+  },
+  {
+    "index": 173,
+    "key": "ORAS_Game_0141_0173",
+    "original": "バブルサラウンドＬ",
+    "translation": "バブルサラウンドＬ"
+  },
+  {
+    "index": 174,
+    "key": "ORAS_Game_0141_0174",
+    "original": "アシッドエレメントＧ",
+    "translation": "アシッドエレメントＧ"
+  },
+  {
+    "index": 175,
+    "key": "ORAS_Game_0141_0175",
+    "original": "トキシックフォースＰ",
+    "translation": "トキシックフォースＰ"
+  },
+  {
+    "index": 176,
+    "key": "ORAS_Game_0141_0176",
+    "original": "レイジングジアース",
+    "translation": "レイジングジアース"
+  },
+  {
+    "index": 177,
+    "key": "ORAS_Game_0141_0177",
+    "original": "あらぶるだいちのいぶき",
+    "translation": "あらぶるだいちのいぶき"
+  },
+  {
+    "index": 178,
+    "key": "ORAS_Game_0141_0178",
+    "original": "ぐらぐらグラウンド",
+    "translation": "ぐらぐらグラウンド"
+  },
+  {
+    "index": 179,
+    "key": "ORAS_Game_0141_0179",
+    "original": "プレートテクトニクス",
+    "translation": "プレートテクトニクス"
+  },
+  {
+    "index": 180,
+    "key": "ORAS_Game_0141_0180",
+    "original": "きょうれつなたてゆれ",
+    "translation": "きょうれつなたてゆれ"
+  },
+  {
+    "index": 181,
+    "key": "ORAS_Game_0141_0181",
+    "original": "ブレイキングザコモンズ",
+    "translation": "ブレイキングザコモンズ"
+  },
+  {
+    "index": 182,
+    "key": "ORAS_Game_0141_0182",
+    "original": "とどろきのフーガ",
+    "translation": "とどろきのフーガ"
+  },
+  {
+    "index": 183,
+    "key": "ORAS_Game_0141_0183",
+    "original": "やまびこボンバー",
+    "translation": "やまびこボンバー"
+  },
+  {
+    "index": 184,
+    "key": "ORAS_Game_0141_0184",
+    "original": "アンビエントワールド",
+    "translation": "アンビエントワールド"
+  },
+  {
+    "index": 185,
+    "key": "ORAS_Game_0141_0185",
+    "original": "ロック＆プリズナー",
+    "translation": "ロック＆プリズナー"
+  },
+  {
+    "index": 186,
+    "key": "ORAS_Game_0141_0186",
+    "original": "クールメタモルフォーゼ",
+    "translation": "クールメタモルフォーゼ"
+  },
+  {
+    "index": 187,
+    "key": "ORAS_Game_0141_0187",
+    "original": "ビューティフルアドベント",
+    "translation": "ビューティフルアドベント"
+  },
+  {
+    "index": 188,
+    "key": "ORAS_Game_0141_0188",
+    "original": "スイートバースデイ",
+    "translation": "スイートバースデイ"
+  },
+  {
+    "index": 189,
+    "key": "ORAS_Game_0141_0189",
+    "original": "ワイズエマージェンス",
+    "translation": "ワイズエマージェンス"
+  },
+  {
+    "index": 190,
+    "key": "ORAS_Game_0141_0190",
+    "original": "ハードトランスフォーム",
+    "translation": "ハードトランスフォーム"
+  },
+  {
+    "index": 191,
+    "key": "ORAS_Game_0141_0191",
+    "original": "ハウスオブザカース",
+    "translation": "ハウスオブザカース"
+  },
+  {
+    "index": 192,
+    "key": "ORAS_Game_0141_0192",
+    "original": "あくむのせんれい",
+    "translation": "あくむのせんれい"
+  },
+  {
+    "index": 193,
+    "key": "ORAS_Game_0141_0193",
+    "original": "うしみつカーニバル",
+    "translation": "うしみつカーニバル"
+  },
+  {
+    "index": 194,
+    "key": "ORAS_Game_0141_0194",
+    "original": "わざわいのじゅつしき",
+    "translation": "わざわいのじゅつしき"
+  },
+  {
+    "index": 195,
+    "key": "ORAS_Game_0141_0195",
+    "original": "あびきょうかんゆうぎ",
+    "translation": "あびきょうかんゆうぎ"
+  },
+  {
+    "index": 196,
+    "key": "ORAS_Game_0141_0196",
+    "original": "ふうりんかざんだん",
+    "translation": "ふうりんかざんだん"
+  },
+  {
+    "index": 197,
+    "key": "ORAS_Game_0141_0197",
+    "original": "きょくじつしょうてんだん",
+    "translation": "きょくじつしょうてんだん"
+  },
+  {
+    "index": 198,
+    "key": "ORAS_Game_0141_0198",
+    "original": "ちょとつもうしんだん",
+    "translation": "ちょとつもうしんだん"
+  },
+  {
+    "index": 199,
+    "key": "ORAS_Game_0141_0199",
+    "original": "しんらばんしょうだん",
+    "translation": "しんらばんしょうだん"
+  },
+  {
+    "index": 200,
+    "key": "ORAS_Game_0141_0200",
+    "original": "しっぷうじんらいだん",
+    "translation": "しっぷうじんらいだん"
+  },
+  {
+    "index": 201,
+    "key": "ORAS_Game_0141_0201",
+    "original": "スマートヒートアクシス",
+    "translation": "スマートヒートアクシス"
+  },
+  {
+    "index": 202,
+    "key": "ORAS_Game_0141_0202",
+    "original": "グレースヒートアクシス",
+    "translation": "グレースヒートアクシス"
+  },
+  {
+    "index": 203,
+    "key": "ORAS_Game_0141_0203",
+    "original": "ラブリーヒートアクシス",
+    "translation": "ラブリーヒートアクシス"
+  },
+  {
+    "index": 204,
+    "key": "ORAS_Game_0141_0204",
+    "original": "ジニアスヒートアクシス",
+    "translation": "ジニアスヒートアクシス"
+  },
+  {
+    "index": 205,
+    "key": "ORAS_Game_0141_0205",
+    "original": "パワフルヒートアクシス",
+    "translation": "パワフルヒートアクシス"
+  },
+  {
+    "index": 206,
+    "key": "ORAS_Game_0141_0206",
+    "original": "スマートブレッシングレイン",
+    "translation": "スマートブレッシングレイン"
+  },
+  {
+    "index": 207,
+    "key": "ORAS_Game_0141_0207",
+    "original": "グレースブレッシングレイン",
+    "translation": "グレースブレッシングレイン"
+  },
+  {
+    "index": 208,
+    "key": "ORAS_Game_0141_0208",
+    "original": "ラブリーブレッシングレイン",
+    "translation": "ラブリーブレッシングレイン"
+  },
+  {
+    "index": 209,
+    "key": "ORAS_Game_0141_0209",
+    "original": "ジニアスブレッシングレイン",
+    "translation": "ジニアスブレッシングレイン"
+  },
+  {
+    "index": 210,
+    "key": "ORAS_Game_0141_0210",
+    "original": "パワフルブレッシングレイン",
+    "translation": "パワフルブレッシングレイン"
+  },
+  {
+    "index": 211,
+    "key": "ORAS_Game_0141_0211",
+    "original": "スマートフラワーガーデン",
+    "translation": "スマートフラワーガーデン"
+  },
+  {
+    "index": 212,
+    "key": "ORAS_Game_0141_0212",
+    "original": "グレースフラワーガーデン",
+    "translation": "グレースフラワーガーデン"
+  },
+  {
+    "index": 213,
+    "key": "ORAS_Game_0141_0213",
+    "original": "ラブリーフラワーガーデン",
+    "translation": "ラブリーフラワーガーデン"
+  },
+  {
+    "index": 214,
+    "key": "ORAS_Game_0141_0214",
+    "original": "ジニアスフラワーガーデン",
+    "translation": "ジニアスフラワーガーデン"
+  },
+  {
+    "index": 215,
+    "key": "ORAS_Game_0141_0215",
+    "original": "パワフルフラワーガーデン",
+    "translation": "パワフルフラワーガーデン"
+  },
+  {
+    "index": 216,
+    "key": "ORAS_Game_0141_0216",
+    "original": "せんこうのクロニクル",
+    "translation": "せんこうのクロニクル"
+  },
+  {
+    "index": 217,
+    "key": "ORAS_Game_0141_0217",
+    "original": "でんえいのアポカリプス",
+    "translation": "でんえいのアポカリプス"
+  },
+  {
+    "index": 218,
+    "key": "ORAS_Game_0141_0218",
+    "original": "きらめきのラプソディ",
+    "translation": "きらめきのラプソディ"
+  },
+  {
+    "index": 219,
+    "key": "ORAS_Game_0141_0219",
+    "original": "でんかいのヒストリア",
+    "translation": "でんかいのヒストリア"
+  },
+  {
+    "index": 220,
+    "key": "ORAS_Game_0141_0220",
+    "original": "ばくらいのファンタズム",
+    "translation": "ばくらいのファンタズム"
+  },
+  {
+    "index": 221,
+    "key": "ORAS_Game_0141_0221",
+    "original": "ロンド",
+    "translation": "ロンド"
+  },
+  {
+    "index": 222,
+    "key": "ORAS_Game_0141_0222",
+    "original": "アンセム",
+    "translation": "アンセム"
+  },
+  {
+    "index": 223,
+    "key": "ORAS_Game_0141_0223",
+    "original": "ララバイ",
+    "translation": "ララバイ"
+  },
+  {
+    "index": 224,
+    "key": "ORAS_Game_0141_0224",
+    "original": "メヌエット",
+    "translation": "メヌエット"
+  },
+  {
+    "index": 225,
+    "key": "ORAS_Game_0141_0225",
+    "original": "ブルース",
+    "translation": "ブルース"
+  },
+  {
+    "index": 226,
+    "key": "ORAS_Game_0141_0226",
+    "original": "フリージングスマート",
+    "translation": "フリージングスマート"
+  },
+  {
+    "index": 227,
+    "key": "ORAS_Game_0141_0227",
+    "original": "アイシクルグレース",
+    "translation": "アイシクルグレース"
+  },
+  {
+    "index": 228,
+    "key": "ORAS_Game_0141_0228",
+    "original": "ダイヤモンドラブリー",
+    "translation": "ダイヤモンドラブリー"
+  },
+  {
+    "index": 229,
+    "key": "ORAS_Game_0141_0229",
+    "original": "アブソリュートジニアス",
+    "translation": "アブソリュートジニアス"
+  },
+  {
+    "index": 230,
+    "key": "ORAS_Game_0141_0230",
+    "original": "ブリザードパワフル",
+    "translation": "ブリザードパワフル"
+  },
+  {
+    "index": 231,
+    "key": "ORAS_Game_0141_0231",
+    "original": "しゅうまつのけしん",
+    "translation": "しゅうまつのけしん"
+  },
+  {
+    "index": 232,
+    "key": "ORAS_Game_0141_0232",
+    "original": "おうじゃのひんかく",
+    "translation": "おうじゃのひんかく"
+  },
+  {
+    "index": 233,
+    "key": "ORAS_Game_0141_0233",
+    "original": "じょうねつのごんげ",
+    "translation": "じょうねつのごんげ"
+  },
+  {
+    "index": 234,
+    "key": "ORAS_Game_0141_0234",
+    "original": "けんじゃのしょうめい",
+    "translation": "けんじゃのしょうめい"
+  },
+  {
+    "index": 235,
+    "key": "ORAS_Game_0141_0235",
+    "original": "きょういのだいこうしゃ",
+    "translation": "きょういのだいこうしゃ"
+  },
+  {
+    "index": 236,
+    "key": "ORAS_Game_0141_0236",
+    "original": "ゲツメイノチカイ",
+    "translation": "ゲツメイノチカイ"
+  },
+  {
+    "index": 237,
+    "key": "ORAS_Game_0141_0237",
+    "original": "ケイゲツノセカイ",
+    "translation": "ケイゲツノセカイ"
+  },
+  {
+    "index": 238,
+    "key": "ORAS_Game_0141_0238",
+    "original": "ツキヨノイザナイ",
+    "translation": "ツキヨノイザナイ"
+  },
+  {
+    "index": 239,
+    "key": "ORAS_Game_0141_0239",
+    "original": "ツキヨミノシラベ",
+    "translation": "ツキヨミノシラベ"
+  },
+  {
+    "index": 240,
+    "key": "ORAS_Game_0141_0240",
+    "original": "ツキカゲノウレイ",
+    "translation": "ツキカゲノウレイ"
+  },
+  {
+    "index": 241,
+    "key": "ORAS_Game_0141_0241",
+    "original": "すまーと★アドベンチャー",
+    "translation": "すまーと★アドベンチャー"
+  },
+  {
+    "index": 242,
+    "key": "ORAS_Game_0141_0242",
+    "original": "ぐれーす★ファンタジー",
+    "translation": "ぐれーす★ファンタジー"
+  },
+  {
+    "index": 243,
+    "key": "ORAS_Game_0141_0243",
+    "original": "らぶりー★ワンダリング",
+    "translation": "らぶりー★ワンダリング"
+  },
+  {
+    "index": 244,
+    "key": "ORAS_Game_0141_0244",
+    "original": "じにあす★ムーブメント",
+    "translation": "じにあす★ムーブメント"
+  },
+  {
+    "index": 245,
+    "key": "ORAS_Game_0141_0245",
+    "original": "ぱわふる★ジャーニー",
+    "translation": "ぱわふる★ジャーニー"
+  },
+  {
+    "index": 246,
+    "key": "ORAS_Game_0141_0246",
+    "original": "ライブアピールは　かいじょうを\nかんどうに　つつみこんだ……！",
+    "translation": "ライブアピールは　かいじょうを\nかんどうに　つつみこんだ……！"
+  },
+  {
+    "index": 247,
+    "key": "ORAS_Game_0141_0247",
+    "original": "わざの　こうかや　アピールの　ひょうかで\nアピールの　じゅんばんが　いれかわります！",
+    "translation": "わざの　こうかや　アピールの　ひょうかで\nアピールの　じゅんばんが　いれかわります！"
+  },
+  {
+    "index": 248,
+    "key": "ORAS_Game_0141_0248",
+    "original": "ノーマルランク",
+    "translation": "ノーマルランク"
+  },
+  {
+    "index": 249,
+    "key": "ORAS_Game_0141_0249",
+    "original": "スーパーランク",
+    "translation": "スーパーランク"
+  },
+  {
+    "index": 250,
+    "key": "ORAS_Game_0141_0250",
+    "original": "ハイパーランク",
+    "translation": "ハイパーランク"
+  },
+  {
+    "index": 251,
+    "key": "ORAS_Game_0141_0251",
+    "original": "マスターランク",
+    "translation": "マスターランク"
+  },
+  {
+    "index": 252,
+    "key": "ORAS_Game_0141_0252",
+    "original": "[VAR BD00(0008,0000,0000)][VAR 0200(0000)]かいめ　さいごの　アピール！[VAR BD01]\nどの　わざを　だす？",
+    "translation": "[VAR BD00(0008,0000,0000)][VAR 0200(0000)]かいめ　さいごの　アピール！[VAR BD01]\nどの　わざを　だす？"
+  },
+  {
+    "index": 253,
+    "key": "ORAS_Game_0141_0253",
+    "original": "トレーナー",
+    "translation": "トレーナー"
+  }
+]

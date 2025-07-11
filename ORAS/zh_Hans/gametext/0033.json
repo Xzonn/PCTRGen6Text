@@ -1,0 +1,2389 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Game_0033_0000",
+    "original": "",
+    "translation": "",
+    "trash": true
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Game_0033_0001",
+    "original": "",
+    "translation": "",
+    "trash": true
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Game_0033_0002",
+    "original": "せいそくち　ふめい",
+    "translation": "栖息地不明"
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Game_0033_0003",
+    "original": "どこへ　とびますか？",
+    "translation": "你想要飞到哪里呢？"
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Game_0033_0004",
+    "original": "そらをとぶ",
+    "translation": "飞到这里"
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Game_0033_0005",
+    "original": "[VAR 0105(0000)]へ\nいどう　しますか？",
+    "translation": "你是要飞到[VAR 0105(0000)]吗？"
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Game_0033_0006",
+    "original": "はい",
+    "translation": "是的"
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Game_0033_0007",
+    "original": "いいえ",
+    "translation": "不是"
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Game_0033_0008",
+    "original": "「そらをとぶ」を　おぼえたポケモンが\nてもちに　いません",
+    "translation": "和你同行的宝可梦中是没有\n一只会使用飞翔的。"
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Game_0033_0009",
+    "original": "ここでは　とべません",
+    "translation": "这个招式是不能在\n这里使用的。"
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Game_0033_0010",
+    "original": "くわしくみる",
+    "translation": "查看详情"
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Game_0033_0011",
+    "original": "マップ",
+    "translation": "地图"
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Game_0033_0012",
+    "original": "ぶんぷ",
+    "translation": "分布"
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Game_0033_0013",
+    "original": "トレーナーアイ",
+    "translation": "训练家之眼"
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Game_0033_0014",
+    "original": "ひみつきちのばしょ",
+    "translation": "秘密基地"
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Game_0033_0015",
+    "original": "そだてているきのみ",
+    "translation": "果树"
+  },
+  {
+    "index": 16,
+    "key": "ORAS_Game_0033_0016",
+    "original": "[VAR 0105(0000)]",
+    "translation": "[VAR 0105(0000)]",
+    "trash": true
+  },
+  {
+    "index": 17,
+    "key": "ORAS_Game_0033_0017",
+    "original": "[VAR 0100(0000)]",
+    "translation": "[VAR 0100(0000)]",
+    "trash": true
+  },
+  {
+    "index": 18,
+    "key": "ORAS_Game_0033_0018",
+    "original": "[VAR 010E(0000)]",
+    "translation": "[VAR 010E(0000)]",
+    "trash": true
+  },
+  {
+    "index": 19,
+    "key": "ORAS_Game_0033_0019",
+    "original": "さくせん",
+    "translation": "战术"
+  },
+  {
+    "index": 20,
+    "key": "ORAS_Game_0033_0020",
+    "original": "すきなポケモン",
+    "translation": "喜欢的宝可梦"
+  },
+  {
+    "index": 21,
+    "key": "ORAS_Game_0033_0021",
+    "original": "じこしょうかい",
+    "translation": "自我介绍"
+  },
+  {
+    "index": 22,
+    "key": "ORAS_Game_0033_0022",
+    "original": "SELECT/START　じょうほうOFF",
+    "translation": "SELECT/START　隐藏情报"
+  },
+  {
+    "index": 23,
+    "key": "ORAS_Game_0033_0023",
+    "original": "さいせんＯＫ",
+    "translation": "已准备好再战"
+  },
+  {
+    "index": 24,
+    "key": "ORAS_Game_0033_0024",
+    "original": "やさしい　きもちに　しちゃう",
+    "translation": "我不会下手太重的。"
+  },
+  {
+    "index": 25,
+    "key": "ORAS_Game_0033_0025",
+    "original": "いい　においの　くさポケモン",
+    "translation": "香气扑鼻的草属性宝可梦"
+  },
+  {
+    "index": 26,
+    "key": "ORAS_Game_0033_0026",
+    "original": "よい　かおりが　こころと\nからだを　けんこうに　します！",
+    "translation": "淡淡的芳香对身心是\n很有好处的。"
+  },
+  {
+    "index": 27,
+    "key": "ORAS_Game_0033_0027",
+    "original": "ちからおしが　しんじょう！",
+    "translation": "靠力量碾压对手"
+  },
+  {
+    "index": 28,
+    "key": "ORAS_Game_0033_0028",
+    "original": "ごっつい　いわポケモン！",
+    "translation": "皮糙肉厚的岩石属性宝可梦"
+  },
+  {
+    "index": 29,
+    "key": "ORAS_Game_0033_0029",
+    "original": "こだいの　ロマンを　もとめて\nとうざいなんぼく　どこへでも！",
+    "translation": "我打算去世界各地都走上一走，\n只为探索那些古老的秘密。"
+  },
+  {
+    "index": 30,
+    "key": "ORAS_Game_0033_0030",
+    "original": "がんばりまーす！",
+    "translation": "我会努力跟你打的。"
+  },
+  {
+    "index": 31,
+    "key": "ORAS_Game_0033_0031",
+    "original": "およぎが　じょうずな　ポケモン",
+    "translation": "擅长游泳的宝可梦"
+  },
+  {
+    "index": 32,
+    "key": "ORAS_Game_0033_0032",
+    "original": "うきわが　なくても\nおよげるように　なりたいなー",
+    "translation": "我好想不靠着泳圈就能\n游泳啊……"
+  },
+  {
+    "index": 33,
+    "key": "ORAS_Game_0033_0033",
+    "original": "よく　わからないけど　がんばる",
+    "translation": "努力努力再努力"
+  },
+  {
+    "index": 34,
+    "key": "ORAS_Game_0033_0034",
+    "original": "みずポケモンは　ともだち！",
+    "translation": "水属性宝可梦"
+  },
+  {
+    "index": 35,
+    "key": "ORAS_Game_0033_0035",
+    "original": "およげない　わけじゃ　ないよ！\nうきわが　すき　なんだよ！",
+    "translation": "我不是不会游泳，我只是\n喜欢泳圈罢了。"
+  },
+  {
+    "index": 36,
+    "key": "ORAS_Game_0033_0036",
+    "original": "やくわり　ぶんたん　してるわ",
+    "translation": "我们两人各有不同的分工。"
+  },
+  {
+    "index": 37,
+    "key": "ORAS_Game_0033_0037",
+    "original": "なかの　いい　ポケモンよ！",
+    "translation": "友好的宝可梦"
+  },
+  {
+    "index": 38,
+    "key": "ORAS_Game_0033_0038",
+    "original": "きょうだい　なかよく\nポケモン　たのしく　ねっ！",
+    "translation": "我们两个喜欢带着宝可梦\n在一起玩。"
+  },
+  {
+    "index": 39,
+    "key": "ORAS_Game_0033_0039",
+    "original": "あいての　じゃくてんを　せめる",
+    "translation": "找出对手的弱点"
+  },
+  {
+    "index": 40,
+    "key": "ORAS_Game_0033_0040",
+    "original": "バランスが　いのちよ！",
+    "translation": "各方面都很均衡的宝可梦"
+  },
+  {
+    "index": 41,
+    "key": "ORAS_Game_0033_0041",
+    "original": "めざすは　ポケモンチャンピオン\nあきらめないわよ！",
+    "translation": "我的目标是成为联盟冠军，\n我是不会轻易认输的。"
+  },
+  {
+    "index": 42,
+    "key": "ORAS_Game_0033_0042",
+    "original": "あいてが　いやがる　たたかい",
+    "translation": "让对手着急上火"
+  },
+  {
+    "index": 43,
+    "key": "ORAS_Game_0033_0043",
+    "original": "タイプに　こだわらず　なんでも",
+    "translation": "我什么属性的宝可梦都用。"
+  },
+  {
+    "index": 44,
+    "key": "ORAS_Game_0033_0044",
+    "original": "トレーナーズ　スクールの\nゆうとうせい　なんだよ",
+    "translation": "你很快就会知道我是训练家\n学校的优等生了。"
+  },
+  {
+    "index": 45,
+    "key": "ORAS_Game_0033_0045",
+    "original": "じわりじわりと　くるしめます",
+    "translation": "把对战往长里拖"
+  },
+  {
+    "index": 46,
+    "key": "ORAS_Game_0033_0046",
+    "original": "よるに　であうと　こわいです",
+    "translation": "不想在晚上看到的宝可梦"
+  },
+  {
+    "index": 47,
+    "key": "ORAS_Game_0033_0047",
+    "original": "ほかの　ひとには　みえない\nモノが　みえてしまうの……",
+    "translation": "我能看到一般人看不到的东西……"
+  },
+  {
+    "index": 48,
+    "key": "ORAS_Game_0033_0048",
+    "original": "かてば　いいのでしょう？",
+    "translation": "一切能赢的手段"
+  },
+  {
+    "index": 49,
+    "key": "ORAS_Game_0033_0049",
+    "original": "ゴージャスタイプよ！",
+    "translation": "华丽的宝可梦"
+  },
+  {
+    "index": 50,
+    "key": "ORAS_Game_0033_0050",
+    "original": "いえには　ポケモンせんようの\nプールが　ありますのよ",
+    "translation": "我在家里专门给我的宝可梦\n建了一个游泳池。"
+  },
+  {
+    "index": 51,
+    "key": "ORAS_Game_0033_0051",
+    "original": "まどわせちゃうわよ",
+    "translation": "把对手迷得神魂颠倒"
+  },
+  {
+    "index": 52,
+    "key": "ORAS_Game_0033_0052",
+    "original": "かわいいわよ",
+    "translation": "可爱的宝可梦"
+  },
+  {
+    "index": 53,
+    "key": "ORAS_Game_0033_0053",
+    "original": "サファリゾーン　だいすき！\nつい　あしを　はこんじゃう",
+    "translation": "我经常会去狩猎地带玩。"
+  },
+  {
+    "index": 54,
+    "key": "ORAS_Game_0033_0054",
+    "original": "さくせんなんて　ひつようないぜ",
+    "translation": "战术有什么用啊？"
+  },
+  {
+    "index": 55,
+    "key": "ORAS_Game_0033_0055",
+    "original": "おかねを　かけて　そだてたよ！",
+    "translation": "这只宝可梦是我用钱砸出来的。"
+  },
+  {
+    "index": 56,
+    "key": "ORAS_Game_0033_0056",
+    "original": "おかねもちの　ボクだから\nポケモン　ベッドで　ねてるのさ",
+    "translation": "我都富到可以和一床的宝可梦\n一起睡觉了。"
+  },
+  {
+    "index": 57,
+    "key": "ORAS_Game_0033_0057",
+    "original": "パワーで　ねじふせる……",
+    "translation": "靠力量碾压对手"
+  },
+  {
+    "index": 58,
+    "key": "ORAS_Game_0033_0058",
+    "original": "てつやして　てにいれた……",
+    "translation": "我花了一晚上才抓到这只宝可梦……"
+  },
+  {
+    "index": 59,
+    "key": "ORAS_Game_0033_0059",
+    "original": "おおきくて　たくましい\nポケモンが　さいこう……",
+    "translation": "我最喜欢那些又大又结实的\n宝可梦了……"
+  },
+  {
+    "index": 60,
+    "key": "ORAS_Game_0033_0060",
+    "original": "ぜんりょくで　ぶつかる！",
+    "translation": "用全速击晕对手"
+  },
+  {
+    "index": 61,
+    "key": "ORAS_Game_0033_0061",
+    "original": "いかした　みずタイプ",
+    "translation": "时髦的水属性宝可梦"
+  },
+  {
+    "index": 62,
+    "key": "ORAS_Game_0033_0062",
+    "original": "およげない　ときには\nきんトレ　やってるぜ！",
+    "translation": "我不是在游泳就是\n在练举重。"
+  },
+  {
+    "index": 63,
+    "key": "ORAS_Game_0033_0063",
+    "original": "だげきワザで　がんがん！",
+    "translation": "炮弹般的重拳"
+  },
+  {
+    "index": 64,
+    "key": "ORAS_Game_0033_0064",
+    "original": "かくとうタイプ",
+    "translation": "格斗属性宝可梦"
+  },
+  {
+    "index": 65,
+    "key": "ORAS_Game_0033_0065",
+    "original": "じまん　じゃないけど\nかわら１０まい　われるぜ！",
+    "translation": "不夸张地说，我能用重拳\n打穿10块砖头。"
+  },
+  {
+    "index": 66,
+    "key": "ORAS_Game_0033_0066",
+    "original": "ビリビリ　しびれさせるゼ！",
+    "translation": "把对手电晕"
+  },
+  {
+    "index": 67,
+    "key": "ORAS_Game_0033_0067",
+    "original": "でんきの　ちからを　みせるゼ！",
+    "translation": "我的宝可梦会把对手给电晕的。"
+  },
+  {
+    "index": 68,
+    "key": "ORAS_Game_0033_0068",
+    "original": "ぼくの　こころの　メロディで\nみんなを　なかせてみたいよ",
+    "translation": "我想用优美的旋律震撼\n别人的心房。"
+  },
+  {
+    "index": 69,
+    "key": "ORAS_Game_0033_0069",
+    "original": "ほのおで　すべて　やきつくす！",
+    "translation": "把一切都燃烧殆尽"
+  },
+  {
+    "index": 70,
+    "key": "ORAS_Game_0033_0070",
+    "original": "やけどしそうな　ポケモン",
+    "translation": "能把对手烧伤的宝可梦"
+  },
+  {
+    "index": 71,
+    "key": "ORAS_Game_0033_0071",
+    "original": "キャンプファイヤーの　ときは\nひを　けす　みずを　わすれるな",
+    "translation": "点营火的时候，身边一定\n要备上些水啊。"
+  },
+  {
+    "index": 72,
+    "key": "ORAS_Game_0033_0072",
+    "original": "ねばって　ねばって　ねばる！",
+    "translation": "坚持就是胜利。"
+  },
+  {
+    "index": 73,
+    "key": "ORAS_Game_0033_0073",
+    "original": "どんな　ポケモンでも　そだてる",
+    "translation": "什么宝可梦都行"
+  },
+  {
+    "index": 74,
+    "key": "ORAS_Game_0033_0074",
+    "original": "しぜんの　なかで　そだてた\nポケモンは　つよくなるよ！",
+    "translation": "在野外放养的宝可梦\n会更厉害一些。"
+  },
+  {
+    "index": 75,
+    "key": "ORAS_Game_0033_0075",
+    "original": "ふうふの　あいで　かつのよ",
+    "translation": "运用爱情的力量"
+  },
+  {
+    "index": 76,
+    "key": "ORAS_Game_0033_0076",
+    "original": "ながねん　いっしょの　ポケモン",
+    "translation": "这些宝可梦都跟着我们很多年了。"
+  },
+  {
+    "index": 77,
+    "key": "ORAS_Game_0033_0077",
+    "original": "けっこんして　５０ねん\nポケモン　そだてまくりじゃよ",
+    "translation": "我们结婚这50年以来积累了不少\n培养宝可梦的经验。"
+  },
+  {
+    "index": 78,
+    "key": "ORAS_Game_0033_0078",
+    "original": "たたみかける　ような　こうげき",
+    "translation": "打出一波一波的攻势"
+  },
+  {
+    "index": 79,
+    "key": "ORAS_Game_0033_0079",
+    "original": "むしポケモンって　かっこいいぜ",
+    "translation": "虫属性宝可梦"
+  },
+  {
+    "index": 80,
+    "key": "ORAS_Game_0033_0080",
+    "original": "まいにち……　もりに　はいって\nむしポケモン　つかまえる……",
+    "translation": "我每天都会去森林里捕捉\n虫属性宝可梦……"
+  },
+  {
+    "index": 81,
+    "key": "ORAS_Game_0033_0081",
+    "original": "あいてを　ほんろう　させる",
+    "translation": "让对手眼花缭乱"
+  },
+  {
+    "index": 82,
+    "key": "ORAS_Game_0033_0082",
+    "original": "ふしぎな　ちからを　もつ　ヤツ",
+    "translation": "拥有奇特能力的宝可梦"
+  },
+  {
+    "index": 83,
+    "key": "ORAS_Game_0033_0083",
+    "original": "おまえの　かんがえは\nすべて　おみとおしだ！",
+    "translation": "我能看穿别人的心思。"
+  },
+  {
+    "index": 84,
+    "key": "ORAS_Game_0033_0084",
+    "original": "フルパワーで　たたかう",
+    "translation": "全力以赴地出战"
+  },
+  {
+    "index": 85,
+    "key": "ORAS_Game_0033_0085",
+    "original": "ナゾの　おおい　ポケモン",
+    "translation": "神秘莫测的宝可梦"
+  },
+  {
+    "index": 86,
+    "key": "ORAS_Game_0033_0086",
+    "original": "ほんと　いうと　わたし\nテレパシーで　はなしてたの",
+    "translation": "我是用心灵感应来跟\n别人交流的。"
+  },
+  {
+    "index": 87,
+    "key": "ORAS_Game_0033_0087",
+    "original": "あわてず　さわがず",
+    "translation": "从容不迫地出战"
+  },
+  {
+    "index": 88,
+    "key": "ORAS_Game_0033_0088",
+    "original": "きひん　あふれる　ポケモン",
+    "translation": "与众不同的宝可梦"
+  },
+  {
+    "index": 89,
+    "key": "ORAS_Game_0033_0089",
+    "original": "がいこくの　おみやげで\nまいにちの　ティータイムです",
+    "translation": "我每天下午都会品茗从海外\n进口的优质茶叶。"
+  },
+  {
+    "index": 90,
+    "key": "ORAS_Game_0033_0090",
+    "original": "あたまを　つかって　たたかうよ",
+    "translation": "动脑筋作战"
+  },
+  {
+    "index": 91,
+    "key": "ORAS_Game_0033_0091",
+    "original": "ポケモンは　なんでも　すき！",
+    "translation": "什么样的宝可梦都行"
+  },
+  {
+    "index": 92,
+    "key": "ORAS_Game_0033_0092",
+    "original": "テストで　いいてん　とると\nパパが　おこづかい　くれるの！",
+    "translation": "考好了以后，我爸爸就会\n给我零花钱了。"
+  },
+  {
+    "index": 93,
+    "key": "ORAS_Game_0033_0093",
+    "original": "ちしきなら　まけないぜ！",
+    "translation": "靠着书本上的知识作战"
+  },
+  {
+    "index": 94,
+    "key": "ORAS_Game_0033_0094",
+    "original": "かしこそうな　ポケモン！",
+    "translation": "有灵气的宝可梦"
+  },
+  {
+    "index": 95,
+    "key": "ORAS_Game_0033_0095",
+    "original": "しょうらいは　ポケモンの\nけんきゅうしゃに　なりたい！",
+    "translation": "我将来想研究宝可梦。"
+  },
+  {
+    "index": 96,
+    "key": "ORAS_Game_0033_0096",
+    "original": "ふたりで　そうだん！",
+    "translation": "在对战前，我们会先商量一下对策。"
+  },
+  {
+    "index": 97,
+    "key": "ORAS_Game_0033_0097",
+    "original": "ふたりが　すきな　ポケモン！",
+    "translation": "我们两个人都很喜欢的宝可梦"
+  },
+  {
+    "index": 98,
+    "key": "ORAS_Game_0033_0098",
+    "original": "わたしたち　ポケモンクラブの\nセンパイと　コウハイでーす！",
+    "translation": "我们俩并不在同一个年级，但是我们\n都是宝可梦发烧友俱乐部的。"
+  },
+  {
+    "index": 99,
+    "key": "ORAS_Game_0033_0099",
+    "original": "がんばれ　ポケモンちゃん！",
+    "translation": "给宝可梦加油助威"
+  },
+  {
+    "index": 100,
+    "key": "ORAS_Game_0033_0100",
+    "original": "すき　きらいは　なしよ",
+    "translation": "没有什么特别的偏好"
+  },
+  {
+    "index": 101,
+    "key": "ORAS_Game_0033_0101",
+    "original": "ゆうはんの　かいもの　ついでに\nひとしょうぶ　してますの",
+    "translation": "购买晚餐的食材时我总是\n会特别头大。"
+  },
+  {
+    "index": 102,
+    "key": "ORAS_Game_0033_0102",
+    "original": "あいじょうで　しょうぶ！",
+    "translation": "用爱来作战"
+  },
+  {
+    "index": 103,
+    "key": "ORAS_Game_0033_0103",
+    "original": "あいを　そそいだ　ポケモン",
+    "translation": "用爱心浇灌的宝可梦"
+  },
+  {
+    "index": 104,
+    "key": "ORAS_Game_0033_0104",
+    "original": "ポケモンと　しんらいかんけいを\nきずく　ことが　だいじだよ！",
+    "translation": "和宝可梦培养信赖感\n是很重要的。"
+  },
+  {
+    "index": 105,
+    "key": "ORAS_Game_0033_0105",
+    "original": "おぬしの　こうげきは　みきった",
+    "translation": "我能看穿你下一个动作。"
+  },
+  {
+    "index": 106,
+    "key": "ORAS_Game_0033_0106",
+    "original": "かくとうの　おうぎを　みよ！",
+    "translation": "格斗属性宝可梦"
+  },
+  {
+    "index": 107,
+    "key": "ORAS_Game_0033_0107",
+    "original": "わかいもんには　まだまだ\nまけてられんわ！",
+    "translation": "我不会因为对手年龄小\n而手下留情。"
+  },
+  {
+    "index": 108,
+    "key": "ORAS_Game_0033_0108",
+    "original": "ぼうぎょ　しつつ　こうげき！",
+    "translation": "攻防一体"
+  },
+  {
+    "index": 109,
+    "key": "ORAS_Game_0033_0109",
+    "original": "かくとうタイプ　じゃよ",
+    "translation": "格斗属性宝可梦"
+  },
+  {
+    "index": 110,
+    "key": "ORAS_Game_0033_0110",
+    "original": "としよりには　としよりなりの\nたたかいかたが　あるのじゃ",
+    "translation": "我都这把年纪了，我肯定会\n有自己的战术体系嘛。"
+  },
+  {
+    "index": 111,
+    "key": "ORAS_Game_0033_0111",
+    "original": "できること　やってやるぜ！",
+    "translation": "量力而为"
+  },
+  {
+    "index": 112,
+    "key": "ORAS_Game_0033_0112",
+    "original": "いろんな　タイプで　しょうぶ",
+    "translation": "什么属性的宝可梦都用"
+  },
+  {
+    "index": 113,
+    "key": "ORAS_Game_0033_0113",
+    "original": "ジムリーダーに　かつまで\nがんばるぜ！",
+    "translation": "我在打败道馆馆主之前会\n一直努力下去的。"
+  },
+  {
+    "index": 114,
+    "key": "ORAS_Game_0033_0114",
+    "original": "じっくり　たたかう！",
+    "translation": "打得有耐心"
+  },
+  {
+    "index": 115,
+    "key": "ORAS_Game_0033_0115",
+    "original": "みずポケモンで　しょうぶ！",
+    "translation": "水属性宝可梦"
+  },
+  {
+    "index": 116,
+    "key": "ORAS_Game_0033_0116",
+    "original": "あんなに　でっかい　ポケモンを\nつったのは　せかいで　オレだけ",
+    "translation": "我是这个世界上唯一能用钓竿钓上\n那么大的宝可梦的人。"
+  },
+  {
+    "index": 117,
+    "key": "ORAS_Game_0033_0117",
+    "original": "ぼうぎょを　だいじに",
+    "translation": "防御是至关重要的。"
+  },
+  {
+    "index": 118,
+    "key": "ORAS_Game_0033_0118",
+    "original": "わたしの　ポケモンは　カチカチ",
+    "translation": "结实强壮的宝可梦"
+  },
+  {
+    "index": 119,
+    "key": "ORAS_Game_0033_0119",
+    "original": "ダイエットの　つもりだったのに\nたのしくて　のめりこんじゃった",
+    "translation": "我玩宝可梦对战起初是为了减肥，不过\n后来我就深深地迷上它了。"
+  },
+  {
+    "index": 120,
+    "key": "ORAS_Game_0033_0120",
+    "original": "おして　おしまくる　さくせん！",
+    "translation": "千万不能放松警惕"
+  },
+  {
+    "index": 121,
+    "key": "ORAS_Game_0033_0121",
+    "original": "はがねの　つよさを　みせてやる",
+    "translation": "强大的钢属性宝可梦"
+  },
+  {
+    "index": 122,
+    "key": "ORAS_Game_0033_0122",
+    "original": "あせを　かいたら　こまめに\nすいぶんを　ほきゅうしよう！",
+    "translation": "出汗以后一定要多喝水。"
+  },
+  {
+    "index": 123,
+    "key": "ORAS_Game_0033_0123",
+    "original": "ちのりを　りようする",
+    "translation": "充分利用环境的作用"
+  },
+  {
+    "index": 124,
+    "key": "ORAS_Game_0033_0124",
+    "original": "みずタイプ　ばんざい！",
+    "translation": "水属性宝可梦"
+  },
+  {
+    "index": 125,
+    "key": "ORAS_Game_0033_0125",
+    "original": "みずあそび　している\nかいパンやろうには　まけないぜ",
+    "translation": "我是不会被只在沙滩上玩而不下海\n游泳的训练家给打败的。"
+  },
+  {
+    "index": 126,
+    "key": "ORAS_Game_0033_0126",
+    "original": "がんがん　せめまくる！",
+    "translation": "发动摧枯拉朽的攻势"
+  },
+  {
+    "index": 127,
+    "key": "ORAS_Game_0033_0127",
+    "original": "みずポケモン　さいこう！",
+    "translation": "水属性宝可梦"
+  },
+  {
+    "index": 128,
+    "key": "ORAS_Game_0033_0128",
+    "original": "まいにち　１０キロは\nおよいでいるわね！",
+    "translation": "我每天都会至少游上10公里。"
+  },
+  {
+    "index": 129,
+    "key": "ORAS_Game_0033_0129",
+    "original": "スピード　いのち！",
+    "translation": "速度一定要尽可能地快"
+  },
+  {
+    "index": 130,
+    "key": "ORAS_Game_0033_0130",
+    "original": "すばやい　ポケモンを　つかう",
+    "translation": "十分敏捷的宝可梦"
+  },
+  {
+    "index": 131,
+    "key": "ORAS_Game_0033_0131",
+    "original": "マラソンは　じぶんとの\nたたかい　なのよ！",
+    "translation": "马拉松比赛中最大的对手\n就是我们自己。"
+  },
+  {
+    "index": 132,
+    "key": "ORAS_Game_0033_0132",
+    "original": "あいてより　さきに　こうげき！",
+    "translation": "先下手为强"
+  },
+  {
+    "index": 133,
+    "key": "ORAS_Game_0033_0133",
+    "original": "いい　はしりをする　ポケモン",
+    "translation": "跑得快的宝可梦"
+  },
+  {
+    "index": 134,
+    "key": "ORAS_Game_0033_0134",
+    "original": "はしりつづけていると\nかぜに　なれるのさ……！",
+    "translation": "跑得快了以后，就会有\n狂风与你同行了。"
+  },
+  {
+    "index": 135,
+    "key": "ORAS_Game_0033_0135",
+    "original": "ポケモンの　パワーが　すべて！",
+    "translation": "把宝可梦的力量充分发挥出来"
+  },
+  {
+    "index": 136,
+    "key": "ORAS_Game_0033_0136",
+    "original": "ドラゴンの　つよさを　みろ！",
+    "translation": "强大的龙属性宝可梦"
+  },
+  {
+    "index": 137,
+    "key": "ORAS_Game_0033_0137",
+    "original": "いつか　さいきょうでんせつを\nつくってやるぜ！",
+    "translation": "我总有一天会站上训练家之巅的。"
+  },
+  {
+    "index": 138,
+    "key": "ORAS_Game_0033_0138",
+    "original": "おれの　テクニック　みせてやる",
+    "translation": "我会让你知道我的实力有多强的。"
+  },
+  {
+    "index": 139,
+    "key": "ORAS_Game_0033_0139",
+    "original": "とりポケの　かれいなる　まい！",
+    "translation": "婀娜多姿的鸟宝可梦"
+  },
+  {
+    "index": 140,
+    "key": "ORAS_Game_0033_0140",
+    "original": "とりポケよ　おれの　きもち\nあのこに　とどけておくれ",
+    "translation": "亲爱的鸟宝可梦啊，快用你轻盈的羽翼\n将我的爱传达给那个女孩吧。"
+  },
+  {
+    "index": 141,
+    "key": "ORAS_Game_0033_0141",
+    "original": "どく　こうげきで　くるしめる",
+    "translation": "在对战中让对手中毒"
+  },
+  {
+    "index": 142,
+    "key": "ORAS_Game_0033_0142",
+    "original": "どくどくしい　ポケモン",
+    "translation": "身怀剧毒的宝可梦"
+  },
+  {
+    "index": 143,
+    "key": "ORAS_Game_0033_0143",
+    "original": "にんじゃに　なるため\nまいにち　しゅぎょうで　ござる",
+    "translation": "我正在接受训练变成\n一个忍者呢。"
+  },
+  {
+    "index": 144,
+    "key": "ORAS_Game_0033_0144",
+    "original": "せんてひっしょうよ！",
+    "translation": "速战速决"
+  },
+  {
+    "index": 145,
+    "key": "ORAS_Game_0033_0145",
+    "original": "すばやい　かくとうタイプ",
+    "translation": "出手敏捷的格斗属性宝可梦"
+  },
+  {
+    "index": 146,
+    "key": "ORAS_Game_0033_0146",
+    "original": "ポケモンで　まけたら\nあたしが　たたかっちゃう！",
+    "translation": "宝可梦要是输了，我就\n会亲自上阵了。"
+  },
+  {
+    "index": 147,
+    "key": "ORAS_Game_0033_0147",
+    "original": "がんばれ　わたしの　ポケモン！",
+    "translation": "给宝可梦加油助威"
+  },
+  {
+    "index": 148,
+    "key": "ORAS_Game_0033_0148",
+    "original": "なんでも　そだてるわよ！",
+    "translation": "什么样的宝可梦都好"
+  },
+  {
+    "index": 149,
+    "key": "ORAS_Game_0033_0149",
+    "original": "しがいせんは　おはだの　てき\nようじん　しなくちゃね！",
+    "translation": "紫外线对皮肤特别不好，一定\n要提前做好防晒措施哦。"
+  },
+  {
+    "index": 150,
+    "key": "ORAS_Game_0033_0150",
+    "original": "ようしゃ　しないわよ！",
+    "translation": "毫不留情地攻击"
+  },
+  {
+    "index": 151,
+    "key": "ORAS_Game_0033_0151",
+    "original": "かわいい　みずポケモン",
+    "translation": "可爱的水属性宝可梦"
+  },
+  {
+    "index": 152,
+    "key": "ORAS_Game_0033_0152",
+    "original": "ファンが　おおくて　こまるわ\nテレビの　しゅざいも　うけたし",
+    "translation": "有那么多粉丝真是好麻烦啊，\n我都还被别人采访过呢。"
+  },
+  {
+    "index": 153,
+    "key": "ORAS_Game_0033_0153",
+    "original": "いろいろ　かんがえてるのよ",
+    "translation": "我考虑的事情还是很多的。"
+  },
+  {
+    "index": 154,
+    "key": "ORAS_Game_0033_0154",
+    "original": "ポケモンは　みんな　すき",
+    "translation": "所有的宝可梦"
+  },
+  {
+    "index": 155,
+    "key": "ORAS_Game_0033_0155",
+    "original": "あの　おかの　むこうには\nなにが　あるのかしら……？",
+    "translation": "大山那边的景色会是\n什么样的呢？"
+  },
+  {
+    "index": 156,
+    "key": "ORAS_Game_0033_0156",
+    "original": "いっしょに　たたかうの！",
+    "translation": "我们两个人是会一起上的。"
+  },
+  {
+    "index": 157,
+    "key": "ORAS_Game_0033_0157",
+    "original": "いっしょに　そだててるの！",
+    "translation": "我们俩是一起训练宝可梦的。"
+  },
+  {
+    "index": 158,
+    "key": "ORAS_Game_0033_0158",
+    "original": "すきな　ポケモンは　おなじでも\nデザートの　このみは　ちがうよ",
+    "translation": "我们喜欢同一种宝可梦，但是我们\n并不喜欢同一种甜品。"
+  },
+  {
+    "index": 159,
+    "key": "ORAS_Game_0033_0159",
+    "original": "ちからで　おしまくるぜ",
+    "translation": "靠力量解决一切"
+  },
+  {
+    "index": 160,
+    "key": "ORAS_Game_0033_0160",
+    "original": "みずと　かくとうタイプ",
+    "translation": "水属性和格斗属性的宝可梦"
+  },
+  {
+    "index": 161,
+    "key": "ORAS_Game_0033_0161",
+    "original": "うみの　おとこは　きが　あらい\nもんく　あるか　こらー！",
+    "translation": "我们水手的意志是最坚强的了，\n有意见吗？！"
+  },
+  {
+    "index": 162,
+    "key": "ORAS_Game_0033_0162",
+    "original": "ポケモンを　キズつけないように",
+    "translation": "尽量避免受伤"
+  },
+  {
+    "index": 163,
+    "key": "ORAS_Game_0033_0163",
+    "original": "めずらしい　ポケモン　だいすき",
+    "translation": "稀有的宝可梦"
+  },
+  {
+    "index": 164,
+    "key": "ORAS_Game_0033_0164",
+    "original": "せかいじゅうの　めずらしい\nポケモンを　てにいれたい！",
+    "translation": "我想把这个世界上所有的稀有\n宝可梦都给抓到手。"
+  },
+  {
+    "index": 165,
+    "key": "ORAS_Game_0033_0165",
+    "original": "つよきで　たたかいます",
+    "translation": "靠力量取胜"
+  },
+  {
+    "index": 166,
+    "key": "ORAS_Game_0033_0166",
+    "original": "ポケモンは　じぶんの　こども",
+    "translation": "我的宝可梦就像是我的孩子一样。"
+  },
+  {
+    "index": 167,
+    "key": "ORAS_Game_0033_0167",
+    "original": "ポケモンを　そだてる　コツは\nちしきと　あいじょうよ！",
+    "translation": "要想把宝可梦给训练好了，知识\n和感情都是必不可少的。"
+  },
+  {
+    "index": 168,
+    "key": "ORAS_Game_0033_0168",
+    "original": "がんがん　おします！",
+    "translation": "靠强大的火力压制对手"
+  },
+  {
+    "index": 169,
+    "key": "ORAS_Game_0033_0169",
+    "original": "なんでも　そだてる",
+    "translation": "什么宝可梦都好"
+  },
+  {
+    "index": 170,
+    "key": "ORAS_Game_0033_0170",
+    "original": "ポロックを　たくさん　あたえて\nコンテストライブも　ねらってます",
+    "translation": "为了能在华丽大赛中拔得头筹，我已经\n给宝可梦喂了很多宝可方块了。"
+  },
+  {
+    "index": 171,
+    "key": "ORAS_Game_0033_0171",
+    "original": "ポケモンの　ちからを　しんじる",
+    "translation": "充分信任自己的宝可梦"
+  },
+  {
+    "index": 172,
+    "key": "ORAS_Game_0033_0172",
+    "original": "つよい　ポケモンが　すき",
+    "translation": "强大的宝可梦"
+  },
+  {
+    "index": 173,
+    "key": "ORAS_Game_0033_0173",
+    "original": "ポケモンと　いっしょに\nきゅうじょ　くんれんを　してるの",
+    "translation": "我正在和宝可梦们一起练习\n如何应对突发状况呢。"
+  },
+  {
+    "index": 174,
+    "key": "ORAS_Game_0033_0174",
+    "original": "たたみかける　ような　こうげき",
+    "translation": "一波又一波的攻势"
+  },
+  {
+    "index": 175,
+    "key": "ORAS_Game_0033_0175",
+    "original": "いろんな　タイプで　しょうぶ",
+    "translation": "不同属性的宝可梦"
+  },
+  {
+    "index": 176,
+    "key": "ORAS_Game_0033_0176",
+    "original": "しぜんを　こわす　やからは\nぜったいに　ゆるさない！",
+    "translation": "破坏大自然的人都是\n不可原谅的。"
+  },
+  {
+    "index": 177,
+    "key": "ORAS_Game_0033_0177",
+    "original": "こんじょう　みせちゃう！",
+    "translation": "拿出勇气来"
+  },
+  {
+    "index": 178,
+    "key": "ORAS_Game_0033_0178",
+    "original": "かわいい　ポケモン　だいすき！",
+    "translation": "可爱的宝可梦"
+  },
+  {
+    "index": 179,
+    "key": "ORAS_Game_0033_0179",
+    "original": "たたかった　あとは　ポケモンと\nおふろに　はいりまーす",
+    "translation": "在对战之后，我总是会和我的\n宝可梦一起洗个热水澡。"
+  },
+  {
+    "index": 180,
+    "key": "ORAS_Game_0033_0180",
+    "original": "すばやく　こうげきだ！",
+    "translation": "电光石火般的进攻"
+  },
+  {
+    "index": 181,
+    "key": "ORAS_Game_0033_0181",
+    "original": "むしタイプが　いちばん！",
+    "translation": "虫属性宝可梦"
+  },
+  {
+    "index": 182,
+    "key": "ORAS_Game_0033_0182",
+    "original": "むしポケモンを　つかまえるなら\nあさはやく　おきないとね",
+    "translation": "想要抓到虫属性宝可梦，就一定\n要起得早一点。"
+  },
+  {
+    "index": 183,
+    "key": "ORAS_Game_0033_0183",
+    "original": "パワーで　しょうぶ！",
+    "translation": "靠实力说话"
+  },
+  {
+    "index": 184,
+    "key": "ORAS_Game_0033_0184",
+    "original": "かたい　からだの　ポケモン！",
+    "translation": "结实强壮的宝可梦"
+  },
+  {
+    "index": 185,
+    "key": "ORAS_Game_0033_0185",
+    "original": "きょうの　とざんの　ために\nひとつきまえから　けいかく",
+    "translation": "我一个月前就开始为今天\n登山做计划了。"
+  },
+  {
+    "index": 186,
+    "key": "ORAS_Game_0033_0186",
+    "original": "ラブラブさくせん！",
+    "translation": "卿卿我我的战术"
+  },
+  {
+    "index": 187,
+    "key": "ORAS_Game_0033_0187",
+    "original": "ラブラブ　ポケモン！",
+    "translation": "卿卿我我的宝可梦"
+  },
+  {
+    "index": 188,
+    "key": "ORAS_Game_0033_0188",
+    "original": "わたしたち　ラブラブ！\nえいえんに　ラブラブ！",
+    "translation": "我们俩会一辈子这么\n卿卿我我的。"
+  },
+  {
+    "index": 189,
+    "key": "ORAS_Game_0033_0189",
+    "original": "きもちを　すべて　だしきります",
+    "translation": "尽全力而战"
+  },
+  {
+    "index": 190,
+    "key": "ORAS_Game_0033_0190",
+    "original": "はじめて　つかまえた　ポケモン",
+    "translation": "我抓住的第一只宝可梦"
+  },
+  {
+    "index": 191,
+    "key": "ORAS_Game_0033_0191",
+    "original": "ぼくと　ポケモンは\nいっしょに　つよくなったんです",
+    "translation": "我是和我的宝可梦\n一起成长的。"
+  },
+  {
+    "index": 192,
+    "key": "ORAS_Game_0033_0192",
+    "original": "いわタイプ　パワーで　こうげき",
+    "translation": "用岩石属性招式发动进攻"
+  },
+  {
+    "index": 193,
+    "key": "ORAS_Game_0033_0193",
+    "original": "がっしり　タイプが　いいですね",
+    "translation": "岩石属性的宝可梦"
+  },
+  {
+    "index": 194,
+    "key": "ORAS_Game_0033_0194",
+    "original": "たたかうことで　ポケモンの\nすべてを　しりたいのです",
+    "translation": "我想通过对战对宝可梦\n多一些了解。"
+  },
+  {
+    "index": 195,
+    "key": "ORAS_Game_0033_0195",
+    "original": "ちょくせつ　だげきが　とくい",
+    "translation": "靠拳头取胜"
+  },
+  {
+    "index": 196,
+    "key": "ORAS_Game_0033_0196",
+    "original": "かくとう　ポケモン　いのち！",
+    "translation": "格斗属性的宝可梦"
+  },
+  {
+    "index": 197,
+    "key": "ORAS_Game_0033_0197",
+    "original": "せかいの　ビッグウェーブが\nオレを　よんでいるぜ！",
+    "translation": "我要靠着努力的训练得到\n全世界的关注。"
+  },
+  {
+    "index": 198,
+    "key": "ORAS_Game_0033_0198",
+    "original": "ビリビリ　しびれ　させる",
+    "translation": "把对手电晕"
+  },
+  {
+    "index": 199,
+    "key": "ORAS_Game_0033_0199",
+    "original": "でんきの　パワーを　くらえ！",
+    "translation": "能把对手给电晕的宝可梦"
+  },
+  {
+    "index": 200,
+    "key": "ORAS_Game_0033_0200",
+    "original": "わっはははは！　けんこうの\nひけつは　とにかく　わらうこと",
+    "translation": "哈哈哈哈，要想健康常在，\n就要笑口常开。"
+  },
+  {
+    "index": 201,
+    "key": "ORAS_Game_0033_0201",
+    "original": "つよきに　せめる",
+    "translation": "打得要有侵略性"
+  },
+  {
+    "index": 202,
+    "key": "ORAS_Game_0033_0202",
+    "original": "もえろ　じょうねつの　ほのお！",
+    "translation": "激情似火的宝可梦"
+  },
+  {
+    "index": 203,
+    "key": "ORAS_Game_0033_0203",
+    "original": "いちにちの　つかれは\nおんせんで　スッキリ！",
+    "translation": "在温泉里泡个澡，一天的疲劳\n就都会离你而去了。"
+  },
+  {
+    "index": 204,
+    "key": "ORAS_Game_0033_0204",
+    "original": "りんきおうへんに　たたかう",
+    "translation": "随机应变制定战术"
+  },
+  {
+    "index": 205,
+    "key": "ORAS_Game_0033_0205",
+    "original": "バランスよく　そだてている",
+    "translation": "均衡培养的宝可梦"
+  },
+  {
+    "index": 206,
+    "key": "ORAS_Game_0033_0206",
+    "original": "ポケモン　ひとすじ……\nこの　みちは　きびしい……",
+    "translation": "我已经决定把我这一生都献给宝可梦了，\n然而这条路好像并不好走啊……"
+  },
+  {
+    "index": 207,
+    "key": "ORAS_Game_0033_0207",
+    "original": "スピードを　いかして　たたかう",
+    "translation": "靠速度把握战机"
+  },
+  {
+    "index": 208,
+    "key": "ORAS_Game_0033_0208",
+    "original": "かれいに　そらを　まう！",
+    "translation": "在空中翩翩起舞的宝可梦"
+  },
+  {
+    "index": 209,
+    "key": "ORAS_Game_0033_0209",
+    "original": "わたしには　かぜの\nながれが　みえるのよ",
+    "translation": "我可以看得到空气的动向。"
+  },
+  {
+    "index": 210,
+    "key": "ORAS_Game_0033_0210",
+    "original": "ふたりで　きょうりょく！",
+    "translation": "我们会一起上的。"
+  },
+  {
+    "index": 211,
+    "key": "ORAS_Game_0033_0211",
+    "original": "いつも　なかよしの　ポケモン！",
+    "translation": "特别友好的宝可梦"
+  },
+  {
+    "index": 212,
+    "key": "ORAS_Game_0033_0212",
+    "original": "おたがいの　こころが　わかる\nあいての　こころも　わかる",
+    "translation": "别人在想些什么，我们俩\n都能看得出来。"
+  },
+  {
+    "index": 213,
+    "key": "ORAS_Game_0033_0213",
+    "original": "つつしんで　おあいて　します",
+    "translation": "对战时的形象也是非常重要的。"
+  },
+  {
+    "index": 214,
+    "key": "ORAS_Game_0033_0214",
+    "original": "ゆうがな　ポケモンが　すき",
+    "translation": "华丽的宝可梦"
+  },
+  {
+    "index": 215,
+    "key": "ORAS_Game_0033_0215",
+    "original": "みずの　イリュージョン\nかれいな　わたしに　ふさわしい",
+    "translation": "镜花水月般的对战便是\n我的华丽之处了。"
+  },
+  {
+    "index": 216,
+    "key": "ORAS_Game_0033_0216",
+    "original": "ぼうぎょ　よりも　こうげき！",
+    "translation": "进攻便是最好的防守。"
+  },
+  {
+    "index": 217,
+    "key": "ORAS_Game_0033_0217",
+    "original": "あくの　びがく！",
+    "translation": "优雅的恶属性宝可梦"
+  },
+  {
+    "index": 218,
+    "key": "ORAS_Game_0033_0218",
+    "original": "なんだ　かんだ　いっても\nつよけりゃ　いいだろ？",
+    "translation": "只要我有实力，你不管说什么\n都对结果没有影响。"
+  },
+  {
+    "index": 219,
+    "key": "ORAS_Game_0033_0219",
+    "original": "あいてを　まどわせて　たたかう",
+    "translation": "把对手弄得晕头转向"
+  },
+  {
+    "index": 220,
+    "key": "ORAS_Game_0033_0220",
+    "original": "つかみどころ　ありません",
+    "translation": "不是很好说"
+  },
+  {
+    "index": 221,
+    "key": "ORAS_Game_0033_0221",
+    "original": "おくりびやまの　おばあちゃん\nげんきに　している　かしら？",
+    "translation": "不知道奶奶现在在送神山还好吗？"
+  },
+  {
+    "index": 222,
+    "key": "ORAS_Game_0033_0222",
+    "original": "どうぐを　くしして　たたかう",
+    "translation": "使用对战局有利的道具"
+  },
+  {
+    "index": 223,
+    "key": "ORAS_Game_0033_0223",
+    "original": "ひょうてんかの　じょうねつ！",
+    "translation": "激情似火的冰属性宝可梦"
+  },
+  {
+    "index": 224,
+    "key": "ORAS_Game_0033_0224",
+    "original": "あたたかい　とち　だからこそ\nこおりタイプが　きたえられる！",
+    "translation": "冰属性宝可梦在这里的高温下\n可以变得更强。"
+  },
+  {
+    "index": 225,
+    "key": "ORAS_Game_0033_0225",
+    "original": "たかい　のうりょくで　せめる！",
+    "translation": "发挥出自身的优势"
+  },
+  {
+    "index": 226,
+    "key": "ORAS_Game_0033_0226",
+    "original": "ドラゴンタイプの　そこぢから！",
+    "translation": "潜力巨大的龙属性宝可梦"
+  },
+  {
+    "index": 227,
+    "key": "ORAS_Game_0033_0227",
+    "original": "ポケモンと　わかりあうために\nきょうも　たたかいつづける……",
+    "translation": "为了能和宝可梦互相理解，\n我每天都会进行对战。"
+  },
+  {
+    "index": 228,
+    "key": "ORAS_Game_0033_0228",
+    "original": "あいての　じゃくてんを　つく！",
+    "translation": "利用对手的弱点发起进攻"
+  },
+  {
+    "index": 229,
+    "key": "ORAS_Game_0033_0229",
+    "original": "さいきょうの　はがねポケモン",
+    "translation": "完美无缺的钢属性宝可梦"
+  },
+  {
+    "index": 230,
+    "key": "ORAS_Game_0033_0230",
+    "original": "けっきょく　ボクが　いちばん\nつよくて　すごいんだよね",
+    "translation": "我果然还是世界上最厉害的\n训练家啊。"
+  },
+  {
+    "index": 231,
+    "key": "ORAS_Game_0033_0231",
+    "original": "フィーリングだね　そういうのは",
+    "translation": "用直觉作战"
+  },
+  {
+    "index": 232,
+    "key": "ORAS_Game_0033_0232",
+    "original": "なんでも　だいすきだよ",
+    "translation": "所有的宝可梦我都很喜欢。"
+  },
+  {
+    "index": 233,
+    "key": "ORAS_Game_0033_0233",
+    "original": "おもいでを　つくりたいからさ\nぼくと　しょうぶ　してほしいな",
+    "translation": "我想给未来留下一点念想，\n所以就来找你对战了。"
+  },
+  {
+    "index": 234,
+    "key": "ORAS_Game_0033_0234",
+    "original": "ぽけもんに　おまかせ　なの",
+    "translation": "让宝可梦去做决定"
+  },
+  {
+    "index": 235,
+    "key": "ORAS_Game_0033_0235",
+    "original": "ふぇありー　だけど",
+    "translation": "妖精属性宝可梦"
+  },
+  {
+    "index": 236,
+    "key": "ORAS_Game_0033_0236",
+    "original": "ぽけもん　だいすき\nひとは　にがて",
+    "translation": "我特别喜欢宝可梦，不过我不是\n很喜欢跟人打交道。"
+  },
+  {
+    "index": 237,
+    "key": "ORAS_Game_0033_0237",
+    "original": "ながれに　みを　まかせます",
+    "translation": "根据形势制定战术"
+  },
+  {
+    "index": 238,
+    "key": "ORAS_Game_0033_0238",
+    "original": "なみのりを　おぼえるポケモン",
+    "translation": "会冲浪的宝可梦"
+  },
+  {
+    "index": 239,
+    "key": "ORAS_Game_0033_0239",
+    "original": "どんぶらこ　と　なみまに\nただよう　トレーナーです",
+    "translation": "我特别喜欢那种游曳于\n波浪之间的感觉。"
+  },
+  {
+    "index": 240,
+    "key": "ORAS_Game_0033_0240",
+    "original": "あんてい　した　たたかい",
+    "translation": "打得要踏实一些"
+  },
+  {
+    "index": 241,
+    "key": "ORAS_Game_0033_0241",
+    "original": "うえに　のれる　おおきなポケモン",
+    "translation": "大到能让我骑在身上的宝可梦"
+  },
+  {
+    "index": 242,
+    "key": "ORAS_Game_0033_0242",
+    "original": "なみのりよいで　ちょうしは\nわるいけど　うでは　わるくない",
+    "translation": "我很容易在冲浪的时候把自己给冲醉了，\n不过我的醉态也没有特别难看。"
+  },
+  {
+    "index": 243,
+    "key": "ORAS_Game_0033_0243",
+    "original": "ちいさなことから　コツコツと！",
+    "translation": "抓住小机会不断建立优势"
+  },
+  {
+    "index": 244,
+    "key": "ORAS_Game_0033_0244",
+    "original": "ウケの　ええ　ポケモン　ですわ",
+    "translation": "人气高的宝可梦"
+  },
+  {
+    "index": 245,
+    "key": "ORAS_Game_0033_0245",
+    "original": "ブレイン＆パワーズ　っちゅう\nコンビ　やっとりますっ！！",
+    "translation": "我们是智者和强者的组合。"
+  },
+  {
+    "index": 246,
+    "key": "ORAS_Game_0033_0246",
+    "original": "フェアリーと　ゴースト",
+    "translation": "使用妖精之力和幽灵之力"
+  },
+  {
+    "index": 247,
+    "key": "ORAS_Game_0033_0247",
+    "original": "ヒミツ",
+    "translation": "这是个秘密。"
+  },
+  {
+    "index": 248,
+    "key": "ORAS_Game_0033_0248",
+    "original": "わたしたち　しまいの　きずなは\nだれにも　やぶれません",
+    "translation": "我们的姐妹之情可是\n很强大的。"
+  },
+  {
+    "index": 249,
+    "key": "ORAS_Game_0033_0249",
+    "original": "ぜつみょうの　コンビネーション",
+    "translation": "灵活运用默契的配合"
+  },
+  {
+    "index": 250,
+    "key": "ORAS_Game_0033_0250",
+    "original": "つよければ　なんでも　かまわない",
+    "translation": "实力强大的宝可梦"
+  },
+  {
+    "index": 251,
+    "key": "ORAS_Game_0033_0251",
+    "original": "さいきょうの　コンビ\nここに　あり！",
+    "translation": "你是想找实力最强大的组合吗？\n我们就是了。"
+  },
+  {
+    "index": 252,
+    "key": "ORAS_Game_0033_0252",
+    "original": "せめて　せめて　せめまくりじゃ！",
+    "translation": "绝对不能放松警惕"
+  },
+  {
+    "index": 253,
+    "key": "ORAS_Game_0033_0253",
+    "original": "かっこええのが　ええのう",
+    "translation": "帅气的宝可梦"
+  },
+  {
+    "index": 254,
+    "key": "ORAS_Game_0033_0254",
+    "original": "かおが　こわいと　いわれると\nじつは　きずつくんじゃ",
+    "translation": "我特别受不了别人说我\n长得可怕……"
+  },
+  {
+    "index": 255,
+    "key": "ORAS_Game_0033_0255",
+    "original": "わかんねえよ　そういうの",
+    "translation": "我对战术可没有兴趣。"
+  },
+  {
+    "index": 256,
+    "key": "ORAS_Game_0033_0256",
+    "original": "か　かわいいポケモンだよっ！！",
+    "translation": "可爱的宝可梦"
+  },
+  {
+    "index": 257,
+    "key": "ORAS_Game_0033_0257",
+    "original": "マジきあい　はいってるから\nマジヨロシクって　ことで",
+    "translation": "我会拿出看家本事跟你对战的，\n你也要拿出看家本事来啊。"
+  },
+  {
+    "index": 258,
+    "key": "ORAS_Game_0033_0258",
+    "original": "みずのような　いきおいで　せめる",
+    "translation": "打出摧枯拉朽般的攻势"
+  },
+  {
+    "index": 259,
+    "key": "ORAS_Game_0033_0259",
+    "original": "パールルかな　やっぱり",
+    "translation": "当然是珍珠贝了。"
+  },
+  {
+    "index": 260,
+    "key": "ORAS_Game_0033_0260",
+    "original": "いつも　ふかい　うみに　いますが\nぜひ　あいに　きてください",
+    "translation": "我一直都会在海下这里，不过你可\n不要因此就不来找我了哦。"
+  },
+  {
+    "index": 261,
+    "key": "ORAS_Game_0033_0261",
+    "original": "がまんづよく！　ねばりづよく！",
+    "translation": "打得要有耐性"
+  },
+  {
+    "index": 262,
+    "key": "ORAS_Game_0033_0262",
+    "original": "ジーランスは　かわいいよね",
+    "translation": "肯定是古空棘鱼啦。"
+  },
+  {
+    "index": 263,
+    "key": "ORAS_Game_0033_0263",
+    "original": "みずの　なかって　ベッドみたいに\nここちいいんだから",
+    "translation": "在海中漂流的感觉对我来说就像是\n在舒服的大床上躺着似的。"
+  },
+  {
+    "index": 264,
+    "key": "ORAS_Game_0033_0264",
+    "original": "[VAR 0100(0000)]の　ひみつきち",
+    "translation": "[VAR 0100(0000)]的秘密基地"
+  },
+  {
+    "index": 265,
+    "key": "ORAS_Game_0033_0265",
+    "original": "？？？の　ひみつきち",
+    "translation": "？？？的秘密基地"
+  },
+  {
+    "index": 266,
+    "key": "ORAS_Game_0033_0266",
+    "original": "[VAR 018E(0000)]",
+    "translation": "[VAR 018E(0000)]",
+    "trash": true
+  },
+  {
+    "index": 267,
+    "key": "ORAS_Game_0033_0267",
+    "original": "なにいろにも　そまらない\nみずみずしい　しぜんに　かこまれた　いなかまち",
+    "translation": "这个阳光明媚、充满生命力的小镇是\n不会被任何颜料给染上颜色的。"
+  },
+  {
+    "index": 268,
+    "key": "ORAS_Game_0033_0268",
+    "original": "いろとりどりの　はなばなと　じゅもくの　みどりの\nコントラストが　うつくしい　まち",
+    "translation": "鲜艳的花朵和青翠的丛林将这座\n小镇装点得格外美丽。"
+  },
+  {
+    "index": 269,
+    "key": "ORAS_Game_0033_0269",
+    "original": "しまの　ひとびとの　あいだでは\nいつも　なにかが　りゅうこう　している",
+    "translation": "新潮的事物总会在这座小岛城镇上\n刮起一阵又一阵旋风。"
+  },
+  {
+    "index": 270,
+    "key": "ORAS_Game_0033_0270",
+    "original": "まんびょうに　きくと　ウワサの　おんせんは\nホウエンちほうの　にんきスポット",
+    "translation": "这座小镇在丰缘地区特别有名，这里的\n温泉据说能够医治百病。"
+  },
+  {
+    "index": 271,
+    "key": "ORAS_Game_0033_0271",
+    "original": "いんせき　けんきゅうの　ために　あつまった\nがくしゃたちに　よって　つくられた　まち",
+    "translation": "这座城市是由那些研究陨石的\n学者们所建成的。"
+  },
+  {
+    "index": 272,
+    "key": "ORAS_Game_0033_0272",
+    "original": "かぜの　ながれの　えいきょうに　よって\nまちには　かざんばいが　とんでこない",
+    "translation": "由于盛行风向的关系，火山灰\n是飘不到这座城镇来的。"
+  },
+  {
+    "index": 273,
+    "key": "ORAS_Game_0033_0273",
+    "original": "もともとは　うみで　くらす　ひとびとが\nすいじょうそうこ　として　つかっていた　ばしょ",
+    "translation": "这座城镇在最开始形成的时候曾经是\n一个漂浮在海面上的大型货仓。"
+  },
+  {
+    "index": 274,
+    "key": "ORAS_Game_0033_0274",
+    "original": "こうがいに　ひろがる　かいがん　から\nほのかに　しおの　かおりが　ただよう　まち",
+    "translation": "这座城市的空气中总会有一股咸咸的味道，\n这跟城市边上的那片大海有关。"
+  },
+  {
+    "index": 275,
+    "key": "ORAS_Game_0033_0275",
+    "original": "さまざまな　ちほうから　ひとびとの　つどう\nかっきに　みちあふれた　みなとまち",
+    "translation": "这座港口城市吸引了世界各地的人\n前来做生意。"
+  },
+  {
+    "index": 276,
+    "key": "ORAS_Game_0033_0276",
+    "original": "あたらしさ　と　なつかしさ　とが　こうさする\nホウエンの　ちゅうしんに　いちする　だいとし",
+    "translation": "这座位于丰缘地区中心的大城市是\n一个科技和人文的十字路口。"
+  },
+  {
+    "index": 277,
+    "key": "ORAS_Game_0033_0277",
+    "original": "デボンコーポレーションを　ちゅうしん　とする\nホウエンの　さんぎょうを　つかさどる　まち",
+    "translation": "这座城市是丰缘地区的工业中心，丰缘的工业\n巨头得文制造股份有限公司就在这里。"
+  },
+  {
+    "index": 278,
+    "key": "ORAS_Game_0033_0278",
+    "original": "まちに　すむ　ひとびとも　ポケモンも\nしぜんと　ともに　おき　しぜんと　ともに　ねる",
+    "translation": "居住在这座城市中的人类和宝可梦都在根据\n大自然的规律调整着自己的作息。"
+  },
+  {
+    "index": 279,
+    "key": "ORAS_Game_0033_0279",
+    "original": "ポケモンコンテストライブ！　によって\nまちおこしを　おこなっている　かんこうとし",
+    "translation": "在宝可梦华丽大赛开办之后，这座旅游\n城市又恢复了它昔日的风采。"
+  },
+  {
+    "index": 280,
+    "key": "ORAS_Game_0033_0280",
+    "original": "はるかなる　うちゅうを　めざして\nにちや　けんきゅうが　おこなわれている",
+    "translation": "这座城市里的科学家每天每夜都\n在这里探索着星空的奥秘。"
+  },
+  {
+    "index": 281,
+    "key": "ORAS_Game_0033_0281",
+    "original": "きょだい　いんせきの　らっかに　よって　できた\nそら　か　うみ　からしか　はいれない　まち",
+    "translation": "这座诞生于陨石坑中的城市只能通过\n海底和天空这两条路到达。"
+  },
+  {
+    "index": 282,
+    "key": "ORAS_Game_0033_0282",
+    "original": "ごくさいしょくの　はなばなが　さきみだれる\nポケモンリーグが　ひらかれる　まち",
+    "translation": "这座被鲜花环绕的城市就是宝可梦\n联盟的所在地了。"
+  },
+  {
+    "index": 283,
+    "key": "ORAS_Game_0033_0283",
+    "original": "すべての　ポケモンジムを　せいはした\nトレーナーだけが　いどむことが　できる　せいち",
+    "translation": "只有那些获得过全部道馆徽章的训练家\n才可以来到这个神圣的地方。"
+  },
+  {
+    "index": 284,
+    "key": "ORAS_Game_0033_0284",
+    "original": "ミシロタウンと　コトキタウンを　むすぶ\nフィールドワークに　ぴったりな　のみち",
+    "translation": "这条连接着未白镇和古玫镇的绿荫小道就是\n最适合进行实地考察的地方了。"
+  },
+  {
+    "index": 285,
+    "key": "ORAS_Game_0033_0285",
+    "original": "ポケモンと　ふれあうことを　もくてきに\nおおくの　トレーナーが　あつまる　みち",
+    "translation": "很多训练家都会来这条道路上\n寻找野生的宝可梦。"
+  },
+  {
+    "index": 286,
+    "key": "ORAS_Game_0033_0286",
+    "original": "きゅうじつに　なると　うみを　はさんだ\nりょうぎしに　つりずきな　ひとびとが　あつまる",
+    "translation": "在周末和假期的时候，会有一大群钓鱼\n爱好者聚集在这条海滨小道上。"
+  },
+  {
+    "index": 287,
+    "key": "ORAS_Game_0033_0287",
+    "original": "トウカのもりを　はさんで　なんぼくを　つなぐ\nみずと　しょくぶつに　いろどられた　みち",
+    "translation": "这条绿树成荫的秀美小道跨越了\n橙华森林的南北两端。"
+  },
+  {
+    "index": 288,
+    "key": "ORAS_Game_0033_0288",
+    "trash": true
+  },
+  {
+    "index": 289,
+    "key": "ORAS_Game_0033_0289",
+    "original": "およぐのが　にがてな　ひとにも　やさしい\nながれの　おだやかな　すいどう",
+    "translation": "这里的海水流得不快，不会游泳的人\n也能在此享受到游海泳的乐趣。"
+  },
+  {
+    "index": 290,
+    "key": "ORAS_Game_0033_0290",
+    "original": "はまべの　つりびと　たちと\nうみの　ポケモン　たちの　しんけんしょうぶの　ば",
+    "translation": "这条水道是一个垂钓者和野生\n宝可梦的天然战场。"
+  },
+  {
+    "index": 291,
+    "key": "ORAS_Game_0033_0291",
+    "original": "ムロタウンの　こどもたちは　この　すいどうで\nとおくまで　およぐ　れんしゅうを　する",
+    "translation": "武斗镇的小孩都会来这条水道\n训练自己的长距离游泳。"
+  },
+  {
+    "index": 292,
+    "key": "ORAS_Game_0033_0292",
+    "original": "シーキンセツを　けんぶつ　するために\nカロスちほう　からも　およいでくる　ひとが　いる",
+    "translation": "为了能一睹海紫堇的风采，都会有远在\n卡洛斯地区的人专程游到这里。"
+  },
+  {
+    "index": 293,
+    "key": "ORAS_Game_0033_0293",
+    "original": "ひとびと　だけでなく　ポケモンたちも\nかいすいよくを　たのしんでいる",
+    "translation": "人类和宝可梦都特别喜欢在\n这条水道这里游泳。"
+  },
+  {
+    "index": 294,
+    "key": "ORAS_Game_0033_0294",
+    "original": "しぜんが　おおく　のこされた　みちの　うえに\nきょだいな　サイクリングロードが　ひろがる",
+    "translation": "这条道路上的自然风光保护得特别好，道路\n上方还有一条巨大的单车路穿过。"
+  },
+  {
+    "index": 295,
+    "key": "ORAS_Game_0033_0295",
+    "trash": true
+  },
+  {
+    "index": 296,
+    "key": "ORAS_Game_0033_0296",
+    "original": "つねに　すなあらしの　ふきあれる　さばく　と\nやまにつづく　みちから　なる　こうだいな　どうろ",
+    "translation": "这条道路上有一个沙暴横行的沙漠地带，这个\n沙漠地带被重重的高山给环绕住了。"
+  },
+  {
+    "index": 297,
+    "key": "ORAS_Game_0033_0297",
+    "trash": true
+  },
+  {
+    "index": 298,
+    "key": "ORAS_Game_0033_0298",
+    "trash": true
+  },
+  {
+    "index": 299,
+    "key": "ORAS_Game_0033_0299",
+    "original": "えんとつやまを　みあげ　ながら　あるくのが\nトレーナーたちの　あいだで　にんきの　みち",
+    "translation": "这条道路上的景色非常漂亮，很多训练家都\n会在这里边散步边欣赏烟囱山的美景。"
+  },
+  {
+    "index": 300,
+    "key": "ORAS_Game_0033_0300",
+    "trash": true
+  },
+  {
+    "index": 301,
+    "key": "ORAS_Game_0033_0301",
+    "original": "えんとつやま　からの　かざんばいが　ふりそそぐ\nくさむらは　みんな　はいいろ",
+    "translation": "烟囱山上飘落下来的火山灰把这里的\n草丛全都给染成了灰色。"
+  },
+  {
+    "index": 302,
+    "key": "ORAS_Game_0033_0302",
+    "original": "りゅうせいのたきに　つづく　やまみちは\nやまおとこでも　つかれるくらい　ながく　けわしい",
+    "translation": "这条通往流星瀑布的山路又长又不好走，\n连登山男都会在这里遇到困难。"
+  },
+  {
+    "index": 303,
+    "key": "ORAS_Game_0033_0303",
+    "original": "りゅうせいのたきに　すんでいた　ひとびとが\nカナズミシティへ　むかうため　きりひらいた　みち",
+    "translation": "这条通往卡那兹市的海滨小道是很久以前\n居住在流星瀑布的人们所开辟的。"
+  },
+  {
+    "index": 304,
+    "key": "ORAS_Game_0033_0304",
+    "original": "おおくの　さぎょうしゃ　たちが　カナズミシティと\nカナシダトンネルを　ゆききする　みち",
+    "translation": "隧道工人们每天都会通过这条道路往返于\n卡那兹市和卡绿隧道之间。"
+  },
+  {
+    "index": 305,
+    "key": "ORAS_Game_0033_0305",
+    "original": "ポケモンを　そだて　きたえる　ために\nたくさんの　トレーナーが　あつまる　みち",
+    "translation": "很多训练家都会聚集在这条道路上\n训练自己的宝可梦。"
+  },
+  {
+    "index": 306,
+    "key": "ORAS_Game_0033_0306",
+    "original": "うみを　はさんで　ホウエンちほうの\nひだりがわと　みぎがわを　つなぐ　どうろ",
+    "translation": "这条海滨小道将丰缘地区的东西\n两边连接在了一起。"
+  },
+  {
+    "index": 307,
+    "key": "ORAS_Game_0033_0307",
+    "original": "じゅんびをせずに　すすめば　５ふんと　かからず\nギブアップしてしまう　けわしい　ねったいうりん",
+    "translation": "没做好充足准备的话，任何人都会在五分钟\n之内被这里的热带雨林环境给击溃的。"
+  },
+  {
+    "index": 308,
+    "key": "ORAS_Game_0033_0308",
+    "trash": true
+  },
+  {
+    "index": 309,
+    "key": "ORAS_Game_0033_0309",
+    "original": "ゆたかな　しぜんの　なかに\nすがたを　ぎたいする　ポケモンが　ひそんでいる",
+    "translation": "这条道路上有一些喜欢把自己\n给隐藏起来的宝可梦。"
+  },
+  {
+    "index": 310,
+    "key": "ORAS_Game_0033_0310",
+    "trash": true
+  },
+  {
+    "index": 311,
+    "key": "ORAS_Game_0033_0311",
+    "original": "サファリゾーンと　おくりびやまに　つづく　みち\nミナモシティから　おおくの　ひとが　おとずれる",
+    "translation": "很多人会从水静市出发通过这条道路\n前往狩猎地带和送神山。"
+  },
+  {
+    "index": 312,
+    "key": "ORAS_Game_0033_0312",
+    "original": "たくさんの　おもいでを　ふりかえりながら\nひとびとが　おくりびやまを　めざす　すいどう",
+    "translation": "送神山就位于这条水道这里，很多人会在前往\n送神山的途中回忆起过去的事来。"
+  },
+  {
+    "index": 313,
+    "key": "ORAS_Game_0033_0313",
+    "original": "おくりびやまから　キンセツシティに　もどるときに\nべんりな　いっぽうつうこうの　どうろ",
+    "translation": "这是一条送神山和紫堇市之间的近道，不过\n它是只能从送神山那一侧通过的。"
+  },
+  {
+    "index": 314,
+    "key": "ORAS_Game_0033_0314",
+    "original": "ミナモシティ　トクサネシティ　ルネシティの\nちゅうけいちてん　となる　うみ",
+    "translation": "这条水道将水静市、绿岭市和琉璃市\n这三座城市连接在了一起。"
+  },
+  {
+    "index": 315,
+    "key": "ORAS_Game_0033_0315",
+    "original": "あさせのほらあな　までの　あいだは\nちいさい　こどもも　およぐことが　ゆるされている",
+    "translation": "这条水道的最北端是浅滩洞穴，孩子们\n都很喜欢在这里玩耍。"
+  },
+  {
+    "index": 316,
+    "key": "ORAS_Game_0033_0316",
+    "original": "ルネシティの　そとがわを　いっしゅう　するには\nプロの　スイマーでも　３かは　かかる",
+    "translation": "琉璃市这里的那个陨石坑面积特别大，游泳高手\n都得花上三天的时间才能绕它游上一圈。"
+  },
+  {
+    "index": 317,
+    "key": "ORAS_Game_0033_0317",
+    "original": "とちゅうで　やすめる　ばしょが　なく\nひとの　ちからでは　およぎきるのが　むずかしい",
+    "translation": "这条水道上并没有可以停下来休息的地方，\n所以很多人都不会来这里游泳。"
+  },
+  {
+    "index": 318,
+    "key": "ORAS_Game_0033_0318",
+    "original": "かいていに　みはっけんの　いせきが　あると\nウワサ　されている　すいどう",
+    "translation": "这条水道的底部据说有一处\n从未被发现过的古迹。"
+  },
+  {
+    "index": 319,
+    "key": "ORAS_Game_0033_0319",
+    "original": "ポケモンリーグに　ちょうせんする　まえに　ここで\nポケモンを　きたえる　トレーナーも　おおい",
+    "translation": "很多宝可梦训练家都会在挑战宝可梦联盟\n之前来这里训练自己的宝可梦。"
+  },
+  {
+    "index": 320,
+    "key": "ORAS_Game_0033_0320",
+    "original": "あらわれたり　きえたりする　ふしぎなしまが\nいちじき　わだいになった　すいどう",
+    "translation": "这条水道上的那个时隐时现的小岛\n曾经让这里火过一阵。"
+  },
+  {
+    "index": 321,
+    "key": "ORAS_Game_0033_0321",
+    "original": "ここで　ひとおよぎ　してから　あさごはんを\nたべるのが　キナギタウンの　しゅうかん",
+    "translation": "暮水镇的居民都有在吃早餐之前来这个\n水道游上一个来回的习惯。"
+  },
+  {
+    "index": 322,
+    "key": "ORAS_Game_0033_0322",
+    "original": "キナギタウンの　こどもたちは　この　げきりゅうを\nあそびばに　するくらいに　たくましい",
+    "translation": "暮水镇的孩子据说都可以在这里的\n激流中自由自在地游泳。"
+  },
+  {
+    "index": 323,
+    "key": "ORAS_Game_0033_0323",
+    "original": "げきりゅうを　のりこえた　さきに　なにかを\nもとめる　チャレンジャーたちで　にぎわう",
+    "translation": "这里似乎有比湍急的水流更让\n训练家向往的东西。"
+  },
+  {
+    "index": 324,
+    "key": "ORAS_Game_0033_0324",
+    "original": "いせきマニアの　あいだでは\nちょっと　ゆうめいな　ダイビングスポット",
+    "translation": "这里的海底遗迹特别有名，很多人\n都会来这里进行海下探险。"
+  },
+  {
+    "index": 325,
+    "key": "ORAS_Game_0033_0325",
+    "original": "いろいろな　しゅるいの　ポケモンたちを\nつかまえることが　できる　レジャースポット",
+    "translation": "狩猎地带这里是一个宝可梦的游乐园，训练家\n可以在这里抓到各种各样的宝可梦。"
+  },
+  {
+    "index": 326,
+    "key": "ORAS_Game_0033_0326",
+    "original": "いんせきが　らっかしたと　される　たき\nそのむかし　ある　みんぞくが　くらしていた",
+    "translation": "流星瀑布的形成据说跟一场流星雨有关，\n这里在很久以前曾经有人聚居。"
+  },
+  {
+    "index": 327,
+    "key": "ORAS_Game_0033_0327",
+    "original": "カナズミと　シダケを　むすぶ　いわの　トンネル\nなまえの　ゆらいは　ふたつの　まちの　かしらもじ",
+    "translation": "这条隧道将卡那兹市和绿荫镇连接在了一起，\n它的名字是两地地名中的第一个字。"
+  },
+  {
+    "index": 328,
+    "key": "ORAS_Game_0033_0328",
+    "original": "すうせんねんまえの　できごとが　えがかれた\nへきが　が　ゆうめいな　どうくつ",
+    "translation": "这个洞窟中的壁画特别有名，它将上千年前的\n故事再现在了我们的眼前。"
+  },
+  {
+    "index": 329,
+    "key": "ORAS_Game_0033_0329",
+    "original": "きが　うっそうと　おいしげる　もり\nキノココが　このんで　すみつくことで　ゆうめい",
+    "translation": "这片茂密的森林因为适宜蘑蘑菇\n居住而特别有名。"
+  },
+  {
+    "index": 330,
+    "key": "ORAS_Game_0033_0330",
+    "original": "１５００メートルを　こえる　たかさの　かざん\nちょうじょう　からの　ながめは　さいこう",
+    "translation": "烟囱山足足有1500米那么高。\n在烟囱山山顶上，你可以看到世界上最美的景色。"
+  },
+  {
+    "index": 331,
+    "key": "ORAS_Game_0033_0331",
+    "original": "おおむかしの　ふんかに　よって　できた　さんどう\nダートじてんしゃ　でしか　のぼることは　できない",
+    "translation": "这条山路是由于古时的一次火山爆发而形成的，\n想通过这里的话必须要有一辆越野自行车。"
+  },
+  {
+    "index": 332,
+    "key": "ORAS_Game_0033_0332",
+    "original": "ここに　すむ　ポケモンたちは　じめんから\nふきだす　ゆげを　おふろがわりに　している",
+    "translation": "居住在这里的宝可梦都很喜欢在地下\n冒出来的蒸汽中洗蒸汽浴。"
+  },
+  {
+    "index": 333,
+    "key": "ORAS_Game_0033_0333",
+    "original": "かこ　げんざい　みらいに　わたって\nポケモンの　たましいが　ねむる　やま",
+    "translation": "这座静谧的高山是一条时间的纽带，逝去的\n宝可梦都将会在这里长眠。"
+  },
+  {
+    "index": 334,
+    "key": "ORAS_Game_0033_0334",
+    "original": "ちょうこだいの　じだいに\nポケモンが　すみかに　していたと　いわれる",
+    "translation": "有一只宝可梦据说在很久以前\n曾经生活在这里。"
+  },
+  {
+    "index": 335,
+    "key": "ORAS_Game_0033_0335",
+    "original": "ふかい　ねむりに　ついていた　ポケモンが\nちからを　とりもどし　めざめると　される　ばしょ",
+    "translation": "那只沉睡许久的宝可梦将会在这座祠堂中\n取回它真正的力量。"
+  },
+  {
+    "index": 336,
+    "key": "ORAS_Game_0033_0336",
+    "original": "ポケモンリーグを　めざす　トレーナーたちが\nみずからを　のりこえるために　いどむ　ばしょ",
+    "translation": "向宝可梦联盟发起冲击的训练家都\n会在这里突破自己的极限。"
+  },
+  {
+    "index": 337,
+    "key": "ORAS_Game_0033_0337",
+    "original": "しおの　みちひ　によって\nその　すがたを　かえる　ほらあな",
+    "translation": "这个洞穴在涨潮和退潮的时候\n会有截然不同的景观。"
+  },
+  {
+    "index": 338,
+    "key": "ORAS_Game_0033_0338",
+    "original": "ちか６９かいの　ジオフロントとして　かいはつが\nすすんでいたが　じじょうにより　ちゅうしとなった",
+    "translation": "这里本来是要建造一座69层的地下城市的，\n然而这个计划却在中途破产了。"
+  },
+  {
+    "index": 339,
+    "key": "ORAS_Game_0033_0339",
+    "original": "すうじゅうねんまえに　へいさ　された　しせつ\nいまは　しぜんほごく　として　ほぞん　されている",
+    "translation": "这座在几十年前停止运营的设施现在\n已经是一个自然保护区了。"
+  },
+  {
+    "index": 340,
+    "key": "ORAS_Game_0033_0340",
+    "original": "はるか　てんくうに　すむ　でんせつポケモンに\nいのりを　ささげるため　つくられた　とう",
+    "translation": "这座柱子是为了供奉一只居住在九天之上的\n传说的宝可梦而专门建造的。"
+  },
+  {
+    "index": 341,
+    "key": "ORAS_Game_0033_0341",
+    "original": "（未使用）",
+    "translation": "（未使用）"
+  },
+  {
+    "index": 342,
+    "key": "ORAS_Game_0033_0342",
+    "original": "ポケモンしょうぶを　あじわいつくす　ために\nつくられた　きょだい　リゾートスポット",
+    "translation": "这个名胜区是为了让训练家们都能充分\n享受到对战的乐趣而特意建造的。"
+  },
+  {
+    "index": 343,
+    "key": "ORAS_Game_0033_0343",
+    "original": "ひとの　ちからでは　ちかづくことが　できない\nしんぴの　ベールに　つつまれた　ことう",
+    "translation": "这座小岛被一层不可思议的迷雾给包裹了起来，\n一般的人类是来不了这里的。"
+  },
+  {
+    "index": 344,
+    "key": "ORAS_Game_0033_0344",
+    "original": "ひみつきちに　ぴったりの\nおおきな　き　が　はえている　こじま",
+    "translation": "这座小岛上长了一棵非常适合\n建造秘密基地的大树。"
+  },
+  {
+    "index": 345,
+    "key": "ORAS_Game_0033_0345",
+    "original": "ひみつきちに　ぴったりの　あなが\nいくつも　あいている　いそべ",
+    "translation": "这里有很多非常适合建造\n秘密基地的洞穴。"
+  },
+  {
+    "index": 346,
+    "key": "ORAS_Game_0033_0346",
+    "original": "ひみつきちに　ぴったりの　あなが\nいくつも　あいている　はなばたけ",
+    "translation": "这片花田中有很多非常适合\n建造秘密基地的洞穴。"
+  },
+  {
+    "index": 347,
+    "key": "ORAS_Game_0033_0347",
+    "original": "（未使用）",
+    "translation": "（未使用）"
+  },
+  {
+    "index": 348,
+    "key": "ORAS_Game_0033_0348",
+    "original": "ポケモンセンター",
+    "translation": "宝可梦中心"
+  },
+  {
+    "index": 349,
+    "key": "ORAS_Game_0033_0349",
+    "original": "せいめいはんだんし",
+    "translation": "姓名鉴定师"
+  },
+  {
+    "index": 350,
+    "key": "ORAS_Game_0033_0350",
+    "original": "わざおもいだし",
+    "translation": "招式教学狂"
+  },
+  {
+    "index": 351,
+    "key": "ORAS_Game_0033_0351",
+    "original": "わざわすれ",
+    "translation": "遗忘爷爷"
+  },
+  {
+    "index": 352,
+    "key": "ORAS_Game_0033_0352",
+    "original": "わざおしえ",
+    "translation": "招式教学"
+  },
+  {
+    "index": 353,
+    "key": "ORAS_Game_0033_0353",
+    "original": "コンテストライブかいじょう",
+    "translation": "华丽大赛会场"
+  },
+  {
+    "index": 354,
+    "key": "ORAS_Game_0033_0354",
+    "original": "フレンドリィショップ",
+    "translation": "友好商店"
+  },
+  {
+    "index": 355,
+    "key": "ORAS_Game_0033_0355",
+    "original": "ふねのりば",
+    "translation": "港口"
+  },
+  {
+    "index": 356,
+    "key": "ORAS_Game_0033_0356",
+    "original": "ロープウェイのりば",
+    "translation": "缆车候车室"
+  },
+  {
+    "index": 357,
+    "key": "ORAS_Game_0033_0357",
+    "original": "カナズミシティジム",
+    "translation": "卡那兹道馆"
+  },
+  {
+    "index": 358,
+    "key": "ORAS_Game_0033_0358",
+    "original": "デボンコーポレーション",
+    "translation": "得文制造股份有限公司"
+  },
+  {
+    "index": 359,
+    "key": "ORAS_Game_0033_0359",
+    "original": "トレーナーズスクール",
+    "translation": "训练家学校"
+  },
+  {
+    "index": 360,
+    "key": "ORAS_Game_0033_0360",
+    "original": "ムロタウンジム",
+    "translation": "武斗道馆"
+  },
+  {
+    "index": 361,
+    "key": "ORAS_Game_0033_0361",
+    "original": "ムロのしゅうかいじょ",
+    "translation": "武斗集会处"
+  },
+  {
+    "index": 362,
+    "key": "ORAS_Game_0033_0362",
+    "original": "キンセツシティジム",
+    "translation": "紫堇道馆"
+  },
+  {
+    "index": 363,
+    "key": "ORAS_Game_0033_0363",
+    "original": "キンセツキッチン",
+    "translation": "紫堇美食广场"
+  },
+  {
+    "index": 364,
+    "key": "ORAS_Game_0033_0364",
+    "original": "テレビキンセツ",
+    "translation": "紫堇电视台"
+  },
+  {
+    "index": 365,
+    "key": "ORAS_Game_0033_0365",
+    "original": "バトルサービスさかさ",
+    "translation": "反转对战小店"
+  },
+  {
+    "index": 366,
+    "key": "ORAS_Game_0033_0366",
+    "original": "サイクルショップ　カゼノ",
+    "translation": "风野自行车店"
+  },
+  {
+    "index": 367,
+    "key": "ORAS_Game_0033_0367",
+    "original": "フエンタウンジム",
+    "translation": "釜炎道馆"
+  },
+  {
+    "index": 368,
+    "key": "ORAS_Game_0033_0368",
+    "original": "ポケモンかんぽうやく",
+    "translation": "宝可梦中草药店"
+  },
+  {
+    "index": 369,
+    "key": "ORAS_Game_0033_0369",
+    "original": "トウカシティジム",
+    "translation": "橙华道馆"
+  },
+  {
+    "index": 370,
+    "key": "ORAS_Game_0033_0370",
+    "original": "ヒワマキシティジム",
+    "translation": "茵郁道馆"
+  },
+  {
+    "index": 371,
+    "key": "ORAS_Game_0033_0371",
+    "original": "ひみつきちギルド",
+    "translation": "秘密基地公会"
+  },
+  {
+    "index": 372,
+    "key": "ORAS_Game_0033_0372",
+    "original": "トクサネシティジム",
+    "translation": "绿岭道馆"
+  },
+  {
+    "index": 373,
+    "key": "ORAS_Game_0033_0373",
+    "original": "トクサネうちゅうセンター",
+    "translation": "绿岭宇宙中心"
+  },
+  {
+    "index": 374,
+    "key": "ORAS_Game_0033_0374",
+    "original": "ルネシティジム",
+    "translation": "琉璃道馆"
+  },
+  {
+    "index": 375,
+    "key": "ORAS_Game_0033_0375",
+    "original": "めざめのほこら",
+    "translation": "觉醒祠堂"
+  },
+  {
+    "index": 376,
+    "key": "ORAS_Game_0033_0376",
+    "original": "ミナモデパート",
+    "translation": "水静百货公司"
+  },
+  {
+    "index": 377,
+    "key": "ORAS_Game_0033_0377",
+    "original": "ミナモびじゅつかん",
+    "translation": "水静美术馆"
+  },
+  {
+    "index": 378,
+    "key": "ORAS_Game_0033_0378",
+    "original": "トレーナーファンクラブ",
+    "translation": "宝可梦发烧友俱乐部"
+  },
+  {
+    "index": 379,
+    "key": "ORAS_Game_0033_0379",
+    "original": "みんしゅくモナミ",
+    "translation": "静水民宿"
+  },
+  {
+    "index": 380,
+    "key": "ORAS_Game_0033_0380",
+    "original": "バトルハウス",
+    "translation": "对战屋"
+  },
+  {
+    "index": 381,
+    "key": "ORAS_Game_0033_0381",
+    "original": "ポケモンけんきゅうじょ",
+    "translation": "宝可梦研究所"
+  },
+  {
+    "index": 382,
+    "key": "ORAS_Game_0033_0382",
+    "original": "サン・トウカ",
+    "translation": "花店圣橙华"
+  },
+  {
+    "index": 383,
+    "key": "ORAS_Game_0033_0383",
+    "original": "ハギろうじんのこや",
+    "translation": "哈奇老人的家"
+  },
+  {
+    "index": 384,
+    "key": "ORAS_Game_0033_0384",
+    "original": "うみのかがくはくぶつかん",
+    "translation": "海洋科学博物馆"
+  },
+  {
+    "index": 385,
+    "key": "ORAS_Game_0033_0385",
+    "original": "クスノキぞうせんじょ",
+    "translation": "库斯诺吉造船厂"
+  },
+  {
+    "index": 386,
+    "key": "ORAS_Game_0033_0386",
+    "original": "ポケモンだいすきクラブ",
+    "translation": "宝可梦发烧友俱乐部"
+  },
+  {
+    "index": 387,
+    "key": "ORAS_Game_0033_0387",
+    "original": "カイナいちば",
+    "translation": "凯那市场"
+  },
+  {
+    "index": 388,
+    "key": "ORAS_Game_0033_0388",
+    "original": "うみのいえ",
+    "translation": "大海之家"
+  },
+  {
+    "index": 389,
+    "key": "ORAS_Game_0033_0389",
+    "original": "カラクリやしき",
+    "translation": "戏法屋"
+  },
+  {
+    "index": 390,
+    "key": "ORAS_Game_0033_0390",
+    "original": "サイクリングロード",
+    "translation": "单车路"
+  },
+  {
+    "index": 391,
+    "key": "ORAS_Game_0033_0391",
+    "original": "ポケモンそだてや",
+    "translation": "培育屋"
+  },
+  {
+    "index": 392,
+    "key": "ORAS_Game_0033_0392",
+    "original": "カチヌキファミリーのいえ",
+    "translation": "连胜家族的家"
+  },
+  {
+    "index": 393,
+    "key": "ORAS_Game_0033_0393",
+    "original": "ガラスざいくのおみせ",
+    "translation": "玻璃工坊"
+  },
+  {
+    "index": 394,
+    "key": "ORAS_Game_0033_0394",
+    "original": "ソライシけんきゅうじょ",
+    "translation": "索蓝斯研究所"
+  },
+  {
+    "index": 395,
+    "key": "ORAS_Game_0033_0395",
+    "original": "きのみめいじんのいえ",
+    "translation": "树果名人的家"
+  },
+  {
+    "index": 396,
+    "key": "ORAS_Game_0033_0396",
+    "original": "トレジャーハンターのこや",
+    "translation": "宝藏猎人的家"
+  },
+  {
+    "index": 397,
+    "key": "ORAS_Game_0033_0397",
+    "original": "きのみを　うえてからの　じかん\n[VAR 0202(0000)]にち　[VAR 0201(0001)]じかん　[VAR 0201(0002)]ふん",
+    "translation": "这里有一颗你在[VAR 0202(0000)]天[VAR 0201(0001)]小时[VAR 0201(0002)]分钟前\n种下的树果。"
+  }
+]

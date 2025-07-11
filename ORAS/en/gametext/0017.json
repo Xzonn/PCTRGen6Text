@@ -1,0 +1,41 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Game_0017_0000",
+    "original": "[VAR 0100(0000)]",
+    "translation": "[VAR 0100(0000)]",
+    "trash": true
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Game_0017_0001",
+    "original": "[VAR 0102(0000)]",
+    "translation": "[VAR 0102(0000)]",
+    "trash": true
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Game_0017_0002",
+    "original": "L",
+    "translation": "L"
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Game_0017_0003",
+    "original": "[VAR 0202(0000)]",
+    "translation": "[VAR 0202(0000)]",
+    "trash": true
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Game_0017_0004",
+    "original": "[VAR FF00(0002)]♂[VAR FF00(0000)]",
+    "translation": "[VAR FF00(0002)]\uE08E[VAR FF00(0000)]"
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Game_0017_0005",
+    "original": "[VAR FF00(0001)]♀[VAR FF00(0000)]",
+    "translation": "[VAR FF00(0001)]\uE08F[VAR FF00(0000)]"
+  }
+]

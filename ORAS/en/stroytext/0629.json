@@ -1,0 +1,121 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Story_0629_0000",
+    "original": "あなたも　ポケモントレーナーなら\nどれだけ　どりょくを　もって\\c\nポケモンと　ふれあっているか\nボクに　みせてくれませんか？",
+    "translation": "If you are a Trainer, will you show me\nhow you’re raising your Pokémon\\r\nwith loving care?"
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Story_0629_0001",
+    "original": "おおっ！　あなたは\nシャイな　トレーナーですね",
+    "translation": "Oh! You’re a shy Trainer."
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Story_0629_0002",
+    "original": "どの　ポケモン　でしょうか？",
+    "translation": "Which Pokémon will you show me?"
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Story_0629_0003",
+    "trash": true
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Story_0629_0004",
+    "original": "むむ？　タマゴの　そだちぐあいは\nはんだんが　むずかしいですよ",
+    "translation": "Well...it’s a bit hard to tell\nhow much that Egg has grown."
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Story_0629_0005",
+    "original": "おお！　この　[VAR 0101(0001)]\nであったときは　レベル[VAR 0202(0002)]　だったのに\\r\nいまでは　レベル[VAR 0202(0003)]　なのかい！",
+    "translation": "Oh! This [VAR 0101(0001)] was level [VAR 0202(0002)]\nwhen you met. Right now it’s level [VAR 0202(0003)]!"
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Story_0629_0006",
+    "original": "なんと　たまげた！\nこれほどまでに　きたえるとは……\\c\nすごくすごーく　そだてましたね！\nなんという　どりょく　でしょう！！",
+    "translation": "Wow! This is surprising!\nYou trained the Pokémon this much.\\c\nYou’ve raised it very well.\nIt’s received a lot of love from you."
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Story_0629_0007",
+    "original": "かなり　そだてましたね\nどりょくを　かんじます",
+    "translation": "You’ve raised it quite well.\nI feel your love for this Pokémon."
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Story_0629_0008",
+    "original": "そこそこ　そだててますね\nそこそこの　どりょく　ですね",
+    "translation": "You’ve raised it well.\nI can feel a bit of love from you."
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Story_0629_0009",
+    "original": "って　ちっとも　そだってないですね\\c\nですが　ドント　ウォーリー！\nこれから　ともに　たびをすれば\\r\nどんどん　そだつに　きまってます！",
+    "translation": "What? It has not grown at all.\\c\nStill, if you travel with your Pokémon\nfrom now on, I’m sure it will grow!"
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Story_0629_0010",
+    "original": "そだてるために　あるく　という\nすばらしい　どりょくを\\r\nみせてくれた　おれい　です！",
+    "translation": "You clearly make an effort to travel with\nyour Pokémon and raise them!\\c\nThis is a token of gratitude for showing\nme your great love for your Pokémon!"
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Story_0629_0011",
+    "original": "[VAR 0100(0000)]は\n[VAR BD00(0007,0000,0000)]あしあとリボン[VAR BD01]を　もらった！",
+    "translation": "[VAR 0100(0000)] received a [VAR BD00(0007,0000,0000)]Footprint Ribbon[VAR BD01]!"
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Story_0629_0012",
+    "original": "[VAR 0100(0000)]は　[VAR 0101(0001)]に\nあしあとリボンを　つけてあげた！",
+    "translation": "[VAR 0100(0000)] put the Footprint Ribbon\non [VAR 0101(0001)]!"
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Story_0629_0013",
+    "original": "[VAR 0101(0001)]に　そそがれた\nどりょくは　キラリ　かがやく\\r\nあしあとリボンが　おしえてくれますね",
+    "translation": "This fantastic Footprint Ribbon shows\nthe love you’ve given to [VAR 0101(0001)]."
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Story_0629_0014",
+    "original": "あしあとの　かずだけ\nきざまれる　どりょく……\\c\nすてきな　きずなを　みせてくれて\nあなたには　かんしゃ　してますよ",
+    "translation": "The number of footprints\nshows the amount of your love...\\c\nThank you for showing me the wonderful\nbond between you and your Pokémon."
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Story_0629_0015",
+    "original": "ぐわっしゃ～",
+    "translation": "Guwarrr!"
+  },
+  {
+    "index": 16,
+    "key": "ORAS_Story_0629_0016",
+    "original": "みどりがみの　エルレイドつかいの\nウワサを　ごぞんじ　かしら？\\c\nさいきん　バトルハウスを　にぎわしている\nしゅらの　ごとき　トレーナー……\\c\nえらびに　えらびぬかれた　ポケモンで\nきろくを　かさねている　ようす……\\c\nライバルに　ふさわしき　トレーナーの\nしゅつげんに　むねが　たかなりますわ！",
+    "translation": "Have you heard about the green-haired\nGallade user everyone is talking about?\\c\nThey say that he’s been a real hit at the\nBattle Maison—an absolute star!\\c\nAnd he’s racking up record after record\nwith his carefully chosen Pokémon...\\c\nMy heart starts to race when I think that\nthere might finally be a Trainer worthy\\r\nof calling my rival!"
+  },
+  {
+    "index": 17,
+    "key": "ORAS_Story_0629_0017",
+    "original": "キミって　ポケモンしょうぶ\nつよそうだね\\c\nそんな　キミには　これ！",
+    "translation": "You look like you’d be\ngood at Pokémon battles.\\c\nThis belongs to someone\nlike you!"
+  },
+  {
+    "index": 18,
+    "key": "ORAS_Story_0629_0018",
+    "original": "レベルブレイカーは　ひみつきちの\nもようがえグッズ！\\c\nキミの　ひみつきちに　おいて\nきどう　させると\\r\nポケモンしょうぶを　するときの\\r\nレベルせいげんを　なくせるの！",
+    "translation": "The Level Release is a Decoration\nyou can use in your Secret Base!\\c\nIf you set it up and activate it in your\nbase, you’ll be able to negate\\r\nany level limitations in battle!"
+  },
+  {
+    "index": 19,
+    "key": "ORAS_Story_0629_0019",
+    "original": "ひみつきちで　する　せいげん　なしの\nしんけん　しょうぶ……\\c\nかんがえた　だけで　ワクワク　しない？",
+    "translation": "A serious battle in a Secret Base,\nwith no limits...\\c\nDon’t you get excited just imagining it?"
+  }
+]

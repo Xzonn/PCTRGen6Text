@@ -1,0 +1,73 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Game_0073_0000",
+    "original": "20[VAR 0201(0000)].[VAR 0201(0001)].[VAR 0201(0002)]　/　[VAR 0100(0003)]\n[VAR 0105(0004)]　で　さつえい\n・ズーム…[VAR 0200(0005)].[VAR 0200(0006)]x\n・フォーカス…Lv.[VAR 0200(0007)]\n・あかるさ…Lv.[VAR 0200(0008)]",
+    "translation": "20[VAR 0201(0000)]年[VAR 0201(0001)]月[VAR 0201(0002)]日——[VAR 0100(0003)]\n拍摄地点：[VAR 0105(0004)]\n-变焦：[VAR 0200(0005)].[VAR 0200(0006)]x\n-焦距：Lv. [VAR 0200(0007)]\n-亮度：Lv. [VAR 0200(0008)]"
+  },
+  {
+    "index": 1,
+    "key": "XY_Game_0073_0001",
+    "trash": true
+  },
+  {
+    "index": 2,
+    "key": "XY_Game_0073_0002",
+    "original": "この　しゃしんは　ゲームシンクで\n『ポケモングローバルリンク』の\n[VAR 0100(0000)]さんの\nアルバムへ　おくられています[VAR FF00(0002)]\nhttp://www.pokemon-gl.com[VAR FF00(0000)]",
+    "translation": "这张照片已经通过游戏同步被上传到[VAR 0100(0000)]\n在宝可梦全球连接的相册中了。\\c\n[VAR FF00(0002)]http：//www.pokemon-gl.com[VAR FF00(0000)]"
+  },
+  {
+    "index": 3,
+    "key": "XY_Game_0073_0003",
+    "original": "ゲームシンクすると\n『ポケモングローバルリンク』の\n[VAR 0100(0000)]さんの\nアルバムへ　おくることが　できます[VAR FF00(0002)]\nhttp://www.pokemon-gl.com[VAR FF00(0000)]",
+    "translation": "这张照片是可以通过游戏同步上传到[VAR 0100(0000)]\n在宝可梦全球连接的相册中的。\\c\n[VAR FF00(0002)]http：//www.pokemon-gl.com[VAR FF00(0000)]"
+  },
+  {
+    "index": 4,
+    "key": "XY_Game_0073_0004",
+    "original": "『ポケモングローバルリンク』へ\nとうろくして　ゲームシンクすると\nしゃしんを　おくることが　できます\n[VAR FF00(0002)]http://www.pokemon-gl.com[VAR FF00(0000)]",
+    "translation": "请在宝可梦全球连接注册并通过游戏同步\n将这张照片上传到您在那里的相册中。\\c\n[VAR FF00(0002)]http：//www.pokemon-gl.com[VAR FF00(0000)]"
+  },
+  {
+    "index": 5,
+    "key": "XY_Game_0073_0005",
+    "original": "この　しゃしんは\n『ポケモングローバルリンク』へ\nおくることは　できません\n[VAR FF00(0002)]http://www.pokemon-gl.com[VAR FF00(0000)]",
+    "translation": "这张照片是不能被上传到\n宝可梦全球连接中的。\\c\n[VAR FF00(0002)]http：//www.pokemon-gl.com[VAR FF00(0000)]"
+  },
+  {
+    "index": 6,
+    "key": "XY_Game_0073_0006",
+    "original": "この　しゃしんは\n『ポケモングローバルリンク』へ\nおくることは　できません\n[VAR FF00(0002)]http://www.pokemon-gl.com[VAR FF00(0000)]",
+    "translation": "这张照片是不能被上传到\n宝可梦全球连接中的。\\c\n[VAR FF00(0002)]http：//www.pokemon-gl.com[VAR FF00(0000)]"
+  },
+  {
+    "index": 7,
+    "key": "XY_Game_0073_0007",
+    "trash": true
+  },
+  {
+    "index": 8,
+    "key": "XY_Game_0073_0008",
+    "trash": true
+  },
+  {
+    "index": 9,
+    "key": "XY_Game_0073_0009",
+    "trash": true
+  },
+  {
+    "index": 10,
+    "key": "XY_Game_0073_0010",
+    "trash": true
+  },
+  {
+    "index": 11,
+    "key": "XY_Game_0073_0011",
+    "trash": true
+  },
+  {
+    "index": 12,
+    "key": "XY_Game_0073_0012",
+    "trash": true
+  }
+]

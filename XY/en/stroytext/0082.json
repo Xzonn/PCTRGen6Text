@@ -1,0 +1,111 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Story_0082_0000",
+    "original": "おまちなさいな！",
+    "translation": "Stop right there!"
+  },
+  {
+    "index": 1,
+    "key": "XY_Story_0082_0001",
+    "original": "あはは！　おどろかせて　ゴメン\n[VAR 0101(0001)]も　きみも　げんき？",
+    "translation": "Ah ha ha! We didn’t mean to surprise you.\nHow are you and [VAR 0101(0001)] doing?"
+  },
+  {
+    "index": 2,
+    "key": "XY_Story_0082_0002",
+    "original": "ひろい　カロスちほうを\n1つの　ちほうずかん　だけで\\r\nカバーするなんて\\r\nなんてこと！　って　おもわない？",
+    "translation": "Haven’t you wondered how a single Pokédex\ncould possibly cover a region as big as Kalos?"
+  },
+  {
+    "index": 3,
+    "key": "XY_Story_0082_0003",
+    "original": "ということで　ポケモンずかんを\nパワーアップ　させますね",
+    "translation": "Well, it can’t! That’s why we are\nhere to power up your Pokédex!"
+  },
+  {
+    "index": 4,
+    "key": "XY_Story_0082_0004",
+    "original": "[VAR 0100(0000)]の　ポケモンずかんに\nコーストカロスずかんが\\r\nあたらしく　ついか　された！",
+    "translation": "The Coastal Kalos Pokédex was added\nto [VAR 0100(0000)]’s Pokédex!"
+  },
+  {
+    "index": 5,
+    "key": "XY_Story_0082_0005",
+    "original": "ポケモンずかんの　メニューに\nコーストカロスずかんが　ふえたから\\r\nタッチして　えらんでみてね！",
+    "translation": "The Coastal Kalos Pokédex will be on\nyour Pokédex menu, so tap it to select it!"
+  },
+  {
+    "index": 6,
+    "key": "XY_Story_0082_0006",
+    "original": "あらたな　であいが　ひとと\nポケモンを　せいちょう　させるの！\\c\nそれでは　おいとまするわ\nボン　ヴォヤージュ！",
+    "translation": "New encounters help people\nand Pokémon grow and mature!\\c\nWe’ll be taking our leave now!\nBon voyage!"
+  },
+  {
+    "index": 7,
+    "key": "XY_Story_0082_0007",
+    "original": "ちょ　ちょ　ちょー！\\c\nストップ！\\c\nコウジンタウンの\nカセキけんきゅうじょに　もっていく\\r\nカセキを　おとしちゃって……\\c\nごめんだけど　みつけるまで\nちょっと　まってて！",
+    "translation": "W-w-wait!\\c\nStop!\\c\nI dropped the Fossil I was taking to\nthe Fossil Lab in Ambrette Town.\\c\nI’m really sorry, but could you wait\na little bit until I find it?"
+  },
+  {
+    "index": 8,
+    "key": "XY_Story_0082_0008",
+    "original": "さすが　ダウジングマシン！\\c\nこれさえあれば　みえない\nどうぐも　ばっちり　はっけん！\\c\nあなたも　つかって！\nそして　みつけて　トレジャーを！",
+    "translation": "That’s the Dowsing Machine for you!\\c\nWith this, I can find items I can’t\nsee with no trouble at all.\\c\nHere, I have one for you!\nUse it to find some treasure!"
+  },
+  {
+    "index": 9,
+    "key": "XY_Story_0082_0009",
+    "original": "ダウジングマシンの　つかいかたは\nとっても　かんたん！\\c\nどうぐが　うまっている　ところに\nちかづけば　ダウジングの\\r\nロッドが　うごいて　おしえてくれる！\\c\nそう！　あかく　クロスするところ\nトレジャーが　ねむっているの！\\c\nちなみに　ダウジングしている　ひとを\nダウザー　って　よぶんだよ！",
+    "translation": "Using the Dowsing Machine is easy!\\c\nIf you are close to a buried item, the dowsing rods\nreact and their movement leads you to it!\\c\nYou’ll find treasure where the rods cross\nand turn red!\\c\nOh, and here’s a bit of trivia--people who dowse\nare called “dowsers.”"
+  },
+  {
+    "index": 10,
+    "key": "XY_Story_0082_0010",
+    "trash": true
+  },
+  {
+    "index": 11,
+    "key": "XY_Story_0082_0011",
+    "trash": true
+  },
+  {
+    "index": 12,
+    "key": "XY_Story_0082_0012",
+    "trash": true
+  },
+  {
+    "index": 13,
+    "key": "XY_Story_0082_0013",
+    "trash": true
+  },
+  {
+    "index": 14,
+    "key": "XY_Story_0082_0014",
+    "trash": true
+  },
+  {
+    "index": 15,
+    "key": "XY_Story_0082_0015",
+    "original": "ここは　８ばんどうろ\nべつめい　ミュライユかいがん",
+    "translation": "Route 8\nAlso known as the Muraille Coast"
+  },
+  {
+    "index": 16,
+    "key": "XY_Story_0082_0016",
+    "original": "ここは　８ばんどうろ\nべつめい　ミュライユかいがん",
+    "translation": "Route 8\nAlso known as the Muraille Coast"
+  },
+  {
+    "index": 17,
+    "key": "XY_Story_0082_0017",
+    "original": "おとくな　けいじばん！\\c\nバッグの　ポケットですが\nアイコンを　タッチしたまま\\c\nいどう　させることで\nばしょを　いれかえることが　できます",
+    "translation": "Trainer Tips!\\c\nYou can change the position of a Pocket\nin the Bag menu by holding the stylus\\r\ndown on its icon and moving it."
+  },
+  {
+    "index": 18,
+    "key": "XY_Story_0082_0018",
+    "original": "なるほど　けいじばん！\\c\nなるほど！　あなたは\nいわくだきの　わざを　つかえますね！\\c\nいわくだきを　つかうと　いわから\nポケモンや　どうぐが　みつかります！",
+    "translation": "Advanced Tips!\\c\nI see! You can use the move Rock Smash!\\c\nUse Rock Smash to break rocks,\nand you’ll sometimes find Pokémon or items!"
+  }
+]

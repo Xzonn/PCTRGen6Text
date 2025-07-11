@@ -1,0 +1,75 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Game_0111_0000",
+    "original": "ほんたいフレンドリストに　とうろくする\nあいてを　タッチして　ください",
+    "translation": "点击下方的玩家图标，您就可以将对方\n添加到您的任天堂3DS好友列表中了。"
+  },
+  {
+    "index": 1,
+    "key": "XY_Game_0111_0001",
+    "original": "[VAR 0100(0000)]さんの\nフレンドコードを　とうろくしました！",
+    "translation": "[VAR 0100(0000)]的FC代码\n已经被添加过了。"
+  },
+  {
+    "index": 2,
+    "key": "XY_Game_0111_0002",
+    "original": "あいての　へんじを　まっています\nしばらく　おまち　ください",
+    "translation": "正在等待对方确认，\n请稍候。"
+  },
+  {
+    "index": 3,
+    "key": "XY_Game_0111_0003",
+    "original": "[VAR 0100(0000)]さんは\nとうろく　できませんでした",
+    "translation": "[VAR 0100(0000)]无法被添加到\n您的好友列表中。"
+  },
+  {
+    "index": 4,
+    "key": "XY_Game_0111_0004",
+    "original": "しばらく　おまち　ください",
+    "translation": "请稍候。"
+  },
+  {
+    "index": 5,
+    "key": "XY_Game_0111_0005",
+    "original": "ほんたいの　フレンドリストが\nいっぱいで　とうろく　できません",
+    "translation": "您的任天堂3DS好友列表已经满了，\n所以就不能添加新的朋友了。"
+  },
+  {
+    "index": 6,
+    "key": "XY_Game_0111_0006",
+    "original": "ほごしゃによる　しようせいげんのため\nともだちを　とうろく　できません",
+    "translation": "由于家长控制设置，您不能将对方\n添加到您的好友列表中。"
+  },
+  {
+    "index": 7,
+    "key": "XY_Game_0111_0007",
+    "original": "あいての　つごうにより\nともだちを　とうろく　できません",
+    "translation": "由于对方的设置，您不能将对方\n添加到您的好友列表中。"
+  },
+  {
+    "index": 8,
+    "key": "XY_Game_0111_0008",
+    "original": "[VAR 0100(0000)]",
+    "translation": "[VAR 0100(0000)]",
+    "trash": true
+  },
+  {
+    "index": 9,
+    "key": "XY_Game_0111_0009",
+    "original": "つぎへ　すすむ",
+    "translation": "不添加"
+  },
+  {
+    "index": 10,
+    "key": "XY_Game_0111_0010",
+    "original": "とうろく　する",
+    "translation": "添加"
+  },
+  {
+    "index": 11,
+    "key": "XY_Game_0111_0011",
+    "original": "フレンドコードが　ないので\nともだちを　とうろく　できません",
+    "translation": "没有FC代码的话，就不能在好友列表中\n添加任何朋友了。"
+  }
+]

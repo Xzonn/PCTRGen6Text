@@ -1,0 +1,164 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Story_0397_0000",
+    "original": "はーい！　あたし　ルージュ\nたんとうは　おとしもの　うけつけ\\c\nあんた　たぶんだけど\nはじめて　だよね？　よろしくー\\c\nあのね　しごとはね　おきゃくさまが\nなくした　おとしものを　さがすこと\\c\nふまないように　ちゅうい　してね！\nちかよれば　わかるはず　だからー！",
+    "translation": "Hey, hello, and welcome! I’m Esse!\nI’m in charge of the Lost and Found here.\\c\nI’m guessing here, but I bet you’ve never\nvisited the lost-and-found desk, huh?\\c\nWell, basically, my job is to, like, find things\nthat our guests have lost. Get it?\\c\nThe biggest trick is not to step on anything!\nYou’ve gotta be, like, totally observant!"
+  },
+  {
+    "index": 1,
+    "key": "XY_Story_0397_0001",
+    "original": "はーい！　たぶんだけど\nまた　きてくれたんだよね",
+    "translation": "Hey, hello, and welcome!\nIt’s great to see you again!"
+  },
+  {
+    "index": 2,
+    "key": "XY_Story_0397_0002",
+    "original": "はーい！　[VAR 0100(0000)]\\c\nおとしもの　さがしの　かみさま\nあなたが　くるのを　まってたわー",
+    "translation": "Hey, hello, and welcome, [VAR 0100(0000)]!\\c\nYou’re, like, the swami of searching.\nThe maestro of the missing, even!\\r\nAnyway, I’ve been hoping you’d come!"
+  },
+  {
+    "index": 3,
+    "key": "XY_Story_0397_0003",
+    "original": "おきゃくさまからの　れんらく　なのー\nはーい！　いっしょに　カモーン！",
+    "translation": "Another guest has gone and lost some stuff!\nAlrighty! Here we go--come on!"
+  },
+  {
+    "index": 4,
+    "key": "XY_Story_0397_0004",
+    "original": "おきゃくさまが　[VAR 019A(0000)]を\n[VAR 0200(0001)]こ　なくしたようなのー\\c\nこわれやすそう　だから\nちゅういして　さがそうねー",
+    "translation": "The word is that one of our guests checked out\nbut carelessly left some things behind.\\c\nLet’s see... O[VAR 1101(0001,140F)]K! My notes sayh, honestly! It says we should find\n[VAR 0200(0001)] [VAR 019A(0000)] somewhere in here!\\c\nBe careful! These kinds of things are\neasy to break, so watch your clodhoppers!"
+  },
+  {
+    "index": 5,
+    "key": "XY_Story_0397_0005",
+    "original": "どうしたの？\nようじを　おもいだしたとかー",
+    "translation": "What’s up?\nYou just remember a hot date or something?"
+  },
+  {
+    "index": 6,
+    "key": "XY_Story_0397_0006",
+    "original": "おーけー！　んじゃ\nあたしが　さがしておくねー",
+    "translation": "Well, alrighty then!\nI’ll just have to go and find this stuff myself!"
+  },
+  {
+    "index": 7,
+    "key": "XY_Story_0397_0007",
+    "original": "はーい！　きをつけて　さがしてね\nうっかり　ふんだりしたら……\\c\nきゃー　たいへん　たいへん　よー！",
+    "translation": "Roger that! Be careful when you’re searching.\nIf you stomp on a guest’s precious item...\\c\nOoh, we would be in so-o-o much trouble!"
+  },
+  {
+    "index": 8,
+    "key": "XY_Story_0397_0008",
+    "original": "あっ！\\c\n[VAR 019A(0000)]を　ふんで\nちょっと　こわしてしまった……",
+    "translation": "AGHH!\\c\nYou stepped on the [VAR 1000][VAR 019A(0000)]!\nIs that a crack?!"
+  },
+  {
+    "index": 9,
+    "key": "XY_Story_0397_0009",
+    "original": "ああっ！！\\c\n[VAR 019A(0000)]を　ふんで\nこなごなに　こわしてしまった……",
+    "translation": "AGHHH!!!\\c\nYou crushed the [VAR 1000][VAR 019A(0000)]!\nOoh, we’re in for it now..."
+  },
+  {
+    "index": 10,
+    "key": "XY_Story_0397_0010",
+    "original": "……こわしてしまった",
+    "translation": "Tsk tsk tsk. There’s no fixing that kind of damage."
+  },
+  {
+    "index": 11,
+    "key": "XY_Story_0397_0011",
+    "original": "[VAR 019A(0001)]を　みつけた！\nこれで　[VAR 0200(0000)]コめ　だ！",
+    "translation": "You found [VAR 1302(0001)][VAR 019A(0001)]!\nThat’s [VAR 0200(0000)] down!"
+  },
+  {
+    "index": 12,
+    "key": "XY_Story_0397_0012",
+    "original": "[VAR 019A(0000)]を\nぜんぶ　みつけた！",
+    "translation": "All lost items have been found!"
+  },
+  {
+    "index": 13,
+    "key": "XY_Story_0397_0013",
+    "original": "グッジョブ　だよー！\nおとしもの　ぜんぶ　みつけたもんねー",
+    "translation": "Good job out there, kiddo!\nWe found everything we were supposed to!"
+  },
+  {
+    "index": 14,
+    "key": "XY_Story_0397_0014",
+    "original": "こころ　うっとり　しちゃう\nかんぜんむけつの　おしごとねー",
+    "translation": "Ohhh, I’m on cloud nine over here!\nThat was a totally perfect awesome job!"
+  },
+  {
+    "index": 15,
+    "key": "XY_Story_0397_0015",
+    "original": "こわれちゃったこと　あたしから\nおきゃくさまに　あやまっておくよー\\c\nおしごとを　おねがいしたの\nあたし　だもんねー！　おつかれさまー",
+    "translation": "Don’t worry. I’ll take responsibility for the damage\nand apologize to the guests myself.\\c\nAfter all, I’m the one who asked you to help!\nSo thanks again for the hard work!"
+  },
+  {
+    "index": 16,
+    "key": "XY_Story_0397_0016",
+    "original": "カメオのブローチ",
+    "translation": "Cameo Brooch[VAR 1101(00FE,0200)]es"
+  },
+  {
+    "index": 17,
+    "key": "XY_Story_0397_0017",
+    "original": "ガラスのレンズ",
+    "translation": "Glass Lens[VAR 1101(00FE,0200)]es"
+  },
+  {
+    "index": 18,
+    "key": "XY_Story_0397_0018",
+    "original": "ミニボトルシップ",
+    "translation": "Ship in a Bottle[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 19,
+    "key": "XY_Story_0397_0019",
+    "original": "はながらのてかがみ",
+    "translation": "Floral Hand Mirror[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 20,
+    "key": "XY_Story_0397_0020",
+    "original": "ふるいビードロ",
+    "translation": "Old Flute[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 21,
+    "key": "XY_Story_0397_0021",
+    "original": "かいちゅうどけい",
+    "translation": "Pocket Watch[VAR 1101(00FE,0200)]es"
+  },
+  {
+    "index": 22,
+    "key": "XY_Story_0397_0022",
+    "original": "まんねんひつ",
+    "translation": "Fountain Pen[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 23,
+    "key": "XY_Story_0397_0023",
+    "original": "ハチクマンにんぎょう",
+    "translation": "Brycen-Man Figure[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 24,
+    "key": "XY_Story_0397_0024",
+    "original": "ろうがんきょう",
+    "translation": "Reading Glasses"
+  },
+  {
+    "index": 25,
+    "key": "XY_Story_0397_0025",
+    "original": "チェスのこま",
+    "translation": "Chess Piece[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 26,
+    "key": "XY_Story_0397_0026",
+    "original": "[VAR 019A(0000)]を　みつけた！",
+    "translation": "You found the [VAR 019A(0000)]!"
+  }
+]

@@ -1,0 +1,242 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Story_0058_0000",
+    "original": "わたしは　そだてや　さん\\c\nここで　みんなの　だいじな\nポケモンの　せわを　しています\\c\nなにか　そだてて　ほしければ\nおかみさんに　たのんでね",
+    "translation": "I’m the Day-Care Man.\\c\nWe take care of the precious Pokémon\nof other Trainers.\\c\nIf you’d like us to raise your Pokémon,\nhave a word with my wife."
+  },
+  {
+    "index": 1,
+    "key": "XY_Story_0058_0001",
+    "original": "よくきたね！\n[VAR 0102(0000)]は　げんきだよ！",
+    "translation": "Glad you came!\n[VAR 0102(0000)]’s doing just fine!"
+  },
+  {
+    "index": 2,
+    "key": "XY_Story_0058_0002",
+    "original": "よくきたね！\\c\n[VAR 0102(0000)]と\n[VAR 0102(0001)]は　げんきだよ！\\c\n2ひきの　なかは\nとっても　よいようだね！",
+    "translation": "Glad you came!\\c\nYour [VAR 0102(0000)] and\n[VAR 0102(0001)] are doing just fine.\\c\nThe two seem to get along very well!"
+  },
+  {
+    "index": 3,
+    "key": "XY_Story_0058_0003",
+    "original": "よくきたね！\\c\n[VAR 0102(0000)]と\n[VAR 0102(0001)]は　げんきだよ！\\c\n2ひきの　なかは\nまずまずの　ようだね",
+    "translation": "Glad you came!\\c\nYour [VAR 0102(0000)] and\n[VAR 0102(0001)] are doing just fine.\\c\nThe two seem to get along."
+  },
+  {
+    "index": 4,
+    "key": "XY_Story_0058_0004",
+    "original": "よくきたね！\\c\n[VAR 0102(0000)]と\n[VAR 0102(0001)]は　げんきだよ！\\c\n2ひきの　なかは\nそれほど　よくないけどね……",
+    "translation": "Glad you came!\\c\nYour [VAR 0102(0000)] and\n[VAR 0102(0001)] are doing just fine.\\c\nThe two don’t really seem to like\neach other very much."
+  },
+  {
+    "index": 5,
+    "key": "XY_Story_0058_0005",
+    "original": "よくきたね！\\c\n[VAR 0102(0000)]と\n[VAR 0102(0001)]は　げんきだよ！\\c\n2ひきは　おたがいに　ちがう\nポケモンと　あそんでいるけどね……",
+    "translation": "Glad you came!\\c\nYour [VAR 0102(0000)] and\n[VAR 0102(0001)] are doing just fine.\\c\nThe two prefer to play with other\nPokémon more than with each other."
+  },
+  {
+    "index": 6,
+    "key": "XY_Story_0058_0006",
+    "original": "あっ！　きみ\\c\nあずかっていた　ポケモンを\nそだてていたら……　なんと！\\c\nポケモンが　タマゴを\nもっていたんだよ！\\c\nどこから　もってきたのか　ナゾだけど\nきみの　ポケモンが　もっていた\\r\nタマゴ　なんだ！\\r\nやっぱり　ほしいよね？",
+    "translation": "Ah, it’s you!\\c\nWe were raising your Pokémon, and\nmy goodness, we were so surprised!\\c\nYour Pokémon was holding an Egg!\\c\nWe don’t know how it got there,\nbut your Pokémon had it.\\c\nYou do want it, don’t you?"
+  },
+  {
+    "index": 7,
+    "key": "XY_Story_0058_0007",
+    "original": "[VAR 0100(0000)]は　そだてや　さんから\nタマゴを　もらった！",
+    "translation": "[VAR 0100(0000)] received the Egg from the\nDay-Care Man."
+  },
+  {
+    "index": 8,
+    "key": "XY_Story_0058_0008",
+    "original": "だいじに　そだててね！",
+    "translation": "Please take good care of it!"
+  },
+  {
+    "index": 9,
+    "key": "XY_Story_0058_0009",
+    "original": "てもちが　いっぱいの　ようだね……\\c\nてもちの　ポケモンを\nせいりしてから　また　おいで",
+    "translation": "You have no room for it right now...\nCome back when you’ve made room."
+  },
+  {
+    "index": 10,
+    "key": "XY_Story_0058_0010",
+    "original": "わたしが　もらってしまうけど\nほんとうは　ほしいんでしょ？",
+    "translation": "I will take it and never give it back.\nYou do want this Egg, don’t you?"
+  },
+  {
+    "index": 11,
+    "key": "XY_Story_0058_0011",
+    "original": "それじゃ　わたしが　もらうよ\nありがとうございます！",
+    "translation": "Well then, I’ll hang on to it.\nThank you!"
+  },
+  {
+    "index": 12,
+    "key": "XY_Story_0058_0012",
+    "original": "あたし　そだてや　さん\\c\nあなたの　かわりに\nポケモンを　そだてて　あげるよ\\c\nなにか　そだてて　ほしいの？",
+    "translation": "I’m the Day-Care Lady.\nWe can raise Pokémon for you.\\c\nWould you like us to raise\nyour Pokémon?"
+  },
+  {
+    "index": 13,
+    "key": "XY_Story_0058_0013",
+    "original": "あたし　そだてや　さん\\c\nあなたの　かわりに\nポケモンを　そだてて　あげるよ\\c\nきょうは　なにを　しにきたの？",
+    "translation": "I’m the Day-Care Lady.\\c\nWe can raise Pokémon for you.\nWhat do you want to do today?"
+  },
+  {
+    "index": 14,
+    "key": "XY_Story_0058_0014",
+    "original": "それじゃ　また　きてね",
+    "translation": "Very well.\nPlease come again."
+  },
+  {
+    "index": 15,
+    "key": "XY_Story_0058_0015",
+    "original": "あら！　だんなさんが\nあなたを　さがして　いたわよ",
+    "translation": "Ah, there you are!\nMy husband was looking for you."
+  },
+  {
+    "index": 16,
+    "key": "XY_Story_0058_0016",
+    "original": "その　ポケモンを　あずけると\nたたかえなく　なりますよ\\c\nまた　きてくださいな",
+    "translation": "You can’t leave your only Pokémon\nwith me! How would you battle?\\c\nPlease come back with more Pokémon."
+  },
+  {
+    "index": 17,
+    "key": "XY_Story_0058_0017",
+    "original": "どのこを　そだててみる？",
+    "translation": "Which Pokémon should we raise for you?"
+  },
+  {
+    "index": 18,
+    "key": "XY_Story_0058_0018",
+    "original": "おやおや　あなたってば\nそれは　タマゴ　ですよ！",
+    "translation": "Oh...\nThat is merely an Egg!"
+  },
+  {
+    "index": 19,
+    "key": "XY_Story_0058_0019",
+    "original": "それでは　[VAR 0101(0000)]を\nしばらく　あずかりますね",
+    "translation": "Fine. We’ll raise your [VAR 0101(0000)] for a while."
+  },
+  {
+    "index": 20,
+    "key": "XY_Story_0058_0020",
+    "original": "てきとうに　じかんが\nたったら　また　きてくださいね",
+    "translation": "Please come back for it later."
+  },
+  {
+    "index": 21,
+    "key": "XY_Story_0058_0021",
+    "original": "2ひき　までなら　あずかれますけど\nもう　1ぴき　そだててみます？",
+    "translation": "We can raise two of your Pokémon.\nWould you like us to raise another?"
+  },
+  {
+    "index": 22,
+    "key": "XY_Story_0058_0022",
+    "original": "あなたの　ポケモンは　ゲンキです\nどうします？　ひきとりますか？",
+    "translation": "You have energetic Pokémon!\nWould you like your Pokémon back?"
+  },
+  {
+    "index": 23,
+    "key": "XY_Story_0058_0023",
+    "original": "[VAR 0101(0000)]は　レベルで　いうと\n[VAR 0201(0001)]くらい　そだっていますよ",
+    "translation": "By level, your [VAR 0101(0000)] has\ngrown by about [VAR 0201(0001)]."
+  },
+  {
+    "index": 24,
+    "key": "XY_Story_0058_0024",
+    "original": "[VAR 0101(0000)]を　ひきとるなら\nりょうきんは　[VAR 0204(0001,0000)]円　ですよ\\r\nひきとりますか？",
+    "translation": "If you want your [VAR 0101(0000)] back,\nit will cost $[VAR 0204(0001,002C)].\\r\nWould you like it back?"
+  },
+  {
+    "index": 25,
+    "key": "XY_Story_0058_0025",
+    "original": "おかねが　たりないみたい……",
+    "translation": "You don’t have enough money..."
+  },
+  {
+    "index": 26,
+    "key": "XY_Story_0058_0026",
+    "original": "[VAR 0100(0001)]は　そだてや　さんから\n[VAR 0101(0000)]を　ひきとった！",
+    "translation": "[VAR 0100(0001)] took [VAR 0101(0000)] back\nfrom the Day-Care Lady."
+  },
+  {
+    "index": 27,
+    "key": "XY_Story_0058_0027",
+    "original": "もう　1ぴきも　ひきとりますか？",
+    "translation": "Would you like to take the other one back, too?"
+  },
+  {
+    "index": 28,
+    "key": "XY_Story_0058_0028",
+    "original": "あら？　あなた\nその　ポケモンを　あずけると\\c\nポケモンが　1ぴき　だけに\nなってしまう　みたいですよ\\c\nもっと　たくさん　つかまえてから\nきてみてください",
+    "translation": "Oh...\\c\nIf you leave that Pokémon with\nme, you’ll be left with just one.\\c\nYou will be better off if you catch\nsome more."
+  },
+  {
+    "index": 29,
+    "key": "XY_Story_0058_0029",
+    "original": "てもちが　いっぱいの　ようですね……\\c\nてもちの　ポケモンを\nせいりしてから　またきてください",
+    "translation": "You have no room for it right now...\nPlease come back when you’ve made room."
+  },
+  {
+    "index": 30,
+    "key": "XY_Story_0058_0030",
+    "original": "あずける",
+    "translation": "Leave Pokémon"
+  },
+  {
+    "index": 31,
+    "key": "XY_Story_0058_0031",
+    "original": "ひきとる",
+    "translation": "Take back"
+  },
+  {
+    "index": 32,
+    "key": "XY_Story_0058_0032",
+    "original": "やめる",
+    "translation": "Cancel"
+  },
+  {
+    "index": 33,
+    "key": "XY_Story_0058_0033",
+    "original": "ＬＶ[VAR 0202(0001)]",
+    "translation": "Lv. [VAR 0202(0001)]"
+  },
+  {
+    "index": 34,
+    "key": "XY_Story_0058_0034",
+    "original": "[VAR 0101(0000)]♂　ＬＶ[VAR 0202(0001)]",
+    "translation": "[VAR 0101(0000)]\uE08E Lv. [VAR 0202(0001)]"
+  },
+  {
+    "index": 35,
+    "key": "XY_Story_0058_0035",
+    "original": "[VAR 0101(0000)]♀　ＬＶ[VAR 0202(0001)]",
+    "translation": "[VAR 0101(0000)]\uE08F Lv. [VAR 0202(0001)]"
+  },
+  {
+    "index": 36,
+    "key": "XY_Story_0058_0036",
+    "original": "[VAR 0101(0000)]　ＬＶ[VAR 0202(0001)]",
+    "translation": "[VAR 0101(0000)] Lv. [VAR 0202(0001)]"
+  },
+  {
+    "index": 37,
+    "key": "XY_Story_0058_0037",
+    "original": "おや……？",
+    "translation": "Oh?"
+  },
+  {
+    "index": 38,
+    "key": "XY_Story_0058_0038",
+    "original": "タマゴが　かえって\n[VAR 0101(0000)]が　うまれた！",
+    "translation": "[VAR 0101(0000)] hatched from the Egg!"
+  },
+  {
+    "index": 39,
+    "key": "XY_Story_0058_0039",
+    "original": "うまれた　[VAR 0101(0000)]に\nニックネームを　つけますか？",
+    "translation": "Would you like to give a nickname to the newly\nhatched [VAR 0101(0000)]?"
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Story_0374_0000",
+    "original": "ベッドが　ある……！\nすこし　やすんで　いきますか？",
+    "translation": "The bed looks nice and comfortable.\nWant to take a quick rest?"
+  },
+  {
+    "index": 1,
+    "key": "XY_Story_0374_0001",
+    "original": "[VAR 0100(0000)]は　ベッドに　はいり\nすやすやと　ねいきを　たてた……",
+    "translation": "[VAR 0100(0000)] hopped into bed and fell asleep..."
+  },
+  {
+    "index": 2,
+    "key": "XY_Story_0374_0002",
+    "original": "[VAR 0100(0000)]と　ポケモンは\nやすんで　げんきいっぱいに　なった！",
+    "translation": "[VAR 0100(0000)] and h[VAR 1100(0000,0202)]iser Pokémon\ntook a nap and regained energy!"
+  },
+  {
+    "index": 3,
+    "key": "XY_Story_0374_0003",
+    "original": "あら　あなた フレアだん\nじまんの　スーツ　ぬいじゃって！\\c\nそっか！　ベッドで　ねるのに\nスーツだと　シワに　なるもんね",
+    "translation": "Oh my! You took off Team Flare’s\nawesome suit?\\c\nYou didn’t want it to get\nall wrinkled in bed, eh?"
+  },
+  {
+    "index": 4,
+    "key": "XY_Story_0374_0004",
+    "original": "あんた！　ベッドを\nしらべて　ねるのかい？\\c\nあんた！　この　わざマシン\nつかい　こなせるのかい？",
+    "translation": "What? You want to lie down and take a little nap?\nHmph. What a softie.\\c\nYou! Do you think you can really use this TM?"
+  },
+  {
+    "index": 5,
+    "key": "XY_Story_0374_0005",
+    "original": "ちょうはつ　された　ポケモンは\nダメージを　あたえる　わざしか\\r\nえらべなく　なっちゃうんだからね！",
+    "translation": "When Taunt is used against Pokémon,\nthey can only use moves that damage others!"
+  }
+]

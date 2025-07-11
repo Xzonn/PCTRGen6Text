@@ -1,0 +1,86 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Story_0145_0000",
+    "original": "なんかいに　いきますか？",
+    "translation": "何階に　行きますか？"
+  },
+  {
+    "index": 1,
+    "key": "XY_Story_0145_0001",
+    "original": "やめる",
+    "translation": "やめる"
+  },
+  {
+    "index": 2,
+    "key": "XY_Story_0145_0002",
+    "original": "1かい",
+    "translation": "1階"
+  },
+  {
+    "index": 3,
+    "key": "XY_Story_0145_0003",
+    "original": "2かい",
+    "translation": "2階"
+  },
+  {
+    "index": 4,
+    "key": "XY_Story_0145_0004",
+    "original": "3かい",
+    "translation": "3階"
+  },
+  {
+    "index": 5,
+    "key": "XY_Story_0145_0005",
+    "original": "4かい",
+    "translation": "4階"
+  },
+  {
+    "index": 6,
+    "key": "XY_Story_0145_0006",
+    "original": "5かい",
+    "translation": "5階"
+  },
+  {
+    "index": 7,
+    "key": "XY_Story_0145_0007",
+    "original": "ちか1かい",
+    "translation": "地下1階"
+  },
+  {
+    "index": 8,
+    "key": "XY_Story_0145_0008",
+    "original": "ちか2かい",
+    "translation": "地下2階"
+  },
+  {
+    "index": 9,
+    "key": "XY_Story_0145_0009",
+    "original": "ちか3かい",
+    "translation": "地下3階"
+  },
+  {
+    "index": 10,
+    "key": "XY_Story_0145_0010",
+    "original": "かくしフロア",
+    "translation": "隠しフロア"
+  },
+  {
+    "index": 11,
+    "key": "XY_Story_0145_0011",
+    "original": "エレベータのキーが　ないと\nうごかせないようだ……",
+    "translation": "エレベータのキーが　ないと\n動かせないようだ……"
+  },
+  {
+    "index": 12,
+    "key": "XY_Story_0145_0012",
+    "original": "[VAR 0100(0000)]は\nエレベータのキーを　つかった！",
+    "translation": "[VAR 0100(0000)]は\nエレベータのキーを　使った！"
+  },
+  {
+    "index": 13,
+    "key": "XY_Story_0145_0013",
+    "original": "しごとちゅうに　ぬけだす\nわけには　いかない！",
+    "translation": "仕事中に　抜け出す\nわけには　いかない！"
+  }
+]

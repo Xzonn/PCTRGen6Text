@@ -1,0 +1,502 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Game_0053_0000",
+    "original": "[VAR 0100(0000)]　きち",
+    "translation": "[VAR 0100(0000)]　きち"
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Game_0053_0001",
+    "original": "ひみつのプロフィール",
+    "translation": "ひみつのプロフィール"
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Game_0053_0002",
+    "original": "きちのもようがえ",
+    "translation": "きちの模様替え"
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Game_0053_0003",
+    "original": "おきにいりのかいじょ",
+    "translation": "おきにいりの解除"
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Game_0053_0004",
+    "original": "グッズせんたく",
+    "translation": "グッズ選択"
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Game_0053_0005",
+    "original": "おきにいりのとうろく",
+    "translation": "おきにいりの登録"
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Game_0053_0006",
+    "original": "おきにいりのせつめい",
+    "translation": "おきにいりの説明"
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Game_0053_0007",
+    "original": "あつめたフラッグ",
+    "translation": "集めたフラッグ"
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Game_0053_0008",
+    "original": "[VAR 0205(0000,0000)]",
+    "translation": "[VAR 0205(0000,0000)]",
+    "trash": true
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Game_0053_0009",
+    "original": "きちのもようがえ",
+    "translation": "きちの模様替え"
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Game_0053_0010",
+    "original": "QRコード",
+    "translation": "QRコード"
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Game_0053_0011",
+    "original": "おきにいりのかいじょ",
+    "translation": "おきにいりの解除"
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Game_0053_0012",
+    "original": "ひみつのプロフィール",
+    "translation": "ひみつのプロフィール"
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Game_0053_0013",
+    "original": "きちのかたづけ",
+    "translation": "きちの片付け"
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Game_0053_0014",
+    "original": "スイッチをきる",
+    "translation": "スイッチをきる"
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Game_0053_0015",
+    "original": "だんのなまえ",
+    "translation": "だんのなまえ"
+  },
+  {
+    "index": 16,
+    "key": "ORAS_Game_0053_0016",
+    "original": "だんのあいことば",
+    "translation": "だんのあいことば"
+  },
+  {
+    "index": 17,
+    "key": "ORAS_Game_0053_0017",
+    "original": "うれしいときのことば",
+    "translation": "うれしいときのことば"
+  },
+  {
+    "index": 18,
+    "key": "ORAS_Game_0053_0018",
+    "original": "はげますときのことば",
+    "translation": "はげますときのことば"
+  },
+  {
+    "index": 19,
+    "key": "ORAS_Game_0053_0019",
+    "original": "もどる",
+    "translation": "もどる"
+  },
+  {
+    "index": 20,
+    "key": "ORAS_Game_0053_0020",
+    "original": "ひみつきちに　もようがえグッズを\nおいたり　はいちを　かえたり　できます",
+    "translation": "ひみつきちに　もようがえグッズを\n置いたり　配置を　替えたり　できます"
+  },
+  {
+    "index": 21,
+    "key": "ORAS_Game_0053_0021",
+    "original": "ひみつきちの　QRコードを\nよみこんだり　つくったり　できます",
+    "translation": "ひみつきちの　QRコードを\n読み込んだり　つくったり　できます"
+  },
+  {
+    "index": 22,
+    "key": "ORAS_Game_0053_0022",
+    "original": "とうろくしている　おきにいりを\nかいじょ　することが　できます",
+    "translation": "登録している　おきにいりを\n解除することが　できます"
+  },
+  {
+    "index": 23,
+    "key": "ORAS_Game_0053_0023",
+    "original": "ひみつきちに　かかわる\nプロフィールを　へんこう　できます",
+    "translation": "ひみつきちに　関わる\nプロフィールを　変更できます"
+  },
+  {
+    "index": 24,
+    "key": "ORAS_Game_0053_0024",
+    "original": "ひみつきちを　かたづけて\nそとに　いどうします",
+    "translation": "ひみつきちを　片づけて\n外に　移動します"
+  },
+  {
+    "index": 25,
+    "key": "ORAS_Game_0053_0025",
+    "original": "パソコンの　スイッチを　きって\nそうさを　やめます",
+    "translation": "パソコンの　スイッチを　切って\n操作を　やめます"
+  },
+  {
+    "index": 26,
+    "key": "ORAS_Game_0053_0026",
+    "original": "[VAR FF00(0002)]だんのなまえ[VAR FF00(0000)]　を\nかえることが　できます",
+    "translation": "[VAR FF00(0002)]だんのなまえ　[VAR FF00(0000)]を\n変えることが　できます"
+  },
+  {
+    "index": 27,
+    "key": "ORAS_Game_0053_0027",
+    "original": "[VAR FF00(0002)]だんのあいことば[VAR FF00(0000)]　を\nかえることが　できます",
+    "translation": "[VAR FF00(0002)]だんのあいことば　[VAR FF00(0000)]を\n変えることが　できます"
+  },
+  {
+    "index": 28,
+    "key": "ORAS_Game_0053_0028",
+    "original": "[VAR FF00(0002)]うれしいときのことば[VAR FF00(0000)]　を\nかえることが　できます",
+    "translation": "[VAR FF00(0002)]うれしいときのことば[VAR FF00(0000)]　を\n変えることが　できます"
+  },
+  {
+    "index": 29,
+    "key": "ORAS_Game_0053_0029",
+    "original": "[VAR FF00(0002)]はげますときのことば[VAR FF00(0000)]　を\nかえることが　できます",
+    "translation": "[VAR FF00(0002)]はげますときのことば　[VAR FF00(0000)]を\n変えることが　できます"
+  },
+  {
+    "index": 30,
+    "key": "ORAS_Game_0053_0030",
+    "original": "ひとつ　まえの　がめんに\nもどります",
+    "translation": "ひとつ前の　画面に　もどります"
+  },
+  {
+    "index": 31,
+    "key": "ORAS_Game_0053_0031",
+    "original": "ひみつのなかまが　すべて\nかいじょ　されます\\c\nそれでも　よろしいですか？",
+    "translation": "ひみつのなかまが　全て\n解除されます\\c\nそれでも　よろしいですか？\n"
+  },
+  {
+    "index": 32,
+    "key": "ORAS_Game_0053_0032",
+    "original": "おきにいり　から　かいじょする　ひとを\nえらんで　ください",
+    "translation": "おきにいり　から　解除する人を\n選んでください"
+  },
+  {
+    "index": 33,
+    "key": "ORAS_Game_0053_0033",
+    "original": "[VAR 0100(0000)]さん　を\nおきにいり　から　はずしますか？",
+    "translation": "[VAR 0100(0000)]さん　を\nおきにいりから　はずしますか？"
+  },
+  {
+    "index": 34,
+    "key": "ORAS_Game_0053_0034",
+    "original": "[VAR 0100(0000)]さん　を\nおきにいり　に　とうろくしますか？",
+    "translation": "[VAR 0100(0000)]さん　を\nおきにいりに　登録しますか？"
+  },
+  {
+    "index": 35,
+    "key": "ORAS_Game_0053_0035",
+    "original": "[VAR 0100(0000)]さんは　すでに　おきにいりに\nとうろく　されています\\c\nおきにいりを　はずしますか？\n",
+    "translation": "[VAR 0100(0000)]さんは　すでに　おきにいりに\n登録　されています\\c\nおきにいりを　はずしますか？\n"
+  },
+  {
+    "index": 36,
+    "key": "ORAS_Game_0053_0036",
+    "original": "[VAR 0100(0000)]さん　を\nおきにいり　から　はずしました",
+    "translation": "[VAR 0100(0000)]さん　を\nおきにいり　から　はずしました"
+  },
+  {
+    "index": 37,
+    "key": "ORAS_Game_0053_0037",
+    "original": "[VAR 0100(0000)]さん　を\nおきにいり　に　とうろくしました",
+    "translation": "[VAR 0100(0000)]さん　を\nおきにいり　に　登録しました"
+  },
+  {
+    "index": 38,
+    "key": "ORAS_Game_0053_0038",
+    "original": "おきにいりは　とうろく　されていません",
+    "translation": "おきにいりは　登録　されていません"
+  },
+  {
+    "index": 39,
+    "key": "ORAS_Game_0053_0039",
+    "original": "おきにいりの　とうろく　けんすうが\nいっぱいです！\\c\n[VAR FF00(0002)]おきにいりのかいじょ[VAR FF00(0000)]　から\nとうろく　している　おきにいりの\\r\nかいじょを　してください",
+    "translation": "おきにいりの　登録件数が\nいっぱいです！\\c\n[VAR FF00(0002)]おきにいりの解除[VAR FF00(0000)]　から\n登録している　おきにいりの\\r\n解除を　してください"
+  },
+  {
+    "index": 40,
+    "key": "ORAS_Game_0053_0040",
+    "trash": true
+  },
+  {
+    "index": 41,
+    "key": "ORAS_Game_0053_0041",
+    "trash": true
+  },
+  {
+    "index": 42,
+    "key": "ORAS_Game_0053_0042",
+    "trash": true
+  },
+  {
+    "index": 43,
+    "key": "ORAS_Game_0053_0043",
+    "trash": true
+  },
+  {
+    "index": 44,
+    "key": "ORAS_Game_0053_0044",
+    "original": "おきにいりとうろく",
+    "translation": "おきにいり登録"
+  },
+  {
+    "index": 45,
+    "key": "ORAS_Game_0053_0045",
+    "original": "おきにいりのかいじょ",
+    "translation": "おきにいりの解除"
+  },
+  {
+    "index": 46,
+    "key": "ORAS_Game_0053_0046",
+    "original": "おきにいりのせつめい",
+    "translation": "おきにいりの説明"
+  },
+  {
+    "index": 47,
+    "key": "ORAS_Game_0053_0047",
+    "original": "この　ひみつきちの　もちぬしを\nおきにいりに　とうろく　できます",
+    "translation": "この　ひみつきちの　持ち主を\nおきにいりに　登録できます"
+  },
+  {
+    "index": 48,
+    "key": "ORAS_Game_0053_0048",
+    "original": "おきにいりのせつめい　を　みます",
+    "translation": "おきにいりの説明を　みます"
+  },
+  {
+    "index": 49,
+    "key": "ORAS_Game_0053_0049",
+    "original": "おきにいりに　とうろく　した　ひとの\nひみつきちは\\r\nひみつきちの　もちぬしが　ひっこしを\\r\nしないかぎり　なくなる　ことは　ありません\\c\nおきにいりは　１５にん　まで\nとうろく　できます\\c\nきにいった　ひみつきちを　みつけたら\nもちぬしを　おきにいりに　とうろく　しましょう",
+    "translation": "おきにいりに　登録した人の\nひみつきちは\\r\nひみつきちの　持ち主が　引っ越しを\\r\nしないかぎり　なくなる　ことは　ありません\\c\nおきにいりは　１５人まで\n登録できます\\c\n気に入った　ひみつきちを　みつけたら\n持ち主を　おきにいりに　登録しましょう"
+  },
+  {
+    "index": 50,
+    "key": "ORAS_Game_0053_0050",
+    "original": "[VAR 0100(0000)]",
+    "translation": "[VAR 0100(0000)]",
+    "trash": true
+  },
+  {
+    "index": 51,
+    "key": "ORAS_Game_0053_0051",
+    "trash": true
+  },
+  {
+    "index": 52,
+    "key": "ORAS_Game_0053_0052",
+    "trash": true
+  },
+  {
+    "index": 53,
+    "key": "ORAS_Game_0053_0053",
+    "original": "はい",
+    "translation": "はい"
+  },
+  {
+    "index": 54,
+    "key": "ORAS_Game_0053_0054",
+    "original": "いいえ",
+    "translation": "いいえ"
+  },
+  {
+    "index": 55,
+    "key": "ORAS_Game_0053_0055",
+    "original": "つくえ",
+    "translation": "つくえ"
+  },
+  {
+    "index": 56,
+    "key": "ORAS_Game_0053_0056",
+    "original": "いす",
+    "translation": "いす"
+  },
+  {
+    "index": 57,
+    "key": "ORAS_Game_0053_0057",
+    "original": "マット",
+    "translation": "マット"
+  },
+  {
+    "index": 58,
+    "key": "ORAS_Game_0053_0058",
+    "original": "はちうえ",
+    "translation": "はちうえ"
+  },
+  {
+    "index": 59,
+    "key": "ORAS_Game_0053_0059",
+    "original": "おきもの",
+    "translation": "おきもの"
+  },
+  {
+    "index": 60,
+    "key": "ORAS_Game_0053_0060",
+    "original": "かべかざり",
+    "translation": "かべかざり"
+  },
+  {
+    "index": 61,
+    "key": "ORAS_Game_0053_0061",
+    "original": "ぬいぐるみ",
+    "translation": "ぬいぐるみ"
+  },
+  {
+    "index": 62,
+    "key": "ORAS_Game_0053_0062",
+    "original": "クッション",
+    "translation": "クッション"
+  },
+  {
+    "index": 63,
+    "key": "ORAS_Game_0053_0063",
+    "original": "きかい",
+    "translation": "きかい"
+  },
+  {
+    "index": 64,
+    "key": "ORAS_Game_0053_0064",
+    "original": "いたずら",
+    "translation": "いたずら"
+  },
+  {
+    "index": 65,
+    "key": "ORAS_Game_0053_0065",
+    "trash": true
+  },
+  {
+    "index": 66,
+    "key": "ORAS_Game_0053_0066",
+    "original": "[VAR 0100(0001)]　さんの　ひみつきちが\n[VAR 0105(0002)]　に　あらわれた！",
+    "translation": "[VAR 0100(0001)]　さんの　ひみつきちが\n[VAR 0105(0002)]　に　現れた！"
+  },
+  {
+    "index": 67,
+    "key": "ORAS_Game_0053_0067",
+    "original": "とくべつな　ひみつきちが\nトクサネシティに　あらわれた！",
+    "translation": "特別な　ひみつきちが\nトクサネシティに　現れた！"
+  },
+  {
+    "index": 68,
+    "key": "ORAS_Game_0053_0068",
+    "original": "ひみつきちリスト",
+    "translation": "ひみつきちリスト"
+  },
+  {
+    "index": 69,
+    "key": "ORAS_Game_0053_0069",
+    "original": "ひみつきちリスト",
+    "translation": "ひみつきちリスト"
+  },
+  {
+    "index": 70,
+    "key": "ORAS_Game_0053_0070",
+    "original": "ひみつきちを　もっている　ひとを\nかくにん　できます",
+    "translation": "ひみつきちを　持っている人を\n確認できます"
+  },
+  {
+    "index": 71,
+    "key": "ORAS_Game_0053_0071",
+    "original": "[VAR 0100(0000)]",
+    "translation": "[VAR 0100(0000)]",
+    "trash": true
+  },
+  {
+    "index": 72,
+    "key": "ORAS_Game_0053_0072",
+    "original": "えらんだ　ひとの　ひみつきちを\nさくじょ　できます",
+    "translation": "選んだ人の　ひみつきちを\n削除できます"
+  },
+  {
+    "index": 73,
+    "key": "ORAS_Game_0053_0073",
+    "original": "ひみつきちを　もっている　ひとは　いません",
+    "translation": "ひみつきちを　持っている人は　いません"
+  },
+  {
+    "index": 74,
+    "key": "ORAS_Game_0053_0074",
+    "original": "[VAR 0100(0000)]さんは　ひみつのなかま　です\\c\nひみつのなかまの　ひみつきちは\nさくじょ　できません",
+    "translation": "[VAR 0100(0000)]さんは　ひみつのなかま　です\\c\nひみつのなかまの　ひみつきちは\n削除できません"
+  },
+  {
+    "index": 75,
+    "key": "ORAS_Game_0053_0075",
+    "original": "[VAR 0105(0000)]　にある\n[VAR 0100(0001)]さんの　ひみつきちを\\r\nさくじょ　しますか？",
+    "translation": "[VAR 0105(0000)]　にある\n[VAR 0100(0001)]さんの　ひみつきちを\\r\n削除しますか？"
+  },
+  {
+    "index": 76,
+    "key": "ORAS_Game_0053_0076",
+    "original": "ほんとうに　よろしいですか？",
+    "translation": "本当に　よろしいですか？"
+  },
+  {
+    "index": 77,
+    "key": "ORAS_Game_0053_0077",
+    "original": "[VAR 0100(0000)]さんは　おきにいりに\nとうろく　されています\\c\nほんとうに　よろしいですか？",
+    "translation": "[VAR 0100(0000)]さんは　おきにいりに\n登録されています\\c\n本当に　よろしいですか？"
+  },
+  {
+    "index": 78,
+    "key": "ORAS_Game_0053_0078",
+    "original": "[VAR 0105(0000)]　にある\n[VAR 0100(0001)]さんの　ひみつきちを\\r\nさくじょ　しました",
+    "translation": "[VAR 0105(0000)]　にある\n[VAR 0100(0001)]さんの　ひみつきちを\\r\n削除しました"
+  },
+  {
+    "index": 79,
+    "key": "ORAS_Game_0053_0079",
+    "original": "ひみつきちのさくじょ",
+    "translation": "ひみつきちの削除"
+  },
+  {
+    "index": 80,
+    "key": "ORAS_Game_0053_0080",
+    "original": "この　ひみつきちを\nさくじょ　することが　できます",
+    "translation": "この　ひみつきちを\n削除することが　できます"
+  },
+  {
+    "index": 81,
+    "key": "ORAS_Game_0053_0081",
+    "original": "[VAR 0100(0000)]さんの　ひみつきちを\nさくじょ　しますか？",
+    "translation": "[VAR 0100(0000)]さんの　ひみつきちを\n削除しますか？"
+  },
+  {
+    "index": 82,
+    "key": "ORAS_Game_0053_0082",
+    "original": "[VAR 0100(0000)]さんの　ひみつきちを\nさくじょ　しました",
+    "translation": "[VAR 0100(0000)]さんの　ひみつきちを\n削除しました"
+  },
+  {
+    "index": 83,
+    "key": "ORAS_Game_0053_0083",
+    "original": "[VAR 01AA(0000)]　きち",
+    "translation": "[VAR 01AA(0000)]　きち"
+  }
+]

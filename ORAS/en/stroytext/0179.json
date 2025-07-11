@@ -1,0 +1,97 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Story_0179_0000",
+    "original": "あっ！\n[VAR 0100(0000)]さん！\\c\nちらかっていて　ごめんなさい……\nけんきゅうに　むちゅうに　なると\\r\nつい　こう　なっちゃうんです……\\c\nはずかしいから　ヒミツに　してくださいね\nこれ　あげますから……",
+    "translation": "Oh! [VAR 0100(0000)]!\\c\nI’m sorry everything is so cluttered.\nWhen I get engrossed in research,\\r\nthings end up this way.\\c\nThis is embarrassing—please keep\nthis a secret in exchange for this."
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Story_0179_0001",
+    "trash": true
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Story_0179_0002",
+    "original": "けんきゅう　ようの　ノートだ\nボックスに　ついて　かかれている！\\c\nボックス１つに　３０ぴきの\nポケモンを　あずけられる　ようにする\\c\nパソコンには　ぜんぶで\n９００ひき　くらいの\\r\nポケモンを　あずけられる　ようにする\\c\nつづきを　よみますか？",
+    "translation": "It’s Lanette’s research notes.\nThere’s information about Boxes.\\c\nDesign Boxes to hold 30 Pokémon each.\\c\nEach Trainer should be able to store\n900 Pokémon on the PC system.\\c\nKeep reading?"
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Story_0179_0003",
+    "original": "ポケモンを　マーキングすると　ボックスが\nせいり　しやすくなる　ようにする\\c\nボックスの　なまえ　かべがみを\nかえられる　ようにする\\c\nつづきを　よみますか？",
+    "translation": "A marking system should be added to\nmake organizing Boxes easier.\\c\nThe name and wallpaper design of each\nBox will be made changeable.\\c\nKeep reading?"
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Story_0179_0004",
+    "original": "ポケモンが　てんそう　される　ボックスは\nさいごに　みた　ボックスにする\\c\nその　ボックスが　いっぱいの　ときは\nつぎの　ボックスに　てんそう　する\\c\nつまり　ボックスを　みることで\nポケモンを　てんそう　したい　ボックスに\\r\nきりかえられる　ようにする",
+    "translation": "When storing a Pokémon, it should be\nsent to the Box inspected last.\\c\nIf that Box is full, the received\nPokémon is stored in the next Box.\\c\nIn other words, when a Box is examined,\nit is automatically selected as the Box\\r\nto which Pokémon are sent."
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Story_0179_0005",
+    "original": "[VAR 0100(0000)]は　そっと　ノートを　とじた",
+    "translation": "[VAR 0100(0000)] closed the notebook."
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Story_0179_0006",
+    "original": "パソコンを　みると\nなんと　メールが　きていた！\\c\n「……　……　……\\c\nきみの　あずかり　システム\nなかなか　べんり　やな\\c\nいろんな　ところに\nじょせい　らしい　きくばりが　あって\\r\nつかってて　たのしいし\\c\nいっしょに　かいはつ　した\nなかま　として　うれしいわ！\\c\nほな　これからも　あずかりシステムの\nけんきゅう　がんばってな\\c\n……　……　……」",
+    "translation": "There’s an email from someone on\nthe PC.\\c\n“...\\c\nYour Storage System is quite convenient.\\c\nIt has a lot of user-friendly features\nthat make it fun and useful, too.\\c\nIt makes me proud that I played\na part in its development.\\c\nHere’s hoping that you’ll continue\nresearch in Storage Systems.\\c\n...”"
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Story_0179_0007",
+    "original": "モニターに　ふくざつな　けいさんしきが\nひょうじ　されている……",
+    "translation": "Complicated math formulas are\ndisplayed on the monitor."
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Story_0179_0008",
+    "original": "もじ　らしきものが　かかれているが\nきたなくて　よむことが　できない……",
+    "translation": "Something that looks like letters is written on it,\nbut it’s so messy and not legible."
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Story_0179_0009",
+    "original": "あっ\n[VAR 0100(0000)]さん\\c\nあなた　パソコンの　ボックスせいりを\nより　こうりつてきに　つかいたいと\\r\nおもって　いますね？",
+    "translation": "Oh, [VAR 0100(0000)].\\c\nYou want to organize your Boxes in the\nPC more efficiently, don’t you?"
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Story_0179_0010",
+    "original": "あら　そうですか\nかんたんな　すいりと　おもったのに",
+    "translation": "Oh, I see.\nI thought it was a simple deduction."
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Story_0179_0011",
+    "original": "だと　おもいました\\c\nわざわざ　あたしに\nはなしかけてきた　という　わけですから\\r\nかんたんな　すいり　です",
+    "translation": "That’s what I thought.\\c\nHow I arrived at that conclusion is\na simple deductive process.\\c\n...Just because you took the trouble\nto talk to me."
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Story_0179_0012",
+    "original": "それでは　すこし　おまちくださいね",
+    "translation": "Then please wait for a while."
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Story_0179_0013",
+    "original": "はい　できました\\c\nパソコンの　メニューの　トップに\n『ボックスを　せいりする』を\\r\nセット　しておきましたよ\\c\nもとに　もどしたくなったら\nまた　おこえがけ　くださいね",
+    "translation": "It’s done.\\c\nI set up “Organize Boxes” at\nthe top of the menu in the PC.\\c\nIf you want to return it to normal,\nplease talk to me again."
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Story_0179_0014",
+    "original": "あっ\n[VAR 0100(0000)]さん\\c\nパソコンの　メニューの　ならびを\nもとに　もどしたいと　かんがえてますね？",
+    "translation": "Oh, [VAR 0100(0000)].\\c\nYou want to return the order of the menu\nin the PC back to normal, don’t you?"
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Story_0179_0015",
+    "original": "はい　できました\\c\nパソコンの　メニューの　ならびを\nもとに　もどして　おきましたよ\\c\n『ボックスを　せいりする』を\nトップに　もってきたく　なったら\\r\nまた　おこえがけ　くださいね",
+    "translation": "Now, it’s done.\\c\nI returned the order of the menu\nin the PC back to normal.\\c\nIf you want to move “Organize Boxes”\nto the top of the menu, please talk\\r\nto me again."
+  }
+]

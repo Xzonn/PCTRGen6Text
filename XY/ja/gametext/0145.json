@@ -1,0 +1,626 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Game_0145_0000",
+    "original": "カノチェ",
+    "translation": "カノチェ"
+  },
+  {
+    "index": 1,
+    "key": "XY_Game_0145_0001",
+    "original": "ストローハット",
+    "translation": "ストローハット"
+  },
+  {
+    "index": 2,
+    "key": "XY_Game_0145_0002",
+    "original": "キャスケット",
+    "translation": "キャスケット"
+  },
+  {
+    "index": 3,
+    "key": "XY_Game_0145_0003",
+    "original": "エスニックキャスケット",
+    "translation": "エスニックキャスケット"
+  },
+  {
+    "index": 4,
+    "key": "XY_Game_0145_0004",
+    "original": "カラフルキャップ",
+    "translation": "カラフルキャップ"
+  },
+  {
+    "index": 5,
+    "key": "XY_Game_0145_0005",
+    "original": "ロゴいりキャップ",
+    "translation": "ロゴいりキャップ"
+  },
+  {
+    "index": 6,
+    "key": "XY_Game_0145_0006",
+    "original": "なかおれハット",
+    "translation": "なかおれハット"
+  },
+  {
+    "index": 7,
+    "key": "XY_Game_0145_0007",
+    "original": "エスニックカットソー",
+    "translation": "エスニックカットソー"
+  },
+  {
+    "index": 8,
+    "key": "XY_Game_0145_0008",
+    "original": "フリルキャミソール",
+    "translation": "フリルキャミソール"
+  },
+  {
+    "index": 9,
+    "key": "XY_Game_0145_0009",
+    "original": "フリルタンクトップ",
+    "translation": "フリルタンクトップ"
+  },
+  {
+    "index": 10,
+    "key": "XY_Game_0145_0010",
+    "original": "ボーダータンクトップ",
+    "translation": "ボーダータンクトップ"
+  },
+  {
+    "index": 11,
+    "key": "XY_Game_0145_0011",
+    "original": "ミニキャミソール",
+    "translation": "ミニキャミソール"
+  },
+  {
+    "index": 12,
+    "key": "XY_Game_0145_0012",
+    "original": "ノースリーブニット",
+    "translation": "ノースリーブニット"
+  },
+  {
+    "index": 13,
+    "key": "XY_Game_0145_0013",
+    "original": "リボンつきプルオーバー",
+    "translation": "リボンつきプルオーバー"
+  },
+  {
+    "index": 14,
+    "key": "XY_Game_0145_0014",
+    "original": "マイクロたけパーカー",
+    "translation": "マイクロたけパーカー"
+  },
+  {
+    "index": 15,
+    "key": "XY_Game_0145_0015",
+    "original": "リボンタイつきブラウス",
+    "translation": "リボンタイつきブラウス"
+  },
+  {
+    "index": 16,
+    "key": "XY_Game_0145_0016",
+    "original": "ネクタイつきシャツ",
+    "translation": "ネクタイつきシャツ"
+  },
+  {
+    "index": 17,
+    "key": "XY_Game_0145_0017",
+    "original": "ボールロゴＴシャツ",
+    "translation": "ボールロゴＴシャツ"
+  },
+  {
+    "index": 18,
+    "key": "XY_Game_0145_0018",
+    "original": "ストールつきカットソー",
+    "translation": "ストールつきカットソー"
+  },
+  {
+    "index": 19,
+    "key": "XY_Game_0145_0019",
+    "original": "ハデストールカットソー",
+    "translation": "ハデストールカットソー"
+  },
+  {
+    "index": 20,
+    "key": "XY_Game_0145_0020",
+    "original": "デニムミニスカート",
+    "translation": "デニムミニスカート"
+  },
+  {
+    "index": 21,
+    "key": "XY_Game_0145_0021",
+    "original": "すそフリルスカート",
+    "translation": "すそフリルスカート"
+  },
+  {
+    "index": 22,
+    "key": "XY_Game_0145_0022",
+    "original": "フリルティアードスカート",
+    "translation": "フリルティアードスカート"
+  },
+  {
+    "index": 23,
+    "key": "XY_Game_0145_0023",
+    "original": "サテンティアードスカート",
+    "translation": "サテンティアードスカート"
+  },
+  {
+    "index": 24,
+    "key": "XY_Game_0145_0024",
+    "original": "プリーツスカート",
+    "translation": "プリーツスカート"
+  },
+  {
+    "index": 25,
+    "key": "XY_Game_0145_0025",
+    "original": "スイートプリーツスカート",
+    "translation": "スイートプリーツスカート"
+  },
+  {
+    "index": 26,
+    "key": "XY_Game_0145_0026",
+    "original": "チェックプリーツスカート",
+    "translation": "チェックプリーツスカート"
+  },
+  {
+    "index": 27,
+    "key": "XY_Game_0145_0027",
+    "original": "デニムショートパンツ",
+    "translation": "デニムショートパンツ"
+  },
+  {
+    "index": 28,
+    "key": "XY_Game_0145_0028",
+    "original": "ダメージショートパンツ",
+    "translation": "ダメージショートパンツ"
+  },
+  {
+    "index": 29,
+    "key": "XY_Game_0145_0029",
+    "original": "クロスステッチパンツ",
+    "translation": "クロスステッチパンツ"
+  },
+  {
+    "index": 30,
+    "key": "XY_Game_0145_0030",
+    "original": "スキニージーンズ",
+    "translation": "スキニージーンズ"
+  },
+  {
+    "index": 31,
+    "key": "XY_Game_0145_0031",
+    "original": "ダメージスキニージーンズ",
+    "translation": "ダメージスキニージーンズ"
+  },
+  {
+    "index": 32,
+    "key": "XY_Game_0145_0032",
+    "original": "ツートンカラージーンズ",
+    "translation": "ツートンカラージーンズ"
+  },
+  {
+    "index": 33,
+    "key": "XY_Game_0145_0033",
+    "original": "ボールドラインパンツ",
+    "translation": "ボールドラインパンツ"
+  },
+  {
+    "index": 34,
+    "key": "XY_Game_0145_0034",
+    "original": "ガールズコートワンピース",
+    "translation": "ガールズコートワンピース"
+  },
+  {
+    "index": 35,
+    "key": "XY_Game_0145_0035",
+    "original": "ダブルコートワンピース",
+    "translation": "ダブルコートワンピース"
+  },
+  {
+    "index": 36,
+    "key": "XY_Game_0145_0036",
+    "original": "トレンチコートワンピース",
+    "translation": "トレンチコートワンピース"
+  },
+  {
+    "index": 37,
+    "key": "XY_Game_0145_0037",
+    "original": "レースフリルワンピース",
+    "translation": "レースフリルワンピース"
+  },
+  {
+    "index": 38,
+    "key": "XY_Game_0145_0038",
+    "original": "ラメボレロワンピース",
+    "translation": "ラメボレロワンピース"
+  },
+  {
+    "index": 39,
+    "key": "XY_Game_0145_0039",
+    "original": "ミニブラックドレス",
+    "translation": "ミニブラックドレス"
+  },
+  {
+    "index": 40,
+    "key": "XY_Game_0145_0040",
+    "original": "スイーツドレス",
+    "translation": "スイーツドレス"
+  },
+  {
+    "index": 41,
+    "key": "XY_Game_0145_0041",
+    "original": "ハイウェストアンサンブル",
+    "translation": "ハイウェストアンサンブル"
+  },
+  {
+    "index": 42,
+    "key": "XY_Game_0145_0042",
+    "original": "ハイソックス",
+    "translation": "ハイソックス"
+  },
+  {
+    "index": 43,
+    "key": "XY_Game_0145_0043",
+    "original": "オーバーニーソックス",
+    "translation": "オーバーニーソックス"
+  },
+  {
+    "index": 44,
+    "key": "XY_Game_0145_0044",
+    "original": "ワンラインオーバーニー",
+    "translation": "ワンラインオーバーニー"
+  },
+  {
+    "index": 45,
+    "key": "XY_Game_0145_0045",
+    "original": "ボーダーオーバーニー",
+    "translation": "ボーダーオーバーニー"
+  },
+  {
+    "index": 46,
+    "key": "XY_Game_0145_0046",
+    "original": "パンクオーバーニー",
+    "translation": "パンクオーバーニー"
+  },
+  {
+    "index": 47,
+    "key": "XY_Game_0145_0047",
+    "original": "サファリがらオーバーニー",
+    "translation": "サファリがらオーバーニー"
+  },
+  {
+    "index": 48,
+    "key": "XY_Game_0145_0048",
+    "original": "レギンス",
+    "translation": "レギンス"
+  },
+  {
+    "index": 49,
+    "key": "XY_Game_0145_0049",
+    "original": "タイツ",
+    "translation": "タイツ"
+  },
+  {
+    "index": 50,
+    "key": "XY_Game_0145_0050",
+    "original": "ミニリボンローファー",
+    "translation": "ミニリボンローファー"
+  },
+  {
+    "index": 51,
+    "key": "XY_Game_0145_0051",
+    "original": "ジェントルマンシューズ",
+    "translation": "ジェントルマンシューズ"
+  },
+  {
+    "index": 52,
+    "key": "XY_Game_0145_0052",
+    "original": "ストラップパンプス",
+    "translation": "ストラップパンプス"
+  },
+  {
+    "index": 53,
+    "key": "XY_Game_0145_0053",
+    "original": "ハイカットスニーカー",
+    "translation": "ハイカットスニーカー"
+  },
+  {
+    "index": 54,
+    "key": "XY_Game_0145_0054",
+    "original": "ジョッキーロングブーツ",
+    "translation": "ジョッキーロングブーツ"
+  },
+  {
+    "index": 55,
+    "key": "XY_Game_0145_0055",
+    "original": "あみあげロングブーツ",
+    "translation": "あみあげロングブーツ"
+  },
+  {
+    "index": 56,
+    "key": "XY_Game_0145_0056",
+    "original": "サイドジップロングブーツ",
+    "translation": "サイドジップロングブーツ"
+  },
+  {
+    "index": 57,
+    "key": "XY_Game_0145_0057",
+    "original": "トートバッグ",
+    "translation": "トートバッグ"
+  },
+  {
+    "index": 58,
+    "key": "XY_Game_0145_0058",
+    "original": "エナメルボーダーバッグ",
+    "translation": "エナメルボーダーバッグ"
+  },
+  {
+    "index": 59,
+    "key": "XY_Game_0145_0059",
+    "original": "リボンモチーフバッグ",
+    "translation": "リボンモチーフバッグ"
+  },
+  {
+    "index": 60,
+    "key": "XY_Game_0145_0060",
+    "original": "ベルトアクセントバッグ",
+    "translation": "ベルトアクセントバッグ"
+  },
+  {
+    "index": 61,
+    "key": "XY_Game_0145_0061",
+    "original": "フリンジタッセルバッグ",
+    "translation": "フリンジタッセルバッグ"
+  },
+  {
+    "index": 62,
+    "key": "XY_Game_0145_0062",
+    "original": "ぼうしようリボン",
+    "translation": "ぼうしようリボン"
+  },
+  {
+    "index": 63,
+    "key": "XY_Game_0145_0063",
+    "original": "フェイクフラワーピンズ",
+    "translation": "フェイクフラワーピンズ"
+  },
+  {
+    "index": 64,
+    "key": "XY_Game_0145_0064",
+    "original": "ワイドフレームサングラス",
+    "translation": "ワイドフレームサングラス"
+  },
+  {
+    "index": 65,
+    "key": "XY_Game_0145_0065",
+    "original": "メタルワークピンズ",
+    "translation": "メタルワークピンズ"
+  },
+  {
+    "index": 66,
+    "key": "XY_Game_0145_0066",
+    "original": "はねかざり",
+    "translation": "はねかざり"
+  },
+  {
+    "index": 67,
+    "key": "XY_Game_0145_0067",
+    "original": "カラフルボタンピンズ",
+    "translation": "カラフルボタンピンズ"
+  },
+  {
+    "index": 68,
+    "key": "XY_Game_0145_0068",
+    "original": "ハンチング",
+    "translation": "ハンチング"
+  },
+  {
+    "index": 69,
+    "key": "XY_Game_0145_0069",
+    "original": "ロゴいりキャップ",
+    "translation": "ロゴいりキャップ"
+  },
+  {
+    "index": 70,
+    "key": "XY_Game_0145_0070",
+    "original": "ニットぼう",
+    "translation": "ニットぼう"
+  },
+  {
+    "index": 71,
+    "key": "XY_Game_0145_0071",
+    "original": "サファリがらニットぼう",
+    "translation": "サファリがらニットぼう"
+  },
+  {
+    "index": 72,
+    "key": "XY_Game_0145_0072",
+    "original": "なかおれハット",
+    "translation": "なかおれハット"
+  },
+  {
+    "index": 73,
+    "key": "XY_Game_0145_0073",
+    "original": "チェッカーがらハット",
+    "translation": "チェッカーがらハット"
+  },
+  {
+    "index": 74,
+    "key": "XY_Game_0145_0074",
+    "original": "バンブーつきハット",
+    "translation": "バンブーつきハット"
+  },
+  {
+    "index": 75,
+    "key": "XY_Game_0145_0075",
+    "original": "フルジップジャケット",
+    "translation": "フルジップジャケット"
+  },
+  {
+    "index": 76,
+    "key": "XY_Game_0145_0076",
+    "original": "カラフルボーダーシャツ",
+    "translation": "カラフルボーダーシャツ"
+  },
+  {
+    "index": 77,
+    "key": "XY_Game_0145_0077",
+    "original": "チェックがらシャツ",
+    "translation": "チェックがらシャツ"
+  },
+  {
+    "index": 78,
+    "key": "XY_Game_0145_0078",
+    "original": "ジップつきシャツ",
+    "translation": "ジップつきシャツ"
+  },
+  {
+    "index": 79,
+    "key": "XY_Game_0145_0079",
+    "original": "フードつきパーカ",
+    "translation": "フードつきパーカ"
+  },
+  {
+    "index": 80,
+    "key": "XY_Game_0145_0080",
+    "original": "ブイネックTシャツ",
+    "translation": "ブイネックTシャツ"
+  },
+  {
+    "index": 81,
+    "key": "XY_Game_0145_0081",
+    "original": "センターロゴTシャツ",
+    "translation": "センターロゴTシャツ"
+  },
+  {
+    "index": 82,
+    "key": "XY_Game_0145_0082",
+    "original": "ペイントTシャツ",
+    "translation": "ペイントTシャツ"
+  },
+  {
+    "index": 83,
+    "key": "XY_Game_0145_0083",
+    "original": "おうじゃのＴシャツ",
+    "translation": "おうじゃのＴシャツ"
+  },
+  {
+    "index": 84,
+    "key": "XY_Game_0145_0084",
+    "original": "おそろいＴシャツ",
+    "translation": "おそろいＴシャツ"
+  },
+  {
+    "index": 85,
+    "key": "XY_Game_0145_0085",
+    "original": "ダウンジャケット",
+    "translation": "ダウンジャケット"
+  },
+  {
+    "index": 86,
+    "key": "XY_Game_0145_0086",
+    "original": "スキニージーンズ",
+    "translation": "スキニージーンズ"
+  },
+  {
+    "index": 87,
+    "key": "XY_Game_0145_0087",
+    "original": "サファリがらパンツ",
+    "translation": "サファリがらパンツ"
+  },
+  {
+    "index": 88,
+    "key": "XY_Game_0145_0088",
+    "original": "チノパンツ",
+    "translation": "チノパンツ"
+  },
+  {
+    "index": 89,
+    "key": "XY_Game_0145_0089",
+    "original": "チェックがらパンツ",
+    "translation": "チェックがらパンツ"
+  },
+  {
+    "index": 90,
+    "key": "XY_Game_0145_0090",
+    "original": "ロールアップジーンズ",
+    "translation": "ロールアップジーンズ"
+  },
+  {
+    "index": 91,
+    "key": "XY_Game_0145_0091",
+    "original": "ダメージジーンズ",
+    "translation": "ダメージジーンズ"
+  },
+  {
+    "index": 92,
+    "key": "XY_Game_0145_0092",
+    "original": "コーティングパンツ",
+    "translation": "コーティングパンツ"
+  },
+  {
+    "index": 93,
+    "key": "XY_Game_0145_0093",
+    "original": "ショートカーゴパンツ",
+    "translation": "ショートカーゴパンツ"
+  },
+  {
+    "index": 94,
+    "key": "XY_Game_0145_0094",
+    "original": "くるぶしソックス",
+    "translation": "くるぶしソックス"
+  },
+  {
+    "index": 95,
+    "key": "XY_Game_0145_0095",
+    "original": "ローファー",
+    "translation": "ローファー"
+  },
+  {
+    "index": 96,
+    "key": "XY_Game_0145_0096",
+    "original": "スニーカー",
+    "translation": "スニーカー"
+  },
+  {
+    "index": 97,
+    "key": "XY_Game_0145_0097",
+    "original": "ショートブーツ",
+    "translation": "ショートブーツ"
+  },
+  {
+    "index": 98,
+    "key": "XY_Game_0145_0098",
+    "original": "ツートンカラーバッグ",
+    "translation": "ツートンカラーバッグ"
+  },
+  {
+    "index": 99,
+    "key": "XY_Game_0145_0099",
+    "original": "コーティングジップバッグ",
+    "translation": "コーティングジップバッグ"
+  },
+  {
+    "index": 100,
+    "key": "XY_Game_0145_0100",
+    "original": "ワイドフレームサングラス",
+    "translation": "ワイドフレームサングラス"
+  },
+  {
+    "index": 101,
+    "key": "XY_Game_0145_0101",
+    "original": "メタルワークピンズ",
+    "translation": "メタルワークピンズ"
+  },
+  {
+    "index": 102,
+    "key": "XY_Game_0145_0102",
+    "original": "はねかざり",
+    "translation": "はねかざり"
+  },
+  {
+    "index": 103,
+    "key": "XY_Game_0145_0103",
+    "original": "カラフルボタンピンズ",
+    "translation": "カラフルボタンピンズ"
+  }
+]

@@ -1,0 +1,114 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Game_0081_0000",
+    "original": "ミラクルこうかん",
+    "translation": "ミラクルこうかん"
+  },
+  {
+    "index": 1,
+    "key": "XY_Game_0081_0001",
+    "original": "ミラクルこうかん　では\nせかいじゅうの　だれとでも\nかんたんに　ポケモンを　こうかん　できます",
+    "translation": "ミラクルこうかん　では\nせかいじゅうの　だれとでも\nかんたんに　ポケモンを　こうかん　できます"
+  },
+  {
+    "index": 2,
+    "key": "XY_Game_0081_0002",
+    "original": "ミラクルこうかんを\nかいし　しますか？",
+    "translation": "ミラクルこうかんを\nかいし　しますか？"
+  },
+  {
+    "index": 3,
+    "key": "XY_Game_0081_0003",
+    "original": "[VAR 0102(0000)]を\nこうかんに　だしますか？",
+    "translation": "[VAR 0102(0000)]を\nこうかんに　だしますか？"
+  },
+  {
+    "index": 4,
+    "key": "XY_Game_0081_0004",
+    "original": "こうかんあいてを　さがしています\nしばらく　おまちください",
+    "translation": "こうかんあいてを　さがしています\nしばらく　おまちください"
+  },
+  {
+    "index": 5,
+    "key": "XY_Game_0081_0005",
+    "original": "こうかんあいてが　みつかりました！\nしばらく　おまちください",
+    "translation": "こうかんあいてが　みつかりました！\nしばらく　おまちください"
+  },
+  {
+    "index": 6,
+    "key": "XY_Game_0081_0006",
+    "original": "こうかんあいてが\nみつかりませんでした\\c\nじかんを　あけてから\nもういちど　ためしてください",
+    "translation": "こうかんあいてが\nみつかりませんでした\\c\nじかんを　あけてから\nもういちど　ためしてください"
+  },
+  {
+    "index": 7,
+    "key": "XY_Game_0081_0007",
+    "original": "つうしんを　せつだん　しています\nしばらく　おまちください",
+    "translation": "つうしんを　せつだん　しています\nしばらく　おまちください"
+  },
+  {
+    "index": 8,
+    "key": "XY_Game_0081_0008",
+    "original": "はい",
+    "translation": "はい"
+  },
+  {
+    "index": 9,
+    "key": "XY_Game_0081_0009",
+    "original": "いいえ",
+    "translation": "いいえ"
+  },
+  {
+    "index": 10,
+    "key": "XY_Game_0081_0010",
+    "original": "この　ポケモンを\nこうかんに　だすことは　できません",
+    "translation": "この　ポケモンを\nこうかんに　だすことは　できません"
+  },
+  {
+    "index": 11,
+    "key": "XY_Game_0081_0011",
+    "original": "[VAR 0202(0000)]",
+    "translation": "[VAR 0202(0000)]",
+    "trash": true
+  },
+  {
+    "index": 12,
+    "key": "XY_Game_0081_0012",
+    "original": "[VAR 0109(0001)]",
+    "translation": "[VAR 0109(0001)]",
+    "trash": true
+  },
+  {
+    "index": 13,
+    "key": "XY_Game_0081_0013",
+    "original": "[VAR 0102(0002)]",
+    "translation": "[VAR 0102(0002)]",
+    "trash": true
+  },
+  {
+    "index": 14,
+    "key": "XY_Game_0081_0014",
+    "original": "[VAR 0100(0004)]",
+    "translation": "[VAR 0100(0004)]",
+    "trash": true
+  },
+  {
+    "index": 15,
+    "key": "XY_Game_0081_0015",
+    "original": "Lv.",
+    "translation": "Lv."
+  },
+  {
+    "index": 16,
+    "key": "XY_Game_0081_0016",
+    "original": "[VAR FF00(0002)]♂[VAR FF00(0000)]",
+    "translation": "[VAR FF00(0002)]♂[VAR FF00(0000)]"
+  },
+  {
+    "index": 17,
+    "key": "XY_Game_0081_0017",
+    "original": "[VAR FF00(0001)]♀[VAR FF00(0000)]",
+    "translation": "[VAR FF00(0001)]♀[VAR FF00(0000)]"
+  }
+]

@@ -1,0 +1,44 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Story_0237_0000",
+    "original": "どっかへ　いっても　いかなくても\nどっちでも　いいよね\\c\nだって　ポケモンと　いれば\nどこででも　たのしいじゃない",
+    "translation": "It doesn’t matter whether I go\nsomewhere or not.\\c\nBecause as long as I’m with Pokémon,\nI can have fun wherever I am."
+  },
+  {
+    "index": 1,
+    "key": "XY_Story_0237_0001",
+    "original": "ユーの　ポケモン\nたたみがえし　できますか？",
+    "translation": "Can your Pokémon use Mat Block?"
+  },
+  {
+    "index": 2,
+    "key": "XY_Story_0237_0002",
+    "original": "オー！　[VAR 0101(0000)]！\nたたみがえし　つかってよー！",
+    "translation": "Oh! [VAR 0101(0000)]!\nUse Mat Block!"
+  },
+  {
+    "index": 3,
+    "key": "XY_Story_0237_0003",
+    "original": "[VAR 0101(0000)]は\nたたみがえしを　つかった！",
+    "translation": "[VAR 0101(0000)] used Mat Block!"
+  },
+  {
+    "index": 4,
+    "key": "XY_Story_0237_0004",
+    "original": "これが　たたみがえし……！\nありがとう！　[VAR 0101(0000)]さん",
+    "translation": "This is Mat Block...\nThank you, [VAR 0101(0000)]."
+  },
+  {
+    "index": 5,
+    "key": "XY_Story_0237_0005",
+    "original": "たたみがえし！　つかえば\nわざの　ダメージを　ふせげます！\\c\nただし　せんとうに　でたら　すぐに\nつかわないと　せいこう　しません……",
+    "translation": "Mat Block! Use it to protect your\nPokémon from damaging moves.\\c\nBut it will fail if the Pokémon moves last."
+  },
+  {
+    "index": 6,
+    "key": "XY_Story_0237_0006",
+    "original": "ヌヌヌン",
+    "translation": "Hmmmmn."
+  }
+]

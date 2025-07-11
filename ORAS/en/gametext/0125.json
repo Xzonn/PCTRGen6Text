@@ -1,0 +1,356 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Game_0125_0000",
+    "original": "ゲームシンクへ　ようこそ！\\c\nゲームシンクは\nれんどうウェブサイト\\r\n『ポケモングローバルリンク』と\\c\nポケットモンスター\nオメガルビー・アルファサファイアを\\r\nつなげる　あそび　です\\c\nポケットモンスター\nオメガルビー・アルファサファイアで\\r\nしゅとくした　ゲームシンクIDコードを\\r\n『ポケモングローバルリンク』に\\r\nとうろく　することで\\r\nさまざまな　サービスを　うけられます\\c\nくわしい　やりかた　については\n「せつめいをきく」を　およみください\\c",
+    "translation": "Welcome to Game Sync!\\c\nGame Sync can connect the\nPokémon Global Link website, operated by\\r\nThe Pokémon Company and its affiliates,\\r\nwith Pokémon Omega Ruby\\r\nand Pokémon Alpha Sapphire.\\c\nIf you register the Game Sync ID obtained\nin Pokémon Omega Ruby or\\r\nPokémon Alpha Sapphire at\\r\nthe Pokémon Global Link,\\r\nyou can enjoy various features.\\c\nFor details, please read “Info.”\\c"
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Game_0125_0001",
+    "original": "『ポケモングローバルリンク』に\nゲームシンクIDコードが\\r\nとうろくされていないため\\r\nゲームシンクが　できませんでした\\c\n『ポケモングローバルリンク』に\nアクセスして\\c\nゲームシンクIDコードを\nにゅうりょく　してください\\c",
+    "translation": "Game Sync failed because the Game Sync ID\nwasn’t registered at the Pokémon Global Link.\\c\nPlease access the Pokémon Global Link\nand enter the Game Sync ID.\\c"
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Game_0125_0002",
+    "original": "ゲームシンクを　するため\nゲームシンクIDコードを\\r\nつくりますか？",
+    "translation": "Will you create a Game Sync ID to use\nGame Sync?"
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Game_0125_0003",
+    "original": "せつぞく　しています\nしばらく　おまちください……",
+    "translation": "Connecting to the Internet.\nPlease stand by..."
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Game_0125_0004",
+    "original": "レポートに　かきこんでいます…\nでんげんを　きらないでください……",
+    "translation": "Saving...\nDon’t turn off the power."
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Game_0125_0005",
+    "original": "ゲームシンクIDコードを\nはっこう　しました！\\c\nゲームシンクIDコードを\n『ポケモングローバルリンク』に\\r\nとうろく　してください\\c\nとうろくが　かんりょう　すると\nゲームシンクを　おこなえます\\c\nなお　このソフトの　げんざいの\nゲームシンクのせってい　は\\r\nオートゲームシンク＝ON\\r\nポケマイルポイントを　すべておくる\\r\nいじょうに　なっています\\c\n「せっていを　かえる」で\nいつでも　へんこう　できます\\c\nゲームシンクに　ついての\nくわしい　やりかたに　ついては\\r\n「せつめいをきく」を　およみください\\c",
+    "translation": "Your Game Sync ID has been issued.\\c\nYou can register your Game Sync ID at\nthe Pokémon Global Link.\\c\nOnce it’s registered, you can use Game Sync.\\c\nThe current Game Sync settings of\nthis game are:\\c\nAuto Sync—On, and\nPoké Miles—Send all.\\c\nYou can change these settings in “Settings”\nanytime you want.\\c\nFor details about how to use Game Sync,\nplease read “Info.”\\c"
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Game_0125_0006",
+    "original": "ゲームシンクの　せっていを\nへんこう　しました！\\c",
+    "translation": "The Game Sync settings have been\nchanged.\\c"
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Game_0125_0007",
+    "trash": true
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Game_0125_0008",
+    "original": "サーバーが　こみあっているため\nゲームシンクを　ちゅうし　しました\\c\nしばらく　じかんを　おいてから\nもういちど　おためしください",
+    "translation": "Game Sync ended because the server is busy.\nPlease try again later."
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Game_0125_0009",
+    "original": "サーバーが　こみあっているため\nゲームシンクIDコードの　はっこうを\\r\nちゅうし　しました\\c\nしばらく　じかんを　おいてから\nもういちど　おためしください",
+    "translation": "Issuing a Game Sync ID was canceled\nbecause the server is busy.\\c\nPlease wait and try again later."
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Game_0125_0010",
+    "trash": true
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Game_0125_0011",
+    "original": "ゲームシンクちゅうです\nでんげんを　きらないでください",
+    "translation": "Game Sync is in progress...\nDon’t turn off the power."
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Game_0125_0012",
+    "trash": true
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Game_0125_0013",
+    "original": "ゲームシンクが\nかんりょう　しました！",
+    "translation": "Game Sync complete!"
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Game_0125_0014",
+    "trash": true
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Game_0125_0015",
+    "original": "はい",
+    "translation": "Yes"
+  },
+  {
+    "index": 16,
+    "key": "ORAS_Game_0125_0016",
+    "original": "いいえ",
+    "translation": "No"
+  },
+  {
+    "index": 17,
+    "key": "ORAS_Game_0125_0017",
+    "original": "ゲームシンクへ　ようこそ！",
+    "translation": "Welcome to Game Sync!"
+  },
+  {
+    "index": 18,
+    "key": "ORAS_Game_0125_0018",
+    "original": "ゲームシンクIDコードをつくる",
+    "translation": "Create your Game Sync ID"
+  },
+  {
+    "index": 19,
+    "key": "ORAS_Game_0125_0019",
+    "original": "せつめいを　きく",
+    "translation": "Info"
+  },
+  {
+    "index": 20,
+    "key": "ORAS_Game_0125_0020",
+    "original": "ゲームシンクする",
+    "translation": "Game Sync"
+  },
+  {
+    "index": 21,
+    "key": "ORAS_Game_0125_0021",
+    "original": "せっていを　かえる",
+    "translation": "Settings"
+  },
+  {
+    "index": 22,
+    "key": "ORAS_Game_0125_0022",
+    "trash": true
+  },
+  {
+    "index": 23,
+    "key": "ORAS_Game_0125_0023",
+    "original": "ゲームシンクとは？",
+    "translation": "What is Game Sync?"
+  },
+  {
+    "index": 24,
+    "key": "ORAS_Game_0125_0024",
+    "original": "ゲームシンクの　じゅんび",
+    "translation": "Prep for Game Sync"
+  },
+  {
+    "index": 25,
+    "key": "ORAS_Game_0125_0025",
+    "original": "ゲームシンクとは？",
+    "translation": "What is Game Sync?"
+  },
+  {
+    "index": 26,
+    "key": "ORAS_Game_0125_0026",
+    "original": "ゲームシンクの　じゅんび",
+    "translation": "Prep for Game Sync"
+  },
+  {
+    "index": 27,
+    "key": "ORAS_Game_0125_0027",
+    "original": "ゲームシンクの　やりかた",
+    "translation": "How to use Game Sync"
+  },
+  {
+    "index": 28,
+    "key": "ORAS_Game_0125_0028",
+    "original": "せっていを　かえる",
+    "translation": "Settings"
+  },
+  {
+    "index": 29,
+    "key": "ORAS_Game_0125_0029",
+    "original": "オートシンク",
+    "translation": "Auto Sync"
+  },
+  {
+    "index": 30,
+    "key": "ORAS_Game_0125_0030",
+    "original": "ON",
+    "translation": "On"
+  },
+  {
+    "index": 31,
+    "key": "ORAS_Game_0125_0031",
+    "original": "OFF",
+    "translation": "Off"
+  },
+  {
+    "index": 32,
+    "key": "ORAS_Game_0125_0032",
+    "original": "ポケマイルポイント",
+    "translation": "Poké Miles"
+  },
+  {
+    "index": 33,
+    "key": "ORAS_Game_0125_0033",
+    "original": "ぜんぶ　おくる",
+    "translation": "Send all"
+  },
+  {
+    "index": 34,
+    "key": "ORAS_Game_0125_0034",
+    "original": "おくらない",
+    "translation": "Don’t send"
+  },
+  {
+    "index": 35,
+    "key": "ORAS_Game_0125_0035",
+    "original": "ゲームシンクの　せつめいを　きく",
+    "translation": "Info about Game Sync"
+  },
+  {
+    "index": 36,
+    "key": "ORAS_Game_0125_0036",
+    "original": "ゲームシンクIDコード",
+    "translation": "Game Sync ID"
+  },
+  {
+    "index": 37,
+    "key": "ORAS_Game_0125_0037",
+    "original": "れんどうウェブサイト\n『ポケモングローバルリンク』に\nアクセスして　がめんに　ひょうじ　されている\nゲームシンクIDコードを　にゅうりょくすると\nポケモングローバルリンクに\nとうろくが　おこなえます。\n[VAR FF00(0002)]http://www.pokemon-gl.com/[VAR FF00(0000)]",
+    "translation": "You can visit the Pokémon Global Link\nwebsite, operated by The Pokémon Company\nand its affiliates, and enter your Game Sync ID\ndisplayed on the screen to register it.\n[VAR FF00(0002)]http://www.pokemon-gl.com/[VAR FF00(0000)]"
+  },
+  {
+    "index": 38,
+    "key": "ORAS_Game_0125_0038",
+    "original": "＜ゲームシンク　りれき＞\n[VAR FF00(0002)]20[VAR 0201(0000)].[VAR 0201(0001)].[VAR 0201(0002)]　[VAR 0201(0003)]:[VAR 0201(0004)][VAR FF00(0000)]に\nゲームシンクを　おこないました。\nどうぐの　おとどけものが　[VAR FF00(0002)][VAR 0202(0005)]コ[VAR FF00(0000)]あります。\n\n＜ポケモングローバルリンク＞\n[VAR FF00(0002)]http://www.pokemon-gl.com/[VAR FF00(0000)]",
+    "translation": "Game Sync Log\nYou used Game Sync at [VAR FF00(0002)][VAR 0201(0003)]:[VAR 0201(0004)][VAR FF00(0000)]\non [VAR FF00(0002)][VAR 0201(0001)]/[VAR 0201(0002)]/20[VAR 0201(0000)][VAR FF00(0000)].\nItems delivered: [VAR FF00(0002)][VAR 0202(0005)][VAR FF00(0000)]\n\nPokémon Global Link\n[VAR FF00(0002)]http://www.pokemon-gl.com/[VAR FF00(0000)]"
+  },
+  {
+    "index": 39,
+    "key": "ORAS_Game_0125_0039",
+    "original": "[VAR 0200(0000)]/[VAR 0200(0001)]",
+    "translation": "[VAR 0200(0000)]/[VAR 0200(0001)]"
+  },
+  {
+    "index": 40,
+    "key": "ORAS_Game_0125_0040",
+    "original": "がめんに　ひょうじ　されている\nゲームシンクIDコードは\n『ポケモングローバルリンク』に\nとうろく　されました。\n\n[VAR FF00(0002)]http://www.pokemon-gl.com/[VAR FF00(0000)]",
+    "translation": "Your Game Sync ID displayed on the\nscreen has been registered at\nthe Pokémon Global Link.\n\n[VAR FF00(0002)]http://www.pokemon-gl.com/[VAR FF00(0000)]"
+  },
+  {
+    "index": 41,
+    "key": "ORAS_Game_0125_0041",
+    "original": "＜ゲームシンク　りれき＞\n[VAR FF00(0002)]20[VAR 0201(0000)].[VAR 0201(0001)].[VAR 0201(0002)]　[VAR 0201(0003)]:[VAR 0201(0004)][VAR FF00(0000)]に\nゲームシンクを　おこないました。\n\n＜ポケモングローバルリンク＞\n[VAR FF00(0002)]http://www.pokemon-gl.com/[VAR FF00(0000)]",
+    "translation": "<Game Sync Log>\nYou used Game Sync at [VAR FF00(0002)][VAR 0201(0003)]:[VAR 0201(0004)][VAR FF00(0000)]\non [VAR FF00(0002)][VAR 0201(0001)]/[VAR 0201(0002)]/20[VAR 0201(0000)][VAR FF00(0000)].\n\n<Pokémon Global Link>\n[VAR FF00(0002)]http://www.pokemon-gl.com/[VAR FF00(0000)]"
+  },
+  {
+    "index": 42,
+    "key": "ORAS_Game_0125_0042",
+    "original": "ポケットモンスター\nオメガルビー・アルファサファイアと\nれんどうウェブサイト\n『ポケモングローバルリンク』\n[VAR FF00(0002)]http://www.pokemon-gl.com/[VAR FF00(0000)]を\nつなげる　あそびです。",
+    "translation": "Game Sync connects\nPokémon Omega Ruby or\nPokémon Alpha Sapphire and\nthe Pokémon Global Link website,\n[VAR FF00(0002)]http://www.pokemon-gl.com/[VAR FF00(0000)]."
+  },
+  {
+    "index": 43,
+    "key": "ORAS_Game_0125_0043",
+    "original": "ゲームシンクすることで\n『ポケモングローバルリンク』へ\nレポートを　おくります。",
+    "translation": "You can use Game Sync to send\nyour saved data to the\nPokémon Global Link (PGL)."
+  },
+  {
+    "index": 44,
+    "key": "ORAS_Game_0125_0044",
+    "original": "『ポケモングローバルリンク』では\nぼうけんの　きろくの　かくにんや\nどうぐが　てにはいる\nあそびが　できます。\nうけとった　どうぐは　ゲームシンクで\nポケットモンスター\nオメガルビー・アルファサファイアへ\nおくることが　できます。",
+    "translation": "You can use the Pokémon Global Link to\nobtain items and to check the saved data in\nyour Pokémon Omega Ruby or\nPokémon Alpha Sapphire game.\nYou can use Game Sync to send any items you\nobtain to your Pokémon Omega Ruby\nor Pokémon Alpha Sapphire game."
+  },
+  {
+    "index": 45,
+    "key": "ORAS_Game_0125_0045",
+    "original": "ゲームシンクを　するために\nつぎの　ことを　おこなってください。\n\nその1.　げんざいひらいている\nゲームシンク　がめんで\n「ゲームシンクIDコードをつくる」を\nえらび　「ゲームシンクIDコード」を\nしゅとく　する。",
+    "translation": "Follow the steps below to use Game Sync:\n\nStep 1.\nChoose “Create your Game Sync ID”\nin the Game Sync menu to\nobtain your Game Sync ID."
+  },
+  {
+    "index": 46,
+    "key": "ORAS_Game_0125_0046",
+    "original": "その2.　れんどうウェブサイト\n『ポケモングローバルリンク』\n[VAR FF00(0002)]http://www.pokemon-gl.com/　[VAR FF00(0000)]に\nアクセスし　ゲームシンクIDコードを\nとうろくする。\nいじょうを　おこなうことで\nじゅんび　かんりょう　です。",
+    "translation": "Step 2.\nVisit the Pokémon Global Link website,\n[VAR FF00(0002)]http://www.pokemon-gl.com/[VAR FF00(0000)],\nand register your Game Sync ID.\nYou’ll then be able to use Game Sync."
+  },
+  {
+    "index": 47,
+    "key": "ORAS_Game_0125_0047",
+    "original": "なお　とうろくには\n『ポケモングローバルリンク』で\nアカウント（メンバーとうろく）が\nひつようです。\nくわしくは\n『ポケモングローバルリンク』で\nごかくにん　ください。",
+    "translation": "To register your Game Sync ID, you need to \nregister a Pokémon Global Link account at \nthe Pokémon Global Link website operated by \nThe Pokémon Company and its affiliates. \nVisit the Pokémon Global Link for details.\n"
+  },
+  {
+    "index": 48,
+    "key": "ORAS_Game_0125_0048",
+    "original": "ポケットモンスター\nオメガルビー・アルファサファイアと\nれんどうウェブサイト\n『ポケモングローバルリンク』\n[VAR FF00(0002)]http://www.pokemon-gl.com/[VAR FF00(0000)]を\nつなげる　あそびです。",
+    "translation": "Game Sync connects\nPokémon Omega Ruby or\nPokémon Alpha Sapphire and the\nPokémon Global Link (PGL) website,\n[VAR FF00(0002)]http://www.pokemon-gl.com/[VAR FF00(0000)]."
+  },
+  {
+    "index": 49,
+    "key": "ORAS_Game_0125_0049",
+    "original": "ゲームシンクすることで\n『ポケモングローバルリンク』へ\nレポートを　おくります。",
+    "translation": "You can use Game Sync to send your\nsaved data to the Pokémon Global Link."
+  },
+  {
+    "index": 50,
+    "key": "ORAS_Game_0125_0050",
+    "original": "『ポケモングローバルリンク』では\nぼうけんの　きろくの　かくにんや\nどうぐが　てにはいる\nあそびが　できます。\nうけとった　どうぐは　ゲームシンクで\nポケットモンスター\nオメガルビー・アルファサファイアへ\nおくることが　できます。",
+    "translation": "You can use the Pokémon Global Link to\nobtain items and to check the saved data in\nyour Pokémon Omega Ruby or\nPokémon Alpha Sapphire game.\nYou can use Game Sync to send any items you\nobtain to your Pokémon Omega Ruby\nor Pokémon Alpha Sapphire game."
+  },
+  {
+    "index": 51,
+    "key": "ORAS_Game_0125_0051",
+    "original": "れんどうウェブサイト\n『ポケモングローバルリンク』\n[VAR FF00(0002)]http://www.pokemon-gl.com/\n[VAR FF00(0000)]に　アクセスし\nゲームシンクIDコードを　とうろく\nすると　ゲームシンクが　できます。",
+    "translation": "You can visit the Pokémon Global Link\nwebsite, [VAR FF00(0002)]http://www.pokemon-gl.com/[VAR FF00(0000)],\nand register your Game Sync ID\nto use Game Sync."
+  },
+  {
+    "index": 52,
+    "key": "ORAS_Game_0125_0052",
+    "original": "なお　とうろくには\n『ポケモングローバルリンク』で\nアカウント（メンバーとうろく）が\nひつようです。\nくわしくは\n『ポケモングローバルリンク』で\nごかくにん　ください。",
+    "translation": "To register your Game Sync ID, you need to\nregister a Pokémon Global Link account at\nthe Pokémon Global Link website operated by\nThe Pokémon Company and its affiliates.\nVisit the Pokémon Global Link for details. "
+  },
+  {
+    "index": 53,
+    "key": "ORAS_Game_0125_0053",
+    "original": "「ゲームシンクする」を　えらぶと\n『ポケモングローバルリンク』との\nつうしんを　かいしします\n「ゲームシンクIDコード」を\nとうろくしていないと　つうしんできず\nあそぶことが　できないので\nごちゅうい　ください。",
+    "translation": "Choose “Game Sync” to connect to\nthe Pokémon Global Link.\nPlease note that you can’t connect to\nthe site to play if you haven’t first\nregistered your Game Sync ID at\nthe Pokémon Global Link."
+  },
+  {
+    "index": 54,
+    "key": "ORAS_Game_0125_0054",
+    "original": "「せっていを　かえる」　で\n「オートシンク＝ON」に　なっていると\nPSS（プレイヤーサーチシステム）が\nインターネットに\nせつぞくしているとき メニューから\nポケモンレポートを　かくたびに\nじどうで　ゲームシンクが\nおこなわれます。",
+    "translation": "If you set Auto Sync “On” in Settings and\nthe PSS (Player Search System) is connected\nto the Internet, Game Sync will happen\nautomatically every time you save the game."
+  },
+  {
+    "index": 55,
+    "key": "ORAS_Game_0125_0055",
+    "original": "あつめた　ポケマイルポイントを\nゲームシンクを　つかって\n『ポケモングローバルリンク』へ\nおくり　りようすることも　できます。\nせっていの　へんこう　で\nポケマイルポイントの\n「ぜんぶおくる／おくらない」　を\nえらんで　ください。",
+    "translation": "You can also send Poké Miles you\nhave collected to the Pokémon Global Link\nby Game Sync and use them there.\nIn Settings, choose “Send all”\nfor your Poké Miles."
+  },
+  {
+    "index": 56,
+    "key": "ORAS_Game_0125_0056",
+    "original": "ゲームシンクで\n『ポケモングローバルリンク』で\nてにいれた　どうぐを　うけとると\nポケモンセンターに\nはいたついんが　あらわれます。\nはなしかけて　どうぐを\nうけとってください。",
+    "translation": "When you receive items you obtained in\nthe Pokémon Global Link via Game Sync,\na delivery girl shows up at a Pokémon Center.\nSpeak to her to receive the items."
+  },
+  {
+    "index": 57,
+    "key": "ORAS_Game_0125_0057",
+    "original": "ゲームシンクでは　そのほかに\nコンテストライブで　さつえいした\nしゃしんを　おくることが　できます。\nさつえいして　しゃしんが　できたら\nゲームシンクを　してみましょう。",
+    "translation": "Game Sync also allows you to send\na photo taken in a Contest Spectacular\nto the Pokémon Global Link.\nAfter a photo shoot, you can use Game Sync."
+  },
+  {
+    "index": 58,
+    "key": "ORAS_Game_0125_0058",
+    "original": "なお　ゲームシンクで　おくるための\nしゃしんは　１まいだけ\nほぞんされます。\nおくるまえに　あたらしく\nさつえいすると\nうわがきされ　きえてしまうので\nごちゅういください。",
+    "translation": "Only one photo will be saved\nto be sent by Game Sync.\nPlease note that if you take a new\nphoto before sending an old one,\nthe old photo will be overwritten."
+  },
+  {
+    "index": 59,
+    "key": "ORAS_Game_0125_0059",
+    "trash": true
+  }
+]

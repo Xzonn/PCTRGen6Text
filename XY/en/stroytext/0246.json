@@ -1,0 +1,128 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Story_0246_0000",
+    "original": "よめさんが　いなくなり\nひとり　さびしく　すごすのはね……\\c\nトレーナーさん　よければ\nポケモンを　かして　くれないかね？\\c\nそうだね……　みがって　だけど\nレベル5より　よわいのが　いいね",
+    "translation": "With my wife gone, my life has become very lonely.\\c\nWould you be so kind as to lend me one of your\nPokémon? You know--to keep me company.\\c\nI hate to be picky, but I’d love to take care\nof a Pokémon that’s Lv. 5 or under."
+  },
+  {
+    "index": 1,
+    "key": "XY_Story_0246_0001",
+    "original": "おや？　いっしょに　いる\nポケモンは　いっぴき……\\r\nそれじゃあ　むりは　いえないね",
+    "translation": "Oh? You only have one Pokémon with you?\nWell, I can’t take your only Pokémon from you..."
+  },
+  {
+    "index": 2,
+    "key": "XY_Story_0246_0002",
+    "original": "うんうん！　きみにとって\nだいじな　ポケモンと　いうことだね",
+    "translation": "I understand. I can tell that your Pokémon\nare very important to you."
+  },
+  {
+    "index": 3,
+    "key": "XY_Story_0246_0003",
+    "original": "うれしいねえ！　どの\nポケモンを　かしてくれるんだい？",
+    "translation": "You’ve made an old man smile!\nWhich Pokémon will you lend me?"
+  },
+  {
+    "index": 4,
+    "key": "XY_Story_0246_0004",
+    "original": "おお？　そいつは　つよそうだね……\nレベル5より　よわいのが　いいね",
+    "translation": "Hmm... That Pokémon looks pretty strong. I’d like\nto take care of a Pokémon that’s Lv. 5 or under."
+  },
+  {
+    "index": 5,
+    "key": "XY_Story_0246_0005",
+    "original": "その　ポケモンを\nかしてくれるのかい？",
+    "translation": "Truly? Will you lend me this Pokémon?"
+  },
+  {
+    "index": 6,
+    "key": "XY_Story_0246_0006",
+    "original": "どの　ポケモンを\nかしてくれるのかね？",
+    "translation": "So...do you have a Pokémon\nfor me to take care of?"
+  },
+  {
+    "index": 7,
+    "key": "XY_Story_0246_0007",
+    "original": "おお！\nおまえさんが　[VAR 0101(0001)]か\\c\nじじいの　あいては　つまらんだろが\nしばらくの　あいだ　よろしくな！",
+    "translation": "Wow!\nSo, you’re [VAR 1302(0001)][VAR 0101(0001)], huh?\\c\nI hope you don’t get too bored keeping company\nwith an old man like me!"
+  },
+  {
+    "index": 8,
+    "key": "XY_Story_0246_0008",
+    "original": "[VAR 0101(0001)]が　むじゃきに\nあそんでくれるからな　なんだか\\r\nわしも　わかがえったようだぞ！",
+    "translation": "[VAR 0101(0001)] is so playful, I feel like I’ve\nbecome younger just by being near it!"
+  },
+  {
+    "index": 9,
+    "key": "XY_Story_0246_0009",
+    "original": "だが　たびの　なかま　なんだろ？\n[VAR 0101(0001)]は　かえそうか？",
+    "translation": "But [VAR 0101(0001)] is your pal, right? If you want\nme to return your Pokémon, I would understand..."
+  },
+  {
+    "index": 10,
+    "key": "XY_Story_0246_0010",
+    "original": "あんがとよ　[VAR 0101(0001)]！\nおまえさんと　であえて　よかった！",
+    "translation": "Thanks for keeping me company, [VAR 0101(0001)]!\nYou’ve really brought cheer into an old man’s life."
+  },
+  {
+    "index": 11,
+    "key": "XY_Story_0246_0011",
+    "original": "そうかいそうかい\\c\nいつでも　[VAR 0101(0001)]の\nようすを　みに　おいで！",
+    "translation": "Are you sure?\\c\nWell, come back anytime if you’d like\nto check on [VAR 0101(0001)]!"
+  },
+  {
+    "index": 12,
+    "key": "XY_Story_0246_0012",
+    "original": "[VAR 0101(0001)]が　はいった\nモンスターボールと……\\r\nてがみが　おかれている\\c\n[VAR 0100(0000)]は\nてがみを　よみはじめた……",
+    "translation": "It’s a Poké Ball with [VAR 0101(0001)] inside.\nThere’s a letter next to it, too.\\c\n[VAR 0100(0000)] began to read the letter..."
+  },
+  {
+    "index": 13,
+    "key": "XY_Story_0246_0013",
+    "original": "『[VAR 0100(0000)]くん",
+    "translation": "Dear [VAR 0100(0000)],"
+  },
+  {
+    "index": 14,
+    "key": "XY_Story_0246_0014",
+    "original": "『[VAR 0100(0000)]さん",
+    "translation": "Dear [VAR 0100(0000)],"
+  },
+  {
+    "index": 15,
+    "key": "XY_Story_0246_0015",
+    "original": "きみと　[VAR 0101(0001)]の　やさしさで\nさいごまで　わらって　くらせたよ\\c\nみがってだが\n[VAR 0101(0001)]の　せわを　おねがいします\\c\nそして　[VAR 0109(0002)]は　きもちです\nえんりょせずに　うけとってください",
+    "translation": "Thanks to the kindness you and your\n[VAR 0101(0001)] showed me, I was able\\r\nto keep smiling until the very end.\\c\nI apologize that I can’t look after [VAR 0101(0001)]\nanymore, but I know you’ll take care of it.\\c\nFinally, please take this [VAR 0109(0002)]\nas a token of my thanks."
+  },
+  {
+    "index": 16,
+    "key": "XY_Story_0246_0016",
+    "original": "[VAR 0100(0000)]は\n[VAR 0101(0001)]を　ひきとった！",
+    "translation": "[VAR 0101(0001)] rejoined [VAR 0100(0000)]’s party!"
+  },
+  {
+    "index": 17,
+    "key": "XY_Story_0246_0017",
+    "original": "[VAR 0100(0000)]は\n[VAR 0101(0001)]を　ひきとろうとしたが\\r\nこれいじょう　つれていけない！",
+    "translation": "[VAR 0101(0001)] tried to rejoin [VAR 0100(0000)]’s\nparty, but there wasn’t enough room!"
+  },
+  {
+    "index": 18,
+    "key": "XY_Story_0246_0018",
+    "original": "ボールの　なかには\n[VAR 0101(0001)]が　はいっている……！",
+    "translation": "[VAR 0101(0001)] is inside the Poké Ball!"
+  },
+  {
+    "index": 19,
+    "key": "XY_Story_0246_0019",
+    "original": "おやおや　[VAR 0101(0001)]を\nひきとるには　てもちが　いっぱいだね",
+    "translation": "Hold on a moment. It looks like you don’t\nhave enough room for [VAR 0101(0001)]."
+  },
+  {
+    "index": 20,
+    "key": "XY_Story_0246_0020",
+    "original": "おお？　それは　タマゴだね……\nできれば　ポケモンが　いいね",
+    "translation": "Hmm... That right there appears to be an egg!\nI’d really like to take care of a Pokémon!"
+  }
+]

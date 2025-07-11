@@ -1,0 +1,113 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Game_0109_0000",
+    "original": "かべがみか　グッズを　えらんでね",
+    "translation": "请选择一张壁纸或一些装饰品。"
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Game_0109_0001",
+    "original": "グッズを　どうする？",
+    "translation": "您想用装饰品做什么呢？"
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Game_0109_0002",
+    "original": "グッズを　すきなところに　おいてね",
+    "translation": "您想放在哪，就去放在哪吧！"
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Game_0109_0003",
+    "original": "[VAR 018C(0000)]",
+    "translation": "[VAR 018C(0000)]",
+    "trash": true
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Game_0109_0004",
+    "original": "[VAR 0201(0000)]",
+    "translation": "[VAR 0201(0000)]",
+    "trash": true
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Game_0109_0005",
+    "original": "グッズ",
+    "translation": "装饰品"
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Game_0109_0006",
+    "original": "インテリア",
+    "translation": "室内物品"
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Game_0109_0007",
+    "original": "ポフレ",
+    "translation": "波伏蕾"
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Game_0109_0008",
+    "original": "グッズか　ポフレを　えらんでね",
+    "translation": "请选择一个波伏蕾或一件装饰品。"
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Game_0109_0009",
+    "original": "ポフレを　おきますか？",
+    "translation": "您想在这里放置一个波伏蕾吗？"
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Game_0109_0010",
+    "original": "つかった　ポフレは　なくなります",
+    "translation": "波伏蕾在使用之后可是会消失的！"
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Game_0109_0011",
+    "original": "ポフレを　たなに　もどしますか？",
+    "translation": "您要把波伏蕾放回架子上吗？"
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Game_0109_0012",
+    "original": "つかった　ポフレは　もどせません",
+    "translation": "使用过的波伏蕾是不能收回的。"
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Game_0109_0013",
+    "original": "ポケモンが　あそびにきてるので\nもどせません",
+    "translation": "已经有宝可梦前来拜访了，所以\n这个波伏蕾就不能放回去了。"
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Game_0109_0014",
+    "original": "これいじょう　グッズを　おけません",
+    "translation": "您已经不能摆放更多的装饰品了。"
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Game_0109_0015",
+    "original": "ポフレのいれかえ",
+    "translation": "更换波伏蕾"
+  },
+  {
+    "index": 16,
+    "key": "ORAS_Game_0109_0016",
+    "original": "ポフレを　いれかえると\nちかくにいる　ポケモンが\nいなくなりますが　いいですか？",
+    "translation": "更换波伏蕾的话，从附近的游戏中\n前来访问的宝可梦就会离开了。\\c\n您还想更换波伏蕾吗？"
+  },
+  {
+    "index": 17,
+    "key": "ORAS_Game_0109_0017",
+    "original": "[VAR 01A0(0000)]",
+    "translation": "[VAR 01A0(0000)]",
+    "trash": true
+  }
+]

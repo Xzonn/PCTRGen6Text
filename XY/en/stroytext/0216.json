@@ -1,0 +1,289 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Story_0216_0000",
+    "original": "サナ　おくから\nさがしてみるね！",
+    "translation": "I’ll have a look in back!"
+  },
+  {
+    "index": 1,
+    "key": "XY_Story_0216_0001",
+    "original": "きゅん！",
+    "translation": "Ouaf!"
+  },
+  {
+    "index": 2,
+    "key": "XY_Story_0216_0002",
+    "original": "おねがい\nにげないで！",
+    "translation": "Please! Don’t run away!"
+  },
+  {
+    "index": 3,
+    "key": "XY_Story_0216_0003",
+    "trash": true
+  },
+  {
+    "index": 4,
+    "key": "XY_Story_0216_0004",
+    "original": "ねえねえ！\n[VAR 0189(0000)]　たすけて！",
+    "translation": "[VAR 0189(0000)]! Give me a hand!"
+  },
+  {
+    "index": 5,
+    "key": "XY_Story_0216_0005",
+    "original": "あのね　あそこの　くぼみが\nいきどまりに　なってるの！\\c\nだからね　[VAR 0100(0000)]と　てわけして\nトリミアンを　あそこに　おいこむの！",
+    "translation": "That path over there leads to a dead end!\nLet’s split up, chase Furfrou, and corner it in there!"
+  },
+  {
+    "index": 6,
+    "key": "XY_Story_0216_0006",
+    "original": "あたし　まちぶせ　するから\nばしょを　きめちゃって！\\r\nたとえば……",
+    "translation": "I’ll keep it from getting away,\nso pick a spot for me to stand.\\r\nSomewhere like..."
+  },
+  {
+    "index": 7,
+    "key": "XY_Story_0216_0007",
+    "original": "あそこ　とか……",
+    "translation": "Over there..."
+  },
+  {
+    "index": 8,
+    "key": "XY_Story_0216_0008",
+    "original": "まちぶせの　ばしょを　きめたら\nあたしに　おしえてね！\\c\nこの　おいかけっこの　パズル……\nふたりで　きょうりょく　しあえば\\r\nトリミアンも　つかまえられるよ！",
+    "translation": "Let me know when you’ve decided where I\nshould stand!\\c\nIf the two of us work together, we can solve\nthis puzzle and catch Furfrou!"
+  },
+  {
+    "index": 9,
+    "key": "XY_Story_0216_0009",
+    "original": "じゃ　ここで　まってる！",
+    "translation": "OK! I’ll wait here!"
+  },
+  {
+    "index": 10,
+    "key": "XY_Story_0216_0010",
+    "original": "よーし！\nついていきまーす",
+    "translation": "Sure thing! I’ll follow you!"
+  },
+  {
+    "index": 11,
+    "key": "XY_Story_0216_0011",
+    "original": "サナは　どこに　いればいい？\nこのへん？　このへんが　いいの？",
+    "translation": "Where should I wait?\nAround here? Is this place OK?"
+  },
+  {
+    "index": 12,
+    "key": "XY_Story_0216_0012",
+    "original": "りょうかい♪",
+    "translation": "Got it! ♪"
+  },
+  {
+    "index": 13,
+    "key": "XY_Story_0216_0013",
+    "original": "うーん……　じゃあ\nどこに　しようかな……？",
+    "translation": "Oh... OK. Where should I wait?"
+  },
+  {
+    "index": 14,
+    "key": "XY_Story_0216_0014",
+    "original": "まちぶせの　ばしょ\nかえてみる……？",
+    "translation": "Should I wait in a different place?"
+  },
+  {
+    "index": 15,
+    "key": "XY_Story_0216_0015",
+    "original": "じゃ　ついてく！",
+    "translation": "OK, I’ll follow you!"
+  },
+  {
+    "index": 16,
+    "key": "XY_Story_0216_0016",
+    "original": "ウン！\nここで　まってるね♪",
+    "translation": "OK! I’ll wait here! ♪"
+  },
+  {
+    "index": 17,
+    "key": "XY_Story_0216_0017",
+    "original": "あちこち　みえる　ところで\nまちぶせ　したほうが　いいのかな",
+    "translation": "Maybe it would be better for me to wait\nwhere I can see in several directions..."
+  },
+  {
+    "index": 18,
+    "key": "XY_Story_0216_0018",
+    "original": "[VAR 0100(0000)]！\nあたし　おもうんだけど……",
+    "translation": "[VAR 0100(0000)]! Know what I think?"
+  },
+  {
+    "index": 19,
+    "key": "XY_Story_0216_0019",
+    "original": "いまの　じょうきょう　って\nくぼみに　おいこむ　パズルでしょ\\c\nあたし　でぐちに　ちかい　ところで\nまちぶせた　ほうが　いいのかな？",
+    "translation": "This IS a puzzle! We have to corner it\nwhere the path leads to a dead end, right?\\r\nHmm. Maybe I should wait by the entrance."
+  },
+  {
+    "index": 20,
+    "key": "XY_Story_0216_0020",
+    "original": "[VAR 0100(0000)]　[VAR 0100(0000)]！\nあたし　ひらめいちゃった！\\c\nあたしが　ここで　まちぶせ　すれば\nきっと　つかまえられるよ！\\r\nパズルでいえば　クリアもくぜん　だよ",
+    "translation": "[VAR 0100(0000)], [VAR 0100(0000)]!\nI’ve got it!\\c\nIf I wait here, we can catch it for sure!\nI think we’ve just about got this puzzle licked!"
+  },
+  {
+    "index": 21,
+    "key": "XY_Story_0216_0021",
+    "original": "[VAR 0100(0000)]！\nファイトだよ！　しんじてるからね！！",
+    "translation": "[VAR 0100(0000)]!\nDon’t give up! I believe in you!"
+  },
+  {
+    "index": 22,
+    "key": "XY_Story_0216_0022",
+    "original": "ねえ　ねえ！　[VAR 0100(0000)]\nもうすこしで　おいこめそう？\\c\nもしかして　サナ\nそっちに　いたほうが　いい？",
+    "translation": "Hey, [VAR 0100(0000)]?\nAre we close to cornering it?\\c\nMaybe it would be better if I waited over there?"
+  },
+  {
+    "index": 23,
+    "key": "XY_Story_0216_0023",
+    "original": "はあ　おつかれさま……\nやっと　つかまったね……！",
+    "translation": "Phew! Well done! We finally caught it!"
+  },
+  {
+    "index": 24,
+    "key": "XY_Story_0216_0024",
+    "original": "[VAR 0189(0000)]は　すごいね♪\\c\nポケモンの　きもち　わかるから\nこうして　つかまえられたんだよね！",
+    "translation": "[VAR 0189(0000)], you’re amazing! ♪\\c\nWe caught it because you\nunderstand how Pokémon feel!"
+  },
+  {
+    "index": 25,
+    "key": "XY_Story_0216_0025",
+    "original": "おー！　トリミアンちゃん！\nいとしの　トリミアンちゃん！！",
+    "translation": "Oh! My dear Furfrou!\nMy beloved Furfrou!"
+  },
+  {
+    "index": 26,
+    "key": "XY_Story_0216_0026",
+    "original": "トリミアンと　ぼくを　トレビアンに\nさいかい　させてくれたのは\\r\nもしかして　きみ　アンド　きみ……？",
+    "translation": "Could you be the two responsible\nfor my wonderfrou reunion with\\r\nmy dear Furfrou?"
+  },
+  {
+    "index": 27,
+    "key": "XY_Story_0216_0027",
+    "original": "トレビアン！\nすばらしい　じつに　すばらしい！",
+    "translation": "How wonderfrou indeed!\nIt’s marvelous, simply marvelous!"
+  },
+  {
+    "index": 28,
+    "key": "XY_Story_0216_0028",
+    "original": "こんなときは　はなび　です！\nドカドカーンと　うちあげましょう",
+    "translation": "A situation like this demands fireworks!\nWe shall put on a show--boom, boom!"
+  },
+  {
+    "index": 29,
+    "key": "XY_Story_0216_0029",
+    "original": "わたしと　ポケモンの　さいかい……\\c\nつまり　あいじょうを　たしかめあった\nきねんの　だいはなび　ですぞ！",
+    "translation": "My Pokémon and I are reunited!\nOur bond has been proven!\\c\nWe’ll commemorate this joyous occasion\nwith a tremendous fireworks display!"
+  },
+  {
+    "index": 30,
+    "key": "XY_Story_0216_0030",
+    "original": "ついでに　ちょっと　がんばった\nあなたたちの　くろうも　ねぎらうから\\r\nバルコニーに　いきなさい\\c\nわかりますか？\nバルコニー\\c\n2かいの　かがみのある　ろうかから\nバルコニーに　いけますからね",
+    "translation": "And it will also serve as a reward for\nthe tiny bit of trouble you went to.\\r\nRendezvous at the balcony.\\c\nDo you understand?\nRen-dez-vous.\\c\nYou can reach the balcony from the\nhall with mirrors on the second floor."
+  },
+  {
+    "index": 31,
+    "key": "XY_Story_0216_0031",
+    "original": "……トリミアン\nみつけて　よかったのかな？",
+    "translation": "Maybe Furfrou would’ve been better\noff if we hadn’t found it..."
+  },
+  {
+    "index": 32,
+    "key": "XY_Story_0216_0032",
+    "original": "あたしが　ポケモンだったら\nあんな　トレーナーは　やだ！",
+    "translation": "If I were a Pokémon, I’d hate\nto have a Trainer like that!"
+  },
+  {
+    "index": 33,
+    "key": "XY_Story_0216_0033",
+    "original": "でも　せっかくの　はなびだし\nめいっぱい　たのしんじゃお！",
+    "translation": "But I really love fireworks,\nso let’s make the best of it!"
+  },
+  {
+    "index": 34,
+    "key": "XY_Story_0216_0034",
+    "original": "はなび　たのしみ♪\nほら　バルコニーに　いこ！\\r\nバルコニーは　2かい　でしょ♪",
+    "translation": "I can’t wait to see the fireworks! ♪\nC’mon, let’s go to the balcony!\\r\nIt’s on the second floor, right? ♪"
+  },
+  {
+    "index": 35,
+    "key": "XY_Story_0216_0035",
+    "original": "バグバッジを　もっているなら\nひでんわざ　いあいぎりで\\r\nトゲのある　きを　きれるさ\\c\nにわの　どこかに　いあいぎりの\nひでんマシンが　おいてあるからさ\\r\nよければ　もっていきなよ",
+    "translation": "Folks with the Bug Badge can use the move\nCut to chop down trees with prickly thorns.\\c\nThere’s an HM for Cut somewhere in the\ngarden. You can take it with you if you’d like."
+  },
+  {
+    "index": 36,
+    "key": "XY_Story_0216_0036",
+    "original": "むかしの　おうさまは　この　にわを\nみるときの　ルールを　きめてたって\\c\nほかに　きめることって\nあったんじゃないの？　っておもうね",
+    "translation": "I heard an ancient king made rules\nabout when to view this garden.\\c\nDidn’t he have anything better to\nmake rules about?"
+  },
+  {
+    "index": 37,
+    "key": "XY_Story_0216_0037",
+    "original": "これだけ　ひろい　にわを　つくるのに\nなんにんの　ひとと　どれだけの\\r\nポケモンが　ひつよう　なんだー！？",
+    "translation": "I wonder how many people\nand Pokémon it takes\\r\nto make a garden this big!"
+  },
+  {
+    "index": 38,
+    "key": "XY_Story_0216_0038",
+    "original": "おひめさまに　なりたい……\nそう　おもっていたけど　やめる！\\r\nだって　ここ　まよっちゃうもん！",
+    "translation": "I always wanted to be a princess...\nBut I’ve given up on that dream!\\r\nI would get lost in here all the time!"
+  },
+  {
+    "index": 39,
+    "key": "XY_Story_0216_0039",
+    "original": "パルファムきゅうでんは\nきゅうでんの　なかの　きゅうでん！\\c\nいってみれば　きゅうでんの　おうさま\nそう　きゅうでんキング　なの！",
+    "translation": "Parfum Palace is a palace\namong palaces!\\c\nYou could say it’s the king\nof palaces, the premier palace!"
+  },
+  {
+    "index": 40,
+    "key": "XY_Story_0216_0040",
+    "original": "にわの　おくへ　かけていく\nトリミアン……　とんでるようだったよ",
+    "translation": "A Furfrou flew by, toward\nthe back of the garden..."
+  },
+  {
+    "index": 41,
+    "key": "XY_Story_0216_0041",
+    "original": "カロスちほうと　イッシュちほうは\nなにかしら　こうりゅうが　あったんだ",
+    "translation": "The Kalos region and the Unova region\nmust have been in contact with each other."
+  },
+  {
+    "index": 42,
+    "key": "XY_Story_0216_0042",
+    "original": "にわの　いりぐちに　あった\nポケモンぞうは　レシラム\\r\nこちらの　ぞうは　ゼクロム\\c\nどちらも　イッシュちほうの\nでんせつポケモン　なのよ",
+    "translation": "The Pokémon statue near the entrance\nis Reshiram, and this statue is Zekrom.\\c\nThey’re both Legendary Pokémon\nof the Unova region."
+  },
+  {
+    "index": 43,
+    "key": "XY_Story_0216_0043",
+    "original": "むかしの　おうさまは\nにわに　みんなを　まねいて\\r\nパーティを　していたそうな",
+    "translation": "I heard in the past, the king\nwould invite everyone to the\\r\ngarden for parties."
+  },
+  {
+    "index": 44,
+    "key": "XY_Story_0216_0044",
+    "original": "きゅうでんを　つくらせた　おうさまは\n3000ねんまえの　おうさまに\\r\nならって　たった　ひとりで\\r\nひろい　カロスちほうを　おさめたの",
+    "translation": "The king who built this palace ruled the\nentire Kalos region all on his own, just\\r\nlike an ancient king from 3,000 years ago."
+  },
+  {
+    "index": 45,
+    "key": "XY_Story_0216_0045",
+    "original": "しんじつの　せかいを　きずく　ひとを\nたすける　ポケモン　レシラムの　ぞう",
+    "translation": "It’s a statue of Reshiram--the Pokémon that\nhelps those who seek to build a world of truth."
+  },
+  {
+    "index": 46,
+    "key": "XY_Story_0216_0046",
+    "original": "りそうの　せかいを　つくる　ひとを\nほさする　ポケモン　ゼクロムの　ぞう",
+    "translation": "It’s a statue of Zekrom--the Pokémon that\nassists those who seek to make an ideal world."
+  },
+  {
+    "index": 47,
+    "key": "XY_Story_0216_0047",
+    "original": "こうせい　ついか　された\nモンスターボールの　ぞう",
+    "translation": "It’s a statue of a Poké Ball\nadded in a later era."
+  }
+]

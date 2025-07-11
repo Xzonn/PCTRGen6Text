@@ -1,0 +1,153 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Game_0103_0000",
+    "original": "\nゲームを　はじめるための　じゅんびと\nついかデータの　さくせいを\nしています\n\nSDカードを　ぬいたり\nでんげんを　きったり\nしないで　ください",
+    "translation": "\nThe game is preparing to load, and additional\ndata is being created.\n\nPlease do not remove your SD Card\nor turn off the power."
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Game_0103_0001",
+    "original": "じゅうじボタンで　げんごを　えらんで\nAボタンで　けってい　します\n\n[VAR FF00(0001)]いちど　けっていした　げんごは\nとちゅうで　へんこう　できません[VAR FF00(0000)]\n\nよくわからない　ときは\nほごしゃと　いっしょに\nえらんでください",
+    "translation": "Use the +Control Pad to select a language.\nPress the A Button to confirm.\n\n[VAR FF00(0001)]Once your language has been set, you cannot\nchange it in the middle of the game.[VAR FF00(0000)]\n\nIf you aren’t sure what to do, ask for\nhelp setting the language."
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Game_0103_0002",
+    "original": "\n\nこの　げんごで\nゲームを　はじめますか？\n\n\n[VAR FF00(0001)]いちど　けっていした　げんごは\nとちゅうで　へんこう　できません[VAR FF00(0000)]",
+    "translation": "\n\nWould you like to start the game\nwith this language?\n\n[VAR FF00(0001)]Once your language has been set, you cannot\nchange it in the middle of the game.[VAR FF00(0000)]"
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Game_0103_0003",
+    "trash": true
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Game_0103_0004",
+    "original": "ポケットモンスター アルファサファイア　を",
+    "translation": "Play Pokémon Alpha Sapphire in"
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Game_0103_0005",
+    "original": "ポケットモンスター オメガルビー　を",
+    "translation": "Play Pokémon Omega Ruby in"
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Game_0103_0006",
+    "original": "英語　で　あそぶ",
+    "translation": "English"
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Game_0103_0007",
+    "original": "スペイン語　で　あそぶ",
+    "translation": "Spanish"
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Game_0103_0008",
+    "original": "フランス語　で　あそぶ",
+    "translation": "French"
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Game_0103_0009",
+    "original": "ドイツ語　で　あそぶ",
+    "translation": "German"
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Game_0103_0010",
+    "original": "イタリア語　で　あそぶ",
+    "translation": "Italian"
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Game_0103_0011",
+    "original": "にほんご　で　あそぶ",
+    "translation": "Japanese"
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Game_0103_0012",
+    "original": "韓国語　で　あそぶ",
+    "translation": "Korean"
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Game_0103_0013",
+    "original": "ゲームを　はじめる",
+    "translation": "Begin game"
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Game_0103_0014",
+    "original": "げんごを　えらびなおす",
+    "translation": "Select language"
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Game_0103_0015",
+    "original": "レポートが　こわれています\n\nくわしくは\nとりあつかい　せつめいしょ　を\nごらん　ください",
+    "translation": "The saved game data is corrupted.\n\nRefer to the electronic manual for details."
+  },
+  {
+    "index": 16,
+    "key": "ORAS_Game_0103_0016",
+    "original": "SDカードの\nついかデータが　こわれています\n\nAボタンを　おすと\nついかデータを　しょきか　します",
+    "translation": "The data in the SD Card is corrupted.\n\nPress the A Button to initialize the data."
+  },
+  {
+    "index": 17,
+    "key": "ORAS_Game_0103_0017",
+    "original": "SDカードを\nにんしき　できませんでした\n\nゲームを　しゅうりょうして\nやりなおして　ください",
+    "translation": "The SD Card couldn’t be recognized.\n\nPlease end the game and start again."
+  },
+  {
+    "index": 18,
+    "key": "ORAS_Game_0103_0018",
+    "original": "セーブデータが\nさいごに　セーブされたもの\nではないので　つかえません\n\nくわしくは\nとりあつかい　せつめいしょを\nごらん　ください",
+    "translation": "The saved data is not compatible with\nthis version, so it can’t be used.\n\nRefer to the electronic manual for details."
+  },
+  {
+    "index": 19,
+    "key": "ORAS_Game_0103_0019",
+    "original": "レポートを　しゅうふく　しています\n\nでんげんを　きらないで　ください",
+    "translation": "Repairing your saved data.\n\nDo not turn off the power."
+  },
+  {
+    "index": 20,
+    "key": "ORAS_Game_0103_0020",
+    "original": "SDカードの\nあきようりょうが　たりないので\nゲームを　はじめることが　できません\n\nくわしくは\nとりあつかい　せつめいしょを\nごらん　ください",
+    "translation": "You can’t start the game because there is\nnot enough space on the SD Card.\n\nRefer to the electronic manual for details."
+  },
+  {
+    "index": 21,
+    "key": "ORAS_Game_0103_0021",
+    "trash": true
+  },
+  {
+    "index": 22,
+    "key": "ORAS_Game_0103_0022",
+    "trash": true
+  },
+  {
+    "index": 23,
+    "key": "ORAS_Game_0103_0023",
+    "trash": true
+  },
+  {
+    "index": 24,
+    "key": "ORAS_Game_0103_0024",
+    "trash": true
+  },
+  {
+    "index": 25,
+    "key": "ORAS_Game_0103_0025",
+    "original": "Ver. 1.4",
+    "translation": "Ver. 1.4"
+  }
+]

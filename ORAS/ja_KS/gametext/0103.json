@@ -1,0 +1,153 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Game_0103_0000",
+    "original": "\nゲームを　はじめるための　じゅんびと\nついかデータの　さくせいを\nしています\n\nSDカードを　ぬいたり\nでんげんを　きったり\nしないで　ください",
+    "translation": "\nゲームを　はじめるための　じゅんびと\nついかデータの　さくせいを\nしています\n\nSDカードを　ぬいたり\nでんげんを　きったり\nしないで　ください"
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Game_0103_0001",
+    "original": "じゅうじボタンで　げんごを　えらんで\nAボタンで　けってい　します\n\n[VAR FF00(0001)]いちど　けっていした　げんごは\nとちゅうで　へんこう　できません[VAR FF00(0000)]\n\nよくわからない　ときは\nほごしゃと　いっしょに\nえらんでください",
+    "translation": "じゅうじボタンで　げんごを　えらんで\nAボタンで　けってい　します\n\n[VAR FF00(0001)]いちど　けっていした　げんごは\nとちゅうで　へんこう　できません[VAR FF00(0000)]\n\nよくわからない　ときは\nほごしゃと　いっしょに\nえらんでください"
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Game_0103_0002",
+    "original": "\n\nこの　げんごで\nゲームを　はじめますか？\n\n\n[VAR FF00(0001)]いちど　けっていした　げんごは\nとちゅうで　へんこう　できません[VAR FF00(0000)]",
+    "translation": "\n\nこの　げんごで\nゲームを　はじめますか？\n\n\n[VAR FF00(0001)]いちど　けっていした　げんごは\nとちゅうで　へんこう　できません[VAR FF00(0000)]"
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Game_0103_0003",
+    "trash": true
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Game_0103_0004",
+    "original": "ポケットモンスター アルファサファイア　を",
+    "translation": "ポケットモンスター アルファサファイア　を"
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Game_0103_0005",
+    "original": "ポケットモンスター オメガルビー　を",
+    "translation": "ポケットモンスター オメガルビー　を"
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Game_0103_0006",
+    "original": "英語　で　あそぶ",
+    "translation": "英語　で　あそぶ"
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Game_0103_0007",
+    "original": "スペイン語　で　あそぶ",
+    "translation": "スペイン語　で　あそぶ"
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Game_0103_0008",
+    "original": "フランス語　で　あそぶ",
+    "translation": "フランス語　で　あそぶ"
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Game_0103_0009",
+    "original": "ドイツ語　で　あそぶ",
+    "translation": "ドイツ語　で　あそぶ"
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Game_0103_0010",
+    "original": "イタリア語　で　あそぶ",
+    "translation": "イタリア語　で　あそぶ"
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Game_0103_0011",
+    "original": "にほんご　で　あそぶ",
+    "translation": "にほんご　で　あそぶ"
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Game_0103_0012",
+    "original": "韓国語　で　あそぶ",
+    "translation": "韓国語　で　あそぶ"
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Game_0103_0013",
+    "original": "ゲームを　はじめる",
+    "translation": "ゲームを　はじめる"
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Game_0103_0014",
+    "original": "げんごを　えらびなおす",
+    "translation": "げんごを　えらびなおす"
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Game_0103_0015",
+    "original": "レポートが　こわれています\n\nくわしくは\nとりあつかい　せつめいしょ　を\nごらん　ください",
+    "translation": "レポートが　こわれています\n\nくわしくは\nとりあつかい　せつめいしょ　を\nごらん　ください"
+  },
+  {
+    "index": 16,
+    "key": "ORAS_Game_0103_0016",
+    "original": "SDカードの\nついかデータが　こわれています\n\nAボタンを　おすと\nついかデータを　しょきか　します",
+    "translation": "SDカードの\n追加データが　壊れています\n\nＡボタンを　押すと\n追加データを　初期化します"
+  },
+  {
+    "index": 17,
+    "key": "ORAS_Game_0103_0017",
+    "original": "SDカードを\nにんしき　できませんでした\n\nゲームを　しゅうりょうして\nやりなおして　ください",
+    "translation": "SDカードを　認識できませんでした\n\nゲームを終了して\nやりなおしてください"
+  },
+  {
+    "index": 18,
+    "key": "ORAS_Game_0103_0018",
+    "original": "セーブデータが\nさいごに　セーブされたもの\nではないので　つかえません\n\nくわしくは\nとりあつかい　せつめいしょを\nごらん　ください",
+    "translation": "セーブデータが\nさいごに　セーブされたもの\nではないので　つかえません\n\nくわしくは\nとりあつかい　せつめいしょを\nごらん　ください"
+  },
+  {
+    "index": 19,
+    "key": "ORAS_Game_0103_0019",
+    "original": "レポートを　しゅうふく　しています\n\nでんげんを　きらないで　ください",
+    "translation": "レポートを　しゅうふく　しています\n\nでんげんを　きらないで　ください"
+  },
+  {
+    "index": 20,
+    "key": "ORAS_Game_0103_0020",
+    "original": "SDカードの\nあきようりょうが　たりないので\nゲームを　はじめることが　できません\n\nくわしくは\nとりあつかい　せつめいしょを\nごらん　ください",
+    "translation": "SDカードの　空き容量が　足りないので\nゲームを　はじめることが　できません\n\n詳しくは\n取扱い説明書を　ご覧ください"
+  },
+  {
+    "index": 21,
+    "key": "ORAS_Game_0103_0021",
+    "trash": true
+  },
+  {
+    "index": 22,
+    "key": "ORAS_Game_0103_0022",
+    "trash": true
+  },
+  {
+    "index": 23,
+    "key": "ORAS_Game_0103_0023",
+    "trash": true
+  },
+  {
+    "index": 24,
+    "key": "ORAS_Game_0103_0024",
+    "trash": true
+  },
+  {
+    "index": 25,
+    "key": "ORAS_Game_0103_0025",
+    "original": "Ver. 1.4",
+    "translation": "Ver. 1.4"
+  }
+]

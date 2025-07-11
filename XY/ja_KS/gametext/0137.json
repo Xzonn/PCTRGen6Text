@@ -1,0 +1,790 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Game_0137_0000",
+    "original": "バトル　スポット",
+    "translation": "バトル　スポット"
+  },
+  {
+    "index": 1,
+    "key": "XY_Game_0137_0001",
+    "original": "フリーバトル",
+    "translation": "フリーバトル"
+  },
+  {
+    "index": 2,
+    "key": "XY_Game_0137_0002",
+    "original": "レーティングバトル",
+    "translation": "レーティングバトル"
+  },
+  {
+    "index": 3,
+    "key": "XY_Game_0137_0003",
+    "original": "シングル",
+    "translation": "シングル"
+  },
+  {
+    "index": 4,
+    "key": "XY_Game_0137_0004",
+    "original": "ダブル",
+    "translation": "ダブル"
+  },
+  {
+    "index": 5,
+    "key": "XY_Game_0137_0005",
+    "original": "トリプル",
+    "translation": "トリプル"
+  },
+  {
+    "index": 6,
+    "key": "XY_Game_0137_0006",
+    "original": "ローテーション",
+    "translation": "ローテーション"
+  },
+  {
+    "index": 7,
+    "key": "XY_Game_0137_0007",
+    "original": "スペシャル",
+    "translation": "スペシャル"
+  },
+  {
+    "index": 8,
+    "key": "XY_Game_0137_0008",
+    "original": "インターネットたいかい",
+    "translation": "インターネット大会"
+  },
+  {
+    "index": 9,
+    "key": "XY_Game_0137_0009",
+    "original": "ここでは　せかいじゅうの　ひとと\nつうしんたいせん　することが　できます\n\nたいせんちゅうに　つうしんが　きれると\nまけたと　はんてい　されるので\nつうしん　かんきょうの　よい　ばしょで\nあそぶことを　おすすめ　します",
+    "translation": "ここでは　世界中の　人と\n通信対戦　することが　できます\n\n対戦の途中で　通信が切断されると\n負けと　判定されてしまうので\nなるべく　通信環境の　よい場所で\n遊ぶことを　おすすめします"
+  },
+  {
+    "index": 10,
+    "key": "XY_Game_0137_0010",
+    "original": "フリーバトルは　じゆうに　さんかできます\n\nレーティングバトルに　さんかする　には\n『ポケモングローバルリンク』への\nとうろくが　ひつよう　です\n[VAR FF00(0002)]http://www.pokemon-gl.com[VAR FF00(0000)]",
+    "translation": "フリーバトルは　自由に参加できます\n\nレーティングバトルに　参加するには\n『ポケモングローバルリンク』への\n登録が　必要です\n[VAR FF00(0002)]http://www.pokemon-gl.com[VAR FF00(0000)]"
+  },
+  {
+    "index": 11,
+    "key": "XY_Game_0137_0011",
+    "original": "すべてのポケモンが　さんか　できます\n\nつれていく　ポケモンは　すべて　ちがう\nポケモンで　なくては　なりません\n\nもたせる　どうぐも　すべて　ちがう\nどうぐで　なくては　なりません",
+    "translation": "すべてのポケモンが　参加できます\n\n連れていくポケモンは　すべて違う\nポケモンで　なくては　なりません\n\n持たせる道具も　すべて違う道具で\nなくては　なりません"
+  },
+  {
+    "index": 12,
+    "key": "XY_Game_0137_0012",
+    "original": "とくべつな　ポケモンは　さんか　できません\nつれていく　ポケモンは　すべて　ちがう\nポケモンで　なくては　なりません\nもたせる　どうぐも　すべて　ちがう\nどうぐで　なくては　なりません\n\nスペシャルバトルは　シーズンごとに\nルールが　かわる　バトルです",
+    "translation": "特別なポケモンは　参加できません\n連れていくポケモンは　すべて違う\nポケモンで　なくては　なりません\n持たせる道具も　すべて違う道具で\nなくては　なりません\n\nスペシャルバトルは　シーズンごとに\nルールが変わる　バトルです"
+  },
+  {
+    "index": 13,
+    "key": "XY_Game_0137_0013",
+    "original": "インターネットたいかいに　さんかするには\n『ポケモングローバルリンク』への\nとうろくが　ひつようです\n\nたいかいの　じょうほうや　ルールについては\n『ポケモングローバルリンク』を\nごらん　ください\n[VAR FF00(0002)]http://www.pokemon-gl.com[VAR FF00(0000)]",
+    "translation": "インターネット大会に　参加するには\n『ポケモングローバルリンク』への\n登録が　必要です\n\n現在　開催されている\n大会の情報や　ルールについては\n『ポケモングローバルリンク』を　ご覧ください\n[VAR FF00(0002)]http://www.pokemon-gl.com[VAR FF00(0000)]"
+  },
+  {
+    "index": 14,
+    "key": "XY_Game_0137_0014",
+    "original": "バトルスポットへ　ようこそ！\nモードを　えらんで　ください",
+    "translation": "バトルスポットへ　ようこそ！\nモードを　選んでください"
+  },
+  {
+    "index": 15,
+    "key": "XY_Game_0137_0015",
+    "trash": true
+  },
+  {
+    "index": 16,
+    "key": "XY_Game_0137_0016",
+    "original": "ランダムマッチ　モード　です\nどのバトルに　ちょうせん　しますか？",
+    "translation": "ランダムマッチモード　です\nどのバトルに　挑戦しますか？"
+  },
+  {
+    "index": 17,
+    "key": "XY_Game_0137_0017",
+    "original": "フリーバトルに　ちょうせん！\nどのルールで　たたかいますか？",
+    "translation": "フリーバトルに　挑戦！\nどのルールで　戦いますか？"
+  },
+  {
+    "index": 18,
+    "key": "XY_Game_0137_0018",
+    "original": "レーティングバトルに　ちょうせん！\nどのルールで　たたかいますか？",
+    "translation": "レーティングバトルに　挑戦！\nどのルールで　戦いますか？"
+  },
+  {
+    "index": 19,
+    "key": "XY_Game_0137_0019",
+    "original": "どちらの　ポケモンで\nちょうせん　しますか？",
+    "translation": "どちらの　ポケモンで\n挑戦しますか？"
+  },
+  {
+    "index": 20,
+    "key": "XY_Game_0137_0020",
+    "original": "この　ポケモンで\nちょうせん　します！",
+    "translation": "この　ポケモンで\n挑戦します！"
+  },
+  {
+    "index": 21,
+    "key": "XY_Game_0137_0021",
+    "original": "つうしん　しています\nしばらく　おまちください",
+    "translation": "通信しています\nしばらく　お待ちください"
+  },
+  {
+    "index": 22,
+    "key": "XY_Game_0137_0022",
+    "original": "たいせん　あいてを　さがしています\nしばらく　おまちください",
+    "translation": "対戦相手を　探しています\nしばらく　お待ちください"
+  },
+  {
+    "index": 23,
+    "key": "XY_Game_0137_0023",
+    "original": "たいせん　あいてが　みつかりました！\nまもなく　たいせんが　はじまります",
+    "translation": "対戦相手が　みつかりました！\nまもなく　対戦開始です"
+  },
+  {
+    "index": 24,
+    "key": "XY_Game_0137_0024",
+    "original": "たいせんを　つづけますか？",
+    "translation": "対戦を　続けますか？"
+  },
+  {
+    "index": 25,
+    "key": "XY_Game_0137_0025",
+    "original": "たいせんあいてが　みつかりません\n",
+    "translation": "対戦相手が　みつかりません\n"
+  },
+  {
+    "index": 26,
+    "key": "XY_Game_0137_0026",
+    "original": "しばらく　じかんを　あけてから\nちょうせん　してください",
+    "translation": "しばらく時間を　あけてから\n挑戦してください"
+  },
+  {
+    "index": 27,
+    "key": "XY_Game_0137_0027",
+    "original": "インターネットたいかいに　ようこそ！",
+    "translation": "インターネット大会に　ようこそ！"
+  },
+  {
+    "index": 28,
+    "key": "XY_Game_0137_0028",
+    "original": "レーティングバトルに　さんかするには\n『ポケモングローバルリンク』\\r\n[VAR FF00(0002)]http://www.pokemon-gl.com[VAR FF00(0000)] への\\r\nとうろくが　ひつようです",
+    "translation": "レーティングバトルに　参加するには\n『ポケモングローバルリンク』\\r\n[VAR FF00(0002)]http://www.pokemon-gl.com[VAR FF00(0000)] への\\r\n登録が　必要です"
+  },
+  {
+    "index": 29,
+    "key": "XY_Game_0137_0029",
+    "original": "つうしんエラーが　はっせい　しました\nさいしょから　やりなおして　ください",
+    "translation": "通信エラーが　発生しました\n最初から　やりなおして　ください"
+  },
+  {
+    "index": 30,
+    "key": "XY_Game_0137_0030",
+    "original": "せいせきが　こうしん　されるまで\nすこし　じかんが　かかります\\c\n『ポケモングローバルリンク』　でも\nたいせんけっかを　かくにん　できます\\c\nたいせんを　つづけますか？",
+    "translation": "成績が　更新されるまで\n少し時間が　かかります\\c\n『ポケモングローバルリンク』　でも\n対戦結果を　確認できます\\c\n対戦を　続けますか？"
+  },
+  {
+    "index": 31,
+    "key": "XY_Game_0137_0031",
+    "original": "ロックされている　バトルボックスでは\nちょうせん　することが　できません",
+    "translation": "ロックされている　バトルボックスでは\n挑戦することが　できません"
+  },
+  {
+    "index": 32,
+    "key": "XY_Game_0137_0032",
+    "original": "ランダムマッチ",
+    "translation": "ランダムマッチ"
+  },
+  {
+    "index": 33,
+    "key": "XY_Game_0137_0033",
+    "original": "インターネットたいかい",
+    "translation": "インターネット大会"
+  },
+  {
+    "index": 34,
+    "key": "XY_Game_0137_0034",
+    "original": "しゅうりょう　する",
+    "translation": "終了する"
+  },
+  {
+    "index": 35,
+    "key": "XY_Game_0137_0035",
+    "trash": true
+  },
+  {
+    "index": 36,
+    "key": "XY_Game_0137_0036",
+    "trash": true
+  },
+  {
+    "index": 37,
+    "key": "XY_Game_0137_0037",
+    "original": "フリーバトル",
+    "translation": "フリーバトル"
+  },
+  {
+    "index": 38,
+    "key": "XY_Game_0137_0038",
+    "original": "レーティングバトル",
+    "translation": "レーティングバトル"
+  },
+  {
+    "index": 39,
+    "key": "XY_Game_0137_0039",
+    "original": "シングル",
+    "translation": "シングル"
+  },
+  {
+    "index": 40,
+    "key": "XY_Game_0137_0040",
+    "original": "ダブル",
+    "translation": "ダブル"
+  },
+  {
+    "index": 41,
+    "key": "XY_Game_0137_0041",
+    "original": "トリプル",
+    "translation": "トリプル"
+  },
+  {
+    "index": 42,
+    "key": "XY_Game_0137_0042",
+    "original": "ローテーション",
+    "translation": "ローテーション"
+  },
+  {
+    "index": 43,
+    "key": "XY_Game_0137_0043",
+    "original": "スペシャル",
+    "translation": "スペシャル"
+  },
+  {
+    "index": 44,
+    "key": "XY_Game_0137_0044",
+    "original": "もどる",
+    "translation": "戻る"
+  },
+  {
+    "index": 45,
+    "key": "XY_Game_0137_0045",
+    "original": "バトルボックス",
+    "translation": "バトルボックス"
+  },
+  {
+    "index": 46,
+    "key": "XY_Game_0137_0046",
+    "original": "てもち",
+    "translation": "手持ち"
+  },
+  {
+    "index": 47,
+    "key": "XY_Game_0137_0047",
+    "original": "ちょうせん　する",
+    "translation": "挑戦する"
+  },
+  {
+    "index": 48,
+    "key": "XY_Game_0137_0048",
+    "original": "はい",
+    "translation": "はい"
+  },
+  {
+    "index": 49,
+    "key": "XY_Game_0137_0049",
+    "original": "いいえ",
+    "translation": "いいえ"
+  },
+  {
+    "index": 50,
+    "key": "XY_Game_0137_0050",
+    "original": "あなたの　せいせき",
+    "translation": "あなたの成績"
+  },
+  {
+    "index": 51,
+    "key": "XY_Game_0137_0051",
+    "original": "レート：",
+    "translation": "レート："
+  },
+  {
+    "index": 52,
+    "key": "XY_Game_0137_0052",
+    "original": "たいせん　かいすう：",
+    "translation": "対戦回数："
+  },
+  {
+    "index": 53,
+    "key": "XY_Game_0137_0053",
+    "original": "かった　かいすう：",
+    "translation": "勝利回数："
+  },
+  {
+    "index": 54,
+    "key": "XY_Game_0137_0054",
+    "original": "まけた　かいすう：",
+    "translation": "敗北回数："
+  },
+  {
+    "index": 55,
+    "key": "XY_Game_0137_0055",
+    "original": "[VAR 0203(0000,0000)]",
+    "translation": "[VAR 0203(0000,0000)]",
+    "trash": true
+  },
+  {
+    "index": 56,
+    "key": "XY_Game_0137_0056",
+    "original": "[VAR 0206(0000,0000)]",
+    "translation": "[VAR 0206(0000,0000)]",
+    "trash": true
+  },
+  {
+    "index": 57,
+    "key": "XY_Game_0137_0057",
+    "trash": true
+  },
+  {
+    "index": 58,
+    "key": "XY_Game_0137_0058",
+    "original": "レート：",
+    "translation": "レート："
+  },
+  {
+    "index": 59,
+    "key": "XY_Game_0137_0059",
+    "original": "[VAR 0203(0000,0000)]",
+    "translation": "[VAR 0203(0000,0000)]",
+    "trash": true
+  },
+  {
+    "index": 60,
+    "key": "XY_Game_0137_0060",
+    "trash": true
+  },
+  {
+    "index": 61,
+    "key": "XY_Game_0137_0061",
+    "trash": true
+  },
+  {
+    "index": 62,
+    "key": "XY_Game_0137_0062",
+    "trash": true
+  },
+  {
+    "index": 63,
+    "key": "XY_Game_0137_0063",
+    "original": "タマゴは\nさんかすることが　できません",
+    "translation": "タマゴは\n参加することが　できません"
+  },
+  {
+    "index": 64,
+    "key": "XY_Game_0137_0064",
+    "original": "さんかできない　ポケモンが\nふくまれています",
+    "translation": "参加できない　ポケモンが\n含まれています"
+  },
+  {
+    "index": 65,
+    "key": "XY_Game_0137_0065",
+    "original": "おなじ　どうぐを　もっている\nポケモンが　います",
+    "translation": "同じ道具を　持っている\nポケモンが　います"
+  },
+  {
+    "index": 66,
+    "key": "XY_Game_0137_0066",
+    "original": "おなじ　ポケモンは\nさんか　することが　できません",
+    "translation": "同じポケモンは\n参加することが　できません"
+  },
+  {
+    "index": 67,
+    "key": "XY_Game_0137_0067",
+    "original": "さんかする　ポケモンの　かずが\nふそく　しています",
+    "translation": "参加する　ポケモンの数が\n不足しています"
+  },
+  {
+    "index": 68,
+    "key": "XY_Game_0137_0068",
+    "original": "さんかする　ポケモンの　かずが\nおおすぎます",
+    "translation": "参加する　ポケモンの数が\n多すぎます"
+  },
+  {
+    "index": 69,
+    "key": "XY_Game_0137_0069",
+    "original": "もちこむことが　できない　どうぐを\nもっている　ポケモンが　います",
+    "translation": "持ち込むことが　できない　道具を\n持っている　ポケモンが　います"
+  },
+  {
+    "index": 70,
+    "key": "XY_Game_0137_0070",
+    "original": "きんし　されている　わざを\nおぼえている　ポケモンが　います",
+    "translation": "禁止されている技を\nおぼえている　ポケモンが　います"
+  },
+  {
+    "index": 71,
+    "key": "XY_Game_0137_0071",
+    "original": "さんかに　ひつような　ポケモンが\nふくまれて　いません",
+    "translation": "参加に必要なポケモンが\n含まれていません"
+  },
+  {
+    "index": 72,
+    "key": "XY_Game_0137_0072",
+    "original": "さんか　する　とくべつな\nポケモンのかずが　おおすぎます",
+    "translation": "参加する　特別な\nポケモンの数が　多すぎます"
+  },
+  {
+    "index": 73,
+    "key": "XY_Game_0137_0073",
+    "original": "さんか　する　ポケモンに\nもんだいが　あります",
+    "translation": "参加するポケモンに　問題があります"
+  },
+  {
+    "index": 74,
+    "key": "XY_Game_0137_0074",
+    "original": "L",
+    "translation": "L"
+  },
+  {
+    "index": 75,
+    "key": "XY_Game_0137_0075",
+    "original": "[VAR 0202(0000)]",
+    "translation": "[VAR 0202(0000)]",
+    "trash": true
+  },
+  {
+    "index": 76,
+    "key": "XY_Game_0137_0076",
+    "original": "[VAR FF00(0002)]♂[VAR FF00(0000)]",
+    "translation": "[VAR FF00(0002)]♂[VAR FF00(0000)]"
+  },
+  {
+    "index": 77,
+    "key": "XY_Game_0137_0077",
+    "original": "[VAR FF00(0001)]♀[VAR FF00(0000)]",
+    "translation": "[VAR FF00(0001)]♀[VAR FF00(0000)]"
+  },
+  {
+    "index": 78,
+    "key": "XY_Game_0137_0078",
+    "trash": true
+  },
+  {
+    "index": 79,
+    "key": "XY_Game_0137_0079",
+    "original": "シーズンが　しゅうりょう　しました",
+    "translation": "シーズンが　終了しました"
+  },
+  {
+    "index": 80,
+    "key": "XY_Game_0137_0080",
+    "original": "レーティングバトルを　あそぶためには\nほんたいの　じょうほうを\\r\nとうろく　する　ひつようが　あります\\c\nこの　ほんたいを\nとうろく　しますか？",
+    "translation": "レーティングバトルを　遊ぶためには\n本体の情報を\\r\n登録する　必要があります\\c\nこの　本体を　登録しますか？"
+  },
+  {
+    "index": 81,
+    "key": "XY_Game_0137_0081",
+    "original": "ほんたいを\nとうろく　しています",
+    "translation": "本体を　登録しています"
+  },
+  {
+    "index": 82,
+    "key": "XY_Game_0137_0082",
+    "original": "この　ほんたいを\nとうろく　しました\\c\nことなる　ほんたいで\nレーティングバトルに　さんか　すると\\c\nせいせきが　リセットされるので\nごちゅうい　ください",
+    "translation": "この　本体を　登録しました\\c\n異なる本体で\nレーティングバトルに　参加すると\\c\n成績が　リセットされるので\nご注意ください"
+  },
+  {
+    "index": 83,
+    "key": "XY_Game_0137_0083",
+    "original": "ぜんかいの　ほんたいと\nことなる　ほんたいで\\c\nさんか　しようと　しています\nこれまでの　せいせきが\\c\nリセット　されてしまいますが\nほんとうに　よろしい　ですか？",
+    "translation": "前回の　本体とは\n異なる　本体で\\c\n参加しようと　しています\nこれまでの　成績が\\c\nリセットされてしまいますが\n本当に　よろしいですか？"
+  },
+  {
+    "index": 84,
+    "key": "XY_Game_0137_0084",
+    "original": "せいせきを　リセットして\nほんたいを　とうろく　しています",
+    "translation": "成績を　リセットして\n本体を　登録しています"
+  },
+  {
+    "index": 85,
+    "key": "XY_Game_0137_0085",
+    "original": "せいせきを　リセットして\nほんたいを　とうろくしました",
+    "translation": "成績を　リセットして\n本体を　登録しました"
+  },
+  {
+    "index": 86,
+    "key": "XY_Game_0137_0086",
+    "original": "SDカードを　かくにん　しています\nでんげんを　きらないで　ください",
+    "translation": "SDカードを　確認しています\n電源を　切らないで　ください"
+  },
+  {
+    "index": 87,
+    "key": "XY_Game_0137_0087",
+    "original": "レギュレーションが\nこうしん　されました",
+    "translation": "レギュレーションが　更新されました"
+  },
+  {
+    "index": 88,
+    "key": "XY_Game_0137_0088",
+    "original": "レギュレーションが　こわれています\nさいしょから　やりなおして　ください",
+    "translation": "レギュレーションが　破損しています\n最初から　やりなおしてください"
+  },
+  {
+    "index": 89,
+    "key": "XY_Game_0137_0089",
+    "original": "こわれていた　レギュレーションを\nしゅうふく　しました",
+    "translation": "壊れていた　レギュレーションを\n修復しました"
+  },
+  {
+    "index": 90,
+    "key": "XY_Game_0137_0090",
+    "original": "SDカードが　いっぱいで\nレギュレーションを　ほぞんできません",
+    "translation": "SDカードが　いっぱいで\nレギュレーションを　保存できません"
+  },
+  {
+    "index": 91,
+    "key": "XY_Game_0137_0091",
+    "original": "レーティングバトルでは　たいせんの　あと\nバトルビデオを　サーバーへ　じどうてきに\nそうしん　することが　あります\nそうしん　された　バトルビデオは\n『ポケモングローバルリンク』で　きろくされます\n\nじどうそうしんを　きょか　しなくても\nレーティングバトルで　あそぶことが　できます",
+    "translation": "レーティングバトルでは　対戦のあと\nバトルビデオを　サーバーへ自動的に\n送信することが　あります\n送信された　バトルビデオは\n『ポケモングローバルリンク』で　記録されます\n\n自動送信を　許可しなくても\nレーティングバトルで　遊ぶことができます"
+  },
+  {
+    "index": 92,
+    "key": "XY_Game_0137_0092",
+    "original": "バトルビデオの　じどうそうしんを\nきょか　しますか？",
+    "translation": "バトルビデオの　自動送信を\n許可しますか？"
+  },
+  {
+    "index": 93,
+    "key": "XY_Game_0137_0093",
+    "original": "はい",
+    "translation": "はい"
+  },
+  {
+    "index": 94,
+    "key": "XY_Game_0137_0094",
+    "original": "いいえ",
+    "translation": "いいえ"
+  },
+  {
+    "index": 95,
+    "key": "XY_Game_0137_0095",
+    "original": "さんか　する",
+    "translation": "参加する"
+  },
+  {
+    "index": 96,
+    "key": "XY_Game_0137_0096",
+    "original": "たいせん　する",
+    "translation": "対戦する"
+  },
+  {
+    "index": 97,
+    "key": "XY_Game_0137_0097",
+    "original": "デジタルせんしゅしょう",
+    "translation": "デジタル選手証"
+  },
+  {
+    "index": 98,
+    "key": "XY_Game_0137_0098",
+    "original": "ぜんかいの　たいかい",
+    "translation": "前回の大会"
+  },
+  {
+    "index": 99,
+    "key": "XY_Game_0137_0099",
+    "original": "さんかを　かいじょする",
+    "translation": "参加を解除する"
+  },
+  {
+    "index": 100,
+    "key": "XY_Game_0137_0100",
+    "original": "もどる",
+    "translation": "戻る"
+  },
+  {
+    "index": 101,
+    "key": "XY_Game_0137_0101",
+    "original": "たいかいの　じょうほう",
+    "translation": "大会の情報"
+  },
+  {
+    "index": 102,
+    "key": "XY_Game_0137_0102",
+    "original": "とうろく　する",
+    "translation": "登録する"
+  },
+  {
+    "index": 103,
+    "key": "XY_Game_0137_0103",
+    "original": "やめる",
+    "translation": "やめる"
+  },
+  {
+    "index": 104,
+    "key": "XY_Game_0137_0104",
+    "original": "さんかちゅうの　たいかい　です",
+    "translation": "参加中の大会です"
+  },
+  {
+    "index": 105,
+    "key": "XY_Game_0137_0105",
+    "original": "ぜんかい　さんかした　たいかい　です",
+    "translation": "前回参加した大会です"
+  },
+  {
+    "index": 106,
+    "key": "XY_Game_0137_0106",
+    "original": "さんかを　とちゅうでかいじょしました",
+    "translation": "参加を　途中で解除しました"
+  },
+  {
+    "index": 107,
+    "key": "XY_Game_0137_0107",
+    "original": "この　たいかいには　さんかできません",
+    "translation": "この大会には　参加できません"
+  },
+  {
+    "index": 108,
+    "key": "XY_Game_0137_0108",
+    "original": "たいかいの　じょうたいを\nかくにん　しています",
+    "translation": "大会の状態を　確認しています"
+  },
+  {
+    "index": 109,
+    "key": "XY_Game_0137_0109",
+    "original": "たいかいに　さんか　するには\n『ポケモングローバルリンク』\\r\n[VAR FF00(0002)]http://www.pokemon-gl.com[VAR FF00(0000)] への\\r\nとうろくが　ひつようです",
+    "translation": "大会に　参加するには\n『ポケモングローバルリンク』\\r\n[VAR FF00(0002)]http://www.pokemon-gl.com[VAR FF00(0000)] への\\r\n登録が必要です"
+  },
+  {
+    "index": 110,
+    "key": "XY_Game_0137_0110",
+    "original": "げんざい　さんか　できる\nたいかいは　ありません",
+    "translation": "現在　参加できる\n大会は　ありません"
+  },
+  {
+    "index": 111,
+    "key": "XY_Game_0137_0111",
+    "original": "さんか　していた　たいかいは\nしゅうりょう　しました",
+    "translation": "参加していた大会は\n終了しました"
+  },
+  {
+    "index": 112,
+    "key": "XY_Game_0137_0112",
+    "original": "さんか　していた　たいかいは\nしゅうりょう　しました\\c\nバトルボックスの　ロックを\nかいじょ　しました",
+    "translation": "参加していた　大会は\n終了しました\\c\nバトルボックスの　ロックを\n解除しました"
+  },
+  {
+    "index": 113,
+    "key": "XY_Game_0137_0113",
+    "original": "デジタルせんしゅしょうを\nダウンロード　しています",
+    "translation": "デジタル選手証を\nダウンロード　しています"
+  },
+  {
+    "index": 114,
+    "key": "XY_Game_0137_0114",
+    "original": "デジタルせんしゅしょう　の\nダウンロードが　かんりょう　しました",
+    "translation": "デジタル選手証の\nダウンロードが　完了しました"
+  },
+  {
+    "index": 115,
+    "key": "XY_Game_0137_0115",
+    "original": "バトルボックスの　ポケモンを\nたいかいに　とうろく　しますか？",
+    "translation": "バトルボックスの　ポケモンを\n大会に登録しますか？"
+  },
+  {
+    "index": 116,
+    "key": "XY_Game_0137_0116",
+    "original": "バトルボックスを　ロックして\nゲームシンクを　おこないました",
+    "translation": "バトルボックスを　ロックして\nゲームシンクを　おこないました"
+  },
+  {
+    "index": 117,
+    "key": "XY_Game_0137_0117",
+    "original": "この　たいかいは　とちゅうで\nさんかを　かいじょ　しました",
+    "translation": "この大会は　途中で\n参加を　解除しました"
+  },
+  {
+    "index": 118,
+    "key": "XY_Game_0137_0118",
+    "original": "この　たいかいの　たいせんは\nまだ　はじまっていません\\c\nたいかいの　かいさい　きかんを\n『ポケモングローバルリンク』\\r\n[VAR FF00(0002)]http://www.pokemon-gl.com[VAR FF00(0000)] で\\r\nかくにん　してください",
+    "translation": "この大会の　対戦は\nまだ　はじまっていません\\c\n大会の　開催期間を\n『ポケモングローバルリンク』\\r\n[VAR FF00(0002)]http://www.pokemon-gl.com[VAR FF00(0000)] で\\r\n確認してください"
+  },
+  {
+    "index": 119,
+    "key": "XY_Game_0137_0119",
+    "original": "たいかいに　とうろくした　ときの\nほんたいと　ことなります\\c\nつかっている　ほんたいを\nかくにん　してください",
+    "translation": "大会に登録したときの\n本体と　異なります\\c\n使用している　本体を\n確認してください"
+  },
+  {
+    "index": 120,
+    "key": "XY_Game_0137_0120",
+    "original": "げんざいは\nたいせんできない　じかんです\\c\nたいせんが　できる　じかんについては\n『ポケモングローバルリンク』\\r\n[VAR FF00(0002)]http://www.pokemon-gl.com[VAR FF00(0000)] で\\r\nかくにん　してください",
+    "translation": "現在は\n対戦ができない時間です\\c\n対戦ができる時間については\n『ポケモングローバルリンク』\\r\n[VAR FF00(0002)]http://www.pokemon-gl.com[VAR FF00(0000)] で\\r\n確認してください"
+  },
+  {
+    "index": 121,
+    "key": "XY_Game_0137_0121",
+    "original": "きょうの　たいせんかいすうが\nきめられた　かいすうに　たっしました\\c\nきょうは　これいじょう\nたいせん　できません",
+    "translation": "今日の　対戦回数が\n決められた回数に達しました\\c\n今日は　これ以上\n対戦できません"
+  },
+  {
+    "index": 122,
+    "key": "XY_Game_0137_0122",
+    "original": "たいかいの　さんかを　かいじょします\nよろしい　ですか？",
+    "translation": "大会の参加を　解除します\nよろしいですか？"
+  },
+  {
+    "index": 123,
+    "key": "XY_Game_0137_0123",
+    "original": "たいかいに　ふっき　できませんが\nほんとうに　よろしい　ですか？",
+    "translation": "大会に復帰できませんが\n本当に　よろしいですか？"
+  },
+  {
+    "index": 124,
+    "key": "XY_Game_0137_0124",
+    "original": "たいかいの　さんかを　かいじょして\nバトルボックスを　かいじょ　しました",
+    "translation": "大会の参加を　解除して\nバトルボックスを　解除しました"
+  },
+  {
+    "index": 125,
+    "key": "XY_Game_0137_0125",
+    "original": "たいかいに　さんか　できません\\c\n『ポケモングローバルリンク』\n[VAR FF00(0002)]http://www.pokemon-gl.com[VAR FF00(0000)]　を\\r\nごかくにん　ください",
+    "translation": "大会に　参加することができません\\c\n『ポケモングローバルリンク』\n[VAR FF00(0002)]http://www.pokemon-gl.com[VAR FF00(0000)]　を\\r\nご確認ください"
+  },
+  {
+    "index": 126,
+    "key": "XY_Game_0137_0126",
+    "original": "たいせん　かいすう",
+    "translation": "対戦回数"
+  },
+  {
+    "index": 127,
+    "key": "XY_Game_0137_0127",
+    "original": "とうろく　している　バトルボックス",
+    "translation": "登録しているバトルボックス"
+  },
+  {
+    "index": 128,
+    "key": "XY_Game_0137_0128",
+    "original": "さんかする　ポケモンは　さいしょの\nたいせんのまえに　とうろく　します",
+    "translation": "参加するポケモンは\n最初の対戦前に　登録します"
+  },
+  {
+    "index": 129,
+    "key": "XY_Game_0137_0129",
+    "original": "バトルボックスの　とうろくは\nかいじょ　されました",
+    "translation": "バトルボックスの登録は\n解除されました"
+  },
+  {
+    "index": 130,
+    "key": "XY_Game_0137_0130",
+    "original": "インターネットブラウザーを\nきどう　できません\\c\nほんたいせっていで\nほんたいの　こうしんを　してください",
+    "translation": "インターネットブラウザーを\n起動できません\\c\n本体設定で\n本体の更新を　してださい"
+  },
+  {
+    "index": 131,
+    "key": "XY_Game_0137_0131",
+    "original": "インターネットブラウザーで\nたいかいの　じょうほうを　みますか？",
+    "translation": "インターネットブラウザーで\n大会の情報を　見ますか？"
+  }
+]

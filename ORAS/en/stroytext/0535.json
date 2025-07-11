@@ -1,0 +1,602 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Story_0535_0000",
+    "original": "ここで　かった　もようがえグッズは\nひみつきち　せんようパソコンに　とどけられる！\\r\nなんと　すばらしい！\\c\n……ついでに　わしも\nいえまで　とどけて　くれないものか",
+    "translation": "Decorations you buy here are sent to\nthe PC exclusively for your Secret Base.\\c\nHow great is that! Would be even greater\nif they could deliver me home, too!"
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Story_0535_0001",
+    "original": "すてきな　つくえを　かって\nひみつきちに　かざるんだ！\\c\nでね　つくえの　うえにも　ゆかにも\nたくさんたくさん　ルリリドール　おくの！",
+    "translation": "I’m buying a pretty desk, and I’m going\nto put it in my Secret Base!\\c\nAnd I’m going to put a lot of Azurill Dolls\non my desk and on the floor!"
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Story_0535_0002",
+    "original": "ヨオー　[VAR 0100(0000)]！\nやっぱり　また　あえたな！",
+    "translation": "Yo-o-o-o, [VAR 0100(0000)]!\nI knew we’d meet again!"
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Story_0535_0003",
+    "original": "ココは　なにかって？\\c\nココはそう　[VAR FF00(0002)]ひみつきちギルド[VAR FF00(0000)]だ！\\c\n……エ？\nべつに　きいてないって？\\r\nまあまあ　エンリョ　するなって！\\c\nひみつきちギルド　ってのは　みんなの\nロマンあふれる　ひみつきちライフを\\r\nガッチリと　サポートする　そしきな",
+    "translation": "What? You don’t know where you are?\\c\nThis is the [VAR FF00(0002)]Secret Base Guild[VAR FF00(0000)], of course!\\c\nHuh?\nWhaddaya mean you never asked?\\r\nOh, you! No need to be shy, my [VAR 1100(00FF,0403)]boygirl!\\c\nThe Secret Base Guild is here to fully\nsupport everyone so they can have a\\r\nSecret Base life full of adventure!"
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Story_0535_0004",
+    "original": "ひみつきちを　たのしむ　ための　ヒントや\nここでしか　てにはいらない　グッズも　ある！\\c\nそれに　なにより　ココに　くれば\nこのギリーと　あえるぞ！",
+    "translation": "We can give you hints on how to enjoy your\nbase, and items you can’t get anywhere else!\\c\nAnd, best of all, coming here means that you\ncan always meet me! Anytime you want!"
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Story_0535_0005",
+    "original": "そういや　[VAR 0100(0000)]\\c\nオマエ　どうやら　まだ 「[VAR FF00(0002)]だん[VAR FF00(0000)]」を\nつくっていない　みたいだな！\\c\n「だん」って　いうのは　ひみつきちに\nあつまる　なかま　たちの　こと……\\c\nチームって　いいかたでも　イイんだが\n「だん」って　いうほうが　ロマンだろ？\\c\nほかの　ひみつきちの　じゅうにんを\nなかまに　すると　「だん」が　つくれるぞ！\\c\nこじんプレーも　わるくは　ないが\nなかまが　いるから　たのしめる　こともある\\c\nまだ　ためしたことが　ないなら\nぜひ　やってみてくれ！",
+    "translation": "Y’know, [VAR 0100(0000)], that reminds me...\\c\nYou still haven’t made yourself\na [VAR FF00(0002)]team[VAR FF00(0000)], have you?\\c\nSee, a team is made up of, like, the pals\nthat hang out in your base with you.\\c\nI guess you could just call ’em friends,\nbut doesn’t “team” sound cooler?\\c\nWhen you meet people in other bases,\nyou can ask ’em to join your team!\\c\nNothing wrong with playing alone, course,\nbut having some pals around sure can\\r\nliven things up in your base!\\c\nIf you haven’t tried it yet, I think you oughta\ngive it a shot before you write it off!"
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Story_0535_0006",
+    "original": "ウーン　なるほど\n[VAR 01AA(0001)]　という「だん」を\\r\nつくっている　ようだな……\\c\nなかなか　ロマンの　あふれる\nイイ　なまえだ　やるじゃん！",
+    "translation": "Mm-hmmm! I get it.\nSo you made yourself a team, huh?\\r\nTeam [VAR 01AA(0001)]!\\c\nYeah, it sounds like it’s full of adventure!\nNot a bad name at all!"
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Story_0535_0007",
+    "original": "そうだ　オマエ\nフラッグは　あつめてるか？\\c\nここ　ひみつきちギルド　ではな\nみんなが　あつめた　フラッグの　かずで\\r\n「だん」ごとに　ランクを　つけている！\\c\nたくさんの　ひみつきちを　みつけて\nたくさんの　フラッグを　あつめるほど\\r\n「だん」が　ランクアップ　するぞ！",
+    "translation": "Oh yeah! You’ve been collecting flags, little pal?\\c\nHere at the Secret Base Guild, we assign\nranks to all the teams based on how many\\r\nflags they’ve managed to get, see.\\c\nThe more Secret Bases you find and the\nmore flags you snag, the higher you and\\r\nyour team will end up in the ranking!"
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Story_0535_0008",
+    "original": "……エ？　なぜ　そんなこと　しているかって？\nそりゃ　そのほうが　たのしいからさ！\\c\nもくてきが　あるほうが　だれだって　もえるし\nフラッグを　とるなんて　ロマンだろ！\\c\nランクアップすれば　ひみつきちライフが\nじゅうじつ　する　できごとも　おきるんだ！\\c\nたくさん　フラッグを　あつめたら\nオレの　ところまで　きてくれよな！",
+    "translation": "Huh? You wanna know why we do that?\nAin’t it obvious? It’s more fun that way!\\r\nA bit of rivalry gets everybody fired up!\\c\nAnd doesn’t it seem full of adventure to\nbe on an endless hunt for more flags?\\c\nThe higher your rank gets, the richer your\nbase life will become. You’ll see!\\c\nSo go out there and find those flags,\nand then bring ’em here to show me!"
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Story_0535_0009",
+    "original": "それじゃあ　えんろ　はるばる　きてくれた\nオマエに　ささやかな　プレゼントを　やろう！",
+    "translation": "So lemme give a gift to my fellow base fanatic,\nfor coming so far to see me here!"
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Story_0535_0010",
+    "original": "[VAR FF00(0002)]おふれがき[VAR FF00(0000)]　ってのは　ひみつきちで　する\nポケモンしょうぶの　ルールを　きめる　グッズな\\c\nおふれがき　みたいに　とくべつな　きのうを\nもった　グッズは　たくさん　あるんだ！\\c\nあたらしい　グッズを　てにいれたら\nとりあえず　ためして　みるのが　いちばんだな\\c\nそれじゃあ　グッドラック！\nイイ　ひみつきちライフを　おくってくれよな",
+    "translation": "A [VAR FF00(0002)]Proclamation[VAR FF00(0000)] will let you set the battle\nformat that will fly in your own base.\\c\nThere are lots of Decorations with special\nand cool effects like that!\\c\nWhenever you get a new bit of swag for\nyour digs, check it out to see what it does!\\c\nAnd enjoy the base life!"
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Story_0535_0011",
+    "original": "ねえ！　キミって\n[VAR 010E(0000)]　っぽいって\\r\nよく　いわれない？",
+    "translation": "Hi! Do people tell you that you look like\n[VAR 1302(0000)][VAR 010E(0000)]?"
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Story_0535_0012",
+    "original": "あら……\nじゃあ　どんな　イメージだと　おもうの？",
+    "translation": "Oh...\nThen what do you think you look like?"
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Story_0535_0013",
+    "original": "でしょ！\nやっぱり　そうよねー！",
+    "translation": "I knew it!\nI just knew it!"
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Story_0535_0014",
+    "original": "なるほどー　[VAR 010E(0001)]ね！\nそういえば　そうかもー！",
+    "translation": "Oh, [VAR 1302(0001)][VAR 010E(0001)]!\nNow that you say it, I think you’re right."
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Story_0535_0015",
+    "original": "エリートトレーナー",
+    "translation": "Ace Trainer"
+  },
+  {
+    "index": 16,
+    "key": "ORAS_Story_0535_0016",
+    "original": "おぼっちゃま",
+    "translation": "Rich Boy"
+  },
+  {
+    "index": 17,
+    "key": "ORAS_Story_0535_0017",
+    "original": "かいパンやろう",
+    "translation": "Swimmer \uE08E"
+  },
+  {
+    "index": 18,
+    "key": "ORAS_Story_0535_0018",
+    "original": "カラテおう",
+    "translation": "Black Belt"
+  },
+  {
+    "index": 19,
+    "key": "ORAS_Story_0535_0019",
+    "original": "ギタリスト",
+    "translation": "Guitarist"
+  },
+  {
+    "index": 20,
+    "key": "ORAS_Story_0535_0020",
+    "original": "かいじゅうマニア",
+    "translation": "Poké Maniac"
+  },
+  {
+    "index": 21,
+    "key": "ORAS_Story_0535_0021",
+    "original": "こわいおじさん",
+    "translation": "Street Thug"
+  },
+  {
+    "index": 22,
+    "key": "ORAS_Story_0535_0022",
+    "original": "じゅくがえり",
+    "translation": "Schoolkid"
+  },
+  {
+    "index": 23,
+    "key": "ORAS_Story_0535_0023",
+    "original": "だいすきクラブ",
+    "translation": "Poké Fan"
+  },
+  {
+    "index": 24,
+    "key": "ORAS_Story_0535_0024",
+    "original": "たつじん",
+    "translation": "Expert"
+  },
+  {
+    "index": 25,
+    "key": "ORAS_Story_0535_0025",
+    "original": "ニンジャごっこ",
+    "translation": "Ninja Boy"
+  },
+  {
+    "index": 26,
+    "key": "ORAS_Story_0535_0026",
+    "original": "ポケモンブリーダー",
+    "translation": "Pokémon Breeder"
+  },
+  {
+    "index": 27,
+    "key": "ORAS_Story_0535_0027",
+    "original": "キャンプボーイ",
+    "translation": "Camper"
+  },
+  {
+    "index": 28,
+    "key": "ORAS_Story_0535_0028",
+    "original": "やまおとこ",
+    "translation": "Hiker"
+  },
+  {
+    "index": 29,
+    "key": "ORAS_Story_0535_0029",
+    "original": "ポケモンレンジャー",
+    "translation": "Pokémon Ranger"
+  },
+  {
+    "index": 30,
+    "key": "ORAS_Story_0535_0030",
+    "original": "やめる",
+    "translation": "Cancel"
+  },
+  {
+    "index": 31,
+    "key": "ORAS_Story_0535_0031",
+    "original": "アロマなおねえさん",
+    "translation": "Aroma Lady"
+  },
+  {
+    "index": 32,
+    "key": "ORAS_Story_0535_0032",
+    "original": "エリートトレーナー",
+    "translation": "Ace Trainer"
+  },
+  {
+    "index": 33,
+    "key": "ORAS_Story_0535_0033",
+    "original": "おじょうさま",
+    "translation": "Lady"
+  },
+  {
+    "index": 34,
+    "key": "ORAS_Story_0535_0034",
+    "original": "こわいおねえさん",
+    "translation": "Delinquent"
+  },
+  {
+    "index": 35,
+    "key": "ORAS_Story_0535_0035",
+    "original": "じゅくがえり",
+    "translation": "Schoolkid"
+  },
+  {
+    "index": 36,
+    "key": "ORAS_Story_0535_0036",
+    "original": "だいすきクラブ",
+    "translation": "Poké Fan"
+  },
+  {
+    "index": 37,
+    "key": "ORAS_Story_0535_0037",
+    "original": "たつじん",
+    "translation": "Expert"
+  },
+  {
+    "index": 38,
+    "key": "ORAS_Story_0535_0038",
+    "original": "バトルガール",
+    "translation": "Battle Girl"
+  },
+  {
+    "index": 39,
+    "key": "ORAS_Story_0535_0039",
+    "original": "オカルトマニア",
+    "translation": "Hex Maniac"
+  },
+  {
+    "index": 40,
+    "key": "ORAS_Story_0535_0040",
+    "original": "おとなのおねえさん",
+    "translation": "Beauty"
+  },
+  {
+    "index": 41,
+    "key": "ORAS_Story_0535_0041",
+    "original": "ピクニックガール",
+    "translation": "Picnicker"
+  },
+  {
+    "index": 42,
+    "key": "ORAS_Story_0535_0042",
+    "original": "ポケモンブリーダー",
+    "translation": "Pokémon Breeder"
+  },
+  {
+    "index": 43,
+    "key": "ORAS_Story_0535_0043",
+    "original": "ミニスカート",
+    "translation": "Lass"
+  },
+  {
+    "index": 44,
+    "key": "ORAS_Story_0535_0044",
+    "original": "メルヘンしょうじょ",
+    "translation": "Fairy Tale Girl"
+  },
+  {
+    "index": 45,
+    "key": "ORAS_Story_0535_0045",
+    "original": "ポケモンレンジャー",
+    "translation": "Pokémon Ranger"
+  },
+  {
+    "index": 46,
+    "key": "ORAS_Story_0535_0046",
+    "original": "やめる",
+    "translation": "Cancel"
+  },
+  {
+    "index": 47,
+    "key": "ORAS_Story_0535_0047",
+    "original": "ヨオー　[VAR 0100(0000)]！\nこのオレに　なにか　ようじでも？",
+    "translation": "Yo-o-o-o, [VAR 0100(0000)]!\nDidja need me for something?"
+  },
+  {
+    "index": 48,
+    "key": "ORAS_Story_0535_0048",
+    "original": "ヨオー　[VAR 0100(0000)]！\\c\nついに　[VAR 01A9(0003)]　だな！\\c\nオマエの　ことだから　ぜったいに\nやってくれると　おもって　いたんだよ",
+    "translation": "Yo-o-o-o-o, [VAR 0100(0000)]!\\c\nSo you finally reached [VAR 01A9(0003)]!\\c\nI knew you’d be the one to do it for me,\nif anyone could!"
+  },
+  {
+    "index": 49,
+    "key": "ORAS_Story_0535_0049",
+    "original": "……じつはな\nいままで　ひみつに　していたことが　あるんだ\\c\nランクには　まだ　うえが　あるんだよ\nいわゆる　かくしランク　ってやつな",
+    "translation": "See, truth is...\nThere’s something I’ve been keeping to myself.\\c\nThere’s an even higher rank you could achieve.\nIt’s a secret rank, get me?"
+  },
+  {
+    "index": 50,
+    "key": "ORAS_Story_0535_0050",
+    "original": "そのなも　[VAR 01A9(0003)]！\\c\nランクアップに　ひつような　フラッグは\nなんと　[VAR 0205(0002,0000)]ホンだ！\\c\nとんでもない　かずってことは　わかっている……\nたっせい　できない　レベル　かもしれない……\\c\nただ　オレは　みんなの　ロマンに\nげんかい　なんて　つくりたく　なかったんだ！！",
+    "translation": "And that rank is called [VAR 01A9(0003)]!\\c\nYou’ll need a frankly freakish [VAR 0205(0002,002C)] flags\nin order to go up in rank again, though!\\c\nI know, I know, right? It’s a crazy number.\nMaybe too big for anyone to ever hit.\\c\nBut I just don’t wanna put a limit on how\nmuch adventure waits out there!"
+  },
+  {
+    "index": 51,
+    "key": "ORAS_Story_0535_0051",
+    "original": "[VAR 0100(0000)]！\nオレに　サイコーの　ロマンを　みせてくれ！",
+    "translation": "C’mon, [VAR 0100(0000)]!\nMake yours the grandest adventure yet!"
+  },
+  {
+    "index": 52,
+    "key": "ORAS_Story_0535_0052",
+    "original": "フラッグを　みて！",
+    "translation": "Let’s see those flags."
+  },
+  {
+    "index": 53,
+    "key": "ORAS_Story_0535_0053",
+    "original": "しょうぶして！",
+    "translation": "Let’s have a battle!"
+  },
+  {
+    "index": 54,
+    "key": "ORAS_Story_0535_0054",
+    "original": "しゃしんを　とって！",
+    "translation": "How about a picture?"
+  },
+  {
+    "index": 55,
+    "key": "ORAS_Story_0535_0055",
+    "original": "なんでもない",
+    "translation": "Nothing."
+  },
+  {
+    "index": 56,
+    "key": "ORAS_Story_0535_0056",
+    "original": "イイぞ\nその　しょうぶ　うけてたつ！\\c\nああ　ちなみに　ひみつきちギルドの\nしょうぶの　ルールは　シングルバトル　な\\c\nいけるか？",
+    "translation": "All right!\nI’ll accept that challenge!\\c\nOh, yeah. So the battle format here in\nthe Secret Base Guild is Single Battles.\\c\nSound good?"
+  },
+  {
+    "index": 57,
+    "key": "ORAS_Story_0535_0057",
+    "original": "オレは　いつでも　イイぞ\nまた　こえを　かけてくれよな！",
+    "translation": "I’m good to go anytime!\nJust come talk to me!"
+  },
+  {
+    "index": 58,
+    "key": "ORAS_Story_0535_0058",
+    "original": "おつかれ　[VAR 0100(0000)]！\nロマンあふれる　しょうぶ　だったな\\r\nまた　こんど　やろうぜ！",
+    "translation": "Good work out there, [VAR 0100(0000)]!\nPhew! Battling you felt like a real adventure!\\r\nLet’s do it again sometime!"
+  },
+  {
+    "index": 59,
+    "key": "ORAS_Story_0535_0059",
+    "original": "イイぞ　オレと　フライゴンも\nちょっとは　つよく　なったしな！\\c\nしょうぶの　ルールは　もちろん\nシングルバトル　だ\\c\nいけるか？",
+    "translation": "Sounds good enough!\nMe and Flygon have gotten stronger.\\c\nThe battle format is still Single Battles,\nof course.\\c\nYou cool with that?"
+  },
+  {
+    "index": 60,
+    "key": "ORAS_Story_0535_0060",
+    "original": "おつかれ　[VAR 0100(0000)]！\nポケモンしょうぶも　なかなか　イイもの　だな\\r\nまた　こんど　やろうぜ！",
+    "translation": "Good job there, [VAR 0100(0000)]!\nYou’re pretty good at Pokémon battling, too, huh?\\r\nLet’s do this again sometime!"
+  },
+  {
+    "index": 61,
+    "key": "ORAS_Story_0535_0061",
+    "original": "オーケイ　どれどれ……\\c\nいままで　[VAR 01AA(0001)]が\nあつめた　フラッグは……\\r\n[VAR 0205(0002,0000)]！\\c\n[VAR 01A9(0003)]に　ランクアップ　するために\nひつような　フラッグは　[VAR 0205(0004,0000)]！\\c\nさすが　[VAR 01AA(0001)]！\nなんなく　たっせい　ってかんじか？\\c\nそうだ　コレ　ランクアップの　あかし　な",
+    "translation": "OK, let’s see here...\\c\nTeam [VAR 01AA(0001)]’s flag collection\nis now all the way up to...\\r\nWow! That’s [VAR 0205(0002,002C)]!\\c\nAnd you need [VAR 0205(0004,002C)] flags to move up\nto the [VAR 01A9(0003)]!\\c\nTypical [VAR 01AA(0001)]!\nYou hardly even broke a sweat, didja?\\c\nHere ya go! Proof of your new rank!"
+  },
+  {
+    "index": 62,
+    "key": "ORAS_Story_0535_0062",
+    "original": "[VAR 01A9(0005)]　を　うけとった！",
+    "translation": "You received the [VAR 01A9(0005)]!"
+  },
+  {
+    "index": 63,
+    "key": "ORAS_Story_0535_0063",
+    "original": "[VAR 01AA(0001)]は\n[VAR 01A9(0003)]　に　ランクアップ　した！\\c\nひみつのなかまが　[VAR 0200(0006)]つめの\nとくいわざを　つかえるように　なった！",
+    "translation": "Team [VAR 01AA(0001)] has reached\nthe [VAR 01A9(0003)]!\\c\nNow your Secret Pals will be able to\nuse [VAR 0200(0006)] special skills!"
+  },
+  {
+    "index": 64,
+    "key": "ORAS_Story_0535_0064",
+    "original": "ああ　そうだ　せっかく　だから\nこの　グッズも　オマエに　やろう！",
+    "translation": "Oh yeah! One more thing!\nTake this while you’re here!"
+  },
+  {
+    "index": 65,
+    "key": "ORAS_Story_0535_0065",
+    "original": "[VAR 01A9(0003)]　になった　オマエには\nさらに　ロマンを　もやしてほしい！\\c\nつぎは　[VAR 01A9(0007)]！\\c\nひつような　フラッグは\n[VAR 0205(0004,0000)]だ！\\c\nハードルを　たかく　してしまったが\n[VAR 01AA(0001)]　なら\\r\nいけると　しんじているぜ！",
+    "translation": "Now that you’ve reached [VAR 01A9(0003)],\nI wanna see you have a real fine adventure!\\c\nNext up is [VAR 01A9(0007)]!\\c\nYou’ll need [VAR 0205(0004,002C)] flags for that!\\c\nThe hurdle has gotten higher, but I\nknow you’ll do it for me, [VAR 01AA(0001)]!"
+  },
+  {
+    "index": 66,
+    "key": "ORAS_Story_0535_0066",
+    "original": "……ああそうだ\nランクアップ　するとな\\r\nグッズショップの　ラインアップが　ふえるから\\r\nそっちも　チェック　してみるとイイ！\\c\nそれじゃあ　グッドラック！\nイイ　ひみつきちライフを　おくってくれよな",
+    "translation": "Oh! I remembered something else!\\c\nYou oughta check out the shop,\n’cause more will be available now\\r\nthat you’ve gone up a rank!\\c\nGood luck to you!\nHave an awesome Secret Base life!"
+  },
+  {
+    "index": 67,
+    "key": "ORAS_Story_0535_0067",
+    "original": "オーケイ　どれどれ……\\c\nいままで　[VAR 01AA(0001)]が\nあつめた　フラッグは……\\r\n[VAR 0205(0002,0000)]！\\c\n[VAR 01A9(0003)]に　ランクアップ　するために\nひつような　フラッグは　[VAR 0205(0004,0000)]！",
+    "translation": "OK, let’s see here...\\c\nTeam [VAR 01AA(0001)]’s flag collection\nis now all the way up to...\\r\nWow! That’s [VAR 0205(0002,002C)]!\\c\nAnd you need [VAR 0205(0004,002C)] flags to move up\nto the [VAR 01A9(0003)]!"
+  },
+  {
+    "index": 68,
+    "key": "ORAS_Story_0535_0068",
+    "original": "さすが　[VAR 01AA(0001)]！\nついに　[VAR 01A9(0003)]まで　きたか\\c\nほんとうに　ロマンが　あふれてるなあ\nオマエの「だん」は……\\r\nスーパー　すぎるぜ……\\c\nああ　コーフンして　わすれる　ところだった\nコレ　ランクアップの　あかし　な！",
+    "translation": "Just what I’d expect of Team [VAR 01AA(0001)]!\nSo you made it to [VAR 01A9(0003)] at last...\\c\nI can just feel the adventure waftin’ around you!\nYour team really is something, you know?\\c\nAlmost too much something...\\c\nAhhh, so excited I nearly forgot to\ngive you your proof!"
+  },
+  {
+    "index": 69,
+    "key": "ORAS_Story_0535_0069",
+    "original": "[VAR 01A9(0005)]　を　うけとった！",
+    "translation": "You received the [VAR 01A9(0005)]!"
+  },
+  {
+    "index": 70,
+    "key": "ORAS_Story_0535_0070",
+    "original": "[VAR 01AA(0001)]は\n[VAR 01A9(0003)]　に　ランクアップ　した！\\c\nひみつのなかまが　さいごの\nとくいわざを　つかえるように　なった！",
+    "translation": "Team [VAR 01AA(0001)] has reached\nthe [VAR 01A9(0003)]!\\c\nNow your Secret Pals can use all of\ntheir special skills!"
+  },
+  {
+    "index": 71,
+    "key": "ORAS_Story_0535_0071",
+    "original": "[VAR 01A9(0003)]の　「だん」には\nこの　グッズも　プレゼントだ！",
+    "translation": "This is a little present for Team [VAR 01A9(0003)]!"
+  },
+  {
+    "index": 72,
+    "key": "ORAS_Story_0535_0072",
+    "original": "ウーン　この　スーパーな　しゅんかん\nなんとか　カタチにして　のこせない　ものか……",
+    "translation": "Hrmmm. I’ve gotta capture this\nsuper moment forever somehow..."
+  },
+  {
+    "index": 73,
+    "key": "ORAS_Story_0535_0073",
+    "original": "そうだ！\\c\n[VAR 01AA(0003)]になった\nこの　ロマンな　ひとときを　わすれないために\\c\n[VAR 01AA(0001)] の\nしゃしんを　さつえいするのは　どうだろう？\\c\nそうだ　それがイイ！",
+    "translation": "That’s it!\\c\nSo you’ll never forget the thrill of\nadventure when you reached [VAR 01AA(0003)]...\\c\nHow ’bout we take a picture of\nTeam [VAR 01AA(0001)] right now?\\c\nThat’s it! I’m a genius!"
+  },
+  {
+    "index": 74,
+    "key": "ORAS_Story_0535_0074",
+    "original": "こうなったら　いても　たっても　いられないぜ！\n[VAR 0100(0000)]も　じゅんび　してくれ！",
+    "translation": "Now that it’s decided, I can’t wait another moment!\nYou’d better get ready, too, [VAR 0100(0000)]!"
+  },
+  {
+    "index": 75,
+    "key": "ORAS_Story_0535_0075",
+    "original": "ヨーシ　みんな　そろったな！\nそれじゃあ　いくぞー……\\c\nセイ　チーズ！",
+    "translation": "All right! Everybody’s here, yeah?\nThen here we go...\\c\nSay cheese!"
+  },
+  {
+    "index": 76,
+    "key": "ORAS_Story_0535_0076",
+    "original": "[VAR 01AA(0007)]！",
+    "translation": "[VAR 01AA(0007)]!"
+  },
+  {
+    "index": 77,
+    "key": "ORAS_Story_0535_0077",
+    "original": "ウーン　バッチリ　とれたな！",
+    "translation": "And it’s...perfect!\nMan, what a great shot!"
+  },
+  {
+    "index": 78,
+    "key": "ORAS_Story_0535_0078",
+    "original": "いま　さつえいした　しゃしんは\nオレの　こころの　アルバムに　しまっておく！\\c\n……それにしても\nおまえと　おまえの「だんいん」は\\r\nほんとうに　スーパーな　やつらだよな\\c\nスーパーな　「だん」……\nスーパー[VAR 01AA(0001)]だ！\\r\nこれからは　そう　なのると　イイ……\\c\nこれからも　ひみつきちの　こと\nバンバン　もりあげて　くれよな！",
+    "translation": "Man, I’m gonna keep this photo in\nthe album in my heart forever!\\c\n...You and your teammates sure are\nsuper, you know?\\c\nA super team...\nThe Super Team [VAR 01AA(0001)]!\\r\nThat’s what we oughta call you!\\c\nYou keep having a blast with your\nSecret Base out there, pal!"
+  },
+  {
+    "index": 79,
+    "key": "ORAS_Story_0535_0079",
+    "original": "オーケイ　どれどれ……\\c\nいままで　[VAR 01AA(0001)]が\nあつめた　フラッグは……\\r\n[VAR 0205(0002,0000)]！\\c\n[VAR 01A9(0003)]に　ランクアップ　するために\nひつような　フラッグは　[VAR 0205(0004,0000)]！\\c\n……　……　……　……　……\n……　……　……　……　……",
+    "translation": "OK, lemme see here...\\c\nTeam [VAR 01AA(0001)]’s flag collection\nis now all the way up to...\\r\nThat’s [VAR 0205(0002,002C)]!\\c\nAnd you need [VAR 0205(0004,002C)] flags to move up\nto the [VAR 01A9(0003)]!\\c\n..."
+  },
+  {
+    "index": 80,
+    "key": "ORAS_Story_0535_0080",
+    "original": "ま　マジかっ！！！\\c\n[VAR 01AA(0001)]！\n[VAR 01AA(0001)]！！\\c\nオマエたち　とうとう\n[VAR 01A9(0003)]に　なってしまったな！\\r\nこんな　スーパーな　ことが　あるか！？\\c\nさあ　さいこうの　「だん」を　たたえる\nさいこうの　あかし　うけとってくれ！",
+    "translation": "S-seriously?\\c\n[VAR 01AA(0001)]!\n[VAR 01AA(0001)]!!!\\c\nYou guys have finally reached [VAR 01A9(0003)]!\nI’ve never seen anything so super!\\c\nThat’s it! I’m giving the best-ever\ncertificate to the best-ever team!"
+  },
+  {
+    "index": 81,
+    "key": "ORAS_Story_0535_0081",
+    "original": "[VAR 01A9(0005)]　を　うけとった！",
+    "translation": "You received the [VAR 01A9(0005)]!"
+  },
+  {
+    "index": 82,
+    "key": "ORAS_Story_0535_0082",
+    "original": "[VAR 01AA(0001)]は\n[VAR 01A9(0003)]　に　ランクアップ　した！\\c\nひみつのなかまが　１にち　２かい\nとくいわざを　つかえるように　なった！",
+    "translation": "Team [VAR 01AA(0001)] has reached\nthe [VAR 01A9(0003)]!\\c\nNow your Secret Pals will be able to\nuse special skills twice a day!"
+  },
+  {
+    "index": 83,
+    "key": "ORAS_Story_0535_0083",
+    "original": "さいこうの　「だん」には\nこの　グッズも　プレゼントだな！",
+    "translation": "And I’ve got a gift for the\nbest-ever team, too!"
+  },
+  {
+    "index": 84,
+    "key": "ORAS_Story_0535_0084",
+    "original": "それと　コイツも　やろう！\nなぜだか　オレと　フライゴンの　コンビには\\r\nうまく　つかえない　みたい　だからな……\\c\nしょうぶの　ロマンも　わかってる\nオマエなら　きっと　つかいこなせる　だろ？",
+    "translation": "And I’ll give you this fella, too!\nIt doesn’t do a thing for me and\\r\nmy loyal Flygon here...\\c\nBut you get the adventure of battle,\nso I figure you oughta be up for it!"
+  },
+  {
+    "index": 85,
+    "key": "ORAS_Story_0535_0085",
+    "original": "オレから　いえることは\nもう　なにも　ない！\\r\nメンキョカイデン　ってやつな！\\c\nこれからは　オマエが　ひみつきちの\nロマンを　みんなに　つたえてほしい！\\c\nもちろん　オレは　ココに　いるぜ\nまた　あそびに　こいよッ！！",
+    "translation": "There’s nothing left I can even say!\nYou are a Secret Base master!\\c\nI just hope you’ll keep showing others\nthe adventure that awaits in base life!\\c\nI’ll always be here, of course, so\nfeel free to stop by anytime!"
+  },
+  {
+    "index": 86,
+    "key": "ORAS_Story_0535_0086",
+    "original": "オマエは　まだ　じぶんの\n「だん」を　つくって　ないんだな\\c\nまずは　なかまを　あつめて　みるんだ！",
+    "translation": "Looks like you haven’t made\na team for yourself yet.\\c\nTry getting some pals together!\nThat’s the first step!"
+  },
+  {
+    "index": 87,
+    "key": "ORAS_Story_0535_0087",
+    "original": "オーケイ　どれどれ……\\c\nいままで　[VAR 01AA(0001)]　が\nあつめた　フラッグは……\\r\n[VAR 0205(0002,0000)]！\\c\nさすが　[VAR 01AA(0001)]！\nオレから　いえることは　もう　なにも　ない！\\c\nこれからは　オマエが　ひみつきちの\nロマンを　みんなに　つたえてくれよな！",
+    "translation": "OK, lemme see here...\\c\nTeam [VAR 01AA(0001)]’s flag collection\nis now all the way up to...\\r\nWhoa! That’s [VAR 0205(0002,002C)]!\\c\nJust what I’d expect of Team [VAR 01AA(0001)]!\\c\nThere’s nothing left I can even say!\nI hope you’ll keep showing others\\r\nthe adventure to be had in base life!"
+  },
+  {
+    "index": 88,
+    "key": "ORAS_Story_0535_0088",
+    "original": "オーケイ　どれどれ……\\c\nいままで　[VAR 01AA(0001)]が\nあつめた　フラッグは……\\r\n[VAR 0205(0002,0000)]！\\c\n[VAR 01A9(0003)]に　ランクアップ　するために\nひつような　フラッグは　[VAR 0205(0004,0000)]！\\r\nあと　[VAR 0205(0007,0000)]　たりないな\\c\nウーン　いろんな　ひとの　ひみつきちを\nまわってみると　いいんじゃないか？",
+    "translation": "OK, lemme see here...\\c\nTeam [VAR 01AA(0001)]’s flag collection\nis now all the way up to...\\r\nOooh. That’s [VAR 0205(0002,002C)]!\\c\nAnd you need [VAR 0205(0004,002C)] flags to move up\nto the [VAR 01A9(0003)]!\\r\nLooks like you still need [VAR 0205(0007,002C)] more.\\c\nHmm. I guess you oughta go check out\nlots of other people’s bases, huh?"
+  },
+  {
+    "index": 89,
+    "key": "ORAS_Story_0535_0089",
+    "original": "オーケイ！\nしゃしんを　とるんだな\\r\nさっそく　じゅんび　しよう！",
+    "translation": "OK!\nI’m gonna take a picture!\\r\nGet ready!"
+  },
+  {
+    "index": 90,
+    "key": "ORAS_Story_0535_0090",
+    "original": "ウーン　こんかいも　バッチリ　とれたな！\\c\nまた　さつえい　したくなったら\nオレに　そうだん　してくれよな",
+    "translation": "Super! Another awesome shot!\\c\nIf you ever wanna retake your\nphoto, just say the word!"
+  },
+  {
+    "index": 91,
+    "key": "ORAS_Story_0535_0091",
+    "original": "ブロンズランク",
+    "translation": "Bronze Rank"
+  },
+  {
+    "index": 92,
+    "key": "ORAS_Story_0535_0092",
+    "original": "シルバーランク",
+    "translation": "Silver Rank"
+  },
+  {
+    "index": 93,
+    "key": "ORAS_Story_0535_0093",
+    "original": "ゴールドランク",
+    "translation": "Gold Rank"
+  },
+  {
+    "index": 94,
+    "key": "ORAS_Story_0535_0094",
+    "original": "プラチナランク",
+    "translation": "Platinum Rank"
+  },
+  {
+    "index": 95,
+    "key": "ORAS_Story_0535_0095",
+    "original": "ブロンズフラッグ",
+    "translation": "Bronze Flag"
+  },
+  {
+    "index": 96,
+    "key": "ORAS_Story_0535_0096",
+    "original": "シルバーフラッグ",
+    "translation": "Silver Flag"
+  },
+  {
+    "index": 97,
+    "key": "ORAS_Story_0535_0097",
+    "original": "ゴールドフラッグ",
+    "translation": "Gold Flag"
+  },
+  {
+    "index": 98,
+    "key": "ORAS_Story_0535_0098",
+    "original": "プラチナフラッグ",
+    "translation": "Platinum Flag"
+  },
+  {
+    "index": 99,
+    "key": "ORAS_Story_0535_0099",
+    "original": "ひみつきちに　なかまを　さそってる？\\c\nひみつきちに　さそえる　なかまは\nさいだい　５にん　までなの！\\c\nなかまには　いろんな　しゅるいが　いて\nそれぞれ　とくいわざが　ちがうんだよ\\c\nちなみに　エリートな　わたしは　ポケモンとの\nエクササイズが　とくい　なんだ！",
+    "translation": "Are you inviting pals to your Secret Base?\\c\nYou can invite up to five people as your\npals to your base.\\c\nThere are many different types of people\nwith different special skills.\\c\nFor example, I’m an Ace Trainer and good\nat doing exercise with Pokémon!"
+  }
+]

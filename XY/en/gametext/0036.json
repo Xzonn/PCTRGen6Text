@@ -1,0 +1,129 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Game_0036_0000",
+    "original": "あなたの　なまえは？",
+    "translation": "Your name?"
+  },
+  {
+    "index": 1,
+    "key": "XY_Game_0036_0001",
+    "original": "[VAR 0101(0000)]の　なまえは？",
+    "translation": "[VAR 0101(0000)]’s nickname?"
+  },
+  {
+    "index": 2,
+    "key": "XY_Game_0036_0002",
+    "original": "ボックスの　なまえは？",
+    "translation": "Box name?"
+  },
+  {
+    "index": 3,
+    "key": "XY_Game_0036_0003",
+    "original": "みんなへの　あいさつは？",
+    "translation": "Your greeting to everyone?"
+  },
+  {
+    "index": 4,
+    "key": "XY_Game_0036_0004",
+    "original": "あなたの　ニックネームは？",
+    "translation": "Your nickname?"
+  },
+  {
+    "index": 5,
+    "key": "XY_Game_0036_0005",
+    "original": "こうかんする　あいてへ　つたえたい\nひとこと　メッセージは？",
+    "translation": "What brief message do you want\nto share with your trade partner?"
+  },
+  {
+    "index": 6,
+    "key": "XY_Game_0036_0006",
+    "original": "さがしたい　ポケモンは？",
+    "translation": "Pokémon you want to find?"
+  },
+  {
+    "index": 7,
+    "key": "XY_Game_0036_0007",
+    "original": "ハッピーな　ことは？",
+    "translation": "What do you say when you are happy?"
+  },
+  {
+    "index": 8,
+    "key": "XY_Game_0036_0008",
+    "original": "その　もじは\nにゅうりょく　できません",
+    "translation": "You can’t enter that word."
+  },
+  {
+    "index": 9,
+    "key": "XY_Game_0036_0009",
+    "original": "にゅうりょく　できる　すうじは\n５もじ　までです",
+    "translation": "You can only enter up to five numbers."
+  },
+  {
+    "index": 10,
+    "key": "XY_Game_0036_0010",
+    "original": "その　なまえは\nにゅうりょく　できません",
+    "translation": "You can’t enter that name."
+  },
+  {
+    "index": 11,
+    "key": "XY_Game_0036_0011",
+    "original": "ニックネームを\nにゅうりょく　してください",
+    "translation": "Please enter a nickname."
+  },
+  {
+    "index": 12,
+    "key": "XY_Game_0036_0012",
+    "original": "なまえを\nにゅうりょく　してください",
+    "translation": "Please enter a name."
+  },
+  {
+    "index": 13,
+    "key": "XY_Game_0036_0013",
+    "original": "けす",
+    "translation": "Delete"
+  },
+  {
+    "index": 14,
+    "key": "XY_Game_0036_0014",
+    "original": "おわり",
+    "translation": "OK"
+  },
+  {
+    "index": 15,
+    "key": "XY_Game_0036_0015",
+    "original": "Space",
+    "translation": "Space"
+  },
+  {
+    "index": 16,
+    "key": "XY_Game_0036_0016",
+    "original": "Delete",
+    "translation": "Delete"
+  },
+  {
+    "index": 17,
+    "key": "XY_Game_0036_0017",
+    "original": "[VAR FF00(0002)]♂[VAR FF00(0000)]",
+    "translation": "[VAR FF00(0002)]\uE08E[VAR FF00(0000)]"
+  },
+  {
+    "index": 18,
+    "key": "XY_Game_0036_0018",
+    "original": "[VAR FF00(0001)]♀[VAR FF00(0000)]",
+    "translation": "[VAR FF00(0001)]\uE08F[VAR FF00(0000)]"
+  },
+  {
+    "index": 19,
+    "key": "XY_Game_0036_0019",
+    "original": "[VAR 0101(0000)]",
+    "translation": "[VAR 0101(0000)]",
+    "trash": true
+  },
+  {
+    "index": 20,
+    "key": "XY_Game_0036_0020",
+    "original": "ほしい　ポケモンは？",
+    "translation": "What kind of Pokémon do you want?"
+  }
+]

@@ -1,0 +1,432 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Story_0470_0000",
+    "original": "ようこそ　[VAR 0100(0000)]くん",
+    "translation": "Welcome, [VAR 0100(0000)]."
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Story_0470_0001",
+    "original": "ようこそ　[VAR 0100(0000)]ちゃん",
+    "translation": "Welcome, [VAR 0100(0000)]."
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Story_0470_0002",
+    "original": "いつ　きみが　ここまで　くるのか\nたのしみに　していたよ",
+    "translation": "I was hoping I would get to\nsee you make it here one day."
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Story_0470_0003",
+    "original": "きみは……　ポケモンと　たびをして\nなにを　みてきた？",
+    "translation": "Tell me...\\c\nWhat have you seen on your\njourney with your Pokémon?"
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Story_0470_0004",
+    "original": "たくさんの　トレーナーと　であって\nなにを　かんじた？",
+    "translation": "What have you felt, meeting so\nmany other Trainers out there?"
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Story_0470_0005",
+    "original": "ゆたかなる　ホウエンを　めぐるなかで\nきみの　なかに　めばえた　なにか……\\r\nその　すべてを　ボクに　ぶつけてほしい\\c\nボクと　ボクの　ポケモンたちも\nぜんりょくを　もって　こたえるから",
+    "translation": "Traveling this rich land of Hoenn...\nHas it awoken something inside you?\\c\nI want you to come at me with all\nthat you’ve learned.\\c\nMy Pokémon and I will respond in\nturn with all that we know!"
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Story_0470_0006",
+    "original": "さあ　はじめよう！！",
+    "translation": "Let it begin!"
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Story_0470_0007",
+    "trash": true
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Story_0470_0008",
+    "original": "さすがだ　[VAR 0100(0000)]くん！\\c\nきみは　ほんとうに　すばらしい\nポケモン　トレーナー　だよ！\\c\nおめでとう！",
+    "translation": "Just as I have come to expect.\\c\n[VAR 0100(0000)], you are truly an\nexcellent Pokémon Trainer.\\c\nCongratulations to you!"
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Story_0470_0009",
+    "original": "……そして　ありがとう！\\c\nきみが　このせかいの　なかで\nどんなことを　かんがえて\\r\nどんな　りそうを　ポケモンと\\r\nかたちづくって　きたのか……\\c\nボクなりに　その　こたえを\nかんじる　ことが　できたよ",
+    "translation": "And thank you...\\c\nI had wanted to learn how\nyou feel about this world,\\r\nwhat kinds of ideals you have\\r\ndeveloped with your Pokémon...\\c\nI feel I was able to find\nthe answer in our battle."
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Story_0470_0010",
+    "original": "パートナーである　ポケモンを　おもう\nきみの　きもち……\\c\nそして　その　きもちに　こたえるため\nぜんりょくを　つくした　ポケモン……",
+    "translation": "The feelings you have for your Pokémon...\\c\nAnd the way that your Pokémon gave their\nall in battle in response to those feelings..."
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Story_0470_0011",
+    "original": "それらが　あわさって　ひとつと　なり\nさらに　おおきな　ちからを　うみだした！\\c\nだからこそ　こうして\nきみが　しょうりを　つかんだ！",
+    "translation": "Those two together created a great power.\\c\nThat is how you seized victory today."
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Story_0470_0012",
+    "original": "はじめて　であったとき\nたしかに　おぼえた　むねの　たかなり\\r\nまちがいじゃ　なかった！\\c\nきみこそ　ホウエンちほうの\nあたらしい……",
+    "translation": "I felt a thrill of excitement in my breast when\nwe first met, and now I know for sure that\\r\nfeeling was not misplaced!\\c\nYou are rightfully the Hoenn region’s new..."
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Story_0470_0013",
+    "original": "[VAR 0100(0000)]くん！\\c\nチャンピオンに　ちょうせん　するまえに\nアドバイス……！",
+    "translation": "[VAR 0100(0000)], wait!\\c\nI’ve got some advice you’ve got to hear\nbefore you challenge the Champion..."
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Story_0470_0014",
+    "original": "あれ？　あれれ？\\c\n[VAR 0100(0000)]くん……\nひょっとして……\\r\nもう　おわっちゃった……？",
+    "translation": "Huh? Wait—what? What?\\c\n[VAR 0100(0000)]...\nCould it be that...\\r\nIt’s already over?"
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Story_0470_0015",
+    "original": "[VAR 0100(0000)]！\\c\nチャンピオンに　ちょうせん　するまえに\nオレが　アドバイス……",
+    "translation": "[VAR 0100(0000)]!\\c\nBefore you go to challenge the Champion,\nI’ve got one last thing you’ve got to..."
+  },
+  {
+    "index": 16,
+    "key": "ORAS_Story_0470_0016",
+    "original": "[VAR 0100(0000)]……\\c\nおまえ　ひょっとして\nチャンピオンに　かったのか？",
+    "translation": "[VAR 0100(0000)]...\\c\nYou didn’t... No, you couldn’t have...\\c\nDid you already beat the Champion?!"
+  },
+  {
+    "index": 17,
+    "key": "ORAS_Story_0470_0017",
+    "original": "ほれみろ　ハルカ！\\c\n[VAR 0100(0000)]くんなら　しんぱい　いらんと\nわたしが　いったとおり　だろう！",
+    "translation": "See? What did I say, May?\\c\nDidn’t I tell you that [VAR 0100(0000)]\nwould be just fine?"
+  },
+  {
+    "index": 18,
+    "key": "ORAS_Story_0470_0018",
+    "original": "ほれみろ　ユウキ！\\c\n[VAR 0100(0000)]ちゃんなら　しんぱい　いらんと\nわたしが　いったとおり　だろう！",
+    "translation": "See? What did I say, Brendan?\\c\nDidn’t I tell you that [VAR 0100(0000)]\nwould be just fine?"
+  },
+  {
+    "index": 19,
+    "key": "ORAS_Story_0470_0019",
+    "original": "………　………　………\n[VAR 0100(0000)]くん　とうとう　やりとげたな\\c\nきみが　トウカジムの　おとうさんに\nかちぬいたと　きいた　ときに\\r\nもしや……　とは　おもったが\\c\nまさか　ほんとうに　チャンピオンに\nなってしまうとは　な！",
+    "translation": "[VAR 0100(0000)], you’ve finally done it.\\c\nWhen I heard that you defeated your\nown father at the Petalburg Gym,\\r\nI thought perhaps you had a chance...\\c\nBut to think you’ve actually become\nthe Champion!"
+  },
+  {
+    "index": 20,
+    "key": "ORAS_Story_0470_0020",
+    "original": "………　………　………\n[VAR 0100(0000)]ちゃん　とうとう　やりとげたな\\c\nきみが　トウカジムの　おとうさんに\nかちぬいたと　きいた　ときに\\r\nもしや……　とは　おもったが\\c\nまさか　ほんとうに　チャンピオンに\nなってしまうとは　な！",
+    "translation": "[VAR 0100(0000)], you’ve finally done it.\\c\nWhen I heard that you defeated your\nown father at the Petalburg Gym,\\r\nI thought perhaps you had a chance...\\c\nBut to think you’ve actually become\nthe Champion!"
+  },
+  {
+    "index": 21,
+    "key": "ORAS_Story_0470_0021",
+    "trash": true
+  },
+  {
+    "index": 22,
+    "key": "ORAS_Story_0470_0022",
+    "original": "とにかく　おめでとう！\\c\nさあ　むねをはって　おくの　へやに\nいってくるが　いいよ！",
+    "translation": "But congratulations on today’s victory!\\c\nNow go in there with your head held high!"
+  },
+  {
+    "index": 23,
+    "key": "ORAS_Story_0470_0023",
+    "original": "[VAR 0100(0000)]くん\\c\n……いや　あたらしい　チャンピオン！\nボクに　ついてきなよ",
+    "translation": "[VAR 0100(0000)]...\\c\nNo, I should call you the Hoenn region’s\nnew Pokémon League Champion...\\c\nCome with me, Champion."
+  },
+  {
+    "index": 24,
+    "key": "ORAS_Story_0470_0024",
+    "original": "[VAR 0100(0000)]ちゃん\\c\n……いや　あたらしい　チャンピオン！\nボクに　ついてきなよ",
+    "translation": "[VAR 0100(0000)]...\\c\nNo, I should call you the Hoenn region’s\nnew Pokémon League Champion...\\c\nCome with me, Champion."
+  },
+  {
+    "index": 25,
+    "key": "ORAS_Story_0470_0025",
+    "original": "もうしわけないけど……",
+    "translation": "I’m very sorry..."
+  },
+  {
+    "index": 26,
+    "key": "ORAS_Story_0470_0026",
+    "original": "ここから　さきは　チャンピオンに　なった\nトレーナー　だけが　はいれる　ばしょ！\\c\nきみは　そこで　はかせと　いっしょに\nまっていて　くれないか",
+    "translation": "But only a Trainer who has successfully become\nthe Champion may go beyond this point.\\c\nYou’ll need to wait outside with the professor."
+  },
+  {
+    "index": 27,
+    "key": "ORAS_Story_0470_0027",
+    "original": "……がーん！",
+    "translation": "No waaay!"
+  },
+  {
+    "index": 28,
+    "key": "ORAS_Story_0470_0028",
+    "original": "……　……　……　……\n……　……　……　……",
+    "translation": "..."
+  },
+  {
+    "index": 29,
+    "key": "ORAS_Story_0470_0029",
+    "original": "なーんてね　いいの　いいの！\nだって　そういう　きまり　だもんね！",
+    "translation": "Just joking! It’s OK! It’s fine!\\c\nRules are rules, right?"
+  },
+  {
+    "index": 30,
+    "key": "ORAS_Story_0470_0030",
+    "original": "[VAR 0100(0000)]くん！\nほんとうに　おめでとう！！",
+    "translation": "[VAR 0100(0000)]!\nHonestly, congratulations!"
+  },
+  {
+    "index": 31,
+    "key": "ORAS_Story_0470_0031",
+    "original": "！",
+    "translation": "Wha—"
+  },
+  {
+    "index": 32,
+    "key": "ORAS_Story_0470_0032",
+    "original": "……　……　……　……\n……　……　……　……",
+    "translation": "..."
+  },
+  {
+    "index": 33,
+    "key": "ORAS_Story_0470_0033",
+    "original": "しかたないか\nそういう　きまり　だもんな",
+    "translation": "Can’t be helped, I guess.\nThem’s the rules, right?"
+  },
+  {
+    "index": 34,
+    "key": "ORAS_Story_0470_0034",
+    "original": "[VAR 0100(0000)]！　よかったな\nおめでとう！！",
+    "translation": "That’s awesome, [VAR 0100(0000)].\nCongratulations...really!"
+  },
+  {
+    "index": 35,
+    "key": "ORAS_Story_0470_0035",
+    "original": "おかえり　[VAR 0100(0000)]くん",
+    "translation": "Welcome back, [VAR 0100(0000)]."
+  },
+  {
+    "index": 36,
+    "key": "ORAS_Story_0470_0036",
+    "original": "おかえり　[VAR 0100(0000)]",
+    "translation": "Welcome back, [VAR 0100(0000)]."
+  },
+  {
+    "index": 37,
+    "key": "ORAS_Story_0470_0037",
+    "original": "せっかく　だからさ\nちょっと　まってみたり　したの",
+    "translation": "I just thought, you know, that since we were\nboth here and all...that I’d wait for you."
+  },
+  {
+    "index": 38,
+    "key": "ORAS_Story_0470_0038",
+    "original": "……や　なんていうか",
+    "translation": "I just, uh, you know..."
+  },
+  {
+    "index": 39,
+    "key": "ORAS_Story_0470_0039",
+    "original": "いっしょに　しゅっぱつ　したから\nかえるときも　いっしょにねって",
+    "translation": "We set out on this journey together, right?\nSo maybe we should finish it together, too."
+  },
+  {
+    "index": 40,
+    "key": "ORAS_Story_0470_0040",
+    "original": "いっしょに　かえるのが　いいかなって……\nいっしょに　しゅっぱつしたモン　どうし　だし",
+    "translation": "We set out on this journey together, right?\nSo maybe we should finish it together, too."
+  },
+  {
+    "index": 41,
+    "key": "ORAS_Story_0470_0041",
+    "original": "てへへ……",
+    "translation": "Hee hee..."
+  },
+  {
+    "index": 42,
+    "key": "ORAS_Story_0470_0042",
+    "original": "……って！\nべつに　ふかい　いみは　ないよ！",
+    "translation": "D-don’t go trying to read\nanything into it, though!"
+  },
+  {
+    "index": 43,
+    "key": "ORAS_Story_0470_0043",
+    "original": "さっ　かえろっ！\nミシロタウンに！",
+    "translation": "So...come on! Let’s go home!\nBack to Littleroot Town!"
+  },
+  {
+    "index": 44,
+    "key": "ORAS_Story_0470_0044",
+    "original": "かえろう！\nミシロタウンに！",
+    "translation": "Now, come on! We’re going home!\nBack to Littleroot Town!"
+  },
+  {
+    "index": 45,
+    "key": "ORAS_Story_0470_0045",
+    "original": "そらのはしらの　こと\nせわになったね……　ありがとう",
+    "translation": "I still owe you for your help at the Sky Pillar.\nThank you for that."
+  },
+  {
+    "index": 46,
+    "key": "ORAS_Story_0470_0046",
+    "original": "ははは\\c\nどうしたんだい　あらたまって\nガラじゃないな",
+    "translation": "Hahaha!\\c\nHow unlike you to be so thoughtful."
+  },
+  {
+    "index": 47,
+    "key": "ORAS_Story_0470_0047",
+    "original": "フフ……\\c\nこんかいの　ことで\nつうかん　させられたんだ\\c\nせかいには　ボクの　しらないことが\nたくさん　あるってね",
+    "translation": "Heh...\\c\nYou know, this experience really brought it home for\nme again...\\c\nThat there is still so much about this world that I do\nnot know."
+  },
+  {
+    "index": 48,
+    "key": "ORAS_Story_0470_0048",
+    "original": "こんかいの　じけんも\nちょうこだいポケモン　ふっかつの　ときも\\c\n[VAR 0100(0000)]くんが　いてくれなかったら\nホウエンは　どうなっていたか……\\r\nボクは　あまりにも　むりょくだった",
+    "translation": "I wonder what would have happened to Hoenn...\\c\nIf [VAR 0100(0000)] had not been here to aid us with this,\nand the incident with the super-ancient Pokémon...\\r\nI alone was powerless to stop either."
+  },
+  {
+    "index": 49,
+    "key": "ORAS_Story_0470_0049",
+    "original": "こんかいの　じけんも\nちょうこだいポケモン　ふっかつの　ときも\\c\n[VAR 0100(0000)]ちゃんが　いてくれなかったら\nホウエンは　どうなっていたか……\\r\nボクは　あまりにも　むりょくだった",
+    "translation": "I wonder what would have happened to Hoenn...\\c\nIf [VAR 0100(0000)] had not been here to aid us with this,\nand the incident with the super-ancient Pokémon...\\r\nI alone was powerless to stop either."
+  },
+  {
+    "index": 50,
+    "key": "ORAS_Story_0470_0050",
+    "original": "すべてを　しっているもの　など\nこのよには　そんざいしない\\c\nダイゴ……　きみが\nきにやむことでは　ないだろう",
+    "translation": "There is no one person in this world who knows all.\nNone who can do all.\\c\nSteven... There is no cause for such worries or concern."
+  },
+  {
+    "index": 51,
+    "key": "ORAS_Story_0470_0051",
+    "original": "そうだね\\c\nべつに　じぶんに　しつぼうして\nショックを　うけているワケ　じゃあないんだ\\r\nただ……",
+    "translation": "Hmm. Heh.\\c\nDon’t worry. It’s not that I am so shocked\nby my own disappointing performance.\\r\nBut rather..."
+  },
+  {
+    "index": 52,
+    "key": "ORAS_Story_0470_0052",
+    "original": "ただ……なんだい？",
+    "translation": "Rather what?"
+  },
+  {
+    "index": 53,
+    "key": "ORAS_Story_0470_0053",
+    "original": "この　ひろい　せかいで　いきていく　うえで\nしぜんに　ついて　ポケモンに　ついて\\r\nもちろん　にんげんに　ついても\\c\nもっと　まなんで　いかなくちゃ\nいけないってね　かんがえたんだよ",
+    "translation": "I was just thinking how much more there is\nI must learn about nature...about Pokémon...\\r\nand about my fellow humans as well...\\r\nIf I am to keep living in this huge, wide world."
+  },
+  {
+    "index": 54,
+    "key": "ORAS_Story_0470_0054",
+    "original": "じぶんの　あしで\nせかいを　あるきまわり\\r\nじぶんの　まなこで　せかいを　みて\\r\nじぶんの　はだで　せかいを　かんじる……",
+    "translation": "I want to walk this world on my own two feet.\nTo see it with my own eyes.\\r\nTo feel it on my very skin..."
+  },
+  {
+    "index": 55,
+    "key": "ORAS_Story_0470_0055",
+    "original": "[VAR 0100(0000)]くんに　つたえたことを\nボクじしんが　じっせん　していかなきゃって\\r\nそう　おもっているんだ",
+    "translation": "I need to put into practice all of the advice I ever\ngave to [VAR 0100(0000)].\\r\nThat’s what I am thinking now."
+  },
+  {
+    "index": 56,
+    "key": "ORAS_Story_0470_0056",
+    "original": "[VAR 0100(0000)]ちゃんに　つたえたことを\nボクじしんが　じっせん　していかなきゃって\\r\nそう　おもっているんだ",
+    "translation": "I need to put into practice all of the\nadvice I ever gave to [VAR 0100(0000)].\\r\nThat’s what I am thinking now."
+  },
+  {
+    "index": 57,
+    "key": "ORAS_Story_0470_0057",
+    "original": "……？\\c\nダイゴ……\nきみ　まさか　ここを―――",
+    "translation": "...?\\c\nSteven...\nYou can’t intend to..."
+  },
+  {
+    "index": 58,
+    "key": "ORAS_Story_0470_0058",
+    "original": "あはは\nいや　もちろん\\r\nいきなり　いなくなったりは　しないよ\\c\nこれからも　この　ポケモンリーグで\nじぶんの　せきにんは　はたす",
+    "translation": "Hah hah hah!\nBut no need to fear...\\r\nI won’t just disappear at once.\\c\nI’ll still be around doing my duty on behalf of\nthe Pokémon League."
+  },
+  {
+    "index": 59,
+    "key": "ORAS_Story_0470_0059",
+    "original": "……ただね\\c\nもし　ボクの　きぼうを\nかなえられる　ときが　きたら……",
+    "translation": "But, hmm...\\c\nWhen the time does come for me to pursue my\nown hopes..."
+  },
+  {
+    "index": 60,
+    "key": "ORAS_Story_0470_0060",
+    "original": "そのときは……　ミクリ\nちからに　なってくれると　うれしいな",
+    "translation": "Well... I hope that you, Wallace, will be behind me to\nlend a hand."
+  },
+  {
+    "index": 61,
+    "key": "ORAS_Story_0470_0061",
+    "original": "……　……　……",
+    "translation": "..."
+  },
+  {
+    "index": 62,
+    "key": "ORAS_Story_0470_0062",
+    "original": "……フッ　しかたないな\\c\nおんぞうしサマの　わがまま\nこの　ミクリが　たしかに　うけたまわったよ",
+    "translation": "Hmph. It seems I have little choice.\\c\nI bow to the whims of the pampered heir.\nI, Wallace, will do this thing you wish."
+  },
+  {
+    "index": 63,
+    "key": "ORAS_Story_0470_0063",
+    "original": "……フフッ",
+    "translation": "Heh."
+  },
+  {
+    "index": 64,
+    "key": "ORAS_Story_0470_0064",
+    "original": "ははは\nありがとう　ミクリ……",
+    "translation": "Hah hah hah...\nThank you, my friend..."
+  },
+  {
+    "index": 65,
+    "key": "ORAS_Story_0470_0065",
+    "original": "さて……\\c\nいまさら　かわす　ことばも　ないよね\nボクたちは　しょうぶで　かたりあえる！！",
+    "translation": "Now then...\\c\nThere are no words left for us to exchange.\nWe will understand one another through battle!"
+  },
+  {
+    "index": 66,
+    "key": "ORAS_Story_0470_0066",
+    "original": "やっぱり　きみが　つよかったか……\\c\nでも　わるくないね\\c\nこうして　きみと　しょうぶ　するたび\nポケモンについて　まなぶことが　できる……\\c\n……そうだ\\c\nこれまでの　おれいも　かねて\nこれを　きみに　たくすよ",
+    "translation": "I knew you would be strong...\\c\nBut I don’t regret our battle.\\c\nBecause each time that I battle you,\nI learn more about Pokémon...\\c\nYes...\\c\nI have something I’d like to give to\nyou in thanks for all you’ve done."
+  },
+  {
+    "index": 67,
+    "key": "ORAS_Story_0470_0067",
+    "original": "それは　ボクの　コレクションの\nなかでも　とっておきの　いっぴん……\\c\nきみならば　そのかちを\nりかい　してくれると　おもっているよ",
+    "translation": "That is a very special piece from\nmy collection...\\c\nBut I think you are capable of\nappreciating its worth."
+  },
+  {
+    "index": 68,
+    "key": "ORAS_Story_0470_0068",
+    "original": "さて　そろそろ　いこうか\nきみたちの　かつやくを　たたえよう",
+    "translation": "Come.\nIt is time we record your great victory."
+  },
+  {
+    "index": 69,
+    "key": "ORAS_Story_0470_0069",
+    "original": "いらっしゃい　チャンピオン\\c\nきょうは　きみに　むねを\nかりるつもりで　いくよ！",
+    "translation": "Welcome, Champion.\\c\nLet me test my skills\nagainst you once again!"
+  },
+  {
+    "index": 70,
+    "key": "ORAS_Story_0470_0070",
+    "original": "けっきょく　きみが　いちばん\nつよくて　すごいんだよね\\c\nさあ！　きみの　そのちからを　たたえよう！",
+    "translation": "In the end, you are still\nthe strongest. Amazing.\\c\nNow let us make a record\nof your victory!"
+  },
+  {
+    "index": 71,
+    "key": "ORAS_Story_0470_0071",
+    "original": "さすがだ　[VAR 0100(0000)]ちゃん！\\c\nきみは　ほんとうに　すばらしい\nポケモン　トレーナー　だよ！\\c\nおめでとう！",
+    "translation": "Just as I have come to expect.\\c\n[VAR 0100(0000)], you are truly an\nexcellent Pokémon Trainer.\\c\nCongratulations to you!"
+  }
+]

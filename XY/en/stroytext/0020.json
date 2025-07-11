@@ -1,0 +1,50 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Story_0020_0000",
+    "original": "ポケモントレーナーが　ポケモンを\nつよくする　ほうほうの　ひとつ\\r\nそれが　わざマシン　よね！\\c\nというわけで　いきなり　だけど\nあなた　「[VAR 0107(0000)]」　という\\r\nわざマシンを　もっているかしら！？",
+    "translation": "One of the ways that Pokémon Trainers\nmake their Pokémon strong is to use TMs!\\c\nI know it’s a bit sudden, but do tell me:\nDo you have the TM for [VAR 0107(0000)]?"
+  },
+  {
+    "index": 1,
+    "key": "XY_Story_0020_0001",
+    "original": "こんかいも　いきなり　だけど\nあなた　「[VAR 0107(0000)]」　という\\r\nわざマシンを　もっているかしら！？",
+    "translation": "I know! It’s so sudden again! But tell me:\nDo you have the TM for [VAR 0107(0000)]?"
+  },
+  {
+    "index": 2,
+    "key": "XY_Story_0020_0002",
+    "original": "それは　たしかに\nわざマシン[VAR 0107(0000)]！\\c\nそれを　つかって　ポケモンを\nさらに　つよく　しているのかしら！",
+    "translation": "It’s certainly the TM for\n[VAR 0107(0000)]!\\c\nAre you making your Pokémon\neven stronger by using it?"
+  },
+  {
+    "index": 3,
+    "key": "XY_Story_0020_0003",
+    "original": "ええ？　わざマシン[VAR 0107(0000)]\nどこにも　みあたらないわよ",
+    "translation": "What? I can’t find the TM for\n[VAR 0107(0000)] anywhere."
+  },
+  {
+    "index": 4,
+    "key": "XY_Story_0020_0004",
+    "original": "あなたの　せいかくって\nひかえめ　なのかしら？",
+    "translation": "Are you a reserved person?"
+  },
+  {
+    "index": 5,
+    "key": "XY_Story_0020_0005",
+    "original": "わざマシンを　うまく　つかうことで\nにがてな　ポケモンにも　かてる！\\c\nわざマシンは　つかいほうだい！\nイマイチなら　まちの　オヤジに\\r\nわすれさせて　もらえば　いいもんね！",
+    "translation": "By utilizing TMs well, your Pokémon can\nbeat its opponent even if your\\r\nPokémon is weak against it!\\c\nYou can use TMs as many times as\nyou want!\\c\nIf you don’t like a move, you can ask a man\nin town to help a Pokémon forget it!"
+  },
+  {
+    "index": 6,
+    "key": "XY_Story_0020_0006",
+    "original": "おれは　さむくても　たんぱん！\nけっして　からげんき　じゃない！\\r\nからげんき　なのは　コレだ！",
+    "translation": "Even when it’s cold, I wear shorts!\nBut that’s not a facade!\\r\nThis is Facade!"
+  },
+  {
+    "index": 7,
+    "key": "XY_Story_0020_0007",
+    "original": "からげんきの　わざは\nどく　もうどく　まひ　やけど　だと\\r\nいりょくが　ばいに　なるんだぜ！",
+    "translation": "The move Facade doubles its power\nif the user is poisoned, badly poisoned,\\r\nparalyzed, or burned!"
+  }
+]

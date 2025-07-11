@@ -1,0 +1,219 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Story_0126_0000",
+    "original": "きのみの　とつぜんへんいを\nはっけんしたら　おしえてくださいね",
+    "translation": "If you find a sudden mutation of\na Berry, please let me know."
+  },
+  {
+    "index": 1,
+    "key": "XY_Story_0126_0001",
+    "original": "あら！　きのみの　とつぜんへんいを\nはっけん　したのですね！\\r\nおしえてもらっても　いいですか？",
+    "translation": "Oh my! You found a sudden mutation of a Berry!\nWould you please tell me about it?"
+  },
+  {
+    "index": 2,
+    "key": "XY_Story_0126_0002",
+    "original": "[VAR 0109(0000)]と\n[VAR 0109(0001)]で\\r\n[VAR 0109(0002)]……",
+    "translation": "[VAR 1303(0000)][VAR 0109(0000)] and\n[VAR 1302(0001)][VAR 0109(0001)] creates\\r\n[VAR 1302(0002)][VAR 0109(0002)]..."
+  },
+  {
+    "index": 3,
+    "key": "XY_Story_0126_0003",
+    "original": "……はい！　きろくしましたわ！\nごきょうりょく　ありがとうございます",
+    "translation": "...All right! I recorded it!\nThank you very much for your cooperation."
+  },
+  {
+    "index": 4,
+    "key": "XY_Story_0126_0004",
+    "original": "あら　[VAR 0100(0000)]さん！\nどの　きろくを　ごらんになります？",
+    "translation": "Oh, M[VAR 1100(00FF,0302)]r.iss [VAR 0100(0000)]!\nWhich records would you like to see?"
+  },
+  {
+    "index": 5,
+    "key": "XY_Story_0126_0005",
+    "original": "どの　きろくを\nごらんに　なります？",
+    "translation": "Which records would you like to see?"
+  },
+  {
+    "index": 6,
+    "key": "XY_Story_0126_0006",
+    "original": "[VAR 0109(0002)]",
+    "translation": "[VAR 0109(0002)]",
+    "trash": true
+  },
+  {
+    "index": 7,
+    "key": "XY_Story_0126_0007",
+    "original": "やめる",
+    "translation": "Quit"
+  },
+  {
+    "index": 8,
+    "key": "XY_Story_0126_0008",
+    "original": "[VAR 0109(0002)]ですね！\\c\nこの　きのみは\n[VAR 0109(0000)]と\\r\n[VAR 0109(0001)]を\\r\nかけあわせたと　きろくしましたわ！",
+    "translation": "You want to know about [VAR 1001][VAR 0109(0002)]!\nMy record shows...\\c\nThese Berries were produced by crossing\n[VAR 1302(0000)][VAR 0109(0000)] and\\r\n[VAR 1302(0001)][VAR 0109(0001)]."
+  },
+  {
+    "index": 9,
+    "key": "XY_Story_0126_0009",
+    "original": "あら！　いまの　ほうこくで\nとつぜんへんいの　くみあわせを\\r\nすべて　きろく　できましたわ！！\\c\n[VAR 0100(0000)]さん！　すばらしい！\nほんとうに　すばらしいですわ！！",
+    "translation": "Oh my! This report completes the record of\nall the combinations of sudden mutations!\\c\nM[VAR 1100(00FF,0302)]r.iss [VAR 0100(0000)]! Marvelous!\nSimply marvelous!"
+  },
+  {
+    "index": 10,
+    "key": "XY_Story_0126_0010",
+    "original": "しれば　しるほど\nきのみは　おくぶかい　ですね\\c\nきろくが　みたくなったら\nまた　いらしてくださいね！",
+    "translation": "The more you know, the more you realize\nhow profound Berries are.\\c\nWhen you want to see the record,\nplease come back again!"
+  },
+  {
+    "index": 11,
+    "key": "XY_Story_0126_0011",
+    "original": "おや　いらっしゃい！\nせわに　ついて　しつもんかの？",
+    "translation": "Oh, welcome, [VAR 1100(00FF,0A03)]sonyoung lady.\\c\nDo you have questions about\nhow to take care of Berries?"
+  },
+  {
+    "index": 12,
+    "key": "XY_Story_0126_0012",
+    "original": "うむ！　なんでも　おしえてやろう！\nなにに　ついて　ききたいんじゃ？",
+    "translation": "All right! I’ll teach you anything!\nWhat do you want to know?"
+  },
+  {
+    "index": 13,
+    "key": "XY_Story_0126_0013",
+    "original": "きのみを　うめた　つちを　しらべて\nみずを　やる！　それだけじゃ！\\c\nもっとも　うめた　きのみや\nつかう　こやしに　よって\\r\nつちの　かわく　はやさは　かわるぞ",
+    "translation": "Check the soil where you planted Berries, and\nthen water the Berries. That’s all you have to do!\\c\nAlthough the soil will dry out quickly or slowly\ndepending on the Berry or Mulch you’re using."
+  },
+  {
+    "index": 14,
+    "key": "XY_Story_0126_0014",
+    "original": "きのみを　うめた\nつちに　ざっそうが　はえたら\\r\nつちを　しらべて　ぬく！\\r\nこれが　くさむしり　じゃ！",
+    "translation": "Sometimes weeds grow in the\nsoil where you planted Berries.\\c\nWhen that happens, check the soil\nand yank out the weed!"
+  },
+  {
+    "index": 15,
+    "key": "XY_Story_0126_0015",
+    "original": "おなかを　すかせた　むしポケモンが\nきのみを　ねらってくるんじゃ……\\c\nきのみを　ぜんぶ　あげたくなければ\nきを　しらべて　たたかうと　ええぞ！",
+    "translation": "Sometimes hungry Bug Pokémon\nare drawn to Berry trees...\\c\nIf you don’t want to give them all Berries,\ncheck the trees and battle against them!"
+  },
+  {
+    "index": 16,
+    "key": "XY_Story_0126_0016",
+    "original": "きのみが　なったあとの　きは\nほうっておくと　かれてしまうんじゃよ",
+    "translation": "After the Berries on Berry trees ripen, if you don’t\ndo anything, they will wither and dry out."
+  },
+  {
+    "index": 17,
+    "key": "XY_Story_0126_0017",
+    "original": "きのみは　せわをすれば　するほど\nたくさん　とれるからのう！\\c\n0から　1を　うみだす……\nはたけしごとの　すごさ　かのう",
+    "translation": "The more you take care of them,\nthe more Berries you can get!\\c\nOne Berry can produce more Berries.\nThat’s the best part of fieldwork."
+  },
+  {
+    "index": 18,
+    "key": "XY_Story_0126_0018",
+    "original": "みずをやるには？",
+    "translation": "How to water"
+  },
+  {
+    "index": 19,
+    "key": "XY_Story_0126_0019",
+    "original": "くさむしりって？",
+    "translation": "Pulling weeds"
+  },
+  {
+    "index": 20,
+    "key": "XY_Story_0126_0020",
+    "original": "むしポケモンたいじ",
+    "translation": "Controlling Bug Pokémon"
+  },
+  {
+    "index": 21,
+    "key": "XY_Story_0126_0021",
+    "original": "きがかれるとき　って？",
+    "translation": "When trees wither"
+  },
+  {
+    "index": 22,
+    "key": "XY_Story_0126_0022",
+    "original": "きくのをやめる",
+    "translation": "Quit listening"
+  },
+  {
+    "index": 23,
+    "key": "XY_Story_0126_0023",
+    "original": "こやし　ってなに？",
+    "translation": "What is Mulch?"
+  },
+  {
+    "index": 24,
+    "key": "XY_Story_0126_0024",
+    "original": "こやしを　つくるには？",
+    "translation": "How to make Mulch"
+  },
+  {
+    "index": 25,
+    "key": "XY_Story_0126_0025",
+    "original": "どんな　こうかが　あるの？",
+    "translation": "Effects of Mulch"
+  },
+  {
+    "index": 26,
+    "key": "XY_Story_0126_0026",
+    "original": "あっ　[VAR 0100(0000)]さんだー！\nねえねえ　コンポスタって　しってる？\\c\nはたけにある　きかい　なんだけど\nきのみを　いれるとねー　すごいんだよ",
+    "translation": "Oh, [VAR 0100(0000)]!\nDo you know about using a composter?\\c\nIt’s a device in the field.\nPut Berries in it, and... It’s really amazing!"
+  },
+  {
+    "index": 27,
+    "key": "XY_Story_0126_0027",
+    "original": "コンポスタ　　すごいでしょー！\\c\nねえねえ！　こやしのこと\nわたしが　おしえてあげる\\r\nなにか　しりたいこと　あるー？",
+    "translation": "The composter is pretty amazing, right?\\c\nOh, I can tell you about Mulch.\nIs there anything you want to know?"
+  },
+  {
+    "index": 28,
+    "key": "XY_Story_0126_0028",
+    "original": "あっ　[VAR 0100(0000)]さんだー！\nこやしに　ついて　ききたいのー？",
+    "translation": "Oh, [VAR 0100(0000)]!\nDo you want to learn about Mulch?"
+  },
+  {
+    "index": 29,
+    "key": "XY_Story_0126_0029",
+    "original": "なにに　ついて　ききたいのー？",
+    "translation": "What do you want to know?"
+  },
+  {
+    "index": 30,
+    "key": "XY_Story_0126_0030",
+    "original": "えへへー　わかんないことあったら\nいつでも　ききに　きてね！",
+    "translation": "Tee hee hee. If you have any questions,\nplease come visit anytime!"
+  },
+  {
+    "index": 31,
+    "key": "XY_Story_0126_0031",
+    "original": "こやしはね　きのみを　うめるまえの\nつちに　まいてあげると　いいんだよー",
+    "translation": "Spread Mulch over the soil before planting Berries!\nIt helps Berries to grow!"
+  },
+  {
+    "index": 32,
+    "key": "XY_Story_0126_0032",
+    "original": "こやしは　コンポスタって　きかいに\nきのみを　3ついれると　つくれるよ！\\c\nどんな　こやしに　なるかは\nきのみの　いろで　かわるんだよー",
+    "translation": "You can create Mulch by putting three Berries\nin a device called a composter!\\c\nWhat kind of Mulch you can get depends\non the color of Berries!"
+  },
+  {
+    "index": 33,
+    "key": "XY_Story_0126_0033",
+    "original": "こやしの　こうかはね　ぜんぶで\n3しゅるい　あるんだよー！\\c\nどんな　こうかは……　えーっと\nじぶんで　たしかめてみてねー！",
+    "translation": "There are three effects of Mulch!\nWhat kind of effects?\\c\nEr... You’ll have to find out for yourself!"
+  },
+  {
+    "index": 34,
+    "key": "XY_Story_0126_0034",
+    "original": "ほかに　ききたいこと　あるー？",
+    "translation": "Is there anything else you want to know?"
+  },
+  {
+    "index": 35,
+    "key": "XY_Story_0126_0035",
+    "original": "なにに　ついて　ききたいんじゃ？",
+    "translation": "What do you want to know?"
+  }
+]

@@ -1,0 +1,986 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Story_0062_0000",
+    "original": "あんしんの　あじ　ふんいき　ねだん\nようこそ　レストラン・ド・フツーへ",
+    "translation": "Welcome to Restaurant Le Nah.\nOur flavors will never overwhelm your palate."
+  },
+  {
+    "index": 1,
+    "key": "XY_Story_0062_0001",
+    "original": "ンッフウ！　[VAR 0100(0000)]さま！\nずっと　おまちしておりましたよ",
+    "translation": "Hmm. If it isn’t [VAR 0100(0000)].\nWe’ve been waiting for your visit."
+  },
+  {
+    "index": 2,
+    "key": "XY_Story_0062_0002",
+    "original": "しょくじを　する",
+    "translation": "I’d like to dine"
+  },
+  {
+    "index": 3,
+    "key": "XY_Story_0062_0003",
+    "original": "せつめいを　うける",
+    "translation": "Tell me more"
+  },
+  {
+    "index": 4,
+    "key": "XY_Story_0062_0004",
+    "original": "またにする",
+    "translation": "Another time"
+  },
+  {
+    "index": 5,
+    "key": "XY_Story_0062_0005",
+    "original": "とうてん　おススメの　コースは\nつぎのように　なっております",
+    "translation": "Please review our recommendations for today."
+  },
+  {
+    "index": 6,
+    "key": "XY_Story_0062_0006",
+    "original": "ンッフウ！　じまんの　コースは\nつぎのように　なっております",
+    "translation": "Hmm. This is the best we have to offer today..."
+  },
+  {
+    "index": 7,
+    "key": "XY_Story_0062_0007",
+    "original": "ダブルバトルコース",
+    "translation": "Double Battle meal"
+  },
+  {
+    "index": 8,
+    "key": "XY_Story_0062_0008",
+    "original": "★ダブルバトルコース",
+    "translation": "★ Double Battle meal"
+  },
+  {
+    "index": 9,
+    "key": "XY_Story_0062_0009",
+    "original": "もどる",
+    "translation": "Back"
+  },
+  {
+    "index": 10,
+    "key": "XY_Story_0062_0010",
+    "original": "こちらの　レストラン\nおススメは　ダブルバトルの\\r\n3れんせんコースで　ございます\\c\nもちろん　すべての　りょうりには\nたべごろが　ございますので　それまで\\r\nポケモンしょうぶを　してくださいませ\\c\nで　こちらが　おねがいする\nターンにて　しょうり　してくださると\\r\nおどろきの　おいしさと　なるのです！\\c\nちなみに　ターンとは\nトレーナーが　1つ　めいれいを\\r\nだすことで　ございます",
+    "translation": "The Double Battle meal at our restaurant is a\nthree-course series: three Double Battles in a row.\\c\nOur food is only served when it’s perfectly ready,\nso we hope you’ll enjoy battling as you wait.\\c\nIf you win each battle within the number of turns\nwe specify, I’m sure you’ll find your meal superb.\\c\nAnd in case you weren’t sure, a turn is defined as\nany time that a Trainer gives an order."
+  },
+  {
+    "index": 11,
+    "key": "XY_Story_0062_0011",
+    "original": "わたしどもは　いつでも\nおきゃくさまを　おまちしております",
+    "translation": "We’re always waiting for your next visit."
+  },
+  {
+    "index": 12,
+    "key": "XY_Story_0062_0012",
+    "original": "ンッフウ！　わたしどもは　いつでも\n[VAR 0100(0000)]さまを　おまちしております",
+    "translation": "Oh... Well, we’ll be looking forward to your next\nvisit, [VAR 0100(0000)]..."
+  },
+  {
+    "index": 13,
+    "key": "XY_Story_0062_0013",
+    "original": "こちら　おススメの　コース\n[VAR 0205(0001,0000)]円で　ございます",
+    "translation": "That meal comes to $[VAR 0205(0001,002C)].\nWill you be joining us, then?"
+  },
+  {
+    "index": 14,
+    "key": "XY_Story_0062_0014",
+    "original": "ンッフウ！　[VAR 0100(0000)]さま\\c\nこちら　じまんの　コース\n[VAR 0205(0001,0000)]円で　ございます",
+    "translation": "Thank you kindly, [VAR 0100(0000)].\\c\nThat meal comes to $[VAR 0205(0001,002C)].\nWill you be joining us, then?"
+  },
+  {
+    "index": 15,
+    "key": "XY_Story_0062_0015",
+    "original": "かしこまりました\nこちらへ　どうぞ",
+    "translation": "I’m delighted to hear it.\nPlease follow me this way."
+  },
+  {
+    "index": 16,
+    "key": "XY_Story_0062_0016",
+    "original": "[VAR 0100(0000)]さまが　あるかれる　ばしょ\nいつも　そうじ　しておるのですよ",
+    "translation": "We’re always cleaning this path, just in case you\nshould come to walk on it, [VAR 0100(0000)]."
+  },
+  {
+    "index": 17,
+    "key": "XY_Story_0062_0017",
+    "original": "おきゃくさま……\\c\nマネーを　おもちでない\nその　ユーモアセンス　すきですが\\r\nこちらも　ビジネスで　ございますので",
+    "translation": "Ah, yes, but, [VAR 1100(00FF,0403)]sirmiss...\nYou do not have that kind of money.\\c\nWhile I appreciate your sense of humor,\nwe are running a serious business here..."
+  },
+  {
+    "index": 18,
+    "key": "XY_Story_0062_0018",
+    "original": "ンッフウ！　なんとなんと\n[VAR 0100(0000)]さま……\\c\nマネーを　おもちでない\nその　ユーモアセンス　すきですが\\r\nこちらも　ビジネスで　ございますので",
+    "translation": "Um, [VAR 0100(0000)]...\nYou do not have that kind of money.\\c\nWhile I appreciate your sense of humor,\nwe are running a serious business here..."
+  },
+  {
+    "index": 19,
+    "key": "XY_Story_0062_0019",
+    "original": "おきゃくさま……\\c\nこちらの　コースを　めしあがるのは\nおとも　なされる　ポケモンさまが\\r\n[VAR 0200(0001)]ひきいじょう　いらっしゃらないと",
+    "translation": "I hate to correct a customer, but...\\c\nTo enjoy this meal fully, you really need at least\n[VAR 0200(0001)] Pokémon with you..."
+  },
+  {
+    "index": 20,
+    "key": "XY_Story_0062_0020",
+    "original": "ンッフウ！　なんとなんと\n[VAR 0100(0000)]さま……\\c\nこちらの　コースを　めしあがるのは\nおとも　なされる　ポケモンさまが\\r\n[VAR 0200(0001)]ひきいじょう　いらっしゃらないと",
+    "translation": "I hate to correct such an illustrious customer as\nyourself, [VAR 0100(0000)], but...\\c\nTo enjoy this meal fully, you really need at least\n[VAR 0200(0001)] Pokémon with you..."
+  },
+  {
+    "index": 21,
+    "key": "XY_Story_0062_0021",
+    "original": "こちら　アントレ……\nいわゆる　ぜんさいの　たったいま\\r\nとれたてサラダ　でございます\\c\nおススメの　たべごろは\n[VAR 0201(0001)]ターンと　なっております",
+    "translation": "Your entrée today, [VAR 1100(00FF,0403)]sirmiss...\\c\nEnjoy a handpicked salad, fresh from the garden.\\c\nWe recommend that you begin eating it in [VAR 0201(0001)] turn[VAR 1101(0001,0100)]s."
+  },
+  {
+    "index": 22,
+    "key": "XY_Story_0062_0022",
+    "original": "おきゃくさまの　ターンは　[VAR 0201(0002)]\nたおれた　ポケモンさまは　[VAR 0200(0003)]\\c\nそれでは　おめしあがりくださいませ",
+    "translation": "Hmm. You took [VAR 0201(0002)] turn[VAR 1101(0002,0100)]s and had [VAR 0200(0003)] Pokémon faint.\\c\nI hope you enjoy the dish."
+  },
+  {
+    "index": 23,
+    "key": "XY_Story_0062_0023",
+    "original": "つぎは　スープで　ございます\\c\nそざいの　よさを　いかすため\nほとんど　あじつけは　しておりません\\c\nおススメの　たべごろは\n[VAR 0201(0001)]ターンと　なっております",
+    "translation": "Your soup, [VAR 1100(00FF,0403)]sirmiss...\\c\nCondiments were added with great restraint so\nthat you could truly savor its natural flavor.\\c\nWe recommend that you begin eating it in [VAR 0201(0001)] turn[VAR 1101(0001,0100)]s."
+  },
+  {
+    "index": 24,
+    "key": "XY_Story_0062_0024",
+    "original": "おきゃくさまの　ターンは　[VAR 0201(0002)]\nたおれた　ポケモンさまは　[VAR 0200(0003)]\\c\nそれでは　おめしあがりくださいませ",
+    "translation": "Hmm. You took [VAR 0201(0002)] turn[VAR 1101(0002,0100)]s and had [VAR 0200(0003)] Pokémon faint.\\c\nI hope you enjoy the dish."
+  },
+  {
+    "index": 25,
+    "key": "XY_Story_0062_0025",
+    "original": "いよいよ　メインとなる　ポワソン……\nつまり　さかなりょうりで　ございます\\c\nたったいま　つりあげて\nささっと　ムニエルに　しあげました\\c\nあじがなじむ　おススメの　たべごろは\n[VAR 0201(0001)]ターンと　なっております",
+    "translation": "Your main course, [VAR 1100(00FF,0403)]sirmiss...\\c\nThe fish was caught just this morning and has\nbeen delicately breaded and panfried.\\c\nWe recommend that you begin eating it in [VAR 0201(0001)] turn[VAR 1101(0001,0100)]s."
+  },
+  {
+    "index": 26,
+    "key": "XY_Story_0062_0026",
+    "original": "おきゃくさまの　ターンは　[VAR 0201(0002)]\nたおれた　ポケモンさまは　[VAR 0200(0003)]\\c\nそれでは　おめしあがりくださいませ",
+    "translation": "Hmm. You took [VAR 0201(0002)] turn[VAR 1101(0002,0100)]s and had [VAR 0200(0003)] Pokémon faint.\\c\nI hope you enjoy the dish."
+  },
+  {
+    "index": 27,
+    "key": "XY_Story_0062_0027",
+    "original": "いかがでしたでしょうか\\c\nこちら　デザートと\nさりげない　でんぴょうに　なります",
+    "translation": "How did you enjoy the meal, [VAR 1100(00FF,0403)]sirmiss?\\c\nHere is your dessert and, of course, your receipt."
+  },
+  {
+    "index": 28,
+    "key": "XY_Story_0062_0028",
+    "original": "ンッフウ！　[VAR 0100(0000)]さま\nいかがでしたでしょうか\\c\nこちら　デザートと\nさりげない　でんぴょうに　なります",
+    "translation": "Well, well, [VAR 0100(0000)]...\nHow did you enjoy the meal?\\c\nHere is your dessert and, of course, your receipt."
+  },
+  {
+    "index": 29,
+    "key": "XY_Story_0062_0029",
+    "original": "レストラン・ド・フツー\nダブルバトルコース　でんぴょう",
+    "translation": "Restaurant Le Nah Receipt:\nOne Double Battle meal"
+  },
+  {
+    "index": 30,
+    "key": "XY_Story_0062_0030",
+    "original": "こちら　[VAR 0109(0006)]\n[VAR 0201(0007)]コ　でございます",
+    "translation": "And to thank you for your visit, here\n[VAR 1101(0007,0302)]isare [VAR 0201(0007)] [VAR 0109(0006)] for you."
+  },
+  {
+    "index": 31,
+    "key": "XY_Story_0062_0031",
+    "original": "それでは\nまたの　おこしを……",
+    "translation": "We hope you will visit us again..."
+  },
+  {
+    "index": 32,
+    "key": "XY_Story_0062_0032",
+    "original": "なんとなんと！\\c\nなんとなんとなんと！\\c\nなんということでしょう！\\c\n[VAR 0100(0000)]さまは　わたしどもの\nおみせには　もったいない……\\r\nさいこうの　おきゃくさま　です！",
+    "translation": "Hmm...\nHmm?!\\c\nThis is...quite overwhelming!\\c\nI’m sure our humble staff has done nothing\nto deserve such an honor, [VAR 1100(00FF,0908)]good sirkind lady...\\c\nBut you have been the perfect customer,\n[VAR 0100(0000)]! You are the best!"
+  },
+  {
+    "index": 33,
+    "key": "XY_Story_0062_0033",
+    "original": "ようこそ　いらっしゃいました\nリストランテ　ニ・リュー　へ\\c\nふたつぼしクラスの　あじと　サービスの\nとうレストラン　ごりようされますか？",
+    "translation": "Welcome and thanks for coming!\nThis is Restaurant Le Yeah, yeah?\\c\nOur food and our service is worth\ntwo stars--want to try it yourself?"
+  },
+  {
+    "index": 34,
+    "key": "XY_Story_0062_0034",
+    "original": "これはこれは　[VAR 0100(0000)]さま！\nスタッフいちどう　おまちして　おりました\\c\nさっそく　いつもの　おせき　まで\nごあんない　いたしましょうか？",
+    "translation": "Well, if it isn’t good old [VAR 0100(0000)]!\nEveryone here’s been waiting for you!\\c\nHow about it? Shall I show you to your regular\nseat? Same as always, yeah?"
+  },
+  {
+    "index": 35,
+    "key": "XY_Story_0062_0035",
+    "original": "しょくじを　する",
+    "translation": "Yeah, I’ll dine"
+  },
+  {
+    "index": 36,
+    "key": "XY_Story_0062_0036",
+    "original": "せつめいを　うける",
+    "translation": "Tell me more"
+  },
+  {
+    "index": 37,
+    "key": "XY_Story_0062_0037",
+    "original": "またにする",
+    "translation": "Another time"
+  },
+  {
+    "index": 38,
+    "key": "XY_Story_0062_0038",
+    "original": "かしこまりました\nでは　コースは　いかがいたしましょう？",
+    "translation": "Yeah! That’s what we like to hear.\nWhat kind of meal are you wanting?"
+  },
+  {
+    "index": 39,
+    "key": "XY_Story_0062_0039",
+    "original": "かしこまりました\\c\nいつも　[VAR 0100(0000)]さまに\nごひいき　いただき　まことに\\r\nこうえいで　ございます\\c\nそれでは　[VAR 0100(0000)]さま\nコースは　いかが　いたしましょう？",
+    "translation": "Yeah! That’s what we like to hear!\\c\nIt’s always a real joy to have you here with us,\n[VAR 0100(0000)]. A joy!\\c\nSo, tell me: What kind of meal were you wanting\ntoday, [VAR 0100(0000)]?"
+  },
+  {
+    "index": 40,
+    "key": "XY_Story_0062_0040",
+    "original": "トリプルバトルコース",
+    "translation": "Triple Battle meal"
+  },
+  {
+    "index": 41,
+    "key": "XY_Story_0062_0041",
+    "original": "★トリプルバトルコース",
+    "translation": "★ Triple Battle meal"
+  },
+  {
+    "index": 42,
+    "key": "XY_Story_0062_0042",
+    "original": "ローテーションバトルコース",
+    "translation": "Rotation Battle meal"
+  },
+  {
+    "index": 43,
+    "key": "XY_Story_0062_0043",
+    "original": "★ローテーションバトルコース",
+    "translation": "★ Rotation Battle meal"
+  },
+  {
+    "index": 44,
+    "key": "XY_Story_0062_0044",
+    "original": "もどる",
+    "translation": "Back"
+  },
+  {
+    "index": 45,
+    "key": "XY_Story_0062_0045",
+    "original": "とうレストランの　おススメは\nトリプルバトル　での\\r\n4れんせんコースで　ございます\\c\nなお　すべての　メニューには\nたべごろが　ございますので　それまで\\r\nポケモンしょうぶを　おたのしみください\\c\nおりょうりは　こちらが　おすすめする\nターンにて　しょうり　してくださると\\r\nさいこうの　テイストと　なりますので\\c\nなお　ターン　というのは\nトレーナーが　1つ　めいれいを\\r\nだすことで　ございます",
+    "translation": "The Triple Battle meal at our restaurant is a\nfour-course series: four Triple Battles in a row.\\c\nOur dishes need a proper amount of time to cool\nbefore they can be enjoyed, so we suggest battling\\r\nas a pleasant pastime while you wait.\\c\nTo ensure flavor perfection, you must win each\nbattle in the exact number of turns we request.\\c\nIn case you were wondering, a turn is defined\nas any time that a Trainer gives an order."
+  },
+  {
+    "index": 46,
+    "key": "XY_Story_0062_0046",
+    "original": "それでは　またの　おこしを\nおまちして　おります",
+    "translation": "We’re always waiting for you to come visit us again."
+  },
+  {
+    "index": 47,
+    "key": "XY_Story_0062_0047",
+    "original": "おかえりとは　さみしゅうございます\\c\n[VAR 0100(0000)]さまの　またの\nおこしを　スタッフいちどう　こころより\\r\nおまち　もうしあげております",
+    "translation": "Well, we’re always sad any time we have to see\nyou go, [VAR 0100(0000)].\\c\nBut all of us here on the staff will be waiting\neagerly for your next visit!"
+  },
+  {
+    "index": 48,
+    "key": "XY_Story_0062_0048",
+    "original": "かしこまりました\nこちらのコースで　ございますね\\c\n[VAR 0205(0001,0000)]円　いただきますが\nよろしい　でしょうか？",
+    "translation": "I see, I see. Yeah.\nSo that’s the one?\\c\nIt’ll be $[VAR 0205(0001,002C)]...\nThat work for you?"
+  },
+  {
+    "index": 49,
+    "key": "XY_Story_0062_0049",
+    "original": "さすが　おめが　たかい……\\c\nほかならぬ　[VAR 0100(0000)]さま……\n[VAR 0205(0001,0000)]円　で\\r\nごあんない　させていただきますが\\r\nよろしい　でしょうか？",
+    "translation": "I see, I see. Yeah.\nSo that’s the one?\\c\nNo surprise there.\nYou’ve got taste!\\c\nIt’ll be $[VAR 0205(0001,002C)]...\nThat work for you?"
+  },
+  {
+    "index": 50,
+    "key": "XY_Story_0062_0050",
+    "original": "かしこまりました\\c\nでは　おせき　まで\nごあんない　させていただきます",
+    "translation": "OK! We’ll have that up for you in no time.\\c\nJust let me show you to your seat, yeah?"
+  },
+  {
+    "index": 51,
+    "key": "XY_Story_0062_0051",
+    "original": "[VAR 0100(0000)]さまの　ため\nほんじつも　シェフが　うでを\\r\nふるって　おりますので\\c\nどうぞ　ごゆっくり　おしょくじを\nおたのしみ　くださいませ",
+    "translation": "Our Chef will give today’s meal his all in honor\nof your visit, [VAR 0100(0000)].\\c\nWe hope you’ll take your time and enjoy your\nmeal to the fullest, yeah?"
+  },
+  {
+    "index": 52,
+    "key": "XY_Story_0062_0052",
+    "original": "たいへん　もうしあげにくいのですが\nおてもちが　たりないようです",
+    "translation": "Oh, this is really hard to say, but you don’t seem\nto have the cash, yeah?"
+  },
+  {
+    "index": 53,
+    "key": "XY_Story_0062_0053",
+    "original": "ハ……　ハハハ！\\c\nこれは　これは　[VAR 0100(0000)]さま！\nさすが　ごじょうだんも　いちりゅうの\\r\nウィットに　とんで　いらっしゃいます\\c\nおてもちの　ほうを　いちまいちど\nごかくにん　くださいますよう\\r\nおねがい　もうしあげます",
+    "translation": "Bwahahahahaha!\\c\nJust what I’d expect of you, [VAR 0100(0000)]!\nYour jokes are always sublime!\\r\nI’m utterly blown away by your wit, [VAR 1100(00FF,0403)]sirmiss!\\c\nBut do humor me... Go ahead and check your\nfunds again, won’t you?"
+  },
+  {
+    "index": 54,
+    "key": "XY_Story_0062_0054",
+    "original": "まことに　もうしわけございません……\\c\nとうレストランでは　おきゃくさまに\nポケモン　[VAR 0200(0001)]ひき　いじょうの\\r\nおもちを　おねがいして　おります",
+    "translation": "Ohhh, yeah, I’m sorry, but...\\c\nAt this restaurant, we require customers to have\n[VAR 0200(0001)] Pokémon if they want to be served..."
+  },
+  {
+    "index": 55,
+    "key": "XY_Story_0062_0055",
+    "original": "ハ……　ハハハ！\\c\nこれは　これは　[VAR 0100(0000)]さま！\nわたくしを　おからかいに　なるなんて！\\r\nいたずらは　ごかんべん　くださいませ！\\c\nとうレストランの　ごりようには\nポケモンを　[VAR 0200(0001)]ひき　いじょう\\r\nおもちいただく　ひつようが　あることは\\r\nよく　ごぞんじで　ございましょう？",
+    "translation": "Bwahahahaha!\\c\nOh, [VAR 0100(0000)]! You always get me!\nSuch a tease! Have mercy on me!\\c\nYou know very well that our diners need at least\n[VAR 0200(0001)] Pokémon with them!"
+  },
+  {
+    "index": 56,
+    "key": "XY_Story_0062_0056",
+    "original": "こちら　しつれい　いたします\nまずは　アントレで　ございます\\c\n～とびちって　はねる　モモンのパテ\nおとめを　よそおう　マダムふう～\\c\nこちらの　たべごろで　ございますが\n[VAR 0201(0001)]ターンが\\r\nよろしいかと　ぞんじます\\c\nでは　おしょくじの　まえに\nおあいて　つとめさせていただきます",
+    "translation": "I apologize for any wait.\nHere is your entrée, [VAR 1100(00FF,0403)]sirmiss.\\c\nThis sprightly Pecha pâté has been likened to\na Madame masquerading as a maiden.\\c\nWe recommend that you begin eating in\nprecisely [VAR 0201(0001)] turn[VAR 1101(0001,0100)]s.\\c\nTo keep you entertained until then, please join\nme in battle."
+  },
+  {
+    "index": 57,
+    "key": "XY_Story_0062_0057",
+    "original": "おきゃくさまの　ターンは[VAR 0201(0002)]\nおしくも　おたおれに　なられた\\r\nポケモンは[VAR 0200(0003)]！\\c\nあざやかな　ポケモン　さばきに\nわたくし　かんどう　いたしました\\c\nそれでは\nごゆっくり　おめしあがりください",
+    "translation": "Well, [VAR 1100(00FF,0403)]sirmiss, you took [VAR 0201(0002)] turn[VAR 1101(0002,0100)]s and [VAR 0200(0003)] of your\nPokémon fainted in battle.\\c\nI was impressed by the refreshing way\nthat you handled your Pokémon!\\c\nPlease enjoy the remainder of the meal\nat your own pace."
+  },
+  {
+    "index": 58,
+    "key": "XY_Story_0062_0058",
+    "original": "しつれい　いたします……\nこちら　スープで　ございます\\c\n～せつなく　なんども　うめく\nイバンのみの　ポタージュ\\r\nミラーコートで　かえされた\\r\n108しゅの　ハーブを　うかべて～\\c\nこちらの　たべごろで　ございますが\n[VAR 0201(0001)]ターンが\\r\nよろしいかと　ぞんじます\\c\nでは　おしょくじの　まえに\nおあいて　つとめさせていただきます",
+    "translation": "Excuse the intrusion, [VAR 1100(00FF,0403)]sirmiss...\nHere is your hot-soup course.\\c\nThis pottage of sorrowful Custap Berry is topped\nwith Mirror Coat and contains 108 different herbs.\\c\nWe recommend that you begin eating it in precisely\n[VAR 0201(0001)] turn[VAR 1101(0001,0100)]s.\\c\nTo keep you entertained until then, please join me\nin a Pokémon battle."
+  },
+  {
+    "index": 59,
+    "key": "XY_Story_0062_0059",
+    "original": "おきゃくさまの　ターンは[VAR 0201(0002)]\nおしくも　おたおれに　なられた\\r\nポケモンは[VAR 0200(0003)]！\\c\nじつに　げいじゅつてきな\nポケモンさばき　でございました\\c\nそれでは\nごゆっくり　おめしあがりください",
+    "translation": "Well, [VAR 1100(00FF,0403)]sirmiss, you took [VAR 0201(0002)] turn[VAR 1101(0002,0100)]s and [VAR 0200(0003)] of your\nPokémon fainted!\\c\nYou handled your Pokémon and the battle\nwith genuine artistry.\\c\nPlease enjoy the remainder of the meal\nat your own pace."
+  },
+  {
+    "index": 60,
+    "key": "XY_Story_0062_0060",
+    "original": "わたくし　とうレストランの\nセカンドオーナーで　ございます\\c\nおたのしみ　いただけて\nおります　でしょうか？\\c\nこちら　とうシェフが　うでに　よりを\nかけた　ヴィアンドゥで　ございます\\c\n～アズールわん　さん\nヤドンの　しっぽの　ブラショーレ\\c\nエクストラバージン　オレン　オイルを\nぬりたくった　オカルトしょうじょ　を\\r\nふあんげに　みつめていた　ゴースの\\r\nウタンのみ　フリッジを　そえわすれて～\\c\nこちらの　たべごろで　ございますが\n[VAR 0201(0001)]ターンが\\r\nさいこうかと　ぞんじます\\c\nでは　しょくぜんの　おあいてを\nつとめさせて　いただきます",
+    "translation": "Excuse the intrusion, [VAR 1100(00FF,0403)]sirmiss, but I am one of\nthe Owners of this fine restaurant.\\c\nHow are you enjoying your meal so far?\nI hope it’s to your liking.\\c\nNext is the viande portion of the meal, with\nour Chef’s compliments.\\c\nA braciole of fresh, Azure Bay Slowpoke Tail.\\c\nIt’s accompanied by Payapa Berry crudités\nglazed in an extra-virgin Oran oil and has been\\r\ndescribed as the gastronomical equivalent of\\r\na Gastly glaring at a Hex Maniac.\\c\nWe recommend that you begin eating it in\nprecisely [VAR 0201(0001)] turn[VAR 1101(0001,0100)]s.\\c\nTo keep you entertained until then, please\njoin me in a Pokémon battle."
+  },
+  {
+    "index": 61,
+    "key": "XY_Story_0062_0061",
+    "original": "おきゃくさまの　ターンは[VAR 0201(0002)]\nおしくも　おたおれに　なられた\\r\nポケモンは[VAR 0200(0003)]……\\c\nすばらしい　おてまえで　ございます……\nのちほど　とうレストランの　オーナーで\\r\nあり　シェフ・ド・キュイジーヌから\\r\nごあいさつ　させて　くださいませ\\c\nそれでは\nごゆっくり　おめしあがりくださいませ",
+    "translation": "Well, [VAR 1100(00FF,0403)]sirmiss, you took [VAR 0201(0002)] turn[VAR 1101(0002,0100)]s and [VAR 0200(0003)] of your\nPokémon fainted...\\c\nIt was a masterful performance. I expect that our\nrestaurant’s Chef and Owner, the “chef de cuisine,”\\r\nwill wish to come out and greet you himself.\\c\nPlease enjoy the remainder of the meal until\nthat time."
+  },
+  {
+    "index": 62,
+    "key": "XY_Story_0062_0062",
+    "original": "しつれい　いたしますね\\c\nボクは　リストランテ　ニ・リュ－\nシェフ・ド・キュイジーヌ　けん\\r\nオーナーで　ございますよ\\c\nほんじつは　ごらいてん\nまことに　ありがとう　ございます\\c\nこちら　ボクが　げんせんした\nフロマージュで　ございます\\c\n～180ねん　じゅくせい\nアルティメット　ハード　チーズ\\c\nかむと　はなが　ヘシまがる\nいしゅうを　はなつ　ブルーチーズ\\c\nめすアーボックの　どくどくを\nつかった　ウォッシュチーズ～\\c\nこちらの　たべごろで　ございますが\n[VAR 0201(0001)]ターンが\\r\nさいこうで　ございますよ\\c\nでは　おめしあがりの　まえに\nおあいて　つとめさせていただきます",
+    "translation": "Excuse the interruption, [VAR 1100(00FF,0908)]good sirfair lady, but I am\nthe “chef de cuisine” and one of the Owners\\r\nhere at Restaurant Le Yeah.\\c\nI wished to step out and thank you in person\nfor dining with us today.\\c\nThe fromage course, hand selected by myself,\nwill conclude your meal.\\c\nThis is the ultimate in hard cheese, aged up to\n180 years. Simply biting into this blue cheese will\\r\ngive off an odor so foul, your nose hairs will burn.\\c\nEnjoy our washed-rind cheese made using\na female Arbok’s Toxic poison!\\c\nWe recommend that you begin eating in\nprecisely [VAR 0201(0001)] turn[VAR 1101(0001,0100)]s.\\c\nPlease join me in an entertaining battle until\nthen, won’t you?"
+  },
+  {
+    "index": 63,
+    "key": "XY_Story_0062_0063",
+    "original": "おきゃくさまの　ターンは[VAR 0201(0002)]\nおしくも　おたおれに　なった\\r\nポケモンは[VAR 0200(0003)]……\\c\nじつに　すばらしい……\nこんごとも　とうレストランを\\r\nごひいきに　してくださいませね\\c\nそれでは\nごゆっくり　おめしあがりを……",
+    "translation": "Well, [VAR 1100(00FF,0403)]sirmiss, you took [VAR 0201(0002)] turn[VAR 1101(0002,0100)]s and [VAR 0200(0003)] of your\nPokémon fainted...\\c\nThat was quite the experience...\nI do hope that you come again.\\c\nFor now, I leave you to enjoy the rest of your\nmeal in peace."
+  },
+  {
+    "index": 64,
+    "key": "XY_Story_0062_0064",
+    "original": "おりょうりの　ほうは　ごまんぞく\nいただけました　でしたでしょうか？\\c\nこちら　デザートで　ございます\\c\n～　ノワキ　＆　チーゴの　ソルベ\nハーブ　マシマシ　ムース　カラメ～\\c\nおきゃくさま　ほんじつは　まことに\nありがとう　ございました\\c\nこちら　でんぴょうで　ございます",
+    "translation": "How was your meal?\nIt really hit the spot, yeah?\\c\nHere is a little dessert to cleanse your palate:\nBerry sorbet made from fresh Spelon Berries\\r\nand Rawst Berries, with tangy herbs\\r\nin a whipped-mousse dressing.\\c\nThank you again for dining with us this evening.\nI will leave your receipt here with you."
+  },
+  {
+    "index": 65,
+    "key": "XY_Story_0062_0065",
+    "original": "ほんじつの　コースは\nいかが　でしたでしょうか？\\c\nこちら　[VAR 0100(0000)]さまだけの\nプレミアム　デザートで　ございます\\c\n～あのアレの　あのぶぶんの　ムース\nあのアレの　あそこの　ピューレぞえ～\\c\nいつも　まことに　ありがとうございます\nでは　[VAR 0100(0000)]さま\\r\nこちら　でんぴょうを　しつれいいたします",
+    "translation": "So what did you think of the courses this evening?\\c\nThis is a special dessert that we only dish out for\nyou, [VAR 0100(0000)].\\c\nMousse from you-know-where, beside a purée of\nyou-know-what.\\c\nWe do always enjoy your visits!\nI’ll just leave your receipt here with you."
+  },
+  {
+    "index": 66,
+    "key": "XY_Story_0062_0066",
+    "original": "リストランテ　ニ・リュー\nトリプルバトルコース　でんぴょう",
+    "translation": "Restaurant Le Yeah Receipt:\nOne Triple Battle meal"
+  },
+  {
+    "index": 67,
+    "key": "XY_Story_0062_0067",
+    "original": "リストランテ　ニ・リュー\nローテーションバトルコース　でんぴょう",
+    "translation": "Restaurant Le Yeah Receipt:\nOne Rotation Battle meal"
+  },
+  {
+    "index": 68,
+    "key": "XY_Story_0062_0068",
+    "original": "こちら　ささやかながら　おみやげの\n[VAR 0109(0006)]　[VAR 0201(0007)]コ　でございます",
+    "translation": "Here [VAR 1101(0007,0302)]isare [VAR 0201(0007)] [VAR 0109(0006)].\nJust a little something to take home, yeah?"
+  },
+  {
+    "index": 69,
+    "key": "XY_Story_0062_0069",
+    "original": "ほんじつは　ごらいてん\nまことに　ありがとうございました\\c\nまたの　おこしを　こころより\nおまち　もうしあげております",
+    "translation": "Thank you again for choosing us for your meal.\\c\nAll of our staff eagerly await your return, [VAR 1100(00FF,0908)]good sirfair lady."
+  },
+  {
+    "index": 70,
+    "key": "XY_Story_0062_0070",
+    "original": "すべての　メニューを　かんぺきな\nタイミングで　おめしあがりとは……\\c\nさすが　したが　こえていらっしゃいます",
+    "translation": "To think you would consume every last course\nwith perfect timing...\\c\nI knew you had a true appreciation for the fine\nart of eating, [VAR 1100(00FF,0403)]sirmiss!"
+  },
+  {
+    "index": 71,
+    "key": "XY_Story_0062_0071",
+    "original": "つねに　さいじょうの　サービスを……\nレストラン・ド・キワミへ　ようこそ",
+    "translation": "We are proud to offer only the best.\nWelcome to Restaurant Le Wow."
+  },
+  {
+    "index": 72,
+    "key": "XY_Story_0062_0072",
+    "original": "[VAR 0100(0000)]さま！　ささ　どうぞ！\nおせきの　ごよういが　できております",
+    "translation": "Oh! If it isn’t our good [VAR 0100(0000)]!\nWe have a seat ready for you, of course!"
+  },
+  {
+    "index": 73,
+    "key": "XY_Story_0062_0073",
+    "original": "しょくじを　する",
+    "translation": "I’d like to dine"
+  },
+  {
+    "index": 74,
+    "key": "XY_Story_0062_0074",
+    "original": "せつめいを　うける",
+    "translation": "Tell me more"
+  },
+  {
+    "index": 75,
+    "key": "XY_Story_0062_0075",
+    "original": "またにする",
+    "translation": "Another time"
+  },
+  {
+    "index": 76,
+    "key": "XY_Story_0062_0076",
+    "original": "どちらのコースで　さいじょうの\nひとときを　たんのう　なさるのか……\\r\nわたくし　きになります",
+    "translation": "Which of our delightful meals would you like to\nexperience perfection with?\\r\nI would absolutely love to hear more."
+  },
+  {
+    "index": 77,
+    "key": "XY_Story_0062_0077",
+    "original": "もはや　せつめいの\nひつようは　ございませんね\\c\n[VAR 0100(0000)]さま\nどうぞ　ほんじつの　ごようめいを……",
+    "translation": "I’m sure you no longer need any explanation\nfrom me, young [VAR 1100(00FF,0403)]sirlady.\\c\nYou need only say the word.\nWhat would you like today, [VAR 0100(0000)]?"
+  },
+  {
+    "index": 78,
+    "key": "XY_Story_0062_0078",
+    "original": "ダブルバトルコース",
+    "translation": "Double Battle meal"
+  },
+  {
+    "index": 79,
+    "key": "XY_Story_0062_0079",
+    "original": "★ダブルバトルコース",
+    "translation": "★ Double Battle meal"
+  },
+  {
+    "index": 80,
+    "key": "XY_Story_0062_0080",
+    "original": "トリプルバトルコース",
+    "translation": "Triple Battle meal"
+  },
+  {
+    "index": 81,
+    "key": "XY_Story_0062_0081",
+    "original": "★トリプルバトルコース",
+    "translation": "★ Triple Battle meal"
+  },
+  {
+    "index": 82,
+    "key": "XY_Story_0062_0082",
+    "original": "ローテーションバトルコース",
+    "translation": "Rotation Battle meal"
+  },
+  {
+    "index": 83,
+    "key": "XY_Story_0062_0083",
+    "original": "★ローテーションバトルコース",
+    "translation": "★ Rotation Battle meal"
+  },
+  {
+    "index": 84,
+    "key": "XY_Story_0062_0084",
+    "original": "もどる",
+    "translation": "Back"
+  },
+  {
+    "index": 85,
+    "key": "XY_Story_0062_0085",
+    "original": "とうてんの　りょうりには\nすべて　たべごろが　ございます\\c\nさいじょうの　たべごろの　ためには\nエージングじかんが　ひつよう……\\c\nそのあいだ　とうてん　スタッフとの\nポケモンしょうぶを　ごたんのうください\\c\nたべごろに　なるまでの　ターンすうは\nりょうりと　ともに　おつたえします\\c\nちなみに　ターン　とは\nトレーナーが　1つ\\r\nめいれいを　だすことに　ございます\\c\nなお　とうてんでは\nすべての　ポケモンしょうぶを\\r\n5れんせんで　おこなっていただきます",
+    "translation": "Our meals should only be tasted when perfectly\nready, so we hope you’ll enjoy battling as you wait.\\c\nCertain dishes need to settle to be enjoyed at their\nabsolute best.\\c\nIn order to help with this, we have staff to battle\nand entertain you.\\c\nIf you win each battle in the exact number of turns\nwe request, I’m sure you’ll find your meal superb.\\c\nAnd in case you weren’t sure, a turn is defined as\nany time that a Trainer gives an order.\\c\nPlease note that all of the many meals at our\nrestaurant consist of five courses and five battles."
+  },
+  {
+    "index": 86,
+    "key": "XY_Story_0062_0086",
+    "original": "またの　おこしを\nこころより　おまちいたして　おります",
+    "translation": "We always look forward to your visits, [VAR 1100(00FF,0403)]sirmiss."
+  },
+  {
+    "index": 87,
+    "key": "XY_Story_0062_0087",
+    "original": "わかります　わかりますとも……\n[VAR 0100(0000)]さまの　おかんがえ……\\c\nこんごとも　どうぞ\nごひいきに　おねがい　いたします",
+    "translation": "Of course we understand, [VAR 0100(0000)]...\nAbsolutely no explanation necessary.\\c\nYou are, of course, welcome to come back any\ntime that you wish to do so."
+  },
+  {
+    "index": 88,
+    "key": "XY_Story_0062_0088",
+    "original": "とうコース　[VAR 0205(0001,0000)]円に　ございます\nおつくりしはじめて　よろしいですか？",
+    "translation": "This meal will total to $[VAR 0205(0001,002C)].\nShall we begin the preparations?"
+  },
+  {
+    "index": 89,
+    "key": "XY_Story_0062_0089",
+    "original": "[VAR 0100(0000)]さまに　おかれましては\nおわかりと　ぞんじますが……\\c\nとうコース　[VAR 0205(0001,0000)]円に　ございます\nおつくりしはじめて　よろしいですか？",
+    "translation": "I am sure you are aware of our pricing, but...\\c\nThat meal will total to $[VAR 0205(0001,002C)].\nShall we begin the preparations?"
+  },
+  {
+    "index": 90,
+    "key": "XY_Story_0062_0090",
+    "original": "しょうち　いたしました\nおせきまで　ごあんない　いたします",
+    "translation": "A wonderful choice, if I may say so.\nAllow me to show you to your seat."
+  },
+  {
+    "index": 91,
+    "key": "XY_Story_0062_0091",
+    "original": "しょうち　いたしました\nささ　どうぞ　こちらへ……\\c\nあしもとに　おきをつけ　くださいませね\n[VAR 0100(0000)]さま",
+    "translation": "A wonderful choice, if I may say so.\nAllow me to show you to your seat.\\c\nPlease do watch your step, [VAR 0100(0000)].\nWe don’t wish anything to happen to you."
+  },
+  {
+    "index": 92,
+    "key": "XY_Story_0062_0092",
+    "original": "わかります　わかりますとも……\\c\nわたくしも　さいふを　あけたら\n100円だけ　……ということが\\r\nまれに　ございます\\c\nおしょくじ　まえに　わかった\nこううんに　かんしゃ♪\\r\n……で　ございますね",
+    "translation": "Oh, I understand perfectly, [VAR 1100(00FF,0403)]sirmiss...\\c\nI must admit that it often happens to me, as well.\nYou open your wallet only to find nothing more\\r\nthan a mere $100 inside.\\c\nLet us just be thankful that we noticed before\nyou had begun your meal, hmm?\\r\nWe won’t say another word about it..."
+  },
+  {
+    "index": 93,
+    "key": "XY_Story_0062_0093",
+    "original": "わかります　わかりますとも……\n[VAR 0100(0000)]さま……\\c\nいつのよも　たいせいする　かたは\nよいごしの　マネーを　もたぬもの\\r\nおわかいのに　ごりっぱで　ございます",
+    "translation": "Oh, I understand perfectly, [VAR 1100(00FF,0403)]sirmiss...\\c\nI’m sure someone as successful as you must be\nable to spend money without keeping track of it.\\c\nHow lucky you are for one so young!"
+  },
+  {
+    "index": 94,
+    "key": "XY_Story_0062_0094",
+    "original": "もうしわけ　ございません……\\c\nごようぼうの　コースを\nおたのしみ　いただくには\\c\n[VAR 0200(0001)]ひき　いじょうの\nポケモンがたと　ごらいてん　いただく\\r\nひつようが　ございまして……",
+    "translation": "[VAR 1100(00FF,0403)]SirMiss, I don’t wish to criticize your choices in\nany way, but...\\c\nIn order to fully enjoy that meal, you do need\nat least [VAR 0200(0001)] Pokémon..."
+  },
+  {
+    "index": 95,
+    "key": "XY_Story_0062_0095",
+    "original": "まことに　もうしわけ　ございません\n[VAR 0100(0000)]さま……\\c\nごようぼうの　コースを\nおたのしみ　いただくには\\c\n[VAR 0200(0001)]ひき　いじょうの\nポケモンがたと　ごらいてん　いただく\\r\nひつようが　ございまして……　はい",
+    "translation": "O-of course. However...\\c\n[VAR 1100(00FF,0403)]SirMiss, I don’t wish to criticize your choices in\nany way, but...\\c\nIn order to fully enjoy that meal, you do need\nat least [VAR 0200(0001)] Pokémon..."
+  },
+  {
+    "index": 96,
+    "key": "XY_Story_0062_0096",
+    "original": "おまたせ　いたしました\nほんじつの　オーナーで　ございます\\c\nさて　こちら　アントレ……\nいうなれば　ぜんさいの\\c\nテリーヌ　～きわみ～\n……に　ございます\\c\nつみたて　64しゅるいの　きのみを\nあらあらしく　すりつぶし\\c\nこうかばつぐんの　はじけるほのおで\nいっきに　やきあげました\\c\nきのみ　ほんらいの　ふうみと\nしょっかんを　ついきゅう　した　こちら\\c\nたべごろまでの　ターンすうは\nきっかり[VAR 0201(0001)]ターンに　ございます\\r\nそれでは　おてあわせを……",
+    "translation": "Thank you for your patience, [VAR 1100(00FF,0403)]sirmiss.\nI am the Owner of Restaurant Le Wow.\\c\nYour entrée today will be the ultimate terrine.\nAnd here you are, [VAR 1100(00FF,0908)]good sirkind lady.\\c\nThis terrine is prepared using a purée of 64\ndifferent types of freshly picked Berries, quickly\\r\nflambéed with a supereffective Flame Burst to\\r\nbring out the full and native deliciousness of the\\r\nBerries with a delicate, silky texture.\\c\nIt takes precisely [VAR 0201(0001)] turn[VAR 1101(0001,0100)]s for it to be in the\nabsolute prime state for eating.\\r\nMight I suggest a battle in the meantime?"
+  },
+  {
+    "index": 97,
+    "key": "XY_Story_0062_0097",
+    "original": "おつかれさまに　ございました\nこんかいの　ポケモンしょうぶ……\\c\nターンすうは　[VAR 0201(0002)]\nたおれたポケモンは　[VAR 0200(0003)]\\c\nおきゃくさまと　おつれの　ポケモンの\nかれいなる　コンビネーション……\\r\nこころが　うちふるえ　もうしました！",
+    "translation": "That was a fantastic effort, [VAR 1100(00FF,0403)]sirmiss.\nLet me take a moment to review...\\c\nIn this Pokémon battle, you used [VAR 0201(0002)] turn[VAR 1101(0002,0100)]s and you\nhad [VAR 0200(0003)] Pokémon faint.\\c\nYou and your Pokémon make a lovely combination.\nMy heart is hammering!"
+  },
+  {
+    "index": 98,
+    "key": "XY_Story_0062_0098",
+    "original": "おまたせ　いたしました\nふたたび　オーナーで　ございます\\c\nさて　こちら　スープ……\nいうなれば　しる　の\\c\nコンソメ　～きわみ～\nに　ございます\\c\n3000ねんものの\nヴィンテージ・きちょうなホネを\\c\nフロストケイブの　ゆきどけみずで\n100にち　にこみ\\c\nまさに　ホネの　ズイまで\nエッセンスを　ちゅうしゅつ　しました\\c\nたべごろまでの　ターンすうは\nきっかり[VAR 0201(0001)]ターン\\r\nそれでは　おてあわせを……",
+    "translation": "Thank you for your patience, [VAR 1100(00FF,0403)]sirmiss.\nI’m sorry to interrupt you once again.\\c\nFor you, I have the soup of the day,\na sumptuous consommé.\\c\nWe begin with a vintage 3,000-year-old\nRare Bone, boiled for 100 days in pristine\\r\nsnow melted from Kalos’s fine Frost Cavern.\\c\nThis allows us to extract every last essence of\nflavor from its core.\\c\nIt takes precisely [VAR 0201(0001)] turn[VAR 1101(0001,0100)]s to bring it to the\nprime state for eating. Might I suggest a battle?"
+  },
+  {
+    "index": 99,
+    "key": "XY_Story_0062_0099",
+    "original": "ぜえ　ぜえ……\nおつかれ…さま…で……\\r\nご…げぇほッ！　ざいま…した……\\c\nこんかいの　ポケモンしょうぶ……\\c\nターンすうは　[VAR 0201(0002)]\nたおれたポケモンは　[VAR 0200(0003)]\\c\nおきゃくさまと　おつれの　ポケモンの\nいきも　つかせぬ　コンビネーション……\\c\nまさに　わたくしの　いきも\nとまりそ……うっ……ぐはっ！",
+    "translation": "Hah... Wheeze...wheeze...\nWhat a...wheeze...sublime...\\r\nA sublime... Cough! B-battle...\\c\nIn this...battle, you used [VAR 0201(0002)] turn[VAR 1101(0002,0100)]s and you had...\n[VAR 0200(0003)] Pokémon faint...\\c\nYou and your Pokémon make a...\nb-breathtaking...combination...\\c\nI felt as though my heart...might...just...stop...\nUrgggkkkk..."
+  },
+  {
+    "index": 100,
+    "key": "XY_Story_0062_0100",
+    "original": "おまたせ　いたしました\nオーナー　きゅうようの　ため\\c\nふしょう　わたくしめが\nだいりを　つとめさせて　いただきます\\c\nさて　つづきましては　ポワソン……\nさかなりょうり　を　おもちしました\\c\nポシェ　～きわみ～\n……に　ございます\\c\nショウヨウが　はぐくんだ\nうみの　めぐみを\\c\nやさしく　やさしく\nふるえるように　やさしく\\c\nおなじく　ショウヨウの\nかいすいで　ゆであげました\\c\nこちら　きもち　レアで\nおもち　いたしましたので\\c\nよねつが　とおり　たべごろになるまで\n[VAR 0201(0001)]ターンと　おかんがえください\\c\n……それでは　おてあわせ\nおねがい　いたします",
+    "translation": "Thank you for your patience, [VAR 1100(00FF,0403)]sirmiss.\\c\nThe Owner has had to respond to an emergency,\nbut I hope I might serve you in his absence.\\c\nAllow me to introduce your poisson course:\na pristinely prepared item in a light velouté sauce,\\r\nharvested from the coastal ocean near Cyllage City\\r\nand boiled in the salt water of its sea environment\\r\nso gently that it barely bubbles in the pot.\\c\nIt will take [VAR 0201(0001)] turn[VAR 1101(0001,0100)]s for the heat to spread evenly\nthroughout the dish.\\r\nWould you care for a battle to help pass the time?"
+  },
+  {
+    "index": 101,
+    "key": "XY_Story_0062_0101",
+    "original": "おてあわせ　ありがとうございました\nこんかいの　ポケモンしょうぶ……\\c\nターンすうは　[VAR 0201(0002)]\nたおれたポケモンは　[VAR 0200(0003)]\\c\nせんれんされた　むだのない　うごき……\\c\nとうてんの　りょうりの　スタイルにも\nつうずる　うつくしさを　かんじました",
+    "translation": "Thank you for joining me for a battle.\nLet me summarize your efforts, [VAR 1100(00FF,0403)]sirmiss.\\c\nIn this Pokémon battle, you used [VAR 0201(0002)] turn[VAR 1101(0002,0100)]s and\nyou had [VAR 0200(0003)] Pokémon faint.\\c\nI felt the same beauty that imbues our dishes in the\nclean purity of your battle."
+  },
+  {
+    "index": 102,
+    "key": "XY_Story_0062_0102",
+    "original": "ほんじつのメイン　ヴィアンドゥ……\nにくりょうり　を　おもちしました\\c\nロースト　～きわみ～\nに　ございます\\c\nほんのうの　おもむくままに\nむしゃぶり　ついて　くださいませ\\c\nこちら　たべごろ　ちょくぜんの\nじょうたいで　おもちしております\\c\nさいじょうの　タイミングまで\n[VAR 0201(0001)]ターン……\\r\nそれでは　まいります",
+    "translation": "I’ve brought the viande course, [VAR 1100(00FF,0403)]sirmiss.\nToday is a fantastically finished roast.\\c\nI hope that you will not hold back but will devour\nit as your primal instincts urge you to.\\c\nIt is just moments from being ready.\nI could not possibly serve an overcooked meal.\\c\nYou will need to wait [VAR 0201(0001)] turn[VAR 1101(0001,0100)]s if you wish to begin\nit with perfect timing...\\r\nSo...shall we begin?"
+  },
+  {
+    "index": 103,
+    "key": "XY_Story_0062_0103",
+    "original": "おてあわせ　ありがとうございました\nこんかいの　ポケモンしょうぶ……\\c\nターンすうは　[VAR 0201(0002)]\nたおれたポケモンは　[VAR 0200(0003)]\\c\nようしゃのない　ポケモン　さばき……\nカエンジシは　ホルビーを　かるにも\\r\nぜんりょくで　……でございますね",
+    "translation": "Thank you for the wonderful battle.\nAllow me to review your performance.\\c\nIn this Pokémon battle, you used [VAR 0201(0002)] turn[VAR 1101(0002,0100)]s and you\nhad [VAR 0200(0003)] Pokémon faint.\\c\nThe merciless way you command a battle is\nas focused as a Pyroar hunting a Bunnelby."
+  },
+  {
+    "index": 104,
+    "key": "XY_Story_0062_0104",
+    "original": "『おまたせ　いたしました\nこちら　ほんじつの　フロマージュ……\\c\nトムサヴォア　～きわみ～\nに　ございます\\c\nこちらの　メェークルの　ミルクを\nつかった　つくりたての　いっぴん\\c\nたべごろまでの　おじかんは\n[VAR 0201(0001)]ターンに　ございます\\c\n……と　かかれた　かみを\nメェークルが　くわえている",
+    "translation": "“Thank you for your patience, [VAR 1100(00FF,0403)]sirmiss.\nMay I present the day’s fromage?”\\c\n“This sublime Tomme cheese has been made\nusing the milk of the Skiddo before you.”\\c\n“It will taste its most delicious if you can begin\neating it in precisely [VAR 0201(0001)] turn[VAR 1101(0001,0100)]s.”\\c\nThat’s what it says on the paper that the\nSkiddo appears to be eating..."
+  },
+  {
+    "index": 105,
+    "key": "XY_Story_0062_0105",
+    "original": "たいへん　しつれい　いたしました\nおきゃくさま！\\c\nふと　めを　はなした　すきに\nカンペを　くわえた　メェークルが\\r\nさきに　いってしまい……\\c\nえ　えっと……　こんかいの　ターンは[VAR 0201(0002)]\nたおれたポケモンは[VAR 0200(0003)]\\c\nよろしければ　メェークルのことを\nおもいうかべて　ごたんのうください！",
+    "translation": "Oh, [VAR 1100(00FF,0403)]sirmiss! I am so terribly sorry!\nI only looked away for a moment...\\c\nBut in that moment, this Skiddo here dashed away\nwith my crib notes!\\c\nL-let me summarize your battle...\\c\nIn this Pokémon battle, you used [VAR 0201(0002)] turn[VAR 1101(0002,0100)]s and you\nhad [VAR 0200(0003)] Pokémon faint.\\c\nPlease remember our dear Skiddo as you enjoy\nyour fromage!"
+  },
+  {
+    "index": 106,
+    "key": "XY_Story_0062_0106",
+    "original": "こちら　ほんじつ　さいごの\nていきょうに　なります　デセール……\\c\nクレーム・ブリュレ　～きわみ～\n……に　ございます\\c\n……それでは\nこちら　でんぴょうに　ございます",
+    "translation": "This dessert will be your final course today...\\c\nIt is our cool and crispy house special:\ncrème brûlée.\\c\nAnd your receipt I will leave here with you, [VAR 1100(00FF,0403)]sirmiss."
+  },
+  {
+    "index": 107,
+    "key": "XY_Story_0062_0107",
+    "original": "こちら　ほんじつ　さいごの\nていきょうに　なります　デセール……\\c\nクレーム・ブリュレ　～きわみ～\n……に　ございます\\c\nとうてん　シェフ・ド・キュイジーヌの\nビクティニ　みずから\\c\nVジェネレートによる\nしこうの　カラメリゼに　しあげました\\c\n[VAR 0100(0000)]さまにしか　おだししない\nとくべつな　いっぴんに　ございます\\c\n……それでは　こちら\nごかくにん　くださいませ",
+    "translation": "This dessert will be your final course today...\\c\nIt is our cool and crispy house special:\ncrème brûlée.\\c\nThe top is caramelized using the V-Create move\nof the Victini of our very own “chef de cuisine.”\\c\nYou are our only customer to be granted such\na rare honor.\\c\nAnd your receipt I will leave here with you, [VAR 1100(00FF,0403)]sirmiss."
+  },
+  {
+    "index": 108,
+    "key": "XY_Story_0062_0108",
+    "original": "レストラン・ド・キワミ\nダブルバトルコース　でんぴょう",
+    "translation": "Restaurant Le Wow Receipt:\nOne Double Battle meal"
+  },
+  {
+    "index": 109,
+    "key": "XY_Story_0062_0109",
+    "original": "レストラン・ド・キワミ\nトリプルバトルコース　でんぴょう",
+    "translation": "Restaurant Le Wow Receipt:\nOne Triple Battle meal"
+  },
+  {
+    "index": 110,
+    "key": "XY_Story_0062_0110",
+    "original": "レストラン・ド・キワミ\nローテーションバトルコース　でんぴょう",
+    "translation": "Restaurant Le Wow Receipt:\nOne Rotation Battle meal"
+  },
+  {
+    "index": 111,
+    "key": "XY_Story_0062_0111",
+    "original": "[VAR 0109(0006)]　[VAR 0201(0007)]コ　どうぞ\nおみやげに　おもちくださいませ\\c\nすぐに　おめしあがり　いただけるよう\nひとはだに　あたためて　ございます",
+    "translation": "It is my hope that you will take th[VAR 1101(0007,0302)]isese [VAR 0201(0007)]\n[VAR 0109(0006)] with you.\\c\nWe have warmed [VAR 1101(0007,0402)]itthem to a pleasing temperature\nfor your immediate enjoyment."
+  },
+  {
+    "index": 112,
+    "key": "XY_Story_0062_0112",
+    "original": "ほんじつの　ごらいてん\nまことに　ありがとうございました\\c\nまた　おあいできる　ひを\nこころより　おまちいたして　おります",
+    "translation": "Thank you so much for deciding to come and dine\nwith us today.\\c\nWe wait wholeheartedly for your next visit,\nwhenever it might be."
+  },
+  {
+    "index": 113,
+    "key": "XY_Story_0062_0113",
+    "original": "さいこうの　おきゃくさまに　よって\nさいこうの　りょうりが\\r\nさいこうの　たべごろを　むかえる……\\c\nこれ　まさしく\nさいこうの　マリアージュ！\\c\nこころより　トレビアンに　ございます！\n[VAR 0100(0000)]さま！",
+    "translation": "To have the perfect customer enjoying the\nperfect food...with absolutely perfect timing!\\c\nThis has been a perfect marriage of minds and\nhearts and food. Très bien, M[VAR 1100(00FF,0507)]onsieuradame! Très bien!"
+  },
+  {
+    "index": 114,
+    "key": "XY_Story_0062_0114",
+    "original": "ヘイ！　ラッシャイ！！\\c\nオリエンタルな　みりょく　バクハツの\nまわる　ＯＳＵＳＨI　レストラン\\r\nローリング　ドリーマー　でス！！\\c\nどうでス　おきゃくさン？\nいっぱい　やっていきませンカ？",
+    "translation": "Welcome, welcome, step right in!\\c\nThis is the one restaurant in town that’ll really\nmove you! Welcome to Sushi High Roller!\\c\nSo what can I do you for?\nYou wanna see what we offer?"
+  },
+  {
+    "index": 115,
+    "key": "XY_Story_0062_0115",
+    "original": "おかえりなさイ！\n[VAR 0100(0000)]の　だんナ！\\c\nまわる　ＯＳＵＳＨI　レストラン\nローリング　ドリーマー　でス！！\\c\nいっぱい　ひっかけて　いきやせんカ？",
+    "translation": "Welcome back! If it ain’t our old friend and\nregular, [VAR 0100(0000)]!\\c\nWelcome to the only shop in town that’ll move\nyou! It’s Sushi High Roller!\\c\nSo, what’re you thinking today?\nAnything special catch your fancy?"
+  },
+  {
+    "index": 116,
+    "key": "XY_Story_0062_0116",
+    "original": "しょくじを　する",
+    "translation": "I’ll get something"
+  },
+  {
+    "index": 117,
+    "key": "XY_Story_0062_0117",
+    "original": "せつめいを　うける",
+    "translation": "Tell me more"
+  },
+  {
+    "index": 118,
+    "key": "XY_Story_0062_0118",
+    "original": "またにする",
+    "translation": "Another time"
+  },
+  {
+    "index": 119,
+    "key": "XY_Story_0062_0119",
+    "original": "はイ！　よろこんデ！！\nで　こんだては　どうしやすカ？",
+    "translation": "Well, tickle me pink!\nSo what wouldja like?"
+  },
+  {
+    "index": 120,
+    "key": "XY_Story_0062_0120",
+    "original": "まいど　ありがと　ごぜえまス！\n[VAR 0100(0000)]の　だんナ！\\c\nで　こんだては　どうしやすス？\nいつもの　ヤツで　ですかイ？",
+    "translation": "We’re always glad to have ya, [VAR 0100(0000)]!\\c\nSo what wouldja like?\nJust the usual or...?"
+  },
+  {
+    "index": 121,
+    "key": "XY_Story_0062_0121",
+    "original": "ダブルバトルコース",
+    "translation": "Double Battle meal"
+  },
+  {
+    "index": 122,
+    "key": "XY_Story_0062_0122",
+    "original": "★ダブルバトルコース",
+    "translation": "★ Double Battle meal"
+  },
+  {
+    "index": 123,
+    "key": "XY_Story_0062_0123",
+    "original": "トリプルバトルコース",
+    "translation": "Triple Battle meal"
+  },
+  {
+    "index": 124,
+    "key": "XY_Story_0062_0124",
+    "original": "★トリプルバトルコース",
+    "translation": "★ Triple Battle meal"
+  },
+  {
+    "index": 125,
+    "key": "XY_Story_0062_0125",
+    "original": "ローテーションバトルコース",
+    "translation": "Rotation Battle meal"
+  },
+  {
+    "index": 126,
+    "key": "XY_Story_0062_0126",
+    "original": "★ローテーションバトルコース",
+    "translation": "★ Rotation Battle meal"
+  },
+  {
+    "index": 127,
+    "key": "XY_Story_0062_0127",
+    "original": "もどる",
+    "translation": "Back"
+  },
+  {
+    "index": 128,
+    "key": "XY_Story_0062_0128",
+    "original": "なんつったって　ウチの　レストランの\nめだまは　ローテーションバトルの\\r\nコースに　きまって　いやがりまス！\\c\nりょうり　には　たべごろ　ってのガ\nあるんで　それまでは　バトルでも\\r\nしてやんヨ！　で　ごぜえまス！\\c\nこっちが　おすすめ　してル\nターン　で　くって　くんなヨ！\\c\n……ええと　ターン　ってのハ\nトレーナーが　1つ　めいれいを\\r\nだすこと　なのでス！！",
+    "translation": "Our little shop is of course most famous for our\nRotation Battle meal, no surprise! It’ll move ya!\\c\nBut our food has gotta be eaten at the optimal\ntime. So till then... We keep ya busy battling!\\c\nIf you win each battle within the number of turns\nwe tell ya to do, then our food’ll really move you.\\c\nAnd remember, if you give any kinda order at all,\nthat counts as a turn!"
+  },
+  {
+    "index": 129,
+    "key": "XY_Story_0062_0129",
+    "original": "また　きてくんナ！",
+    "translation": "Come back soon!"
+  },
+  {
+    "index": 130,
+    "key": "XY_Story_0062_0130",
+    "original": "そんな　ごむたいナ！\n[VAR 0100(0000)]の　だんナ！",
+    "translation": "Awww! Gettin’ my expectations up like that!\nTypical [VAR 0100(0000)]!"
+  },
+  {
+    "index": 131,
+    "key": "XY_Story_0062_0131",
+    "original": "へい！　この　こんだて　だト\n[VAR 0205(0001,0000)]円　ですゼ！\\r\nふところは　だいじょうぶ　ですかイ？",
+    "translation": "Not a bad choice, not a bad one at all!\nIt’ll be $[VAR 0205(0001,002C)] in total for ya, though...\\r\nYa sure your wallet can take the strain?"
+  },
+  {
+    "index": 132,
+    "key": "XY_Story_0062_0132",
+    "original": "ヘイ！　[VAR 0100(0000)]の　だんナ！\nまいどまいど　ありがとう　ございやス！\\c\nこの　こんだて　ってことは\n[VAR 0205(0001,0000)]円　ですゼ！",
+    "translation": "Nothing else for our dear ol’ [VAR 0100(0000)]?\\c\nIt’ll be $[VAR 0205(0001,002C)] for ya.\nThat sound good?"
+  },
+  {
+    "index": 133,
+    "key": "XY_Story_0062_0133",
+    "original": "がってん　しょうちの　すケ！！\nいちめいさま　ごあんなーイ！！",
+    "translation": "Got it! I never miss a beat!\nTable for one! Let’s roll!"
+  },
+  {
+    "index": 134,
+    "key": "XY_Story_0062_0134",
+    "original": "がってんダ！　[VAR 0100(0000)]の　だんナ！\nおざしき　まで　ごあんなーイ！！",
+    "translation": "Count on me, [VAR 0100(0000)]!\nNow let’s get ya to your seat!"
+  },
+  {
+    "index": 135,
+    "key": "XY_Story_0062_0135",
+    "original": "あんた　かんじょうが　たんねえヨ！\nしお　まいちまうゾ！！",
+    "translation": "But ya ain’t got the cash!\nWhat kinda luck is that?"
+  },
+  {
+    "index": 136,
+    "key": "XY_Story_0062_0136",
+    "original": "くいにげは　ふてえ　やろう　ですゼ\n[VAR 0100(0000)]の　だんナ！\\c\nめしが　くいたい　ってんなラ\nかんじょう　かせいで　きてくんナ！",
+    "translation": "Ya planning on dinin’ an’ ditchin’ on me,\nmy old pal [VAR 0100(0000)]?\\c\nIf you wanna eat at my shop, ya gotta have\nthe cash--even an old friend like you!"
+  },
+  {
+    "index": 137,
+    "key": "XY_Story_0062_0137",
+    "original": "あいや！　おまちくだせイ！\\c\nウチの　みせに　はいるってんなラ\nポケモンを　[VAR 0200(0001)]ひき\\r\nいじょうは　つれてきてくんナ！",
+    "translation": "Oh-oh-oh? Hold the phone!\\c\nYou’ve gotta have [VAR 0200(0001)] Pokémon with ya to eat here!"
+  },
+  {
+    "index": 138,
+    "key": "XY_Story_0062_0138",
+    "original": "[VAR 0100(0000)]の　だんナ！\\c\nウチのこと　わすれちまったんですかイ？\nみせのしきいを　くぐりてえ　ってんなラ\\r\nポケモン　[VAR 0200(0001)]ひき\\r\nいじょうは　みみ　そろえて　くんねえト！",
+    "translation": "[VAR 0100(0000)]! You’re breaking my heart here!\\c\nDon’t we mean nothing to ya?\nYou even forgot how we operate?\\r\nYou know ya need [VAR 0200(0001)] Pokémon!"
+  },
+  {
+    "index": 139,
+    "key": "XY_Story_0062_0139",
+    "original": "ヘイ　オマチ！！\nＮＩＧＩＲＩＺＵＳＨＩ　イッチョウ！\\c\nコイツ　ノ　タベゴロ　ハ\n[VAR 0201(0001)]ターン！\\c\nジャ　シノゴノ　イッテナイデ\nサッソク　バトル　イクゼ！",
+    "translation": "Hey! Thanks for waitin’!\nHere’s your nigiri sushi!\\c\nThe taste’ll blow your mind after [VAR 0201(0001)] turn[VAR 1101(0001,0100)]s!\\c\nNo complaints. Let’s get straight to battle!"
+  },
+  {
+    "index": 140,
+    "key": "XY_Story_0062_0140",
+    "original": "オキャクサンノ　ターン　[VAR 0201(0002)]\nタオレチマッタ　ポケモン　[VAR 0200(0003)]！\\c\nンジャ　マア　パクパク　ット\nメシアガッテ　クンナ！",
+    "translation": "Let’s see, you took [VAR 0201(0002)] turn[VAR 1101(0002,0100)]s and you had [VAR 0200(0003)]\nPokémon faint on you!\\c\nNot too shabby! Now it’s time to dig in and enjoy!"
+  },
+  {
+    "index": 141,
+    "key": "XY_Story_0062_0141",
+    "original": "おきゃくさま　おまたせだ　にゃん！\nＴＥＭＡＫIＺＵＳＨI　ですにゃん！\\c\nえっと　これの　たべごろはー\n[VAR 0201(0001)]ターン？\\c\nそれじゃ　おきゃくさまー！\nいっしょに　にゃんにゃん　するにゃん！",
+    "translation": "Hi! Thank you for waiting!\nHere’s your temaki sushi!\\c\nLemme think... This should be eaten after, um,\n[VAR 0201(0001)] turn[VAR 1101(0001,0100)]s...I guess?\\c\nSo I suppose I’ve gotta keep you busy till then!"
+  },
+  {
+    "index": 142,
+    "key": "XY_Story_0062_0142",
+    "original": "おきゃくさまの　ターンは　[VAR 0201(0002)]\nたおれちゃった　ポケモンは　[VAR 0200(0003)]！\\c\nうふふ　いっぱい　がんばったにゃん！\nじゃあ　たくさーん　めしあがれ！",
+    "translation": "Let’s see, you took [VAR 0201(0002)] turn[VAR 1101(0002,0100)]s and you had [VAR 0200(0003)]\nPokémon faint!\\c\nHehe, you really did try, didn’t you?\nWell, enjoy your food!"
+  },
+  {
+    "index": 143,
+    "key": "XY_Story_0062_0143",
+    "original": "……おまたせ　いたしもうした\nこちら　ＯＳＨIＺＵＳＨIで　ござる\\c\nＯＳＨIＺＵＳＨIの　たべごろは\n[VAR 0201(0001)]ターンにて　そうろう\\c\nでは……\nおあいて　つかまつる……",
+    "translation": "...My apologies for the wait.\nThis is our prized oshizushi.\\c\nIt should ideally be consumed after [VAR 0201(0001)] turn[VAR 1101(0001,0100)]s.\\c\nSo I suppose...that I should now work to keep\nyou busy until that time."
+  },
+  {
+    "index": 144,
+    "key": "XY_Story_0062_0144",
+    "original": "そなたの　ターンは　[VAR 0201(0002)]\nたおれし　ポケモンは　[VAR 0200(0003)]！\\c\nけっこうな　うでまえで　ござった！\nでは　いざ！　めしあがれられィ！",
+    "translation": "Let’s see, you took [VAR 0201(0002)] turn[VAR 1101(0002,0100)]s and you had [VAR 0200(0003)]\nPokémon faint.\\c\nThat was quite the performance.\nYou’ve surely earned your meal."
+  },
+  {
+    "index": 145,
+    "key": "XY_Story_0062_0145",
+    "original": "はい　おまたせ　どすえ\\c\nこちらの　おすもじ　は\nＣＨＩＲＡＳＨＩＺＵＳＨＩ　どす\\c\nこちらの　ええ　たべごろあいは\n[VAR 0201(0001)]ターン　どす\\c\nそれでは　たたかい　まひょか\nきばって　おくれやっしゃ",
+    "translation": "Thank you for your patience, good customer.\\c\nI am delighted to present you with your\nchirashizushi course.\\c\nI believe you will find it most pleasing to you in\n[VAR 0201(0001)] turn[VAR 1101(0001,0100)]s.\\c\nShall I engage you in battle?\nMy only wish is to serve you."
+  },
+  {
+    "index": 146,
+    "key": "XY_Story_0062_0146",
+    "original": "あんさんの　ターンは　[VAR 0201(0002)]\nいってもうた　ポケモンは　[VAR 0200(0003)]\\c\nおおきに　はばかりさん\nゆっくり　めしあがって　おくれやす",
+    "translation": "Well, let us see... You took [VAR 0201(0002)] turn[VAR 1101(0002,0100)]s, losing [VAR 0200(0003)]\nPokémon to the fight.\\c\nYou fought well, brave Trainer.\nPlease enjoy your meal at ease."
+  },
+  {
+    "index": 147,
+    "key": "XY_Story_0062_0147",
+    "original": "よお　よく　きたなァ　オイ\nバンバン　くってるか？\\c\nオレはァ　ええと　ようは　ここの　ボス\nいいかえると　オーナーだな\\c\nで　つぎの　メシ　だがな\nようはだ　ＮＡＲＥＺＵＳＨIだ\\c\nコイツの　たべごろ　だがよ\nようはだ　[VAR 0201(0001)]ターンだ\\c\nまあ　だからだァ　それまでは\nええと　ようするに　しょうぶだ",
+    "translation": "Welcome, friend! Thanks for joining us.\nAre ya stuffed yet?\\c\nI’m basically the boss ’round here.\nI own the joint, y’see.\\c\nThe next course’ll really take ya back, I promise!\nIt’s some good ol’ narezushi.\\c\nBasically you’ll wanna start this one in about [VAR 0201(0001)]\nturn[VAR 1101(0001,0100)]s. So, y’know, you gotta wait till then.\\c\nSo, y’know, let’s battle!"
+  },
+  {
+    "index": 148,
+    "key": "XY_Story_0062_0148",
+    "original": "オマエのターンは　[VAR 0201(0002)]\nくたばった　ポケモンは　[VAR 0200(0003)]だ\\c\nまあ　ようするに　いいから　さっさと\nレッツ　ＮＡ・ＲＥ・ＺＵ・ＳＨIだ",
+    "translation": "Let’s see, you took [VAR 0201(0002)] turn[VAR 1101(0002,0100)]s and you had [VAR 0200(0003)]\nPokémon faint!\\c\nEh, I guess that’s good enough! Dig in!"
+  },
+  {
+    "index": 149,
+    "key": "XY_Story_0062_0149",
+    "original": "いかがで　ございやしたカ？\\c\nこちら　おくち　なおしの\nIＮＡＲIＺＵＳＨIで　ございやス！\\c\nまいど　ありがとーございやス！\nこちら　おかんじょうに　なりやス！",
+    "translation": "So, how’s it been going?\nBefore ya go, have a bit of inarizushi, won’t ya?\\c\nThanks again for stoppin’ by today.\nHere’s yer receipt!"
+  },
+  {
+    "index": 150,
+    "key": "XY_Story_0062_0150",
+    "original": "まいど　ありがとー　ございやス！\n[VAR 0100(0000)]の　だんナ！\\c\nこいつは　[VAR 0100(0000)]の\nだんナ　の　ためだけの　デザート\\r\nＴＥＧＯＮＥＺＵＳＨIに　なりやス！\\c\nまいど　ごひいきに　いただいテ\nかんしゃ　かんげき　あめ　あらレ！\\c\nでも　ウチの　レストランは\nツケは　ききやせんからネ！",
+    "translation": "Thanks for always coming to visit us,\n[VAR 0100(0000)]!\\c\nJust for you, we’ve gone all out an’ made\ntegonezushi. That’s how much we like ya!\\c\nWe’re always lookin’ forward to your visits, y’know!\\c\nBut we don’t give out freebies. Here’s yer receipt!"
+  },
+  {
+    "index": 151,
+    "key": "XY_Story_0062_0151",
+    "original": "ローリング　ドリーマー\nダブルバトルコース　でんぴょう",
+    "translation": "Sushi High Roller Receipt:\nOne Double Battle meal"
+  },
+  {
+    "index": 152,
+    "key": "XY_Story_0062_0152",
+    "original": "ローリング　ドリーマー\nトリプルバトルコース　でんぴょう",
+    "translation": "Sushi High Roller Receipt:\nOne Triple Battle meal"
+  },
+  {
+    "index": 153,
+    "key": "XY_Story_0062_0153",
+    "original": "ローリング　ドリーマー\nローテーションバトルコース　でんぴょう",
+    "translation": "Sushi High Roller Receipt:\nOne Rotation Battle meal"
+  },
+  {
+    "index": 154,
+    "key": "XY_Story_0062_0154",
+    "original": "こちら　おまけに　なってやス！\n[VAR 0109(0006)]　[VAR 0201(0007)]コ　でございやス！",
+    "translation": "Here, a little somethin’ extra for ya:\n[VAR 0201(0007)] [VAR 0109(0006)]!"
+  },
+  {
+    "index": 155,
+    "key": "XY_Story_0062_0155",
+    "original": "まいど　ありがとー　ございやしタ！\nまた　おととい　きやがってくだせエ！",
+    "translation": "Thanks for eatin’ with us!\nDon’t ya come back now!"
+  },
+  {
+    "index": 156,
+    "key": "XY_Story_0062_0156",
+    "original": "ウチの　こんだてを　ぜんぶ\nあんばい　よく　たいらげる　とハ！\\c\nだんナの　いぶくろ　ハ\nブラックホール　ですゼ！！",
+    "translation": "Ya polished off everything we had with\nperfect timing!\\c\nMan, what are you?!\nYour stomach’s like a black hole!"
+  },
+  {
+    "index": 157,
+    "key": "XY_Story_0062_0157",
+    "original": "アントレ　たべごろ　[VAR 0200(0001)]ターン\n[VAR 0201(0002)]ターン　たおれたポケモン　[VAR 0200(0003)]",
+    "translation": "The first course was best eaten after [VAR 0200(0001)] turn[VAR 1101(0001,0100)]s.\nYou took [VAR 0201(0002)] turn[VAR 1101(0002,0100)]s and [VAR 0200(0003)] Pokémon fainted."
+  },
+  {
+    "index": 158,
+    "key": "XY_Story_0062_0158",
+    "original": "スープ　たべごろ　[VAR 0200(0001)]ターン\n[VAR 0201(0002)]ターン　たおれたポケモン　[VAR 0200(0003)]",
+    "translation": "The second course was best eaten after [VAR 0200(0001)] turn[VAR 1101(0001,0100)]s.\nYou took [VAR 0201(0002)] turn[VAR 1101(0002,0100)]s and [VAR 0200(0003)] Pokémon fainted."
+  },
+  {
+    "index": 159,
+    "key": "XY_Story_0062_0159",
+    "original": "ポワソン　たべごろ　[VAR 0200(0001)]ターン\n[VAR 0201(0002)]ターン　たおれたポケモン　[VAR 0200(0003)]",
+    "translation": "The third course was best eaten after [VAR 0200(0001)] turn[VAR 1101(0001,0100)]s.\nYou took [VAR 0201(0002)] turn[VAR 1101(0002,0100)]s and [VAR 0200(0003)] Pokémon fainted."
+  },
+  {
+    "index": 160,
+    "key": "XY_Story_0062_0160",
+    "original": "ヴィアンドゥ　たべごろ　[VAR 0200(0001)]ターン\n[VAR 0201(0002)]ターン　たおれたポケモン　[VAR 0200(0003)]",
+    "translation": "The next course was best eaten after [VAR 0200(0001)] turn[VAR 1101(0001,0100)]s.\nYou took [VAR 0201(0002)] turn[VAR 1101(0002,0100)]s and [VAR 0200(0003)] Pokémon fainted."
+  },
+  {
+    "index": 161,
+    "key": "XY_Story_0062_0161",
+    "original": "フロマージュ　たべごろ　[VAR 0200(0001)]ターン\n[VAR 0201(0002)]ターン　たおれたポケモン　[VAR 0200(0003)]",
+    "translation": "The final course was best eaten after [VAR 0200(0001)] turn[VAR 1101(0001,0100)]s.\nYou took [VAR 0201(0002)] turn[VAR 1101(0002,0100)]s and [VAR 0200(0003)] Pokémon fainted."
+  },
+  {
+    "index": 162,
+    "key": "XY_Story_0062_0162",
+    "original": "ごうけい　[VAR 0203(0001,0000)]ターン\nたおれたポケモンごうけい　[VAR 0201(0002)]",
+    "translation": "Total turns: [VAR 0203(0001,002C)]\nTotal fainted Pokémon: [VAR 0201(0002)]"
+  },
+  {
+    "index": 163,
+    "key": "XY_Story_0062_0163",
+    "original": "……おきゃくさま\nもうしわけ　ございません\\c\nこちら　チャンピオンをも　うわまわる\nおてまえの　かた　のみ\\r\nごにゅうてん　いただけます",
+    "translation": "Ah, [VAR 1100(00FF,0403)]sirmiss...\nI’m afraid that I must apologize.\\c\nOnly those who are on par with the Champion are\nallowed to dine here."
+  }
+]

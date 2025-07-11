@@ -1,0 +1,5480 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Game_0001_0000",
+    "original": "???.?kg",
+    "translation": "????.? lbs."
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Game_0001_0001",
+    "original": "6.9kg",
+    "translation": "15.2 lbs."
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Game_0001_0002",
+    "original": "13.0kg",
+    "translation": "28.7 lbs."
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Game_0001_0003",
+    "original": "100.0kg",
+    "translation": "220.5 lbs."
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Game_0001_0004",
+    "original": "8.5kg",
+    "translation": "18.7 lbs."
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Game_0001_0005",
+    "original": "19.0kg",
+    "translation": "41.9 lbs."
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Game_0001_0006",
+    "original": "90.5kg",
+    "translation": "199.5 lbs."
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Game_0001_0007",
+    "original": "9.0kg",
+    "translation": "19.8 lbs."
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Game_0001_0008",
+    "original": "22.5kg",
+    "translation": "49.6 lbs."
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Game_0001_0009",
+    "original": "85.5kg",
+    "translation": "188.5 lbs."
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Game_0001_0010",
+    "original": "2.9kg",
+    "translation": "6.4 lbs."
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Game_0001_0011",
+    "original": "9.9kg",
+    "translation": "21.8 lbs."
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Game_0001_0012",
+    "original": "32.0kg",
+    "translation": "70.5 lbs."
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Game_0001_0013",
+    "original": "3.2kg",
+    "translation": "7.1 lbs."
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Game_0001_0014",
+    "original": "10.0kg",
+    "translation": "22.0 lbs."
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Game_0001_0015",
+    "original": "29.5kg",
+    "translation": "65.0 lbs."
+  },
+  {
+    "index": 16,
+    "key": "ORAS_Game_0001_0016",
+    "original": "1.8kg",
+    "translation": "4.0 lbs."
+  },
+  {
+    "index": 17,
+    "key": "ORAS_Game_0001_0017",
+    "original": "30.0kg",
+    "translation": "66.1 lbs."
+  },
+  {
+    "index": 18,
+    "key": "ORAS_Game_0001_0018",
+    "original": "39.5kg",
+    "translation": "87.1 lbs."
+  },
+  {
+    "index": 19,
+    "key": "ORAS_Game_0001_0019",
+    "original": "3.5kg",
+    "translation": "7.7 lbs."
+  },
+  {
+    "index": 20,
+    "key": "ORAS_Game_0001_0020",
+    "original": "18.5kg",
+    "translation": "40.8 lbs."
+  },
+  {
+    "index": 21,
+    "key": "ORAS_Game_0001_0021",
+    "original": "2.0kg",
+    "translation": "4.4 lbs."
+  },
+  {
+    "index": 22,
+    "key": "ORAS_Game_0001_0022",
+    "original": "38.0kg",
+    "translation": "83.8 lbs."
+  },
+  {
+    "index": 23,
+    "key": "ORAS_Game_0001_0023",
+    "original": "6.9kg",
+    "translation": "15.2 lbs."
+  },
+  {
+    "index": 24,
+    "key": "ORAS_Game_0001_0024",
+    "original": "65.0kg",
+    "translation": "143.3 lbs."
+  },
+  {
+    "index": 25,
+    "key": "ORAS_Game_0001_0025",
+    "original": "6.0kg",
+    "translation": "13.2 lbs."
+  },
+  {
+    "index": 26,
+    "key": "ORAS_Game_0001_0026",
+    "original": "30.0kg",
+    "translation": "66.1 lbs."
+  },
+  {
+    "index": 27,
+    "key": "ORAS_Game_0001_0027",
+    "original": "12.0kg",
+    "translation": "26.5 lbs."
+  },
+  {
+    "index": 28,
+    "key": "ORAS_Game_0001_0028",
+    "original": "29.5kg",
+    "translation": "65.0 lbs."
+  },
+  {
+    "index": 29,
+    "key": "ORAS_Game_0001_0029",
+    "original": "7.0kg",
+    "translation": "15.4 lbs."
+  },
+  {
+    "index": 30,
+    "key": "ORAS_Game_0001_0030",
+    "original": "20.0kg",
+    "translation": "44.1 lbs."
+  },
+  {
+    "index": 31,
+    "key": "ORAS_Game_0001_0031",
+    "original": "60.0kg",
+    "translation": "132.3 lbs."
+  },
+  {
+    "index": 32,
+    "key": "ORAS_Game_0001_0032",
+    "original": "9.0kg",
+    "translation": "19.8 lbs."
+  },
+  {
+    "index": 33,
+    "key": "ORAS_Game_0001_0033",
+    "original": "19.5kg",
+    "translation": "43.0 lbs."
+  },
+  {
+    "index": 34,
+    "key": "ORAS_Game_0001_0034",
+    "original": "62.0kg",
+    "translation": "136.7 lbs."
+  },
+  {
+    "index": 35,
+    "key": "ORAS_Game_0001_0035",
+    "original": "7.5kg",
+    "translation": "16.5 lbs."
+  },
+  {
+    "index": 36,
+    "key": "ORAS_Game_0001_0036",
+    "original": "40.0kg",
+    "translation": "88.2 lbs."
+  },
+  {
+    "index": 37,
+    "key": "ORAS_Game_0001_0037",
+    "original": "9.9kg",
+    "translation": "21.8 lbs."
+  },
+  {
+    "index": 38,
+    "key": "ORAS_Game_0001_0038",
+    "original": "19.9kg",
+    "translation": "43.9 lbs."
+  },
+  {
+    "index": 39,
+    "key": "ORAS_Game_0001_0039",
+    "original": "5.5kg",
+    "translation": "12.1 lbs."
+  },
+  {
+    "index": 40,
+    "key": "ORAS_Game_0001_0040",
+    "original": "12.0kg",
+    "translation": "26.5 lbs."
+  },
+  {
+    "index": 41,
+    "key": "ORAS_Game_0001_0041",
+    "original": "7.5kg",
+    "translation": "16.5 lbs."
+  },
+  {
+    "index": 42,
+    "key": "ORAS_Game_0001_0042",
+    "original": "55.0kg",
+    "translation": "121.3 lbs."
+  },
+  {
+    "index": 43,
+    "key": "ORAS_Game_0001_0043",
+    "original": "5.4kg",
+    "translation": "11.9 lbs."
+  },
+  {
+    "index": 44,
+    "key": "ORAS_Game_0001_0044",
+    "original": "8.6kg",
+    "translation": "19.0 lbs."
+  },
+  {
+    "index": 45,
+    "key": "ORAS_Game_0001_0045",
+    "original": "18.6kg",
+    "translation": "41.0 lbs."
+  },
+  {
+    "index": 46,
+    "key": "ORAS_Game_0001_0046",
+    "original": "5.4kg",
+    "translation": "11.9 lbs."
+  },
+  {
+    "index": 47,
+    "key": "ORAS_Game_0001_0047",
+    "original": "29.5kg",
+    "translation": "65.0 lbs."
+  },
+  {
+    "index": 48,
+    "key": "ORAS_Game_0001_0048",
+    "original": "30.0kg",
+    "translation": "66.1 lbs."
+  },
+  {
+    "index": 49,
+    "key": "ORAS_Game_0001_0049",
+    "original": "12.5kg",
+    "translation": "27.6 lbs."
+  },
+  {
+    "index": 50,
+    "key": "ORAS_Game_0001_0050",
+    "original": "0.8kg",
+    "translation": "1.8 lbs."
+  },
+  {
+    "index": 51,
+    "key": "ORAS_Game_0001_0051",
+    "original": "33.3kg",
+    "translation": "73.4 lbs."
+  },
+  {
+    "index": 52,
+    "key": "ORAS_Game_0001_0052",
+    "original": "4.2kg",
+    "translation": "9.3 lbs."
+  },
+  {
+    "index": 53,
+    "key": "ORAS_Game_0001_0053",
+    "original": "32.0kg",
+    "translation": "70.5 lbs."
+  },
+  {
+    "index": 54,
+    "key": "ORAS_Game_0001_0054",
+    "original": "19.6kg",
+    "translation": "43.2 lbs."
+  },
+  {
+    "index": 55,
+    "key": "ORAS_Game_0001_0055",
+    "original": "76.6kg",
+    "translation": "168.9 lbs."
+  },
+  {
+    "index": 56,
+    "key": "ORAS_Game_0001_0056",
+    "original": "28.0kg",
+    "translation": "61.7 lbs."
+  },
+  {
+    "index": 57,
+    "key": "ORAS_Game_0001_0057",
+    "original": "32.0kg",
+    "translation": "70.5 lbs."
+  },
+  {
+    "index": 58,
+    "key": "ORAS_Game_0001_0058",
+    "original": "19.0kg",
+    "translation": "41.9 lbs."
+  },
+  {
+    "index": 59,
+    "key": "ORAS_Game_0001_0059",
+    "original": "155.0kg",
+    "translation": "341.7 lbs."
+  },
+  {
+    "index": 60,
+    "key": "ORAS_Game_0001_0060",
+    "original": "12.4kg",
+    "translation": "27.3 lbs."
+  },
+  {
+    "index": 61,
+    "key": "ORAS_Game_0001_0061",
+    "original": "20.0kg",
+    "translation": "44.1 lbs."
+  },
+  {
+    "index": 62,
+    "key": "ORAS_Game_0001_0062",
+    "original": "54.0kg",
+    "translation": "119.0 lbs."
+  },
+  {
+    "index": 63,
+    "key": "ORAS_Game_0001_0063",
+    "original": "19.5kg",
+    "translation": "43.0 lbs."
+  },
+  {
+    "index": 64,
+    "key": "ORAS_Game_0001_0064",
+    "original": "56.5kg",
+    "translation": "124.6 lbs."
+  },
+  {
+    "index": 65,
+    "key": "ORAS_Game_0001_0065",
+    "original": "48.0kg",
+    "translation": "105.8 lbs."
+  },
+  {
+    "index": 66,
+    "key": "ORAS_Game_0001_0066",
+    "original": "19.5kg",
+    "translation": "43.0 lbs."
+  },
+  {
+    "index": 67,
+    "key": "ORAS_Game_0001_0067",
+    "original": "70.5kg",
+    "translation": "155.4 lbs."
+  },
+  {
+    "index": 68,
+    "key": "ORAS_Game_0001_0068",
+    "original": "130.0kg",
+    "translation": "286.6 lbs."
+  },
+  {
+    "index": 69,
+    "key": "ORAS_Game_0001_0069",
+    "original": "4.0kg",
+    "translation": "8.8 lbs."
+  },
+  {
+    "index": 70,
+    "key": "ORAS_Game_0001_0070",
+    "original": "6.4kg",
+    "translation": "14.1 lbs."
+  },
+  {
+    "index": 71,
+    "key": "ORAS_Game_0001_0071",
+    "original": "15.5kg",
+    "translation": "34.2 lbs."
+  },
+  {
+    "index": 72,
+    "key": "ORAS_Game_0001_0072",
+    "original": "45.5kg",
+    "translation": "100.3 lbs."
+  },
+  {
+    "index": 73,
+    "key": "ORAS_Game_0001_0073",
+    "original": "55.0kg",
+    "translation": "121.3 lbs."
+  },
+  {
+    "index": 74,
+    "key": "ORAS_Game_0001_0074",
+    "original": "20.0kg",
+    "translation": "44.1 lbs."
+  },
+  {
+    "index": 75,
+    "key": "ORAS_Game_0001_0075",
+    "original": "105.0kg",
+    "translation": "231.5 lbs."
+  },
+  {
+    "index": 76,
+    "key": "ORAS_Game_0001_0076",
+    "original": "300.0kg",
+    "translation": "661.4 lbs."
+  },
+  {
+    "index": 77,
+    "key": "ORAS_Game_0001_0077",
+    "original": "30.0kg",
+    "translation": "66.1 lbs."
+  },
+  {
+    "index": 78,
+    "key": "ORAS_Game_0001_0078",
+    "original": "95.0kg",
+    "translation": "209.4 lbs."
+  },
+  {
+    "index": 79,
+    "key": "ORAS_Game_0001_0079",
+    "original": "36.0kg",
+    "translation": "79.4 lbs."
+  },
+  {
+    "index": 80,
+    "key": "ORAS_Game_0001_0080",
+    "original": "78.5kg",
+    "translation": "173.1 lbs."
+  },
+  {
+    "index": 81,
+    "key": "ORAS_Game_0001_0081",
+    "original": "6.0kg",
+    "translation": "13.2 lbs."
+  },
+  {
+    "index": 82,
+    "key": "ORAS_Game_0001_0082",
+    "original": "60.0kg",
+    "translation": "132.3 lbs."
+  },
+  {
+    "index": 83,
+    "key": "ORAS_Game_0001_0083",
+    "original": "15.0kg",
+    "translation": "33.1 lbs."
+  },
+  {
+    "index": 84,
+    "key": "ORAS_Game_0001_0084",
+    "original": "39.2kg",
+    "translation": "86.4 lbs."
+  },
+  {
+    "index": 85,
+    "key": "ORAS_Game_0001_0085",
+    "original": "85.2kg",
+    "translation": "187.8 lbs."
+  },
+  {
+    "index": 86,
+    "key": "ORAS_Game_0001_0086",
+    "original": "90.0kg",
+    "translation": "198.4 lbs."
+  },
+  {
+    "index": 87,
+    "key": "ORAS_Game_0001_0087",
+    "original": "120.0kg",
+    "translation": "264.6 lbs."
+  },
+  {
+    "index": 88,
+    "key": "ORAS_Game_0001_0088",
+    "original": "30.0kg",
+    "translation": "66.1 lbs."
+  },
+  {
+    "index": 89,
+    "key": "ORAS_Game_0001_0089",
+    "original": "30.0kg",
+    "translation": "66.1 lbs."
+  },
+  {
+    "index": 90,
+    "key": "ORAS_Game_0001_0090",
+    "original": "4.0kg",
+    "translation": "8.8 lbs."
+  },
+  {
+    "index": 91,
+    "key": "ORAS_Game_0001_0091",
+    "original": "132.5kg",
+    "translation": "292.1 lbs."
+  },
+  {
+    "index": 92,
+    "key": "ORAS_Game_0001_0092",
+    "original": "0.1kg",
+    "translation": "0.2 lbs."
+  },
+  {
+    "index": 93,
+    "key": "ORAS_Game_0001_0093",
+    "original": "0.1kg",
+    "translation": "0.2 lbs."
+  },
+  {
+    "index": 94,
+    "key": "ORAS_Game_0001_0094",
+    "original": "40.5kg",
+    "translation": "89.3 lbs."
+  },
+  {
+    "index": 95,
+    "key": "ORAS_Game_0001_0095",
+    "original": "210.0kg",
+    "translation": "463.0 lbs."
+  },
+  {
+    "index": 96,
+    "key": "ORAS_Game_0001_0096",
+    "original": "32.4kg",
+    "translation": "71.4 lbs."
+  },
+  {
+    "index": 97,
+    "key": "ORAS_Game_0001_0097",
+    "original": "75.6kg",
+    "translation": "166.7 lbs."
+  },
+  {
+    "index": 98,
+    "key": "ORAS_Game_0001_0098",
+    "original": "6.5kg",
+    "translation": "14.3 lbs."
+  },
+  {
+    "index": 99,
+    "key": "ORAS_Game_0001_0099",
+    "original": "60.0kg",
+    "translation": "132.3 lbs."
+  },
+  {
+    "index": 100,
+    "key": "ORAS_Game_0001_0100",
+    "original": "10.4kg",
+    "translation": "22.9 lbs."
+  },
+  {
+    "index": 101,
+    "key": "ORAS_Game_0001_0101",
+    "original": "66.6kg",
+    "translation": "146.8 lbs."
+  },
+  {
+    "index": 102,
+    "key": "ORAS_Game_0001_0102",
+    "original": "2.5kg",
+    "translation": "5.5 lbs."
+  },
+  {
+    "index": 103,
+    "key": "ORAS_Game_0001_0103",
+    "original": "120.0kg",
+    "translation": "264.6 lbs."
+  },
+  {
+    "index": 104,
+    "key": "ORAS_Game_0001_0104",
+    "original": "6.5kg",
+    "translation": "14.3 lbs."
+  },
+  {
+    "index": 105,
+    "key": "ORAS_Game_0001_0105",
+    "original": "45.0kg",
+    "translation": "99.2 lbs."
+  },
+  {
+    "index": 106,
+    "key": "ORAS_Game_0001_0106",
+    "original": "49.8kg",
+    "translation": "109.8 lbs."
+  },
+  {
+    "index": 107,
+    "key": "ORAS_Game_0001_0107",
+    "original": "50.2kg",
+    "translation": "110.7 lbs."
+  },
+  {
+    "index": 108,
+    "key": "ORAS_Game_0001_0108",
+    "original": "65.5kg",
+    "translation": "144.4 lbs."
+  },
+  {
+    "index": 109,
+    "key": "ORAS_Game_0001_0109",
+    "original": "1.0kg",
+    "translation": "2.2 lbs."
+  },
+  {
+    "index": 110,
+    "key": "ORAS_Game_0001_0110",
+    "original": "9.5kg",
+    "translation": "20.9 lbs."
+  },
+  {
+    "index": 111,
+    "key": "ORAS_Game_0001_0111",
+    "original": "115.0kg",
+    "translation": "253.5 lbs."
+  },
+  {
+    "index": 112,
+    "key": "ORAS_Game_0001_0112",
+    "original": "120.0kg",
+    "translation": "264.6 lbs."
+  },
+  {
+    "index": 113,
+    "key": "ORAS_Game_0001_0113",
+    "original": "34.6kg",
+    "translation": "76.3 lbs."
+  },
+  {
+    "index": 114,
+    "key": "ORAS_Game_0001_0114",
+    "original": "35.0kg",
+    "translation": "77.2 lbs."
+  },
+  {
+    "index": 115,
+    "key": "ORAS_Game_0001_0115",
+    "original": "80.0kg",
+    "translation": "176.4 lbs."
+  },
+  {
+    "index": 116,
+    "key": "ORAS_Game_0001_0116",
+    "original": "8.0kg",
+    "translation": "17.6 lbs."
+  },
+  {
+    "index": 117,
+    "key": "ORAS_Game_0001_0117",
+    "original": "25.0kg",
+    "translation": "55.1 lbs."
+  },
+  {
+    "index": 118,
+    "key": "ORAS_Game_0001_0118",
+    "original": "15.0kg",
+    "translation": "33.1 lbs."
+  },
+  {
+    "index": 119,
+    "key": "ORAS_Game_0001_0119",
+    "original": "39.0kg",
+    "translation": "86.0 lbs."
+  },
+  {
+    "index": 120,
+    "key": "ORAS_Game_0001_0120",
+    "original": "34.5kg",
+    "translation": "76.1 lbs."
+  },
+  {
+    "index": 121,
+    "key": "ORAS_Game_0001_0121",
+    "original": "80.0kg",
+    "translation": "176.4 lbs."
+  },
+  {
+    "index": 122,
+    "key": "ORAS_Game_0001_0122",
+    "original": "54.5kg",
+    "translation": "120.1 lbs."
+  },
+  {
+    "index": 123,
+    "key": "ORAS_Game_0001_0123",
+    "original": "56.0kg",
+    "translation": "123.5 lbs."
+  },
+  {
+    "index": 124,
+    "key": "ORAS_Game_0001_0124",
+    "original": "40.6kg",
+    "translation": "89.5 lbs."
+  },
+  {
+    "index": 125,
+    "key": "ORAS_Game_0001_0125",
+    "original": "30.0kg",
+    "translation": "66.1 lbs."
+  },
+  {
+    "index": 126,
+    "key": "ORAS_Game_0001_0126",
+    "original": "44.5kg",
+    "translation": "98.1 lbs."
+  },
+  {
+    "index": 127,
+    "key": "ORAS_Game_0001_0127",
+    "original": "55.0kg",
+    "translation": "121.3 lbs."
+  },
+  {
+    "index": 128,
+    "key": "ORAS_Game_0001_0128",
+    "original": "88.4kg",
+    "translation": "194.9 lbs."
+  },
+  {
+    "index": 129,
+    "key": "ORAS_Game_0001_0129",
+    "original": "10.0kg",
+    "translation": "22.0 lbs."
+  },
+  {
+    "index": 130,
+    "key": "ORAS_Game_0001_0130",
+    "original": "235.0kg",
+    "translation": "518.1 lbs."
+  },
+  {
+    "index": 131,
+    "key": "ORAS_Game_0001_0131",
+    "original": "220.0kg",
+    "translation": "485.0 lbs."
+  },
+  {
+    "index": 132,
+    "key": "ORAS_Game_0001_0132",
+    "original": "4.0kg",
+    "translation": "8.8 lbs."
+  },
+  {
+    "index": 133,
+    "key": "ORAS_Game_0001_0133",
+    "original": "6.5kg",
+    "translation": "14.3 lbs."
+  },
+  {
+    "index": 134,
+    "key": "ORAS_Game_0001_0134",
+    "original": "29.0kg",
+    "translation": "63.9 lbs."
+  },
+  {
+    "index": 135,
+    "key": "ORAS_Game_0001_0135",
+    "original": "24.5kg",
+    "translation": "54.0 lbs."
+  },
+  {
+    "index": 136,
+    "key": "ORAS_Game_0001_0136",
+    "original": "25.0kg",
+    "translation": "55.1 lbs."
+  },
+  {
+    "index": 137,
+    "key": "ORAS_Game_0001_0137",
+    "original": "36.5kg",
+    "translation": "80.5 lbs."
+  },
+  {
+    "index": 138,
+    "key": "ORAS_Game_0001_0138",
+    "original": "7.5kg",
+    "translation": "16.5 lbs."
+  },
+  {
+    "index": 139,
+    "key": "ORAS_Game_0001_0139",
+    "original": "35.0kg",
+    "translation": "77.2 lbs."
+  },
+  {
+    "index": 140,
+    "key": "ORAS_Game_0001_0140",
+    "original": "11.5kg",
+    "translation": "25.4 lbs."
+  },
+  {
+    "index": 141,
+    "key": "ORAS_Game_0001_0141",
+    "original": "40.5kg",
+    "translation": "89.3 lbs."
+  },
+  {
+    "index": 142,
+    "key": "ORAS_Game_0001_0142",
+    "original": "59.0kg",
+    "translation": "130.1 lbs."
+  },
+  {
+    "index": 143,
+    "key": "ORAS_Game_0001_0143",
+    "original": "460.0kg",
+    "translation": "1014.1 lbs."
+  },
+  {
+    "index": 144,
+    "key": "ORAS_Game_0001_0144",
+    "original": "55.4kg",
+    "translation": "122.1 lbs."
+  },
+  {
+    "index": 145,
+    "key": "ORAS_Game_0001_0145",
+    "original": "52.6kg",
+    "translation": "116.0 lbs."
+  },
+  {
+    "index": 146,
+    "key": "ORAS_Game_0001_0146",
+    "original": "60.0kg",
+    "translation": "132.3 lbs."
+  },
+  {
+    "index": 147,
+    "key": "ORAS_Game_0001_0147",
+    "original": "3.3kg",
+    "translation": "7.3 lbs."
+  },
+  {
+    "index": 148,
+    "key": "ORAS_Game_0001_0148",
+    "original": "16.5kg",
+    "translation": "36.4 lbs."
+  },
+  {
+    "index": 149,
+    "key": "ORAS_Game_0001_0149",
+    "original": "210.0kg",
+    "translation": "463.0 lbs."
+  },
+  {
+    "index": 150,
+    "key": "ORAS_Game_0001_0150",
+    "original": "122.0kg",
+    "translation": "269.0 lbs."
+  },
+  {
+    "index": 151,
+    "key": "ORAS_Game_0001_0151",
+    "original": "4.0kg",
+    "translation": "8.8 lbs."
+  },
+  {
+    "index": 152,
+    "key": "ORAS_Game_0001_0152",
+    "original": "6.4kg",
+    "translation": "14.1 lbs."
+  },
+  {
+    "index": 153,
+    "key": "ORAS_Game_0001_0153",
+    "original": "15.8kg",
+    "translation": "34.8 lbs."
+  },
+  {
+    "index": 154,
+    "key": "ORAS_Game_0001_0154",
+    "original": "100.5kg",
+    "translation": "221.6 lbs."
+  },
+  {
+    "index": 155,
+    "key": "ORAS_Game_0001_0155",
+    "original": "7.9kg",
+    "translation": "17.4 lbs."
+  },
+  {
+    "index": 156,
+    "key": "ORAS_Game_0001_0156",
+    "original": "19.0kg",
+    "translation": "41.9 lbs."
+  },
+  {
+    "index": 157,
+    "key": "ORAS_Game_0001_0157",
+    "original": "79.5kg",
+    "translation": "175.3 lbs."
+  },
+  {
+    "index": 158,
+    "key": "ORAS_Game_0001_0158",
+    "original": "9.5kg",
+    "translation": "20.9 lbs."
+  },
+  {
+    "index": 159,
+    "key": "ORAS_Game_0001_0159",
+    "original": "25.0kg",
+    "translation": "55.1 lbs."
+  },
+  {
+    "index": 160,
+    "key": "ORAS_Game_0001_0160",
+    "original": "88.8kg",
+    "translation": "195.8 lbs."
+  },
+  {
+    "index": 161,
+    "key": "ORAS_Game_0001_0161",
+    "original": "6.0kg",
+    "translation": "13.2 lbs."
+  },
+  {
+    "index": 162,
+    "key": "ORAS_Game_0001_0162",
+    "original": "32.5kg",
+    "translation": "71.6 lbs."
+  },
+  {
+    "index": 163,
+    "key": "ORAS_Game_0001_0163",
+    "original": "21.2kg",
+    "translation": "46.7 lbs."
+  },
+  {
+    "index": 164,
+    "key": "ORAS_Game_0001_0164",
+    "original": "40.8kg",
+    "translation": "89.9 lbs."
+  },
+  {
+    "index": 165,
+    "key": "ORAS_Game_0001_0165",
+    "original": "10.8kg",
+    "translation": "23.8 lbs."
+  },
+  {
+    "index": 166,
+    "key": "ORAS_Game_0001_0166",
+    "original": "35.6kg",
+    "translation": "78.5 lbs."
+  },
+  {
+    "index": 167,
+    "key": "ORAS_Game_0001_0167",
+    "original": "8.5kg",
+    "translation": "18.7 lbs."
+  },
+  {
+    "index": 168,
+    "key": "ORAS_Game_0001_0168",
+    "original": "33.5kg",
+    "translation": "73.9 lbs."
+  },
+  {
+    "index": 169,
+    "key": "ORAS_Game_0001_0169",
+    "original": "75.0kg",
+    "translation": "165.3 lbs."
+  },
+  {
+    "index": 170,
+    "key": "ORAS_Game_0001_0170",
+    "original": "12.0kg",
+    "translation": "26.5 lbs."
+  },
+  {
+    "index": 171,
+    "key": "ORAS_Game_0001_0171",
+    "original": "22.5kg",
+    "translation": "49.6 lbs."
+  },
+  {
+    "index": 172,
+    "key": "ORAS_Game_0001_0172",
+    "original": "2.0kg",
+    "translation": "4.4 lbs."
+  },
+  {
+    "index": 173,
+    "key": "ORAS_Game_0001_0173",
+    "original": "3.0kg",
+    "translation": "6.6 lbs."
+  },
+  {
+    "index": 174,
+    "key": "ORAS_Game_0001_0174",
+    "original": "1.0kg",
+    "translation": "2.2 lbs."
+  },
+  {
+    "index": 175,
+    "key": "ORAS_Game_0001_0175",
+    "original": "1.5kg",
+    "translation": "3.3 lbs."
+  },
+  {
+    "index": 176,
+    "key": "ORAS_Game_0001_0176",
+    "original": "3.2kg",
+    "translation": "7.1 lbs."
+  },
+  {
+    "index": 177,
+    "key": "ORAS_Game_0001_0177",
+    "original": "2.0kg",
+    "translation": "4.4 lbs."
+  },
+  {
+    "index": 178,
+    "key": "ORAS_Game_0001_0178",
+    "original": "15.0kg",
+    "translation": "33.1 lbs."
+  },
+  {
+    "index": 179,
+    "key": "ORAS_Game_0001_0179",
+    "original": "7.8kg",
+    "translation": "17.2 lbs."
+  },
+  {
+    "index": 180,
+    "key": "ORAS_Game_0001_0180",
+    "original": "13.3kg",
+    "translation": "29.3 lbs."
+  },
+  {
+    "index": 181,
+    "key": "ORAS_Game_0001_0181",
+    "original": "61.5kg",
+    "translation": "135.6 lbs."
+  },
+  {
+    "index": 182,
+    "key": "ORAS_Game_0001_0182",
+    "original": "5.8kg",
+    "translation": "12.8 lbs."
+  },
+  {
+    "index": 183,
+    "key": "ORAS_Game_0001_0183",
+    "original": "8.5kg",
+    "translation": "18.7 lbs."
+  },
+  {
+    "index": 184,
+    "key": "ORAS_Game_0001_0184",
+    "original": "28.5kg",
+    "translation": "62.8 lbs."
+  },
+  {
+    "index": 185,
+    "key": "ORAS_Game_0001_0185",
+    "original": "38.0kg",
+    "translation": "83.8 lbs."
+  },
+  {
+    "index": 186,
+    "key": "ORAS_Game_0001_0186",
+    "original": "33.9kg",
+    "translation": "74.7 lbs."
+  },
+  {
+    "index": 187,
+    "key": "ORAS_Game_0001_0187",
+    "original": "0.5kg",
+    "translation": "1.1 lbs."
+  },
+  {
+    "index": 188,
+    "key": "ORAS_Game_0001_0188",
+    "original": "1.0kg",
+    "translation": "2.2 lbs."
+  },
+  {
+    "index": 189,
+    "key": "ORAS_Game_0001_0189",
+    "original": "3.0kg",
+    "translation": "6.6 lbs."
+  },
+  {
+    "index": 190,
+    "key": "ORAS_Game_0001_0190",
+    "original": "11.5kg",
+    "translation": "25.4 lbs."
+  },
+  {
+    "index": 191,
+    "key": "ORAS_Game_0001_0191",
+    "original": "1.8kg",
+    "translation": "4.0 lbs."
+  },
+  {
+    "index": 192,
+    "key": "ORAS_Game_0001_0192",
+    "original": "8.5kg",
+    "translation": "18.7 lbs."
+  },
+  {
+    "index": 193,
+    "key": "ORAS_Game_0001_0193",
+    "original": "38.0kg",
+    "translation": "83.8 lbs."
+  },
+  {
+    "index": 194,
+    "key": "ORAS_Game_0001_0194",
+    "original": "8.5kg",
+    "translation": "18.7 lbs."
+  },
+  {
+    "index": 195,
+    "key": "ORAS_Game_0001_0195",
+    "original": "75.0kg",
+    "translation": "165.3 lbs."
+  },
+  {
+    "index": 196,
+    "key": "ORAS_Game_0001_0196",
+    "original": "26.5kg",
+    "translation": "58.4 lbs."
+  },
+  {
+    "index": 197,
+    "key": "ORAS_Game_0001_0197",
+    "original": "27.0kg",
+    "translation": "59.5 lbs."
+  },
+  {
+    "index": 198,
+    "key": "ORAS_Game_0001_0198",
+    "original": "2.1kg",
+    "translation": "4.6 lbs."
+  },
+  {
+    "index": 199,
+    "key": "ORAS_Game_0001_0199",
+    "original": "79.5kg",
+    "translation": "175.3 lbs."
+  },
+  {
+    "index": 200,
+    "key": "ORAS_Game_0001_0200",
+    "original": "1.0kg",
+    "translation": "2.2 lbs."
+  },
+  {
+    "index": 201,
+    "key": "ORAS_Game_0001_0201",
+    "original": "5.0kg",
+    "translation": "11.0 lbs."
+  },
+  {
+    "index": 202,
+    "key": "ORAS_Game_0001_0202",
+    "original": "28.5kg",
+    "translation": "62.8 lbs."
+  },
+  {
+    "index": 203,
+    "key": "ORAS_Game_0001_0203",
+    "original": "41.5kg",
+    "translation": "91.5 lbs."
+  },
+  {
+    "index": 204,
+    "key": "ORAS_Game_0001_0204",
+    "original": "7.2kg",
+    "translation": "15.9 lbs."
+  },
+  {
+    "index": 205,
+    "key": "ORAS_Game_0001_0205",
+    "original": "125.8kg",
+    "translation": "277.3 lbs."
+  },
+  {
+    "index": 206,
+    "key": "ORAS_Game_0001_0206",
+    "original": "14.0kg",
+    "translation": "30.9 lbs."
+  },
+  {
+    "index": 207,
+    "key": "ORAS_Game_0001_0207",
+    "original": "64.8kg",
+    "translation": "142.9 lbs."
+  },
+  {
+    "index": 208,
+    "key": "ORAS_Game_0001_0208",
+    "original": "400.0kg",
+    "translation": "881.8 lbs."
+  },
+  {
+    "index": 209,
+    "key": "ORAS_Game_0001_0209",
+    "original": "7.8kg",
+    "translation": "17.2 lbs."
+  },
+  {
+    "index": 210,
+    "key": "ORAS_Game_0001_0210",
+    "original": "48.7kg",
+    "translation": "107.4 lbs."
+  },
+  {
+    "index": 211,
+    "key": "ORAS_Game_0001_0211",
+    "original": "3.9kg",
+    "translation": "8.6 lbs."
+  },
+  {
+    "index": 212,
+    "key": "ORAS_Game_0001_0212",
+    "original": "118.0kg",
+    "translation": "260.1 lbs."
+  },
+  {
+    "index": 213,
+    "key": "ORAS_Game_0001_0213",
+    "original": "20.5kg",
+    "translation": "45.2 lbs."
+  },
+  {
+    "index": 214,
+    "key": "ORAS_Game_0001_0214",
+    "original": "54.0kg",
+    "translation": "119.0 lbs."
+  },
+  {
+    "index": 215,
+    "key": "ORAS_Game_0001_0215",
+    "original": "28.0kg",
+    "translation": "61.7 lbs."
+  },
+  {
+    "index": 216,
+    "key": "ORAS_Game_0001_0216",
+    "original": "8.8kg",
+    "translation": "19.4 lbs."
+  },
+  {
+    "index": 217,
+    "key": "ORAS_Game_0001_0217",
+    "original": "125.8kg",
+    "translation": "277.3 lbs."
+  },
+  {
+    "index": 218,
+    "key": "ORAS_Game_0001_0218",
+    "original": "35.0kg",
+    "translation": "77.2 lbs."
+  },
+  {
+    "index": 219,
+    "key": "ORAS_Game_0001_0219",
+    "original": "55.0kg",
+    "translation": "121.3 lbs."
+  },
+  {
+    "index": 220,
+    "key": "ORAS_Game_0001_0220",
+    "original": "6.5kg",
+    "translation": "14.3 lbs."
+  },
+  {
+    "index": 221,
+    "key": "ORAS_Game_0001_0221",
+    "original": "55.8kg",
+    "translation": "123.0 lbs."
+  },
+  {
+    "index": 222,
+    "key": "ORAS_Game_0001_0222",
+    "original": "5.0kg",
+    "translation": "11.0 lbs."
+  },
+  {
+    "index": 223,
+    "key": "ORAS_Game_0001_0223",
+    "original": "12.0kg",
+    "translation": "26.5 lbs."
+  },
+  {
+    "index": 224,
+    "key": "ORAS_Game_0001_0224",
+    "original": "28.5kg",
+    "translation": "62.8 lbs."
+  },
+  {
+    "index": 225,
+    "key": "ORAS_Game_0001_0225",
+    "original": "16.0kg",
+    "translation": "35.3 lbs."
+  },
+  {
+    "index": 226,
+    "key": "ORAS_Game_0001_0226",
+    "original": "220.0kg",
+    "translation": "485.0 lbs."
+  },
+  {
+    "index": 227,
+    "key": "ORAS_Game_0001_0227",
+    "original": "50.5kg",
+    "translation": "111.3 lbs."
+  },
+  {
+    "index": 228,
+    "key": "ORAS_Game_0001_0228",
+    "original": "10.8kg",
+    "translation": "23.8 lbs."
+  },
+  {
+    "index": 229,
+    "key": "ORAS_Game_0001_0229",
+    "original": "35.0kg",
+    "translation": "77.2 lbs."
+  },
+  {
+    "index": 230,
+    "key": "ORAS_Game_0001_0230",
+    "original": "152.0kg",
+    "translation": "335.1 lbs."
+  },
+  {
+    "index": 231,
+    "key": "ORAS_Game_0001_0231",
+    "original": "33.5kg",
+    "translation": "73.9 lbs."
+  },
+  {
+    "index": 232,
+    "key": "ORAS_Game_0001_0232",
+    "original": "120.0kg",
+    "translation": "264.6 lbs."
+  },
+  {
+    "index": 233,
+    "key": "ORAS_Game_0001_0233",
+    "original": "32.5kg",
+    "translation": "71.6 lbs."
+  },
+  {
+    "index": 234,
+    "key": "ORAS_Game_0001_0234",
+    "original": "71.2kg",
+    "translation": "157.0 lbs."
+  },
+  {
+    "index": 235,
+    "key": "ORAS_Game_0001_0235",
+    "original": "58.0kg",
+    "translation": "127.9 lbs."
+  },
+  {
+    "index": 236,
+    "key": "ORAS_Game_0001_0236",
+    "original": "21.0kg",
+    "translation": "46.3 lbs."
+  },
+  {
+    "index": 237,
+    "key": "ORAS_Game_0001_0237",
+    "original": "48.0kg",
+    "translation": "105.8 lbs."
+  },
+  {
+    "index": 238,
+    "key": "ORAS_Game_0001_0238",
+    "original": "6.0kg",
+    "translation": "13.2 lbs."
+  },
+  {
+    "index": 239,
+    "key": "ORAS_Game_0001_0239",
+    "original": "23.5kg",
+    "translation": "51.8 lbs."
+  },
+  {
+    "index": 240,
+    "key": "ORAS_Game_0001_0240",
+    "original": "21.4kg",
+    "translation": "47.2 lbs."
+  },
+  {
+    "index": 241,
+    "key": "ORAS_Game_0001_0241",
+    "original": "75.5kg",
+    "translation": "166.4 lbs."
+  },
+  {
+    "index": 242,
+    "key": "ORAS_Game_0001_0242",
+    "original": "46.8kg",
+    "translation": "103.2 lbs."
+  },
+  {
+    "index": 243,
+    "key": "ORAS_Game_0001_0243",
+    "original": "178.0kg",
+    "translation": "392.4 lbs."
+  },
+  {
+    "index": 244,
+    "key": "ORAS_Game_0001_0244",
+    "original": "198.0kg",
+    "translation": "436.5 lbs."
+  },
+  {
+    "index": 245,
+    "key": "ORAS_Game_0001_0245",
+    "original": "187.0kg",
+    "translation": "412.3 lbs."
+  },
+  {
+    "index": 246,
+    "key": "ORAS_Game_0001_0246",
+    "original": "72.0kg",
+    "translation": "158.7 lbs."
+  },
+  {
+    "index": 247,
+    "key": "ORAS_Game_0001_0247",
+    "original": "152.0kg",
+    "translation": "335.1 lbs."
+  },
+  {
+    "index": 248,
+    "key": "ORAS_Game_0001_0248",
+    "original": "202.0kg",
+    "translation": "445.3 lbs."
+  },
+  {
+    "index": 249,
+    "key": "ORAS_Game_0001_0249",
+    "original": "216.0kg",
+    "translation": "476.2 lbs."
+  },
+  {
+    "index": 250,
+    "key": "ORAS_Game_0001_0250",
+    "original": "199.0kg",
+    "translation": "438.7 lbs."
+  },
+  {
+    "index": 251,
+    "key": "ORAS_Game_0001_0251",
+    "original": "5.0kg",
+    "translation": "11.0 lbs."
+  },
+  {
+    "index": 252,
+    "key": "ORAS_Game_0001_0252",
+    "original": "5.0kg",
+    "translation": "11.0 lbs."
+  },
+  {
+    "index": 253,
+    "key": "ORAS_Game_0001_0253",
+    "original": "21.6kg",
+    "translation": "47.6 lbs."
+  },
+  {
+    "index": 254,
+    "key": "ORAS_Game_0001_0254",
+    "original": "52.2kg",
+    "translation": "115.1 lbs."
+  },
+  {
+    "index": 255,
+    "key": "ORAS_Game_0001_0255",
+    "original": "2.5kg",
+    "translation": "5.5 lbs."
+  },
+  {
+    "index": 256,
+    "key": "ORAS_Game_0001_0256",
+    "original": "19.5kg",
+    "translation": "43.0 lbs."
+  },
+  {
+    "index": 257,
+    "key": "ORAS_Game_0001_0257",
+    "original": "52.0kg",
+    "translation": "114.6 lbs."
+  },
+  {
+    "index": 258,
+    "key": "ORAS_Game_0001_0258",
+    "original": "7.6kg",
+    "translation": "16.8 lbs."
+  },
+  {
+    "index": 259,
+    "key": "ORAS_Game_0001_0259",
+    "original": "28.0kg",
+    "translation": "61.7 lbs."
+  },
+  {
+    "index": 260,
+    "key": "ORAS_Game_0001_0260",
+    "original": "81.9kg",
+    "translation": "180.6 lbs."
+  },
+  {
+    "index": 261,
+    "key": "ORAS_Game_0001_0261",
+    "original": "13.6kg",
+    "translation": "30.0 lbs."
+  },
+  {
+    "index": 262,
+    "key": "ORAS_Game_0001_0262",
+    "original": "37.0kg",
+    "translation": "81.6 lbs."
+  },
+  {
+    "index": 263,
+    "key": "ORAS_Game_0001_0263",
+    "original": "17.5kg",
+    "translation": "38.6 lbs."
+  },
+  {
+    "index": 264,
+    "key": "ORAS_Game_0001_0264",
+    "original": "32.5kg",
+    "translation": "71.6 lbs."
+  },
+  {
+    "index": 265,
+    "key": "ORAS_Game_0001_0265",
+    "original": "3.6kg",
+    "translation": "7.9 lbs."
+  },
+  {
+    "index": 266,
+    "key": "ORAS_Game_0001_0266",
+    "original": "10.0kg",
+    "translation": "22.0 lbs."
+  },
+  {
+    "index": 267,
+    "key": "ORAS_Game_0001_0267",
+    "original": "28.4kg",
+    "translation": "62.6 lbs."
+  },
+  {
+    "index": 268,
+    "key": "ORAS_Game_0001_0268",
+    "original": "11.5kg",
+    "translation": "25.4 lbs."
+  },
+  {
+    "index": 269,
+    "key": "ORAS_Game_0001_0269",
+    "original": "31.6kg",
+    "translation": "69.7 lbs."
+  },
+  {
+    "index": 270,
+    "key": "ORAS_Game_0001_0270",
+    "original": "2.6kg",
+    "translation": "5.7 lbs."
+  },
+  {
+    "index": 271,
+    "key": "ORAS_Game_0001_0271",
+    "original": "32.5kg",
+    "translation": "71.6 lbs."
+  },
+  {
+    "index": 272,
+    "key": "ORAS_Game_0001_0272",
+    "original": "55.0kg",
+    "translation": "121.3 lbs."
+  },
+  {
+    "index": 273,
+    "key": "ORAS_Game_0001_0273",
+    "original": "4.0kg",
+    "translation": "8.8 lbs."
+  },
+  {
+    "index": 274,
+    "key": "ORAS_Game_0001_0274",
+    "original": "28.0kg",
+    "translation": "61.7 lbs."
+  },
+  {
+    "index": 275,
+    "key": "ORAS_Game_0001_0275",
+    "original": "59.6kg",
+    "translation": "131.4 lbs."
+  },
+  {
+    "index": 276,
+    "key": "ORAS_Game_0001_0276",
+    "original": "2.3kg",
+    "translation": "5.1 lbs."
+  },
+  {
+    "index": 277,
+    "key": "ORAS_Game_0001_0277",
+    "original": "19.8kg",
+    "translation": "43.7 lbs."
+  },
+  {
+    "index": 278,
+    "key": "ORAS_Game_0001_0278",
+    "original": "9.5kg",
+    "translation": "20.9 lbs."
+  },
+  {
+    "index": 279,
+    "key": "ORAS_Game_0001_0279",
+    "original": "28.0kg",
+    "translation": "61.7 lbs."
+  },
+  {
+    "index": 280,
+    "key": "ORAS_Game_0001_0280",
+    "original": "6.6kg",
+    "translation": "14.6 lbs."
+  },
+  {
+    "index": 281,
+    "key": "ORAS_Game_0001_0281",
+    "original": "20.2kg",
+    "translation": "44.5 lbs."
+  },
+  {
+    "index": 282,
+    "key": "ORAS_Game_0001_0282",
+    "original": "48.4kg",
+    "translation": "106.7 lbs."
+  },
+  {
+    "index": 283,
+    "key": "ORAS_Game_0001_0283",
+    "original": "1.7kg",
+    "translation": "3.7 lbs."
+  },
+  {
+    "index": 284,
+    "key": "ORAS_Game_0001_0284",
+    "original": "3.6kg",
+    "translation": "7.9 lbs."
+  },
+  {
+    "index": 285,
+    "key": "ORAS_Game_0001_0285",
+    "original": "4.5kg",
+    "translation": "9.9 lbs."
+  },
+  {
+    "index": 286,
+    "key": "ORAS_Game_0001_0286",
+    "original": "39.2kg",
+    "translation": "86.4 lbs."
+  },
+  {
+    "index": 287,
+    "key": "ORAS_Game_0001_0287",
+    "original": "24.0kg",
+    "translation": "52.9 lbs."
+  },
+  {
+    "index": 288,
+    "key": "ORAS_Game_0001_0288",
+    "original": "46.5kg",
+    "translation": "102.5 lbs."
+  },
+  {
+    "index": 289,
+    "key": "ORAS_Game_0001_0289",
+    "original": "130.5kg",
+    "translation": "287.7 lbs."
+  },
+  {
+    "index": 290,
+    "key": "ORAS_Game_0001_0290",
+    "original": "5.5kg",
+    "translation": "12.1 lbs."
+  },
+  {
+    "index": 291,
+    "key": "ORAS_Game_0001_0291",
+    "original": "12.0kg",
+    "translation": "26.5 lbs."
+  },
+  {
+    "index": 292,
+    "key": "ORAS_Game_0001_0292",
+    "original": "1.2kg",
+    "translation": "2.6 lbs."
+  },
+  {
+    "index": 293,
+    "key": "ORAS_Game_0001_0293",
+    "original": "16.3kg",
+    "translation": "35.9 lbs."
+  },
+  {
+    "index": 294,
+    "key": "ORAS_Game_0001_0294",
+    "original": "40.5kg",
+    "translation": "89.3 lbs."
+  },
+  {
+    "index": 295,
+    "key": "ORAS_Game_0001_0295",
+    "original": "84.0kg",
+    "translation": "185.2 lbs."
+  },
+  {
+    "index": 296,
+    "key": "ORAS_Game_0001_0296",
+    "original": "86.4kg",
+    "translation": "190.5 lbs."
+  },
+  {
+    "index": 297,
+    "key": "ORAS_Game_0001_0297",
+    "original": "253.8kg",
+    "translation": "559.5 lbs."
+  },
+  {
+    "index": 298,
+    "key": "ORAS_Game_0001_0298",
+    "original": "2.0kg",
+    "translation": "4.4 lbs."
+  },
+  {
+    "index": 299,
+    "key": "ORAS_Game_0001_0299",
+    "original": "97.0kg",
+    "translation": "213.8 lbs."
+  },
+  {
+    "index": 300,
+    "key": "ORAS_Game_0001_0300",
+    "original": "11.0kg",
+    "translation": "24.3 lbs."
+  },
+  {
+    "index": 301,
+    "key": "ORAS_Game_0001_0301",
+    "original": "32.6kg",
+    "translation": "71.9 lbs."
+  },
+  {
+    "index": 302,
+    "key": "ORAS_Game_0001_0302",
+    "original": "11.0kg",
+    "translation": "24.3 lbs."
+  },
+  {
+    "index": 303,
+    "key": "ORAS_Game_0001_0303",
+    "original": "11.5kg",
+    "translation": "25.4 lbs."
+  },
+  {
+    "index": 304,
+    "key": "ORAS_Game_0001_0304",
+    "original": "60.0kg",
+    "translation": "132.3 lbs."
+  },
+  {
+    "index": 305,
+    "key": "ORAS_Game_0001_0305",
+    "original": "120.0kg",
+    "translation": "264.6 lbs."
+  },
+  {
+    "index": 306,
+    "key": "ORAS_Game_0001_0306",
+    "original": "360.0kg",
+    "translation": "793.7 lbs."
+  },
+  {
+    "index": 307,
+    "key": "ORAS_Game_0001_0307",
+    "original": "11.2kg",
+    "translation": "24.7 lbs."
+  },
+  {
+    "index": 308,
+    "key": "ORAS_Game_0001_0308",
+    "original": "31.5kg",
+    "translation": "69.4 lbs."
+  },
+  {
+    "index": 309,
+    "key": "ORAS_Game_0001_0309",
+    "original": "15.2kg",
+    "translation": "33.5 lbs."
+  },
+  {
+    "index": 310,
+    "key": "ORAS_Game_0001_0310",
+    "original": "40.2kg",
+    "translation": "88.6 lbs."
+  },
+  {
+    "index": 311,
+    "key": "ORAS_Game_0001_0311",
+    "original": "4.2kg",
+    "translation": "9.3 lbs."
+  },
+  {
+    "index": 312,
+    "key": "ORAS_Game_0001_0312",
+    "original": "4.2kg",
+    "translation": "9.3 lbs."
+  },
+  {
+    "index": 313,
+    "key": "ORAS_Game_0001_0313",
+    "original": "17.7kg",
+    "translation": "39.0 lbs."
+  },
+  {
+    "index": 314,
+    "key": "ORAS_Game_0001_0314",
+    "original": "17.7kg",
+    "translation": "39.0 lbs."
+  },
+  {
+    "index": 315,
+    "key": "ORAS_Game_0001_0315",
+    "original": "2.0kg",
+    "translation": "4.4 lbs."
+  },
+  {
+    "index": 316,
+    "key": "ORAS_Game_0001_0316",
+    "original": "10.3kg",
+    "translation": "22.7 lbs."
+  },
+  {
+    "index": 317,
+    "key": "ORAS_Game_0001_0317",
+    "original": "80.0kg",
+    "translation": "176.4 lbs."
+  },
+  {
+    "index": 318,
+    "key": "ORAS_Game_0001_0318",
+    "original": "20.8kg",
+    "translation": "45.9 lbs."
+  },
+  {
+    "index": 319,
+    "key": "ORAS_Game_0001_0319",
+    "original": "88.8kg",
+    "translation": "195.8 lbs."
+  },
+  {
+    "index": 320,
+    "key": "ORAS_Game_0001_0320",
+    "original": "130.0kg",
+    "translation": "286.6 lbs."
+  },
+  {
+    "index": 321,
+    "key": "ORAS_Game_0001_0321",
+    "original": "398.0kg",
+    "translation": "877.4 lbs."
+  },
+  {
+    "index": 322,
+    "key": "ORAS_Game_0001_0322",
+    "original": "24.0kg",
+    "translation": "52.9 lbs."
+  },
+  {
+    "index": 323,
+    "key": "ORAS_Game_0001_0323",
+    "original": "220.0kg",
+    "translation": "485.0 lbs."
+  },
+  {
+    "index": 324,
+    "key": "ORAS_Game_0001_0324",
+    "original": "80.4kg",
+    "translation": "177.2 lbs."
+  },
+  {
+    "index": 325,
+    "key": "ORAS_Game_0001_0325",
+    "original": "30.6kg",
+    "translation": "67.5 lbs."
+  },
+  {
+    "index": 326,
+    "key": "ORAS_Game_0001_0326",
+    "original": "71.5kg",
+    "translation": "157.6 lbs."
+  },
+  {
+    "index": 327,
+    "key": "ORAS_Game_0001_0327",
+    "original": "5.0kg",
+    "translation": "11.0 lbs."
+  },
+  {
+    "index": 328,
+    "key": "ORAS_Game_0001_0328",
+    "original": "15.0kg",
+    "translation": "33.1 lbs."
+  },
+  {
+    "index": 329,
+    "key": "ORAS_Game_0001_0329",
+    "original": "15.3kg",
+    "translation": "33.7 lbs."
+  },
+  {
+    "index": 330,
+    "key": "ORAS_Game_0001_0330",
+    "original": "82.0kg",
+    "translation": "180.8 lbs."
+  },
+  {
+    "index": 331,
+    "key": "ORAS_Game_0001_0331",
+    "original": "51.3kg",
+    "translation": "113.1 lbs."
+  },
+  {
+    "index": 332,
+    "key": "ORAS_Game_0001_0332",
+    "original": "77.4kg",
+    "translation": "170.6 lbs."
+  },
+  {
+    "index": 333,
+    "key": "ORAS_Game_0001_0333",
+    "original": "1.2kg",
+    "translation": "2.6 lbs."
+  },
+  {
+    "index": 334,
+    "key": "ORAS_Game_0001_0334",
+    "original": "20.6kg",
+    "translation": "45.4 lbs."
+  },
+  {
+    "index": 335,
+    "key": "ORAS_Game_0001_0335",
+    "original": "40.3kg",
+    "translation": "88.8 lbs."
+  },
+  {
+    "index": 336,
+    "key": "ORAS_Game_0001_0336",
+    "original": "52.5kg",
+    "translation": "115.7 lbs."
+  },
+  {
+    "index": 337,
+    "key": "ORAS_Game_0001_0337",
+    "original": "168.0kg",
+    "translation": "370.4 lbs."
+  },
+  {
+    "index": 338,
+    "key": "ORAS_Game_0001_0338",
+    "original": "154.0kg",
+    "translation": "339.5 lbs."
+  },
+  {
+    "index": 339,
+    "key": "ORAS_Game_0001_0339",
+    "original": "1.9kg",
+    "translation": "4.2 lbs."
+  },
+  {
+    "index": 340,
+    "key": "ORAS_Game_0001_0340",
+    "original": "23.6kg",
+    "translation": "52.0 lbs."
+  },
+  {
+    "index": 341,
+    "key": "ORAS_Game_0001_0341",
+    "original": "11.5kg",
+    "translation": "25.4 lbs."
+  },
+  {
+    "index": 342,
+    "key": "ORAS_Game_0001_0342",
+    "original": "32.8kg",
+    "translation": "72.3 lbs."
+  },
+  {
+    "index": 343,
+    "key": "ORAS_Game_0001_0343",
+    "original": "21.5kg",
+    "translation": "47.4 lbs."
+  },
+  {
+    "index": 344,
+    "key": "ORAS_Game_0001_0344",
+    "original": "108.0kg",
+    "translation": "238.1 lbs."
+  },
+  {
+    "index": 345,
+    "key": "ORAS_Game_0001_0345",
+    "original": "23.8kg",
+    "translation": "52.5 lbs."
+  },
+  {
+    "index": 346,
+    "key": "ORAS_Game_0001_0346",
+    "original": "60.4kg",
+    "translation": "133.2 lbs."
+  },
+  {
+    "index": 347,
+    "key": "ORAS_Game_0001_0347",
+    "original": "12.5kg",
+    "translation": "27.6 lbs."
+  },
+  {
+    "index": 348,
+    "key": "ORAS_Game_0001_0348",
+    "original": "68.2kg",
+    "translation": "150.4 lbs."
+  },
+  {
+    "index": 349,
+    "key": "ORAS_Game_0001_0349",
+    "original": "7.4kg",
+    "translation": "16.3 lbs."
+  },
+  {
+    "index": 350,
+    "key": "ORAS_Game_0001_0350",
+    "original": "162.0kg",
+    "translation": "357.1 lbs."
+  },
+  {
+    "index": 351,
+    "key": "ORAS_Game_0001_0351",
+    "original": "0.8kg",
+    "translation": "1.8 lbs."
+  },
+  {
+    "index": 352,
+    "key": "ORAS_Game_0001_0352",
+    "original": "22.0kg",
+    "translation": "48.5 lbs."
+  },
+  {
+    "index": 353,
+    "key": "ORAS_Game_0001_0353",
+    "original": "2.3kg",
+    "translation": "5.1 lbs."
+  },
+  {
+    "index": 354,
+    "key": "ORAS_Game_0001_0354",
+    "original": "12.5kg",
+    "translation": "27.6 lbs."
+  },
+  {
+    "index": 355,
+    "key": "ORAS_Game_0001_0355",
+    "original": "15.0kg",
+    "translation": "33.1 lbs."
+  },
+  {
+    "index": 356,
+    "key": "ORAS_Game_0001_0356",
+    "original": "30.6kg",
+    "translation": "67.5 lbs."
+  },
+  {
+    "index": 357,
+    "key": "ORAS_Game_0001_0357",
+    "original": "100.0kg",
+    "translation": "220.5 lbs."
+  },
+  {
+    "index": 358,
+    "key": "ORAS_Game_0001_0358",
+    "original": "1.0kg",
+    "translation": "2.2 lbs."
+  },
+  {
+    "index": 359,
+    "key": "ORAS_Game_0001_0359",
+    "original": "47.0kg",
+    "translation": "103.6 lbs."
+  },
+  {
+    "index": 360,
+    "key": "ORAS_Game_0001_0360",
+    "original": "14.0kg",
+    "translation": "30.9 lbs."
+  },
+  {
+    "index": 361,
+    "key": "ORAS_Game_0001_0361",
+    "original": "16.8kg",
+    "translation": "37.0 lbs."
+  },
+  {
+    "index": 362,
+    "key": "ORAS_Game_0001_0362",
+    "original": "256.5kg",
+    "translation": "565.5 lbs."
+  },
+  {
+    "index": 363,
+    "key": "ORAS_Game_0001_0363",
+    "original": "39.5kg",
+    "translation": "87.1 lbs."
+  },
+  {
+    "index": 364,
+    "key": "ORAS_Game_0001_0364",
+    "original": "87.6kg",
+    "translation": "193.1 lbs."
+  },
+  {
+    "index": 365,
+    "key": "ORAS_Game_0001_0365",
+    "original": "150.6kg",
+    "translation": "332.0 lbs."
+  },
+  {
+    "index": 366,
+    "key": "ORAS_Game_0001_0366",
+    "original": "52.5kg",
+    "translation": "115.7 lbs."
+  },
+  {
+    "index": 367,
+    "key": "ORAS_Game_0001_0367",
+    "original": "27.0kg",
+    "translation": "59.5 lbs."
+  },
+  {
+    "index": 368,
+    "key": "ORAS_Game_0001_0368",
+    "original": "22.6kg",
+    "translation": "49.8 lbs."
+  },
+  {
+    "index": 369,
+    "key": "ORAS_Game_0001_0369",
+    "original": "23.4kg",
+    "translation": "51.6 lbs."
+  },
+  {
+    "index": 370,
+    "key": "ORAS_Game_0001_0370",
+    "original": "8.7kg",
+    "translation": "19.2 lbs."
+  },
+  {
+    "index": 371,
+    "key": "ORAS_Game_0001_0371",
+    "original": "42.1kg",
+    "translation": "92.8 lbs."
+  },
+  {
+    "index": 372,
+    "key": "ORAS_Game_0001_0372",
+    "original": "110.5kg",
+    "translation": "243.6 lbs."
+  },
+  {
+    "index": 373,
+    "key": "ORAS_Game_0001_0373",
+    "original": "102.6kg",
+    "translation": "226.2 lbs."
+  },
+  {
+    "index": 374,
+    "key": "ORAS_Game_0001_0374",
+    "original": "95.2kg",
+    "translation": "209.9 lbs."
+  },
+  {
+    "index": 375,
+    "key": "ORAS_Game_0001_0375",
+    "original": "202.5kg",
+    "translation": "446.4 lbs."
+  },
+  {
+    "index": 376,
+    "key": "ORAS_Game_0001_0376",
+    "original": "550.0kg",
+    "translation": "1212.5 lbs."
+  },
+  {
+    "index": 377,
+    "key": "ORAS_Game_0001_0377",
+    "original": "230.0kg",
+    "translation": "507.1 lbs."
+  },
+  {
+    "index": 378,
+    "key": "ORAS_Game_0001_0378",
+    "original": "175.0kg",
+    "translation": "385.8 lbs."
+  },
+  {
+    "index": 379,
+    "key": "ORAS_Game_0001_0379",
+    "original": "205.0kg",
+    "translation": "451.9 lbs."
+  },
+  {
+    "index": 380,
+    "key": "ORAS_Game_0001_0380",
+    "original": "40.0kg",
+    "translation": "88.2 lbs."
+  },
+  {
+    "index": 381,
+    "key": "ORAS_Game_0001_0381",
+    "original": "60.0kg",
+    "translation": "132.3 lbs."
+  },
+  {
+    "index": 382,
+    "key": "ORAS_Game_0001_0382",
+    "original": "352.0kg",
+    "translation": "776.0 lbs."
+  },
+  {
+    "index": 383,
+    "key": "ORAS_Game_0001_0383",
+    "original": "950.0kg",
+    "translation": "2094.4 lbs."
+  },
+  {
+    "index": 384,
+    "key": "ORAS_Game_0001_0384",
+    "original": "206.5kg",
+    "translation": "455.2 lbs."
+  },
+  {
+    "index": 385,
+    "key": "ORAS_Game_0001_0385",
+    "original": "1.1kg",
+    "translation": "2.4 lbs."
+  },
+  {
+    "index": 386,
+    "key": "ORAS_Game_0001_0386",
+    "original": "60.8kg",
+    "translation": "134.0 lbs."
+  },
+  {
+    "index": 387,
+    "key": "ORAS_Game_0001_0387",
+    "original": "10.2kg",
+    "translation": "22.5 lbs."
+  },
+  {
+    "index": 388,
+    "key": "ORAS_Game_0001_0388",
+    "original": "97.0kg",
+    "translation": "213.8 lbs."
+  },
+  {
+    "index": 389,
+    "key": "ORAS_Game_0001_0389",
+    "original": "310.0kg",
+    "translation": "683.4 lbs."
+  },
+  {
+    "index": 390,
+    "key": "ORAS_Game_0001_0390",
+    "original": "6.2kg",
+    "translation": "13.7 lbs."
+  },
+  {
+    "index": 391,
+    "key": "ORAS_Game_0001_0391",
+    "original": "22.0kg",
+    "translation": "48.5 lbs."
+  },
+  {
+    "index": 392,
+    "key": "ORAS_Game_0001_0392",
+    "original": "55.0kg",
+    "translation": "121.3 lbs."
+  },
+  {
+    "index": 393,
+    "key": "ORAS_Game_0001_0393",
+    "original": "5.2kg",
+    "translation": "11.5 lbs."
+  },
+  {
+    "index": 394,
+    "key": "ORAS_Game_0001_0394",
+    "original": "23.0kg",
+    "translation": "50.7 lbs."
+  },
+  {
+    "index": 395,
+    "key": "ORAS_Game_0001_0395",
+    "original": "84.5kg",
+    "translation": "186.3 lbs."
+  },
+  {
+    "index": 396,
+    "key": "ORAS_Game_0001_0396",
+    "original": "2.0kg",
+    "translation": "4.4 lbs."
+  },
+  {
+    "index": 397,
+    "key": "ORAS_Game_0001_0397",
+    "original": "15.5kg",
+    "translation": "34.2 lbs."
+  },
+  {
+    "index": 398,
+    "key": "ORAS_Game_0001_0398",
+    "original": "24.9kg",
+    "translation": "54.9 lbs."
+  },
+  {
+    "index": 399,
+    "key": "ORAS_Game_0001_0399",
+    "original": "20.0kg",
+    "translation": "44.1 lbs."
+  },
+  {
+    "index": 400,
+    "key": "ORAS_Game_0001_0400",
+    "original": "31.5kg",
+    "translation": "69.4 lbs."
+  },
+  {
+    "index": 401,
+    "key": "ORAS_Game_0001_0401",
+    "original": "2.2kg",
+    "translation": "4.9 lbs."
+  },
+  {
+    "index": 402,
+    "key": "ORAS_Game_0001_0402",
+    "original": "25.5kg",
+    "translation": "56.2 lbs."
+  },
+  {
+    "index": 403,
+    "key": "ORAS_Game_0001_0403",
+    "original": "9.5kg",
+    "translation": "20.9 lbs."
+  },
+  {
+    "index": 404,
+    "key": "ORAS_Game_0001_0404",
+    "original": "30.5kg",
+    "translation": "67.2 lbs."
+  },
+  {
+    "index": 405,
+    "key": "ORAS_Game_0001_0405",
+    "original": "42.0kg",
+    "translation": "92.6 lbs."
+  },
+  {
+    "index": 406,
+    "key": "ORAS_Game_0001_0406",
+    "original": "1.2kg",
+    "translation": "2.6 lbs."
+  },
+  {
+    "index": 407,
+    "key": "ORAS_Game_0001_0407",
+    "original": "14.5kg",
+    "translation": "32.0 lbs."
+  },
+  {
+    "index": 408,
+    "key": "ORAS_Game_0001_0408",
+    "original": "31.5kg",
+    "translation": "69.4 lbs."
+  },
+  {
+    "index": 409,
+    "key": "ORAS_Game_0001_0409",
+    "original": "102.5kg",
+    "translation": "226.0 lbs."
+  },
+  {
+    "index": 410,
+    "key": "ORAS_Game_0001_0410",
+    "original": "57.0kg",
+    "translation": "125.7 lbs."
+  },
+  {
+    "index": 411,
+    "key": "ORAS_Game_0001_0411",
+    "original": "149.5kg",
+    "translation": "329.6 lbs."
+  },
+  {
+    "index": 412,
+    "key": "ORAS_Game_0001_0412",
+    "original": "3.4kg",
+    "translation": "7.5 lbs."
+  },
+  {
+    "index": 413,
+    "key": "ORAS_Game_0001_0413",
+    "original": "6.5kg",
+    "translation": "14.3 lbs."
+  },
+  {
+    "index": 414,
+    "key": "ORAS_Game_0001_0414",
+    "original": "23.3kg",
+    "translation": "51.4 lbs."
+  },
+  {
+    "index": 415,
+    "key": "ORAS_Game_0001_0415",
+    "original": "5.5kg",
+    "translation": "12.1 lbs."
+  },
+  {
+    "index": 416,
+    "key": "ORAS_Game_0001_0416",
+    "original": "38.5kg",
+    "translation": "84.9 lbs."
+  },
+  {
+    "index": 417,
+    "key": "ORAS_Game_0001_0417",
+    "original": "3.9kg",
+    "translation": "8.6 lbs."
+  },
+  {
+    "index": 418,
+    "key": "ORAS_Game_0001_0418",
+    "original": "29.5kg",
+    "translation": "65.0 lbs."
+  },
+  {
+    "index": 419,
+    "key": "ORAS_Game_0001_0419",
+    "original": "33.5kg",
+    "translation": "73.9 lbs."
+  },
+  {
+    "index": 420,
+    "key": "ORAS_Game_0001_0420",
+    "original": "3.3kg",
+    "translation": "7.3 lbs."
+  },
+  {
+    "index": 421,
+    "key": "ORAS_Game_0001_0421",
+    "original": "9.3kg",
+    "translation": "20.5 lbs."
+  },
+  {
+    "index": 422,
+    "key": "ORAS_Game_0001_0422",
+    "original": "6.3kg",
+    "translation": "13.9 lbs."
+  },
+  {
+    "index": 423,
+    "key": "ORAS_Game_0001_0423",
+    "original": "29.9kg",
+    "translation": "65.9 lbs."
+  },
+  {
+    "index": 424,
+    "key": "ORAS_Game_0001_0424",
+    "original": "20.3kg",
+    "translation": "44.8 lbs."
+  },
+  {
+    "index": 425,
+    "key": "ORAS_Game_0001_0425",
+    "original": "1.2kg",
+    "translation": "2.6 lbs."
+  },
+  {
+    "index": 426,
+    "key": "ORAS_Game_0001_0426",
+    "original": "15.0kg",
+    "translation": "33.1 lbs."
+  },
+  {
+    "index": 427,
+    "key": "ORAS_Game_0001_0427",
+    "original": "5.5kg",
+    "translation": "12.1 lbs."
+  },
+  {
+    "index": 428,
+    "key": "ORAS_Game_0001_0428",
+    "original": "33.3kg",
+    "translation": "73.4 lbs."
+  },
+  {
+    "index": 429,
+    "key": "ORAS_Game_0001_0429",
+    "original": "4.4kg",
+    "translation": "9.7 lbs."
+  },
+  {
+    "index": 430,
+    "key": "ORAS_Game_0001_0430",
+    "original": "27.3kg",
+    "translation": "60.2 lbs."
+  },
+  {
+    "index": 431,
+    "key": "ORAS_Game_0001_0431",
+    "original": "3.9kg",
+    "translation": "8.6 lbs."
+  },
+  {
+    "index": 432,
+    "key": "ORAS_Game_0001_0432",
+    "original": "43.8kg",
+    "translation": "96.6 lbs."
+  },
+  {
+    "index": 433,
+    "key": "ORAS_Game_0001_0433",
+    "original": "0.6kg",
+    "translation": "1.3 lbs."
+  },
+  {
+    "index": 434,
+    "key": "ORAS_Game_0001_0434",
+    "original": "19.2kg",
+    "translation": "42.3 lbs."
+  },
+  {
+    "index": 435,
+    "key": "ORAS_Game_0001_0435",
+    "original": "38.0kg",
+    "translation": "83.8 lbs."
+  },
+  {
+    "index": 436,
+    "key": "ORAS_Game_0001_0436",
+    "original": "60.5kg",
+    "translation": "133.4 lbs."
+  },
+  {
+    "index": 437,
+    "key": "ORAS_Game_0001_0437",
+    "original": "187.0kg",
+    "translation": "412.3 lbs."
+  },
+  {
+    "index": 438,
+    "key": "ORAS_Game_0001_0438",
+    "original": "15.0kg",
+    "translation": "33.1 lbs."
+  },
+  {
+    "index": 439,
+    "key": "ORAS_Game_0001_0439",
+    "original": "13.0kg",
+    "translation": "28.7 lbs."
+  },
+  {
+    "index": 440,
+    "key": "ORAS_Game_0001_0440",
+    "original": "24.4kg",
+    "translation": "53.8 lbs."
+  },
+  {
+    "index": 441,
+    "key": "ORAS_Game_0001_0441",
+    "original": "1.9kg",
+    "translation": "4.2 lbs."
+  },
+  {
+    "index": 442,
+    "key": "ORAS_Game_0001_0442",
+    "original": "108.0kg",
+    "translation": "238.1 lbs."
+  },
+  {
+    "index": 443,
+    "key": "ORAS_Game_0001_0443",
+    "original": "20.5kg",
+    "translation": "45.2 lbs."
+  },
+  {
+    "index": 444,
+    "key": "ORAS_Game_0001_0444",
+    "original": "56.0kg",
+    "translation": "123.5 lbs."
+  },
+  {
+    "index": 445,
+    "key": "ORAS_Game_0001_0445",
+    "original": "95.0kg",
+    "translation": "209.4 lbs."
+  },
+  {
+    "index": 446,
+    "key": "ORAS_Game_0001_0446",
+    "original": "105.0kg",
+    "translation": "231.5 lbs."
+  },
+  {
+    "index": 447,
+    "key": "ORAS_Game_0001_0447",
+    "original": "20.2kg",
+    "translation": "44.5 lbs."
+  },
+  {
+    "index": 448,
+    "key": "ORAS_Game_0001_0448",
+    "original": "54.0kg",
+    "translation": "119.0 lbs."
+  },
+  {
+    "index": 449,
+    "key": "ORAS_Game_0001_0449",
+    "original": "49.5kg",
+    "translation": "109.1 lbs."
+  },
+  {
+    "index": 450,
+    "key": "ORAS_Game_0001_0450",
+    "original": "300.0kg",
+    "translation": "661.4 lbs."
+  },
+  {
+    "index": 451,
+    "key": "ORAS_Game_0001_0451",
+    "original": "12.0kg",
+    "translation": "26.5 lbs."
+  },
+  {
+    "index": 452,
+    "key": "ORAS_Game_0001_0452",
+    "original": "61.5kg",
+    "translation": "135.6 lbs."
+  },
+  {
+    "index": 453,
+    "key": "ORAS_Game_0001_0453",
+    "original": "23.0kg",
+    "translation": "50.7 lbs."
+  },
+  {
+    "index": 454,
+    "key": "ORAS_Game_0001_0454",
+    "original": "44.4kg",
+    "translation": "97.9 lbs."
+  },
+  {
+    "index": 455,
+    "key": "ORAS_Game_0001_0455",
+    "original": "27.0kg",
+    "translation": "59.5 lbs."
+  },
+  {
+    "index": 456,
+    "key": "ORAS_Game_0001_0456",
+    "original": "7.0kg",
+    "translation": "15.4 lbs."
+  },
+  {
+    "index": 457,
+    "key": "ORAS_Game_0001_0457",
+    "original": "24.0kg",
+    "translation": "52.9 lbs."
+  },
+  {
+    "index": 458,
+    "key": "ORAS_Game_0001_0458",
+    "original": "65.0kg",
+    "translation": "143.3 lbs."
+  },
+  {
+    "index": 459,
+    "key": "ORAS_Game_0001_0459",
+    "original": "50.5kg",
+    "translation": "111.3 lbs."
+  },
+  {
+    "index": 460,
+    "key": "ORAS_Game_0001_0460",
+    "original": "135.5kg",
+    "translation": "298.7 lbs."
+  },
+  {
+    "index": 461,
+    "key": "ORAS_Game_0001_0461",
+    "original": "34.0kg",
+    "translation": "75.0 lbs."
+  },
+  {
+    "index": 462,
+    "key": "ORAS_Game_0001_0462",
+    "original": "180.0kg",
+    "translation": "396.8 lbs."
+  },
+  {
+    "index": 463,
+    "key": "ORAS_Game_0001_0463",
+    "original": "140.0kg",
+    "translation": "308.6 lbs."
+  },
+  {
+    "index": 464,
+    "key": "ORAS_Game_0001_0464",
+    "original": "282.8kg",
+    "translation": "623.5 lbs."
+  },
+  {
+    "index": 465,
+    "key": "ORAS_Game_0001_0465",
+    "original": "128.6kg",
+    "translation": "283.5 lbs."
+  },
+  {
+    "index": 466,
+    "key": "ORAS_Game_0001_0466",
+    "original": "138.6kg",
+    "translation": "305.6 lbs."
+  },
+  {
+    "index": 467,
+    "key": "ORAS_Game_0001_0467",
+    "original": "68.0kg",
+    "translation": "149.9 lbs."
+  },
+  {
+    "index": 468,
+    "key": "ORAS_Game_0001_0468",
+    "original": "38.0kg",
+    "translation": "83.8 lbs."
+  },
+  {
+    "index": 469,
+    "key": "ORAS_Game_0001_0469",
+    "original": "51.5kg",
+    "translation": "113.5 lbs."
+  },
+  {
+    "index": 470,
+    "key": "ORAS_Game_0001_0470",
+    "original": "25.5kg",
+    "translation": "56.2 lbs."
+  },
+  {
+    "index": 471,
+    "key": "ORAS_Game_0001_0471",
+    "original": "25.9kg",
+    "translation": "57.1 lbs."
+  },
+  {
+    "index": 472,
+    "key": "ORAS_Game_0001_0472",
+    "original": "42.5kg",
+    "translation": "93.7 lbs."
+  },
+  {
+    "index": 473,
+    "key": "ORAS_Game_0001_0473",
+    "original": "291.0kg",
+    "translation": "641.5 lbs."
+  },
+  {
+    "index": 474,
+    "key": "ORAS_Game_0001_0474",
+    "original": "34.0kg",
+    "translation": "75.0 lbs."
+  },
+  {
+    "index": 475,
+    "key": "ORAS_Game_0001_0475",
+    "original": "52.0kg",
+    "translation": "114.6 lbs."
+  },
+  {
+    "index": 476,
+    "key": "ORAS_Game_0001_0476",
+    "original": "340.0kg",
+    "translation": "749.6 lbs."
+  },
+  {
+    "index": 477,
+    "key": "ORAS_Game_0001_0477",
+    "original": "106.6kg",
+    "translation": "235.0 lbs."
+  },
+  {
+    "index": 478,
+    "key": "ORAS_Game_0001_0478",
+    "original": "26.6kg",
+    "translation": "58.6 lbs."
+  },
+  {
+    "index": 479,
+    "key": "ORAS_Game_0001_0479",
+    "original": "0.3kg",
+    "translation": "0.7 lbs."
+  },
+  {
+    "index": 480,
+    "key": "ORAS_Game_0001_0480",
+    "original": "0.3kg",
+    "translation": "0.7 lbs."
+  },
+  {
+    "index": 481,
+    "key": "ORAS_Game_0001_0481",
+    "original": "0.3kg",
+    "translation": "0.7 lbs."
+  },
+  {
+    "index": 482,
+    "key": "ORAS_Game_0001_0482",
+    "original": "0.3kg",
+    "translation": "0.7 lbs."
+  },
+  {
+    "index": 483,
+    "key": "ORAS_Game_0001_0483",
+    "original": "683.0kg",
+    "translation": "1505.8 lbs."
+  },
+  {
+    "index": 484,
+    "key": "ORAS_Game_0001_0484",
+    "original": "336.0kg",
+    "translation": "740.8 lbs."
+  },
+  {
+    "index": 485,
+    "key": "ORAS_Game_0001_0485",
+    "original": "430.0kg",
+    "translation": "948.0 lbs."
+  },
+  {
+    "index": 486,
+    "key": "ORAS_Game_0001_0486",
+    "original": "420.0kg",
+    "translation": "925.9 lbs."
+  },
+  {
+    "index": 487,
+    "key": "ORAS_Game_0001_0487",
+    "original": "750.0kg",
+    "translation": "1653.5 lbs."
+  },
+  {
+    "index": 488,
+    "key": "ORAS_Game_0001_0488",
+    "original": "85.6kg",
+    "translation": "188.7 lbs."
+  },
+  {
+    "index": 489,
+    "key": "ORAS_Game_0001_0489",
+    "original": "3.1kg",
+    "translation": "6.8 lbs."
+  },
+  {
+    "index": 490,
+    "key": "ORAS_Game_0001_0490",
+    "original": "1.4kg",
+    "translation": "3.1 lbs."
+  },
+  {
+    "index": 491,
+    "key": "ORAS_Game_0001_0491",
+    "original": "50.5kg",
+    "translation": "111.3 lbs."
+  },
+  {
+    "index": 492,
+    "key": "ORAS_Game_0001_0492",
+    "original": "2.1kg",
+    "translation": "4.6 lbs."
+  },
+  {
+    "index": 493,
+    "key": "ORAS_Game_0001_0493",
+    "original": "320.0kg",
+    "translation": "705.5 lbs."
+  },
+  {
+    "index": 494,
+    "key": "ORAS_Game_0001_0494",
+    "original": "4.0kg",
+    "translation": "8.8 lbs."
+  },
+  {
+    "index": 495,
+    "key": "ORAS_Game_0001_0495",
+    "original": "8.1kg",
+    "translation": "17.9 lbs."
+  },
+  {
+    "index": 496,
+    "key": "ORAS_Game_0001_0496",
+    "original": "16.0kg",
+    "translation": "35.3 lbs."
+  },
+  {
+    "index": 497,
+    "key": "ORAS_Game_0001_0497",
+    "original": "63.0kg",
+    "translation": "138.9 lbs."
+  },
+  {
+    "index": 498,
+    "key": "ORAS_Game_0001_0498",
+    "original": "9.9kg",
+    "translation": "21.8 lbs."
+  },
+  {
+    "index": 499,
+    "key": "ORAS_Game_0001_0499",
+    "original": "55.5kg",
+    "translation": "122.4 lbs."
+  },
+  {
+    "index": 500,
+    "key": "ORAS_Game_0001_0500",
+    "original": "150.0kg",
+    "translation": "330.7 lbs."
+  },
+  {
+    "index": 501,
+    "key": "ORAS_Game_0001_0501",
+    "original": "5.9kg",
+    "translation": "13.0 lbs."
+  },
+  {
+    "index": 502,
+    "key": "ORAS_Game_0001_0502",
+    "original": "24.5kg",
+    "translation": "54.0 lbs."
+  },
+  {
+    "index": 503,
+    "key": "ORAS_Game_0001_0503",
+    "original": "94.6kg",
+    "translation": "208.6 lbs."
+  },
+  {
+    "index": 504,
+    "key": "ORAS_Game_0001_0504",
+    "original": "11.6kg",
+    "translation": "25.6 lbs."
+  },
+  {
+    "index": 505,
+    "key": "ORAS_Game_0001_0505",
+    "original": "27.0kg",
+    "translation": "59.5 lbs."
+  },
+  {
+    "index": 506,
+    "key": "ORAS_Game_0001_0506",
+    "original": "4.1kg",
+    "translation": "9.0 lbs."
+  },
+  {
+    "index": 507,
+    "key": "ORAS_Game_0001_0507",
+    "original": "14.7kg",
+    "translation": "32.4 lbs."
+  },
+  {
+    "index": 508,
+    "key": "ORAS_Game_0001_0508",
+    "original": "61.0kg",
+    "translation": "134.5 lbs."
+  },
+  {
+    "index": 509,
+    "key": "ORAS_Game_0001_0509",
+    "original": "10.1kg",
+    "translation": "22.3 lbs."
+  },
+  {
+    "index": 510,
+    "key": "ORAS_Game_0001_0510",
+    "original": "37.5kg",
+    "translation": "82.7 lbs."
+  },
+  {
+    "index": 511,
+    "key": "ORAS_Game_0001_0511",
+    "original": "10.5kg",
+    "translation": "23.1 lbs."
+  },
+  {
+    "index": 512,
+    "key": "ORAS_Game_0001_0512",
+    "original": "30.5kg",
+    "translation": "67.2 lbs."
+  },
+  {
+    "index": 513,
+    "key": "ORAS_Game_0001_0513",
+    "original": "11.0kg",
+    "translation": "24.3 lbs."
+  },
+  {
+    "index": 514,
+    "key": "ORAS_Game_0001_0514",
+    "original": "28.0kg",
+    "translation": "61.7 lbs."
+  },
+  {
+    "index": 515,
+    "key": "ORAS_Game_0001_0515",
+    "original": "13.5kg",
+    "translation": "29.8 lbs."
+  },
+  {
+    "index": 516,
+    "key": "ORAS_Game_0001_0516",
+    "original": "29.0kg",
+    "translation": "63.9 lbs."
+  },
+  {
+    "index": 517,
+    "key": "ORAS_Game_0001_0517",
+    "original": "23.3kg",
+    "translation": "51.4 lbs."
+  },
+  {
+    "index": 518,
+    "key": "ORAS_Game_0001_0518",
+    "original": "60.5kg",
+    "translation": "133.4 lbs."
+  },
+  {
+    "index": 519,
+    "key": "ORAS_Game_0001_0519",
+    "original": "2.1kg",
+    "translation": "4.6 lbs."
+  },
+  {
+    "index": 520,
+    "key": "ORAS_Game_0001_0520",
+    "original": "15.0kg",
+    "translation": "33.1 lbs."
+  },
+  {
+    "index": 521,
+    "key": "ORAS_Game_0001_0521",
+    "original": "29.0kg",
+    "translation": "63.9 lbs."
+  },
+  {
+    "index": 522,
+    "key": "ORAS_Game_0001_0522",
+    "original": "29.8kg",
+    "translation": "65.7 lbs."
+  },
+  {
+    "index": 523,
+    "key": "ORAS_Game_0001_0523",
+    "original": "79.5kg",
+    "translation": "175.3 lbs."
+  },
+  {
+    "index": 524,
+    "key": "ORAS_Game_0001_0524",
+    "original": "18.0kg",
+    "translation": "39.7 lbs."
+  },
+  {
+    "index": 525,
+    "key": "ORAS_Game_0001_0525",
+    "original": "102.0kg",
+    "translation": "224.9 lbs."
+  },
+  {
+    "index": 526,
+    "key": "ORAS_Game_0001_0526",
+    "original": "260.0kg",
+    "translation": "573.2 lbs."
+  },
+  {
+    "index": 527,
+    "key": "ORAS_Game_0001_0527",
+    "original": "2.1kg",
+    "translation": "4.6 lbs."
+  },
+  {
+    "index": 528,
+    "key": "ORAS_Game_0001_0528",
+    "original": "10.5kg",
+    "translation": "23.1 lbs."
+  },
+  {
+    "index": 529,
+    "key": "ORAS_Game_0001_0529",
+    "original": "8.5kg",
+    "translation": "18.7 lbs."
+  },
+  {
+    "index": 530,
+    "key": "ORAS_Game_0001_0530",
+    "original": "40.4kg",
+    "translation": "89.1 lbs."
+  },
+  {
+    "index": 531,
+    "key": "ORAS_Game_0001_0531",
+    "original": "31.0kg",
+    "translation": "68.3 lbs."
+  },
+  {
+    "index": 532,
+    "key": "ORAS_Game_0001_0532",
+    "original": "12.5kg",
+    "translation": "27.6 lbs."
+  },
+  {
+    "index": 533,
+    "key": "ORAS_Game_0001_0533",
+    "original": "40.0kg",
+    "translation": "88.2 lbs."
+  },
+  {
+    "index": 534,
+    "key": "ORAS_Game_0001_0534",
+    "original": "87.0kg",
+    "translation": "191.8 lbs."
+  },
+  {
+    "index": 535,
+    "key": "ORAS_Game_0001_0535",
+    "original": "4.5kg",
+    "translation": "9.9 lbs."
+  },
+  {
+    "index": 536,
+    "key": "ORAS_Game_0001_0536",
+    "original": "17.0kg",
+    "translation": "37.5 lbs."
+  },
+  {
+    "index": 537,
+    "key": "ORAS_Game_0001_0537",
+    "original": "62.0kg",
+    "translation": "136.7 lbs."
+  },
+  {
+    "index": 538,
+    "key": "ORAS_Game_0001_0538",
+    "original": "55.5kg",
+    "translation": "122.4 lbs."
+  },
+  {
+    "index": 539,
+    "key": "ORAS_Game_0001_0539",
+    "original": "51.0kg",
+    "translation": "112.4 lbs."
+  },
+  {
+    "index": 540,
+    "key": "ORAS_Game_0001_0540",
+    "original": "2.5kg",
+    "translation": "5.5 lbs."
+  },
+  {
+    "index": 541,
+    "key": "ORAS_Game_0001_0541",
+    "original": "7.3kg",
+    "translation": "16.1 lbs."
+  },
+  {
+    "index": 542,
+    "key": "ORAS_Game_0001_0542",
+    "original": "20.5kg",
+    "translation": "45.2 lbs."
+  },
+  {
+    "index": 543,
+    "key": "ORAS_Game_0001_0543",
+    "original": "5.3kg",
+    "translation": "11.7 lbs."
+  },
+  {
+    "index": 544,
+    "key": "ORAS_Game_0001_0544",
+    "original": "58.5kg",
+    "translation": "129.0 lbs."
+  },
+  {
+    "index": 545,
+    "key": "ORAS_Game_0001_0545",
+    "original": "200.5kg",
+    "translation": "442.0 lbs."
+  },
+  {
+    "index": 546,
+    "key": "ORAS_Game_0001_0546",
+    "original": "0.6kg",
+    "translation": "1.3 lbs."
+  },
+  {
+    "index": 547,
+    "key": "ORAS_Game_0001_0547",
+    "original": "6.6kg",
+    "translation": "14.6 lbs."
+  },
+  {
+    "index": 548,
+    "key": "ORAS_Game_0001_0548",
+    "original": "6.6kg",
+    "translation": "14.6 lbs."
+  },
+  {
+    "index": 549,
+    "key": "ORAS_Game_0001_0549",
+    "original": "16.3kg",
+    "translation": "35.9 lbs."
+  },
+  {
+    "index": 550,
+    "key": "ORAS_Game_0001_0550",
+    "original": "18.0kg",
+    "translation": "39.7 lbs."
+  },
+  {
+    "index": 551,
+    "key": "ORAS_Game_0001_0551",
+    "original": "15.2kg",
+    "translation": "33.5 lbs."
+  },
+  {
+    "index": 552,
+    "key": "ORAS_Game_0001_0552",
+    "original": "33.4kg",
+    "translation": "73.6 lbs."
+  },
+  {
+    "index": 553,
+    "key": "ORAS_Game_0001_0553",
+    "original": "96.3kg",
+    "translation": "212.3 lbs."
+  },
+  {
+    "index": 554,
+    "key": "ORAS_Game_0001_0554",
+    "original": "37.5kg",
+    "translation": "82.7 lbs."
+  },
+  {
+    "index": 555,
+    "key": "ORAS_Game_0001_0555",
+    "original": "92.9kg",
+    "translation": "204.8 lbs."
+  },
+  {
+    "index": 556,
+    "key": "ORAS_Game_0001_0556",
+    "original": "28.0kg",
+    "translation": "61.7 lbs."
+  },
+  {
+    "index": 557,
+    "key": "ORAS_Game_0001_0557",
+    "original": "14.5kg",
+    "translation": "32.0 lbs."
+  },
+  {
+    "index": 558,
+    "key": "ORAS_Game_0001_0558",
+    "original": "200.0kg",
+    "translation": "440.9 lbs."
+  },
+  {
+    "index": 559,
+    "key": "ORAS_Game_0001_0559",
+    "original": "11.8kg",
+    "translation": "26.0 lbs."
+  },
+  {
+    "index": 560,
+    "key": "ORAS_Game_0001_0560",
+    "original": "30.0kg",
+    "translation": "66.1 lbs."
+  },
+  {
+    "index": 561,
+    "key": "ORAS_Game_0001_0561",
+    "original": "14.0kg",
+    "translation": "30.9 lbs."
+  },
+  {
+    "index": 562,
+    "key": "ORAS_Game_0001_0562",
+    "original": "1.5kg",
+    "translation": "3.3 lbs."
+  },
+  {
+    "index": 563,
+    "key": "ORAS_Game_0001_0563",
+    "original": "76.5kg",
+    "translation": "168.7 lbs."
+  },
+  {
+    "index": 564,
+    "key": "ORAS_Game_0001_0564",
+    "original": "16.5kg",
+    "translation": "36.4 lbs."
+  },
+  {
+    "index": 565,
+    "key": "ORAS_Game_0001_0565",
+    "original": "81.0kg",
+    "translation": "178.6 lbs."
+  },
+  {
+    "index": 566,
+    "key": "ORAS_Game_0001_0566",
+    "original": "9.5kg",
+    "translation": "20.9 lbs."
+  },
+  {
+    "index": 567,
+    "key": "ORAS_Game_0001_0567",
+    "original": "32.0kg",
+    "translation": "70.5 lbs."
+  },
+  {
+    "index": 568,
+    "key": "ORAS_Game_0001_0568",
+    "original": "31.0kg",
+    "translation": "68.3 lbs."
+  },
+  {
+    "index": 569,
+    "key": "ORAS_Game_0001_0569",
+    "original": "107.3kg",
+    "translation": "236.6 lbs."
+  },
+  {
+    "index": 570,
+    "key": "ORAS_Game_0001_0570",
+    "original": "12.5kg",
+    "translation": "27.6 lbs."
+  },
+  {
+    "index": 571,
+    "key": "ORAS_Game_0001_0571",
+    "original": "81.1kg",
+    "translation": "178.8 lbs."
+  },
+  {
+    "index": 572,
+    "key": "ORAS_Game_0001_0572",
+    "original": "5.8kg",
+    "translation": "12.8 lbs."
+  },
+  {
+    "index": 573,
+    "key": "ORAS_Game_0001_0573",
+    "original": "7.5kg",
+    "translation": "16.5 lbs."
+  },
+  {
+    "index": 574,
+    "key": "ORAS_Game_0001_0574",
+    "original": "5.8kg",
+    "translation": "12.8 lbs."
+  },
+  {
+    "index": 575,
+    "key": "ORAS_Game_0001_0575",
+    "original": "18.0kg",
+    "translation": "39.7 lbs."
+  },
+  {
+    "index": 576,
+    "key": "ORAS_Game_0001_0576",
+    "original": "44.0kg",
+    "translation": "97.0 lbs."
+  },
+  {
+    "index": 577,
+    "key": "ORAS_Game_0001_0577",
+    "original": "1.0kg",
+    "translation": "2.2 lbs."
+  },
+  {
+    "index": 578,
+    "key": "ORAS_Game_0001_0578",
+    "original": "8.0kg",
+    "translation": "17.6 lbs."
+  },
+  {
+    "index": 579,
+    "key": "ORAS_Game_0001_0579",
+    "original": "20.1kg",
+    "translation": "44.3 lbs."
+  },
+  {
+    "index": 580,
+    "key": "ORAS_Game_0001_0580",
+    "original": "5.5kg",
+    "translation": "12.1 lbs."
+  },
+  {
+    "index": 581,
+    "key": "ORAS_Game_0001_0581",
+    "original": "24.2kg",
+    "translation": "53.4 lbs."
+  },
+  {
+    "index": 582,
+    "key": "ORAS_Game_0001_0582",
+    "original": "5.7kg",
+    "translation": "12.6 lbs."
+  },
+  {
+    "index": 583,
+    "key": "ORAS_Game_0001_0583",
+    "original": "41.0kg",
+    "translation": "90.4 lbs."
+  },
+  {
+    "index": 584,
+    "key": "ORAS_Game_0001_0584",
+    "original": "57.5kg",
+    "translation": "126.8 lbs."
+  },
+  {
+    "index": 585,
+    "key": "ORAS_Game_0001_0585",
+    "original": "19.5kg",
+    "translation": "43.0 lbs."
+  },
+  {
+    "index": 586,
+    "key": "ORAS_Game_0001_0586",
+    "original": "92.5kg",
+    "translation": "203.9 lbs."
+  },
+  {
+    "index": 587,
+    "key": "ORAS_Game_0001_0587",
+    "original": "5.0kg",
+    "translation": "11.0 lbs."
+  },
+  {
+    "index": 588,
+    "key": "ORAS_Game_0001_0588",
+    "original": "5.9kg",
+    "translation": "13.0 lbs."
+  },
+  {
+    "index": 589,
+    "key": "ORAS_Game_0001_0589",
+    "original": "33.0kg",
+    "translation": "72.8 lbs."
+  },
+  {
+    "index": 590,
+    "key": "ORAS_Game_0001_0590",
+    "original": "1.0kg",
+    "translation": "2.2 lbs."
+  },
+  {
+    "index": 591,
+    "key": "ORAS_Game_0001_0591",
+    "original": "10.5kg",
+    "translation": "23.1 lbs."
+  },
+  {
+    "index": 592,
+    "key": "ORAS_Game_0001_0592",
+    "original": "33.0kg",
+    "translation": "72.8 lbs."
+  },
+  {
+    "index": 593,
+    "key": "ORAS_Game_0001_0593",
+    "original": "135.0kg",
+    "translation": "297.6 lbs."
+  },
+  {
+    "index": 594,
+    "key": "ORAS_Game_0001_0594",
+    "original": "31.6kg",
+    "translation": "69.7 lbs."
+  },
+  {
+    "index": 595,
+    "key": "ORAS_Game_0001_0595",
+    "original": "0.6kg",
+    "translation": "1.3 lbs."
+  },
+  {
+    "index": 596,
+    "key": "ORAS_Game_0001_0596",
+    "original": "14.3kg",
+    "translation": "31.5 lbs."
+  },
+  {
+    "index": 597,
+    "key": "ORAS_Game_0001_0597",
+    "original": "18.8kg",
+    "translation": "41.4 lbs."
+  },
+  {
+    "index": 598,
+    "key": "ORAS_Game_0001_0598",
+    "original": "110.0kg",
+    "translation": "242.5 lbs."
+  },
+  {
+    "index": 599,
+    "key": "ORAS_Game_0001_0599",
+    "original": "21.0kg",
+    "translation": "46.3 lbs."
+  },
+  {
+    "index": 600,
+    "key": "ORAS_Game_0001_0600",
+    "original": "51.0kg",
+    "translation": "112.4 lbs."
+  },
+  {
+    "index": 601,
+    "key": "ORAS_Game_0001_0601",
+    "original": "81.0kg",
+    "translation": "178.6 lbs."
+  },
+  {
+    "index": 602,
+    "key": "ORAS_Game_0001_0602",
+    "original": "0.3kg",
+    "translation": "0.7 lbs."
+  },
+  {
+    "index": 603,
+    "key": "ORAS_Game_0001_0603",
+    "original": "22.0kg",
+    "translation": "48.5 lbs."
+  },
+  {
+    "index": 604,
+    "key": "ORAS_Game_0001_0604",
+    "original": "80.5kg",
+    "translation": "177.5 lbs."
+  },
+  {
+    "index": 605,
+    "key": "ORAS_Game_0001_0605",
+    "original": "9.0kg",
+    "translation": "19.8 lbs."
+  },
+  {
+    "index": 606,
+    "key": "ORAS_Game_0001_0606",
+    "original": "34.5kg",
+    "translation": "76.1 lbs."
+  },
+  {
+    "index": 607,
+    "key": "ORAS_Game_0001_0607",
+    "original": "3.1kg",
+    "translation": "6.8 lbs."
+  },
+  {
+    "index": 608,
+    "key": "ORAS_Game_0001_0608",
+    "original": "13.0kg",
+    "translation": "28.7 lbs."
+  },
+  {
+    "index": 609,
+    "key": "ORAS_Game_0001_0609",
+    "original": "34.3kg",
+    "translation": "75.6 lbs."
+  },
+  {
+    "index": 610,
+    "key": "ORAS_Game_0001_0610",
+    "original": "18.0kg",
+    "translation": "39.7 lbs."
+  },
+  {
+    "index": 611,
+    "key": "ORAS_Game_0001_0611",
+    "original": "36.0kg",
+    "translation": "79.4 lbs."
+  },
+  {
+    "index": 612,
+    "key": "ORAS_Game_0001_0612",
+    "original": "105.5kg",
+    "translation": "232.6 lbs."
+  },
+  {
+    "index": 613,
+    "key": "ORAS_Game_0001_0613",
+    "original": "8.5kg",
+    "translation": "18.7 lbs."
+  },
+  {
+    "index": 614,
+    "key": "ORAS_Game_0001_0614",
+    "original": "260.0kg",
+    "translation": "573.2 lbs."
+  },
+  {
+    "index": 615,
+    "key": "ORAS_Game_0001_0615",
+    "original": "148.0kg",
+    "translation": "326.3 lbs."
+  },
+  {
+    "index": 616,
+    "key": "ORAS_Game_0001_0616",
+    "original": "7.7kg",
+    "translation": "17.0 lbs."
+  },
+  {
+    "index": 617,
+    "key": "ORAS_Game_0001_0617",
+    "original": "25.3kg",
+    "translation": "55.8 lbs."
+  },
+  {
+    "index": 618,
+    "key": "ORAS_Game_0001_0618",
+    "original": "11.0kg",
+    "translation": "24.3 lbs."
+  },
+  {
+    "index": 619,
+    "key": "ORAS_Game_0001_0619",
+    "original": "20.0kg",
+    "translation": "44.1 lbs."
+  },
+  {
+    "index": 620,
+    "key": "ORAS_Game_0001_0620",
+    "original": "35.5kg",
+    "translation": "78.3 lbs."
+  },
+  {
+    "index": 621,
+    "key": "ORAS_Game_0001_0621",
+    "original": "139.0kg",
+    "translation": "306.4 lbs."
+  },
+  {
+    "index": 622,
+    "key": "ORAS_Game_0001_0622",
+    "original": "92.0kg",
+    "translation": "202.8 lbs."
+  },
+  {
+    "index": 623,
+    "key": "ORAS_Game_0001_0623",
+    "original": "330.0kg",
+    "translation": "727.5 lbs."
+  },
+  {
+    "index": 624,
+    "key": "ORAS_Game_0001_0624",
+    "original": "10.2kg",
+    "translation": "22.5 lbs."
+  },
+  {
+    "index": 625,
+    "key": "ORAS_Game_0001_0625",
+    "original": "70.0kg",
+    "translation": "154.3 lbs."
+  },
+  {
+    "index": 626,
+    "key": "ORAS_Game_0001_0626",
+    "original": "94.6kg",
+    "translation": "208.6 lbs."
+  },
+  {
+    "index": 627,
+    "key": "ORAS_Game_0001_0627",
+    "original": "10.5kg",
+    "translation": "23.1 lbs."
+  },
+  {
+    "index": 628,
+    "key": "ORAS_Game_0001_0628",
+    "original": "41.0kg",
+    "translation": "90.4 lbs."
+  },
+  {
+    "index": 629,
+    "key": "ORAS_Game_0001_0629",
+    "original": "9.0kg",
+    "translation": "19.8 lbs."
+  },
+  {
+    "index": 630,
+    "key": "ORAS_Game_0001_0630",
+    "original": "39.5kg",
+    "translation": "87.1 lbs."
+  },
+  {
+    "index": 631,
+    "key": "ORAS_Game_0001_0631",
+    "original": "58.0kg",
+    "translation": "127.9 lbs."
+  },
+  {
+    "index": 632,
+    "key": "ORAS_Game_0001_0632",
+    "original": "33.0kg",
+    "translation": "72.8 lbs."
+  },
+  {
+    "index": 633,
+    "key": "ORAS_Game_0001_0633",
+    "original": "17.3kg",
+    "translation": "38.1 lbs."
+  },
+  {
+    "index": 634,
+    "key": "ORAS_Game_0001_0634",
+    "original": "50.0kg",
+    "translation": "110.2 lbs."
+  },
+  {
+    "index": 635,
+    "key": "ORAS_Game_0001_0635",
+    "original": "160.0kg",
+    "translation": "352.7 lbs."
+  },
+  {
+    "index": 636,
+    "key": "ORAS_Game_0001_0636",
+    "original": "28.8kg",
+    "translation": "63.5 lbs."
+  },
+  {
+    "index": 637,
+    "key": "ORAS_Game_0001_0637",
+    "original": "46.0kg",
+    "translation": "101.4 lbs."
+  },
+  {
+    "index": 638,
+    "key": "ORAS_Game_0001_0638",
+    "original": "250.0kg",
+    "translation": "551.2 lbs."
+  },
+  {
+    "index": 639,
+    "key": "ORAS_Game_0001_0639",
+    "original": "260.0kg",
+    "translation": "573.2 lbs."
+  },
+  {
+    "index": 640,
+    "key": "ORAS_Game_0001_0640",
+    "original": "200.0kg",
+    "translation": "440.9 lbs."
+  },
+  {
+    "index": 641,
+    "key": "ORAS_Game_0001_0641",
+    "original": "63.0kg",
+    "translation": "138.9 lbs."
+  },
+  {
+    "index": 642,
+    "key": "ORAS_Game_0001_0642",
+    "original": "61.0kg",
+    "translation": "134.5 lbs."
+  },
+  {
+    "index": 643,
+    "key": "ORAS_Game_0001_0643",
+    "original": "330.0kg",
+    "translation": "727.5 lbs."
+  },
+  {
+    "index": 644,
+    "key": "ORAS_Game_0001_0644",
+    "original": "345.0kg",
+    "translation": "760.6 lbs."
+  },
+  {
+    "index": 645,
+    "key": "ORAS_Game_0001_0645",
+    "original": "68.0kg",
+    "translation": "149.9 lbs."
+  },
+  {
+    "index": 646,
+    "key": "ORAS_Game_0001_0646",
+    "original": "325.0kg",
+    "translation": "716.5 lbs."
+  },
+  {
+    "index": 647,
+    "key": "ORAS_Game_0001_0647",
+    "original": "48.5kg",
+    "translation": "106.9 lbs."
+  },
+  {
+    "index": 648,
+    "key": "ORAS_Game_0001_0648",
+    "original": "6.5kg",
+    "translation": "14.3 lbs."
+  },
+  {
+    "index": 649,
+    "key": "ORAS_Game_0001_0649",
+    "original": "82.5kg",
+    "translation": "181.9 lbs."
+  },
+  {
+    "index": 650,
+    "key": "ORAS_Game_0001_0650",
+    "original": "9.0kg",
+    "translation": "19.8 lbs."
+  },
+  {
+    "index": 651,
+    "key": "ORAS_Game_0001_0651",
+    "original": "29.0kg",
+    "translation": "63.9 lbs."
+  },
+  {
+    "index": 652,
+    "key": "ORAS_Game_0001_0652",
+    "original": "90.0kg",
+    "translation": "198.4 lbs."
+  },
+  {
+    "index": 653,
+    "key": "ORAS_Game_0001_0653",
+    "original": "9.4kg",
+    "translation": "20.7 lbs."
+  },
+  {
+    "index": 654,
+    "key": "ORAS_Game_0001_0654",
+    "original": "14.5kg",
+    "translation": "32.0 lbs."
+  },
+  {
+    "index": 655,
+    "key": "ORAS_Game_0001_0655",
+    "original": "39.0kg",
+    "translation": "86.0 lbs."
+  },
+  {
+    "index": 656,
+    "key": "ORAS_Game_0001_0656",
+    "original": "7.0kg",
+    "translation": "15.4 lbs."
+  },
+  {
+    "index": 657,
+    "key": "ORAS_Game_0001_0657",
+    "original": "10.9kg",
+    "translation": "24.0 lbs."
+  },
+  {
+    "index": 658,
+    "key": "ORAS_Game_0001_0658",
+    "original": "40.0kg",
+    "translation": "88.2 lbs."
+  },
+  {
+    "index": 659,
+    "key": "ORAS_Game_0001_0659",
+    "original": "5.0kg",
+    "translation": "11.0 lbs."
+  },
+  {
+    "index": 660,
+    "key": "ORAS_Game_0001_0660",
+    "original": "42.4kg",
+    "translation": "93.5 lbs."
+  },
+  {
+    "index": 661,
+    "key": "ORAS_Game_0001_0661",
+    "original": "1.7kg",
+    "translation": "3.7 lbs."
+  },
+  {
+    "index": 662,
+    "key": "ORAS_Game_0001_0662",
+    "original": "16.0kg",
+    "translation": "35.3 lbs."
+  },
+  {
+    "index": 663,
+    "key": "ORAS_Game_0001_0663",
+    "original": "24.5kg",
+    "translation": "54.0 lbs."
+  },
+  {
+    "index": 664,
+    "key": "ORAS_Game_0001_0664",
+    "original": "2.5kg",
+    "translation": "5.5 lbs."
+  },
+  {
+    "index": 665,
+    "key": "ORAS_Game_0001_0665",
+    "original": "8.4kg",
+    "translation": "18.5 lbs."
+  },
+  {
+    "index": 666,
+    "key": "ORAS_Game_0001_0666",
+    "original": "17.0kg",
+    "translation": "37.5 lbs."
+  },
+  {
+    "index": 667,
+    "key": "ORAS_Game_0001_0667",
+    "original": "13.5kg",
+    "translation": "29.8 lbs."
+  },
+  {
+    "index": 668,
+    "key": "ORAS_Game_0001_0668",
+    "original": "81.5kg",
+    "translation": "179.7 lbs."
+  },
+  {
+    "index": 669,
+    "key": "ORAS_Game_0001_0669",
+    "original": "0.1kg",
+    "translation": "0.2 lbs."
+  },
+  {
+    "index": 670,
+    "key": "ORAS_Game_0001_0670",
+    "original": "0.9kg",
+    "translation": "2.0 lbs."
+  },
+  {
+    "index": 671,
+    "key": "ORAS_Game_0001_0671",
+    "original": "10.0kg",
+    "translation": "22.0 lbs."
+  },
+  {
+    "index": 672,
+    "key": "ORAS_Game_0001_0672",
+    "original": "31.0kg",
+    "translation": "68.3 lbs."
+  },
+  {
+    "index": 673,
+    "key": "ORAS_Game_0001_0673",
+    "original": "91.0kg",
+    "translation": "200.6 lbs."
+  },
+  {
+    "index": 674,
+    "key": "ORAS_Game_0001_0674",
+    "original": "8.0kg",
+    "translation": "17.6 lbs."
+  },
+  {
+    "index": 675,
+    "key": "ORAS_Game_0001_0675",
+    "original": "136.0kg",
+    "translation": "299.8 lbs."
+  },
+  {
+    "index": 676,
+    "key": "ORAS_Game_0001_0676",
+    "original": "28.0kg",
+    "translation": "61.7 lbs."
+  },
+  {
+    "index": 677,
+    "key": "ORAS_Game_0001_0677",
+    "original": "3.5kg",
+    "translation": "7.7 lbs."
+  },
+  {
+    "index": 678,
+    "key": "ORAS_Game_0001_0678",
+    "original": "8.5kg",
+    "translation": "18.7 lbs."
+  },
+  {
+    "index": 679,
+    "key": "ORAS_Game_0001_0679",
+    "original": "2.0kg",
+    "translation": "4.4 lbs."
+  },
+  {
+    "index": 680,
+    "key": "ORAS_Game_0001_0680",
+    "original": "4.5kg",
+    "translation": "9.9 lbs."
+  },
+  {
+    "index": 681,
+    "key": "ORAS_Game_0001_0681",
+    "original": "53.0kg",
+    "translation": "116.8 lbs."
+  },
+  {
+    "index": 682,
+    "key": "ORAS_Game_0001_0682",
+    "original": "0.5kg",
+    "translation": "1.1 lbs."
+  },
+  {
+    "index": 683,
+    "key": "ORAS_Game_0001_0683",
+    "original": "15.5kg",
+    "translation": "34.2 lbs."
+  },
+  {
+    "index": 684,
+    "key": "ORAS_Game_0001_0684",
+    "original": "3.5kg",
+    "translation": "7.7 lbs."
+  },
+  {
+    "index": 685,
+    "key": "ORAS_Game_0001_0685",
+    "original": "5.0kg",
+    "translation": "11.0 lbs."
+  },
+  {
+    "index": 686,
+    "key": "ORAS_Game_0001_0686",
+    "original": "3.5kg",
+    "translation": "7.7 lbs."
+  },
+  {
+    "index": 687,
+    "key": "ORAS_Game_0001_0687",
+    "original": "47.0kg",
+    "translation": "103.6 lbs."
+  },
+  {
+    "index": 688,
+    "key": "ORAS_Game_0001_0688",
+    "original": "31.0kg",
+    "translation": "68.3 lbs."
+  },
+  {
+    "index": 689,
+    "key": "ORAS_Game_0001_0689",
+    "original": "96.0kg",
+    "translation": "211.6 lbs."
+  },
+  {
+    "index": 690,
+    "key": "ORAS_Game_0001_0690",
+    "original": "7.3kg",
+    "translation": "16.1 lbs."
+  },
+  {
+    "index": 691,
+    "key": "ORAS_Game_0001_0691",
+    "original": "81.5kg",
+    "translation": "179.7 lbs."
+  },
+  {
+    "index": 692,
+    "key": "ORAS_Game_0001_0692",
+    "original": "8.3kg",
+    "translation": "18.3 lbs."
+  },
+  {
+    "index": 693,
+    "key": "ORAS_Game_0001_0693",
+    "original": "35.3kg",
+    "translation": "77.8 lbs."
+  },
+  {
+    "index": 694,
+    "key": "ORAS_Game_0001_0694",
+    "original": "6.0kg",
+    "translation": "13.2 lbs."
+  },
+  {
+    "index": 695,
+    "key": "ORAS_Game_0001_0695",
+    "original": "21.0kg",
+    "translation": "46.3 lbs."
+  },
+  {
+    "index": 696,
+    "key": "ORAS_Game_0001_0696",
+    "original": "26.0kg",
+    "translation": "57.3 lbs."
+  },
+  {
+    "index": 697,
+    "key": "ORAS_Game_0001_0697",
+    "original": "270.0kg",
+    "translation": "595.2 lbs."
+  },
+  {
+    "index": 698,
+    "key": "ORAS_Game_0001_0698",
+    "original": "25.2kg",
+    "translation": "55.6 lbs."
+  },
+  {
+    "index": 699,
+    "key": "ORAS_Game_0001_0699",
+    "original": "225.0kg",
+    "translation": "496.0 lbs."
+  },
+  {
+    "index": 700,
+    "key": "ORAS_Game_0001_0700",
+    "original": "23.5kg",
+    "translation": "51.8 lbs."
+  },
+  {
+    "index": 701,
+    "key": "ORAS_Game_0001_0701",
+    "original": "21.5kg",
+    "translation": "47.4 lbs."
+  },
+  {
+    "index": 702,
+    "key": "ORAS_Game_0001_0702",
+    "original": "2.2kg",
+    "translation": "4.9 lbs."
+  },
+  {
+    "index": 703,
+    "key": "ORAS_Game_0001_0703",
+    "original": "5.7kg",
+    "translation": "12.6 lbs."
+  },
+  {
+    "index": 704,
+    "key": "ORAS_Game_0001_0704",
+    "original": "2.8kg",
+    "translation": "6.2 lbs."
+  },
+  {
+    "index": 705,
+    "key": "ORAS_Game_0001_0705",
+    "original": "17.5kg",
+    "translation": "38.6 lbs."
+  },
+  {
+    "index": 706,
+    "key": "ORAS_Game_0001_0706",
+    "original": "150.5kg",
+    "translation": "331.8 lbs."
+  },
+  {
+    "index": 707,
+    "key": "ORAS_Game_0001_0707",
+    "original": "3.0kg",
+    "translation": "6.6 lbs."
+  },
+  {
+    "index": 708,
+    "key": "ORAS_Game_0001_0708",
+    "original": "7.0kg",
+    "translation": "15.4 lbs."
+  },
+  {
+    "index": 709,
+    "key": "ORAS_Game_0001_0709",
+    "original": "71.0kg",
+    "translation": "156.5 lbs."
+  },
+  {
+    "index": 710,
+    "key": "ORAS_Game_0001_0710",
+    "original": "5.0kg",
+    "translation": "11.0 lbs."
+  },
+  {
+    "index": 711,
+    "key": "ORAS_Game_0001_0711",
+    "original": "12.5kg",
+    "translation": "27.6 lbs."
+  },
+  {
+    "index": 712,
+    "key": "ORAS_Game_0001_0712",
+    "original": "99.5kg",
+    "translation": "219.4 lbs."
+  },
+  {
+    "index": 713,
+    "key": "ORAS_Game_0001_0713",
+    "original": "505.0kg",
+    "translation": "1113.3 lbs."
+  },
+  {
+    "index": 714,
+    "key": "ORAS_Game_0001_0714",
+    "original": "8.0kg",
+    "translation": "17.6 lbs."
+  },
+  {
+    "index": 715,
+    "key": "ORAS_Game_0001_0715",
+    "original": "85.0kg",
+    "translation": "187.4 lbs."
+  },
+  {
+    "index": 716,
+    "key": "ORAS_Game_0001_0716",
+    "original": "215.0kg",
+    "translation": "474.0 lbs."
+  },
+  {
+    "index": 717,
+    "key": "ORAS_Game_0001_0717",
+    "original": "203.0kg",
+    "translation": "447.5 lbs."
+  },
+  {
+    "index": 718,
+    "key": "ORAS_Game_0001_0718",
+    "original": "305.0kg",
+    "translation": "672.4 lbs."
+  },
+  {
+    "index": 719,
+    "key": "ORAS_Game_0001_0719",
+    "original": "8.8kg",
+    "translation": "19.4 lbs."
+  },
+  {
+    "index": 720,
+    "key": "ORAS_Game_0001_0720",
+    "original": "9.0kg",
+    "translation": "19.8 lbs."
+  },
+  {
+    "index": 721,
+    "key": "ORAS_Game_0001_0721",
+    "original": "195.0kg",
+    "translation": "429.9 lbs."
+  },
+  {
+    "index": 722,
+    "key": "ORAS_Game_0001_0722",
+    "original": "???.?kg",
+    "translation": "????.? lbs."
+  },
+  {
+    "index": 723,
+    "key": "ORAS_Game_0001_0723",
+    "original": "155.5kg",
+    "translation": "342.8 lbs."
+  },
+  {
+    "index": 724,
+    "key": "ORAS_Game_0001_0724",
+    "original": "110.5kg",
+    "translation": "243.6 lbs."
+  },
+  {
+    "index": 725,
+    "key": "ORAS_Game_0001_0725",
+    "original": "100.5kg",
+    "translation": "221.6 lbs."
+  },
+  {
+    "index": 726,
+    "key": "ORAS_Game_0001_0726",
+    "original": "101.1kg",
+    "translation": "222.9 lbs."
+  },
+  {
+    "index": 727,
+    "key": "ORAS_Game_0001_0727",
+    "original": "40.5kg",
+    "translation": "89.3 lbs."
+  },
+  {
+    "index": 728,
+    "key": "ORAS_Game_0001_0728",
+    "original": "50.5kg",
+    "translation": "111.3 lbs."
+  },
+  {
+    "index": 729,
+    "key": "ORAS_Game_0001_0729",
+    "original": "6.0kg",
+    "translation": "13.2 lbs."
+  },
+  {
+    "index": 730,
+    "key": "ORAS_Game_0001_0730",
+    "original": "6.0kg",
+    "translation": "13.2 lbs."
+  },
+  {
+    "index": 731,
+    "key": "ORAS_Game_0001_0731",
+    "original": "6.0kg",
+    "translation": "13.2 lbs."
+  },
+  {
+    "index": 732,
+    "key": "ORAS_Game_0001_0732",
+    "original": "6.0kg",
+    "translation": "13.2 lbs."
+  },
+  {
+    "index": 733,
+    "key": "ORAS_Game_0001_0733",
+    "original": "6.0kg",
+    "translation": "13.2 lbs."
+  },
+  {
+    "index": 734,
+    "key": "ORAS_Game_0001_0734",
+    "original": "6.0kg",
+    "translation": "13.2 lbs."
+  },
+  {
+    "index": 735,
+    "key": "ORAS_Game_0001_0735",
+    "original": "48.0kg",
+    "translation": "105.8 lbs."
+  },
+  {
+    "index": 736,
+    "key": "ORAS_Game_0001_0736",
+    "original": "120.0kg",
+    "translation": "264.6 lbs."
+  },
+  {
+    "index": 737,
+    "key": "ORAS_Game_0001_0737",
+    "original": "40.5kg",
+    "translation": "89.3 lbs."
+  },
+  {
+    "index": 738,
+    "key": "ORAS_Game_0001_0738",
+    "original": "100.0kg",
+    "translation": "220.5 lbs."
+  },
+  {
+    "index": 739,
+    "key": "ORAS_Game_0001_0739",
+    "original": "59.0kg",
+    "translation": "130.1 lbs."
+  },
+  {
+    "index": 740,
+    "key": "ORAS_Game_0001_0740",
+    "original": "305.0kg",
+    "translation": "672.4 lbs."
+  },
+  {
+    "index": 741,
+    "key": "ORAS_Game_0001_0741",
+    "original": "79.0kg",
+    "translation": "174.2 lbs."
+  },
+  {
+    "index": 742,
+    "key": "ORAS_Game_0001_0742",
+    "original": "127.0kg",
+    "translation": "280.0 lbs."
+  },
+  {
+    "index": 743,
+    "key": "ORAS_Game_0001_0743",
+    "original": "33.0kg",
+    "translation": "72.8 lbs."
+  },
+  {
+    "index": 744,
+    "key": "ORAS_Game_0001_0744",
+    "original": "61.5kg",
+    "translation": "135.6 lbs."
+  },
+  {
+    "index": 745,
+    "key": "ORAS_Game_0001_0745",
+    "original": "5.0kg",
+    "translation": "11.0 lbs."
+  },
+  {
+    "index": 746,
+    "key": "ORAS_Game_0001_0746",
+    "original": "5.0kg",
+    "translation": "11.0 lbs."
+  },
+  {
+    "index": 747,
+    "key": "ORAS_Game_0001_0747",
+    "original": "5.0kg",
+    "translation": "11.0 lbs."
+  },
+  {
+    "index": 748,
+    "key": "ORAS_Game_0001_0748",
+    "original": "5.0kg",
+    "translation": "11.0 lbs."
+  },
+  {
+    "index": 749,
+    "key": "ORAS_Game_0001_0749",
+    "original": "5.0kg",
+    "translation": "11.0 lbs."
+  },
+  {
+    "index": 750,
+    "key": "ORAS_Game_0001_0750",
+    "original": "5.0kg",
+    "translation": "11.0 lbs."
+  },
+  {
+    "index": 751,
+    "key": "ORAS_Game_0001_0751",
+    "original": "5.0kg",
+    "translation": "11.0 lbs."
+  },
+  {
+    "index": 752,
+    "key": "ORAS_Game_0001_0752",
+    "original": "5.0kg",
+    "translation": "11.0 lbs."
+  },
+  {
+    "index": 753,
+    "key": "ORAS_Game_0001_0753",
+    "original": "5.0kg",
+    "translation": "11.0 lbs."
+  },
+  {
+    "index": 754,
+    "key": "ORAS_Game_0001_0754",
+    "original": "5.0kg",
+    "translation": "11.0 lbs."
+  },
+  {
+    "index": 755,
+    "key": "ORAS_Game_0001_0755",
+    "original": "5.0kg",
+    "translation": "11.0 lbs."
+  },
+  {
+    "index": 756,
+    "key": "ORAS_Game_0001_0756",
+    "original": "5.0kg",
+    "translation": "11.0 lbs."
+  },
+  {
+    "index": 757,
+    "key": "ORAS_Game_0001_0757",
+    "original": "5.0kg",
+    "translation": "11.0 lbs."
+  },
+  {
+    "index": 758,
+    "key": "ORAS_Game_0001_0758",
+    "original": "5.0kg",
+    "translation": "11.0 lbs."
+  },
+  {
+    "index": 759,
+    "key": "ORAS_Game_0001_0759",
+    "original": "5.0kg",
+    "translation": "11.0 lbs."
+  },
+  {
+    "index": 760,
+    "key": "ORAS_Game_0001_0760",
+    "original": "5.0kg",
+    "translation": "11.0 lbs."
+  },
+  {
+    "index": 761,
+    "key": "ORAS_Game_0001_0761",
+    "original": "5.0kg",
+    "translation": "11.0 lbs."
+  },
+  {
+    "index": 762,
+    "key": "ORAS_Game_0001_0762",
+    "original": "5.0kg",
+    "translation": "11.0 lbs."
+  },
+  {
+    "index": 763,
+    "key": "ORAS_Game_0001_0763",
+    "original": "5.0kg",
+    "translation": "11.0 lbs."
+  },
+  {
+    "index": 764,
+    "key": "ORAS_Game_0001_0764",
+    "original": "5.0kg",
+    "translation": "11.0 lbs."
+  },
+  {
+    "index": 765,
+    "key": "ORAS_Game_0001_0765",
+    "original": "5.0kg",
+    "translation": "11.0 lbs."
+  },
+  {
+    "index": 766,
+    "key": "ORAS_Game_0001_0766",
+    "original": "5.0kg",
+    "translation": "11.0 lbs."
+  },
+  {
+    "index": 767,
+    "key": "ORAS_Game_0001_0767",
+    "original": "5.0kg",
+    "translation": "11.0 lbs."
+  },
+  {
+    "index": 768,
+    "key": "ORAS_Game_0001_0768",
+    "original": "5.0kg",
+    "translation": "11.0 lbs."
+  },
+  {
+    "index": 769,
+    "key": "ORAS_Game_0001_0769",
+    "original": "5.0kg",
+    "translation": "11.0 lbs."
+  },
+  {
+    "index": 770,
+    "key": "ORAS_Game_0001_0770",
+    "original": "5.0kg",
+    "translation": "11.0 lbs."
+  },
+  {
+    "index": 771,
+    "key": "ORAS_Game_0001_0771",
+    "original": "5.0kg",
+    "translation": "11.0 lbs."
+  },
+  {
+    "index": 772,
+    "key": "ORAS_Game_0001_0772",
+    "original": "740.0kg",
+    "translation": "1631.4 lbs."
+  },
+  {
+    "index": 773,
+    "key": "ORAS_Game_0001_0773",
+    "original": "125.0kg",
+    "translation": "275.6 lbs."
+  },
+  {
+    "index": 774,
+    "key": "ORAS_Game_0001_0774",
+    "original": "62.5kg",
+    "translation": "137.8 lbs."
+  },
+  {
+    "index": 775,
+    "key": "ORAS_Game_0001_0775",
+    "original": "49.5kg",
+    "translation": "109.1 lbs."
+  },
+  {
+    "index": 776,
+    "key": "ORAS_Game_0001_0776",
+    "original": "255.0kg",
+    "translation": "562.2 lbs."
+  },
+  {
+    "index": 777,
+    "key": "ORAS_Game_0001_0777",
+    "original": "55.2kg",
+    "translation": "121.7 lbs."
+  },
+  {
+    "index": 778,
+    "key": "ORAS_Game_0001_0778",
+    "original": "52.0kg",
+    "translation": "114.6 lbs."
+  },
+  {
+    "index": 779,
+    "key": "ORAS_Game_0001_0779",
+    "original": "102.0kg",
+    "translation": "224.9 lbs."
+  },
+  {
+    "index": 780,
+    "key": "ORAS_Game_0001_0780",
+    "original": "48.4kg",
+    "translation": "106.7 lbs."
+  },
+  {
+    "index": 781,
+    "key": "ORAS_Game_0001_0781",
+    "original": "161.0kg",
+    "translation": "354.9 lbs."
+  },
+  {
+    "index": 782,
+    "key": "ORAS_Game_0001_0782",
+    "original": "23.5kg",
+    "translation": "51.8 lbs."
+  },
+  {
+    "index": 783,
+    "key": "ORAS_Game_0001_0783",
+    "original": "395.0kg",
+    "translation": "870.8 lbs."
+  },
+  {
+    "index": 784,
+    "key": "ORAS_Game_0001_0784",
+    "original": "31.5kg",
+    "translation": "69.4 lbs."
+  },
+  {
+    "index": 785,
+    "key": "ORAS_Game_0001_0785",
+    "original": "44.0kg",
+    "translation": "97.0 lbs."
+  },
+  {
+    "index": 786,
+    "key": "ORAS_Game_0001_0786",
+    "original": "130.3kg",
+    "translation": "287.3 lbs."
+  },
+  {
+    "index": 787,
+    "key": "ORAS_Game_0001_0787",
+    "original": "320.5kg",
+    "translation": "706.6 lbs."
+  },
+  {
+    "index": 788,
+    "key": "ORAS_Game_0001_0788",
+    "original": "20.6kg",
+    "translation": "45.4 lbs."
+  },
+  {
+    "index": 789,
+    "key": "ORAS_Game_0001_0789",
+    "original": "0.8kg",
+    "translation": "1.8 lbs."
+  },
+  {
+    "index": 790,
+    "key": "ORAS_Game_0001_0790",
+    "original": "0.8kg",
+    "translation": "1.8 lbs."
+  },
+  {
+    "index": 791,
+    "key": "ORAS_Game_0001_0791",
+    "original": "0.8kg",
+    "translation": "1.8 lbs."
+  },
+  {
+    "index": 792,
+    "key": "ORAS_Game_0001_0792",
+    "original": "13.0kg",
+    "translation": "28.7 lbs."
+  },
+  {
+    "index": 793,
+    "key": "ORAS_Game_0001_0793",
+    "original": "49.0kg",
+    "translation": "108.0 lbs."
+  },
+  {
+    "index": 794,
+    "key": "ORAS_Game_0001_0794",
+    "original": "350.2kg",
+    "translation": "772.1 lbs."
+  },
+  {
+    "index": 795,
+    "key": "ORAS_Game_0001_0795",
+    "original": "112.6kg",
+    "translation": "248.2 lbs."
+  },
+  {
+    "index": 796,
+    "key": "ORAS_Game_0001_0796",
+    "original": "942.9kg",
+    "translation": "2078.7 lbs."
+  },
+  {
+    "index": 797,
+    "key": "ORAS_Game_0001_0797",
+    "original": "52.0kg",
+    "translation": "114.6 lbs."
+  },
+  {
+    "index": 798,
+    "key": "ORAS_Game_0001_0798",
+    "original": "70.0kg",
+    "translation": "154.3 lbs."
+  },
+  {
+    "index": 799,
+    "key": "ORAS_Game_0001_0799",
+    "original": "430.0kg",
+    "translation": "948.0 lbs."
+  },
+  {
+    "index": 800,
+    "key": "ORAS_Game_0001_0800",
+    "original": "999.7kg",
+    "translation": "2204.0 lbs."
+  },
+  {
+    "index": 801,
+    "key": "ORAS_Game_0001_0801",
+    "original": "392.0kg",
+    "translation": "864.2 lbs."
+  },
+  {
+    "index": 802,
+    "key": "ORAS_Game_0001_0802",
+    "original": "60.8kg",
+    "translation": "134.0 lbs."
+  },
+  {
+    "index": 803,
+    "key": "ORAS_Game_0001_0803",
+    "original": "60.8kg",
+    "translation": "134.0 lbs."
+  },
+  {
+    "index": 804,
+    "key": "ORAS_Game_0001_0804",
+    "original": "60.8kg",
+    "translation": "134.0 lbs."
+  },
+  {
+    "index": 805,
+    "key": "ORAS_Game_0001_0805",
+    "original": "3.4kg",
+    "translation": "7.5 lbs."
+  },
+  {
+    "index": 806,
+    "key": "ORAS_Game_0001_0806",
+    "original": "3.4kg",
+    "translation": "7.5 lbs."
+  },
+  {
+    "index": 807,
+    "key": "ORAS_Game_0001_0807",
+    "original": "6.5kg",
+    "translation": "14.3 lbs."
+  },
+  {
+    "index": 808,
+    "key": "ORAS_Game_0001_0808",
+    "original": "6.5kg",
+    "translation": "14.3 lbs."
+  },
+  {
+    "index": 809,
+    "key": "ORAS_Game_0001_0809",
+    "original": "9.3kg",
+    "translation": "20.5 lbs."
+  },
+  {
+    "index": 810,
+    "key": "ORAS_Game_0001_0810",
+    "original": "6.3kg",
+    "translation": "13.9 lbs."
+  },
+  {
+    "index": 811,
+    "key": "ORAS_Game_0001_0811",
+    "original": "29.9kg",
+    "translation": "65.9 lbs."
+  },
+  {
+    "index": 812,
+    "key": "ORAS_Game_0001_0812",
+    "original": "28.3kg",
+    "translation": "62.4 lbs."
+  },
+  {
+    "index": 813,
+    "key": "ORAS_Game_0001_0813",
+    "original": "95.0kg",
+    "translation": "209.4 lbs."
+  },
+  {
+    "index": 814,
+    "key": "ORAS_Game_0001_0814",
+    "original": "57.5kg",
+    "translation": "126.8 lbs."
+  },
+  {
+    "index": 815,
+    "key": "ORAS_Game_0001_0815",
+    "original": "185.0kg",
+    "translation": "407.9 lbs."
+  },
+  {
+    "index": 816,
+    "key": "ORAS_Game_0001_0816",
+    "original": "56.4kg",
+    "translation": "124.3 lbs."
+  },
+  {
+    "index": 817,
+    "key": "ORAS_Game_0001_0817",
+    "original": "0.3kg",
+    "translation": "0.7 lbs."
+  },
+  {
+    "index": 818,
+    "key": "ORAS_Game_0001_0818",
+    "original": "0.3kg",
+    "translation": "0.7 lbs."
+  },
+  {
+    "index": 819,
+    "key": "ORAS_Game_0001_0819",
+    "original": "0.3kg",
+    "translation": "0.7 lbs."
+  },
+  {
+    "index": 820,
+    "key": "ORAS_Game_0001_0820",
+    "original": "0.3kg",
+    "translation": "0.7 lbs."
+  },
+  {
+    "index": 821,
+    "key": "ORAS_Game_0001_0821",
+    "original": "0.3kg",
+    "translation": "0.7 lbs."
+  },
+  {
+    "index": 822,
+    "key": "ORAS_Game_0001_0822",
+    "original": "650.0kg",
+    "translation": "1433.0 lbs."
+  },
+  {
+    "index": 823,
+    "key": "ORAS_Game_0001_0823",
+    "original": "5.2kg",
+    "translation": "11.5 lbs."
+  },
+  {
+    "index": 824,
+    "key": "ORAS_Game_0001_0824",
+    "original": "320.0kg",
+    "translation": "705.5 lbs."
+  },
+  {
+    "index": 825,
+    "key": "ORAS_Game_0001_0825",
+    "original": "320.0kg",
+    "translation": "705.5 lbs."
+  },
+  {
+    "index": 826,
+    "key": "ORAS_Game_0001_0826",
+    "original": "320.0kg",
+    "translation": "705.5 lbs."
+  },
+  {
+    "index": 827,
+    "key": "ORAS_Game_0001_0827",
+    "original": "320.0kg",
+    "translation": "705.5 lbs."
+  },
+  {
+    "index": 828,
+    "key": "ORAS_Game_0001_0828",
+    "original": "320.0kg",
+    "translation": "705.5 lbs."
+  },
+  {
+    "index": 829,
+    "key": "ORAS_Game_0001_0829",
+    "original": "320.0kg",
+    "translation": "705.5 lbs."
+  },
+  {
+    "index": 830,
+    "key": "ORAS_Game_0001_0830",
+    "original": "320.0kg",
+    "translation": "705.5 lbs."
+  },
+  {
+    "index": 831,
+    "key": "ORAS_Game_0001_0831",
+    "original": "320.0kg",
+    "translation": "705.5 lbs."
+  },
+  {
+    "index": 832,
+    "key": "ORAS_Game_0001_0832",
+    "original": "320.0kg",
+    "translation": "705.5 lbs."
+  },
+  {
+    "index": 833,
+    "key": "ORAS_Game_0001_0833",
+    "original": "320.0kg",
+    "translation": "705.5 lbs."
+  },
+  {
+    "index": 834,
+    "key": "ORAS_Game_0001_0834",
+    "original": "320.0kg",
+    "translation": "705.5 lbs."
+  },
+  {
+    "index": 835,
+    "key": "ORAS_Game_0001_0835",
+    "original": "320.0kg",
+    "translation": "705.5 lbs."
+  },
+  {
+    "index": 836,
+    "key": "ORAS_Game_0001_0836",
+    "original": "320.0kg",
+    "translation": "705.5 lbs."
+  },
+  {
+    "index": 837,
+    "key": "ORAS_Game_0001_0837",
+    "original": "320.0kg",
+    "translation": "705.5 lbs."
+  },
+  {
+    "index": 838,
+    "key": "ORAS_Game_0001_0838",
+    "original": "320.0kg",
+    "translation": "705.5 lbs."
+  },
+  {
+    "index": 839,
+    "key": "ORAS_Game_0001_0839",
+    "original": "320.0kg",
+    "translation": "705.5 lbs."
+  },
+  {
+    "index": 840,
+    "key": "ORAS_Game_0001_0840",
+    "original": "320.0kg",
+    "translation": "705.5 lbs."
+  },
+  {
+    "index": 841,
+    "key": "ORAS_Game_0001_0841",
+    "original": "32.0kg",
+    "translation": "70.5 lbs."
+  },
+  {
+    "index": 842,
+    "key": "ORAS_Game_0001_0842",
+    "original": "18.0kg",
+    "translation": "39.7 lbs."
+  },
+  {
+    "index": 843,
+    "key": "ORAS_Game_0001_0843",
+    "original": "92.9kg",
+    "translation": "204.8 lbs."
+  },
+  {
+    "index": 844,
+    "key": "ORAS_Game_0001_0844",
+    "original": "19.5kg",
+    "translation": "43.0 lbs."
+  },
+  {
+    "index": 845,
+    "key": "ORAS_Game_0001_0845",
+    "original": "19.5kg",
+    "translation": "43.0 lbs."
+  },
+  {
+    "index": 846,
+    "key": "ORAS_Game_0001_0846",
+    "original": "19.5kg",
+    "translation": "43.0 lbs."
+  },
+  {
+    "index": 847,
+    "key": "ORAS_Game_0001_0847",
+    "original": "92.5kg",
+    "translation": "203.9 lbs."
+  },
+  {
+    "index": 848,
+    "key": "ORAS_Game_0001_0848",
+    "original": "92.5kg",
+    "translation": "203.9 lbs."
+  },
+  {
+    "index": 849,
+    "key": "ORAS_Game_0001_0849",
+    "original": "92.5kg",
+    "translation": "203.9 lbs."
+  },
+  {
+    "index": 850,
+    "key": "ORAS_Game_0001_0850",
+    "original": "63.0kg",
+    "translation": "138.9 lbs."
+  },
+  {
+    "index": 851,
+    "key": "ORAS_Game_0001_0851",
+    "original": "61.0kg",
+    "translation": "134.5 lbs."
+  },
+  {
+    "index": 852,
+    "key": "ORAS_Game_0001_0852",
+    "original": "68.0kg",
+    "translation": "149.9 lbs."
+  },
+  {
+    "index": 853,
+    "key": "ORAS_Game_0001_0853",
+    "original": "325.0kg",
+    "translation": "716.5 lbs."
+  },
+  {
+    "index": 854,
+    "key": "ORAS_Game_0001_0854",
+    "original": "325.0kg",
+    "translation": "716.5 lbs."
+  },
+  {
+    "index": 855,
+    "key": "ORAS_Game_0001_0855",
+    "original": "48.5kg",
+    "translation": "106.9 lbs."
+  },
+  {
+    "index": 856,
+    "key": "ORAS_Game_0001_0856",
+    "original": "6.5kg",
+    "translation": "14.3 lbs."
+  },
+  {
+    "index": 857,
+    "key": "ORAS_Game_0001_0857",
+    "original": "82.5kg",
+    "translation": "181.9 lbs."
+  },
+  {
+    "index": 858,
+    "key": "ORAS_Game_0001_0858",
+    "original": "82.5kg",
+    "translation": "181.9 lbs."
+  },
+  {
+    "index": 859,
+    "key": "ORAS_Game_0001_0859",
+    "original": "82.5kg",
+    "translation": "181.9 lbs."
+  },
+  {
+    "index": 860,
+    "key": "ORAS_Game_0001_0860",
+    "original": "82.5kg",
+    "translation": "181.9 lbs."
+  },
+  {
+    "index": 861,
+    "key": "ORAS_Game_0001_0861",
+    "original": "17.0kg",
+    "translation": "37.5 lbs."
+  },
+  {
+    "index": 862,
+    "key": "ORAS_Game_0001_0862",
+    "original": "17.0kg",
+    "translation": "37.5 lbs."
+  },
+  {
+    "index": 863,
+    "key": "ORAS_Game_0001_0863",
+    "original": "17.0kg",
+    "translation": "37.5 lbs."
+  },
+  {
+    "index": 864,
+    "key": "ORAS_Game_0001_0864",
+    "original": "17.0kg",
+    "translation": "37.5 lbs."
+  },
+  {
+    "index": 865,
+    "key": "ORAS_Game_0001_0865",
+    "original": "17.0kg",
+    "translation": "37.5 lbs."
+  },
+  {
+    "index": 866,
+    "key": "ORAS_Game_0001_0866",
+    "original": "17.0kg",
+    "translation": "37.5 lbs."
+  },
+  {
+    "index": 867,
+    "key": "ORAS_Game_0001_0867",
+    "original": "17.0kg",
+    "translation": "37.5 lbs."
+  },
+  {
+    "index": 868,
+    "key": "ORAS_Game_0001_0868",
+    "original": "17.0kg",
+    "translation": "37.5 lbs."
+  },
+  {
+    "index": 869,
+    "key": "ORAS_Game_0001_0869",
+    "original": "17.0kg",
+    "translation": "37.5 lbs."
+  },
+  {
+    "index": 870,
+    "key": "ORAS_Game_0001_0870",
+    "original": "17.0kg",
+    "translation": "37.5 lbs."
+  },
+  {
+    "index": 871,
+    "key": "ORAS_Game_0001_0871",
+    "original": "17.0kg",
+    "translation": "37.5 lbs."
+  },
+  {
+    "index": 872,
+    "key": "ORAS_Game_0001_0872",
+    "original": "17.0kg",
+    "translation": "37.5 lbs."
+  },
+  {
+    "index": 873,
+    "key": "ORAS_Game_0001_0873",
+    "original": "17.0kg",
+    "translation": "37.5 lbs."
+  },
+  {
+    "index": 874,
+    "key": "ORAS_Game_0001_0874",
+    "original": "17.0kg",
+    "translation": "37.5 lbs."
+  },
+  {
+    "index": 875,
+    "key": "ORAS_Game_0001_0875",
+    "original": "17.0kg",
+    "translation": "37.5 lbs."
+  },
+  {
+    "index": 876,
+    "key": "ORAS_Game_0001_0876",
+    "original": "17.0kg",
+    "translation": "37.5 lbs."
+  },
+  {
+    "index": 877,
+    "key": "ORAS_Game_0001_0877",
+    "original": "17.0kg",
+    "translation": "37.5 lbs."
+  },
+  {
+    "index": 878,
+    "key": "ORAS_Game_0001_0878",
+    "original": "17.0kg",
+    "translation": "37.5 lbs."
+  },
+  {
+    "index": 879,
+    "key": "ORAS_Game_0001_0879",
+    "original": "17.0kg",
+    "translation": "37.5 lbs."
+  },
+  {
+    "index": 880,
+    "key": "ORAS_Game_0001_0880",
+    "original": "0.1kg",
+    "translation": "0.2 lbs."
+  },
+  {
+    "index": 881,
+    "key": "ORAS_Game_0001_0881",
+    "original": "0.1kg",
+    "translation": "0.2 lbs."
+  },
+  {
+    "index": 882,
+    "key": "ORAS_Game_0001_0882",
+    "original": "0.1kg",
+    "translation": "0.2 lbs."
+  },
+  {
+    "index": 883,
+    "key": "ORAS_Game_0001_0883",
+    "original": "0.1kg",
+    "translation": "0.2 lbs."
+  },
+  {
+    "index": 884,
+    "key": "ORAS_Game_0001_0884",
+    "original": "0.9kg",
+    "translation": "2.0 lbs."
+  },
+  {
+    "index": 885,
+    "key": "ORAS_Game_0001_0885",
+    "original": "0.9kg",
+    "translation": "2.0 lbs."
+  },
+  {
+    "index": 886,
+    "key": "ORAS_Game_0001_0886",
+    "original": "0.9kg",
+    "translation": "2.0 lbs."
+  },
+  {
+    "index": 887,
+    "key": "ORAS_Game_0001_0887",
+    "original": "0.9kg",
+    "translation": "2.0 lbs."
+  },
+  {
+    "index": 888,
+    "key": "ORAS_Game_0001_0888",
+    "original": "0.9kg",
+    "translation": "2.0 lbs."
+  },
+  {
+    "index": 889,
+    "key": "ORAS_Game_0001_0889",
+    "original": "10.0kg",
+    "translation": "22.0 lbs."
+  },
+  {
+    "index": 890,
+    "key": "ORAS_Game_0001_0890",
+    "original": "10.0kg",
+    "translation": "22.0 lbs."
+  },
+  {
+    "index": 891,
+    "key": "ORAS_Game_0001_0891",
+    "original": "10.0kg",
+    "translation": "22.0 lbs."
+  },
+  {
+    "index": 892,
+    "key": "ORAS_Game_0001_0892",
+    "original": "10.0kg",
+    "translation": "22.0 lbs."
+  },
+  {
+    "index": 893,
+    "key": "ORAS_Game_0001_0893",
+    "original": "28.0kg",
+    "translation": "61.7 lbs."
+  },
+  {
+    "index": 894,
+    "key": "ORAS_Game_0001_0894",
+    "original": "28.0kg",
+    "translation": "61.7 lbs."
+  },
+  {
+    "index": 895,
+    "key": "ORAS_Game_0001_0895",
+    "original": "28.0kg",
+    "translation": "61.7 lbs."
+  },
+  {
+    "index": 896,
+    "key": "ORAS_Game_0001_0896",
+    "original": "28.0kg",
+    "translation": "61.7 lbs."
+  },
+  {
+    "index": 897,
+    "key": "ORAS_Game_0001_0897",
+    "original": "28.0kg",
+    "translation": "61.7 lbs."
+  },
+  {
+    "index": 898,
+    "key": "ORAS_Game_0001_0898",
+    "original": "28.0kg",
+    "translation": "61.7 lbs."
+  },
+  {
+    "index": 899,
+    "key": "ORAS_Game_0001_0899",
+    "original": "28.0kg",
+    "translation": "61.7 lbs."
+  },
+  {
+    "index": 900,
+    "key": "ORAS_Game_0001_0900",
+    "original": "28.0kg",
+    "translation": "61.7 lbs."
+  },
+  {
+    "index": 901,
+    "key": "ORAS_Game_0001_0901",
+    "original": "28.0kg",
+    "translation": "61.7 lbs."
+  },
+  {
+    "index": 902,
+    "key": "ORAS_Game_0001_0902",
+    "original": "8.5kg",
+    "translation": "18.7 lbs."
+  },
+  {
+    "index": 903,
+    "key": "ORAS_Game_0001_0903",
+    "original": "53.0kg",
+    "translation": "116.8 lbs."
+  },
+  {
+    "index": 904,
+    "key": "ORAS_Game_0001_0904",
+    "original": "3.5kg",
+    "translation": "7.7 lbs."
+  },
+  {
+    "index": 905,
+    "key": "ORAS_Game_0001_0905",
+    "original": "7.5kg",
+    "translation": "16.5 lbs."
+  },
+  {
+    "index": 906,
+    "key": "ORAS_Game_0001_0906",
+    "original": "15.0kg",
+    "translation": "33.1 lbs."
+  },
+  {
+    "index": 907,
+    "key": "ORAS_Game_0001_0907",
+    "original": "9.5kg",
+    "translation": "20.9 lbs."
+  },
+  {
+    "index": 908,
+    "key": "ORAS_Game_0001_0908",
+    "original": "14.0kg",
+    "translation": "30.9 lbs."
+  },
+  {
+    "index": 909,
+    "key": "ORAS_Game_0001_0909",
+    "original": "39.0kg",
+    "translation": "86.0 lbs."
+  },
+  {
+    "index": 910,
+    "key": "ORAS_Game_0001_0910",
+    "original": "215.0kg",
+    "translation": "474.0 lbs."
+  },
+  {
+    "index": 911,
+    "key": "ORAS_Game_0001_0911",
+    "original": "27.8kg",
+    "translation": "61.3 lbs."
+  },
+  {
+    "index": 912,
+    "key": "ORAS_Game_0001_0912",
+    "original": "490.0kg",
+    "translation": "1080.3 lbs."
+  }
+]

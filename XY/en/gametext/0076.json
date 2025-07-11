@@ -1,0 +1,1616 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Game_0076_0000",
+    "original": "NONDRAW",
+    "translation": "NONDRAW"
+  },
+  {
+    "index": 1,
+    "key": "XY_Game_0076_0001",
+    "original": "HEROINE",
+    "translation": "HEROINE"
+  },
+  {
+    "index": 2,
+    "key": "XY_Game_0076_0002",
+    "original": "HERO",
+    "translation": "HERO"
+  },
+  {
+    "index": 3,
+    "key": "XY_Game_0076_0003",
+    "original": "FRIEND1",
+    "translation": "FRIEND1"
+  },
+  {
+    "index": 4,
+    "key": "XY_Game_0076_0004",
+    "original": "FRIEND2",
+    "translation": "FRIEND2"
+  },
+  {
+    "index": 5,
+    "key": "XY_Game_0076_0005",
+    "original": "FRIEND3",
+    "translation": "FRIEND3"
+  },
+  {
+    "index": 6,
+    "key": "XY_Game_0076_0006",
+    "original": "HAKASE1",
+    "translation": "HAKASE1"
+  },
+  {
+    "index": 7,
+    "key": "XY_Game_0076_0007",
+    "original": "MAMA",
+    "translation": "MAMA"
+  },
+  {
+    "index": 8,
+    "key": "XY_Game_0076_0008",
+    "original": "MYSTERYW",
+    "translation": "MYSTERYW"
+  },
+  {
+    "index": 9,
+    "key": "XY_Game_0076_0009",
+    "original": "MYSTERYM",
+    "translation": "MYSTERYM"
+  },
+  {
+    "index": 10,
+    "key": "XY_Game_0076_0010",
+    "original": "CHAMPION",
+    "translation": "CHAMPION"
+  },
+  {
+    "index": 11,
+    "key": "XY_Game_0076_0011",
+    "original": "BIGFOUR1",
+    "translation": "BIGFOUR1"
+  },
+  {
+    "index": 12,
+    "key": "XY_Game_0076_0012",
+    "original": "BIGFOUR2",
+    "translation": "BIGFOUR2"
+  },
+  {
+    "index": 13,
+    "key": "XY_Game_0076_0013",
+    "original": "BIGFOUR3",
+    "translation": "BIGFOUR3"
+  },
+  {
+    "index": 14,
+    "key": "XY_Game_0076_0014",
+    "original": "BIGFOUR4",
+    "translation": "BIGFOUR4"
+  },
+  {
+    "index": 15,
+    "key": "XY_Game_0076_0015",
+    "original": "LEADER1",
+    "translation": "LEADER1"
+  },
+  {
+    "index": 16,
+    "key": "XY_Game_0076_0016",
+    "original": "LEADER2",
+    "translation": "LEADER2"
+  },
+  {
+    "index": 17,
+    "key": "XY_Game_0076_0017",
+    "original": "LEADER3",
+    "translation": "LEADER3"
+  },
+  {
+    "index": 18,
+    "key": "XY_Game_0076_0018",
+    "original": "LEADER4",
+    "translation": "LEADER4"
+  },
+  {
+    "index": 19,
+    "key": "XY_Game_0076_0019",
+    "original": "LEADER5",
+    "translation": "LEADER5"
+  },
+  {
+    "index": 20,
+    "key": "XY_Game_0076_0020",
+    "original": "LEADER6",
+    "translation": "LEADER6"
+  },
+  {
+    "index": 21,
+    "key": "XY_Game_0076_0021",
+    "original": "LEADER7",
+    "translation": "LEADER7"
+  },
+  {
+    "index": 22,
+    "key": "XY_Game_0076_0022",
+    "original": "LEADER8",
+    "translation": "LEADER8"
+  },
+  {
+    "index": 23,
+    "key": "XY_Game_0076_0023",
+    "original": "FLAREBOSS",
+    "translation": "FLAREBOSS"
+  },
+  {
+    "index": 24,
+    "key": "XY_Game_0076_0024",
+    "original": "FLAREKANBU1",
+    "translation": "FLAREKANBU1"
+  },
+  {
+    "index": 25,
+    "key": "XY_Game_0076_0025",
+    "original": "FLAREKANBU2",
+    "translation": "FLAREKANBU2"
+  },
+  {
+    "index": 26,
+    "key": "XY_Game_0076_0026",
+    "original": "FLAREM",
+    "translation": "FLAREM"
+  },
+  {
+    "index": 27,
+    "key": "XY_Game_0076_0027",
+    "original": "FLAREW",
+    "translation": "FLAREW"
+  },
+  {
+    "index": 28,
+    "key": "XY_Game_0076_0028",
+    "original": "SCIENTIST1",
+    "translation": "SCIENTIST1"
+  },
+  {
+    "index": 29,
+    "key": "XY_Game_0076_0029",
+    "original": "SCIENTIST2",
+    "translation": "SCIENTIST2"
+  },
+  {
+    "index": 30,
+    "key": "XY_Game_0076_0030",
+    "original": "SCIENTIST3",
+    "translation": "SCIENTIST3"
+  },
+  {
+    "index": 31,
+    "key": "XY_Game_0076_0031",
+    "original": "SCIENTIST4",
+    "translation": "SCIENTIST4"
+  },
+  {
+    "index": 32,
+    "key": "XY_Game_0076_0032",
+    "original": "SCIENTIST5",
+    "translation": "SCIENTIST5"
+  },
+  {
+    "index": 33,
+    "key": "XY_Game_0076_0033",
+    "original": "AZ",
+    "translation": "AZ"
+  },
+  {
+    "index": 34,
+    "key": "XY_Game_0076_0034",
+    "original": "BHBOSS1",
+    "translation": "BHBOSS1"
+  },
+  {
+    "index": 35,
+    "key": "XY_Game_0076_0035",
+    "original": "BHBOSS2",
+    "translation": "BHBOSS2"
+  },
+  {
+    "index": 36,
+    "key": "XY_Game_0076_0036",
+    "original": "BHBOSS3",
+    "translation": "BHBOSS3"
+  },
+  {
+    "index": 37,
+    "key": "XY_Game_0076_0037",
+    "original": "BHBOSS4",
+    "translation": "BHBOSS4"
+  },
+  {
+    "index": 38,
+    "key": "XY_Game_0076_0038",
+    "original": "HANDSOME",
+    "translation": "HANDSOME"
+  },
+  {
+    "index": 39,
+    "key": "XY_Game_0076_0039",
+    "original": "CHILDGIRL1",
+    "translation": "CHILDGIRL1"
+  },
+  {
+    "index": 40,
+    "key": "XY_Game_0076_0040",
+    "original": "BABYGIRL1",
+    "translation": "BABYGIRL1"
+  },
+  {
+    "index": 41,
+    "key": "XY_Game_0076_0041",
+    "original": "CHILDBOY1",
+    "translation": "CHILDBOY1"
+  },
+  {
+    "index": 42,
+    "key": "XY_Game_0076_0042",
+    "original": "BABYBOY1",
+    "translation": "BABYBOY1"
+  },
+  {
+    "index": 43,
+    "key": "XY_Game_0076_0043",
+    "original": "GIRL1",
+    "translation": "GIRL1"
+  },
+  {
+    "index": 44,
+    "key": "XY_Game_0076_0044",
+    "original": "CHILDGIRL2",
+    "translation": "CHILDGIRL2"
+  },
+  {
+    "index": 45,
+    "key": "XY_Game_0076_0045",
+    "original": "BOY1",
+    "translation": "BOY1"
+  },
+  {
+    "index": 46,
+    "key": "XY_Game_0076_0046",
+    "original": "GIRL3",
+    "translation": "GIRL3"
+  },
+  {
+    "index": 47,
+    "key": "XY_Game_0076_0047",
+    "original": "WOMAN1",
+    "translation": "WOMAN1"
+  },
+  {
+    "index": 48,
+    "key": "XY_Game_0076_0048",
+    "original": "CHILDBOY3",
+    "translation": "CHILDBOY3"
+  },
+  {
+    "index": 49,
+    "key": "XY_Game_0076_0049",
+    "original": "MAN1",
+    "translation": "MAN1"
+  },
+  {
+    "index": 50,
+    "key": "XY_Game_0076_0050",
+    "original": "BOY2",
+    "translation": "BOY2"
+  },
+  {
+    "index": 51,
+    "key": "XY_Game_0076_0051",
+    "original": "TOURISTM",
+    "translation": "TOURISTM"
+  },
+  {
+    "index": 52,
+    "key": "XY_Game_0076_0052",
+    "original": "TOURISTW",
+    "translation": "TOURISTW"
+  },
+  {
+    "index": 53,
+    "key": "XY_Game_0076_0053",
+    "original": "BACKPACKERM",
+    "translation": "BACKPACKERM"
+  },
+  {
+    "index": 54,
+    "key": "XY_Game_0076_0054",
+    "original": "LADY",
+    "translation": "LADY"
+  },
+  {
+    "index": 55,
+    "key": "XY_Game_0076_0055",
+    "original": "GENTLEMAN",
+    "translation": "GENTLEMAN"
+  },
+  {
+    "index": 56,
+    "key": "XY_Game_0076_0056",
+    "original": "WOMAN2",
+    "translation": "WOMAN2"
+  },
+  {
+    "index": 57,
+    "key": "XY_Game_0076_0057",
+    "original": "BADMAN",
+    "translation": "BADMAN"
+  },
+  {
+    "index": 58,
+    "key": "XY_Game_0076_0058",
+    "original": "BADGIRL",
+    "translation": "BADGIRL"
+  },
+  {
+    "index": 59,
+    "key": "XY_Game_0076_0059",
+    "original": "PCWOMAN1",
+    "translation": "PCWOMAN1"
+  },
+  {
+    "index": 60,
+    "key": "XY_Game_0076_0060",
+    "original": "SHOPM1",
+    "translation": "SHOPM1"
+  },
+  {
+    "index": 61,
+    "key": "XY_Game_0076_0061",
+    "original": "DANPEI",
+    "translation": "DANPEI"
+  },
+  {
+    "index": 62,
+    "key": "XY_Game_0076_0062",
+    "original": "INFORMATIONW",
+    "translation": "INFORMATIONW"
+  },
+  {
+    "index": 63,
+    "key": "XY_Game_0076_0063",
+    "original": "SHOPW1",
+    "translation": "SHOPW1"
+  },
+  {
+    "index": 64,
+    "key": "XY_Game_0076_0064",
+    "original": "DELIVER",
+    "translation": "DELIVER"
+  },
+  {
+    "index": 65,
+    "key": "XY_Game_0076_0065",
+    "original": "HAIRDRESSER",
+    "translation": "HAIRDRESSER"
+  },
+  {
+    "index": 66,
+    "key": "XY_Game_0076_0066",
+    "original": "CAMERAMAN",
+    "translation": "CAMERAMAN"
+  },
+  {
+    "index": 67,
+    "key": "XY_Game_0076_0067",
+    "original": "CHILDBOY2",
+    "translation": "CHILDBOY2"
+  },
+  {
+    "index": 68,
+    "key": "XY_Game_0076_0068",
+    "original": "MIDDLEMAN1",
+    "translation": "MIDDLEMAN1"
+  },
+  {
+    "index": 69,
+    "key": "XY_Game_0076_0069",
+    "original": "MIDDLEWOMAN1",
+    "translation": "MIDDLEWOMAN1"
+  },
+  {
+    "index": 70,
+    "key": "XY_Game_0076_0070",
+    "original": "TWIN",
+    "translation": "TWIN"
+  },
+  {
+    "index": 71,
+    "key": "XY_Game_0076_0071",
+    "original": "GIRL2",
+    "translation": "GIRL2"
+  },
+  {
+    "index": 72,
+    "key": "XY_Game_0076_0072",
+    "original": "MASTER",
+    "translation": "MASTER"
+  },
+  {
+    "index": 73,
+    "key": "XY_Game_0076_0073",
+    "original": "WAITRESS",
+    "translation": "WAITRESS"
+  },
+  {
+    "index": 74,
+    "key": "XY_Game_0076_0074",
+    "original": "FIGHTERW",
+    "translation": "FIGHTERW"
+  },
+  {
+    "index": 75,
+    "key": "XY_Game_0076_0075",
+    "original": "ROLLERW",
+    "translation": "ROLLERW"
+  },
+  {
+    "index": 76,
+    "key": "XY_Game_0076_0076",
+    "original": "ROLLERM",
+    "translation": "ROLLERM"
+  },
+  {
+    "index": 77,
+    "key": "XY_Game_0076_0077",
+    "original": "FISHING",
+    "translation": "FISHING"
+  },
+  {
+    "index": 78,
+    "key": "XY_Game_0076_0078",
+    "original": "HOPEW",
+    "translation": "HOPEW"
+  },
+  {
+    "index": 79,
+    "key": "XY_Game_0076_0079",
+    "original": "TRAINERW",
+    "translation": "TRAINERW"
+  },
+  {
+    "index": 80,
+    "key": "XY_Game_0076_0080",
+    "original": "VETERANW",
+    "translation": "VETERANW"
+  },
+  {
+    "index": 81,
+    "key": "XY_Game_0076_0081",
+    "original": "SWIMMERM",
+    "translation": "SWIMMERM"
+  },
+  {
+    "index": 82,
+    "key": "XY_Game_0076_0082",
+    "original": "SWIMMERW",
+    "translation": "SWIMMERW"
+  },
+  {
+    "index": 83,
+    "key": "XY_Game_0076_0083",
+    "original": "ARTISTM",
+    "translation": "ARTISTM"
+  },
+  {
+    "index": 84,
+    "key": "XY_Game_0076_0084",
+    "original": "ARTISTW",
+    "translation": "ARTISTW"
+  },
+  {
+    "index": 85,
+    "key": "XY_Game_0076_0085",
+    "original": "TRAVELERW",
+    "translation": "TRAVELERW"
+  },
+  {
+    "index": 86,
+    "key": "XY_Game_0076_0086",
+    "original": "BREEDERM",
+    "translation": "BREEDERM"
+  },
+  {
+    "index": 87,
+    "key": "XY_Game_0076_0087",
+    "original": "BREEDERW",
+    "translation": "BREEDERW"
+  },
+  {
+    "index": 88,
+    "key": "XY_Game_0076_0088",
+    "original": "ESPM",
+    "translation": "ESPM"
+  },
+  {
+    "index": 89,
+    "key": "XY_Game_0076_0089",
+    "original": "HOPEM",
+    "translation": "HOPEM"
+  },
+  {
+    "index": 90,
+    "key": "XY_Game_0076_0090",
+    "original": "TRAINERM",
+    "translation": "TRAINERM"
+  },
+  {
+    "index": 91,
+    "key": "XY_Game_0076_0091",
+    "original": "VETERANM",
+    "translation": "VETERANM"
+  },
+  {
+    "index": 92,
+    "key": "XY_Game_0076_0092",
+    "original": "RANGERM",
+    "translation": "RANGERM"
+  },
+  {
+    "index": 93,
+    "key": "XY_Game_0076_0093",
+    "original": "RANGERW",
+    "translation": "RANGERW"
+  },
+  {
+    "index": 94,
+    "key": "XY_Game_0076_0094",
+    "original": "COOK",
+    "translation": "COOK"
+  },
+  {
+    "index": 95,
+    "key": "XY_Game_0076_0095",
+    "original": "ASSISTANTM",
+    "translation": "ASSISTANTM"
+  },
+  {
+    "index": 96,
+    "key": "XY_Game_0076_0096",
+    "original": "ASSISTANTW",
+    "translation": "ASSISTANTW"
+  },
+  {
+    "index": 97,
+    "key": "XY_Game_0076_0097",
+    "original": "WORKMAN1",
+    "translation": "WORKMAN1"
+  },
+  {
+    "index": 98,
+    "key": "XY_Game_0076_0098",
+    "original": "WORKMAN2",
+    "translation": "WORKMAN2"
+  },
+  {
+    "index": 99,
+    "key": "XY_Game_0076_0099",
+    "original": "OCCULTW",
+    "translation": "OCCULTW"
+  },
+  {
+    "index": 100,
+    "key": "XY_Game_0076_0100",
+    "original": "FAIRYTALEW",
+    "translation": "FAIRYTALEW"
+  },
+  {
+    "index": 101,
+    "key": "XY_Game_0076_0101",
+    "original": "BUTLER",
+    "translation": "BUTLER"
+  },
+  {
+    "index": 102,
+    "key": "XY_Game_0076_0102",
+    "original": "MAID",
+    "translation": "MAID"
+  },
+  {
+    "index": 103,
+    "key": "XY_Game_0076_0103",
+    "original": "GARDENER",
+    "translation": "GARDENER"
+  },
+  {
+    "index": 104,
+    "key": "XY_Game_0076_0104",
+    "original": "KIMONO1",
+    "translation": "KIMONO1"
+  },
+  {
+    "index": 105,
+    "key": "XY_Game_0076_0105",
+    "original": "KIMONO2",
+    "translation": "KIMONO2"
+  },
+  {
+    "index": 106,
+    "key": "XY_Game_0076_0106",
+    "original": "KIMONO3",
+    "translation": "KIMONO3"
+  },
+  {
+    "index": 107,
+    "key": "XY_Game_0076_0107",
+    "original": "KIMONO4",
+    "translation": "KIMONO4"
+  },
+  {
+    "index": 108,
+    "key": "XY_Game_0076_0108",
+    "original": "SKYM",
+    "translation": "SKYM"
+  },
+  {
+    "index": 109,
+    "key": "XY_Game_0076_0109",
+    "original": "SKYW",
+    "translation": "SKYW"
+  },
+  {
+    "index": 110,
+    "key": "XY_Game_0076_0110",
+    "original": "WTRAINERM",
+    "translation": "WTRAINERM"
+  },
+  {
+    "index": 111,
+    "key": "XY_Game_0076_0111",
+    "original": "WTRAINERW",
+    "translation": "WTRAINERW"
+  },
+  {
+    "index": 112,
+    "key": "XY_Game_0076_0112",
+    "original": "BIGMAN",
+    "translation": "BIGMAN"
+  },
+  {
+    "index": 113,
+    "key": "XY_Game_0076_0113",
+    "original": "FIGHTERM",
+    "translation": "FIGHTERM"
+  },
+  {
+    "index": 114,
+    "key": "XY_Game_0076_0114",
+    "original": "GARCON",
+    "translation": "GARCON"
+  },
+  {
+    "index": 115,
+    "key": "XY_Game_0076_0115",
+    "original": "DESIM",
+    "translation": "DESIM"
+  },
+  {
+    "index": 116,
+    "key": "XY_Game_0076_0116",
+    "original": "DESIW",
+    "translation": "DESIW"
+  },
+  {
+    "index": 117,
+    "key": "XY_Game_0076_0117",
+    "original": "CYCLINGM",
+    "translation": "CYCLINGM"
+  },
+  {
+    "index": 118,
+    "key": "XY_Game_0076_0118",
+    "original": "TVCREW",
+    "translation": "TVCREW"
+  },
+  {
+    "index": 119,
+    "key": "XY_Game_0076_0119",
+    "original": "KIZUNA",
+    "translation": "KIZUNA"
+  },
+  {
+    "index": 120,
+    "key": "XY_Game_0076_0120",
+    "original": "HEROINE_MANNEQUIN",
+    "translation": "HEROINE_MANNEQUIN"
+  },
+  {
+    "index": 121,
+    "key": "XY_Game_0076_0121",
+    "original": "HEROINE_MMO",
+    "translation": "HEROINE_MMO"
+  },
+  {
+    "index": 122,
+    "key": "XY_Game_0076_0122",
+    "original": "WKOBJCODE00",
+    "translation": "WKOBJCODE00"
+  },
+  {
+    "index": 123,
+    "key": "XY_Game_0076_0123",
+    "original": "WKOBJCODE01",
+    "translation": "WKOBJCODE01"
+  },
+  {
+    "index": 124,
+    "key": "XY_Game_0076_0124",
+    "original": "WKOBJCODE02",
+    "translation": "WKOBJCODE02"
+  },
+  {
+    "index": 125,
+    "key": "XY_Game_0076_0125",
+    "original": "WKOBJCODE03",
+    "translation": "WKOBJCODE03"
+  },
+  {
+    "index": 126,
+    "key": "XY_Game_0076_0126",
+    "original": "WKOBJCODE04",
+    "translation": "WKOBJCODE04"
+  },
+  {
+    "index": 127,
+    "key": "XY_Game_0076_0127",
+    "original": "WKOBJCODE05",
+    "translation": "WKOBJCODE05"
+  },
+  {
+    "index": 128,
+    "key": "XY_Game_0076_0128",
+    "original": "WKOBJCODE06",
+    "translation": "WKOBJCODE06"
+  },
+  {
+    "index": 129,
+    "key": "XY_Game_0076_0129",
+    "original": "WKOBJCODE07",
+    "translation": "WKOBJCODE07"
+  },
+  {
+    "index": 130,
+    "key": "XY_Game_0076_0130",
+    "original": "WKOBJCODE08",
+    "translation": "WKOBJCODE08"
+  },
+  {
+    "index": 131,
+    "key": "XY_Game_0076_0131",
+    "original": "WKOBJCODE09",
+    "translation": "WKOBJCODE09"
+  },
+  {
+    "index": 132,
+    "key": "XY_Game_0076_0132",
+    "original": "WKOBJCODE10",
+    "translation": "WKOBJCODE10"
+  },
+  {
+    "index": 133,
+    "key": "XY_Game_0076_0133",
+    "original": "WKOBJCODE11",
+    "translation": "WKOBJCODE11"
+  },
+  {
+    "index": 134,
+    "key": "XY_Game_0076_0134",
+    "original": "WKOBJCODE12",
+    "translation": "WKOBJCODE12"
+  },
+  {
+    "index": 135,
+    "key": "XY_Game_0076_0135",
+    "original": "WKOBJCODE13",
+    "translation": "WKOBJCODE13"
+  },
+  {
+    "index": 136,
+    "key": "XY_Game_0076_0136",
+    "original": "WKOBJCODE14",
+    "translation": "WKOBJCODE14"
+  },
+  {
+    "index": 137,
+    "key": "XY_Game_0076_0137",
+    "original": "WKOBJCODE15",
+    "translation": "WKOBJCODE15"
+  },
+  {
+    "index": 138,
+    "key": "XY_Game_0076_0138",
+    "original": "STOPPER",
+    "translation": "STOPPER"
+  },
+  {
+    "index": 139,
+    "key": "XY_Game_0076_0139",
+    "original": "MYSTERYM2",
+    "translation": "MYSTERYM2"
+  },
+  {
+    "index": 140,
+    "key": "XY_Game_0076_0140",
+    "original": "MYSTERYW2",
+    "translation": "MYSTERYW2"
+  },
+  {
+    "index": 141,
+    "key": "XY_Game_0076_0141",
+    "original": "BR_TRAVELERW01",
+    "translation": "BR_TRAVELERW01"
+  },
+  {
+    "index": 142,
+    "key": "XY_Game_0076_0142",
+    "original": "BR_TRAVELERW02",
+    "translation": "BR_TRAVELERW02"
+  },
+  {
+    "index": 143,
+    "key": "XY_Game_0076_0143",
+    "original": "BR_TOURISTM01",
+    "translation": "BR_TOURISTM01"
+  },
+  {
+    "index": 144,
+    "key": "XY_Game_0076_0144",
+    "original": "BR_TOURISTW01",
+    "translation": "BR_TOURISTW01"
+  },
+  {
+    "index": 145,
+    "key": "XY_Game_0076_0145",
+    "original": "BR_TOURISTM02",
+    "translation": "BR_TOURISTM02"
+  },
+  {
+    "index": 146,
+    "key": "XY_Game_0076_0146",
+    "original": "BR_TOURISTW02",
+    "translation": "BR_TOURISTW02"
+  },
+  {
+    "index": 147,
+    "key": "XY_Game_0076_0147",
+    "original": "RIVALM",
+    "translation": "RIVALM"
+  },
+  {
+    "index": 148,
+    "key": "XY_Game_0076_0148",
+    "original": "RIVALW",
+    "translation": "RIVALW"
+  },
+  {
+    "index": 149,
+    "key": "XY_Game_0076_0149",
+    "original": "ENEMY3D",
+    "translation": "ENEMY3D"
+  },
+  {
+    "index": 150,
+    "key": "XY_Game_0076_0150",
+    "original": "HERO_MANNEQUIN",
+    "translation": "HERO_MANNEQUIN"
+  },
+  {
+    "index": 151,
+    "key": "XY_Game_0076_0151",
+    "original": "MEGAG",
+    "translation": "MEGAG"
+  },
+  {
+    "index": 152,
+    "key": "XY_Game_0076_0152",
+    "original": "DIRECTOR",
+    "translation": "DIRECTOR"
+  },
+  {
+    "index": 153,
+    "key": "XY_Game_0076_0153",
+    "original": "GIANTMAN02",
+    "translation": "GIANTMAN02"
+  },
+  {
+    "index": 154,
+    "key": "XY_Game_0076_0154",
+    "original": "LEADER1_SIS",
+    "translation": "LEADER1_SIS"
+  },
+  {
+    "index": 155,
+    "key": "XY_Game_0076_0155",
+    "original": "LEADER5_SIS",
+    "translation": "LEADER5_SIS"
+  },
+  {
+    "index": 156,
+    "key": "XY_Game_0076_0156",
+    "original": "FLAREBOSS2",
+    "translation": "FLAREBOSS2"
+  },
+  {
+    "index": 157,
+    "key": "XY_Game_0076_0157",
+    "original": "C02GIRL",
+    "translation": "C02GIRL"
+  },
+  {
+    "index": 158,
+    "key": "XY_Game_0076_0158",
+    "original": "C02GIRL_EX",
+    "translation": "C02GIRL_EX"
+  },
+  {
+    "index": 159,
+    "key": "XY_Game_0076_0159",
+    "original": "RIVALM_EX",
+    "translation": "RIVALM_EX"
+  },
+  {
+    "index": 160,
+    "key": "XY_Game_0076_0160",
+    "original": "RIVALW_EX",
+    "translation": "RIVALW_EX"
+  },
+  {
+    "index": 161,
+    "key": "XY_Game_0076_0161",
+    "original": "DELIVER2",
+    "translation": "DELIVER2"
+  },
+  {
+    "index": 162,
+    "key": "XY_Game_0076_0162",
+    "original": "TWIN2",
+    "translation": "TWIN2"
+  },
+  {
+    "index": 163,
+    "key": "XY_Game_0076_0163",
+    "original": "SWIMMERM2",
+    "translation": "SWIMMERM2"
+  },
+  {
+    "index": 164,
+    "key": "XY_Game_0076_0164",
+    "original": "SWIMMERW2",
+    "translation": "SWIMMERW2"
+  },
+  {
+    "index": 165,
+    "key": "XY_Game_0076_0165",
+    "original": "FISHING2",
+    "translation": "FISHING2"
+  },
+  {
+    "index": 166,
+    "key": "XY_Game_0076_0166",
+    "original": "MIDDLEMAN2",
+    "translation": "MIDDLEMAN2"
+  },
+  {
+    "index": 167,
+    "key": "XY_Game_0076_0167",
+    "original": "MODEL01",
+    "translation": "MODEL01"
+  },
+  {
+    "index": 168,
+    "key": "XY_Game_0076_0168",
+    "original": "MODEL02",
+    "translation": "MODEL02"
+  },
+  {
+    "index": 169,
+    "key": "XY_Game_0076_0169",
+    "original": "MODEL03",
+    "translation": "MODEL03"
+  },
+  {
+    "index": 170,
+    "key": "XY_Game_0076_0170",
+    "original": "MODEL04",
+    "translation": "MODEL04"
+  },
+  {
+    "index": 171,
+    "key": "XY_Game_0076_0171",
+    "original": "MONSBALL",
+    "translation": "MONSBALL"
+  },
+  {
+    "index": 172,
+    "key": "XY_Game_0076_0172",
+    "original": "MONSBALL_RARE",
+    "translation": "MONSBALL_RARE"
+  },
+  {
+    "index": 173,
+    "key": "XY_Game_0076_0173",
+    "original": "TOBI_KUSA",
+    "translation": "TOBI_KUSA"
+  },
+  {
+    "index": 174,
+    "key": "XY_Game_0076_0174",
+    "original": "TOBI_MIZU",
+    "translation": "TOBI_MIZU"
+  },
+  {
+    "index": 175,
+    "key": "XY_Game_0076_0175",
+    "original": "TOBI_TUTI",
+    "translation": "TOBI_TUTI"
+  },
+  {
+    "index": 176,
+    "key": "XY_Game_0076_0176",
+    "original": "TOBI_HIKOU",
+    "translation": "TOBI_HIKOU"
+  },
+  {
+    "index": 177,
+    "key": "XY_Game_0076_0177",
+    "original": "TOBI_TENZYOU",
+    "translation": "TOBI_TENZYOU"
+  },
+  {
+    "index": 178,
+    "key": "XY_Game_0076_0178",
+    "original": "TOBI_KONOHA",
+    "translation": "TOBI_KONOHA"
+  },
+  {
+    "index": 179,
+    "key": "XY_Game_0076_0179",
+    "original": "TOBI_YUKI",
+    "translation": "TOBI_YUKI"
+  },
+  {
+    "index": 180,
+    "key": "XY_Game_0076_0180",
+    "original": "KROCK01",
+    "translation": "KROCK01"
+  },
+  {
+    "index": 181,
+    "key": "XY_Game_0076_0181",
+    "original": "KROCK02",
+    "translation": "KROCK02"
+  },
+  {
+    "index": 182,
+    "key": "XY_Game_0076_0182",
+    "original": "ITREE01",
+    "translation": "ITREE01"
+  },
+  {
+    "index": 183,
+    "key": "XY_Game_0076_0183",
+    "original": "IROCK01",
+    "translation": "IROCK01"
+  },
+  {
+    "index": 184,
+    "key": "XY_Game_0076_0184",
+    "original": "IROCK02",
+    "translation": "IROCK02"
+  },
+  {
+    "index": 185,
+    "key": "XY_Game_0076_0185",
+    "original": "KINOMI",
+    "translation": "KINOMI"
+  },
+  {
+    "index": 186,
+    "key": "XY_Game_0076_0186",
+    "original": "KASEKI1",
+    "translation": "KASEKI1"
+  },
+  {
+    "index": 187,
+    "key": "XY_Game_0076_0187",
+    "original": "KASEKI2",
+    "translation": "KASEKI2"
+  },
+  {
+    "index": 188,
+    "key": "XY_Game_0076_0188",
+    "original": "KINOMI2",
+    "translation": "KINOMI2"
+  },
+  {
+    "index": 189,
+    "key": "XY_Game_0076_0189",
+    "original": "KINOMI3",
+    "translation": "KINOMI3"
+  },
+  {
+    "index": 190,
+    "key": "XY_Game_0076_0190",
+    "original": "KINOMI4",
+    "translation": "KINOMI4"
+  },
+  {
+    "index": 191,
+    "key": "XY_Game_0076_0191",
+    "original": "KINOMI5",
+    "translation": "KINOMI5"
+  },
+  {
+    "index": 192,
+    "key": "XY_Game_0076_0192",
+    "original": "KINOMI6",
+    "translation": "KINOMI6"
+  },
+  {
+    "index": 193,
+    "key": "XY_Game_0076_0193",
+    "original": "KINOMI7",
+    "translation": "KINOMI7"
+  },
+  {
+    "index": 194,
+    "key": "XY_Game_0076_0194",
+    "original": "KINOMI8",
+    "translation": "KINOMI8"
+  },
+  {
+    "index": 195,
+    "key": "XY_Game_0076_0195",
+    "original": "KINOMI9",
+    "translation": "KINOMI9"
+  },
+  {
+    "index": 196,
+    "key": "XY_Game_0076_0196",
+    "original": "KINOMI10",
+    "translation": "KINOMI10"
+  },
+  {
+    "index": 197,
+    "key": "XY_Game_0076_0197",
+    "original": "KINOMI11",
+    "translation": "KINOMI11"
+  },
+  {
+    "index": 198,
+    "key": "XY_Game_0076_0198",
+    "original": "KINOMI12",
+    "translation": "KINOMI12"
+  },
+  {
+    "index": 199,
+    "key": "XY_Game_0076_0199",
+    "original": "KINOMI13",
+    "translation": "KINOMI13"
+  },
+  {
+    "index": 200,
+    "key": "XY_Game_0076_0200",
+    "original": "KINOMI14",
+    "translation": "KINOMI14"
+  },
+  {
+    "index": 201,
+    "key": "XY_Game_0076_0201",
+    "original": "KINOMI15",
+    "translation": "KINOMI15"
+  },
+  {
+    "index": 202,
+    "key": "XY_Game_0076_0202",
+    "original": "KINOMI16",
+    "translation": "KINOMI16"
+  },
+  {
+    "index": 203,
+    "key": "XY_Game_0076_0203",
+    "original": "KINOMI17",
+    "translation": "KINOMI17"
+  },
+  {
+    "index": 204,
+    "key": "XY_Game_0076_0204",
+    "original": "KINOMI18",
+    "translation": "KINOMI18"
+  },
+  {
+    "index": 205,
+    "key": "XY_Game_0076_0205",
+    "original": "KINOMI19",
+    "translation": "KINOMI19"
+  },
+  {
+    "index": 206,
+    "key": "XY_Game_0076_0206",
+    "original": "KINOMI20",
+    "translation": "KINOMI20"
+  },
+  {
+    "index": 207,
+    "key": "XY_Game_0076_0207",
+    "original": "KINOMI21",
+    "translation": "KINOMI21"
+  },
+  {
+    "index": 208,
+    "key": "XY_Game_0076_0208",
+    "original": "KINOMI22",
+    "translation": "KINOMI22"
+  },
+  {
+    "index": 209,
+    "key": "XY_Game_0076_0209",
+    "original": "KINOMI23",
+    "translation": "KINOMI23"
+  },
+  {
+    "index": 210,
+    "key": "XY_Game_0076_0210",
+    "original": "KINOMI24",
+    "translation": "KINOMI24"
+  },
+  {
+    "index": 211,
+    "key": "XY_Game_0076_0211",
+    "original": "KINOMI25",
+    "translation": "KINOMI25"
+  },
+  {
+    "index": 212,
+    "key": "XY_Game_0076_0212",
+    "original": "KINOMI26",
+    "translation": "KINOMI26"
+  },
+  {
+    "index": 213,
+    "key": "XY_Game_0076_0213",
+    "original": "KINOMI27",
+    "translation": "KINOMI27"
+  },
+  {
+    "index": 214,
+    "key": "XY_Game_0076_0214",
+    "original": "KINOMI28",
+    "translation": "KINOMI28"
+  },
+  {
+    "index": 215,
+    "key": "XY_Game_0076_0215",
+    "original": "KINOMI29",
+    "translation": "KINOMI29"
+  },
+  {
+    "index": 216,
+    "key": "XY_Game_0076_0216",
+    "original": "KINOMI30",
+    "translation": "KINOMI30"
+  },
+  {
+    "index": 217,
+    "key": "XY_Game_0076_0217",
+    "original": "KINOMI31",
+    "translation": "KINOMI31"
+  },
+  {
+    "index": 218,
+    "key": "XY_Game_0076_0218",
+    "original": "KINOMI32",
+    "translation": "KINOMI32"
+  },
+  {
+    "index": 219,
+    "key": "XY_Game_0076_0219",
+    "original": "KINOMI33",
+    "translation": "KINOMI33"
+  },
+  {
+    "index": 220,
+    "key": "XY_Game_0076_0220",
+    "original": "KINOMI34",
+    "translation": "KINOMI34"
+  },
+  {
+    "index": 221,
+    "key": "XY_Game_0076_0221",
+    "original": "KINOMI35",
+    "translation": "KINOMI35"
+  },
+  {
+    "index": 222,
+    "key": "XY_Game_0076_0222",
+    "original": "KINOMI36",
+    "translation": "KINOMI36"
+  },
+  {
+    "index": 223,
+    "key": "XY_Game_0076_0223",
+    "original": "IWALL01",
+    "translation": "IWALL01"
+  },
+  {
+    "index": 224,
+    "key": "XY_Game_0076_0224",
+    "original": "ISNOW01",
+    "translation": "ISNOW01"
+  },
+  {
+    "index": 225,
+    "key": "XY_Game_0076_0225",
+    "original": "AWARD01",
+    "translation": "AWARD01"
+  },
+  {
+    "index": 226,
+    "key": "XY_Game_0076_0226",
+    "original": "AWARD02",
+    "translation": "AWARD02"
+  },
+  {
+    "index": 227,
+    "key": "XY_Game_0076_0227",
+    "original": "XTREE",
+    "translation": "XTREE"
+  },
+  {
+    "index": 228,
+    "key": "XY_Game_0076_0228",
+    "original": "YMAYU",
+    "translation": "YMAYU"
+  },
+  {
+    "index": 229,
+    "key": "XY_Game_0076_0229",
+    "original": "AWARD03",
+    "translation": "AWARD03"
+  },
+  {
+    "index": 230,
+    "key": "XY_Game_0076_0230",
+    "original": "AWARD04",
+    "translation": "AWARD04"
+  },
+  {
+    "index": 231,
+    "key": "XY_Game_0076_0231",
+    "original": "AWARD05",
+    "translation": "AWARD05"
+  },
+  {
+    "index": 232,
+    "key": "XY_Game_0076_0232",
+    "original": "KIRAKIRA",
+    "translation": "KIRAKIRA"
+  },
+  {
+    "index": 233,
+    "key": "XY_Game_0076_0233",
+    "original": "CONE",
+    "translation": "CONE"
+  },
+  {
+    "index": 234,
+    "key": "XY_Game_0076_0234",
+    "original": "BOSSGLASSES",
+    "translation": "BOSSGLASSES"
+  },
+  {
+    "index": 235,
+    "key": "XY_Game_0076_0235",
+    "original": "CLOCHE",
+    "translation": "CLOCHE"
+  },
+  {
+    "index": 236,
+    "key": "XY_Game_0076_0236",
+    "original": "TABLE",
+    "translation": "TABLE"
+  },
+  {
+    "index": 237,
+    "key": "XY_Game_0076_0237",
+    "original": "KIRAKIRA2",
+    "translation": "KIRAKIRA2"
+  },
+  {
+    "index": 238,
+    "key": "XY_Game_0076_0238",
+    "original": "O_MODEL01",
+    "translation": "O_MODEL01"
+  },
+  {
+    "index": 239,
+    "key": "XY_Game_0076_0239",
+    "original": "O_MODEL02",
+    "translation": "O_MODEL02"
+  },
+  {
+    "index": 240,
+    "key": "XY_Game_0076_0240",
+    "original": "O_MODEL03",
+    "translation": "O_MODEL03"
+  },
+  {
+    "index": 241,
+    "key": "XY_Game_0076_0241",
+    "original": "O_MODEL04",
+    "translation": "O_MODEL04"
+  },
+  {
+    "index": 242,
+    "key": "XY_Game_0076_0242",
+    "original": "EV_POKE01",
+    "translation": "EV_POKE01"
+  },
+  {
+    "index": 243,
+    "key": "XY_Game_0076_0243",
+    "original": "EV_POKE02",
+    "translation": "EV_POKE02"
+  },
+  {
+    "index": 244,
+    "key": "XY_Game_0076_0244",
+    "original": "EV_POKE03",
+    "translation": "EV_POKE03"
+  },
+  {
+    "index": 245,
+    "key": "XY_Game_0076_0245",
+    "original": "EV_POKE04",
+    "translation": "EV_POKE04"
+  },
+  {
+    "index": 246,
+    "key": "XY_Game_0076_0246",
+    "original": "EV_POKE05",
+    "translation": "EV_POKE05"
+  },
+  {
+    "index": 247,
+    "key": "XY_Game_0076_0247",
+    "original": "EV_POKE06",
+    "translation": "EV_POKE06"
+  },
+  {
+    "index": 248,
+    "key": "XY_Game_0076_0248",
+    "original": "RIDE_POKE01",
+    "translation": "RIDE_POKE01"
+  },
+  {
+    "index": 249,
+    "key": "XY_Game_0076_0249",
+    "original": "RIDE_POKE02",
+    "translation": "RIDE_POKE02"
+  },
+  {
+    "index": 250,
+    "key": "XY_Game_0076_0250",
+    "original": "RIDE_POKE04",
+    "translation": "RIDE_POKE04"
+  },
+  {
+    "index": 251,
+    "key": "XY_Game_0076_0251",
+    "original": "EV_POKE07",
+    "translation": "EV_POKE07"
+  },
+  {
+    "index": 252,
+    "key": "XY_Game_0076_0252",
+    "original": "EV_POKE08",
+    "translation": "EV_POKE08"
+  },
+  {
+    "index": 253,
+    "key": "XY_Game_0076_0253",
+    "original": "EV_POKE10",
+    "translation": "EV_POKE10"
+  },
+  {
+    "index": 254,
+    "key": "XY_Game_0076_0254",
+    "original": "EV_POKE11",
+    "translation": "EV_POKE11"
+  },
+  {
+    "index": 255,
+    "key": "XY_Game_0076_0255",
+    "original": "EV_POKE12",
+    "translation": "EV_POKE12"
+  },
+  {
+    "index": 256,
+    "key": "XY_Game_0076_0256",
+    "original": "RIDE_POKE08",
+    "translation": "RIDE_POKE08"
+  },
+  {
+    "index": 257,
+    "key": "XY_Game_0076_0257",
+    "original": "RIDE_POKE05",
+    "translation": "RIDE_POKE05"
+  },
+  {
+    "index": 258,
+    "key": "XY_Game_0076_0258",
+    "original": "EV_POKE09",
+    "translation": "EV_POKE09"
+  },
+  {
+    "index": 259,
+    "key": "XY_Game_0076_0259",
+    "original": "EV_POKE14",
+    "translation": "EV_POKE14"
+  },
+  {
+    "index": 260,
+    "key": "XY_Game_0076_0260",
+    "original": "EV_POKE13",
+    "translation": "EV_POKE13"
+  },
+  {
+    "index": 261,
+    "key": "XY_Game_0076_0261",
+    "original": "EV_POKE15",
+    "translation": "EV_POKE15"
+  },
+  {
+    "index": 262,
+    "key": "XY_Game_0076_0262",
+    "original": "RIDE_POKE01_EX",
+    "translation": "RIDE_POKE01_EX"
+  },
+  {
+    "index": 263,
+    "key": "XY_Game_0076_0263",
+    "original": "EV_POKE16",
+    "translation": "EV_POKE16"
+  },
+  {
+    "index": 264,
+    "key": "XY_Game_0076_0264",
+    "original": "EV_POKE17",
+    "translation": "EV_POKE17"
+  },
+  {
+    "index": 265,
+    "key": "XY_Game_0076_0265",
+    "original": "P_MODEL01",
+    "translation": "P_MODEL01"
+  },
+  {
+    "index": 266,
+    "key": "XY_Game_0076_0266",
+    "original": "P_MODEL02",
+    "translation": "P_MODEL02"
+  },
+  {
+    "index": 267,
+    "key": "XY_Game_0076_0267",
+    "original": "P_MODEL03",
+    "translation": "P_MODEL03"
+  },
+  {
+    "index": 268,
+    "key": "XY_Game_0076_0268",
+    "original": "P_MODEL04",
+    "translation": "P_MODEL04"
+  }
+]

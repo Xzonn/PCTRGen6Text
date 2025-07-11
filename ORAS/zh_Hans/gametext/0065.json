@@ -1,0 +1,152 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Game_0065_0000",
+    "original": "バッジ",
+    "translation": "道馆徽章"
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Game_0065_0001",
+    "original": "こ",
+    "translation": "个"
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Game_0065_0002",
+    "original": "[VAR 0200(0000)]",
+    "translation": "[VAR 0200(0000)]",
+    "trash": true
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Game_0065_0003",
+    "original": "ずかん",
+    "translation": "图鉴"
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Game_0065_0004",
+    "original": "ひき",
+    "translation": "页"
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Game_0065_0005",
+    "original": "[VAR 0202(0000)]",
+    "translation": "[VAR 0202(0000)]",
+    "trash": true
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Game_0065_0006",
+    "original": "プレイじかん",
+    "translation": "游戏时间"
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Game_0065_0007",
+    "original": "[VAR 0202(0000)]",
+    "translation": "[VAR 0202(0000)]",
+    "trash": true
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Game_0065_0008",
+    "original": "[VAR 0201(0000)]",
+    "translation": "[VAR 0201(0000)]",
+    "trash": true
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Game_0065_0009",
+    "original": "ぜんかいのレポート",
+    "translation": "上次的记录"
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Game_0065_0010",
+    "original": ":",
+    "translation": ":"
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Game_0065_0011",
+    "original": "[VAR 0203(0000,0000)]/[VAR 0201(0001)]/[VAR 0201(0002)]",
+    "translation": "[VAR 0203(0000,0000)]/[VAR 0201(0001)]/[VAR 0201(0002)]"
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Game_0065_0012",
+    "original": "[VAR 0201(0000)]",
+    "translation": "[VAR 0201(0000)]",
+    "trash": true
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Game_0065_0013",
+    "original": "[VAR 0201(0000)]",
+    "translation": "[VAR 0201(0000)]",
+    "trash": true
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Game_0065_0014",
+    "original": "[VAR 0105(0000)]",
+    "translation": "[VAR 0105(0000)]",
+    "trash": true
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Game_0065_0015",
+    "original": "ここまでの　かつやくを\nポケモンレポートに　かきこみますか？",
+    "translation": "你想要保存游戏进度吗？"
+  },
+  {
+    "index": 16,
+    "key": "ORAS_Game_0065_0016",
+    "original": "ポケモンレポートを　かきこんでいます\nでんげんを　きらないでください",
+    "translation": "游戏保存中……\n请不要关闭电源。"
+  },
+  {
+    "index": 17,
+    "key": "ORAS_Game_0065_0017",
+    "original": "[VAR 0100(0000)]は\nレポートに　しっかり　かきのこした",
+    "translation": "游戏保存完毕。"
+  },
+  {
+    "index": 18,
+    "key": "ORAS_Game_0065_0018",
+    "original": "すでに　べつの　ポケモンレポートが\nかかれていますので\\r\nレポートが　かけません\\c\nくわしくは　とりあつかい\nせつめいしょを　ごらんください",
+    "translation": "存档文件已存在，您现在\n无法保存当前存档。\\c\n详情参见电子说明书。"
+  },
+  {
+    "index": 19,
+    "key": "ORAS_Game_0065_0019",
+    "original": "レポートの　きろくに\nしっぱいしました",
+    "translation": "游戏保存失败。"
+  },
+  {
+    "index": 20,
+    "key": "ORAS_Game_0065_0020",
+    "original": "ゲームシンクちゅうです\nでんげんを　きらないでください",
+    "translation": "游戏同步进行中……\n请不要关闭电源。"
+  },
+  {
+    "index": 21,
+    "key": "ORAS_Game_0065_0021",
+    "original": "サーバーが　こみあっています……\nゲームシンクを　ちゅうし　します……",
+    "translation": "服务器正忙，正在退出游戏同步……"
+  },
+  {
+    "index": 22,
+    "key": "ORAS_Game_0065_0022",
+    "trash": true
+  },
+  {
+    "index": 23,
+    "key": "ORAS_Game_0065_0023",
+    "original": "インターネットの　せつぞくに\nひつような　データを　うけとりました\\c\nここまでの　ぼうけんを\nレポートに　きろくしますか？",
+    "translation": "已获得连接网络所需的数据，您想要\n保存当前游戏进度吗？"
+  }
+]

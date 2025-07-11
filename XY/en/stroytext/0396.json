@@ -1,0 +1,200 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Story_0396_0000",
+    "original": "ようこそ\nグランドホテル　シュールリッシュへ\\c\n……あなた　できるわね！\nいきなりだけど　はたらいてみない？",
+    "translation": "Welcome to Hotel Richissime!\\c\nI can tell you have a knack for getting things done.\nI know it’s sudden, but do you want to work here?"
+  },
+  {
+    "index": 1,
+    "key": "XY_Story_0396_0001",
+    "original": "あら　あなた\nはたらいてみない？",
+    "translation": "Hi. Do you want to work here?"
+  },
+  {
+    "index": 2,
+    "key": "XY_Story_0396_0002",
+    "original": "あら　あなた\nちかごろ　ひょうばんよ！\\c\nというわけで　はたらいてみない？",
+    "translation": "Hi!\nEveryone is talking about you lately!\\c\nDo you want a job as an attendant at the hotel?"
+  },
+  {
+    "index": 3,
+    "key": "XY_Story_0396_0003",
+    "original": "あら　[VAR 0100(0000)]\nもう　すっかり　コンシェルジュね\\r\nねっ　はたらいていくの？",
+    "translation": "Hi, [VAR 0100(0000)].\nYou’re qualified as a full-fledged attendant now.\\r\nDo you want a job here?"
+  },
+  {
+    "index": 4,
+    "key": "XY_Story_0396_0004",
+    "original": "どの　しごとを　するの？",
+    "translation": "What work would you like to do?"
+  },
+  {
+    "index": 5,
+    "key": "XY_Story_0396_0005",
+    "original": "あら　ざんねんね\nまってるからね！",
+    "translation": "Oh, OK. I’m sad, but I understand.\nI hope you’ll come back someday!"
+  },
+  {
+    "index": 6,
+    "key": "XY_Story_0396_0006",
+    "original": "ほんじつの　しごとは\nすべて　おわっているみたいね\\c\nまた　あした　まってるからね！",
+    "translation": "You’ve finished all your work for today!\nI’ll see you again tomorrow."
+  },
+  {
+    "index": 7,
+    "key": "XY_Story_0396_0007",
+    "original": "ルームサービス",
+    "translation": "Room service"
+  },
+  {
+    "index": 8,
+    "key": "XY_Story_0396_0008",
+    "original": "ベッドメイク",
+    "translation": "Making beds"
+  },
+  {
+    "index": 9,
+    "key": "XY_Story_0396_0009",
+    "original": "おとしものうけつけ",
+    "translation": "Lost and found"
+  },
+  {
+    "index": 10,
+    "key": "XY_Story_0396_0010",
+    "original": "やめる",
+    "translation": "Quit"
+  },
+  {
+    "index": 11,
+    "key": "XY_Story_0396_0011",
+    "original": "ルームサービス　ね！\nでは　うけつけに　どうぞ！",
+    "translation": "Room service it is!\nPlease go to the reception counter!"
+  },
+  {
+    "index": 12,
+    "key": "XY_Story_0396_0012",
+    "original": "ベッドメイク　ね！\nでは　[VAR 0200(0000)]かいに　いってね！",
+    "translation": "Bed making it is!\nPlease go to [VAR 0200(0000)]F!"
+  },
+  {
+    "index": 13,
+    "key": "XY_Story_0396_0013",
+    "original": "おとしものうけつけ　ね！\nでは　うけつけに　どうぞ！",
+    "translation": "Lost and found it is!\nPlease go to the reception counter!"
+  },
+  {
+    "index": 14,
+    "key": "XY_Story_0396_0014",
+    "original": "おつかれさま！\nほんじつの　あなたの　はたらきは……",
+    "translation": "Thanks for your help!\nYour job performance today was..."
+  },
+  {
+    "index": 15,
+    "key": "XY_Story_0396_0015",
+    "original": "さいこう　です！！\nしはいにんも　ほめていたって！",
+    "translation": "Perfect! I heard the manager\npraised your work, too!"
+  },
+  {
+    "index": 16,
+    "key": "XY_Story_0396_0016",
+    "original": "いい　かんじです\nありがとうね！",
+    "translation": "Pretty good.\nThank you!"
+  },
+  {
+    "index": 17,
+    "key": "XY_Story_0396_0017",
+    "original": "……だいじょうぶ！\nつぎ　がんばれば　いいのよ！",
+    "translation": "...Well, don’t worry!\nTry harder next time!"
+  },
+  {
+    "index": 18,
+    "key": "XY_Story_0396_0018",
+    "original": "こちら　こんかいの\nほうしゅうと　なります！",
+    "translation": "Here’s today’s compensation!"
+  },
+  {
+    "index": 19,
+    "key": "XY_Story_0396_0019",
+    "original": "[VAR 0100(0000)]は\n[VAR 0204(0001,0000)]円　もらった！",
+    "translation": "[VAR 0100(0000)] received $[VAR 0204(0001,002C)]!"
+  },
+  {
+    "index": 20,
+    "key": "XY_Story_0396_0020",
+    "original": "グッドニュースです！\nあなたの　ほうしゅうが　アップします",
+    "translation": "Good news!\nYour pay will go up!"
+  },
+  {
+    "index": 21,
+    "key": "XY_Story_0396_0021",
+    "original": "ほうしゅうが　[VAR 0203(0000,0000)]円　あがって\n[VAR 0204(0001,0000)]円に　なった！",
+    "translation": "Your pay increased by $[VAR 0203(0000,002C)],\nand now it’s $[VAR 0204(0001,002C)]!"
+  },
+  {
+    "index": 22,
+    "key": "XY_Story_0396_0022",
+    "original": "シュールリッシュ　いちばんの\nコンシェルジュに　なったわね！\\c\nおめでとう！\nしはいにんが　おあいに　なるそうよ！",
+    "translation": "Now you’re the best\nhotel attendant in Richissime!\\c\nCongratulations!\nThe manager wants to meet you!"
+  },
+  {
+    "index": 23,
+    "key": "XY_Story_0396_0023",
+    "original": "[VAR 0100(0000)]さま\\c\nわたくし　とうホテルの\nしはいにんで　ございます\\c\nそっちょくに　もうしあげますね\\c\nグランドホテル　シュールリッシュの\nコンシェルジュとして　あなたさまを\\r\nむかえいれたいのです",
+    "translation": "M[VAR 1100(00FF,0302)]r.iss [VAR 0100(0000)].\nI am the manager of this hotel.\\c\nLet me be frank with you.\\c\nWe would like to welcome you as a\nhotel attendant at Hotel Richissime."
+  },
+  {
+    "index": 24,
+    "key": "XY_Story_0396_0024",
+    "original": "いまの　ひとことに\nコンシェルジュとしての……　いえ\\c\nりっぱな　トレーナーとしての\nやさしさを　かんじました\\c\nはいの　おへんじだけで　けっこうです\nきがむいたらで　かまいません\\c\nこれからも　ホテルの　おしごとを\nてつだって　くださいませ",
+    "translation": "Just that one word made me feel\nyour diligence as a hotel attendant...\\r\nOr, more properly...as a great Trainer!\\c\nYour answer yes is enough.\nPlease continue helping our hotel.\\c\nWhenever you feel like it is fine."
+  },
+  {
+    "index": 25,
+    "key": "XY_Story_0396_0025",
+    "original": "はい　そうでしょうとも\\c\nあなたさまを　ホテルに　とどめておく\nそんなことは　できません\\c\nですが\nきがむいたらで　かまいません\\c\nこれからも　ホテルの　おしごとを\nてつだって　くださいませ",
+    "translation": "I totally understand. Of course,\nwe can’t keep you in this hotel.\\c\nPlease work whenever you feel like it.\\c\nWe appreciate your helping our hotel."
+  },
+  {
+    "index": 26,
+    "key": "XY_Story_0396_0026",
+    "original": "まぼろしの　しはいにん……！\\c\nよほど　あなたを　きにいったのね\nじきじきに　こえを　かけるなんて\\c\nしはいにんが　みとめた　あなたには\nつぎからは　スペシャルルームを\\r\nたんとう　してくださいね！",
+    "translation": "Our very, very elusive manager!\nYet she talked to you herself! In person!\\c\nShe must like you a lot.\\c\nSince the manager recognized your\ngreat work, I’ll ask you to be in\\r\ncharge of special rooms next time!"
+  },
+  {
+    "index": 27,
+    "key": "XY_Story_0396_0027",
+    "original": "それでは　また\nよろしく　おねがい　します！",
+    "translation": "Thank you!\nSee you next time!"
+  },
+  {
+    "index": 28,
+    "key": "XY_Story_0396_0028",
+    "original": "あら　ごめんなさい\\c\nとくべつな　おきゃくさまが　みえてて\nとりこんでるからね　また　あとでね",
+    "translation": "Oh, I’m sorry.\\c\nA special guest is here, and it’s quite chaotic now.\nPlease return later."
+  },
+  {
+    "index": 29,
+    "key": "XY_Story_0396_0029",
+    "original": "ベッドメイク　ね！\nでは　2かいに　いってね！",
+    "translation": "Bed making it is!\nPlease go to 2F!"
+  },
+  {
+    "index": 30,
+    "key": "XY_Story_0396_0030",
+    "original": "ベッドメイク　ね！\nでは　3かいに　いってね！",
+    "translation": "Bed making it is!\nPlease go to 3F!"
+  },
+  {
+    "index": 31,
+    "key": "XY_Story_0396_0031",
+    "original": "ベッドメイク　ね！\nでは　4かいに　いってね！",
+    "translation": "Bed making it is!\nPlease go to 4F!"
+  },
+  {
+    "index": 32,
+    "key": "XY_Story_0396_0032",
+    "original": "ベッドメイク　ね！\nでは　5かいに　いってね！",
+    "translation": "Bed making it is!\nPlease go to 5F!"
+  }
+]

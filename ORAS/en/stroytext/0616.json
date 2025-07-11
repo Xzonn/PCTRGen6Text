@@ -1,0 +1,678 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Story_0616_0000",
+    "trash": true
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Story_0616_0001",
+    "trash": true
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Story_0616_0002",
+    "original": "それにしても\nよく　ここまで　ひとりで　こられたな",
+    "translation": "You know, I sure was surprised that\nyou managed to get here by yourself."
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Story_0616_0003",
+    "original": "なるほど……\nポケモンと　いっしょ　なのか",
+    "translation": "Ah... I see. You’re making a\ngood start on your team!"
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Story_0616_0004",
+    "original": "ふむ……　じゃあ　[VAR 0100(0000)]も\nわたしの　ように\\r\nポケモントレーナーに　なるのか\\c\nそれは　たのしみ　だな！",
+    "translation": "Mm-hmm! Then I guess you’re going to\nbecome a Trainer like me, [VAR 0100(0000)]?\\c\nNow that’s something to look forward to!"
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Story_0616_0005",
+    "original": "あの……　ぼく……\nポケモンが　ほしいんですけど……",
+    "translation": "Um... E-excuse me...\\c\nI...I’d like to get a Pokémon, please..."
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Story_0616_0006",
+    "original": "ん？　きみは……　たしか\nミツルくんと　いったよね",
+    "translation": "Hm? Aren’t you...\\c\nYou’re Wally, right?"
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Story_0616_0007",
+    "original": "……あ　はっ　はい！\\c\nぼく　きょうから　シダケタウンの\nしんせきの　うちに　いくんですけど\\c\nひとりじゃ　さみしいから　ポケモンを\nつれて　いこうかと　おもって……",
+    "translation": "Y-yes... I’m supposed to go stay with my\nrelatives in Verdanturf Town for a while.\\c\nBut I thought I might be lonely by myself,\nso I wanted to bring a Pokémon with me."
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Story_0616_0008",
+    "original": "でも　いままで　じぶんで　ポケモンを\nつかまえた　ことが　ないから\\r\nどう　やったら　いいのか……",
+    "translation": "But I’ve never caught a\nPokémon by myself...\\r\nI’m not sure if I can."
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Story_0616_0009",
+    "original": "……ふむ　なるほど",
+    "translation": "Mm-hmm. I see."
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Story_0616_0010",
+    "original": "[VAR 0100(0000)]！　はなしは　きいたね\\c\nミツルくんが　ぶじに\nポケモンを　つかまえられるか\\r\nみまもって　あげるんだ",
+    "translation": "[VAR 0100(0000)]!\nYou heard all that, right?\\c\nYou go with Wally, and make sure\nthat he safely catches a Pokémon."
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Story_0616_0011",
+    "original": "ミツルくん\nわたしの　ポケモンを　かして　あげよう！",
+    "translation": "Wally, here.\\c\nI’ll lend you one\nof my Pokémon."
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Story_0616_0012",
+    "original": "ミツルは\nジグザグマを　あずかった！",
+    "translation": "Wally received Zigzagoon!"
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Story_0616_0013",
+    "original": "わあ……\nポケモンだぁ……！",
+    "translation": "Oh, wow...\nYour Pokémon, sir?"
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Story_0616_0014",
+    "original": "うむ……\nモンスターボールは　あげるから\\r\nがんばって　みなさい！",
+    "translation": "Hmm...\\c\nI’ll give you a Poké Ball, too,\nso go give it your best!"
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Story_0616_0015",
+    "original": "ミツルは\nモンスターボールを　もらった！",
+    "translation": "Wally received a Poké Ball!"
+  },
+  {
+    "index": 16,
+    "key": "ORAS_Story_0616_0016",
+    "original": "ありがとうございます……！\nセンリさん！",
+    "translation": "Th-thank you, Mr. Norman!"
+  },
+  {
+    "index": 17,
+    "key": "ORAS_Story_0616_0017",
+    "original": "えっと……\\c\n[VAR 0100(0000)]さん……\nぼくと　いっしょに　きて……\\r\n……くれますよね？",
+    "translation": "Um...[VAR 0100(0000)]?\\c\nYou will...\\c\nYou will come\nwith me, right?"
+  },
+  {
+    "index": 18,
+    "key": "ORAS_Story_0616_0018",
+    "original": "うまく　いったかい？",
+    "translation": "So did it go well?"
+  },
+  {
+    "index": 19,
+    "key": "ORAS_Story_0616_0019",
+    "original": "はい！　とっても！",
+    "translation": "Yes, it did! Thank you!"
+  },
+  {
+    "index": 20,
+    "key": "ORAS_Story_0616_0020",
+    "original": "センリさん\nおかりした　ポケモン　おかえし　します",
+    "translation": "Let me give you back your Pokémon, sir."
+  },
+  {
+    "index": 21,
+    "key": "ORAS_Story_0616_0021",
+    "original": "[VAR 0100(0000)]さん　いっしょに　きてくれて\nどうも　ありがとう……",
+    "translation": "And you, [VAR 0100(0000)]...\\c\nThank you so much for coming with me."
+  },
+  {
+    "index": 22,
+    "key": "ORAS_Story_0616_0022",
+    "original": "ラルトスを　つかまえることが　できたのは\nおふたりの　おかげです！\\c\nぼくの　ラルトス……\nずっとずっと　たいせつに　しますね",
+    "translation": "It was all thanks to you two that I was able to\ncatch Ralts.\\c\nMy very own Ralts...\\c\nI will always, always treasure it!"
+  },
+  {
+    "index": 23,
+    "key": "ORAS_Story_0616_0023",
+    "original": "……そうだ！\nおれいに　ならないかも　ですけど……\\c\n[VAR 0100(0000)]さんの　ポケモンマルチナビ\nちょっと　みせて　もらえますか？",
+    "translation": "...Oh! I know!\\c\nIt’s not much of a thank-you, but...um...[VAR 0100(0000)]?\\c\nWill you let me see your PokéNav Plus for a second?"
+  },
+  {
+    "index": 24,
+    "key": "ORAS_Story_0616_0024",
+    "original": "んっ……しょと",
+    "translation": "OK, that and...ummm...there!"
+  },
+  {
+    "index": 25,
+    "key": "ORAS_Story_0616_0025",
+    "original": "ミツルは　[VAR 0100(0000)]の\nポケモンマルチナビを　アップデートしてくれた！\\c\nポケモンマルチナビに\n『プレイナビ』きのうが　ついか　された！",
+    "translation": "Wally updated [VAR 0100(0000)]’s PokéNav Plus!\\c\nYou can now use the PlayNav features\non your PokéNav Plus!"
+  },
+  {
+    "index": 26,
+    "key": "ORAS_Story_0616_0026",
+    "original": "プレイナビを　つかえば\nポケモンたちを　かわいがれたり\\r\nトレーニング　させられたり\\c\nＰＳＳって　きのうを　つかって\nともだちと　ポケモンしょうぶ　できたり\\c\nなんか　いろんな　ことが　できるって\nほん　で　よみました！\\c\nぼく　ずーっと　まえから\nこうやって　ポケモンと　いっしょに\\r\nすごせるときを　まっていて……\\c\nマルチナビの　アプリも\nじゅんびばんたん　なんです！　へへ……",
+    "translation": "I read in a book how you can use the PlayNav\nto take care of your Pokémon and train them.\\c\nAnd there’s even supposed to be this thing\ncalled the PSS, where you can meet up with\\r\nother Trainers and battle friends and more!\\c\nI’ve wanted to have my own Pokémon for so\nlong...and do all those kinda things together...\\c\nSo I’ve had all these kinds of apps installed on\nmy PokéNav Plus for ages! Embarrassing, huh?"
+  },
+  {
+    "index": 27,
+    "key": "ORAS_Story_0616_0027",
+    "original": "ぼく　ラルトスと　いっしょに\nせいいっぱい　がんばって　みます\\r\n[VAR 0100(0000)]さんも　がんばって　くださいね！",
+    "translation": "I’m going to try my best together with Ralts.\nYou do your best, too, [VAR 0100(0000)]!"
+  },
+  {
+    "index": 28,
+    "key": "ORAS_Story_0616_0028",
+    "original": "……おかあさんが　まってるから\nもう　いかなきゃ！\\c\nじゃあね　[VAR 0100(0000)]さん！\nセンリさん！",
+    "translation": "Oh, but my mom’s waiting for me.\nI’ve got to get going!\\c\nI hope we’ll meet again, [VAR 0100(0000)]!\nAnd you, too, Mr. Norman!"
+  },
+  {
+    "index": 29,
+    "key": "ORAS_Story_0616_0029",
+    "original": "ふむ\nしょうらいが　たのしみなコ　だな\\c\nさて……",
+    "translation": "Hmm.\nThat boy will be worth keeping an eye on.\\c\nBut for now..."
+  },
+  {
+    "index": 30,
+    "key": "ORAS_Story_0616_0030",
+    "original": "[VAR 0100(0000)]！　ポケモントレーナー　として\nつよく　なりたいのなら\\r\nわたしの　アドバイスを　ききなさい",
+    "translation": "[VAR 0100(0000)]!\\c\nIf you want to become strong as a Trainer, listen to\nmy advice."
+  },
+  {
+    "index": 31,
+    "key": "ORAS_Story_0616_0031",
+    "original": "まずは　この　さきにある\n[VAR FF00(0002)]カナズミシティ[VAR FF00(0000)]に　いくんだ\\c\nそこで　[VAR FF00(0002)]ツツジ[VAR FF00(0000)]　という　[VAR FF00(0002)]ジムリーダー[VAR FF00(0000)]と\nたたかうと　いい！",
+    "translation": "First head for [VAR FF00(0002)]Rustboro City[VAR FF00(0000)], which lies beyond\nthis town.\\c\nThere you should challenge the\n[VAR FF00(0002)]Gym Leader[VAR FF00(0000)], [VAR FF00(0002)]Roxanne[VAR FF00(0000)]."
+  },
+  {
+    "index": 32,
+    "key": "ORAS_Story_0616_0032",
+    "original": "そうやって　かくちの　ポケモンジムで\nジムリーダーを　たおして\\r\nジムバッジを　あつめて　いくんだ",
+    "translation": "After her, go on to the other Pokémon Gyms and defeat\ntheir Leaders as well.\\c\nCollect Badges from them, understand?"
+  },
+  {
+    "index": 33,
+    "key": "ORAS_Story_0616_0033",
+    "original": "もちろん　わたしも　ジムリーダーだ\nいずれ　[VAR 0100(0000)]と　しょうぶ　するだろう\\c\nだが　それは　[VAR 0100(0000)]が\nつよくなってからの　はなし　だよ",
+    "translation": "Of course, I’m a Gym Leader, too.\nI’m sure we’ll battle one day.\\c\nBut that will only be after you’ve become\nstronger, [VAR 0100(0000)]."
+  },
+  {
+    "index": 34,
+    "key": "ORAS_Story_0616_0034",
+    "original": "ん？　カナズミの\nポケモンジムには　いかないのか？",
+    "translation": "Hm? Weren’t you going to go to\nthe Pokémon Gym in Rustboro?"
+  },
+  {
+    "index": 35,
+    "key": "ORAS_Story_0616_0035",
+    "original": "まだまだ　かけだしの　トレーナーと\nたたかっても　おもしろく　ないからな\\c\n[VAR 0100(0000)]には　もっと　つよくなって\nわたしの　まえに　あらわれて　ほしいんだ",
+    "translation": "Sorry, but I don’t get pleasure from battling\ngreenhorn Trainers. There’s no challenge.\\c\nI want you to grow much stronger before\nI would consider taking you on in battle."
+  },
+  {
+    "index": 36,
+    "key": "ORAS_Story_0616_0036",
+    "original": "そうだな　ジムバッジを\n４つ　あつめられたら　そのときは\\r\n[VAR 0100(0000)]と　しょうぶ　しよう！",
+    "translation": "Come back when you’ve got\nat least, hmm...four Badges!\\r\nThen I’ll take you on, [VAR 0100(0000)]."
+  },
+  {
+    "index": 37,
+    "key": "ORAS_Story_0616_0037",
+    "original": "なるほど……\nカナズミの　ジムリーダーに　かったのか",
+    "translation": "I see... So, you’ve beaten the\nGym Leader in Rustboro City."
+  },
+  {
+    "index": 38,
+    "key": "ORAS_Story_0616_0038",
+    "original": "だが　まだまだ　[VAR 0100(0000)]より\nつよい　トレーナーは　いっぱい　いる",
+    "translation": "But there are still many Trainers\nstronger than you, [VAR 0100(0000)]."
+  },
+  {
+    "index": 39,
+    "key": "ORAS_Story_0616_0039",
+    "original": "うみの　むこう　ムロタウンの　ジムリーダー\nそのなは　トウキ……\\r\nかれとも　しょうぶ　してみると　いい",
+    "translation": "Across the sea in Dewford Town\nis a Gym Leader named Brawly.\\c\nYou should go challenge him."
+  },
+  {
+    "index": 40,
+    "key": "ORAS_Story_0616_0040",
+    "original": "ふむ……\n[VAR 0100(0000)]は　つよくなって　いるな\\c\nその　バッジの　かずを　みれば　わかるよ",
+    "translation": "Hm... [VAR 0100(0000)]...\nYou’ve gotten stronger.\\c\nI can tell by the number\nof Badges you’ve earned."
+  },
+  {
+    "index": 41,
+    "key": "ORAS_Story_0616_0041",
+    "trash": true
+  },
+  {
+    "index": 42,
+    "key": "ORAS_Story_0616_0042",
+    "trash": true
+  },
+  {
+    "index": 43,
+    "key": "ORAS_Story_0616_0043",
+    "trash": true
+  },
+  {
+    "index": 44,
+    "key": "ORAS_Story_0616_0044",
+    "trash": true
+  },
+  {
+    "index": 45,
+    "key": "ORAS_Story_0616_0045",
+    "trash": true
+  },
+  {
+    "index": 46,
+    "key": "ORAS_Story_0616_0046",
+    "trash": true
+  },
+  {
+    "index": 47,
+    "key": "ORAS_Story_0616_0047",
+    "trash": true
+  },
+  {
+    "index": 48,
+    "key": "ORAS_Story_0616_0048",
+    "trash": true
+  },
+  {
+    "index": 49,
+    "key": "ORAS_Story_0616_0049",
+    "trash": true
+  },
+  {
+    "index": 50,
+    "key": "ORAS_Story_0616_0050",
+    "trash": true
+  },
+  {
+    "index": 51,
+    "key": "ORAS_Story_0616_0051",
+    "trash": true
+  },
+  {
+    "index": 52,
+    "key": "ORAS_Story_0616_0052",
+    "trash": true
+  },
+  {
+    "index": 53,
+    "key": "ORAS_Story_0616_0053",
+    "trash": true
+  },
+  {
+    "index": 54,
+    "key": "ORAS_Story_0616_0054",
+    "trash": true
+  },
+  {
+    "index": 55,
+    "key": "ORAS_Story_0616_0055",
+    "trash": true
+  },
+  {
+    "index": 56,
+    "key": "ORAS_Story_0616_0056",
+    "trash": true
+  },
+  {
+    "index": 57,
+    "key": "ORAS_Story_0616_0057",
+    "trash": true
+  },
+  {
+    "index": 58,
+    "key": "ORAS_Story_0616_0058",
+    "trash": true
+  },
+  {
+    "index": 59,
+    "key": "ORAS_Story_0616_0059",
+    "trash": true
+  },
+  {
+    "index": 60,
+    "key": "ORAS_Story_0616_0060",
+    "trash": true
+  },
+  {
+    "index": 61,
+    "key": "ORAS_Story_0616_0061",
+    "trash": true
+  },
+  {
+    "index": 62,
+    "key": "ORAS_Story_0616_0062",
+    "original": "[VAR 0100(0000)]！　たまには　かあさん　にも\nあいに　いって　あげるんだぞ！",
+    "translation": "[VAR 0100(0000)], be sure you go and\nvisit your mother from time to time."
+  },
+  {
+    "index": 63,
+    "key": "ORAS_Story_0616_0063",
+    "original": "わたしは　ここで\nじぶんを　きたえなおす！",
+    "translation": "I’m going to stay here and\nredouble my training."
+  },
+  {
+    "index": 64,
+    "key": "ORAS_Story_0616_0064",
+    "original": "[VAR 0100(0000)]に　まけた　ままでは\nトレーナーとして　くやしすぎる　からな",
+    "translation": "It would bother me as a Trainer to\nnot avenge my loss to you, [VAR 0100(0000)]!"
+  },
+  {
+    "index": 65,
+    "key": "ORAS_Story_0616_0065",
+    "original": "[VAR 0100(0000)]！\nちょうしは　どうだ？",
+    "translation": "[VAR 0100(0000)]!\nHow’s your training going?"
+  },
+  {
+    "index": 66,
+    "key": "ORAS_Story_0616_0066",
+    "original": "おまえが　チャンピオンに　なったこと\nおやとして　ほこりに　おもうよ",
+    "translation": "I’m proud as a parent that you’ve\nbecome the Champion, [VAR 1100(00FF,0803)]sondaughter."
+  },
+  {
+    "index": 67,
+    "key": "ORAS_Story_0616_0067",
+    "original": "げんき　しとぉや！！\nチャンピオンを　めざす　[VAR 0100(0000)]！！",
+    "translation": "Yo, how’s it going, Champ-to-be [VAR 0100(0000)]?"
+  },
+  {
+    "index": 68,
+    "key": "ORAS_Story_0616_0068",
+    "original": "この　ジムは　へやにいる　トレーナーを\nたおせば　おくの　とびらが　ひらくッ！",
+    "translation": "The doors in this Gym open when you beat the\nawaiting Trainers."
+  },
+  {
+    "index": 69,
+    "key": "ORAS_Story_0616_0069",
+    "original": "……おっと！　この　へやは　すでに\nとびらが　ひらく　ように　なってるから\\r\nぼくを　たおしたり　しないで　くれよ！\\c\nこの　トウカジムの　トレーナーたちは\nいろんな　どうぐを　つかってくるぞ！",
+    "translation": "Whoops! The doors in this room are already open,\nso don’t attack me!\\c\nThe Trainers of Petalburg Gym use all kinds of items."
+  },
+  {
+    "index": 70,
+    "key": "ORAS_Story_0616_0070",
+    "original": "ちなみに　ここから　いけるのは\nひだり……　すばやさの　へや\\r\nみぎ……　めいちゅうの　へや　だ！\\c\nとびらにも　かいてあるから　それを\nよんでから　すすむんだ",
+    "translation": "The door at the left leads to the Speed Room.\\c\nThe door at the right leads to the Accuracy Room.\\c\nThe room’s name will be on the door,\nso choose carefully."
+  },
+  {
+    "index": 71,
+    "key": "ORAS_Story_0616_0071",
+    "original": "さあ！　すきな　ほうを　えらんだら\nきばってこォー！！",
+    "translation": "Once you’ve chosen the door...\nWell, hey, go for it!"
+  },
+  {
+    "index": 72,
+    "key": "ORAS_Story_0616_0072",
+    "original": "[VAR 0100(0000)]は　じぶんの　パパさえも\nのりこえて　しまったのか！？\\c\nこらァ　びっくり　たまげたッ！！",
+    "translation": "[VAR 0100(0000)]! Whoa! You’ve\novercome even your own father!\\c\nLike, whoa!\nWhat a stunning turn of events!"
+  },
+  {
+    "index": 73,
+    "key": "ORAS_Story_0616_0073",
+    "trash": true
+  },
+  {
+    "index": 74,
+    "key": "ORAS_Story_0616_0074",
+    "trash": true
+  },
+  {
+    "index": 75,
+    "key": "ORAS_Story_0616_0075",
+    "trash": true
+  },
+  {
+    "index": 76,
+    "key": "ORAS_Story_0616_0076",
+    "trash": true
+  },
+  {
+    "index": 77,
+    "key": "ORAS_Story_0616_0077",
+    "trash": true
+  },
+  {
+    "index": 78,
+    "key": "ORAS_Story_0616_0078",
+    "trash": true
+  },
+  {
+    "index": 79,
+    "key": "ORAS_Story_0616_0079",
+    "trash": true
+  },
+  {
+    "index": 80,
+    "key": "ORAS_Story_0616_0080",
+    "trash": true
+  },
+  {
+    "index": 81,
+    "key": "ORAS_Story_0616_0081",
+    "trash": true
+  },
+  {
+    "index": 82,
+    "key": "ORAS_Story_0616_0082",
+    "trash": true
+  },
+  {
+    "index": 83,
+    "key": "ORAS_Story_0616_0083",
+    "trash": true
+  },
+  {
+    "index": 84,
+    "key": "ORAS_Story_0616_0084",
+    "trash": true
+  },
+  {
+    "index": 85,
+    "key": "ORAS_Story_0616_0085",
+    "trash": true
+  },
+  {
+    "index": 86,
+    "key": "ORAS_Story_0616_0086",
+    "trash": true
+  },
+  {
+    "index": 87,
+    "key": "ORAS_Story_0616_0087",
+    "trash": true
+  },
+  {
+    "index": 88,
+    "key": "ORAS_Story_0616_0088",
+    "trash": true
+  },
+  {
+    "index": 89,
+    "key": "ORAS_Story_0616_0089",
+    "trash": true
+  },
+  {
+    "index": 90,
+    "key": "ORAS_Story_0616_0090",
+    "trash": true
+  },
+  {
+    "index": 91,
+    "key": "ORAS_Story_0616_0091",
+    "trash": true
+  },
+  {
+    "index": 92,
+    "key": "ORAS_Story_0616_0092",
+    "trash": true
+  },
+  {
+    "index": 93,
+    "key": "ORAS_Story_0616_0093",
+    "trash": true
+  },
+  {
+    "index": 94,
+    "key": "ORAS_Story_0616_0094",
+    "trash": true
+  },
+  {
+    "index": 95,
+    "key": "ORAS_Story_0616_0095",
+    "trash": true
+  },
+  {
+    "index": 96,
+    "key": "ORAS_Story_0616_0096",
+    "trash": true
+  },
+  {
+    "index": 97,
+    "key": "ORAS_Story_0616_0097",
+    "trash": true
+  },
+  {
+    "index": 98,
+    "key": "ORAS_Story_0616_0098",
+    "trash": true
+  },
+  {
+    "index": 99,
+    "key": "ORAS_Story_0616_0099",
+    "trash": true
+  },
+  {
+    "index": 100,
+    "key": "ORAS_Story_0616_0100",
+    "trash": true
+  },
+  {
+    "index": 101,
+    "key": "ORAS_Story_0616_0101",
+    "trash": true
+  },
+  {
+    "index": 102,
+    "key": "ORAS_Story_0616_0102",
+    "trash": true
+  },
+  {
+    "index": 103,
+    "key": "ORAS_Story_0616_0103",
+    "trash": true
+  },
+  {
+    "index": 104,
+    "key": "ORAS_Story_0616_0104",
+    "trash": true
+  },
+  {
+    "index": 105,
+    "key": "ORAS_Story_0616_0105",
+    "trash": true
+  },
+  {
+    "index": 106,
+    "key": "ORAS_Story_0616_0106",
+    "trash": true
+  },
+  {
+    "index": 107,
+    "key": "ORAS_Story_0616_0107",
+    "trash": true
+  },
+  {
+    "index": 108,
+    "key": "ORAS_Story_0616_0108",
+    "trash": true
+  },
+  {
+    "index": 109,
+    "key": "ORAS_Story_0616_0109",
+    "trash": true
+  },
+  {
+    "index": 110,
+    "key": "ORAS_Story_0616_0110",
+    "trash": true
+  },
+  {
+    "index": 111,
+    "key": "ORAS_Story_0616_0111",
+    "original": "トウカシティ　ポケモンジム",
+    "translation": "Petalburg City Pokémon Gym"
+  },
+  {
+    "index": 112,
+    "key": "ORAS_Story_0616_0112",
+    "original": "トウカシティ　ポケモンジム\\c\nセンリ　にんてい　トレーナー！\nミツル　[VAR 0100(0000)]",
+    "translation": "Petalburg City Pokémon Gym\\c\nNorman’s Certified Trainers:\nWally, [VAR 0100(0000)]"
+  },
+  {
+    "index": 113,
+    "key": "ORAS_Story_0616_0113",
+    "trash": true
+  },
+  {
+    "index": 114,
+    "key": "ORAS_Story_0616_0114",
+    "original": "……むぅ？\nおまえが　もっているのは\\r\nむげんのチケット　か\\c\nじゅうにねん　ぶり　だな\nその　チケットを　みるのは",
+    "translation": "Hmm?\nIs that an Eon Ticket you have there?\\c\nHm...it’s been a good 11 years since\nI last saw a ticket like this..."
+  },
+  {
+    "index": 115,
+    "key": "ORAS_Story_0616_0115",
+    "original": "むげんのチケットで\nみなみのことうへ　むかう\\r\nしかくを　もつもの……\\c\nそれ　すなわち\nポケモンとの　きずなの　ちから\\r\nメガシンカを　あつかえし　もの……",
+    "translation": "The Eon Ticket is awarded to those\nwho have earned the right to tread\\r\nupon the soil of Southern Island...\\c\nIn short, it is awarded to those who\ncan wield Mega Evolution, thanks to\\r\ntheir bonds with their Pokémon."
+  },
+  {
+    "index": 116,
+    "key": "ORAS_Story_0616_0116",
+    "original": "……ふむ\n[VAR 0100(0000)]は　まだ\\r\nメガシンカを　あつかえない　ようだな\\c\nこの　ひろい　ホウエンを　たびして\nメガシンカの　ちからを　えられたとき\\r\nここに　きなさい\\c\nあらためて　むげんのチケットに　ついて\nおしえよう",
+    "translation": "Hmm.\nBut, [VAR 0100(0000)], you don’t seem to\\r\nhave the skill to handle Mega Evolution yet.\\c\nContinue to journey across the wide lands\nand sea of Hoenn, and when you do gain the\\r\npower to use Mega Evolution, come back here.\\c\nThat is when I will teach about just what the\nEon Ticket means."
+  },
+  {
+    "index": 117,
+    "key": "ORAS_Story_0616_0117",
+    "original": "……ふむ！\nその　うでに　かがやく　メガバングルは\\r\nメガシンカを　あつかえしもの　の　しるし！\\c\nよし　わかった！\n[VAR 0100(0000)]　ついてきなさい！",
+    "translation": "Mm-hmm!\nThat Mega Bracelet that glitters on your wrist there\\r\nproves that you are capable of using Mega Evolution.\\c\nThat seals it.\nCome with me, [VAR 0100(0000)]!"
+  },
+  {
+    "index": 118,
+    "key": "ORAS_Story_0616_0118",
+    "original": "ラティアスとの　であいは\nいわば　きせきの　ようなもの",
+    "translation": "Your meeting Latias is no less than a miracle."
+  },
+  {
+    "index": 119,
+    "key": "ORAS_Story_0616_0119",
+    "original": "ラティオスとの　であいは\nいわば　きせきの　ようなもの",
+    "translation": "Your meeting Latios is no less than a miracle."
+  },
+  {
+    "index": 120,
+    "key": "ORAS_Story_0616_0120",
+    "original": "この　であいを　むだに　することなく\nこれからも　ポケモンたちと　いっしょに\\r\nしょうじん　してくれると　わたしも　うれしいよ",
+    "translation": "Don’t let such a precious gift go to waste.\nI hope you’ll continue this journey of yours, with just\\r\nas much zeal for Pokémon as you’ve shown so far."
+  },
+  {
+    "index": 121,
+    "key": "ORAS_Story_0616_0121",
+    "original": "ただし　これが　トレーナーとしての\nとうたつてんと　おもっては　いけないよ\\c\nたかみに　のぼったから　こそ\nひらかれる　してんを　もって\\r\nなお　いっそうの　こと\\r\nたんれんに　はげんで　ほしい\\c\nおうえん　しているぞ\n[VAR 0100(0000)]！",
+    "translation": "Still, you must not think that you\nhave reached your peak as a Trainer.\\c\nIt is only after you reach a certain\nheight that the view opens up, and\\r\nyou see how far the road stretches.\\c\nI want to see you trying to hone\nyourself and your skills even further.\\c\nI’ll be behind you, [VAR 0100(0000)]."
+  },
+  {
+    "index": 122,
+    "key": "ORAS_Story_0616_0122",
+    "original": "トウカシティ　ポケモンジム\\c\nセンリ　にんてい　トレーナー！\nミツル",
+    "translation": "Petalburg City Pokémon Gym\\c\nNorman’s Certified Trainers:\nWally"
+  }
+]

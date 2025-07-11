@@ -1,0 +1,417 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Game_0084_0000",
+    "original": "[VAR 0105(0000)]",
+    "translation": "[VAR 0105(0000)]",
+    "trash": true
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Game_0084_0001",
+    "original": "げんざいち　ふめい",
+    "translation": "Location unknown"
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Game_0084_0002",
+    "original": "つうしんで　あそぶ",
+    "translation": "Play online with others"
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Game_0084_0003",
+    "original": "ポケモンと　あそぶ",
+    "translation": "Play with your Pokémon"
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Game_0084_0004",
+    "original": "ポケモンを　きたえる",
+    "translation": "Train your Pokémon"
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Game_0084_0005",
+    "original": "おめでとう！\nコンプリートしました！",
+    "translation": "Good job!\nYou’ve caught them all!"
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Game_0084_0006",
+    "original": "このばしょには\nやせいのポケモンが　いないよ",
+    "translation": "There are no wild Pokémon in\nthis area."
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Game_0084_0007",
+    "original": "このばしょには　つかまえていない\nポケモンが　まだ　いるよ！",
+    "translation": "There are still Pokémon in this area\nthat you have not caught!"
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Game_0084_0008",
+    "original": "すごい！　すばらしい！\nすべて　コンプリートしました！",
+    "translation": "Amazing! Fantastic! You caught\nevery possible Pokémon in this area!"
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Game_0084_0009",
+    "original": "ちかくにいるポケモン",
+    "translation": "Nearby Pokémon"
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Game_0084_0010",
+    "original": "みつけたポケモン",
+    "translation": "Found Pokémon"
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Game_0084_0011",
+    "original": "いまみたポケモン",
+    "translation": "Last seen Pokémon"
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Game_0084_0012",
+    "original": "かくれているポケモン",
+    "translation": "Hidden Pokémon"
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Game_0084_0013",
+    "original": "なまえ",
+    "translation": "Name"
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Game_0084_0014",
+    "original": "[VAR 0101(0000)]",
+    "translation": "[VAR 0101(0000)]",
+    "trash": true
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Game_0084_0015",
+    "original": "サーチレベル",
+    "translation": "Search Level"
+  },
+  {
+    "index": 16,
+    "key": "ORAS_Game_0084_0016",
+    "original": "[VAR 0200(0000)]",
+    "translation": "[VAR 0200(0000)]",
+    "trash": true
+  },
+  {
+    "index": 17,
+    "key": "ORAS_Game_0084_0017",
+    "original": "MAX",
+    "translation": "MAX"
+  },
+  {
+    "index": 18,
+    "key": "ORAS_Game_0084_0018",
+    "original": "[VAR 0101(0000)]",
+    "translation": "[VAR 0101(0000)]",
+    "trash": true
+  },
+  {
+    "index": 19,
+    "key": "ORAS_Game_0084_0019",
+    "original": "レベル",
+    "translation": "Level"
+  },
+  {
+    "index": 20,
+    "key": "ORAS_Game_0084_0020",
+    "original": "Lv.",
+    "translation": "Lv."
+  },
+  {
+    "index": 21,
+    "key": "ORAS_Game_0084_0021",
+    "original": "[VAR 0202(0000)]",
+    "translation": "[VAR 0202(0000)]",
+    "trash": true
+  },
+  {
+    "index": 22,
+    "key": "ORAS_Game_0084_0022",
+    "original": "タイプ",
+    "translation": "Type"
+  },
+  {
+    "index": 23,
+    "key": "ORAS_Game_0084_0023",
+    "original": "のうりょく",
+    "translation": "Potential"
+  },
+  {
+    "index": 24,
+    "key": "ORAS_Game_0084_0024",
+    "original": "わざ",
+    "translation": "First Move"
+  },
+  {
+    "index": 25,
+    "key": "ORAS_Game_0084_0025",
+    "original": "[VAR 0107(0000)]",
+    "translation": "[VAR 0107(0000)]",
+    "trash": true
+  },
+  {
+    "index": 26,
+    "key": "ORAS_Game_0084_0026",
+    "original": "とくせい",
+    "translation": "Ability"
+  },
+  {
+    "index": 27,
+    "key": "ORAS_Game_0084_0027",
+    "original": "[VAR 0106(0000)]",
+    "translation": "[VAR 0106(0000)]",
+    "trash": true
+  },
+  {
+    "index": 28,
+    "key": "ORAS_Game_0084_0028",
+    "original": "サーチする",
+    "translation": "SEARCH"
+  },
+  {
+    "index": 29,
+    "key": "ORAS_Game_0084_0029",
+    "original": "はんのう　なし",
+    "translation": "There is no reaction."
+  },
+  {
+    "index": 30,
+    "key": "ORAS_Game_0084_0030",
+    "original": "ちかくに　いない　みたい\nべつの　ところを　さがそう",
+    "translation": "It couldn’t be found nearby.\nTry looking in a different spot!"
+  },
+  {
+    "index": 31,
+    "key": "ORAS_Game_0084_0031",
+    "original": "サーチした　ポケモンは\nこの　ばしょには　いません",
+    "translation": "The Pokémon you searched for isn’t here."
+  },
+  {
+    "index": 32,
+    "key": "ORAS_Game_0084_0032",
+    "original": "もちもの",
+    "translation": "Held Item"
+  },
+  {
+    "index": 33,
+    "key": "ORAS_Game_0084_0033",
+    "original": "[VAR 0109(0000)]",
+    "translation": "[VAR 0109(0000)]",
+    "trash": true
+  },
+  {
+    "index": 34,
+    "key": "ORAS_Game_0084_0034",
+    "original": "テレビナビへ　ようこそ！\n\nテレビナビでは　さまざまな\nニュースを　おとどけします！",
+    "translation": "Welcome to BuzzNav!\n\nBuzzNav: Bringing you the latest\nbuzz from around the Hoenn region!"
+  },
+  {
+    "index": 35,
+    "key": "ORAS_Game_0084_0035",
+    "original": "すれちがいつうしんで\nニュースの　こうかんが　できます\n\nすれちがいつうしんを\nとうろく　しますか？",
+    "translation": "With StreetPass, you can swap\nnews with other players.\n\nWould you like to activate\nStreetPass for this game?"
+  },
+  {
+    "index": 36,
+    "key": "ORAS_Game_0084_0036",
+    "original": "すれちがいつうしんを\nとうろく　しました！\n\n（このソフトを　しゅうりょう　しても\nすれちがいつうしんは　おこなわれます）",
+    "translation": "You have activated StreetPass!\n\n(StreetPass will remain active even\nwhen this software is closed.)"
+  },
+  {
+    "index": 37,
+    "key": "ORAS_Game_0084_0037",
+    "original": "すれちがいつうしんが　いっぱいです\nほんたいせっていで　ほかの　ソフトの\nすれちがいつうしんを　やめてください",
+    "translation": "Your StreetPass data is full.\nDeactivate StreetPass for another\ngame from StreetPass Management\nin System Settings."
+  },
+  {
+    "index": 38,
+    "key": "ORAS_Game_0084_0038",
+    "original": "ほごしゃによる　しようせいげんのため\nすれちがいつうしんを\nりよう　できません",
+    "translation": "You cannot use StreetPass due to\nyour system’s Parental Controls."
+  },
+  {
+    "index": 39,
+    "key": "ORAS_Game_0084_0039",
+    "original": "ネットワークサービスに　かんする\nさいしんの　りようきやくに\nどうい　しないと\nすれちがいつうしんは　できません",
+    "translation": "You cannot use StreetPass without\nagreeing to the latest Nintendo 3DS\nService User Agreement first."
+  },
+  {
+    "index": 40,
+    "key": "ORAS_Game_0084_0040",
+    "original": "はい",
+    "translation": "YES"
+  },
+  {
+    "index": 41,
+    "key": "ORAS_Game_0084_0041",
+    "original": "いいえ",
+    "translation": "NO"
+  },
+  {
+    "index": 42,
+    "key": "ORAS_Game_0084_0042",
+    "original": "つぎへ",
+    "translation": "NEXT"
+  },
+  {
+    "index": 43,
+    "key": "ORAS_Game_0084_0043",
+    "original": "おわり",
+    "translation": "END"
+  },
+  {
+    "index": 44,
+    "key": "ORAS_Game_0084_0044",
+    "original": "あたらしい　ニュースが　あるか\nチェック　しますか？",
+    "translation": "Would you like to check if there is\nany updated news available?"
+  },
+  {
+    "index": 45,
+    "key": "ORAS_Game_0084_0045",
+    "original": "ニュースを　チェックちゅうです\nしばらく　おまちください……",
+    "translation": "Checking for the latest news.\nPlease wait..."
+  },
+  {
+    "index": 46,
+    "key": "ORAS_Game_0084_0046",
+    "original": "あたらしい　ニュースを　うけとった！",
+    "translation": "You received the latest news!"
+  },
+  {
+    "index": 47,
+    "key": "ORAS_Game_0084_0047",
+    "original": "[VAR 0201(0007)]",
+    "translation": "[VAR 0201(0007)]",
+    "trash": true
+  },
+  {
+    "index": 48,
+    "key": "ORAS_Game_0084_0048",
+    "original": "[VAR 0201(0000)]にんと　すれちがった！",
+    "translation": "You’ve passed by [VAR 0201(0000)] pe[VAR 1101(0000,0404)]rsonople!"
+  },
+  {
+    "index": 49,
+    "key": "ORAS_Game_0084_0049",
+    "original": "ひみつきちが　こうしんされた！",
+    "translation": "Secret Bases updated!"
+  },
+  {
+    "index": 50,
+    "key": "ORAS_Game_0084_0050",
+    "original": "マボロシのばしょが　はっけんされた！",
+    "translation": "New Mirage spot discovered!"
+  },
+  {
+    "index": 51,
+    "key": "ORAS_Game_0084_0051",
+    "original": "むげんのチケットを　うけとった！\nポケモンセンターへ　いってみよう！",
+    "translation": "You received an Eon Ticket!\nHead to a Pokémon Center!"
+  },
+  {
+    "index": 52,
+    "key": "ORAS_Game_0084_0052",
+    "trash": true
+  },
+  {
+    "index": 53,
+    "key": "ORAS_Game_0084_0053",
+    "trash": true
+  },
+  {
+    "index": 54,
+    "key": "ORAS_Game_0084_0054",
+    "trash": true
+  },
+  {
+    "index": 55,
+    "key": "ORAS_Game_0084_0055",
+    "trash": true
+  },
+  {
+    "index": 56,
+    "key": "ORAS_Game_0084_0056",
+    "trash": true
+  },
+  {
+    "index": 57,
+    "key": "ORAS_Game_0084_0057",
+    "trash": true
+  },
+  {
+    "index": 58,
+    "key": "ORAS_Game_0084_0058",
+    "trash": true
+  },
+  {
+    "index": 59,
+    "key": "ORAS_Game_0084_0059",
+    "trash": true
+  },
+  {
+    "index": 60,
+    "key": "ORAS_Game_0084_0060",
+    "original": "コンプリートまで　あとすこし！",
+    "translation": "Nearly complete!"
+  },
+  {
+    "index": 61,
+    "key": "ORAS_Game_0084_0061",
+    "original": "ずかん",
+    "translation": "Pokédex"
+  },
+  {
+    "index": 62,
+    "key": "ORAS_Game_0084_0062",
+    "original": "にげられた！",
+    "translation": "It ran away!"
+  },
+  {
+    "index": 63,
+    "key": "ORAS_Game_0084_0063",
+    "original": "きづかれた！\nゆっくり　ちかづこう",
+    "translation": "You were spotted!\nTry moving more slowly."
+  },
+  {
+    "index": 64,
+    "key": "ORAS_Game_0084_0064",
+    "original": "すれちがいつうしんを　おこなうと\nにゅうりょくした　フリーワードや\nひみつきちを　おくったり\nうけとったりしますが　よろしい　ですか？",
+    "translation": "If you activate StreetPass, your\nmessages and Secret Bases will be\nsent to others, and you will receive\nmessages and Secret Bases from\nother players as well.\nWould you still like to continue?"
+  },
+  {
+    "index": 65,
+    "key": "ORAS_Game_0084_0065",
+    "original": "プレイナビの　ＰＳＳで\nインターネットせつぞくを　すれば\nせかいじゅうの　ニュースを　みられます",
+    "translation": "You can view news from around the\nworld if you connect to the Internet\nthrough the PSS, which is found in\nthe PlayNav application."
+  },
+  {
+    "index": 66,
+    "key": "ORAS_Game_0084_0066",
+    "original": "とうろくが　かんりょう　しないと\nニュースの　こうかんは　おこなわれません\n\nテレビナビがめんの　みぎうえに　ある\nあおいアイコンを　おすと\nもういちど　とうろく　できます",
+    "translation": "You cannot exchange news with others\nif StreetPass is deactivated.\n\nTouch the blue icon in the upper-right\ncorner of the BuzzNav screen to\nactivate StreetPass."
+  },
+  {
+    "index": 67,
+    "key": "ORAS_Game_0084_0067",
+    "original": "どこかに　ポケモンが　いるみたい",
+    "translation": "There seems to be a Pokémon somewhere..."
+  },
+  {
+    "index": 68,
+    "key": "ORAS_Game_0084_0068",
+    "original": "ゆっくり　ちかづこう",
+    "translation": "Try moving more slowly."
+  }
+]

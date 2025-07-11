@@ -1,0 +1,4334 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Game_0002_0000",
+    "original": "？？？？？ポケモン",
+    "translation": "????? Pokémon"
+  },
+  {
+    "index": 1,
+    "key": "XY_Game_0002_0001",
+    "original": "たねポケモン",
+    "translation": "Seed Pokémon"
+  },
+  {
+    "index": 2,
+    "key": "XY_Game_0002_0002",
+    "original": "たねポケモン",
+    "translation": "Seed Pokémon"
+  },
+  {
+    "index": 3,
+    "key": "XY_Game_0002_0003",
+    "original": "たねポケモン",
+    "translation": "Seed Pokémon"
+  },
+  {
+    "index": 4,
+    "key": "XY_Game_0002_0004",
+    "original": "とかげポケモン",
+    "translation": "Lizard Pokémon"
+  },
+  {
+    "index": 5,
+    "key": "XY_Game_0002_0005",
+    "original": "かえんポケモン",
+    "translation": "Flame Pokémon"
+  },
+  {
+    "index": 6,
+    "key": "XY_Game_0002_0006",
+    "original": "かえんポケモン",
+    "translation": "Flame Pokémon"
+  },
+  {
+    "index": 7,
+    "key": "XY_Game_0002_0007",
+    "original": "かめのこポケモン",
+    "translation": "Tiny Turtle Pokémon"
+  },
+  {
+    "index": 8,
+    "key": "XY_Game_0002_0008",
+    "original": "かめポケモン",
+    "translation": "Turtle Pokémon"
+  },
+  {
+    "index": 9,
+    "key": "XY_Game_0002_0009",
+    "original": "こうらポケモン",
+    "translation": "Shellfish Pokémon"
+  },
+  {
+    "index": 10,
+    "key": "XY_Game_0002_0010",
+    "original": "いもむしポケモン",
+    "translation": "Worm Pokémon"
+  },
+  {
+    "index": 11,
+    "key": "XY_Game_0002_0011",
+    "original": "さなぎポケモン",
+    "translation": "Cocoon Pokémon"
+  },
+  {
+    "index": 12,
+    "key": "XY_Game_0002_0012",
+    "original": "ちょうちょポケモン",
+    "translation": "Butterfly Pokémon"
+  },
+  {
+    "index": 13,
+    "key": "XY_Game_0002_0013",
+    "original": "けむしポケモン",
+    "translation": "Hairy Bug Pokémon"
+  },
+  {
+    "index": 14,
+    "key": "XY_Game_0002_0014",
+    "original": "さなぎポケモン",
+    "translation": "Cocoon Pokémon"
+  },
+  {
+    "index": 15,
+    "key": "XY_Game_0002_0015",
+    "original": "どくばちポケモン",
+    "translation": "Poison Bee Pokémon"
+  },
+  {
+    "index": 16,
+    "key": "XY_Game_0002_0016",
+    "original": "ことりポケモン",
+    "translation": "Tiny Bird Pokémon"
+  },
+  {
+    "index": 17,
+    "key": "XY_Game_0002_0017",
+    "original": "とりポケモン",
+    "translation": "Bird Pokémon"
+  },
+  {
+    "index": 18,
+    "key": "XY_Game_0002_0018",
+    "original": "とりポケモン",
+    "translation": "Bird Pokémon"
+  },
+  {
+    "index": 19,
+    "key": "XY_Game_0002_0019",
+    "original": "ねずみポケモン",
+    "translation": "Mouse Pokémon"
+  },
+  {
+    "index": 20,
+    "key": "XY_Game_0002_0020",
+    "original": "ねずみポケモン",
+    "translation": "Mouse Pokémon"
+  },
+  {
+    "index": 21,
+    "key": "XY_Game_0002_0021",
+    "original": "ことりポケモン",
+    "translation": "Tiny Bird Pokémon"
+  },
+  {
+    "index": 22,
+    "key": "XY_Game_0002_0022",
+    "original": "くちばしポケモン",
+    "translation": "Beak Pokémon"
+  },
+  {
+    "index": 23,
+    "key": "XY_Game_0002_0023",
+    "original": "へびポケモン",
+    "translation": "Snake Pokémon"
+  },
+  {
+    "index": 24,
+    "key": "XY_Game_0002_0024",
+    "original": "コブラポケモン",
+    "translation": "Cobra Pokémon"
+  },
+  {
+    "index": 25,
+    "key": "XY_Game_0002_0025",
+    "original": "ねずみポケモン",
+    "translation": "Mouse Pokémon"
+  },
+  {
+    "index": 26,
+    "key": "XY_Game_0002_0026",
+    "original": "ねずみポケモン",
+    "translation": "Mouse Pokémon"
+  },
+  {
+    "index": 27,
+    "key": "XY_Game_0002_0027",
+    "original": "ねずみポケモン",
+    "translation": "Mouse Pokémon"
+  },
+  {
+    "index": 28,
+    "key": "XY_Game_0002_0028",
+    "original": "ねずみポケモン",
+    "translation": "Mouse Pokémon"
+  },
+  {
+    "index": 29,
+    "key": "XY_Game_0002_0029",
+    "original": "どくばりポケモン",
+    "translation": "Poison Pin Pokémon"
+  },
+  {
+    "index": 30,
+    "key": "XY_Game_0002_0030",
+    "original": "どくばりポケモン",
+    "translation": "Poison Pin Pokémon"
+  },
+  {
+    "index": 31,
+    "key": "XY_Game_0002_0031",
+    "original": "ドリルポケモン",
+    "translation": "Drill Pokémon"
+  },
+  {
+    "index": 32,
+    "key": "XY_Game_0002_0032",
+    "original": "どくばりポケモン",
+    "translation": "Poison Pin Pokémon"
+  },
+  {
+    "index": 33,
+    "key": "XY_Game_0002_0033",
+    "original": "どくばりポケモン",
+    "translation": "Poison Pin Pokémon"
+  },
+  {
+    "index": 34,
+    "key": "XY_Game_0002_0034",
+    "original": "ドリルポケモン",
+    "translation": "Drill Pokémon"
+  },
+  {
+    "index": 35,
+    "key": "XY_Game_0002_0035",
+    "original": "ようせいポケモン",
+    "translation": "Fairy Pokémon"
+  },
+  {
+    "index": 36,
+    "key": "XY_Game_0002_0036",
+    "original": "ようせいポケモン",
+    "translation": "Fairy Pokémon"
+  },
+  {
+    "index": 37,
+    "key": "XY_Game_0002_0037",
+    "original": "きつねポケモン",
+    "translation": "Fox Pokémon"
+  },
+  {
+    "index": 38,
+    "key": "XY_Game_0002_0038",
+    "original": "きつねポケモン",
+    "translation": "Fox Pokémon"
+  },
+  {
+    "index": 39,
+    "key": "XY_Game_0002_0039",
+    "original": "ふうせんポケモン",
+    "translation": "Balloon Pokémon"
+  },
+  {
+    "index": 40,
+    "key": "XY_Game_0002_0040",
+    "original": "ふうせんポケモン",
+    "translation": "Balloon Pokémon"
+  },
+  {
+    "index": 41,
+    "key": "XY_Game_0002_0041",
+    "original": "こうもりポケモン",
+    "translation": "Bat Pokémon"
+  },
+  {
+    "index": 42,
+    "key": "XY_Game_0002_0042",
+    "original": "こうもりポケモン",
+    "translation": "Bat Pokémon"
+  },
+  {
+    "index": 43,
+    "key": "XY_Game_0002_0043",
+    "original": "ざっそうポケモン",
+    "translation": "Weed Pokémon"
+  },
+  {
+    "index": 44,
+    "key": "XY_Game_0002_0044",
+    "original": "ざっそうポケモン",
+    "translation": "Weed Pokémon"
+  },
+  {
+    "index": 45,
+    "key": "XY_Game_0002_0045",
+    "original": "フラワーポケモン",
+    "translation": "Flower Pokémon"
+  },
+  {
+    "index": 46,
+    "key": "XY_Game_0002_0046",
+    "original": "きのこポケモン",
+    "translation": "Mushroom Pokémon"
+  },
+  {
+    "index": 47,
+    "key": "XY_Game_0002_0047",
+    "original": "きのこポケモン",
+    "translation": "Mushroom Pokémon"
+  },
+  {
+    "index": 48,
+    "key": "XY_Game_0002_0048",
+    "original": "こんちゅうポケモン",
+    "translation": "Insect Pokémon"
+  },
+  {
+    "index": 49,
+    "key": "XY_Game_0002_0049",
+    "original": "どくがポケモン",
+    "translation": "Poison Moth Pokémon"
+  },
+  {
+    "index": 50,
+    "key": "XY_Game_0002_0050",
+    "original": "もぐらポケモン",
+    "translation": "Mole Pokémon"
+  },
+  {
+    "index": 51,
+    "key": "XY_Game_0002_0051",
+    "original": "もぐらポケモン",
+    "translation": "Mole Pokémon"
+  },
+  {
+    "index": 52,
+    "key": "XY_Game_0002_0052",
+    "original": "ばけねこポケモン",
+    "translation": "Scratch Cat Pokémon"
+  },
+  {
+    "index": 53,
+    "key": "XY_Game_0002_0053",
+    "original": "シャムネコポケモン",
+    "translation": "Classy Cat Pokémon"
+  },
+  {
+    "index": 54,
+    "key": "XY_Game_0002_0054",
+    "original": "あひるポケモン",
+    "translation": "Duck Pokémon"
+  },
+  {
+    "index": 55,
+    "key": "XY_Game_0002_0055",
+    "original": "あひるポケモン",
+    "translation": "Duck Pokémon"
+  },
+  {
+    "index": 56,
+    "key": "XY_Game_0002_0056",
+    "original": "ぶたざるポケモン",
+    "translation": "Pig Monkey Pokémon"
+  },
+  {
+    "index": 57,
+    "key": "XY_Game_0002_0057",
+    "original": "ぶたざるポケモン",
+    "translation": "Pig Monkey Pokémon"
+  },
+  {
+    "index": 58,
+    "key": "XY_Game_0002_0058",
+    "original": "こいぬポケモン",
+    "translation": "Puppy Pokémon"
+  },
+  {
+    "index": 59,
+    "key": "XY_Game_0002_0059",
+    "original": "でんせつポケモン",
+    "translation": "Legendary Pokémon"
+  },
+  {
+    "index": 60,
+    "key": "XY_Game_0002_0060",
+    "original": "おたまポケモン",
+    "translation": "Tadpole Pokémon"
+  },
+  {
+    "index": 61,
+    "key": "XY_Game_0002_0061",
+    "original": "おたまポケモン",
+    "translation": "Tadpole Pokémon"
+  },
+  {
+    "index": 62,
+    "key": "XY_Game_0002_0062",
+    "original": "おたまポケモン",
+    "translation": "Tadpole Pokémon"
+  },
+  {
+    "index": 63,
+    "key": "XY_Game_0002_0063",
+    "original": "ねんりきポケモン",
+    "translation": "Psi Pokémon"
+  },
+  {
+    "index": 64,
+    "key": "XY_Game_0002_0064",
+    "original": "ねんりきポケモン",
+    "translation": "Psi Pokémon"
+  },
+  {
+    "index": 65,
+    "key": "XY_Game_0002_0065",
+    "original": "ねんりきポケモン",
+    "translation": "Psi Pokémon"
+  },
+  {
+    "index": 66,
+    "key": "XY_Game_0002_0066",
+    "original": "かいりきポケモン",
+    "translation": "Superpower Pokémon"
+  },
+  {
+    "index": 67,
+    "key": "XY_Game_0002_0067",
+    "original": "かいりきポケモン",
+    "translation": "Superpower Pokémon"
+  },
+  {
+    "index": 68,
+    "key": "XY_Game_0002_0068",
+    "original": "かいりきポケモン",
+    "translation": "Superpower Pokémon"
+  },
+  {
+    "index": 69,
+    "key": "XY_Game_0002_0069",
+    "original": "フラワーポケモン",
+    "translation": "Flower Pokémon"
+  },
+  {
+    "index": 70,
+    "key": "XY_Game_0002_0070",
+    "original": "ハエとりポケモン",
+    "translation": "Flycatcher Pokémon"
+  },
+  {
+    "index": 71,
+    "key": "XY_Game_0002_0071",
+    "original": "ハエとりポケモン",
+    "translation": "Flycatcher Pokémon"
+  },
+  {
+    "index": 72,
+    "key": "XY_Game_0002_0072",
+    "original": "くらげポケモン",
+    "translation": "Jellyfish Pokémon"
+  },
+  {
+    "index": 73,
+    "key": "XY_Game_0002_0073",
+    "original": "くらげポケモン",
+    "translation": "Jellyfish Pokémon"
+  },
+  {
+    "index": 74,
+    "key": "XY_Game_0002_0074",
+    "original": "がんせきポケモン",
+    "translation": "Rock Pokémon"
+  },
+  {
+    "index": 75,
+    "key": "XY_Game_0002_0075",
+    "original": "がんせきポケモン",
+    "translation": "Rock Pokémon"
+  },
+  {
+    "index": 76,
+    "key": "XY_Game_0002_0076",
+    "original": "メガトンポケモン",
+    "translation": "Megaton Pokémon"
+  },
+  {
+    "index": 77,
+    "key": "XY_Game_0002_0077",
+    "original": "ひのうまポケモン",
+    "translation": "Fire Horse Pokémon"
+  },
+  {
+    "index": 78,
+    "key": "XY_Game_0002_0078",
+    "original": "ひのうまポケモン",
+    "translation": "Fire Horse Pokémon"
+  },
+  {
+    "index": 79,
+    "key": "XY_Game_0002_0079",
+    "original": "まぬけポケモン",
+    "translation": "Dopey Pokémon"
+  },
+  {
+    "index": 80,
+    "key": "XY_Game_0002_0080",
+    "original": "やどかりポケモン",
+    "translation": "Hermit Crab Pokémon"
+  },
+  {
+    "index": 81,
+    "key": "XY_Game_0002_0081",
+    "original": "じしゃくポケモン",
+    "translation": "Magnet Pokémon"
+  },
+  {
+    "index": 82,
+    "key": "XY_Game_0002_0082",
+    "original": "じしゃくポケモン",
+    "translation": "Magnet Pokémon"
+  },
+  {
+    "index": 83,
+    "key": "XY_Game_0002_0083",
+    "original": "かるがもポケモン",
+    "translation": "Wild Duck Pokémon"
+  },
+  {
+    "index": 84,
+    "key": "XY_Game_0002_0084",
+    "original": "ふたごどりポケモン",
+    "translation": "Twin Bird Pokémon"
+  },
+  {
+    "index": 85,
+    "key": "XY_Game_0002_0085",
+    "original": "みつごどりポケモン",
+    "translation": "Triple Bird Pokémon"
+  },
+  {
+    "index": 86,
+    "key": "XY_Game_0002_0086",
+    "original": "あしかポケモン",
+    "translation": "Sea Lion Pokémon"
+  },
+  {
+    "index": 87,
+    "key": "XY_Game_0002_0087",
+    "original": "あしかポケモン",
+    "translation": "Sea Lion Pokémon"
+  },
+  {
+    "index": 88,
+    "key": "XY_Game_0002_0088",
+    "original": "ヘドロポケモン",
+    "translation": "Sludge Pokémon"
+  },
+  {
+    "index": 89,
+    "key": "XY_Game_0002_0089",
+    "original": "ヘドロポケモン",
+    "translation": "Sludge Pokémon"
+  },
+  {
+    "index": 90,
+    "key": "XY_Game_0002_0090",
+    "original": "２まいがいポケモン",
+    "translation": "Bivalve Pokémon"
+  },
+  {
+    "index": 91,
+    "key": "XY_Game_0002_0091",
+    "original": "２まいがいポケモン",
+    "translation": "Bivalve Pokémon"
+  },
+  {
+    "index": 92,
+    "key": "XY_Game_0002_0092",
+    "original": "ガスじょうポケモン",
+    "translation": "Gas Pokémon"
+  },
+  {
+    "index": 93,
+    "key": "XY_Game_0002_0093",
+    "original": "ガスじょうポケモン",
+    "translation": "Gas Pokémon"
+  },
+  {
+    "index": 94,
+    "key": "XY_Game_0002_0094",
+    "original": "シャドーポケモン",
+    "translation": "Shadow Pokémon"
+  },
+  {
+    "index": 95,
+    "key": "XY_Game_0002_0095",
+    "original": "いわへびポケモン",
+    "translation": "Rock Snake Pokémon"
+  },
+  {
+    "index": 96,
+    "key": "XY_Game_0002_0096",
+    "original": "さいみんポケモン",
+    "translation": "Hypnosis Pokémon"
+  },
+  {
+    "index": 97,
+    "key": "XY_Game_0002_0097",
+    "original": "さいみんポケモン",
+    "translation": "Hypnosis Pokémon"
+  },
+  {
+    "index": 98,
+    "key": "XY_Game_0002_0098",
+    "original": "さわがにポケモン",
+    "translation": "River Crab Pokémon"
+  },
+  {
+    "index": 99,
+    "key": "XY_Game_0002_0099",
+    "original": "はさみポケモン",
+    "translation": "Pincer Pokémon"
+  },
+  {
+    "index": 100,
+    "key": "XY_Game_0002_0100",
+    "original": "ボールポケモン",
+    "translation": "Ball Pokémon"
+  },
+  {
+    "index": 101,
+    "key": "XY_Game_0002_0101",
+    "original": "ボールポケモン",
+    "translation": "Ball Pokémon"
+  },
+  {
+    "index": 102,
+    "key": "XY_Game_0002_0102",
+    "original": "たまごポケモン",
+    "translation": "Egg Pokémon"
+  },
+  {
+    "index": 103,
+    "key": "XY_Game_0002_0103",
+    "original": "やしのみポケモン",
+    "translation": "Coconut Pokémon"
+  },
+  {
+    "index": 104,
+    "key": "XY_Game_0002_0104",
+    "original": "こどくポケモン",
+    "translation": "Lonely Pokémon"
+  },
+  {
+    "index": 105,
+    "key": "XY_Game_0002_0105",
+    "original": "ほねずきポケモン",
+    "translation": "Bone Keeper Pokémon"
+  },
+  {
+    "index": 106,
+    "key": "XY_Game_0002_0106",
+    "original": "キックポケモン",
+    "translation": "Kicking Pokémon"
+  },
+  {
+    "index": 107,
+    "key": "XY_Game_0002_0107",
+    "original": "パンチポケモン",
+    "translation": "Punching Pokémon"
+  },
+  {
+    "index": 108,
+    "key": "XY_Game_0002_0108",
+    "original": "なめまわしポケモン",
+    "translation": "Licking Pokémon"
+  },
+  {
+    "index": 109,
+    "key": "XY_Game_0002_0109",
+    "original": "どくガスポケモン",
+    "translation": "Poison Gas Pokémon"
+  },
+  {
+    "index": 110,
+    "key": "XY_Game_0002_0110",
+    "original": "どくガスポケモン",
+    "translation": "Poison Gas Pokémon"
+  },
+  {
+    "index": 111,
+    "key": "XY_Game_0002_0111",
+    "original": "とげとげポケモン",
+    "translation": "Spikes Pokémon"
+  },
+  {
+    "index": 112,
+    "key": "XY_Game_0002_0112",
+    "original": "ドリルポケモン",
+    "translation": "Drill Pokémon"
+  },
+  {
+    "index": 113,
+    "key": "XY_Game_0002_0113",
+    "original": "たまごポケモン",
+    "translation": "Egg Pokémon"
+  },
+  {
+    "index": 114,
+    "key": "XY_Game_0002_0114",
+    "original": "ツルじょうポケモン",
+    "translation": "Vine Pokémon"
+  },
+  {
+    "index": 115,
+    "key": "XY_Game_0002_0115",
+    "original": "おやこポケモン",
+    "translation": "Parent Pokémon"
+  },
+  {
+    "index": 116,
+    "key": "XY_Game_0002_0116",
+    "original": "ドラゴンポケモン",
+    "translation": "Dragon Pokémon"
+  },
+  {
+    "index": 117,
+    "key": "XY_Game_0002_0117",
+    "original": "ドラゴンポケモン",
+    "translation": "Dragon Pokémon"
+  },
+  {
+    "index": 118,
+    "key": "XY_Game_0002_0118",
+    "original": "きんぎょポケモン",
+    "translation": "Goldfish Pokémon"
+  },
+  {
+    "index": 119,
+    "key": "XY_Game_0002_0119",
+    "original": "きんぎょポケモン",
+    "translation": "Goldfish Pokémon"
+  },
+  {
+    "index": 120,
+    "key": "XY_Game_0002_0120",
+    "original": "ほしがたポケモン",
+    "translation": "Star Shape Pokémon"
+  },
+  {
+    "index": 121,
+    "key": "XY_Game_0002_0121",
+    "original": "なぞのポケモン",
+    "translation": "Mysterious Pokémon"
+  },
+  {
+    "index": 122,
+    "key": "XY_Game_0002_0122",
+    "original": "バリアーポケモン",
+    "translation": "Barrier Pokémon"
+  },
+  {
+    "index": 123,
+    "key": "XY_Game_0002_0123",
+    "original": "かまきりポケモン",
+    "translation": "Mantis Pokémon"
+  },
+  {
+    "index": 124,
+    "key": "XY_Game_0002_0124",
+    "original": "ひとがたポケモン",
+    "translation": "Human Shape Pokémon"
+  },
+  {
+    "index": 125,
+    "key": "XY_Game_0002_0125",
+    "original": "でんげきポケモン",
+    "translation": "Electric Pokémon"
+  },
+  {
+    "index": 126,
+    "key": "XY_Game_0002_0126",
+    "original": "ひふきポケモン",
+    "translation": "Spitfire Pokémon"
+  },
+  {
+    "index": 127,
+    "key": "XY_Game_0002_0127",
+    "original": "くわがたポケモン",
+    "translation": "Stag Beetle Pokémon"
+  },
+  {
+    "index": 128,
+    "key": "XY_Game_0002_0128",
+    "original": "あばれうしポケモン",
+    "translation": "Wild Bull Pokémon"
+  },
+  {
+    "index": 129,
+    "key": "XY_Game_0002_0129",
+    "original": "さかなポケモン",
+    "translation": "Fish Pokémon"
+  },
+  {
+    "index": 130,
+    "key": "XY_Game_0002_0130",
+    "original": "きょうあくポケモン",
+    "translation": "Atrocious Pokémon"
+  },
+  {
+    "index": 131,
+    "key": "XY_Game_0002_0131",
+    "original": "のりものポケモン",
+    "translation": "Transport Pokémon"
+  },
+  {
+    "index": 132,
+    "key": "XY_Game_0002_0132",
+    "original": "へんしんポケモン",
+    "translation": "Transform Pokémon"
+  },
+  {
+    "index": 133,
+    "key": "XY_Game_0002_0133",
+    "original": "しんかポケモン",
+    "translation": "Evolution Pokémon"
+  },
+  {
+    "index": 134,
+    "key": "XY_Game_0002_0134",
+    "original": "あわはきポケモン",
+    "translation": "Bubble Jet Pokémon"
+  },
+  {
+    "index": 135,
+    "key": "XY_Game_0002_0135",
+    "original": "かみなりポケモン",
+    "translation": "Lightning Pokémon"
+  },
+  {
+    "index": 136,
+    "key": "XY_Game_0002_0136",
+    "original": "ほのおポケモン",
+    "translation": "Flame Pokémon"
+  },
+  {
+    "index": 137,
+    "key": "XY_Game_0002_0137",
+    "original": "バーチャルポケモン",
+    "translation": "Virtual Pokémon"
+  },
+  {
+    "index": 138,
+    "key": "XY_Game_0002_0138",
+    "original": "うずまきポケモン",
+    "translation": "Spiral Pokémon"
+  },
+  {
+    "index": 139,
+    "key": "XY_Game_0002_0139",
+    "original": "うずまきポケモン",
+    "translation": "Spiral Pokémon"
+  },
+  {
+    "index": 140,
+    "key": "XY_Game_0002_0140",
+    "original": "こうらポケモン",
+    "translation": "Shellfish Pokémon"
+  },
+  {
+    "index": 141,
+    "key": "XY_Game_0002_0141",
+    "original": "こうらポケモン",
+    "translation": "Shellfish Pokémon"
+  },
+  {
+    "index": 142,
+    "key": "XY_Game_0002_0142",
+    "original": "かせきポケモン",
+    "translation": "Fossil Pokémon"
+  },
+  {
+    "index": 143,
+    "key": "XY_Game_0002_0143",
+    "original": "いねむりポケモン",
+    "translation": "Sleeping Pokémon"
+  },
+  {
+    "index": 144,
+    "key": "XY_Game_0002_0144",
+    "original": "れいとうポケモン",
+    "translation": "Freeze Pokémon"
+  },
+  {
+    "index": 145,
+    "key": "XY_Game_0002_0145",
+    "original": "でんげきポケモン",
+    "translation": "Electric Pokémon"
+  },
+  {
+    "index": 146,
+    "key": "XY_Game_0002_0146",
+    "original": "かえんポケモン",
+    "translation": "Flame Pokémon"
+  },
+  {
+    "index": 147,
+    "key": "XY_Game_0002_0147",
+    "original": "ドラゴンポケモン",
+    "translation": "Dragon Pokémon"
+  },
+  {
+    "index": 148,
+    "key": "XY_Game_0002_0148",
+    "original": "ドラゴンポケモン",
+    "translation": "Dragon Pokémon"
+  },
+  {
+    "index": 149,
+    "key": "XY_Game_0002_0149",
+    "original": "ドラゴンポケモン",
+    "translation": "Dragon Pokémon"
+  },
+  {
+    "index": 150,
+    "key": "XY_Game_0002_0150",
+    "original": "いでんしポケモン",
+    "translation": "Genetic Pokémon"
+  },
+  {
+    "index": 151,
+    "key": "XY_Game_0002_0151",
+    "original": "しんしゅポケモン",
+    "translation": "New Species Pokémon"
+  },
+  {
+    "index": 152,
+    "key": "XY_Game_0002_0152",
+    "original": "はっぱポケモン",
+    "translation": "Leaf Pokémon"
+  },
+  {
+    "index": 153,
+    "key": "XY_Game_0002_0153",
+    "original": "はっぱポケモン",
+    "translation": "Leaf Pokémon"
+  },
+  {
+    "index": 154,
+    "key": "XY_Game_0002_0154",
+    "original": "ハーブポケモン",
+    "translation": "Herb Pokémon"
+  },
+  {
+    "index": 155,
+    "key": "XY_Game_0002_0155",
+    "original": "ひねずみポケモン",
+    "translation": "Fire Mouse Pokémon"
+  },
+  {
+    "index": 156,
+    "key": "XY_Game_0002_0156",
+    "original": "かざんポケモン",
+    "translation": "Volcano Pokémon"
+  },
+  {
+    "index": 157,
+    "key": "XY_Game_0002_0157",
+    "original": "かざんポケモン",
+    "translation": "Volcano Pokémon"
+  },
+  {
+    "index": 158,
+    "key": "XY_Game_0002_0158",
+    "original": "おおあごポケモン",
+    "translation": "Big Jaw Pokémon"
+  },
+  {
+    "index": 159,
+    "key": "XY_Game_0002_0159",
+    "original": "おおあごポケモン",
+    "translation": "Big Jaw Pokémon"
+  },
+  {
+    "index": 160,
+    "key": "XY_Game_0002_0160",
+    "original": "おおあごポケモン",
+    "translation": "Big Jaw Pokémon"
+  },
+  {
+    "index": 161,
+    "key": "XY_Game_0002_0161",
+    "original": "みはりポケモン",
+    "translation": "Scout Pokémon"
+  },
+  {
+    "index": 162,
+    "key": "XY_Game_0002_0162",
+    "original": "どうながポケモン",
+    "translation": "Long Body Pokémon"
+  },
+  {
+    "index": 163,
+    "key": "XY_Game_0002_0163",
+    "original": "ふくろうポケモン",
+    "translation": "Owl Pokémon"
+  },
+  {
+    "index": 164,
+    "key": "XY_Game_0002_0164",
+    "original": "ふくろうポケモン",
+    "translation": "Owl Pokémon"
+  },
+  {
+    "index": 165,
+    "key": "XY_Game_0002_0165",
+    "original": "いつつぼしポケモン",
+    "translation": "Five Star Pokémon"
+  },
+  {
+    "index": 166,
+    "key": "XY_Game_0002_0166",
+    "original": "いつつぼしポケモン",
+    "translation": "Five Star Pokémon"
+  },
+  {
+    "index": 167,
+    "key": "XY_Game_0002_0167",
+    "original": "いとはきポケモン",
+    "translation": "String Spit Pokémon"
+  },
+  {
+    "index": 168,
+    "key": "XY_Game_0002_0168",
+    "original": "あしながポケモン",
+    "translation": "Long Leg Pokémon"
+  },
+  {
+    "index": 169,
+    "key": "XY_Game_0002_0169",
+    "original": "こうもりポケモン",
+    "translation": "Bat Pokémon"
+  },
+  {
+    "index": 170,
+    "key": "XY_Game_0002_0170",
+    "original": "あんこうポケモン",
+    "translation": "Angler Pokémon"
+  },
+  {
+    "index": 171,
+    "key": "XY_Game_0002_0171",
+    "original": "ライトポケモン",
+    "translation": "Light Pokémon"
+  },
+  {
+    "index": 172,
+    "key": "XY_Game_0002_0172",
+    "original": "こねずみポケモン",
+    "translation": "Tiny Mouse Pokémon"
+  },
+  {
+    "index": 173,
+    "key": "XY_Game_0002_0173",
+    "original": "ほしがたポケモン",
+    "translation": "Star Shape Pokémon"
+  },
+  {
+    "index": 174,
+    "key": "XY_Game_0002_0174",
+    "original": "ふうせんポケモン",
+    "translation": "Balloon Pokémon"
+  },
+  {
+    "index": 175,
+    "key": "XY_Game_0002_0175",
+    "original": "はりたまポケモン",
+    "translation": "Spike Ball Pokémon"
+  },
+  {
+    "index": 176,
+    "key": "XY_Game_0002_0176",
+    "original": "しあわせポケモン",
+    "translation": "Happiness Pokémon"
+  },
+  {
+    "index": 177,
+    "key": "XY_Game_0002_0177",
+    "original": "ことりポケモン",
+    "translation": "Tiny Bird Pokémon"
+  },
+  {
+    "index": 178,
+    "key": "XY_Game_0002_0178",
+    "original": "せいれいポケモン",
+    "translation": "Mystic Pokémon"
+  },
+  {
+    "index": 179,
+    "key": "XY_Game_0002_0179",
+    "original": "わたげポケモン",
+    "translation": "Wool Pokémon"
+  },
+  {
+    "index": 180,
+    "key": "XY_Game_0002_0180",
+    "original": "わたげポケモン",
+    "translation": "Wool Pokémon"
+  },
+  {
+    "index": 181,
+    "key": "XY_Game_0002_0181",
+    "original": "ライトポケモン",
+    "translation": "Light Pokémon"
+  },
+  {
+    "index": 182,
+    "key": "XY_Game_0002_0182",
+    "original": "フラワーポケモン",
+    "translation": "Flower Pokémon"
+  },
+  {
+    "index": 183,
+    "key": "XY_Game_0002_0183",
+    "original": "みずねずみポケモン",
+    "translation": "Aqua Mouse Pokémon"
+  },
+  {
+    "index": 184,
+    "key": "XY_Game_0002_0184",
+    "original": "みずうさぎポケモン",
+    "translation": "Aqua Rabbit Pokémon"
+  },
+  {
+    "index": 185,
+    "key": "XY_Game_0002_0185",
+    "original": "まねポケモン",
+    "translation": "Imitation Pokémon"
+  },
+  {
+    "index": 186,
+    "key": "XY_Game_0002_0186",
+    "original": "かえるポケモン",
+    "translation": "Frog Pokémon"
+  },
+  {
+    "index": 187,
+    "key": "XY_Game_0002_0187",
+    "original": "わたくさポケモン",
+    "translation": "Cottonweed Pokémon"
+  },
+  {
+    "index": 188,
+    "key": "XY_Game_0002_0188",
+    "original": "わたくさポケモン",
+    "translation": "Cottonweed Pokémon"
+  },
+  {
+    "index": 189,
+    "key": "XY_Game_0002_0189",
+    "original": "わたくさポケモン",
+    "translation": "Cottonweed Pokémon"
+  },
+  {
+    "index": 190,
+    "key": "XY_Game_0002_0190",
+    "original": "おながポケモン",
+    "translation": "Long Tail Pokémon"
+  },
+  {
+    "index": 191,
+    "key": "XY_Game_0002_0191",
+    "original": "たねポケモン",
+    "translation": "Seed Pokémon"
+  },
+  {
+    "index": 192,
+    "key": "XY_Game_0002_0192",
+    "original": "たいようポケモン",
+    "translation": "Sun Pokémon"
+  },
+  {
+    "index": 193,
+    "key": "XY_Game_0002_0193",
+    "original": "うすばねポケモン",
+    "translation": "Clear Wing Pokémon"
+  },
+  {
+    "index": 194,
+    "key": "XY_Game_0002_0194",
+    "original": "みずうおポケモン",
+    "translation": "Water Fish Pokémon"
+  },
+  {
+    "index": 195,
+    "key": "XY_Game_0002_0195",
+    "original": "みずうおポケモン",
+    "translation": "Water Fish Pokémon"
+  },
+  {
+    "index": 196,
+    "key": "XY_Game_0002_0196",
+    "original": "たいようポケモン",
+    "translation": "Sun Pokémon"
+  },
+  {
+    "index": 197,
+    "key": "XY_Game_0002_0197",
+    "original": "げっこうポケモン",
+    "translation": "Moonlight Pokémon"
+  },
+  {
+    "index": 198,
+    "key": "XY_Game_0002_0198",
+    "original": "くらやみポケモン",
+    "translation": "Darkness Pokémon"
+  },
+  {
+    "index": 199,
+    "key": "XY_Game_0002_0199",
+    "original": "おうじゃポケモン",
+    "translation": "Royal Pokémon"
+  },
+  {
+    "index": 200,
+    "key": "XY_Game_0002_0200",
+    "original": "よなきポケモン",
+    "translation": "Screech Pokémon"
+  },
+  {
+    "index": 201,
+    "key": "XY_Game_0002_0201",
+    "original": "シンボルポケモン",
+    "translation": "Symbol Pokémon"
+  },
+  {
+    "index": 202,
+    "key": "XY_Game_0002_0202",
+    "original": "がまんポケモン",
+    "translation": "Patient Pokémon"
+  },
+  {
+    "index": 203,
+    "key": "XY_Game_0002_0203",
+    "original": "くびながポケモン",
+    "translation": "Long Neck Pokémon"
+  },
+  {
+    "index": 204,
+    "key": "XY_Game_0002_0204",
+    "original": "みのむしポケモン",
+    "translation": "Bagworm Pokémon"
+  },
+  {
+    "index": 205,
+    "key": "XY_Game_0002_0205",
+    "original": "みのむしポケモン",
+    "translation": "Bagworm Pokémon"
+  },
+  {
+    "index": 206,
+    "key": "XY_Game_0002_0206",
+    "original": "つちへびポケモン",
+    "translation": "Land Snake Pokémon"
+  },
+  {
+    "index": 207,
+    "key": "XY_Game_0002_0207",
+    "original": "とびさそりポケモン",
+    "translation": "Fly Scorpion Pokémon"
+  },
+  {
+    "index": 208,
+    "key": "XY_Game_0002_0208",
+    "original": "てつへびポケモン",
+    "translation": "Iron Snake Pokémon"
+  },
+  {
+    "index": 209,
+    "key": "XY_Game_0002_0209",
+    "original": "ようせいポケモン",
+    "translation": "Fairy Pokémon"
+  },
+  {
+    "index": 210,
+    "key": "XY_Game_0002_0210",
+    "original": "ようせいポケモン",
+    "translation": "Fairy Pokémon"
+  },
+  {
+    "index": 211,
+    "key": "XY_Game_0002_0211",
+    "original": "ふうせんポケモン",
+    "translation": "Balloon Pokémon"
+  },
+  {
+    "index": 212,
+    "key": "XY_Game_0002_0212",
+    "original": "はさみポケモン",
+    "translation": "Pincer Pokémon"
+  },
+  {
+    "index": 213,
+    "key": "XY_Game_0002_0213",
+    "original": "はっこうポケモン",
+    "translation": "Mold Pokémon"
+  },
+  {
+    "index": 214,
+    "key": "XY_Game_0002_0214",
+    "original": "１ぽんヅノポケモン",
+    "translation": "Single Horn Pokémon"
+  },
+  {
+    "index": 215,
+    "key": "XY_Game_0002_0215",
+    "original": "かぎづめポケモン",
+    "translation": "Sharp Claw Pokémon"
+  },
+  {
+    "index": 216,
+    "key": "XY_Game_0002_0216",
+    "original": "こぐまポケモン",
+    "translation": "Little Bear Pokémon"
+  },
+  {
+    "index": 217,
+    "key": "XY_Game_0002_0217",
+    "original": "とうみんポケモン",
+    "translation": "Hibernator Pokémon"
+  },
+  {
+    "index": 218,
+    "key": "XY_Game_0002_0218",
+    "original": "ようがんポケモン",
+    "translation": "Lava Pokémon"
+  },
+  {
+    "index": 219,
+    "key": "XY_Game_0002_0219",
+    "original": "ようがんポケモン",
+    "translation": "Lava Pokémon"
+  },
+  {
+    "index": 220,
+    "key": "XY_Game_0002_0220",
+    "original": "いのぶたポケモン",
+    "translation": "Pig Pokémon"
+  },
+  {
+    "index": 221,
+    "key": "XY_Game_0002_0221",
+    "original": "いのししポケモン",
+    "translation": "Swine Pokémon"
+  },
+  {
+    "index": 222,
+    "key": "XY_Game_0002_0222",
+    "original": "さんごポケモン",
+    "translation": "Coral Pokémon"
+  },
+  {
+    "index": 223,
+    "key": "XY_Game_0002_0223",
+    "original": "ふんしゃポケモン",
+    "translation": "Jet Pokémon"
+  },
+  {
+    "index": 224,
+    "key": "XY_Game_0002_0224",
+    "original": "ふんしゃポケモン",
+    "translation": "Jet Pokémon"
+  },
+  {
+    "index": 225,
+    "key": "XY_Game_0002_0225",
+    "original": "はこびやポケモン",
+    "translation": "Delivery Pokémon"
+  },
+  {
+    "index": 226,
+    "key": "XY_Game_0002_0226",
+    "original": "カイトポケモン",
+    "translation": "Kite Pokémon"
+  },
+  {
+    "index": 227,
+    "key": "XY_Game_0002_0227",
+    "original": "よろいどりポケモン",
+    "translation": "Armor Bird Pokémon"
+  },
+  {
+    "index": 228,
+    "key": "XY_Game_0002_0228",
+    "original": "ダークポケモン",
+    "translation": "Dark Pokémon"
+  },
+  {
+    "index": 229,
+    "key": "XY_Game_0002_0229",
+    "original": "ダークポケモン",
+    "translation": "Dark Pokémon"
+  },
+  {
+    "index": 230,
+    "key": "XY_Game_0002_0230",
+    "original": "ドラゴンポケモン",
+    "translation": "Dragon Pokémon"
+  },
+  {
+    "index": 231,
+    "key": "XY_Game_0002_0231",
+    "original": "ながはなポケモン",
+    "translation": "Long Nose Pokémon"
+  },
+  {
+    "index": 232,
+    "key": "XY_Game_0002_0232",
+    "original": "よろいポケモン",
+    "translation": "Armor Pokémon"
+  },
+  {
+    "index": 233,
+    "key": "XY_Game_0002_0233",
+    "original": "バーチャルポケモン",
+    "translation": "Virtual Pokémon"
+  },
+  {
+    "index": 234,
+    "key": "XY_Game_0002_0234",
+    "original": "おおツノポケモン",
+    "translation": "Big Horn Pokémon"
+  },
+  {
+    "index": 235,
+    "key": "XY_Game_0002_0235",
+    "original": "えかきポケモン",
+    "translation": "Painter Pokémon"
+  },
+  {
+    "index": 236,
+    "key": "XY_Game_0002_0236",
+    "original": "けんかポケモン",
+    "translation": "Scuffle Pokémon"
+  },
+  {
+    "index": 237,
+    "key": "XY_Game_0002_0237",
+    "original": "さかだちポケモン",
+    "translation": "Handstand Pokémon"
+  },
+  {
+    "index": 238,
+    "key": "XY_Game_0002_0238",
+    "original": "くちづけポケモン",
+    "translation": "Kiss Pokémon"
+  },
+  {
+    "index": 239,
+    "key": "XY_Game_0002_0239",
+    "original": "でんきポケモン",
+    "translation": "Electric Pokémon"
+  },
+  {
+    "index": 240,
+    "key": "XY_Game_0002_0240",
+    "original": "ひだねポケモン",
+    "translation": "Live Coal Pokémon"
+  },
+  {
+    "index": 241,
+    "key": "XY_Game_0002_0241",
+    "original": "ちちうしポケモン",
+    "translation": "Milk Cow Pokémon"
+  },
+  {
+    "index": 242,
+    "key": "XY_Game_0002_0242",
+    "original": "しあわせポケモン",
+    "translation": "Happiness Pokémon"
+  },
+  {
+    "index": 243,
+    "key": "XY_Game_0002_0243",
+    "original": "いかずちポケモン",
+    "translation": "Thunder Pokémon"
+  },
+  {
+    "index": 244,
+    "key": "XY_Game_0002_0244",
+    "original": "かざんポケモン",
+    "translation": "Volcano Pokémon"
+  },
+  {
+    "index": 245,
+    "key": "XY_Game_0002_0245",
+    "original": "オーロラポケモン",
+    "translation": "Aurora Pokémon"
+  },
+  {
+    "index": 246,
+    "key": "XY_Game_0002_0246",
+    "original": "いわはだポケモン",
+    "translation": "Rock Skin Pokémon"
+  },
+  {
+    "index": 247,
+    "key": "XY_Game_0002_0247",
+    "original": "だんがんポケモン",
+    "translation": "Hard Shell Pokémon"
+  },
+  {
+    "index": 248,
+    "key": "XY_Game_0002_0248",
+    "original": "よろいポケモン",
+    "translation": "Armor Pokémon"
+  },
+  {
+    "index": 249,
+    "key": "XY_Game_0002_0249",
+    "original": "せんすいポケモン",
+    "translation": "Diving Pokémon"
+  },
+  {
+    "index": 250,
+    "key": "XY_Game_0002_0250",
+    "original": "にじいろポケモン",
+    "translation": "Rainbow Pokémon"
+  },
+  {
+    "index": 251,
+    "key": "XY_Game_0002_0251",
+    "original": "ときわたりポケモン",
+    "translation": "Time Travel Pokémon"
+  },
+  {
+    "index": 252,
+    "key": "XY_Game_0002_0252",
+    "original": "もりトカゲポケモン",
+    "translation": "Wood Gecko Pokémon"
+  },
+  {
+    "index": 253,
+    "key": "XY_Game_0002_0253",
+    "original": "もりトカゲポケモン",
+    "translation": "Wood Gecko Pokémon"
+  },
+  {
+    "index": 254,
+    "key": "XY_Game_0002_0254",
+    "original": "みつりんポケモン",
+    "translation": "Forest Pokémon"
+  },
+  {
+    "index": 255,
+    "key": "XY_Game_0002_0255",
+    "original": "ひよこポケモン",
+    "translation": "Chick Pokémon"
+  },
+  {
+    "index": 256,
+    "key": "XY_Game_0002_0256",
+    "original": "わかどりポケモン",
+    "translation": "Young Fowl Pokémon"
+  },
+  {
+    "index": 257,
+    "key": "XY_Game_0002_0257",
+    "original": "もうかポケモン",
+    "translation": "Blaze Pokémon"
+  },
+  {
+    "index": 258,
+    "key": "XY_Game_0002_0258",
+    "original": "ぬまうおポケモン",
+    "translation": "Mud Fish Pokémon"
+  },
+  {
+    "index": 259,
+    "key": "XY_Game_0002_0259",
+    "original": "ぬまうおポケモン",
+    "translation": "Mud Fish Pokémon"
+  },
+  {
+    "index": 260,
+    "key": "XY_Game_0002_0260",
+    "original": "ぬまうおポケモン",
+    "translation": "Mud Fish Pokémon"
+  },
+  {
+    "index": 261,
+    "key": "XY_Game_0002_0261",
+    "original": "かみつきポケモン",
+    "translation": "Bite Pokémon"
+  },
+  {
+    "index": 262,
+    "key": "XY_Game_0002_0262",
+    "original": "かみつきポケモン",
+    "translation": "Bite Pokémon"
+  },
+  {
+    "index": 263,
+    "key": "XY_Game_0002_0263",
+    "original": "まめだぬきポケモン",
+    "translation": "Tiny Raccoon Pokémon"
+  },
+  {
+    "index": 264,
+    "key": "XY_Game_0002_0264",
+    "original": "とっしんポケモン",
+    "translation": "Rushing Pokémon"
+  },
+  {
+    "index": 265,
+    "key": "XY_Game_0002_0265",
+    "original": "いもむしポケモン",
+    "translation": "Worm Pokémon"
+  },
+  {
+    "index": 266,
+    "key": "XY_Game_0002_0266",
+    "original": "さなぎポケモン",
+    "translation": "Cocoon Pokémon"
+  },
+  {
+    "index": 267,
+    "key": "XY_Game_0002_0267",
+    "original": "ちょうちょポケモン",
+    "translation": "Butterfly Pokémon"
+  },
+  {
+    "index": 268,
+    "key": "XY_Game_0002_0268",
+    "original": "さなぎポケモン",
+    "translation": "Cocoon Pokémon"
+  },
+  {
+    "index": 269,
+    "key": "XY_Game_0002_0269",
+    "original": "どくがポケモン",
+    "translation": "Poison Moth Pokémon"
+  },
+  {
+    "index": 270,
+    "key": "XY_Game_0002_0270",
+    "original": "うきくさポケモン",
+    "translation": "Water Weed Pokémon"
+  },
+  {
+    "index": 271,
+    "key": "XY_Game_0002_0271",
+    "original": "ようきポケモン",
+    "translation": "Jolly Pokémon"
+  },
+  {
+    "index": 272,
+    "key": "XY_Game_0002_0272",
+    "original": "のうてんきポケモン",
+    "translation": "Carefree Pokémon"
+  },
+  {
+    "index": 273,
+    "key": "XY_Game_0002_0273",
+    "original": "どんぐりポケモン",
+    "translation": "Acorn Pokémon"
+  },
+  {
+    "index": 274,
+    "key": "XY_Game_0002_0274",
+    "original": "いじわるポケモン",
+    "translation": "Wily Pokémon"
+  },
+  {
+    "index": 275,
+    "key": "XY_Game_0002_0275",
+    "original": "よこしまポケモン",
+    "translation": "Wicked Pokémon"
+  },
+  {
+    "index": 276,
+    "key": "XY_Game_0002_0276",
+    "original": "こツバメポケモン",
+    "translation": "Tiny Swallow Pokémon"
+  },
+  {
+    "index": 277,
+    "key": "XY_Game_0002_0277",
+    "original": "ツバメポケモン",
+    "translation": "Swallow Pokémon"
+  },
+  {
+    "index": 278,
+    "key": "XY_Game_0002_0278",
+    "original": "うみねこポケモン",
+    "translation": "Seagull Pokémon"
+  },
+  {
+    "index": 279,
+    "key": "XY_Game_0002_0279",
+    "original": "みずどりポケモン",
+    "translation": "Water Bird Pokémon"
+  },
+  {
+    "index": 280,
+    "key": "XY_Game_0002_0280",
+    "original": "きもちポケモン",
+    "translation": "Feeling Pokémon"
+  },
+  {
+    "index": 281,
+    "key": "XY_Game_0002_0281",
+    "original": "かんじょうポケモン",
+    "translation": "Emotion Pokémon"
+  },
+  {
+    "index": 282,
+    "key": "XY_Game_0002_0282",
+    "original": "ほうようポケモン",
+    "translation": "Embrace Pokémon"
+  },
+  {
+    "index": 283,
+    "key": "XY_Game_0002_0283",
+    "original": "あめんぼポケモン",
+    "translation": "Pond Skater Pokémon"
+  },
+  {
+    "index": 284,
+    "key": "XY_Game_0002_0284",
+    "original": "めだまポケモン",
+    "translation": "Eyeball Pokémon"
+  },
+  {
+    "index": 285,
+    "key": "XY_Game_0002_0285",
+    "original": "きのこポケモン",
+    "translation": "Mushroom Pokémon"
+  },
+  {
+    "index": 286,
+    "key": "XY_Game_0002_0286",
+    "original": "きのこポケモン",
+    "translation": "Mushroom Pokémon"
+  },
+  {
+    "index": 287,
+    "key": "XY_Game_0002_0287",
+    "original": "なまけものポケモン",
+    "translation": "Slacker Pokémon"
+  },
+  {
+    "index": 288,
+    "key": "XY_Game_0002_0288",
+    "original": "あばれザルポケモン",
+    "translation": "Wild Monkey Pokémon"
+  },
+  {
+    "index": 289,
+    "key": "XY_Game_0002_0289",
+    "original": "ものぐさポケモン",
+    "translation": "Lazy Pokémon"
+  },
+  {
+    "index": 290,
+    "key": "XY_Game_0002_0290",
+    "original": "したづみポケモン",
+    "translation": "Trainee Pokémon"
+  },
+  {
+    "index": 291,
+    "key": "XY_Game_0002_0291",
+    "original": "しのびポケモン",
+    "translation": "Ninja Pokémon"
+  },
+  {
+    "index": 292,
+    "key": "XY_Game_0002_0292",
+    "original": "ぬけがらポケモン",
+    "translation": "Shed Pokémon"
+  },
+  {
+    "index": 293,
+    "key": "XY_Game_0002_0293",
+    "original": "ささやきポケモン",
+    "translation": "Whisper Pokémon"
+  },
+  {
+    "index": 294,
+    "key": "XY_Game_0002_0294",
+    "original": "おおごえポケモン",
+    "translation": "Big Voice Pokémon"
+  },
+  {
+    "index": 295,
+    "key": "XY_Game_0002_0295",
+    "original": "そうおんポケモン",
+    "translation": "Loud Noise Pokémon"
+  },
+  {
+    "index": 296,
+    "key": "XY_Game_0002_0296",
+    "original": "こんじょうポケモン",
+    "translation": "Guts Pokémon"
+  },
+  {
+    "index": 297,
+    "key": "XY_Game_0002_0297",
+    "original": "つっぱりポケモン",
+    "translation": "Arm Thrust Pokémon"
+  },
+  {
+    "index": 298,
+    "key": "XY_Game_0002_0298",
+    "original": "みずたまポケモン",
+    "translation": "Polka Dot Pokémon"
+  },
+  {
+    "index": 299,
+    "key": "XY_Game_0002_0299",
+    "original": "コンパスポケモン",
+    "translation": "Compass Pokémon"
+  },
+  {
+    "index": 300,
+    "key": "XY_Game_0002_0300",
+    "original": "こねこポケモン",
+    "translation": "Kitten Pokémon"
+  },
+  {
+    "index": 301,
+    "key": "XY_Game_0002_0301",
+    "original": "おすましポケモン",
+    "translation": "Prim Pokémon"
+  },
+  {
+    "index": 302,
+    "key": "XY_Game_0002_0302",
+    "original": "くらやみポケモン",
+    "translation": "Darkness Pokémon"
+  },
+  {
+    "index": 303,
+    "key": "XY_Game_0002_0303",
+    "original": "あざむきポケモン",
+    "translation": "Deceiver Pokémon"
+  },
+  {
+    "index": 304,
+    "key": "XY_Game_0002_0304",
+    "original": "てつヨロイポケモン",
+    "translation": "Iron Armor Pokémon"
+  },
+  {
+    "index": 305,
+    "key": "XY_Game_0002_0305",
+    "original": "てつヨロイポケモン",
+    "translation": "Iron Armor Pokémon"
+  },
+  {
+    "index": 306,
+    "key": "XY_Game_0002_0306",
+    "original": "てつヨロイポケモン",
+    "translation": "Iron Armor Pokémon"
+  },
+  {
+    "index": 307,
+    "key": "XY_Game_0002_0307",
+    "original": "めいそうポケモン",
+    "translation": "Meditate Pokémon"
+  },
+  {
+    "index": 308,
+    "key": "XY_Game_0002_0308",
+    "original": "めいそうポケモン",
+    "translation": "Meditate Pokémon"
+  },
+  {
+    "index": 309,
+    "key": "XY_Game_0002_0309",
+    "original": "いなずまポケモン",
+    "translation": "Lightning Pokémon"
+  },
+  {
+    "index": 310,
+    "key": "XY_Game_0002_0310",
+    "original": "ほうでんポケモン",
+    "translation": "Discharge Pokémon"
+  },
+  {
+    "index": 311,
+    "key": "XY_Game_0002_0311",
+    "original": "おうえんポケモン",
+    "translation": "Cheering Pokémon"
+  },
+  {
+    "index": 312,
+    "key": "XY_Game_0002_0312",
+    "original": "おうえんポケモン",
+    "translation": "Cheering Pokémon"
+  },
+  {
+    "index": 313,
+    "key": "XY_Game_0002_0313",
+    "original": "ほたるポケモン",
+    "translation": "Firefly Pokémon"
+  },
+  {
+    "index": 314,
+    "key": "XY_Game_0002_0314",
+    "original": "ほたるポケモン",
+    "translation": "Firefly Pokémon"
+  },
+  {
+    "index": 315,
+    "key": "XY_Game_0002_0315",
+    "original": "いばらポケモン",
+    "translation": "Thorn Pokémon"
+  },
+  {
+    "index": 316,
+    "key": "XY_Game_0002_0316",
+    "original": "いぶくろポケモン",
+    "translation": "Stomach Pokémon"
+  },
+  {
+    "index": 317,
+    "key": "XY_Game_0002_0317",
+    "original": "どくぶくろポケモン",
+    "translation": "Poison Bag Pokémon"
+  },
+  {
+    "index": 318,
+    "key": "XY_Game_0002_0318",
+    "original": "どうもうポケモン",
+    "translation": "Savage Pokémon"
+  },
+  {
+    "index": 319,
+    "key": "XY_Game_0002_0319",
+    "original": "きょうぼうポケモン",
+    "translation": "Brutal Pokémon"
+  },
+  {
+    "index": 320,
+    "key": "XY_Game_0002_0320",
+    "original": "たまくじらポケモン",
+    "translation": "Ball Whale Pokémon"
+  },
+  {
+    "index": 321,
+    "key": "XY_Game_0002_0321",
+    "original": "うきくじらポケモン",
+    "translation": "Float Whale Pokémon"
+  },
+  {
+    "index": 322,
+    "key": "XY_Game_0002_0322",
+    "original": "どんかんポケモン",
+    "translation": "Numb Pokémon"
+  },
+  {
+    "index": 323,
+    "key": "XY_Game_0002_0323",
+    "original": "ふんかポケモン",
+    "translation": "Eruption Pokémon"
+  },
+  {
+    "index": 324,
+    "key": "XY_Game_0002_0324",
+    "original": "せきたんポケモン",
+    "translation": "Coal Pokémon"
+  },
+  {
+    "index": 325,
+    "key": "XY_Game_0002_0325",
+    "original": "とびはねポケモン",
+    "translation": "Bounce Pokémon"
+  },
+  {
+    "index": 326,
+    "key": "XY_Game_0002_0326",
+    "original": "あやつりポケモン",
+    "translation": "Manipulate Pokémon"
+  },
+  {
+    "index": 327,
+    "key": "XY_Game_0002_0327",
+    "original": "ぶちパンダポケモン",
+    "translation": "Spot Panda Pokémon"
+  },
+  {
+    "index": 328,
+    "key": "XY_Game_0002_0328",
+    "original": "ありじごくポケモン",
+    "translation": "Ant Pit Pokémon"
+  },
+  {
+    "index": 329,
+    "key": "XY_Game_0002_0329",
+    "original": "しんどうポケモン",
+    "translation": "Vibration Pokémon"
+  },
+  {
+    "index": 330,
+    "key": "XY_Game_0002_0330",
+    "original": "せいれいポケモン",
+    "translation": "Mystic Pokémon"
+  },
+  {
+    "index": 331,
+    "key": "XY_Game_0002_0331",
+    "original": "サボテンポケモン",
+    "translation": "Cactus Pokémon"
+  },
+  {
+    "index": 332,
+    "key": "XY_Game_0002_0332",
+    "original": "カカシぐさポケモン",
+    "translation": "Scarecrow Pokémon"
+  },
+  {
+    "index": 333,
+    "key": "XY_Game_0002_0333",
+    "original": "わたどりポケモン",
+    "translation": "Cotton Bird Pokémon"
+  },
+  {
+    "index": 334,
+    "key": "XY_Game_0002_0334",
+    "original": "ハミングポケモン",
+    "translation": "Humming Pokémon"
+  },
+  {
+    "index": 335,
+    "key": "XY_Game_0002_0335",
+    "original": "ネコイタチポケモン",
+    "translation": "Cat Ferret Pokémon"
+  },
+  {
+    "index": 336,
+    "key": "XY_Game_0002_0336",
+    "original": "キバへびポケモン",
+    "translation": "Fang Snake Pokémon"
+  },
+  {
+    "index": 337,
+    "key": "XY_Game_0002_0337",
+    "original": "いんせきポケモン",
+    "translation": "Meteorite Pokémon"
+  },
+  {
+    "index": 338,
+    "key": "XY_Game_0002_0338",
+    "original": "いんせきポケモン",
+    "translation": "Meteorite Pokémon"
+  },
+  {
+    "index": 339,
+    "key": "XY_Game_0002_0339",
+    "original": "ひげうおポケモン",
+    "translation": "Whiskers Pokémon"
+  },
+  {
+    "index": 340,
+    "key": "XY_Game_0002_0340",
+    "original": "ひげうおポケモン",
+    "translation": "Whiskers Pokémon"
+  },
+  {
+    "index": 341,
+    "key": "XY_Game_0002_0341",
+    "original": "ごろつきポケモン",
+    "translation": "Ruffian Pokémon"
+  },
+  {
+    "index": 342,
+    "key": "XY_Game_0002_0342",
+    "original": "ならずものポケモン",
+    "translation": "Rogue Pokémon"
+  },
+  {
+    "index": 343,
+    "key": "XY_Game_0002_0343",
+    "original": "どぐうポケモン",
+    "translation": "Clay Doll Pokémon"
+  },
+  {
+    "index": 344,
+    "key": "XY_Game_0002_0344",
+    "original": "どぐうポケモン",
+    "translation": "Clay Doll Pokémon"
+  },
+  {
+    "index": 345,
+    "key": "XY_Game_0002_0345",
+    "original": "ウミユリポケモン",
+    "translation": "Sea Lily Pokémon"
+  },
+  {
+    "index": 346,
+    "key": "XY_Game_0002_0346",
+    "original": "いわつぼポケモン",
+    "translation": "Barnacle Pokémon"
+  },
+  {
+    "index": 347,
+    "key": "XY_Game_0002_0347",
+    "original": "むかしエビポケモン",
+    "translation": "Old Shrimp Pokémon"
+  },
+  {
+    "index": 348,
+    "key": "XY_Game_0002_0348",
+    "original": "かっちゅうポケモン",
+    "translation": "Plate Pokémon"
+  },
+  {
+    "index": 349,
+    "key": "XY_Game_0002_0349",
+    "original": "さかなポケモン",
+    "translation": "Fish Pokémon"
+  },
+  {
+    "index": 350,
+    "key": "XY_Game_0002_0350",
+    "original": "いつくしみポケモン",
+    "translation": "Tender Pokémon"
+  },
+  {
+    "index": 351,
+    "key": "XY_Game_0002_0351",
+    "original": "てんきポケモン",
+    "translation": "Weather Pokémon"
+  },
+  {
+    "index": 352,
+    "key": "XY_Game_0002_0352",
+    "original": "いろへんげポケモン",
+    "translation": "Color Swap Pokémon"
+  },
+  {
+    "index": 353,
+    "key": "XY_Game_0002_0353",
+    "original": "にんぎょうポケモン",
+    "translation": "Puppet Pokémon"
+  },
+  {
+    "index": 354,
+    "key": "XY_Game_0002_0354",
+    "original": "ぬいぐるみポケモン",
+    "translation": "Marionette Pokémon"
+  },
+  {
+    "index": 355,
+    "key": "XY_Game_0002_0355",
+    "original": "おむかえポケモン",
+    "translation": "Requiem Pokémon"
+  },
+  {
+    "index": 356,
+    "key": "XY_Game_0002_0356",
+    "original": "てまねきポケモン",
+    "translation": "Beckon Pokémon"
+  },
+  {
+    "index": 357,
+    "key": "XY_Game_0002_0357",
+    "original": "フルーツポケモン",
+    "translation": "Fruit Pokémon"
+  },
+  {
+    "index": 358,
+    "key": "XY_Game_0002_0358",
+    "original": "ふうりんポケモン",
+    "translation": "Wind Chime Pokémon"
+  },
+  {
+    "index": 359,
+    "key": "XY_Game_0002_0359",
+    "original": "わざわいポケモン",
+    "translation": "Disaster Pokémon"
+  },
+  {
+    "index": 360,
+    "key": "XY_Game_0002_0360",
+    "original": "ほがらかポケモン",
+    "translation": "Bright Pokémon"
+  },
+  {
+    "index": 361,
+    "key": "XY_Game_0002_0361",
+    "original": "ゆきかさポケモン",
+    "translation": "Snow Hat Pokémon"
+  },
+  {
+    "index": 362,
+    "key": "XY_Game_0002_0362",
+    "original": "がんめんポケモン",
+    "translation": "Face Pokémon"
+  },
+  {
+    "index": 363,
+    "key": "XY_Game_0002_0363",
+    "original": "てたたきポケモン",
+    "translation": "Clap Pokémon"
+  },
+  {
+    "index": 364,
+    "key": "XY_Game_0002_0364",
+    "original": "たままわしポケモン",
+    "translation": "Ball Roll Pokémon"
+  },
+  {
+    "index": 365,
+    "key": "XY_Game_0002_0365",
+    "original": "こおりわりポケモン",
+    "translation": "Ice Break Pokémon"
+  },
+  {
+    "index": 366,
+    "key": "XY_Game_0002_0366",
+    "original": "２まいがいポケモン",
+    "translation": "Bivalve Pokémon"
+  },
+  {
+    "index": 367,
+    "key": "XY_Game_0002_0367",
+    "original": "しんかいポケモン",
+    "translation": "Deep Sea Pokémon"
+  },
+  {
+    "index": 368,
+    "key": "XY_Game_0002_0368",
+    "original": "なんかいポケモン",
+    "translation": "South Sea Pokémon"
+  },
+  {
+    "index": 369,
+    "key": "XY_Game_0002_0369",
+    "original": "ちょうじゅポケモン",
+    "translation": "Longevity Pokémon"
+  },
+  {
+    "index": 370,
+    "key": "XY_Game_0002_0370",
+    "original": "ランデブーポケモン",
+    "translation": "Rendezvous Pokémon"
+  },
+  {
+    "index": 371,
+    "key": "XY_Game_0002_0371",
+    "original": "いしあたまポケモン",
+    "translation": "Rock Head Pokémon"
+  },
+  {
+    "index": 372,
+    "key": "XY_Game_0002_0372",
+    "original": "にんたいポケモン",
+    "translation": "Endurance Pokémon"
+  },
+  {
+    "index": 373,
+    "key": "XY_Game_0002_0373",
+    "original": "ドラゴンポケモン",
+    "translation": "Dragon Pokémon"
+  },
+  {
+    "index": 374,
+    "key": "XY_Game_0002_0374",
+    "original": "てっきゅうポケモン",
+    "translation": "Iron Ball Pokémon"
+  },
+  {
+    "index": 375,
+    "key": "XY_Game_0002_0375",
+    "original": "てつツメポケモン",
+    "translation": "Iron Claw Pokémon"
+  },
+  {
+    "index": 376,
+    "key": "XY_Game_0002_0376",
+    "original": "てつあしポケモン",
+    "translation": "Iron Leg Pokémon"
+  },
+  {
+    "index": 377,
+    "key": "XY_Game_0002_0377",
+    "original": "いわやまポケモン",
+    "translation": "Rock Peak Pokémon"
+  },
+  {
+    "index": 378,
+    "key": "XY_Game_0002_0378",
+    "original": "ひょうざんポケモン",
+    "translation": "Iceberg Pokémon"
+  },
+  {
+    "index": 379,
+    "key": "XY_Game_0002_0379",
+    "original": "くろがねポケモン",
+    "translation": "Iron Pokémon"
+  },
+  {
+    "index": 380,
+    "key": "XY_Game_0002_0380",
+    "original": "むげんポケモン",
+    "translation": "Eon Pokémon"
+  },
+  {
+    "index": 381,
+    "key": "XY_Game_0002_0381",
+    "original": "むげんポケモン",
+    "translation": "Eon Pokémon"
+  },
+  {
+    "index": 382,
+    "key": "XY_Game_0002_0382",
+    "original": "かいていポケモン",
+    "translation": "Sea Basin Pokémon"
+  },
+  {
+    "index": 383,
+    "key": "XY_Game_0002_0383",
+    "original": "たいりくポケモン",
+    "translation": "Continent Pokémon"
+  },
+  {
+    "index": 384,
+    "key": "XY_Game_0002_0384",
+    "original": "てんくうポケモン",
+    "translation": "Sky High Pokémon"
+  },
+  {
+    "index": 385,
+    "key": "XY_Game_0002_0385",
+    "original": "ねがいごとポケモン",
+    "translation": "Wish Pokémon"
+  },
+  {
+    "index": 386,
+    "key": "XY_Game_0002_0386",
+    "original": "ＤＮＡポケモン",
+    "translation": "DNA Pokémon"
+  },
+  {
+    "index": 387,
+    "key": "XY_Game_0002_0387",
+    "original": "わかばポケモン",
+    "translation": "Tiny Leaf Pokémon"
+  },
+  {
+    "index": 388,
+    "key": "XY_Game_0002_0388",
+    "original": "こだちポケモン",
+    "translation": "Grove Pokémon"
+  },
+  {
+    "index": 389,
+    "key": "XY_Game_0002_0389",
+    "original": "たいりくポケモン",
+    "translation": "Continent Pokémon"
+  },
+  {
+    "index": 390,
+    "key": "XY_Game_0002_0390",
+    "original": "こざるポケモン",
+    "translation": "Chimp Pokémon"
+  },
+  {
+    "index": 391,
+    "key": "XY_Game_0002_0391",
+    "original": "やんちゃポケモン",
+    "translation": "Playful Pokémon"
+  },
+  {
+    "index": 392,
+    "key": "XY_Game_0002_0392",
+    "original": "かえんポケモン",
+    "translation": "Flame Pokémon"
+  },
+  {
+    "index": 393,
+    "key": "XY_Game_0002_0393",
+    "original": "ペンギンポケモン",
+    "translation": "Penguin Pokémon"
+  },
+  {
+    "index": 394,
+    "key": "XY_Game_0002_0394",
+    "original": "ペンギンポケモン",
+    "translation": "Penguin Pokémon"
+  },
+  {
+    "index": 395,
+    "key": "XY_Game_0002_0395",
+    "original": "こうていポケモン",
+    "translation": "Emperor Pokémon"
+  },
+  {
+    "index": 396,
+    "key": "XY_Game_0002_0396",
+    "original": "むくどりポケモン",
+    "translation": "Starling Pokémon"
+  },
+  {
+    "index": 397,
+    "key": "XY_Game_0002_0397",
+    "original": "むくどりポケモン",
+    "translation": "Starling Pokémon"
+  },
+  {
+    "index": 398,
+    "key": "XY_Game_0002_0398",
+    "original": "もうきんポケモン",
+    "translation": "Predator Pokémon"
+  },
+  {
+    "index": 399,
+    "key": "XY_Game_0002_0399",
+    "original": "まるねずみポケモン",
+    "translation": "Plump Mouse Pokémon"
+  },
+  {
+    "index": 400,
+    "key": "XY_Game_0002_0400",
+    "original": "ビーバーポケモン",
+    "translation": "Beaver Pokémon"
+  },
+  {
+    "index": 401,
+    "key": "XY_Game_0002_0401",
+    "original": "こおろぎポケモン",
+    "translation": "Cricket Pokémon"
+  },
+  {
+    "index": 402,
+    "key": "XY_Game_0002_0402",
+    "original": "こおろぎポケモン",
+    "translation": "Cricket Pokémon"
+  },
+  {
+    "index": 403,
+    "key": "XY_Game_0002_0403",
+    "original": "せんこうポケモン",
+    "translation": "Flash Pokémon"
+  },
+  {
+    "index": 404,
+    "key": "XY_Game_0002_0404",
+    "original": "でんこうポケモン",
+    "translation": "Spark Pokémon"
+  },
+  {
+    "index": 405,
+    "key": "XY_Game_0002_0405",
+    "original": "がんこうポケモン",
+    "translation": "Gleam Eyes Pokémon"
+  },
+  {
+    "index": 406,
+    "key": "XY_Game_0002_0406",
+    "original": "つぼみポケモン",
+    "translation": "Bud Pokémon"
+  },
+  {
+    "index": 407,
+    "key": "XY_Game_0002_0407",
+    "original": "ブーケポケモン",
+    "translation": "Bouquet Pokémon"
+  },
+  {
+    "index": 408,
+    "key": "XY_Game_0002_0408",
+    "original": "ずつきポケモン",
+    "translation": "Head Butt Pokémon"
+  },
+  {
+    "index": 409,
+    "key": "XY_Game_0002_0409",
+    "original": "ずつきポケモン",
+    "translation": "Head Butt Pokémon"
+  },
+  {
+    "index": 410,
+    "key": "XY_Game_0002_0410",
+    "original": "シールドポケモン",
+    "translation": "Shield Pokémon"
+  },
+  {
+    "index": 411,
+    "key": "XY_Game_0002_0411",
+    "original": "シールドポケモン",
+    "translation": "Shield Pokémon"
+  },
+  {
+    "index": 412,
+    "key": "XY_Game_0002_0412",
+    "original": "みのむしポケモン",
+    "translation": "Bagworm Pokémon"
+  },
+  {
+    "index": 413,
+    "key": "XY_Game_0002_0413",
+    "original": "みのむしポケモン",
+    "translation": "Bagworm Pokémon"
+  },
+  {
+    "index": 414,
+    "key": "XY_Game_0002_0414",
+    "original": "ミノガポケモン",
+    "translation": "Moth Pokémon"
+  },
+  {
+    "index": 415,
+    "key": "XY_Game_0002_0415",
+    "original": "はちのこポケモン",
+    "translation": "Tiny Bee Pokémon"
+  },
+  {
+    "index": 416,
+    "key": "XY_Game_0002_0416",
+    "original": "はちのすポケモン",
+    "translation": "Beehive Pokémon"
+  },
+  {
+    "index": 417,
+    "key": "XY_Game_0002_0417",
+    "original": "でんきりすポケモン",
+    "translation": "EleSquirrel Pokémon"
+  },
+  {
+    "index": 418,
+    "key": "XY_Game_0002_0418",
+    "original": "うみイタチポケモン",
+    "translation": "Sea Weasel Pokémon"
+  },
+  {
+    "index": 419,
+    "key": "XY_Game_0002_0419",
+    "original": "うみイタチポケモン",
+    "translation": "Sea Weasel Pokémon"
+  },
+  {
+    "index": 420,
+    "key": "XY_Game_0002_0420",
+    "original": "さくらんぼポケモン",
+    "translation": "Cherry Pokémon"
+  },
+  {
+    "index": 421,
+    "key": "XY_Game_0002_0421",
+    "original": "サクラポケモン",
+    "translation": "Blossom Pokémon"
+  },
+  {
+    "index": 422,
+    "key": "XY_Game_0002_0422",
+    "original": "ウミウシポケモン",
+    "translation": "Sea Slug Pokémon"
+  },
+  {
+    "index": 423,
+    "key": "XY_Game_0002_0423",
+    "original": "ウミウシポケモン",
+    "translation": "Sea Slug Pokémon"
+  },
+  {
+    "index": 424,
+    "key": "XY_Game_0002_0424",
+    "original": "おながポケモン",
+    "translation": "Long Tail Pokémon"
+  },
+  {
+    "index": 425,
+    "key": "XY_Game_0002_0425",
+    "original": "ふうせんポケモン",
+    "translation": "Balloon Pokémon"
+  },
+  {
+    "index": 426,
+    "key": "XY_Game_0002_0426",
+    "original": "ききゅうポケモン",
+    "translation": "Blimp Pokémon"
+  },
+  {
+    "index": 427,
+    "key": "XY_Game_0002_0427",
+    "original": "うさぎポケモン",
+    "translation": "Rabbit Pokémon"
+  },
+  {
+    "index": 428,
+    "key": "XY_Game_0002_0428",
+    "original": "うさぎポケモン",
+    "translation": "Rabbit Pokémon"
+  },
+  {
+    "index": 429,
+    "key": "XY_Game_0002_0429",
+    "original": "マジカルポケモン",
+    "translation": "Magical Pokémon"
+  },
+  {
+    "index": 430,
+    "key": "XY_Game_0002_0430",
+    "original": "おおボスポケモン",
+    "translation": "Big Boss Pokémon"
+  },
+  {
+    "index": 431,
+    "key": "XY_Game_0002_0431",
+    "original": "ねこかぶりポケモン",
+    "translation": "Catty Pokémon"
+  },
+  {
+    "index": 432,
+    "key": "XY_Game_0002_0432",
+    "original": "とらねこポケモン",
+    "translation": "Tiger Cat Pokémon"
+  },
+  {
+    "index": 433,
+    "key": "XY_Game_0002_0433",
+    "original": "すずポケモン",
+    "translation": "Bell Pokémon"
+  },
+  {
+    "index": 434,
+    "key": "XY_Game_0002_0434",
+    "original": "スカンクポケモン",
+    "translation": "Skunk Pokémon"
+  },
+  {
+    "index": 435,
+    "key": "XY_Game_0002_0435",
+    "original": "スカンクポケモン",
+    "translation": "Skunk Pokémon"
+  },
+  {
+    "index": 436,
+    "key": "XY_Game_0002_0436",
+    "original": "せいどうポケモン",
+    "translation": "Bronze Pokémon"
+  },
+  {
+    "index": 437,
+    "key": "XY_Game_0002_0437",
+    "original": "どうたくポケモン",
+    "translation": "Bronze Bell Pokémon"
+  },
+  {
+    "index": 438,
+    "key": "XY_Game_0002_0438",
+    "original": "ぼんさいポケモン",
+    "translation": "Bonsai Pokémon"
+  },
+  {
+    "index": 439,
+    "key": "XY_Game_0002_0439",
+    "original": "マイムポケモン",
+    "translation": "Mime Pokémon"
+  },
+  {
+    "index": 440,
+    "key": "XY_Game_0002_0440",
+    "original": "ままごとポケモン",
+    "translation": "Playhouse Pokémon"
+  },
+  {
+    "index": 441,
+    "key": "XY_Game_0002_0441",
+    "original": "おんぷポケモン",
+    "translation": "Music Note Pokémon"
+  },
+  {
+    "index": 442,
+    "key": "XY_Game_0002_0442",
+    "original": "ふういんポケモン",
+    "translation": "Forbidden Pokémon"
+  },
+  {
+    "index": 443,
+    "key": "XY_Game_0002_0443",
+    "original": "りくザメポケモン",
+    "translation": "Land Shark Pokémon"
+  },
+  {
+    "index": 444,
+    "key": "XY_Game_0002_0444",
+    "original": "ほらあなポケモン",
+    "translation": "Cave Pokémon"
+  },
+  {
+    "index": 445,
+    "key": "XY_Game_0002_0445",
+    "original": "マッハポケモン",
+    "translation": "Mach Pokémon"
+  },
+  {
+    "index": 446,
+    "key": "XY_Game_0002_0446",
+    "original": "おおぐいポケモン",
+    "translation": "Big Eater Pokémon"
+  },
+  {
+    "index": 447,
+    "key": "XY_Game_0002_0447",
+    "original": "はもんポケモン",
+    "translation": "Emanation Pokémon"
+  },
+  {
+    "index": 448,
+    "key": "XY_Game_0002_0448",
+    "original": "はどうポケモン",
+    "translation": "Aura Pokémon"
+  },
+  {
+    "index": 449,
+    "key": "XY_Game_0002_0449",
+    "original": "カバポケモン",
+    "translation": "Hippo Pokémon"
+  },
+  {
+    "index": 450,
+    "key": "XY_Game_0002_0450",
+    "original": "じゅうりょうポケモン",
+    "translation": "Heavyweight Pokémon"
+  },
+  {
+    "index": 451,
+    "key": "XY_Game_0002_0451",
+    "original": "さそりポケモン",
+    "translation": "Scorpion Pokémon"
+  },
+  {
+    "index": 452,
+    "key": "XY_Game_0002_0452",
+    "original": "ばけさそりポケモン",
+    "translation": "Ogre Scorpion Pokémon"
+  },
+  {
+    "index": 453,
+    "key": "XY_Game_0002_0453",
+    "original": "どくづきポケモン",
+    "translation": "Toxic Mouth Pokémon"
+  },
+  {
+    "index": 454,
+    "key": "XY_Game_0002_0454",
+    "original": "どくづきポケモン",
+    "translation": "Toxic Mouth Pokémon"
+  },
+  {
+    "index": 455,
+    "key": "XY_Game_0002_0455",
+    "original": "むしとりポケモン",
+    "translation": "Bug Catcher Pokémon"
+  },
+  {
+    "index": 456,
+    "key": "XY_Game_0002_0456",
+    "original": "はねうおポケモン",
+    "translation": "Wing Fish Pokémon"
+  },
+  {
+    "index": 457,
+    "key": "XY_Game_0002_0457",
+    "original": "ネオンポケモン",
+    "translation": "Neon Pokémon"
+  },
+  {
+    "index": 458,
+    "key": "XY_Game_0002_0458",
+    "original": "カイトポケモン",
+    "translation": "Kite Pokémon"
+  },
+  {
+    "index": 459,
+    "key": "XY_Game_0002_0459",
+    "original": "じゅひょうポケモン",
+    "translation": "Frost Tree Pokémon"
+  },
+  {
+    "index": 460,
+    "key": "XY_Game_0002_0460",
+    "original": "じゅひょうポケモン",
+    "translation": "Frost Tree Pokémon"
+  },
+  {
+    "index": 461,
+    "key": "XY_Game_0002_0461",
+    "original": "かぎづめポケモン",
+    "translation": "Sharp Claw Pokémon"
+  },
+  {
+    "index": 462,
+    "key": "XY_Game_0002_0462",
+    "original": "じばポケモン",
+    "translation": "Magnet Area Pokémon"
+  },
+  {
+    "index": 463,
+    "key": "XY_Game_0002_0463",
+    "original": "なめまわしポケモン",
+    "translation": "Licking Pokémon"
+  },
+  {
+    "index": 464,
+    "key": "XY_Game_0002_0464",
+    "original": "ドリルポケモン",
+    "translation": "Drill Pokémon"
+  },
+  {
+    "index": 465,
+    "key": "XY_Game_0002_0465",
+    "original": "ツルじょうポケモン",
+    "translation": "Vine Pokémon"
+  },
+  {
+    "index": 466,
+    "key": "XY_Game_0002_0466",
+    "original": "らいでんポケモン",
+    "translation": "Thunderbolt Pokémon"
+  },
+  {
+    "index": 467,
+    "key": "XY_Game_0002_0467",
+    "original": "ばくえんポケモン",
+    "translation": "Blast Pokémon"
+  },
+  {
+    "index": 468,
+    "key": "XY_Game_0002_0468",
+    "original": "しゅくふくポケモン",
+    "translation": "Jubilee Pokémon"
+  },
+  {
+    "index": 469,
+    "key": "XY_Game_0002_0469",
+    "original": "オニトンボポケモン",
+    "translation": "Ogre Darner Pokémon"
+  },
+  {
+    "index": 470,
+    "key": "XY_Game_0002_0470",
+    "original": "しんりょくポケモン",
+    "translation": "Verdant Pokémon"
+  },
+  {
+    "index": 471,
+    "key": "XY_Game_0002_0471",
+    "original": "しんせつポケモン",
+    "translation": "Fresh Snow Pokémon"
+  },
+  {
+    "index": 472,
+    "key": "XY_Game_0002_0472",
+    "original": "キバさそりポケモン",
+    "translation": "Fang Scorpion Pokémon"
+  },
+  {
+    "index": 473,
+    "key": "XY_Game_0002_0473",
+    "original": "２ほんキバポケモン",
+    "translation": "Twin Tusk Pokémon"
+  },
+  {
+    "index": 474,
+    "key": "XY_Game_0002_0474",
+    "original": "バーチャルポケモン",
+    "translation": "Virtual Pokémon"
+  },
+  {
+    "index": 475,
+    "key": "XY_Game_0002_0475",
+    "original": "やいばポケモン",
+    "translation": "Blade Pokémon"
+  },
+  {
+    "index": 476,
+    "key": "XY_Game_0002_0476",
+    "original": "コンパスポケモン",
+    "translation": "Compass Pokémon"
+  },
+  {
+    "index": 477,
+    "key": "XY_Game_0002_0477",
+    "original": "てづかみポケモン",
+    "translation": "Gripper Pokémon"
+  },
+  {
+    "index": 478,
+    "key": "XY_Game_0002_0478",
+    "original": "ゆきぐにポケモン",
+    "translation": "Snow Land Pokémon"
+  },
+  {
+    "index": 479,
+    "key": "XY_Game_0002_0479",
+    "original": "プラズマポケモン",
+    "translation": "Plasma Pokémon"
+  },
+  {
+    "index": 480,
+    "key": "XY_Game_0002_0480",
+    "original": "ちしきポケモン",
+    "translation": "Knowledge Pokémon"
+  },
+  {
+    "index": 481,
+    "key": "XY_Game_0002_0481",
+    "original": "かんじょうポケモン",
+    "translation": "Emotion Pokémon"
+  },
+  {
+    "index": 482,
+    "key": "XY_Game_0002_0482",
+    "original": "いしポケモン",
+    "translation": "Willpower Pokémon"
+  },
+  {
+    "index": 483,
+    "key": "XY_Game_0002_0483",
+    "original": "じかんポケモン",
+    "translation": "Temporal Pokémon"
+  },
+  {
+    "index": 484,
+    "key": "XY_Game_0002_0484",
+    "original": "くうかんポケモン",
+    "translation": "Spatial Pokémon"
+  },
+  {
+    "index": 485,
+    "key": "XY_Game_0002_0485",
+    "original": "かこうポケモン",
+    "translation": "Lava Dome Pokémon"
+  },
+  {
+    "index": 486,
+    "key": "XY_Game_0002_0486",
+    "original": "きょだいポケモン",
+    "translation": "Colossal Pokémon"
+  },
+  {
+    "index": 487,
+    "key": "XY_Game_0002_0487",
+    "original": "はんこつポケモン",
+    "translation": "Renegade Pokémon"
+  },
+  {
+    "index": 488,
+    "key": "XY_Game_0002_0488",
+    "original": "みかづきポケモン",
+    "translation": "Lunar Pokémon"
+  },
+  {
+    "index": 489,
+    "key": "XY_Game_0002_0489",
+    "original": "かいようポケモン",
+    "translation": "Sea Drifter Pokémon"
+  },
+  {
+    "index": 490,
+    "key": "XY_Game_0002_0490",
+    "original": "かいゆうポケモン",
+    "translation": "Seafaring Pokémon"
+  },
+  {
+    "index": 491,
+    "key": "XY_Game_0002_0491",
+    "original": "あんこくポケモン",
+    "translation": "Pitch-Black Pokémon"
+  },
+  {
+    "index": 492,
+    "key": "XY_Game_0002_0492",
+    "original": "かんしゃポケモン",
+    "translation": "Gratitude Pokémon"
+  },
+  {
+    "index": 493,
+    "key": "XY_Game_0002_0493",
+    "original": "そうぞうポケモン",
+    "translation": "Alpha Pokémon"
+  },
+  {
+    "index": 494,
+    "key": "XY_Game_0002_0494",
+    "original": "しょうりポケモン",
+    "translation": "Victory Pokémon"
+  },
+  {
+    "index": 495,
+    "key": "XY_Game_0002_0495",
+    "original": "くさへびポケモン",
+    "translation": "Grass Snake Pokémon"
+  },
+  {
+    "index": 496,
+    "key": "XY_Game_0002_0496",
+    "original": "くさへびポケモン",
+    "translation": "Grass Snake Pokémon"
+  },
+  {
+    "index": 497,
+    "key": "XY_Game_0002_0497",
+    "original": "ロイヤルポケモン",
+    "translation": "Regal Pokémon"
+  },
+  {
+    "index": 498,
+    "key": "XY_Game_0002_0498",
+    "original": "ひぶたポケモン",
+    "translation": "Fire Pig Pokémon"
+  },
+  {
+    "index": 499,
+    "key": "XY_Game_0002_0499",
+    "original": "ひぶたポケモン",
+    "translation": "Fire Pig Pokémon"
+  },
+  {
+    "index": 500,
+    "key": "XY_Game_0002_0500",
+    "original": "おおひぶたポケモン",
+    "translation": "Mega Fire Pig Pokémon"
+  },
+  {
+    "index": 501,
+    "key": "XY_Game_0002_0501",
+    "original": "ラッコポケモン",
+    "translation": "Sea Otter Pokémon"
+  },
+  {
+    "index": 502,
+    "key": "XY_Game_0002_0502",
+    "original": "しゅぎょうポケモン",
+    "translation": "Discipline Pokémon"
+  },
+  {
+    "index": 503,
+    "key": "XY_Game_0002_0503",
+    "original": "かんろくポケモン",
+    "translation": "Formidable Pokémon"
+  },
+  {
+    "index": 504,
+    "key": "XY_Game_0002_0504",
+    "original": "みはりポケモン",
+    "translation": "Scout Pokémon"
+  },
+  {
+    "index": 505,
+    "key": "XY_Game_0002_0505",
+    "original": "けいかいポケモン",
+    "translation": "Lookout Pokémon"
+  },
+  {
+    "index": 506,
+    "key": "XY_Game_0002_0506",
+    "original": "こいぬポケモン",
+    "translation": "Puppy Pokémon"
+  },
+  {
+    "index": 507,
+    "key": "XY_Game_0002_0507",
+    "original": "ちゅうけんポケモン",
+    "translation": "Loyal Dog Pokémon"
+  },
+  {
+    "index": 508,
+    "key": "XY_Game_0002_0508",
+    "original": "かんだいポケモン",
+    "translation": "Big-Hearted Pokémon"
+  },
+  {
+    "index": 509,
+    "key": "XY_Game_0002_0509",
+    "original": "しょうわるポケモン",
+    "translation": "Devious Pokémon"
+  },
+  {
+    "index": 510,
+    "key": "XY_Game_0002_0510",
+    "original": "れいこくポケモン",
+    "translation": "Cruel Pokémon"
+  },
+  {
+    "index": 511,
+    "key": "XY_Game_0002_0511",
+    "original": "くさざるポケモン",
+    "translation": "Grass Monkey Pokémon"
+  },
+  {
+    "index": 512,
+    "key": "XY_Game_0002_0512",
+    "original": "とげざるポケモン",
+    "translation": "Thorn Monkey Pokémon"
+  },
+  {
+    "index": 513,
+    "key": "XY_Game_0002_0513",
+    "original": "こうおんポケモン",
+    "translation": "High Temp Pokémon"
+  },
+  {
+    "index": 514,
+    "key": "XY_Game_0002_0514",
+    "original": "ひのこポケモン",
+    "translation": "Ember Pokémon"
+  },
+  {
+    "index": 515,
+    "key": "XY_Game_0002_0515",
+    "original": "みずかけポケモン",
+    "translation": "Spray Pokémon"
+  },
+  {
+    "index": 516,
+    "key": "XY_Game_0002_0516",
+    "original": "ほうすいポケモン",
+    "translation": "Geyser Pokémon"
+  },
+  {
+    "index": 517,
+    "key": "XY_Game_0002_0517",
+    "original": "ゆめくいポケモン",
+    "translation": "Dream Eater Pokémon"
+  },
+  {
+    "index": 518,
+    "key": "XY_Game_0002_0518",
+    "original": "ゆめうつつポケモン",
+    "translation": "Drowsing Pokémon"
+  },
+  {
+    "index": 519,
+    "key": "XY_Game_0002_0519",
+    "original": "こばとポケモン",
+    "translation": "Tiny Pigeon Pokémon"
+  },
+  {
+    "index": 520,
+    "key": "XY_Game_0002_0520",
+    "original": "のばとポケモン",
+    "translation": "Wild Pigeon Pokémon"
+  },
+  {
+    "index": 521,
+    "key": "XY_Game_0002_0521",
+    "original": "プライドポケモン",
+    "translation": "Proud Pokémon"
+  },
+  {
+    "index": 522,
+    "key": "XY_Game_0002_0522",
+    "original": "たいでんポケモン",
+    "translation": "Electrified Pokémon"
+  },
+  {
+    "index": 523,
+    "key": "XY_Game_0002_0523",
+    "original": "らいでんポケモン",
+    "translation": "Thunderbolt Pokémon"
+  },
+  {
+    "index": 524,
+    "key": "XY_Game_0002_0524",
+    "original": "マントルポケモン",
+    "translation": "Mantle Pokémon"
+  },
+  {
+    "index": 525,
+    "key": "XY_Game_0002_0525",
+    "original": "こうせきポケモン",
+    "translation": "Ore Pokémon"
+  },
+  {
+    "index": 526,
+    "key": "XY_Game_0002_0526",
+    "original": "こうあつポケモン",
+    "translation": "Compressed Pokémon"
+  },
+  {
+    "index": 527,
+    "key": "XY_Game_0002_0527",
+    "original": "こうもりポケモン",
+    "translation": "Bat Pokémon"
+  },
+  {
+    "index": 528,
+    "key": "XY_Game_0002_0528",
+    "original": "きゅうあいポケモン",
+    "translation": "Courting Pokémon"
+  },
+  {
+    "index": 529,
+    "key": "XY_Game_0002_0529",
+    "original": "もぐらポケモン",
+    "translation": "Mole Pokémon"
+  },
+  {
+    "index": 530,
+    "key": "XY_Game_0002_0530",
+    "original": "ちていポケモン",
+    "translation": "Subterrene Pokémon"
+  },
+  {
+    "index": 531,
+    "key": "XY_Game_0002_0531",
+    "original": "ヒヤリングポケモン",
+    "translation": "Hearing Pokémon"
+  },
+  {
+    "index": 532,
+    "key": "XY_Game_0002_0532",
+    "original": "きんこつポケモン",
+    "translation": "Muscular Pokémon"
+  },
+  {
+    "index": 533,
+    "key": "XY_Game_0002_0533",
+    "original": "きんこつポケモン",
+    "translation": "Muscular Pokémon"
+  },
+  {
+    "index": 534,
+    "key": "XY_Game_0002_0534",
+    "original": "きんこつポケモン",
+    "translation": "Muscular Pokémon"
+  },
+  {
+    "index": 535,
+    "key": "XY_Game_0002_0535",
+    "original": "おたまポケモン",
+    "translation": "Tadpole Pokémon"
+  },
+  {
+    "index": 536,
+    "key": "XY_Game_0002_0536",
+    "original": "しんどうポケモン",
+    "translation": "Vibration Pokémon"
+  },
+  {
+    "index": 537,
+    "key": "XY_Game_0002_0537",
+    "original": "しんどうポケモン",
+    "translation": "Vibration Pokémon"
+  },
+  {
+    "index": 538,
+    "key": "XY_Game_0002_0538",
+    "original": "じゅうどうポケモン",
+    "translation": "Judo Pokémon"
+  },
+  {
+    "index": 539,
+    "key": "XY_Game_0002_0539",
+    "original": "からてポケモン",
+    "translation": "Karate Pokémon"
+  },
+  {
+    "index": 540,
+    "key": "XY_Game_0002_0540",
+    "original": "さいほうポケモン",
+    "translation": "Sewing Pokémon"
+  },
+  {
+    "index": 541,
+    "key": "XY_Game_0002_0541",
+    "original": "はごもりポケモン",
+    "translation": "Leaf-Wrapped Pokémon"
+  },
+  {
+    "index": 542,
+    "key": "XY_Game_0002_0542",
+    "original": "こそだてポケモン",
+    "translation": "Nurturing Pokémon"
+  },
+  {
+    "index": 543,
+    "key": "XY_Game_0002_0543",
+    "original": "ムカデポケモン",
+    "translation": "Centipede Pokémon"
+  },
+  {
+    "index": 544,
+    "key": "XY_Game_0002_0544",
+    "original": "まゆムカデポケモン",
+    "translation": "Curlipede Pokémon"
+  },
+  {
+    "index": 545,
+    "key": "XY_Game_0002_0545",
+    "original": "メガムカデポケモン",
+    "translation": "Megapede Pokémon"
+  },
+  {
+    "index": 546,
+    "key": "XY_Game_0002_0546",
+    "original": "わたたまポケモン",
+    "translation": "Cotton Puff Pokémon"
+  },
+  {
+    "index": 547,
+    "key": "XY_Game_0002_0547",
+    "original": "かぜかくれポケモン",
+    "translation": "Windveiled Pokémon"
+  },
+  {
+    "index": 548,
+    "key": "XY_Game_0002_0548",
+    "original": "ねっこポケモン",
+    "translation": "Bulb Pokémon"
+  },
+  {
+    "index": 549,
+    "key": "XY_Game_0002_0549",
+    "original": "はなかざりポケモン",
+    "translation": "Flowering Pokémon"
+  },
+  {
+    "index": 550,
+    "key": "XY_Game_0002_0550",
+    "original": "らんぼうポケモン",
+    "translation": "Hostile Pokémon"
+  },
+  {
+    "index": 551,
+    "key": "XY_Game_0002_0551",
+    "original": "さばくワニポケモン",
+    "translation": "Desert Croc Pokémon"
+  },
+  {
+    "index": 552,
+    "key": "XY_Game_0002_0552",
+    "original": "さばくワニポケモン",
+    "translation": "Desert Croc Pokémon"
+  },
+  {
+    "index": 553,
+    "key": "XY_Game_0002_0553",
+    "original": "いかくポケモン",
+    "translation": "Intimidation Pokémon"
+  },
+  {
+    "index": 554,
+    "key": "XY_Game_0002_0554",
+    "original": "だるまポケモン",
+    "translation": "Zen Charm Pokémon"
+  },
+  {
+    "index": 555,
+    "key": "XY_Game_0002_0555",
+    "original": "えんじょうポケモン",
+    "translation": "Blazing Pokémon"
+  },
+  {
+    "index": 556,
+    "key": "XY_Game_0002_0556",
+    "original": "サボテンポケモン",
+    "translation": "Cactus Pokémon"
+  },
+  {
+    "index": 557,
+    "key": "XY_Game_0002_0557",
+    "original": "いしやどポケモン",
+    "translation": "Rock Inn Pokémon"
+  },
+  {
+    "index": 558,
+    "key": "XY_Game_0002_0558",
+    "original": "いわやどポケモン",
+    "translation": "Stone Home Pokémon"
+  },
+  {
+    "index": 559,
+    "key": "XY_Game_0002_0559",
+    "original": "だっぴポケモン",
+    "translation": "Shedding Pokémon"
+  },
+  {
+    "index": 560,
+    "key": "XY_Game_0002_0560",
+    "original": "あくとうポケモン",
+    "translation": "Hoodlum Pokémon"
+  },
+  {
+    "index": 561,
+    "key": "XY_Game_0002_0561",
+    "original": "とりもどきポケモン",
+    "translation": "Avianoid Pokémon"
+  },
+  {
+    "index": 562,
+    "key": "XY_Game_0002_0562",
+    "original": "たましいポケモン",
+    "translation": "Spirit Pokémon"
+  },
+  {
+    "index": 563,
+    "key": "XY_Game_0002_0563",
+    "original": "かんおけポケモン",
+    "translation": "Coffin Pokémon"
+  },
+  {
+    "index": 564,
+    "key": "XY_Game_0002_0564",
+    "original": "こだいがめポケモン",
+    "translation": "Prototurtle Pokémon"
+  },
+  {
+    "index": 565,
+    "key": "XY_Game_0002_0565",
+    "original": "こだいがめポケモン",
+    "translation": "Prototurtle Pokémon"
+  },
+  {
+    "index": 566,
+    "key": "XY_Game_0002_0566",
+    "original": "さいこどりポケモン",
+    "translation": "First Bird Pokémon"
+  },
+  {
+    "index": 567,
+    "key": "XY_Game_0002_0567",
+    "original": "さいこどりポケモン",
+    "translation": "First Bird Pokémon"
+  },
+  {
+    "index": 568,
+    "key": "XY_Game_0002_0568",
+    "original": "ゴミぶくろポケモン",
+    "translation": "Trash Bag Pokémon"
+  },
+  {
+    "index": 569,
+    "key": "XY_Game_0002_0569",
+    "original": "ゴミすてばポケモン",
+    "translation": "Trash Heap Pokémon"
+  },
+  {
+    "index": 570,
+    "key": "XY_Game_0002_0570",
+    "original": "わるぎつねポケモン",
+    "translation": "Tricky Fox Pokémon"
+  },
+  {
+    "index": 571,
+    "key": "XY_Game_0002_0571",
+    "original": "ばけぎつねポケモン",
+    "translation": "Illusion Fox Pokémon"
+  },
+  {
+    "index": 572,
+    "key": "XY_Game_0002_0572",
+    "original": "チンチラポケモン",
+    "translation": "Chinchilla Pokémon"
+  },
+  {
+    "index": 573,
+    "key": "XY_Game_0002_0573",
+    "original": "スカーフポケモン",
+    "translation": "Scarf Pokémon"
+  },
+  {
+    "index": 574,
+    "key": "XY_Game_0002_0574",
+    "original": "ぎょうしポケモン",
+    "translation": "Fixation Pokémon"
+  },
+  {
+    "index": 575,
+    "key": "XY_Game_0002_0575",
+    "original": "あやつりポケモン",
+    "translation": "Manipulate Pokémon"
+  },
+  {
+    "index": 576,
+    "key": "XY_Game_0002_0576",
+    "original": "てんたいポケモン",
+    "translation": "Astral Body Pokémon"
+  },
+  {
+    "index": 577,
+    "key": "XY_Game_0002_0577",
+    "original": "さいぼうポケモン",
+    "translation": "Cell Pokémon"
+  },
+  {
+    "index": 578,
+    "key": "XY_Game_0002_0578",
+    "original": "ぶんかつポケモン",
+    "translation": "Mitosis Pokémon"
+  },
+  {
+    "index": 579,
+    "key": "XY_Game_0002_0579",
+    "original": "ぞうふくポケモン",
+    "translation": "Multiplying Pokémon"
+  },
+  {
+    "index": 580,
+    "key": "XY_Game_0002_0580",
+    "original": "みずどりポケモン",
+    "translation": "Water Bird Pokémon"
+  },
+  {
+    "index": 581,
+    "key": "XY_Game_0002_0581",
+    "original": "しらとりポケモン",
+    "translation": "White Bird Pokémon"
+  },
+  {
+    "index": 582,
+    "key": "XY_Game_0002_0582",
+    "original": "しんせつポケモン",
+    "translation": "Fresh Snow Pokémon"
+  },
+  {
+    "index": 583,
+    "key": "XY_Game_0002_0583",
+    "original": "ひょうせつポケモン",
+    "translation": "Icy Snow Pokémon"
+  },
+  {
+    "index": 584,
+    "key": "XY_Game_0002_0584",
+    "original": "ブリザードポケモン",
+    "translation": "Snowstorm Pokémon"
+  },
+  {
+    "index": 585,
+    "key": "XY_Game_0002_0585",
+    "original": "きせつポケモン",
+    "translation": "Season Pokémon"
+  },
+  {
+    "index": 586,
+    "key": "XY_Game_0002_0586",
+    "original": "きせつポケモン",
+    "translation": "Season Pokémon"
+  },
+  {
+    "index": 587,
+    "key": "XY_Game_0002_0587",
+    "original": "モモンガポケモン",
+    "translation": "Sky Squirrel Pokémon"
+  },
+  {
+    "index": 588,
+    "key": "XY_Game_0002_0588",
+    "original": "かぶりつきポケモン",
+    "translation": "Clamping Pokémon"
+  },
+  {
+    "index": 589,
+    "key": "XY_Game_0002_0589",
+    "original": "きへいポケモン",
+    "translation": "Cavalry Pokémon"
+  },
+  {
+    "index": 590,
+    "key": "XY_Game_0002_0590",
+    "original": "きのこポケモン",
+    "translation": "Mushroom Pokémon"
+  },
+  {
+    "index": 591,
+    "key": "XY_Game_0002_0591",
+    "original": "きのこポケモン",
+    "translation": "Mushroom Pokémon"
+  },
+  {
+    "index": 592,
+    "key": "XY_Game_0002_0592",
+    "original": "ふゆうポケモン",
+    "translation": "Floating Pokémon"
+  },
+  {
+    "index": 593,
+    "key": "XY_Game_0002_0593",
+    "original": "ふゆうポケモン",
+    "translation": "Floating Pokémon"
+  },
+  {
+    "index": 594,
+    "key": "XY_Game_0002_0594",
+    "original": "かいほうポケモン",
+    "translation": "Caring Pokémon"
+  },
+  {
+    "index": 595,
+    "key": "XY_Game_0002_0595",
+    "original": "くっつきポケモン",
+    "translation": "Attaching Pokémon"
+  },
+  {
+    "index": 596,
+    "key": "XY_Game_0002_0596",
+    "original": "でんきグモポケモン",
+    "translation": "EleSpider Pokémon"
+  },
+  {
+    "index": 597,
+    "key": "XY_Game_0002_0597",
+    "original": "とげのみポケモン",
+    "translation": "Thorn Seed Pokémon"
+  },
+  {
+    "index": 598,
+    "key": "XY_Game_0002_0598",
+    "original": "とげだまポケモン",
+    "translation": "Thorn Pod Pokémon"
+  },
+  {
+    "index": 599,
+    "key": "XY_Game_0002_0599",
+    "original": "はぐるまポケモン",
+    "translation": "Gear Pokémon"
+  },
+  {
+    "index": 600,
+    "key": "XY_Game_0002_0600",
+    "original": "はぐるまポケモン",
+    "translation": "Gear Pokémon"
+  },
+  {
+    "index": 601,
+    "key": "XY_Game_0002_0601",
+    "original": "はぐるまポケモン",
+    "translation": "Gear Pokémon"
+  },
+  {
+    "index": 602,
+    "key": "XY_Game_0002_0602",
+    "original": "でんきうおポケモン",
+    "translation": "EleFish Pokémon"
+  },
+  {
+    "index": 603,
+    "key": "XY_Game_0002_0603",
+    "original": "でんきうおポケモン",
+    "translation": "EleFish Pokémon"
+  },
+  {
+    "index": 604,
+    "key": "XY_Game_0002_0604",
+    "original": "でんきうおポケモン",
+    "translation": "EleFish Pokémon"
+  },
+  {
+    "index": 605,
+    "key": "XY_Game_0002_0605",
+    "original": "ブレインポケモン",
+    "translation": "Cerebral Pokémon"
+  },
+  {
+    "index": 606,
+    "key": "XY_Game_0002_0606",
+    "original": "ブレインポケモン",
+    "translation": "Cerebral Pokémon"
+  },
+  {
+    "index": 607,
+    "key": "XY_Game_0002_0607",
+    "original": "ろうそくポケモン",
+    "translation": "Candle Pokémon"
+  },
+  {
+    "index": 608,
+    "key": "XY_Game_0002_0608",
+    "original": "ランプポケモン",
+    "translation": "Lamp Pokémon"
+  },
+  {
+    "index": 609,
+    "key": "XY_Game_0002_0609",
+    "original": "いざないポケモン",
+    "translation": "Luring Pokémon"
+  },
+  {
+    "index": 610,
+    "key": "XY_Game_0002_0610",
+    "original": "キバポケモン",
+    "translation": "Tusk Pokémon"
+  },
+  {
+    "index": 611,
+    "key": "XY_Game_0002_0611",
+    "original": "あごオノポケモン",
+    "translation": "Axe Jaw Pokémon"
+  },
+  {
+    "index": 612,
+    "key": "XY_Game_0002_0612",
+    "original": "あごオノポケモン",
+    "translation": "Axe Jaw Pokémon"
+  },
+  {
+    "index": 613,
+    "key": "XY_Game_0002_0613",
+    "original": "ひょうけつポケモン",
+    "translation": "Chill Pokémon"
+  },
+  {
+    "index": 614,
+    "key": "XY_Game_0002_0614",
+    "original": "とうけつポケモン",
+    "translation": "Freezing Pokémon"
+  },
+  {
+    "index": 615,
+    "key": "XY_Game_0002_0615",
+    "original": "けっしょうポケモン",
+    "translation": "Crystallizing Pokémon"
+  },
+  {
+    "index": 616,
+    "key": "XY_Game_0002_0616",
+    "original": "マイマイポケモン",
+    "translation": "Snail Pokémon"
+  },
+  {
+    "index": 617,
+    "key": "XY_Game_0002_0617",
+    "original": "からぬけポケモン",
+    "translation": "Shell Out Pokémon"
+  },
+  {
+    "index": 618,
+    "key": "XY_Game_0002_0618",
+    "original": "トラップポケモン",
+    "translation": "Trap Pokémon"
+  },
+  {
+    "index": 619,
+    "key": "XY_Game_0002_0619",
+    "original": "ぶじゅつポケモン",
+    "translation": "Martial Arts Pokémon"
+  },
+  {
+    "index": 620,
+    "key": "XY_Game_0002_0620",
+    "original": "ぶじゅつポケモン",
+    "translation": "Martial Arts Pokémon"
+  },
+  {
+    "index": 621,
+    "key": "XY_Game_0002_0621",
+    "original": "ほらあなポケモン",
+    "translation": "Cave Pokémon"
+  },
+  {
+    "index": 622,
+    "key": "XY_Game_0002_0622",
+    "original": "ゴーレムポケモン",
+    "translation": "Automaton Pokémon"
+  },
+  {
+    "index": 623,
+    "key": "XY_Game_0002_0623",
+    "original": "ゴーレムポケモン",
+    "translation": "Automaton Pokémon"
+  },
+  {
+    "index": 624,
+    "key": "XY_Game_0002_0624",
+    "original": "はものポケモン",
+    "translation": "Sharp Blade Pokémon"
+  },
+  {
+    "index": 625,
+    "key": "XY_Game_0002_0625",
+    "original": "とうじんポケモン",
+    "translation": "Sword Blade Pokémon"
+  },
+  {
+    "index": 626,
+    "key": "XY_Game_0002_0626",
+    "original": "ずつきうしポケモン",
+    "translation": "Bash Buffalo Pokémon"
+  },
+  {
+    "index": 627,
+    "key": "XY_Game_0002_0627",
+    "original": "ヒナわしポケモン",
+    "translation": "Eaglet Pokémon"
+  },
+  {
+    "index": 628,
+    "key": "XY_Game_0002_0628",
+    "original": "ゆうもうポケモン",
+    "translation": "Valiant Pokémon"
+  },
+  {
+    "index": 629,
+    "key": "XY_Game_0002_0629",
+    "original": "おむつポケモン",
+    "translation": "Diapered Pokémon"
+  },
+  {
+    "index": 630,
+    "key": "XY_Game_0002_0630",
+    "original": "ほねわしポケモン",
+    "translation": "Bone Vulture Pokémon"
+  },
+  {
+    "index": 631,
+    "key": "XY_Game_0002_0631",
+    "original": "アリクイポケモン",
+    "translation": "Anteater Pokémon"
+  },
+  {
+    "index": 632,
+    "key": "XY_Game_0002_0632",
+    "original": "てつアリポケモン",
+    "translation": "Iron Ant Pokémon"
+  },
+  {
+    "index": 633,
+    "key": "XY_Game_0002_0633",
+    "original": "そぼうポケモン",
+    "translation": "Irate Pokémon"
+  },
+  {
+    "index": 634,
+    "key": "XY_Game_0002_0634",
+    "original": "らんぼうポケモン",
+    "translation": "Hostile Pokémon"
+  },
+  {
+    "index": 635,
+    "key": "XY_Game_0002_0635",
+    "original": "きょうぼうポケモン",
+    "translation": "Brutal Pokémon"
+  },
+  {
+    "index": 636,
+    "key": "XY_Game_0002_0636",
+    "original": "たいまつポケモン",
+    "translation": "Torch Pokémon"
+  },
+  {
+    "index": 637,
+    "key": "XY_Game_0002_0637",
+    "original": "たいようポケモン",
+    "translation": "Sun Pokémon"
+  },
+  {
+    "index": 638,
+    "key": "XY_Game_0002_0638",
+    "original": "てっしんポケモン",
+    "translation": "Iron Will Pokémon"
+  },
+  {
+    "index": 639,
+    "key": "XY_Game_0002_0639",
+    "original": "がんくつポケモン",
+    "translation": "Cavern Pokémon"
+  },
+  {
+    "index": 640,
+    "key": "XY_Game_0002_0640",
+    "original": "そうげんポケモン",
+    "translation": "Grassland Pokémon"
+  },
+  {
+    "index": 641,
+    "key": "XY_Game_0002_0641",
+    "original": "せんぷうポケモン",
+    "translation": "Cyclone Pokémon"
+  },
+  {
+    "index": 642,
+    "key": "XY_Game_0002_0642",
+    "original": "らいげきポケモン",
+    "translation": "Bolt Strike Pokémon"
+  },
+  {
+    "index": 643,
+    "key": "XY_Game_0002_0643",
+    "original": "はくようポケモン",
+    "translation": "Vast White Pokémon"
+  },
+  {
+    "index": 644,
+    "key": "XY_Game_0002_0644",
+    "original": "こくいんポケモン",
+    "translation": "Deep Black Pokémon"
+  },
+  {
+    "index": 645,
+    "key": "XY_Game_0002_0645",
+    "original": "ほうじょうポケモン",
+    "translation": "Abundance Pokémon"
+  },
+  {
+    "index": 646,
+    "key": "XY_Game_0002_0646",
+    "original": "きょうかいポケモン",
+    "translation": "Boundary Pokémon"
+  },
+  {
+    "index": 647,
+    "key": "XY_Game_0002_0647",
+    "original": "わかごまポケモン",
+    "translation": "Colt Pokémon"
+  },
+  {
+    "index": 648,
+    "key": "XY_Game_0002_0648",
+    "original": "せんりつポケモン",
+    "translation": "Melody Pokémon"
+  },
+  {
+    "index": 649,
+    "key": "XY_Game_0002_0649",
+    "original": "こせいだいポケモン",
+    "translation": "Paleozoic Pokémon"
+  },
+  {
+    "index": 650,
+    "key": "XY_Game_0002_0650",
+    "original": "いがぐりポケモン",
+    "translation": "Spiny Nut Pokémon"
+  },
+  {
+    "index": 651,
+    "key": "XY_Game_0002_0651",
+    "original": "とげよろいポケモン",
+    "translation": "Spiny Armor Pokémon"
+  },
+  {
+    "index": 652,
+    "key": "XY_Game_0002_0652",
+    "original": "とげよろいポケモン",
+    "translation": "Spiny Armor Pokémon"
+  },
+  {
+    "index": 653,
+    "key": "XY_Game_0002_0653",
+    "original": "キツネポケモン",
+    "translation": "Fox Pokémon"
+  },
+  {
+    "index": 654,
+    "key": "XY_Game_0002_0654",
+    "original": "キツネポケモン",
+    "translation": "Fox Pokémon"
+  },
+  {
+    "index": 655,
+    "key": "XY_Game_0002_0655",
+    "original": "キツネポケモン",
+    "translation": "Fox Pokémon"
+  },
+  {
+    "index": 656,
+    "key": "XY_Game_0002_0656",
+    "original": "あわがえるポケモン",
+    "translation": "Bubble Frog Pokémon"
+  },
+  {
+    "index": 657,
+    "key": "XY_Game_0002_0657",
+    "original": "あわがえるポケモン",
+    "translation": "Bubble Frog Pokémon"
+  },
+  {
+    "index": 658,
+    "key": "XY_Game_0002_0658",
+    "original": "しのびポケモン",
+    "translation": "Ninja Pokémon"
+  },
+  {
+    "index": 659,
+    "key": "XY_Game_0002_0659",
+    "original": "あなほりポケモン",
+    "translation": "Digging Pokémon"
+  },
+  {
+    "index": 660,
+    "key": "XY_Game_0002_0660",
+    "original": "あなほりポケモン",
+    "translation": "Digging Pokémon"
+  },
+  {
+    "index": 661,
+    "key": "XY_Game_0002_0661",
+    "original": "コマドリポケモン",
+    "translation": "Tiny Robin Pokémon"
+  },
+  {
+    "index": 662,
+    "key": "XY_Game_0002_0662",
+    "original": "ひのこポケモン",
+    "translation": "Ember Pokémon"
+  },
+  {
+    "index": 663,
+    "key": "XY_Game_0002_0663",
+    "original": "れっかポケモン",
+    "translation": "Scorching Pokémon"
+  },
+  {
+    "index": 664,
+    "key": "XY_Game_0002_0664",
+    "original": "こなふきポケモン",
+    "translation": "Scatterdust Pokémon"
+  },
+  {
+    "index": 665,
+    "key": "XY_Game_0002_0665",
+    "original": "こなふきポケモン",
+    "translation": "Scatterdust Pokémon"
+  },
+  {
+    "index": 666,
+    "key": "XY_Game_0002_0666",
+    "original": "りんぷんポケモン",
+    "translation": "Scale Pokémon"
+  },
+  {
+    "index": 667,
+    "key": "XY_Game_0002_0667",
+    "original": "わかじしポケモン",
+    "translation": "Lion Cub Pokémon"
+  },
+  {
+    "index": 668,
+    "key": "XY_Game_0002_0668",
+    "original": "おうじゃポケモン",
+    "translation": "Royal Pokémon"
+  },
+  {
+    "index": 669,
+    "key": "XY_Game_0002_0669",
+    "original": "いちりんポケモン",
+    "translation": "Single Bloom Pokémon"
+  },
+  {
+    "index": 670,
+    "key": "XY_Game_0002_0670",
+    "original": "いちりんポケモン",
+    "translation": "Single Bloom Pokémon"
+  },
+  {
+    "index": 671,
+    "key": "XY_Game_0002_0671",
+    "original": "ガーデンポケモン",
+    "translation": "Garden Pokémon"
+  },
+  {
+    "index": 672,
+    "key": "XY_Game_0002_0672",
+    "original": "ライドポケモン",
+    "translation": "Mount Pokémon"
+  },
+  {
+    "index": 673,
+    "key": "XY_Game_0002_0673",
+    "original": "ライドポケモン",
+    "translation": "Mount Pokémon"
+  },
+  {
+    "index": 674,
+    "key": "XY_Game_0002_0674",
+    "original": "やんちゃポケモン",
+    "translation": "Playful Pokémon"
+  },
+  {
+    "index": 675,
+    "key": "XY_Game_0002_0675",
+    "original": "こわもてポケモン",
+    "translation": "Daunting Pokémon"
+  },
+  {
+    "index": 676,
+    "key": "XY_Game_0002_0676",
+    "original": "プードルポケモン",
+    "translation": "Poodle Pokémon"
+  },
+  {
+    "index": 677,
+    "key": "XY_Game_0002_0677",
+    "original": "じせいポケモン",
+    "translation": "Restraint Pokémon"
+  },
+  {
+    "index": 678,
+    "key": "XY_Game_0002_0678",
+    "original": "よくせいポケモン",
+    "translation": "Constraint Pokémon"
+  },
+  {
+    "index": 679,
+    "key": "XY_Game_0002_0679",
+    "original": "とうけんポケモン",
+    "translation": "Sword Pokémon"
+  },
+  {
+    "index": 680,
+    "key": "XY_Game_0002_0680",
+    "original": "とうけんポケモン",
+    "translation": "Sword Pokémon"
+  },
+  {
+    "index": 681,
+    "key": "XY_Game_0002_0681",
+    "original": "おうけんポケモン",
+    "translation": "Royal Sword Pokémon"
+  },
+  {
+    "index": 682,
+    "key": "XY_Game_0002_0682",
+    "original": "こうすいポケモン",
+    "translation": "Perfume Pokémon"
+  },
+  {
+    "index": 683,
+    "key": "XY_Game_0002_0683",
+    "original": "ほうこうポケモン",
+    "translation": "Fragrance Pokémon"
+  },
+  {
+    "index": 684,
+    "key": "XY_Game_0002_0684",
+    "original": "わたあめポケモン",
+    "translation": "Cotton Candy Pokémon"
+  },
+  {
+    "index": 685,
+    "key": "XY_Game_0002_0685",
+    "original": "ホイップポケモン",
+    "translation": "Meringue Pokémon"
+  },
+  {
+    "index": 686,
+    "key": "XY_Game_0002_0686",
+    "original": "かいてんポケモン",
+    "translation": "Revolving Pokémon"
+  },
+  {
+    "index": 687,
+    "key": "XY_Game_0002_0687",
+    "original": "ぎゃくてんポケモン",
+    "translation": "Overturning Pokémon"
+  },
+  {
+    "index": 688,
+    "key": "XY_Game_0002_0688",
+    "original": "ふたてポケモン",
+    "translation": "Two-Handed Pokémon"
+  },
+  {
+    "index": 689,
+    "key": "XY_Game_0002_0689",
+    "original": "しゅうごうポケモン",
+    "translation": "Collective Pokémon"
+  },
+  {
+    "index": 690,
+    "key": "XY_Game_0002_0690",
+    "original": "クサモドキポケモン",
+    "translation": "Mock Kelp Pokémon"
+  },
+  {
+    "index": 691,
+    "key": "XY_Game_0002_0691",
+    "original": "クサモドキポケモン",
+    "translation": "Mock Kelp Pokémon"
+  },
+  {
+    "index": 692,
+    "key": "XY_Game_0002_0692",
+    "original": "みずでっぽうポケモン",
+    "translation": "Water Gun Pokémon"
+  },
+  {
+    "index": 693,
+    "key": "XY_Game_0002_0693",
+    "original": "ランチャーポケモン",
+    "translation": "Howitzer Pokémon"
+  },
+  {
+    "index": 694,
+    "key": "XY_Game_0002_0694",
+    "original": "はつでんポケモン",
+    "translation": "Generator Pokémon"
+  },
+  {
+    "index": 695,
+    "key": "XY_Game_0002_0695",
+    "original": "はつでんポケモン",
+    "translation": "Generator Pokémon"
+  },
+  {
+    "index": 696,
+    "key": "XY_Game_0002_0696",
+    "original": "ようくんポケモン",
+    "translation": "Royal Heir Pokémon"
+  },
+  {
+    "index": 697,
+    "key": "XY_Game_0002_0697",
+    "original": "ぼうくんポケモン",
+    "translation": "Despot Pokémon"
+  },
+  {
+    "index": 698,
+    "key": "XY_Game_0002_0698",
+    "original": "ツンドラポケモン",
+    "translation": "Tundra Pokémon"
+  },
+  {
+    "index": 699,
+    "key": "XY_Game_0002_0699",
+    "original": "ツンドラポケモン",
+    "translation": "Tundra Pokémon"
+  },
+  {
+    "index": 700,
+    "key": "XY_Game_0002_0700",
+    "original": "むすびつきポケモン",
+    "translation": "Intertwining Pokémon"
+  },
+  {
+    "index": 701,
+    "key": "XY_Game_0002_0701",
+    "original": "レスリングポケモン",
+    "translation": "Wrestling Pokémon"
+  },
+  {
+    "index": 702,
+    "key": "XY_Game_0002_0702",
+    "original": "アンテナポケモン",
+    "translation": "Antenna Pokémon"
+  },
+  {
+    "index": 703,
+    "key": "XY_Game_0002_0703",
+    "original": "ほうせきポケモン",
+    "translation": "Jewel Pokémon"
+  },
+  {
+    "index": 704,
+    "key": "XY_Game_0002_0704",
+    "original": "なんたいポケモン",
+    "translation": "Soft Tissue Pokémon"
+  },
+  {
+    "index": 705,
+    "key": "XY_Game_0002_0705",
+    "original": "なんたいポケモン",
+    "translation": "Soft Tissue Pokémon"
+  },
+  {
+    "index": 706,
+    "key": "XY_Game_0002_0706",
+    "original": "ドラゴンポケモン",
+    "translation": "Dragon Pokémon"
+  },
+  {
+    "index": 707,
+    "key": "XY_Game_0002_0707",
+    "original": "かぎたばポケモン",
+    "translation": "Key Ring Pokémon"
+  },
+  {
+    "index": 708,
+    "key": "XY_Game_0002_0708",
+    "original": "きりかぶポケモン",
+    "translation": "Stump Pokémon"
+  },
+  {
+    "index": 709,
+    "key": "XY_Game_0002_0709",
+    "original": "ろうぼくポケモン",
+    "translation": "Elder Tree Pokémon"
+  },
+  {
+    "index": 710,
+    "key": "XY_Game_0002_0710",
+    "original": "かぼちゃポケモン",
+    "translation": "Pumpkin Pokémon"
+  },
+  {
+    "index": 711,
+    "key": "XY_Game_0002_0711",
+    "original": "かぼちゃポケモン",
+    "translation": "Pumpkin Pokémon"
+  },
+  {
+    "index": 712,
+    "key": "XY_Game_0002_0712",
+    "original": "ひょうかいポケモン",
+    "translation": "Ice Chunk Pokémon"
+  },
+  {
+    "index": 713,
+    "key": "XY_Game_0002_0713",
+    "original": "ひょうざんポケモン",
+    "translation": "Iceberg Pokémon"
+  },
+  {
+    "index": 714,
+    "key": "XY_Game_0002_0714",
+    "original": "おんぱポケモン",
+    "translation": "Sound Wave Pokémon"
+  },
+  {
+    "index": 715,
+    "key": "XY_Game_0002_0715",
+    "original": "おんぱポケモン",
+    "translation": "Sound Wave Pokémon"
+  },
+  {
+    "index": 716,
+    "key": "XY_Game_0002_0716",
+    "original": "せいめいポケモン",
+    "translation": "Life Pokémon"
+  },
+  {
+    "index": 717,
+    "key": "XY_Game_0002_0717",
+    "original": "はかいポケモン",
+    "translation": "Destruction Pokémon"
+  },
+  {
+    "index": 718,
+    "key": "XY_Game_0002_0718",
+    "original": "ちつじょポケモン",
+    "translation": "Order Pokémon"
+  },
+  {
+    "index": 719,
+    "key": "XY_Game_0002_0719",
+    "original": "ほうせきポケモン",
+    "translation": "Jewel Pokémon"
+  },
+  {
+    "index": 720,
+    "key": "XY_Game_0002_0720",
+    "original": "いたずらポケモン",
+    "translation": "Mischief Pokémon"
+  },
+  {
+    "index": 721,
+    "key": "XY_Game_0002_0721",
+    "original": "スチームポケモン",
+    "translation": "Steam Pokémon"
+  }
+]

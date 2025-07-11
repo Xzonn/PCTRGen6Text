@@ -1,0 +1,250 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Game_0052_0000",
+    "original": "ひみつきちを　さがす",
+    "translation": "Find a Secret Base"
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Game_0052_0001",
+    "original": "ひみつきちを　おしえる",
+    "translation": "Share a Secret Base"
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Game_0052_0002",
+    "original": "みんなへの　ひとこと",
+    "translation": "Your Message"
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Game_0052_0003",
+    "original": "SDカードに　ほぞん",
+    "translation": "Save to SD Card"
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Game_0052_0004",
+    "original": "ひみつきちの　QRコードを\nよみこむ　ことができます\\c\nQRコードを　よみこむと　ほかのひとが\nつくった　ひみつきちの　レイアウトや\\r\nにゅうりょくした　フリーワードを\\r\nうけとることに　なりますが\\r\nよろしい　ですか？",
+    "translation": "You can scan QR Code patterns to load other\nplayers’ Secret Bases.\\c\nWhen you scan a QR Code, you will load the\nlayout for another player’s Secret Base and\\r\nthe brief message they entered.\\c\nDo you want to continue?"
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Game_0052_0005",
+    "original": "じぶんの　ひみつきちの　QRコードを\nさくせい　できます\\c\nQRコードには　じぶんの　ひみつきちの\nレイアウトや　にゅうりょくした\\r\nフリーワードが　ふくまれます\\c\nさくせいした　QRコードは\nニンテンドー3DS　ほんたいの\\r\nSDカードに　ほぞん　できます",
+    "translation": "You can create a QR Code for your own\nSecret Base.\\c\nThis QR Code will contain data for your Secret\nBase’s layout and the message you entered.\\c\nThe QR Code you create can be saved on\nthe SD Card in your Nintendo 3DS system."
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Game_0052_0006",
+    "original": "カメラを　きどう　します",
+    "translation": "Starting up the outer camera(s)..."
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Game_0052_0007",
+    "original": "うえがめんの　みどりいろの　しかくに\nQRコードを　あわせて\nAボタンを　おしてください",
+    "translation": "Please line up the QR Code within the green\nsquare on the upper screen and press the\nA Button."
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Game_0052_0008",
+    "original": "データを　よみこんで　います……",
+    "translation": "Reading data..."
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Game_0052_0009",
+    "original": "データを　よみとりました",
+    "translation": "Data has been read."
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Game_0052_0010",
+    "original": "データを　ただしく\nよみとれ　ませんでした",
+    "translation": "Data could not be read."
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Game_0052_0011",
+    "original": "おきにいりの　[VAR 0100(0000)]　さんの\nひみつきちと　おなじ　ばしょ　のため\\c\nデータを　よみこむことが\nできませんでした",
+    "translation": "This Secret Base is located in the same spot\nas [VAR 0100(0000)]’s, which you favorited.\\c\nAs a result, the data could not be loaded."
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Game_0052_0012",
+    "original": "おきにいりの　とうろく　けんすうが\nいっぱいの　ため\\r\nデータを　よみこむことが　できません\\c\nおきにいりを　かいじょして\nとうろく　けんすうを\\r\nへらして　ください",
+    "translation": "You have favorited the maximum allowed\nnumber of Secret Bases, so the data could\\r\nnot be read.\\c\nDelete some of your favorites to make space\nfor registering new Secret Bases."
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Game_0052_0013",
+    "original": "じぶんの　ひみつきちの　QRコードは\nよみこむことが　できません",
+    "translation": "You cannot scan data from your\nown Secret Base’s QR Code."
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Game_0052_0014",
+    "original": "QRコードを　さくせい　しています……",
+    "translation": "Now creating QR Code..."
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Game_0052_0015",
+    "original": "QRコードが　かんせい　しました",
+    "translation": "Your QR Code has been generated!"
+  },
+  {
+    "index": 16,
+    "key": "ORAS_Game_0052_0016",
+    "original": "QRコードが　ただしく\nつくれませんでした\\c\nもういちど　やりなおして　ください",
+    "translation": "Your QR Code was not\ngenerated correctly.\\c\nPlease try again."
+  },
+  {
+    "index": 17,
+    "key": "ORAS_Game_0052_0017",
+    "original": "SDカードに　ほぞん　しています……",
+    "translation": "Saving to SD Card..."
+  },
+  {
+    "index": 18,
+    "key": "ORAS_Game_0052_0018",
+    "original": "SDカードに　ほぞん　しました",
+    "translation": "Saved to SD Card!"
+  },
+  {
+    "index": 19,
+    "key": "ORAS_Game_0052_0019",
+    "original": "SDカードが　いっぱいで\nほぞん　できませんでした",
+    "translation": "Your SD Card is full\nso you could not save."
+  },
+  {
+    "index": 20,
+    "key": "ORAS_Game_0052_0020",
+    "trash": true
+  },
+  {
+    "index": 21,
+    "key": "ORAS_Game_0052_0021",
+    "original": "ポケットモンスター\nオメガルビー",
+    "translation": "Pokémon\nOmega Ruby"
+  },
+  {
+    "index": 22,
+    "key": "ORAS_Game_0052_0022",
+    "original": "ポケットモンスター\nアルファサファイア",
+    "translation": "Pokémon\nAlpha Sapphire"
+  },
+  {
+    "index": 23,
+    "key": "ORAS_Game_0052_0023",
+    "original": "[VAR 0100(0001)]",
+    "translation": "[VAR 0100(0001)]",
+    "trash": true
+  },
+  {
+    "index": 24,
+    "key": "ORAS_Game_0052_0024",
+    "original": "[VAR 0205(0002,0000)]",
+    "translation": "[VAR 0205(0002,0000)]",
+    "trash": true
+  },
+  {
+    "index": 25,
+    "key": "ORAS_Game_0052_0025",
+    "original": "[VAR 0100(0003)]　きち",
+    "translation": "[VAR 0100(0003)]’s Base"
+  },
+  {
+    "index": 26,
+    "key": "ORAS_Game_0052_0026",
+    "original": "わたしの　きちに　あそびにきて！",
+    "translation": "Stop by my base!"
+  },
+  {
+    "index": 27,
+    "key": "ORAS_Game_0052_0027",
+    "original": "[VAR 01AB(0004)]",
+    "translation": "[VAR 01AB(0004)]",
+    "trash": true
+  },
+  {
+    "index": 28,
+    "key": "ORAS_Game_0052_0028",
+    "original": "QRコードを　よみこむ",
+    "translation": "Read in QR Code"
+  },
+  {
+    "index": 29,
+    "key": "ORAS_Game_0052_0029",
+    "original": "QRコードの　よみこみに\nしっぱいしました\nもういちど　やりなおして　ください",
+    "translation": "The QR Code failed to be read.\nPlease try again."
+  },
+  {
+    "index": 30,
+    "key": "ORAS_Game_0052_0030",
+    "original": "なにを　しますか？",
+    "translation": "What would you like to do?"
+  },
+  {
+    "index": 31,
+    "key": "ORAS_Game_0052_0031",
+    "original": "みんなへの　ひとことを　きめて\nQRコードを　ほぞん　しよう！",
+    "translation": "Enter a brief message to share with others,\nand then save your QR Code!"
+  },
+  {
+    "index": 32,
+    "key": "ORAS_Game_0052_0032",
+    "original": "[VAR 01AA(0000)]　きち",
+    "translation": "Team [VAR 01AA(0000)]’s Base"
+  },
+  {
+    "index": 33,
+    "key": "ORAS_Game_0052_0033",
+    "original": "QRコードの　ひみつきちは　じどうで\nおきにいりに　とうろく　されます\\c\nおきにいりの　とうろく　けんすうが\nいっぱいの　ばあい\\c\nQRコードを　よみこむことが\nできませんので　ごちゅういください",
+    "translation": "The Secret Base from the QR Code will\nbe added to your favorites automatically.\\c\nIf you have already registered the\nmaximum number of favorites, you won’t\\r\nbe able to add new QR Code patterns."
+  },
+  {
+    "index": 34,
+    "key": "ORAS_Game_0052_0034",
+    "original": "ひみつのなかま\n[VAR 0100(0000)]　さんの\\r\nひみつきちと　おなじ　ばしょ　のため\\r\nデータを　よみこむことが\\r\nできませんでした",
+    "translation": "This Secret Base is located in the same spot\nas your Secret Pal [VAR 0100(0000)]’s base.\\c\nAs a result, the data could not be loaded."
+  },
+  {
+    "index": 35,
+    "key": "ORAS_Game_0052_0035",
+    "original": "じぶんの　ひみつきちと\nおなじ　ばしょ　のため\\r\nデータを　よみこむ　ことが\\r\nできませんでした",
+    "translation": "This Secret Base is located in same\nspot as your own base.\\c\nAs a result, the data could not be read."
+  },
+  {
+    "index": 36,
+    "key": "ORAS_Game_0052_0036",
+    "original": "はい",
+    "translation": "Yes"
+  },
+  {
+    "index": 37,
+    "key": "ORAS_Game_0052_0037",
+    "original": "いいえ",
+    "translation": "No"
+  },
+  {
+    "index": 38,
+    "key": "ORAS_Game_0052_0038",
+    "original": "ニンテンドー3DSカメラの　しゃしんが\nいっぱいで　ほぞん　できませんでした",
+    "translation": "Image failed to be saved because your\nNintendo 3DS Camera application is full."
+  },
+  {
+    "index": 39,
+    "key": "ORAS_Game_0052_0039",
+    "original": "QRコードを　ほぞん　できませんでした",
+    "translation": "The QR Code could not be saved."
+  },
+  {
+    "index": 40,
+    "key": "ORAS_Game_0052_0040",
+    "original": "ひみつきちの　けんすうが　いっぱいで\nデータを　よみこむことが　できません\\c\nひみつきちを　さくじょして\nけんすうを　へらして　ください",
+    "translation": "You have received the maximum allowed\nnumber of Secret Bases, so the data could\\r\nnot be read.\\c\nDelete some of your bases to make space\nfor receiving new Secret Bases.\n"
+  }
+]

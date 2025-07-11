@@ -1,0 +1,125 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Story_0114_0000",
+    "original": "おはようございます\\c\n『ポケモングローバルリンク』から\nおとどけものを　おあずかりしています",
+    "translation": "Good morning!\\c\nI have a delivery from the\nPokémon Global Link for you."
+  },
+  {
+    "index": 1,
+    "key": "XY_Story_0114_0001",
+    "original": "こんにちは\\c\n『ポケモングローバルリンク』から\nおとどけものを　おあずかりしています",
+    "translation": "Hello!\\c\nI have a delivery from the\nPokémon Global Link for you."
+  },
+  {
+    "index": 2,
+    "key": "XY_Story_0114_0002",
+    "original": "こんばんは\\c\n『ポケモングローバルリンク』から\nおとどけものを　おあずかりしています",
+    "translation": "Good evening!\\c\nI have a delivery from the\nPokémon Global Link for you."
+  },
+  {
+    "index": 3,
+    "key": "XY_Story_0114_0003",
+    "original": "『ポケモングローバルリンク』からの\nおとどけものは　ありません\\c\nまたの　ごりようを　おまちしています",
+    "translation": "I don’t have any deliveries from the\nPokémon Global Link for you right now.\\c\nPlease check back later!"
+  },
+  {
+    "index": 4,
+    "key": "XY_Story_0114_0004",
+    "original": "おや？\\c\nバッグの　なかの　どうぐが\nいっぱいですね\\c\nどうぐを　せいりして\nまた　おこしください",
+    "translation": "Hmmm...\nIt looks like your Bag is full.\\c\nPlease come back after you’ve\nmade some room."
+  },
+  {
+    "index": 5,
+    "key": "XY_Story_0114_0005",
+    "original": "おとどけものの　うけとりを\nおまちしています",
+    "translation": "I’ll be waiting right here for you\nto come pick up your delivery."
+  },
+  {
+    "index": 6,
+    "key": "XY_Story_0114_0006",
+    "original": "おとどけものは\nまだ　のこっていますが\\c\nバッグの　なかに　ある\nどうぐが　いっぱい　のようです\\c\nどうぐを　せいりして\nまた　おこしください",
+    "translation": "It looks like your Bag is full, so I can’t give you\nthe rest of your delivery.\\c\nPlease come back after you’ve made some room."
+  },
+  {
+    "index": 7,
+    "key": "XY_Story_0114_0007",
+    "original": "[VAR 0100(0000)]は　おとどけものを\n[VAR 0202(0001)]コ　うけとった！",
+    "translation": "[VAR 0100(0000)] received\na delivery of [VAR 0202(0001)] item[VAR 1101(0001,0100)]s!"
+  },
+  {
+    "index": 8,
+    "key": "XY_Story_0114_0008",
+    "trash": true
+  },
+  {
+    "index": 9,
+    "key": "XY_Story_0114_0009",
+    "original": "おとどけものの　なかみは\nこちらに　なります",
+    "translation": "Here are the contents of your delivery."
+  },
+  {
+    "index": 10,
+    "key": "XY_Story_0114_0010",
+    "original": "[VAR 0109(0000)]　×　[VAR 0202(0001)]\n[VAR 0109(0002)]　×　[VAR 0202(0003)]",
+    "translation": "[VAR 1001][VAR 0109(0000)]: [VAR 0202(0001)]\n[VAR 1001][VAR 0109(0002)]: [VAR 0202(0003)]"
+  },
+  {
+    "index": 11,
+    "key": "XY_Story_0114_0011",
+    "original": "[VAR 0109(0000)]　×　[VAR 0202(0001)]",
+    "translation": "[VAR 1001][VAR 0109(0000)]: [VAR 0202(0001)]"
+  },
+  {
+    "index": 12,
+    "key": "XY_Story_0114_0012",
+    "original": "いじょう　[VAR 0202(0001)]コの\nどうぐの　おとどけものが　あります",
+    "translation": "That’s all for this delivery,\na total of [VAR 0202(0001)] item[VAR 1101(0001,0100)]s."
+  },
+  {
+    "index": 13,
+    "key": "XY_Story_0114_0013",
+    "original": "げんざい　おとどけものを　[VAR 0202(0000)]コ\nおあずかり　しています\\c\nおとどけものの　なかみを\nかくにんしますか？",
+    "translation": "I have a delivery of [VAR 0202(0000)] item[VAR 1101(0000,0100)]s for you!\\c\nWould you like to see the contents\nof this delivery?"
+  },
+  {
+    "index": 14,
+    "key": "XY_Story_0114_0014",
+    "trash": true
+  },
+  {
+    "index": 15,
+    "key": "XY_Story_0114_0015",
+    "trash": true
+  },
+  {
+    "index": 16,
+    "key": "XY_Story_0114_0016",
+    "original": "うけとる",
+    "translation": "Receive"
+  },
+  {
+    "index": 17,
+    "key": "XY_Story_0114_0017",
+    "original": "かくにんする",
+    "translation": "Check"
+  },
+  {
+    "index": 18,
+    "key": "XY_Story_0114_0018",
+    "original": "やめる",
+    "translation": "Cancel"
+  },
+  {
+    "index": 19,
+    "key": "XY_Story_0114_0019",
+    "original": "はい",
+    "translation": "Yes"
+  },
+  {
+    "index": 20,
+    "key": "XY_Story_0114_0020",
+    "original": "いいえ",
+    "translation": "No"
+  }
+]

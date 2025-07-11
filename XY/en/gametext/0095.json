@@ -1,0 +1,4310 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Game_0095_0000",
+    "original": "なし[VAR 1101(00FE,0000)]",
+    "translation": "[VAR 1101(00FE,0304)]None???"
+  },
+  {
+    "index": 1,
+    "key": "XY_Game_0095_0001",
+    "original": "マスターボール[VAR 1101(00FE,0000)]",
+    "translation": "Master Ball[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 2,
+    "key": "XY_Game_0095_0002",
+    "original": "ハイパーボール[VAR 1101(00FE,0000)]",
+    "translation": "Ultra Ball[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 3,
+    "key": "XY_Game_0095_0003",
+    "original": "スーパーボール[VAR 1101(00FE,0000)]",
+    "translation": "Great Ball[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 4,
+    "key": "XY_Game_0095_0004",
+    "original": "モンスターボール[VAR 1101(00FE,0000)]",
+    "translation": "Poké Ball[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 5,
+    "key": "XY_Game_0095_0005",
+    "original": "サファリボール[VAR 1101(00FE,0000)]",
+    "translation": "Safari Ball[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 6,
+    "key": "XY_Game_0095_0006",
+    "original": "ネットボール[VAR 1101(00FE,0000)]",
+    "translation": "Net Ball[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 7,
+    "key": "XY_Game_0095_0007",
+    "original": "ダイブボール[VAR 1101(00FE,0000)]",
+    "translation": "Dive Ball[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 8,
+    "key": "XY_Game_0095_0008",
+    "original": "ネストボール[VAR 1101(00FE,0000)]",
+    "translation": "Nest Ball[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 9,
+    "key": "XY_Game_0095_0009",
+    "original": "リピートボール[VAR 1101(00FE,0000)]",
+    "translation": "Repeat Ball[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 10,
+    "key": "XY_Game_0095_0010",
+    "original": "タイマーボール[VAR 1101(00FE,0000)]",
+    "translation": "Timer Ball[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 11,
+    "key": "XY_Game_0095_0011",
+    "original": "ゴージャスボール[VAR 1101(00FE,0000)]",
+    "translation": "Luxury Ball[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 12,
+    "key": "XY_Game_0095_0012",
+    "original": "プレミアボール[VAR 1101(00FE,0000)]",
+    "translation": "Premier Ball[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 13,
+    "key": "XY_Game_0095_0013",
+    "original": "ダークボール[VAR 1101(00FE,0000)]",
+    "translation": "Dusk Ball[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 14,
+    "key": "XY_Game_0095_0014",
+    "original": "ヒールボール[VAR 1101(00FE,0000)]",
+    "translation": "Heal Ball[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 15,
+    "key": "XY_Game_0095_0015",
+    "original": "クイックボール[VAR 1101(00FE,0000)]",
+    "translation": "Quick Ball[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 16,
+    "key": "XY_Game_0095_0016",
+    "original": "プレシャスボール[VAR 1101(00FE,0000)]",
+    "translation": "Cherish Ball[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 17,
+    "key": "XY_Game_0095_0017",
+    "original": "キズぐすり[VAR 1101(00FE,0000)]",
+    "translation": "Potion[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 18,
+    "key": "XY_Game_0095_0018",
+    "original": "どくけし[VAR 1101(00FE,0000)]",
+    "translation": "Antidote[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 19,
+    "key": "XY_Game_0095_0019",
+    "original": "やけどなおし[VAR 1101(00FE,0000)]",
+    "translation": "Burn Heal[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 20,
+    "key": "XY_Game_0095_0020",
+    "original": "こおりなおし[VAR 1101(00FE,0000)]",
+    "translation": "Ice Heal[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 21,
+    "key": "XY_Game_0095_0021",
+    "original": "ねむけざまし[VAR 1101(00FE,0000)]",
+    "translation": "Awakening[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 22,
+    "key": "XY_Game_0095_0022",
+    "original": "まひなおし[VAR 1101(00FE,0000)]",
+    "translation": "Paralyze Heal[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 23,
+    "key": "XY_Game_0095_0023",
+    "original": "かいふくのくすり[VAR 1101(00FE,0000)]",
+    "translation": "Full Restore[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 24,
+    "key": "XY_Game_0095_0024",
+    "original": "まんたんのくすり[VAR 1101(00FE,0000)]",
+    "translation": "Max Potion[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 25,
+    "key": "XY_Game_0095_0025",
+    "original": "すごいキズぐすり[VAR 1101(00FE,0000)]",
+    "translation": "Hyper Potion[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 26,
+    "key": "XY_Game_0095_0026",
+    "original": "いいキズぐすり[VAR 1101(00FE,0000)]",
+    "translation": "Super Potion[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 27,
+    "key": "XY_Game_0095_0027",
+    "original": "なんでもなおし[VAR 1101(00FE,0000)]",
+    "translation": "Full Heal[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 28,
+    "key": "XY_Game_0095_0028",
+    "original": "げんきのかけら[VAR 1101(00FE,0000)]",
+    "translation": "Revive[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 29,
+    "key": "XY_Game_0095_0029",
+    "original": "げんきのかたまり[VAR 1101(00FE,0000)]",
+    "translation": "Max Revive[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 30,
+    "key": "XY_Game_0095_0030",
+    "original": "おいしいみず[VAR 1101(00FE,0000)]",
+    "translation": "Fresh Water[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 31,
+    "key": "XY_Game_0095_0031",
+    "original": "サイコソーダ[VAR 1101(00FE,0000)]",
+    "translation": "Soda Pop[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 32,
+    "key": "XY_Game_0095_0032",
+    "original": "ミックスオレ[VAR 1101(00FE,0000)]",
+    "translation": "Lemonade[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 33,
+    "key": "XY_Game_0095_0033",
+    "original": "モーモーミルク[VAR 1101(00FE,0000)]",
+    "translation": "Moomoo Milk[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 34,
+    "key": "XY_Game_0095_0034",
+    "original": "ちからのこな[VAR 1101(00FE,0000)]",
+    "translation": "Energy Powder[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 35,
+    "key": "XY_Game_0095_0035",
+    "original": "ちからのねっこ[VAR 1101(00FE,0000)]",
+    "translation": "Energy Root[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 36,
+    "key": "XY_Game_0095_0036",
+    "original": "ばんのうごな[VAR 1101(00FE,0000)]",
+    "translation": "Heal Powder[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 37,
+    "key": "XY_Game_0095_0037",
+    "original": "ふっかつそう[VAR 1101(00FE,0000)]",
+    "translation": "Revival Herb[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 38,
+    "key": "XY_Game_0095_0038",
+    "original": "ピーピーエイド[VAR 1101(00FE,0000)]",
+    "translation": "Ether[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 39,
+    "key": "XY_Game_0095_0039",
+    "original": "ピーピーリカバー[VAR 1101(00FE,0000)]",
+    "translation": "Max Ether[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 40,
+    "key": "XY_Game_0095_0040",
+    "original": "ピーピーエイダー[VAR 1101(00FE,0000)]",
+    "translation": "Elixir[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 41,
+    "key": "XY_Game_0095_0041",
+    "original": "ピーピーマックス[VAR 1101(00FE,0000)]",
+    "translation": "Max Elixir[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 42,
+    "key": "XY_Game_0095_0042",
+    "original": "フエンせんべい[VAR 1101(00FE,0000)]",
+    "translation": "Lava Cookie[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 43,
+    "key": "XY_Game_0095_0043",
+    "original": "きのみジュース[VAR 1101(00FE,0000)]",
+    "translation": "Berry Juice[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 44,
+    "key": "XY_Game_0095_0044",
+    "original": "せいなるはい[VAR 1101(00FE,0000)]",
+    "translation": "Sacred Ash[VAR 1101(00FE,0200)]es"
+  },
+  {
+    "index": 45,
+    "key": "XY_Game_0095_0045",
+    "original": "マックスアップ[VAR 1101(00FE,0000)]",
+    "translation": "HP Up[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 46,
+    "key": "XY_Game_0095_0046",
+    "original": "タウリン[VAR 1101(00FE,0000)]",
+    "translation": "Protein[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 47,
+    "key": "XY_Game_0095_0047",
+    "original": "ブロムヘキシン[VAR 1101(00FE,0000)]",
+    "translation": "Iron[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 48,
+    "key": "XY_Game_0095_0048",
+    "original": "インドメタシン[VAR 1101(00FE,0000)]",
+    "translation": "Carbos[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 49,
+    "key": "XY_Game_0095_0049",
+    "original": "リゾチウム[VAR 1101(00FE,0000)]",
+    "translation": "Calcium[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 50,
+    "key": "XY_Game_0095_0050",
+    "original": "ふしぎなアメ[VAR 1101(00FE,0000)]",
+    "translation": "Rare Cand[VAR 1101(00FE,0301)]yies"
+  },
+  {
+    "index": 51,
+    "key": "XY_Game_0095_0051",
+    "original": "ポイントアップ[VAR 1101(00FE,0000)]",
+    "translation": "PP Up[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 52,
+    "key": "XY_Game_0095_0052",
+    "original": "キトサン[VAR 1101(00FE,0000)]",
+    "translation": "Zinc[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 53,
+    "key": "XY_Game_0095_0053",
+    "original": "ポイントマックス[VAR 1101(00FE,0000)]",
+    "translation": "PP Max[VAR 1101(00FE,0200)]es"
+  },
+  {
+    "index": 54,
+    "key": "XY_Game_0095_0054",
+    "original": "もりのヨウカン[VAR 1101(00FE,0000)]",
+    "translation": "Old Gateau[VAR 1101(00FE,0100)]x"
+  },
+  {
+    "index": 55,
+    "key": "XY_Game_0095_0055",
+    "original": "エフェクトガード[VAR 1101(00FE,0000)]",
+    "translation": "Guard Spec[VAR 1101(00FE,0100)]s."
+  },
+  {
+    "index": 56,
+    "key": "XY_Game_0095_0056",
+    "original": "クリティカット[VAR 1101(00FE,0000)]",
+    "translation": "Dire Hit[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 57,
+    "key": "XY_Game_0095_0057",
+    "original": "プラスパワー[VAR 1101(00FE,0000)]",
+    "translation": "X Attack[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 58,
+    "key": "XY_Game_0095_0058",
+    "original": "ディフェンダー[VAR 1101(00FE,0000)]",
+    "translation": "X Defense[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 59,
+    "key": "XY_Game_0095_0059",
+    "original": "スピーダー[VAR 1101(00FE,0000)]",
+    "translation": "X Speed[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 60,
+    "key": "XY_Game_0095_0060",
+    "original": "ヨクアタール[VAR 1101(00FE,0000)]",
+    "translation": "X Accurac[VAR 1101(00FE,0301)]yies"
+  },
+  {
+    "index": 61,
+    "key": "XY_Game_0095_0061",
+    "original": "スペシャルアップ[VAR 1101(00FE,0000)]",
+    "translation": "X Sp. Atk[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 62,
+    "key": "XY_Game_0095_0062",
+    "original": "スペシャルガード[VAR 1101(00FE,0000)]",
+    "translation": "X Sp. Def[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 63,
+    "key": "XY_Game_0095_0063",
+    "original": "ピッピにんぎょう[VAR 1101(00FE,0000)]",
+    "translation": "Poké Doll[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 64,
+    "key": "XY_Game_0095_0064",
+    "original": "エネコのシッポ[VAR 1101(00FE,0000)]",
+    "translation": "Fluffy Tail[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 65,
+    "key": "XY_Game_0095_0065",
+    "original": "あおいビードロ[VAR 1101(00FE,0000)]",
+    "translation": "Blue Flute[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 66,
+    "key": "XY_Game_0095_0066",
+    "original": "きいろビードロ[VAR 1101(00FE,0000)]",
+    "translation": "Yellow Flute[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 67,
+    "key": "XY_Game_0095_0067",
+    "original": "あかいビードロ[VAR 1101(00FE,0000)]",
+    "translation": "Red Flute[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 68,
+    "key": "XY_Game_0095_0068",
+    "original": "くろいビードロ[VAR 1101(00FE,0000)]",
+    "translation": "Black Flute[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 69,
+    "key": "XY_Game_0095_0069",
+    "original": "しろいビードロ[VAR 1101(00FE,0000)]",
+    "translation": "White Flute[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 70,
+    "key": "XY_Game_0095_0070",
+    "original": "あさせのしお[VAR 1101(00FE,0000)]",
+    "translation": "Shoal Salt[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 71,
+    "key": "XY_Game_0095_0071",
+    "original": "あさせのかいがら[VAR 1101(00FE,0000)]",
+    "translation": "Shoal Shell[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 72,
+    "key": "XY_Game_0095_0072",
+    "original": "あかいかけら[VAR 1101(00FE,0000)]",
+    "translation": "Red Shard[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 73,
+    "key": "XY_Game_0095_0073",
+    "original": "あおいかけら[VAR 1101(00FE,0000)]",
+    "translation": "Blue Shard[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 74,
+    "key": "XY_Game_0095_0074",
+    "original": "きいろいかけら[VAR 1101(00FE,0000)]",
+    "translation": "Yellow Shard[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 75,
+    "key": "XY_Game_0095_0075",
+    "original": "みどりのかけら[VAR 1101(00FE,0000)]",
+    "translation": "Green Shard[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 76,
+    "key": "XY_Game_0095_0076",
+    "original": "シルバースプレー[VAR 1101(00FE,0000)]",
+    "translation": "Super Repel[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 77,
+    "key": "XY_Game_0095_0077",
+    "original": "ゴールドスプレー[VAR 1101(00FE,0000)]",
+    "translation": "Max Repel[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 78,
+    "key": "XY_Game_0095_0078",
+    "original": "あなぬけのヒモ[VAR 1101(00FE,0000)]",
+    "translation": "Escape Rope[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 79,
+    "key": "XY_Game_0095_0079",
+    "original": "むしよけスプレー[VAR 1101(00FE,0000)]",
+    "translation": "Repel[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 80,
+    "key": "XY_Game_0095_0080",
+    "original": "たいようのいし[VAR 1101(00FE,0000)]",
+    "translation": "Sun Stone[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 81,
+    "key": "XY_Game_0095_0081",
+    "original": "つきのいし[VAR 1101(00FE,0000)]",
+    "translation": "Moon Stone[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 82,
+    "key": "XY_Game_0095_0082",
+    "original": "ほのおのいし[VAR 1101(00FE,0000)]",
+    "translation": "Fire Stone[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 83,
+    "key": "XY_Game_0095_0083",
+    "original": "かみなりのいし[VAR 1101(00FE,0000)]",
+    "translation": "Thunder Stone[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 84,
+    "key": "XY_Game_0095_0084",
+    "original": "みずのいし[VAR 1101(00FE,0000)]",
+    "translation": "Water Stone[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 85,
+    "key": "XY_Game_0095_0085",
+    "original": "リーフのいし[VAR 1101(00FE,0000)]",
+    "translation": "Leaf Stone[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 86,
+    "key": "XY_Game_0095_0086",
+    "original": "ちいさなキノコ[VAR 1101(00FE,0000)]",
+    "translation": "Tiny Mushroom[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 87,
+    "key": "XY_Game_0095_0087",
+    "original": "おおきなキノコ[VAR 1101(00FE,0000)]",
+    "translation": "Big Mushroom[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 88,
+    "key": "XY_Game_0095_0088",
+    "original": "しんじゅ[VAR 1101(00FE,0000)]",
+    "translation": "Pearl[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 89,
+    "key": "XY_Game_0095_0089",
+    "original": "おおきなしんじゅ[VAR 1101(00FE,0000)]",
+    "translation": "Big Pearl[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 90,
+    "key": "XY_Game_0095_0090",
+    "original": "ほしのすな[VAR 1101(00FE,0000)]",
+    "translation": "Stardust[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 91,
+    "key": "XY_Game_0095_0091",
+    "original": "ほしのかけら[VAR 1101(00FE,0000)]",
+    "translation": "Star Piece[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 92,
+    "key": "XY_Game_0095_0092",
+    "original": "きんのたま[VAR 1101(00FE,0000)]",
+    "translation": "Nugget[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 93,
+    "key": "XY_Game_0095_0093",
+    "original": "ハートのウロコ[VAR 1101(00FE,0000)]",
+    "translation": "Heart Scale[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 94,
+    "key": "XY_Game_0095_0094",
+    "original": "あまいミツ[VAR 1101(00FE,0000)]",
+    "translation": "Honey[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 95,
+    "key": "XY_Game_0095_0095",
+    "original": "すくすくこやし[VAR 1101(00FE,0000)]",
+    "translation": "Growth Mulch[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 96,
+    "key": "XY_Game_0095_0096",
+    "original": "じめじめこやし[VAR 1101(00FE,0000)]",
+    "translation": "Damp Mulch[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 97,
+    "key": "XY_Game_0095_0097",
+    "original": "ながながこやし[VAR 1101(00FE,0000)]",
+    "translation": "Stable Mulch[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 98,
+    "key": "XY_Game_0095_0098",
+    "original": "ねばねばこやし[VAR 1101(00FE,0000)]",
+    "translation": "Gooey Mulch[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 99,
+    "key": "XY_Game_0095_0099",
+    "original": "ねっこのカセキ[VAR 1101(00FE,0000)]",
+    "translation": "Root Fossil[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 100,
+    "key": "XY_Game_0095_0100",
+    "original": "ツメのカセキ[VAR 1101(00FE,0000)]",
+    "translation": "Claw Fossil[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 101,
+    "key": "XY_Game_0095_0101",
+    "original": "かいのカセキ[VAR 1101(00FE,0000)]",
+    "translation": "Helix Fossil[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 102,
+    "key": "XY_Game_0095_0102",
+    "original": "こうらのカセキ[VAR 1101(00FE,0000)]",
+    "translation": "Dome Fossil[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 103,
+    "key": "XY_Game_0095_0103",
+    "original": "ひみつのコハク[VAR 1101(00FE,0000)]",
+    "translation": "Old Amber[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 104,
+    "key": "XY_Game_0095_0104",
+    "original": "たてのカセキ[VAR 1101(00FE,0000)]",
+    "translation": "Armor Fossil[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 105,
+    "key": "XY_Game_0095_0105",
+    "original": "ずがいのカセキ[VAR 1101(00FE,0000)]",
+    "translation": "Skull Fossil[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 106,
+    "key": "XY_Game_0095_0106",
+    "original": "きちょうなホネ[VAR 1101(00FE,0000)]",
+    "translation": "Rare Bone[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 107,
+    "key": "XY_Game_0095_0107",
+    "original": "ひかりのいし[VAR 1101(00FE,0000)]",
+    "translation": "Shiny Stone[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 108,
+    "key": "XY_Game_0095_0108",
+    "original": "やみのいし[VAR 1101(00FE,0000)]",
+    "translation": "Dusk Stone[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 109,
+    "key": "XY_Game_0095_0109",
+    "original": "めざめいし[VAR 1101(00FE,0000)]",
+    "translation": "Dawn Stone[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 110,
+    "key": "XY_Game_0095_0110",
+    "original": "まんまるいし[VAR 1101(00FE,0000)]",
+    "translation": "Oval Stone[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 111,
+    "key": "XY_Game_0095_0111",
+    "original": "かなめいし[VAR 1101(00FE,0000)]",
+    "translation": "Odd Keystone[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 112,
+    "key": "XY_Game_0095_0112",
+    "original": "はっきんだま[VAR 1101(00FE,0000)]",
+    "translation": "Griseous Orb[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 113,
+    "key": "XY_Game_0095_0113",
+    "original": "？？？[VAR 1101(00FE,0000)]",
+    "translation": "???[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 114,
+    "key": "XY_Game_0095_0114",
+    "original": "？？？[VAR 1101(00FE,0000)]",
+    "translation": "???[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 115,
+    "key": "XY_Game_0095_0115",
+    "original": "？？？[VAR 1101(00FE,0000)]",
+    "translation": "???[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 116,
+    "key": "XY_Game_0095_0116",
+    "original": "アクアカセット[VAR 1101(00FE,0000)]",
+    "translation": "Douse Drive[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 117,
+    "key": "XY_Game_0095_0117",
+    "original": "イナズマカセット[VAR 1101(00FE,0000)]",
+    "translation": "Shock Drive[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 118,
+    "key": "XY_Game_0095_0118",
+    "original": "ブレイズカセット[VAR 1101(00FE,0000)]",
+    "translation": "Burn Drive[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 119,
+    "key": "XY_Game_0095_0119",
+    "original": "フリーズカセット[VAR 1101(00FE,0000)]",
+    "translation": "Chill Drive[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 120,
+    "key": "XY_Game_0095_0120",
+    "original": "？？？[VAR 1101(00FE,0000)]",
+    "translation": "???[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 121,
+    "key": "XY_Game_0095_0121",
+    "original": "？？？[VAR 1101(00FE,0000)]",
+    "translation": "???[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 122,
+    "key": "XY_Game_0095_0122",
+    "original": "？？？[VAR 1101(00FE,0000)]",
+    "translation": "???[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 123,
+    "key": "XY_Game_0095_0123",
+    "original": "？？？[VAR 1101(00FE,0000)]",
+    "translation": "???[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 124,
+    "key": "XY_Game_0095_0124",
+    "original": "？？？[VAR 1101(00FE,0000)]",
+    "translation": "???[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 125,
+    "key": "XY_Game_0095_0125",
+    "original": "？？？[VAR 1101(00FE,0000)]",
+    "translation": "???[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 126,
+    "key": "XY_Game_0095_0126",
+    "original": "？？？[VAR 1101(00FE,0000)]",
+    "translation": "???[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 127,
+    "key": "XY_Game_0095_0127",
+    "original": "？？？[VAR 1101(00FE,0000)]",
+    "translation": "???[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 128,
+    "key": "XY_Game_0095_0128",
+    "original": "？？？[VAR 1101(00FE,0000)]",
+    "translation": "???[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 129,
+    "key": "XY_Game_0095_0129",
+    "original": "？？？[VAR 1101(00FE,0000)]",
+    "translation": "???[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 130,
+    "key": "XY_Game_0095_0130",
+    "original": "？？？[VAR 1101(00FE,0000)]",
+    "translation": "???[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 131,
+    "key": "XY_Game_0095_0131",
+    "original": "？？？[VAR 1101(00FE,0000)]",
+    "translation": "???[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 132,
+    "key": "XY_Game_0095_0132",
+    "original": "？？？[VAR 1101(00FE,0000)]",
+    "translation": "???[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 133,
+    "key": "XY_Game_0095_0133",
+    "original": "？？？[VAR 1101(00FE,0000)]",
+    "translation": "???[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 134,
+    "key": "XY_Game_0095_0134",
+    "original": "ハートスイーツ[VAR 1101(00FE,0000)]",
+    "translation": "Sweet Heart[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 135,
+    "key": "XY_Game_0095_0135",
+    "original": "こんごうだま[VAR 1101(00FE,0000)]",
+    "translation": "Adamant Orb[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 136,
+    "key": "XY_Game_0095_0136",
+    "original": "しらたま[VAR 1101(00FE,0000)]",
+    "translation": "Lustrous Orb[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 137,
+    "key": "XY_Game_0095_0137",
+    "original": "はじめてメール[VAR 1101(00FE,0000)]",
+    "translation": "Greet Mail[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 138,
+    "key": "XY_Game_0095_0138",
+    "original": "だいすきメール[VAR 1101(00FE,0000)]",
+    "translation": "Favored Mail[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 139,
+    "key": "XY_Game_0095_0139",
+    "original": "おさそいメール[VAR 1101(00FE,0000)]",
+    "translation": "RSVP Mail[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 140,
+    "key": "XY_Game_0095_0140",
+    "original": "かんしゃメール[VAR 1101(00FE,0000)]",
+    "translation": "Thanks Mail[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 141,
+    "key": "XY_Game_0095_0141",
+    "original": "しつもんメール[VAR 1101(00FE,0000)]",
+    "translation": "Inquiry Mail[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 142,
+    "key": "XY_Game_0095_0142",
+    "original": "おすすめメール[VAR 1101(00FE,0000)]",
+    "translation": "Like Mail[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 143,
+    "key": "XY_Game_0095_0143",
+    "original": "おかえしメール[VAR 1101(00FE,0000)]",
+    "translation": "Reply Mail[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 144,
+    "key": "XY_Game_0095_0144",
+    "original": "ブリッジメールＳ[VAR 1101(00FE,0000)]",
+    "translation": "Bridge Mail S[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 145,
+    "key": "XY_Game_0095_0145",
+    "original": "ブリッジメールＨ[VAR 1101(00FE,0000)]",
+    "translation": "Bridge Mail D[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 146,
+    "key": "XY_Game_0095_0146",
+    "original": "ブリッジメールＣ[VAR 1101(00FE,0000)]",
+    "translation": "Bridge Mail T[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 147,
+    "key": "XY_Game_0095_0147",
+    "original": "ブリッジメールＶ[VAR 1101(00FE,0000)]",
+    "translation": "Bridge Mail V[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 148,
+    "key": "XY_Game_0095_0148",
+    "original": "ブリッジメールＷ[VAR 1101(00FE,0000)]",
+    "translation": "Bridge Mail M[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 149,
+    "key": "XY_Game_0095_0149",
+    "original": "クラボのみ[VAR 1101(00FE,0000)]",
+    "translation": "Cheri Berr[VAR 1101(00FE,0301)]yies"
+  },
+  {
+    "index": 150,
+    "key": "XY_Game_0095_0150",
+    "original": "カゴのみ[VAR 1101(00FE,0000)]",
+    "translation": "Chesto Berr[VAR 1101(00FE,0301)]yies"
+  },
+  {
+    "index": 151,
+    "key": "XY_Game_0095_0151",
+    "original": "モモンのみ[VAR 1101(00FE,0000)]",
+    "translation": "Pecha Berr[VAR 1101(00FE,0301)]yies"
+  },
+  {
+    "index": 152,
+    "key": "XY_Game_0095_0152",
+    "original": "チーゴのみ[VAR 1101(00FE,0000)]",
+    "translation": "Rawst Berr[VAR 1101(00FE,0301)]yies"
+  },
+  {
+    "index": 153,
+    "key": "XY_Game_0095_0153",
+    "original": "ナナシのみ[VAR 1101(00FE,0000)]",
+    "translation": "Aspear Berr[VAR 1101(00FE,0301)]yies"
+  },
+  {
+    "index": 154,
+    "key": "XY_Game_0095_0154",
+    "original": "ヒメリのみ[VAR 1101(00FE,0000)]",
+    "translation": "Leppa Berr[VAR 1101(00FE,0301)]yies"
+  },
+  {
+    "index": 155,
+    "key": "XY_Game_0095_0155",
+    "original": "オレンのみ[VAR 1101(00FE,0000)]",
+    "translation": "Oran Berr[VAR 1101(00FE,0301)]yies"
+  },
+  {
+    "index": 156,
+    "key": "XY_Game_0095_0156",
+    "original": "キーのみ[VAR 1101(00FE,0000)]",
+    "translation": "Persim Berr[VAR 1101(00FE,0301)]yies"
+  },
+  {
+    "index": 157,
+    "key": "XY_Game_0095_0157",
+    "original": "ラムのみ[VAR 1101(00FE,0000)]",
+    "translation": "Lum Berr[VAR 1101(00FE,0301)]yies"
+  },
+  {
+    "index": 158,
+    "key": "XY_Game_0095_0158",
+    "original": "オボンのみ[VAR 1101(00FE,0000)]",
+    "translation": "Sitrus Berr[VAR 1101(00FE,0301)]yies"
+  },
+  {
+    "index": 159,
+    "key": "XY_Game_0095_0159",
+    "original": "フィラのみ[VAR 1101(00FE,0000)]",
+    "translation": "Figy Berr[VAR 1101(00FE,0301)]yies"
+  },
+  {
+    "index": 160,
+    "key": "XY_Game_0095_0160",
+    "original": "ウイのみ[VAR 1101(00FE,0000)]",
+    "translation": "Wiki Berr[VAR 1101(00FE,0301)]yies"
+  },
+  {
+    "index": 161,
+    "key": "XY_Game_0095_0161",
+    "original": "マゴのみ[VAR 1101(00FE,0000)]",
+    "translation": "Mago Berr[VAR 1101(00FE,0301)]yies"
+  },
+  {
+    "index": 162,
+    "key": "XY_Game_0095_0162",
+    "original": "バンジのみ[VAR 1101(00FE,0000)]",
+    "translation": "Aguav Berr[VAR 1101(00FE,0301)]yies"
+  },
+  {
+    "index": 163,
+    "key": "XY_Game_0095_0163",
+    "original": "イアのみ[VAR 1101(00FE,0000)]",
+    "translation": "Iapapa Berr[VAR 1101(00FE,0301)]yies"
+  },
+  {
+    "index": 164,
+    "key": "XY_Game_0095_0164",
+    "original": "ズリのみ[VAR 1101(00FE,0000)]",
+    "translation": "Razz Berr[VAR 1101(00FE,0301)]yies"
+  },
+  {
+    "index": 165,
+    "key": "XY_Game_0095_0165",
+    "original": "ブリーのみ[VAR 1101(00FE,0000)]",
+    "translation": "Bluk Berr[VAR 1101(00FE,0301)]yies"
+  },
+  {
+    "index": 166,
+    "key": "XY_Game_0095_0166",
+    "original": "ナナのみ[VAR 1101(00FE,0000)]",
+    "translation": "Nanab Berr[VAR 1101(00FE,0301)]yies"
+  },
+  {
+    "index": 167,
+    "key": "XY_Game_0095_0167",
+    "original": "セシナのみ[VAR 1101(00FE,0000)]",
+    "translation": "Wepear Berr[VAR 1101(00FE,0301)]yies"
+  },
+  {
+    "index": 168,
+    "key": "XY_Game_0095_0168",
+    "original": "パイルのみ[VAR 1101(00FE,0000)]",
+    "translation": "Pinap Berr[VAR 1101(00FE,0301)]yies"
+  },
+  {
+    "index": 169,
+    "key": "XY_Game_0095_0169",
+    "original": "ザロクのみ[VAR 1101(00FE,0000)]",
+    "translation": "Pomeg Berr[VAR 1101(00FE,0301)]yies"
+  },
+  {
+    "index": 170,
+    "key": "XY_Game_0095_0170",
+    "original": "ネコブのみ[VAR 1101(00FE,0000)]",
+    "translation": "Kelpsy Berr[VAR 1101(00FE,0301)]yies"
+  },
+  {
+    "index": 171,
+    "key": "XY_Game_0095_0171",
+    "original": "タポルのみ[VAR 1101(00FE,0000)]",
+    "translation": "Qualot Berr[VAR 1101(00FE,0301)]yies"
+  },
+  {
+    "index": 172,
+    "key": "XY_Game_0095_0172",
+    "original": "ロメのみ[VAR 1101(00FE,0000)]",
+    "translation": "Hondew Berr[VAR 1101(00FE,0301)]yies"
+  },
+  {
+    "index": 173,
+    "key": "XY_Game_0095_0173",
+    "original": "ウブのみ[VAR 1101(00FE,0000)]",
+    "translation": "Grepa Berr[VAR 1101(00FE,0301)]yies"
+  },
+  {
+    "index": 174,
+    "key": "XY_Game_0095_0174",
+    "original": "マトマのみ[VAR 1101(00FE,0000)]",
+    "translation": "Tamato Berr[VAR 1101(00FE,0301)]yies"
+  },
+  {
+    "index": 175,
+    "key": "XY_Game_0095_0175",
+    "original": "モコシのみ[VAR 1101(00FE,0000)]",
+    "translation": "Cornn Berr[VAR 1101(00FE,0301)]yies"
+  },
+  {
+    "index": 176,
+    "key": "XY_Game_0095_0176",
+    "original": "ゴスのみ[VAR 1101(00FE,0000)]",
+    "translation": "Magost Berr[VAR 1101(00FE,0301)]yies"
+  },
+  {
+    "index": 177,
+    "key": "XY_Game_0095_0177",
+    "original": "ラブタのみ[VAR 1101(00FE,0000)]",
+    "translation": "Rabuta Berr[VAR 1101(00FE,0301)]yies"
+  },
+  {
+    "index": 178,
+    "key": "XY_Game_0095_0178",
+    "original": "ノメルのみ[VAR 1101(00FE,0000)]",
+    "translation": "Nomel Berr[VAR 1101(00FE,0301)]yies"
+  },
+  {
+    "index": 179,
+    "key": "XY_Game_0095_0179",
+    "original": "ノワキのみ[VAR 1101(00FE,0000)]",
+    "translation": "Spelon Berr[VAR 1101(00FE,0301)]yies"
+  },
+  {
+    "index": 180,
+    "key": "XY_Game_0095_0180",
+    "original": "シーヤのみ[VAR 1101(00FE,0000)]",
+    "translation": "Pamtre Berr[VAR 1101(00FE,0301)]yies"
+  },
+  {
+    "index": 181,
+    "key": "XY_Game_0095_0181",
+    "original": "カイスのみ[VAR 1101(00FE,0000)]",
+    "translation": "Watmel Berr[VAR 1101(00FE,0301)]yies"
+  },
+  {
+    "index": 182,
+    "key": "XY_Game_0095_0182",
+    "original": "ドリのみ[VAR 1101(00FE,0000)]",
+    "translation": "Durin Berr[VAR 1101(00FE,0301)]yies"
+  },
+  {
+    "index": 183,
+    "key": "XY_Game_0095_0183",
+    "original": "ベリブのみ[VAR 1101(00FE,0000)]",
+    "translation": "Belue Berr[VAR 1101(00FE,0301)]yies"
+  },
+  {
+    "index": 184,
+    "key": "XY_Game_0095_0184",
+    "original": "オッカのみ[VAR 1101(00FE,0000)]",
+    "translation": "Occa Berr[VAR 1101(00FE,0301)]yies"
+  },
+  {
+    "index": 185,
+    "key": "XY_Game_0095_0185",
+    "original": "イトケのみ[VAR 1101(00FE,0000)]",
+    "translation": "Passho Berr[VAR 1101(00FE,0301)]yies"
+  },
+  {
+    "index": 186,
+    "key": "XY_Game_0095_0186",
+    "original": "ソクノのみ[VAR 1101(00FE,0000)]",
+    "translation": "Wacan Berr[VAR 1101(00FE,0301)]yies"
+  },
+  {
+    "index": 187,
+    "key": "XY_Game_0095_0187",
+    "original": "リンドのみ[VAR 1101(00FE,0000)]",
+    "translation": "Rindo Berr[VAR 1101(00FE,0301)]yies"
+  },
+  {
+    "index": 188,
+    "key": "XY_Game_0095_0188",
+    "original": "ヤチェのみ[VAR 1101(00FE,0000)]",
+    "translation": "Yache Berr[VAR 1101(00FE,0301)]yies"
+  },
+  {
+    "index": 189,
+    "key": "XY_Game_0095_0189",
+    "original": "ヨプのみ[VAR 1101(00FE,0000)]",
+    "translation": "Chople Berr[VAR 1101(00FE,0301)]yies"
+  },
+  {
+    "index": 190,
+    "key": "XY_Game_0095_0190",
+    "original": "ビアーのみ[VAR 1101(00FE,0000)]",
+    "translation": "Kebia Berr[VAR 1101(00FE,0301)]yies"
+  },
+  {
+    "index": 191,
+    "key": "XY_Game_0095_0191",
+    "original": "シュカのみ[VAR 1101(00FE,0000)]",
+    "translation": "Shuca Berr[VAR 1101(00FE,0301)]yies"
+  },
+  {
+    "index": 192,
+    "key": "XY_Game_0095_0192",
+    "original": "バコウのみ[VAR 1101(00FE,0000)]",
+    "translation": "Coba Berr[VAR 1101(00FE,0301)]yies"
+  },
+  {
+    "index": 193,
+    "key": "XY_Game_0095_0193",
+    "original": "ウタンのみ[VAR 1101(00FE,0000)]",
+    "translation": "Payapa Berr[VAR 1101(00FE,0301)]yies"
+  },
+  {
+    "index": 194,
+    "key": "XY_Game_0095_0194",
+    "original": "タンガのみ[VAR 1101(00FE,0000)]",
+    "translation": "Tanga Berr[VAR 1101(00FE,0301)]yies"
+  },
+  {
+    "index": 195,
+    "key": "XY_Game_0095_0195",
+    "original": "ヨロギのみ[VAR 1101(00FE,0000)]",
+    "translation": "Charti Berr[VAR 1101(00FE,0301)]yies"
+  },
+  {
+    "index": 196,
+    "key": "XY_Game_0095_0196",
+    "original": "カシブのみ[VAR 1101(00FE,0000)]",
+    "translation": "Kasib Berr[VAR 1101(00FE,0301)]yies"
+  },
+  {
+    "index": 197,
+    "key": "XY_Game_0095_0197",
+    "original": "ハバンのみ[VAR 1101(00FE,0000)]",
+    "translation": "Haban Berr[VAR 1101(00FE,0301)]yies"
+  },
+  {
+    "index": 198,
+    "key": "XY_Game_0095_0198",
+    "original": "ナモのみ[VAR 1101(00FE,0000)]",
+    "translation": "Colbur Berr[VAR 1101(00FE,0301)]yies"
+  },
+  {
+    "index": 199,
+    "key": "XY_Game_0095_0199",
+    "original": "リリバのみ[VAR 1101(00FE,0000)]",
+    "translation": "Babiri Berr[VAR 1101(00FE,0301)]yies"
+  },
+  {
+    "index": 200,
+    "key": "XY_Game_0095_0200",
+    "original": "ホズのみ[VAR 1101(00FE,0000)]",
+    "translation": "Chilan Berr[VAR 1101(00FE,0301)]yies"
+  },
+  {
+    "index": 201,
+    "key": "XY_Game_0095_0201",
+    "original": "チイラのみ[VAR 1101(00FE,0000)]",
+    "translation": "Liechi Berr[VAR 1101(00FE,0301)]yies"
+  },
+  {
+    "index": 202,
+    "key": "XY_Game_0095_0202",
+    "original": "リュガのみ[VAR 1101(00FE,0000)]",
+    "translation": "Ganlon Berr[VAR 1101(00FE,0301)]yies"
+  },
+  {
+    "index": 203,
+    "key": "XY_Game_0095_0203",
+    "original": "カムラのみ[VAR 1101(00FE,0000)]",
+    "translation": "Salac Berr[VAR 1101(00FE,0301)]yies"
+  },
+  {
+    "index": 204,
+    "key": "XY_Game_0095_0204",
+    "original": "ヤタピのみ[VAR 1101(00FE,0000)]",
+    "translation": "Petaya Berr[VAR 1101(00FE,0301)]yies"
+  },
+  {
+    "index": 205,
+    "key": "XY_Game_0095_0205",
+    "original": "ズアのみ[VAR 1101(00FE,0000)]",
+    "translation": "Apicot Berr[VAR 1101(00FE,0301)]yies"
+  },
+  {
+    "index": 206,
+    "key": "XY_Game_0095_0206",
+    "original": "サンのみ[VAR 1101(00FE,0000)]",
+    "translation": "Lansat Berr[VAR 1101(00FE,0301)]yies"
+  },
+  {
+    "index": 207,
+    "key": "XY_Game_0095_0207",
+    "original": "スターのみ[VAR 1101(00FE,0000)]",
+    "translation": "Starf Berr[VAR 1101(00FE,0301)]yies"
+  },
+  {
+    "index": 208,
+    "key": "XY_Game_0095_0208",
+    "original": "ナゾのみ[VAR 1101(00FE,0000)]",
+    "translation": "Enigma Berr[VAR 1101(00FE,0301)]yies"
+  },
+  {
+    "index": 209,
+    "key": "XY_Game_0095_0209",
+    "original": "ミクルのみ[VAR 1101(00FE,0000)]",
+    "translation": "Micle Berr[VAR 1101(00FE,0301)]yies"
+  },
+  {
+    "index": 210,
+    "key": "XY_Game_0095_0210",
+    "original": "イバンのみ[VAR 1101(00FE,0000)]",
+    "translation": "Custap Berr[VAR 1101(00FE,0301)]yies"
+  },
+  {
+    "index": 211,
+    "key": "XY_Game_0095_0211",
+    "original": "ジャポのみ[VAR 1101(00FE,0000)]",
+    "translation": "Jaboca Berr[VAR 1101(00FE,0301)]yies"
+  },
+  {
+    "index": 212,
+    "key": "XY_Game_0095_0212",
+    "original": "レンブのみ[VAR 1101(00FE,0000)]",
+    "translation": "Rowap Berr[VAR 1101(00FE,0301)]yies"
+  },
+  {
+    "index": 213,
+    "key": "XY_Game_0095_0213",
+    "original": "ひかりのこな[VAR 1101(00FE,0000)]",
+    "translation": "Bright Powder[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 214,
+    "key": "XY_Game_0095_0214",
+    "original": "しろいハーブ[VAR 1101(00FE,0000)]",
+    "translation": "White Herb[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 215,
+    "key": "XY_Game_0095_0215",
+    "original": "きょうせいギプス[VAR 1101(00FE,0000)]",
+    "translation": "Macho Brace[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 216,
+    "key": "XY_Game_0095_0216",
+    "original": "がくしゅうそうち[VAR 1101(00FE,0000)]",
+    "translation": "Exp. Share[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 217,
+    "key": "XY_Game_0095_0217",
+    "original": "せんせいのツメ[VAR 1101(00FE,0000)]",
+    "translation": "Quick Claw[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 218,
+    "key": "XY_Game_0095_0218",
+    "original": "やすらぎのすず[VAR 1101(00FE,0000)]",
+    "translation": "Soothe Bell[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 219,
+    "key": "XY_Game_0095_0219",
+    "original": "メンタルハーブ[VAR 1101(00FE,0000)]",
+    "translation": "Mental Herb[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 220,
+    "key": "XY_Game_0095_0220",
+    "original": "こだわりハチマキ[VAR 1101(00FE,0000)]",
+    "translation": "Choice Band[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 221,
+    "key": "XY_Game_0095_0221",
+    "original": "おうじゃのしるし[VAR 1101(00FE,0000)]",
+    "translation": "King’s Rock[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 222,
+    "key": "XY_Game_0095_0222",
+    "original": "ぎんのこな[VAR 1101(00FE,0000)]",
+    "translation": "Silver Powder[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 223,
+    "key": "XY_Game_0095_0223",
+    "original": "おまもりこばん[VAR 1101(00FE,0000)]",
+    "translation": "Amulet Coin[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 224,
+    "key": "XY_Game_0095_0224",
+    "original": "きよめのおふだ[VAR 1101(00FE,0000)]",
+    "translation": "Cleanse Tag[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 225,
+    "key": "XY_Game_0095_0225",
+    "original": "こころのしずく[VAR 1101(00FE,0000)]",
+    "translation": "Soul Dew[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 226,
+    "key": "XY_Game_0095_0226",
+    "original": "しんかいのキバ[VAR 1101(00FE,0000)]",
+    "translation": "Deep Sea T[VAR 1101(00FE,0202)]ooeeth"
+  },
+  {
+    "index": 227,
+    "key": "XY_Game_0095_0227",
+    "original": "しんかいのウロコ[VAR 1101(00FE,0000)]",
+    "translation": "Deep Sea Scale[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 228,
+    "key": "XY_Game_0095_0228",
+    "original": "けむりだま[VAR 1101(00FE,0000)]",
+    "translation": "Smoke Ball[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 229,
+    "key": "XY_Game_0095_0229",
+    "original": "かわらずのいし[VAR 1101(00FE,0000)]",
+    "translation": "Everstone[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 230,
+    "key": "XY_Game_0095_0230",
+    "original": "きあいのハチマキ[VAR 1101(00FE,0000)]",
+    "translation": "Focus Band[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 231,
+    "key": "XY_Game_0095_0231",
+    "original": "しあわせタマゴ[VAR 1101(00FE,0000)]",
+    "translation": "Lucky Egg[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 232,
+    "key": "XY_Game_0095_0232",
+    "original": "ピントレンズ[VAR 1101(00FE,0000)]",
+    "translation": "Scope Lens[VAR 1101(00FE,0200)]es"
+  },
+  {
+    "index": 233,
+    "key": "XY_Game_0095_0233",
+    "original": "メタルコート[VAR 1101(00FE,0000)]",
+    "translation": "Metal Coat[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 234,
+    "key": "XY_Game_0095_0234",
+    "original": "たべのこし[VAR 1101(00FE,0000)]",
+    "translation": "Leftovers[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 235,
+    "key": "XY_Game_0095_0235",
+    "original": "りゅうのウロコ[VAR 1101(00FE,0000)]",
+    "translation": "Dragon Scale[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 236,
+    "key": "XY_Game_0095_0236",
+    "original": "でんきだま[VAR 1101(00FE,0000)]",
+    "translation": "Light Ball[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 237,
+    "key": "XY_Game_0095_0237",
+    "original": "やわらかいすな[VAR 1101(00FE,0000)]",
+    "translation": "Soft Sand[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 238,
+    "key": "XY_Game_0095_0238",
+    "original": "かたいいし[VAR 1101(00FE,0000)]",
+    "translation": "Hard Stone[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 239,
+    "key": "XY_Game_0095_0239",
+    "original": "きせきのタネ[VAR 1101(00FE,0000)]",
+    "translation": "Miracle Seed[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 240,
+    "key": "XY_Game_0095_0240",
+    "original": "くろいメガネ[VAR 1101(00FE,0000)]",
+    "translation": "Black Glasses[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 241,
+    "key": "XY_Game_0095_0241",
+    "original": "くろおび[VAR 1101(00FE,0000)]",
+    "translation": "Black Belt[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 242,
+    "key": "XY_Game_0095_0242",
+    "original": "じしゃく[VAR 1101(00FE,0000)]",
+    "translation": "Magnet[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 243,
+    "key": "XY_Game_0095_0243",
+    "original": "しんぴのしずく[VAR 1101(00FE,0000)]",
+    "translation": "Mystic Water[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 244,
+    "key": "XY_Game_0095_0244",
+    "original": "するどいくちばし[VAR 1101(00FE,0000)]",
+    "translation": "Sharp Beak[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 245,
+    "key": "XY_Game_0095_0245",
+    "original": "どくバリ[VAR 1101(00FE,0000)]",
+    "translation": "Poison Barb[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 246,
+    "key": "XY_Game_0095_0246",
+    "original": "とけないこおり[VAR 1101(00FE,0000)]",
+    "translation": "Never-Melt Ice[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 247,
+    "key": "XY_Game_0095_0247",
+    "original": "のろいのおふだ[VAR 1101(00FE,0000)]",
+    "translation": "Spell Tag[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 248,
+    "key": "XY_Game_0095_0248",
+    "original": "まがったスプーン[VAR 1101(00FE,0000)]",
+    "translation": "Twisted Spoon[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 249,
+    "key": "XY_Game_0095_0249",
+    "original": "もくたん[VAR 1101(00FE,0000)]",
+    "translation": "Charcoal[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 250,
+    "key": "XY_Game_0095_0250",
+    "original": "りゅうのキバ[VAR 1101(00FE,0000)]",
+    "translation": "Dragon Fang[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 251,
+    "key": "XY_Game_0095_0251",
+    "original": "シルクのスカーフ[VAR 1101(00FE,0000)]",
+    "translation": "Silk Scar[VAR 1101(00FE,0301)]fves"
+  },
+  {
+    "index": 252,
+    "key": "XY_Game_0095_0252",
+    "original": "アップグレード[VAR 1101(00FE,0000)]",
+    "translation": "Up-Grade[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 253,
+    "key": "XY_Game_0095_0253",
+    "original": "かいがらのすず[VAR 1101(00FE,0000)]",
+    "translation": "Shell Bell[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 254,
+    "key": "XY_Game_0095_0254",
+    "original": "うしおのおこう[VAR 1101(00FE,0000)]",
+    "translation": "Sea Incense[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 255,
+    "key": "XY_Game_0095_0255",
+    "original": "のんきのおこう[VAR 1101(00FE,0000)]",
+    "translation": "Lax Incense[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 256,
+    "key": "XY_Game_0095_0256",
+    "original": "ラッキーパンチ[VAR 1101(00FE,0000)]",
+    "translation": "Lucky Punch[VAR 1101(00FE,0200)]es"
+  },
+  {
+    "index": 257,
+    "key": "XY_Game_0095_0257",
+    "original": "メタルパウダー[VAR 1101(00FE,0000)]",
+    "translation": "Metal Powder[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 258,
+    "key": "XY_Game_0095_0258",
+    "original": "ふといホネ[VAR 1101(00FE,0000)]",
+    "translation": "Thick Club[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 259,
+    "key": "XY_Game_0095_0259",
+    "original": "ながねぎ[VAR 1101(00FE,0000)]",
+    "translation": "Stick[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 260,
+    "key": "XY_Game_0095_0260",
+    "original": "あかいバンダナ[VAR 1101(00FE,0000)]",
+    "translation": "Red Scar[VAR 1101(00FE,0301)]fves"
+  },
+  {
+    "index": 261,
+    "key": "XY_Game_0095_0261",
+    "original": "あおいバンダナ[VAR 1101(00FE,0000)]",
+    "translation": "Blue Scar[VAR 1101(00FE,0301)]fves"
+  },
+  {
+    "index": 262,
+    "key": "XY_Game_0095_0262",
+    "original": "ピンクのバンダナ[VAR 1101(00FE,0000)]",
+    "translation": "Pink Scar[VAR 1101(00FE,0301)]fves"
+  },
+  {
+    "index": 263,
+    "key": "XY_Game_0095_0263",
+    "original": "みどりのバンダナ[VAR 1101(00FE,0000)]",
+    "translation": "Green Scar[VAR 1101(00FE,0301)]fves"
+  },
+  {
+    "index": 264,
+    "key": "XY_Game_0095_0264",
+    "original": "きいろのバンダナ[VAR 1101(00FE,0000)]",
+    "translation": "Yellow Scar[VAR 1101(00FE,0301)]fves"
+  },
+  {
+    "index": 265,
+    "key": "XY_Game_0095_0265",
+    "original": "こうかくレンズ[VAR 1101(00FE,0000)]",
+    "translation": "Wide Lens[VAR 1101(00FE,0200)]es"
+  },
+  {
+    "index": 266,
+    "key": "XY_Game_0095_0266",
+    "original": "ちからのハチマキ[VAR 1101(00FE,0000)]",
+    "translation": "Muscle Band[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 267,
+    "key": "XY_Game_0095_0267",
+    "original": "ものしりメガネ[VAR 1101(00FE,0000)]",
+    "translation": "Wise Glasses[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 268,
+    "key": "XY_Game_0095_0268",
+    "original": "たつじんのおび[VAR 1101(00FE,0000)]",
+    "translation": "Expert Belt[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 269,
+    "key": "XY_Game_0095_0269",
+    "original": "ひかりのねんど[VAR 1101(00FE,0000)]",
+    "translation": "Light Clay[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 270,
+    "key": "XY_Game_0095_0270",
+    "original": "いのちのたま[VAR 1101(00FE,0000)]",
+    "translation": "Life Orb[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 271,
+    "key": "XY_Game_0095_0271",
+    "original": "パワフルハーブ[VAR 1101(00FE,0000)]",
+    "translation": "Power Herb[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 272,
+    "key": "XY_Game_0095_0272",
+    "original": "どくどくだま[VAR 1101(00FE,0000)]",
+    "translation": "Toxic Orb[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 273,
+    "key": "XY_Game_0095_0273",
+    "original": "かえんだま[VAR 1101(00FE,0000)]",
+    "translation": "Flame Orb[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 274,
+    "key": "XY_Game_0095_0274",
+    "original": "スピードパウダー[VAR 1101(00FE,0000)]",
+    "translation": "Quick Powder[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 275,
+    "key": "XY_Game_0095_0275",
+    "original": "きあいのタスキ[VAR 1101(00FE,0000)]",
+    "translation": "Focus Sash[VAR 1101(00FE,0200)]es"
+  },
+  {
+    "index": 276,
+    "key": "XY_Game_0095_0276",
+    "original": "フォーカスレンズ[VAR 1101(00FE,0000)]",
+    "translation": "Zoom Lens[VAR 1101(00FE,0200)]es"
+  },
+  {
+    "index": 277,
+    "key": "XY_Game_0095_0277",
+    "original": "メトロノーム[VAR 1101(00FE,0000)]",
+    "translation": "Metronome[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 278,
+    "key": "XY_Game_0095_0278",
+    "original": "くろいてっきゅう[VAR 1101(00FE,0000)]",
+    "translation": "Iron Ball[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 279,
+    "key": "XY_Game_0095_0279",
+    "original": "こうこうのしっぽ[VAR 1101(00FE,0000)]",
+    "translation": "Lagging Tail[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 280,
+    "key": "XY_Game_0095_0280",
+    "original": "あかいいと[VAR 1101(00FE,0000)]",
+    "translation": "Destiny Knot[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 281,
+    "key": "XY_Game_0095_0281",
+    "original": "くろいヘドロ[VAR 1101(00FE,0000)]",
+    "translation": "Black Sludge[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 282,
+    "key": "XY_Game_0095_0282",
+    "original": "つめたいいわ[VAR 1101(00FE,0000)]",
+    "translation": "Icy Rock[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 283,
+    "key": "XY_Game_0095_0283",
+    "original": "さらさらいわ[VAR 1101(00FE,0000)]",
+    "translation": "Smooth Rock[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 284,
+    "key": "XY_Game_0095_0284",
+    "original": "あついいわ[VAR 1101(00FE,0000)]",
+    "translation": "Heat Rock[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 285,
+    "key": "XY_Game_0095_0285",
+    "original": "しめったいわ[VAR 1101(00FE,0000)]",
+    "translation": "Damp Rock[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 286,
+    "key": "XY_Game_0095_0286",
+    "original": "ねばりのかぎづめ[VAR 1101(00FE,0000)]",
+    "translation": "Grip Claw[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 287,
+    "key": "XY_Game_0095_0287",
+    "original": "こだわりスカーフ[VAR 1101(00FE,0000)]",
+    "translation": "Choice Scar[VAR 1101(00FE,0301)]fves"
+  },
+  {
+    "index": 288,
+    "key": "XY_Game_0095_0288",
+    "original": "くっつきバリ[VAR 1101(00FE,0000)]",
+    "translation": "Sticky Barb[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 289,
+    "key": "XY_Game_0095_0289",
+    "original": "パワーリスト[VAR 1101(00FE,0000)]",
+    "translation": "Power Bracer[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 290,
+    "key": "XY_Game_0095_0290",
+    "original": "パワーベルト[VAR 1101(00FE,0000)]",
+    "translation": "Power Belt[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 291,
+    "key": "XY_Game_0095_0291",
+    "original": "パワーレンズ[VAR 1101(00FE,0000)]",
+    "translation": "Power Lens[VAR 1101(00FE,0200)]es"
+  },
+  {
+    "index": 292,
+    "key": "XY_Game_0095_0292",
+    "original": "パワーバンド[VAR 1101(00FE,0000)]",
+    "translation": "Power Band[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 293,
+    "key": "XY_Game_0095_0293",
+    "original": "パワーアンクル[VAR 1101(00FE,0000)]",
+    "translation": "Power Anklet[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 294,
+    "key": "XY_Game_0095_0294",
+    "original": "パワーウエイト[VAR 1101(00FE,0000)]",
+    "translation": "Power Weight[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 295,
+    "key": "XY_Game_0095_0295",
+    "original": "きれいなぬけがら[VAR 1101(00FE,0000)]",
+    "translation": "Shed Shell[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 296,
+    "key": "XY_Game_0095_0296",
+    "original": "おおきなねっこ[VAR 1101(00FE,0000)]",
+    "translation": "Big Root[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 297,
+    "key": "XY_Game_0095_0297",
+    "original": "こだわりメガネ[VAR 1101(00FE,0000)]",
+    "translation": "Choice Specs[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 298,
+    "key": "XY_Game_0095_0298",
+    "original": "ひのたまプレート[VAR 1101(00FE,0000)]",
+    "translation": "Flame Plate[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 299,
+    "key": "XY_Game_0095_0299",
+    "original": "しずくプレート[VAR 1101(00FE,0000)]",
+    "translation": "Splash Plate[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 300,
+    "key": "XY_Game_0095_0300",
+    "original": "いかずちプレート[VAR 1101(00FE,0000)]",
+    "translation": "Zap Plate[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 301,
+    "key": "XY_Game_0095_0301",
+    "original": "みどりのプレート[VAR 1101(00FE,0000)]",
+    "translation": "Meadow Plate[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 302,
+    "key": "XY_Game_0095_0302",
+    "original": "つららのプレート[VAR 1101(00FE,0000)]",
+    "translation": "Icicle Plate[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 303,
+    "key": "XY_Game_0095_0303",
+    "original": "こぶしのプレート[VAR 1101(00FE,0000)]",
+    "translation": "Fist Plate[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 304,
+    "key": "XY_Game_0095_0304",
+    "original": "もうどくプレート[VAR 1101(00FE,0000)]",
+    "translation": "Toxic Plate[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 305,
+    "key": "XY_Game_0095_0305",
+    "original": "だいちのプレート[VAR 1101(00FE,0000)]",
+    "translation": "Earth Plate[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 306,
+    "key": "XY_Game_0095_0306",
+    "original": "あおぞらプレート[VAR 1101(00FE,0000)]",
+    "translation": "Sky Plate[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 307,
+    "key": "XY_Game_0095_0307",
+    "original": "ふしぎのプレート[VAR 1101(00FE,0000)]",
+    "translation": "Mind Plate[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 308,
+    "key": "XY_Game_0095_0308",
+    "original": "たまむしプレート[VAR 1101(00FE,0000)]",
+    "translation": "Insect Plate[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 309,
+    "key": "XY_Game_0095_0309",
+    "original": "がんせきプレート[VAR 1101(00FE,0000)]",
+    "translation": "Stone Plate[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 310,
+    "key": "XY_Game_0095_0310",
+    "original": "もののけプレート[VAR 1101(00FE,0000)]",
+    "translation": "Spooky Plate[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 311,
+    "key": "XY_Game_0095_0311",
+    "original": "りゅうのプレート[VAR 1101(00FE,0000)]",
+    "translation": "Draco Plate[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 312,
+    "key": "XY_Game_0095_0312",
+    "original": "こわもてプレート[VAR 1101(00FE,0000)]",
+    "translation": "Dread Plate[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 313,
+    "key": "XY_Game_0095_0313",
+    "original": "こうてつプレート[VAR 1101(00FE,0000)]",
+    "translation": "Iron Plate[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 314,
+    "key": "XY_Game_0095_0314",
+    "original": "あやしいおこう[VAR 1101(00FE,0000)]",
+    "translation": "Odd Incense[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 315,
+    "key": "XY_Game_0095_0315",
+    "original": "がんせきおこう[VAR 1101(00FE,0000)]",
+    "translation": "Rock Incense[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 316,
+    "key": "XY_Game_0095_0316",
+    "original": "まんぷくおこう[VAR 1101(00FE,0000)]",
+    "translation": "Full Incense[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 317,
+    "key": "XY_Game_0095_0317",
+    "original": "さざなみのおこう[VAR 1101(00FE,0000)]",
+    "translation": "Wave Incense[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 318,
+    "key": "XY_Game_0095_0318",
+    "original": "おはなのおこう[VAR 1101(00FE,0000)]",
+    "translation": "Rose Incense[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 319,
+    "key": "XY_Game_0095_0319",
+    "original": "こううんのおこう[VAR 1101(00FE,0000)]",
+    "translation": "Luck Incense[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 320,
+    "key": "XY_Game_0095_0320",
+    "original": "きよめのおこう[VAR 1101(00FE,0000)]",
+    "translation": "Pure Incense[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 321,
+    "key": "XY_Game_0095_0321",
+    "original": "プロテクター[VAR 1101(00FE,0000)]",
+    "translation": "Protector[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 322,
+    "key": "XY_Game_0095_0322",
+    "original": "エレキブースター[VAR 1101(00FE,0000)]",
+    "translation": "Electirizer[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 323,
+    "key": "XY_Game_0095_0323",
+    "original": "マグマブースター[VAR 1101(00FE,0000)]",
+    "translation": "Magmarizer[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 324,
+    "key": "XY_Game_0095_0324",
+    "original": "あやしいパッチ[VAR 1101(00FE,0000)]",
+    "translation": "Dubious Disc[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 325,
+    "key": "XY_Game_0095_0325",
+    "original": "れいかいのぬの[VAR 1101(00FE,0000)]",
+    "translation": "Reaper Cloth[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 326,
+    "key": "XY_Game_0095_0326",
+    "original": "するどいツメ[VAR 1101(00FE,0000)]",
+    "translation": "Razor Claw[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 327,
+    "key": "XY_Game_0095_0327",
+    "original": "するどいキバ[VAR 1101(00FE,0000)]",
+    "translation": "Razor Fang[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 328,
+    "key": "XY_Game_0095_0328",
+    "original": "わざマシン０１[VAR 1101(00FE,0000)]",
+    "translation": "TM01[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 329,
+    "key": "XY_Game_0095_0329",
+    "original": "わざマシン０２[VAR 1101(00FE,0000)]",
+    "translation": "TM02[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 330,
+    "key": "XY_Game_0095_0330",
+    "original": "わざマシン０３[VAR 1101(00FE,0000)]",
+    "translation": "TM03[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 331,
+    "key": "XY_Game_0095_0331",
+    "original": "わざマシン０４[VAR 1101(00FE,0000)]",
+    "translation": "TM04[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 332,
+    "key": "XY_Game_0095_0332",
+    "original": "わざマシン０５[VAR 1101(00FE,0000)]",
+    "translation": "TM05[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 333,
+    "key": "XY_Game_0095_0333",
+    "original": "わざマシン０６[VAR 1101(00FE,0000)]",
+    "translation": "TM06[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 334,
+    "key": "XY_Game_0095_0334",
+    "original": "わざマシン０７[VAR 1101(00FE,0000)]",
+    "translation": "TM07[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 335,
+    "key": "XY_Game_0095_0335",
+    "original": "わざマシン０８[VAR 1101(00FE,0000)]",
+    "translation": "TM08[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 336,
+    "key": "XY_Game_0095_0336",
+    "original": "わざマシン０９[VAR 1101(00FE,0000)]",
+    "translation": "TM09[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 337,
+    "key": "XY_Game_0095_0337",
+    "original": "わざマシン１０[VAR 1101(00FE,0000)]",
+    "translation": "TM10[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 338,
+    "key": "XY_Game_0095_0338",
+    "original": "わざマシン１１[VAR 1101(00FE,0000)]",
+    "translation": "TM11[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 339,
+    "key": "XY_Game_0095_0339",
+    "original": "わざマシン１２[VAR 1101(00FE,0000)]",
+    "translation": "TM12[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 340,
+    "key": "XY_Game_0095_0340",
+    "original": "わざマシン１３[VAR 1101(00FE,0000)]",
+    "translation": "TM13[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 341,
+    "key": "XY_Game_0095_0341",
+    "original": "わざマシン１４[VAR 1101(00FE,0000)]",
+    "translation": "TM14[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 342,
+    "key": "XY_Game_0095_0342",
+    "original": "わざマシン１５[VAR 1101(00FE,0000)]",
+    "translation": "TM15[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 343,
+    "key": "XY_Game_0095_0343",
+    "original": "わざマシン１６[VAR 1101(00FE,0000)]",
+    "translation": "TM16[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 344,
+    "key": "XY_Game_0095_0344",
+    "original": "わざマシン１７[VAR 1101(00FE,0000)]",
+    "translation": "TM17[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 345,
+    "key": "XY_Game_0095_0345",
+    "original": "わざマシン１８[VAR 1101(00FE,0000)]",
+    "translation": "TM18[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 346,
+    "key": "XY_Game_0095_0346",
+    "original": "わざマシン１９[VAR 1101(00FE,0000)]",
+    "translation": "TM19[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 347,
+    "key": "XY_Game_0095_0347",
+    "original": "わざマシン２０[VAR 1101(00FE,0000)]",
+    "translation": "TM20[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 348,
+    "key": "XY_Game_0095_0348",
+    "original": "わざマシン２１[VAR 1101(00FE,0000)]",
+    "translation": "TM21[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 349,
+    "key": "XY_Game_0095_0349",
+    "original": "わざマシン２２[VAR 1101(00FE,0000)]",
+    "translation": "TM22[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 350,
+    "key": "XY_Game_0095_0350",
+    "original": "わざマシン２３[VAR 1101(00FE,0000)]",
+    "translation": "TM23[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 351,
+    "key": "XY_Game_0095_0351",
+    "original": "わざマシン２４[VAR 1101(00FE,0000)]",
+    "translation": "TM24[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 352,
+    "key": "XY_Game_0095_0352",
+    "original": "わざマシン２５[VAR 1101(00FE,0000)]",
+    "translation": "TM25[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 353,
+    "key": "XY_Game_0095_0353",
+    "original": "わざマシン２６[VAR 1101(00FE,0000)]",
+    "translation": "TM26[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 354,
+    "key": "XY_Game_0095_0354",
+    "original": "わざマシン２７[VAR 1101(00FE,0000)]",
+    "translation": "TM27[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 355,
+    "key": "XY_Game_0095_0355",
+    "original": "わざマシン２８[VAR 1101(00FE,0000)]",
+    "translation": "TM28[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 356,
+    "key": "XY_Game_0095_0356",
+    "original": "わざマシン２９[VAR 1101(00FE,0000)]",
+    "translation": "TM29[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 357,
+    "key": "XY_Game_0095_0357",
+    "original": "わざマシン３０[VAR 1101(00FE,0000)]",
+    "translation": "TM30[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 358,
+    "key": "XY_Game_0095_0358",
+    "original": "わざマシン３１[VAR 1101(00FE,0000)]",
+    "translation": "TM31[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 359,
+    "key": "XY_Game_0095_0359",
+    "original": "わざマシン３２[VAR 1101(00FE,0000)]",
+    "translation": "TM32[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 360,
+    "key": "XY_Game_0095_0360",
+    "original": "わざマシン３３[VAR 1101(00FE,0000)]",
+    "translation": "TM33[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 361,
+    "key": "XY_Game_0095_0361",
+    "original": "わざマシン３４[VAR 1101(00FE,0000)]",
+    "translation": "TM34[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 362,
+    "key": "XY_Game_0095_0362",
+    "original": "わざマシン３５[VAR 1101(00FE,0000)]",
+    "translation": "TM35[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 363,
+    "key": "XY_Game_0095_0363",
+    "original": "わざマシン３６[VAR 1101(00FE,0000)]",
+    "translation": "TM36[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 364,
+    "key": "XY_Game_0095_0364",
+    "original": "わざマシン３７[VAR 1101(00FE,0000)]",
+    "translation": "TM37[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 365,
+    "key": "XY_Game_0095_0365",
+    "original": "わざマシン３８[VAR 1101(00FE,0000)]",
+    "translation": "TM38[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 366,
+    "key": "XY_Game_0095_0366",
+    "original": "わざマシン３９[VAR 1101(00FE,0000)]",
+    "translation": "TM39[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 367,
+    "key": "XY_Game_0095_0367",
+    "original": "わざマシン４０[VAR 1101(00FE,0000)]",
+    "translation": "TM40[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 368,
+    "key": "XY_Game_0095_0368",
+    "original": "わざマシン４１[VAR 1101(00FE,0000)]",
+    "translation": "TM41[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 369,
+    "key": "XY_Game_0095_0369",
+    "original": "わざマシン４２[VAR 1101(00FE,0000)]",
+    "translation": "TM42[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 370,
+    "key": "XY_Game_0095_0370",
+    "original": "わざマシン４３[VAR 1101(00FE,0000)]",
+    "translation": "TM43[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 371,
+    "key": "XY_Game_0095_0371",
+    "original": "わざマシン４４[VAR 1101(00FE,0000)]",
+    "translation": "TM44[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 372,
+    "key": "XY_Game_0095_0372",
+    "original": "わざマシン４５[VAR 1101(00FE,0000)]",
+    "translation": "TM45[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 373,
+    "key": "XY_Game_0095_0373",
+    "original": "わざマシン４６[VAR 1101(00FE,0000)]",
+    "translation": "TM46[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 374,
+    "key": "XY_Game_0095_0374",
+    "original": "わざマシン４７[VAR 1101(00FE,0000)]",
+    "translation": "TM47[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 375,
+    "key": "XY_Game_0095_0375",
+    "original": "わざマシン４８[VAR 1101(00FE,0000)]",
+    "translation": "TM48[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 376,
+    "key": "XY_Game_0095_0376",
+    "original": "わざマシン４９[VAR 1101(00FE,0000)]",
+    "translation": "TM49[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 377,
+    "key": "XY_Game_0095_0377",
+    "original": "わざマシン５０[VAR 1101(00FE,0000)]",
+    "translation": "TM50[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 378,
+    "key": "XY_Game_0095_0378",
+    "original": "わざマシン５１[VAR 1101(00FE,0000)]",
+    "translation": "TM51[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 379,
+    "key": "XY_Game_0095_0379",
+    "original": "わざマシン５２[VAR 1101(00FE,0000)]",
+    "translation": "TM52[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 380,
+    "key": "XY_Game_0095_0380",
+    "original": "わざマシン５３[VAR 1101(00FE,0000)]",
+    "translation": "TM53[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 381,
+    "key": "XY_Game_0095_0381",
+    "original": "わざマシン５４[VAR 1101(00FE,0000)]",
+    "translation": "TM54[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 382,
+    "key": "XY_Game_0095_0382",
+    "original": "わざマシン５５[VAR 1101(00FE,0000)]",
+    "translation": "TM55[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 383,
+    "key": "XY_Game_0095_0383",
+    "original": "わざマシン５６[VAR 1101(00FE,0000)]",
+    "translation": "TM56[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 384,
+    "key": "XY_Game_0095_0384",
+    "original": "わざマシン５７[VAR 1101(00FE,0000)]",
+    "translation": "TM57[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 385,
+    "key": "XY_Game_0095_0385",
+    "original": "わざマシン５８[VAR 1101(00FE,0000)]",
+    "translation": "TM58[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 386,
+    "key": "XY_Game_0095_0386",
+    "original": "わざマシン５９[VAR 1101(00FE,0000)]",
+    "translation": "TM59[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 387,
+    "key": "XY_Game_0095_0387",
+    "original": "わざマシン６０[VAR 1101(00FE,0000)]",
+    "translation": "TM60[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 388,
+    "key": "XY_Game_0095_0388",
+    "original": "わざマシン６１[VAR 1101(00FE,0000)]",
+    "translation": "TM61[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 389,
+    "key": "XY_Game_0095_0389",
+    "original": "わざマシン６２[VAR 1101(00FE,0000)]",
+    "translation": "TM62[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 390,
+    "key": "XY_Game_0095_0390",
+    "original": "わざマシン６３[VAR 1101(00FE,0000)]",
+    "translation": "TM63[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 391,
+    "key": "XY_Game_0095_0391",
+    "original": "わざマシン６４[VAR 1101(00FE,0000)]",
+    "translation": "TM64[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 392,
+    "key": "XY_Game_0095_0392",
+    "original": "わざマシン６５[VAR 1101(00FE,0000)]",
+    "translation": "TM65[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 393,
+    "key": "XY_Game_0095_0393",
+    "original": "わざマシン６６[VAR 1101(00FE,0000)]",
+    "translation": "TM66[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 394,
+    "key": "XY_Game_0095_0394",
+    "original": "わざマシン６７[VAR 1101(00FE,0000)]",
+    "translation": "TM67[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 395,
+    "key": "XY_Game_0095_0395",
+    "original": "わざマシン６８[VAR 1101(00FE,0000)]",
+    "translation": "TM68[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 396,
+    "key": "XY_Game_0095_0396",
+    "original": "わざマシン６９[VAR 1101(00FE,0000)]",
+    "translation": "TM69[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 397,
+    "key": "XY_Game_0095_0397",
+    "original": "わざマシン７０[VAR 1101(00FE,0000)]",
+    "translation": "TM70[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 398,
+    "key": "XY_Game_0095_0398",
+    "original": "わざマシン７１[VAR 1101(00FE,0000)]",
+    "translation": "TM71[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 399,
+    "key": "XY_Game_0095_0399",
+    "original": "わざマシン７２[VAR 1101(00FE,0000)]",
+    "translation": "TM72[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 400,
+    "key": "XY_Game_0095_0400",
+    "original": "わざマシン７３[VAR 1101(00FE,0000)]",
+    "translation": "TM73[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 401,
+    "key": "XY_Game_0095_0401",
+    "original": "わざマシン７４[VAR 1101(00FE,0000)]",
+    "translation": "TM74[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 402,
+    "key": "XY_Game_0095_0402",
+    "original": "わざマシン７５[VAR 1101(00FE,0000)]",
+    "translation": "TM75[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 403,
+    "key": "XY_Game_0095_0403",
+    "original": "わざマシン７６[VAR 1101(00FE,0000)]",
+    "translation": "TM76[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 404,
+    "key": "XY_Game_0095_0404",
+    "original": "わざマシン７７[VAR 1101(00FE,0000)]",
+    "translation": "TM77[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 405,
+    "key": "XY_Game_0095_0405",
+    "original": "わざマシン７８[VAR 1101(00FE,0000)]",
+    "translation": "TM78[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 406,
+    "key": "XY_Game_0095_0406",
+    "original": "わざマシン７９[VAR 1101(00FE,0000)]",
+    "translation": "TM79[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 407,
+    "key": "XY_Game_0095_0407",
+    "original": "わざマシン８０[VAR 1101(00FE,0000)]",
+    "translation": "TM80[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 408,
+    "key": "XY_Game_0095_0408",
+    "original": "わざマシン８１[VAR 1101(00FE,0000)]",
+    "translation": "TM81[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 409,
+    "key": "XY_Game_0095_0409",
+    "original": "わざマシン８２[VAR 1101(00FE,0000)]",
+    "translation": "TM82[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 410,
+    "key": "XY_Game_0095_0410",
+    "original": "わざマシン８３[VAR 1101(00FE,0000)]",
+    "translation": "TM83[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 411,
+    "key": "XY_Game_0095_0411",
+    "original": "わざマシン８４[VAR 1101(00FE,0000)]",
+    "translation": "TM84[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 412,
+    "key": "XY_Game_0095_0412",
+    "original": "わざマシン８５[VAR 1101(00FE,0000)]",
+    "translation": "TM85[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 413,
+    "key": "XY_Game_0095_0413",
+    "original": "わざマシン８６[VAR 1101(00FE,0000)]",
+    "translation": "TM86[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 414,
+    "key": "XY_Game_0095_0414",
+    "original": "わざマシン８７[VAR 1101(00FE,0000)]",
+    "translation": "TM87[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 415,
+    "key": "XY_Game_0095_0415",
+    "original": "わざマシン８８[VAR 1101(00FE,0000)]",
+    "translation": "TM88[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 416,
+    "key": "XY_Game_0095_0416",
+    "original": "わざマシン８９[VAR 1101(00FE,0000)]",
+    "translation": "TM89[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 417,
+    "key": "XY_Game_0095_0417",
+    "original": "わざマシン９０[VAR 1101(00FE,0000)]",
+    "translation": "TM90[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 418,
+    "key": "XY_Game_0095_0418",
+    "original": "わざマシン９１[VAR 1101(00FE,0000)]",
+    "translation": "TM91[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 419,
+    "key": "XY_Game_0095_0419",
+    "original": "わざマシン９２[VAR 1101(00FE,0000)]",
+    "translation": "TM92[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 420,
+    "key": "XY_Game_0095_0420",
+    "original": "ひでんマシン０１[VAR 1101(00FE,0000)]",
+    "translation": "HM01[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 421,
+    "key": "XY_Game_0095_0421",
+    "original": "ひでんマシン０２[VAR 1101(00FE,0000)]",
+    "translation": "HM02[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 422,
+    "key": "XY_Game_0095_0422",
+    "original": "ひでんマシン０３[VAR 1101(00FE,0000)]",
+    "translation": "HM03[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 423,
+    "key": "XY_Game_0095_0423",
+    "original": "ひでんマシン０４[VAR 1101(00FE,0000)]",
+    "translation": "HM04[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 424,
+    "key": "XY_Game_0095_0424",
+    "original": "ひでんマシン０５[VAR 1101(00FE,0000)]",
+    "translation": "HM05[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 425,
+    "key": "XY_Game_0095_0425",
+    "original": "ひでんマシン０６[VAR 1101(00FE,0000)]",
+    "translation": "HM06[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 426,
+    "key": "XY_Game_0095_0426",
+    "original": "？？？[VAR 1101(00FE,0000)]",
+    "translation": "???[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 427,
+    "key": "XY_Game_0095_0427",
+    "original": "？？？[VAR 1101(00FE,0000)]",
+    "translation": "???[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 428,
+    "key": "XY_Game_0095_0428",
+    "original": "たんけんセット[VAR 1101(00FE,0000)]",
+    "translation": "Explorer Kit[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 429,
+    "key": "XY_Game_0095_0429",
+    "original": "たからぶくろ[VAR 1101(00FE,0000)]",
+    "translation": "Loot Sack[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 430,
+    "key": "XY_Game_0095_0430",
+    "original": "ルールブック[VAR 1101(00FE,0000)]",
+    "translation": "Rule Book[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 431,
+    "key": "XY_Game_0095_0431",
+    "original": "ポケトレ[VAR 1101(00FE,0000)]",
+    "translation": "Poké Radar[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 432,
+    "key": "XY_Game_0095_0432",
+    "original": "ポイントカード[VAR 1101(00FE,0000)]",
+    "translation": "Point Card[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 433,
+    "key": "XY_Game_0095_0433",
+    "original": "ぼうけんノート[VAR 1101(00FE,0000)]",
+    "translation": "Journal[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 434,
+    "key": "XY_Game_0095_0434",
+    "original": "シールいれ[VAR 1101(00FE,0000)]",
+    "translation": "Seal Case[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 435,
+    "key": "XY_Game_0095_0435",
+    "original": "アクセサリーいれ[VAR 1101(00FE,0000)]",
+    "translation": "Fashion Case[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 436,
+    "key": "XY_Game_0095_0436",
+    "original": "シールぶくろ[VAR 1101(00FE,0000)]",
+    "translation": "Seal Bag[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 437,
+    "key": "XY_Game_0095_0437",
+    "original": "ともだちてちょう[VAR 1101(00FE,0000)]",
+    "translation": "Pal Pad[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 438,
+    "key": "XY_Game_0095_0438",
+    "original": "はつでんしょキー[VAR 1101(00FE,0000)]",
+    "translation": "Works Key[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 439,
+    "key": "XY_Game_0095_0439",
+    "original": "こだいのおまもり[VAR 1101(00FE,0000)]",
+    "translation": "Old Charm[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 440,
+    "key": "XY_Game_0095_0440",
+    "original": "ギンガだんのカギ[VAR 1101(00FE,0000)]",
+    "translation": "Galactic Key[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 441,
+    "key": "XY_Game_0095_0441",
+    "original": "あかいくさり[VAR 1101(00FE,0000)]",
+    "translation": "Red Chain[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 442,
+    "key": "XY_Game_0095_0442",
+    "original": "タウンマップ[VAR 1101(00FE,0000)]",
+    "translation": "Town Map[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 443,
+    "key": "XY_Game_0095_0443",
+    "original": "バトルサーチャー[VAR 1101(00FE,0000)]",
+    "translation": "Vs. Seeker[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 444,
+    "key": "XY_Game_0095_0444",
+    "original": "コインケース[VAR 1101(00FE,0000)]",
+    "translation": "Coin Case[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 445,
+    "key": "XY_Game_0095_0445",
+    "original": "ボロのつりざお[VAR 1101(00FE,0000)]",
+    "translation": "Old Rod[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 446,
+    "key": "XY_Game_0095_0446",
+    "original": "いいつりざお[VAR 1101(00FE,0000)]",
+    "translation": "Good Rod[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 447,
+    "key": "XY_Game_0095_0447",
+    "original": "すごいつりざお[VAR 1101(00FE,0000)]",
+    "translation": "Super Rod[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 448,
+    "key": "XY_Game_0095_0448",
+    "original": "コダックじょうろ[VAR 1101(00FE,0000)]",
+    "translation": "Sprayduck[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 449,
+    "key": "XY_Game_0095_0449",
+    "original": "ポフィンケース[VAR 1101(00FE,0000)]",
+    "translation": "Poffin Case[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 450,
+    "key": "XY_Game_0095_0450",
+    "original": "じてんしゃ[VAR 1101(00FE,0000)]",
+    "translation": "Bicycle[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 451,
+    "key": "XY_Game_0095_0451",
+    "original": "ルームキー[VAR 1101(00FE,0000)]",
+    "translation": "Suite Key[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 452,
+    "key": "XY_Game_0095_0452",
+    "original": "オーキドのてがみ[VAR 1101(00FE,0000)]",
+    "translation": "Oak’s Letter[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 453,
+    "key": "XY_Game_0095_0453",
+    "original": "みかづきのはね[VAR 1101(00FE,0000)]",
+    "translation": "Lunar Wing[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 454,
+    "key": "XY_Game_0095_0454",
+    "original": "メンバーズカード[VAR 1101(00FE,0000)]",
+    "translation": "Member Card[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 455,
+    "key": "XY_Game_0095_0455",
+    "original": "てんかいのふえ[VAR 1101(00FE,0000)]",
+    "translation": "Azure Flute[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 456,
+    "key": "XY_Game_0095_0456",
+    "original": "ふねのチケット[VAR 1101(00FE,0000)]",
+    "translation": "S.S. Ticket[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 457,
+    "key": "XY_Game_0095_0457",
+    "original": "コンテストパス[VAR 1101(00FE,0000)]",
+    "translation": "Contest Pass[VAR 1101(00FE,0200)]es"
+  },
+  {
+    "index": 458,
+    "key": "XY_Game_0095_0458",
+    "original": "かざんのおきいし[VAR 1101(00FE,0000)]",
+    "translation": "Magma Stone[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 459,
+    "key": "XY_Game_0095_0459",
+    "original": "おとどけもの[VAR 1101(00FE,0000)]",
+    "translation": "Parcel[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 460,
+    "key": "XY_Game_0095_0460",
+    "original": "ひきかえけん１[VAR 1101(00FE,0000)]",
+    "translation": "Coupon 1[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 461,
+    "key": "XY_Game_0095_0461",
+    "original": "ひきかえけん２[VAR 1101(00FE,0000)]",
+    "translation": "Coupon 2[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 462,
+    "key": "XY_Game_0095_0462",
+    "original": "ひきかえけん３[VAR 1101(00FE,0000)]",
+    "translation": "Coupon 3[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 463,
+    "key": "XY_Game_0095_0463",
+    "original": "そうこのカギ[VAR 1101(00FE,0000)]",
+    "translation": "Storage Key[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 464,
+    "key": "XY_Game_0095_0464",
+    "original": "ひでんのくすり[VAR 1101(00FE,0000)]",
+    "translation": "Secret Potion[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 465,
+    "key": "XY_Game_0095_0465",
+    "original": "バトルレコーダー[VAR 1101(00FE,0000)]",
+    "translation": "Vs. Recorder[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 466,
+    "key": "XY_Game_0095_0466",
+    "original": "グラシデアのはな[VAR 1101(00FE,0000)]",
+    "translation": "Gracidea[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 467,
+    "key": "XY_Game_0095_0467",
+    "original": "ひみつのカギ[VAR 1101(00FE,0000)]",
+    "translation": "Secret Key[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 468,
+    "key": "XY_Game_0095_0468",
+    "original": "ぼんぐりケース[VAR 1101(00FE,0000)]",
+    "translation": "Apricorn Box[VAR 1101(00FE,0200)]es"
+  },
+  {
+    "index": 469,
+    "key": "XY_Game_0095_0469",
+    "original": "アンノーンノート[VAR 1101(00FE,0000)]",
+    "translation": "Unown Report[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 470,
+    "key": "XY_Game_0095_0470",
+    "original": "きのみプランター[VAR 1101(00FE,0000)]",
+    "translation": "Berry Pots[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 471,
+    "key": "XY_Game_0095_0471",
+    "original": "ダウジングマシン[VAR 1101(00FE,0000)]",
+    "translation": "Dowsing Machine[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 472,
+    "key": "XY_Game_0095_0472",
+    "original": "ブルーカード[VAR 1101(00FE,0000)]",
+    "translation": "Blue Card[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 473,
+    "key": "XY_Game_0095_0473",
+    "original": "おいしいシッポ[VAR 1101(00FE,0000)]",
+    "translation": "Slowpoke Tail[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 474,
+    "key": "XY_Game_0095_0474",
+    "original": "とうめいなスズ[VAR 1101(00FE,0000)]",
+    "translation": "Clear Bell[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 475,
+    "key": "XY_Game_0095_0475",
+    "original": "カードキー[VAR 1101(00FE,0000)]",
+    "translation": "Card Key[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 476,
+    "key": "XY_Game_0095_0476",
+    "original": "ちかのかぎ[VAR 1101(00FE,0000)]",
+    "translation": "Basement Key[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 477,
+    "key": "XY_Game_0095_0477",
+    "original": "ゼニガメじょうろ[VAR 1101(00FE,0000)]",
+    "translation": "Squirt Bottle[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 478,
+    "key": "XY_Game_0095_0478",
+    "original": "あかいウロコ[VAR 1101(00FE,0000)]",
+    "translation": "Red Scale[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 479,
+    "key": "XY_Game_0095_0479",
+    "original": "おとしもの[VAR 1101(00FE,0000)]",
+    "translation": "Lost Item[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 480,
+    "key": "XY_Game_0095_0480",
+    "original": "リニアパス[VAR 1101(00FE,0000)]",
+    "translation": "Pass[VAR 1101(00FE,0200)]es"
+  },
+  {
+    "index": 481,
+    "key": "XY_Game_0095_0481",
+    "original": "きかいのぶひん[VAR 1101(00FE,0000)]",
+    "translation": "Machine Part[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 482,
+    "key": "XY_Game_0095_0482",
+    "original": "ぎんいろのはね[VAR 1101(00FE,0000)]",
+    "translation": "Silver Wing[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 483,
+    "key": "XY_Game_0095_0483",
+    "original": "にじいろのはね[VAR 1101(00FE,0000)]",
+    "translation": "Rainbow Wing[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 484,
+    "key": "XY_Game_0095_0484",
+    "original": "ふしぎなタマゴ[VAR 1101(00FE,0000)]",
+    "translation": "Mystery Egg[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 485,
+    "key": "XY_Game_0095_0485",
+    "original": "あかぼんぐり[VAR 1101(00FE,0000)]",
+    "translation": "Red Apricorn[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 486,
+    "key": "XY_Game_0095_0486",
+    "original": "あおぼんぐり[VAR 1101(00FE,0000)]",
+    "translation": "Blue Apricorn[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 487,
+    "key": "XY_Game_0095_0487",
+    "original": "きぼんぐり[VAR 1101(00FE,0000)]",
+    "translation": "Yellow Apricorn[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 488,
+    "key": "XY_Game_0095_0488",
+    "original": "みどぼんぐり[VAR 1101(00FE,0000)]",
+    "translation": "Green Apricorn[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 489,
+    "key": "XY_Game_0095_0489",
+    "original": "ももぼんぐり[VAR 1101(00FE,0000)]",
+    "translation": "Pink Apricorn[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 490,
+    "key": "XY_Game_0095_0490",
+    "original": "しろぼんぐり[VAR 1101(00FE,0000)]",
+    "translation": "White Apricorn[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 491,
+    "key": "XY_Game_0095_0491",
+    "original": "くろぼんぐり[VAR 1101(00FE,0000)]",
+    "translation": "Black Apricorn[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 492,
+    "key": "XY_Game_0095_0492",
+    "original": "スピードボール[VAR 1101(00FE,0000)]",
+    "translation": "Fast Ball[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 493,
+    "key": "XY_Game_0095_0493",
+    "original": "レベルボール[VAR 1101(00FE,0000)]",
+    "translation": "Level Ball[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 494,
+    "key": "XY_Game_0095_0494",
+    "original": "ルアーボール[VAR 1101(00FE,0000)]",
+    "translation": "Lure Ball[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 495,
+    "key": "XY_Game_0095_0495",
+    "original": "ヘビーボール[VAR 1101(00FE,0000)]",
+    "translation": "Heavy Ball[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 496,
+    "key": "XY_Game_0095_0496",
+    "original": "ラブラブボール[VAR 1101(00FE,0000)]",
+    "translation": "Love Ball[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 497,
+    "key": "XY_Game_0095_0497",
+    "original": "フレンドボール[VAR 1101(00FE,0000)]",
+    "translation": "Friend Ball[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 498,
+    "key": "XY_Game_0095_0498",
+    "original": "ムーンボール[VAR 1101(00FE,0000)]",
+    "translation": "Moon Ball[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 499,
+    "key": "XY_Game_0095_0499",
+    "original": "コンペボール[VAR 1101(00FE,0000)]",
+    "translation": "Sport Ball[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 500,
+    "key": "XY_Game_0095_0500",
+    "original": "パークボール[VAR 1101(00FE,0000)]",
+    "translation": "Park Ball[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 501,
+    "key": "XY_Game_0095_0501",
+    "original": "フォトアルバム[VAR 1101(00FE,0000)]",
+    "translation": "Photo Album[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 502,
+    "key": "XY_Game_0095_0502",
+    "original": "ＧＢプレイヤー[VAR 1101(00FE,0000)]",
+    "translation": "GB Sounds[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 503,
+    "key": "XY_Game_0095_0503",
+    "original": "うみなりのスズ[VAR 1101(00FE,0000)]",
+    "translation": "Tidal Bell[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 504,
+    "key": "XY_Game_0095_0504",
+    "original": "いかりまんじゅう[VAR 1101(00FE,0000)]",
+    "translation": "Rage Candy Bar[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 505,
+    "key": "XY_Game_0095_0505",
+    "original": "データカード０１[VAR 1101(00FE,0000)]",
+    "translation": "Data Card 01[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 506,
+    "key": "XY_Game_0095_0506",
+    "original": "データカード０２[VAR 1101(00FE,0000)]",
+    "translation": "Data Card 02[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 507,
+    "key": "XY_Game_0095_0507",
+    "original": "データカード０３[VAR 1101(00FE,0000)]",
+    "translation": "Data Card 03[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 508,
+    "key": "XY_Game_0095_0508",
+    "original": "データカード０４[VAR 1101(00FE,0000)]",
+    "translation": "Data Card 04[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 509,
+    "key": "XY_Game_0095_0509",
+    "original": "データカード０５[VAR 1101(00FE,0000)]",
+    "translation": "Data Card 05[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 510,
+    "key": "XY_Game_0095_0510",
+    "original": "データカード０６[VAR 1101(00FE,0000)]",
+    "translation": "Data Card 06[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 511,
+    "key": "XY_Game_0095_0511",
+    "original": "データカード０７[VAR 1101(00FE,0000)]",
+    "translation": "Data Card 07[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 512,
+    "key": "XY_Game_0095_0512",
+    "original": "データカード０８[VAR 1101(00FE,0000)]",
+    "translation": "Data Card 08[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 513,
+    "key": "XY_Game_0095_0513",
+    "original": "データカード０９[VAR 1101(00FE,0000)]",
+    "translation": "Data Card 09[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 514,
+    "key": "XY_Game_0095_0514",
+    "original": "データカード１０[VAR 1101(00FE,0000)]",
+    "translation": "Data Card 10[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 515,
+    "key": "XY_Game_0095_0515",
+    "original": "データカード１１[VAR 1101(00FE,0000)]",
+    "translation": "Data Card 11[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 516,
+    "key": "XY_Game_0095_0516",
+    "original": "データカード１２[VAR 1101(00FE,0000)]",
+    "translation": "Data Card 12[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 517,
+    "key": "XY_Game_0095_0517",
+    "original": "データカード１３[VAR 1101(00FE,0000)]",
+    "translation": "Data Card 13[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 518,
+    "key": "XY_Game_0095_0518",
+    "original": "データカード１４[VAR 1101(00FE,0000)]",
+    "translation": "Data Card 14[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 519,
+    "key": "XY_Game_0095_0519",
+    "original": "データカード１５[VAR 1101(00FE,0000)]",
+    "translation": "Data Card 15[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 520,
+    "key": "XY_Game_0095_0520",
+    "original": "データカード１６[VAR 1101(00FE,0000)]",
+    "translation": "Data Card 16[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 521,
+    "key": "XY_Game_0095_0521",
+    "original": "データカード１７[VAR 1101(00FE,0000)]",
+    "translation": "Data Card 17[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 522,
+    "key": "XY_Game_0095_0522",
+    "original": "データカード１８[VAR 1101(00FE,0000)]",
+    "translation": "Data Card 18[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 523,
+    "key": "XY_Game_0095_0523",
+    "original": "データカード１９[VAR 1101(00FE,0000)]",
+    "translation": "Data Card 19[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 524,
+    "key": "XY_Game_0095_0524",
+    "original": "データカード２０[VAR 1101(00FE,0000)]",
+    "translation": "Data Card 20[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 525,
+    "key": "XY_Game_0095_0525",
+    "original": "データカード２１[VAR 1101(00FE,0000)]",
+    "translation": "Data Card 21[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 526,
+    "key": "XY_Game_0095_0526",
+    "original": "データカード２２[VAR 1101(00FE,0000)]",
+    "translation": "Data Card 22[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 527,
+    "key": "XY_Game_0095_0527",
+    "original": "データカード２３[VAR 1101(00FE,0000)]",
+    "translation": "Data Card 23[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 528,
+    "key": "XY_Game_0095_0528",
+    "original": "データカード２４[VAR 1101(00FE,0000)]",
+    "translation": "Data Card 24[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 529,
+    "key": "XY_Game_0095_0529",
+    "original": "データカード２５[VAR 1101(00FE,0000)]",
+    "translation": "Data Card 25[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 530,
+    "key": "XY_Game_0095_0530",
+    "original": "データカード２６[VAR 1101(00FE,0000)]",
+    "translation": "Data Card 26[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 531,
+    "key": "XY_Game_0095_0531",
+    "original": "データカード２７[VAR 1101(00FE,0000)]",
+    "translation": "Data Card 27[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 532,
+    "key": "XY_Game_0095_0532",
+    "original": "もえぎいろのたま[VAR 1101(00FE,0000)]",
+    "translation": "Jade Orb[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 533,
+    "key": "XY_Game_0095_0533",
+    "original": "ロックカプセル[VAR 1101(00FE,0000)]",
+    "translation": "Lock Capsule[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 534,
+    "key": "XY_Game_0095_0534",
+    "original": "べにいろのたま[VAR 1101(00FE,0000)]",
+    "translation": "Red Orb[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 535,
+    "key": "XY_Game_0095_0535",
+    "original": "あいいろのたま[VAR 1101(00FE,0000)]",
+    "translation": "Blue Orb[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 536,
+    "key": "XY_Game_0095_0536",
+    "original": "なぞのすいしょう[VAR 1101(00FE,0000)]",
+    "translation": "Enigma Stone[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 537,
+    "key": "XY_Game_0095_0537",
+    "original": "きれいなウロコ[VAR 1101(00FE,0000)]",
+    "translation": "Prism Scale[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 538,
+    "key": "XY_Game_0095_0538",
+    "original": "しんかのきせき[VAR 1101(00FE,0000)]",
+    "translation": "Eviolite[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 539,
+    "key": "XY_Game_0095_0539",
+    "original": "かるいし[VAR 1101(00FE,0000)]",
+    "translation": "Float Stone[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 540,
+    "key": "XY_Game_0095_0540",
+    "original": "ゴツゴツメット[VAR 1101(00FE,0000)]",
+    "translation": "Rocky Helmet[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 541,
+    "key": "XY_Game_0095_0541",
+    "original": "ふうせん[VAR 1101(00FE,0000)]",
+    "translation": "Air Balloon[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 542,
+    "key": "XY_Game_0095_0542",
+    "original": "レッドカード[VAR 1101(00FE,0000)]",
+    "translation": "Red Card[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 543,
+    "key": "XY_Game_0095_0543",
+    "original": "ねらいのまと[VAR 1101(00FE,0000)]",
+    "translation": "Ring Target[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 544,
+    "key": "XY_Game_0095_0544",
+    "original": "しめつけバンド[VAR 1101(00FE,0000)]",
+    "translation": "Binding Band[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 545,
+    "key": "XY_Game_0095_0545",
+    "original": "きゅうこん[VAR 1101(00FE,0000)]",
+    "translation": "Absorb Bulb[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 546,
+    "key": "XY_Game_0095_0546",
+    "original": "じゅうでんち[VAR 1101(00FE,0000)]",
+    "translation": "Cell Batter[VAR 1101(00FE,0301)]yies"
+  },
+  {
+    "index": 547,
+    "key": "XY_Game_0095_0547",
+    "original": "だっしゅつボタン[VAR 1101(00FE,0000)]",
+    "translation": "Eject Button[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 548,
+    "key": "XY_Game_0095_0548",
+    "original": "ほのおのジュエル[VAR 1101(00FE,0000)]",
+    "translation": "Fire Gem[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 549,
+    "key": "XY_Game_0095_0549",
+    "original": "みずのジュエル[VAR 1101(00FE,0000)]",
+    "translation": "Water Gem[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 550,
+    "key": "XY_Game_0095_0550",
+    "original": "でんきのジュエル[VAR 1101(00FE,0000)]",
+    "translation": "Electric Gem[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 551,
+    "key": "XY_Game_0095_0551",
+    "original": "くさのジュエル[VAR 1101(00FE,0000)]",
+    "translation": "Grass Gem[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 552,
+    "key": "XY_Game_0095_0552",
+    "original": "こおりのジュエル[VAR 1101(00FE,0000)]",
+    "translation": "Ice Gem[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 553,
+    "key": "XY_Game_0095_0553",
+    "original": "かくとうジュエル[VAR 1101(00FE,0000)]",
+    "translation": "Fighting Gem[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 554,
+    "key": "XY_Game_0095_0554",
+    "original": "どくのジュエル[VAR 1101(00FE,0000)]",
+    "translation": "Poison Gem[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 555,
+    "key": "XY_Game_0095_0555",
+    "original": "じめんのジュエル[VAR 1101(00FE,0000)]",
+    "translation": "Ground Gem[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 556,
+    "key": "XY_Game_0095_0556",
+    "original": "ひこうのジュエル[VAR 1101(00FE,0000)]",
+    "translation": "Flying Gem[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 557,
+    "key": "XY_Game_0095_0557",
+    "original": "エスパージュエル[VAR 1101(00FE,0000)]",
+    "translation": "Psychic Gem[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 558,
+    "key": "XY_Game_0095_0558",
+    "original": "むしのジュエル[VAR 1101(00FE,0000)]",
+    "translation": "Bug Gem[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 559,
+    "key": "XY_Game_0095_0559",
+    "original": "いわのジュエル[VAR 1101(00FE,0000)]",
+    "translation": "Rock Gem[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 560,
+    "key": "XY_Game_0095_0560",
+    "original": "ゴーストジュエル[VAR 1101(00FE,0000)]",
+    "translation": "Ghost Gem[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 561,
+    "key": "XY_Game_0095_0561",
+    "original": "ドラゴンジュエル[VAR 1101(00FE,0000)]",
+    "translation": "Dragon Gem[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 562,
+    "key": "XY_Game_0095_0562",
+    "original": "あくのジュエル[VAR 1101(00FE,0000)]",
+    "translation": "Dark Gem[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 563,
+    "key": "XY_Game_0095_0563",
+    "original": "はがねのジュエル[VAR 1101(00FE,0000)]",
+    "translation": "Steel Gem[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 564,
+    "key": "XY_Game_0095_0564",
+    "original": "ノーマルジュエル[VAR 1101(00FE,0000)]",
+    "translation": "Normal Gem[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 565,
+    "key": "XY_Game_0095_0565",
+    "original": "たいりょくのハネ[VAR 1101(00FE,0000)]",
+    "translation": "Health Wing[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 566,
+    "key": "XY_Game_0095_0566",
+    "original": "きんりょくのハネ[VAR 1101(00FE,0000)]",
+    "translation": "Muscle Wing[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 567,
+    "key": "XY_Game_0095_0567",
+    "original": "ていこうのハネ[VAR 1101(00FE,0000)]",
+    "translation": "Resist Wing[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 568,
+    "key": "XY_Game_0095_0568",
+    "original": "ちりょくのハネ[VAR 1101(00FE,0000)]",
+    "translation": "Genius Wing[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 569,
+    "key": "XY_Game_0095_0569",
+    "original": "せいしんのハネ[VAR 1101(00FE,0000)]",
+    "translation": "Clever Wing[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 570,
+    "key": "XY_Game_0095_0570",
+    "original": "しゅんぱつのハネ[VAR 1101(00FE,0000)]",
+    "translation": "Swift Wing[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 571,
+    "key": "XY_Game_0095_0571",
+    "original": "きれいなハネ[VAR 1101(00FE,0000)]",
+    "translation": "Pretty Wing[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 572,
+    "key": "XY_Game_0095_0572",
+    "original": "ふたのカセキ[VAR 1101(00FE,0000)]",
+    "translation": "Cover Fossil[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 573,
+    "key": "XY_Game_0095_0573",
+    "original": "はねのカセキ[VAR 1101(00FE,0000)]",
+    "translation": "Plume Fossil[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 574,
+    "key": "XY_Game_0095_0574",
+    "original": "リバティチケット[VAR 1101(00FE,0000)]",
+    "translation": "Liberty Pass[VAR 1101(00FE,0200)]es"
+  },
+  {
+    "index": 575,
+    "key": "XY_Game_0095_0575",
+    "original": "デルダマ[VAR 1101(00FE,0000)]",
+    "translation": "Pass Orb[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 576,
+    "key": "XY_Game_0095_0576",
+    "original": "ドリームボール[VAR 1101(00FE,0000)]",
+    "translation": "Dream Ball[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 577,
+    "key": "XY_Game_0095_0577",
+    "original": "ポケじゃらし[VAR 1101(00FE,0000)]",
+    "translation": "Poké Toy[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 578,
+    "key": "XY_Game_0095_0578",
+    "original": "グッズケース[VAR 1101(00FE,0000)]",
+    "translation": "Prop Case[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 579,
+    "key": "XY_Game_0095_0579",
+    "original": "ドラゴンのホネ[VAR 1101(00FE,0000)]",
+    "translation": "Dragon Skull[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 580,
+    "key": "XY_Game_0095_0580",
+    "original": "かおるキノコ[VAR 1101(00FE,0000)]",
+    "translation": "Balm Mushroom[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 581,
+    "key": "XY_Game_0095_0581",
+    "original": "でかいきんのたま[VAR 1101(00FE,0000)]",
+    "translation": "Big Nugget[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 582,
+    "key": "XY_Game_0095_0582",
+    "original": "おだんごしんじゅ[VAR 1101(00FE,0000)]",
+    "translation": "Pearl String[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 583,
+    "key": "XY_Game_0095_0583",
+    "original": "すいせいのかけら[VAR 1101(00FE,0000)]",
+    "translation": "Comet Shard[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 584,
+    "key": "XY_Game_0095_0584",
+    "original": "こだいのどうか[VAR 1101(00FE,0000)]",
+    "translation": "Relic Copper[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 585,
+    "key": "XY_Game_0095_0585",
+    "original": "こだいのぎんか[VAR 1101(00FE,0000)]",
+    "translation": "Relic Silver[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 586,
+    "key": "XY_Game_0095_0586",
+    "original": "こだいのきんか[VAR 1101(00FE,0000)]",
+    "translation": "Relic Gold[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 587,
+    "key": "XY_Game_0095_0587",
+    "original": "こだいのツボ[VAR 1101(00FE,0000)]",
+    "translation": "Relic Vase[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 588,
+    "key": "XY_Game_0095_0588",
+    "original": "こだいのうでわ[VAR 1101(00FE,0000)]",
+    "translation": "Relic Band[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 589,
+    "key": "XY_Game_0095_0589",
+    "original": "こだいのせきぞう[VAR 1101(00FE,0000)]",
+    "translation": "Relic Statue[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 590,
+    "key": "XY_Game_0095_0590",
+    "original": "こだいのおうかん[VAR 1101(00FE,0000)]",
+    "translation": "Relic Crown[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 591,
+    "key": "XY_Game_0095_0591",
+    "original": "ヒウンアイス[VAR 1101(00FE,0000)]",
+    "translation": "Casteliacone[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 592,
+    "key": "XY_Game_0095_0592",
+    "original": "クリティカット２[VAR 1101(00FE,0000)]",
+    "translation": "Dire Hit 2[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 593,
+    "key": "XY_Game_0095_0593",
+    "original": "スピーダー２[VAR 1101(00FE,0000)]",
+    "translation": "X Speed 2[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 594,
+    "key": "XY_Game_0095_0594",
+    "original": "ＳＰアップ２[VAR 1101(00FE,0000)]",
+    "translation": "X Sp. Atk 2[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 595,
+    "key": "XY_Game_0095_0595",
+    "original": "ＳＰガード２[VAR 1101(00FE,0000)]",
+    "translation": "X Sp. Def 2[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 596,
+    "key": "XY_Game_0095_0596",
+    "original": "ディフェンダー２[VAR 1101(00FE,0000)]",
+    "translation": "X Defense 2[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 597,
+    "key": "XY_Game_0095_0597",
+    "original": "プラスパワー２[VAR 1101(00FE,0000)]",
+    "translation": "X Attack 2[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 598,
+    "key": "XY_Game_0095_0598",
+    "original": "ヨクアタール２[VAR 1101(00FE,0000)]",
+    "translation": "X Accuracy 2[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 599,
+    "key": "XY_Game_0095_0599",
+    "original": "スピーダー３[VAR 1101(00FE,0000)]",
+    "translation": "X Speed 3[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 600,
+    "key": "XY_Game_0095_0600",
+    "original": "ＳＰアップ３[VAR 1101(00FE,0000)]",
+    "translation": "X Sp. Atk 3[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 601,
+    "key": "XY_Game_0095_0601",
+    "original": "ＳＰガード３[VAR 1101(00FE,0000)]",
+    "translation": "X Sp. Def 3[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 602,
+    "key": "XY_Game_0095_0602",
+    "original": "ディフェンダー３[VAR 1101(00FE,0000)]",
+    "translation": "X Defense 3[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 603,
+    "key": "XY_Game_0095_0603",
+    "original": "プラスパワー３[VAR 1101(00FE,0000)]",
+    "translation": "X Attack 3[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 604,
+    "key": "XY_Game_0095_0604",
+    "original": "ヨクアタール３[VAR 1101(00FE,0000)]",
+    "translation": "X Accuracy 3[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 605,
+    "key": "XY_Game_0095_0605",
+    "original": "スピーダー６[VAR 1101(00FE,0000)]",
+    "translation": "X Speed 6[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 606,
+    "key": "XY_Game_0095_0606",
+    "original": "ＳＰアップ６[VAR 1101(00FE,0000)]",
+    "translation": "X Sp. Atk 6[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 607,
+    "key": "XY_Game_0095_0607",
+    "original": "ＳＰガード６[VAR 1101(00FE,0000)]",
+    "translation": "X Sp. Def 6[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 608,
+    "key": "XY_Game_0095_0608",
+    "original": "ディフェンダー６[VAR 1101(00FE,0000)]",
+    "translation": "X Defense 6[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 609,
+    "key": "XY_Game_0095_0609",
+    "original": "プラスパワー６[VAR 1101(00FE,0000)]",
+    "translation": "X Attack 6[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 610,
+    "key": "XY_Game_0095_0610",
+    "original": "ヨクアタール６[VAR 1101(00FE,0000)]",
+    "translation": "X Accuracy 6[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 611,
+    "key": "XY_Game_0095_0611",
+    "original": "スキルコール[VAR 1101(00FE,0000)]",
+    "translation": "Ability Urge[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 612,
+    "key": "XY_Game_0095_0612",
+    "original": "アイテムドロップ[VAR 1101(00FE,0000)]",
+    "translation": "Item Drop[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 613,
+    "key": "XY_Game_0095_0613",
+    "original": "アイテムコール[VAR 1101(00FE,0000)]",
+    "translation": "Item Urge[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 614,
+    "key": "XY_Game_0095_0614",
+    "original": "フラットコール[VAR 1101(00FE,0000)]",
+    "translation": "Reset Urge[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 615,
+    "key": "XY_Game_0095_0615",
+    "original": "クリティカット３[VAR 1101(00FE,0000)]",
+    "translation": "Dire Hit 3[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 616,
+    "key": "XY_Game_0095_0616",
+    "original": "ライトストーン[VAR 1101(00FE,0000)]",
+    "translation": "Light Stone[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 617,
+    "key": "XY_Game_0095_0617",
+    "original": "ダークストーン[VAR 1101(00FE,0000)]",
+    "translation": "Dark Stone[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 618,
+    "key": "XY_Game_0095_0618",
+    "original": "わざマシン９３[VAR 1101(00FE,0000)]",
+    "translation": "TM93[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 619,
+    "key": "XY_Game_0095_0619",
+    "original": "わざマシン９４[VAR 1101(00FE,0000)]",
+    "translation": "TM94[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 620,
+    "key": "XY_Game_0095_0620",
+    "original": "わざマシン９５[VAR 1101(00FE,0000)]",
+    "translation": "TM95[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 621,
+    "key": "XY_Game_0095_0621",
+    "original": "ライブキャスター[VAR 1101(00FE,0000)]",
+    "translation": "Xtransceiver[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 622,
+    "key": "XY_Game_0095_0622",
+    "original": "ゴッドストーン[VAR 1101(00FE,0000)]",
+    "translation": "???[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 623,
+    "key": "XY_Game_0095_0623",
+    "original": "はいたつぶつ１[VAR 1101(00FE,0000)]",
+    "translation": "Gram 1[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 624,
+    "key": "XY_Game_0095_0624",
+    "original": "はいたつぶつ２[VAR 1101(00FE,0000)]",
+    "translation": "Gram 2[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 625,
+    "key": "XY_Game_0095_0625",
+    "original": "はいたつぶつ３[VAR 1101(00FE,0000)]",
+    "translation": "Gram 3[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 626,
+    "key": "XY_Game_0095_0626",
+    "original": "ライブキャスター[VAR 1101(00FE,0000)]",
+    "translation": "Xtransceiver[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 627,
+    "key": "XY_Game_0095_0627",
+    "original": "メダルボックス[VAR 1101(00FE,0000)]",
+    "translation": "Medal Box[VAR 1101(00FE,0200)]es"
+  },
+  {
+    "index": 628,
+    "key": "XY_Game_0095_0628",
+    "original": "いでんしのくさび[VAR 1101(00FE,0000)]",
+    "translation": "DNA Splicers[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 629,
+    "key": "XY_Game_0095_0629",
+    "original": "いでんしのくさび[VAR 1101(00FE,0000)]",
+    "translation": "DNA Splicers[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 630,
+    "key": "XY_Game_0095_0630",
+    "original": "きょかしょう[VAR 1101(00FE,0000)]",
+    "translation": "Permit[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 631,
+    "key": "XY_Game_0095_0631",
+    "original": "まるいおまもり[VAR 1101(00FE,0000)]",
+    "translation": "Oval Charm[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 632,
+    "key": "XY_Game_0095_0632",
+    "original": "ひかるおまもり[VAR 1101(00FE,0000)]",
+    "translation": "Shiny Charm[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 633,
+    "key": "XY_Game_0095_0633",
+    "original": "プラズマカード[VAR 1101(00FE,0000)]",
+    "translation": "Plasma Card[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 634,
+    "key": "XY_Game_0095_0634",
+    "original": "よごれたハンカチ[VAR 1101(00FE,0000)]",
+    "translation": "Grubby Hank[VAR 1101(00FE,0301)]yies"
+  },
+  {
+    "index": 635,
+    "key": "XY_Game_0095_0635",
+    "original": "アクロママシーン[VAR 1101(00FE,0000)]",
+    "translation": "Colress Machine[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 636,
+    "key": "XY_Game_0095_0636",
+    "original": "わすれもの[VAR 1101(00FE,0000)]",
+    "translation": "Dropped Item[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 637,
+    "key": "XY_Game_0095_0637",
+    "original": "わすれもの[VAR 1101(00FE,0000)]",
+    "translation": "Dropped Item[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 638,
+    "key": "XY_Game_0095_0638",
+    "original": "うつしかがみ[VAR 1101(00FE,0000)]",
+    "translation": "Reveal Glass[VAR 1101(00FE,0200)]es"
+  },
+  {
+    "index": 639,
+    "key": "XY_Game_0095_0639",
+    "original": "じゃくてんほけん[VAR 1101(00FE,0000)]",
+    "translation": "Weakness Polic[VAR 1101(00FE,0301)]yies"
+  },
+  {
+    "index": 640,
+    "key": "XY_Game_0095_0640",
+    "original": "とつげきチョッキ[VAR 1101(00FE,0000)]",
+    "translation": "Assault Vest[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 641,
+    "key": "XY_Game_0095_0641",
+    "original": "ホロキャスター[VAR 1101(00FE,0000)]",
+    "translation": "Holo Caster[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 642,
+    "key": "XY_Game_0095_0642",
+    "original": "はかせのてがみ[VAR 1101(00FE,0000)]",
+    "translation": "Prof’s Letter[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 643,
+    "key": "XY_Game_0095_0643",
+    "original": "ローラースケート[VAR 1101(00FE,0000)]",
+    "translation": "Roller Skates[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 644,
+    "key": "XY_Game_0095_0644",
+    "original": "せいれいプレート[VAR 1101(00FE,0000)]",
+    "translation": "Pixie Plate[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 645,
+    "key": "XY_Game_0095_0645",
+    "original": "とくせいカプセル[VAR 1101(00FE,0000)]",
+    "translation": "Ability Capsule[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 646,
+    "key": "XY_Game_0095_0646",
+    "original": "ホイップポップ[VAR 1101(00FE,0000)]",
+    "translation": "Whipped Dream[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 647,
+    "key": "XY_Game_0095_0647",
+    "original": "においぶくろ[VAR 1101(00FE,0000)]",
+    "translation": "Sachet[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 648,
+    "key": "XY_Game_0095_0648",
+    "original": "ひかりごけ[VAR 1101(00FE,0000)]",
+    "translation": "Luminous Moss[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 649,
+    "key": "XY_Game_0095_0649",
+    "original": "ゆきだま[VAR 1101(00FE,0000)]",
+    "translation": "Snowball[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 650,
+    "key": "XY_Game_0095_0650",
+    "original": "ぼうじんゴーグル[VAR 1101(00FE,0000)]",
+    "translation": "Safety Goggles[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 651,
+    "key": "XY_Game_0095_0651",
+    "original": "ポケモンのふえ[VAR 1101(00FE,0000)]",
+    "translation": "Poké Flute[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 652,
+    "key": "XY_Game_0095_0652",
+    "original": "たわわこやし[VAR 1101(00FE,0000)]",
+    "translation": "Rich Mulch[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 653,
+    "key": "XY_Game_0095_0653",
+    "original": "びっくりこやし[VAR 1101(00FE,0000)]",
+    "translation": "Surprise Mulch[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 654,
+    "key": "XY_Game_0095_0654",
+    "original": "ぐんぐんこやし[VAR 1101(00FE,0000)]",
+    "translation": "Boost Mulch[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 655,
+    "key": "XY_Game_0095_0655",
+    "original": "とんでもこやし[VAR 1101(00FE,0000)]",
+    "translation": "Amaze Mulch[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 656,
+    "key": "XY_Game_0095_0656",
+    "original": "ゲンガナイト[VAR 1101(00FE,0000)]",
+    "translation": "Gengarite[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 657,
+    "key": "XY_Game_0095_0657",
+    "original": "サーナイトナイト[VAR 1101(00FE,0000)]",
+    "translation": "Gardevoirite[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 658,
+    "key": "XY_Game_0095_0658",
+    "original": "デンリュウナイト[VAR 1101(00FE,0000)]",
+    "translation": "Ampharosite[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 659,
+    "key": "XY_Game_0095_0659",
+    "original": "フシギバナイト[VAR 1101(00FE,0000)]",
+    "translation": "Venusaurite[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 660,
+    "key": "XY_Game_0095_0660",
+    "original": "リザードナイトＸ[VAR 1101(00FE,0000)]",
+    "translation": "Charizardite X[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 661,
+    "key": "XY_Game_0095_0661",
+    "original": "カメックスナイト[VAR 1101(00FE,0000)]",
+    "translation": "Blastoisinite[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 662,
+    "key": "XY_Game_0095_0662",
+    "original": "ミュウツナイトＸ[VAR 1101(00FE,0000)]",
+    "translation": "Mewtwonite X[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 663,
+    "key": "XY_Game_0095_0663",
+    "original": "ミュウツナイトＹ[VAR 1101(00FE,0000)]",
+    "translation": "Mewtwonite Y[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 664,
+    "key": "XY_Game_0095_0664",
+    "original": "バシャーモナイト[VAR 1101(00FE,0000)]",
+    "translation": "Blazikenite[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 665,
+    "key": "XY_Game_0095_0665",
+    "original": "チャーレムナイト[VAR 1101(00FE,0000)]",
+    "translation": "Medichamite[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 666,
+    "key": "XY_Game_0095_0666",
+    "original": "ヘルガナイト[VAR 1101(00FE,0000)]",
+    "translation": "Houndoominite[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 667,
+    "key": "XY_Game_0095_0667",
+    "original": "ボスゴドラナイト[VAR 1101(00FE,0000)]",
+    "translation": "Aggronite[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 668,
+    "key": "XY_Game_0095_0668",
+    "original": "ジュペッタナイト[VAR 1101(00FE,0000)]",
+    "translation": "Banettite[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 669,
+    "key": "XY_Game_0095_0669",
+    "original": "バンギラスナイト[VAR 1101(00FE,0000)]",
+    "translation": "Tyranitarite[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 670,
+    "key": "XY_Game_0095_0670",
+    "original": "ハッサムナイト[VAR 1101(00FE,0000)]",
+    "translation": "Scizorite[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 671,
+    "key": "XY_Game_0095_0671",
+    "original": "カイロスナイト[VAR 1101(00FE,0000)]",
+    "translation": "Pinsirite[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 672,
+    "key": "XY_Game_0095_0672",
+    "original": "プテラナイト[VAR 1101(00FE,0000)]",
+    "translation": "Aerodactylite[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 673,
+    "key": "XY_Game_0095_0673",
+    "original": "ルカリオナイト[VAR 1101(00FE,0000)]",
+    "translation": "Lucarionite[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 674,
+    "key": "XY_Game_0095_0674",
+    "original": "ユキノオナイト[VAR 1101(00FE,0000)]",
+    "translation": "Abomasite[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 675,
+    "key": "XY_Game_0095_0675",
+    "original": "ガルーラナイト[VAR 1101(00FE,0000)]",
+    "translation": "Kangaskhanite[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 676,
+    "key": "XY_Game_0095_0676",
+    "original": "ギャラドスナイト[VAR 1101(00FE,0000)]",
+    "translation": "Gyaradosite[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 677,
+    "key": "XY_Game_0095_0677",
+    "original": "アブソルナイト[VAR 1101(00FE,0000)]",
+    "translation": "Absolite[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 678,
+    "key": "XY_Game_0095_0678",
+    "original": "リザードナイトＹ[VAR 1101(00FE,0000)]",
+    "translation": "Charizardite Y[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 679,
+    "key": "XY_Game_0095_0679",
+    "original": "フーディナイト[VAR 1101(00FE,0000)]",
+    "translation": "Alakazite[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 680,
+    "key": "XY_Game_0095_0680",
+    "original": "ヘラクロスナイト[VAR 1101(00FE,0000)]",
+    "translation": "Heracronite[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 681,
+    "key": "XY_Game_0095_0681",
+    "original": "クチートナイト[VAR 1101(00FE,0000)]",
+    "translation": "Mawilite[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 682,
+    "key": "XY_Game_0095_0682",
+    "original": "ライボルトナイト[VAR 1101(00FE,0000)]",
+    "translation": "Manectite[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 683,
+    "key": "XY_Game_0095_0683",
+    "original": "ガブリアスナイト[VAR 1101(00FE,0000)]",
+    "translation": "Garchompite[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 684,
+    "key": "XY_Game_0095_0684",
+    "original": "ラティアスナイト[VAR 1101(00FE,0000)]",
+    "translation": "Latiasite[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 685,
+    "key": "XY_Game_0095_0685",
+    "original": "ラティオスナイト[VAR 1101(00FE,0000)]",
+    "translation": "Latiosite[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 686,
+    "key": "XY_Game_0095_0686",
+    "original": "ロゼルのみ[VAR 1101(00FE,0000)]",
+    "translation": "Roseli Berr[VAR 1101(00FE,0301)]yies"
+  },
+  {
+    "index": 687,
+    "key": "XY_Game_0095_0687",
+    "original": "アッキのみ[VAR 1101(00FE,0000)]",
+    "translation": "Kee Berr[VAR 1101(00FE,0301)]yies"
+  },
+  {
+    "index": 688,
+    "key": "XY_Game_0095_0688",
+    "original": "タラプのみ[VAR 1101(00FE,0000)]",
+    "translation": "Maranga Berr[VAR 1101(00FE,0301)]yies"
+  },
+  {
+    "index": 689,
+    "key": "XY_Game_0095_0689",
+    "original": "ハスボーじょうろ[VAR 1101(00FE,0000)]",
+    "translation": "Sprinklotad[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 690,
+    "key": "XY_Game_0095_0690",
+    "original": "わざマシン９６[VAR 1101(00FE,0000)]",
+    "translation": "TM96[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 691,
+    "key": "XY_Game_0095_0691",
+    "original": "わざマシン９７[VAR 1101(00FE,0000)]",
+    "translation": "TM97[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 692,
+    "key": "XY_Game_0095_0692",
+    "original": "わざマシン９８[VAR 1101(00FE,0000)]",
+    "translation": "TM98[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 693,
+    "key": "XY_Game_0095_0693",
+    "original": "わざマシン９９[VAR 1101(00FE,0000)]",
+    "translation": "TM99[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 694,
+    "key": "XY_Game_0095_0694",
+    "original": "わざマシン１００[VAR 1101(00FE,0000)]",
+    "translation": "TM100[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 695,
+    "key": "XY_Game_0095_0695",
+    "original": "はつでんしょパス[VAR 1101(00FE,0000)]",
+    "translation": "Power Plant Pass[VAR 1101(00FE,0200)]es"
+  },
+  {
+    "index": 696,
+    "key": "XY_Game_0095_0696",
+    "original": "メガリング[VAR 1101(00FE,0000)]",
+    "translation": "Mega Ring[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 697,
+    "key": "XY_Game_0095_0697",
+    "original": "すごそうないし[VAR 1101(00FE,0000)]",
+    "translation": "Intriguing Stone[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 698,
+    "key": "XY_Game_0095_0698",
+    "original": "ありふれたいし[VAR 1101(00FE,0000)]",
+    "translation": "Common Stone[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 699,
+    "key": "XY_Game_0095_0699",
+    "original": "バーゲンチケット[VAR 1101(00FE,0000)]",
+    "translation": "Discount Coupon[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 700,
+    "key": "XY_Game_0095_0700",
+    "original": "エレベータのキー[VAR 1101(00FE,0000)]",
+    "translation": "Elevator Key[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 701,
+    "key": "XY_Game_0095_0701",
+    "original": "ＴＭＶパス[VAR 1101(00FE,0000)]",
+    "translation": "TMV Pass[VAR 1101(00FE,0200)]es"
+  },
+  {
+    "index": 702,
+    "key": "XY_Game_0095_0702",
+    "original": "カロスエンブレム[VAR 1101(00FE,0000)]",
+    "translation": "Honor[VAR 1101(00FE,0100)]s of Kalos"
+  },
+  {
+    "index": 703,
+    "key": "XY_Game_0095_0703",
+    "original": "たんけんこころえ[VAR 1101(00FE,0000)]",
+    "translation": "Adventure Rules[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 704,
+    "key": "XY_Game_0095_0704",
+    "original": "ふしぎなおきもの[VAR 1101(00FE,0000)]",
+    "translation": "Strange Souvenir[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 705,
+    "key": "XY_Game_0095_0705",
+    "original": "レンズケース[VAR 1101(00FE,0000)]",
+    "translation": "Lens Case[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 706,
+    "key": "XY_Game_0095_0706",
+    "original": "いしょうトランク[VAR 1101(00FE,0000)]",
+    "translation": "Travel Trunk[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 707,
+    "key": "XY_Game_0095_0707",
+    "original": "いしょうトランク[VAR 1101(00FE,0000)]",
+    "translation": "Travel Trunk[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 708,
+    "key": "XY_Game_0095_0708",
+    "original": "ミアレガレット[VAR 1101(00FE,0000)]",
+    "translation": "Lumiose Galette[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 709,
+    "key": "XY_Game_0095_0709",
+    "original": "シャラサブレ[VAR 1101(00FE,0000)]",
+    "translation": "Shalour Sable[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 710,
+    "key": "XY_Game_0095_0710",
+    "original": "アゴのカセキ[VAR 1101(00FE,0000)]",
+    "translation": "Jaw Fossil[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 711,
+    "key": "XY_Game_0095_0711",
+    "original": "ヒレのカセキ[VAR 1101(00FE,0000)]",
+    "translation": "Sail Fossil[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 712,
+    "key": "XY_Game_0095_0712",
+    "original": "ハンサムチケット[VAR 1101(00FE,0000)]",
+    "translation": "Looker Ticket[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 713,
+    "key": "XY_Game_0095_0713",
+    "original": "じてんしゃ[VAR 1101(00FE,0000)]",
+    "translation": "Bicycle[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 714,
+    "key": "XY_Game_0095_0714",
+    "original": "ホロキャスター[VAR 1101(00FE,0000)]",
+    "translation": "Holo Caster[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 715,
+    "key": "XY_Game_0095_0715",
+    "original": "ようせいジュエル[VAR 1101(00FE,0000)]",
+    "translation": "Fairy Gem[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 716,
+    "key": "XY_Game_0095_0716",
+    "original": "メガチャーム[VAR 1101(00FE,0000)]",
+    "translation": "Mega Charm[VAR 1101(00FE,0100)]s"
+  },
+  {
+    "index": 717,
+    "key": "XY_Game_0095_0717",
+    "original": "メガグローブ[VAR 1101(00FE,0000)]",
+    "translation": "Mega Glove[VAR 1101(00FE,0100)]s"
+  }
+]

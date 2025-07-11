@@ -1,0 +1,572 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Story_0446_0000",
+    "original": "ポケモンの　みりょく　さいはっけん！\nポケモンコンテストライブ！へ　ようこそ！\\c\nコンテストに　さんか　なさいますか？",
+    "translation": "Rediscover the charm of Pokémon!\nWelcome to the Pokémon Contest Spectacular!\\c\nWould you like to participate in the contest?"
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Story_0446_0001",
+    "original": "みんなで　たのしく　アピっちゃお♪\nポケモンコンテストライブ！へ　ようこそ！\\c\nこちらでは　ちかくのひと　と\nみんなで　さんか　できます",
+    "translation": "Let’s all show off for the judges and have fun!\nWelcome to the Pokémon Contest Spectacular!\\c\nHere, you can participate in a contest with people nearby."
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Story_0446_0002",
+    "original": "ポケモンコンテストライブ！は\nだれの　ポケモンが　いちばん　ステキか\\r\n４にんの　トレーナーが　きそいあう\\r\nたのしい　ライブイベントです！\\c\nまず　はじめに　ポケモンの　[VAR FF00(0002)]おひろめ[VAR FF00(0000)]！\nポロックで　かっこよさや　かわいさの\\r\nコンディションを　たかめた　ポケモンの\\r\nみためを　きそいます\\c\nおひろめの　あとは　[VAR FF00(0002)]アピールしんさ[VAR FF00(0000)]！\nごうけい　５ターンの　なかで\\r\nうまく　わざを　つかえる　ことを　きそいます\\c\nコンテストの　タイトルに　あわせた\nわざを　うまく　つかって\\r\nかいじょうを　エキサイト　させましょう！\\c\nそれと　さいごに！\nコンテストの　しゅるい　には\\r\nひとりで　あそぶ　シングルと\\r\nみんなで　あそぶ　マルチの　２つが　あります！\\c\nシングルで　かちすすむと\nさんか　できる　ランクが\\r\n[VAR FF00(0002)]スーパーランク　ハイパーランク[VAR FF00(0000)]と\\r\nどんどん　あがって　いきます\\c\nシングルで　でられる　ランクは\nマルチでも　えらべるように　なりますよ！\\c\n[VAR FF00(0002)]コンテストスター[VAR FF00(0000)]を　めざして\nぜひ　チャレンジ　してくださいね！",
+    "translation": "The Pokémon Contest Spectacular is a fun,\nspectacular event where four Trainers\\r\ncompete to see who has the loveliest Pokémon!\\c\nFirst up is the [VAR FF00(0002)]Introduction Round[VAR FF00(0000)]!\nIt’s a competition between Pokémon who have\\r\nincreased their coolness or cuteness with a Pokéblock.\\c\nAfter the Introduction Round,\nit’s time for the [VAR FF00(0002)]Talent Round[VAR FF00(0000)]!\\c\nIt’s a competition to see who can use\ntheir moves the best over the course of five turns!\\c\nUse moves that match the title of the contest\nto make the audience go crazy!\\c\nOne last thing, there are two kinds of contests:\nsingle player, which you play alone,\\r\nand multiplayer, which you play with friends.\\c\nWhen you keep on winning single-player contests,\nyou can enter higher and higher ranks,\\r\nlike [VAR FF00(0002)]Super Rank[VAR FF00(0000)] and [VAR FF00(0002)]Hyper Rank[VAR FF00(0000)].\\c\nOnce you can enter a rank in single player,\nit becomes available in multiplayer!\\c\nPlease give it a try and see\nif you can become a [VAR FF00(0002)]Contest Star[VAR FF00(0000)]!"
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Story_0446_0003",
+    "original": "それでは　さんかを　させる\nポケモンを　えらんでください",
+    "translation": "Then, please select the Pokémon you wish to enter."
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Story_0446_0004",
+    "original": "ルールを　きめるひとは　リーダーを　えらび\nほかのひとは　グループを　えらんでください",
+    "translation": "If you’d like to decide the rules,\nchoose “Become a leader,” and\\r\nif not, choose “Join a group.”"
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Story_0446_0005",
+    "original": "どの　タイトルへ　さんか　なさいますか？\n",
+    "translation": "Which category do you want to participate in?"
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Story_0446_0006",
+    "original": "さんかランクは　いかが　なさいますか？\n",
+    "translation": "How about rank?"
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Story_0446_0007",
+    "original": "それでは　なんにんで　あそびますか？\n",
+    "translation": "How many people will play?"
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Story_0446_0008",
+    "original": "とくべつな　かいじょうで\nコンテストを　おこなうようですね\\c\nとくべつな　かいじょうで\nしゃしんを　さつえいする　ときは\\c\nほんたいボリュームせっていに　かんけいなく\nシャッターおんが　なりますが\\r\nよろしいですか？",
+    "translation": "The contest will be held in a special hall.\\c\nPlease note that the camera’s shutter sound\nwill always be played at a fixed volume,\\r\nregardless of the current volume setting.\\c\nDo you still want to participate in it?"
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Story_0446_0009",
+    "original": "さんかを　うけつけました！\nあなたの　エントリーナンバーは　[VAR FF00(0002)][VAR 0200(0000)]ばん[VAR FF00(0000)]　です",
+    "translation": "Your entry was accepted!\nYour Entry No. is[VAR FF00(0002)] [VAR 0200(0000)][VAR FF00(0000)]."
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Story_0446_0010",
+    "original": "それでは　また　おこしください\n",
+    "translation": "Please come again."
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Story_0446_0011",
+    "original": "おつかれさまでした！\nまたの　さんかを　おまちしてます！",
+    "translation": "Thank you for participating!\nWe hope to see you again soon!"
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Story_0446_0012",
+    "original": "おめでとうございます！\\c\n[VAR 0100(0000)]さんの　[VAR 0102(0001)]\nだいかつやく　でしたね！\\c\nまたの　さんかを　おまちしてます！",
+    "translation": "Congratulations, [VAR 0100(0000)]!\\c\nYour [VAR 0102(0001)]\nperformed very well.\\c\nWe hope to see you again soon!"
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Story_0446_0013",
+    "original": "おめでとうございます！\\c\n[VAR 0100(0000)]さんの　[VAR 0102(0001)]の\n[VAR FF00(0002)][VAR 01A2(0002)]コンテスト　マスターランク[VAR FF00(0000)]の\\r\nゆうしょうを　きねんして\\r\nきねんリボンを　さしあげます！",
+    "translation": "Congratulations!\\c\nIn commemoration of the victory of your\n[VAR 0102(0001)] in the [VAR FF00(0002)]Master Rank[VAR FF00(0000)] of the\\r\n[VAR FF00(0002)][VAR 01A2(0002)] Contest[VAR FF00(0000)],\\r\nI present this Ribbon!"
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Story_0446_0014",
+    "original": "さらに……！\\c\n[VAR 0102(0000)]は　これですべての\n[VAR FF00(0002)]マスターランク[VAR FF00(0000)]を　せいは　しましたよね\\c\nその　えいこうを　たたえまして……\\c\n[VAR FF00(0002)]コンテストスターリボン[VAR FF00(0000)]も\nさしあげちゃいます！\\r\nうひゃあー　ブラボー！",
+    "translation": "What’s more...\\c\nSince [VAR 0102(0000)] won all the [VAR FF00(0002)]Master Ranks[VAR FF00(0000)]...\\c\nIn honor of its glory...\\c\nI’ll give you a [VAR FF00(0002)]Contest Star Ribbon[VAR FF00(0000)], too!\nWhoopee! Bravo!"
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Story_0446_0015",
+    "original": "[VAR 0100(0000)]さんと　[VAR 0102(0001)]の\nさらなる　かつやくに　きたいします！\\c\nそれでは　またの　さんかを　おまちしてますね！",
+    "translation": "[VAR 0100(0000)], we wish you and\n[VAR 0102(0001)] even greater success!\\c\nWe look forward to seeing you again!"
+  },
+  {
+    "index": 16,
+    "key": "ORAS_Story_0446_0016",
+    "original": "あの……\\c\nこれからも　コンテストのこと\nよろしく　おねがいしますね\\c\nまた　いらしてください\nわたし　まってますから！",
+    "translation": "Umm...\\c\nPlease participate in the contest again.\\c\nPlease come back again.\nI’ll be waiting!"
+  },
+  {
+    "index": 17,
+    "key": "ORAS_Story_0446_0017",
+    "original": "ポケモンコンテストライブ！へ　ようこそ！\\c\n……おや？\nどうやら　[VAR FF00(0002)]コンテストパス[VAR FF00(0000)]を\\r\nおもちでない　ようですね\\c\nポケモンコンテストライブ！　では\n[VAR FF00(0002)]コンテストパス[VAR FF00(0000)]を　おもちの\\r\nトレーナーさん　だけを\\r\nさんかしゃ　として　うけつけて　おります\\c\nそーですねー……\\c\nもしかすると　どなたか　から\n[VAR FF00(0002)]コンテストパス[VAR FF00(0000)]を　もらうことが　できるかも……\\c\nカイナシティは　ひろいですし\nほかの　ばしょも\\r\nかんこう　なさってみては　いかがでしょうか？",
+    "translation": "Welcome to the Pokémon Contest Spectacular!\\c\n...Oh?\nYou don’t seem to have a [VAR FF00(0002)]Contest Pass[VAR FF00(0000)].\\c\nWe only accept Trainers who have [VAR FF00(0002)]Contest Passes[VAR FF00(0000)]\nas contestants of the Pokémon Contest Spectacular!\\c\nWell, let me see...\\c\nYou might be able to get it from somebody.\\c\nSlateport City is a big place.\nWhy don’t you try sightseeing in different places?"
+  },
+  {
+    "index": 18,
+    "key": "ORAS_Story_0446_0018",
+    "original": "あ！　そういえば\nひかえしつで　[VAR 0100(0000)]さんの　ことを\\r\nおまちのかたが　いらっしゃるようですよ\\c\nささ　どうぞ　あちらへ……",
+    "translation": "Oh! By the way, someone seems to be waiting for you\nin the green room.\\r\n...Right over there."
+  },
+  {
+    "index": 19,
+    "key": "ORAS_Story_0446_0019",
+    "original": "そのランクには　まだ　さんか　できませんよ！\nひとつしたの　ランクで　かちあがって　ください",
+    "translation": "You can’t participate in that rank yet!\nPlease win the next-lowest rank first."
+  },
+  {
+    "index": 20,
+    "key": "ORAS_Story_0446_0020",
+    "original": "それでは　いつもの　かいじょうに　もどしますね\n",
+    "translation": "All right then, it’s back to our good old hall."
+  },
+  {
+    "index": 21,
+    "key": "ORAS_Story_0446_0021",
+    "original": "ボク　みんなが　さんかする　コンテストの\nかいじょうを　じゅんびする　ひと　だよ\\c\nキミが　のぞむなら　コンテストの\n[VAR FF00(0002)]アピールしんさ[VAR FF00(0000)]ちゅうの　かいじょうに\\r\nおもしろい　しかけを　してあげるけど　どう？",
+    "translation": "I’m in charge of preparing the Contest Hall for everyone.\\c\nIf you’d like, I can create a special effect\nduring the [VAR FF00(0002)]Talent Round[VAR FF00(0000)] in the Contest Hall.\\r\nDo you want me to do it?"
+  },
+  {
+    "index": 22,
+    "key": "ORAS_Story_0446_0022",
+    "original": "わかった！\nじゃあ　じゅんび　しておくから\\c\nいつもどおり　コンテストに\nエントリー　してみてよ",
+    "translation": "All right!\nI’ll get it ready for you.\\c\nJust enter the contest as usual."
+  },
+  {
+    "index": 23,
+    "key": "ORAS_Story_0446_0023",
+    "original": "わかった！\nいつもの　かいじょうに　しておくね",
+    "translation": "All right!\nI’ll prepare the hall as usual."
+  },
+  {
+    "index": 24,
+    "key": "ORAS_Story_0446_0024",
+    "original": "そうだねー　なんというか\nかいじょうぜんたいに　ホログラムを　うつすんだ\\c\nおきゃくさんは　みえなく　なるんだけど\nかわりに　いつもとちがう　ふんいきで\\r\nコンテストを　たのしめると　おもうよ\\c\nどんな　ふんいきに　なるのかは\nキミ　しだい　かな\\r\nじゃあ　あらためて……",
+    "translation": "Well, how can I explain it?\nI can project a hologram through the entire hall.\\c\nYou won’t be able to see the audience, but I think\nyou’ll enjoy the contest in a different atmosphere.\\c\nThe kind of atmosphere it will be is up to you.\\c\nWell, let me ask you again..."
+  },
+  {
+    "index": 25,
+    "key": "ORAS_Story_0446_0025",
+    "original": "はい",
+    "translation": "Yes"
+  },
+  {
+    "index": 26,
+    "key": "ORAS_Story_0446_0026",
+    "original": "いいえ",
+    "translation": "No"
+  },
+  {
+    "index": 27,
+    "key": "ORAS_Story_0446_0027",
+    "original": "もどる",
+    "translation": "Back"
+  },
+  {
+    "index": 28,
+    "key": "ORAS_Story_0446_0028",
+    "original": "さんかする",
+    "translation": "Enter"
+  },
+  {
+    "index": 29,
+    "key": "ORAS_Story_0446_0029",
+    "original": "さんかしない",
+    "translation": "Do not enter"
+  },
+  {
+    "index": 30,
+    "key": "ORAS_Story_0446_0030",
+    "original": "せつめいをきく",
+    "translation": "Info"
+  },
+  {
+    "index": 31,
+    "key": "ORAS_Story_0446_0031",
+    "original": "グループに　はいる",
+    "translation": "Join a group"
+  },
+  {
+    "index": 32,
+    "key": "ORAS_Story_0446_0032",
+    "original": "リーダーになる",
+    "translation": "Become a leader"
+  },
+  {
+    "index": 33,
+    "key": "ORAS_Story_0446_0033",
+    "original": "ふたりで",
+    "translation": "Two people"
+  },
+  {
+    "index": 34,
+    "key": "ORAS_Story_0446_0034",
+    "original": "３にんで",
+    "translation": "Three people"
+  },
+  {
+    "index": 35,
+    "key": "ORAS_Story_0446_0035",
+    "original": "４にんで",
+    "translation": "Four people"
+  },
+  {
+    "index": 36,
+    "key": "ORAS_Story_0446_0036",
+    "original": "かっこよさコンテスト",
+    "translation": "Coolness Contest"
+  },
+  {
+    "index": 37,
+    "key": "ORAS_Story_0446_0037",
+    "original": "うつくしさコンテスト",
+    "translation": "Beauty Contest"
+  },
+  {
+    "index": 38,
+    "key": "ORAS_Story_0446_0038",
+    "original": "かわいさコンテスト",
+    "translation": "Cuteness Contest"
+  },
+  {
+    "index": 39,
+    "key": "ORAS_Story_0446_0039",
+    "original": "かしこさコンテスト",
+    "translation": "Cleverness Contest"
+  },
+  {
+    "index": 40,
+    "key": "ORAS_Story_0446_0040",
+    "original": "たくましさコンテスト",
+    "translation": "Toughness Contest"
+  },
+  {
+    "index": 41,
+    "key": "ORAS_Story_0446_0041",
+    "original": "ノーマルランク",
+    "translation": "Normal Rank"
+  },
+  {
+    "index": 42,
+    "key": "ORAS_Story_0446_0042",
+    "original": "スーパーランク",
+    "translation": "Super Rank"
+  },
+  {
+    "index": 43,
+    "key": "ORAS_Story_0446_0043",
+    "original": "ハイパーランク",
+    "translation": "Hyper Rank"
+  },
+  {
+    "index": 44,
+    "key": "ORAS_Story_0446_0044",
+    "original": "マスターランク",
+    "translation": "Master Rank"
+  },
+  {
+    "index": 45,
+    "key": "ORAS_Story_0446_0045",
+    "original": "[VAR 0100(0000)]は\nライブドレスに　きがえた！",
+    "translation": "[VAR 0100(0000)] has changed into a Contest Costume!"
+  },
+  {
+    "index": 46,
+    "key": "ORAS_Story_0446_0046",
+    "original": "[VAR 0100(0000)]は\nライブスーツに　きがえた！",
+    "translation": "[VAR 0100(0000)] has changed into a Contest Costume!"
+  },
+  {
+    "index": 47,
+    "key": "ORAS_Story_0446_0047",
+    "original": "さっきの　コンテスト　みてたよ\nすごい　すごい！\\c\nいいなー　あたしも\nあんなふうに　かつやく　したいなー！\\c\nまあ　[VAR FF00(0002)]コンテストパス　[VAR FF00(0000)]すら\nもってないんだけどね　はは……",
+    "translation": "I was watching the contest just now, and it was amazing!\nI’m so jealous! I wish I could perform like that!\\c\nI don’t even have a [VAR FF00(0002)]Contest Pass[VAR FF00(0000)], though..."
+  },
+  {
+    "index": 48,
+    "key": "ORAS_Story_0446_0048",
+    "original": "ということで　きみには　あたしの　ぶんまで\nがんばってほしいし　これ　あげるね",
+    "translation": "And that’s why I want you\nto give it your all for me, too.\\r\nHere, take this."
+  },
+  {
+    "index": 49,
+    "key": "ORAS_Story_0446_0049",
+    "original": "みていたぜ　おまえの　かつやく\\c\nコンテスト　っていうのは\nポケモンが　めだっているだけ　のようにみえて\\c\nほんとうは　トレーナーとの\nコンビネーションが　たいせつ　なんだよな\\c\nおまえの　しじを　しんじて\nポケモンが　アピールする\\c\nおまえと　ポケモンの　きずな\nみせてもらったよ",
+    "translation": "I saw you doin’ your thing up there.\\c\nIt looks like contests are all about Pokémon,\nbut the truth is that it’s the combination of\\r\na Pokémon and its Trainer that matters most.\\c\nYour Pokémon trusted your instructions\nabout how to appeal to the crowd.\\c\nI could see the bond between\nyou and your Pokémon."
+  },
+  {
+    "index": 50,
+    "key": "ORAS_Story_0446_0050",
+    "original": "おまえたちが　さらに　かつやく　できるように\nおれにも　きょうりょく　させてくれ",
+    "translation": "I wanna see you and your\nPokémon performing even better.\\c\nLet me give you a hand."
+  },
+  {
+    "index": 51,
+    "key": "ORAS_Story_0446_0051",
+    "original": "コンテスト　みましたわ\nワタクシ　とても　かんどう　しましてよ\\c\nおもわず　ウットリして　しまいましたわ\nステキな　ひとときを　ありがとう……",
+    "translation": "I was watching that contest and\nfound it quite impressive indeed.\\c\nBefore I knew it, I was spellbound.\nThank you for a lovely time."
+  },
+  {
+    "index": 52,
+    "key": "ORAS_Story_0446_0052",
+    "original": "つぎの　さんかを　たのしみに　していますわ\nこれ　ワタクシからの　ほんの　きもちよ",
+    "translation": "I’m looking forward to your next performance.\nTake this as a symbol of my hopes for you."
+  },
+  {
+    "index": 53,
+    "key": "ORAS_Story_0446_0053",
+    "original": "さきほどの　コンテスト\nはいけんさせて　いただきましたぞ！\\c\nそれがしも　コンテストの　かんきゃくとしては\nなかなかの　めききを　もっていると\\r\nじふ　しているので　ありますが\\c\nそれがしから　みて　[VAR 0100(0000)]どの　には\nひかるモノが　あると　おもうしょぞん！",
+    "translation": "I was fortunate enough to be able to view\nthe contest in which you just partook.\\c\nAs a spectator of the contest, I am\nconfident of my taste and discernment.\\c\nIt is my considered opinion that your\nperformance was dazzling!"
+  },
+  {
+    "index": 54,
+    "key": "ORAS_Story_0446_0054",
+    "original": "こんごの　かつやくにも　きたいしておりますぞ！\nあと　つぎも　あのコスチューム　きてくだされ！",
+    "translation": "I expect more excellence\nfrom you in the future!\\c\nAlso, please be so kind as\nto wear that costume next time!"
+  },
+  {
+    "index": 55,
+    "key": "ORAS_Story_0446_0055",
+    "original": "コンテスト　すごく　よかったの！\\c\nポケモンが　ドーンと　でて\nひとが　ワーって　もりあがってるのを　みて\\c\nピクニックしてる　ばあい　じゃないわ！\nって　おもっちゃった　くらいなの！\\c\nソンザイヒテイ　っていう　やつ？\nかなしい！\\r\nでも　たのしかった！",
+    "translation": "That contest was totally awesome!\\c\nThe Pokémon came out all “Boom!”\nThen the crowd was all, like, “Whoa!”\\c\nIt made me question my whole existence as a Picnicker.\nI’m a little distraught... That was fun, though!"
+  },
+  {
+    "index": 56,
+    "key": "ORAS_Story_0446_0056",
+    "original": "これ　やまで　ひろってきたの\nあなたに　あげる！",
+    "translation": "I found this in the mountains.\nYou can have it!"
+  },
+  {
+    "index": 57,
+    "key": "ORAS_Story_0446_0057",
+    "original": "おつかれさま！\nアナタの　ポケモン　とても　ステキだったよ\\c\nどんな　そだてかたを　しているのか\nこんど　おしえてほしいなあ",
+    "translation": "Good job! Your Pokémon is so lovely!\\c\nI do hope you’ll tell me sometime what\nyou’ve done to raise your Pokémon so well."
+  },
+  {
+    "index": 58,
+    "key": "ORAS_Story_0446_0058",
+    "original": "これ　あげるから\n……ね？",
+    "translation": "I’ll give you this.\n...OK?"
+  },
+  {
+    "index": 59,
+    "key": "ORAS_Story_0446_0059",
+    "original": "いやはや　よいコンテストだった！\nきみの　かつやく　あってのものだね\\c\nなにか　いいこと　あるかなとおもって\nなんとなく　やまから　おりてきたんだけど\\c\nいいものを　みせて　もらったよ\nありがとう！",
+    "translation": "Good gracious, what a contest!\nYour performance made the whole thing!\\c\nI came down here from the mountains\nin the hope I could find something good.\\c\nThanks for making my day!"
+  },
+  {
+    "index": 60,
+    "key": "ORAS_Story_0446_0060",
+    "original": "そうだ！\nぼくが　やまで　ひろった　どうぐを　あげよう",
+    "translation": "Oh yeah! Let me give you something\nI found up in the mountains."
+  },
+  {
+    "index": 61,
+    "key": "ORAS_Story_0446_0061",
+    "original": "ほっほっほ！\nよかったですねえ　さきほどの　コンテスト\\c\nきみも　きみのポケモンも\nたいへん　みりょくてきな　ものだから\\r\nわたくし　めが　はなせませんでしたよ",
+    "translation": "Hohoho! That was quite a nice contest just now.\\c\nYou and your Pokémon were so dreadfully charming\nthat I simply couldn’t take my eyes off you."
+  },
+  {
+    "index": 62,
+    "key": "ORAS_Story_0446_0062",
+    "original": "このような　ものしか　もっていないのだけれど\nうけとって　くれますか",
+    "translation": "I have nothing but this to offer you,\nbut would you be so gracious as to accept it?"
+  },
+  {
+    "index": 63,
+    "key": "ORAS_Story_0446_0063",
+    "original": "あなたと　あなたのポケモン……\nどうやら　ふしぎな　チカラを　もっているようね\\c\nこの　わたしが\nおもわず　みとれて　しまったもの\\c\nなにか　あるに　ちがいないわ！",
+    "translation": "You and your Pokémon...\nIt would appear that you possess some mysterious power.\\c\nI found myself fascinated by it in spite of myself.\nThere must be something to this power!"
+  },
+  {
+    "index": 64,
+    "key": "ORAS_Story_0446_0064",
+    "original": "あなたに　これを　さずけるわ……\nさらなる　チカラの　ぞうふくを　はかりなさい",
+    "translation": "I will bestow this upon you.\nStrive to further amplify your power!"
+  },
+  {
+    "index": 65,
+    "key": "ORAS_Story_0446_0065",
+    "original": "きみ　いいコ　つれているのね\nおねえさん　かんどうしちゃった\\c\nおとなだって　ポケモンで　ワクワクしたいのよ\nいいコンテストに　してくれて　ありがとね！",
+    "translation": "You’ve got a nice team, don’t you?\nI was touched!\\c\nEven adults want to feel the excitement of Pokémon.\nThanks for making it such a nice contest for us!"
+  },
+  {
+    "index": 66,
+    "key": "ORAS_Story_0446_0066",
+    "original": "これ　おねえさんからの　ごほうびよ",
+    "translation": "This is a reward from me."
+  },
+  {
+    "index": 67,
+    "key": "ORAS_Story_0446_0067",
+    "original": "コンテスト　さいこう　だったよ！\\c\nがんばって　アピールする\nポケモンたちを　みていると\\c\nなんだか　げんきが　わいてくるねえ",
+    "translation": "That contest was excellent!\\c\nWhen I see Pokémon giving their all to impress\nthe crowd like that, it makes me feel alive!"
+  },
+  {
+    "index": 68,
+    "key": "ORAS_Story_0446_0068",
+    "original": "もちろん　きみの　がんばりも　みていたよ！",
+    "translation": "Of course I saw how hard you were trying, too."
+  },
+  {
+    "index": 69,
+    "key": "ORAS_Story_0446_0069",
+    "original": "あなたのこと　まってたのよ！\nすごくいい　アピールだったわ\\r\nっていうことを　どうしても　いいたくて\\c\nまた　みせてね\nあなたと　あなたの　ポケモン！",
+    "translation": "I’ve been waiting for you! What an amazing performance!\\c\nI really wanted to tell you that.\nPlease let me see your Pokémon again sometime."
+  },
+  {
+    "index": 70,
+    "key": "ORAS_Story_0446_0070",
+    "original": "これ　あげるからね\nやくそくよ",
+    "translation": "I’ll give you this, then.\nIt’s a deal, OK?"
+  },
+  {
+    "index": 71,
+    "key": "ORAS_Story_0446_0071",
+    "original": "アナタ　わんだふるです！\nアタシ　かんどーしましたよ？\\c\nたたかい　だけじゃない\nポケモンの　かのうせい　かんじました　です",
+    "translation": "You’re wonderful!\nI was moved!\\c\nI felt the potential of Pokémon\nfor things other than battles."
+  },
+  {
+    "index": 72,
+    "key": "ORAS_Story_0446_0072",
+    "original": "これ　アナタの　ポケモンが\nもっともっと　かがやきますよーに",
+    "translation": "This is for your Pokémon, so they\nmay shine even more brightly!"
+  },
+  {
+    "index": 73,
+    "key": "ORAS_Story_0446_0073",
+    "original": "あっ　あっ　アンタ！\nさっき　コンテストに　でてたじゃん！\\c\nまあ　その　なんというか……\nよかったんじゃない？\\c\nウチは　アンタも　[VAR 0102(0000)]ちゃんも\nいい　アピールしたな　っておもったよ",
+    "translation": "Hey! Hey, you! You were just in\nthat contest, weren’t you?\\c\nLet’s see, how can I put this...\nIt was pretty good, wasn’t it?\\c\nI thought you and your\n[VAR 0102(0000)] were great."
+  },
+  {
+    "index": 74,
+    "key": "ORAS_Story_0446_0074",
+    "original": "これ　やるからさ……\nつぎも　いいもの　みせてくれよな！",
+    "translation": "You can have this. Show me\nsomething great again next time!"
+  },
+  {
+    "index": 75,
+    "key": "ORAS_Story_0446_0075",
+    "original": "さっき　きみと　きみの　ポケモンが\nかつやく　していた　コンテストを　みたよ\\c\nホウエンちほうには\nゆかいな　もよおしものが　あるんだね",
+    "translation": "I saw that contest that you\nand your Pokémon performed in.\\c\nThere are some delightful attractions\nover here in the Hoenn region, too."
+  },
+  {
+    "index": 76,
+    "key": "ORAS_Story_0446_0076",
+    "original": "そうだ　せっかくだから　なにか　あげるね\\c\nいいの　いいの！\nプレゼントって　ことで　やくにたててよ",
+    "translation": "Oh yeah! As long as you’re here, take this.\nIt’s fine! It’s fine! Put this present to good use."
+  },
+  {
+    "index": 77,
+    "key": "ORAS_Story_0446_0077",
+    "original": "[VAR 01A2(0000)]コンテストで　かつやくした\n[VAR 0102(0001)]の　しょうぞうだ！",
+    "translation": "This is a portrait of [VAR 0102(0001)],\nwho performed well in the [VAR 01A2(0000)] Contest!"
+  },
+  {
+    "index": 78,
+    "key": "ORAS_Story_0446_0078",
+    "original": "コンテストで　かつやくした　ポケモンの\nしょうぞうを　かざる　ばしょの　ようだ",
+    "translation": "It looks like a place to display a portrait of a\nPokémon that performed well in a contest."
+  },
+  {
+    "index": 79,
+    "key": "ORAS_Story_0446_0079",
+    "original": "コンテストで　さつえいした　しゃしんだ！",
+    "translation": "It’s a photo taken during the contest!"
+  },
+  {
+    "index": 80,
+    "key": "ORAS_Story_0446_0080",
+    "original": "ここには　コンテストで　さつえいした\nしゃしんが　かざられるようだ",
+    "translation": "This looks like the place where a\ncontest photo can be displayed."
+  },
+  {
+    "index": 81,
+    "key": "ORAS_Story_0446_0081",
+    "original": "どれについて　しりたいですか？\n",
+    "translation": "Which would you like to know about?"
+  },
+  {
+    "index": 82,
+    "key": "ORAS_Story_0446_0082",
+    "original": "コンテストについて",
+    "translation": "Contests"
+  },
+  {
+    "index": 83,
+    "key": "ORAS_Story_0446_0083",
+    "original": "コンディションについて",
+    "translation": "Conditions"
+  },
+  {
+    "index": 84,
+    "key": "ORAS_Story_0446_0084",
+    "original": "ポロックについて",
+    "translation": "Pokéblocks"
+  },
+  {
+    "index": 85,
+    "key": "ORAS_Story_0446_0085",
+    "original": "ポロックキットについて",
+    "translation": "Pokéblock Kits"
+  },
+  {
+    "index": 86,
+    "key": "ORAS_Story_0446_0086",
+    "original": "コンディションとは　ポケモンの　もっている\nみりょくの　はっきぐあいを　しめすものです\\c\nコンディションは　ポケモンに　ポロックを\nたべさせて　あげることで　アップします\\c\nポロックは　[VAR FF00(0002)]ポロックキット[VAR FF00(0000)]と　きのみが\nあれば　いつでも　つくることが　できますよ\\c\nコンテストの　タイトルと\nおなじ　コンディションが　たかい　ポケモンには\\r\nおひろめで　ボーナスとくてんが　はいります\\c\nかつやく　させたい　タイトルに　あわせて\nコンディションを　アップさせて　いきましょう",
+    "translation": "Condition refers to how well a Pokémon\nis displaying the charms it possesses.\\c\nYou can raise a Pokémon’s condition\nby feeding it Pokéblocks.\\c\nAs long as you have Berries and a [VAR FF00(0002)]Pokéblock Kit[VAR FF00(0000)],\nyou can make Pokéblocks at any time.\\c\nPokémon that have a high condition that\nmatches the contest’s title will get bonus\\r\npoints in the Introduction Round.\\c\nBe sure to raise the condition of whichever\ncontest you’d like to make a splash in!"
+  },
+  {
+    "index": 87,
+    "key": "ORAS_Story_0446_0087",
+    "original": "ポロックは　ポケモンの　コンディションを\nアップさせられる　ステキな　おかしです\\c\n２こから　４こまでの　きのみを\nまぜることで　つくることが　できます\\c\nまぜた　きのみの　しゅるいに　よって\nできる　ポロックのしゅるいが　かわり\\r\nポケモンに　あげたときに　アップする\\r\nコンディションも　かわってきます\\c\nちなみに　めずらしい　きのみを　まぜると\nコンディションを　たくさん　アップさせられる\\r\nポロックが　できることも　あるそうですよ！\\c\nいろいろ　ためしてみて　くださいね！",
+    "translation": "A Pokéblock is a lovely snack that you can\nuse to raise your Pokémon’s condition.\\c\nYou can make them by mixing together\nbetween two to four Berries.\\c\nWhat kind of Pokéblock you make depends\non the kinds of Berries you use, and\\r\ndifferent blocks raise different conditions.\\c\nBy the way, there are supposedly Pokéblocks\nmade from very rare Berries, which\\r\ngreatly raise a Pokémon’s condition!\\c\nPlease try out many different combinations!"
+  },
+  {
+    "index": 88,
+    "key": "ORAS_Story_0446_0088",
+    "original": "[VAR FF00(0002)]ポロックキット[VAR FF00(0000)]とは　ポロックを　つくったり\nポロックを　ポケモンに　たべさせたり　できる\\r\nとっても　べんりな　どうぐ　です\\c\nきのみブレンダーという　きかいでは\nきのみから　ポロックを　つくることが　できます\\c\nつくった　ポロックは\nしゅるいごとに　せいりされて\\r\nポロックケースに　ほぞん　されるので\\r\nとっても　べんり　なんですよ！",
+    "translation": "A [VAR FF00(0002)]Pokéblock Kit[VAR FF00(0000)] is a convenient tool\nthat lets you make Pokéblocks and\\r\nfeed them to your Pokémon.\\c\nYou can use a machine called a\nBerry Blender to make Pokéblocks.\\c\nYou can organize Pokéblocks by what kind they\nare and store them in your Pokéblock Case.\\r\nIt’s very convenient!"
+  },
+  {
+    "index": 89,
+    "key": "ORAS_Story_0446_0089",
+    "original": "ポケモンコンテストライブ！へ　ようこそ！\n[VAR FF00(0002)]コンテストパス[VAR FF00(0000)]を　おもちの　ようですね\\c\nこれから　コンテストスターを　めざして\nどんどん　チャレンジ　しちゃいましょう！\\c\nはじめての　かたへ　アドバイスです！\\c\nコンテストでは　あなたの　ポケモンが\nどれだけ　ステキかを\\r\nかいじょうの　みんなに　アピールします！\\c\nまず　はじめに　ポケモンの　[VAR FF00(0002)]おひろめ[VAR FF00(0000)]！\nポロックで　かっこよさや　かわいさの\\r\nコンディションを　たかめた　ポケモンの\\r\nみためを　きそいます\\c\nおひろめの　あとは　[VAR FF00(0002)]アピールしんさ[VAR FF00(0000)]！\nごうけい　５ターンの　なかで\\r\nうまく　わざを　つかえる　ことを　きそいます\\c\nコンテストの　しゅるいに　あわせた\nわざを　うまく　つかって\\r\nかいじょうを　エキサイト　させましょう！\\c\nコンテストに　さんか　させたい　てもちの\nポケモンの　わざを　しらべて　みると\\r\nかっこよさ　かわいさ　など　５しゅるいの\\r\nコンディションに　わかれて　います\\c\nこの　しゅるいと\nおなじ　タイトルの　コンテストに　でれば\\r\nたくさん　アピール　できますよ！\\c\nまずは　[VAR FF00(0002)]ノーマルランク[VAR FF00(0000)]で　いちばんに　なって\nどんどん　うえの　ランクを　めざしてくださいね\\c\nそれでは　あらためまして……",
+    "translation": "Welcome to the Pokémon Contest Spectacular!\nIt looks like you’ve brought your [VAR FF00(0002)]Contest Pass[VAR FF00(0000)].\\c\nKeep on trying until you become a contest star!\nBefore we begin, some advice for first-timers...\\c\nDuring the contest, your Pokémon will show\nthe audience just how lovely it is!\\c\nFirst up is the [VAR FF00(0002)]Introduction Round[VAR FF00(0000)]!\\c\nThe appearance of Pokémon that have raised their\nCoolness, Cuteness, or other conditions with\\r\nPokéblocks will be judged.\\c\nAfter the Introduction Round, it’s time for\nthe [VAR FF00(0002)]Talent Round[VAR FF00(0000)]!\\c\nIt’s a competition to determine how well Pokémon\ncan use their moves over the course of five turns.\\c\nUse moves that match the condition of the contest\nto make the audience go crazy!\\c\nIf you check the moves of the Pokémon that you want\nto put in the contest, you can see that they’re split into\\r\nfive different conditions, such as Coolness and Cuteness.\\c\nIf you’re in a contest with the same title as that condition,\nyou can use that move to appeal to the crowd!\\c\nAfter you place first in a [VAR FF00(0002)]Normal Rank[VAR FF00(0000)] contest,\nyou can win your way through higher ranks!\\c\nVery well..."
+  },
+  {
+    "index": 90,
+    "key": "ORAS_Story_0446_0090",
+    "original": "それでは　こちらへ　どうぞ！",
+    "translation": "Right this way, please!"
+  },
+  {
+    "index": 91,
+    "key": "ORAS_Story_0446_0091",
+    "original": "おめでとうございます！\\c\nポケモンの　みりょくを\nいちばん　アピールできた　[VAR 0100(0000)]さんは\\c\nつぎから　[VAR FF00(0002)][VAR 01A2(0002)]コンテスト[VAR FF00(0000)]\n[VAR FF00(0002)][VAR 01A4(0003)][VAR FF00(0000)]に\\r\nポケモンを　さんかさせる　ことが　できます！",
+    "translation": "Congratulations!\\c\n[VAR 0100(0000)]’s Pokémon performed the best!\nNext time, you can enter your Pokémon in the\\r\n[VAR FF00(0002)][VAR 01A4(0003)][VAR FF00(0000)] of the [VAR FF00(0002)][VAR 01A2(0002)] Contest[VAR FF00(0000)]!"
+  },
+  {
+    "index": 92,
+    "key": "ORAS_Story_0446_0092",
+    "original": "つぎの　ランクにも\nぜひ　さんかしてくださいね\\r\nおまちしてますよー！",
+    "translation": "Please be sure to enter the next rank, too!\nWe’ll be waiting for you!"
+  },
+  {
+    "index": 93,
+    "key": "ORAS_Story_0446_0093",
+    "original": "むせんつうしん　が\nＯＦＦに　なっています\\c\nむせんつうしん　を\nＯＮに　してください",
+    "translation": "Wireless communication is currently disabled.\nPlease turn wireless communication on."
+  },
+  {
+    "index": 94,
+    "key": "ORAS_Story_0446_0094",
+    "original": "じゅんびが　できるまで\nしばらく　おまちください",
+    "translation": "Please wait until preparations\nare complete."
+  }
+]

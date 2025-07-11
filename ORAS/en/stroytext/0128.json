@@ -1,0 +1,1818 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Story_0128_0000",
+    "original": "かいに　きた",
+    "translation": "Buy"
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Story_0128_0001",
+    "original": "うりに　きた",
+    "translation": "Sell"
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Story_0128_0002",
+    "original": "なんでも　ないです",
+    "translation": "No thanks!"
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Story_0128_0003",
+    "original": "ようこそ　フレンドリィショップへ！\nおかいもの　ですね？",
+    "translation": "Welcome to the Poké Mart!\nMay I help you?"
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Story_0128_0004",
+    "original": "また　どうぞ！",
+    "translation": "Please come again!"
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Story_0128_0005",
+    "original": "その　ほかに　わたしどもで\nなにか　おちからに　なれることは？",
+    "translation": "Is there anything else I may do for you?"
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Story_0128_0006",
+    "original": "おこづかい",
+    "translation": "Money"
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Story_0128_0007",
+    "original": "PMポイント",
+    "translation": "Poké Miles"
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Story_0128_0008",
+    "original": "バトルポイント",
+    "translation": "Battle Points"
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Story_0128_0009",
+    "original": "[VAR 0206(0000,0000)]円",
+    "translation": "$[VAR 0206(0000,002C)]"
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Story_0128_0010",
+    "original": "[VAR 0204(0000,0000)]円",
+    "translation": "$[VAR 0204(0000,002C)]"
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Story_0128_0011",
+    "trash": true
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Story_0128_0012",
+    "original": "－－－",
+    "translation": "——"
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Story_0128_0013",
+    "original": "[VAR 0206(0000,0000)]P",
+    "translation": "[VAR 0206(0000,002C)]"
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Story_0128_0014",
+    "original": "[VAR 0204(0000,0000)]BP",
+    "translation": "[VAR 0204(0000,002C)] BP"
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Story_0128_0015",
+    "original": "やめる",
+    "translation": "Quit"
+  },
+  {
+    "index": 16,
+    "key": "ORAS_Story_0128_0016",
+    "original": "[VAR 0109(0000)]",
+    "translation": "[VAR 0109(0000)]",
+    "trash": true
+  },
+  {
+    "index": 17,
+    "key": "ORAS_Story_0128_0017",
+    "original": "もっているかず",
+    "translation": "In Bag:"
+  },
+  {
+    "index": 18,
+    "key": "ORAS_Story_0128_0018",
+    "original": "[VAR 0202(0000)]",
+    "translation": "[VAR 0202(0000)]",
+    "trash": true
+  },
+  {
+    "index": 19,
+    "key": "ORAS_Story_0128_0019",
+    "original": "コ",
+    "translation": ""
+  },
+  {
+    "index": 20,
+    "key": "ORAS_Story_0128_0020",
+    "original": "コ",
+    "translation": ""
+  },
+  {
+    "index": 21,
+    "key": "ORAS_Story_0128_0021",
+    "original": "×",
+    "translation": "×"
+  },
+  {
+    "index": 22,
+    "key": "ORAS_Story_0128_0022",
+    "original": "[VAR 0201(0000)]",
+    "translation": "[VAR 0201(0000)]",
+    "trash": true
+  },
+  {
+    "index": 23,
+    "key": "ORAS_Story_0128_0023",
+    "original": "[VAR 0109(0000)]を\nいくつ　おかいあげに　なりますか？",
+    "translation": "[VAR 1001][VAR 0109(0000)]? Certainly.\nHow many would you like?"
+  },
+  {
+    "index": 24,
+    "key": "ORAS_Story_0128_0024",
+    "original": "おかねが　たりないですよ！",
+    "translation": "You don’t have enough money."
+  },
+  {
+    "index": 25,
+    "key": "ORAS_Story_0128_0025",
+    "original": "[VAR 0109(0000)]　ですね\n[VAR 0201(0001)]コで　[VAR 0206(0002,0000)]円に　なりますが？",
+    "translation": "You want [VAR 0201(0001)] [VAR 1000][VAR 0109(0000)].\nThat will be $[VAR 0206(0002,002C)]. Is that OK?"
+  },
+  {
+    "index": 26,
+    "key": "ORAS_Story_0128_0026",
+    "original": "[VAR 0109(0000)]　ですね\n[VAR 0201(0001)]コで　[VAR 0206(0002,0000)]円に　なりますが？",
+    "translation": "You want [VAR 0201(0001)] [VAR 1001][VAR 0109(0000)].\nThat will be $[VAR 0206(0002,002C)]. Is that OK?"
+  },
+  {
+    "index": 27,
+    "key": "ORAS_Story_0128_0027",
+    "original": "はい",
+    "translation": "Yes"
+  },
+  {
+    "index": 28,
+    "key": "ORAS_Story_0128_0028",
+    "original": "いいえ",
+    "translation": "No"
+  },
+  {
+    "index": 29,
+    "key": "ORAS_Story_0128_0029",
+    "original": "はい　どうぞ\nまいど　ありがとう　ございます",
+    "translation": "Here you go.\nThank you."
+  },
+  {
+    "index": 30,
+    "key": "ORAS_Story_0128_0030",
+    "original": "[VAR 0109(0000)]を\n[VAR 0112(0001)]ポケットに　しまった",
+    "translation": "You put away the [VAR 0109(0000)] in the\n[VAR 0112(0001)] Pocket."
+  },
+  {
+    "index": 31,
+    "key": "ORAS_Story_0128_0031",
+    "original": "それ　いじょう\nもちきれないですよ！",
+    "translation": "You can’t take any more of this item."
+  },
+  {
+    "index": 32,
+    "key": "ORAS_Story_0128_0032",
+    "original": "プレミアボール　1コ\nおまけ　しておきますね！",
+    "translation": "You also get a Premier Ball\nas an added bonus."
+  },
+  {
+    "index": 33,
+    "key": "ORAS_Story_0128_0033",
+    "original": "わざマシン　うりばへ　ようこそ！\nおかいもの　ですね？",
+    "translation": "Welcome to the Technical Machine\ndepartment! May I help you?"
+  },
+  {
+    "index": 34,
+    "key": "ORAS_Story_0128_0034",
+    "original": "すでに　もっています！",
+    "translation": "You already have it!"
+  },
+  {
+    "index": 35,
+    "key": "ORAS_Story_0128_0035",
+    "original": "No.[VAR 0202(0000)]「[VAR 0107(0001)]」は\n[VAR 0206(0002,0000)]円に　なりますが？",
+    "translation": "No. [VAR 0202(0000)], [VAR 0107(0001)]?\nThat will be $[VAR 0206(0002,002C)]. OK?"
+  },
+  {
+    "index": 36,
+    "key": "ORAS_Story_0128_0036",
+    "original": "[VAR 0107(0000)]を\n[VAR 0112(0001)]ポケットに　しまった\\c",
+    "translation": "You put away [VAR 0107(0000)]\nin the [VAR 0112(0001)] Pocket.\\c"
+  },
+  {
+    "index": 37,
+    "key": "ORAS_Story_0128_0037",
+    "trash": true
+  },
+  {
+    "index": 38,
+    "key": "ORAS_Story_0128_0038",
+    "trash": true
+  },
+  {
+    "index": 39,
+    "key": "ORAS_Story_0128_0039",
+    "trash": true
+  },
+  {
+    "index": 40,
+    "key": "ORAS_Story_0128_0040",
+    "trash": true
+  },
+  {
+    "index": 41,
+    "key": "ORAS_Story_0128_0041",
+    "trash": true
+  },
+  {
+    "index": 42,
+    "key": "ORAS_Story_0128_0042",
+    "trash": true
+  },
+  {
+    "index": 43,
+    "key": "ORAS_Story_0128_0043",
+    "trash": true
+  },
+  {
+    "index": 44,
+    "key": "ORAS_Story_0128_0044",
+    "trash": true
+  },
+  {
+    "index": 45,
+    "key": "ORAS_Story_0128_0045",
+    "trash": true
+  },
+  {
+    "index": 46,
+    "key": "ORAS_Story_0128_0046",
+    "trash": true
+  },
+  {
+    "index": 47,
+    "key": "ORAS_Story_0128_0047",
+    "trash": true
+  },
+  {
+    "index": 48,
+    "key": "ORAS_Story_0128_0048",
+    "trash": true
+  },
+  {
+    "index": 49,
+    "key": "ORAS_Story_0128_0049",
+    "trash": true
+  },
+  {
+    "index": 50,
+    "key": "ORAS_Story_0128_0050",
+    "trash": true
+  },
+  {
+    "index": 51,
+    "key": "ORAS_Story_0128_0051",
+    "trash": true
+  },
+  {
+    "index": 52,
+    "key": "ORAS_Story_0128_0052",
+    "trash": true
+  },
+  {
+    "index": 53,
+    "key": "ORAS_Story_0128_0053",
+    "trash": true
+  },
+  {
+    "index": 54,
+    "key": "ORAS_Story_0128_0054",
+    "trash": true
+  },
+  {
+    "index": 55,
+    "key": "ORAS_Story_0128_0055",
+    "trash": true
+  },
+  {
+    "index": 56,
+    "key": "ORAS_Story_0128_0056",
+    "trash": true
+  },
+  {
+    "index": 57,
+    "key": "ORAS_Story_0128_0057",
+    "trash": true
+  },
+  {
+    "index": 58,
+    "key": "ORAS_Story_0128_0058",
+    "trash": true
+  },
+  {
+    "index": 59,
+    "key": "ORAS_Story_0128_0059",
+    "trash": true
+  },
+  {
+    "index": 60,
+    "key": "ORAS_Story_0128_0060",
+    "trash": true
+  },
+  {
+    "index": 61,
+    "key": "ORAS_Story_0128_0061",
+    "trash": true
+  },
+  {
+    "index": 62,
+    "key": "ORAS_Story_0128_0062",
+    "trash": true
+  },
+  {
+    "index": 63,
+    "key": "ORAS_Story_0128_0063",
+    "trash": true
+  },
+  {
+    "index": 64,
+    "key": "ORAS_Story_0128_0064",
+    "trash": true
+  },
+  {
+    "index": 65,
+    "key": "ORAS_Story_0128_0065",
+    "trash": true
+  },
+  {
+    "index": 66,
+    "key": "ORAS_Story_0128_0066",
+    "original": "ポケマイルポイントが　たりないですよ",
+    "translation": "You don’t have enough Poké Miles."
+  },
+  {
+    "index": 67,
+    "key": "ORAS_Story_0128_0067",
+    "original": "バトルポイントが　たりないですよ",
+    "translation": "You don’t have enough Battle Points."
+  },
+  {
+    "index": 68,
+    "key": "ORAS_Story_0128_0068",
+    "original": "[VAR 0109(0000)]を\nいくつ　こうかん　しますか？",
+    "translation": "How many [VAR 1001][VAR 0109(0000)] would you\nlike to trade for your Poké Miles?"
+  },
+  {
+    "index": 69,
+    "key": "ORAS_Story_0128_0069",
+    "original": "[VAR 0109(0000)]を\nいくつ　こうかん　しますか？",
+    "translation": "How many [VAR 1001][VAR 0109(0000)] would you\nlike to trade for Battle Points?"
+  },
+  {
+    "index": 70,
+    "key": "ORAS_Story_0128_0070",
+    "original": "[VAR 0109(0000)]　ですね\n[VAR 0201(0001)]コで　[VAR 0206(0002,0000)]Pに　なりますが？",
+    "translation": "You want [VAR 0201(0001)] [VAR 1000][VAR 0109(0000)].\nThat will be [VAR 0206(0002,002C)] Poké Mile[VAR 1101(0002,0100)]s. OK?"
+  },
+  {
+    "index": 71,
+    "key": "ORAS_Story_0128_0071",
+    "original": "[VAR 0109(0000)]　ですね\n[VAR 0201(0001)]コで　[VAR 0206(0002,0000)]BPに　なりますが？",
+    "translation": "You want [VAR 0201(0001)] [VAR 1000][VAR 0109(0000)].\nThat will be [VAR 0206(0002,002C)] BP. Is that OK?"
+  },
+  {
+    "index": 72,
+    "key": "ORAS_Story_0128_0072",
+    "original": "[VAR 0109(0000)]　ですね\n[VAR 0201(0001)]コで　[VAR 0206(0002,0000)]Pに　なりますが？",
+    "translation": "You want [VAR 0201(0001)] [VAR 1001][VAR 0109(0000)].\nThat will be [VAR 0206(0002,002C)] Poké Mile[VAR 1101(0002,0100)]s. OK?"
+  },
+  {
+    "index": 73,
+    "key": "ORAS_Story_0128_0073",
+    "original": "[VAR 0109(0000)]　ですね\n[VAR 0201(0001)]コで　[VAR 0206(0002,0000)]BPに　なりますが？",
+    "translation": "You want [VAR 0201(0001)] [VAR 1001][VAR 0109(0000)].\nThat will be [VAR 0206(0002,002C)] BP. Is that OK?"
+  },
+  {
+    "index": 74,
+    "key": "ORAS_Story_0128_0074",
+    "original": "はい　どうぞ\nありがとうございます",
+    "translation": "Here you go.\nThank you."
+  },
+  {
+    "index": 75,
+    "key": "ORAS_Story_0128_0075",
+    "original": "はい　どうぞ\nありがとうございます",
+    "translation": "Here you go.\nThank you."
+  },
+  {
+    "index": 76,
+    "key": "ORAS_Story_0128_0076",
+    "original": "それいじょう\nもちきれないですよ",
+    "translation": "You can’t take any more of this item."
+  },
+  {
+    "index": 77,
+    "key": "ORAS_Story_0128_0077",
+    "original": "それいじょう\nもちきれないですよ",
+    "translation": "You can’t take any more of this item."
+  },
+  {
+    "index": 78,
+    "key": "ORAS_Story_0128_0078",
+    "original": "No.[VAR 0202(0000)]「[VAR 0107(0001)]」は\n[VAR 0206(0002,0000)]Pに　なりますが？",
+    "translation": "No. [VAR 0202(0000)], [VAR 0107(0001)], will be\n[VAR 0206(0002,002C)] Poké Mile[VAR 1101(0002,0100)]s. OK?"
+  },
+  {
+    "index": 79,
+    "key": "ORAS_Story_0128_0079",
+    "original": "No.[VAR 0202(0000)]「[VAR 0107(0001)]」は\n[VAR 0206(0002,0000)]BPに　なりますが？",
+    "translation": "No. [VAR 0202(0000)], [VAR 0107(0001)], will be\n[VAR 0206(0002,0000)] BP. Is that OK?"
+  },
+  {
+    "index": 80,
+    "key": "ORAS_Story_0128_0080",
+    "original": "ポケマイルポイントと　けいひんを\nこうかん　しますか？",
+    "translation": "Would you like to trade\nPoké Miles for prizes?"
+  },
+  {
+    "index": 81,
+    "key": "ORAS_Story_0128_0081",
+    "original": "ポケマイルポイントは\nポケモンこうかんを　すると\\c\nポイントが　たまる　サービスです\\c\nこうかんする　あいてが\nニンテンドー3DSほんたいに\\r\nとうろく　している\\r\nちいきの　きょりに　おうじて\\r\nもらえる　ポイントが　かわります\\c\nまた　ホウエンちほうを\nあるくことでも\\r\nちょっぴり　たまります\\c\nげんざい　ためている　ポイントは\nトレーナーカードにある\\r\nポケマイルポイントを　みてくださいね",
+    "translation": "PokéMileage is the service that allows you\nto collect miles when you trade Pokémon.\\c\nThe number of miles you can earn depends\non the distance between regions registered\\r\non the two Nintendo 3DS systems.\\c\nYou can also collect a small number of miles\nby walking around the Hoenn region.\\c\nTo view your current miles, please check\nPoké Miles on your Trainer Card."
+  },
+  {
+    "index": 82,
+    "key": "ORAS_Story_0128_0082",
+    "original": "ポケマイルポイントを　ためて\nまた　おこしください",
+    "translation": "Collect Poké Miles and come again."
+  },
+  {
+    "index": 83,
+    "key": "ORAS_Story_0128_0083",
+    "original": "いらっしゃいませ！\\c\nようこそ！\nバトルポイント　ひきかえ　コーナーへ\\c\nバトルポイントと　けいひんを\nこうかん　しますか？",
+    "translation": "Hello!\nWelcome to the Exchange Service Corner.\\c\nWould you like to trade in your BP for some\nfabulous prizes?"
+  },
+  {
+    "index": 84,
+    "key": "ORAS_Story_0128_0084",
+    "original": "バトルポイントを　ためて\nまた　おこしくださいね！",
+    "translation": "Collect Battle Points and come again!"
+  },
+  {
+    "index": 85,
+    "key": "ORAS_Story_0128_0085",
+    "original": "はい",
+    "translation": "Yes"
+  },
+  {
+    "index": 86,
+    "key": "ORAS_Story_0128_0086",
+    "original": "いいえ",
+    "translation": "No"
+  },
+  {
+    "index": 87,
+    "key": "ORAS_Story_0128_0087",
+    "original": "せつめいをきく",
+    "translation": "Info"
+  },
+  {
+    "index": 88,
+    "key": "ORAS_Story_0128_0088",
+    "trash": true
+  },
+  {
+    "index": 89,
+    "key": "ORAS_Story_0128_0089",
+    "trash": true
+  },
+  {
+    "index": 90,
+    "key": "ORAS_Story_0128_0090",
+    "original": "いい　かおりの\nおこうは　いかがですか？",
+    "translation": "Wouldn’t you like some fragrant incense?"
+  },
+  {
+    "index": 91,
+    "key": "ORAS_Story_0128_0091",
+    "original": "また　いらしてくださいね",
+    "translation": "Please come again."
+  },
+  {
+    "index": 92,
+    "key": "ORAS_Story_0128_0092",
+    "original": "ほかにも　なにか　ありますか？",
+    "translation": "Is there anything else I can help you with?"
+  },
+  {
+    "index": 93,
+    "key": "ORAS_Story_0128_0093",
+    "original": "[VAR 0109(0000)]ですね\nいくつ　おもとめに　なりますか？",
+    "translation": "[VAR 1001][VAR 0109(0000)], then.\nAnd how many would you like?"
+  },
+  {
+    "index": 94,
+    "key": "ORAS_Story_0128_0094",
+    "original": "[VAR 0109(0000)]は\n[VAR 0201(0001)]コで　[VAR 0206(0002,0000)]円に　なります",
+    "translation": "So [VAR 0201(0001)] [VAR 0109(0000)]...\nYour total comes to $[VAR 0206(0002,002C)], OK?"
+  },
+  {
+    "index": 95,
+    "key": "ORAS_Story_0128_0095",
+    "original": "[VAR 0109(0000)]は\n[VAR 0201(0001)]コで　[VAR 0206(0002,0000)]円に　なります",
+    "translation": "So that’s [VAR 0201(0001)] [VAR 1001][VAR 0109(0000)]...\nYour total comes to $[VAR 0206(0002,002C)], OK?"
+  },
+  {
+    "index": 96,
+    "key": "ORAS_Story_0128_0096",
+    "original": "はい　どうぞ！\nありがとうございます",
+    "translation": "And here you are.\nThank you for shopping with us!"
+  },
+  {
+    "index": 97,
+    "key": "ORAS_Story_0128_0097",
+    "original": "それいじょう\nもちきれない　みたいですね……",
+    "translation": "It looks as though you’re out of space.\nYou can’t carry any more incense."
+  },
+  {
+    "index": 98,
+    "key": "ORAS_Story_0128_0098",
+    "original": "おかねが　たりないですね……",
+    "translation": "Oops, you don’t have that much, do you?"
+  },
+  {
+    "index": 99,
+    "key": "ORAS_Story_0128_0099",
+    "original": "わし　がんばりや！\nがんばって　いろいろ　うりますよ！",
+    "translation": "I’m the Energy Guru!\\c\nI’ll put all my energy into\nselling you what you need!"
+  },
+  {
+    "index": 100,
+    "key": "ORAS_Story_0128_0100",
+    "original": "まいど！",
+    "translation": "Thank you kindly!"
+  },
+  {
+    "index": 101,
+    "key": "ORAS_Story_0128_0101",
+    "original": "ほかに　ごようは？",
+    "translation": "Need anything else?"
+  },
+  {
+    "index": 102,
+    "key": "ORAS_Story_0128_0102",
+    "original": "[VAR 0109(0000)]！\nいくつ　おつつみ　しましょう？",
+    "translation": "[VAR 1001][VAR 0109(0000)]!\nHow many should I ready for you?"
+  },
+  {
+    "index": 103,
+    "key": "ORAS_Story_0128_0103",
+    "original": "[VAR 0109(0000)]ね\n[VAR 0201(0001)]コで　[VAR 0206(0002,0000)]円だよ！",
+    "translation": "You want [VAR 0201(0001)] [VAR 0109(0000)]?\nThat’ll be $[VAR 0206(0002,002C)]. You good with that?"
+  },
+  {
+    "index": 104,
+    "key": "ORAS_Story_0128_0104",
+    "original": "[VAR 0109(0000)]ね\n[VAR 0201(0001)]コで　[VAR 0206(0002,0000)]円だよ！",
+    "translation": "You want [VAR 0201(0001)] [VAR 1001][VAR 0109(0000)]?\nThat’ll be $[VAR 0206(0002,002C)]. You good with that?"
+  },
+  {
+    "index": 105,
+    "key": "ORAS_Story_0128_0105",
+    "original": "はい　はい　どうぞ\nがんばってね！",
+    "translation": "All right! Then here you are!\nPut your energy into using them well!"
+  },
+  {
+    "index": 106,
+    "key": "ORAS_Story_0128_0106",
+    "original": "それいじょう　もてないんじゃない？",
+    "translation": "I like your energy, but looks like you can’t\ncarry any more than what you have."
+  },
+  {
+    "index": 107,
+    "key": "ORAS_Story_0128_0107",
+    "original": "あっと！\nおかねが　たりない　ですよ",
+    "translation": "I like your energy, but it looks like you don’t\nhave the money."
+  },
+  {
+    "index": 108,
+    "key": "ORAS_Story_0128_0108",
+    "original": "こちらは　しゅっちょう\nわざマシン　ショップです！",
+    "translation": "Welcome to the traveling TM shop!"
+  },
+  {
+    "index": 109,
+    "key": "ORAS_Story_0128_0109",
+    "original": "ありがとう　ございました！",
+    "translation": "Thank you for your patronage!"
+  },
+  {
+    "index": 110,
+    "key": "ORAS_Story_0128_0110",
+    "original": "そのほかに　ごようけんは？",
+    "translation": "Do you need anything more?"
+  },
+  {
+    "index": 111,
+    "key": "ORAS_Story_0128_0111",
+    "original": "[VAR 0109(0000)]を\nいくつ　おかいあげに　なりますか？",
+    "translation": "How many [VAR 1001][VAR 0109(0000)]\nwould you like to purchase?"
+  },
+  {
+    "index": 112,
+    "key": "ORAS_Story_0128_0112",
+    "original": "[VAR 0109(0000)]ですね\n[VAR 0201(0001)]コで　[VAR 0206(0002,0000)]円に　なりますが？",
+    "translation": "So, you would like [VAR 0201(0001)] [VAR 0109(0000)].\nThat will bring you to $[VAR 0206(0002,002C)], OK?"
+  },
+  {
+    "index": 113,
+    "key": "ORAS_Story_0128_0113",
+    "original": "[VAR 0109(0000)]ですね\n[VAR 0201(0001)]コで　[VAR 0206(0002,0000)]円に　なりますが？",
+    "translation": "So, you would like [VAR 0201(0001)] [VAR 1001][VAR 0109(0000)].\nThat will bring you to $[VAR 0206(0002,002C)], OK?"
+  },
+  {
+    "index": 114,
+    "key": "ORAS_Story_0128_0114",
+    "original": "はい　どうぞ！\nありがとうございます！",
+    "translation": "Here you are!\nThank you very much!"
+  },
+  {
+    "index": 115,
+    "key": "ORAS_Story_0128_0115",
+    "original": "そんなに　もてないですよ！",
+    "translation": "You can’t carry that much stuff in your Bag!"
+  },
+  {
+    "index": 116,
+    "key": "ORAS_Story_0128_0116",
+    "original": "おかねが　たりないですよ！",
+    "translation": "You don’t have enough money, though!"
+  },
+  {
+    "index": 117,
+    "key": "ORAS_Story_0128_0117",
+    "original": "どうも！\nやすくて　よくきく　かんぽうや　です",
+    "translation": "Welcome!\nCheap and effective herbs are my wares!"
+  },
+  {
+    "index": 118,
+    "key": "ORAS_Story_0128_0118",
+    "original": "また　どうぞー",
+    "translation": "Come again!"
+  },
+  {
+    "index": 119,
+    "key": "ORAS_Story_0128_0119",
+    "original": "そのほかに　ごようは　あります？",
+    "translation": "Anything else today?"
+  },
+  {
+    "index": 120,
+    "key": "ORAS_Story_0128_0120",
+    "original": "[VAR 0109(0000)]　を\nいくつ　おもとめになります？",
+    "translation": "How many [VAR 1001][VAR 0109(0000)]\nwill you be needing?"
+  },
+  {
+    "index": 121,
+    "key": "ORAS_Story_0128_0121",
+    "original": "[VAR 0109(0000)]は\n[VAR 0201(0001)]コで　[VAR 0206(0002,0000)]円に　なりますが？",
+    "translation": "OK, [VAR 0201(0001)] [VAR 0109(0000)]!\nYour total is $[VAR 0206(0002,002C)], sound all right?"
+  },
+  {
+    "index": 122,
+    "key": "ORAS_Story_0128_0122",
+    "original": "[VAR 0109(0000)]は\n[VAR 0201(0001)]コで　[VAR 0206(0002,0000)]円に　なりますが？",
+    "translation": "OK, [VAR 0201(0001)] [VAR 1001][VAR 0109(0000)]!\nYour total is $[VAR 0206(0002,002C)], sound all right?"
+  },
+  {
+    "index": 123,
+    "key": "ORAS_Story_0128_0123",
+    "original": "はいどうぞー\nよく　ききますよ！",
+    "translation": "And here you go.\nThey’re very effective, you know!"
+  },
+  {
+    "index": 124,
+    "key": "ORAS_Story_0128_0124",
+    "original": "あら　もちきれないですよ！",
+    "translation": "Urk. You can’t carry any more items."
+  },
+  {
+    "index": 125,
+    "key": "ORAS_Story_0128_0125",
+    "original": "ごめんなさいね\nおかねが　たりない　みたい",
+    "translation": "Ohhh, sorry, friend.\nYou don’t seem to have enough cash."
+  },
+  {
+    "index": 126,
+    "key": "ORAS_Story_0128_0126",
+    "original": "ようこそ　ミナモデパートへ！\nおかいもの　ですね？",
+    "translation": "Welcome to Lilycove Department Store!\nAre you looking for anything in particular?"
+  },
+  {
+    "index": 127,
+    "key": "ORAS_Story_0128_0127",
+    "original": "また　どうぞ！",
+    "translation": "We look forward to seeing you again!"
+  },
+  {
+    "index": 128,
+    "key": "ORAS_Story_0128_0128",
+    "original": "その　ほかに　わたしどもで\nなにか　おちからに　なれることは？",
+    "translation": "Is there any other way that we at Lilycove\nDepartment Store can be of service?"
+  },
+  {
+    "index": 129,
+    "key": "ORAS_Story_0128_0129",
+    "original": "[VAR 0109(0000)]を\nいくつ　おかいあげに　なりますか？",
+    "translation": "And how many [VAR 1001][VAR 0109(0000)]\ncan we assist you with today?"
+  },
+  {
+    "index": 130,
+    "key": "ORAS_Story_0128_0130",
+    "original": "[VAR 0109(0000)]を　[VAR 0201(0001)]コで\n[VAR 0206(0002,0000)]円　おかいあげですか？",
+    "translation": "Yes, [VAR 1100(00FF,0503)]sirma'am. For [VAR 0201(0001)] [VAR 0109(0000)],\nyour total will be $[VAR 0206(0002,002C)]. Is that all right?"
+  },
+  {
+    "index": 131,
+    "key": "ORAS_Story_0128_0131",
+    "original": "[VAR 0109(0000)]を　[VAR 0201(0001)]コで\n[VAR 0206(0002,0000)]円　おかいあげですか？",
+    "translation": "Yes, [VAR 1100(00FF,0503)]sirma'am. For [VAR 0201(0001)] [VAR 1001][VAR 0109(0000)],\nyour total will be $[VAR 0206(0002,002C)]. Is that all right?"
+  },
+  {
+    "index": 132,
+    "key": "ORAS_Story_0128_0132",
+    "original": "はい　まいど！\nありがとう　ございます",
+    "translation": "Thank you for shopping at Lilycove Department\nStore! We hope to see you again!"
+  },
+  {
+    "index": 133,
+    "key": "ORAS_Story_0128_0133",
+    "original": "それいじょう　もちきれないですよ！",
+    "translation": "It seems you can’t carry any more right now."
+  },
+  {
+    "index": 134,
+    "key": "ORAS_Story_0128_0134",
+    "original": "おかねが　たりないですよ！",
+    "translation": "Your funds won’t cover that amount, I’m afraid."
+  },
+  {
+    "index": 135,
+    "key": "ORAS_Story_0128_0135",
+    "original": "こんにちは！\\c\nはなを　せかいに　ひろめる\nフラワーショップ　サン・トウカです！",
+    "translation": "Hello!\\c\nThis is the Pretty Petal flower shop.\nSpreading flowers throughout the world!"
+  },
+  {
+    "index": 136,
+    "key": "ORAS_Story_0128_0136",
+    "original": "また　いらしてくださいね",
+    "translation": "Visit us again anytime!"
+  },
+  {
+    "index": 137,
+    "key": "ORAS_Story_0128_0137",
+    "original": "そのほかに　ごようけんは？",
+    "translation": "Is there anything else I can help with?"
+  },
+  {
+    "index": 138,
+    "key": "ORAS_Story_0128_0138",
+    "original": "[VAR 0109(0000)]を\nいくつ　おかいあげに　なりますか？",
+    "translation": "And how many [VAR 1001][VAR 0109(0000)]\nwould you like to buy?"
+  },
+  {
+    "index": 139,
+    "key": "ORAS_Story_0128_0139",
+    "original": "[VAR 0109(0000)]は\n[VAR 0201(0001)]コで　[VAR 0206(0002,0000)]円に　なりますが？",
+    "translation": "So that’s one [VAR 0109(0000)] for a\ntotal of $[VAR 0206(0002,002C)]. Is that what you’d like?"
+  },
+  {
+    "index": 140,
+    "key": "ORAS_Story_0128_0140",
+    "original": "[VAR 0109(0000)]は\n[VAR 0201(0001)]コで　[VAR 0206(0002,0000)]円に　なりますが？",
+    "translation": "So that’s [VAR 0201(0001)] [VAR 1001][VAR 0109(0000)] for a total\nof $[VAR 0206(0002,002C)]. Is that what you’d like?"
+  },
+  {
+    "index": 141,
+    "key": "ORAS_Story_0128_0141",
+    "original": "はい　どうぞ\nすてきに　かざってくださいね",
+    "translation": "Lovely. And here you are.\nHappy decorating!"
+  },
+  {
+    "index": 142,
+    "key": "ORAS_Story_0128_0142",
+    "original": "あら　でも　パソコンには\nこれいじょう　はいりませんよ",
+    "translation": "Oh no. It seems you don’t have space in the\nPC to store any new purchases."
+  },
+  {
+    "index": 143,
+    "key": "ORAS_Story_0128_0143",
+    "original": "おかねが　たりないみたいよ",
+    "translation": "Oh no. It looks as though you’re running too\nlow on funds."
+  },
+  {
+    "index": 144,
+    "key": "ORAS_Story_0128_0144",
+    "original": "ひみつきちようの　ナイスな　グッズ\nそろってるから　みていってよ！",
+    "translation": "I’ve got a great array of Decorations for your\nSecret Base! Step right up and have a look!"
+  },
+  {
+    "index": 145,
+    "key": "ORAS_Story_0128_0145",
+    "original": "はい　また　きてねー！",
+    "translation": "Hope to see you again, pal!"
+  },
+  {
+    "index": 146,
+    "key": "ORAS_Story_0128_0146",
+    "original": "そのほかには？",
+    "translation": "Anything else?"
+  },
+  {
+    "index": 147,
+    "key": "ORAS_Story_0128_0147",
+    "original": "いくつ　いるんだい？",
+    "translation": "And how many do you need?"
+  },
+  {
+    "index": 148,
+    "key": "ORAS_Story_0128_0148",
+    "original": "[VAR 0109(0000)]だね！\n[VAR 0201(0001)]コで　[VAR 0206(0002,0000)]円　かうかい？",
+    "translation": "Got it! That’ll be [VAR 0201(0001)] [VAR 0109(0000)] for\na grand total of $[VAR 0206(0002,002C)]. Right?"
+  },
+  {
+    "index": 149,
+    "key": "ORAS_Story_0128_0149",
+    "original": "[VAR 0109(0000)]だね！\n[VAR 0201(0001)]コで　[VAR 0206(0002,0000)]円　かうかい？",
+    "translation": "Got it! That’ll be [VAR 0201(0001)] [VAR 1001][VAR 0109(0000)] for\na grand total of $[VAR 0206(0002,002C)]. Right?"
+  },
+  {
+    "index": 150,
+    "key": "ORAS_Story_0128_0150",
+    "original": "まいど　ありがとう！",
+    "translation": "Thanks as always!"
+  },
+  {
+    "index": 151,
+    "key": "ORAS_Story_0128_0151",
+    "original": "そんなに　パソコンに\nはいらないんじゃ　ないかな",
+    "translation": "You can’t put that much in the PC, can you?"
+  },
+  {
+    "index": 152,
+    "key": "ORAS_Story_0128_0152",
+    "original": "ゴメン　おかねが　たりないよ",
+    "translation": "I’m afraid that’s not enough cash, pal."
+  },
+  {
+    "index": 153,
+    "key": "ORAS_Story_0128_0153",
+    "original": "はい　はい\nかわいい　ドールちゃんは　いかが？",
+    "translation": "Welcome, welcome.\nHow about a lovely doll or two?"
+  },
+  {
+    "index": 154,
+    "key": "ORAS_Story_0128_0154",
+    "original": "はい　はい\nまたきてねえ",
+    "translation": "Fine, fine.\nDo come again though!"
+  },
+  {
+    "index": 155,
+    "key": "ORAS_Story_0128_0155",
+    "original": "ほかにも　ごようは　あるかしら？",
+    "translation": "Anything else you might need?"
+  },
+  {
+    "index": 156,
+    "key": "ORAS_Story_0128_0156",
+    "original": "[VAR 0109(0000)]は\nいくつ　いるのかしら？",
+    "translation": "And how many [VAR 1001][VAR 0109(0000)]\nmight you need?"
+  },
+  {
+    "index": 157,
+    "key": "ORAS_Story_0128_0157",
+    "original": "はい　はい　[VAR 0109(0000)]は\n[VAR 0201(0001)]コで　[VAR 0206(0002,0000)]円ですよう",
+    "translation": "Right, right, [VAR 0201(0001)] [VAR 0109(0000)] for\n$[VAR 0206(0002,002C)]. Might that be all right?"
+  },
+  {
+    "index": 158,
+    "key": "ORAS_Story_0128_0158",
+    "original": "はい　はい　[VAR 0109(0000)]は\n[VAR 0201(0001)]コで　[VAR 0206(0002,0000)]円ですよう",
+    "translation": "Right, right, [VAR 0201(0001)] [VAR 1001][VAR 0109(0000)] for\n$[VAR 0206(0002,002C)]. Might that be all right?"
+  },
+  {
+    "index": 159,
+    "key": "ORAS_Story_0128_0159",
+    "original": "さあ　さあ　どうぞ\nありがとうねえ",
+    "translation": "Here, here, take your stuff.\nThanks for shopping with us!"
+  },
+  {
+    "index": 160,
+    "key": "ORAS_Story_0128_0160",
+    "original": "あら　あら　そんなには\nパソコンに　はいらない　ですよう",
+    "translation": "No, no, you simply can’t put any more dolls\ninto the PC."
+  },
+  {
+    "index": 161,
+    "key": "ORAS_Story_0128_0161",
+    "original": "ごめんなさいねえ\nおかねが　たりないみたいよ",
+    "translation": "No, no, I’m sorry to say that you just don’t\nhave the money right now."
+  },
+  {
+    "index": 162,
+    "key": "ORAS_Story_0128_0162",
+    "trash": true
+  },
+  {
+    "index": 163,
+    "key": "ORAS_Story_0128_0163",
+    "trash": true
+  },
+  {
+    "index": 164,
+    "key": "ORAS_Story_0128_0164",
+    "trash": true
+  },
+  {
+    "index": 165,
+    "key": "ORAS_Story_0128_0165",
+    "trash": true
+  },
+  {
+    "index": 166,
+    "key": "ORAS_Story_0128_0166",
+    "trash": true
+  },
+  {
+    "index": 167,
+    "key": "ORAS_Story_0128_0167",
+    "trash": true
+  },
+  {
+    "index": 168,
+    "key": "ORAS_Story_0128_0168",
+    "trash": true
+  },
+  {
+    "index": 169,
+    "key": "ORAS_Story_0128_0169",
+    "trash": true
+  },
+  {
+    "index": 170,
+    "key": "ORAS_Story_0128_0170",
+    "trash": true
+  },
+  {
+    "index": 171,
+    "key": "ORAS_Story_0128_0171",
+    "trash": true
+  },
+  {
+    "index": 172,
+    "key": "ORAS_Story_0128_0172",
+    "trash": true
+  },
+  {
+    "index": 173,
+    "key": "ORAS_Story_0128_0173",
+    "trash": true
+  },
+  {
+    "index": 174,
+    "key": "ORAS_Story_0128_0174",
+    "trash": true
+  },
+  {
+    "index": 175,
+    "key": "ORAS_Story_0128_0175",
+    "trash": true
+  },
+  {
+    "index": 176,
+    "key": "ORAS_Story_0128_0176",
+    "trash": true
+  },
+  {
+    "index": 177,
+    "key": "ORAS_Story_0128_0177",
+    "trash": true
+  },
+  {
+    "index": 178,
+    "key": "ORAS_Story_0128_0178",
+    "trash": true
+  },
+  {
+    "index": 179,
+    "key": "ORAS_Story_0128_0179",
+    "trash": true
+  },
+  {
+    "index": 180,
+    "key": "ORAS_Story_0128_0180",
+    "trash": true
+  },
+  {
+    "index": 181,
+    "key": "ORAS_Story_0128_0181",
+    "trash": true
+  },
+  {
+    "index": 182,
+    "key": "ORAS_Story_0128_0182",
+    "trash": true
+  },
+  {
+    "index": 183,
+    "key": "ORAS_Story_0128_0183",
+    "trash": true
+  },
+  {
+    "index": 184,
+    "key": "ORAS_Story_0128_0184",
+    "trash": true
+  },
+  {
+    "index": 185,
+    "key": "ORAS_Story_0128_0185",
+    "trash": true
+  },
+  {
+    "index": 186,
+    "key": "ORAS_Story_0128_0186",
+    "trash": true
+  },
+  {
+    "index": 187,
+    "key": "ORAS_Story_0128_0187",
+    "trash": true
+  },
+  {
+    "index": 188,
+    "key": "ORAS_Story_0128_0188",
+    "trash": true
+  },
+  {
+    "index": 189,
+    "key": "ORAS_Story_0128_0189",
+    "original": "いらっしゃーせー！\\c\nバトルポイントと　ひきかえに\nわざを　おぼえさせやすかー？",
+    "translation": "Welcome, welcome!\\c\nWant me to teach your Pokémon\na move in return for some BP?"
+  },
+  {
+    "index": 190,
+    "key": "ORAS_Story_0128_0190",
+    "original": "バトルポイントを　ためて\nまた　おこしくだしゃーせー！",
+    "translation": "Save up those Battle Points\nand come see me again!"
+  },
+  {
+    "index": 191,
+    "key": "ORAS_Story_0128_0191",
+    "original": "どの　ポケモンに　おぼえさせやすか？",
+    "translation": "Which Pokémon do you want me to tutor?"
+  },
+  {
+    "index": 192,
+    "key": "ORAS_Story_0128_0192",
+    "original": "[VAR 0102(0000)]は　あたらしく\n[VAR 0107(0001)]を　おぼえたい……\\c\nしかし　[VAR 0102(0000)]は　わざを　４つ\nおぼえるので　せいいっぱいだ！\\c\n[VAR 0107(0001)]の　かわりに\nほかの　わざを　わすれさせますか？",
+    "translation": "[VAR 0102(0000)] wants to learn the\nmove [VAR 0107(0001)].\\c\nHowever, [VAR 0102(0000)] already\nknows four moves.\\c\nShould a move be deleted and\nreplaced with [VAR 0107(0001)]?"
+  },
+  {
+    "index": 193,
+    "key": "ORAS_Story_0128_0193",
+    "original": "ひみつきち　マストアイテム！\nつくえと　イスを　おうりしまーす！",
+    "translation": "Must-have items for your Secret Base!\nWe’ve got your desks and chairs right here!"
+  },
+  {
+    "index": 194,
+    "key": "ORAS_Story_0128_0194",
+    "original": "また　きてね！",
+    "translation": "Come again!"
+  },
+  {
+    "index": 195,
+    "key": "ORAS_Story_0128_0195",
+    "original": "そのほかに　なにか　あります？",
+    "translation": "Anything else I can get you?"
+  },
+  {
+    "index": 196,
+    "key": "ORAS_Story_0128_0196",
+    "original": "[VAR 0109(0000)]を\nいくつ　ほしいですか？",
+    "translation": "[VAR 1001][VAR 0109(0000)], OK!\nAnd how many [VAR 1001][VAR 0109(0000)]?"
+  },
+  {
+    "index": 197,
+    "key": "ORAS_Story_0128_0197",
+    "original": "[VAR 0109(0000)]\n[VAR 0201(0001)]コで　[VAR 0206(0002,0000)]円に　なります！",
+    "translation": "OK, I’ve got [VAR 0201(0001)] [VAR 0109(0000)] for\n$[VAR 0206(0002,002C)]. Does that sound right?"
+  },
+  {
+    "index": 198,
+    "key": "ORAS_Story_0128_0198",
+    "original": "[VAR 0109(0000)]\n[VAR 0201(0001)]コで　[VAR 0206(0002,0000)]円に　なります！",
+    "translation": "OK, I’ve got [VAR 0201(0001)] [VAR 1001][VAR 0109(0000)] for\n$[VAR 0206(0002,002C)]. Does that sound right?"
+  },
+  {
+    "index": 199,
+    "key": "ORAS_Story_0128_0199",
+    "original": "はーい　どうぞ！\nありがとうございます！",
+    "translation": "And here you go!\nThank you for shopping with us!"
+  },
+  {
+    "index": 200,
+    "key": "ORAS_Story_0128_0200",
+    "original": "パソコンには　そんなに\nはいり　きらない　ですよ！",
+    "translation": "You can’t put all that much in the PC!"
+  },
+  {
+    "index": 201,
+    "key": "ORAS_Story_0128_0201",
+    "original": "うーん　おかねが　たりないよ",
+    "translation": "Hmm, looks like your wallet’s a little too\nthin for that kind of purchase!"
+  },
+  {
+    "index": 202,
+    "key": "ORAS_Story_0128_0202",
+    "trash": true
+  },
+  {
+    "index": 203,
+    "key": "ORAS_Story_0128_0203",
+    "trash": true
+  },
+  {
+    "index": 204,
+    "key": "ORAS_Story_0128_0204",
+    "trash": true
+  },
+  {
+    "index": 205,
+    "key": "ORAS_Story_0128_0205",
+    "trash": true
+  },
+  {
+    "index": 206,
+    "key": "ORAS_Story_0128_0206",
+    "trash": true
+  },
+  {
+    "index": 207,
+    "key": "ORAS_Story_0128_0207",
+    "trash": true
+  },
+  {
+    "index": 208,
+    "key": "ORAS_Story_0128_0208",
+    "trash": true
+  },
+  {
+    "index": 209,
+    "key": "ORAS_Story_0128_0209",
+    "trash": true
+  },
+  {
+    "index": 210,
+    "key": "ORAS_Story_0128_0210",
+    "trash": true
+  },
+  {
+    "index": 211,
+    "key": "ORAS_Story_0128_0211",
+    "trash": true
+  },
+  {
+    "index": 212,
+    "key": "ORAS_Story_0128_0212",
+    "trash": true
+  },
+  {
+    "index": 213,
+    "key": "ORAS_Story_0128_0213",
+    "trash": true
+  },
+  {
+    "index": 214,
+    "key": "ORAS_Story_0128_0214",
+    "trash": true
+  },
+  {
+    "index": 215,
+    "key": "ORAS_Story_0128_0215",
+    "trash": true
+  },
+  {
+    "index": 216,
+    "key": "ORAS_Story_0128_0216",
+    "trash": true
+  },
+  {
+    "index": 217,
+    "key": "ORAS_Story_0128_0217",
+    "trash": true
+  },
+  {
+    "index": 218,
+    "key": "ORAS_Story_0128_0218",
+    "trash": true
+  },
+  {
+    "index": 219,
+    "key": "ORAS_Story_0128_0219",
+    "trash": true
+  },
+  {
+    "index": 220,
+    "key": "ORAS_Story_0128_0220",
+    "trash": true
+  },
+  {
+    "index": 221,
+    "key": "ORAS_Story_0128_0221",
+    "trash": true
+  },
+  {
+    "index": 222,
+    "key": "ORAS_Story_0128_0222",
+    "trash": true
+  },
+  {
+    "index": 223,
+    "key": "ORAS_Story_0128_0223",
+    "trash": true
+  },
+  {
+    "index": 224,
+    "key": "ORAS_Story_0128_0224",
+    "trash": true
+  },
+  {
+    "index": 225,
+    "key": "ORAS_Story_0128_0225",
+    "trash": true
+  },
+  {
+    "index": 226,
+    "key": "ORAS_Story_0128_0226",
+    "trash": true
+  },
+  {
+    "index": 227,
+    "key": "ORAS_Story_0128_0227",
+    "trash": true
+  },
+  {
+    "index": 228,
+    "key": "ORAS_Story_0128_0228",
+    "trash": true
+  },
+  {
+    "index": 229,
+    "key": "ORAS_Story_0128_0229",
+    "original": "ひみつきち　ライフが\nたのしくなる　グッズ　いっぱいよ！",
+    "translation": "We’ve got plenty of goods to help you enjoy\nyour life in your Secret Base!"
+  },
+  {
+    "index": 230,
+    "key": "ORAS_Story_0128_0230",
+    "original": "ひみつきち　たのしんでね！",
+    "translation": "Enjoy your Secret Base life!"
+  },
+  {
+    "index": 231,
+    "key": "ORAS_Story_0128_0231",
+    "original": "ほかにも　いかが？",
+    "translation": "Anything more?"
+  },
+  {
+    "index": 232,
+    "key": "ORAS_Story_0128_0232",
+    "original": "[VAR 0109(0000)]ね！\nいくつ　かっていく？",
+    "translation": "[VAR 1001][VAR 0109(0000)]!\nHow many will you take?"
+  },
+  {
+    "index": 233,
+    "key": "ORAS_Story_0128_0233",
+    "original": "[VAR 0109(0000)]は\n[VAR 0201(0001)]コで　[VAR 0206(0002,0000)]円　だよ？",
+    "translation": "So it’ll be [VAR 0201(0001)] [VAR 0109(0000)]!\nThat’s $[VAR 0206(0002,002C)]. Sound OK?"
+  },
+  {
+    "index": 234,
+    "key": "ORAS_Story_0128_0234",
+    "original": "[VAR 0109(0000)]は\n[VAR 0201(0001)]コで　[VAR 0206(0002,0000)]円　だよ？",
+    "translation": "So it’ll be [VAR 0201(0001)] [VAR 1001][VAR 0109(0000)]!\nThat’s $[VAR 0206(0002,002C)]. Sound OK?"
+  },
+  {
+    "index": 235,
+    "key": "ORAS_Story_0128_0235",
+    "original": "ありがとうございまーす！",
+    "translation": "Thank you, thank you!"
+  },
+  {
+    "index": 236,
+    "key": "ORAS_Story_0128_0236",
+    "original": "そんなに　かっても\nパソコンに　はいらないよ！",
+    "translation": "Even if you buy that many, you can’t fit them\nall in the PC, you know!"
+  },
+  {
+    "index": 237,
+    "key": "ORAS_Story_0128_0237",
+    "original": "おかね　たりないよー！",
+    "translation": "You’re too short on cash!"
+  },
+  {
+    "index": 238,
+    "key": "ORAS_Story_0128_0238",
+    "trash": true
+  },
+  {
+    "index": 239,
+    "key": "ORAS_Story_0128_0239",
+    "trash": true
+  },
+  {
+    "index": 240,
+    "key": "ORAS_Story_0128_0240",
+    "trash": true
+  },
+  {
+    "index": 241,
+    "key": "ORAS_Story_0128_0241",
+    "trash": true
+  },
+  {
+    "index": 242,
+    "key": "ORAS_Story_0128_0242",
+    "trash": true
+  },
+  {
+    "index": 243,
+    "key": "ORAS_Story_0128_0243",
+    "trash": true
+  },
+  {
+    "index": 244,
+    "key": "ORAS_Story_0128_0244",
+    "trash": true
+  },
+  {
+    "index": 245,
+    "key": "ORAS_Story_0128_0245",
+    "trash": true
+  },
+  {
+    "index": 246,
+    "key": "ORAS_Story_0128_0246",
+    "trash": true
+  },
+  {
+    "index": 247,
+    "key": "ORAS_Story_0128_0247",
+    "trash": true
+  },
+  {
+    "index": 248,
+    "key": "ORAS_Story_0128_0248",
+    "trash": true
+  },
+  {
+    "index": 249,
+    "key": "ORAS_Story_0128_0249",
+    "trash": true
+  },
+  {
+    "index": 250,
+    "key": "ORAS_Story_0128_0250",
+    "trash": true
+  },
+  {
+    "index": 251,
+    "key": "ORAS_Story_0128_0251",
+    "trash": true
+  },
+  {
+    "index": 252,
+    "key": "ORAS_Story_0128_0252",
+    "trash": true
+  },
+  {
+    "index": 253,
+    "key": "ORAS_Story_0128_0253",
+    "trash": true
+  },
+  {
+    "index": 254,
+    "key": "ORAS_Story_0128_0254",
+    "trash": true
+  },
+  {
+    "index": 255,
+    "key": "ORAS_Story_0128_0255",
+    "trash": true
+  },
+  {
+    "index": 256,
+    "key": "ORAS_Story_0128_0256",
+    "trash": true
+  },
+  {
+    "index": 257,
+    "key": "ORAS_Story_0128_0257",
+    "trash": true
+  },
+  {
+    "index": 258,
+    "key": "ORAS_Story_0128_0258",
+    "trash": true
+  },
+  {
+    "index": 259,
+    "key": "ORAS_Story_0128_0259",
+    "trash": true
+  },
+  {
+    "index": 260,
+    "key": "ORAS_Story_0128_0260",
+    "trash": true
+  },
+  {
+    "index": 261,
+    "key": "ORAS_Story_0128_0261",
+    "trash": true
+  },
+  {
+    "index": 262,
+    "key": "ORAS_Story_0128_0262",
+    "trash": true
+  },
+  {
+    "index": 263,
+    "key": "ORAS_Story_0128_0263",
+    "trash": true
+  },
+  {
+    "index": 264,
+    "key": "ORAS_Story_0128_0264",
+    "trash": true
+  },
+  {
+    "index": 265,
+    "key": "ORAS_Story_0128_0265",
+    "original": "ようこそ　ミナモデパートへ！\nおかいもの　ですね？",
+    "translation": "Welcome to Lilycove Department Store!\nAre you looking for anything in particular?"
+  },
+  {
+    "index": 266,
+    "key": "ORAS_Story_0128_0266",
+    "original": "また　どうぞ！",
+    "translation": "We look forward to seeing you again!"
+  },
+  {
+    "index": 267,
+    "key": "ORAS_Story_0128_0267",
+    "original": "その　ほかに　わたしどもで\nなにか　おちからに　なれることは？",
+    "translation": "Is there any other way that we at Lilycove\nDepartment Store can be of service?"
+  },
+  {
+    "index": 268,
+    "key": "ORAS_Story_0128_0268",
+    "original": "[VAR 0109(0000)]を\nいくつ　おかいあげに　なりますか？",
+    "translation": "And how many [VAR 1001][VAR 0109(0000)]\ncan we assist you with today?"
+  },
+  {
+    "index": 269,
+    "key": "ORAS_Story_0128_0269",
+    "original": "[VAR 0109(0000)]を　[VAR 0201(0001)]コで\n[VAR 0206(0002,0000)]円　おかいあげですか？",
+    "translation": "Yes, [VAR 1100(00FF,0503)]sirma'am. For [VAR 0201(0001)] [VAR 0109(0000)],\nyour total will be $[VAR 0206(0002,002C)]. Is that all right?"
+  },
+  {
+    "index": 270,
+    "key": "ORAS_Story_0128_0270",
+    "original": "[VAR 0109(0000)]を　[VAR 0201(0001)]コで\n[VAR 0206(0002,0000)]円　おかいあげですか？",
+    "translation": "Yes, [VAR 1100(00FF,0503)]sirma'am. For [VAR 0201(0001)] [VAR 1001][VAR 0109(0000)],\nyour total will be $[VAR 0206(0002,002C)]. Is that all right?"
+  },
+  {
+    "index": 271,
+    "key": "ORAS_Story_0128_0271",
+    "original": "はい　まいど！\nありがとう　ございます",
+    "translation": "Thank you for shopping at Lilycove Department\nStore! We hope to see you again!"
+  },
+  {
+    "index": 272,
+    "key": "ORAS_Story_0128_0272",
+    "original": "それいじょう　パソコンに\nはいり　きらない　ですよ！",
+    "translation": "You won’t be able to fit that much in the PC!"
+  },
+  {
+    "index": 273,
+    "key": "ORAS_Story_0128_0273",
+    "original": "おかねが　たりないですよ！",
+    "translation": "Your funds won’t cover that amount, I’m afraid."
+  },
+  {
+    "index": 274,
+    "key": "ORAS_Story_0128_0274",
+    "original": "ようこそ　ミナモデパートへ！\nおかいもの　ですね？",
+    "translation": "Welcome to Lilycove Department Store!\nAre you looking for anything in particular?"
+  },
+  {
+    "index": 275,
+    "key": "ORAS_Story_0128_0275",
+    "original": "また　どうぞ！",
+    "translation": "We look forward to seeing you again!"
+  },
+  {
+    "index": 276,
+    "key": "ORAS_Story_0128_0276",
+    "original": "その　ほかに　わたしどもで\nなにか　おちからに　なれることは？",
+    "translation": "Is there any other way that we at Lilycove\nDepartment Store can be of service?"
+  },
+  {
+    "index": 277,
+    "key": "ORAS_Story_0128_0277",
+    "original": "[VAR 0109(0000)]を\nいくつ　おかいあげに　なりますか？",
+    "translation": "And how many [VAR 1001][VAR 0109(0000)]\ncan we assist you with today?"
+  },
+  {
+    "index": 278,
+    "key": "ORAS_Story_0128_0278",
+    "original": "[VAR 0109(0000)]を　[VAR 0201(0001)]コで\n[VAR 0206(0002,0000)]円　おかいあげですか？",
+    "translation": "Yes, [VAR 1100(00FF,0503)]sirma'am. For [VAR 0201(0001)] [VAR 0109(0000)],\nyour total will be $[VAR 0206(0002,002C)]. Is that all right?"
+  },
+  {
+    "index": 279,
+    "key": "ORAS_Story_0128_0279",
+    "original": "[VAR 0109(0000)]を　[VAR 0201(0001)]コで\n[VAR 0206(0002,0000)]円　おかいあげですか？",
+    "translation": "Yes, [VAR 1100(00FF,0503)]sirma'am. For [VAR 0201(0001)] [VAR 1001][VAR 0109(0000)],\nyour total will be $[VAR 0206(0002,002C)]. Is that all right?"
+  },
+  {
+    "index": 280,
+    "key": "ORAS_Story_0128_0280",
+    "original": "はい　まいど！\nありがとう　ございます",
+    "translation": "Thank you for shopping at Lilycove Department\nStore! We hope to see you again!"
+  },
+  {
+    "index": 281,
+    "key": "ORAS_Story_0128_0281",
+    "original": "それいじょう　パソコンに\nはいり　きらない　ですよ！",
+    "translation": "You won’t be able to fit that much in the PC!"
+  },
+  {
+    "index": 282,
+    "key": "ORAS_Story_0128_0282",
+    "original": "おかねが　たりないですよ！",
+    "translation": "Your funds won’t cover that amount, I’m afraid."
+  },
+  {
+    "index": 283,
+    "key": "ORAS_Story_0128_0283",
+    "original": "ようこそ　ミナモデパートへ！\nおかいもの　ですね？",
+    "translation": "Welcome to Lilycove Department Store!\nAre you looking for anything in particular?"
+  },
+  {
+    "index": 284,
+    "key": "ORAS_Story_0128_0284",
+    "original": "また　どうぞ！",
+    "translation": "We look forward to seeing you again!"
+  },
+  {
+    "index": 285,
+    "key": "ORAS_Story_0128_0285",
+    "original": "その　ほかに　わたしどもで\nなにか　おちからに　なれることは？",
+    "translation": "Is there any other way that we at Lilycove\nDepartment Store can be of service?"
+  },
+  {
+    "index": 286,
+    "key": "ORAS_Story_0128_0286",
+    "original": "[VAR 0109(0000)]を\nいくつ　おかいあげに　なりますか？",
+    "translation": "And how many [VAR 1001][VAR 0109(0000)]\ncan we assist you with today?"
+  },
+  {
+    "index": 287,
+    "key": "ORAS_Story_0128_0287",
+    "original": "[VAR 0109(0000)]を　[VAR 0201(0001)]コで\n[VAR 0206(0002,0000)]円　おかいあげですか？",
+    "translation": "Yes, [VAR 1100(00FF,0503)]sirma'am. For [VAR 0201(0001)] [VAR 0109(0000)],\nyour total will be $[VAR 0206(0002,002C)]. Is that all right?"
+  },
+  {
+    "index": 288,
+    "key": "ORAS_Story_0128_0288",
+    "original": "[VAR 0109(0000)]を　[VAR 0201(0001)]コで\n[VAR 0206(0002,0000)]円　おかいあげですか？",
+    "translation": "Yes, [VAR 1100(00FF,0503)]sirma'am. For [VAR 0201(0001)] [VAR 1001][VAR 0109(0000)],\nyour total will be $[VAR 0206(0002,002C)]. Is that all right?"
+  },
+  {
+    "index": 289,
+    "key": "ORAS_Story_0128_0289",
+    "original": "はい　まいど！\nありがとう　ございます",
+    "translation": "Thank you for shopping at Lilycove Department\nStore! We hope to see you again!"
+  },
+  {
+    "index": 290,
+    "key": "ORAS_Story_0128_0290",
+    "original": "それいじょう　パソコンに\nはいり　きらない　ですよ！",
+    "translation": "You won’t be able to fit that much in the PC!"
+  },
+  {
+    "index": 291,
+    "key": "ORAS_Story_0128_0291",
+    "original": "おかねが　たりないですよ！",
+    "translation": "Your funds won’t cover that amount, I’m afraid."
+  },
+  {
+    "index": 292,
+    "key": "ORAS_Story_0128_0292",
+    "original": "ようこそ　ミナモデパートへ！\nおかいもの　ですね？",
+    "translation": "Welcome to Lilycove Department Store!\nAre you looking for anything in particular?"
+  },
+  {
+    "index": 293,
+    "key": "ORAS_Story_0128_0293",
+    "original": "また　どうぞ！",
+    "translation": "We look forward to seeing you again!"
+  },
+  {
+    "index": 294,
+    "key": "ORAS_Story_0128_0294",
+    "original": "その　ほかに　わたしどもで\nなにか　おちからに　なれることは？",
+    "translation": "Is there any other way that we at Lilycove\nDepartment Store can be of service?"
+  },
+  {
+    "index": 295,
+    "key": "ORAS_Story_0128_0295",
+    "original": "[VAR 0109(0000)]を\nいくつ　おかいあげに　なりますか？",
+    "translation": "And how many [VAR 1001][VAR 0109(0000)]\ncan we assist you with today?"
+  },
+  {
+    "index": 296,
+    "key": "ORAS_Story_0128_0296",
+    "original": "[VAR 0109(0000)]を　[VAR 0201(0001)]コで\n[VAR 0206(0002,0000)]円　おかいあげですか？",
+    "translation": "Yes, [VAR 1100(00FF,0503)]sirma'am. For [VAR 0201(0001)] [VAR 0109(0000)],\nyour total will be $[VAR 0206(0002,002C)]. Is that all right?"
+  },
+  {
+    "index": 297,
+    "key": "ORAS_Story_0128_0297",
+    "original": "[VAR 0109(0000)]を　[VAR 0201(0001)]コで\n[VAR 0206(0002,0000)]円　おかいあげですか？",
+    "translation": "Yes, [VAR 1100(00FF,0503)]sirma'am. For [VAR 0201(0001)] [VAR 1001][VAR 0109(0000)],\nyour total will be $[VAR 0206(0002,002C)]. Is that all right?"
+  },
+  {
+    "index": 298,
+    "key": "ORAS_Story_0128_0298",
+    "original": "はい　まいど！\nありがとう　ございます",
+    "translation": "Thank you for shopping at Lilycove Department\nStore! We hope to see you again!"
+  },
+  {
+    "index": 299,
+    "key": "ORAS_Story_0128_0299",
+    "original": "それいじょう　パソコンに\nはいり　きらない　ですよ！",
+    "translation": "You won’t be able to fit that much in the PC!"
+  },
+  {
+    "index": 300,
+    "key": "ORAS_Story_0128_0300",
+    "original": "おかねが　たりないですよ！",
+    "translation": "Your funds won’t cover that amount, I’m afraid."
+  },
+  {
+    "index": 301,
+    "key": "ORAS_Story_0128_0301",
+    "original": "いらっしゃい！　ほりだしもの　いちば\nかいさいちゅうだよ！",
+    "translation": "Welcome, welcome! What timing!\nWe’re now holding our regular Clearance Sale!"
+  },
+  {
+    "index": 302,
+    "key": "ORAS_Story_0128_0302",
+    "original": "まいどあり！",
+    "translation": "We look forward to seeing you again!"
+  },
+  {
+    "index": 303,
+    "key": "ORAS_Story_0128_0303",
+    "original": "ほかには　なにか　あるかい？",
+    "translation": "Is there anything else we can get for you?"
+  },
+  {
+    "index": 304,
+    "key": "ORAS_Story_0128_0304",
+    "original": "[VAR 0109(0000)]を\nいくつ　かって　いくかい？",
+    "translation": "How many [VAR 1001][VAR 0109(0000)] will you\ntake off our hands?"
+  },
+  {
+    "index": 305,
+    "key": "ORAS_Story_0128_0305",
+    "original": "[VAR 0109(0000)]だね！　[VAR 0201(0001)]コで\n[VAR 0206(0002,0000)]円だけど　かうかい？",
+    "translation": "You’ll take [VAR 0201(0001)] [VAR 0109(0000)] for us?\nThat’ll be $[VAR 0206(0002,002C)]. Sounds good, right?"
+  },
+  {
+    "index": 306,
+    "key": "ORAS_Story_0128_0306",
+    "original": "[VAR 0109(0000)]だね！　[VAR 0201(0001)]コで\n[VAR 0206(0002,0000)]円だけど　かうかい？",
+    "translation": "You’ll take [VAR 0201(0001)] [VAR 1001][VAR 0109(0000)] for us?\nThat’ll be $[VAR 0206(0002,002C)]. Sounds good, right?"
+  },
+  {
+    "index": 307,
+    "key": "ORAS_Story_0128_0307",
+    "original": "どうも　ありがとう！",
+    "translation": "Thanks for shopping!"
+  },
+  {
+    "index": 308,
+    "key": "ORAS_Story_0128_0308",
+    "original": "そんなに　パソコンに\nはいらないよ！",
+    "translation": "Looks like that won’t fit in the PC!"
+  },
+  {
+    "index": 309,
+    "key": "ORAS_Story_0128_0309",
+    "original": "ごめんね！\nおかねが　たりない　みたいだよ",
+    "translation": "Sorry, friend! You don’t have enough cash!"
+  },
+  {
+    "index": 310,
+    "key": "ORAS_Story_0128_0310",
+    "original": "それでは……　[VAR 0107(0001)]を\nおぼえるのを　あきらめますか？",
+    "translation": "Give up on learning the move\n[VAR 0107(0001)]?"
+  },
+  {
+    "index": 311,
+    "key": "ORAS_Story_0128_0311",
+    "original": "[VAR 0102(0000)]は　[VAR 0107(0001)]を\nおぼえずに　おわった！\\c",
+    "translation": "[VAR 0102(0000)] did not learn\n[VAR 0107(0001)]!\\c"
+  },
+  {
+    "index": 312,
+    "key": "ORAS_Story_0128_0312",
+    "original": "あー　タマゴには　ちょっと\nおぼえさせる　こと　できないっすねー",
+    "translation": "Ah... Well, I can’t actually teach\nany moves to an Egg, see..."
+  },
+  {
+    "index": 313,
+    "key": "ORAS_Story_0128_0313",
+    "original": "[VAR 0107(0000)]を\nわすれさせて　よろしいですか？",
+    "translation": "You’re good with having it\nforget [VAR 0107(0000)]?"
+  },
+  {
+    "index": 314,
+    "key": "ORAS_Story_0128_0314",
+    "original": "１[WAIT 20]　２の[WAIT 20]　…[WAIT 20]…[WAIT 20]　ポカン！[VAR BE05(0003)][VAR BE05(0005)]\\c\n[VAR 0102(0000)]は　[VAR 0107(0002)]の\nつかいかたを　きれいにわすれた！\\c\nそして……！",
+    "translation": "1, [WAIT 20]2, and[WAIT 20]... [WAIT 20]... [WAIT 20]... Ta-da![VAR BE05(0003)][VAR BE05(0005)]\\c\n[VAR 0102(0000)] forgot how to use\n[VAR 0107(0002)].\\c\nAnd..."
+  },
+  {
+    "index": 315,
+    "key": "ORAS_Story_0128_0315",
+    "original": "[VAR 0102(0000)]は　あたらしく\n[VAR 0107(0001)]を　おぼえた！",
+    "translation": "[VAR 0102(0000)] learned\n[VAR 0107(0001)]!"
+  },
+  {
+    "index": 316,
+    "key": "ORAS_Story_0128_0316",
+    "original": "ほかにも　おぼえさせやすか？",
+    "translation": "Do you want me to teach any other moves?"
+  },
+  {
+    "index": 317,
+    "key": "ORAS_Story_0128_0317",
+    "original": "[VAR 0100(0000)]は　[VAR 01A6(0001)]を\nひみつのパソコンに　おくった！",
+    "translation": "[VAR 0100(0000)] sent the\n[VAR 01A6(0001)] to h[VAR 1100(0000,0202)]iser Secret PC!"
+  },
+  {
+    "index": 318,
+    "key": "ORAS_Story_0128_0318",
+    "original": "あー　その　ポケモンは\nもう　おぼえてる　みたいっすよ",
+    "translation": "Oho. Looks like your Pokémon\nalready knows that move."
+  },
+  {
+    "index": 319,
+    "key": "ORAS_Story_0128_0319",
+    "original": "あー　その　ポケモンは\nおぼえること　できない　みたいっすね",
+    "translation": "Ahhh... Looks like your Pokémon\ncan’t actually learn that move."
+  },
+  {
+    "index": 320,
+    "key": "ORAS_Story_0128_0320",
+    "original": "バトルポイント　いただきやすね\nまいどあり！",
+    "translation": "Then I’ll take the BP.\nThanks for the business!"
+  }
+]

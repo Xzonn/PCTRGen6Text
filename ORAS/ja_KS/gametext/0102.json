@@ -1,0 +1,481 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Game_0102_0000",
+    "original": "ライブたいかいは　イベントかいじょうでの\nこうしきたいかいに　さんかする　モードです\n\nこうしきたいかいの\nじょうほうや　ルールに　ついては\nポケモンの　こうしきサイトを\nごらん　ください\n",
+    "translation": "ライブ大会は　イベント会場での\n公式大会に　参加するモードです\n\n公式大会の情報や　ルールについては\nポケモンの公式サイトを\nご覧ください\n"
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Game_0102_0001",
+    "original": "せんしゅしょうを\nじゅしん　しますか？",
+    "translation": "選手証を　受信しますか？"
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Game_0102_0002",
+    "original": "せんしゅしょうを　じゅしんしています\nBボタンで　キャンセル　できます",
+    "translation": "選手証を　受信しています\nBボタンで　キャンセル　できます"
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Game_0102_0003",
+    "original": "じゅしんを　キャンセル　しますか？",
+    "translation": "受信を　キャンセル　しますか？"
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Game_0102_0004",
+    "original": "この　たいかいには\nさんか　することが　できません",
+    "translation": "この大会には\n参加することが　できません"
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Game_0102_0005",
+    "original": "この　たいかいには\nいちど　さんか　しています！",
+    "translation": "この大会には\n一度　参加しています！"
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Game_0102_0006",
+    "original": "この　バトルボックスの　ポケモンを\nたいかいに　とうろく　しますか？",
+    "translation": "この　バトルボックスの　ポケモンを\n大会に　登録しますか？"
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Game_0102_0007",
+    "original": "バトルボックスの　とうろくを\nちゅうし　しますか？",
+    "translation": "バトルボックスの　登録を\n中止しますか？"
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Game_0102_0008",
+    "original": "バトルボックスを　とうろくしています\nでんげんを　きらないでください",
+    "translation": "バトルボックスを　登録しています\n電源を　きらないでください"
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Game_0102_0009",
+    "original": "ライブたいかいへ　ようこそ！\nモードを　えらんで　ください",
+    "translation": "ライブ大会へ　ようこそ！\nモードを　選んでください"
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Game_0102_0010",
+    "original": "たいせんあいてを　さがしています\nしばらく　おまちください",
+    "translation": "対戦相手を　探しています\nしばらく　お待ちください"
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Game_0102_0011",
+    "original": "つうしんを　ちゅうだん　しますか？",
+    "translation": "通信を　中断しますか？"
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Game_0102_0012",
+    "original": "たいかいの　レギュレーションが\nいっち　しません",
+    "translation": "大会のレギュレーションが\n一致しません"
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Game_0102_0013",
+    "original": "この　たいせんあいて　とは\nいちど　たたかっています",
+    "translation": "この対戦相手とは\n一度　戦っています"
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Game_0102_0014",
+    "original": "スタッフの　しじを　まって\nＡボタンを　おしてください",
+    "translation": "スタッフの　指示を　待って\nAボタンを　押してください"
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Game_0102_0015",
+    "original": "たいせんのけっかを　きろくしています\nでんげんを　きらないでください",
+    "translation": "対戦の結果を　記録しています\n電源を　きらないでください"
+  },
+  {
+    "index": 16,
+    "key": "ORAS_Game_0102_0016",
+    "original": "たいせんかいすうを　しょうかしました\nおつかれさまでした",
+    "translation": "対戦回数を　消化しました\nおつかれさまでした"
+  },
+  {
+    "index": 17,
+    "key": "ORAS_Game_0102_0017",
+    "original": "ぜんかいの　たいせん　です\nこの　たいせんを　ふりかえりますか？",
+    "translation": "前回の　対戦です\nこの対戦を　振り返りますか？"
+  },
+  {
+    "index": 18,
+    "key": "ORAS_Game_0102_0018",
+    "original": "さんかを　かいじょ　すると\nたいかいに　ふっき　できません！\\c\nたいかいの　さんかを\nかいじょしても　よろしいですか？",
+    "translation": "参加を　解除すると\n大会に　復帰できません！\\c\n大会の　参加を\n解除しても　よろしいですか？"
+  },
+  {
+    "index": 19,
+    "key": "ORAS_Game_0102_0019",
+    "original": "ほんとうに　さんかを\nかいじょ　しますか？",
+    "translation": "本当に　参加を　解除しますか？"
+  },
+  {
+    "index": 20,
+    "key": "ORAS_Game_0102_0020",
+    "original": "たいかいの　さんかを\nかいじょ　しています",
+    "translation": "大会の参加を　解除しています"
+  },
+  {
+    "index": 21,
+    "key": "ORAS_Game_0102_0021",
+    "original": "たいかいの　さんかを　かいじょして\nバトルボックスを　かいじょ　しました",
+    "translation": "大会の参加を　解除して\nバトルボックスを　解除しました"
+  },
+  {
+    "index": 22,
+    "key": "ORAS_Game_0102_0022",
+    "original": "つうしん　しています\nしばらく　おまち　ください",
+    "translation": "通信しています\nしばらく　お待ちください"
+  },
+  {
+    "index": 23,
+    "key": "ORAS_Game_0102_0023",
+    "original": "まだ　たいせんを\nおこなって　いません！",
+    "translation": "まだ対戦を　おこなっていません！"
+  },
+  {
+    "index": 24,
+    "key": "ORAS_Game_0102_0024",
+    "original": "たいかいへの　さんかも\nかいじょ　しますか？",
+    "translation": "大会への参加も　解除しますか？"
+  },
+  {
+    "index": 25,
+    "key": "ORAS_Game_0102_0025",
+    "original": "SDカードを　かくにん　しています\nでんげんを　きらないで　ください",
+    "translation": "SDカードを　確認しています\n電源を　きらないで　ください"
+  },
+  {
+    "index": 26,
+    "key": "ORAS_Game_0102_0026",
+    "original": "たいせんの　きろくが　こわれていて\nさいせい　できません",
+    "translation": "対戦の記録が　こわれていて\n再生できません"
+  },
+  {
+    "index": 27,
+    "key": "ORAS_Game_0102_0027",
+    "original": "SDカードが　いっぱいで　たいせんの\nきろくを　ほぞん　できませんでした",
+    "translation": "SDカードが　いっぱいで\n対戦の記録を　保存できませんでした"
+  },
+  {
+    "index": 28,
+    "key": "ORAS_Game_0102_0028",
+    "original": "つうしんを\nちゅうだん　しています",
+    "translation": "通信を　中断しています"
+  },
+  {
+    "index": 29,
+    "key": "ORAS_Game_0102_0029",
+    "original": "じゅしんに　しっぱい　しました\nさいしょから　やりなおして　ください",
+    "translation": "受信に　失敗しました\n最初から　やりなおして　ください"
+  },
+  {
+    "index": 30,
+    "key": "ORAS_Game_0102_0030",
+    "original": "たいせんの　きろくが\nみつかりませんでした",
+    "translation": "対戦の記録が\nみつかりませんでした"
+  },
+  {
+    "index": 31,
+    "key": "ORAS_Game_0102_0031",
+    "original": "ライブたいかい",
+    "translation": "ライブ大会"
+  },
+  {
+    "index": 32,
+    "key": "ORAS_Game_0102_0032",
+    "original": "あなたの　バトルボックス",
+    "translation": "あなたの　バトルボックス"
+  },
+  {
+    "index": 33,
+    "key": "ORAS_Game_0102_0033",
+    "original": "[VAR 0203(0000,0000)]/[VAR 0201(0001)]/[VAR 0201(0002)]",
+    "translation": "[VAR 0203(0000,0000)]/[VAR 0201(0001)]/[VAR 0201(0002)]"
+  },
+  {
+    "index": 34,
+    "key": "ORAS_Game_0102_0034",
+    "original": "とうろく　する",
+    "translation": "登録する"
+  },
+  {
+    "index": 35,
+    "key": "ORAS_Game_0102_0035",
+    "original": "やめる",
+    "translation": "やめる"
+  },
+  {
+    "index": 36,
+    "key": "ORAS_Game_0102_0036",
+    "original": "ちょうせん　する",
+    "translation": "挑戦する"
+  },
+  {
+    "index": 37,
+    "key": "ORAS_Game_0102_0037",
+    "original": "まえのたいせんを　ふりかえる",
+    "translation": "前の対戦を　ふりかえる"
+  },
+  {
+    "index": 38,
+    "key": "ORAS_Game_0102_0038",
+    "original": "さんかを　かいじょする",
+    "translation": "参加を　解除する"
+  },
+  {
+    "index": 39,
+    "key": "ORAS_Game_0102_0039",
+    "original": "ふりかえる",
+    "translation": "ふりかえる"
+  },
+  {
+    "index": 40,
+    "key": "ORAS_Game_0102_0040",
+    "original": "もどる",
+    "translation": "もどる"
+  },
+  {
+    "index": 41,
+    "key": "ORAS_Game_0102_0041",
+    "original": "はい",
+    "translation": "はい"
+  },
+  {
+    "index": 42,
+    "key": "ORAS_Game_0102_0042",
+    "original": "いいえ",
+    "translation": "いいえ"
+  },
+  {
+    "index": 43,
+    "key": "ORAS_Game_0102_0043",
+    "original": "L",
+    "translation": "L"
+  },
+  {
+    "index": 44,
+    "key": "ORAS_Game_0102_0044",
+    "original": "[VAR 0202(0000)]",
+    "translation": "[VAR 0202(0000)]",
+    "trash": true
+  },
+  {
+    "index": 45,
+    "key": "ORAS_Game_0102_0045",
+    "original": "[VAR FF00(0002)]♂[VAR FF00(0000)]",
+    "translation": "[VAR FF00(0002)]♂[VAR FF00(0000)]"
+  },
+  {
+    "index": 46,
+    "key": "ORAS_Game_0102_0046",
+    "original": "[VAR FF00(0001)]♀[VAR FF00(0000)]",
+    "translation": "[VAR FF00(0001)]♀[VAR FF00(0000)]"
+  },
+  {
+    "index": 47,
+    "key": "ORAS_Game_0102_0047",
+    "trash": true
+  },
+  {
+    "index": 48,
+    "key": "ORAS_Game_0102_0048",
+    "original": "あなたのせいせき",
+    "translation": "あなたの成績"
+  },
+  {
+    "index": 49,
+    "key": "ORAS_Game_0102_0049",
+    "original": "かち：",
+    "translation": "勝ち："
+  },
+  {
+    "index": 50,
+    "key": "ORAS_Game_0102_0050",
+    "original": "[VAR 0201(0000)]",
+    "translation": "[VAR 0201(0000)]",
+    "trash": true
+  },
+  {
+    "index": 51,
+    "key": "ORAS_Game_0102_0051",
+    "original": "まけ：",
+    "translation": "負け："
+  },
+  {
+    "index": 52,
+    "key": "ORAS_Game_0102_0052",
+    "original": "[VAR 0201(0000)]",
+    "translation": "[VAR 0201(0000)]",
+    "trash": true
+  },
+  {
+    "index": 53,
+    "key": "ORAS_Game_0102_0053",
+    "original": "たいせんかいすう：",
+    "translation": "対戦回数："
+  },
+  {
+    "index": 54,
+    "key": "ORAS_Game_0102_0054",
+    "original": "[VAR 0201(0000)]/[VAR 0201(0001)]",
+    "translation": "[VAR 0201(0000)]/[VAR 0201(0001)]"
+  },
+  {
+    "index": 55,
+    "key": "ORAS_Game_0102_0055",
+    "original": "たいせんあいて",
+    "translation": "対戦相手"
+  },
+  {
+    "index": 56,
+    "key": "ORAS_Game_0102_0056",
+    "trash": true
+  },
+  {
+    "index": 57,
+    "key": "ORAS_Game_0102_0057",
+    "trash": true
+  },
+  {
+    "index": 58,
+    "key": "ORAS_Game_0102_0058",
+    "trash": true
+  },
+  {
+    "index": 59,
+    "key": "ORAS_Game_0102_0059",
+    "trash": true
+  },
+  {
+    "index": 60,
+    "key": "ORAS_Game_0102_0060",
+    "original": "[VAR 0201(0000)]",
+    "translation": "[VAR 0201(0000)]",
+    "trash": true
+  },
+  {
+    "index": 61,
+    "key": "ORAS_Game_0102_0061",
+    "original": "[VAR 0100(0000)]さんの　しょうり　です",
+    "translation": "[VAR 0100(0000)]さんの　勝利です"
+  },
+  {
+    "index": 62,
+    "key": "ORAS_Game_0102_0062",
+    "original": "[VAR 0100(0000)]さんが　とちゅうで　こうさんしました",
+    "translation": "[VAR 0100(0000)]さんが　途中で降参しました"
+  },
+  {
+    "index": 63,
+    "key": "ORAS_Game_0102_0063",
+    "original": "ひきわけ　でした",
+    "translation": "引き分け　でした"
+  },
+  {
+    "index": 64,
+    "key": "ORAS_Game_0102_0064",
+    "original": "バトルボックスの　ポケモンに\nもんだいが　あります",
+    "translation": "バトルボックスの　ポケモンに\n問題があります"
+  },
+  {
+    "index": 65,
+    "key": "ORAS_Game_0102_0065",
+    "original": "タマゴは\nさんかすることが　できません",
+    "translation": "タマゴは\n参加することが　できません"
+  },
+  {
+    "index": 66,
+    "key": "ORAS_Game_0102_0066",
+    "original": "さんかする　ポケモンのかずが\nふそく　しています",
+    "translation": "参加する　ポケモンの数が\n不足しています"
+  },
+  {
+    "index": 67,
+    "key": "ORAS_Game_0102_0067",
+    "original": "さんかする　ポケモンの　かずが\nおおすぎます",
+    "translation": "参加する　ポケモンの数が\n多すぎます"
+  },
+  {
+    "index": 68,
+    "key": "ORAS_Game_0102_0068",
+    "original": "さんかに　ひつような　ポケモンが\nふくまれて　いません",
+    "translation": "参加に必要なポケモンが\n含まれていません"
+  },
+  {
+    "index": 69,
+    "key": "ORAS_Game_0102_0069",
+    "original": "きんし　されている　わざを\nおぼえている　ポケモンが　います\n\n[VAR 0101(0000)]\n[VAR 0101(0001)]\n[VAR 0101(0002)]\n[VAR 0101(0003)]\n[VAR 0101(0004)]\n[VAR 0101(0005)]",
+    "translation": "禁止されている技を\nおぼえている　ポケモンが　います\n\n[VAR 0101(0000)]\n[VAR 0101(0001)]\n[VAR 0101(0002)]\n[VAR 0101(0003)]\n[VAR 0101(0004)]\n[VAR 0101(0005)]"
+  },
+  {
+    "index": 70,
+    "key": "ORAS_Game_0102_0070",
+    "original": "さんか　できない　ポケモンが　います\n\n[VAR 0101(0000)]\n[VAR 0101(0001)]\n[VAR 0101(0002)]\n[VAR 0101(0003)]\n[VAR 0101(0004)]\n[VAR 0101(0005)]",
+    "translation": "参加できない　ポケモンが　います\n\n[VAR 0101(0000)]\n[VAR 0101(0001)]\n[VAR 0101(0002)]\n[VAR 0101(0003)]\n[VAR 0101(0004)]\n[VAR 0101(0005)]"
+  },
+  {
+    "index": 71,
+    "key": "ORAS_Game_0102_0071",
+    "original": "もたせることが　できない\nどうぐを　もっています\n\n[VAR 0109(0000)]\n[VAR 0109(0001)]\n[VAR 0109(0002)]\n[VAR 0109(0003)]\n[VAR 0109(0004)]\n[VAR 0109(0005)]",
+    "translation": "持たせることが　できない\n道具を　持っています\n\n[VAR 0109(0000)]\n[VAR 0109(0001)]\n[VAR 0109(0002)]\n[VAR 0109(0003)]\n[VAR 0109(0004)]\n[VAR 0109(0005)]"
+  },
+  {
+    "index": 72,
+    "key": "ORAS_Game_0102_0072",
+    "original": "ポケモンの　レベルが\nじょうけんを　みたしていません\n\n[VAR 0101(0000)]\n[VAR 0101(0001)]\n[VAR 0101(0002)]\n[VAR 0101(0003)]\n[VAR 0101(0004)]\n[VAR 0101(0005)]",
+    "translation": "ポケモンの　レベルが\n条件を　みたしていません\n\n[VAR 0101(0000)]\n[VAR 0101(0001)]\n[VAR 0101(0002)]\n[VAR 0101(0003)]\n[VAR 0101(0004)]\n[VAR 0101(0005)]"
+  },
+  {
+    "index": 73,
+    "key": "ORAS_Game_0102_0073",
+    "original": "おなじ　しゅるいの\nポケモンが　います\n\n[VAR 0101(0000)]\n[VAR 0101(0001)]\n[VAR 0101(0002)]\n[VAR 0101(0003)]\n[VAR 0101(0004)]\n[VAR 0101(0005)]",
+    "translation": "同じ種類の　ポケモンが　います\n\n[VAR 0101(0000)]\n[VAR 0101(0001)]\n[VAR 0101(0002)]\n[VAR 0101(0003)]\n[VAR 0101(0004)]\n[VAR 0101(0005)]"
+  },
+  {
+    "index": 74,
+    "key": "ORAS_Game_0102_0074",
+    "original": "おなじ　どうぐを　もった\nポケモンが　います\n\n[VAR 0109(0000)]\n[VAR 0109(0001)]\n[VAR 0109(0002)]\n[VAR 0109(0003)]\n[VAR 0109(0004)]\n[VAR 0109(0005)]",
+    "translation": "同じ道具を　持った\nポケモンが　います\n\n[VAR 0109(0000)]\n[VAR 0109(0001)]\n[VAR 0109(0002)]\n[VAR 0109(0003)]\n[VAR 0109(0004)]\n[VAR 0109(0005)]"
+  },
+  {
+    "index": 75,
+    "key": "ORAS_Game_0102_0075",
+    "original": "さんか　する　とくべつな\nポケモンのかずが　おおすぎます",
+    "translation": "参加する　特別な\nポケモンの数が　多すぎます"
+  },
+  {
+    "index": 76,
+    "key": "ORAS_Game_0102_0076",
+    "original": "インターネットたいかいに\nさんかちゅう　なので\\r\nライブたいかいに　さんか　できません\\c\nインターネットたいかいの　さんかを\nかいじょ　して　よろしいですか？",
+    "translation": "インターネット大会に　参加中なので\nライブ大会に　参加できません\\c\nインターネット大会の　参加を\n解除して　よろしいですか？"
+  },
+  {
+    "index": 77,
+    "key": "ORAS_Game_0102_0077",
+    "original": "げんざい　さんかちゅうの\nインターネットたいかい　には\\c\nふっき　できなくなります\nほんとうに　かいじょ　しますか？",
+    "translation": "現在参加中の　インターネット大会には\n復帰できなくなります\\r\n本当に　解除しますか？"
+  },
+  {
+    "index": 78,
+    "key": "ORAS_Game_0102_0078",
+    "original": "さんかを　かいじょ　しています\nでんげんを　きらないで　ください",
+    "translation": "参加を　解除しています\n電源を　きらないでください"
+  },
+  {
+    "index": 79,
+    "key": "ORAS_Game_0102_0079",
+    "original": "インターネットたいかいの　さんかを\nかいじょ　しました",
+    "translation": "インターネット大会の　参加を\n解除しました"
+  }
+]

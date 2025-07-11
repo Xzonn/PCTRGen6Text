@@ -1,0 +1,790 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Game_0161_0000",
+    "original": "バトル　スポット",
+    "translation": "Battle Spot"
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Game_0161_0001",
+    "original": "フリーバトル",
+    "translation": "Free Battle"
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Game_0161_0002",
+    "original": "レーティングバトル",
+    "translation": "Rating Battle"
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Game_0161_0003",
+    "original": "シングル",
+    "translation": "Single"
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Game_0161_0004",
+    "original": "ダブル",
+    "translation": "Double"
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Game_0161_0005",
+    "original": "トリプル",
+    "translation": "Triple"
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Game_0161_0006",
+    "original": "ローテーション",
+    "translation": "Rotation"
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Game_0161_0007",
+    "original": "スペシャル",
+    "translation": "Special"
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Game_0161_0008",
+    "original": "インターネットたいかい",
+    "translation": "Online Competition"
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Game_0161_0009",
+    "original": "ここでは　せかいじゅうの　ひとと\nつうしんたいせん　することが　できます\n\nたいせんちゅうに　つうしんが　きれると\nまけたと　はんてい　されるので\nつうしん　かんきょうの　よい　ばしょで\nあそぶことを　おすすめ　します",
+    "translation": "This is the place to enjoy Link Battles\nwith people all over the world.\n\nIf communication is interrupted during a\nbattle, it will be recorded as a loss for you.\nPlaying somewhere that has a good\nconnection is highly recommended."
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Game_0161_0010",
+    "original": "フリーバトルは　じゆうに　さんかできます\n\nレーティングバトルに　さんかする　には\n『ポケモングローバルリンク』への\nとうろくが　ひつよう　です\n[VAR FF00(0002)]http://www.pokemon-gl.com[VAR FF00(0000)]",
+    "translation": "You can freely participate in Free Battles.\n\nTo participate in Rating Battles, please\nregister at the Pokémon Global Link.\n[VAR FF00(0002)]http://www.pokemon-gl.com[VAR FF00(0000)]"
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Game_0161_0011",
+    "original": "すべてのポケモンが　さんか　できます\n\nつれていく　ポケモンは　すべて　ちがう\nポケモンで　なくては　なりません\n\nもたせる　どうぐも　すべて　ちがう\nどうぐで　なくては　なりません",
+    "translation": "All Pokémon can participate\nin Free Battles.\n\nYour party must not contain duplicate\nPokémon or duplicate held items."
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Game_0161_0012",
+    "original": "とくべつな　ポケモンは　さんか　できません\nつれていく　ポケモンは　すべて　ちがう\nポケモンで　なくては　なりません\nもたせる　どうぐも　すべて　ちがう\nどうぐで　なくては　なりません\n\nスペシャルバトルは　シーズンごとに\nルールが　かわる　バトルです",
+    "translation": "Special Pokémon cannot participate\nin Rating Battles.\n\nYour party must not contain duplicate\nPokémon or duplicate held items.\n\nSpecial Battles are battles with different\nregulations for each season."
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Game_0161_0013",
+    "original": "インターネットたいかいに　さんかするには\n『ポケモングローバルリンク』への\nとうろくが　ひつようです\n\nたいかいの　じょうほうや　ルールについては\n『ポケモングローバルリンク』を\nごらん　ください\n[VAR FF00(0002)]http://www.pokemon-gl.com[VAR FF00(0000)]",
+    "translation": "To participate in Online Competitions, you need to\nregister at the Pokémon Global Link.\n\nPlease check the Pokémon Global Link website for info\nabout competitions and regulations:\n[VAR FF00(0002)]http://www.pokemon-gl.com[VAR FF00(0000)]"
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Game_0161_0014",
+    "original": "バトルスポットへ　ようこそ！\nモードを　えらんで　ください",
+    "translation": "Welcome to the Battle Spot!\nPlease choose a mode."
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Game_0161_0015",
+    "trash": true
+  },
+  {
+    "index": 16,
+    "key": "ORAS_Game_0161_0016",
+    "original": "ランダムマッチ　モード　です\nどのバトルに　ちょうせん　しますか？",
+    "translation": "This is the Random Matchup mode.\nWhich battle would you like to challenge?"
+  },
+  {
+    "index": 17,
+    "key": "ORAS_Game_0161_0017",
+    "original": "フリーバトルに　ちょうせん！\nどのルールで　たたかいますか？",
+    "translation": "You’re going to challenge a Free Battle!\nWhich battle format would you like?"
+  },
+  {
+    "index": 18,
+    "key": "ORAS_Game_0161_0018",
+    "original": "レーティングバトルに　ちょうせん！\nどのルールで　たたかいますか？",
+    "translation": "You’re going to challenge a Rating Battle!\nWhich battle format would you like?"
+  },
+  {
+    "index": 19,
+    "key": "ORAS_Game_0161_0019",
+    "original": "どちらの　ポケモンで\nちょうせん　しますか？",
+    "translation": "Which group of Pokémon will you choose?"
+  },
+  {
+    "index": 20,
+    "key": "ORAS_Game_0161_0020",
+    "original": "この　ポケモンで\nちょうせん　します！",
+    "translation": "This will be your Pokémon team.\nAre you ready to battle?"
+  },
+  {
+    "index": 21,
+    "key": "ORAS_Game_0161_0021",
+    "original": "つうしん　しています\nしばらく　おまちください",
+    "translation": "Communicating...\nPlease wait."
+  },
+  {
+    "index": 22,
+    "key": "ORAS_Game_0161_0022",
+    "original": "たいせん　あいてを　さがしています\nしばらく　おまちください",
+    "translation": "Searching for an opposing Trainer...\nPlease wait."
+  },
+  {
+    "index": 23,
+    "key": "ORAS_Game_0161_0023",
+    "original": "たいせん　あいてが　みつかりました！\nまもなく　たいせんが　はじまります",
+    "translation": "An opposing Trainer has been found!\nThe battle will begin soon."
+  },
+  {
+    "index": 24,
+    "key": "ORAS_Game_0161_0024",
+    "original": "たいせんを　つづけますか？",
+    "translation": "Do you want to continue battling?"
+  },
+  {
+    "index": 25,
+    "key": "ORAS_Game_0161_0025",
+    "original": "たいせんあいてが　みつかりません\n",
+    "translation": "An opposing Trainer could not be found.\n"
+  },
+  {
+    "index": 26,
+    "key": "ORAS_Game_0161_0026",
+    "original": "しばらく　じかんを　あけてから\nちょうせん　してください",
+    "translation": "Please wait a bit and try again."
+  },
+  {
+    "index": 27,
+    "key": "ORAS_Game_0161_0027",
+    "original": "インターネットたいかいに　ようこそ！",
+    "translation": "Welcome to the Online Competition!"
+  },
+  {
+    "index": 28,
+    "key": "ORAS_Game_0161_0028",
+    "original": "レーティングバトルに　さんかするには\n『ポケモングローバルリンク』\\r\n[VAR BD00(0006,0000,0000)]http://www.pokemon-gl.com[VAR BD01]　への\\r\nとうろくが　ひつようです",
+    "translation": "To participate in Rating Battles, you need to\nregister at the Pokémon Global Link.\\r\n[VAR BD00(0006,0000,0000)]http://www.pokemon-gl.com[VAR BD01]"
+  },
+  {
+    "index": 29,
+    "key": "ORAS_Game_0161_0029",
+    "original": "つうしんエラーが　はっせい　しました\nさいしょから　やりなおして　ください",
+    "translation": "Communication error.\nPlease start again from the beginning."
+  },
+  {
+    "index": 30,
+    "key": "ORAS_Game_0161_0030",
+    "original": "せいせきが　こうしん　されるまで\nすこし　じかんが　かかります\\c\n『ポケモングローバルリンク』　でも\nたいせんけっかを　かくにん　できます\\c\nたいせんを　つづけますか？",
+    "translation": "It will take some time for\nthe results to be updated.\\c\nYou can check the results in the\nPokémon Global Link, too.\\c\nDo you want to continue battling?"
+  },
+  {
+    "index": 31,
+    "key": "ORAS_Game_0161_0031",
+    "original": "ロックされている　バトルボックスでは\nちょうせん　することが　できません",
+    "translation": "You cannot battle with your locked Battle Box."
+  },
+  {
+    "index": 32,
+    "key": "ORAS_Game_0161_0032",
+    "original": "ランダムマッチ",
+    "translation": "Random Matchup"
+  },
+  {
+    "index": 33,
+    "key": "ORAS_Game_0161_0033",
+    "original": "インターネットたいかい",
+    "translation": "Online Competition"
+  },
+  {
+    "index": 34,
+    "key": "ORAS_Game_0161_0034",
+    "original": "しゅうりょう　する",
+    "translation": "Quit"
+  },
+  {
+    "index": 35,
+    "key": "ORAS_Game_0161_0035",
+    "trash": true
+  },
+  {
+    "index": 36,
+    "key": "ORAS_Game_0161_0036",
+    "trash": true
+  },
+  {
+    "index": 37,
+    "key": "ORAS_Game_0161_0037",
+    "original": "フリーバトル",
+    "translation": "Free Battle"
+  },
+  {
+    "index": 38,
+    "key": "ORAS_Game_0161_0038",
+    "original": "レーティングバトル",
+    "translation": "Rating Battle"
+  },
+  {
+    "index": 39,
+    "key": "ORAS_Game_0161_0039",
+    "original": "シングル",
+    "translation": "Single"
+  },
+  {
+    "index": 40,
+    "key": "ORAS_Game_0161_0040",
+    "original": "ダブル",
+    "translation": "Double"
+  },
+  {
+    "index": 41,
+    "key": "ORAS_Game_0161_0041",
+    "original": "トリプル",
+    "translation": "Triple"
+  },
+  {
+    "index": 42,
+    "key": "ORAS_Game_0161_0042",
+    "original": "ローテーション",
+    "translation": "Rotation"
+  },
+  {
+    "index": 43,
+    "key": "ORAS_Game_0161_0043",
+    "original": "スペシャル",
+    "translation": "Special"
+  },
+  {
+    "index": 44,
+    "key": "ORAS_Game_0161_0044",
+    "original": "もどる",
+    "translation": "Back"
+  },
+  {
+    "index": 45,
+    "key": "ORAS_Game_0161_0045",
+    "original": "バトルボックス",
+    "translation": "Battle Box"
+  },
+  {
+    "index": 46,
+    "key": "ORAS_Game_0161_0046",
+    "original": "てもち",
+    "translation": "In Party"
+  },
+  {
+    "index": 47,
+    "key": "ORAS_Game_0161_0047",
+    "original": "ちょうせん　する",
+    "translation": "Challenge"
+  },
+  {
+    "index": 48,
+    "key": "ORAS_Game_0161_0048",
+    "original": "はい",
+    "translation": "YES"
+  },
+  {
+    "index": 49,
+    "key": "ORAS_Game_0161_0049",
+    "original": "いいえ",
+    "translation": "NO"
+  },
+  {
+    "index": 50,
+    "key": "ORAS_Game_0161_0050",
+    "original": "あなたの　せいせき",
+    "translation": "Your Results"
+  },
+  {
+    "index": 51,
+    "key": "ORAS_Game_0161_0051",
+    "original": "レート：",
+    "translation": "Rating:"
+  },
+  {
+    "index": 52,
+    "key": "ORAS_Game_0161_0052",
+    "original": "たいせん　かいすう：",
+    "translation": "No. of Battles:"
+  },
+  {
+    "index": 53,
+    "key": "ORAS_Game_0161_0053",
+    "original": "かった　かいすう：",
+    "translation": "Wins:"
+  },
+  {
+    "index": 54,
+    "key": "ORAS_Game_0161_0054",
+    "original": "まけた　かいすう：",
+    "translation": "Losses:"
+  },
+  {
+    "index": 55,
+    "key": "ORAS_Game_0161_0055",
+    "original": "[VAR 0203(0000,0000)]",
+    "translation": "[VAR 0203(0000,002C)]",
+    "trash": true
+  },
+  {
+    "index": 56,
+    "key": "ORAS_Game_0161_0056",
+    "original": "[VAR 0206(0000,0000)]",
+    "translation": "[VAR 0206(0000,002C)]",
+    "trash": true
+  },
+  {
+    "index": 57,
+    "key": "ORAS_Game_0161_0057",
+    "trash": true
+  },
+  {
+    "index": 58,
+    "key": "ORAS_Game_0161_0058",
+    "original": "レート：",
+    "translation": "Rating:"
+  },
+  {
+    "index": 59,
+    "key": "ORAS_Game_0161_0059",
+    "original": "[VAR 0203(0000,0000)]",
+    "translation": "[VAR 0203(0000,002C)]",
+    "trash": true
+  },
+  {
+    "index": 60,
+    "key": "ORAS_Game_0161_0060",
+    "trash": true
+  },
+  {
+    "index": 61,
+    "key": "ORAS_Game_0161_0061",
+    "trash": true
+  },
+  {
+    "index": 62,
+    "key": "ORAS_Game_0161_0062",
+    "trash": true
+  },
+  {
+    "index": 63,
+    "key": "ORAS_Game_0161_0063",
+    "original": "タマゴは\nさんかすることが　できません",
+    "translation": "Pokémon Eggs cannot participate."
+  },
+  {
+    "index": 64,
+    "key": "ORAS_Game_0161_0064",
+    "original": "さんかできない　ポケモンが\nふくまれています\\c\nくわしくは　ポケモングローバルリンク\n[VAR BD00(0006,0000,0000)]http://www.pokemon-gl.com[VAR BD01]　を\\r\nごかくにん　ください",
+    "translation": "There is at least one Pokémon\nthat is not able to participate.\\c\nPlease check the Pokémon Global Link\n[VAR BD00(0006,0000,0000)]http://www.pokemon-gl.com[VAR BD01]\\r\nfor details."
+  },
+  {
+    "index": 65,
+    "key": "ORAS_Game_0161_0065",
+    "original": "おなじ　どうぐを　もっている\nポケモンが　います",
+    "translation": "There are at least two Pokémon\nwith the same held item."
+  },
+  {
+    "index": 66,
+    "key": "ORAS_Game_0161_0066",
+    "original": "おなじ　ポケモンは\nさんか　することが　できません",
+    "translation": "There are at least two Pokémon\nof the same kind."
+  },
+  {
+    "index": 67,
+    "key": "ORAS_Game_0161_0067",
+    "original": "さんかする　ポケモンの　かずが\nふそく　しています",
+    "translation": "You don’t have enough Pokémon."
+  },
+  {
+    "index": 68,
+    "key": "ORAS_Game_0161_0068",
+    "original": "さんかする　ポケモンの　かずが\nおおすぎます",
+    "translation": "You have too many Pokémon\nto participate."
+  },
+  {
+    "index": 69,
+    "key": "ORAS_Game_0161_0069",
+    "original": "もちこむことが　できない　どうぐを\nもっている　ポケモンが　います",
+    "translation": "There is at least one Pokémon with\na banned held item."
+  },
+  {
+    "index": 70,
+    "key": "ORAS_Game_0161_0070",
+    "original": "きんし　されている　わざを\nおぼえている　ポケモンが　います",
+    "translation": "There is at least one Pokémon with\na banned move."
+  },
+  {
+    "index": 71,
+    "key": "ORAS_Game_0161_0071",
+    "original": "さんかに　ひつような　ポケモンが\nふくまれて　いません",
+    "translation": "At least one of the Pokémon required to\nparticipate is missing."
+  },
+  {
+    "index": 72,
+    "key": "ORAS_Game_0161_0072",
+    "original": "さんか　する　とくべつな\nポケモンのかずが　おおすぎます",
+    "translation": "The number of special Pokémon you\nhave exceeds the limit."
+  },
+  {
+    "index": 73,
+    "key": "ORAS_Game_0161_0073",
+    "original": "さんか　する　ポケモンに\nもんだいが　あります",
+    "translation": "There is a problem with your\nparticipating Pokémon."
+  },
+  {
+    "index": 74,
+    "key": "ORAS_Game_0161_0074",
+    "original": "L",
+    "translation": "L"
+  },
+  {
+    "index": 75,
+    "key": "ORAS_Game_0161_0075",
+    "original": "[VAR 0202(0000)]",
+    "translation": "[VAR 0202(0000)]",
+    "trash": true
+  },
+  {
+    "index": 76,
+    "key": "ORAS_Game_0161_0076",
+    "original": "[VAR FF00(0002)]♂[VAR FF00(0000)]",
+    "translation": "[VAR FF00(0002)]\uE08E[VAR FF00(0000)]"
+  },
+  {
+    "index": 77,
+    "key": "ORAS_Game_0161_0077",
+    "original": "[VAR FF00(0001)]♀[VAR FF00(0000)]",
+    "translation": "[VAR FF00(0001)]\uE08F[VAR FF00(0000)]"
+  },
+  {
+    "index": 78,
+    "key": "ORAS_Game_0161_0078",
+    "trash": true
+  },
+  {
+    "index": 79,
+    "key": "ORAS_Game_0161_0079",
+    "original": "シーズンが　しゅうりょう　しました",
+    "translation": "The season ended."
+  },
+  {
+    "index": 80,
+    "key": "ORAS_Game_0161_0080",
+    "original": "レーティングバトルを　あそぶためには\nほんたいの　じょうほうを\\r\nとうろく　する　ひつようが　あります\\c\nこの　ほんたいを\nとうろく　しますか？",
+    "translation": "You need to register your system information\nin order to participate in a Rating Battle.\\c\nDo you want to register this system?"
+  },
+  {
+    "index": 81,
+    "key": "ORAS_Game_0161_0081",
+    "original": "ほんたいを\nとうろく　しています",
+    "translation": "Registering your system..."
+  },
+  {
+    "index": 82,
+    "key": "ORAS_Game_0161_0082",
+    "original": "この　ほんたいを\nとうろく　しました\\c\nことなる　ほんたいで\nレーティングバトルに　さんか　すると\\c\nせいせきが　リセットされるので\nごちゅうい　ください",
+    "translation": "Completed registering this system.\\c\nPlease note that participating in a Rating Battle\nwith a different system will reset your results."
+  },
+  {
+    "index": 83,
+    "key": "ORAS_Game_0161_0083",
+    "original": "ぜんかいの　ほんたいと\nことなる　ほんたいで\\c\nさんか　しようと　しています\nこれまでの　せいせきが\\c\nリセット　されてしまいますが\nほんとうに　よろしい　ですか？",
+    "translation": "You’re trying to participate with a\ndifferent system.\\c\nYour past results will be reset.\nAre you really OK with resetting your results?"
+  },
+  {
+    "index": 84,
+    "key": "ORAS_Game_0161_0084",
+    "original": "せいせきを　リセットして\nほんたいを　とうろく　しています",
+    "translation": "Resetting the results and registering\nyour system..."
+  },
+  {
+    "index": 85,
+    "key": "ORAS_Game_0161_0085",
+    "original": "せいせきを　リセットして\nほんたいを　とうろくしました",
+    "translation": "Your results have been reset, and the system\nhas been registered."
+  },
+  {
+    "index": 86,
+    "key": "ORAS_Game_0161_0086",
+    "original": "SDカードを　かくにん　しています\nでんげんを　きらないで　ください",
+    "translation": "Checking the SD Card.\nPlease don’t turn off the power."
+  },
+  {
+    "index": 87,
+    "key": "ORAS_Game_0161_0087",
+    "original": "レギュレーションが\nこうしん　されました",
+    "translation": "The regulations have been updated."
+  },
+  {
+    "index": 88,
+    "key": "ORAS_Game_0161_0088",
+    "original": "レギュレーションが　こわれています\nさいしょから　やりなおして　ください",
+    "translation": "The regulations data is corrupted.\nPlease start again."
+  },
+  {
+    "index": 89,
+    "key": "ORAS_Game_0161_0089",
+    "original": "こわれていた　レギュレーションを\nしゅうふく　しました",
+    "translation": "The regulations data that was\ncorrupted has been restored."
+  },
+  {
+    "index": 90,
+    "key": "ORAS_Game_0161_0090",
+    "original": "SDカードが　いっぱいで\nレギュレーションを　ほぞんできません",
+    "translation": "The regulations data cannot be saved,\nbecause the SD Card is full."
+  },
+  {
+    "index": 91,
+    "key": "ORAS_Game_0161_0091",
+    "original": "レーティングバトルでは　たいせんの　あと\nバトルビデオを　サーバーへ　じどうてきに\nそうしん　することが　あります\nそうしん　された　バトルビデオは\n『ポケモングローバルリンク』で　きろくされます\n\nじどうそうしんを　きょか　しなくても\nレーティングバトルで　あそぶことが　できます",
+    "translation": "After Rating Battles, Battle Videos may be automatically\nuploaded and sent to the server. Battle Videos sent to\nthe server will be saved at the Pokémon Global Link.\n\nNote that you can join in Rating Battles even if you don’t\napprove automatic transmission of your Battle Videos."
+  },
+  {
+    "index": 92,
+    "key": "ORAS_Game_0161_0092",
+    "original": "バトルビデオの　じどうそうしんを\nきょか　しますか？",
+    "translation": "Do you approve the automatic\ntransmission of your Battle Videos?"
+  },
+  {
+    "index": 93,
+    "key": "ORAS_Game_0161_0093",
+    "original": "はい",
+    "translation": "Yes"
+  },
+  {
+    "index": 94,
+    "key": "ORAS_Game_0161_0094",
+    "original": "いいえ",
+    "translation": "No"
+  },
+  {
+    "index": 95,
+    "key": "ORAS_Game_0161_0095",
+    "original": "さんか　する",
+    "translation": "Participate"
+  },
+  {
+    "index": 96,
+    "key": "ORAS_Game_0161_0096",
+    "original": "たいせん　する",
+    "translation": "Battle"
+  },
+  {
+    "index": 97,
+    "key": "ORAS_Game_0161_0097",
+    "original": "デジタルせんしゅしょう",
+    "translation": "Digital Player ID"
+  },
+  {
+    "index": 98,
+    "key": "ORAS_Game_0161_0098",
+    "original": "ぜんかいの　たいかい",
+    "translation": "Previous Competition"
+  },
+  {
+    "index": 99,
+    "key": "ORAS_Game_0161_0099",
+    "original": "さんかを　かいじょする",
+    "translation": "Cancel Participation"
+  },
+  {
+    "index": 100,
+    "key": "ORAS_Game_0161_0100",
+    "original": "もどる",
+    "translation": "Back"
+  },
+  {
+    "index": 101,
+    "key": "ORAS_Game_0161_0101",
+    "original": "たいかいの　じょうほう",
+    "translation": "Competition Information"
+  },
+  {
+    "index": 102,
+    "key": "ORAS_Game_0161_0102",
+    "original": "とうろく　する",
+    "translation": "Register"
+  },
+  {
+    "index": 103,
+    "key": "ORAS_Game_0161_0103",
+    "original": "やめる",
+    "translation": "Quit"
+  },
+  {
+    "index": 104,
+    "key": "ORAS_Game_0161_0104",
+    "original": "さんかちゅうの　たいかい　です",
+    "translation": "Current competition"
+  },
+  {
+    "index": 105,
+    "key": "ORAS_Game_0161_0105",
+    "original": "ぜんかい　さんかした　たいかい　です",
+    "translation": "Previous competition"
+  },
+  {
+    "index": 106,
+    "key": "ORAS_Game_0161_0106",
+    "original": "さんかを　とちゅうでかいじょしました",
+    "translation": "You canceled participation."
+  },
+  {
+    "index": 107,
+    "key": "ORAS_Game_0161_0107",
+    "original": "この　たいかいには　さんかできません",
+    "translation": "You cannot participate in this competition."
+  },
+  {
+    "index": 108,
+    "key": "ORAS_Game_0161_0108",
+    "original": "たいかいの　じょうたいを\nかくにん　しています",
+    "translation": "Checking the status of the competition."
+  },
+  {
+    "index": 109,
+    "key": "ORAS_Game_0161_0109",
+    "original": "たいかいに　さんか　するには\n『ポケモングローバルリンク』\\r\n[VAR BD00(0006,0000,0000)]http://www.pokemon-gl.com[VAR BD01]　への\\r\nとうろくが　ひつようです",
+    "translation": "To participate in the competition, please\nregister at the Pokémon Global Link.\\r\n[VAR BD00(0006,0000,0000)]http://www.pokemon-gl.com[VAR BD01]"
+  },
+  {
+    "index": 110,
+    "key": "ORAS_Game_0161_0110",
+    "original": "げんざい　さんか　できる\nたいかいは　ありません",
+    "translation": "There’s no competition you can\ncurrently participate in."
+  },
+  {
+    "index": 111,
+    "key": "ORAS_Game_0161_0111",
+    "original": "さんか　していた　たいかいは\nしゅうりょう　しました",
+    "translation": "The competition in which you\nwere participating has ended."
+  },
+  {
+    "index": 112,
+    "key": "ORAS_Game_0161_0112",
+    "original": "さんか　していた　たいかいは\nしゅうりょう　しました\\c\nバトルボックスの　ロックを\nかいじょ　しました",
+    "translation": "The competition in which you\nwere participating has ended.\\c\nYour Battle Box has been unregistered."
+  },
+  {
+    "index": 113,
+    "key": "ORAS_Game_0161_0113",
+    "original": "デジタルせんしゅしょうを\nダウンロード　しています",
+    "translation": "Downloading the Digital Player ID..."
+  },
+  {
+    "index": 114,
+    "key": "ORAS_Game_0161_0114",
+    "original": "デジタルせんしゅしょう　の\nダウンロードが　かんりょう　しました",
+    "translation": "The Digital Player ID has been downloaded."
+  },
+  {
+    "index": 115,
+    "key": "ORAS_Game_0161_0115",
+    "original": "バトルボックスの　ポケモンを\nたいかいに　とうろく　しますか？",
+    "translation": "Do you wish to register your\nBattle Box for the competition?"
+  },
+  {
+    "index": 116,
+    "key": "ORAS_Game_0161_0116",
+    "original": "バトルボックスを　ロックして\nゲームシンクを　おこないました",
+    "translation": "Your Battle Box is locked,\nand Game Sync is complete."
+  },
+  {
+    "index": 117,
+    "key": "ORAS_Game_0161_0117",
+    "original": "この　たいかいは　とちゅうで\nさんかを　かいじょ　しました",
+    "translation": "You canceled your participation\nin this competition."
+  },
+  {
+    "index": 118,
+    "key": "ORAS_Game_0161_0118",
+    "original": "この　たいかいの　たいせんは\nまだ　はじまっていません\\c\nたいかいの　かいさい　きかんを\n『ポケモングローバルリンク』\\r\n[VAR BD00(0006,0000,0000)]http://www.pokemon-gl.com[VAR BD01]　で\\r\nかくにん　してください",
+    "translation": "Battles in this competition haven’t started yet.\\c\nPlease check the Pokémon Global Link\nfor the competition dates.\\r\n[VAR BD00(0006,0000,0000)]http://www.pokemon-gl.com[VAR BD01]"
+  },
+  {
+    "index": 119,
+    "key": "ORAS_Game_0161_0119",
+    "original": "たいかいに　とうろくした　ときの\nほんたいと　ことなります\\c\nつかっている　ほんたいを\nかくにん　してください",
+    "translation": "The system is different from the one you used\nto register for the competition.\\c\nPlease check your system."
+  },
+  {
+    "index": 120,
+    "key": "ORAS_Game_0161_0120",
+    "original": "げんざいは\nたいせんできない　じかんです\\c\nたいせんが　できる　じかんについては\n『ポケモングローバルリンク』\\r\n[VAR BD00(0006,0000,0000)]http://www.pokemon-gl.com[VAR BD01]　で\\r\nかくにん　してください",
+    "translation": "You cannot battle right now.\\c\nPlease check the Pokémon Global Link\nto find out when you can battle:\\r\n[VAR BD00(0006,0000,0000)]http://www.pokemon-gl.com[VAR BD01]"
+  },
+  {
+    "index": 121,
+    "key": "ORAS_Game_0161_0121",
+    "original": "きょうの　たいせんかいすうが\nきめられた　かいすうに　たっしました\\c\nきょうは　これいじょう\nたいせん　できません",
+    "translation": "Sorry. You have participated in the\nmaximum number of battles for the day.\\c\nYou cannot battle anymore today."
+  },
+  {
+    "index": 122,
+    "key": "ORAS_Game_0161_0122",
+    "original": "[VAR 01AF(0000)]\nへの　さんかを　かいじょ　しますか？",
+    "translation": "Will you unregister from\n[VAR 01AF(0000)]?"
+  },
+  {
+    "index": 123,
+    "key": "ORAS_Game_0161_0123",
+    "original": "[VAR 01AF(0000)]\nに　ふっき　できませんが\\r\nほんとうに　よろしい　ですか？",
+    "translation": "You won’t participate in\n[VAR 01AF(0000)].\\r\nAre you sure about this?"
+  },
+  {
+    "index": 124,
+    "key": "ORAS_Game_0161_0124",
+    "original": "たいかいの　さんかを　かいじょして\nバトルボックスを　かいじょ　しました",
+    "translation": "Your participation has been canceled,\nand your Battle Box has been unlocked."
+  },
+  {
+    "index": 125,
+    "key": "ORAS_Game_0161_0125",
+    "original": "たいかいに　さんか　できません\\c\n『ポケモングローバルリンク』\n[VAR BD00(0006,0000,0000)]http://www.pokemon-gl.com[VAR BD01]　を\\r\nごかくにん　ください",
+    "translation": "You cannot participate in the competition.\\c\nPlease check the Pokémon Global Link:\n[VAR BD00(0006,0000,0000)]http://www.pokemon-gl.com[VAR BD01]"
+  },
+  {
+    "index": 126,
+    "key": "ORAS_Game_0161_0126",
+    "original": "たいせん　かいすう",
+    "translation": "No. of Battles"
+  },
+  {
+    "index": 127,
+    "key": "ORAS_Game_0161_0127",
+    "original": "とうろく　している　バトルボックス",
+    "translation": "Registered Battle Box"
+  },
+  {
+    "index": 128,
+    "key": "ORAS_Game_0161_0128",
+    "original": "さんかする　ポケモンは　さいしょの\nたいせんのまえに　とうろく　します",
+    "translation": "Register participating Pokémon\nbefore the first battle."
+  },
+  {
+    "index": 129,
+    "key": "ORAS_Game_0161_0129",
+    "original": "バトルボックスの　とうろくは\nかいじょ　されました",
+    "translation": "You released your Battle Box\nfrom registration."
+  },
+  {
+    "index": 130,
+    "key": "ORAS_Game_0161_0130",
+    "original": "インターネットブラウザーを\nきどう　できません\\c\nほんたいせっていで\nほんたいの　こうしんを　してください",
+    "translation": "The Internet browser failed to start.\\c\nGo to System Settings and update\nyour system."
+  },
+  {
+    "index": 131,
+    "key": "ORAS_Game_0161_0131",
+    "original": "インターネットブラウザーで\nたいかいの　じょうほうを　みますか？",
+    "translation": "Do you want to use the Internet browser to\ncheck for information on the competition?"
+  }
+]

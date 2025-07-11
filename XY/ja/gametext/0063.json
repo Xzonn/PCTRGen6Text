@@ -1,0 +1,48 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Game_0063_0000",
+    "original": "ポケモンを　えらんでください",
+    "translation": "ポケモンを　えらんでください"
+  },
+  {
+    "index": 1,
+    "key": "XY_Game_0063_0001",
+    "original": "くさタイプの　ポケモン\n[VAR 0101(0000)]",
+    "translation": "くさタイプの　ポケモン\n[VAR 0101(0000)]"
+  },
+  {
+    "index": 2,
+    "key": "XY_Game_0063_0002",
+    "original": "ほのおタイプの　ポケモン\n[VAR 0101(0000)]",
+    "translation": "ほのおタイプの　ポケモン\n[VAR 0101(0000)]"
+  },
+  {
+    "index": 3,
+    "key": "XY_Game_0063_0003",
+    "original": "みずタイプの　ポケモン\n[VAR 0101(0000)]",
+    "translation": "みずタイプの　ポケモン\n[VAR 0101(0000)]"
+  },
+  {
+    "index": 4,
+    "key": "XY_Game_0063_0004",
+    "original": "この　ポケモンに　きめますか？",
+    "translation": "この　ポケモンに　きめますか？"
+  },
+  {
+    "index": 5,
+    "key": "XY_Game_0063_0005",
+    "original": "[VAR 0101(0000)]に　きめた！",
+    "translation": "[VAR 0101(0000)]に　きめた！"
+  },
+  {
+    "index": 6,
+    "key": "XY_Game_0063_0006",
+    "trash": true
+  },
+  {
+    "index": 7,
+    "key": "XY_Game_0063_0007",
+    "trash": true
+  }
+]

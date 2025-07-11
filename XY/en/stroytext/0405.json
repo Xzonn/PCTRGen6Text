@@ -1,0 +1,151 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Story_0405_0000",
+    "trash": true
+  },
+  {
+    "index": 1,
+    "key": "XY_Story_0405_0001",
+    "original": "あっ！　あらためて\nよろしく　おねがい　します",
+    "translation": "Oh! Thank you again for coming.\nAllow me to introduce myself..."
+  },
+  {
+    "index": 2,
+    "key": "XY_Story_0405_0002",
+    "original": "こちらが　ミアレシティ\nジムリーダーの　シトロン！\\c\nいい？　ミアレシティの\nジムリーダー　だから　それなりに\\r\nううん　かなり　つよいのよ！",
+    "translation": "This is the Gym Leader of Lumiose City, Clemont!\\c\nYou’d better watch out! My brother’s strong!\\c\nAs strong as you’d expect a Lumiose City\nGym Leader to be, got it?"
+  },
+  {
+    "index": 3,
+    "key": "XY_Story_0405_0003",
+    "original": "ユリーカ　ってば\\c\nたたかうのは　ぼくの\nじまんの　ポケモンたち　だよ",
+    "translation": "Bonnie! How many times do I have to remind you...\\c\nIt’s not my own strength that matters, nor any\nother Trainer’s.\\c\nNone of us would be here if it weren’t for\nour Pokémon."
+  },
+  {
+    "index": 4,
+    "key": "XY_Story_0405_0004",
+    "original": "はーい！",
+    "translation": "I know, I know!"
+  },
+  {
+    "index": 5,
+    "key": "XY_Story_0405_0005",
+    "original": "それじゃあ　ふたりとも\nすごい　しょうぶを　みせて！",
+    "translation": "Anyway, I hope you two have an awesome battle!"
+  },
+  {
+    "index": 6,
+    "key": "XY_Story_0405_0006",
+    "original": "では　チャレンジャーさん\nおたがい　ベストを　つくしましょう",
+    "translation": "She’s right about that, at least.\nLet’s both do our best in battle."
+  },
+  {
+    "index": 7,
+    "key": "XY_Story_0405_0007",
+    "original": "あー　おにいちゃん……\nまけちゃったじゃん……",
+    "translation": "M-my brother...\nYou lost?"
+  },
+  {
+    "index": 8,
+    "key": "XY_Story_0405_0008",
+    "original": "ユリーカ\nまけたことは　はじ　ではないよ\\c\nつよい　チャレンジャーさんから\nぼくたちは　まなべば　いいんだから",
+    "translation": "Oh, Bonnie...\nWhen will you learn there’s no shame in losing?\\c\nI’m glad whenever I get to learn something new\nthanks to strong challengers like this [VAR 1100(00FF,0403)]boygirl here."
+  },
+  {
+    "index": 9,
+    "key": "XY_Story_0405_0009",
+    "original": "さあ　しょうりの　きねんに\nボルテージバッジを　どうぞ！",
+    "translation": "Now, to the victor go the spoils!\nThis Voltage Badge belongs to you!"
+  },
+  {
+    "index": 10,
+    "key": "XY_Story_0405_0010",
+    "original": "[VAR 0100(0000)]は　シトロンから\nボルテージバッジを　もらった！",
+    "translation": "[VAR 0100(0000)] received the\nVoltage Badge from Clemont!"
+  },
+  {
+    "index": 11,
+    "key": "XY_Story_0405_0011",
+    "original": "ボルテージバッジを　もっていれば\nレベル７０までの　ポケモンでしたら\\r\nどんな　ポケモンとも　ともだちです\\c\nこちらの　わざマシンは……",
+    "translation": "If you have a Voltage Badge, you will be seen as a\nfriend and equal by any Pokémon up to Lv. 70.\\c\nAnd here. Take this TM as well..."
+  },
+  {
+    "index": 12,
+    "key": "XY_Story_0405_0012",
+    "original": "はいはーい\nわざマシン２４「１０まんボルト」！\\c\nいりょく　９０\nめいちゅうりつ　１００パーセント　と\\c\nあんていかん　ある　でんきタイプの\nわざ　ということで　にんき　なの！",
+    "translation": "Oh, I know! I know this one!\nIt’s TM24! That’s Thunderbolt!\\c\nIt has a power of 90, and\nits accuracy is 100 percent!\\r\nIt’ll never miss!\\c\nIt’s a really popular Electric move because of that!"
+  },
+  {
+    "index": 13,
+    "key": "XY_Story_0405_0013",
+    "original": "ああ！\nユリーカ　ったら……",
+    "translation": "Arghhh! Bonnie, you--!\n... ... ..."
+  },
+  {
+    "index": 14,
+    "key": "XY_Story_0405_0014",
+    "original": "いまこそ　サイエンスが\nみらいを　きりひらく　とき！\\c\nわざマシンをわたすマシン！\nパワーオン！！",
+    "translation": "The future is now, thanks to science!\\c\nBehold the machine that gives:\nTechnical Machines!"
+  },
+  {
+    "index": 15,
+    "key": "XY_Story_0405_0015",
+    "original": "って　いいたかったのに……",
+    "translation": "...I just wanted to be able to say it, OK?\nAt least once."
+  },
+  {
+    "index": 16,
+    "key": "XY_Story_0405_0016",
+    "original": "ぼくは　その……　つよさだけを\nもとめている　わけでは　なくて……\\c\nすきな　はつめいを　しつつ\nポケモンたちと　すごす　まいにちを\\r\nせいいっぱい　たのしみたいです",
+    "translation": "Look, I’m not... It’s not like I’m just trying to make\nmyself stronger or...\\c\n... ... ...\\c\nAll I’m trying to do is enjoy every day to the\nfullest with my Pokémon, while doing the science\\r\nthat I love with my inventing."
+  },
+  {
+    "index": 17,
+    "key": "XY_Story_0405_0017",
+    "original": "あなた　すごい\nポケモントレーナー　だね\\c\nこれからも　おにいちゃんを\nビシビシ　きたえてあげて！",
+    "translation": "You’re a pretty amazing\nPokémon Trainer, huh?\\c\nKeep whipping my bro\ninto shape! He needs it!"
+  },
+  {
+    "index": 18,
+    "key": "XY_Story_0405_0018",
+    "original": "おねえさん　ステキな\nポケモントレーナー　だね\\c\nこれからも　おにいちゃんと\nなかよく　してあげてね！",
+    "translation": "You sure are an amazing\nPokémon Trainer, miss.\\c\nI hope you’ll help my\ngeeky bro learn a bit!"
+  },
+  {
+    "index": 19,
+    "key": "XY_Story_0405_0019",
+    "original": "チャンピオンに　かって\nなにか　みえました？\\c\nぼくも　その　けしき……\nみてみたい　きもちは　あるんです\\c\nだから　そういった　はつめいを\nしてみようかと　かんがえてます",
+    "translation": "How did the world look after\ndefeating the Champion?\\c\nI really want to understand it.\nThe way the world looks to a\\r\nreal Pokémon Champion...\\c\nI’m trying to invent a machine\nthat will let me see it for myself."
+  },
+  {
+    "index": 20,
+    "key": "XY_Story_0405_0020",
+    "original": "おにいちゃんの　こと\nはつめい　せずに　しゅぎょう　すれば\\c\nもっと　つよくなれるのに　って\nひとは　いうけど　ちがうの\\c\nおにいちゃん　ポケモンと\nはつめい　してるから　つよいのよ",
+    "translation": "That brother of mine... You know,\npeople say that if he’d forget the\\c\ninventions and train a bit more,\nhe’d be even stronger than he is.\\c\nBut they’re wrong. The discoveries\nhe’s made with his Pokémon are\\r\nexactly what make him so strong."
+  },
+  {
+    "index": 21,
+    "key": "XY_Story_0405_0021",
+    "original": "なんかいに　いきますか？",
+    "translation": "Which floor would you like to go to?"
+  },
+  {
+    "index": 22,
+    "key": "XY_Story_0405_0022",
+    "original": "１Ｆ",
+    "translation": "1F"
+  },
+  {
+    "index": 23,
+    "key": "XY_Story_0405_0023",
+    "original": "５Ｆ",
+    "translation": "5F"
+  },
+  {
+    "index": 24,
+    "key": "XY_Story_0405_0024",
+    "original": "やめる",
+    "translation": "Cancel"
+  }
+]

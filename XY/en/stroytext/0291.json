@@ -1,0 +1,128 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Story_0291_0000",
+    "original": "ねえ　あなた！\\c\nひこうタイプか　エスパータイプの\nポケモンを　つれていない？",
+    "translation": "Hi!\\c\nDo you have any Flying- or\nPsychic-type Pokémon with you?"
+  },
+  {
+    "index": 1,
+    "key": "XY_Story_0291_0001",
+    "original": "あっ！\n[VAR 0101(0000)]が　いるのね\\c\nちょっと　たかいところの\nにもつを　とるのを　てつだってよ！",
+    "translation": "Oh!\n[VAR 1303(0000)][VAR 0101(0000)] type is with you!\\c\nWould you help me get some luggage\nthat’s too high for me to reach?"
+  },
+  {
+    "index": 2,
+    "key": "XY_Story_0291_0002",
+    "original": "ありがとう！\nこれ　もらって！",
+    "translation": "Thank you!\nI’ll give you this!"
+  },
+  {
+    "index": 3,
+    "key": "XY_Story_0291_0003",
+    "original": "ポケモンが　いてくれて\nほんと　たすかるよね！",
+    "translation": "Having Pokémon with you\ncan be a big help sometimes, eh?"
+  },
+  {
+    "index": 4,
+    "key": "XY_Story_0291_0004",
+    "original": "……そっかー\\c\nひこうポケモンや　エスパーポケモンに\nてつだって　もらいたかったなー",
+    "translation": "That’s too bad.\\c\nI need a Flying- or Psychic-type\nPokémon to help me out."
+  },
+  {
+    "index": 5,
+    "key": "XY_Story_0291_0005",
+    "original": "あなたも　ポケモントレーナーなら\nどれだけ　あいじょうを　もって\\c\nポケモンと　ふれあっているか\nボクに　みせてくれませんか？",
+    "translation": "If you are a Trainer, will you show me\nhow you’re raising your Pokémon\\r\nwith loving care?"
+  },
+  {
+    "index": 6,
+    "key": "XY_Story_0291_0006",
+    "original": "おおっ！　あなたは\nシャイな　トレーナーですね",
+    "translation": "Oh! You’re a shy Trainer."
+  },
+  {
+    "index": 7,
+    "key": "XY_Story_0291_0007",
+    "original": "どの　ポケモン　でしょうか？",
+    "translation": "Which Pokémon will you show me?"
+  },
+  {
+    "index": 8,
+    "key": "XY_Story_0291_0008",
+    "original": "おおっ\nこれは　むずかしい　です",
+    "translation": "...Hmmm.\nIt’s hard to tell..."
+  },
+  {
+    "index": 9,
+    "key": "XY_Story_0291_0009",
+    "original": "むむ？　タマゴの　そだちぐあいは\nはんだんが　むずかしいですよ",
+    "translation": "Well...it’s a bit hard to tell\nhow much that Egg has grown."
+  },
+  {
+    "index": 10,
+    "key": "XY_Story_0291_0010",
+    "original": "おお！　この　[VAR 0101(0001)]\nであったときは　レベル[VAR 0202(0002)]　だったのに\\r\nいまでは　レベル[VAR 0202(0003)]　なのかい！",
+    "translation": "Oh! This [VAR 0101(0001)] was level [VAR 0202(0002)]\nwhen you met, but now it’s level [VAR 0202(0003)]!"
+  },
+  {
+    "index": 11,
+    "key": "XY_Story_0291_0011",
+    "original": "なんと　たまげた！\nこれほどまでに　きたえるとは……\\c\nすごくすごーく　そだてましたね！\nあいじょう　たっぷり　です！！",
+    "translation": "Wow! This is surprising!\nYou trained the Pokémon this much.\\c\nYou’ve raised it very well.\nIt’s received a lot of love from you."
+  },
+  {
+    "index": 12,
+    "key": "XY_Story_0291_0012",
+    "original": "かなり　そだてましたね\nあいじょうを　かんじます",
+    "translation": "You’ve raised it quite well.\nI feel your love for this Pokémon."
+  },
+  {
+    "index": 13,
+    "key": "XY_Story_0291_0013",
+    "original": "そこそこ　そだててますね\nそこそこの　あいじょう　ですね",
+    "translation": "You’ve raised it well.\nI can feel a bit of love from you."
+  },
+  {
+    "index": 14,
+    "key": "XY_Story_0291_0014",
+    "original": "って　ちっとも　そだってないですね\\c\nですが　ドント　ウォーリー！\nこれから　ともに　たびをすれば\\r\nどんどん　そだつに　きまってます！",
+    "translation": "What? It has not grown at all.\\c\nStill, if you travel with your Pokémon\nfrom now on, I’m sure it will grow!"
+  },
+  {
+    "index": 15,
+    "key": "XY_Story_0291_0015",
+    "original": "そだてるために　あるく　という\nすばらしい　あいじょうを\\r\nみせてくれた　おれい　です！",
+    "translation": "You walk to raise your Pokémon!\nThis is a token of gratitude for showing\\r\nme your great love for your Pokémon!"
+  },
+  {
+    "index": 16,
+    "key": "XY_Story_0291_0016",
+    "original": "[VAR 0100(0000)]は\nあしあとリボンを　もらった！",
+    "translation": "[VAR 0100(0000)] received a Footprint Ribbon!"
+  },
+  {
+    "index": 17,
+    "key": "XY_Story_0291_0017",
+    "original": "[VAR 0100(0000)]は　[VAR 0101(0001)]に\nあしあとリボンを　つけてあげた！",
+    "translation": "[VAR 0100(0000)] put the Footprint Ribbon\non [VAR 0101(0001)]!"
+  },
+  {
+    "index": 18,
+    "key": "XY_Story_0291_0018",
+    "original": "[VAR 0101(0001)]に　そそがれた\nあいじょうは　キラリ　かがやく\\r\nあしあとリボンが　おしえてくれますね",
+    "translation": "This fantastic Footprint Ribbon shows\nthe love you’ve given to [VAR 0101(0001)]."
+  },
+  {
+    "index": 19,
+    "key": "XY_Story_0291_0019",
+    "original": "あしあとの　かずだけ\nきざまれる　あいじょう……\\c\nすてきな　きずなを　みせてくれて\nあなたには　かんしゃ　してますよ",
+    "translation": "The number of footprints\nshows the amount of your love...\\c\nThank you for showing me the wonderful\nbond between you and your Pokémon."
+  },
+  {
+    "index": 20,
+    "key": "XY_Story_0291_0020",
+    "original": "だれかの　まねを　するうちに\nじぶんの　スタイルが　できあがる\\c\nつよくなりたいのなら\nつよい　ひとの　まねも　いいかもね",
+    "translation": "As you imitate someone,\nyou’ll create your own style.\\c\nIf you want to be strong, it might be\na good idea to imitate a strong Trainer."
+  }
+]

@@ -1,0 +1,98 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Story_0219_0000",
+    "original": "はい",
+    "translation": "Yes"
+  },
+  {
+    "index": 1,
+    "key": "XY_Story_0219_0001",
+    "original": "いいえ",
+    "translation": "No"
+  },
+  {
+    "index": 2,
+    "key": "XY_Story_0219_0002",
+    "original": "[VAR 0206(0008,0000)]円",
+    "translation": "$[VAR 0206(0008,002C)]"
+  },
+  {
+    "index": 3,
+    "key": "XY_Story_0219_0003",
+    "original": "ここまでの　ぼうけんを\nレポートに　きろくしますか？",
+    "translation": "Would you like to save your adventure so far?"
+  },
+  {
+    "index": 4,
+    "key": "XY_Story_0219_0004",
+    "original": "レポートを　かきこんでいます\nでんげんを　きらないでください",
+    "translation": "Now saving your adventure...\nPlease don’t turn off the power."
+  },
+  {
+    "index": 5,
+    "key": "XY_Story_0219_0005",
+    "original": "[VAR 0100(0000)]は\nレポートを　しっかり　かきのこした",
+    "translation": "[VAR 0100(0000)] saved the game."
+  },
+  {
+    "index": 6,
+    "key": "XY_Story_0219_0006",
+    "original": "すでに　べつの　ポケモンレポートが\nかかれていますので\\r\nレポートが　かけません\\c\nくわしくは　とりあつかい\nせつめいしょを　ごらんください",
+    "translation": "There’s already a saved game file,\nso you can’t save now.\\c\nRefer to the electronic manual for details."
+  },
+  {
+    "index": 7,
+    "key": "XY_Story_0219_0007",
+    "original": "レポートの　きろくに\nしっぱい　しました",
+    "translation": "Saving failed."
+  },
+  {
+    "index": 8,
+    "key": "XY_Story_0219_0008",
+    "original": "[VAR 0101(0000)]を　うけとった！",
+    "translation": "Received [VAR 0101(0000)]!"
+  },
+  {
+    "index": 9,
+    "key": "XY_Story_0219_0009",
+    "original": "[VAR 0101(0000)]を　[VAR 010B(0001)]へ\nてんそう　しました！",
+    "translation": "[VAR 0101(0000)] was sent to\n[VAR 010B(0001)]!"
+  },
+  {
+    "index": 10,
+    "key": "XY_Story_0219_0010",
+    "original": "ホログラムメールを　じゅしんした！",
+    "translation": "Holo Clip received!"
+  },
+  {
+    "index": 11,
+    "key": "XY_Story_0219_0011",
+    "original": "[VAR 0100(0000)]！\nおかえり！\\c\nたいへん　だったわね\nすこし　やすんで　いきなさい\\c\n……　……　……\n……　……　……",
+    "translation": "[VAR 0100(0000)]! Welcome home!\\c\nIt looks like the road has been a\nlittle rough on you, hasn’t it?\\c\nWhy don’t you rest up a little\nbefore hitting the road again?"
+  },
+  {
+    "index": 12,
+    "key": "XY_Story_0219_0012",
+    "original": "よーし！　あなたも　ポケモンも\nげんき　いっぱいね！\\c\nあのね……　ポケモンの　たいりょく\nえっと　ＨＰが　なくなってきたら\\c\nこまめに　いえで\nかいふく　させるか\\c\nとおくに　ぼうけん　するときは\nメイスイタウンの　おみせで\\r\nキズぐすりを　かっておくのが\\r\nトレーナーの　きほん　なのよ\\c\nそれじゃ　いってらっしゃい！\nあたって　くだけろの　きもちよ！",
+    "translation": "What did I tell you? You and your\nPokémon look much better now!\\c\nYou know, honey... Whenever your\nPokémon get too down or run out\\r\nof HP like that, you can always come\\r\nhome and let them rest for a while.\\c\nIf you’re headed far from home, you\nshould buy some Potions at the Poké Mart\\r\nin Aquacorde Town or someplace.\\c\nTaking proper care of your Pokémon\nis one of the basics for a Trainer!\\c\nNow get back out there and show\nthe world what you’ve got! Love you!"
+  },
+  {
+    "index": 13,
+    "key": "XY_Story_0219_0013",
+    "original": "まずは　ポケモンを\nかいふく　させましょう",
+    "translation": "First, let’s restore your Pokémon to full health."
+  },
+  {
+    "index": 14,
+    "key": "XY_Story_0219_0014",
+    "original": "ポケモンの　たいりょく……\nＨＰが　なくなってきたら\\r\nこまめに　ここに　きてくださいね\\c\nすこしでも　とおいところへ\nおでかけに　なるときは\\c\nフレンドリィショップで\nキズぐすりを　かっておくのが\\r\nおすすめです\\c\nそれでは　がんばってください！",
+    "translation": "Please visit a Pokémon Center if\nyour Pokémon’s HP goes down.\\c\nIf you’re planning to travel any\ngreat distance, you should stock\\r\nup on Potions at a Poké Mart.\\c\nGood luck out there, Trainer!"
+  },
+  {
+    "index": 15,
+    "key": "XY_Story_0219_0015",
+    "original": "みんな　げんきに　なりましたよ！\\c\nそれでは　がんばってください！",
+    "translation": "There! All happy and healthy!\\c\nGood luck and take care!"
+  }
+]

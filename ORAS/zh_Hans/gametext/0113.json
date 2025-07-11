@@ -1,0 +1,4658 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Game_0113_0000",
+    "original": "なし[VAR 1101(00FE,0000)]",
+    "translation": "无[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Game_0113_0001",
+    "original": "マスターボール[VAR 1101(00FE,0000)]",
+    "translation": "大师球[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Game_0113_0002",
+    "original": "ハイパーボール[VAR 1101(00FE,0000)]",
+    "translation": "高级球[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Game_0113_0003",
+    "original": "スーパーボール[VAR 1101(00FE,0000)]",
+    "translation": "超级球[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Game_0113_0004",
+    "original": "モンスターボール[VAR 1101(00FE,0000)]",
+    "translation": "精灵球[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Game_0113_0005",
+    "original": "サファリボール[VAR 1101(00FE,0000)]",
+    "translation": "狩猎球[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Game_0113_0006",
+    "original": "ネットボール[VAR 1101(00FE,0000)]",
+    "translation": "捕网球[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Game_0113_0007",
+    "original": "ダイブボール[VAR 1101(00FE,0000)]",
+    "translation": "潜水球[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Game_0113_0008",
+    "original": "ネストボール[VAR 1101(00FE,0000)]",
+    "translation": "巢穴球[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Game_0113_0009",
+    "original": "リピートボール[VAR 1101(00FE,0000)]",
+    "translation": "重复球[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Game_0113_0010",
+    "original": "タイマーボール[VAR 1101(00FE,0000)]",
+    "translation": "计时球[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Game_0113_0011",
+    "original": "ゴージャスボール[VAR 1101(00FE,0000)]",
+    "translation": "豪华球[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Game_0113_0012",
+    "original": "プレミアボール[VAR 1101(00FE,0000)]",
+    "translation": "纪念球[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Game_0113_0013",
+    "original": "ダークボール[VAR 1101(00FE,0000)]",
+    "translation": "黑暗球[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Game_0113_0014",
+    "original": "ヒールボール[VAR 1101(00FE,0000)]",
+    "translation": "治愈球[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Game_0113_0015",
+    "original": "クイックボール[VAR 1101(00FE,0000)]",
+    "translation": "先机球[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 16,
+    "key": "ORAS_Game_0113_0016",
+    "original": "プレシャスボール[VAR 1101(00FE,0000)]",
+    "translation": "贵重球[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 17,
+    "key": "ORAS_Game_0113_0017",
+    "original": "キズぐすり[VAR 1101(00FE,0000)]",
+    "translation": "伤药[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 18,
+    "key": "ORAS_Game_0113_0018",
+    "original": "どくけし[VAR 1101(00FE,0000)]",
+    "translation": "解毒药[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 19,
+    "key": "ORAS_Game_0113_0019",
+    "original": "やけどなおし[VAR 1101(00FE,0000)]",
+    "translation": "灼伤药[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 20,
+    "key": "ORAS_Game_0113_0020",
+    "original": "こおりなおし[VAR 1101(00FE,0000)]",
+    "translation": "解冻药[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 21,
+    "key": "ORAS_Game_0113_0021",
+    "original": "ねむけざまし[VAR 1101(00FE,0000)]",
+    "translation": "解眠药[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 22,
+    "key": "ORAS_Game_0113_0022",
+    "original": "まひなおし[VAR 1101(00FE,0000)]",
+    "translation": "解麻药[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 23,
+    "key": "ORAS_Game_0113_0023",
+    "original": "かいふくのくすり[VAR 1101(00FE,0000)]",
+    "translation": "全复药[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 24,
+    "key": "ORAS_Game_0113_0024",
+    "original": "まんたんのくすり[VAR 1101(00FE,0000)]",
+    "translation": "全满药[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 25,
+    "key": "ORAS_Game_0113_0025",
+    "original": "すごいキズぐすり[VAR 1101(00FE,0000)]",
+    "translation": "厉害伤药[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 26,
+    "key": "ORAS_Game_0113_0026",
+    "original": "いいキズぐすり[VAR 1101(00FE,0000)]",
+    "translation": "好伤药[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 27,
+    "key": "ORAS_Game_0113_0027",
+    "original": "なんでもなおし[VAR 1101(00FE,0000)]",
+    "translation": "万灵药[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 28,
+    "key": "ORAS_Game_0113_0028",
+    "original": "げんきのかけら[VAR 1101(00FE,0000)]",
+    "translation": "活力碎片[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 29,
+    "key": "ORAS_Game_0113_0029",
+    "original": "げんきのかたまり[VAR 1101(00FE,0000)]",
+    "translation": "活力块[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 30,
+    "key": "ORAS_Game_0113_0030",
+    "original": "おいしいみず[VAR 1101(00FE,0000)]",
+    "translation": "美味之水[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 31,
+    "key": "ORAS_Game_0113_0031",
+    "original": "サイコソーダ[VAR 1101(00FE,0000)]",
+    "translation": "劲爽汽水[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 32,
+    "key": "ORAS_Game_0113_0032",
+    "original": "ミックスオレ[VAR 1101(00FE,0000)]",
+    "translation": "果汁牛奶[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 33,
+    "key": "ORAS_Game_0113_0033",
+    "original": "モーモーミルク[VAR 1101(00FE,0000)]",
+    "translation": "哞哞鲜奶[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 34,
+    "key": "ORAS_Game_0113_0034",
+    "original": "ちからのこな[VAR 1101(00FE,0000)]",
+    "translation": "元气粉[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 35,
+    "key": "ORAS_Game_0113_0035",
+    "original": "ちからのねっこ[VAR 1101(00FE,0000)]",
+    "translation": "元气根[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 36,
+    "key": "ORAS_Game_0113_0036",
+    "original": "ばんのうごな[VAR 1101(00FE,0000)]",
+    "translation": "万能粉[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 37,
+    "key": "ORAS_Game_0113_0037",
+    "original": "ふっかつそう[VAR 1101(00FE,0000)]",
+    "translation": "复活草[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 38,
+    "key": "ORAS_Game_0113_0038",
+    "original": "ピーピーエイド[VAR 1101(00FE,0000)]",
+    "translation": "PP单项小补剂[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 39,
+    "key": "ORAS_Game_0113_0039",
+    "original": "ピーピーリカバー[VAR 1101(00FE,0000)]",
+    "translation": "PP单项全补剂[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 40,
+    "key": "ORAS_Game_0113_0040",
+    "original": "ピーピーエイダー[VAR 1101(00FE,0000)]",
+    "translation": "PP多项小补剂[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 41,
+    "key": "ORAS_Game_0113_0041",
+    "original": "ピーピーマックス[VAR 1101(00FE,0000)]",
+    "translation": "PP多项全补剂[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 42,
+    "key": "ORAS_Game_0113_0042",
+    "original": "フエンせんべい[VAR 1101(00FE,0000)]",
+    "translation": "釜炎仙贝[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 43,
+    "key": "ORAS_Game_0113_0043",
+    "original": "きのみジュース[VAR 1101(00FE,0000)]",
+    "translation": "树果汁[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 44,
+    "key": "ORAS_Game_0113_0044",
+    "original": "せいなるはい[VAR 1101(00FE,0000)]",
+    "translation": "圣灰[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 45,
+    "key": "ORAS_Game_0113_0045",
+    "original": "マックスアップ[VAR 1101(00FE,0000)]",
+    "translation": "HP增强剂[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 46,
+    "key": "ORAS_Game_0113_0046",
+    "original": "タウリン[VAR 1101(00FE,0000)]",
+    "translation": "攻击增强剂[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 47,
+    "key": "ORAS_Game_0113_0047",
+    "original": "ブロムヘキシン[VAR 1101(00FE,0000)]",
+    "translation": "防御增强剂[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 48,
+    "key": "ORAS_Game_0113_0048",
+    "original": "インドメタシン[VAR 1101(00FE,0000)]",
+    "translation": "速度增强剂[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 49,
+    "key": "ORAS_Game_0113_0049",
+    "original": "リゾチウム[VAR 1101(00FE,0000)]",
+    "translation": "特攻增强剂[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 50,
+    "key": "ORAS_Game_0113_0050",
+    "original": "ふしぎなアメ[VAR 1101(00FE,0000)]",
+    "translation": "神奇糖果[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 51,
+    "key": "ORAS_Game_0113_0051",
+    "original": "ポイントアップ[VAR 1101(00FE,0000)]",
+    "translation": "PP提升剂[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 52,
+    "key": "ORAS_Game_0113_0052",
+    "original": "キトサン[VAR 1101(00FE,0000)]",
+    "translation": "特防增强剂[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 53,
+    "key": "ORAS_Game_0113_0053",
+    "original": "ポイントマックス[VAR 1101(00FE,0000)]",
+    "translation": "PP极限提升剂[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 54,
+    "key": "ORAS_Game_0113_0054",
+    "original": "もりのヨウカン[VAR 1101(00FE,0000)]",
+    "translation": "森之羊羹[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 55,
+    "key": "ORAS_Game_0113_0055",
+    "original": "エフェクトガード[VAR 1101(00FE,0000)]",
+    "translation": "能力防守[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 56,
+    "key": "ORAS_Game_0113_0056",
+    "original": "クリティカット[VAR 1101(00FE,0000)]",
+    "translation": "要害攻击[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 57,
+    "key": "ORAS_Game_0113_0057",
+    "original": "プラスパワー[VAR 1101(00FE,0000)]",
+    "translation": "力量强化[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 58,
+    "key": "ORAS_Game_0113_0058",
+    "original": "ディフェンダー[VAR 1101(00FE,0000)]",
+    "translation": "防御强化[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 59,
+    "key": "ORAS_Game_0113_0059",
+    "original": "スピーダー[VAR 1101(00FE,0000)]",
+    "translation": "速度强化[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 60,
+    "key": "ORAS_Game_0113_0060",
+    "original": "ヨクアタール[VAR 1101(00FE,0000)]",
+    "translation": "命中强化[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 61,
+    "key": "ORAS_Game_0113_0061",
+    "original": "スペシャルアップ[VAR 1101(00FE,0000)]",
+    "translation": "特攻强化[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 62,
+    "key": "ORAS_Game_0113_0062",
+    "original": "スペシャルガード[VAR 1101(00FE,0000)]",
+    "translation": "特防强化[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 63,
+    "key": "ORAS_Game_0113_0063",
+    "original": "ピッピにんぎょう[VAR 1101(00FE,0000)]",
+    "translation": "皮皮玩偶[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 64,
+    "key": "ORAS_Game_0113_0064",
+    "original": "エネコのシッポ[VAR 1101(00FE,0000)]",
+    "translation": "向尾喵的尾巴[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 65,
+    "key": "ORAS_Game_0113_0065",
+    "original": "あおいビードロ[VAR 1101(00FE,0000)]",
+    "translation": "蓝色玻璃哨[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 66,
+    "key": "ORAS_Game_0113_0066",
+    "original": "きいろビードロ[VAR 1101(00FE,0000)]",
+    "translation": "黄色玻璃哨[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 67,
+    "key": "ORAS_Game_0113_0067",
+    "original": "あかいビードロ[VAR 1101(00FE,0000)]",
+    "translation": "红色玻璃哨[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 68,
+    "key": "ORAS_Game_0113_0068",
+    "original": "くろいビードロ[VAR 1101(00FE,0000)]",
+    "translation": "黑色玻璃哨[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 69,
+    "key": "ORAS_Game_0113_0069",
+    "original": "しろいビードロ[VAR 1101(00FE,0000)]",
+    "translation": "白色玻璃哨[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 70,
+    "key": "ORAS_Game_0113_0070",
+    "original": "あさせのしお[VAR 1101(00FE,0000)]",
+    "translation": "浅滩海盐[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 71,
+    "key": "ORAS_Game_0113_0071",
+    "original": "あさせのかいがら[VAR 1101(00FE,0000)]",
+    "translation": "浅滩贝壳[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 72,
+    "key": "ORAS_Game_0113_0072",
+    "original": "あかいかけら[VAR 1101(00FE,0000)]",
+    "translation": "红色碎片[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 73,
+    "key": "ORAS_Game_0113_0073",
+    "original": "あおいかけら[VAR 1101(00FE,0000)]",
+    "translation": "蓝色碎片[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 74,
+    "key": "ORAS_Game_0113_0074",
+    "original": "きいろいかけら[VAR 1101(00FE,0000)]",
+    "translation": "黄色碎片[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 75,
+    "key": "ORAS_Game_0113_0075",
+    "original": "みどりのかけら[VAR 1101(00FE,0000)]",
+    "translation": "绿色碎片[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 76,
+    "key": "ORAS_Game_0113_0076",
+    "original": "シルバースプレー[VAR 1101(00FE,0000)]",
+    "translation": "白银喷雾[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 77,
+    "key": "ORAS_Game_0113_0077",
+    "original": "ゴールドスプレー[VAR 1101(00FE,0000)]",
+    "translation": "黄金喷雾[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 78,
+    "key": "ORAS_Game_0113_0078",
+    "original": "あなぬけのヒモ[VAR 1101(00FE,0000)]",
+    "translation": "离洞绳[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 79,
+    "key": "ORAS_Game_0113_0079",
+    "original": "むしよけスプレー[VAR 1101(00FE,0000)]",
+    "translation": "除虫喷雾[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 80,
+    "key": "ORAS_Game_0113_0080",
+    "original": "たいようのいし[VAR 1101(00FE,0000)]",
+    "translation": "日之石[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 81,
+    "key": "ORAS_Game_0113_0081",
+    "original": "つきのいし[VAR 1101(00FE,0000)]",
+    "translation": "月之石[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 82,
+    "key": "ORAS_Game_0113_0082",
+    "original": "ほのおのいし[VAR 1101(00FE,0000)]",
+    "translation": "火之石[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 83,
+    "key": "ORAS_Game_0113_0083",
+    "original": "かみなりのいし[VAR 1101(00FE,0000)]",
+    "translation": "雷之石[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 84,
+    "key": "ORAS_Game_0113_0084",
+    "original": "みずのいし[VAR 1101(00FE,0000)]",
+    "translation": "水之石[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 85,
+    "key": "ORAS_Game_0113_0085",
+    "original": "リーフのいし[VAR 1101(00FE,0000)]",
+    "translation": "叶之石[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 86,
+    "key": "ORAS_Game_0113_0086",
+    "original": "ちいさなキノコ[VAR 1101(00FE,0000)]",
+    "translation": "小蘑菇[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 87,
+    "key": "ORAS_Game_0113_0087",
+    "original": "おおきなキノコ[VAR 1101(00FE,0000)]",
+    "translation": "大蘑菇[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 88,
+    "key": "ORAS_Game_0113_0088",
+    "original": "しんじゅ[VAR 1101(00FE,0000)]",
+    "translation": "珍珠[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 89,
+    "key": "ORAS_Game_0113_0089",
+    "original": "おおきなしんじゅ[VAR 1101(00FE,0000)]",
+    "translation": "大珍珠[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 90,
+    "key": "ORAS_Game_0113_0090",
+    "original": "ほしのすな[VAR 1101(00FE,0000)]",
+    "translation": "星星沙子[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 91,
+    "key": "ORAS_Game_0113_0091",
+    "original": "ほしのかけら[VAR 1101(00FE,0000)]",
+    "translation": "星星碎片[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 92,
+    "key": "ORAS_Game_0113_0092",
+    "original": "きんのたま[VAR 1101(00FE,0000)]",
+    "translation": "金珠[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 93,
+    "key": "ORAS_Game_0113_0093",
+    "original": "ハートのウロコ[VAR 1101(00FE,0000)]",
+    "translation": "心之鳞片[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 94,
+    "key": "ORAS_Game_0113_0094",
+    "original": "あまいミツ[VAR 1101(00FE,0000)]",
+    "translation": "甜甜蜜[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 95,
+    "key": "ORAS_Game_0113_0095",
+    "original": "すくすくこやし[VAR 1101(00FE,0000)]",
+    "translation": "速速肥[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 96,
+    "key": "ORAS_Game_0113_0096",
+    "original": "じめじめこやし[VAR 1101(00FE,0000)]",
+    "translation": "湿湿肥[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 97,
+    "key": "ORAS_Game_0113_0097",
+    "original": "ながながこやし[VAR 1101(00FE,0000)]",
+    "translation": "久久肥[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 98,
+    "key": "ORAS_Game_0113_0098",
+    "original": "ねばねばこやし[VAR 1101(00FE,0000)]",
+    "translation": "粘粘肥[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 99,
+    "key": "ORAS_Game_0113_0099",
+    "original": "ねっこのカセキ[VAR 1101(00FE,0000)]",
+    "translation": "根状化石[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 100,
+    "key": "ORAS_Game_0113_0100",
+    "original": "ツメのカセキ[VAR 1101(00FE,0000)]",
+    "translation": "爪子化石[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 101,
+    "key": "ORAS_Game_0113_0101",
+    "original": "かいのカセキ[VAR 1101(00FE,0000)]",
+    "translation": "贝壳化石[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 102,
+    "key": "ORAS_Game_0113_0102",
+    "original": "こうらのカセキ[VAR 1101(00FE,0000)]",
+    "translation": "甲壳化石[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 103,
+    "key": "ORAS_Game_0113_0103",
+    "original": "ひみつのコハク[VAR 1101(00FE,0000)]",
+    "translation": "秘密琥珀[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 104,
+    "key": "ORAS_Game_0113_0104",
+    "original": "たてのカセキ[VAR 1101(00FE,0000)]",
+    "translation": "盾甲化石[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 105,
+    "key": "ORAS_Game_0113_0105",
+    "original": "ずがいのカセキ[VAR 1101(00FE,0000)]",
+    "translation": "头盖化石[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 106,
+    "key": "ORAS_Game_0113_0106",
+    "original": "きちょうなホネ[VAR 1101(00FE,0000)]",
+    "translation": "贵重骨头[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 107,
+    "key": "ORAS_Game_0113_0107",
+    "original": "ひかりのいし[VAR 1101(00FE,0000)]",
+    "translation": "光之石[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 108,
+    "key": "ORAS_Game_0113_0108",
+    "original": "やみのいし[VAR 1101(00FE,0000)]",
+    "translation": "暗之石[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 109,
+    "key": "ORAS_Game_0113_0109",
+    "original": "めざめいし[VAR 1101(00FE,0000)]",
+    "translation": "觉醒之石[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 110,
+    "key": "ORAS_Game_0113_0110",
+    "original": "まんまるいし[VAR 1101(00FE,0000)]",
+    "translation": "浑圆之石[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 111,
+    "key": "ORAS_Game_0113_0111",
+    "original": "かなめいし[VAR 1101(00FE,0000)]",
+    "translation": "楔石[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 112,
+    "key": "ORAS_Game_0113_0112",
+    "original": "はっきんだま[VAR 1101(00FE,0000)]",
+    "translation": "白金宝珠[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 113,
+    "key": "ORAS_Game_0113_0113",
+    "original": "？？？[VAR 1101(00FE,0000)]",
+    "translation": "？？？[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 114,
+    "key": "ORAS_Game_0113_0114",
+    "original": "？？？[VAR 1101(00FE,0000)]",
+    "translation": "？？？[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 115,
+    "key": "ORAS_Game_0113_0115",
+    "original": "？？？[VAR 1101(00FE,0000)]",
+    "translation": "？？？[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 116,
+    "key": "ORAS_Game_0113_0116",
+    "original": "アクアカセット[VAR 1101(00FE,0000)]",
+    "translation": "水流卡带[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 117,
+    "key": "ORAS_Game_0113_0117",
+    "original": "イナズマカセット[VAR 1101(00FE,0000)]",
+    "translation": "闪电卡带[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 118,
+    "key": "ORAS_Game_0113_0118",
+    "original": "ブレイズカセット[VAR 1101(00FE,0000)]",
+    "translation": "火焰卡带[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 119,
+    "key": "ORAS_Game_0113_0119",
+    "original": "フリーズカセット[VAR 1101(00FE,0000)]",
+    "translation": "冰冻卡带[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 120,
+    "key": "ORAS_Game_0113_0120",
+    "original": "？？？[VAR 1101(00FE,0000)]",
+    "translation": "？？？[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 121,
+    "key": "ORAS_Game_0113_0121",
+    "original": "？？？[VAR 1101(00FE,0000)]",
+    "translation": "？？？[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 122,
+    "key": "ORAS_Game_0113_0122",
+    "original": "？？？[VAR 1101(00FE,0000)]",
+    "translation": "？？？[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 123,
+    "key": "ORAS_Game_0113_0123",
+    "original": "？？？[VAR 1101(00FE,0000)]",
+    "translation": "？？？[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 124,
+    "key": "ORAS_Game_0113_0124",
+    "original": "？？？[VAR 1101(00FE,0000)]",
+    "translation": "？？？[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 125,
+    "key": "ORAS_Game_0113_0125",
+    "original": "？？？[VAR 1101(00FE,0000)]",
+    "translation": "？？？[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 126,
+    "key": "ORAS_Game_0113_0126",
+    "original": "？？？[VAR 1101(00FE,0000)]",
+    "translation": "？？？[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 127,
+    "key": "ORAS_Game_0113_0127",
+    "original": "？？？[VAR 1101(00FE,0000)]",
+    "translation": "？？？[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 128,
+    "key": "ORAS_Game_0113_0128",
+    "original": "？？？[VAR 1101(00FE,0000)]",
+    "translation": "？？？[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 129,
+    "key": "ORAS_Game_0113_0129",
+    "original": "？？？[VAR 1101(00FE,0000)]",
+    "translation": "？？？[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 130,
+    "key": "ORAS_Game_0113_0130",
+    "original": "？？？[VAR 1101(00FE,0000)]",
+    "translation": "？？？[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 131,
+    "key": "ORAS_Game_0113_0131",
+    "original": "？？？[VAR 1101(00FE,0000)]",
+    "translation": "？？？[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 132,
+    "key": "ORAS_Game_0113_0132",
+    "original": "？？？[VAR 1101(00FE,0000)]",
+    "translation": "？？？[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 133,
+    "key": "ORAS_Game_0113_0133",
+    "original": "？？？[VAR 1101(00FE,0000)]",
+    "translation": "？？？[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 134,
+    "key": "ORAS_Game_0113_0134",
+    "original": "ハートスイーツ[VAR 1101(00FE,0000)]",
+    "translation": "心形甜点[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 135,
+    "key": "ORAS_Game_0113_0135",
+    "original": "こんごうだま[VAR 1101(00FE,0000)]",
+    "translation": "金刚宝珠[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 136,
+    "key": "ORAS_Game_0113_0136",
+    "original": "しらたま[VAR 1101(00FE,0000)]",
+    "translation": "白玉宝珠[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 137,
+    "key": "ORAS_Game_0113_0137",
+    "original": "はじめてメール[VAR 1101(00FE,0000)]",
+    "translation": "初次邮件[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 138,
+    "key": "ORAS_Game_0113_0138",
+    "original": "だいすきメール[VAR 1101(00FE,0000)]",
+    "translation": "喜爱邮件[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 139,
+    "key": "ORAS_Game_0113_0139",
+    "original": "おさそいメール[VAR 1101(00FE,0000)]",
+    "translation": "邀请邮件[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 140,
+    "key": "ORAS_Game_0113_0140",
+    "original": "かんしゃメール[VAR 1101(00FE,0000)]",
+    "translation": "感谢邮件[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 141,
+    "key": "ORAS_Game_0113_0141",
+    "original": "しつもんメール[VAR 1101(00FE,0000)]",
+    "translation": "询问邮件[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 142,
+    "key": "ORAS_Game_0113_0142",
+    "original": "おすすめメール[VAR 1101(00FE,0000)]",
+    "translation": "推荐邮件[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 143,
+    "key": "ORAS_Game_0113_0143",
+    "original": "おかえしメール[VAR 1101(00FE,0000)]",
+    "translation": "回复邮件[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 144,
+    "key": "ORAS_Game_0113_0144",
+    "original": "ブリッジメールＳ[VAR 1101(00FE,0000)]",
+    "translation": "桥梁邮件S[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 145,
+    "key": "ORAS_Game_0113_0145",
+    "original": "ブリッジメールＨ[VAR 1101(00FE,0000)]",
+    "translation": "桥梁邮件H[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 146,
+    "key": "ORAS_Game_0113_0146",
+    "original": "ブリッジメールＣ[VAR 1101(00FE,0000)]",
+    "translation": "桥梁邮件C[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 147,
+    "key": "ORAS_Game_0113_0147",
+    "original": "ブリッジメールＶ[VAR 1101(00FE,0000)]",
+    "translation": "桥梁邮件V[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 148,
+    "key": "ORAS_Game_0113_0148",
+    "original": "ブリッジメールＷ[VAR 1101(00FE,0000)]",
+    "translation": "桥梁邮件W[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 149,
+    "key": "ORAS_Game_0113_0149",
+    "original": "クラボのみ[VAR 1101(00FE,0000)]",
+    "translation": "樱子果[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 150,
+    "key": "ORAS_Game_0113_0150",
+    "original": "カゴのみ[VAR 1101(00FE,0000)]",
+    "translation": "零余果[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 151,
+    "key": "ORAS_Game_0113_0151",
+    "original": "モモンのみ[VAR 1101(00FE,0000)]",
+    "translation": "桃桃果[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 152,
+    "key": "ORAS_Game_0113_0152",
+    "original": "チーゴのみ[VAR 1101(00FE,0000)]",
+    "translation": "莓莓果[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 153,
+    "key": "ORAS_Game_0113_0153",
+    "original": "ナナシのみ[VAR 1101(00FE,0000)]",
+    "translation": "利木果[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 154,
+    "key": "ORAS_Game_0113_0154",
+    "original": "ヒメリのみ[VAR 1101(00FE,0000)]",
+    "translation": "苹野果[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 155,
+    "key": "ORAS_Game_0113_0155",
+    "original": "オレンのみ[VAR 1101(00FE,0000)]",
+    "translation": "橙橙果[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 156,
+    "key": "ORAS_Game_0113_0156",
+    "original": "キーのみ[VAR 1101(00FE,0000)]",
+    "translation": "柿仔果[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 157,
+    "key": "ORAS_Game_0113_0157",
+    "original": "ラムのみ[VAR 1101(00FE,0000)]",
+    "translation": "木子果[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 158,
+    "key": "ORAS_Game_0113_0158",
+    "original": "オボンのみ[VAR 1101(00FE,0000)]",
+    "translation": "文柚果[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 159,
+    "key": "ORAS_Game_0113_0159",
+    "original": "フィラのみ[VAR 1101(00FE,0000)]",
+    "translation": "勿花果[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 160,
+    "key": "ORAS_Game_0113_0160",
+    "original": "ウイのみ[VAR 1101(00FE,0000)]",
+    "translation": "异奇果[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 161,
+    "key": "ORAS_Game_0113_0161",
+    "original": "マゴのみ[VAR 1101(00FE,0000)]",
+    "translation": "芒芒果[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 162,
+    "key": "ORAS_Game_0113_0162",
+    "original": "バンジのみ[VAR 1101(00FE,0000)]",
+    "translation": "乐芭果[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 163,
+    "key": "ORAS_Game_0113_0163",
+    "original": "イアのみ[VAR 1101(00FE,0000)]",
+    "translation": "芭亚果[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 164,
+    "key": "ORAS_Game_0113_0164",
+    "original": "ズリのみ[VAR 1101(00FE,0000)]",
+    "translation": "蔓莓果[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 165,
+    "key": "ORAS_Game_0113_0165",
+    "original": "ブリーのみ[VAR 1101(00FE,0000)]",
+    "translation": "墨莓果[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 166,
+    "key": "ORAS_Game_0113_0166",
+    "original": "ナナのみ[VAR 1101(00FE,0000)]",
+    "translation": "蕉香果[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 167,
+    "key": "ORAS_Game_0113_0167",
+    "original": "セシナのみ[VAR 1101(00FE,0000)]",
+    "translation": "西梨果[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 168,
+    "key": "ORAS_Game_0113_0168",
+    "original": "パイルのみ[VAR 1101(00FE,0000)]",
+    "translation": "凰梨果[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 169,
+    "key": "ORAS_Game_0113_0169",
+    "original": "ザロクのみ[VAR 1101(00FE,0000)]",
+    "translation": "榴石果[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 170,
+    "key": "ORAS_Game_0113_0170",
+    "original": "ネコブのみ[VAR 1101(00FE,0000)]",
+    "translation": "藻根果[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 171,
+    "key": "ORAS_Game_0113_0171",
+    "original": "タポルのみ[VAR 1101(00FE,0000)]",
+    "translation": "比巴果[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 172,
+    "key": "ORAS_Game_0113_0172",
+    "original": "ロメのみ[VAR 1101(00FE,0000)]",
+    "translation": "哈密果[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 173,
+    "key": "ORAS_Game_0113_0173",
+    "original": "ウブのみ[VAR 1101(00FE,0000)]",
+    "translation": "萄葡果[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 174,
+    "key": "ORAS_Game_0113_0174",
+    "original": "マトマのみ[VAR 1101(00FE,0000)]",
+    "translation": "茄番果[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 175,
+    "key": "ORAS_Game_0113_0175",
+    "original": "モコシのみ[VAR 1101(00FE,0000)]",
+    "translation": "玉黍果[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 176,
+    "key": "ORAS_Game_0113_0176",
+    "original": "ゴスのみ[VAR 1101(00FE,0000)]",
+    "translation": "岳竹果[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 177,
+    "key": "ORAS_Game_0113_0177",
+    "original": "ラブタのみ[VAR 1101(00FE,0000)]",
+    "translation": "茸丹果[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 178,
+    "key": "ORAS_Game_0113_0178",
+    "original": "ノメルのみ[VAR 1101(00FE,0000)]",
+    "translation": "檬柠果[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 179,
+    "key": "ORAS_Game_0113_0179",
+    "original": "ノワキのみ[VAR 1101(00FE,0000)]",
+    "translation": "刺角果[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 180,
+    "key": "ORAS_Game_0113_0180",
+    "original": "シーヤのみ[VAR 1101(00FE,0000)]",
+    "translation": "椰木果[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 181,
+    "key": "ORAS_Game_0113_0181",
+    "original": "カイスのみ[VAR 1101(00FE,0000)]",
+    "translation": "瓜西果[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 182,
+    "key": "ORAS_Game_0113_0182",
+    "original": "ドリのみ[VAR 1101(00FE,0000)]",
+    "translation": "金枕果[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 183,
+    "key": "ORAS_Game_0113_0183",
+    "original": "ベリブのみ[VAR 1101(00FE,0000)]",
+    "translation": "靛莓果[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 184,
+    "key": "ORAS_Game_0113_0184",
+    "original": "オッカのみ[VAR 1101(00FE,0000)]",
+    "translation": "巧可果[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 185,
+    "key": "ORAS_Game_0113_0185",
+    "original": "イトケのみ[VAR 1101(00FE,0000)]",
+    "translation": "千香果[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 186,
+    "key": "ORAS_Game_0113_0186",
+    "original": "ソクノのみ[VAR 1101(00FE,0000)]",
+    "translation": "烛木果[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 187,
+    "key": "ORAS_Game_0113_0187",
+    "original": "リンドのみ[VAR 1101(00FE,0000)]",
+    "translation": "罗子果[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 188,
+    "key": "ORAS_Game_0113_0188",
+    "original": "ヤチェのみ[VAR 1101(00FE,0000)]",
+    "translation": "番荔果[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 189,
+    "key": "ORAS_Game_0113_0189",
+    "original": "ヨプのみ[VAR 1101(00FE,0000)]",
+    "translation": "莲蒲果[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 190,
+    "key": "ORAS_Game_0113_0190",
+    "original": "ビアーのみ[VAR 1101(00FE,0000)]",
+    "translation": "通通果[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 191,
+    "key": "ORAS_Game_0113_0191",
+    "original": "シュカのみ[VAR 1101(00FE,0000)]",
+    "translation": "腰木果[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 192,
+    "key": "ORAS_Game_0113_0192",
+    "original": "バコウのみ[VAR 1101(00FE,0000)]",
+    "translation": "棱瓜果[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 193,
+    "key": "ORAS_Game_0113_0193",
+    "original": "ウタンのみ[VAR 1101(00FE,0000)]",
+    "translation": "福禄果[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 194,
+    "key": "ORAS_Game_0113_0194",
+    "original": "タンガのみ[VAR 1101(00FE,0000)]",
+    "translation": "扁樱果[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 195,
+    "key": "ORAS_Game_0113_0195",
+    "original": "ヨロギのみ[VAR 1101(00FE,0000)]",
+    "translation": "草蚕果[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 196,
+    "key": "ORAS_Game_0113_0196",
+    "original": "カシブのみ[VAR 1101(00FE,0000)]",
+    "translation": "佛柑果[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 197,
+    "key": "ORAS_Game_0113_0197",
+    "original": "ハバンのみ[VAR 1101(00FE,0000)]",
+    "translation": "莓榴果[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 198,
+    "key": "ORAS_Game_0113_0198",
+    "original": "ナモのみ[VAR 1101(00FE,0000)]",
+    "translation": "刺耳果[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 199,
+    "key": "ORAS_Game_0113_0199",
+    "original": "リリバのみ[VAR 1101(00FE,0000)]",
+    "translation": "霹霹果[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 200,
+    "key": "ORAS_Game_0113_0200",
+    "original": "ホズのみ[VAR 1101(00FE,0000)]",
+    "translation": "灯浆果[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 201,
+    "key": "ORAS_Game_0113_0201",
+    "original": "チイラのみ[VAR 1101(00FE,0000)]",
+    "translation": "枝荔果[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 202,
+    "key": "ORAS_Game_0113_0202",
+    "original": "リュガのみ[VAR 1101(00FE,0000)]",
+    "translation": "龙睛果[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 203,
+    "key": "ORAS_Game_0113_0203",
+    "original": "カムラのみ[VAR 1101(00FE,0000)]",
+    "translation": "沙鳞果[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 204,
+    "key": "ORAS_Game_0113_0204",
+    "original": "ヤタピのみ[VAR 1101(00FE,0000)]",
+    "translation": "龙火果[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 205,
+    "key": "ORAS_Game_0113_0205",
+    "original": "ズアのみ[VAR 1101(00FE,0000)]",
+    "translation": "杏仔果[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 206,
+    "key": "ORAS_Game_0113_0206",
+    "original": "サンのみ[VAR 1101(00FE,0000)]",
+    "translation": "兰萨果[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 207,
+    "key": "ORAS_Game_0113_0207",
+    "original": "スターのみ[VAR 1101(00FE,0000)]",
+    "translation": "星桃果[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 208,
+    "key": "ORAS_Game_0113_0208",
+    "original": "ナゾのみ[VAR 1101(00FE,0000)]",
+    "translation": "谜芝果[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 209,
+    "key": "ORAS_Game_0113_0209",
+    "original": "ミクルのみ[VAR 1101(00FE,0000)]",
+    "translation": "奇秘果[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 210,
+    "key": "ORAS_Game_0113_0210",
+    "original": "イバンのみ[VAR 1101(00FE,0000)]",
+    "translation": "释陀果[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 211,
+    "key": "ORAS_Game_0113_0211",
+    "original": "ジャポのみ[VAR 1101(00FE,0000)]",
+    "translation": "嘉珍果[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 212,
+    "key": "ORAS_Game_0113_0212",
+    "original": "レンブのみ[VAR 1101(00FE,0000)]",
+    "translation": "雾莲果[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 213,
+    "key": "ORAS_Game_0113_0213",
+    "original": "ひかりのこな[VAR 1101(00FE,0000)]",
+    "translation": "光粉[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 214,
+    "key": "ORAS_Game_0113_0214",
+    "original": "しろいハーブ[VAR 1101(00FE,0000)]",
+    "translation": "白色香草[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 215,
+    "key": "ORAS_Game_0113_0215",
+    "original": "きょうせいギプス[VAR 1101(00FE,0000)]",
+    "translation": "强制锻炼器[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 216,
+    "key": "ORAS_Game_0113_0216",
+    "original": "がくしゅうそうち[VAR 1101(00FE,0000)]",
+    "translation": "学习装置[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 217,
+    "key": "ORAS_Game_0113_0217",
+    "original": "せんせいのツメ[VAR 1101(00FE,0000)]",
+    "translation": "先制之爪[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 218,
+    "key": "ORAS_Game_0113_0218",
+    "original": "やすらぎのすず[VAR 1101(00FE,0000)]",
+    "translation": "安抚之铃[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 219,
+    "key": "ORAS_Game_0113_0219",
+    "original": "メンタルハーブ[VAR 1101(00FE,0000)]",
+    "translation": "心灵香草[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 220,
+    "key": "ORAS_Game_0113_0220",
+    "original": "こだわりハチマキ[VAR 1101(00FE,0000)]",
+    "translation": "讲究头带[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 221,
+    "key": "ORAS_Game_0113_0221",
+    "original": "おうじゃのしるし[VAR 1101(00FE,0000)]",
+    "translation": "王者之证[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 222,
+    "key": "ORAS_Game_0113_0222",
+    "original": "ぎんのこな[VAR 1101(00FE,0000)]",
+    "translation": "银粉[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 223,
+    "key": "ORAS_Game_0113_0223",
+    "original": "おまもりこばん[VAR 1101(00FE,0000)]",
+    "translation": "护符金币[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 224,
+    "key": "ORAS_Game_0113_0224",
+    "original": "きよめのおふだ[VAR 1101(00FE,0000)]",
+    "translation": "洁净之符[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 225,
+    "key": "ORAS_Game_0113_0225",
+    "original": "こころのしずく[VAR 1101(00FE,0000)]",
+    "translation": "心之水滴[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 226,
+    "key": "ORAS_Game_0113_0226",
+    "original": "しんかいのキバ[VAR 1101(00FE,0000)]",
+    "translation": "深海之牙[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 227,
+    "key": "ORAS_Game_0113_0227",
+    "original": "しんかいのウロコ[VAR 1101(00FE,0000)]",
+    "translation": "深海鳞片[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 228,
+    "key": "ORAS_Game_0113_0228",
+    "original": "けむりだま[VAR 1101(00FE,0000)]",
+    "translation": "烟雾球[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 229,
+    "key": "ORAS_Game_0113_0229",
+    "original": "かわらずのいし[VAR 1101(00FE,0000)]",
+    "translation": "不变之石[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 230,
+    "key": "ORAS_Game_0113_0230",
+    "original": "きあいのハチマキ[VAR 1101(00FE,0000)]",
+    "translation": "气势头带[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 231,
+    "key": "ORAS_Game_0113_0231",
+    "original": "しあわせタマゴ[VAR 1101(00FE,0000)]",
+    "translation": "幸运蛋[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 232,
+    "key": "ORAS_Game_0113_0232",
+    "original": "ピントレンズ[VAR 1101(00FE,0000)]",
+    "translation": "焦点镜[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 233,
+    "key": "ORAS_Game_0113_0233",
+    "original": "メタルコート[VAR 1101(00FE,0000)]",
+    "translation": "金属膜[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 234,
+    "key": "ORAS_Game_0113_0234",
+    "original": "たべのこし[VAR 1101(00FE,0000)]",
+    "translation": "吃剩的东西[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 235,
+    "key": "ORAS_Game_0113_0235",
+    "original": "りゅうのウロコ[VAR 1101(00FE,0000)]",
+    "translation": "龙之鳞片[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 236,
+    "key": "ORAS_Game_0113_0236",
+    "original": "でんきだま[VAR 1101(00FE,0000)]",
+    "translation": "电气球[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 237,
+    "key": "ORAS_Game_0113_0237",
+    "original": "やわらかいすな[VAR 1101(00FE,0000)]",
+    "translation": "柔软沙子[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 238,
+    "key": "ORAS_Game_0113_0238",
+    "original": "かたいいし[VAR 1101(00FE,0000)]",
+    "translation": "硬石头[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 239,
+    "key": "ORAS_Game_0113_0239",
+    "original": "きせきのタネ[VAR 1101(00FE,0000)]",
+    "translation": "奇迹种子[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 240,
+    "key": "ORAS_Game_0113_0240",
+    "original": "くろいメガネ[VAR 1101(00FE,0000)]",
+    "translation": "黑色眼镜[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 241,
+    "key": "ORAS_Game_0113_0241",
+    "original": "くろおび[VAR 1101(00FE,0000)]",
+    "translation": "黑带[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 242,
+    "key": "ORAS_Game_0113_0242",
+    "original": "じしゃく[VAR 1101(00FE,0000)]",
+    "translation": "磁铁[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 243,
+    "key": "ORAS_Game_0113_0243",
+    "original": "しんぴのしずく[VAR 1101(00FE,0000)]",
+    "translation": "神秘水滴[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 244,
+    "key": "ORAS_Game_0113_0244",
+    "original": "するどいくちばし[VAR 1101(00FE,0000)]",
+    "translation": "锐利鸟嘴[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 245,
+    "key": "ORAS_Game_0113_0245",
+    "original": "どくバリ[VAR 1101(00FE,0000)]",
+    "translation": "毒针[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 246,
+    "key": "ORAS_Game_0113_0246",
+    "original": "とけないこおり[VAR 1101(00FE,0000)]",
+    "translation": "不融冰[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 247,
+    "key": "ORAS_Game_0113_0247",
+    "original": "のろいのおふだ[VAR 1101(00FE,0000)]",
+    "translation": "诅咒之符[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 248,
+    "key": "ORAS_Game_0113_0248",
+    "original": "まがったスプーン[VAR 1101(00FE,0000)]",
+    "translation": "弯曲的汤匙[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 249,
+    "key": "ORAS_Game_0113_0249",
+    "original": "もくたん[VAR 1101(00FE,0000)]",
+    "translation": "木炭[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 250,
+    "key": "ORAS_Game_0113_0250",
+    "original": "りゅうのキバ[VAR 1101(00FE,0000)]",
+    "translation": "龙之牙[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 251,
+    "key": "ORAS_Game_0113_0251",
+    "original": "シルクのスカーフ[VAR 1101(00FE,0000)]",
+    "translation": "丝绸围巾[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 252,
+    "key": "ORAS_Game_0113_0252",
+    "original": "アップグレード[VAR 1101(00FE,0000)]",
+    "translation": "升级数据[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 253,
+    "key": "ORAS_Game_0113_0253",
+    "original": "かいがらのすず[VAR 1101(00FE,0000)]",
+    "translation": "贝壳之铃[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 254,
+    "key": "ORAS_Game_0113_0254",
+    "original": "うしおのおこう[VAR 1101(00FE,0000)]",
+    "translation": "海潮薰香[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 255,
+    "key": "ORAS_Game_0113_0255",
+    "original": "のんきのおこう[VAR 1101(00FE,0000)]",
+    "translation": "悠闲薰香[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 256,
+    "key": "ORAS_Game_0113_0256",
+    "original": "ラッキーパンチ[VAR 1101(00FE,0000)]",
+    "translation": "吉利拳[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 257,
+    "key": "ORAS_Game_0113_0257",
+    "original": "メタルパウダー[VAR 1101(00FE,0000)]",
+    "translation": "金属粉[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 258,
+    "key": "ORAS_Game_0113_0258",
+    "original": "ふといホネ[VAR 1101(00FE,0000)]",
+    "translation": "粗骨头[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 259,
+    "key": "ORAS_Game_0113_0259",
+    "original": "ながねぎ[VAR 1101(00FE,0000)]",
+    "translation": "大葱[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 260,
+    "key": "ORAS_Game_0113_0260",
+    "original": "あかいバンダナ[VAR 1101(00FE,0000)]",
+    "translation": "红色头巾[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 261,
+    "key": "ORAS_Game_0113_0261",
+    "original": "あおいバンダナ[VAR 1101(00FE,0000)]",
+    "translation": "蓝色头巾[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 262,
+    "key": "ORAS_Game_0113_0262",
+    "original": "ピンクのバンダナ[VAR 1101(00FE,0000)]",
+    "translation": "粉红头巾[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 263,
+    "key": "ORAS_Game_0113_0263",
+    "original": "みどりのバンダナ[VAR 1101(00FE,0000)]",
+    "translation": "绿色头巾[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 264,
+    "key": "ORAS_Game_0113_0264",
+    "original": "きいろのバンダナ[VAR 1101(00FE,0000)]",
+    "translation": "黄色头巾[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 265,
+    "key": "ORAS_Game_0113_0265",
+    "original": "こうかくレンズ[VAR 1101(00FE,0000)]",
+    "translation": "广角镜[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 266,
+    "key": "ORAS_Game_0113_0266",
+    "original": "ちからのハチマキ[VAR 1101(00FE,0000)]",
+    "translation": "力量头带[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 267,
+    "key": "ORAS_Game_0113_0267",
+    "original": "ものしりメガネ[VAR 1101(00FE,0000)]",
+    "translation": "博识眼镜[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 268,
+    "key": "ORAS_Game_0113_0268",
+    "original": "たつじんのおび[VAR 1101(00FE,0000)]",
+    "translation": "达人带[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 269,
+    "key": "ORAS_Game_0113_0269",
+    "original": "ひかりのねんど[VAR 1101(00FE,0000)]",
+    "translation": "光之黏土[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 270,
+    "key": "ORAS_Game_0113_0270",
+    "original": "いのちのたま[VAR 1101(00FE,0000)]",
+    "translation": "生命宝珠[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 271,
+    "key": "ORAS_Game_0113_0271",
+    "original": "パワフルハーブ[VAR 1101(00FE,0000)]",
+    "translation": "强力香草[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 272,
+    "key": "ORAS_Game_0113_0272",
+    "original": "どくどくだま[VAR 1101(00FE,0000)]",
+    "translation": "剧毒宝珠[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 273,
+    "key": "ORAS_Game_0113_0273",
+    "original": "かえんだま[VAR 1101(00FE,0000)]",
+    "translation": "火焰宝珠[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 274,
+    "key": "ORAS_Game_0113_0274",
+    "original": "スピードパウダー[VAR 1101(00FE,0000)]",
+    "translation": "速度粉[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 275,
+    "key": "ORAS_Game_0113_0275",
+    "original": "きあいのタスキ[VAR 1101(00FE,0000)]",
+    "translation": "气势披带[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 276,
+    "key": "ORAS_Game_0113_0276",
+    "original": "フォーカスレンズ[VAR 1101(00FE,0000)]",
+    "translation": "对焦镜[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 277,
+    "key": "ORAS_Game_0113_0277",
+    "original": "メトロノーム[VAR 1101(00FE,0000)]",
+    "translation": "节拍器[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 278,
+    "key": "ORAS_Game_0113_0278",
+    "original": "くろいてっきゅう[VAR 1101(00FE,0000)]",
+    "translation": "黑色铁球[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 279,
+    "key": "ORAS_Game_0113_0279",
+    "original": "こうこうのしっぽ[VAR 1101(00FE,0000)]",
+    "translation": "后攻之尾[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 280,
+    "key": "ORAS_Game_0113_0280",
+    "original": "あかいいと[VAR 1101(00FE,0000)]",
+    "translation": "红线[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 281,
+    "key": "ORAS_Game_0113_0281",
+    "original": "くろいヘドロ[VAR 1101(00FE,0000)]",
+    "translation": "黑色污泥[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 282,
+    "key": "ORAS_Game_0113_0282",
+    "original": "つめたいいわ[VAR 1101(00FE,0000)]",
+    "translation": "冰冷岩石[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 283,
+    "key": "ORAS_Game_0113_0283",
+    "original": "さらさらいわ[VAR 1101(00FE,0000)]",
+    "translation": "沙沙岩石[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 284,
+    "key": "ORAS_Game_0113_0284",
+    "original": "あついいわ[VAR 1101(00FE,0000)]",
+    "translation": "炽热岩石[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 285,
+    "key": "ORAS_Game_0113_0285",
+    "original": "しめったいわ[VAR 1101(00FE,0000)]",
+    "translation": "潮湿岩石[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 286,
+    "key": "ORAS_Game_0113_0286",
+    "original": "ねばりのかぎづめ[VAR 1101(00FE,0000)]",
+    "translation": "紧缠钩爪[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 287,
+    "key": "ORAS_Game_0113_0287",
+    "original": "こだわりスカーフ[VAR 1101(00FE,0000)]",
+    "translation": "讲究围巾[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 288,
+    "key": "ORAS_Game_0113_0288",
+    "original": "くっつきバリ[VAR 1101(00FE,0000)]",
+    "translation": "附着针[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 289,
+    "key": "ORAS_Game_0113_0289",
+    "original": "パワーリスト[VAR 1101(00FE,0000)]",
+    "translation": "力量护腕[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 290,
+    "key": "ORAS_Game_0113_0290",
+    "original": "パワーベルト[VAR 1101(00FE,0000)]",
+    "translation": "力量腰带[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 291,
+    "key": "ORAS_Game_0113_0291",
+    "original": "パワーレンズ[VAR 1101(00FE,0000)]",
+    "translation": "力量镜[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 292,
+    "key": "ORAS_Game_0113_0292",
+    "original": "パワーバンド[VAR 1101(00FE,0000)]",
+    "translation": "力量束带[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 293,
+    "key": "ORAS_Game_0113_0293",
+    "original": "パワーアンクル[VAR 1101(00FE,0000)]",
+    "translation": "力量护踝[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 294,
+    "key": "ORAS_Game_0113_0294",
+    "original": "パワーウエイト[VAR 1101(00FE,0000)]",
+    "translation": "力量负重[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 295,
+    "key": "ORAS_Game_0113_0295",
+    "original": "きれいなぬけがら[VAR 1101(00FE,0000)]",
+    "translation": "美丽空壳[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 296,
+    "key": "ORAS_Game_0113_0296",
+    "original": "おおきなねっこ[VAR 1101(00FE,0000)]",
+    "translation": "大根茎[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 297,
+    "key": "ORAS_Game_0113_0297",
+    "original": "こだわりメガネ[VAR 1101(00FE,0000)]",
+    "translation": "讲究眼镜[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 298,
+    "key": "ORAS_Game_0113_0298",
+    "original": "ひのたまプレート[VAR 1101(00FE,0000)]",
+    "translation": "火球石板[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 299,
+    "key": "ORAS_Game_0113_0299",
+    "original": "しずくプレート[VAR 1101(00FE,0000)]",
+    "translation": "水滴石板[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 300,
+    "key": "ORAS_Game_0113_0300",
+    "original": "いかずちプレート[VAR 1101(00FE,0000)]",
+    "translation": "雷电石板[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 301,
+    "key": "ORAS_Game_0113_0301",
+    "original": "みどりのプレート[VAR 1101(00FE,0000)]",
+    "translation": "碧绿石板[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 302,
+    "key": "ORAS_Game_0113_0302",
+    "original": "つららのプレート[VAR 1101(00FE,0000)]",
+    "translation": "冰柱石板[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 303,
+    "key": "ORAS_Game_0113_0303",
+    "original": "こぶしのプレート[VAR 1101(00FE,0000)]",
+    "translation": "拳头石板[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 304,
+    "key": "ORAS_Game_0113_0304",
+    "original": "もうどくプレート[VAR 1101(00FE,0000)]",
+    "translation": "剧毒石板[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 305,
+    "key": "ORAS_Game_0113_0305",
+    "original": "だいちのプレート[VAR 1101(00FE,0000)]",
+    "translation": "大地石板[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 306,
+    "key": "ORAS_Game_0113_0306",
+    "original": "あおぞらプレート[VAR 1101(00FE,0000)]",
+    "translation": "蓝天石板[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 307,
+    "key": "ORAS_Game_0113_0307",
+    "original": "ふしぎのプレート[VAR 1101(00FE,0000)]",
+    "translation": "神奇石板[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 308,
+    "key": "ORAS_Game_0113_0308",
+    "original": "たまむしプレート[VAR 1101(00FE,0000)]",
+    "translation": "玉虫石板[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 309,
+    "key": "ORAS_Game_0113_0309",
+    "original": "がんせきプレート[VAR 1101(00FE,0000)]",
+    "translation": "岩石石板[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 310,
+    "key": "ORAS_Game_0113_0310",
+    "original": "もののけプレート[VAR 1101(00FE,0000)]",
+    "translation": "妖怪石板[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 311,
+    "key": "ORAS_Game_0113_0311",
+    "original": "りゅうのプレート[VAR 1101(00FE,0000)]",
+    "translation": "龙之石板[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 312,
+    "key": "ORAS_Game_0113_0312",
+    "original": "こわもてプレート[VAR 1101(00FE,0000)]",
+    "translation": "恶颜石板[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 313,
+    "key": "ORAS_Game_0113_0313",
+    "original": "こうてつプレート[VAR 1101(00FE,0000)]",
+    "translation": "钢铁石板[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 314,
+    "key": "ORAS_Game_0113_0314",
+    "original": "あやしいおこう[VAR 1101(00FE,0000)]",
+    "translation": "奇异薰香[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 315,
+    "key": "ORAS_Game_0113_0315",
+    "original": "がんせきおこう[VAR 1101(00FE,0000)]",
+    "translation": "岩石薰香[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 316,
+    "key": "ORAS_Game_0113_0316",
+    "original": "まんぷくおこう[VAR 1101(00FE,0000)]",
+    "translation": "饱腹薰香[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 317,
+    "key": "ORAS_Game_0113_0317",
+    "original": "さざなみのおこう[VAR 1101(00FE,0000)]",
+    "translation": "涟漪薰香[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 318,
+    "key": "ORAS_Game_0113_0318",
+    "original": "おはなのおこう[VAR 1101(00FE,0000)]",
+    "translation": "花朵薰香[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 319,
+    "key": "ORAS_Game_0113_0319",
+    "original": "こううんのおこう[VAR 1101(00FE,0000)]",
+    "translation": "幸运薰香[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 320,
+    "key": "ORAS_Game_0113_0320",
+    "original": "きよめのおこう[VAR 1101(00FE,0000)]",
+    "translation": "洁净薰香[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 321,
+    "key": "ORAS_Game_0113_0321",
+    "original": "プロテクター[VAR 1101(00FE,0000)]",
+    "translation": "护具[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 322,
+    "key": "ORAS_Game_0113_0322",
+    "original": "エレキブースター[VAR 1101(00FE,0000)]",
+    "translation": "电力增幅器[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 323,
+    "key": "ORAS_Game_0113_0323",
+    "original": "マグマブースター[VAR 1101(00FE,0000)]",
+    "translation": "熔岩增幅器[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 324,
+    "key": "ORAS_Game_0113_0324",
+    "original": "あやしいパッチ[VAR 1101(00FE,0000)]",
+    "translation": "可疑补丁[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 325,
+    "key": "ORAS_Game_0113_0325",
+    "original": "れいかいのぬの[VAR 1101(00FE,0000)]",
+    "translation": "灵界之布[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 326,
+    "key": "ORAS_Game_0113_0326",
+    "original": "するどいツメ[VAR 1101(00FE,0000)]",
+    "translation": "锐利之爪[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 327,
+    "key": "ORAS_Game_0113_0327",
+    "original": "するどいキバ[VAR 1101(00FE,0000)]",
+    "translation": "锐利之牙[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 328,
+    "key": "ORAS_Game_0113_0328",
+    "original": "わざマシン０１[VAR 1101(00FE,0000)]",
+    "translation": "招式学习器01[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 329,
+    "key": "ORAS_Game_0113_0329",
+    "original": "わざマシン０２[VAR 1101(00FE,0000)]",
+    "translation": "招式学习器02[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 330,
+    "key": "ORAS_Game_0113_0330",
+    "original": "わざマシン０３[VAR 1101(00FE,0000)]",
+    "translation": "招式学习器03[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 331,
+    "key": "ORAS_Game_0113_0331",
+    "original": "わざマシン０４[VAR 1101(00FE,0000)]",
+    "translation": "招式学习器04[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 332,
+    "key": "ORAS_Game_0113_0332",
+    "original": "わざマシン０５[VAR 1101(00FE,0000)]",
+    "translation": "招式学习器05[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 333,
+    "key": "ORAS_Game_0113_0333",
+    "original": "わざマシン０６[VAR 1101(00FE,0000)]",
+    "translation": "招式学习器06[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 334,
+    "key": "ORAS_Game_0113_0334",
+    "original": "わざマシン０７[VAR 1101(00FE,0000)]",
+    "translation": "招式学习器07[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 335,
+    "key": "ORAS_Game_0113_0335",
+    "original": "わざマシン０８[VAR 1101(00FE,0000)]",
+    "translation": "招式学习器08[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 336,
+    "key": "ORAS_Game_0113_0336",
+    "original": "わざマシン０９[VAR 1101(00FE,0000)]",
+    "translation": "招式学习器09[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 337,
+    "key": "ORAS_Game_0113_0337",
+    "original": "わざマシン１０[VAR 1101(00FE,0000)]",
+    "translation": "招式学习器10[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 338,
+    "key": "ORAS_Game_0113_0338",
+    "original": "わざマシン１１[VAR 1101(00FE,0000)]",
+    "translation": "招式学习器11[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 339,
+    "key": "ORAS_Game_0113_0339",
+    "original": "わざマシン１２[VAR 1101(00FE,0000)]",
+    "translation": "招式学习器12[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 340,
+    "key": "ORAS_Game_0113_0340",
+    "original": "わざマシン１３[VAR 1101(00FE,0000)]",
+    "translation": "招式学习器13[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 341,
+    "key": "ORAS_Game_0113_0341",
+    "original": "わざマシン１４[VAR 1101(00FE,0000)]",
+    "translation": "招式学习器14[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 342,
+    "key": "ORAS_Game_0113_0342",
+    "original": "わざマシン１５[VAR 1101(00FE,0000)]",
+    "translation": "招式学习器15[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 343,
+    "key": "ORAS_Game_0113_0343",
+    "original": "わざマシン１６[VAR 1101(00FE,0000)]",
+    "translation": "招式学习器16[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 344,
+    "key": "ORAS_Game_0113_0344",
+    "original": "わざマシン１７[VAR 1101(00FE,0000)]",
+    "translation": "招式学习器17[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 345,
+    "key": "ORAS_Game_0113_0345",
+    "original": "わざマシン１８[VAR 1101(00FE,0000)]",
+    "translation": "招式学习器18[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 346,
+    "key": "ORAS_Game_0113_0346",
+    "original": "わざマシン１９[VAR 1101(00FE,0000)]",
+    "translation": "招式学习器19[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 347,
+    "key": "ORAS_Game_0113_0347",
+    "original": "わざマシン２０[VAR 1101(00FE,0000)]",
+    "translation": "招式学习器20[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 348,
+    "key": "ORAS_Game_0113_0348",
+    "original": "わざマシン２１[VAR 1101(00FE,0000)]",
+    "translation": "招式学习器21[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 349,
+    "key": "ORAS_Game_0113_0349",
+    "original": "わざマシン２２[VAR 1101(00FE,0000)]",
+    "translation": "招式学习器22[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 350,
+    "key": "ORAS_Game_0113_0350",
+    "original": "わざマシン２３[VAR 1101(00FE,0000)]",
+    "translation": "招式学习器23[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 351,
+    "key": "ORAS_Game_0113_0351",
+    "original": "わざマシン２４[VAR 1101(00FE,0000)]",
+    "translation": "招式学习器24[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 352,
+    "key": "ORAS_Game_0113_0352",
+    "original": "わざマシン２５[VAR 1101(00FE,0000)]",
+    "translation": "招式学习器25[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 353,
+    "key": "ORAS_Game_0113_0353",
+    "original": "わざマシン２６[VAR 1101(00FE,0000)]",
+    "translation": "招式学习器26[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 354,
+    "key": "ORAS_Game_0113_0354",
+    "original": "わざマシン２７[VAR 1101(00FE,0000)]",
+    "translation": "招式学习器27[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 355,
+    "key": "ORAS_Game_0113_0355",
+    "original": "わざマシン２８[VAR 1101(00FE,0000)]",
+    "translation": "招式学习器28[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 356,
+    "key": "ORAS_Game_0113_0356",
+    "original": "わざマシン２９[VAR 1101(00FE,0000)]",
+    "translation": "招式学习器29[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 357,
+    "key": "ORAS_Game_0113_0357",
+    "original": "わざマシン３０[VAR 1101(00FE,0000)]",
+    "translation": "招式学习器30[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 358,
+    "key": "ORAS_Game_0113_0358",
+    "original": "わざマシン３１[VAR 1101(00FE,0000)]",
+    "translation": "招式学习器31[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 359,
+    "key": "ORAS_Game_0113_0359",
+    "original": "わざマシン３２[VAR 1101(00FE,0000)]",
+    "translation": "招式学习器32[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 360,
+    "key": "ORAS_Game_0113_0360",
+    "original": "わざマシン３３[VAR 1101(00FE,0000)]",
+    "translation": "招式学习器33[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 361,
+    "key": "ORAS_Game_0113_0361",
+    "original": "わざマシン３４[VAR 1101(00FE,0000)]",
+    "translation": "招式学习器34[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 362,
+    "key": "ORAS_Game_0113_0362",
+    "original": "わざマシン３５[VAR 1101(00FE,0000)]",
+    "translation": "招式学习器35[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 363,
+    "key": "ORAS_Game_0113_0363",
+    "original": "わざマシン３６[VAR 1101(00FE,0000)]",
+    "translation": "招式学习器36[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 364,
+    "key": "ORAS_Game_0113_0364",
+    "original": "わざマシン３７[VAR 1101(00FE,0000)]",
+    "translation": "招式学习器37[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 365,
+    "key": "ORAS_Game_0113_0365",
+    "original": "わざマシン３８[VAR 1101(00FE,0000)]",
+    "translation": "招式学习器38[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 366,
+    "key": "ORAS_Game_0113_0366",
+    "original": "わざマシン３９[VAR 1101(00FE,0000)]",
+    "translation": "招式学习器39[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 367,
+    "key": "ORAS_Game_0113_0367",
+    "original": "わざマシン４０[VAR 1101(00FE,0000)]",
+    "translation": "招式学习器40[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 368,
+    "key": "ORAS_Game_0113_0368",
+    "original": "わざマシン４１[VAR 1101(00FE,0000)]",
+    "translation": "招式学习器41[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 369,
+    "key": "ORAS_Game_0113_0369",
+    "original": "わざマシン４２[VAR 1101(00FE,0000)]",
+    "translation": "招式学习器42[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 370,
+    "key": "ORAS_Game_0113_0370",
+    "original": "わざマシン４３[VAR 1101(00FE,0000)]",
+    "translation": "招式学习器43[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 371,
+    "key": "ORAS_Game_0113_0371",
+    "original": "わざマシン４４[VAR 1101(00FE,0000)]",
+    "translation": "招式学习器44[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 372,
+    "key": "ORAS_Game_0113_0372",
+    "original": "わざマシン４５[VAR 1101(00FE,0000)]",
+    "translation": "招式学习器45[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 373,
+    "key": "ORAS_Game_0113_0373",
+    "original": "わざマシン４６[VAR 1101(00FE,0000)]",
+    "translation": "招式学习器46[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 374,
+    "key": "ORAS_Game_0113_0374",
+    "original": "わざマシン４７[VAR 1101(00FE,0000)]",
+    "translation": "招式学习器47[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 375,
+    "key": "ORAS_Game_0113_0375",
+    "original": "わざマシン４８[VAR 1101(00FE,0000)]",
+    "translation": "招式学习器48[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 376,
+    "key": "ORAS_Game_0113_0376",
+    "original": "わざマシン４９[VAR 1101(00FE,0000)]",
+    "translation": "招式学习器49[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 377,
+    "key": "ORAS_Game_0113_0377",
+    "original": "わざマシン５０[VAR 1101(00FE,0000)]",
+    "translation": "招式学习器50[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 378,
+    "key": "ORAS_Game_0113_0378",
+    "original": "わざマシン５１[VAR 1101(00FE,0000)]",
+    "translation": "招式学习器51[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 379,
+    "key": "ORAS_Game_0113_0379",
+    "original": "わざマシン５２[VAR 1101(00FE,0000)]",
+    "translation": "招式学习器52[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 380,
+    "key": "ORAS_Game_0113_0380",
+    "original": "わざマシン５３[VAR 1101(00FE,0000)]",
+    "translation": "招式学习器53[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 381,
+    "key": "ORAS_Game_0113_0381",
+    "original": "わざマシン５４[VAR 1101(00FE,0000)]",
+    "translation": "招式学习器54[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 382,
+    "key": "ORAS_Game_0113_0382",
+    "original": "わざマシン５５[VAR 1101(00FE,0000)]",
+    "translation": "招式学习器55[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 383,
+    "key": "ORAS_Game_0113_0383",
+    "original": "わざマシン５６[VAR 1101(00FE,0000)]",
+    "translation": "招式学习器56[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 384,
+    "key": "ORAS_Game_0113_0384",
+    "original": "わざマシン５７[VAR 1101(00FE,0000)]",
+    "translation": "招式学习器57[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 385,
+    "key": "ORAS_Game_0113_0385",
+    "original": "わざマシン５８[VAR 1101(00FE,0000)]",
+    "translation": "招式学习器58[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 386,
+    "key": "ORAS_Game_0113_0386",
+    "original": "わざマシン５９[VAR 1101(00FE,0000)]",
+    "translation": "招式学习器59[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 387,
+    "key": "ORAS_Game_0113_0387",
+    "original": "わざマシン６０[VAR 1101(00FE,0000)]",
+    "translation": "招式学习器60[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 388,
+    "key": "ORAS_Game_0113_0388",
+    "original": "わざマシン６１[VAR 1101(00FE,0000)]",
+    "translation": "招式学习器61[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 389,
+    "key": "ORAS_Game_0113_0389",
+    "original": "わざマシン６２[VAR 1101(00FE,0000)]",
+    "translation": "招式学习器62[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 390,
+    "key": "ORAS_Game_0113_0390",
+    "original": "わざマシン６３[VAR 1101(00FE,0000)]",
+    "translation": "招式学习器63[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 391,
+    "key": "ORAS_Game_0113_0391",
+    "original": "わざマシン６４[VAR 1101(00FE,0000)]",
+    "translation": "招式学习器64[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 392,
+    "key": "ORAS_Game_0113_0392",
+    "original": "わざマシン６５[VAR 1101(00FE,0000)]",
+    "translation": "招式学习器65[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 393,
+    "key": "ORAS_Game_0113_0393",
+    "original": "わざマシン６６[VAR 1101(00FE,0000)]",
+    "translation": "招式学习器66[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 394,
+    "key": "ORAS_Game_0113_0394",
+    "original": "わざマシン６７[VAR 1101(00FE,0000)]",
+    "translation": "招式学习器67[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 395,
+    "key": "ORAS_Game_0113_0395",
+    "original": "わざマシン６８[VAR 1101(00FE,0000)]",
+    "translation": "招式学习器68[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 396,
+    "key": "ORAS_Game_0113_0396",
+    "original": "わざマシン６９[VAR 1101(00FE,0000)]",
+    "translation": "招式学习器69[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 397,
+    "key": "ORAS_Game_0113_0397",
+    "original": "わざマシン７０[VAR 1101(00FE,0000)]",
+    "translation": "招式学习器70[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 398,
+    "key": "ORAS_Game_0113_0398",
+    "original": "わざマシン７１[VAR 1101(00FE,0000)]",
+    "translation": "招式学习器71[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 399,
+    "key": "ORAS_Game_0113_0399",
+    "original": "わざマシン７２[VAR 1101(00FE,0000)]",
+    "translation": "招式学习器72[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 400,
+    "key": "ORAS_Game_0113_0400",
+    "original": "わざマシン７３[VAR 1101(00FE,0000)]",
+    "translation": "招式学习器73[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 401,
+    "key": "ORAS_Game_0113_0401",
+    "original": "わざマシン７４[VAR 1101(00FE,0000)]",
+    "translation": "招式学习器74[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 402,
+    "key": "ORAS_Game_0113_0402",
+    "original": "わざマシン７５[VAR 1101(00FE,0000)]",
+    "translation": "招式学习器75[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 403,
+    "key": "ORAS_Game_0113_0403",
+    "original": "わざマシン７６[VAR 1101(00FE,0000)]",
+    "translation": "招式学习器76[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 404,
+    "key": "ORAS_Game_0113_0404",
+    "original": "わざマシン７７[VAR 1101(00FE,0000)]",
+    "translation": "招式学习器77[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 405,
+    "key": "ORAS_Game_0113_0405",
+    "original": "わざマシン７８[VAR 1101(00FE,0000)]",
+    "translation": "招式学习器78[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 406,
+    "key": "ORAS_Game_0113_0406",
+    "original": "わざマシン７９[VAR 1101(00FE,0000)]",
+    "translation": "招式学习器79[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 407,
+    "key": "ORAS_Game_0113_0407",
+    "original": "わざマシン８０[VAR 1101(00FE,0000)]",
+    "translation": "招式学习器80[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 408,
+    "key": "ORAS_Game_0113_0408",
+    "original": "わざマシン８１[VAR 1101(00FE,0000)]",
+    "translation": "招式学习器81[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 409,
+    "key": "ORAS_Game_0113_0409",
+    "original": "わざマシン８２[VAR 1101(00FE,0000)]",
+    "translation": "招式学习器82[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 410,
+    "key": "ORAS_Game_0113_0410",
+    "original": "わざマシン８３[VAR 1101(00FE,0000)]",
+    "translation": "招式学习器83[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 411,
+    "key": "ORAS_Game_0113_0411",
+    "original": "わざマシン８４[VAR 1101(00FE,0000)]",
+    "translation": "招式学习器84[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 412,
+    "key": "ORAS_Game_0113_0412",
+    "original": "わざマシン８５[VAR 1101(00FE,0000)]",
+    "translation": "招式学习器85[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 413,
+    "key": "ORAS_Game_0113_0413",
+    "original": "わざマシン８６[VAR 1101(00FE,0000)]",
+    "translation": "招式学习器86[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 414,
+    "key": "ORAS_Game_0113_0414",
+    "original": "わざマシン８７[VAR 1101(00FE,0000)]",
+    "translation": "招式学习器87[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 415,
+    "key": "ORAS_Game_0113_0415",
+    "original": "わざマシン８８[VAR 1101(00FE,0000)]",
+    "translation": "招式学习器88[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 416,
+    "key": "ORAS_Game_0113_0416",
+    "original": "わざマシン８９[VAR 1101(00FE,0000)]",
+    "translation": "招式学习器89[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 417,
+    "key": "ORAS_Game_0113_0417",
+    "original": "わざマシン９０[VAR 1101(00FE,0000)]",
+    "translation": "招式学习器90[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 418,
+    "key": "ORAS_Game_0113_0418",
+    "original": "わざマシン９１[VAR 1101(00FE,0000)]",
+    "translation": "招式学习器91[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 419,
+    "key": "ORAS_Game_0113_0419",
+    "original": "わざマシン９２[VAR 1101(00FE,0000)]",
+    "translation": "招式学习器92[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 420,
+    "key": "ORAS_Game_0113_0420",
+    "original": "ひでんマシン０１[VAR 1101(00FE,0000)]",
+    "translation": "秘传学习器01[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 421,
+    "key": "ORAS_Game_0113_0421",
+    "original": "ひでんマシン０２[VAR 1101(00FE,0000)]",
+    "translation": "秘传学习器02[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 422,
+    "key": "ORAS_Game_0113_0422",
+    "original": "ひでんマシン０３[VAR 1101(00FE,0000)]",
+    "translation": "秘传学习器03[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 423,
+    "key": "ORAS_Game_0113_0423",
+    "original": "ひでんマシン０４[VAR 1101(00FE,0000)]",
+    "translation": "秘传学习器04[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 424,
+    "key": "ORAS_Game_0113_0424",
+    "original": "ひでんマシン０５[VAR 1101(00FE,0000)]",
+    "translation": "秘传学习器05[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 425,
+    "key": "ORAS_Game_0113_0425",
+    "original": "ひでんマシン０６[VAR 1101(00FE,0000)]",
+    "translation": "秘传学习器06[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 426,
+    "key": "ORAS_Game_0113_0426",
+    "original": "？？？[VAR 1101(00FE,0000)]",
+    "translation": "？？？[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 427,
+    "key": "ORAS_Game_0113_0427",
+    "original": "？？？[VAR 1101(00FE,0000)]",
+    "translation": "？？？[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 428,
+    "key": "ORAS_Game_0113_0428",
+    "original": "たんけんセット[VAR 1101(00FE,0000)]",
+    "translation": "探险套装[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 429,
+    "key": "ORAS_Game_0113_0429",
+    "original": "たからぶくろ[VAR 1101(00FE,0000)]",
+    "translation": "宝物袋[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 430,
+    "key": "ORAS_Game_0113_0430",
+    "original": "ルールブック[VAR 1101(00FE,0000)]",
+    "translation": "规则书[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 431,
+    "key": "ORAS_Game_0113_0431",
+    "original": "ポケトレ[VAR 1101(00FE,0000)]",
+    "translation": "宝可追踪[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 432,
+    "key": "ORAS_Game_0113_0432",
+    "original": "ポイントカード[VAR 1101(00FE,0000)]",
+    "translation": "点数卡[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 433,
+    "key": "ORAS_Game_0113_0433",
+    "original": "ぼうけんノート[VAR 1101(00FE,0000)]",
+    "translation": "冒险笔记[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 434,
+    "key": "ORAS_Game_0113_0434",
+    "original": "シールいれ[VAR 1101(00FE,0000)]",
+    "translation": "贴纸盒[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 435,
+    "key": "ORAS_Game_0113_0435",
+    "original": "アクセサリーいれ[VAR 1101(00FE,0000)]",
+    "translation": "饰品盒[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 436,
+    "key": "ORAS_Game_0113_0436",
+    "original": "シールぶくろ[VAR 1101(00FE,0000)]",
+    "translation": "贴纸袋[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 437,
+    "key": "ORAS_Game_0113_0437",
+    "original": "ともだちてちょう[VAR 1101(00FE,0000)]",
+    "translation": "朋友手册[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 438,
+    "key": "ORAS_Game_0113_0438",
+    "original": "はつでんしょキー[VAR 1101(00FE,0000)]",
+    "translation": "发电厂钥匙[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 439,
+    "key": "ORAS_Game_0113_0439",
+    "original": "こだいのおまもり[VAR 1101(00FE,0000)]",
+    "translation": "古代护符[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 440,
+    "key": "ORAS_Game_0113_0440",
+    "original": "ギンガだんのカギ[VAR 1101(00FE,0000)]",
+    "translation": "银河队钥匙[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 441,
+    "key": "ORAS_Game_0113_0441",
+    "original": "あかいくさり[VAR 1101(00FE,0000)]",
+    "translation": "红色锁链[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 442,
+    "key": "ORAS_Game_0113_0442",
+    "original": "タウンマップ[VAR 1101(00FE,0000)]",
+    "translation": "城镇地图[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 443,
+    "key": "ORAS_Game_0113_0443",
+    "original": "バトルサーチャー[VAR 1101(00FE,0000)]",
+    "translation": "对战搜寻器[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 444,
+    "key": "ORAS_Game_0113_0444",
+    "original": "コインケース[VAR 1101(00FE,0000)]",
+    "translation": "代币盒[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 445,
+    "key": "ORAS_Game_0113_0445",
+    "original": "ボロのつりざお[VAR 1101(00FE,0000)]",
+    "translation": "破旧钓竿[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 446,
+    "key": "ORAS_Game_0113_0446",
+    "original": "いいつりざお[VAR 1101(00FE,0000)]",
+    "translation": "好钓竿[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 447,
+    "key": "ORAS_Game_0113_0447",
+    "original": "すごいつりざお[VAR 1101(00FE,0000)]",
+    "translation": "厉害钓竿[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 448,
+    "key": "ORAS_Game_0113_0448",
+    "original": "コダックじょうろ[VAR 1101(00FE,0000)]",
+    "translation": "可达鸭喷壶[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 449,
+    "key": "ORAS_Game_0113_0449",
+    "original": "ポフィンケース[VAR 1101(00FE,0000)]",
+    "translation": "宝芬盒[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 450,
+    "key": "ORAS_Game_0113_0450",
+    "original": "じてんしゃ[VAR 1101(00FE,0000)]",
+    "translation": "自行车[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 451,
+    "key": "ORAS_Game_0113_0451",
+    "original": "ルームキー[VAR 1101(00FE,0000)]",
+    "translation": "房间钥匙[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 452,
+    "key": "ORAS_Game_0113_0452",
+    "original": "オーキドのてがみ[VAR 1101(00FE,0000)]",
+    "translation": "大木的信[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 453,
+    "key": "ORAS_Game_0113_0453",
+    "original": "みかづきのはね[VAR 1101(00FE,0000)]",
+    "translation": "新月之羽[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 454,
+    "key": "ORAS_Game_0113_0454",
+    "original": "メンバーズカード[VAR 1101(00FE,0000)]",
+    "translation": "会员卡[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 455,
+    "key": "ORAS_Game_0113_0455",
+    "original": "てんかいのふえ[VAR 1101(00FE,0000)]",
+    "translation": "天界之笛[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 456,
+    "key": "ORAS_Game_0113_0456",
+    "original": "ふねのチケット[VAR 1101(00FE,0000)]",
+    "translation": "船票[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 457,
+    "key": "ORAS_Game_0113_0457",
+    "original": "コンテストパス[VAR 1101(00FE,0000)]",
+    "translation": "华丽大赛参加证[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 458,
+    "key": "ORAS_Game_0113_0458",
+    "original": "かざんのおきいし[VAR 1101(00FE,0000)]",
+    "translation": "火山镇石[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 459,
+    "key": "ORAS_Game_0113_0459",
+    "original": "おとどけもの[VAR 1101(00FE,0000)]",
+    "translation": "包裹[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 460,
+    "key": "ORAS_Game_0113_0460",
+    "original": "ひきかえけん１[VAR 1101(00FE,0000)]",
+    "translation": "兑换券1[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 461,
+    "key": "ORAS_Game_0113_0461",
+    "original": "ひきかえけん２[VAR 1101(00FE,0000)]",
+    "translation": "兑换券2[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 462,
+    "key": "ORAS_Game_0113_0462",
+    "original": "ひきかえけん３[VAR 1101(00FE,0000)]",
+    "translation": "兑换券3[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 463,
+    "key": "ORAS_Game_0113_0463",
+    "original": "そうこのカギ[VAR 1101(00FE,0000)]",
+    "translation": "仓库钥匙[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 464,
+    "key": "ORAS_Game_0113_0464",
+    "original": "ひでんのくすり[VAR 1101(00FE,0000)]",
+    "translation": "秘传之药[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 465,
+    "key": "ORAS_Game_0113_0465",
+    "original": "バトルレコーダー[VAR 1101(00FE,0000)]",
+    "translation": "对战记录器[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 466,
+    "key": "ORAS_Game_0113_0466",
+    "original": "グラシデアのはな[VAR 1101(00FE,0000)]",
+    "translation": "葛拉西蒂亚花[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 467,
+    "key": "ORAS_Game_0113_0467",
+    "original": "ひみつのカギ[VAR 1101(00FE,0000)]",
+    "translation": "秘密钥匙[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 468,
+    "key": "ORAS_Game_0113_0468",
+    "original": "ぼんぐりケース[VAR 1101(00FE,0000)]",
+    "translation": "球果盒[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 469,
+    "key": "ORAS_Game_0113_0469",
+    "original": "アンノーンノート[VAR 1101(00FE,0000)]",
+    "translation": "未知图腾笔记[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 470,
+    "key": "ORAS_Game_0113_0470",
+    "original": "きのみプランター[VAR 1101(00FE,0000)]",
+    "translation": "树果种植盆[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 471,
+    "key": "ORAS_Game_0113_0471",
+    "original": "ダウジングマシン[VAR 1101(00FE,0000)]",
+    "translation": "探宝器[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 472,
+    "key": "ORAS_Game_0113_0472",
+    "original": "ブルーカード[VAR 1101(00FE,0000)]",
+    "translation": "蓝卡[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 473,
+    "key": "ORAS_Game_0113_0473",
+    "original": "おいしいシッポ[VAR 1101(00FE,0000)]",
+    "translation": "美味尾巴[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 474,
+    "key": "ORAS_Game_0113_0474",
+    "original": "とうめいなスズ[VAR 1101(00FE,0000)]",
+    "translation": "透明铃铛[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 475,
+    "key": "ORAS_Game_0113_0475",
+    "original": "カードキー[VAR 1101(00FE,0000)]",
+    "translation": "钥匙卡[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 476,
+    "key": "ORAS_Game_0113_0476",
+    "original": "ちかのかぎ[VAR 1101(00FE,0000)]",
+    "translation": "地下钥匙[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 477,
+    "key": "ORAS_Game_0113_0477",
+    "original": "ゼニガメじょうろ[VAR 1101(00FE,0000)]",
+    "translation": "杰尼龟喷壶[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 478,
+    "key": "ORAS_Game_0113_0478",
+    "original": "あかいウロコ[VAR 1101(00FE,0000)]",
+    "translation": "红色鳞片[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 479,
+    "key": "ORAS_Game_0113_0479",
+    "original": "おとしもの[VAR 1101(00FE,0000)]",
+    "translation": "遗失物[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 480,
+    "key": "ORAS_Game_0113_0480",
+    "original": "リニアパス[VAR 1101(00FE,0000)]",
+    "translation": "磁浮列车自由票[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 481,
+    "key": "ORAS_Game_0113_0481",
+    "original": "きかいのぶひん[VAR 1101(00FE,0000)]",
+    "translation": "机械零件[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 482,
+    "key": "ORAS_Game_0113_0482",
+    "original": "ぎんいろのはね[VAR 1101(00FE,0000)]",
+    "translation": "银色之羽[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 483,
+    "key": "ORAS_Game_0113_0483",
+    "original": "にじいろのはね[VAR 1101(00FE,0000)]",
+    "translation": "虹色之羽[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 484,
+    "key": "ORAS_Game_0113_0484",
+    "original": "ふしぎなタマゴ[VAR 1101(00FE,0000)]",
+    "translation": "神奇蛋[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 485,
+    "key": "ORAS_Game_0113_0485",
+    "original": "あかぼんぐり[VAR 1101(00FE,0000)]",
+    "translation": "红球果[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 486,
+    "key": "ORAS_Game_0113_0486",
+    "original": "あおぼんぐり[VAR 1101(00FE,0000)]",
+    "translation": "蓝球果[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 487,
+    "key": "ORAS_Game_0113_0487",
+    "original": "きぼんぐり[VAR 1101(00FE,0000)]",
+    "translation": "黄球果[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 488,
+    "key": "ORAS_Game_0113_0488",
+    "original": "みどぼんぐり[VAR 1101(00FE,0000)]",
+    "translation": "绿球果[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 489,
+    "key": "ORAS_Game_0113_0489",
+    "original": "ももぼんぐり[VAR 1101(00FE,0000)]",
+    "translation": "粉球果[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 490,
+    "key": "ORAS_Game_0113_0490",
+    "original": "しろぼんぐり[VAR 1101(00FE,0000)]",
+    "translation": "白球果[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 491,
+    "key": "ORAS_Game_0113_0491",
+    "original": "くろぼんぐり[VAR 1101(00FE,0000)]",
+    "translation": "黑球果[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 492,
+    "key": "ORAS_Game_0113_0492",
+    "original": "スピードボール[VAR 1101(00FE,0000)]",
+    "translation": "速度球[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 493,
+    "key": "ORAS_Game_0113_0493",
+    "original": "レベルボール[VAR 1101(00FE,0000)]",
+    "translation": "等级球[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 494,
+    "key": "ORAS_Game_0113_0494",
+    "original": "ルアーボール[VAR 1101(00FE,0000)]",
+    "translation": "诱饵球[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 495,
+    "key": "ORAS_Game_0113_0495",
+    "original": "ヘビーボール[VAR 1101(00FE,0000)]",
+    "translation": "沉重球[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 496,
+    "key": "ORAS_Game_0113_0496",
+    "original": "ラブラブボール[VAR 1101(00FE,0000)]",
+    "translation": "甜蜜球[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 497,
+    "key": "ORAS_Game_0113_0497",
+    "original": "フレンドボール[VAR 1101(00FE,0000)]",
+    "translation": "友友球[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 498,
+    "key": "ORAS_Game_0113_0498",
+    "original": "ムーンボール[VAR 1101(00FE,0000)]",
+    "translation": "月亮球[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 499,
+    "key": "ORAS_Game_0113_0499",
+    "original": "コンペボール[VAR 1101(00FE,0000)]",
+    "translation": "竞赛球[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 500,
+    "key": "ORAS_Game_0113_0500",
+    "original": "パークボール[VAR 1101(00FE,0000)]",
+    "translation": "公园球[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 501,
+    "key": "ORAS_Game_0113_0501",
+    "original": "フォトアルバム[VAR 1101(00FE,0000)]",
+    "translation": "相册[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 502,
+    "key": "ORAS_Game_0113_0502",
+    "original": "ＧＢプレイヤー[VAR 1101(00FE,0000)]",
+    "translation": "GB播放器[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 503,
+    "key": "ORAS_Game_0113_0503",
+    "original": "うみなりのスズ[VAR 1101(00FE,0000)]",
+    "translation": "海声铃铛[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 504,
+    "key": "ORAS_Game_0113_0504",
+    "original": "いかりまんじゅう[VAR 1101(00FE,0000)]",
+    "translation": "愤怒馒头[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 505,
+    "key": "ORAS_Game_0113_0505",
+    "original": "データカード０１[VAR 1101(00FE,0000)]",
+    "translation": "数据卡01[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 506,
+    "key": "ORAS_Game_0113_0506",
+    "original": "データカード０２[VAR 1101(00FE,0000)]",
+    "translation": "数据卡02[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 507,
+    "key": "ORAS_Game_0113_0507",
+    "original": "データカード０３[VAR 1101(00FE,0000)]",
+    "translation": "数据卡03[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 508,
+    "key": "ORAS_Game_0113_0508",
+    "original": "データカード０４[VAR 1101(00FE,0000)]",
+    "translation": "数据卡04[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 509,
+    "key": "ORAS_Game_0113_0509",
+    "original": "データカード０５[VAR 1101(00FE,0000)]",
+    "translation": "数据卡05[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 510,
+    "key": "ORAS_Game_0113_0510",
+    "original": "データカード０６[VAR 1101(00FE,0000)]",
+    "translation": "数据卡06[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 511,
+    "key": "ORAS_Game_0113_0511",
+    "original": "データカード０７[VAR 1101(00FE,0000)]",
+    "translation": "数据卡07[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 512,
+    "key": "ORAS_Game_0113_0512",
+    "original": "データカード０８[VAR 1101(00FE,0000)]",
+    "translation": "数据卡08[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 513,
+    "key": "ORAS_Game_0113_0513",
+    "original": "データカード０９[VAR 1101(00FE,0000)]",
+    "translation": "数据卡09[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 514,
+    "key": "ORAS_Game_0113_0514",
+    "original": "データカード１０[VAR 1101(00FE,0000)]",
+    "translation": "数据卡10[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 515,
+    "key": "ORAS_Game_0113_0515",
+    "original": "データカード１１[VAR 1101(00FE,0000)]",
+    "translation": "数据卡11[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 516,
+    "key": "ORAS_Game_0113_0516",
+    "original": "データカード１２[VAR 1101(00FE,0000)]",
+    "translation": "数据卡12[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 517,
+    "key": "ORAS_Game_0113_0517",
+    "original": "データカード１３[VAR 1101(00FE,0000)]",
+    "translation": "数据卡13[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 518,
+    "key": "ORAS_Game_0113_0518",
+    "original": "データカード１４[VAR 1101(00FE,0000)]",
+    "translation": "数据卡14[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 519,
+    "key": "ORAS_Game_0113_0519",
+    "original": "データカード１５[VAR 1101(00FE,0000)]",
+    "translation": "数据卡15[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 520,
+    "key": "ORAS_Game_0113_0520",
+    "original": "データカード１６[VAR 1101(00FE,0000)]",
+    "translation": "数据卡16[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 521,
+    "key": "ORAS_Game_0113_0521",
+    "original": "データカード１７[VAR 1101(00FE,0000)]",
+    "translation": "数据卡17[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 522,
+    "key": "ORAS_Game_0113_0522",
+    "original": "データカード１８[VAR 1101(00FE,0000)]",
+    "translation": "数据卡18[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 523,
+    "key": "ORAS_Game_0113_0523",
+    "original": "データカード１９[VAR 1101(00FE,0000)]",
+    "translation": "数据卡19[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 524,
+    "key": "ORAS_Game_0113_0524",
+    "original": "データカード２０[VAR 1101(00FE,0000)]",
+    "translation": "数据卡20[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 525,
+    "key": "ORAS_Game_0113_0525",
+    "original": "データカード２１[VAR 1101(00FE,0000)]",
+    "translation": "数据卡21[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 526,
+    "key": "ORAS_Game_0113_0526",
+    "original": "データカード２２[VAR 1101(00FE,0000)]",
+    "translation": "数据卡22[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 527,
+    "key": "ORAS_Game_0113_0527",
+    "original": "データカード２３[VAR 1101(00FE,0000)]",
+    "translation": "数据卡23[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 528,
+    "key": "ORAS_Game_0113_0528",
+    "original": "データカード２４[VAR 1101(00FE,0000)]",
+    "translation": "数据卡24[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 529,
+    "key": "ORAS_Game_0113_0529",
+    "original": "データカード２５[VAR 1101(00FE,0000)]",
+    "translation": "数据卡25[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 530,
+    "key": "ORAS_Game_0113_0530",
+    "original": "データカード２６[VAR 1101(00FE,0000)]",
+    "translation": "数据卡26[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 531,
+    "key": "ORAS_Game_0113_0531",
+    "original": "データカード２７[VAR 1101(00FE,0000)]",
+    "translation": "数据卡27[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 532,
+    "key": "ORAS_Game_0113_0532",
+    "original": "もえぎいろのたま[VAR 1101(00FE,0000)]",
+    "translation": "草绿色宝珠[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 533,
+    "key": "ORAS_Game_0113_0533",
+    "original": "ロックカプセル[VAR 1101(00FE,0000)]",
+    "translation": "上锁的容器[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 534,
+    "key": "ORAS_Game_0113_0534",
+    "original": "べにいろのたま[VAR 1101(00FE,0000)]",
+    "translation": "朱红色宝珠[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 535,
+    "key": "ORAS_Game_0113_0535",
+    "original": "あいいろのたま[VAR 1101(00FE,0000)]",
+    "translation": "靛蓝色宝珠[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 536,
+    "key": "ORAS_Game_0113_0536",
+    "original": "なぞのすいしょう[VAR 1101(00FE,0000)]",
+    "translation": "谜之水晶[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 537,
+    "key": "ORAS_Game_0113_0537",
+    "original": "きれいなウロコ[VAR 1101(00FE,0000)]",
+    "translation": "美丽鳞片[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 538,
+    "key": "ORAS_Game_0113_0538",
+    "original": "しんかのきせき[VAR 1101(00FE,0000)]",
+    "translation": "进化奇石[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 539,
+    "key": "ORAS_Game_0113_0539",
+    "original": "かるいし[VAR 1101(00FE,0000)]",
+    "translation": "浮石[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 540,
+    "key": "ORAS_Game_0113_0540",
+    "original": "ゴツゴツメット[VAR 1101(00FE,0000)]",
+    "translation": "凸凸头盔[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 541,
+    "key": "ORAS_Game_0113_0541",
+    "original": "ふうせん[VAR 1101(00FE,0000)]",
+    "translation": "气球[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 542,
+    "key": "ORAS_Game_0113_0542",
+    "original": "レッドカード[VAR 1101(00FE,0000)]",
+    "translation": "红牌[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 543,
+    "key": "ORAS_Game_0113_0543",
+    "original": "ねらいのまと[VAR 1101(00FE,0000)]",
+    "translation": "标靶[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 544,
+    "key": "ORAS_Game_0113_0544",
+    "original": "しめつけバンド[VAR 1101(00FE,0000)]",
+    "translation": "紧绑束带[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 545,
+    "key": "ORAS_Game_0113_0545",
+    "original": "きゅうこん[VAR 1101(00FE,0000)]",
+    "translation": "球根[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 546,
+    "key": "ORAS_Game_0113_0546",
+    "original": "じゅうでんち[VAR 1101(00FE,0000)]",
+    "translation": "充电电池[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 547,
+    "key": "ORAS_Game_0113_0547",
+    "original": "だっしゅつボタン[VAR 1101(00FE,0000)]",
+    "translation": "逃脱按键[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 548,
+    "key": "ORAS_Game_0113_0548",
+    "original": "ほのおのジュエル[VAR 1101(00FE,0000)]",
+    "translation": "火之宝石[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 549,
+    "key": "ORAS_Game_0113_0549",
+    "original": "みずのジュエル[VAR 1101(00FE,0000)]",
+    "translation": "水之宝石[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 550,
+    "key": "ORAS_Game_0113_0550",
+    "original": "でんきのジュエル[VAR 1101(00FE,0000)]",
+    "translation": "电之宝石[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 551,
+    "key": "ORAS_Game_0113_0551",
+    "original": "くさのジュエル[VAR 1101(00FE,0000)]",
+    "translation": "草之宝石[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 552,
+    "key": "ORAS_Game_0113_0552",
+    "original": "こおりのジュエル[VAR 1101(00FE,0000)]",
+    "translation": "冰之宝石[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 553,
+    "key": "ORAS_Game_0113_0553",
+    "original": "かくとうジュエル[VAR 1101(00FE,0000)]",
+    "translation": "格斗宝石[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 554,
+    "key": "ORAS_Game_0113_0554",
+    "original": "どくのジュエル[VAR 1101(00FE,0000)]",
+    "translation": "毒之宝石[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 555,
+    "key": "ORAS_Game_0113_0555",
+    "original": "じめんのジュエル[VAR 1101(00FE,0000)]",
+    "translation": "地面宝石[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 556,
+    "key": "ORAS_Game_0113_0556",
+    "original": "ひこうのジュエル[VAR 1101(00FE,0000)]",
+    "translation": "飞行宝石[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 557,
+    "key": "ORAS_Game_0113_0557",
+    "original": "エスパージュエル[VAR 1101(00FE,0000)]",
+    "translation": "超能力宝石[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 558,
+    "key": "ORAS_Game_0113_0558",
+    "original": "むしのジュエル[VAR 1101(00FE,0000)]",
+    "translation": "虫之宝石[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 559,
+    "key": "ORAS_Game_0113_0559",
+    "original": "いわのジュエル[VAR 1101(00FE,0000)]",
+    "translation": "岩石宝石[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 560,
+    "key": "ORAS_Game_0113_0560",
+    "original": "ゴーストジュエル[VAR 1101(00FE,0000)]",
+    "translation": "幽灵宝石[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 561,
+    "key": "ORAS_Game_0113_0561",
+    "original": "ドラゴンジュエル[VAR 1101(00FE,0000)]",
+    "translation": "龙之宝石[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 562,
+    "key": "ORAS_Game_0113_0562",
+    "original": "あくのジュエル[VAR 1101(00FE,0000)]",
+    "translation": "恶之宝石[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 563,
+    "key": "ORAS_Game_0113_0563",
+    "original": "はがねのジュエル[VAR 1101(00FE,0000)]",
+    "translation": "钢之宝石[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 564,
+    "key": "ORAS_Game_0113_0564",
+    "original": "ノーマルジュエル[VAR 1101(00FE,0000)]",
+    "translation": "一般宝石[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 565,
+    "key": "ORAS_Game_0113_0565",
+    "original": "たいりょくのハネ[VAR 1101(00FE,0000)]",
+    "translation": "体力之羽[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 566,
+    "key": "ORAS_Game_0113_0566",
+    "original": "きんりょくのハネ[VAR 1101(00FE,0000)]",
+    "translation": "肌力之羽[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 567,
+    "key": "ORAS_Game_0113_0567",
+    "original": "ていこうのハネ[VAR 1101(00FE,0000)]",
+    "translation": "抵抗之羽[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 568,
+    "key": "ORAS_Game_0113_0568",
+    "original": "ちりょくのハネ[VAR 1101(00FE,0000)]",
+    "translation": "智力之羽[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 569,
+    "key": "ORAS_Game_0113_0569",
+    "original": "せいしんのハネ[VAR 1101(00FE,0000)]",
+    "translation": "精神之羽[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 570,
+    "key": "ORAS_Game_0113_0570",
+    "original": "しゅんぱつのハネ[VAR 1101(00FE,0000)]",
+    "translation": "瞬发之羽[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 571,
+    "key": "ORAS_Game_0113_0571",
+    "original": "きれいなハネ[VAR 1101(00FE,0000)]",
+    "translation": "美丽之羽[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 572,
+    "key": "ORAS_Game_0113_0572",
+    "original": "ふたのカセキ[VAR 1101(00FE,0000)]",
+    "translation": "背盖化石[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 573,
+    "key": "ORAS_Game_0113_0573",
+    "original": "はねのカセキ[VAR 1101(00FE,0000)]",
+    "translation": "羽毛化石[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 574,
+    "key": "ORAS_Game_0113_0574",
+    "original": "リバティチケット[VAR 1101(00FE,0000)]",
+    "translation": "自由船票[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 575,
+    "key": "ORAS_Game_0113_0575",
+    "original": "デルダマ[VAR 1101(00FE,0000)]",
+    "translation": "释出之玉[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 576,
+    "key": "ORAS_Game_0113_0576",
+    "original": "ドリームボール[VAR 1101(00FE,0000)]",
+    "translation": "梦境球[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 577,
+    "key": "ORAS_Game_0113_0577",
+    "original": "ポケじゃらし[VAR 1101(00FE,0000)]",
+    "translation": "宝可尾草[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 578,
+    "key": "ORAS_Game_0113_0578",
+    "original": "グッズケース[VAR 1101(00FE,0000)]",
+    "translation": "物品箱[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 579,
+    "key": "ORAS_Game_0113_0579",
+    "original": "ドラゴンのホネ[VAR 1101(00FE,0000)]",
+    "translation": "龙之骨[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 580,
+    "key": "ORAS_Game_0113_0580",
+    "original": "かおるキノコ[VAR 1101(00FE,0000)]",
+    "translation": "芳香蘑菇[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 581,
+    "key": "ORAS_Game_0113_0581",
+    "original": "でかいきんのたま[VAR 1101(00FE,0000)]",
+    "translation": "巨大金珠[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 582,
+    "key": "ORAS_Game_0113_0582",
+    "original": "おだんごしんじゅ[VAR 1101(00FE,0000)]",
+    "translation": "丸子珍珠[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 583,
+    "key": "ORAS_Game_0113_0583",
+    "original": "すいせいのかけら[VAR 1101(00FE,0000)]",
+    "translation": "彗星碎片[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 584,
+    "key": "ORAS_Game_0113_0584",
+    "original": "こだいのどうか[VAR 1101(00FE,0000)]",
+    "translation": "古代铜币[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 585,
+    "key": "ORAS_Game_0113_0585",
+    "original": "こだいのぎんか[VAR 1101(00FE,0000)]",
+    "translation": "古代银币[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 586,
+    "key": "ORAS_Game_0113_0586",
+    "original": "こだいのきんか[VAR 1101(00FE,0000)]",
+    "translation": "古代金币[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 587,
+    "key": "ORAS_Game_0113_0587",
+    "original": "こだいのツボ[VAR 1101(00FE,0000)]",
+    "translation": "古代之壶[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 588,
+    "key": "ORAS_Game_0113_0588",
+    "original": "こだいのうでわ[VAR 1101(00FE,0000)]",
+    "translation": "古代手镯[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 589,
+    "key": "ORAS_Game_0113_0589",
+    "original": "こだいのせきぞう[VAR 1101(00FE,0000)]",
+    "translation": "古代石像[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 590,
+    "key": "ORAS_Game_0113_0590",
+    "original": "こだいのおうかん[VAR 1101(00FE,0000)]",
+    "translation": "古代王冠[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 591,
+    "key": "ORAS_Game_0113_0591",
+    "original": "ヒウンアイス[VAR 1101(00FE,0000)]",
+    "translation": "飞云冰淇淋[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 592,
+    "key": "ORAS_Game_0113_0592",
+    "original": "クリティカット２[VAR 1101(00FE,0000)]",
+    "translation": "要害攻击 2[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 593,
+    "key": "ORAS_Game_0113_0593",
+    "original": "スピーダー２[VAR 1101(00FE,0000)]",
+    "translation": "速度强化 2[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 594,
+    "key": "ORAS_Game_0113_0594",
+    "original": "ＳＰアップ２[VAR 1101(00FE,0000)]",
+    "translation": "特攻强化 2[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 595,
+    "key": "ORAS_Game_0113_0595",
+    "original": "ＳＰガード２[VAR 1101(00FE,0000)]",
+    "translation": "特防强化 2[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 596,
+    "key": "ORAS_Game_0113_0596",
+    "original": "ディフェンダー２[VAR 1101(00FE,0000)]",
+    "translation": "防御强化 2[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 597,
+    "key": "ORAS_Game_0113_0597",
+    "original": "プラスパワー２[VAR 1101(00FE,0000)]",
+    "translation": "力量强化 2[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 598,
+    "key": "ORAS_Game_0113_0598",
+    "original": "ヨクアタール２[VAR 1101(00FE,0000)]",
+    "translation": "命中强化 2[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 599,
+    "key": "ORAS_Game_0113_0599",
+    "original": "スピーダー３[VAR 1101(00FE,0000)]",
+    "translation": "速度强化 3[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 600,
+    "key": "ORAS_Game_0113_0600",
+    "original": "ＳＰアップ３[VAR 1101(00FE,0000)]",
+    "translation": "特攻强化 3[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 601,
+    "key": "ORAS_Game_0113_0601",
+    "original": "ＳＰガード３[VAR 1101(00FE,0000)]",
+    "translation": "特防强化 3[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 602,
+    "key": "ORAS_Game_0113_0602",
+    "original": "ディフェンダー３[VAR 1101(00FE,0000)]",
+    "translation": "防御强化 3[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 603,
+    "key": "ORAS_Game_0113_0603",
+    "original": "プラスパワー３[VAR 1101(00FE,0000)]",
+    "translation": "力量强化 3[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 604,
+    "key": "ORAS_Game_0113_0604",
+    "original": "ヨクアタール３[VAR 1101(00FE,0000)]",
+    "translation": "命中强化 3[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 605,
+    "key": "ORAS_Game_0113_0605",
+    "original": "スピーダー６[VAR 1101(00FE,0000)]",
+    "translation": "速度强化 6[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 606,
+    "key": "ORAS_Game_0113_0606",
+    "original": "ＳＰアップ６[VAR 1101(00FE,0000)]",
+    "translation": "特攻强化 6[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 607,
+    "key": "ORAS_Game_0113_0607",
+    "original": "ＳＰガード６[VAR 1101(00FE,0000)]",
+    "translation": "特防强化 6[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 608,
+    "key": "ORAS_Game_0113_0608",
+    "original": "ディフェンダー６[VAR 1101(00FE,0000)]",
+    "translation": "防御强化 6[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 609,
+    "key": "ORAS_Game_0113_0609",
+    "original": "プラスパワー６[VAR 1101(00FE,0000)]",
+    "translation": "力量强化 6[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 610,
+    "key": "ORAS_Game_0113_0610",
+    "original": "ヨクアタール６[VAR 1101(00FE,0000)]",
+    "translation": "命中强化 6[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 611,
+    "key": "ORAS_Game_0113_0611",
+    "original": "スキルコール[VAR 1101(00FE,0000)]",
+    "translation": "特效召唤[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 612,
+    "key": "ORAS_Game_0113_0612",
+    "original": "アイテムドロップ[VAR 1101(00FE,0000)]",
+    "translation": "道具击落[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 613,
+    "key": "ORAS_Game_0113_0613",
+    "original": "アイテムコール[VAR 1101(00FE,0000)]",
+    "translation": "道具召唤[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 614,
+    "key": "ORAS_Game_0113_0614",
+    "original": "フラットコール[VAR 1101(00FE,0000)]",
+    "translation": "恢复召唤[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 615,
+    "key": "ORAS_Game_0113_0615",
+    "original": "クリティカット３[VAR 1101(00FE,0000)]",
+    "translation": "要害攻击 3[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 616,
+    "key": "ORAS_Game_0113_0616",
+    "original": "ライトストーン[VAR 1101(00FE,0000)]",
+    "translation": "光明石[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 617,
+    "key": "ORAS_Game_0113_0617",
+    "original": "ダークストーン[VAR 1101(00FE,0000)]",
+    "translation": "黑暗石[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 618,
+    "key": "ORAS_Game_0113_0618",
+    "original": "わざマシン９３[VAR 1101(00FE,0000)]",
+    "translation": "招式学习器93[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 619,
+    "key": "ORAS_Game_0113_0619",
+    "original": "わざマシン９４[VAR 1101(00FE,0000)]",
+    "translation": "招式学习器94[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 620,
+    "key": "ORAS_Game_0113_0620",
+    "original": "わざマシン９５[VAR 1101(00FE,0000)]",
+    "translation": "招式学习器95[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 621,
+    "key": "ORAS_Game_0113_0621",
+    "original": "ライブキャスター[VAR 1101(00FE,0000)]",
+    "translation": "即时通讯器[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 622,
+    "key": "ORAS_Game_0113_0622",
+    "original": "ゴッドストーン[VAR 1101(00FE,0000)]",
+    "translation": "神石[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 623,
+    "key": "ORAS_Game_0113_0623",
+    "original": "はいたつぶつ１[VAR 1101(00FE,0000)]",
+    "translation": "配送物品1[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 624,
+    "key": "ORAS_Game_0113_0624",
+    "original": "はいたつぶつ２[VAR 1101(00FE,0000)]",
+    "translation": "配送物品2[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 625,
+    "key": "ORAS_Game_0113_0625",
+    "original": "はいたつぶつ３[VAR 1101(00FE,0000)]",
+    "translation": "配送物品3[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 626,
+    "key": "ORAS_Game_0113_0626",
+    "original": "ライブキャスター[VAR 1101(00FE,0000)]",
+    "translation": "即时通讯器[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 627,
+    "key": "ORAS_Game_0113_0627",
+    "original": "メダルボックス[VAR 1101(00FE,0000)]",
+    "translation": "奖牌盒[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 628,
+    "key": "ORAS_Game_0113_0628",
+    "original": "いでんしのくさび[VAR 1101(00FE,0000)]",
+    "translation": "基因之楔[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 629,
+    "key": "ORAS_Game_0113_0629",
+    "original": "いでんしのくさび[VAR 1101(00FE,0000)]",
+    "translation": "基因之楔[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 630,
+    "key": "ORAS_Game_0113_0630",
+    "original": "きょかしょう[VAR 1101(00FE,0000)]",
+    "translation": "许可证[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 631,
+    "key": "ORAS_Game_0113_0631",
+    "original": "まるいおまもり[VAR 1101(00FE,0000)]",
+    "translation": "圆形护符[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 632,
+    "key": "ORAS_Game_0113_0632",
+    "original": "ひかるおまもり[VAR 1101(00FE,0000)]",
+    "translation": "闪耀护符[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 633,
+    "key": "ORAS_Game_0113_0633",
+    "original": "プラズマカード[VAR 1101(00FE,0000)]",
+    "translation": "等离子卡[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 634,
+    "key": "ORAS_Game_0113_0634",
+    "original": "よごれたハンカチ[VAR 1101(00FE,0000)]",
+    "translation": "脏手帕[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 635,
+    "key": "ORAS_Game_0113_0635",
+    "original": "アクロママシーン[VAR 1101(00FE,0000)]",
+    "translation": "阿克罗玛机器[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 636,
+    "key": "ORAS_Game_0113_0636",
+    "original": "わすれもの[VAR 1101(00FE,0000)]",
+    "translation": "遗忘物[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 637,
+    "key": "ORAS_Game_0113_0637",
+    "original": "わすれもの[VAR 1101(00FE,0000)]",
+    "translation": "遗忘物[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 638,
+    "key": "ORAS_Game_0113_0638",
+    "original": "うつしかがみ[VAR 1101(00FE,0000)]",
+    "translation": "现形镜[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 639,
+    "key": "ORAS_Game_0113_0639",
+    "original": "じゃくてんほけん[VAR 1101(00FE,0000)]",
+    "translation": "弱点保险[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 640,
+    "key": "ORAS_Game_0113_0640",
+    "original": "とつげきチョッキ[VAR 1101(00FE,0000)]",
+    "translation": "突击背心[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 641,
+    "key": "ORAS_Game_0113_0641",
+    "original": "ホロキャスター[VAR 1101(00FE,0000)]",
+    "translation": "全息影像通讯器[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 642,
+    "key": "ORAS_Game_0113_0642",
+    "original": "はかせのてがみ[VAR 1101(00FE,0000)]",
+    "translation": "博士的信[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 643,
+    "key": "ORAS_Game_0113_0643",
+    "original": "ローラースケート[VAR 1101(00FE,0000)]",
+    "translation": "轮滑鞋[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 644,
+    "key": "ORAS_Game_0113_0644",
+    "original": "せいれいプレート[VAR 1101(00FE,0000)]",
+    "translation": "妖精石板[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 645,
+    "key": "ORAS_Game_0113_0645",
+    "original": "とくせいカプセル[VAR 1101(00FE,0000)]",
+    "translation": "特性胶囊[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 646,
+    "key": "ORAS_Game_0113_0646",
+    "original": "ホイップポップ[VAR 1101(00FE,0000)]",
+    "translation": "泡沫奶油[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 647,
+    "key": "ORAS_Game_0113_0647",
+    "original": "においぶくろ[VAR 1101(00FE,0000)]",
+    "translation": "香袋[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 648,
+    "key": "ORAS_Game_0113_0648",
+    "original": "ひかりごけ[VAR 1101(00FE,0000)]",
+    "translation": "光苔[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 649,
+    "key": "ORAS_Game_0113_0649",
+    "original": "ゆきだま[VAR 1101(00FE,0000)]",
+    "translation": "雪球[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 650,
+    "key": "ORAS_Game_0113_0650",
+    "original": "ぼうじんゴーグル[VAR 1101(00FE,0000)]",
+    "translation": "防尘护目镜[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 651,
+    "key": "ORAS_Game_0113_0651",
+    "original": "ポケモンのふえ[VAR 1101(00FE,0000)]",
+    "translation": "宝可梦之笛[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 652,
+    "key": "ORAS_Game_0113_0652",
+    "original": "たわわこやし[VAR 1101(00FE,0000)]",
+    "translation": "硕果肥[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 653,
+    "key": "ORAS_Game_0113_0653",
+    "original": "びっくりこやし[VAR 1101(00FE,0000)]",
+    "translation": "吃惊肥[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 654,
+    "key": "ORAS_Game_0113_0654",
+    "original": "ぐんぐんこやし[VAR 1101(00FE,0000)]",
+    "translation": "劲劲肥[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 655,
+    "key": "ORAS_Game_0113_0655",
+    "original": "とんでもこやし[VAR 1101(00FE,0000)]",
+    "translation": "超效肥[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 656,
+    "key": "ORAS_Game_0113_0656",
+    "original": "ゲンガナイト[VAR 1101(00FE,0000)]",
+    "translation": "耿鬼进化石[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 657,
+    "key": "ORAS_Game_0113_0657",
+    "original": "サーナイトナイト[VAR 1101(00FE,0000)]",
+    "translation": "沙奈朵进化石[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 658,
+    "key": "ORAS_Game_0113_0658",
+    "original": "デンリュウナイト[VAR 1101(00FE,0000)]",
+    "translation": "电龙进化石[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 659,
+    "key": "ORAS_Game_0113_0659",
+    "original": "フシギバナイト[VAR 1101(00FE,0000)]",
+    "translation": "妙蛙花进化石[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 660,
+    "key": "ORAS_Game_0113_0660",
+    "original": "リザードナイトＸ[VAR 1101(00FE,0000)]",
+    "translation": "喷火龙进化石X[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 661,
+    "key": "ORAS_Game_0113_0661",
+    "original": "カメックスナイト[VAR 1101(00FE,0000)]",
+    "translation": "水箭龟进化石[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 662,
+    "key": "ORAS_Game_0113_0662",
+    "original": "ミュウツナイトＸ[VAR 1101(00FE,0000)]",
+    "translation": "超梦进化石X[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 663,
+    "key": "ORAS_Game_0113_0663",
+    "original": "ミュウツナイトＹ[VAR 1101(00FE,0000)]",
+    "translation": "超梦进化石Y[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 664,
+    "key": "ORAS_Game_0113_0664",
+    "original": "バシャーモナイト[VAR 1101(00FE,0000)]",
+    "translation": "火焰鸡进化石[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 665,
+    "key": "ORAS_Game_0113_0665",
+    "original": "チャーレムナイト[VAR 1101(00FE,0000)]",
+    "translation": "恰雷姆进化石[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 666,
+    "key": "ORAS_Game_0113_0666",
+    "original": "ヘルガナイト[VAR 1101(00FE,0000)]",
+    "translation": "黑鲁加进化石[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 667,
+    "key": "ORAS_Game_0113_0667",
+    "original": "ボスゴドラナイト[VAR 1101(00FE,0000)]",
+    "translation": "波士可多拉进化石[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 668,
+    "key": "ORAS_Game_0113_0668",
+    "original": "ジュペッタナイト[VAR 1101(00FE,0000)]",
+    "translation": "诅咒娃娃进化石[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 669,
+    "key": "ORAS_Game_0113_0669",
+    "original": "バンギラスナイト[VAR 1101(00FE,0000)]",
+    "translation": "班基拉斯进化石[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 670,
+    "key": "ORAS_Game_0113_0670",
+    "original": "ハッサムナイト[VAR 1101(00FE,0000)]",
+    "translation": "巨钳螳螂进化石[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 671,
+    "key": "ORAS_Game_0113_0671",
+    "original": "カイロスナイト[VAR 1101(00FE,0000)]",
+    "translation": "凯罗斯进化石[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 672,
+    "key": "ORAS_Game_0113_0672",
+    "original": "プテラナイト[VAR 1101(00FE,0000)]",
+    "translation": "化石翼龙进化石[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 673,
+    "key": "ORAS_Game_0113_0673",
+    "original": "ルカリオナイト[VAR 1101(00FE,0000)]",
+    "translation": "路卡利欧进化石[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 674,
+    "key": "ORAS_Game_0113_0674",
+    "original": "ユキノオナイト[VAR 1101(00FE,0000)]",
+    "translation": "暴雪王进化石[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 675,
+    "key": "ORAS_Game_0113_0675",
+    "original": "ガルーラナイト[VAR 1101(00FE,0000)]",
+    "translation": "袋兽进化石[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 676,
+    "key": "ORAS_Game_0113_0676",
+    "original": "ギャラドスナイト[VAR 1101(00FE,0000)]",
+    "translation": "暴鲤龙进化石[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 677,
+    "key": "ORAS_Game_0113_0677",
+    "original": "アブソルナイト[VAR 1101(00FE,0000)]",
+    "translation": "阿勃梭鲁进化石[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 678,
+    "key": "ORAS_Game_0113_0678",
+    "original": "リザードナイトＹ[VAR 1101(00FE,0000)]",
+    "translation": "喷火龙进化石Y[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 679,
+    "key": "ORAS_Game_0113_0679",
+    "original": "フーディナイト[VAR 1101(00FE,0000)]",
+    "translation": "胡地进化石[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 680,
+    "key": "ORAS_Game_0113_0680",
+    "original": "ヘラクロスナイト[VAR 1101(00FE,0000)]",
+    "translation": "赫拉克罗斯进化石[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 681,
+    "key": "ORAS_Game_0113_0681",
+    "original": "クチートナイト[VAR 1101(00FE,0000)]",
+    "translation": "大嘴娃进化石[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 682,
+    "key": "ORAS_Game_0113_0682",
+    "original": "ライボルトナイト[VAR 1101(00FE,0000)]",
+    "translation": "雷电兽进化石[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 683,
+    "key": "ORAS_Game_0113_0683",
+    "original": "ガブリアスナイト[VAR 1101(00FE,0000)]",
+    "translation": "烈咬陆鲨进化石[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 684,
+    "key": "ORAS_Game_0113_0684",
+    "original": "ラティアスナイト[VAR 1101(00FE,0000)]",
+    "translation": "拉帝亚斯进化石[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 685,
+    "key": "ORAS_Game_0113_0685",
+    "original": "ラティオスナイト[VAR 1101(00FE,0000)]",
+    "translation": "拉帝欧斯进化石[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 686,
+    "key": "ORAS_Game_0113_0686",
+    "original": "ロゼルのみ[VAR 1101(00FE,0000)]",
+    "translation": "洛玫果[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 687,
+    "key": "ORAS_Game_0113_0687",
+    "original": "アッキのみ[VAR 1101(00FE,0000)]",
+    "translation": "亚开果[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 688,
+    "key": "ORAS_Game_0113_0688",
+    "original": "タラプのみ[VAR 1101(00FE,0000)]",
+    "translation": "香罗果[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 689,
+    "key": "ORAS_Game_0113_0689",
+    "original": "ハスボーじょうろ[VAR 1101(00FE,0000)]",
+    "translation": "莲叶童子喷壶[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 690,
+    "key": "ORAS_Game_0113_0690",
+    "original": "わざマシン９６[VAR 1101(00FE,0000)]",
+    "translation": "招式学习器96[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 691,
+    "key": "ORAS_Game_0113_0691",
+    "original": "わざマシン９７[VAR 1101(00FE,0000)]",
+    "translation": "招式学习器97[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 692,
+    "key": "ORAS_Game_0113_0692",
+    "original": "わざマシン９８[VAR 1101(00FE,0000)]",
+    "translation": "招式学习器98[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 693,
+    "key": "ORAS_Game_0113_0693",
+    "original": "わざマシン９９[VAR 1101(00FE,0000)]",
+    "translation": "招式学习器99[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 694,
+    "key": "ORAS_Game_0113_0694",
+    "original": "わざマシン１００[VAR 1101(00FE,0000)]",
+    "translation": "招式学习器100[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 695,
+    "key": "ORAS_Game_0113_0695",
+    "original": "はつでんしょパス[VAR 1101(00FE,0000)]",
+    "translation": "发电厂通行证[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 696,
+    "key": "ORAS_Game_0113_0696",
+    "original": "メガリング[VAR 1101(00FE,0000)]",
+    "translation": "超级环[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 697,
+    "key": "ORAS_Game_0113_0697",
+    "original": "すごそうないし[VAR 1101(00FE,0000)]",
+    "translation": "似珍石[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 698,
+    "key": "ORAS_Game_0113_0698",
+    "original": "ありふれたいし[VAR 1101(00FE,0000)]",
+    "translation": "常见石[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 699,
+    "key": "ORAS_Game_0113_0699",
+    "original": "バーゲンチケット[VAR 1101(00FE,0000)]",
+    "translation": "折价券[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 700,
+    "key": "ORAS_Game_0113_0700",
+    "original": "エレベータのキー[VAR 1101(00FE,0000)]",
+    "translation": "电梯钥匙[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 701,
+    "key": "ORAS_Game_0113_0701",
+    "original": "ＴＭＶパス[VAR 1101(00FE,0000)]",
+    "translation": "TMV自由票[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 702,
+    "key": "ORAS_Game_0113_0702",
+    "original": "カロスエンブレム[VAR 1101(00FE,0000)]",
+    "translation": "卡洛斯勋章[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 703,
+    "key": "ORAS_Game_0113_0703",
+    "original": "たんけんこころえ[VAR 1101(00FE,0000)]",
+    "translation": "探险心得[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 704,
+    "key": "ORAS_Game_0113_0704",
+    "original": "ふしぎなおきもの[VAR 1101(00FE,0000)]",
+    "translation": "神秘摆设[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 705,
+    "key": "ORAS_Game_0113_0705",
+    "original": "レンズケース[VAR 1101(00FE,0000)]",
+    "translation": "隐形眼镜盒[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 706,
+    "key": "ORAS_Game_0113_0706",
+    "original": "いしょうトランク[VAR 1101(00FE,0000)]",
+    "translation": "化妆包[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 707,
+    "key": "ORAS_Game_0113_0707",
+    "original": "いしょうトランク[VAR 1101(00FE,0000)]",
+    "translation": "衣物箱[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 708,
+    "key": "ORAS_Game_0113_0708",
+    "original": "ミアレガレット[VAR 1101(00FE,0000)]",
+    "translation": "密阿雷格雷派饼[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 709,
+    "key": "ORAS_Game_0113_0709",
+    "original": "シャラサブレ[VAR 1101(00FE,0000)]",
+    "translation": "娑罗沙布蕾[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 710,
+    "key": "ORAS_Game_0113_0710",
+    "original": "アゴのカセキ[VAR 1101(00FE,0000)]",
+    "translation": "颚之化石[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 711,
+    "key": "ORAS_Game_0113_0711",
+    "original": "ヒレのカセキ[VAR 1101(00FE,0000)]",
+    "translation": "鳍之化石[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 712,
+    "key": "ORAS_Game_0113_0712",
+    "original": "ハンサムチケット[VAR 1101(00FE,0000)]",
+    "translation": "帅哥券[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 713,
+    "key": "ORAS_Game_0113_0713",
+    "original": "じてんしゃ[VAR 1101(00FE,0000)]",
+    "translation": "自行车[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 714,
+    "key": "ORAS_Game_0113_0714",
+    "original": "ホロキャスター[VAR 1101(00FE,0000)]",
+    "translation": "全息影像通讯器[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 715,
+    "key": "ORAS_Game_0113_0715",
+    "original": "ようせいジュエル[VAR 1101(00FE,0000)]",
+    "translation": "妖精宝石[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 716,
+    "key": "ORAS_Game_0113_0716",
+    "original": "メガチャーム[VAR 1101(00FE,0000)]",
+    "translation": "超级坠饰[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 717,
+    "key": "ORAS_Game_0113_0717",
+    "original": "メガグローブ[VAR 1101(00FE,0000)]",
+    "translation": "超级手套[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 718,
+    "key": "ORAS_Game_0113_0718",
+    "original": "マッハじてんしゃ[VAR 1101(00FE,0000)]",
+    "translation": "音速自行车[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 719,
+    "key": "ORAS_Game_0113_0719",
+    "original": "ダートじてんしゃ[VAR 1101(00FE,0000)]",
+    "translation": "越野自行车[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 720,
+    "key": "ORAS_Game_0113_0720",
+    "original": "ホエルコじょうろ[VAR 1101(00FE,0000)]",
+    "translation": "吼吼鲸喷壶[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 721,
+    "key": "ORAS_Game_0113_0721",
+    "original": "デボンのにもつ[VAR 1101(00FE,0000)]",
+    "translation": "得文的物品[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 722,
+    "key": "ORAS_Game_0113_0722",
+    "original": "はいぶくろ[VAR 1101(00FE,0000)]",
+    "translation": "集灰袋[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 723,
+    "key": "ORAS_Game_0113_0723",
+    "original": "ちかのカギ[VAR 1101(00FE,0000)]",
+    "translation": "地下钥匙[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 724,
+    "key": "ORAS_Game_0113_0724",
+    "original": "ポロックキット[VAR 1101(00FE,0000)]",
+    "translation": "宝可方块套装[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 725,
+    "key": "ORAS_Game_0113_0725",
+    "original": "ダイゴへのてがみ[VAR 1101(00FE,0000)]",
+    "translation": "给大吾的信[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 726,
+    "key": "ORAS_Game_0113_0726",
+    "original": "むげんのチケット[VAR 1101(00FE,0000)]",
+    "translation": "无限船票[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 727,
+    "key": "ORAS_Game_0113_0727",
+    "original": "たんちき[VAR 1101(00FE,0000)]",
+    "translation": "探测器[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 728,
+    "key": "ORAS_Game_0113_0728",
+    "original": "ゴーゴーゴーグル[VAR 1101(00FE,0000)]",
+    "translation": "GOGO护目镜[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 729,
+    "key": "ORAS_Game_0113_0729",
+    "original": "いんせき[VAR 1101(00FE,0000)]",
+    "translation": "陨石[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 730,
+    "key": "ORAS_Game_0113_0730",
+    "original": "１ごうしつのカギ[VAR 1101(00FE,0000)]",
+    "translation": "1号客房的钥匙[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 731,
+    "key": "ORAS_Game_0113_0731",
+    "original": "２ごうしつのカギ[VAR 1101(00FE,0000)]",
+    "translation": "2号客房的钥匙[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 732,
+    "key": "ORAS_Game_0113_0732",
+    "original": "４ごうしつのカギ[VAR 1101(00FE,0000)]",
+    "translation": "4号客房的钥匙[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 733,
+    "key": "ORAS_Game_0113_0733",
+    "original": "６ごうしつのカギ[VAR 1101(00FE,0000)]",
+    "translation": "6号客房的钥匙[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 734,
+    "key": "ORAS_Game_0113_0734",
+    "original": "そうこのカギ[VAR 1101(00FE,0000)]",
+    "translation": "仓库钥匙[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 735,
+    "key": "ORAS_Game_0113_0735",
+    "original": "デボンスコープ[VAR 1101(00FE,0000)]",
+    "translation": "得文侦测镜[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 736,
+    "key": "ORAS_Game_0113_0736",
+    "original": "ふねのチケット[VAR 1101(00FE,0000)]",
+    "translation": "船票[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 737,
+    "key": "ORAS_Game_0113_0737",
+    "original": "ひでんマシン０７[VAR 1101(00FE,0000)]",
+    "translation": "秘传学习器07[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 738,
+    "key": "ORAS_Game_0113_0738",
+    "original": "デボンボンベ[VAR 1101(00FE,0000)]",
+    "translation": "得文潜水装备[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 739,
+    "key": "ORAS_Game_0113_0739",
+    "original": "ライブスーツ[VAR 1101(00FE,0000)]",
+    "translation": "演出礼服[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 740,
+    "key": "ORAS_Game_0113_0740",
+    "original": "ライブドレス[VAR 1101(00FE,0000)]",
+    "translation": "演出礼裙[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 741,
+    "key": "ORAS_Game_0113_0741",
+    "original": "マグマスーツ[VAR 1101(00FE,0000)]",
+    "translation": "熔岩装[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 742,
+    "key": "ORAS_Game_0113_0742",
+    "original": "アクアスーツ[VAR 1101(00FE,0000)]",
+    "translation": "海洋装[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 743,
+    "key": "ORAS_Game_0113_0743",
+    "original": "ペアチケット[VAR 1101(00FE,0000)]",
+    "translation": "双人票[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 744,
+    "key": "ORAS_Game_0113_0744",
+    "original": "メガバングル[VAR 1101(00FE,0000)]",
+    "translation": "超级手镯[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 745,
+    "key": "ORAS_Game_0113_0745",
+    "original": "メガペンダント[VAR 1101(00FE,0000)]",
+    "translation": "超级吊坠[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 746,
+    "key": "ORAS_Game_0113_0746",
+    "original": "メガメガネ[VAR 1101(00FE,0000)]",
+    "translation": "超级眼镜[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 747,
+    "key": "ORAS_Game_0113_0747",
+    "original": "メガイカリ[VAR 1101(00FE,0000)]",
+    "translation": "超级船锚[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 748,
+    "key": "ORAS_Game_0113_0748",
+    "original": "メガラペルピン[VAR 1101(00FE,0000)]",
+    "translation": "超级领针[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 749,
+    "key": "ORAS_Game_0113_0749",
+    "original": "メガティアラ[VAR 1101(00FE,0000)]",
+    "translation": "超级头冠[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 750,
+    "key": "ORAS_Game_0113_0750",
+    "original": "メガアンクレット[VAR 1101(00FE,0000)]",
+    "translation": "超级脚镯[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 751,
+    "key": "ORAS_Game_0113_0751",
+    "original": "いんせき[VAR 1101(00FE,0000)]",
+    "translation": "陨石[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 752,
+    "key": "ORAS_Game_0113_0752",
+    "original": "ラグラージナイト[VAR 1101(00FE,0000)]",
+    "translation": "巨沼怪进化石[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 753,
+    "key": "ORAS_Game_0113_0753",
+    "original": "ジュカインナイト[VAR 1101(00FE,0000)]",
+    "translation": "蜥蜴王进化石[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 754,
+    "key": "ORAS_Game_0113_0754",
+    "original": "ヤミラミナイト[VAR 1101(00FE,0000)]",
+    "translation": "勾魂眼进化石[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 755,
+    "key": "ORAS_Game_0113_0755",
+    "original": "チルタリスナイト[VAR 1101(00FE,0000)]",
+    "translation": "七夕青鸟进化石[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 756,
+    "key": "ORAS_Game_0113_0756",
+    "original": "エルレイドナイト[VAR 1101(00FE,0000)]",
+    "translation": "艾路雷朵进化石[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 757,
+    "key": "ORAS_Game_0113_0757",
+    "original": "タブンネナイト[VAR 1101(00FE,0000)]",
+    "translation": "差不多娃娃进化石[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 758,
+    "key": "ORAS_Game_0113_0758",
+    "original": "メタグロスナイト[VAR 1101(00FE,0000)]",
+    "translation": "巨金怪进化石[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 759,
+    "key": "ORAS_Game_0113_0759",
+    "original": "サメハダナイト[VAR 1101(00FE,0000)]",
+    "translation": "巨牙鲨进化石[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 760,
+    "key": "ORAS_Game_0113_0760",
+    "original": "ヤドランナイト[VAR 1101(00FE,0000)]",
+    "translation": "呆壳兽进化石[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 761,
+    "key": "ORAS_Game_0113_0761",
+    "original": "ハガネールナイト[VAR 1101(00FE,0000)]",
+    "translation": "大钢蛇进化石[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 762,
+    "key": "ORAS_Game_0113_0762",
+    "original": "ピジョットナイト[VAR 1101(00FE,0000)]",
+    "translation": "大比鸟进化石[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 763,
+    "key": "ORAS_Game_0113_0763",
+    "original": "オニゴーリナイト[VAR 1101(00FE,0000)]",
+    "translation": "冰鬼护进化石[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 764,
+    "key": "ORAS_Game_0113_0764",
+    "original": "ディアンシナイト[VAR 1101(00FE,0000)]",
+    "translation": "蒂安希进化石[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 765,
+    "key": "ORAS_Game_0113_0765",
+    "original": "いましめのツボ[VAR 1101(00FE,0000)]",
+    "translation": "惩戒之壶[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 766,
+    "key": "ORAS_Game_0113_0766",
+    "original": "メガブレス[VAR 1101(00FE,0000)]",
+    "translation": "超级护腕[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 767,
+    "key": "ORAS_Game_0113_0767",
+    "original": "バクーダナイト[VAR 1101(00FE,0000)]",
+    "translation": "喷火驼进化石[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 768,
+    "key": "ORAS_Game_0113_0768",
+    "original": "ミミロップナイト[VAR 1101(00FE,0000)]",
+    "translation": "长耳兔进化石[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 769,
+    "key": "ORAS_Game_0113_0769",
+    "original": "ボーマンダナイト[VAR 1101(00FE,0000)]",
+    "translation": "暴飞龙进化石[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 770,
+    "key": "ORAS_Game_0113_0770",
+    "original": "スピアナイト[VAR 1101(00FE,0000)]",
+    "translation": "大针蜂进化石[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 771,
+    "key": "ORAS_Game_0113_0771",
+    "original": "いんせき[VAR 1101(00FE,0000)]",
+    "translation": "陨石[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 772,
+    "key": "ORAS_Game_0113_0772",
+    "original": "いんせき[VAR 1101(00FE,0000)]",
+    "translation": "陨石[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 773,
+    "key": "ORAS_Game_0113_0773",
+    "original": "キーストーン[VAR 1101(00FE,0000)]",
+    "translation": "钥石[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 774,
+    "key": "ORAS_Game_0113_0774",
+    "original": "いんせきのかけら[VAR 1101(00FE,0000)]",
+    "translation": "陨石碎片[VAR 1101(00FE,0000)]"
+  },
+  {
+    "index": 775,
+    "key": "ORAS_Game_0113_0775",
+    "original": "むげんのふえ[VAR 1101(00FE,0000)]",
+    "translation": "无限之笛[VAR 1101(00FE,0000)]"
+  }
+]

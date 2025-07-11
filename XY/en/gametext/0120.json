@@ -1,0 +1,242 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Game_0120_0000",
+    "original": "はい",
+    "translation": "YES"
+  },
+  {
+    "index": 1,
+    "key": "XY_Game_0120_0001",
+    "original": "いいえ",
+    "translation": "NO"
+  },
+  {
+    "index": 2,
+    "key": "XY_Game_0120_0002",
+    "original": "ちゅうだん　しますか？",
+    "translation": "Will you quit?"
+  },
+  {
+    "index": 3,
+    "key": "XY_Game_0120_0003",
+    "original": "シングルバトル",
+    "translation": "SINGLE BATTLE"
+  },
+  {
+    "index": 4,
+    "key": "XY_Game_0120_0004",
+    "original": "ダブルバトル",
+    "translation": "DOUBLE BATTLE"
+  },
+  {
+    "index": 5,
+    "key": "XY_Game_0120_0005",
+    "original": "トリプルバトル",
+    "translation": "TRIPLE BATTLE"
+  },
+  {
+    "index": 6,
+    "key": "XY_Game_0120_0006",
+    "original": "ローテーションバトル",
+    "translation": "ROTATION BATTLE"
+  },
+  {
+    "index": 7,
+    "key": "XY_Game_0120_0007",
+    "original": "マルチバトル",
+    "translation": "MULTI BATTLE"
+  },
+  {
+    "index": 8,
+    "key": "XY_Game_0120_0008",
+    "original": "ノーマルルール",
+    "translation": "Normal Rules"
+  },
+  {
+    "index": 9,
+    "key": "XY_Game_0120_0009",
+    "original": "フラットルール",
+    "translation": "Flat Rules"
+  },
+  {
+    "index": 10,
+    "key": "XY_Game_0120_0010",
+    "original": "せいげんなし",
+    "translation": "No Restrictions"
+  },
+  {
+    "index": 11,
+    "key": "XY_Game_0120_0011",
+    "original": "コロシアム",
+    "translation": "COLOSSEUM"
+  },
+  {
+    "index": 12,
+    "key": "XY_Game_0120_0012",
+    "original": "たたかうポケモン",
+    "translation": "BATTLE POKÉMON"
+  },
+  {
+    "index": 13,
+    "key": "XY_Game_0120_0013",
+    "original": "バトルボックス",
+    "translation": "BATTLE BOX"
+  },
+  {
+    "index": 14,
+    "key": "XY_Game_0120_0014",
+    "original": "てもちポケモン",
+    "translation": "PARTY POKÉMON"
+  },
+  {
+    "index": 15,
+    "key": "XY_Game_0120_0015",
+    "original": "[VAR FF00(0002)]♂[VAR FF00(0000)]",
+    "translation": "[VAR FF00(0002)]\uE08E[VAR FF00(0000)]"
+  },
+  {
+    "index": 16,
+    "key": "XY_Game_0120_0016",
+    "original": "[VAR FF00(0001)]♀[VAR FF00(0000)]",
+    "translation": "[VAR FF00(0001)]\uE08F[VAR FF00(0000)]"
+  },
+  {
+    "index": 17,
+    "key": "XY_Game_0120_0017",
+    "trash": true
+  },
+  {
+    "index": 18,
+    "key": "XY_Game_0120_0018",
+    "original": "L",
+    "translation": "L"
+  },
+  {
+    "index": 19,
+    "key": "XY_Game_0120_0019",
+    "original": "[VAR 0202(0000)]",
+    "translation": "[VAR 0202(0000)]",
+    "trash": true
+  },
+  {
+    "index": 20,
+    "key": "XY_Game_0120_0020",
+    "original": "たたかうばしょ",
+    "translation": "BATTLE ARENA"
+  },
+  {
+    "index": 21,
+    "key": "XY_Game_0120_0021",
+    "original": "１ばん",
+    "translation": "FIRST"
+  },
+  {
+    "index": 22,
+    "key": "XY_Game_0120_0022",
+    "original": "２ばん",
+    "translation": "SECOND"
+  },
+  {
+    "index": 23,
+    "key": "XY_Game_0120_0023",
+    "original": "３ばん",
+    "translation": "THIRD"
+  },
+  {
+    "index": 24,
+    "key": "XY_Game_0120_0024",
+    "original": "４ばん",
+    "translation": "FOURTH"
+  },
+  {
+    "index": 25,
+    "key": "XY_Game_0120_0025",
+    "original": "？？？",
+    "translation": "???"
+  },
+  {
+    "index": 26,
+    "key": "XY_Game_0120_0026",
+    "original": "ポケモンリスト",
+    "translation": "POKÉMON LIST"
+  },
+  {
+    "index": 27,
+    "key": "XY_Game_0120_0027",
+    "original": "バッグ",
+    "translation": "BAG"
+  },
+  {
+    "index": 28,
+    "key": "XY_Game_0120_0028",
+    "original": "しょうぶかいし！",
+    "translation": "BATTLE, START!"
+  },
+  {
+    "index": 29,
+    "key": "XY_Game_0120_0029",
+    "original": "それでは　さんかする　ポケモンを\nえらんで　ください",
+    "translation": "Please select the Pokémon you wish to enter."
+  },
+  {
+    "index": 30,
+    "key": "XY_Game_0120_0030",
+    "original": "あいての　しゅうりょうを\nまっています……",
+    "translation": "Waiting for the other player to finish..."
+  },
+  {
+    "index": 31,
+    "key": "XY_Game_0120_0031",
+    "original": "あいての　つごうが　わるいので\nたいせんを　ちゅうし　します",
+    "translation": "There appears to be a problem.\nThe battle will be canceled."
+  },
+  {
+    "index": 32,
+    "key": "XY_Game_0120_0032",
+    "original": "じょうけんを　みたして　いないので\nさんか　できません",
+    "translation": "You don’t meet the conditions,\nso you cannot participate."
+  },
+  {
+    "index": 33,
+    "key": "XY_Game_0120_0033",
+    "original": "じゅんびが　できるまで\nしばらく　おまちください",
+    "translation": "Please wait until preparations\nare complete."
+  },
+  {
+    "index": 34,
+    "key": "XY_Game_0120_0034",
+    "original": "たいせんは　つよいですか？",
+    "translation": "Are you strong in battle?"
+  },
+  {
+    "index": 35,
+    "key": "XY_Game_0120_0035",
+    "original": "あいてが　いなくなりました……",
+    "translation": "A Trainer has left..."
+  },
+  {
+    "index": 36,
+    "key": "XY_Game_0120_0036",
+    "original": "つよい",
+    "translation": "Strong"
+  },
+  {
+    "index": 37,
+    "key": "XY_Game_0120_0037",
+    "original": "ふつう",
+    "translation": "Average"
+  },
+  {
+    "index": 38,
+    "key": "XY_Game_0120_0038",
+    "original": "よわい",
+    "translation": "Weak"
+  },
+  {
+    "index": 39,
+    "key": "XY_Game_0120_0039",
+    "original": "ばしょが　けってい　するまで\nしばらく　おまちください",
+    "translation": "Please wait until everyone\nis in position."
+  }
+]

@@ -1,0 +1,56 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Story_0221_0000",
+    "original": "デオキシスが　いんせきに\nはんのう　している……\\c\nつれている　デオキシスを\nいんせきに　ちかづけますか？",
+    "translation": "Deoxys is reacting to the meteor...\\c\nWould you like to bring the Deoxys in your party\ncloser to the meteor?"
+  },
+  {
+    "index": 1,
+    "key": "XY_Story_0221_0001",
+    "original": "どの　デオキシスを\nいんせきに　ちかづけますか？\\c",
+    "translation": "Which Deoxys would you like to bring closer to the\nmeteor?\\c"
+  },
+  {
+    "index": 2,
+    "key": "XY_Story_0221_0002",
+    "original": "その　ポケモンは\nいんせきに　はんのう　していません",
+    "translation": "The Pokémon is not reacting to the meteor."
+  },
+  {
+    "index": 3,
+    "key": "XY_Story_0221_0003",
+    "original": "タマゴは\nいんせきに　はんのう　していません",
+    "translation": "The Egg is not reacting to the meteor."
+  },
+  {
+    "index": 4,
+    "key": "XY_Story_0221_0004",
+    "original": "[VAR 0102(0000)]は　バランスの　とれた\nじょうたいに　へんか　した！",
+    "translation": "[VAR 0102(0000)] has changed to have balanced\nstats!"
+  },
+  {
+    "index": 5,
+    "key": "XY_Story_0221_0005",
+    "original": "[VAR 0102(0000)]は　こうげきが　すぐれた\nじょうたいに　へんか　した！",
+    "translation": "[VAR 0102(0000)] has changed to have superior stats\nfor attacking!"
+  },
+  {
+    "index": 6,
+    "key": "XY_Story_0221_0006",
+    "original": "[VAR 0102(0000)]は　ぼうぎょが　すぐれた\nじょうたいに　へんか　した！",
+    "translation": "[VAR 0102(0000)] has changed to have superior stats\nwhen defending!"
+  },
+  {
+    "index": 7,
+    "key": "XY_Story_0221_0007",
+    "original": "[VAR 0102(0000)]は　すばやさが　ました\nじょうたいに　へんか　した！",
+    "translation": "[VAR 0102(0000)] has changed to have increased\nSpeed!"
+  },
+  {
+    "index": 8,
+    "key": "XY_Story_0221_0008",
+    "original": "うちゅうから　ふってきた\nふしぎな　いんせきが　ある……",
+    "translation": "There is a meteor that fell from space..."
+  }
+]

@@ -1,0 +1,321 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Game_0075_0000",
+    "original": "せっていを　かえる",
+    "translation": "設定を　変える"
+  },
+  {
+    "index": 1,
+    "key": "XY_Game_0075_0001",
+    "original": "けってい",
+    "translation": "決定"
+  },
+  {
+    "index": 2,
+    "key": "XY_Game_0075_0002",
+    "original": "やめる",
+    "translation": "やめる"
+  },
+  {
+    "index": 3,
+    "key": "XY_Game_0075_0003",
+    "original": "はなしの　はやさ",
+    "translation": "話の速さ"
+  },
+  {
+    "index": 4,
+    "key": "XY_Game_0075_0004",
+    "original": "おそい",
+    "translation": "遅い"
+  },
+  {
+    "index": 5,
+    "key": "XY_Game_0075_0005",
+    "original": "ふつう",
+    "translation": "普通"
+  },
+  {
+    "index": 6,
+    "key": "XY_Game_0075_0006",
+    "original": "はやい",
+    "translation": "速い"
+  },
+  {
+    "index": 7,
+    "key": "XY_Game_0075_0007",
+    "original": "メッセージの　はやさを\n3しゅるいから　えらべます",
+    "translation": "メッセージの　表示速度を\n3種類から　選べます"
+  },
+  {
+    "index": 8,
+    "key": "XY_Game_0075_0008",
+    "original": "せんとうアニメ",
+    "translation": "戦闘アニメ"
+  },
+  {
+    "index": 9,
+    "key": "XY_Game_0075_0009",
+    "original": "みる",
+    "translation": "みる"
+  },
+  {
+    "index": 10,
+    "key": "XY_Game_0075_0010",
+    "original": "みない",
+    "translation": "みない"
+  },
+  {
+    "index": 11,
+    "key": "XY_Game_0075_0011",
+    "original": "せんとうのとき　すべての\nアニメを　みるかどうか　えらべます",
+    "translation": "戦闘のとき　すべての\nアニメを　みるかどうか　選べます"
+  },
+  {
+    "index": 12,
+    "key": "XY_Game_0075_0012",
+    "original": "しあいのルール",
+    "translation": "試合のルール"
+  },
+  {
+    "index": 13,
+    "key": "XY_Game_0075_0013",
+    "original": "いれかえ",
+    "translation": "いれかえ"
+  },
+  {
+    "index": 14,
+    "key": "XY_Game_0075_0014",
+    "original": "かちぬき",
+    "translation": "かちぬき"
+  },
+  {
+    "index": 15,
+    "key": "XY_Game_0075_0015",
+    "original": "しょうぶの　ルールを\nえらぶことが　できます",
+    "translation": "勝負の　ルールを\n選ぶことが　できます"
+  },
+  {
+    "index": 16,
+    "key": "XY_Game_0075_0016",
+    "trash": true
+  },
+  {
+    "index": 17,
+    "key": "XY_Game_0075_0017",
+    "trash": true
+  },
+  {
+    "index": 18,
+    "key": "XY_Game_0075_0018",
+    "trash": true
+  },
+  {
+    "index": 19,
+    "key": "XY_Game_0075_0019",
+    "trash": true
+  },
+  {
+    "index": 20,
+    "key": "XY_Game_0075_0020",
+    "trash": true
+  },
+  {
+    "index": 21,
+    "key": "XY_Game_0075_0021",
+    "original": "もじモード",
+    "translation": "文字モード"
+  },
+  {
+    "index": 22,
+    "key": "XY_Game_0075_0022",
+    "original": "ひらがな",
+    "translation": "ひらがな"
+  },
+  {
+    "index": 23,
+    "key": "XY_Game_0075_0023",
+    "original": "漢字",
+    "translation": "漢字"
+  },
+  {
+    "index": 24,
+    "key": "XY_Game_0075_0024",
+    "original": "もじの　ひょうじを\nきりかえることが　できます",
+    "translation": "文字の　表示を\n切り替えることが　できます"
+  },
+  {
+    "index": 25,
+    "key": "XY_Game_0075_0025",
+    "original": "せんとうかべがみ",
+    "translation": "戦闘壁紙"
+  },
+  {
+    "index": 26,
+    "key": "XY_Game_0075_0026",
+    "original": "デフォルト",
+    "translation": "デフォルト"
+  },
+  {
+    "index": 27,
+    "key": "XY_Game_0075_0027",
+    "original": "レッド",
+    "translation": "レッド"
+  },
+  {
+    "index": 28,
+    "key": "XY_Game_0075_0028",
+    "original": "ブルー",
+    "translation": "ブルー"
+  },
+  {
+    "index": 29,
+    "key": "XY_Game_0075_0029",
+    "original": "ピカチュウ",
+    "translation": "ピカチュウ"
+  },
+  {
+    "index": 30,
+    "key": "XY_Game_0075_0030",
+    "original": "はじめての３たい",
+    "translation": "はじめての３たい"
+  },
+  {
+    "index": 31,
+    "key": "XY_Game_0075_0031",
+    "original": "イーブイ",
+    "translation": "イーブイ"
+  },
+  {
+    "index": 32,
+    "key": "XY_Game_0075_0032",
+    "original": "モノトーン",
+    "translation": "モノトーン"
+  },
+  {
+    "index": 33,
+    "key": "XY_Game_0075_0033",
+    "original": "ポケモンシール",
+    "translation": "ポケモンシール"
+  },
+  {
+    "index": 34,
+    "key": "XY_Game_0075_0034",
+    "original": "わふう",
+    "translation": "わふう"
+  },
+  {
+    "index": 35,
+    "key": "XY_Game_0075_0035",
+    "original": "はながら",
+    "translation": "はながら"
+  },
+  {
+    "index": 36,
+    "key": "XY_Game_0075_0036",
+    "original": "エレガント",
+    "translation": "エレガント"
+  },
+  {
+    "index": 37,
+    "key": "XY_Game_0075_0037",
+    "original": "くさむら",
+    "translation": "くさむら"
+  },
+  {
+    "index": 38,
+    "key": "XY_Game_0075_0038",
+    "original": "ドット",
+    "translation": "ドット"
+  },
+  {
+    "index": 39,
+    "key": "XY_Game_0075_0039",
+    "original": "コックピット",
+    "translation": "コックピット"
+  },
+  {
+    "index": 40,
+    "key": "XY_Game_0075_0040",
+    "original": "カーボン",
+    "translation": "カーボン"
+  },
+  {
+    "index": 41,
+    "key": "XY_Game_0075_0041",
+    "original": "せんとう　したがめんの　かべがみを\nかえることが　できます",
+    "translation": "戦闘　下画面の　壁紙を\n変えることが　できます"
+  },
+  {
+    "index": 42,
+    "key": "XY_Game_0075_0042",
+    "original": "ボタンモード",
+    "translation": "ボタンモード"
+  },
+  {
+    "index": 43,
+    "key": "XY_Game_0075_0043",
+    "original": "ノーマル",
+    "translation": "ノーマル"
+  },
+  {
+    "index": 44,
+    "key": "XY_Game_0075_0044",
+    "original": "L=A",
+    "translation": "L=A"
+  },
+  {
+    "index": 45,
+    "key": "XY_Game_0075_0045",
+    "original": "LRボタン　きんし",
+    "translation": "LRボタン　禁止"
+  },
+  {
+    "index": 46,
+    "key": "XY_Game_0075_0046",
+    "original": "Lボタン=Aボタンや　LRボタンを　つかわないに\nせってい　することが　できます",
+    "translation": "Lボタン＝Aボタンや　LRボタンを　使わないに\n設定することが　できます"
+  },
+  {
+    "index": 47,
+    "key": "XY_Game_0075_0047",
+    "original": "つうしんレポート",
+    "translation": "通信レポート"
+  },
+  {
+    "index": 48,
+    "key": "XY_Game_0075_0048",
+    "original": "かく",
+    "translation": "書く"
+  },
+  {
+    "index": 49,
+    "key": "XY_Game_0075_0049",
+    "original": "かかない",
+    "translation": "書かない"
+  },
+  {
+    "index": 50,
+    "key": "XY_Game_0075_0050",
+    "original": "PSSで　つうしんたいせんなどを　するまえに\nレポートを　かくかどうか　えらべます",
+    "translation": "PSSで　通信対戦などをする前に\nレポートを　書くかどうか　選べます"
+  },
+  {
+    "index": 51,
+    "key": "XY_Game_0075_0051",
+    "original": "えらんだ　せっていに　かえますか？",
+    "translation": "選んだ　設定に　変えますか？"
+  },
+  {
+    "index": 52,
+    "key": "XY_Game_0075_0052",
+    "original": "はい",
+    "translation": "はい"
+  },
+  {
+    "index": 53,
+    "key": "XY_Game_0075_0053",
+    "original": "いいえ",
+    "translation": "いいえ"
+  }
+]

@@ -1,0 +1,250 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Game_0052_0000",
+    "original": "ひみつきちを　さがす",
+    "translation": "查看别人的秘密基地信息"
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Game_0052_0001",
+    "original": "ひみつきちを　おしえる",
+    "translation": "把秘密基地的信息分享给别人"
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Game_0052_0002",
+    "original": "みんなへの　ひとこと",
+    "translation": "想对大家说的话"
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Game_0052_0003",
+    "original": "SDカードに　ほぞん",
+    "translation": "保存到SD卡上"
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Game_0052_0004",
+    "original": "ひみつきちの　QRコードを\nよみこむ　ことができます\\c\nQRコードを　よみこむと　ほかのひとが\nつくった　ひみつきちの　レイアウトや\\r\nにゅうりょくした　フリーワードを\\r\nうけとることに　なりますが\\r\nよろしい　ですか？",
+    "translation": "你可以通过扫描二维码来读取其他\n玩家的秘密基地信息。\\c\n在扫过二维码以后……\\c\n其他玩家的秘密基地摆设和他们想对别人说的话\n就都会被存储到这台设备中了。"
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Game_0052_0005",
+    "original": "じぶんの　ひみつきちの　QRコードを\nさくせい　できます\\c\nQRコードには　じぶんの　ひみつきちの\nレイアウトや　にゅうりょくした\\r\nフリーワードが　ふくまれます\\c\nさくせいした　QRコードは\nニンテンドー3DS　ほんたいの\\r\nSDカードに　ほぞん　できます",
+    "translation": "你可以将你自己的秘密基地信息\n储存为一个二维码。\\c\n这个二维码中包含了你的秘密基地\n摆设和你想对别人说的话。\\c\n这个二维码可以被存储到你的任天堂\n3DS设备的SD卡中。"
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Game_0052_0006",
+    "original": "カメラを　きどう　します",
+    "translation": "外置摄像头开启中……"
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Game_0052_0007",
+    "original": "うえがめんの　みどりいろの　しかくに\nQRコードを　あわせて\nAボタンを　おしてください",
+    "translation": "请先将二维码置于上屏的绿色方框中，\n然后再按一下A键。"
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Game_0052_0008",
+    "original": "データを　よみこんで　います……",
+    "translation": "数据读取中……"
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Game_0052_0009",
+    "original": "データを　よみとりました",
+    "translation": "数据读取完毕。"
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Game_0052_0010",
+    "original": "データを　ただしく\nよみとれ　ませんでした",
+    "translation": "数据无法正常读取。"
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Game_0052_0011",
+    "original": "おきにいりの　[VAR 0100(0000)]　さんの\nひみつきちと　おなじ　ばしょ　のため\\c\nデータを　よみこむことが\nできませんでした",
+    "translation": "这个秘密基地和你收藏列表中的[VAR 0100(0000)]的\n秘密基地在同一个位置。\\c\n所以你就不能读取这个秘密\n基地的信息了。"
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Game_0052_0012",
+    "original": "おきにいりの　とうろく　けんすうが\nいっぱいの　ため\\r\nデータを　よみこむことが　できません\\c\nおきにいりを　かいじょして\nとうろく　けんすうを\\r\nへらして　ください",
+    "translation": "收藏列表中秘密基地的数量\n已经达到了上限。\\c\n你已经不能读取这个秘密\n基地的信息了。\\c\n请先删除一些收藏列表中的\n秘密基地。"
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Game_0052_0013",
+    "original": "じぶんの　ひみつきちの　QRコードは\nよみこむことが　できません",
+    "translation": "你是不能扫描自己生成的\n秘密基地二维码的。"
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Game_0052_0014",
+    "original": "QRコードを　さくせい　しています……",
+    "translation": "二维码生成中……"
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Game_0052_0015",
+    "original": "QRコードが　かんせい　しました",
+    "translation": "二维码生成完毕。"
+  },
+  {
+    "index": 16,
+    "key": "ORAS_Game_0052_0016",
+    "original": "QRコードが　ただしく\nつくれませんでした\\c\nもういちど　やりなおして　ください",
+    "translation": "二维码生成失败，\n请稍后再试。"
+  },
+  {
+    "index": 17,
+    "key": "ORAS_Game_0052_0017",
+    "original": "SDカードに　ほぞん　しています……",
+    "translation": "正在将数据保存到\nSD卡上……"
+  },
+  {
+    "index": 18,
+    "key": "ORAS_Game_0052_0018",
+    "original": "SDカードに　ほぞん　しました",
+    "translation": "数据已成功保存到\nSD卡上了！"
+  },
+  {
+    "index": 19,
+    "key": "ORAS_Game_0052_0019",
+    "original": "SDカードが　いっぱいで\nほぞん　できませんでした",
+    "translation": "SD卡上已经没有空间了，\n数据保存失败。"
+  },
+  {
+    "index": 20,
+    "key": "ORAS_Game_0052_0020",
+    "trash": true
+  },
+  {
+    "index": 21,
+    "key": "ORAS_Game_0052_0021",
+    "original": "ポケットモンスター\nオメガルビー",
+    "translation": "精灵宝可梦\n欧米伽红宝石"
+  },
+  {
+    "index": 22,
+    "key": "ORAS_Game_0052_0022",
+    "original": "ポケットモンスター\nアルファサファイア",
+    "translation": "精灵宝可梦\n阿尔法蓝宝石"
+  },
+  {
+    "index": 23,
+    "key": "ORAS_Game_0052_0023",
+    "original": "[VAR 0100(0001)]",
+    "translation": "[VAR 0100(0001)]",
+    "trash": true
+  },
+  {
+    "index": 24,
+    "key": "ORAS_Game_0052_0024",
+    "original": "[VAR 0205(0002,0000)]",
+    "translation": "[VAR 0205(0002,0000)]",
+    "trash": true
+  },
+  {
+    "index": 25,
+    "key": "ORAS_Game_0052_0025",
+    "original": "[VAR 0100(0003)]　きち",
+    "translation": "[VAR 0100(0003)]的秘密基地"
+  },
+  {
+    "index": 26,
+    "key": "ORAS_Game_0052_0026",
+    "original": "わたしの　きちに　あそびにきて！",
+    "translation": "快来我的秘密基地里看看吧！"
+  },
+  {
+    "index": 27,
+    "key": "ORAS_Game_0052_0027",
+    "original": "[VAR 01AB(0004)]",
+    "translation": "[VAR 01AB(0004)]",
+    "trash": true
+  },
+  {
+    "index": 28,
+    "key": "ORAS_Game_0052_0028",
+    "original": "QRコードを　よみこむ",
+    "translation": "读取二维码信息"
+  },
+  {
+    "index": 29,
+    "key": "ORAS_Game_0052_0029",
+    "original": "QRコードの　よみこみに\nしっぱいしました\nもういちど　やりなおして　ください",
+    "translation": "二维码读取失败，\n请稍后再试。"
+  },
+  {
+    "index": 30,
+    "key": "ORAS_Game_0052_0030",
+    "original": "なにを　しますか？",
+    "translation": "你想要做些什么呢？"
+  },
+  {
+    "index": 31,
+    "key": "ORAS_Game_0052_0031",
+    "original": "みんなへの　ひとことを　きめて\nQRコードを　ほぞん　しよう！",
+    "translation": "请输入一段你想对大家说的话，然后你\n就可以把它保存到二维码中了。"
+  },
+  {
+    "index": 32,
+    "key": "ORAS_Game_0052_0032",
+    "original": "[VAR 01AA(0000)]　きち",
+    "translation": "[VAR 01AA(0000)]队的秘密基地"
+  },
+  {
+    "index": 33,
+    "key": "ORAS_Game_0052_0033",
+    "original": "QRコードの　ひみつきちは　じどうで\nおきにいりに　とうろく　されます\\c\nおきにいりの　とうろく　けんすうが\nいっぱいの　ばあい\\c\nQRコードを　よみこむことが\nできませんので　ごちゅういください",
+    "translation": "二维码中所包含的秘密基地信息将会被\n自动加入到你的收藏列表之中。\\c\n如果你的收藏列表已经满了，那你就\n不能储存新的二维码信息了。"
+  },
+  {
+    "index": 34,
+    "key": "ORAS_Game_0052_0034",
+    "original": "ひみつのなかま\n[VAR 0100(0000)]　さんの\\r\nひみつきちと　おなじ　ばしょ　のため\\r\nデータを　よみこむことが\\r\nできませんでした",
+    "translation": "这个秘密基地和你的秘密伙伴[VAR 0100(0000)]的\n秘密基地在同一个位置。\\c\n所以你就不能读取这个秘密\n基地的信息了。"
+  },
+  {
+    "index": 35,
+    "key": "ORAS_Game_0052_0035",
+    "original": "じぶんの　ひみつきちと\nおなじ　ばしょ　のため\\r\nデータを　よみこむ　ことが\\r\nできませんでした",
+    "translation": "这个秘密基地和你自己的秘密\n基地在同一个位置。\\c\n所以你就不能读取这个秘密\n基地的信息了。"
+  },
+  {
+    "index": 36,
+    "key": "ORAS_Game_0052_0036",
+    "original": "はい",
+    "translation": "是的"
+  },
+  {
+    "index": 37,
+    "key": "ORAS_Game_0052_0037",
+    "original": "いいえ",
+    "translation": "不是"
+  },
+  {
+    "index": 38,
+    "key": "ORAS_Game_0052_0038",
+    "original": "ニンテンドー3DSカメラの　しゃしんが\nいっぱいで　ほぞん　できませんでした",
+    "translation": "任天堂3DS相机中的照片已经满了，\n这张照片无法被保存。"
+  },
+  {
+    "index": 39,
+    "key": "ORAS_Game_0052_0039",
+    "original": "QRコードを　ほぞん　できませんでした",
+    "translation": "二维码保存失败。"
+  },
+  {
+    "index": 40,
+    "key": "ORAS_Game_0052_0040",
+    "original": "ひみつきちの　けんすうが　いっぱいで\nデータを　よみこむことが　できません\\c\nひみつきちを　さくじょして\nけんすうを　へらして　ください",
+    "translation": "收藏列表中秘密基地的数量\n已经达到了上限。\\c\n你已经不能读取这个秘密\n基地的信息了。\\c\n请先删除一些收藏列表中的\n秘密基地。"
+  }
+]

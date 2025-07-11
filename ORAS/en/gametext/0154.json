@@ -1,0 +1,776 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Game_0154_0000",
+    "original": "イトウヅ",
+    "translation": "Tancred"
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Game_0154_0001",
+    "original": "モハラ",
+    "translation": "Yoshihiro"
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Game_0154_0002",
+    "original": "モモジ",
+    "translation": "Pascal"
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Game_0154_0003",
+    "original": "ヤキガリ",
+    "translation": "Simppa"
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Game_0154_0004",
+    "original": "クホンジ",
+    "translation": "Seiko"
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Game_0154_0005",
+    "original": "チコウヅ",
+    "translation": "Emelja"
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Game_0154_0006",
+    "original": "シヅ",
+    "translation": "Chloe"
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Game_0154_0007",
+    "original": "モウシギ",
+    "translation": "Noriko"
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Game_0154_0008",
+    "original": "クサカベ",
+    "translation": "Aloysius"
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Game_0154_0009",
+    "original": "ナカフクラ",
+    "translation": "Jibade"
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Game_0154_0010",
+    "original": "カブシノ",
+    "translation": "Tefere"
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Game_0154_0011",
+    "original": "ケビン",
+    "translation": "Kevin"
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Game_0154_0012",
+    "original": "ヒサギウチ",
+    "translation": "Rumiko"
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Game_0154_0013",
+    "original": "ウガク",
+    "translation": "Opeyemi"
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Game_0154_0014",
+    "original": "モンモ",
+    "translation": "Pauline"
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Game_0154_0015",
+    "original": "ユウギ",
+    "translation": "Kemi"
+  },
+  {
+    "index": 16,
+    "key": "ORAS_Game_0154_0016",
+    "original": "リマー",
+    "translation": "Babatunji"
+  },
+  {
+    "index": 17,
+    "key": "ORAS_Game_0154_0017",
+    "original": "カレイガワ",
+    "translation": "Gennady"
+  },
+  {
+    "index": 18,
+    "key": "ORAS_Game_0154_0018",
+    "original": "イブスキ",
+    "translation": "Jorn"
+  },
+  {
+    "index": 19,
+    "key": "ORAS_Game_0154_0019",
+    "original": "ルーティ",
+    "translation": "Sol"
+  },
+  {
+    "index": 20,
+    "key": "ORAS_Game_0154_0020",
+    "original": "モッテ",
+    "translation": "Reina"
+  },
+  {
+    "index": 21,
+    "key": "ORAS_Game_0154_0021",
+    "original": "アゲナ",
+    "translation": "Temitope"
+  },
+  {
+    "index": 22,
+    "key": "ORAS_Game_0154_0022",
+    "original": "アグニ",
+    "translation": "Henrietta"
+  },
+  {
+    "index": 23,
+    "key": "ORAS_Game_0154_0023",
+    "original": "イナンセ",
+    "translation": "Endotah"
+  },
+  {
+    "index": 24,
+    "key": "ORAS_Game_0154_0024",
+    "original": "ヨシヒサ",
+    "translation": "Peppi"
+  },
+  {
+    "index": 25,
+    "key": "ORAS_Game_0154_0025",
+    "original": "タカヒサ",
+    "translation": "Tomi"
+  },
+  {
+    "index": 26,
+    "key": "ORAS_Game_0154_0026",
+    "original": "タダツネ",
+    "translation": "Siorus"
+  },
+  {
+    "index": 27,
+    "key": "ORAS_Game_0154_0027",
+    "original": "ヨシヒロ",
+    "translation": "Amjad"
+  },
+  {
+    "index": 28,
+    "key": "ORAS_Game_0154_0028",
+    "original": "マシュウ",
+    "translation": "Nadine"
+  },
+  {
+    "index": 29,
+    "key": "ORAS_Game_0154_0029",
+    "original": "キラ",
+    "translation": "Lihle"
+  },
+  {
+    "index": 30,
+    "key": "ORAS_Game_0154_0030",
+    "original": "グリム",
+    "translation": "Thembi"
+  },
+  {
+    "index": 31,
+    "key": "ORAS_Game_0154_0031",
+    "original": "サンレイ",
+    "translation": "Jocelyne"
+  },
+  {
+    "index": 32,
+    "key": "ORAS_Game_0154_0032",
+    "original": "グレゴリー",
+    "translation": "Sigifrith"
+  },
+  {
+    "index": 33,
+    "key": "ORAS_Game_0154_0033",
+    "original": "パク",
+    "translation": "Pradeep"
+  },
+  {
+    "index": 34,
+    "key": "ORAS_Game_0154_0034",
+    "original": "ロマノフ",
+    "translation": "Owain"
+  },
+  {
+    "index": 35,
+    "key": "ORAS_Game_0154_0035",
+    "original": "フッケン",
+    "translation": "Mallorca"
+  },
+  {
+    "index": 36,
+    "key": "ORAS_Game_0154_0036",
+    "original": "ウンナン",
+    "translation": "Martine"
+  },
+  {
+    "index": 37,
+    "key": "ORAS_Game_0154_0037",
+    "original": "リョウネイ",
+    "translation": "Antalya"
+  },
+  {
+    "index": 38,
+    "key": "ORAS_Game_0154_0038",
+    "original": "ウンゼン",
+    "translation": "Jasdeep"
+  },
+  {
+    "index": 39,
+    "key": "ORAS_Game_0154_0039",
+    "original": "サセボ",
+    "translation": "Marty"
+  },
+  {
+    "index": 40,
+    "key": "ORAS_Game_0154_0040",
+    "original": "ベップ",
+    "translation": "Ken"
+  },
+  {
+    "index": 41,
+    "key": "ORAS_Game_0154_0041",
+    "original": "アオヤギ",
+    "translation": "Ayu"
+  },
+  {
+    "index": 42,
+    "key": "ORAS_Game_0154_0042",
+    "original": "シャコ",
+    "translation": "Barb"
+  },
+  {
+    "index": 43,
+    "key": "ORAS_Game_0154_0043",
+    "original": "イサキ",
+    "translation": "Catla"
+  },
+  {
+    "index": 44,
+    "key": "ORAS_Game_0154_0044",
+    "original": "シラカワ",
+    "translation": "Farida"
+  },
+  {
+    "index": 45,
+    "key": "ORAS_Game_0154_0045",
+    "original": "ヒロセ",
+    "translation": "Gelar"
+  },
+  {
+    "index": 46,
+    "key": "ORAS_Game_0154_0046",
+    "original": "オオノ",
+    "translation": "Bardo"
+  },
+  {
+    "index": 47,
+    "key": "ORAS_Game_0154_0047",
+    "original": "アマナツ",
+    "translation": "Delilah"
+  },
+  {
+    "index": 48,
+    "key": "ORAS_Game_0154_0048",
+    "original": "マリヒメ",
+    "translation": "Solveig"
+  },
+  {
+    "index": 49,
+    "key": "ORAS_Game_0154_0049",
+    "original": "セトカ",
+    "translation": "Naomi"
+  },
+  {
+    "index": 50,
+    "key": "ORAS_Game_0154_0050",
+    "original": "ニシ",
+    "translation": "Kailash"
+  },
+  {
+    "index": 51,
+    "key": "ORAS_Game_0154_0051",
+    "original": "セブリ",
+    "translation": "Hetch"
+  },
+  {
+    "index": 52,
+    "key": "ORAS_Game_0154_0052",
+    "original": "ディミトリ",
+    "translation": "Heywood"
+  },
+  {
+    "index": 53,
+    "key": "ORAS_Game_0154_0053",
+    "original": "リュシー",
+    "translation": "Jacqueline"
+  },
+  {
+    "index": 54,
+    "key": "ORAS_Game_0154_0054",
+    "original": "ココミ",
+    "translation": "Rosanella"
+  },
+  {
+    "index": 55,
+    "key": "ORAS_Game_0154_0055",
+    "original": "サクラン",
+    "translation": "Blondine"
+  },
+  {
+    "index": 56,
+    "key": "ORAS_Game_0154_0056",
+    "original": "アイノ",
+    "translation": "Abricotine"
+  },
+  {
+    "index": 57,
+    "key": "ORAS_Game_0154_0057",
+    "original": "ゲンボウ",
+    "translation": "Dante"
+  },
+  {
+    "index": 58,
+    "key": "ORAS_Game_0154_0058",
+    "original": "エンサイ",
+    "translation": "Dexter"
+  },
+  {
+    "index": 59,
+    "key": "ORAS_Game_0154_0059",
+    "original": "ホウネン",
+    "translation": "Iker"
+  },
+  {
+    "index": 60,
+    "key": "ORAS_Game_0154_0060",
+    "original": "ミヅコ",
+    "translation": "Kimberly"
+  },
+  {
+    "index": 61,
+    "key": "ORAS_Game_0154_0061",
+    "original": "ルルミ",
+    "translation": "Ximena"
+  },
+  {
+    "index": 62,
+    "key": "ORAS_Game_0154_0062",
+    "original": "サノヨ",
+    "translation": "Jiana"
+  },
+  {
+    "index": 63,
+    "key": "ORAS_Game_0154_0063",
+    "original": "アジヨシ",
+    "translation": "Herb"
+  },
+  {
+    "index": 64,
+    "key": "ORAS_Game_0154_0064",
+    "original": "アジノスケ",
+    "translation": "Flavio"
+  },
+  {
+    "index": 65,
+    "key": "ORAS_Game_0154_0065",
+    "original": "アジマサ",
+    "translation": "Cooke"
+  },
+  {
+    "index": 66,
+    "key": "ORAS_Game_0154_0066",
+    "original": "チボー",
+    "translation": "Matias"
+  },
+  {
+    "index": 67,
+    "key": "ORAS_Game_0154_0067",
+    "original": "ブノワ",
+    "translation": "Thibault"
+  },
+  {
+    "index": 68,
+    "key": "ORAS_Game_0154_0068",
+    "original": "シャンタル",
+    "translation": "Emilia"
+  },
+  {
+    "index": 69,
+    "key": "ORAS_Game_0154_0069",
+    "original": "エリーズ",
+    "translation": "Elysia"
+  },
+  {
+    "index": 70,
+    "key": "ORAS_Game_0154_0070",
+    "original": "ダンキチ",
+    "translation": "Samvel"
+  },
+  {
+    "index": 71,
+    "key": "ORAS_Game_0154_0071",
+    "original": "トラジロウ",
+    "translation": "Wooster"
+  },
+  {
+    "index": 72,
+    "key": "ORAS_Game_0154_0072",
+    "original": "タイベエ",
+    "translation": "Faron"
+  },
+  {
+    "index": 73,
+    "key": "ORAS_Game_0154_0073",
+    "original": "キリュウ",
+    "translation": "Marleigh"
+  },
+  {
+    "index": 74,
+    "key": "ORAS_Game_0154_0074",
+    "original": "オカリエ",
+    "translation": "Laynie"
+  },
+  {
+    "index": 75,
+    "key": "ORAS_Game_0154_0075",
+    "original": "カヅキ",
+    "translation": "Karaly"
+  },
+  {
+    "index": 76,
+    "key": "ORAS_Game_0154_0076",
+    "original": "クリノスケ",
+    "translation": "Rusty"
+  },
+  {
+    "index": 77,
+    "key": "ORAS_Game_0154_0077",
+    "original": "カキエモン",
+    "translation": "Slate"
+  },
+  {
+    "index": 78,
+    "key": "ORAS_Game_0154_0078",
+    "original": "モモタロウ",
+    "translation": "Rudy"
+  },
+  {
+    "index": 79,
+    "key": "ORAS_Game_0154_0079",
+    "original": "マソオ",
+    "translation": "Jade"
+  },
+  {
+    "index": 80,
+    "key": "ORAS_Game_0154_0080",
+    "original": "コイネズ",
+    "translation": "Olive"
+  },
+  {
+    "index": 81,
+    "key": "ORAS_Game_0154_0081",
+    "original": "クリウメ",
+    "translation": "Blanche"
+  },
+  {
+    "index": 82,
+    "key": "ORAS_Game_0154_0082",
+    "original": "タテタロウ",
+    "translation": "Carver"
+  },
+  {
+    "index": 83,
+    "key": "ORAS_Game_0154_0083",
+    "original": "タテル",
+    "translation": "Plummer"
+  },
+  {
+    "index": 84,
+    "key": "ORAS_Game_0154_0084",
+    "original": "タテシゲ",
+    "translation": "Jagger"
+  },
+  {
+    "index": 85,
+    "key": "ORAS_Game_0154_0085",
+    "original": "タテタカ",
+    "translation": "Carden"
+  },
+  {
+    "index": 86,
+    "key": "ORAS_Game_0154_0086",
+    "original": "ゼット",
+    "translation": "Sofian"
+  },
+  {
+    "index": 87,
+    "key": "ORAS_Game_0154_0087",
+    "original": "シーマ",
+    "translation": "Hjalmar"
+  },
+  {
+    "index": 88,
+    "key": "ORAS_Game_0154_0088",
+    "original": "オデッセイ",
+    "translation": "Mercedes"
+  },
+  {
+    "index": 89,
+    "key": "ORAS_Game_0154_0089",
+    "original": "ミゼット",
+    "translation": "Astra"
+  },
+  {
+    "index": 90,
+    "key": "ORAS_Game_0154_0090",
+    "original": "イナバゴウ",
+    "translation": "Logan"
+  },
+  {
+    "index": 91,
+    "key": "ORAS_Game_0154_0091",
+    "original": "ヒザマル",
+    "translation": "Dara"
+  },
+  {
+    "index": 92,
+    "key": "ORAS_Game_0154_0092",
+    "original": "サバヨシ",
+    "translation": "Haddock"
+  },
+  {
+    "index": 93,
+    "key": "ORAS_Game_0154_0093",
+    "original": "カワキ",
+    "translation": "Jamille"
+  },
+  {
+    "index": 94,
+    "key": "ORAS_Game_0154_0094",
+    "original": "アーテー",
+    "translation": "Domino"
+  },
+  {
+    "index": 95,
+    "key": "ORAS_Game_0154_0095",
+    "original": "タウロース",
+    "translation": "Aric"
+  },
+  {
+    "index": 96,
+    "key": "ORAS_Game_0154_0096",
+    "original": "クスミ",
+    "translation": "Belinda"
+  },
+  {
+    "index": 97,
+    "key": "ORAS_Game_0154_0097",
+    "original": "タルミ",
+    "translation": "Nohea"
+  },
+  {
+    "index": 98,
+    "key": "ORAS_Game_0154_0098",
+    "original": "カガミマル",
+    "translation": "Chitose"
+  },
+  {
+    "index": 99,
+    "key": "ORAS_Game_0154_0099",
+    "original": "タゴサク",
+    "translation": "Gatwick"
+  },
+  {
+    "index": 100,
+    "key": "ORAS_Game_0154_0100",
+    "original": "ポハン",
+    "translation": "Adelaide"
+  },
+  {
+    "index": 101,
+    "key": "ORAS_Game_0154_0101",
+    "original": "マダケ",
+    "translation": "Paris"
+  },
+  {
+    "index": 102,
+    "key": "ORAS_Game_0154_0102",
+    "original": "シンタロウ",
+    "translation": "Thierry"
+  },
+  {
+    "index": 103,
+    "key": "ORAS_Game_0154_0103",
+    "original": "エンゾウ",
+    "translation": "Rodrigo"
+  },
+  {
+    "index": 104,
+    "key": "ORAS_Game_0154_0104",
+    "original": "ヒマリ",
+    "translation": "Adalia"
+  },
+  {
+    "index": 105,
+    "key": "ORAS_Game_0154_0105",
+    "original": "リオ",
+    "translation": "Charlotte"
+  },
+  {
+    "index": 106,
+    "key": "ORAS_Game_0154_0106",
+    "original": "アックン",
+    "translation": "Avi"
+  },
+  {
+    "index": 107,
+    "key": "ORAS_Game_0154_0107",
+    "original": "カックン",
+    "translation": "Bram"
+  },
+  {
+    "index": 108,
+    "key": "ORAS_Game_0154_0108",
+    "original": "ロアン",
+    "translation": "Maia"
+  },
+  {
+    "index": 109,
+    "key": "ORAS_Game_0154_0109",
+    "original": "クロヒメ",
+    "translation": "Tera"
+  },
+  {
+    "index": 110,
+    "key": "ORAS_Game_0154_0110",
+    "original": "サナ",
+    "translation": "Shauna"
+  },
+  {
+    "index": 111,
+    "key": "ORAS_Game_0154_0111",
+    "original": "ティエルノ",
+    "translation": "Tierno"
+  },
+  {
+    "index": 112,
+    "key": "ORAS_Game_0154_0112",
+    "original": "トロバ",
+    "translation": "Trevor"
+  },
+  {
+    "index": 113,
+    "key": "ORAS_Game_0154_0113",
+    "original": "カルム",
+    "translation": "Calem"
+  },
+  {
+    "index": 114,
+    "key": "ORAS_Game_0154_0114",
+    "original": "セレナ",
+    "translation": "Serena"
+  },
+  {
+    "index": 115,
+    "key": "ORAS_Game_0154_0115",
+    "original": "ラニュイ",
+    "translation": "Nita"
+  },
+  {
+    "index": 116,
+    "key": "ORAS_Game_0154_0116",
+    "original": "ルスワール",
+    "translation": "Evelyn"
+  },
+  {
+    "index": 117,
+    "key": "ORAS_Game_0154_0117",
+    "original": "ラジュルネ",
+    "translation": "Dana"
+  },
+  {
+    "index": 118,
+    "key": "ORAS_Game_0154_0118",
+    "original": "ルミタン",
+    "translation": "Morgan"
+  },
+  {
+    "index": 119,
+    "key": "ORAS_Game_0154_0119",
+    "original": "ラジュルネ",
+    "translation": "Dana"
+  },
+  {
+    "index": 120,
+    "key": "ORAS_Game_0154_0120",
+    "original": "ルスワール",
+    "translation": "Evelyn"
+  },
+  {
+    "index": 121,
+    "key": "ORAS_Game_0154_0121",
+    "original": "ルスワール",
+    "translation": "Evelyn"
+  },
+  {
+    "index": 122,
+    "key": "ORAS_Game_0154_0122",
+    "original": "ルミタン",
+    "translation": "Morgan"
+  },
+  {
+    "index": 123,
+    "key": "ORAS_Game_0154_0123",
+    "original": "ユウキ",
+    "translation": "Brendan"
+  },
+  {
+    "index": 124,
+    "key": "ORAS_Game_0154_0124",
+    "original": "ハルカ",
+    "translation": "May"
+  },
+  {
+    "index": 125,
+    "key": "ORAS_Game_0154_0125",
+    "original": "ミツル",
+    "translation": "Wally"
+  },
+  {
+    "index": 126,
+    "key": "ORAS_Game_0154_0126",
+    "original": "アオギリ",
+    "translation": "Archie"
+  },
+  {
+    "index": 127,
+    "key": "ORAS_Game_0154_0127",
+    "original": "マツブサ",
+    "translation": "Maxie"
+  },
+  {
+    "index": 128,
+    "key": "ORAS_Game_0154_0128",
+    "original": "ダイゴ",
+    "translation": "Steven"
+  }
+]

@@ -1,0 +1,416 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Story_0128_0000",
+    "original": "コングラチュレーション！！\nポケモンずかん　かんせい　おめでとう",
+    "translation": "Congratulations!\nYou completed the Pokédex!"
+  },
+  {
+    "index": 1,
+    "key": "XY_Story_0128_0001",
+    "original": "それでは　ポケモンずかんを\nチェック　しましょう！",
+    "translation": "Well now, let’s have a\nlook at your Pokédex!"
+  },
+  {
+    "index": 2,
+    "key": "XY_Story_0128_0002",
+    "original": "セントラルカロス",
+    "translation": "Central Kalos Pokédex"
+  },
+  {
+    "index": 3,
+    "key": "XY_Story_0128_0003",
+    "original": "コーストカロス",
+    "translation": "Coastal Kalos Pokédex"
+  },
+  {
+    "index": 4,
+    "key": "XY_Story_0128_0004",
+    "original": "マウンテンカロス",
+    "translation": "Mountain Kalos Pokédex"
+  },
+  {
+    "index": 5,
+    "key": "XY_Story_0128_0005",
+    "original": "ぜんこくずかん",
+    "translation": "National Pokédex"
+  },
+  {
+    "index": 6,
+    "key": "XY_Story_0128_0006",
+    "original": "やめる",
+    "translation": "Cancel"
+  },
+  {
+    "index": 7,
+    "key": "XY_Story_0128_0007",
+    "original": "キミの　たびの　おもいでが　つまった\nたいせつな　ポケモンずかん……\\r\nいっしょうの　たからものに　してね！",
+    "translation": "Your Pokédex must be jam-packed with\nall the memories of your journey...\\r\nI hope you treasure it always!"
+  },
+  {
+    "index": 8,
+    "key": "XY_Story_0128_0008",
+    "original": "なんと！　セントラルカロスずかん\nすでに　かんせい　ではありませんか！",
+    "translation": "Incredible! You’ve already completed\nthe Central Kalos Pokédex!"
+  },
+  {
+    "index": 9,
+    "key": "XY_Story_0128_0009",
+    "original": "なんと！　コーストカロスずかん\nすでに　かんせい　ではありませんか！",
+    "translation": "Incredible! You’ve already completed\nthe Coastal Kalos Pokédex!"
+  },
+  {
+    "index": 10,
+    "key": "XY_Story_0128_0010",
+    "original": "なんと！　マウンテンカロスずかん\nすでに　かんせい　ではありませんか！",
+    "translation": "Incredible! You’ve already completed\nthe Mountain Kalos Pokédex!"
+  },
+  {
+    "index": 11,
+    "key": "XY_Story_0128_0011",
+    "original": "なんと！　ぜんこくずかん\nすでに　かんせい　ではありませんか！",
+    "translation": "Incredible! You’ve already completed\nthe National Pokédex!"
+  },
+  {
+    "index": 12,
+    "key": "XY_Story_0128_0012",
+    "original": "ふむう！　セントラルカロスで\nみつけた　ポケモンは　[VAR 0202(0000)]ひきだね",
+    "translation": "Hmm... So you’ve seen [VAR 0202(0000)] kind[VAR 1101(0000,0100)]s of Pokémon\nin Central Kalos, then."
+  },
+  {
+    "index": 13,
+    "key": "XY_Story_0128_0013",
+    "original": "ほーう！　コーストカロスで\nみつけた　ポケモンは　[VAR 0202(0000)]ひき！",
+    "translation": "Oh ho! You’ve seen [VAR 0202(0000)] kind[VAR 1101(0000,0100)]s of Pokémon\nin Coastal Kalos."
+  },
+  {
+    "index": 14,
+    "key": "XY_Story_0128_0014",
+    "original": "なるほど！　マウンテンカロスで\nみつけた　ポケモンは　[VAR 0202(0000)]ひきか！",
+    "translation": "I see! You’ve seen [VAR 0202(0000)] kind[VAR 1101(0000,0100)]s of Pokémon\nin Mountain Kalos."
+  },
+  {
+    "index": 15,
+    "key": "XY_Story_0128_0015",
+    "original": "つかまえた　ポケモンの　かずは\nぜんぶで　[VAR 0202(0000)]ひき！　いいねえ！",
+    "translation": "You’ve caught a total of [VAR 0202(0000)] kind[VAR 1101(0000,0100)]s\nof Pokémon! Fantastic!"
+  },
+  {
+    "index": 16,
+    "key": "XY_Story_0128_0016",
+    "original": "で　そのうち\nカロスちほうで　キミが　つかまえた\\r\nポケモンの　かずは　[VAR 0202(0001)]ひき　なんだね！",
+    "translation": "And you caught [VAR 0202(0001)] of those Pokémon\nspecies in the Kalos region!"
+  },
+  {
+    "index": 17,
+    "key": "XY_Story_0128_0017",
+    "original": "なんと　すばらしい！！\\c\nカロスちほうの　ポケモンを\nすべて　つかまえたんだねー！",
+    "translation": "How fantastic!\\c\nYou’ve caught every kind of Pokémon\nin the Kalos region!"
+  },
+  {
+    "index": 18,
+    "key": "XY_Story_0128_0018",
+    "original": "おお！　セントラルカロスずかん\nみごと　かんせいです！　すばらしい！",
+    "translation": "Wow! You successfully completed the\nCentral Kalos Pokédex! Wonderful!"
+  },
+  {
+    "index": 19,
+    "key": "XY_Story_0128_0019",
+    "original": "よーし！　コーストカロスずかん\nみごと　かんせいです！　すばらしい！",
+    "translation": "Fantastic! You successfully completed\nthe Coastal Kalos Pokédex! Great work!"
+  },
+  {
+    "index": 20,
+    "key": "XY_Story_0128_0020",
+    "original": "なんと！　マウンテンカロスずかん\nみごと　かんせいです！　すばらしい！",
+    "translation": "Amazing! You successfully completed\nthe Mountain Kalos Pokédex! Superb!"
+  },
+  {
+    "index": 21,
+    "key": "XY_Story_0128_0021",
+    "original": "ポケモンと　であうなら　とにかく\nくさむらに　はいらないとねー！",
+    "translation": "You have to get yourself in that tall grass\nif you’re going to find any Pokémon!"
+  },
+  {
+    "index": 22,
+    "key": "XY_Story_0128_0022",
+    "original": "おお！　そこそこ　うまってきて\nいい　かんじに　なってきたねー！",
+    "translation": "Oh ho! The pages are getting filled in.\nIt’s starting to look good!"
+  },
+  {
+    "index": 23,
+    "key": "XY_Story_0128_0023",
+    "original": "であいにくい　ポケモンも　いるからね\nなんども　くさむらを　あるいてねー！",
+    "translation": "Some Pokémon can be hard to find,\nbut keep on searching in the tall grass!"
+  },
+  {
+    "index": 24,
+    "key": "XY_Story_0128_0024",
+    "original": "トレーナーたちと　しょうぶ　すると\nポケモンずかんも　うまっていくよー！",
+    "translation": "Battling against other Trainers is another\ngood way to fill up your Pokédex!"
+  },
+  {
+    "index": 25,
+    "key": "XY_Story_0128_0025",
+    "original": "きまった　ばしょだけで　であえる\nポケモンも　いるみたいだからねー！",
+    "translation": "Some Pokémon only appear\nin certain places! Keep an eye out!"
+  },
+  {
+    "index": 26,
+    "key": "XY_Story_0128_0026",
+    "original": "やー！　おきにいりの　ポケモンには\nもう　であえたり　したのかなー？",
+    "translation": "Why hello! Find any Pokémon that\nyou’ve taken a particular shine to yet?"
+  },
+  {
+    "index": 27,
+    "key": "XY_Story_0128_0027",
+    "original": "いよいよ　セントラルカロスに　いる\nすべての　ポケモンに　であうようだね",
+    "translation": "Just a little bit more, and you’ll have found\nevery kind of Pokémon in the Central Kalos area!"
+  },
+  {
+    "index": 28,
+    "key": "XY_Story_0128_0028",
+    "original": "おめでとう！　セントラルカロスにいる\nすべての　ポケモンに　であったね！",
+    "translation": "Congratulations! You’ve encountered every\nkind of Pokémon in the Central Kalos area!"
+  },
+  {
+    "index": 29,
+    "key": "XY_Story_0128_0029",
+    "original": "あたらしい　ずかん！\nあたらしい　ポケモン！　いいねー！",
+    "translation": "A new Pokédex means new Pokémon!\nHow exciting!"
+  },
+  {
+    "index": 30,
+    "key": "XY_Story_0128_0030",
+    "original": "めずらしい　ポケモンを　つれている\nトレーナーも　いるって　はなしだよー",
+    "translation": "I’ve heard that there are Trainers out there\nwho have some truly rare Pokémon with them!"
+  },
+  {
+    "index": 31,
+    "key": "XY_Story_0128_0031",
+    "original": "つりを　することで　であえる\nポケモンも　きょうみぶかいねー！",
+    "translation": "Some Pokémon can be found only by fishing.\nAren’t Pokémon fascinating?"
+  },
+  {
+    "index": 32,
+    "key": "XY_Story_0128_0032",
+    "original": "どうくつだけで　であえる\nポケモンも　いるみたいだよー！",
+    "translation": "Some Pokémon can only\nbe seen inside caves!"
+  },
+  {
+    "index": 33,
+    "key": "XY_Story_0128_0033",
+    "original": "ポケモンの　とくせいに　よっては\nやせいポケモンと　であいやすくなるよ",
+    "translation": "Some Pokémon Abilities make it easier\nfor you to encounter wild Pokémon!"
+  },
+  {
+    "index": 34,
+    "key": "XY_Story_0128_0034",
+    "original": "なみのりで　であえる　ポケモンも\nどんどん　さがすと　いいよー！",
+    "translation": "You should try using Surf to explore new areas\nand find the Pokémon that live there!"
+  },
+  {
+    "index": 35,
+    "key": "XY_Story_0128_0035",
+    "original": "いよいよ　コーストカロスに　いる\nすべての　ポケモンに　であうようだね",
+    "translation": "Just a little bit more, and you’ll have found\nevery kind of Pokémon in the Coastal Kalos area!"
+  },
+  {
+    "index": 36,
+    "key": "XY_Story_0128_0036",
+    "original": "おめでとう！　コーストカロスにいる\nすべての　ポケモンに　であったね！",
+    "translation": "Congratulations! You’ve encountered every\nkind of Pokémon in the Coastal Kalos area!"
+  },
+  {
+    "index": 37,
+    "key": "XY_Story_0128_0037",
+    "original": "カロスちほう　3つめの　ずかん\nどんな　ポケモンが　いるのかなー！",
+    "translation": "The third Pokédex of the Kalos region!\nI wonder what kinds of Pokémon you’ll find!"
+  },
+  {
+    "index": 38,
+    "key": "XY_Story_0128_0038",
+    "original": "エリアごとの　ポケモンの\nちがいが　みえてきて　おもしろいねー",
+    "translation": "It’s so interesting to look at the differences\nbetween the Pokémon that live in each area!"
+  },
+  {
+    "index": 39,
+    "key": "XY_Story_0128_0039",
+    "original": "やまみちや　どうくつで　であえる\nポケモンは　やはり　ごついのかなー？",
+    "translation": "I’ll bet the Pokémon you can find in the\nmountains and caves are tough and rugged!"
+  },
+  {
+    "index": 40,
+    "key": "XY_Story_0128_0040",
+    "original": "いったことのない　ばしょは　しらない\nポケモンが　キミを　まっているんだね",
+    "translation": "There are still many Pokémon awaiting you in\nlocations you’ve yet to visit!"
+  },
+  {
+    "index": 41,
+    "key": "XY_Story_0128_0041",
+    "original": "しんかの　つながりとか　みえてきて\nひじょうに　きょうみぶかい　よね！",
+    "translation": "It’s fascinating to learn how certain\nPokémon evolve!"
+  },
+  {
+    "index": 42,
+    "key": "XY_Story_0128_0042",
+    "original": "さまざまな　ポケモンが　いることが\nわかってきて　いいねー！",
+    "translation": "Isn’t it great to learn about all of the different\nPokémon that are out there?"
+  },
+  {
+    "index": 43,
+    "key": "XY_Story_0128_0043",
+    "original": "いよいよ　マウンテンカロスに　いる\nすべての　ポケモンに　であうようだね",
+    "translation": "Just a little bit more, and you’ll have found\nevery kind of Pokémon in the Mountain Kalos area!"
+  },
+  {
+    "index": 44,
+    "key": "XY_Story_0128_0044",
+    "original": "おめでとう！　マウンテンカロスにいる\nすべての　ポケモンに　であったね！",
+    "translation": "Congratulations! You’ve encountered every\nkind of Pokémon in the Mountain Kalos area!"
+  },
+  {
+    "index": 45,
+    "key": "XY_Story_0128_0045",
+    "original": "あらためて　カロスを　めぐることで\nあらたな　であいが　あるかもねー！",
+    "translation": "Keep traveling through the Kalos region, and\nyou might find even more new encounters!"
+  },
+  {
+    "index": 46,
+    "key": "XY_Story_0128_0046",
+    "original": "ぜんこくには　700を　こえる\nポケモンが　いるって　はなしだよー！",
+    "translation": "I hear there are more than 700 kinds of Pokémon\nto be found in the National Pokédex!"
+  },
+  {
+    "index": 47,
+    "key": "XY_Story_0128_0047",
+    "original": "ポケモンの　たいりょくを　へらす！\nほかくの　コツだよ！　おぼえてるー？",
+    "translation": "Now remember--the trick to catching a Pokémon\nis to lower its HP before using a Poké Ball!"
+  },
+  {
+    "index": 48,
+    "key": "XY_Story_0128_0048",
+    "original": "タマゴからしか　みつからない\nポケモンも　いるって　はなしだよー",
+    "translation": "Rumor has it that some Pokémon can only be\nencountered by hatching Eggs!"
+  },
+  {
+    "index": 49,
+    "key": "XY_Story_0128_0049",
+    "original": "ばしょごとに　つれる　ポケモンも\nちがうから　あちこちで　つりしてね！",
+    "translation": "You won’t be able to find all of the underwater\nPokémon by fishing in just one spot!"
+  },
+  {
+    "index": 50,
+    "key": "XY_Story_0128_0050",
+    "original": "ねんちゃく　きゅうばん　という\nとくせいだと　つれやすくなるんだよ！",
+    "translation": "The Sticky Hold and Suction Cups Abilities\nmake Pokémon easier to reel in when fishing."
+  },
+  {
+    "index": 51,
+    "key": "XY_Story_0128_0051",
+    "original": "じりょくの　とくせいの　ポケモンは\nはがねタイプと　であいやすくなるよー",
+    "translation": "Pokémon with the Magnet Pull Ability can help you\nencounter Steel-type Pokémon more easily!"
+  },
+  {
+    "index": 52,
+    "key": "XY_Story_0128_0052",
+    "original": "せいでんきの　とくせいの　ポケモンは\nでんきタイプと　であいやすくなるよー",
+    "translation": "Pokémon with the Static Ability can help you\nencounter Electric-type Pokémon more easily!"
+  },
+  {
+    "index": 53,
+    "key": "XY_Story_0128_0053",
+    "original": "なつくことで　しんかする\nポケモンも　いるんだってさー！",
+    "translation": "Some Pokémon only evolve by becoming\nfriendly with their Trainer!"
+  },
+  {
+    "index": 54,
+    "key": "XY_Story_0128_0054",
+    "original": "つかまえた　ポケモンが　500！\nキミ！　すごい　トレーナーだねー！",
+    "translation": "Wow! You’ve caught 500 kinds of Pokémon!\nYou sure are an amazing Trainer!"
+  },
+  {
+    "index": 55,
+    "key": "XY_Story_0128_0055",
+    "original": "しんかに　じかんや　ばしょが\nかんけいする　ポケモンも　いるからね",
+    "translation": "Some Pokémon can only evolve at certain\ntimes of day or in certain places!"
+  },
+  {
+    "index": 56,
+    "key": "XY_Story_0128_0056",
+    "original": "あいての　たいりょくを　すこしだけ\nのこす　わざが　あるんだよー！",
+    "translation": "There are some moves that leave Pokémon\nwith just a tiny bit of HP left!"
+  },
+  {
+    "index": 57,
+    "key": "XY_Story_0128_0057",
+    "original": "やせいポケモンが　にげられなくなる\nとくせいが　あるんだよー！",
+    "translation": "Some Pokémon have Abilities that prevent\nwild Pokémon from fleeing!"
+  },
+  {
+    "index": 58,
+    "key": "XY_Story_0128_0058",
+    "original": "600！　ポケモンという　いきものは\nあらゆる　ばしょで　いきているねー！",
+    "translation": "Wow, 600! Pokémon sure do live\nin all kinds of places!"
+  },
+  {
+    "index": 59,
+    "key": "XY_Story_0128_0059",
+    "original": "キミは　ポケモンほかくの　プロだね！\nいやー　おくち　あんぐり　だよー！",
+    "translation": "You’re a Pokémon-catching pro, you know that?\nMy jaw drops at your incredible skills!"
+  },
+  {
+    "index": 60,
+    "key": "XY_Story_0128_0060",
+    "original": "ともだちと　ポケモンを\nこうかん　するのも　いいよねー！",
+    "translation": "Trading Pokémon with friends is another great\nway to fill up your Pokédex!"
+  },
+  {
+    "index": 61,
+    "key": "XY_Story_0128_0061",
+    "original": "ＧＴＳを　つかえるなら\nりよう　するのも　いいよねー！",
+    "translation": "If you have access, it might be a good idea\nto use the GTS, too!"
+  },
+  {
+    "index": 62,
+    "key": "XY_Story_0128_0062",
+    "original": "もうすぐ　700……\nあと　ひといきだよ！　がんばってねー",
+    "translation": "Almost 700...\nJust a little bit more! Keep it up!"
+  },
+  {
+    "index": 63,
+    "key": "XY_Story_0128_0063",
+    "original": "いよいよだ！　ぜんこくずかん\nかんせいまで　カウントダウン　だね！",
+    "translation": "This is it! We’re in the final countdown for your\nmomentous completion of the National Pokédex!"
+  },
+  {
+    "index": 64,
+    "key": "XY_Story_0128_0064",
+    "original": "コングラチュレーション！！\\c\nかんどう　してる……\nキミに　であえて　よかったよー！！\\c\nキミが　かんせい　させた　ずかんは\nポケモントレーナーとしての　キミの\\r\nあせと　どりょく……\\c\nそして　ゆめが　つまった\nせかいに　ひとつだけの　たからばこ！",
+    "translation": "Congratulations!\\c\nThis is such an emotional moment!\nI’m so lucky to have met you!\\c\nThis Pokédex could not have been completed\nwithout the sweat and hard work you put in as\\r\na Pokémon Trainer...\\c\nIt’s a one-of-a-kind treasure chest\npacked full of your dreams!"
+  },
+  {
+    "index": 65,
+    "key": "XY_Story_0128_0065",
+    "original": "なんか　いい　かんじで\nポケモンと　であってるねー！\\c\nプレゼントしたい　ものが　あるから\nけんきゅうじょに　きてよ！",
+    "translation": "You’re encountering Pokémon\nat a really good clip, aren’t you?\\c\nI have something for you, so stop by\nthe lab when you have a moment!"
+  },
+  {
+    "index": 66,
+    "key": "XY_Story_0128_0066",
+    "original": "なんか　いい　かんじで\nポケモンと　であってるねー！\\c\nキミの　がんばりを　おうえんするため\nプレゼント　だよー！",
+    "translation": "You’re encountering Pokémon\nat a really good clip, aren’t you?\\c\nI want to give you this to help you\nreach your goal!"
+  },
+  {
+    "index": 67,
+    "key": "XY_Story_0128_0067",
+    "original": "まるいおまもりを　もっているとねー\nそだてやさんで　ポケモンの　タマゴが\\r\nいつもより　はっけん　されやすいんだ",
+    "translation": "So, if you’re holding an Oval Charm, Eggs\nare discovered at the Pokémon Day Care\\r\nmore easily than normal."
+  },
+  {
+    "index": 68,
+    "key": "XY_Story_0128_0068",
+    "original": "ひかるおまもりを　もっているとねー\nいろちがいの　ポケモンと\\r\nいつもより　であいやすく　なるんだ",
+    "translation": "Holding a Shiny Charm will improve your\nchances of finding a Shiny Pokémon!"
+  }
+]

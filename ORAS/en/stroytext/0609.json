@@ -1,0 +1,30 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Story_0609_0000",
+    "original": "ジムリーダーの　こども　だからって\nてかげんは　しない！\\c\nきゅうしょに　あたる　こわさ\nとくと　あじわって　もらうよ！",
+    "translation": "I’m not going to take it easy just\nbecause you’re our Leader’s kid.\\c\nI’ll show you how horrible it is for\na Pokémon to take a critical hit!"
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Story_0609_0001",
+    "trash": true
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Story_0609_0002",
+    "original": "きみの　パパは　ほんとうに　つよい\nそんけいに　あたいする　トレーナーだ！\\c\nそして　きみにも\nきみの　パパと　おなじ\\r\nかがやきを　かんじる……\\c\nおやこ　ふたりが　のうりょくを　きそう\nさいこうの　めいしょうぶを　みせてくれ！",
+    "translation": "Your father really is strong.\nHe’s a Trainer worthy of respect.\\c\nAnd I sense the same brilliance\nin you as in your father.\\c\nI hope you’ll stage a terrific\nbattle between father and [VAR 1100(00FF,0803)]sondaughter!"
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Story_0609_0003",
+    "original": "きみの　パパが　ジムリーダーに　なってから\nトウカの　トレーナーたちも　つよくなった",
+    "translation": "The Trainers of Petalburg City have become a\nlot tougher since your father became Leader."
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Story_0609_0004",
+    "trash": true
+  }
+]

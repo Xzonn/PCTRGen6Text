@@ -1,0 +1,1264 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Game_0129_0000",
+    "original": "[VAR 0102(0000)]",
+    "translation": "[VAR 0102(0000)]",
+    "trash": true
+  },
+  {
+    "index": 1,
+    "key": "XY_Game_0129_0001",
+    "original": "[VAR 0101(0000)]",
+    "translation": "[VAR 0101(0000)]",
+    "trash": true
+  },
+  {
+    "index": 2,
+    "key": "XY_Game_0129_0002",
+    "original": "[VAR FF00(0002)]♂[VAR FF00(0000)]",
+    "translation": "[VAR FF00(0002)]♂[VAR FF00(0000)]"
+  },
+  {
+    "index": 3,
+    "key": "XY_Game_0129_0003",
+    "original": "[VAR FF00(0001)]♀[VAR FF00(0000)]",
+    "translation": "[VAR FF00(0001)]♀[VAR FF00(0000)]"
+  },
+  {
+    "index": 4,
+    "key": "XY_Game_0129_0004",
+    "original": "-",
+    "translation": "-"
+  },
+  {
+    "index": 5,
+    "key": "XY_Game_0129_0005",
+    "original": "Lv.",
+    "translation": "Lv."
+  },
+  {
+    "index": 6,
+    "key": "XY_Game_0129_0006",
+    "original": "[VAR 0202(0000)]",
+    "translation": "[VAR 0202(0000)]",
+    "trash": true
+  },
+  {
+    "index": 7,
+    "key": "XY_Game_0129_0007",
+    "original": "ずかんNo.",
+    "translation": "ずかんNo."
+  },
+  {
+    "index": 8,
+    "key": "XY_Game_0129_0008",
+    "original": "[VAR 0202(0000)]",
+    "translation": "[VAR 0202(0000)]",
+    "trash": true
+  },
+  {
+    "index": 9,
+    "key": "XY_Game_0129_0009",
+    "original": "???",
+    "translation": "???"
+  },
+  {
+    "index": 10,
+    "key": "XY_Game_0129_0010",
+    "original": "HP",
+    "translation": "HP"
+  },
+  {
+    "index": 11,
+    "key": "XY_Game_0129_0011",
+    "original": "[VAR 0202(0000)]",
+    "translation": "[VAR 0202(0000)]",
+    "trash": true
+  },
+  {
+    "index": 12,
+    "key": "XY_Game_0129_0012",
+    "original": "/",
+    "translation": "/"
+  },
+  {
+    "index": 13,
+    "key": "XY_Game_0129_0013",
+    "original": "[VAR 0202(0000)]",
+    "translation": "[VAR 0202(0000)]",
+    "trash": true
+  },
+  {
+    "index": 14,
+    "key": "XY_Game_0129_0014",
+    "original": "こうげき",
+    "translation": "こうげき"
+  },
+  {
+    "index": 15,
+    "key": "XY_Game_0129_0015",
+    "original": "[VAR 0202(0000)]",
+    "translation": "[VAR 0202(0000)]",
+    "trash": true
+  },
+  {
+    "index": 16,
+    "key": "XY_Game_0129_0016",
+    "original": "ぼうぎょ",
+    "translation": "ぼうぎょ"
+  },
+  {
+    "index": 17,
+    "key": "XY_Game_0129_0017",
+    "original": "[VAR 0202(0000)]",
+    "translation": "[VAR 0202(0000)]",
+    "trash": true
+  },
+  {
+    "index": 18,
+    "key": "XY_Game_0129_0018",
+    "original": "とくこう",
+    "translation": "とくこう"
+  },
+  {
+    "index": 19,
+    "key": "XY_Game_0129_0019",
+    "original": "[VAR 0202(0000)]",
+    "translation": "[VAR 0202(0000)]",
+    "trash": true
+  },
+  {
+    "index": 20,
+    "key": "XY_Game_0129_0020",
+    "original": "とくぼう",
+    "translation": "とくぼう"
+  },
+  {
+    "index": 21,
+    "key": "XY_Game_0129_0021",
+    "original": "[VAR 0202(0000)]",
+    "translation": "[VAR 0202(0000)]",
+    "trash": true
+  },
+  {
+    "index": 22,
+    "key": "XY_Game_0129_0022",
+    "original": "すばやさ",
+    "translation": "すばやさ"
+  },
+  {
+    "index": 23,
+    "key": "XY_Game_0129_0023",
+    "original": "[VAR 0202(0000)]",
+    "translation": "[VAR 0202(0000)]",
+    "trash": true
+  },
+  {
+    "index": 24,
+    "key": "XY_Game_0129_0024",
+    "original": "せいかく",
+    "translation": "せいかく"
+  },
+  {
+    "index": 25,
+    "key": "XY_Game_0129_0025",
+    "original": "[VAR 0108(0000)]",
+    "translation": "[VAR 0108(0000)]",
+    "trash": true
+  },
+  {
+    "index": 26,
+    "key": "XY_Game_0129_0026",
+    "original": "とくせい",
+    "translation": "とくせい"
+  },
+  {
+    "index": 27,
+    "key": "XY_Game_0129_0027",
+    "original": "[VAR 0106(0000)]",
+    "translation": "[VAR 0106(0000)]",
+    "trash": true
+  },
+  {
+    "index": 28,
+    "key": "XY_Game_0129_0028",
+    "original": "もちもの",
+    "translation": "もちもの"
+  },
+  {
+    "index": 29,
+    "key": "XY_Game_0129_0029",
+    "original": "[VAR 0109(0000)]",
+    "translation": "[VAR 0109(0000)]",
+    "trash": true
+  },
+  {
+    "index": 30,
+    "key": "XY_Game_0129_0030",
+    "original": "もっているわざ",
+    "translation": "もっているわざ"
+  },
+  {
+    "index": 31,
+    "key": "XY_Game_0129_0031",
+    "original": "[VAR 0107(0000)]",
+    "translation": "[VAR 0107(0000)]",
+    "trash": true
+  },
+  {
+    "index": 32,
+    "key": "XY_Game_0129_0032",
+    "original": "[VAR 0107(0000)]",
+    "translation": "[VAR 0107(0000)]",
+    "trash": true
+  },
+  {
+    "index": 33,
+    "key": "XY_Game_0129_0033",
+    "original": "[VAR 0107(0000)]",
+    "translation": "[VAR 0107(0000)]",
+    "trash": true
+  },
+  {
+    "index": 34,
+    "key": "XY_Game_0129_0034",
+    "original": "[VAR 0107(0000)]",
+    "translation": "[VAR 0107(0000)]",
+    "trash": true
+  },
+  {
+    "index": 35,
+    "key": "XY_Game_0129_0035",
+    "original": "[VAR 010B(0000)]",
+    "translation": "[VAR 010B(0000)]",
+    "trash": true
+  },
+  {
+    "index": 36,
+    "key": "XY_Game_0129_0036",
+    "original": "バトルボックス",
+    "translation": "バトルボックス"
+  },
+  {
+    "index": 37,
+    "key": "XY_Game_0129_0037",
+    "original": "あずける",
+    "translation": "あずける"
+  },
+  {
+    "index": 38,
+    "key": "XY_Game_0129_0038",
+    "original": "つれていく",
+    "translation": "つれていく"
+  },
+  {
+    "index": 39,
+    "key": "XY_Game_0129_0039",
+    "original": "いどうする",
+    "translation": "いどうする"
+  },
+  {
+    "index": 40,
+    "key": "XY_Game_0129_0040",
+    "original": "もちもの",
+    "translation": "もちもの"
+  },
+  {
+    "index": 41,
+    "key": "XY_Game_0129_0041",
+    "original": "ようすをみる",
+    "translation": "ようすをみる"
+  },
+  {
+    "index": 42,
+    "key": "XY_Game_0129_0042",
+    "original": "マーキング",
+    "translation": "マーキング"
+  },
+  {
+    "index": 43,
+    "key": "XY_Game_0129_0043",
+    "original": "ジャンプする",
+    "translation": "ジャンプする"
+  },
+  {
+    "index": 44,
+    "key": "XY_Game_0129_0044",
+    "original": "かべがみ",
+    "translation": "かべがみ"
+  },
+  {
+    "index": 45,
+    "key": "XY_Game_0129_0045",
+    "original": "なまえ",
+    "translation": "なまえ"
+  },
+  {
+    "index": 46,
+    "key": "XY_Game_0129_0046",
+    "original": "ふうけい１",
+    "translation": "ふうけい１"
+  },
+  {
+    "index": 47,
+    "key": "XY_Game_0129_0047",
+    "original": "ふうけい２",
+    "translation": "ふうけい２"
+  },
+  {
+    "index": 48,
+    "key": "XY_Game_0129_0048",
+    "original": "ふうけい３",
+    "translation": "ふうけい３"
+  },
+  {
+    "index": 49,
+    "key": "XY_Game_0129_0049",
+    "original": "エトセトラ",
+    "translation": "エトセトラ"
+  },
+  {
+    "index": 50,
+    "key": "XY_Game_0129_0050",
+    "original": "スペシャル",
+    "translation": "スペシャル"
+  },
+  {
+    "index": 51,
+    "key": "XY_Game_0129_0051",
+    "original": "もり",
+    "translation": "もり"
+  },
+  {
+    "index": 52,
+    "key": "XY_Game_0129_0052",
+    "original": "シティ",
+    "translation": "シティ"
+  },
+  {
+    "index": 53,
+    "key": "XY_Game_0129_0053",
+    "original": "さばく",
+    "translation": "さばく"
+  },
+  {
+    "index": 54,
+    "key": "XY_Game_0129_0054",
+    "original": "サバンナ",
+    "translation": "サバンナ"
+  },
+  {
+    "index": 55,
+    "key": "XY_Game_0129_0055",
+    "original": "いわやま",
+    "translation": "いわやま"
+  },
+  {
+    "index": 56,
+    "key": "XY_Game_0129_0056",
+    "original": "かざん",
+    "translation": "かざん"
+  },
+  {
+    "index": 57,
+    "key": "XY_Game_0129_0057",
+    "original": "ゆきやま",
+    "translation": "ゆきやま"
+  },
+  {
+    "index": 58,
+    "key": "XY_Game_0129_0058",
+    "original": "どうくつ",
+    "translation": "どうくつ"
+  },
+  {
+    "index": 59,
+    "key": "XY_Game_0129_0059",
+    "original": "うみべ",
+    "translation": "うみべ"
+  },
+  {
+    "index": 60,
+    "key": "XY_Game_0129_0060",
+    "original": "かいてい",
+    "translation": "かいてい"
+  },
+  {
+    "index": 61,
+    "key": "XY_Game_0129_0061",
+    "original": "かわ",
+    "translation": "かわ"
+  },
+  {
+    "index": 62,
+    "key": "XY_Game_0129_0062",
+    "original": "そら",
+    "translation": "そら"
+  },
+  {
+    "index": 63,
+    "key": "XY_Game_0129_0063",
+    "original": "ポケセン",
+    "translation": "ポケセン"
+  },
+  {
+    "index": 64,
+    "key": "XY_Game_0129_0064",
+    "original": "きんぞく",
+    "translation": "きんぞく"
+  },
+  {
+    "index": 65,
+    "key": "XY_Game_0129_0065",
+    "original": "チェック",
+    "translation": "チェック"
+  },
+  {
+    "index": 66,
+    "key": "XY_Game_0129_0066",
+    "original": "シンプル",
+    "translation": "シンプル"
+  },
+  {
+    "index": 67,
+    "key": "XY_Game_0129_0067",
+    "original": "スペシャル１",
+    "translation": "スペシャル１"
+  },
+  {
+    "index": 68,
+    "key": "XY_Game_0129_0068",
+    "original": "スペシャル２",
+    "translation": "スペシャル２"
+  },
+  {
+    "index": 69,
+    "key": "XY_Game_0129_0069",
+    "original": "スペシャル３",
+    "translation": "スペシャル３"
+  },
+  {
+    "index": 70,
+    "key": "XY_Game_0129_0070",
+    "original": "スペシャル４",
+    "translation": "スペシャル４"
+  },
+  {
+    "index": 71,
+    "key": "XY_Game_0129_0071",
+    "original": "スペシャル５",
+    "translation": "スペシャル５"
+  },
+  {
+    "index": 72,
+    "key": "XY_Game_0129_0072",
+    "original": "スペシャル６",
+    "translation": "スペシャル６"
+  },
+  {
+    "index": 73,
+    "key": "XY_Game_0129_0073",
+    "original": "スペシャル７",
+    "translation": "スペシャル７"
+  },
+  {
+    "index": 74,
+    "key": "XY_Game_0129_0074",
+    "original": "スペシャル８",
+    "translation": "スペシャル８"
+  },
+  {
+    "index": 75,
+    "key": "XY_Game_0129_0075",
+    "original": "つぎへ",
+    "translation": "つぎへ"
+  },
+  {
+    "index": 76,
+    "key": "XY_Game_0129_0076",
+    "original": "まえへ",
+    "translation": "まえへ"
+  },
+  {
+    "index": 77,
+    "key": "XY_Game_0129_0077",
+    "original": "もどる",
+    "translation": "もどる"
+  },
+  {
+    "index": 78,
+    "key": "XY_Game_0129_0078",
+    "original": "けってい",
+    "translation": "けってい"
+  },
+  {
+    "index": 79,
+    "key": "XY_Game_0129_0079",
+    "original": "バッグへ",
+    "translation": "バッグへ"
+  },
+  {
+    "index": 80,
+    "key": "XY_Game_0129_0080",
+    "original": "もたせる",
+    "translation": "もたせる"
+  },
+  {
+    "index": 81,
+    "key": "XY_Game_0129_0081",
+    "original": "にがす",
+    "translation": "にがす"
+  },
+  {
+    "index": 82,
+    "key": "XY_Game_0129_0082",
+    "original": "やめる",
+    "translation": "やめる"
+  },
+  {
+    "index": 83,
+    "key": "XY_Game_0129_0083",
+    "original": "はい",
+    "translation": "はい"
+  },
+  {
+    "index": 84,
+    "key": "XY_Game_0129_0084",
+    "original": "いいえ",
+    "translation": "いいえ"
+  },
+  {
+    "index": 85,
+    "key": "XY_Game_0129_0085",
+    "original": "そうさを　つづけますか？",
+    "translation": "そうさを　つづけますか？"
+  },
+  {
+    "index": 86,
+    "key": "XY_Game_0129_0086",
+    "original": "[VAR 0102(0000)]をどうする？",
+    "translation": "[VAR 0102(0000)]をどうする？"
+  },
+  {
+    "index": 87,
+    "key": "XY_Game_0129_0087",
+    "trash": true
+  },
+  {
+    "index": 88,
+    "key": "XY_Game_0129_0088",
+    "original": "たたかうポケモンが　いなくなります！",
+    "translation": "たたかうポケモンが　いなくなります！"
+  },
+  {
+    "index": 89,
+    "key": "XY_Game_0129_0089",
+    "original": "どこに　あずける？",
+    "translation": "どこに　あずける？"
+  },
+  {
+    "index": 90,
+    "key": "XY_Game_0129_0090",
+    "original": "このボックスは　いっぱいです！",
+    "translation": "このボックスは　いっぱいです！"
+  },
+  {
+    "index": 91,
+    "key": "XY_Game_0129_0091",
+    "original": "てもちが　いっぱいです！",
+    "translation": "てもちが　いっぱいです！"
+  },
+  {
+    "index": 92,
+    "key": "XY_Game_0129_0092",
+    "original": "この　ボックスを　どうしますか？",
+    "translation": "この　ボックスを　どうしますか？"
+  },
+  {
+    "index": 93,
+    "key": "XY_Game_0129_0093",
+    "original": "どこに　ジャンプしますか？",
+    "translation": "どこに　ジャンプしますか？"
+  },
+  {
+    "index": 94,
+    "key": "XY_Game_0129_0094",
+    "original": "どの　テーマに　しますか？",
+    "translation": "どの　テーマに　しますか？"
+  },
+  {
+    "index": 95,
+    "key": "XY_Game_0129_0095",
+    "original": "どの　かべがみに　しますか？",
+    "translation": "どの　かべがみに　しますか？"
+  },
+  {
+    "index": 96,
+    "key": "XY_Game_0129_0096",
+    "original": "[VAR 0109(0000)]を　あずかりますか？",
+    "translation": "[VAR 0109(0000)]を　あずかりますか？"
+  },
+  {
+    "index": 97,
+    "key": "XY_Game_0129_0097",
+    "original": "バッグが　いっぱいです！",
+    "translation": "バッグが　いっぱいです！"
+  },
+  {
+    "index": 98,
+    "key": "XY_Game_0129_0098",
+    "original": "[VAR 0109(0000)]を　バッグにいれた！",
+    "translation": "[VAR 0109(0000)]を　バッグにいれた！"
+  },
+  {
+    "index": 99,
+    "key": "XY_Game_0129_0099",
+    "original": "タマゴは　どうぐを　もてません！",
+    "translation": "タマゴは　どうぐを　もてません！"
+  },
+  {
+    "index": 100,
+    "key": "XY_Game_0129_0100",
+    "original": "マーキング　してください",
+    "translation": "マーキング　してください"
+  },
+  {
+    "index": 101,
+    "key": "XY_Game_0129_0101",
+    "original": "ほんとうに　にがしますか？",
+    "translation": "ほんとうに　にがしますか？"
+  },
+  {
+    "index": 102,
+    "key": "XY_Game_0129_0102",
+    "original": "[VAR 0102(0000)]を　にがしてあげた",
+    "translation": "[VAR 0102(0000)]を　にがしてあげた"
+  },
+  {
+    "index": 103,
+    "key": "XY_Game_0129_0103",
+    "original": "ばいばい　[VAR 0102(0000)]！",
+    "translation": "ばいばい　[VAR 0102(0000)]！"
+  },
+  {
+    "index": 104,
+    "key": "XY_Game_0129_0104",
+    "original": "[VAR 0109(0000)]を　どうしますか？",
+    "translation": "[VAR 0109(0000)]を　どうしますか？"
+  },
+  {
+    "index": 105,
+    "key": "XY_Game_0129_0105",
+    "original": "どうぐを　もつことが　できます",
+    "translation": "どうぐを　もつことが　できます"
+  },
+  {
+    "index": 106,
+    "key": "XY_Game_0129_0106",
+    "original": "タマゴを　にがすことは　できません！",
+    "translation": "タマゴを　にがすことは　できません！"
+  },
+  {
+    "index": 107,
+    "key": "XY_Game_0129_0107",
+    "original": "バトルボックスが　ロックされています\nポケモンは　にがせません",
+    "translation": "バトルボックスが　ロックされています\nポケモンは　にがせません"
+  },
+  {
+    "index": 108,
+    "key": "XY_Game_0129_0108",
+    "original": "がったいした　キュレムは　にがせない",
+    "translation": "がったいした　キュレムは　にがせない"
+  },
+  {
+    "index": 109,
+    "key": "XY_Game_0129_0109",
+    "original": "[VAR 0102(0000)]が　もどってきちゃった！",
+    "translation": "[VAR 0102(0000)]が　もどってきちゃった！"
+  },
+  {
+    "index": 110,
+    "key": "XY_Game_0129_0110",
+    "original": "しんぱい　だったのかな……",
+    "translation": "しんぱい　だったのかな……"
+  },
+  {
+    "index": 111,
+    "key": "XY_Game_0129_0111",
+    "original": "バトルボックスでは　かえられません！",
+    "translation": "バトルボックスでは　かえられません！"
+  },
+  {
+    "index": 112,
+    "key": "XY_Game_0129_0112",
+    "original": "[VAR 0102(0000)]をどうする？",
+    "translation": "[VAR 0102(0000)]をどうする？"
+  },
+  {
+    "index": 113,
+    "key": "XY_Game_0129_0113",
+    "original": "こうかんする",
+    "translation": "こうかんする"
+  },
+  {
+    "index": 114,
+    "key": "XY_Game_0129_0114",
+    "original": "あずける",
+    "translation": "あずける"
+  },
+  {
+    "index": 115,
+    "key": "XY_Game_0129_0115",
+    "original": "やめる",
+    "translation": "やめる"
+  },
+  {
+    "index": 116,
+    "key": "XY_Game_0129_0116",
+    "original": "たいせつな　わざを　おぼえているので\nてもちから　はずせません",
+    "translation": "たいせつな　わざを　おぼえているので\nてもちから　はずせません"
+  },
+  {
+    "index": 117,
+    "key": "XY_Game_0129_0117",
+    "original": "その　ポケモンを　こうかんすると\nぼうけん　できなくなっちゃうよ！",
+    "translation": "その　ポケモンを　こうかんすると\nぼうけん　できなくなっちゃうよ！"
+  },
+  {
+    "index": 118,
+    "key": "XY_Game_0129_0118",
+    "original": "その　ポケモンは\nこうかんに　だせません",
+    "translation": "その　ポケモンは\nこうかんに　だせません"
+  },
+  {
+    "index": 119,
+    "key": "XY_Game_0129_0119",
+    "original": "こうかんに　だしますか？",
+    "translation": "こうかんに　だしますか？"
+  },
+  {
+    "index": 120,
+    "key": "XY_Game_0129_0120",
+    "original": "はい",
+    "translation": "はい"
+  },
+  {
+    "index": 121,
+    "key": "XY_Game_0129_0121",
+    "original": "いいえ",
+    "translation": "いいえ"
+  },
+  {
+    "index": 122,
+    "key": "XY_Game_0129_0122",
+    "original": "タマゴは\nこうかんに　だせません",
+    "translation": "タマゴは\nこうかんに　だせません"
+  },
+  {
+    "index": 123,
+    "key": "XY_Game_0129_0123",
+    "original": "[VAR 0201(0000)]",
+    "translation": "[VAR 0201(0000)]",
+    "trash": true
+  },
+  {
+    "index": 124,
+    "key": "XY_Game_0129_0124",
+    "original": "タマゴは　おけません",
+    "translation": "タマゴは　おけません"
+  },
+  {
+    "index": 125,
+    "key": "XY_Game_0129_0125",
+    "original": "バトルボックスが　ロックされています\nポケモンは　いどう　できません",
+    "translation": "バトルボックスが　ロックされています\nポケモンは　いどう　できません"
+  },
+  {
+    "index": 126,
+    "key": "XY_Game_0129_0126",
+    "original": "バトルボックスが　ロックされています\nもちものは　へんこう　できません",
+    "translation": "バトルボックスが　ロックされています\nもちものは　へんこう　できません"
+  },
+  {
+    "index": 127,
+    "key": "XY_Game_0129_0127",
+    "original": "たいせんで　つかう　ポケモンを　とうろくできます",
+    "translation": "たいせんで　つかう　ポケモンを　とうろくできます"
+  },
+  {
+    "index": 128,
+    "key": "XY_Game_0129_0128",
+    "original": "バトルボックスが　ロックされています\nマーキング　できません",
+    "translation": "バトルボックスが　ロックされています\nマーキング　できません"
+  },
+  {
+    "index": 129,
+    "key": "XY_Game_0129_0129",
+    "original": "リセット",
+    "translation": "リセット"
+  },
+  {
+    "index": 130,
+    "key": "XY_Game_0129_0130",
+    "original": "さがす",
+    "translation": "さがす"
+  },
+  {
+    "index": 131,
+    "key": "XY_Game_0129_0131",
+    "original": "やめる",
+    "translation": "やめる"
+  },
+  {
+    "index": 132,
+    "key": "XY_Game_0129_0132",
+    "original": "ポケモン",
+    "translation": "ポケモン"
+  },
+  {
+    "index": 133,
+    "key": "XY_Game_0129_0133",
+    "original": "[VAR 0101(0000)]",
+    "translation": "[VAR 0101(0000)]",
+    "trash": true
+  },
+  {
+    "index": 134,
+    "key": "XY_Game_0129_0134",
+    "original": "タイプ１",
+    "translation": "タイプ１"
+  },
+  {
+    "index": 135,
+    "key": "XY_Game_0129_0135",
+    "original": "[VAR 0103(0000)]",
+    "translation": "[VAR 0103(0000)]",
+    "trash": true
+  },
+  {
+    "index": 136,
+    "key": "XY_Game_0129_0136",
+    "original": "タイプ２",
+    "translation": "タイプ２"
+  },
+  {
+    "index": 137,
+    "key": "XY_Game_0129_0137",
+    "original": "[VAR 0103(0000)]",
+    "translation": "[VAR 0103(0000)]",
+    "trash": true
+  },
+  {
+    "index": 138,
+    "key": "XY_Game_0129_0138",
+    "original": "わざ",
+    "translation": "わざ"
+  },
+  {
+    "index": 139,
+    "key": "XY_Game_0129_0139",
+    "original": "[VAR 0107(0000)]",
+    "translation": "[VAR 0107(0000)]",
+    "trash": true
+  },
+  {
+    "index": 140,
+    "key": "XY_Game_0129_0140",
+    "original": "わざマシン",
+    "translation": "わざマシン"
+  },
+  {
+    "index": 141,
+    "key": "XY_Game_0129_0141",
+    "original": "[VAR 0107(0000)]",
+    "translation": "[VAR 0107(0000)]",
+    "trash": true
+  },
+  {
+    "index": 142,
+    "key": "XY_Game_0129_0142",
+    "original": "とくせい",
+    "translation": "とくせい"
+  },
+  {
+    "index": 143,
+    "key": "XY_Game_0129_0143",
+    "original": "[VAR 0106(0000)]",
+    "translation": "[VAR 0106(0000)]",
+    "trash": true
+  },
+  {
+    "index": 144,
+    "key": "XY_Game_0129_0144",
+    "original": "せいかく",
+    "translation": "せいかく"
+  },
+  {
+    "index": 145,
+    "key": "XY_Game_0129_0145",
+    "original": "[VAR 0108(0000)]",
+    "translation": "[VAR 0108(0000)]",
+    "trash": true
+  },
+  {
+    "index": 146,
+    "key": "XY_Game_0129_0146",
+    "original": "せいべつ",
+    "translation": "せいべつ"
+  },
+  {
+    "index": 147,
+    "key": "XY_Game_0129_0147",
+    "original": "♂",
+    "translation": "♂"
+  },
+  {
+    "index": 148,
+    "key": "XY_Game_0129_0148",
+    "original": "♀",
+    "translation": "♀"
+  },
+  {
+    "index": 149,
+    "key": "XY_Game_0129_0149",
+    "original": "せいべつなし",
+    "translation": "せいべつなし"
+  },
+  {
+    "index": 150,
+    "key": "XY_Game_0129_0150",
+    "original": "-",
+    "translation": "-"
+  },
+  {
+    "index": 151,
+    "key": "XY_Game_0129_0151",
+    "original": "もちもの",
+    "translation": "もちもの"
+  },
+  {
+    "index": 152,
+    "key": "XY_Game_0129_0152",
+    "original": "[VAR 0109(0000)]",
+    "translation": "[VAR 0109(0000)]",
+    "trash": true
+  },
+  {
+    "index": 153,
+    "key": "XY_Game_0129_0153",
+    "original": "マーク",
+    "translation": "マーク"
+  },
+  {
+    "index": 154,
+    "key": "XY_Game_0129_0154",
+    "original": "もっている",
+    "translation": "もっている"
+  },
+  {
+    "index": 155,
+    "key": "XY_Game_0129_0155",
+    "original": "もっていない",
+    "translation": "もっていない"
+  },
+  {
+    "index": 156,
+    "key": "XY_Game_0129_0156",
+    "original": "じょうけんを　えらび　「さがす」をおすと\nしぼりこみを　かいし　します！",
+    "translation": "じょうけんを　えらび　「さがす」をおすと\nしぼりこみを　かいし　します！"
+  },
+  {
+    "index": 157,
+    "key": "XY_Game_0129_0157",
+    "original": "ポケモンのしぼりこみ：",
+    "translation": "ポケモンのしぼりこみ："
+  },
+  {
+    "index": 158,
+    "key": "XY_Game_0129_0158",
+    "original": "ポケモンの　なまえを\nかしらもじで　えらんでください",
+    "translation": "ポケモンの　なまえを\nかしらもじで　えらんでください"
+  },
+  {
+    "index": 159,
+    "key": "XY_Game_0129_0159",
+    "original": "ポケモンを　えらんでください",
+    "translation": "ポケモンを　えらんでください"
+  },
+  {
+    "index": 160,
+    "key": "XY_Game_0129_0160",
+    "original": "タイプ1を　えらんでください",
+    "translation": "タイプ1を　えらんでください"
+  },
+  {
+    "index": 161,
+    "key": "XY_Game_0129_0161",
+    "original": "タイプ2を　えらんでください",
+    "translation": "タイプ2を　えらんでください"
+  },
+  {
+    "index": 162,
+    "key": "XY_Game_0129_0162",
+    "original": "わざの　なまえの\nかしらもじを　えらんでください",
+    "translation": "わざの　なまえの\nかしらもじを　えらんでください"
+  },
+  {
+    "index": 163,
+    "key": "XY_Game_0129_0163",
+    "original": "えらんだ　わざマシンを　ポケモンが\nつかえるかどうか　しらべます",
+    "translation": "えらんだ　わざマシンを　ポケモンが\nつかえるかどうか　しらべます"
+  },
+  {
+    "index": 164,
+    "key": "XY_Game_0129_0164",
+    "original": "ポケモンの\nせいかくを　えらんでください",
+    "translation": "ポケモンの\nせいかくを　えらんでください"
+  },
+  {
+    "index": 165,
+    "key": "XY_Game_0129_0165",
+    "original": "ポケモンの　とくせいの\nかしらもじを　えらんでください",
+    "translation": "ポケモンの　とくせいの\nかしらもじを　えらんでください"
+  },
+  {
+    "index": 166,
+    "key": "XY_Game_0129_0166",
+    "original": "ポケモンの　せいべつを\nえらんでください",
+    "translation": "ポケモンの　せいべつを\nえらんでください"
+  },
+  {
+    "index": 167,
+    "key": "XY_Game_0129_0167",
+    "original": "もちものを　もっている　ポケモンを\nしらべることが　できます",
+    "translation": "もちものを　もっている　ポケモンを\nしらべることが　できます"
+  },
+  {
+    "index": 168,
+    "key": "XY_Game_0129_0168",
+    "original": "マークを　つけた　ポケモンを\nしらべることが　できます",
+    "translation": "マークを　つけた　ポケモンを\nしらべることが　できます"
+  },
+  {
+    "index": 169,
+    "key": "XY_Game_0129_0169",
+    "original": "[VAR 0101(0000)]",
+    "translation": "[VAR 0101(0000)]",
+    "trash": true
+  },
+  {
+    "index": 170,
+    "key": "XY_Game_0129_0170",
+    "original": "[VAR 0103(0001)]",
+    "translation": "[VAR 0103(0001)]",
+    "trash": true
+  },
+  {
+    "index": 171,
+    "key": "XY_Game_0129_0171",
+    "original": "[VAR 0103(0002)]",
+    "translation": "[VAR 0103(0002)]",
+    "trash": true
+  },
+  {
+    "index": 172,
+    "key": "XY_Game_0129_0172",
+    "trash": true
+  },
+  {
+    "index": 173,
+    "key": "XY_Game_0129_0173",
+    "original": "[VAR 0107(0000)]",
+    "translation": "[VAR 0107(0000)]",
+    "trash": true
+  },
+  {
+    "index": 174,
+    "key": "XY_Game_0129_0174",
+    "original": "[VAR 0108(0000)]",
+    "translation": "[VAR 0108(0000)]",
+    "trash": true
+  },
+  {
+    "index": 175,
+    "key": "XY_Game_0129_0175",
+    "original": "[VAR 0106(0000)]",
+    "translation": "[VAR 0106(0000)]",
+    "trash": true
+  },
+  {
+    "index": 176,
+    "key": "XY_Game_0129_0176",
+    "original": "バランスよく　せいちょう　しやすい。",
+    "translation": "バランスよく　せいちょう　しやすい。"
+  },
+  {
+    "index": 177,
+    "key": "XY_Game_0129_0177",
+    "original": "こうげきが　せいちょう　しやすい。\nぼうぎょが　せいちょう　しにくい。",
+    "translation": "こうげきが　せいちょう　しやすい。\nぼうぎょが　せいちょう　しにくい。"
+  },
+  {
+    "index": 178,
+    "key": "XY_Game_0129_0178",
+    "original": "こうげきが　せいちょう　しやすい。\nすばやさが　せいちょう　しにくい。",
+    "translation": "こうげきが　せいちょう　しやすい。\nすばやさが　せいちょう　しにくい。"
+  },
+  {
+    "index": 179,
+    "key": "XY_Game_0129_0179",
+    "original": "こうげきが　せいちょう　しやすい。\nとくこうが　せいちょう　しにくい。",
+    "translation": "こうげきが　せいちょう　しやすい。\nとくこうが　せいちょう　しにくい。"
+  },
+  {
+    "index": 180,
+    "key": "XY_Game_0129_0180",
+    "original": "こうげきが　せいちょう　しやすい。\nとくぼうが　せいちょう　しにくい。",
+    "translation": "こうげきが　せいちょう　しやすい。\nとくぼうが　せいちょう　しにくい。"
+  },
+  {
+    "index": 181,
+    "key": "XY_Game_0129_0181",
+    "original": "ぼうぎょが　せいちょう　しやすい。\nこうげきが　せいちょう　しにくい。",
+    "translation": "ぼうぎょが　せいちょう　しやすい。\nこうげきが　せいちょう　しにくい。"
+  },
+  {
+    "index": 182,
+    "key": "XY_Game_0129_0182",
+    "original": "バランスよく　せいちょう　しやすい。",
+    "translation": "バランスよく　せいちょう　しやすい。"
+  },
+  {
+    "index": 183,
+    "key": "XY_Game_0129_0183",
+    "original": "ぼうぎょが　せいちょう　しやすい。\nすばやさが　せいちょう　しにくい。",
+    "translation": "ぼうぎょが　せいちょう　しやすい。\nすばやさが　せいちょう　しにくい。"
+  },
+  {
+    "index": 184,
+    "key": "XY_Game_0129_0184",
+    "original": "ぼうぎょが　せいちょう　しやすい。\nとくこうが　せいちょう　しにくい。",
+    "translation": "ぼうぎょが　せいちょう　しやすい。\nとくこうが　せいちょう　しにくい。"
+  },
+  {
+    "index": 185,
+    "key": "XY_Game_0129_0185",
+    "original": "ぼうぎょが　せいちょう　しやすい。\nとくぼうが　せいちょう　しにくい。",
+    "translation": "ぼうぎょが　せいちょう　しやすい。\nとくぼうが　せいちょう　しにくい。"
+  },
+  {
+    "index": 186,
+    "key": "XY_Game_0129_0186",
+    "original": "すばやさが　せいちょう　しやすい。\nこうげきが　せいちょう　しにくい。",
+    "translation": "すばやさが　せいちょう　しやすい。\nこうげきが　せいちょう　しにくい。"
+  },
+  {
+    "index": 187,
+    "key": "XY_Game_0129_0187",
+    "original": "すばやさが　せいちょう　しやすい。\nぼうぎょが　せいちょう　しにくい。",
+    "translation": "すばやさが　せいちょう　しやすい。\nぼうぎょが　せいちょう　しにくい。"
+  },
+  {
+    "index": 188,
+    "key": "XY_Game_0129_0188",
+    "original": "バランスよく　せいちょう　しやすい。",
+    "translation": "バランスよく　せいちょう　しやすい。"
+  },
+  {
+    "index": 189,
+    "key": "XY_Game_0129_0189",
+    "original": "すばやさが　せいちょう　しやすい。\nとくこうが　せいちょう　しにくい。",
+    "translation": "すばやさが　せいちょう　しやすい。\nとくこうが　せいちょう　しにくい。"
+  },
+  {
+    "index": 190,
+    "key": "XY_Game_0129_0190",
+    "original": "すばやさが　せいちょう　しやすい。\nとくぼうが　せいちょう　しにくい。",
+    "translation": "すばやさが　せいちょう　しやすい。\nとくぼうが　せいちょう　しにくい。"
+  },
+  {
+    "index": 191,
+    "key": "XY_Game_0129_0191",
+    "original": "とくこうが　せいちょう　しやすい。\nこうげきが　せいちょう　しにくい。",
+    "translation": "とくこうが　せいちょう　しやすい。\nこうげきが　せいちょう　しにくい。"
+  },
+  {
+    "index": 192,
+    "key": "XY_Game_0129_0192",
+    "original": "とくこうが　せいちょう　しやすい。\nぼうぎょが　せいちょう　しにくい。",
+    "translation": "とくこうが　せいちょう　しやすい。\nぼうぎょが　せいちょう　しにくい。"
+  },
+  {
+    "index": 193,
+    "key": "XY_Game_0129_0193",
+    "original": "とくこうが　せいちょう　しやすい。\nすばやさが　せいちょう　しにくい。",
+    "translation": "とくこうが　せいちょう　しやすい。\nすばやさが　せいちょう　しにくい。"
+  },
+  {
+    "index": 194,
+    "key": "XY_Game_0129_0194",
+    "original": "バランスよく　せいちょう　しやすい。",
+    "translation": "バランスよく　せいちょう　しやすい。"
+  },
+  {
+    "index": 195,
+    "key": "XY_Game_0129_0195",
+    "original": "とくこうが　せいちょう　しやすい。\nとくぼうが　せいちょう　しにくい。",
+    "translation": "とくこうが　せいちょう　しやすい。\nとくぼうが　せいちょう　しにくい。"
+  },
+  {
+    "index": 196,
+    "key": "XY_Game_0129_0196",
+    "original": "とくぼうが　せいちょう　しやすい。\nこうげきが　せいちょう　しにくい。",
+    "translation": "とくぼうが　せいちょう　しやすい。\nこうげきが　せいちょう　しにくい。"
+  },
+  {
+    "index": 197,
+    "key": "XY_Game_0129_0197",
+    "original": "とくぼうが　せいちょう　しやすい。\nぼうぎょが　せいちょう　しにくい。",
+    "translation": "とくぼうが　せいちょう　しやすい。\nぼうぎょが　せいちょう　しにくい。"
+  },
+  {
+    "index": 198,
+    "key": "XY_Game_0129_0198",
+    "original": "とくぼうが　せいちょう　しやすい。\nすばやさが　せいちょう　しにくい。",
+    "translation": "とくぼうが　せいちょう　しやすい。\nすばやさが　せいちょう　しにくい。"
+  },
+  {
+    "index": 199,
+    "key": "XY_Game_0129_0199",
+    "original": "とくぼうが　せいちょう　しやすい。\nとくこうが　せいちょう　しにくい。",
+    "translation": "とくぼうが　せいちょう　しやすい。\nとくこうが　せいちょう　しにくい。"
+  },
+  {
+    "index": 200,
+    "key": "XY_Game_0129_0200",
+    "original": "バランスよく　せいちょう　しやすい。",
+    "translation": "バランスよく　せいちょう　しやすい。"
+  },
+  {
+    "index": 201,
+    "key": "XY_Game_0129_0201",
+    "original": "とくべつな　ポケモンなので\nこうかんに　だすことは　できません！",
+    "translation": "とくべつな　ポケモンなので\nこうかんに　だすことは　できません！"
+  },
+  {
+    "index": 202,
+    "key": "XY_Game_0129_0202",
+    "original": "わざを　えらんでください",
+    "translation": "わざを　えらんでください"
+  },
+  {
+    "index": 203,
+    "key": "XY_Game_0129_0203",
+    "original": "とくせいを　えらんでください",
+    "translation": "とくせいを　えらんでください"
+  },
+  {
+    "index": 204,
+    "key": "XY_Game_0129_0204",
+    "original": "とくべつな　どうぐを　もっているので\nこうかんに　だすことが　できません",
+    "translation": "とくべつな　どうぐを　もっているので\nこうかんに　だすことが　できません"
+  }
+]

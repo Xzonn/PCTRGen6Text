@@ -1,0 +1,3266 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Game_0094_0000",
+    "original": "NONDRAW",
+    "translation": "NONDRAW"
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Game_0094_0001",
+    "original": "HEROINE",
+    "translation": "HEROINE"
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Game_0094_0002",
+    "original": "HERO",
+    "translation": "HERO"
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Game_0094_0003",
+    "original": "FRIEND1",
+    "translation": "FRIEND1"
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Game_0094_0004",
+    "original": "FRIEND2",
+    "translation": "FRIEND2"
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Game_0094_0005",
+    "original": "FRIEND3",
+    "translation": "FRIEND3"
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Game_0094_0006",
+    "original": "HAKASE1",
+    "translation": "HAKASE1"
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Game_0094_0007",
+    "original": "MAMA",
+    "translation": "MAMA"
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Game_0094_0008",
+    "original": "MYSTERYW",
+    "translation": "MYSTERYW"
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Game_0094_0009",
+    "original": "MYSTERYM",
+    "translation": "MYSTERYM"
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Game_0094_0010",
+    "original": "CHAMPION",
+    "translation": "CHAMPION"
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Game_0094_0011",
+    "original": "BIGFOUR1",
+    "translation": "BIGFOUR1"
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Game_0094_0012",
+    "original": "BIGFOUR2",
+    "translation": "BIGFOUR2"
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Game_0094_0013",
+    "original": "BIGFOUR3",
+    "translation": "BIGFOUR3"
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Game_0094_0014",
+    "original": "BIGFOUR4",
+    "translation": "BIGFOUR4"
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Game_0094_0015",
+    "original": "LEADER1",
+    "translation": "LEADER1"
+  },
+  {
+    "index": 16,
+    "key": "ORAS_Game_0094_0016",
+    "original": "LEADER2",
+    "translation": "LEADER2"
+  },
+  {
+    "index": 17,
+    "key": "ORAS_Game_0094_0017",
+    "original": "LEADER3",
+    "translation": "LEADER3"
+  },
+  {
+    "index": 18,
+    "key": "ORAS_Game_0094_0018",
+    "original": "LEADER4",
+    "translation": "LEADER4"
+  },
+  {
+    "index": 19,
+    "key": "ORAS_Game_0094_0019",
+    "original": "LEADER5",
+    "translation": "LEADER5"
+  },
+  {
+    "index": 20,
+    "key": "ORAS_Game_0094_0020",
+    "original": "LEADER6",
+    "translation": "LEADER6"
+  },
+  {
+    "index": 21,
+    "key": "ORAS_Game_0094_0021",
+    "original": "LEADER7",
+    "translation": "LEADER7"
+  },
+  {
+    "index": 22,
+    "key": "ORAS_Game_0094_0022",
+    "original": "LEADER8",
+    "translation": "LEADER8"
+  },
+  {
+    "index": 23,
+    "key": "ORAS_Game_0094_0023",
+    "original": "FLAREBOSS",
+    "translation": "FLAREBOSS"
+  },
+  {
+    "index": 24,
+    "key": "ORAS_Game_0094_0024",
+    "original": "FLAREKANBU1",
+    "translation": "FLAREKANBU1"
+  },
+  {
+    "index": 25,
+    "key": "ORAS_Game_0094_0025",
+    "original": "FLAREKANBU2",
+    "translation": "FLAREKANBU2"
+  },
+  {
+    "index": 26,
+    "key": "ORAS_Game_0094_0026",
+    "original": "FLAREM",
+    "translation": "FLAREM"
+  },
+  {
+    "index": 27,
+    "key": "ORAS_Game_0094_0027",
+    "original": "FLAREW",
+    "translation": "FLAREW"
+  },
+  {
+    "index": 28,
+    "key": "ORAS_Game_0094_0028",
+    "original": "SCIENTIST1",
+    "translation": "SCIENTIST1"
+  },
+  {
+    "index": 29,
+    "key": "ORAS_Game_0094_0029",
+    "original": "SCIENTIST2",
+    "translation": "SCIENTIST2"
+  },
+  {
+    "index": 30,
+    "key": "ORAS_Game_0094_0030",
+    "original": "SCIENTIST3",
+    "translation": "SCIENTIST3"
+  },
+  {
+    "index": 31,
+    "key": "ORAS_Game_0094_0031",
+    "original": "SCIENTIST4",
+    "translation": "SCIENTIST4"
+  },
+  {
+    "index": 32,
+    "key": "ORAS_Game_0094_0032",
+    "original": "SCIENTIST5",
+    "translation": "SCIENTIST5"
+  },
+  {
+    "index": 33,
+    "key": "ORAS_Game_0094_0033",
+    "original": "AZ",
+    "translation": "AZ"
+  },
+  {
+    "index": 34,
+    "key": "ORAS_Game_0094_0034",
+    "original": "BHBOSS1",
+    "translation": "BHBOSS1"
+  },
+  {
+    "index": 35,
+    "key": "ORAS_Game_0094_0035",
+    "original": "BHBOSS2",
+    "translation": "BHBOSS2"
+  },
+  {
+    "index": 36,
+    "key": "ORAS_Game_0094_0036",
+    "original": "BHBOSS3",
+    "translation": "BHBOSS3"
+  },
+  {
+    "index": 37,
+    "key": "ORAS_Game_0094_0037",
+    "original": "BHBOSS4",
+    "translation": "BHBOSS4"
+  },
+  {
+    "index": 38,
+    "key": "ORAS_Game_0094_0038",
+    "original": "HANDSOME",
+    "translation": "HANDSOME"
+  },
+  {
+    "index": 39,
+    "key": "ORAS_Game_0094_0039",
+    "original": "CHILDGIRL1",
+    "translation": "CHILDGIRL1"
+  },
+  {
+    "index": 40,
+    "key": "ORAS_Game_0094_0040",
+    "original": "BABYGIRL1",
+    "translation": "BABYGIRL1"
+  },
+  {
+    "index": 41,
+    "key": "ORAS_Game_0094_0041",
+    "original": "CHILDBOY1",
+    "translation": "CHILDBOY1"
+  },
+  {
+    "index": 42,
+    "key": "ORAS_Game_0094_0042",
+    "original": "BABYBOY1",
+    "translation": "BABYBOY1"
+  },
+  {
+    "index": 43,
+    "key": "ORAS_Game_0094_0043",
+    "original": "GIRL1",
+    "translation": "GIRL1"
+  },
+  {
+    "index": 44,
+    "key": "ORAS_Game_0094_0044",
+    "original": "CHILDGIRL2",
+    "translation": "CHILDGIRL2"
+  },
+  {
+    "index": 45,
+    "key": "ORAS_Game_0094_0045",
+    "original": "BOY1",
+    "translation": "BOY1"
+  },
+  {
+    "index": 46,
+    "key": "ORAS_Game_0094_0046",
+    "original": "GIRL3",
+    "translation": "GIRL3"
+  },
+  {
+    "index": 47,
+    "key": "ORAS_Game_0094_0047",
+    "original": "WOMAN1",
+    "translation": "WOMAN1"
+  },
+  {
+    "index": 48,
+    "key": "ORAS_Game_0094_0048",
+    "original": "CHILDBOY3",
+    "translation": "CHILDBOY3"
+  },
+  {
+    "index": 49,
+    "key": "ORAS_Game_0094_0049",
+    "original": "MAN1",
+    "translation": "MAN1"
+  },
+  {
+    "index": 50,
+    "key": "ORAS_Game_0094_0050",
+    "original": "BOY2",
+    "translation": "BOY2"
+  },
+  {
+    "index": 51,
+    "key": "ORAS_Game_0094_0051",
+    "original": "TOURISTM",
+    "translation": "TOURISTM"
+  },
+  {
+    "index": 52,
+    "key": "ORAS_Game_0094_0052",
+    "original": "TOURISTW",
+    "translation": "TOURISTW"
+  },
+  {
+    "index": 53,
+    "key": "ORAS_Game_0094_0053",
+    "original": "BACKPACKERM",
+    "translation": "BACKPACKERM"
+  },
+  {
+    "index": 54,
+    "key": "ORAS_Game_0094_0054",
+    "original": "LADY",
+    "translation": "LADY"
+  },
+  {
+    "index": 55,
+    "key": "ORAS_Game_0094_0055",
+    "original": "GENTLEMAN",
+    "translation": "GENTLEMAN"
+  },
+  {
+    "index": 56,
+    "key": "ORAS_Game_0094_0056",
+    "original": "WOMAN2",
+    "translation": "WOMAN2"
+  },
+  {
+    "index": 57,
+    "key": "ORAS_Game_0094_0057",
+    "original": "BADMAN",
+    "translation": "BADMAN"
+  },
+  {
+    "index": 58,
+    "key": "ORAS_Game_0094_0058",
+    "original": "BADGIRL",
+    "translation": "BADGIRL"
+  },
+  {
+    "index": 59,
+    "key": "ORAS_Game_0094_0059",
+    "original": "PCWOMAN1",
+    "translation": "PCWOMAN1"
+  },
+  {
+    "index": 60,
+    "key": "ORAS_Game_0094_0060",
+    "original": "SHOPM1",
+    "translation": "SHOPM1"
+  },
+  {
+    "index": 61,
+    "key": "ORAS_Game_0094_0061",
+    "original": "DANPEI",
+    "translation": "DANPEI"
+  },
+  {
+    "index": 62,
+    "key": "ORAS_Game_0094_0062",
+    "original": "INFORMATIONW",
+    "translation": "INFORMATIONW"
+  },
+  {
+    "index": 63,
+    "key": "ORAS_Game_0094_0063",
+    "original": "SHOPW1",
+    "translation": "SHOPW1"
+  },
+  {
+    "index": 64,
+    "key": "ORAS_Game_0094_0064",
+    "original": "DELIVER",
+    "translation": "DELIVER"
+  },
+  {
+    "index": 65,
+    "key": "ORAS_Game_0094_0065",
+    "original": "HAIRDRESSER",
+    "translation": "HAIRDRESSER"
+  },
+  {
+    "index": 66,
+    "key": "ORAS_Game_0094_0066",
+    "original": "CAMERAMAN",
+    "translation": "CAMERAMAN"
+  },
+  {
+    "index": 67,
+    "key": "ORAS_Game_0094_0067",
+    "original": "CHILDBOY2",
+    "translation": "CHILDBOY2"
+  },
+  {
+    "index": 68,
+    "key": "ORAS_Game_0094_0068",
+    "original": "MIDDLEMAN1",
+    "translation": "MIDDLEMAN1"
+  },
+  {
+    "index": 69,
+    "key": "ORAS_Game_0094_0069",
+    "original": "MIDDLEWOMAN1",
+    "translation": "MIDDLEWOMAN1"
+  },
+  {
+    "index": 70,
+    "key": "ORAS_Game_0094_0070",
+    "original": "TWIN",
+    "translation": "TWIN"
+  },
+  {
+    "index": 71,
+    "key": "ORAS_Game_0094_0071",
+    "original": "GIRL2",
+    "translation": "GIRL2"
+  },
+  {
+    "index": 72,
+    "key": "ORAS_Game_0094_0072",
+    "original": "MASTER",
+    "translation": "MASTER"
+  },
+  {
+    "index": 73,
+    "key": "ORAS_Game_0094_0073",
+    "original": "WAITRESS",
+    "translation": "WAITRESS"
+  },
+  {
+    "index": 74,
+    "key": "ORAS_Game_0094_0074",
+    "original": "FIGHTERW",
+    "translation": "FIGHTERW"
+  },
+  {
+    "index": 75,
+    "key": "ORAS_Game_0094_0075",
+    "original": "ROLLERW",
+    "translation": "ROLLERW"
+  },
+  {
+    "index": 76,
+    "key": "ORAS_Game_0094_0076",
+    "original": "ROLLERM",
+    "translation": "ROLLERM"
+  },
+  {
+    "index": 77,
+    "key": "ORAS_Game_0094_0077",
+    "original": "FISHING",
+    "translation": "FISHING"
+  },
+  {
+    "index": 78,
+    "key": "ORAS_Game_0094_0078",
+    "original": "HOPEW",
+    "translation": "HOPEW"
+  },
+  {
+    "index": 79,
+    "key": "ORAS_Game_0094_0079",
+    "original": "TRAINERW",
+    "translation": "TRAINERW"
+  },
+  {
+    "index": 80,
+    "key": "ORAS_Game_0094_0080",
+    "original": "VETERANW",
+    "translation": "VETERANW"
+  },
+  {
+    "index": 81,
+    "key": "ORAS_Game_0094_0081",
+    "original": "SWIMMERM",
+    "translation": "SWIMMERM"
+  },
+  {
+    "index": 82,
+    "key": "ORAS_Game_0094_0082",
+    "original": "SWIMMERW",
+    "translation": "SWIMMERW"
+  },
+  {
+    "index": 83,
+    "key": "ORAS_Game_0094_0083",
+    "original": "ARTISTM",
+    "translation": "ARTISTM"
+  },
+  {
+    "index": 84,
+    "key": "ORAS_Game_0094_0084",
+    "original": "ARTISTW",
+    "translation": "ARTISTW"
+  },
+  {
+    "index": 85,
+    "key": "ORAS_Game_0094_0085",
+    "original": "TRAVELERW",
+    "translation": "TRAVELERW"
+  },
+  {
+    "index": 86,
+    "key": "ORAS_Game_0094_0086",
+    "original": "BREEDERM",
+    "translation": "BREEDERM"
+  },
+  {
+    "index": 87,
+    "key": "ORAS_Game_0094_0087",
+    "original": "BREEDERW",
+    "translation": "BREEDERW"
+  },
+  {
+    "index": 88,
+    "key": "ORAS_Game_0094_0088",
+    "original": "ESPM",
+    "translation": "ESPM"
+  },
+  {
+    "index": 89,
+    "key": "ORAS_Game_0094_0089",
+    "original": "HOPEM",
+    "translation": "HOPEM"
+  },
+  {
+    "index": 90,
+    "key": "ORAS_Game_0094_0090",
+    "original": "TRAINERM",
+    "translation": "TRAINERM"
+  },
+  {
+    "index": 91,
+    "key": "ORAS_Game_0094_0091",
+    "original": "VETERANM",
+    "translation": "VETERANM"
+  },
+  {
+    "index": 92,
+    "key": "ORAS_Game_0094_0092",
+    "original": "RANGERM",
+    "translation": "RANGERM"
+  },
+  {
+    "index": 93,
+    "key": "ORAS_Game_0094_0093",
+    "original": "RANGERW",
+    "translation": "RANGERW"
+  },
+  {
+    "index": 94,
+    "key": "ORAS_Game_0094_0094",
+    "original": "COOK",
+    "translation": "COOK"
+  },
+  {
+    "index": 95,
+    "key": "ORAS_Game_0094_0095",
+    "original": "ASSISTANTM",
+    "translation": "ASSISTANTM"
+  },
+  {
+    "index": 96,
+    "key": "ORAS_Game_0094_0096",
+    "original": "ASSISTANTW",
+    "translation": "ASSISTANTW"
+  },
+  {
+    "index": 97,
+    "key": "ORAS_Game_0094_0097",
+    "original": "WORKMAN1",
+    "translation": "WORKMAN1"
+  },
+  {
+    "index": 98,
+    "key": "ORAS_Game_0094_0098",
+    "original": "WORKMAN2",
+    "translation": "WORKMAN2"
+  },
+  {
+    "index": 99,
+    "key": "ORAS_Game_0094_0099",
+    "original": "OCCULTW",
+    "translation": "OCCULTW"
+  },
+  {
+    "index": 100,
+    "key": "ORAS_Game_0094_0100",
+    "original": "FAIRYTALEW",
+    "translation": "FAIRYTALEW"
+  },
+  {
+    "index": 101,
+    "key": "ORAS_Game_0094_0101",
+    "original": "BUTLER",
+    "translation": "BUTLER"
+  },
+  {
+    "index": 102,
+    "key": "ORAS_Game_0094_0102",
+    "original": "MAID",
+    "translation": "MAID"
+  },
+  {
+    "index": 103,
+    "key": "ORAS_Game_0094_0103",
+    "original": "GARDENER",
+    "translation": "GARDENER"
+  },
+  {
+    "index": 104,
+    "key": "ORAS_Game_0094_0104",
+    "original": "KIMONO1",
+    "translation": "KIMONO1"
+  },
+  {
+    "index": 105,
+    "key": "ORAS_Game_0094_0105",
+    "original": "KIMONO2",
+    "translation": "KIMONO2"
+  },
+  {
+    "index": 106,
+    "key": "ORAS_Game_0094_0106",
+    "original": "KIMONO3",
+    "translation": "KIMONO3"
+  },
+  {
+    "index": 107,
+    "key": "ORAS_Game_0094_0107",
+    "original": "KIMONO4",
+    "translation": "KIMONO4"
+  },
+  {
+    "index": 108,
+    "key": "ORAS_Game_0094_0108",
+    "original": "SKYM",
+    "translation": "SKYM"
+  },
+  {
+    "index": 109,
+    "key": "ORAS_Game_0094_0109",
+    "original": "SKYW",
+    "translation": "SKYW"
+  },
+  {
+    "index": 110,
+    "key": "ORAS_Game_0094_0110",
+    "original": "WTRAINERM",
+    "translation": "WTRAINERM"
+  },
+  {
+    "index": 111,
+    "key": "ORAS_Game_0094_0111",
+    "original": "WTRAINERW",
+    "translation": "WTRAINERW"
+  },
+  {
+    "index": 112,
+    "key": "ORAS_Game_0094_0112",
+    "original": "BIGMAN",
+    "translation": "BIGMAN"
+  },
+  {
+    "index": 113,
+    "key": "ORAS_Game_0094_0113",
+    "original": "FIGHTERM",
+    "translation": "FIGHTERM"
+  },
+  {
+    "index": 114,
+    "key": "ORAS_Game_0094_0114",
+    "original": "GARCON",
+    "translation": "GARCON"
+  },
+  {
+    "index": 115,
+    "key": "ORAS_Game_0094_0115",
+    "original": "DESIM",
+    "translation": "DESIM"
+  },
+  {
+    "index": 116,
+    "key": "ORAS_Game_0094_0116",
+    "original": "DESIW",
+    "translation": "DESIW"
+  },
+  {
+    "index": 117,
+    "key": "ORAS_Game_0094_0117",
+    "original": "CYCLINGM",
+    "translation": "CYCLINGM"
+  },
+  {
+    "index": 118,
+    "key": "ORAS_Game_0094_0118",
+    "original": "TVCREW",
+    "translation": "TVCREW"
+  },
+  {
+    "index": 119,
+    "key": "ORAS_Game_0094_0119",
+    "original": "KIZUNA",
+    "translation": "KIZUNA"
+  },
+  {
+    "index": 120,
+    "key": "ORAS_Game_0094_0120",
+    "original": "HEROINE_MANNEQUIN",
+    "translation": "HEROINE_MANNEQUIN"
+  },
+  {
+    "index": 121,
+    "key": "ORAS_Game_0094_0121",
+    "original": "HEROINE_MMO",
+    "translation": "HEROINE_MMO"
+  },
+  {
+    "index": 122,
+    "key": "ORAS_Game_0094_0122",
+    "original": "WKOBJCODE00",
+    "translation": "WKOBJCODE00"
+  },
+  {
+    "index": 123,
+    "key": "ORAS_Game_0094_0123",
+    "original": "WKOBJCODE01",
+    "translation": "WKOBJCODE01"
+  },
+  {
+    "index": 124,
+    "key": "ORAS_Game_0094_0124",
+    "original": "WKOBJCODE02",
+    "translation": "WKOBJCODE02"
+  },
+  {
+    "index": 125,
+    "key": "ORAS_Game_0094_0125",
+    "original": "WKOBJCODE03",
+    "translation": "WKOBJCODE03"
+  },
+  {
+    "index": 126,
+    "key": "ORAS_Game_0094_0126",
+    "original": "WKOBJCODE04",
+    "translation": "WKOBJCODE04"
+  },
+  {
+    "index": 127,
+    "key": "ORAS_Game_0094_0127",
+    "original": "WKOBJCODE05",
+    "translation": "WKOBJCODE05"
+  },
+  {
+    "index": 128,
+    "key": "ORAS_Game_0094_0128",
+    "original": "WKOBJCODE06",
+    "translation": "WKOBJCODE06"
+  },
+  {
+    "index": 129,
+    "key": "ORAS_Game_0094_0129",
+    "original": "WKOBJCODE07",
+    "translation": "WKOBJCODE07"
+  },
+  {
+    "index": 130,
+    "key": "ORAS_Game_0094_0130",
+    "original": "WKOBJCODE08",
+    "translation": "WKOBJCODE08"
+  },
+  {
+    "index": 131,
+    "key": "ORAS_Game_0094_0131",
+    "original": "WKOBJCODE09",
+    "translation": "WKOBJCODE09"
+  },
+  {
+    "index": 132,
+    "key": "ORAS_Game_0094_0132",
+    "original": "WKOBJCODE10",
+    "translation": "WKOBJCODE10"
+  },
+  {
+    "index": 133,
+    "key": "ORAS_Game_0094_0133",
+    "original": "WKOBJCODE11",
+    "translation": "WKOBJCODE11"
+  },
+  {
+    "index": 134,
+    "key": "ORAS_Game_0094_0134",
+    "original": "WKOBJCODE12",
+    "translation": "WKOBJCODE12"
+  },
+  {
+    "index": 135,
+    "key": "ORAS_Game_0094_0135",
+    "original": "WKOBJCODE13",
+    "translation": "WKOBJCODE13"
+  },
+  {
+    "index": 136,
+    "key": "ORAS_Game_0094_0136",
+    "original": "WKOBJCODE14",
+    "translation": "WKOBJCODE14"
+  },
+  {
+    "index": 137,
+    "key": "ORAS_Game_0094_0137",
+    "original": "WKOBJCODE15",
+    "translation": "WKOBJCODE15"
+  },
+  {
+    "index": 138,
+    "key": "ORAS_Game_0094_0138",
+    "original": "STOPPER",
+    "translation": "STOPPER"
+  },
+  {
+    "index": 139,
+    "key": "ORAS_Game_0094_0139",
+    "original": "MYSTERYM2",
+    "translation": "MYSTERYM2"
+  },
+  {
+    "index": 140,
+    "key": "ORAS_Game_0094_0140",
+    "original": "MYSTERYW2",
+    "translation": "MYSTERYW2"
+  },
+  {
+    "index": 141,
+    "key": "ORAS_Game_0094_0141",
+    "original": "BR_TRAVELERW01",
+    "translation": "BR_TRAVELERW01"
+  },
+  {
+    "index": 142,
+    "key": "ORAS_Game_0094_0142",
+    "original": "BR_TRAVELERW02",
+    "translation": "BR_TRAVELERW02"
+  },
+  {
+    "index": 143,
+    "key": "ORAS_Game_0094_0143",
+    "original": "BR_TOURISTM01",
+    "translation": "BR_TOURISTM01"
+  },
+  {
+    "index": 144,
+    "key": "ORAS_Game_0094_0144",
+    "original": "BR_TOURISTW01",
+    "translation": "BR_TOURISTW01"
+  },
+  {
+    "index": 145,
+    "key": "ORAS_Game_0094_0145",
+    "original": "BR_TOURISTM02",
+    "translation": "BR_TOURISTM02"
+  },
+  {
+    "index": 146,
+    "key": "ORAS_Game_0094_0146",
+    "original": "BR_TOURISTW02",
+    "translation": "BR_TOURISTW02"
+  },
+  {
+    "index": 147,
+    "key": "ORAS_Game_0094_0147",
+    "original": "RIVALM",
+    "translation": "RIVALM"
+  },
+  {
+    "index": 148,
+    "key": "ORAS_Game_0094_0148",
+    "original": "RIVALW",
+    "translation": "RIVALW"
+  },
+  {
+    "index": 149,
+    "key": "ORAS_Game_0094_0149",
+    "original": "ENEMY3D",
+    "translation": "ENEMY3D"
+  },
+  {
+    "index": 150,
+    "key": "ORAS_Game_0094_0150",
+    "original": "HERO_MANNEQUIN",
+    "translation": "HERO_MANNEQUIN"
+  },
+  {
+    "index": 151,
+    "key": "ORAS_Game_0094_0151",
+    "original": "MEGAG",
+    "translation": "MEGAG"
+  },
+  {
+    "index": 152,
+    "key": "ORAS_Game_0094_0152",
+    "original": "DIRECTOR",
+    "translation": "DIRECTOR"
+  },
+  {
+    "index": 153,
+    "key": "ORAS_Game_0094_0153",
+    "original": "GIANTMAN02",
+    "translation": "GIANTMAN02"
+  },
+  {
+    "index": 154,
+    "key": "ORAS_Game_0094_0154",
+    "original": "LEADER1_SIS",
+    "translation": "LEADER1_SIS"
+  },
+  {
+    "index": 155,
+    "key": "ORAS_Game_0094_0155",
+    "original": "LEADER5_SIS",
+    "translation": "LEADER5_SIS"
+  },
+  {
+    "index": 156,
+    "key": "ORAS_Game_0094_0156",
+    "original": "FLAREBOSS2",
+    "translation": "FLAREBOSS2"
+  },
+  {
+    "index": 157,
+    "key": "ORAS_Game_0094_0157",
+    "original": "C02GIRL",
+    "translation": "C02GIRL"
+  },
+  {
+    "index": 158,
+    "key": "ORAS_Game_0094_0158",
+    "original": "C02GIRL_EX",
+    "translation": "C02GIRL_EX"
+  },
+  {
+    "index": 159,
+    "key": "ORAS_Game_0094_0159",
+    "original": "RIVALM_EX",
+    "translation": "RIVALM_EX"
+  },
+  {
+    "index": 160,
+    "key": "ORAS_Game_0094_0160",
+    "original": "RIVALW_EX",
+    "translation": "RIVALW_EX"
+  },
+  {
+    "index": 161,
+    "key": "ORAS_Game_0094_0161",
+    "original": "DELIVER2",
+    "translation": "DELIVER2"
+  },
+  {
+    "index": 162,
+    "key": "ORAS_Game_0094_0162",
+    "original": "TWIN2",
+    "translation": "TWIN2"
+  },
+  {
+    "index": 163,
+    "key": "ORAS_Game_0094_0163",
+    "original": "SWIMMERM2",
+    "translation": "SWIMMERM2"
+  },
+  {
+    "index": 164,
+    "key": "ORAS_Game_0094_0164",
+    "original": "SWIMMERW2",
+    "translation": "SWIMMERW2"
+  },
+  {
+    "index": 165,
+    "key": "ORAS_Game_0094_0165",
+    "original": "FISHING2",
+    "translation": "FISHING2"
+  },
+  {
+    "index": 166,
+    "key": "ORAS_Game_0094_0166",
+    "original": "MIDDLEMAN2",
+    "translation": "MIDDLEMAN2"
+  },
+  {
+    "index": 167,
+    "key": "ORAS_Game_0094_0167",
+    "original": "MODEL01",
+    "translation": "MODEL01"
+  },
+  {
+    "index": 168,
+    "key": "ORAS_Game_0094_0168",
+    "original": "MODEL02",
+    "translation": "MODEL02"
+  },
+  {
+    "index": 169,
+    "key": "ORAS_Game_0094_0169",
+    "original": "MODEL03",
+    "translation": "MODEL03"
+  },
+  {
+    "index": 170,
+    "key": "ORAS_Game_0094_0170",
+    "original": "MODEL04",
+    "translation": "MODEL04"
+  },
+  {
+    "index": 171,
+    "key": "ORAS_Game_0094_0171",
+    "original": "HEROINE_RS",
+    "translation": "HEROINE_RS"
+  },
+  {
+    "index": 172,
+    "key": "ORAS_Game_0094_0172",
+    "original": "HERO_RS",
+    "translation": "HERO_RS"
+  },
+  {
+    "index": 173,
+    "key": "ORAS_Game_0094_0173",
+    "original": "CONTEST_HEROINE_RS",
+    "translation": "CONTEST_HEROINE_RS"
+  },
+  {
+    "index": 174,
+    "key": "ORAS_Game_0094_0174",
+    "original": "CONTEST_HERO_RS",
+    "translation": "CONTEST_HERO_RS"
+  },
+  {
+    "index": 175,
+    "key": "ORAS_Game_0094_0175",
+    "original": "MAGMA_HEROINE_RS",
+    "translation": "MAGMA_HEROINE_RS"
+  },
+  {
+    "index": 176,
+    "key": "ORAS_Game_0094_0176",
+    "original": "AQUA_HEROINE_RS",
+    "translation": "AQUA_HEROINE_RS"
+  },
+  {
+    "index": 177,
+    "key": "ORAS_Game_0094_0177",
+    "original": "MAGMA_HERO_RS",
+    "translation": "MAGMA_HERO_RS"
+  },
+  {
+    "index": 178,
+    "key": "ORAS_Game_0094_0178",
+    "original": "AQUA_HERO_RS",
+    "translation": "AQUA_HERO_RS"
+  },
+  {
+    "index": 179,
+    "key": "ORAS_Game_0094_0179",
+    "original": "HAKASE_RS",
+    "translation": "HAKASE_RS"
+  },
+  {
+    "index": 180,
+    "key": "ORAS_Game_0094_0180",
+    "original": "RIVAL_RS",
+    "translation": "RIVAL_RS"
+  },
+  {
+    "index": 181,
+    "key": "ORAS_Game_0094_0181",
+    "original": "RIVAL_EX_RS",
+    "translation": "RIVAL_EX_RS"
+  },
+  {
+    "index": 182,
+    "key": "ORAS_Game_0094_0182",
+    "original": "CHAMPION_RS",
+    "translation": "CHAMPION_RS"
+  },
+  {
+    "index": 183,
+    "key": "ORAS_Game_0094_0183",
+    "original": "BIGFOUR1_RS",
+    "translation": "BIGFOUR1_RS"
+  },
+  {
+    "index": 184,
+    "key": "ORAS_Game_0094_0184",
+    "original": "BIGFOUR2_RS",
+    "translation": "BIGFOUR2_RS"
+  },
+  {
+    "index": 185,
+    "key": "ORAS_Game_0094_0185",
+    "original": "BIGFOUR3_RS",
+    "translation": "BIGFOUR3_RS"
+  },
+  {
+    "index": 186,
+    "key": "ORAS_Game_0094_0186",
+    "original": "BIGFOUR4_RS",
+    "translation": "BIGFOUR4_RS"
+  },
+  {
+    "index": 187,
+    "key": "ORAS_Game_0094_0187",
+    "original": "LEADER1_RS",
+    "translation": "LEADER1_RS"
+  },
+  {
+    "index": 188,
+    "key": "ORAS_Game_0094_0188",
+    "original": "LEADER2_RS",
+    "translation": "LEADER2_RS"
+  },
+  {
+    "index": 189,
+    "key": "ORAS_Game_0094_0189",
+    "original": "LEADER3_RS",
+    "translation": "LEADER3_RS"
+  },
+  {
+    "index": 190,
+    "key": "ORAS_Game_0094_0190",
+    "original": "LEADER4_RS",
+    "translation": "LEADER4_RS"
+  },
+  {
+    "index": 191,
+    "key": "ORAS_Game_0094_0191",
+    "original": "LEADER5_RS",
+    "translation": "LEADER5_RS"
+  },
+  {
+    "index": 192,
+    "key": "ORAS_Game_0094_0192",
+    "original": "LEADER6_RS",
+    "translation": "LEADER6_RS"
+  },
+  {
+    "index": 193,
+    "key": "ORAS_Game_0094_0193",
+    "original": "LEADER7_M_RS",
+    "translation": "LEADER7_M_RS"
+  },
+  {
+    "index": 194,
+    "key": "ORAS_Game_0094_0194",
+    "original": "LEADER7_F_RS",
+    "translation": "LEADER7_F_RS"
+  },
+  {
+    "index": 195,
+    "key": "ORAS_Game_0094_0195",
+    "original": "LEADER8_RS",
+    "translation": "LEADER8_RS"
+  },
+  {
+    "index": 196,
+    "key": "ORAS_Game_0094_0196",
+    "original": "MAGMABOSS_RS",
+    "translation": "MAGMABOSS_RS"
+  },
+  {
+    "index": 197,
+    "key": "ORAS_Game_0094_0197",
+    "original": "MAGMAKANBU_M_RS",
+    "translation": "MAGMAKANBU_M_RS"
+  },
+  {
+    "index": 198,
+    "key": "ORAS_Game_0094_0198",
+    "original": "MAGMAKANBU_F_RS",
+    "translation": "MAGMAKANBU_F_RS"
+  },
+  {
+    "index": 199,
+    "key": "ORAS_Game_0094_0199",
+    "original": "MAGMA_M_RS",
+    "translation": "MAGMA_M_RS"
+  },
+  {
+    "index": 200,
+    "key": "ORAS_Game_0094_0200",
+    "original": "MAGMA_F_RS",
+    "translation": "MAGMA_F_RS"
+  },
+  {
+    "index": 201,
+    "key": "ORAS_Game_0094_0201",
+    "original": "AQUABOSS_RS",
+    "translation": "AQUABOSS_RS"
+  },
+  {
+    "index": 202,
+    "key": "ORAS_Game_0094_0202",
+    "original": "AQUAKANBU_M_RS",
+    "translation": "AQUAKANBU_M_RS"
+  },
+  {
+    "index": 203,
+    "key": "ORAS_Game_0094_0203",
+    "original": "AQUAKANBU_F_RS",
+    "translation": "AQUAKANBU_F_RS"
+  },
+  {
+    "index": 204,
+    "key": "ORAS_Game_0094_0204",
+    "original": "AQUA_M_RS",
+    "translation": "AQUA_M_RS"
+  },
+  {
+    "index": 205,
+    "key": "ORAS_Game_0094_0205",
+    "original": "AQUA_F_RS",
+    "translation": "AQUA_F_RS"
+  },
+  {
+    "index": 206,
+    "key": "ORAS_Game_0094_0206",
+    "original": "BHBOSS1_RS",
+    "translation": "BHBOSS1_RS"
+  },
+  {
+    "index": 207,
+    "key": "ORAS_Game_0094_0207",
+    "original": "BHBOSS2_RS",
+    "translation": "BHBOSS2_RS"
+  },
+  {
+    "index": 208,
+    "key": "ORAS_Game_0094_0208",
+    "original": "BHBOSS3_RS",
+    "translation": "BHBOSS3_RS"
+  },
+  {
+    "index": 209,
+    "key": "ORAS_Game_0094_0209",
+    "original": "BHBOSS4_RS",
+    "translation": "BHBOSS4_RS"
+  },
+  {
+    "index": 210,
+    "key": "ORAS_Game_0094_0210",
+    "original": "CONTEST_RS",
+    "translation": "CONTEST_RS"
+  },
+  {
+    "index": 211,
+    "key": "ORAS_Game_0094_0211",
+    "original": "HIMITU_RS",
+    "translation": "HIMITU_RS"
+  },
+  {
+    "index": 212,
+    "key": "ORAS_Game_0094_0212",
+    "original": "ZAZAKO_RS",
+    "translation": "ZAZAKO_RS"
+  },
+  {
+    "index": 213,
+    "key": "ORAS_Game_0094_0213",
+    "original": "ZAZAKO_MAGMA_RS",
+    "translation": "ZAZAKO_MAGMA_RS"
+  },
+  {
+    "index": 214,
+    "key": "ORAS_Game_0094_0214",
+    "original": "ZAZAKO_AQUA_RS",
+    "translation": "ZAZAKO_AQUA_RS"
+  },
+  {
+    "index": 215,
+    "key": "ORAS_Game_0094_0215",
+    "original": "HANDSOME_RS",
+    "translation": "HANDSOME_RS"
+  },
+  {
+    "index": 216,
+    "key": "ORAS_Game_0094_0216",
+    "original": "MODEL01_RS",
+    "translation": "MODEL01_RS"
+  },
+  {
+    "index": 217,
+    "key": "ORAS_Game_0094_0217",
+    "original": "MODEL02_RS",
+    "translation": "MODEL02_RS"
+  },
+  {
+    "index": 218,
+    "key": "ORAS_Game_0094_0218",
+    "original": "TANPAN_RS",
+    "translation": "TANPAN_RS"
+  },
+  {
+    "index": 219,
+    "key": "ORAS_Game_0094_0219",
+    "original": "MINI_RS",
+    "translation": "MINI_RS"
+  },
+  {
+    "index": 220,
+    "key": "ORAS_Game_0094_0220",
+    "original": "MUSITORI_RS",
+    "translation": "MUSITORI_RS"
+  },
+  {
+    "index": 221,
+    "key": "ORAS_Game_0094_0221",
+    "original": "SCHOOL_M_RS",
+    "translation": "SCHOOL_M_RS"
+  },
+  {
+    "index": 222,
+    "key": "ORAS_Game_0094_0222",
+    "original": "SCHOOL_W_RS",
+    "translation": "SCHOOL_W_RS"
+  },
+  {
+    "index": 223,
+    "key": "ORAS_Game_0094_0223",
+    "original": "CAMPBOY_RS",
+    "translation": "CAMPBOY_RS"
+  },
+  {
+    "index": 224,
+    "key": "ORAS_Game_0094_0224",
+    "original": "PICNICGIRL_RS",
+    "translation": "PICNICGIRL_RS"
+  },
+  {
+    "index": 225,
+    "key": "ORAS_Game_0094_0225",
+    "original": "RICHBOY_RS",
+    "translation": "RICHBOY_RS"
+  },
+  {
+    "index": 226,
+    "key": "ORAS_Game_0094_0226",
+    "original": "RICHGIRL_RS",
+    "translation": "RICHGIRL_RS"
+  },
+  {
+    "index": 227,
+    "key": "ORAS_Game_0094_0227",
+    "original": "UKIWA_M_RS",
+    "translation": "UKIWA_M_RS"
+  },
+  {
+    "index": 228,
+    "key": "ORAS_Game_0094_0228",
+    "original": "UKIWA_W_RS",
+    "translation": "UKIWA_W_RS"
+  },
+  {
+    "index": 229,
+    "key": "ORAS_Game_0094_0229",
+    "original": "SWIMMER_M_RS",
+    "translation": "SWIMMER_M_RS"
+  },
+  {
+    "index": 230,
+    "key": "ORAS_Game_0094_0230",
+    "original": "SWIMMER_W_RS",
+    "translation": "SWIMMER_W_RS"
+  },
+  {
+    "index": 231,
+    "key": "ORAS_Game_0094_0231",
+    "original": "GENTLEMAN_RS",
+    "translation": "GENTLEMAN_RS"
+  },
+  {
+    "index": 232,
+    "key": "ORAS_Game_0094_0232",
+    "original": "MARINER_RS",
+    "translation": "MARINER_RS"
+  },
+  {
+    "index": 233,
+    "key": "ORAS_Game_0094_0233",
+    "original": "MOUNTMAN_RS",
+    "translation": "MOUNTMAN_RS"
+  },
+  {
+    "index": 234,
+    "key": "ORAS_Game_0094_0234",
+    "original": "BREADER_M_RS",
+    "translation": "BREADER_M_RS"
+  },
+  {
+    "index": 235,
+    "key": "ORAS_Game_0094_0235",
+    "original": "BREADER_W_RS",
+    "translation": "BREADER_W_RS"
+  },
+  {
+    "index": 236,
+    "key": "ORAS_Game_0094_0236",
+    "original": "FIGHTER_M_RS",
+    "translation": "FIGHTER_M_RS"
+  },
+  {
+    "index": 237,
+    "key": "ORAS_Game_0094_0237",
+    "original": "FIGHTER_W_RS",
+    "translation": "FIGHTER_W_RS"
+  },
+  {
+    "index": 238,
+    "key": "ORAS_Game_0094_0238",
+    "original": "COLLECTOR_RS",
+    "translation": "COLLECTOR_RS"
+  },
+  {
+    "index": 239,
+    "key": "ORAS_Game_0094_0239",
+    "original": "FISHING_RS",
+    "translation": "FISHING_RS"
+  },
+  {
+    "index": 240,
+    "key": "ORAS_Game_0094_0240",
+    "original": "MONSTERMANIA_RS",
+    "translation": "MONSTERMANIA_RS"
+  },
+  {
+    "index": 241,
+    "key": "ORAS_Game_0094_0241",
+    "original": "BUGMANIA_RS",
+    "translation": "BUGMANIA_RS"
+  },
+  {
+    "index": 242,
+    "key": "ORAS_Game_0094_0242",
+    "original": "RUINMANIA_RS",
+    "translation": "RUINMANIA_RS"
+  },
+  {
+    "index": 243,
+    "key": "ORAS_Game_0094_0243",
+    "original": "OCCULT_RS",
+    "translation": "OCCULT_RS"
+  },
+  {
+    "index": 244,
+    "key": "ORAS_Game_0094_0244",
+    "original": "ESP_M_RS",
+    "translation": "ESP_M_RS"
+  },
+  {
+    "index": 245,
+    "key": "ORAS_Game_0094_0245",
+    "original": "NINJA_RS",
+    "translation": "NINJA_RS"
+  },
+  {
+    "index": 246,
+    "key": "ORAS_Game_0094_0246",
+    "original": "CAMPFIRE_RS",
+    "translation": "CAMPFIRE_RS"
+  },
+  {
+    "index": 247,
+    "key": "ORAS_Game_0094_0247",
+    "original": "BIRDTAMER_RS",
+    "translation": "BIRDTAMER_RS"
+  },
+  {
+    "index": 248,
+    "key": "ORAS_Game_0094_0248",
+    "original": "DRAGONTAMER_RS",
+    "translation": "DRAGONTAMER_RS"
+  },
+  {
+    "index": 249,
+    "key": "ORAS_Game_0094_0249",
+    "original": "GUITAR_RS",
+    "translation": "GUITAR_RS"
+  },
+  {
+    "index": 250,
+    "key": "ORAS_Game_0094_0250",
+    "original": "RANGER_M_RS",
+    "translation": "RANGER_M_RS"
+  },
+  {
+    "index": 251,
+    "key": "ORAS_Game_0094_0251",
+    "original": "RANGER_W_RS",
+    "translation": "RANGER_W_RS"
+  },
+  {
+    "index": 252,
+    "key": "ORAS_Game_0094_0252",
+    "original": "ADULT_RS",
+    "translation": "ADULT_RS"
+  },
+  {
+    "index": 253,
+    "key": "ORAS_Game_0094_0253",
+    "original": "PARASOL_RS",
+    "translation": "PARASOL_RS"
+  },
+  {
+    "index": 254,
+    "key": "ORAS_Game_0094_0254",
+    "original": "AROMA_RS",
+    "translation": "AROMA_RS"
+  },
+  {
+    "index": 255,
+    "key": "ORAS_Game_0094_0255",
+    "original": "DAISUKI_M_RS",
+    "translation": "DAISUKI_M_RS"
+  },
+  {
+    "index": 256,
+    "key": "ORAS_Game_0094_0256",
+    "original": "DAISUKI_W_RS",
+    "translation": "DAISUKI_W_RS"
+  },
+  {
+    "index": 257,
+    "key": "ORAS_Game_0094_0257",
+    "original": "TRIRUN_M_RS",
+    "translation": "TRIRUN_M_RS"
+  },
+  {
+    "index": 258,
+    "key": "ORAS_Game_0094_0258",
+    "original": "TRIBIKE_M_RS",
+    "translation": "TRIBIKE_M_RS"
+  },
+  {
+    "index": 259,
+    "key": "ORAS_Game_0094_0259",
+    "original": "TRISWIM_M_RS",
+    "translation": "TRISWIM_M_RS"
+  },
+  {
+    "index": 260,
+    "key": "ORAS_Game_0094_0260",
+    "original": "ELITE_M_RS",
+    "translation": "ELITE_M_RS"
+  },
+  {
+    "index": 261,
+    "key": "ORAS_Game_0094_0261",
+    "original": "ELITE_F_RS",
+    "translation": "ELITE_F_RS"
+  },
+  {
+    "index": 262,
+    "key": "ORAS_Game_0094_0262",
+    "original": "VETERAN_M_RS",
+    "translation": "VETERAN_M_RS"
+  },
+  {
+    "index": 263,
+    "key": "ORAS_Game_0094_0263",
+    "original": "VETERAN_F_RS",
+    "translation": "VETERAN_F_RS"
+  },
+  {
+    "index": 264,
+    "key": "ORAS_Game_0094_0264",
+    "original": "REPORTER_RS",
+    "translation": "REPORTER_RS"
+  },
+  {
+    "index": 265,
+    "key": "ORAS_Game_0094_0265",
+    "original": "CAMERAMAN_RS",
+    "translation": "CAMERAMAN_RS"
+  },
+  {
+    "index": 266,
+    "key": "ORAS_Game_0094_0266",
+    "original": "TWIN1_RS",
+    "translation": "TWIN1_RS"
+  },
+  {
+    "index": 267,
+    "key": "ORAS_Game_0094_0267",
+    "original": "TWIN2_RS",
+    "translation": "TWIN2_RS"
+  },
+  {
+    "index": 268,
+    "key": "ORAS_Game_0094_0268",
+    "original": "COUPLE_M_RS",
+    "translation": "COUPLE_M_RS"
+  },
+  {
+    "index": 269,
+    "key": "ORAS_Game_0094_0269",
+    "original": "COUPLE_F_RS",
+    "translation": "COUPLE_F_RS"
+  },
+  {
+    "index": 270,
+    "key": "ORAS_Game_0094_0270",
+    "original": "ELDER_RS",
+    "translation": "ELDER_RS"
+  },
+  {
+    "index": 271,
+    "key": "ORAS_Game_0094_0271",
+    "original": "JUNIOR_RS",
+    "translation": "JUNIOR_RS"
+  },
+  {
+    "index": 272,
+    "key": "ORAS_Game_0094_0272",
+    "original": "FAIRYTALE_RS",
+    "translation": "FAIRYTALE_RS"
+  },
+  {
+    "index": 273,
+    "key": "ORAS_Game_0094_0273",
+    "original": "NAMINORI_M_RS",
+    "translation": "NAMINORI_M_RS"
+  },
+  {
+    "index": 274,
+    "key": "ORAS_Game_0094_0274",
+    "original": "NAMINORI_F_RS",
+    "translation": "NAMINORI_F_RS"
+  },
+  {
+    "index": 275,
+    "key": "ORAS_Game_0094_0275",
+    "original": "BACKPACKER_M_RS",
+    "translation": "BACKPACKER_M_RS"
+  },
+  {
+    "index": 276,
+    "key": "ORAS_Game_0094_0276",
+    "original": "SCARY_M_RS",
+    "translation": "SCARY_M_RS"
+  },
+  {
+    "index": 277,
+    "key": "ORAS_Game_0094_0277",
+    "original": "SCARY_W_RS",
+    "translation": "SCARY_W_RS"
+  },
+  {
+    "index": 278,
+    "key": "ORAS_Game_0094_0278",
+    "original": "DIVER_M_RS",
+    "translation": "DIVER_M_RS"
+  },
+  {
+    "index": 279,
+    "key": "ORAS_Game_0094_0279",
+    "original": "DIVER_F_RS",
+    "translation": "DIVER_F_RS"
+  },
+  {
+    "index": 280,
+    "key": "ORAS_Game_0094_0280",
+    "original": "MAMA_RS",
+    "translation": "MAMA_RS"
+  },
+  {
+    "index": 281,
+    "key": "ORAS_Game_0094_0281",
+    "original": "BROTHER_RS",
+    "translation": "BROTHER_RS"
+  },
+  {
+    "index": 282,
+    "key": "ORAS_Game_0094_0282",
+    "original": "CHAMPFATHER_RS",
+    "translation": "CHAMPFATHER_RS"
+  },
+  {
+    "index": 283,
+    "key": "ORAS_Game_0094_0283",
+    "original": "HAGI_RS",
+    "translation": "HAGI_RS"
+  },
+  {
+    "index": 284,
+    "key": "ORAS_Game_0094_0284",
+    "original": "CHILDBOY_RS",
+    "translation": "CHILDBOY_RS"
+  },
+  {
+    "index": 285,
+    "key": "ORAS_Game_0094_0285",
+    "original": "CHILDGIRL_RS",
+    "translation": "CHILDGIRL_RS"
+  },
+  {
+    "index": 286,
+    "key": "ORAS_Game_0094_0286",
+    "original": "OLDMAN_RS",
+    "translation": "OLDMAN_RS"
+  },
+  {
+    "index": 287,
+    "key": "ORAS_Game_0094_0287",
+    "original": "OLDWOMAN_RS",
+    "translation": "OLDWOMAN_RS"
+  },
+  {
+    "index": 288,
+    "key": "ORAS_Game_0094_0288",
+    "original": "BIGMAN1_RS",
+    "translation": "BIGMAN1_RS"
+  },
+  {
+    "index": 289,
+    "key": "ORAS_Game_0094_0289",
+    "original": "BIGMAN2_RS",
+    "translation": "BIGMAN2_RS"
+  },
+  {
+    "index": 290,
+    "key": "ORAS_Game_0094_0290",
+    "original": "OYAJI1_RS",
+    "translation": "OYAJI1_RS"
+  },
+  {
+    "index": 291,
+    "key": "ORAS_Game_0094_0291",
+    "original": "OYAJI2_RS",
+    "translation": "OYAJI2_RS"
+  },
+  {
+    "index": 292,
+    "key": "ORAS_Game_0094_0292",
+    "original": "OYAJI3_RS",
+    "translation": "OYAJI3_RS"
+  },
+  {
+    "index": 293,
+    "key": "ORAS_Game_0094_0293",
+    "original": "OYAJI4_RS",
+    "translation": "OYAJI4_RS"
+  },
+  {
+    "index": 294,
+    "key": "ORAS_Game_0094_0294",
+    "original": "OYAJI5_RS",
+    "translation": "OYAJI5_RS"
+  },
+  {
+    "index": 295,
+    "key": "ORAS_Game_0094_0295",
+    "original": "KARAKURI_RS",
+    "translation": "KARAKURI_RS"
+  },
+  {
+    "index": 296,
+    "key": "ORAS_Game_0094_0296",
+    "original": "WOMAN_RS",
+    "translation": "WOMAN_RS"
+  },
+  {
+    "index": 297,
+    "key": "ORAS_Game_0094_0297",
+    "original": "SUNGLASS_RS",
+    "translation": "SUNGLASS_RS"
+  },
+  {
+    "index": 298,
+    "key": "ORAS_Game_0094_0298",
+    "original": "PCWOMAN_RS",
+    "translation": "PCWOMAN_RS"
+  },
+  {
+    "index": 299,
+    "key": "ORAS_Game_0094_0299",
+    "original": "SHOP_M_RS",
+    "translation": "SHOP_M_RS"
+  },
+  {
+    "index": 300,
+    "key": "ORAS_Game_0094_0300",
+    "original": "INFORMATION_RS",
+    "translation": "INFORMATION_RS"
+  },
+  {
+    "index": 301,
+    "key": "ORAS_Game_0094_0301",
+    "original": "DANPEI_RS",
+    "translation": "DANPEI_RS"
+  },
+  {
+    "index": 302,
+    "key": "ORAS_Game_0094_0302",
+    "original": "DELIVER1_RS",
+    "translation": "DELIVER1_RS"
+  },
+  {
+    "index": 303,
+    "key": "ORAS_Game_0094_0303",
+    "original": "DELIVER2_RS",
+    "translation": "DELIVER2_RS"
+  },
+  {
+    "index": 304,
+    "key": "ORAS_Game_0094_0304",
+    "original": "MC_RS",
+    "translation": "MC_RS"
+  },
+  {
+    "index": 305,
+    "key": "ORAS_Game_0094_0305",
+    "original": "GIRL_RS",
+    "translation": "GIRL_RS"
+  },
+  {
+    "index": 306,
+    "key": "ORAS_Game_0094_0306",
+    "original": "MAN_RS",
+    "translation": "MAN_RS"
+  },
+  {
+    "index": 307,
+    "key": "ORAS_Game_0094_0307",
+    "original": "ASSISTANT_M_RS",
+    "translation": "ASSISTANT_M_RS"
+  },
+  {
+    "index": 308,
+    "key": "ORAS_Game_0094_0308",
+    "original": "KIZUNA_RS",
+    "translation": "KIZUNA_RS"
+  },
+  {
+    "index": 309,
+    "key": "ORAS_Game_0094_0309",
+    "original": "KUSUNOKI_RS",
+    "translation": "KUSUNOKI_RS"
+  },
+  {
+    "index": 310,
+    "key": "ORAS_Game_0094_0310",
+    "original": "SORAISI_RS",
+    "translation": "SORAISI_RS"
+  },
+  {
+    "index": 311,
+    "key": "ORAS_Game_0094_0311",
+    "original": "KIMONO3_RS",
+    "translation": "KIMONO3_RS"
+  },
+  {
+    "index": 312,
+    "key": "ORAS_Game_0094_0312",
+    "original": "STOPPER3",
+    "translation": "STOPPER3"
+  },
+  {
+    "index": 313,
+    "key": "ORAS_Game_0094_0313",
+    "original": "DIRECTOR_RS",
+    "translation": "DIRECTOR_RS"
+  },
+  {
+    "index": 314,
+    "key": "ORAS_Game_0094_0314",
+    "original": "SUPPORT_F_RS",
+    "translation": "SUPPORT_F_RS"
+  },
+  {
+    "index": 315,
+    "key": "ORAS_Game_0094_0315",
+    "original": "SUPPORT_M_RS",
+    "translation": "SUPPORT_M_RS"
+  },
+  {
+    "index": 316,
+    "key": "ORAS_Game_0094_0316",
+    "original": "SUPPORT_F_BIKE_RS",
+    "translation": "SUPPORT_F_BIKE_RS"
+  },
+  {
+    "index": 317,
+    "key": "ORAS_Game_0094_0317",
+    "original": "SUPPORT_M_BIKE_RS",
+    "translation": "SUPPORT_M_BIKE_RS"
+  },
+  {
+    "index": 318,
+    "key": "ORAS_Game_0094_0318",
+    "original": "HAKASE2_RS",
+    "translation": "HAKASE2_RS"
+  },
+  {
+    "index": 319,
+    "key": "ORAS_Game_0094_0319",
+    "original": "LEADER5A_RS",
+    "translation": "LEADER5A_RS"
+  },
+  {
+    "index": 320,
+    "key": "ORAS_Game_0094_0320",
+    "original": "OFFICEWORKER_RS",
+    "translation": "OFFICEWORKER_RS"
+  },
+  {
+    "index": 321,
+    "key": "ORAS_Game_0094_0321",
+    "original": "GAMEBOY_RS",
+    "translation": "GAMEBOY_RS"
+  },
+  {
+    "index": 322,
+    "key": "ORAS_Game_0094_0322",
+    "original": "WOMAN2_RS",
+    "translation": "WOMAN2_RS"
+  },
+  {
+    "index": 323,
+    "key": "ORAS_Game_0094_0323",
+    "original": "TANPAN_ROOM_RS",
+    "translation": "TANPAN_ROOM_RS"
+  },
+  {
+    "index": 324,
+    "key": "ORAS_Game_0094_0324",
+    "original": "MINI_ROOM_RS",
+    "translation": "MINI_ROOM_RS"
+  },
+  {
+    "index": 325,
+    "key": "ORAS_Game_0094_0325",
+    "original": "SCHOOL_M_ROOM_RS",
+    "translation": "SCHOOL_M_ROOM_RS"
+  },
+  {
+    "index": 326,
+    "key": "ORAS_Game_0094_0326",
+    "original": "SCHOOL_W_ROOM_RS",
+    "translation": "SCHOOL_W_ROOM_RS"
+  },
+  {
+    "index": 327,
+    "key": "ORAS_Game_0094_0327",
+    "original": "MOUNTMAN_ROOM_RS",
+    "translation": "MOUNTMAN_ROOM_RS"
+  },
+  {
+    "index": 328,
+    "key": "ORAS_Game_0094_0328",
+    "original": "AROMA_ROOM_RS",
+    "translation": "AROMA_ROOM_RS"
+  },
+  {
+    "index": 329,
+    "key": "ORAS_Game_0094_0329",
+    "original": "ELITE_M_ROOM_RS",
+    "translation": "ELITE_M_ROOM_RS"
+  },
+  {
+    "index": 330,
+    "key": "ORAS_Game_0094_0330",
+    "original": "ELITE_F_ROOM_RS",
+    "translation": "ELITE_F_ROOM_RS"
+  },
+  {
+    "index": 331,
+    "key": "ORAS_Game_0094_0331",
+    "original": "VETERAN_M_ROOM_RS",
+    "translation": "VETERAN_M_ROOM_RS"
+  },
+  {
+    "index": 332,
+    "key": "ORAS_Game_0094_0332",
+    "original": "VETERAN_F_ROOM_RS",
+    "translation": "VETERAN_F_ROOM_RS"
+  },
+  {
+    "index": 333,
+    "key": "ORAS_Game_0094_0333",
+    "original": "SCARY_M_ROOM_RS",
+    "translation": "SCARY_M_ROOM_RS"
+  },
+  {
+    "index": 334,
+    "key": "ORAS_Game_0094_0334",
+    "original": "SCARY_W_ROOM_RS",
+    "translation": "SCARY_W_ROOM_RS"
+  },
+  {
+    "index": 335,
+    "key": "ORAS_Game_0094_0335",
+    "original": "HAGI_ROOM_RS",
+    "translation": "HAGI_ROOM_RS"
+  },
+  {
+    "index": 336,
+    "key": "ORAS_Game_0094_0336",
+    "original": "CHILDBOY_ROOM_RS",
+    "translation": "CHILDBOY_ROOM_RS"
+  },
+  {
+    "index": 337,
+    "key": "ORAS_Game_0094_0337",
+    "original": "CHILDGIRL_ROOM_RS",
+    "translation": "CHILDGIRL_ROOM_RS"
+  },
+  {
+    "index": 338,
+    "key": "ORAS_Game_0094_0338",
+    "original": "OLDMAN_ROOM_RS",
+    "translation": "OLDMAN_ROOM_RS"
+  },
+  {
+    "index": 339,
+    "key": "ORAS_Game_0094_0339",
+    "original": "OLDWOMAN_ROOM_RS",
+    "translation": "OLDWOMAN_ROOM_RS"
+  },
+  {
+    "index": 340,
+    "key": "ORAS_Game_0094_0340",
+    "original": "BIGMAN1_ROOM_RS",
+    "translation": "BIGMAN1_ROOM_RS"
+  },
+  {
+    "index": 341,
+    "key": "ORAS_Game_0094_0341",
+    "original": "BIGMAN2_ROOM_RS",
+    "translation": "BIGMAN2_ROOM_RS"
+  },
+  {
+    "index": 342,
+    "key": "ORAS_Game_0094_0342",
+    "original": "WOMAN_ROOM_RS",
+    "translation": "WOMAN_ROOM_RS"
+  },
+  {
+    "index": 343,
+    "key": "ORAS_Game_0094_0343",
+    "original": "MAN_ROOM_RS",
+    "translation": "MAN_ROOM_RS"
+  },
+  {
+    "index": 344,
+    "key": "ORAS_Game_0094_0344",
+    "original": "FISHING2_RS",
+    "translation": "FISHING2_RS"
+  },
+  {
+    "index": 345,
+    "key": "ORAS_Game_0094_0345",
+    "original": "SWIMMER_W2_RS",
+    "translation": "SWIMMER_W2_RS"
+  },
+  {
+    "index": 346,
+    "key": "ORAS_Game_0094_0346",
+    "original": "SWIMMER_M2_RS",
+    "translation": "SWIMMER_M2_RS"
+  },
+  {
+    "index": 347,
+    "key": "ORAS_Game_0094_0347",
+    "original": "UKIWA_M2_RS",
+    "translation": "UKIWA_M2_RS"
+  },
+  {
+    "index": 348,
+    "key": "ORAS_Game_0094_0348",
+    "original": "UKIWA_W2_RS",
+    "translation": "UKIWA_W2_RS"
+  },
+  {
+    "index": 349,
+    "key": "ORAS_Game_0094_0349",
+    "original": "LEADER2A_RS",
+    "translation": "LEADER2A_RS"
+  },
+  {
+    "index": 350,
+    "key": "ORAS_Game_0094_0350",
+    "original": "BIGFOUR2A_RS",
+    "translation": "BIGFOUR2A_RS"
+  },
+  {
+    "index": 351,
+    "key": "ORAS_Game_0094_0351",
+    "original": "LEADER6A_RS",
+    "translation": "LEADER6A_RS"
+  },
+  {
+    "index": 352,
+    "key": "ORAS_Game_0094_0352",
+    "original": "BIGFOUR1A_RS",
+    "translation": "BIGFOUR1A_RS"
+  },
+  {
+    "index": 353,
+    "key": "ORAS_Game_0094_0353",
+    "original": "MAYUMI_RS",
+    "translation": "MAYUMI_RS"
+  },
+  {
+    "index": 354,
+    "key": "ORAS_Game_0094_0354",
+    "original": "MONSBALL",
+    "translation": "MONSBALL"
+  },
+  {
+    "index": 355,
+    "key": "ORAS_Game_0094_0355",
+    "original": "MONSBALL_RARE",
+    "translation": "MONSBALL_RARE"
+  },
+  {
+    "index": 356,
+    "key": "ORAS_Game_0094_0356",
+    "original": "TOBI_KUSA",
+    "translation": "TOBI_KUSA"
+  },
+  {
+    "index": 357,
+    "key": "ORAS_Game_0094_0357",
+    "original": "TOBI_MIZU",
+    "translation": "TOBI_MIZU"
+  },
+  {
+    "index": 358,
+    "key": "ORAS_Game_0094_0358",
+    "original": "TOBI_TUTI",
+    "translation": "TOBI_TUTI"
+  },
+  {
+    "index": 359,
+    "key": "ORAS_Game_0094_0359",
+    "original": "TOBI_HIKOU",
+    "translation": "TOBI_HIKOU"
+  },
+  {
+    "index": 360,
+    "key": "ORAS_Game_0094_0360",
+    "original": "TOBI_TENZYOU",
+    "translation": "TOBI_TENZYOU"
+  },
+  {
+    "index": 361,
+    "key": "ORAS_Game_0094_0361",
+    "original": "TOBI_KONOHA",
+    "translation": "TOBI_KONOHA"
+  },
+  {
+    "index": 362,
+    "key": "ORAS_Game_0094_0362",
+    "original": "TOBI_YUKI",
+    "translation": "TOBI_YUKI"
+  },
+  {
+    "index": 363,
+    "key": "ORAS_Game_0094_0363",
+    "original": "KROCK01",
+    "translation": "KROCK01"
+  },
+  {
+    "index": 364,
+    "key": "ORAS_Game_0094_0364",
+    "original": "KROCK02",
+    "translation": "KROCK02"
+  },
+  {
+    "index": 365,
+    "key": "ORAS_Game_0094_0365",
+    "original": "ITREE01",
+    "translation": "ITREE01"
+  },
+  {
+    "index": 366,
+    "key": "ORAS_Game_0094_0366",
+    "original": "IROCK01",
+    "translation": "IROCK01"
+  },
+  {
+    "index": 367,
+    "key": "ORAS_Game_0094_0367",
+    "original": "IROCK02",
+    "translation": "IROCK02"
+  },
+  {
+    "index": 368,
+    "key": "ORAS_Game_0094_0368",
+    "original": "KINOMI",
+    "translation": "KINOMI"
+  },
+  {
+    "index": 369,
+    "key": "ORAS_Game_0094_0369",
+    "original": "KASEKI1",
+    "translation": "KASEKI1"
+  },
+  {
+    "index": 370,
+    "key": "ORAS_Game_0094_0370",
+    "original": "KASEKI2",
+    "translation": "KASEKI2"
+  },
+  {
+    "index": 371,
+    "key": "ORAS_Game_0094_0371",
+    "original": "KINOMI2",
+    "translation": "KINOMI2"
+  },
+  {
+    "index": 372,
+    "key": "ORAS_Game_0094_0372",
+    "original": "KINOMI3",
+    "translation": "KINOMI3"
+  },
+  {
+    "index": 373,
+    "key": "ORAS_Game_0094_0373",
+    "original": "KINOMI4",
+    "translation": "KINOMI4"
+  },
+  {
+    "index": 374,
+    "key": "ORAS_Game_0094_0374",
+    "original": "KINOMI5",
+    "translation": "KINOMI5"
+  },
+  {
+    "index": 375,
+    "key": "ORAS_Game_0094_0375",
+    "original": "KINOMI6",
+    "translation": "KINOMI6"
+  },
+  {
+    "index": 376,
+    "key": "ORAS_Game_0094_0376",
+    "original": "KINOMI7",
+    "translation": "KINOMI7"
+  },
+  {
+    "index": 377,
+    "key": "ORAS_Game_0094_0377",
+    "original": "KINOMI8",
+    "translation": "KINOMI8"
+  },
+  {
+    "index": 378,
+    "key": "ORAS_Game_0094_0378",
+    "original": "KINOMI9",
+    "translation": "KINOMI9"
+  },
+  {
+    "index": 379,
+    "key": "ORAS_Game_0094_0379",
+    "original": "KINOMI10",
+    "translation": "KINOMI10"
+  },
+  {
+    "index": 380,
+    "key": "ORAS_Game_0094_0380",
+    "original": "KINOMI11",
+    "translation": "KINOMI11"
+  },
+  {
+    "index": 381,
+    "key": "ORAS_Game_0094_0381",
+    "original": "KINOMI12",
+    "translation": "KINOMI12"
+  },
+  {
+    "index": 382,
+    "key": "ORAS_Game_0094_0382",
+    "original": "KINOMI13",
+    "translation": "KINOMI13"
+  },
+  {
+    "index": 383,
+    "key": "ORAS_Game_0094_0383",
+    "original": "KINOMI14",
+    "translation": "KINOMI14"
+  },
+  {
+    "index": 384,
+    "key": "ORAS_Game_0094_0384",
+    "original": "KINOMI15",
+    "translation": "KINOMI15"
+  },
+  {
+    "index": 385,
+    "key": "ORAS_Game_0094_0385",
+    "original": "KINOMI16",
+    "translation": "KINOMI16"
+  },
+  {
+    "index": 386,
+    "key": "ORAS_Game_0094_0386",
+    "original": "KINOMI17",
+    "translation": "KINOMI17"
+  },
+  {
+    "index": 387,
+    "key": "ORAS_Game_0094_0387",
+    "original": "KINOMI18",
+    "translation": "KINOMI18"
+  },
+  {
+    "index": 388,
+    "key": "ORAS_Game_0094_0388",
+    "original": "KINOMI19",
+    "translation": "KINOMI19"
+  },
+  {
+    "index": 389,
+    "key": "ORAS_Game_0094_0389",
+    "original": "KINOMI20",
+    "translation": "KINOMI20"
+  },
+  {
+    "index": 390,
+    "key": "ORAS_Game_0094_0390",
+    "original": "KINOMI21",
+    "translation": "KINOMI21"
+  },
+  {
+    "index": 391,
+    "key": "ORAS_Game_0094_0391",
+    "original": "KINOMI22",
+    "translation": "KINOMI22"
+  },
+  {
+    "index": 392,
+    "key": "ORAS_Game_0094_0392",
+    "original": "KINOMI23",
+    "translation": "KINOMI23"
+  },
+  {
+    "index": 393,
+    "key": "ORAS_Game_0094_0393",
+    "original": "KINOMI24",
+    "translation": "KINOMI24"
+  },
+  {
+    "index": 394,
+    "key": "ORAS_Game_0094_0394",
+    "original": "KINOMI25",
+    "translation": "KINOMI25"
+  },
+  {
+    "index": 395,
+    "key": "ORAS_Game_0094_0395",
+    "original": "KINOMI26",
+    "translation": "KINOMI26"
+  },
+  {
+    "index": 396,
+    "key": "ORAS_Game_0094_0396",
+    "original": "KINOMI27",
+    "translation": "KINOMI27"
+  },
+  {
+    "index": 397,
+    "key": "ORAS_Game_0094_0397",
+    "original": "KINOMI28",
+    "translation": "KINOMI28"
+  },
+  {
+    "index": 398,
+    "key": "ORAS_Game_0094_0398",
+    "original": "KINOMI29",
+    "translation": "KINOMI29"
+  },
+  {
+    "index": 399,
+    "key": "ORAS_Game_0094_0399",
+    "original": "KINOMI30",
+    "translation": "KINOMI30"
+  },
+  {
+    "index": 400,
+    "key": "ORAS_Game_0094_0400",
+    "original": "KINOMI31",
+    "translation": "KINOMI31"
+  },
+  {
+    "index": 401,
+    "key": "ORAS_Game_0094_0401",
+    "original": "KINOMI32",
+    "translation": "KINOMI32"
+  },
+  {
+    "index": 402,
+    "key": "ORAS_Game_0094_0402",
+    "original": "KINOMI33",
+    "translation": "KINOMI33"
+  },
+  {
+    "index": 403,
+    "key": "ORAS_Game_0094_0403",
+    "original": "KINOMI34",
+    "translation": "KINOMI34"
+  },
+  {
+    "index": 404,
+    "key": "ORAS_Game_0094_0404",
+    "original": "KINOMI35",
+    "translation": "KINOMI35"
+  },
+  {
+    "index": 405,
+    "key": "ORAS_Game_0094_0405",
+    "original": "KINOMI36",
+    "translation": "KINOMI36"
+  },
+  {
+    "index": 406,
+    "key": "ORAS_Game_0094_0406",
+    "original": "IWALL01",
+    "translation": "IWALL01"
+  },
+  {
+    "index": 407,
+    "key": "ORAS_Game_0094_0407",
+    "original": "ISNOW01",
+    "translation": "ISNOW01"
+  },
+  {
+    "index": 408,
+    "key": "ORAS_Game_0094_0408",
+    "original": "AWARD01",
+    "translation": "AWARD01"
+  },
+  {
+    "index": 409,
+    "key": "ORAS_Game_0094_0409",
+    "original": "AWARD02",
+    "translation": "AWARD02"
+  },
+  {
+    "index": 410,
+    "key": "ORAS_Game_0094_0410",
+    "original": "XTREE",
+    "translation": "XTREE"
+  },
+  {
+    "index": 411,
+    "key": "ORAS_Game_0094_0411",
+    "original": "YMAYU",
+    "translation": "YMAYU"
+  },
+  {
+    "index": 412,
+    "key": "ORAS_Game_0094_0412",
+    "original": "AWARD03",
+    "translation": "AWARD03"
+  },
+  {
+    "index": 413,
+    "key": "ORAS_Game_0094_0413",
+    "original": "AWARD04",
+    "translation": "AWARD04"
+  },
+  {
+    "index": 414,
+    "key": "ORAS_Game_0094_0414",
+    "original": "AWARD05",
+    "translation": "AWARD05"
+  },
+  {
+    "index": 415,
+    "key": "ORAS_Game_0094_0415",
+    "original": "KIRAKIRA",
+    "translation": "KIRAKIRA"
+  },
+  {
+    "index": 416,
+    "key": "ORAS_Game_0094_0416",
+    "original": "CONE",
+    "translation": "CONE"
+  },
+  {
+    "index": 417,
+    "key": "ORAS_Game_0094_0417",
+    "original": "BOSSGLASSES",
+    "translation": "BOSSGLASSES"
+  },
+  {
+    "index": 418,
+    "key": "ORAS_Game_0094_0418",
+    "original": "CLOCHE",
+    "translation": "CLOCHE"
+  },
+  {
+    "index": 419,
+    "key": "ORAS_Game_0094_0419",
+    "original": "TABLE",
+    "translation": "TABLE"
+  },
+  {
+    "index": 420,
+    "key": "ORAS_Game_0094_0420",
+    "original": "KIRAKIRA2",
+    "translation": "KIRAKIRA2"
+  },
+  {
+    "index": 421,
+    "key": "ORAS_Game_0094_0421",
+    "original": "O_MODEL01",
+    "translation": "O_MODEL01"
+  },
+  {
+    "index": 422,
+    "key": "ORAS_Game_0094_0422",
+    "original": "O_MODEL02",
+    "translation": "O_MODEL02"
+  },
+  {
+    "index": 423,
+    "key": "ORAS_Game_0094_0423",
+    "original": "O_MODEL03",
+    "translation": "O_MODEL03"
+  },
+  {
+    "index": 424,
+    "key": "ORAS_Game_0094_0424",
+    "original": "O_MODEL04",
+    "translation": "O_MODEL04"
+  },
+  {
+    "index": 425,
+    "key": "ORAS_Game_0094_0425",
+    "original": "HYOSHOJO01",
+    "translation": "HYOSHOJO01"
+  },
+  {
+    "index": 426,
+    "key": "ORAS_Game_0094_0426",
+    "original": "HYOSHOJO02",
+    "translation": "HYOSHOJO02"
+  },
+  {
+    "index": 427,
+    "key": "ORAS_Game_0094_0427",
+    "original": "BAG",
+    "translation": "BAG"
+  },
+  {
+    "index": 428,
+    "key": "ORAS_Game_0094_0428",
+    "original": "DOLL_RURIRI",
+    "translation": "DOLL_RURIRI"
+  },
+  {
+    "index": 429,
+    "key": "ORAS_Game_0094_0429",
+    "original": "DOLL_ENEKO",
+    "translation": "DOLL_ENEKO"
+  },
+  {
+    "index": 430,
+    "key": "ORAS_Game_0094_0430",
+    "original": "DOLL_TIRUTTO",
+    "translation": "DOLL_TIRUTTO"
+  },
+  {
+    "index": 431,
+    "key": "ORAS_Game_0094_0431",
+    "original": "DOLL_RAPURASU",
+    "translation": "DOLL_RAPURASU"
+  },
+  {
+    "index": 432,
+    "key": "ORAS_Game_0094_0432",
+    "original": "DOLL_KABIGON",
+    "translation": "DOLL_KABIGON"
+  },
+  {
+    "index": 433,
+    "key": "ORAS_Game_0094_0433",
+    "original": "AIIRONOTAMA",
+    "translation": "AIIRONOTAMA"
+  },
+  {
+    "index": 434,
+    "key": "ORAS_Game_0094_0434",
+    "original": "BENIIRONOTAMA",
+    "translation": "BENIIRONOTAMA"
+  },
+  {
+    "index": 435,
+    "key": "ORAS_Game_0094_0435",
+    "original": "KASEKI_RS",
+    "translation": "KASEKI_RS"
+  },
+  {
+    "index": 436,
+    "key": "ORAS_Game_0094_0436",
+    "original": "KANAMEISHI",
+    "translation": "KANAMEISHI"
+  },
+  {
+    "index": 437,
+    "key": "ORAS_Game_0094_0437",
+    "original": "MONOLITH",
+    "translation": "MONOLITH"
+  },
+  {
+    "index": 438,
+    "key": "ORAS_Game_0094_0438",
+    "original": "BIRD",
+    "translation": "BIRD"
+  },
+  {
+    "index": 439,
+    "key": "ORAS_Game_0094_0439",
+    "original": "RING",
+    "translation": "RING"
+  },
+  {
+    "index": 440,
+    "key": "ORAS_Game_0094_0440",
+    "original": "MAGMASUIT",
+    "translation": "MAGMASUIT"
+  },
+  {
+    "index": 441,
+    "key": "ORAS_Game_0094_0441",
+    "original": "AQUASUIT",
+    "translation": "AQUASUIT"
+  },
+  {
+    "index": 442,
+    "key": "ORAS_Game_0094_0442",
+    "original": "ASASE_SHIO",
+    "translation": "ASASE_SHIO"
+  },
+  {
+    "index": 443,
+    "key": "ORAS_Game_0094_0443",
+    "original": "ASASE_KAIGARA",
+    "translation": "ASASE_KAIGARA"
+  },
+  {
+    "index": 444,
+    "key": "ORAS_Game_0094_0444",
+    "original": "STOPPER01",
+    "translation": "STOPPER01"
+  },
+  {
+    "index": 445,
+    "key": "ORAS_Game_0094_0445",
+    "original": "LETTER",
+    "translation": "LETTER"
+  },
+  {
+    "index": 446,
+    "key": "ORAS_Game_0094_0446",
+    "original": "EV_POKE01",
+    "translation": "EV_POKE01"
+  },
+  {
+    "index": 447,
+    "key": "ORAS_Game_0094_0447",
+    "original": "EV_POKE02",
+    "translation": "EV_POKE02"
+  },
+  {
+    "index": 448,
+    "key": "ORAS_Game_0094_0448",
+    "original": "EV_POKE03",
+    "translation": "EV_POKE03"
+  },
+  {
+    "index": 449,
+    "key": "ORAS_Game_0094_0449",
+    "original": "EV_POKE04",
+    "translation": "EV_POKE04"
+  },
+  {
+    "index": 450,
+    "key": "ORAS_Game_0094_0450",
+    "original": "EV_POKE05",
+    "translation": "EV_POKE05"
+  },
+  {
+    "index": 451,
+    "key": "ORAS_Game_0094_0451",
+    "original": "EV_POKE06",
+    "translation": "EV_POKE06"
+  },
+  {
+    "index": 452,
+    "key": "ORAS_Game_0094_0452",
+    "original": "RIDE_POKE01",
+    "translation": "RIDE_POKE01"
+  },
+  {
+    "index": 453,
+    "key": "ORAS_Game_0094_0453",
+    "original": "RIDE_POKE02",
+    "translation": "RIDE_POKE02"
+  },
+  {
+    "index": 454,
+    "key": "ORAS_Game_0094_0454",
+    "original": "RIDE_POKE04",
+    "translation": "RIDE_POKE04"
+  },
+  {
+    "index": 455,
+    "key": "ORAS_Game_0094_0455",
+    "original": "EV_POKE07",
+    "translation": "EV_POKE07"
+  },
+  {
+    "index": 456,
+    "key": "ORAS_Game_0094_0456",
+    "original": "EV_POKE08",
+    "translation": "EV_POKE08"
+  },
+  {
+    "index": 457,
+    "key": "ORAS_Game_0094_0457",
+    "original": "EV_POKE10",
+    "translation": "EV_POKE10"
+  },
+  {
+    "index": 458,
+    "key": "ORAS_Game_0094_0458",
+    "original": "EV_POKE11",
+    "translation": "EV_POKE11"
+  },
+  {
+    "index": 459,
+    "key": "ORAS_Game_0094_0459",
+    "original": "EV_POKE12",
+    "translation": "EV_POKE12"
+  },
+  {
+    "index": 460,
+    "key": "ORAS_Game_0094_0460",
+    "original": "RIDE_POKE08",
+    "translation": "RIDE_POKE08"
+  },
+  {
+    "index": 461,
+    "key": "ORAS_Game_0094_0461",
+    "original": "RIDE_POKE05",
+    "translation": "RIDE_POKE05"
+  },
+  {
+    "index": 462,
+    "key": "ORAS_Game_0094_0462",
+    "original": "EV_POKE09",
+    "translation": "EV_POKE09"
+  },
+  {
+    "index": 463,
+    "key": "ORAS_Game_0094_0463",
+    "original": "EV_POKE14",
+    "translation": "EV_POKE14"
+  },
+  {
+    "index": 464,
+    "key": "ORAS_Game_0094_0464",
+    "original": "EV_POKE13",
+    "translation": "EV_POKE13"
+  },
+  {
+    "index": 465,
+    "key": "ORAS_Game_0094_0465",
+    "original": "EV_POKE15",
+    "translation": "EV_POKE15"
+  },
+  {
+    "index": 466,
+    "key": "ORAS_Game_0094_0466",
+    "original": "RIDE_POKE01_EX",
+    "translation": "RIDE_POKE01_EX"
+  },
+  {
+    "index": 467,
+    "key": "ORAS_Game_0094_0467",
+    "original": "EV_POKE16",
+    "translation": "EV_POKE16"
+  },
+  {
+    "index": 468,
+    "key": "ORAS_Game_0094_0468",
+    "original": "EV_POKE17",
+    "translation": "EV_POKE17"
+  },
+  {
+    "index": 469,
+    "key": "ORAS_Game_0094_0469",
+    "original": "P_MODEL01",
+    "translation": "P_MODEL01"
+  },
+  {
+    "index": 470,
+    "key": "ORAS_Game_0094_0470",
+    "original": "P_MODEL02",
+    "translation": "P_MODEL02"
+  },
+  {
+    "index": 471,
+    "key": "ORAS_Game_0094_0471",
+    "original": "P_MODEL03",
+    "translation": "P_MODEL03"
+  },
+  {
+    "index": 472,
+    "key": "ORAS_Game_0094_0472",
+    "original": "P_MODEL04",
+    "translation": "P_MODEL04"
+  },
+  {
+    "index": 473,
+    "key": "ORAS_Game_0094_0473",
+    "original": "EV_POKE20",
+    "translation": "EV_POKE20"
+  },
+  {
+    "index": 474,
+    "key": "ORAS_Game_0094_0474",
+    "original": "RIDE_POKE10",
+    "translation": "RIDE_POKE10"
+  },
+  {
+    "index": 475,
+    "key": "ORAS_Game_0094_0475",
+    "original": "EV_POKE21",
+    "translation": "EV_POKE21"
+  },
+  {
+    "index": 476,
+    "key": "ORAS_Game_0094_0476",
+    "original": "RIDE_POKE11",
+    "translation": "RIDE_POKE11"
+  },
+  {
+    "index": 477,
+    "key": "ORAS_Game_0094_0477",
+    "original": "EV_POKE22",
+    "translation": "EV_POKE22"
+  },
+  {
+    "index": 478,
+    "key": "ORAS_Game_0094_0478",
+    "original": "RIDE_POKE12",
+    "translation": "RIDE_POKE12"
+  },
+  {
+    "index": 479,
+    "key": "ORAS_Game_0094_0479",
+    "original": "EV_POKE23",
+    "translation": "EV_POKE23"
+  },
+  {
+    "index": 480,
+    "key": "ORAS_Game_0094_0480",
+    "original": "EV_POKE24",
+    "translation": "EV_POKE24"
+  },
+  {
+    "index": 481,
+    "key": "ORAS_Game_0094_0481",
+    "original": "RIDE_POKE13",
+    "translation": "RIDE_POKE13"
+  },
+  {
+    "index": 482,
+    "key": "ORAS_Game_0094_0482",
+    "original": "RIDE_POKE14",
+    "translation": "RIDE_POKE14"
+  },
+  {
+    "index": 483,
+    "key": "ORAS_Game_0094_0483",
+    "original": "EV_POKE25",
+    "translation": "EV_POKE25"
+  },
+  {
+    "index": 484,
+    "key": "ORAS_Game_0094_0484",
+    "original": "EV_POKE26",
+    "translation": "EV_POKE26"
+  },
+  {
+    "index": 485,
+    "key": "ORAS_Game_0094_0485",
+    "original": "EV_POKE27",
+    "translation": "EV_POKE27"
+  },
+  {
+    "index": 486,
+    "key": "ORAS_Game_0094_0486",
+    "original": "RIDE_POKE15",
+    "translation": "RIDE_POKE15"
+  },
+  {
+    "index": 487,
+    "key": "ORAS_Game_0094_0487",
+    "original": "EV_POKE28",
+    "translation": "EV_POKE28"
+  },
+  {
+    "index": 488,
+    "key": "ORAS_Game_0094_0488",
+    "original": "EV_POKE29",
+    "translation": "EV_POKE29"
+  },
+  {
+    "index": 489,
+    "key": "ORAS_Game_0094_0489",
+    "original": "EV_POKE30",
+    "translation": "EV_POKE30"
+  },
+  {
+    "index": 490,
+    "key": "ORAS_Game_0094_0490",
+    "original": "EV_POKE31",
+    "translation": "EV_POKE31"
+  },
+  {
+    "index": 491,
+    "key": "ORAS_Game_0094_0491",
+    "original": "EV_POKE32",
+    "translation": "EV_POKE32"
+  },
+  {
+    "index": 492,
+    "key": "ORAS_Game_0094_0492",
+    "original": "EV_POKE33",
+    "translation": "EV_POKE33"
+  },
+  {
+    "index": 493,
+    "key": "ORAS_Game_0094_0493",
+    "original": "EV_POKE34",
+    "translation": "EV_POKE34"
+  },
+  {
+    "index": 494,
+    "key": "ORAS_Game_0094_0494",
+    "original": "EV_POKE35",
+    "translation": "EV_POKE35"
+  },
+  {
+    "index": 495,
+    "key": "ORAS_Game_0094_0495",
+    "original": "EV_POKE36",
+    "translation": "EV_POKE36"
+  },
+  {
+    "index": 496,
+    "key": "ORAS_Game_0094_0496",
+    "original": "EV_POKE37",
+    "translation": "EV_POKE37"
+  },
+  {
+    "index": 497,
+    "key": "ORAS_Game_0094_0497",
+    "original": "EV_POKE38",
+    "translation": "EV_POKE38"
+  },
+  {
+    "index": 498,
+    "key": "ORAS_Game_0094_0498",
+    "original": "EV_POKE39",
+    "translation": "EV_POKE39"
+  },
+  {
+    "index": 499,
+    "key": "ORAS_Game_0094_0499",
+    "original": "EV_POKE40",
+    "translation": "EV_POKE40"
+  },
+  {
+    "index": 500,
+    "key": "ORAS_Game_0094_0500",
+    "original": "EV_POKE41",
+    "translation": "EV_POKE41"
+  },
+  {
+    "index": 501,
+    "key": "ORAS_Game_0094_0501",
+    "original": "EV_POKE42",
+    "translation": "EV_POKE42"
+  },
+  {
+    "index": 502,
+    "key": "ORAS_Game_0094_0502",
+    "original": "EV_POKE43",
+    "translation": "EV_POKE43"
+  },
+  {
+    "index": 503,
+    "key": "ORAS_Game_0094_0503",
+    "original": "EV_POKE44",
+    "translation": "EV_POKE44"
+  },
+  {
+    "index": 504,
+    "key": "ORAS_Game_0094_0504",
+    "original": "EV_POKE45",
+    "translation": "EV_POKE45"
+  },
+  {
+    "index": 505,
+    "key": "ORAS_Game_0094_0505",
+    "original": "EV_POKE46",
+    "translation": "EV_POKE46"
+  },
+  {
+    "index": 506,
+    "key": "ORAS_Game_0094_0506",
+    "original": "EV_POKE47",
+    "translation": "EV_POKE47"
+  },
+  {
+    "index": 507,
+    "key": "ORAS_Game_0094_0507",
+    "original": "EV_POKE48",
+    "translation": "EV_POKE48"
+  },
+  {
+    "index": 508,
+    "key": "ORAS_Game_0094_0508",
+    "original": "EV_POKE49",
+    "translation": "EV_POKE49"
+  },
+  {
+    "index": 509,
+    "key": "ORAS_Game_0094_0509",
+    "original": "EV_POKE50",
+    "translation": "EV_POKE50"
+  },
+  {
+    "index": 510,
+    "key": "ORAS_Game_0094_0510",
+    "original": "SUBOBJ_CYCLING",
+    "translation": "SUBOBJ_CYCLING"
+  },
+  {
+    "index": 511,
+    "key": "ORAS_Game_0094_0511",
+    "original": "SUBOBJ_KUJIRA",
+    "translation": "SUBOBJ_KUJIRA"
+  },
+  {
+    "index": 512,
+    "key": "ORAS_Game_0094_0512",
+    "original": "SUBOBJ_TURIZAO",
+    "translation": "SUBOBJ_TURIZAO"
+  },
+  {
+    "index": 513,
+    "key": "ORAS_Game_0094_0513",
+    "original": "SUBOBJ_CYCLING2",
+    "translation": "SUBOBJ_CYCLING2"
+  },
+  {
+    "index": 514,
+    "key": "ORAS_Game_0094_0514",
+    "original": "SUBOBJ_MONSBALL",
+    "translation": "SUBOBJ_MONSBALL"
+  },
+  {
+    "index": 515,
+    "key": "ORAS_Game_0094_0515",
+    "original": "SUBOBJ_ENPITU",
+    "translation": "SUBOBJ_ENPITU"
+  },
+  {
+    "index": 516,
+    "key": "ORAS_Game_0094_0516",
+    "original": "SUBOBJ_MONSBALL_RARE",
+    "translation": "SUBOBJ_MONSBALL_RARE"
+  },
+  {
+    "index": 517,
+    "key": "ORAS_Game_0094_0517",
+    "original": "SUBOBJ_TORI",
+    "translation": "SUBOBJ_TORI"
+  },
+  {
+    "index": 518,
+    "key": "ORAS_Game_0094_0518",
+    "original": "SUBOBJ_TURIZAO02",
+    "translation": "SUBOBJ_TURIZAO02"
+  },
+  {
+    "index": 519,
+    "key": "ORAS_Game_0094_0519",
+    "original": "SUBOBJ_TURIZAO03",
+    "translation": "SUBOBJ_TURIZAO03"
+  },
+  {
+    "index": 520,
+    "key": "ORAS_Game_0094_0520",
+    "original": "SUBOBJ_DOWSING01",
+    "translation": "SUBOBJ_DOWSING01"
+  },
+  {
+    "index": 521,
+    "key": "ORAS_Game_0094_0521",
+    "original": "SUBOBJ_JYOURO",
+    "translation": "SUBOBJ_JYOURO"
+  },
+  {
+    "index": 522,
+    "key": "ORAS_Game_0094_0522",
+    "original": "SUBOBJ_LAPLACE",
+    "translation": "SUBOBJ_LAPLACE"
+  },
+  {
+    "index": 523,
+    "key": "ORAS_Game_0094_0523",
+    "original": "S_MODEL01",
+    "translation": "S_MODEL01"
+  },
+  {
+    "index": 524,
+    "key": "ORAS_Game_0094_0524",
+    "original": "S_MODEL02",
+    "translation": "S_MODEL02"
+  },
+  {
+    "index": 525,
+    "key": "ORAS_Game_0094_0525",
+    "original": "S_MODEL03",
+    "translation": "S_MODEL03"
+  },
+  {
+    "index": 526,
+    "key": "ORAS_Game_0094_0526",
+    "original": "S_MODEL04",
+    "translation": "S_MODEL04"
+  },
+  {
+    "index": 527,
+    "key": "ORAS_Game_0094_0527",
+    "original": "SUBOBJ_NAMI_KYOGRE",
+    "translation": "SUBOBJ_NAMI_KYOGRE"
+  },
+  {
+    "index": 528,
+    "key": "ORAS_Game_0094_0528",
+    "original": "SUBOBJ_DIV_KYOGRE",
+    "translation": "SUBOBJ_DIV_KYOGRE"
+  },
+  {
+    "index": 529,
+    "key": "ORAS_Game_0094_0529",
+    "original": "SUBOBJ_GROUDON",
+    "translation": "SUBOBJ_GROUDON"
+  },
+  {
+    "index": 530,
+    "key": "ORAS_Game_0094_0530",
+    "original": "SUBOBJ_DIV_LAPLACE",
+    "translation": "SUBOBJ_DIV_LAPLACE"
+  },
+  {
+    "index": 531,
+    "key": "ORAS_Game_0094_0531",
+    "original": "SUBOBJ_NAMI_SAMEHADA",
+    "translation": "SUBOBJ_NAMI_SAMEHADA"
+  },
+  {
+    "index": 532,
+    "key": "ORAS_Game_0094_0532",
+    "original": "SUBOBJ_DIV_SAMEHADA",
+    "translation": "SUBOBJ_DIV_SAMEHADA"
+  },
+  {
+    "index": 533,
+    "key": "ORAS_Game_0094_0533",
+    "original": "SUBOBJ_NAMI_HOERUKO",
+    "translation": "SUBOBJ_NAMI_HOERUKO"
+  },
+  {
+    "index": 534,
+    "key": "ORAS_Game_0094_0534",
+    "original": "SUBOBJ_DIV_HOERUKO",
+    "translation": "SUBOBJ_DIV_HOERUKO"
+  },
+  {
+    "index": 535,
+    "key": "ORAS_Game_0094_0535",
+    "original": "SUBOBJ_DEBONSCOPE",
+    "translation": "SUBOBJ_DEBONSCOPE"
+  },
+  {
+    "index": 536,
+    "key": "ORAS_Game_0094_0536",
+    "original": "SUBOBJ_CYCLE_DIRT",
+    "translation": "SUBOBJ_CYCLE_DIRT"
+  },
+  {
+    "index": 537,
+    "key": "ORAS_Game_0094_0537",
+    "original": "SUBOBJ_CYCLE_MACH",
+    "translation": "SUBOBJ_CYCLE_MACH"
+  },
+  {
+    "index": 538,
+    "key": "ORAS_Game_0094_0538",
+    "original": "SUBOBJ_DOWSING_RS",
+    "translation": "SUBOBJ_DOWSING_RS"
+  },
+  {
+    "index": 539,
+    "key": "ORAS_Game_0094_0539",
+    "original": "SUBOBJ_JYOURO_RS",
+    "translation": "SUBOBJ_JYOURO_RS"
+  },
+  {
+    "index": 540,
+    "key": "ORAS_Game_0094_0540",
+    "original": "SUBOBJ_KASEKI_RS",
+    "translation": "SUBOBJ_KASEKI_RS"
+  },
+  {
+    "index": 541,
+    "key": "ORAS_Game_0094_0541",
+    "original": "SUBOBJ_ENPITU_M",
+    "translation": "SUBOBJ_ENPITU_M"
+  },
+  {
+    "index": 542,
+    "key": "ORAS_Game_0094_0542",
+    "original": "SUBOBJ_DOWSING_M_RS",
+    "translation": "SUBOBJ_DOWSING_M_RS"
+  },
+  {
+    "index": 543,
+    "key": "ORAS_Game_0094_0543",
+    "original": "SUBOBJ_DEBONSCOPE_M",
+    "translation": "SUBOBJ_DEBONSCOPE_M"
+  }
+]

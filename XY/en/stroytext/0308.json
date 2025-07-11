@@ -1,0 +1,61 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Story_0308_0000",
+    "original": "キズぐすりの　じゅんびは　ばんたん！\nさあ　ジムリーダーに　いどむわよ！\\r\nまってなさい！　ザクロさん！！",
+    "translation": "I have Potions... I’m totally ready!\nI’ll challenge the Gym Leader now!\\r\nBrace yourself, Grant!"
+  },
+  {
+    "index": 1,
+    "key": "XY_Story_0308_0001",
+    "original": "おなじ　しゅるいの　ポケモンでも\nとくせいが　ちがったりするんだね！",
+    "translation": "Even if Pokémon are of the same species,\nPokémon can have different Abilities."
+  },
+  {
+    "index": 2,
+    "key": "XY_Story_0308_0002",
+    "original": "どうでしょう\\c\nきみの　[VAR 0101(0002)]と　わたしの\n[VAR 0101(0001)]を　こうかん　しませんか",
+    "translation": "How about this?\\c\nWould you like to trade [VAR 1302(0002)][VAR 0101(0002)]\nfor my [VAR 0101(0001)]?"
+  },
+  {
+    "index": 3,
+    "key": "XY_Story_0308_0003",
+    "original": "では　ポケモンこうかんを\nはじめましょう！",
+    "translation": "Let’s start our Pokémon trade!"
+  },
+  {
+    "index": 4,
+    "key": "XY_Story_0308_0004",
+    "original": "[VAR 0101(0002)]　こんにちは\nこれから　よろしく　おねがいします",
+    "translation": "Hello, [VAR 0101(0002)].\nNice to meet you."
+  },
+  {
+    "index": 5,
+    "key": "XY_Story_0308_0005",
+    "original": "ん？　わたしが　おねがい　したのは\n[VAR 0101(0002)]　ですよ",
+    "translation": "Hm? What I asked for is\n[VAR 0101(0002)]."
+  },
+  {
+    "index": 6,
+    "key": "XY_Story_0308_0006",
+    "original": "わかりました\nまた　おねがい　しますね",
+    "translation": "I understand.\nMaybe next time."
+  },
+  {
+    "index": 7,
+    "key": "XY_Story_0308_0007",
+    "original": "[VAR 0101(0002)]を　みるたび\nきみの　ことを　おもいだすのでしょうね",
+    "translation": "Every time I see [VAR 0101(0002)],\nI will probably remember you."
+  },
+  {
+    "index": 8,
+    "key": "XY_Story_0308_0008",
+    "original": "ああ　もうしわけありません\n1ぴきでは　こうかんは　できません",
+    "translation": "Ah, I’m sorry. We can’t trade because\nyou only have one Pokémon."
+  },
+  {
+    "index": 9,
+    "key": "XY_Story_0308_0009",
+    "trash": true
+  }
+]

@@ -1,0 +1,74 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Story_0071_0000",
+    "original": "たびする　トレーナーさん\\c\nきみも　すいちゅうの　ポケモンと\nであうため　つりを　したいでしょ？\\r\nよければ　つりざお　わけてあげるよ",
+    "translation": "Hey there, travelin’ Trainer!\\c\nYou look like someone who’d be interested in\ngoin’ fishing to find some underwater Pokémon.\\r\nI just so happen to have a spare rod right here.\\r\nWhaddya say?"
+  },
+  {
+    "index": 1,
+    "key": "XY_Story_0071_0001",
+    "original": "やっぱり　すいちゅうの　ポケモンと\nであうため　つりを　したいでしょ？\\r\nよければ　つりざお　わけてあげるよ",
+    "translation": "I knew you’d be back! The allure of findin’ some\nnew Pokémon underwater is just too great!\\r\nSo, you wanna use my spare rod to go fishing?"
+  },
+  {
+    "index": 2,
+    "key": "XY_Story_0071_0002",
+    "original": "つりたい！",
+    "translation": "Yeah!"
+  },
+  {
+    "index": 3,
+    "key": "XY_Story_0071_0003",
+    "original": "また　こんど",
+    "translation": "Not now."
+  },
+  {
+    "index": 4,
+    "key": "XY_Story_0071_0004",
+    "original": "すごいつりざお　いっぽん！\nとにかく　つかって　たしかめてよ",
+    "translation": "One Super Rod, comin’ right at ya!\nGo on out there and give it a try!"
+  },
+  {
+    "index": 5,
+    "key": "XY_Story_0071_0005",
+    "original": "うひー！　なんて\nつつしみぶかいんだ！？\\c\nきみの　すてきな　バッグなら\nすごいつりざお　いれておけるでしょ？",
+    "translation": "Don’t be shy, now! Surely you’ve got plenty of\nroom to carry a Super Rod along with you."
+  },
+  {
+    "index": 6,
+    "key": "XY_Story_0071_0006",
+    "original": "れんぞくで　ポケモンを　つる……\nそれを　れんぞくづり　という！\\c\nオレは　7かいれんぞくで　つった\nれんぞくづりの　めいじん　だよ\\r\nひとよんで　つりしょうぐん　だよ\\c\nオレの　きろくを　こえたら\nダイブボールを　プレゼントするぜ！",
+    "translation": "Ever heard of consecutive fishing?\nIt’s when you successfully reel in a\\r\nPokémon multiple times in a row!\\c\nIt just so happens that I’m a consecutive-\nfishing pro! They call me the General!\\c\nMy current best is seven times in a row!\nPretty impressive, huh? I tell you what--if you\\r\nsomehow manage to beat my record, I’ll give you\\r\nsome Dive Balls!"
+  },
+  {
+    "index": 7,
+    "key": "XY_Story_0071_0007",
+    "original": "れんぞくづりの　かいすうは\n[VAR 0202(0000)]かい！\\c\nよーし！　つりの　コツだ\\c\nかべや　いわに　かこまれている\nめだたない　せまい　ところに\\r\nポケモンは　たくさん　いるんだぜ！",
+    "translation": "Let’s see... Your best consecutive fishing record\nis...[VAR 0202(0000)] time[VAR 1101(0000,0100)]s!\\c\nLet me tell you the trick to fishing.\\c\nIt’s all about finding narrow areas that don’t stand\nout much. Maybe they’ll be surrounded by walls\\r\nor rock formations. Those are the kinds of spots\\r\nwhere you’ll find lots of Pokémon!"
+  },
+  {
+    "index": 8,
+    "key": "XY_Story_0071_0008",
+    "original": "れんぞくづりの　かいすうは\n[VAR 0202(0000)]かい！\\c\nオレの　きろくに　ならぶとは……\nおまえ　たいした　やつだな\\c\nこの　いきおいで　オレを　こえろ！\nレッツつり　だぜ！！",
+    "translation": "Let’s see... Your best consecutive fishing record\nis...[VAR 0202(0000)] time[VAR 1101(0000,0100)]s!\\c\nWell, I’ll be! You’ve gone and matched my record!\nMy hat goes off to you!\\c\nYou might have what it takes to beat my record.\nKeep on fishing, now!"
+  },
+  {
+    "index": 9,
+    "key": "XY_Story_0071_0009",
+    "original": "れんぞくづりの　かいすうは\n[VAR 0202(0000)]かい！\\c\nつりしょうぐんと　よばれた\nオレを　こえるとは……\\r\nなんたる　うでまえ！\\c\nよし！　ダイブボールを　プレゼントだ\nどーんと　20こ　もっていけ！",
+    "translation": "Let’s see... Your best record for\nconsecutive fishing is...[VAR 0202(0000)] time[VAR 1101(0000,0100)]s!\\c\nWhat incredible skill! They call me the General,\nbut I’ve got nothin’ on you!\\c\nDon’t let it be said that I’m not true to my word!\nHere are some Dive Balls, as promised!\\r\nTwenty of ’em!"
+  },
+  {
+    "index": 10,
+    "key": "XY_Story_0071_0010",
+    "original": "これは　ウワサだが　れんぞくづりで\nめずらしい　ポケモンが　つれるらしい\\c\nさあ　これからも　レッツつり　だぜ！",
+    "translation": "This is just a rumor, but word is that you can catch\nsome rare Pokémon through consecutive fishing!\\c\nKeep on fishing, now!"
+  },
+  {
+    "index": 11,
+    "key": "XY_Story_0071_0011",
+    "original": "いよう！\nにだいめ　つりしょうぐん！\\c\nれんぞくづりの　かいすうは\n[VAR 0202(0000)]かい！\\c\nこれは　ウワサだが　れんぞくづりで\nめずらしい　ポケモンが　つれるらしい\\c\nさあ　これからも　レッツつり　だぜ！",
+    "translation": "There [VAR 1100(00FF,0100)]she is!\nMy successor to the title of the General!\\c\nYour best record for consecutive fishing is...\n[VAR 0202(0000)] times!\\c\nThis is just a rumor, but word is that you can catch\nsome rare Pokémon through consecutive fishing!\\c\nKeep on fishing, now!"
+  }
+]

@@ -1,0 +1,544 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Story_0060_0000",
+    "original": "かいに　きた",
+    "translation": "かいに　きた"
+  },
+  {
+    "index": 1,
+    "key": "XY_Story_0060_0001",
+    "original": "うりに　きた",
+    "translation": "うりに　きた"
+  },
+  {
+    "index": 2,
+    "key": "XY_Story_0060_0002",
+    "original": "なんでも　ないです",
+    "translation": "なんでも　ないです"
+  },
+  {
+    "index": 3,
+    "key": "XY_Story_0060_0003",
+    "original": "ようこそ　フレンドリィショップへ！\nおかいもの　ですね？",
+    "translation": "ようこそ　フレンドリィショップへ！\nおかいもの　ですね？"
+  },
+  {
+    "index": 4,
+    "key": "XY_Story_0060_0004",
+    "original": "また　どうぞ！",
+    "translation": "また　どうぞ！"
+  },
+  {
+    "index": 5,
+    "key": "XY_Story_0060_0005",
+    "original": "その　ほかに　わたしどもで\nなにか　おちからに　なれることは？",
+    "translation": "その　ほかに　わたしどもで\nなにか　おちからに　なれることは？"
+  },
+  {
+    "index": 6,
+    "key": "XY_Story_0060_0006",
+    "original": "おこづかい",
+    "translation": "おこづかい"
+  },
+  {
+    "index": 7,
+    "key": "XY_Story_0060_0007",
+    "original": "PMポイント",
+    "translation": "PMポイント"
+  },
+  {
+    "index": 8,
+    "key": "XY_Story_0060_0008",
+    "original": "バトルポイント",
+    "translation": "バトルポイント"
+  },
+  {
+    "index": 9,
+    "key": "XY_Story_0060_0009",
+    "original": "[VAR 0206(0000,0000)]円",
+    "translation": "[VAR 0206(0000,0000)]円"
+  },
+  {
+    "index": 10,
+    "key": "XY_Story_0060_0010",
+    "original": "[VAR 0204(0000,0000)]円",
+    "translation": "[VAR 0204(0000,0000)]円"
+  },
+  {
+    "index": 11,
+    "key": "XY_Story_0060_0011",
+    "trash": true
+  },
+  {
+    "index": 12,
+    "key": "XY_Story_0060_0012",
+    "original": "－－－",
+    "translation": "－－－"
+  },
+  {
+    "index": 13,
+    "key": "XY_Story_0060_0013",
+    "original": "[VAR 0206(0000,0000)]P",
+    "translation": "[VAR 0206(0000,0000)]P"
+  },
+  {
+    "index": 14,
+    "key": "XY_Story_0060_0014",
+    "original": "[VAR 0204(0000,0000)]P",
+    "translation": "[VAR 0204(0000,0000)]P"
+  },
+  {
+    "index": 15,
+    "key": "XY_Story_0060_0015",
+    "original": "やめる",
+    "translation": "やめる"
+  },
+  {
+    "index": 16,
+    "key": "XY_Story_0060_0016",
+    "original": "[VAR 0109(0000)]",
+    "translation": "[VAR 0109(0000)]",
+    "trash": true
+  },
+  {
+    "index": 17,
+    "key": "XY_Story_0060_0017",
+    "original": "もっているかず",
+    "translation": "もっているかず"
+  },
+  {
+    "index": 18,
+    "key": "XY_Story_0060_0018",
+    "original": "[VAR 0202(0000)]",
+    "translation": "[VAR 0202(0000)]",
+    "trash": true
+  },
+  {
+    "index": 19,
+    "key": "XY_Story_0060_0019",
+    "original": "コ",
+    "translation": "コ"
+  },
+  {
+    "index": 20,
+    "key": "XY_Story_0060_0020",
+    "original": "コ",
+    "translation": "コ"
+  },
+  {
+    "index": 21,
+    "key": "XY_Story_0060_0021",
+    "original": "×",
+    "translation": "×"
+  },
+  {
+    "index": 22,
+    "key": "XY_Story_0060_0022",
+    "original": "[VAR 0201(0000)]",
+    "translation": "[VAR 0201(0000)]",
+    "trash": true
+  },
+  {
+    "index": 23,
+    "key": "XY_Story_0060_0023",
+    "original": "[VAR 0109(0000)]を\nいくつ　おかいあげに　なりますか？",
+    "translation": "[VAR 0109(0000)]を\nいくつ　おかいあげに　なりますか？"
+  },
+  {
+    "index": 24,
+    "key": "XY_Story_0060_0024",
+    "original": "おかねが　たりないですよ！",
+    "translation": "おかねが　たりないですよ！"
+  },
+  {
+    "index": 25,
+    "key": "XY_Story_0060_0025",
+    "original": "[VAR 0109(0000)]　ですね\n[VAR 0201(0001)]コで　[VAR 0206(0002,0000)]円に　なりますが？",
+    "translation": "[VAR 0109(0000)]　ですね\n[VAR 0201(0001)]コで　[VAR 0206(0002,0000)]円に　なりますが？"
+  },
+  {
+    "index": 26,
+    "key": "XY_Story_0060_0026",
+    "original": "[VAR 0109(0000)]　ですね\n[VAR 0201(0001)]コで　[VAR 0206(0002,0000)]円に　なりますが？",
+    "translation": "[VAR 0109(0000)]　ですね\n[VAR 0201(0001)]コで　[VAR 0206(0002,0000)]円に　なりますが？"
+  },
+  {
+    "index": 27,
+    "key": "XY_Story_0060_0027",
+    "original": "はい",
+    "translation": "はい"
+  },
+  {
+    "index": 28,
+    "key": "XY_Story_0060_0028",
+    "original": "いいえ",
+    "translation": "いいえ"
+  },
+  {
+    "index": 29,
+    "key": "XY_Story_0060_0029",
+    "original": "はい　どうぞ\nまいど　ありがとう　ございます",
+    "translation": "はい　どうぞ\nまいど　ありがとう　ございます"
+  },
+  {
+    "index": 30,
+    "key": "XY_Story_0060_0030",
+    "original": "[VAR 0109(0000)]を\n[VAR 0112(0001)]ポケットに　しまった",
+    "translation": "[VAR 0109(0000)]を\n[VAR 0112(0001)]ポケットに　しまった"
+  },
+  {
+    "index": 31,
+    "key": "XY_Story_0060_0031",
+    "original": "それ　いじょう\nもちきれないですよ！",
+    "translation": "それ　いじょう\nもちきれないですよ！"
+  },
+  {
+    "index": 32,
+    "key": "XY_Story_0060_0032",
+    "original": "プレミアボール　1コ\nおまけ　しておきますね！",
+    "translation": "プレミアボール　1コ\nおまけ　しておきますね！"
+  },
+  {
+    "index": 33,
+    "key": "XY_Story_0060_0033",
+    "original": "わざマシン　うりばへ　ようこそ！\nおかいもの　ですね？",
+    "translation": "わざマシン　うりばへ　ようこそ！\nおかいもの　ですね？"
+  },
+  {
+    "index": 34,
+    "key": "XY_Story_0060_0034",
+    "original": "すでに　もっています！",
+    "translation": "すでに　もっています！"
+  },
+  {
+    "index": 35,
+    "key": "XY_Story_0060_0035",
+    "original": "No.[VAR 0202(0000)]「[VAR 0107(0001)]」は\n[VAR 0206(0002,0000)]円に　なりますが？",
+    "translation": "No.[VAR 0202(0000)]「[VAR 0107(0001)]」は\n[VAR 0206(0002,0000)]円に　なりますが？"
+  },
+  {
+    "index": 36,
+    "key": "XY_Story_0060_0036",
+    "original": "[VAR 0107(0000)]を\n[VAR 0112(0001)]ポケットに　しまった\\c",
+    "translation": "[VAR 0107(0000)]を\n[VAR 0112(0001)]ポケットに　しまった\\c"
+  },
+  {
+    "index": 37,
+    "key": "XY_Story_0060_0037",
+    "original": "ポケモンが　げんきになる\nがいこくゆらいの　かんぽうやく　ヨ！\\r\nさあさ　かっていくと　よい！",
+    "translation": "ポケモンが　げんきになる\nがいこくゆらいの　かんぽうやく　ヨ！\\r\nさあさ　かっていくと　よい！"
+  },
+  {
+    "index": 38,
+    "key": "XY_Story_0060_0038",
+    "original": "また　くると　よい！\nありがとうネ！",
+    "translation": "また　くると　よい！\nありがとうネ！"
+  },
+  {
+    "index": 39,
+    "key": "XY_Story_0060_0039",
+    "original": "ほかにも　なにか　かっていくカ？",
+    "translation": "ほかにも　なにか　かっていくカ？"
+  },
+  {
+    "index": 40,
+    "key": "XY_Story_0060_0040",
+    "original": "[VAR 0109(0000)]を\nいくつ　かっていくカ？",
+    "translation": "[VAR 0109(0000)]を\nいくつ　かっていくカ？"
+  },
+  {
+    "index": 41,
+    "key": "XY_Story_0060_0041",
+    "original": "[VAR 0109(0000)]ネ！\n[VAR 0201(0001)]コで　[VAR 0206(0002,0000)]円に　なるヨ？",
+    "translation": "[VAR 0109(0000)]ネ！\n[VAR 0201(0001)]コで　[VAR 0206(0002,0000)]円に　なるヨ？"
+  },
+  {
+    "index": 42,
+    "key": "XY_Story_0060_0042",
+    "original": "[VAR 0109(0000)]ネ！\n[VAR 0201(0001)]コで　[VAR 0206(0002,0000)]円に　なるヨ？",
+    "translation": "[VAR 0109(0000)]ネ！\n[VAR 0201(0001)]コで　[VAR 0206(0002,0000)]円に　なるヨ？"
+  },
+  {
+    "index": 43,
+    "key": "XY_Story_0060_0043",
+    "original": "はいな！　あなた　かったヨ！\nいつも　ありがとうネ！",
+    "translation": "はいな！　あなた　かったヨ！\nいつも　ありがとうネ！"
+  },
+  {
+    "index": 44,
+    "key": "XY_Story_0060_0044",
+    "original": "それ　いじょう\nもちきれない　のことヨ！",
+    "translation": "それ　いじょう\nもちきれない　のことヨ！"
+  },
+  {
+    "index": 45,
+    "key": "XY_Story_0060_0045",
+    "original": "おかねが　たりない　のことヨ！",
+    "translation": "おかねが　たりない　のことヨ！"
+  },
+  {
+    "index": 46,
+    "key": "XY_Story_0060_0046",
+    "original": "いろんな　いしを　うる　おみせ\nいしやへ　ようこそ",
+    "translation": "いろんな　いしを　うる　おみせ\nいしやへ　ようこそ"
+  },
+  {
+    "index": 47,
+    "key": "XY_Story_0060_0047",
+    "original": "また　ごひいきに　おねがいしますね",
+    "translation": "また　ごひいきに　おねがいしますね"
+  },
+  {
+    "index": 48,
+    "key": "XY_Story_0060_0048",
+    "original": "ほかに　ひつような\nストーンは　ございませんか？",
+    "translation": "ほかに　ひつような\nストーンは　ございませんか？"
+  },
+  {
+    "index": 49,
+    "key": "XY_Story_0060_0049",
+    "original": "[VAR 0109(0000)]　ですね\nいくつ　ごいりよう　でしょうか？",
+    "translation": "[VAR 0109(0000)]　ですね\nいくつ　ごいりよう　でしょうか？"
+  },
+  {
+    "index": 50,
+    "key": "XY_Story_0060_0050",
+    "original": "[VAR 0201(0001)]コで　[VAR 0206(0002,0000)]円に\nなります　よろしいですか？",
+    "translation": "[VAR 0201(0001)]コで　[VAR 0206(0002,0000)]円に\nなります　よろしいですか？"
+  },
+  {
+    "index": 51,
+    "key": "XY_Story_0060_0051",
+    "original": "[VAR 0201(0001)]コで　[VAR 0206(0002,0000)]円に\nなります　よろしいですか？",
+    "translation": "[VAR 0201(0001)]コで　[VAR 0206(0002,0000)]円に\nなります　よろしいですか？"
+  },
+  {
+    "index": 52,
+    "key": "XY_Story_0060_0052",
+    "original": "ストーン　ストン！　と\nはい　どうぞ！",
+    "translation": "ストーン　ストン！　と\nはい　どうぞ！"
+  },
+  {
+    "index": 53,
+    "key": "XY_Story_0060_0053",
+    "original": "まぁ！　もちきれない　ぐらいの\nストーンを　おもちですね",
+    "translation": "まぁ！　もちきれない　ぐらいの\nストーンを　おもちですね"
+  },
+  {
+    "index": 54,
+    "key": "XY_Story_0060_0054",
+    "original": "おきゃくさま　もうしわけありませんが\nおかねが　たりないみたいです",
+    "translation": "おきゃくさま　もうしわけありませんが\nおかねが　たりないみたいです"
+  },
+  {
+    "index": 55,
+    "key": "XY_Story_0060_0055",
+    "original": "ボールせんもんてん\nたまや　へ　ようこそ！",
+    "translation": "ボールせんもんてん\nたまや　へ　ようこそ！"
+  },
+  {
+    "index": 56,
+    "key": "XY_Story_0060_0056",
+    "original": "さようなら\nよい　たびを！",
+    "translation": "さようなら\nよい　たびを！"
+  },
+  {
+    "index": 57,
+    "key": "XY_Story_0060_0057",
+    "original": "ほかにも　なにか\nかって　いかない？",
+    "translation": "ほかにも　なにか\nかって　いかない？"
+  },
+  {
+    "index": 58,
+    "key": "XY_Story_0060_0058",
+    "original": "おおめに　かっておくと　いいわよ！\nいくつ　いる？",
+    "translation": "おおめに　かっておくと　いいわよ！\nいくつ　いる？"
+  },
+  {
+    "index": 59,
+    "key": "XY_Story_0060_0059",
+    "original": "はーい　[VAR 0201(0001)]コで\n[VAR 0206(0002,0000)]円ね！",
+    "translation": "はーい　[VAR 0201(0001)]コで\n[VAR 0206(0002,0000)]円ね！"
+  },
+  {
+    "index": 60,
+    "key": "XY_Story_0060_0060",
+    "original": "はい！　すてきな　ポケモン\nつかまると　いいわね",
+    "translation": "はい！　すてきな　ポケモン\nつかまると　いいわね"
+  },
+  {
+    "index": 61,
+    "key": "XY_Story_0060_0061",
+    "original": "そんなに　もてないわよ　あなた！\\c\nあ　いや　あなたが\nモテないんじゃなくて　ボールをよ？",
+    "translation": "そんなに　もてないわよ　あなた！\\c\nあ　いや　あなたが\nモテないんじゃなくて　ボールをよ？"
+  },
+  {
+    "index": 62,
+    "key": "XY_Story_0060_0062",
+    "original": "わるいけど\nおかね　たりない　みたいよ？",
+    "translation": "わるいけど\nおかね　たりない　みたいよ？"
+  },
+  {
+    "index": 63,
+    "key": "XY_Story_0060_0063",
+    "original": "いらっしゃいませ！　えらびぬいた\nキズぐすり　ばかり　そろえています！",
+    "translation": "いらっしゃいませ！　えらびぬいた\nキズぐすり　ばかり　そろえています！"
+  },
+  {
+    "index": 64,
+    "key": "XY_Story_0060_0064",
+    "original": "ようこそ！　モンスターボールだけを\nはんばいする　こだわりの　みせです",
+    "translation": "ようこそ！　モンスターボールだけを\nはんばいする　こだわりの　みせです"
+  },
+  {
+    "index": 65,
+    "key": "XY_Story_0060_0065",
+    "original": "せかいかくちを　めぐりめぐって\nいろんな　おこうを　あつめました！",
+    "translation": "せかいかくちを　めぐりめぐって\nいろんな　おこうを　あつめました！"
+  },
+  {
+    "index": 66,
+    "key": "XY_Story_0060_0066",
+    "original": "ポケマイルポイントが　たりないですよ",
+    "translation": "ポケマイルポイントが　たりないですよ"
+  },
+  {
+    "index": 67,
+    "key": "XY_Story_0060_0067",
+    "original": "バトルポイントが　たりないですよ",
+    "translation": "バトルポイントが　たりないですよ"
+  },
+  {
+    "index": 68,
+    "key": "XY_Story_0060_0068",
+    "original": "[VAR 0109(0000)]を\nいくつ　こうかん　しますか？",
+    "translation": "[VAR 0109(0000)]を\nいくつ　こうかん　しますか？"
+  },
+  {
+    "index": 69,
+    "key": "XY_Story_0060_0069",
+    "original": "[VAR 0109(0000)]を\nいくつ　こうかん　しますか？",
+    "translation": "[VAR 0109(0000)]を\nいくつ　こうかん　しますか？"
+  },
+  {
+    "index": 70,
+    "key": "XY_Story_0060_0070",
+    "original": "[VAR 0109(0000)]　ですね\n[VAR 0201(0001)]コで　[VAR 0206(0002,0000)]Pに　なりますが？",
+    "translation": "[VAR 0109(0000)]　ですね\n[VAR 0201(0001)]コで　[VAR 0206(0002,0000)]Pに　なりますが？"
+  },
+  {
+    "index": 71,
+    "key": "XY_Story_0060_0071",
+    "original": "[VAR 0109(0000)]　ですね\n[VAR 0201(0001)]コで　[VAR 0206(0002,0000)]Pに　なりますが？",
+    "translation": "[VAR 0109(0000)]　ですね\n[VAR 0201(0001)]コで　[VAR 0206(0002,0000)]Pに　なりますが？"
+  },
+  {
+    "index": 72,
+    "key": "XY_Story_0060_0072",
+    "original": "[VAR 0109(0000)]　ですね\n[VAR 0201(0001)]コで　[VAR 0206(0002,0000)]Pに　なりますが？",
+    "translation": "[VAR 0109(0000)]　ですね\n[VAR 0201(0001)]コで　[VAR 0206(0002,0000)]Pに　なりますが？"
+  },
+  {
+    "index": 73,
+    "key": "XY_Story_0060_0073",
+    "original": "[VAR 0109(0000)]　ですね\n[VAR 0201(0001)]コで　[VAR 0206(0002,0000)]Pに　なりますが？",
+    "translation": "[VAR 0109(0000)]　ですね\n[VAR 0201(0001)]コで　[VAR 0206(0002,0000)]Pに　なりますが？"
+  },
+  {
+    "index": 74,
+    "key": "XY_Story_0060_0074",
+    "original": "はい　どうぞ\nありがとうございます",
+    "translation": "はい　どうぞ\nありがとうございます"
+  },
+  {
+    "index": 75,
+    "key": "XY_Story_0060_0075",
+    "original": "はい　どうぞ\nありがとうございます",
+    "translation": "はい　どうぞ\nありがとうございます"
+  },
+  {
+    "index": 76,
+    "key": "XY_Story_0060_0076",
+    "original": "それいじょう\nもちきれないですよ",
+    "translation": "それいじょう\nもちきれないですよ"
+  },
+  {
+    "index": 77,
+    "key": "XY_Story_0060_0077",
+    "original": "それいじょう\nもちきれないですよ",
+    "translation": "それいじょう\nもちきれないですよ"
+  },
+  {
+    "index": 78,
+    "key": "XY_Story_0060_0078",
+    "original": "No.[VAR 0202(0000)]「[VAR 0107(0001)]」は\n[VAR 0206(0002,0000)]Pに　なりますが？",
+    "translation": "No.[VAR 0202(0000)]「[VAR 0107(0001)]」は\n[VAR 0206(0002,0000)]Pに　なりますが？"
+  },
+  {
+    "index": 79,
+    "key": "XY_Story_0060_0079",
+    "original": "No.[VAR 0202(0000)]「[VAR 0107(0001)]」は\n[VAR 0206(0002,0000)]Pに　なりますが？",
+    "translation": "No.[VAR 0202(0000)]「[VAR 0107(0001)]」は\n[VAR 0206(0002,0000)]Pに　なりますが？"
+  },
+  {
+    "index": 80,
+    "key": "XY_Story_0060_0080",
+    "original": "ポケマイルポイントと　けいひんを\nこうかん　しますか？",
+    "translation": "ポケマイルポイントと　けいひんを\nこうかん　しますか？"
+  },
+  {
+    "index": 81,
+    "key": "XY_Story_0060_0081",
+    "original": "ポケマイルポイントは\nポケモンこうかんを　したり\\c\nすれちがいつうしんで\nだれかと　すれちがったときに\\r\nポイントが　たまる　サービスです\\c\nニンテンドー3DSほんたいに\nとうろく　している\\r\nちいきの　きょりによって\\r\nもらえる　ポイントは　かわります\\c\nまた　カロスちほうを　あるくことでも\nちょっぴり　たまります\\c\nげんざい　ためている　ポイントは\nトレーナーカードにある\\r\nポケマイルポイントを　みてくださいね",
+    "translation": "ポケマイルポイントは\nポケモンこうかんを　したり\\c\nすれちがいつうしんで\nだれかと　すれちがったときに\\r\nポイントが　たまる　サービスです\\c\nニンテンドー3DSほんたいに\nとうろく　している\\r\nちいきの　きょりによって\\r\nもらえる　ポイントは　かわります\\c\nまた　カロスちほうを　あるくことでも\nちょっぴり　たまります\\c\nげんざい　ためている　ポイントは\nトレーナーカードにある\\r\nポケマイルポイントを　みてくださいね"
+  },
+  {
+    "index": 82,
+    "key": "XY_Story_0060_0082",
+    "original": "ポケマイルポイントを　ためて\nまた　おこしください",
+    "translation": "ポケマイルポイントを　ためて\nまた　おこしください"
+  },
+  {
+    "index": 83,
+    "key": "XY_Story_0060_0083",
+    "original": "いらっしゃいませ！\\c\nようこそ！\nバトルポイント　ひきかえ　コーナーへ\\c\nバトルポイントと　けいひんを\nこうかん　しますか？",
+    "translation": "いらっしゃいませ！\\c\nようこそ！\nバトルポイント　ひきかえ　コーナーへ\\c\nバトルポイントと　けいひんを\nこうかん　しますか？"
+  },
+  {
+    "index": 84,
+    "key": "XY_Story_0060_0084",
+    "original": "バトルポイントを　ためて\nまた　おこしくださいね！",
+    "translation": "バトルポイントを　ためて\nまた　おこしくださいね！"
+  },
+  {
+    "index": 85,
+    "key": "XY_Story_0060_0085",
+    "original": "はい",
+    "translation": "はい"
+  },
+  {
+    "index": 86,
+    "key": "XY_Story_0060_0086",
+    "original": "いいえ",
+    "translation": "いいえ"
+  },
+  {
+    "index": 87,
+    "key": "XY_Story_0060_0087",
+    "original": "せつめいをきく",
+    "translation": "せつめいをきく"
+  },
+  {
+    "index": 88,
+    "key": "XY_Story_0060_0088",
+    "original": "あら！　イケてる　トレーナーさん！\nたっくさん　ボール　かっていってね！",
+    "translation": "あら！　イケてる　トレーナーさん！\nたっくさん　ボール　かっていってね！"
+  },
+  {
+    "index": 89,
+    "key": "XY_Story_0060_0089",
+    "original": "はーい　[VAR 0201(0001)]コで\n[VAR 0206(0002,0000)]円ね！",
+    "translation": "はーい　[VAR 0201(0001)]コで\n[VAR 0206(0002,0000)]円ね！"
+  }
+]

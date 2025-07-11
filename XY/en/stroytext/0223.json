@@ -1,0 +1,260 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Story_0223_0000",
+    "original": "わたしどもの　カフェだけど\nいとしの　ポケモンを　みせたいという\\r\nおきゃくさまに　あいされてるよ\\c\nてんないの　ざせきに　よって\nりょうきんが　ことなるけれど\\r\nこちらで　じかんを　すごします？",
+    "translation": "Customers who want to show off\ntheir dear Pokémon love our café.\\c\nDo you want to spend time here?\\c\nBut remember. The price varies\ndepending on where you sit."
+  },
+  {
+    "index": 1,
+    "key": "XY_Story_0223_0001",
+    "original": "こちらで　すてきな　じかんを\nすごすために　きたの？",
+    "translation": "You came here to spend\nsome time, didn’t you?"
+  },
+  {
+    "index": 2,
+    "key": "XY_Story_0223_0002",
+    "original": "しつれい！　おもちの\nポケモンずかんを　みるに　あなたが\\r\nしらない　ポケモンを　つれている\\r\nおきゃくさまは　いない　ようす……\\c\nそれでも　こちらで　すてきな\nじかんを　すごします？",
+    "translation": "Excuse me! Did you check your\nPokédex? There doesn’t seem to be\\r\nany Pokémon here you haven’t seen...\\c\nDo you still want to spend\nsome time here?"
+  },
+  {
+    "index": 3,
+    "key": "XY_Story_0223_0003",
+    "original": "では　どちらに？",
+    "translation": "Where do you want to sit?"
+  },
+  {
+    "index": 4,
+    "key": "XY_Story_0223_0004",
+    "original": "つぎまでに　あなたごのみの\nカフェに　しておくよ",
+    "translation": "By your next visit, I’ll make this café\na café you’ll love."
+  },
+  {
+    "index": 5,
+    "key": "XY_Story_0223_0005",
+    "original": "カウンター　[VAR BD03(0000)]500円",
+    "translation": "Counter [VAR BD03(0000)]$500"
+  },
+  {
+    "index": 6,
+    "key": "XY_Story_0223_0006",
+    "original": "テーブル　[VAR BD03(0000)]1000円",
+    "translation": "Table [VAR BD03(0000)]$1,000"
+  },
+  {
+    "index": 7,
+    "key": "XY_Story_0223_0007",
+    "original": "テラス　[VAR BD03(0000)]5000円",
+    "translation": "Terrace [VAR BD03(0000)]$5,000"
+  },
+  {
+    "index": 8,
+    "key": "XY_Story_0223_0008",
+    "original": "やめる",
+    "translation": "Quit"
+  },
+  {
+    "index": 9,
+    "key": "XY_Story_0223_0009",
+    "original": "ウイ！　かしこまりました\nでは　カウンターせきに　どうぞ",
+    "translation": "Oui! Certainly.\nPlease take a seat at the counter."
+  },
+  {
+    "index": 10,
+    "key": "XY_Story_0223_0010",
+    "original": "ウイ！　かしこまりました\nでは　テーブルせきに　どうぞ",
+    "translation": "Oui! Certainly.\nPlease sit at the table."
+  },
+  {
+    "index": 11,
+    "key": "XY_Story_0223_0011",
+    "original": "ウイ！　かしこまりました\nでは　テラスせきに　どうぞ",
+    "translation": "Oui! Certainly.\nPlease sit on the terrace."
+  },
+  {
+    "index": 12,
+    "key": "XY_Story_0223_0012",
+    "original": "ノンノンノン……！\nおきゃくさま　おかねが　たりませんよ",
+    "translation": "Non, non, non...\nYou don’t have enough money."
+  },
+  {
+    "index": 13,
+    "key": "XY_Story_0223_0013",
+    "original": "こちら　カフェ　じまんの\nスペシャルジュース　です",
+    "translation": "The café is known for this special juice."
+  },
+  {
+    "index": 14,
+    "key": "XY_Story_0223_0014",
+    "original": "では　ごゆるりと",
+    "translation": "Enjoy."
+  },
+  {
+    "index": 15,
+    "key": "XY_Story_0223_0015",
+    "original": "もう　おかえり？",
+    "translation": "Are you leaving already?"
+  },
+  {
+    "index": 16,
+    "key": "XY_Story_0223_0016",
+    "original": "また　きてくれると\nカフェも　はなやぐよ",
+    "translation": "Please come again\nto brighten up this place!"
+  },
+  {
+    "index": 17,
+    "key": "XY_Story_0223_0017",
+    "original": "そう？　みたされるまで\nなんじかんでも　いて　いいよ",
+    "translation": "All right. You can stay here\nas long as you’d like."
+  },
+  {
+    "index": 18,
+    "key": "XY_Story_0223_0018",
+    "original": "せかいは　２つに　わけられるね\nこの　カフェと　それいがいと",
+    "translation": "The world can be divided into two--\nthis café and everywhere else."
+  },
+  {
+    "index": 19,
+    "key": "XY_Story_0223_0019",
+    "original": "たびの　トレーナーかい\nおじさんの　いいもの　みせるよ\\r\nきっと　ドキドキしちゃうよ",
+    "translation": "Are you a traveling Trainer?\nI’ll show you something great.\\r\nTrust me, you’ll be excited!"
+  },
+  {
+    "index": 20,
+    "key": "XY_Story_0223_0020",
+    "original": "おじさん　この　[VAR 0101(0000)]を\nみるたびに　ドキドキしちゃうよ",
+    "translation": "Every time I see this [VAR 0101(0000)], my heart\nstarts pounding."
+  },
+  {
+    "index": 21,
+    "key": "XY_Story_0223_0021",
+    "original": "カロスちほうで　めぐりあったの！\nあたしの　うんめいの　[VAR 0101(0000)]！",
+    "translation": "I met this Pokémon in the Kalos region!\nIt’s the [VAR 0101(0000)] of my destiny!"
+  },
+  {
+    "index": 22,
+    "key": "XY_Story_0223_0022",
+    "original": "うんめいの　あいて……\\c\nそう　あたし　カロスで\nうんめいのひとにも　あいそう……",
+    "translation": "The partner of my destiny...\\c\nYes. I feel I’m gonna meet\nthat person in Kalos, too."
+  },
+  {
+    "index": 23,
+    "key": "XY_Story_0223_0023",
+    "original": "たびは　であい\\c\nこんな　めいゼリフを　いったのは\nもちろん　ぼくさ",
+    "translation": "The fun part of a trip is an encounter.\\c\nThe person who said such a great line\nis, of course, me."
+  },
+  {
+    "index": 24,
+    "key": "XY_Story_0223_0024",
+    "original": "ねっ！　すっごく\nキュートな　[VAR 0101(0000)]だろ！\\c\nとはいえ　かのじょの\nみりょくには　かなわないけどね",
+    "translation": "See! It’s a very cute [VAR 0101(0000)], right?\\c\nIt’s so charming. But my girlfriend\nis even more charming!"
+  },
+  {
+    "index": 25,
+    "key": "XY_Story_0223_0025",
+    "original": "テラスで　みちゆく　ひとを\nながめつつ　すごす　あいては\\r\nこの　[VAR 0101(0000)]ちゃん　やで",
+    "translation": "I spend time with this [VAR 0101(0000)] on\nthe terrace, watching people pass by."
+  },
+  {
+    "index": 26,
+    "key": "XY_Story_0223_0026",
+    "original": "わたしが　わらえば\n[VAR 0101(0000)]も　わらうし\\c\nわたしが　かなしめば\n[VAR 0101(0000)]も　かなしむんよ\\c\nそう……　ポケモンとの　じかんを\nどうすごすかは　トレーナーしだい",
+    "translation": "When I laugh,\nmy [VAR 0101(0000)] also laughs.\\c\nWhen I get sad,\nmy [VAR 0101(0000)] also gets sad.\\c\nThat’s right... How you spend time\nwith your Pokémon is up to you."
+  },
+  {
+    "index": 27,
+    "key": "XY_Story_0223_0027",
+    "original": "[VAR 0101(0000)]が　いれば\nまちぼうけも　たのしー！！！",
+    "translation": "When I’m with my [VAR 0101(0000)],\neven being stood up is fun!"
+  },
+  {
+    "index": 28,
+    "key": "XY_Story_0223_0028",
+    "original": "かのじょが　ブティックから\nかえって　こなくてさ……\\c\nスペシャルジュース\nもう　10ぱいも　のんじゃった",
+    "translation": "My girlfriend hasn’t come back\nfrom a boutique...\\c\nI’ve already had 10 glasses\nof their special juice!"
+  },
+  {
+    "index": 29,
+    "key": "XY_Story_0223_0029",
+    "original": "この　[VAR 0101(0000)]さんの\nいい　ところは　なーんだ？",
+    "translation": "What is a good point of this [VAR 0101(0000)]?"
+  },
+  {
+    "index": 30,
+    "key": "XY_Story_0223_0030",
+    "original": "おたがいの　ポケモンの\nいい　ところを　10こずつ\\r\nかたりあって　いるの\\c\nあたしは　かれの　いい　ところも\n10こ　いえるのに　かれったら……",
+    "translation": "We’re talking about 10 good points\nof each other’s Pokémon.\\c\nI can also tell you 10 good points\nof my boyfriend, but he..."
+  },
+  {
+    "index": 31,
+    "key": "XY_Story_0223_0031",
+    "original": "きみ　これから　おみせする\n[VAR 0101(0000)]の　いいところ　わかる？",
+    "translation": "Hi. Can you tell a good point of the\n[VAR 0101(0000)] I’m going to show you?"
+  },
+  {
+    "index": 32,
+    "key": "XY_Story_0223_0032",
+    "original": "おたがいの　ポケモンの\nいい　ところを　10こずつ\\r\nかたりあって　いるのさ",
+    "translation": "We’re talking about 10 good points\nof each other’s Pokémon."
+  },
+  {
+    "index": 33,
+    "key": "XY_Story_0223_0033",
+    "original": "[VAR 0101(0000)]　とは\nなにかしら……？",
+    "translation": "What is [VAR 0101(0000)]...?"
+  },
+  {
+    "index": 34,
+    "key": "XY_Story_0223_0034",
+    "original": "ポケモン　とは\nひとを　うつす　かがみ　かな",
+    "translation": "A Pokémon is a mirror\nto reflect a person."
+  },
+  {
+    "index": 35,
+    "key": "XY_Story_0223_0035",
+    "original": "これって　つよそうな\n[VAR 0101(0000)]だと　おもわない？",
+    "translation": "Don’t you think this [VAR 0101(0000)] looks strong?"
+  },
+  {
+    "index": 36,
+    "key": "XY_Story_0223_0036",
+    "original": "ルックスとの　ギャップが　ある\nポケモンって　グッと　くるよね",
+    "translation": "A Pokémon that offers a gap between\nperception and reality is fascinating."
+  },
+  {
+    "index": 37,
+    "key": "XY_Story_0223_0037",
+    "original": "こんな　[VAR 0101(0000)]\nごぞんじ　かしら？",
+    "translation": "I’m wondering if you know this [VAR 0101(0000)]."
+  },
+  {
+    "index": 38,
+    "key": "XY_Story_0223_0038",
+    "original": "みるからに\nブリリアントな　ふんいき！\\c\nみるだけで\nあふれだす　しあわせ！",
+    "translation": "At a glance, you can tell\nthis Pokémon is brilliant!\\c\nJust looking at it,\nI feel so happy!"
+  },
+  {
+    "index": 39,
+    "key": "XY_Story_0223_0039",
+    "original": "わたくしの　パートナーを\nごらんなさいったら　ごらんなさい！",
+    "translation": "I’m telling you!\nLook at my partner Pokémon!"
+  },
+  {
+    "index": 40,
+    "key": "XY_Story_0223_0040",
+    "original": "うっとり……\\c\nこのような　すばらしく\nそして　すばらしい　[VAR 0101(0000)]に\\r\nであえて　むねが　くるしい……",
+    "translation": "Sigh...\\c\nMy heart sighs because I met such a wonderful,\nwonderful [VAR 0101(0000)]."
+  },
+  {
+    "index": 41,
+    "key": "XY_Story_0223_0041",
+    "original": "ねえ　あなた\nちょっと　みてくださる",
+    "translation": "Excuse me. Would you kindly\nlook at my Pokémon?"
+  },
+  {
+    "index": 42,
+    "key": "XY_Story_0223_0042",
+    "original": "どう？　あたくしの　[VAR 0101(0000)]\nあたくしに　そっくり！\\c\nただよう　きひん……\nかもしだされる　みやびさ……",
+    "translation": "What do you think? My dear [VAR 0101(0000)]\nlooks exactly like me!\\c\nWe both display elegance...\nWe both pour out grace..."
+  }
+]

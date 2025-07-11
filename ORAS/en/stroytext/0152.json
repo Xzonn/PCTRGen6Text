@@ -1,0 +1,128 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Story_0152_0000",
+    "original": "オレは　ダイビング　トレジャーハンター！\\c\nふかい　うみに　もぐっては\nかいていに　ねむる　おたからを　あつめる\\r\nすげえ　やろう　なのさ！",
+    "translation": "I’m the diving Treasure Hunter!\\c\nI’m the awesome dude who goes\ndeep-sea diving to gather treasures\\r\nresting at the bottom of the seas."
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Story_0152_0001",
+    "original": "おおむかしに　つくられた　という\nいろいろな　かけら　みつかったかい？",
+    "translation": "Tell me, have you seen any shards of\ntools made in ancient times?"
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Story_0152_0002",
+    "original": "きみ　おたから　もってないのか……\\c\nあかいかけら　とか\nいろいろな　かけらを　みつけたら\\r\nこうかん　してくれよな！",
+    "translation": "You haven’t got any treasures\nfor me...\\c\nIf you see any shards, like the Red\nShard, you’ve got to trade them with me!"
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Story_0152_0003",
+    "original": "おおっ！　それは！\nオレが　さがしている　かけら！！\\c\nなっ　なっ！\nきみの　もってる　おたからと\\r\nオレの　おたから　こうかん　してくれよ！",
+    "translation": "Oh hey! That...\nThat’s a shard! I’m looking for those!\\c\nOh, man, you’ve got to trade that\nto me! I’ll give you something good!"
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Story_0152_0004",
+    "original": "どれを　こうかん　してくれるんだい？",
+    "translation": "What do you want to trade?"
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Story_0152_0005",
+    "original": "あかいかけら",
+    "translation": "Red Shard"
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Story_0152_0006",
+    "original": "きいろいかけら",
+    "translation": "Yellow Shard"
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Story_0152_0007",
+    "original": "あおいかけら",
+    "translation": "Blue Shard"
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Story_0152_0008",
+    "original": "みどりのかけら",
+    "translation": "Green Shard"
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Story_0152_0009",
+    "original": "やめる",
+    "translation": "Quit"
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Story_0152_0010",
+    "original": "あかいかけら　を　ほのおのいし　に\nこうかん　するんだな？",
+    "translation": "You want to trade your Red Shard\nfor my Fire Stone, right?"
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Story_0152_0011",
+    "original": "きいろいかけら　を　かみなりのいし　に\nこうかん　するんだな？",
+    "translation": "You want to trade your Yellow Shard\nfor my Thunder Stone, right?"
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Story_0152_0012",
+    "original": "あおいかけら　を　みずのいし　に\nこうかん　するんだな？",
+    "translation": "You want to trade your Blue Shard\nfor my Water Stone, right?"
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Story_0152_0013",
+    "original": "みどりのかけら　を　リーフのいし　に\nこうかん　するんだな？",
+    "translation": "You want to trade your Green Shard\nfor my Leaf Stone, right?"
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Story_0152_0014",
+    "original": "とりひき　せいりつ！\nだいじに　つかって　くれよな！",
+    "translation": "It’s a done deal!\nUse that wisely!"
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Story_0152_0015",
+    "original": "まだ　こうかん　するかい？",
+    "translation": "Do you want to trade something else?"
+  },
+  {
+    "index": 16,
+    "key": "ORAS_Story_0152_0016",
+    "original": "おっと　もちものが　いっぱい　だぜ\nどうぐを　へらして　きておくれな",
+    "translation": "Oops, your Bag’s full.\nGet rid of some items, friend!"
+  },
+  {
+    "index": 17,
+    "key": "ORAS_Story_0152_0017",
+    "original": "そいつは　がっかりだ\nきが　むいたら　また　きてくれよな！",
+    "translation": "No? That’s a downer.\nWell, if you change your mind, come back."
+  },
+  {
+    "index": 18,
+    "key": "ORAS_Story_0152_0018",
+    "original": "ほしいモノ　　　　　　　あげるモノ\n　あかいかけら　←→　ほのおのいし\\c\nほしいモノ　　　　　　　あげるモノ\n　きいろいかけら　←→　かみなりのいし\\c\nほしいモノ　　　　　　　あげるモノ\n　あおいかけら　←→　みずのいし\\c\nほしいモノ　　　　　　　あげるモノ\n　みどりのかけら　←→　リーフのいし",
+    "translation": "Wanted item: Red Shard\nTrade item: Fire Stone\\c\nWanted item: Yellow Shard\nTrade item: Thunder Stone\\c\nWanted item: Blue Shard\nTrade item: Water Stone\\c\nWanted item: Green Shard\nTrade item: Leaf Stone"
+  },
+  {
+    "index": 19,
+    "key": "ORAS_Story_0152_0019",
+    "original": "ホウエンちほうの　かいずだ！",
+    "translation": "It’s a map of the Hoenn region!"
+  },
+  {
+    "index": 20,
+    "key": "ORAS_Story_0152_0020",
+    "original": "さまざまな　いろの　かけらが\nきれいに　かざられてる！",
+    "translation": "Many shards of different colors\nare beautifully displayed."
+  }
+]

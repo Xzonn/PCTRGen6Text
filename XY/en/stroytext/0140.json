@@ -1,0 +1,632 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Story_0140_0000",
+    "original": "きたか！　[VAR 0100(0000)]クン！\nホロキャスターを　みてくれたんだな！\\c\nでは　さっそく　ほんだいだ！\nじつは　いらいが　きたんだよ！\\c\nぜひとも　[VAR 0100(0000)]クンに\nバディとして　たすけて　もらいたい！",
+    "translation": "[VAR 0100(0000)], you’re here! You got\nmy message on the Holo Caster, in fact?\\c\nThen I need three minutes only.\nIt is this. We have a case to solve!\\c\nI count on your help, [VAR 0100(0000)]!\nLet us put our partnership to the test!"
+  },
+  {
+    "index": 1,
+    "key": "XY_Story_0140_0001",
+    "original": "でだ　いらいの　ないよう　だが\nデスクにある　わたしの　メモに\\r\nめを　とおして　きてくれないか？",
+    "translation": "My notes are on the desk.\nTake 30 seconds to read up on the case."
+  },
+  {
+    "index": 2,
+    "key": "XY_Story_0140_0002",
+    "original": "ハンサムメモ\nいらいに　ついて\\c\n★いらいぬし\nミアレ　ママとも　グループだいひょう\\c\n★いらい　ないよう\nさいきん　ミアレの　キッズたちが\\r\nろじうらに　あつまってる　ザマス\\c\nうすぐらく　あやしく　いかがわしい\nばしょで　なにを　しているか\\r\nたいへんに　しんぱい　ザマス！",
+    "translation": "LOOKER’S NOTEBOOK\nCase open:\\c\n★ Client: A rep from a Lumiose City mothers’ group\\c\n★ Details: “Kids in Lumiose City seem to be\nspending a lot of time in back alleys recently.”\\c\n“What are they up to in these shadowy, suspicious\nplaces? Inquiring mothers want to know!”"
+  },
+  {
+    "index": 3,
+    "key": "XY_Story_0140_0003",
+    "original": "とくに　うちの　ボクちゃんは\nちかぢか　エリートトレーナー\\r\nようせいスクールの　おじゅけんを\\r\nひかえている　ザマス！\\c\nけいれきに　おてんが　つくような\nこうどうが　あっては　こまるザマス！\\c\nだから　キッズたちが　ろじうらに\nたむろ　しないように\\r\nどうにか　してほしい　ザマス\\c\n★ほうしゅうに　かんして\nいっしゅうかんは　くらして　いけそう",
+    "translation": "“My son is about to take the entrance exam\nfor an elite school for future Ace Trainers!”\\c\n“I can’t have him do anything stupid and\nget a black mark on his academic record!”\\c\n“You must do something to make kids stop\nhanging out in those suspicious alleys!”\\c\n★ Reward: Enough dough to last for a week"
+  },
+  {
+    "index": 4,
+    "key": "XY_Story_0140_0004",
+    "original": "メモを　よんでくれたか！\\c\nというわけで　[VAR 0100(0000)]クン！\\c\nまずは　ミアレの\nろじうらに　むかってくれ！\\c\nそして　そこに　あつまっている\nこどもたちの　ようすを\\r\nちょうさ　してきて　ほしい！\\c\nいかがだろう！　バディ！\nこの　しごと　てつだってくれるな！",
+    "translation": "All read up and all ready to go? Good!\\c\nThe first thing I want you to do is to\nvisit those dark alleys in Lumiose City.\\c\nFind where kids are hanging out, and\nget the lowdown on the situation.\\c\nGot it? Think you can handle it, partner?"
+  },
+  {
+    "index": 5,
+    "key": "XY_Story_0140_0005",
+    "original": "たすかるぞ！\n[VAR 0100(0000)]クン！\\c\nミアレには　ろじうらが\nいくつか　ある！\\c\nその　どこかに\nこどもは　いるはずだ！\\c\n……そうだな\\c\nわたしの　けいけんと　カンに　よると\nサウスサイドストリートから　いける\\r\nろじうらが　くさいぞ！\\c\nまずは　そこの　そうさを　すすめる！\nわたしも　すぐ　あとを　おうからな！",
+    "translation": "I am counting on you, [VAR 0100(0000)].\\c\nThere are a number of alleys here in\nLumiose City. Somewhere, in one\\r\nof them, you should find those kids!\\c\nYes. Yes, indeed. Hmm...\nMy gut tells me there’s something fishy\\r\nabout the alley leading off South Boulevard.\\c\nWhen you’ve got a gut boiled as hard\nas mine, it’s worth paying attention to!\\c\nStart your investigations on South Boulevard.\nI’ll join you when I can."
+  },
+  {
+    "index": 6,
+    "key": "XY_Story_0140_0006",
+    "original": "そうだ！\\c\nメモに　ミアレにある\nろじうらの　ばしょを　かいておくぞ！\\r\nさんこうに　してくれ！",
+    "translation": "Oh, wait! Here’s an idea! I need three seconds...\\c\nTo help you on your way, I’ll jot down the\nlocations of all the alleys in my notebook!"
+  },
+  {
+    "index": 7,
+    "key": "XY_Story_0140_0007",
+    "original": "たのんだぞ！　[VAR 0100(0000)]クン！\nミアレの　まちを　かけぬけろ！",
+    "translation": "You’ve got this, [VAR 0100(0000)]. Fear not.\nOff to the dark alleyways of Lumiose City!"
+  },
+  {
+    "index": 8,
+    "key": "XY_Story_0140_0008",
+    "original": "ノーだ！　[VAR 0100(0000)]クン！\nそんな　へんじは　ききたくないんだ！\\c\nミアレの　ろじうらに　むかい\nこどもたちの　ようすを\\r\nちょうさ　してきて　ほしい！\\c\nこの　しごと　てつだってくれるな！？",
+    "translation": "What? [VAR 0100(0000)], no, no, no!\nThat is not the answer I want to hear!\\c\nI want you to investigate the dark alleys\nof Lumiose City and scope out what’s\\r\nhappening with these kids!\\c\nYou’ve got this, right?"
+  },
+  {
+    "index": 9,
+    "key": "XY_Story_0140_0009",
+    "original": "ハンサムメモ\nミアレの　ろじうらの　ばしょ\\c\n★サウスサイドストリートの\nレストラン・ド・フツー　そば\\c\n★ノースサイドストリートの\nガレットや　むかい\\c\n★ノースサイドストリートの\nミアレステーション　むかい\\c\n★ノースサイドストリートの\nカフェ・カンコドール　そば",
+    "translation": "LOOKER’S NOTEBOOK\nAlleys in Lumiose City\\c\n★ South Boulevard\n    Beside Restaurant Le Nah\\c\n★ North Boulevard\n    Across from the Galette Stand\\c\n★ North Boulevard\n    Across from Lumiose Station\\c\n★ North Boulevard\n    Beside Café Triste"
+  },
+  {
+    "index": 10,
+    "key": "XY_Story_0140_0010",
+    "original": "ん？　あんた　だれ　なのよう！？\nここは　ひみつきち　なの！\\c\nなかに　はいりたいんだったら\nわたちと　しょうぶ　しなさいなの！",
+    "translation": "Huh? Who are you?\nThis is our secret base!\\c\nYou’re a grown-up!\nYou’re not allowed in.\\c\nWell, if you think\nyou’re comin’ in,\\r\nyou’re gonna hafta\\r\nbeat me in battle!"
+  },
+  {
+    "index": 11,
+    "key": "XY_Story_0140_0011",
+    "original": "んー！　んー！　しらないぞぉ！\nあたち　つよいんだぞお！！",
+    "translation": "Ah ha! Look out!\nI’m weally, weally stwong!"
+  },
+  {
+    "index": 12,
+    "key": "XY_Story_0140_0012",
+    "original": "しっ　しっ　しーだ！\nかえれー！",
+    "translation": "Shoo! Shoo!\nGo on! Get lost!"
+  },
+  {
+    "index": 13,
+    "key": "XY_Story_0140_0013",
+    "original": "つよいね！　きに　いっちゃった！\nいいよ！　さきに　すすんでも！",
+    "translation": "Huh, you’re pretty strong.\nNot bad... I guess I’ll let you in."
+  },
+  {
+    "index": 14,
+    "key": "XY_Story_0140_0014",
+    "original": "もう……\nふがいない　いもうと　ね！\\c\nつぎの　あいては　あたち！\nかえるなら　いまの　うち！\\c\nそれとも　あたちと　ポケモンで\nしょうぶ　する　つもり？",
+    "translation": "Uh-uh, you!\nWhat a worffless little sister I have!\\c\nYou’re gonna hafta fight me now!\nLast chance if you wanna run away!\\c\nDo you think you can beat me and\nmy Pokémon in battle? Pffft!"
+  },
+  {
+    "index": 15,
+    "key": "XY_Story_0140_0015",
+    "original": "まあ　なまいき　な　ひと！\\c\nこうなったら　てってーてきに\nこうかい　させちゃうんだから！",
+    "translation": "Huh-uh, the bigger they are,\nthe harder they fall!\\c\nYou’re gonna be sorry you\never saw me. Come on!"
+  },
+  {
+    "index": 16,
+    "key": "XY_Story_0140_0016",
+    "original": "それじゃあ　バイバイ！\nはやく　おうちに　かえれば！",
+    "translation": "Bye-bye, worffless grown-up!\nHurry home to your mama!"
+  },
+  {
+    "index": 17,
+    "key": "XY_Story_0140_0017",
+    "original": "むぎゅぎゅの　ぎゅう……\nこのひと　つよい　よお……",
+    "translation": "Uh-huh! This Trainer’s\ngot some muscle in h[VAR 1100(00FF,0202)]iser hustle!"
+  },
+  {
+    "index": 18,
+    "key": "XY_Story_0140_0018",
+    "original": "むむむ！　あなた！\nなかなか　やりますね！\\c\nでも　わたしに　かてるかしら？\nやるなら　やりますけど？",
+    "translation": "Hahaha! You there!\nYou’re not too shabby!\\c\nBut can ya beat me?\nBring it, if ya got the guts!"
+  },
+  {
+    "index": 19,
+    "key": "XY_Story_0140_0019",
+    "original": "ここは　わたしたちの　パラダイス！\nはやく　かえって　くださいな！",
+    "translation": "This is our own private paradise!\nTake off and leave us in peace!"
+  },
+  {
+    "index": 20,
+    "key": "XY_Story_0140_0020",
+    "original": "やること　やらないなら\nかえって　くださいよ！",
+    "translation": "Just leave us alone!\nGo home already!"
+  },
+  {
+    "index": 21,
+    "key": "XY_Story_0140_0021",
+    "original": "ふうん　つよいですね……\\c\nしかたないな\nさき　いっても　いいですよ",
+    "translation": "Harrumph. I guess you’re sorta strong...\\c\nFine, then. I guess I’ll let you continue."
+  },
+  {
+    "index": 22,
+    "key": "XY_Story_0140_0022",
+    "original": "のわわわ……\nど　どうしよう……\\c\nえーとですね　やっぱり　あなた\nこの　さき　いきたいですよね？",
+    "translation": "Wha-wha-wha-wha...\nWhat do I do now?!\\c\nY-you, um, you really\nwant to get in here, huh?"
+  },
+  {
+    "index": 23,
+    "key": "XY_Story_0140_0023",
+    "original": "ですよねえ……\nじゃあ　ぼくも　たたかうか……",
+    "translation": "Of course ya do... So...\nI figure I’m gonna hafta fight ya."
+  },
+  {
+    "index": 24,
+    "key": "XY_Story_0140_0024",
+    "original": "そっ　そうなんだ！　よかった！\nじゃあ　はやく　かえってください！",
+    "translation": "Th-that’s right! Good!\nN-now go away already!"
+  },
+  {
+    "index": 25,
+    "key": "XY_Story_0140_0025",
+    "original": "うう……\nやっぱり　まけたよ……\\c\nこうなったら　もこおに\nたすけて　もらうしか……",
+    "translation": "Erk... I figured I’d lose anyway...\\c\nNow it’s up to Mimi to save us."
+  },
+  {
+    "index": 26,
+    "key": "XY_Story_0140_0026",
+    "original": "すまんすまん！\nおくれてしまって！\\c\nどうだ？　[VAR 0100(0000)]クン！\nなにか　わかったか？",
+    "translation": "Pardon, pardon. It took a while to find you!\\c\nHow’s the investigation going, [VAR 0100(0000)]?\nDo you have news to report?"
+  },
+  {
+    "index": 27,
+    "key": "XY_Story_0140_0027",
+    "original": "ふんにゃあーっ！！",
+    "translation": "Mrrawwwr!"
+  },
+  {
+    "index": 28,
+    "key": "XY_Story_0140_0028",
+    "original": "ムッ！\nなんだ　いまの　こえは！\\c\nろじうらの　おくの　ほうから\nきこえたようだが……",
+    "translation": "Oho!\nDid you hear that cry?\\c\nI feel like it came from\ndeeper inside the alley..."
+  },
+  {
+    "index": 29,
+    "key": "XY_Story_0140_0029",
+    "original": "ふんにゃあーっ！！",
+    "translation": "Mrrawwwr!"
+  },
+  {
+    "index": 30,
+    "key": "XY_Story_0140_0030",
+    "original": "……なんだ\nポケモン　ではないか\\c\nだが　ひとを　いかく　するとは\nおだやか　では　ないな……\\c\n……ひょっとして　ここは\nこいつの　なわばり　なのか？",
+    "translation": "Why, it’s a Pokémon!\\c\nBut to threaten humans like that,\nit is apparently none too gentle...\\r\nIt may consider this area its territory."
+  },
+  {
+    "index": 31,
+    "key": "XY_Story_0140_0031",
+    "original": "うんー\nそうだよー",
+    "translation": "Yup, old man, you got that right."
+  },
+  {
+    "index": 32,
+    "key": "XY_Story_0140_0032",
+    "original": "ムムッ！？\nこんどは　だれだっ！？",
+    "translation": "Eh? Who’s there?\nShow yourself!"
+  },
+  {
+    "index": 33,
+    "key": "XY_Story_0140_0033",
+    "original": "うーん……\nだれ　って　いわれてもなあ\\c\nそれより　このコの　おなまえね\nもこお　って　いうんだよ\\c\nあたしが　おなまえ　つけたの",
+    "translation": "Oh, nobody special.\\c\nBut this little sweetie right here is Mimi.\\c\nThat’s what I named it, anyway."
+  },
+  {
+    "index": 34,
+    "key": "XY_Story_0140_0034",
+    "original": "ふんにゃあ！\nふにゃふにゃーっ！！",
+    "translation": "Mrrawr! Mrrrawwwrrr!"
+  },
+  {
+    "index": 35,
+    "key": "XY_Story_0140_0035",
+    "original": "ふむ……　では　こいつは\nきみの　ポケモンか\\c\nならば　すまんが　ちょっと\nこいつを　モンスターボールに\\r\nしまってくれないか？",
+    "translation": "Ahem. Then this is your Pokémon?\\c\nIn which case, would you mind\nreturning it to its Poké Ball for a bit?"
+  },
+  {
+    "index": 36,
+    "key": "XY_Story_0140_0036",
+    "original": "んー？　ボールに\nしまうって　なあに？",
+    "translation": "Huh?\nWhat Poké Ball?"
+  },
+  {
+    "index": 37,
+    "key": "XY_Story_0140_0037",
+    "original": "なに？",
+    "translation": "Pardon?"
+  },
+  {
+    "index": 38,
+    "key": "XY_Story_0140_0038",
+    "original": "あたし\nもこおの　おともだち　だけど\\r\nトレーナー　じゃないよー\\c\nボール　かう　おかね　ないもん\nだから　トレーナーじゃ　ないの\\c\nでもね　もこお　とは\nとーっても　なかよし！",
+    "translation": "I’m not a Trainer!\nMimi is my friend.\\c\nI have no money to buy Poké Balls,\nso I can’t be a Trainer, you get it?\\c\nAnyway, Mimi and I don’t need\na Poké Ball to be friends!"
+  },
+  {
+    "index": 39,
+    "key": "XY_Story_0140_0039",
+    "original": "あ　ああ……　そうかね……\nそれは　しつれいした……\\c\n……コホン\\c\nわたしは　ハンサム\nたんてい　だ\\c\nこっちは　わたしの　バディ\n[VAR 0100(0000)]クン！",
+    "translation": "Of course. I...get it.\nPlease forgive my error.\\c\nMy name is Looker.\nI work as a detective.\\c\nMay I introduce my\npartner, [VAR 0100(0000)]."
+  },
+  {
+    "index": 40,
+    "key": "XY_Story_0140_0040",
+    "original": "ちょっと　ききたいんだが\nきみたちは　ここで　いったい\\r\nなにを　しているんだね？",
+    "translation": "If you will permit me to ask, Mimi’s friend...\nI am interested in what you’re all doing here."
+  },
+  {
+    "index": 41,
+    "key": "XY_Story_0140_0041",
+    "original": "えっとね　みんなで　あそんでるの\nみんな　あたしの　おともだち　なんだ\\c\nなんで　そんなこと　きくの？\nおじさんも　いっしょに　あそびたいの？",
+    "translation": "Well, we’re all playing, that’s all.\nEverybody here is a friend of mine.\\c\nWhat are you asking for?\nDo you want to join or something?"
+  },
+  {
+    "index": 42,
+    "key": "XY_Story_0140_0042",
+    "original": "えーっ！！　ダメダメ　ダーメよ！\nもー！　おねーちゃん！\\r\nここは　こどもの　ひみつきちー！\\c\nこんな　おっちゃんと\nわたち　あそびたくないもんー",
+    "translation": "What! No, no, no-o-o-o-o!\nDon’t do it!\\c\nThis is our secret base.\nKids only!\\c\nNo grown-ups allowed!"
+  },
+  {
+    "index": 43,
+    "key": "XY_Story_0140_0043",
+    "original": "ふんにゃあ！！",
+    "translation": "Mrrawwwr!"
+  },
+  {
+    "index": 44,
+    "key": "XY_Story_0140_0044",
+    "original": "もー　ふたりとも　ダメだよー！\nなかまはずれは　よくないよ！",
+    "translation": "Oh, put a sock in it!\nPlay nice, both of you!\\c\nHow would you like to get left out\njust ’cause you’re old and stuff?"
+  },
+  {
+    "index": 45,
+    "key": "XY_Story_0140_0045",
+    "original": "ふむ……　みんなで\nあそんでいるのは　わかった\\c\nだがな　なにも　こんな　うすぐらい\nろじうらで　あそぶことも　ないだろう？\\c\nミアレには　ひろばも\nたくさん　あるし\\c\nなにより　こども　というものは\nおてんとうさまの　ひかりを\\r\nいっぱい　あびるべき　だぞ！",
+    "translation": "... ... ...\\c\nYou seem to have a good group\nof friends playing together here.\\c\nBut why did you pick a dark alley\nlike this one to play in?\\c\nLumiose City is filled with plazas\nand open spaces and sunny corners.\\c\nFlowers can’t bloom without sunshine,\nand neither can young folks, you know."
+  },
+  {
+    "index": 46,
+    "key": "XY_Story_0140_0046",
+    "original": "ふーん……\nそうなんだ……\\c\nあたしも　もこおも　ずーっと\nここで　くらしてるから\\r\nそういうこと　わかんないや",
+    "translation": "Oh, really? Well...\\c\nMimi and I have always lived in alleys,\nso I don’t know much about sunshine."
+  },
+  {
+    "index": 47,
+    "key": "XY_Story_0140_0047",
+    "original": "ふんにゃ",
+    "translation": "...Mrawp."
+  },
+  {
+    "index": 48,
+    "key": "XY_Story_0140_0048",
+    "original": "ろじうらで\nくらしている……？\\r\nきみ……　かぞくは？",
+    "translation": "You live in an alley? You and Mimi?\nAnd...your family? They--"
+  },
+  {
+    "index": 49,
+    "key": "XY_Story_0140_0049",
+    "original": "もう　いないよー\nあたし　ひとりー",
+    "translation": "They’re gone. I’m alone."
+  },
+  {
+    "index": 50,
+    "key": "XY_Story_0140_0050",
+    "original": "そうか……",
+    "translation": "I see."
+  },
+  {
+    "index": 51,
+    "key": "XY_Story_0140_0051",
+    "original": "あっ！\nでも　もこおは　かぞく　かな？\\r\nいっしょに　くらしてるもん",
+    "translation": "Well, but... But Mimi is sort of my family.\nWe stick together."
+  },
+  {
+    "index": 52,
+    "key": "XY_Story_0140_0052",
+    "original": "ムム……",
+    "translation": "Indeed..."
+  },
+  {
+    "index": 53,
+    "key": "XY_Story_0140_0053",
+    "original": "フッ！　この　ハンサム\nひらめいて　しまったぞ！\\c\nきみ！　わたしの　じむしょ\nハンサムハウスに　こないか！\\c\nわたしの　じょしゅと　して　はたらき\nじむしょに　ねとまり　したまえ！\\c\nわたしは　ホテルぐらし　だから\nプライバシーも　あんしん　だぞ！",
+    "translation": "Indeed!\\c\nI, Looker, have struck upon an idea!\nA genius idea. And here it is!\\c\nFriend of Mimi! I invite you to stay\nat my office, the Looker Bureau.\\c\nYou may work as my assistant and,\nin exchange, you may live in the office.\\c\nI myself live elsewhere in a hotel, so\nyou’ll have it all to yourself after hours!"
+  },
+  {
+    "index": 54,
+    "key": "XY_Story_0140_0054",
+    "original": "え……？",
+    "translation": "Wha..."
+  },
+  {
+    "index": 55,
+    "key": "XY_Story_0140_0055",
+    "original": "きままな　ろじうら　ぐらしも\nふぜいが　あるだろう……\\c\nだが　あめかぜ　しのぐ　いえ……\\c\nついでに　しごとが　あるのも\nけっして　わるくないぞ！！\\c\nもんだい　ない！　だいじょうぶだ！\nおとこ　ハンサムに　まかせてくれ！",
+    "translation": "It is not to imply that anything’s wrong\nwith a free life in the alleys, but...\\c\nTo have a home to shelter you\nfrom the cold and the rain...\\c\nThere is joy in having work to do each day\nand your efforts seen and appreciated.\\c\nThis idea is genius, even for me!"
+  },
+  {
+    "index": 56,
+    "key": "XY_Story_0140_0056",
+    "original": "おい！\nもこおと　いったな！\\c\nおまえも　かのじょと\nいっしょに　くるといい！",
+    "translation": "And, Mimi, are you on board, too?\nIt wouldn’t be the same without you!"
+  },
+  {
+    "index": 57,
+    "key": "XY_Story_0140_0057",
+    "original": "ふんにゃ……\\c\nふんにゃあーーっ！！",
+    "translation": "Mrrrawr...\\c\nMrrawwwr!"
+  },
+  {
+    "index": 58,
+    "key": "XY_Story_0140_0058",
+    "original": "おい！　どうしたんだ！？\nなぜ　もこおは　にげる！？",
+    "translation": "Wh-what? Why did Mimi run off?"
+  },
+  {
+    "index": 59,
+    "key": "XY_Story_0140_0059",
+    "original": "……もこお　はね\nこわがりさん　なの\\c\nにんげん……　とくに\nおとなの　ひと　こわいみたい\\c\n……ねえ\nハンサムの　おじさん\\c\nさっきの　おはなし　だけど\nちょっと　うれしいけど　やめとくよ\\c\nもこお　ここが　すきだし\nあたし　おいて　いけないもん",
+    "translation": "Mimi gets scared pretty easy.\nAfraid of humans, I guess.\\r\nEspecially grown-ups.\\c\nHey... Mr. Looker-guy...\\c\nFor a minute there, I was kinda happy\nthat you invited me to stay with you...\\r\nYou’re pretty cool. But I can’t.\\c\nMimi likes it better here.\nI can’t leave Mimi behind.\\r\nWe stick together."
+  },
+  {
+    "index": 60,
+    "key": "XY_Story_0140_0060",
+    "original": "ちょっと　まつんだ！\\c\nもこおと　なかよく　なれれば\nもんだいは　ないのだろう？\\c\nならば　おとなで　ある　わたしが\nにがてで　あっても　だいじょうぶ！\\c\nわたし　にはな　こんなときに\nたよれる　バディが　いるんだ！",
+    "translation": "Hold on!\nMimi may grow to like me in time.\\r\nBut even if not, we can try a new angle.\\c\nAt a time like this, it helps to have\na partner you can count on."
+  },
+  {
+    "index": 61,
+    "key": "XY_Story_0140_0061",
+    "original": "ば……　でぃ？",
+    "translation": "P-partner?"
+  },
+  {
+    "index": 62,
+    "key": "XY_Story_0140_0062",
+    "original": "というわけで　たのむぞ！\n[VAR 0100(0000)]クン！\\c\nもこおと　なかよく　なってくれ！\nきみなら　きっと　できる！！",
+    "translation": "Indeed!\n[VAR 0100(0000)]!\\c\nYour assignment is to befriend Mimi.\nYou can do it!"
+  },
+  {
+    "index": 63,
+    "key": "XY_Story_0140_0063",
+    "original": "えっと\n[VAR 0100(0000)]　だっけ？\\c\nもこおと　なかよしに　なりたいなら\nどこに　いるか　さがさないとだよ\\c\nミアレの　まちには　ここみたいな\nろじうらが　いくつか　あるの\\c\nもこおはね　そこを　おさんぽ　して\nまわるのが　すき　なんだ\\c\nもし　もこおに　であえたら\nなかよしさんに　なれるように\\r\nはなしかけて　みると　いいよ",
+    "translation": "Umm... [VAR 0100(0000)]?\\c\nIf you wanna make friends with Mimi,\nyou’re gonna have to track it down first.\\c\nThere’s, like, tons of alleys in Lumiose City.\\c\nMimi wanders all over them on its strolls.\\c\nIf you find it, try talking to it...\nOr do something to make Mimi like you."
+  },
+  {
+    "index": 64,
+    "key": "XY_Story_0140_0064",
+    "original": "どうだ！　[VAR 0100(0000)]クン\nもこお　とは　なかよくなれそうか？\\c\nきみに　なついてくれれば\nバディで　ある　わたしの　ことも\\r\nきっと　みとめて　くれるはず！\\c\n[VAR 0100(0000)]クン！\nどうか　よろしく　たのむ！",
+    "translation": "Can you handle it, [VAR 0100(0000)]?\nIf you succeed in making friends\\r\nwith Mimi, it may accept me as well.\\r\nI’m your partner, after all!\\c\nYes! [VAR 0100(0000)], I’m counting on you!"
+  },
+  {
+    "index": 65,
+    "key": "XY_Story_0140_0065",
+    "original": "おねーちゃんも　もこお　も\nいつも　あそんで　くれるし\\r\nとっても　やさしーんだぞー",
+    "translation": "Her an’ Mimi play with us whenever\nwe want. They’re weally, weally nice."
+  },
+  {
+    "index": 66,
+    "key": "XY_Story_0140_0066",
+    "original": "もこお　はね　しらない　ひとに\nさわられるの　きらいなんだよ\\c\nだから　なかよしに　なりたいなら\nからだに　さわるの　ダメだよー",
+    "translation": "Mimi gets mad when strangers\ntry to touch it, y’know?\\c\nIf you want Mimi to like you,\nbetter not try to grab it or anything."
+  },
+  {
+    "index": 67,
+    "key": "XY_Story_0140_0067",
+    "original": "ろじうらに　つながる　いりぐちは\nサウスサイドストリートには\\r\nここ　1つだけ\\c\nノースサイドストリートの　ほうに\nいけば　3つほど　ありますよ\\c\nここは　あの　おじさんが　いるから\nもこおは　よりつかないはず\\c\nノースサイドストリートの　ろじうらを\nウロウロしてますよ　きっと",
+    "translation": "You’re gonna look for Mimi?\\c\nWell, this here is the only\nalley on South Boulevard.\\c\nThere are three other alleys you\ncan get to from North Boulevard.\\c\nAs long as that old guy hangs around,\nno way is Mimi coming back here.\\c\nBetcha it’s wandering around those\nalleys up on North Boulevard."
+  },
+  {
+    "index": 68,
+    "key": "XY_Story_0140_0068",
+    "original": "ママは　ぼくに　エリートトレーナーに\nなってほしい　みたいなんだ\\c\nじぶんは　ホープトレーナーだったから\nぼくに　ゆめを　たくしてるんだよ\\c\nぼくの　しょうらいの　ゆめは\nかいパンやろうに　なることなのに……\\c\nいろいろ　かんがえると　しんどいから\nここで　みんなと　あそんでるんだ……",
+    "translation": "Mother wants me to be an Ace Trainer.\nI was a Rising Star, trying to please her.\\c\nBut I couldn’t really shine, because my\ntrue dream is to become a Swimmer \uE08E!\\c\nI just ended up avoiding the pressure\nby hanging out with my friends here."
+  },
+  {
+    "index": 69,
+    "key": "XY_Story_0140_0069",
+    "original": "ふっ……\nふんにゃっ……",
+    "translation": "Murrr... Mrrrawwwr..."
+  },
+  {
+    "index": 70,
+    "key": "XY_Story_0140_0070",
+    "original": "もこおが　こっちを　みてる……\nどうしようか……",
+    "translation": "Mimi is looking at you.\nWhat are you going to do?"
+  },
+  {
+    "index": 71,
+    "key": "XY_Story_0140_0071",
+    "original": "……ふんにゃにゃ",
+    "translation": "...Mrrrawwwrar."
+  },
+  {
+    "index": 72,
+    "key": "XY_Story_0140_0072",
+    "original": "ぺっ！\nぺっぺっ！！",
+    "translation": "Hiss! Hissssss!"
+  },
+  {
+    "index": 73,
+    "key": "XY_Story_0140_0073",
+    "original": "ふ～♪\nふんにゃにゃ～♪",
+    "translation": "Mrawr! ♪ Murr-murr-murrr! ♪"
+  },
+  {
+    "index": 74,
+    "key": "XY_Story_0140_0074",
+    "original": "もこおは\nどこかに　いってしまった……\\c\nこちらに　きょうみを　もって\nもらえなかった　みたいだ……",
+    "translation": "Mimi ran off somewhere...\\c\nIt seems you didn’t succeed\nin catching Mimi’s attention at all."
+  },
+  {
+    "index": 75,
+    "key": "XY_Story_0140_0075",
+    "original": "もこおは\nどこかに　いってしまった……\\c\nなんだか　おこっていたようだ……",
+    "translation": "With an angry scowl,\nMimi ran off somewhere."
+  },
+  {
+    "index": 76,
+    "key": "XY_Story_0140_0076",
+    "original": "もこおは\nどこかに　いってしまった……\\c\nすこし\nよろこんで　いたみたいだ……",
+    "translation": "Mimi ran off somewhere--\nwith a hint of a smile..."
+  },
+  {
+    "index": 77,
+    "key": "XY_Story_0140_0077",
+    "original": "ふんにゃにゃにゃ～！",
+    "translation": "Murrrmurrr-mrrrawwwr!"
+  },
+  {
+    "index": 78,
+    "key": "XY_Story_0140_0078",
+    "original": "おお！　[VAR 0100(0000)]クン！\nやったじゃないか！\\c\nもこおは　すっかり　きみに\nなついている　ではないか！",
+    "translation": "Oh! [VAR 0100(0000)]! Well done!\nMimi seems to have taken a shine to you!"
+  },
+  {
+    "index": 79,
+    "key": "XY_Story_0140_0079",
+    "original": "すごい　すごい！\n[VAR 0100(0000)]　すごいね！\\c\nこんなに　すぐに　もこおと\nなかよしさんに　なれるなんて！",
+    "translation": "Awesome!\n[VAR 0100(0000)], are you wicked or what?\\r\nHow’d you get Mimi to like you so fast?"
+  },
+  {
+    "index": 80,
+    "key": "XY_Story_0140_0080",
+    "original": "さすが　バディ　だ！\nありがとう！　[VAR 0100(0000)]クン！",
+    "translation": "Thank you, [VAR 0100(0000)].\nYou have proven your worth as my partner."
+  },
+  {
+    "index": 81,
+    "key": "XY_Story_0140_0081",
+    "original": "……さあ　しょうじょ　よ\nこれで　もんだいは　ないだろう？\\c\nろじうらせいかつを　そつぎょうし\nわたしの　じょしゅ　として\\r\nハンサムハウスで　くらさないか？",
+    "translation": "Well, friend of Mimi?\nProblem solved? All set?\\c\nIs it time for you to graduate\nfrom life on the streets and join\\r\nthe Looker Bureau as my assistant?"
+  },
+  {
+    "index": 82,
+    "key": "XY_Story_0140_0082",
+    "original": "うん！　いいよー！\nもこおも　いっしょ　だしね！\\c\nそれに　あたし　たんていさんが\nなにをするか　しりたくなっちゃった！",
+    "translation": "OK! I’m ready!\nAs long as Mimi’s with me! ♪\\c\nI’m pretty curious to find\nout what a detective does!"
+  },
+  {
+    "index": 83,
+    "key": "XY_Story_0140_0083",
+    "original": "ハハハ！\nたんていは　ハードボイルドだぞ！\\c\nさあ！　[VAR 0100(0000)]クン！\nあたらしい　なかまが　ふえたところで\\r\nハンサムハウスに　かえると　しよう！",
+    "translation": "Ha ha!\nA detective is a hard-boiled kind of person!\\c\n[VAR 0100(0000)], let us make our way to\nthe Looker Bureau with our new assistant!"
+  },
+  {
+    "index": 84,
+    "key": "XY_Story_0140_0084",
+    "original": "へー\nここが　ハンサムハウスかー\\c\nろじうら　より　あったかそー\nいいとこだね　もこお！",
+    "translation": "Wow...\nSo this is the Looker Bureau?\\c\nIt’s sure warmer than the alley.\nThis is gonna be great, huh, Mimi?"
+  },
+  {
+    "index": 85,
+    "key": "XY_Story_0140_0085",
+    "original": "ふんにゃにゃ？",
+    "translation": "Murrr-mrrrawwr?"
+  },
+  {
+    "index": 86,
+    "key": "XY_Story_0140_0086",
+    "original": "あらためて　しょうじょ　よ！\\c\nきょうから　きみは　ここの　スタッフ！\nつまり　わたしの　じょしゅ　だ！\\c\nそして　ここは　きみたちの　いえ！\nじゆうに　つかって　くれたまえ！",
+    "translation": "Please, make yourself comfortable!\\c\nFrom today on, you will\nwork here as my assistant!\\c\nAnd you may live here as\nlong as you choose!"
+  },
+  {
+    "index": 87,
+    "key": "XY_Story_0140_0087",
+    "original": "ムム……　しまった！\\c\nよく　かんがえたら　まだ　きみの\nなまえも　きいてなかったではないか！\\c\nなあ　しょうじょ　よ！\nなまえを　なんと　いう？",
+    "translation": "I seem to have forgotten my manners.\nPardon me for not asking your name.\\c\nWhat do you prefer to go by, or\nshall we stick with “Friend-of-Mimi”?"
+  },
+  {
+    "index": 88,
+    "key": "XY_Story_0140_0088",
+    "original": "あたしは\nマチエール　だよ",
+    "translation": "Who, me? I’m just Emma."
+  },
+  {
+    "index": 89,
+    "key": "XY_Story_0140_0089",
+    "original": "これから　よろしくね♪",
+    "translation": "Nice to meet you! ♪"
+  },
+  {
+    "index": 90,
+    "key": "XY_Story_0140_0090",
+    "original": "マチエール　か……\nうむ！　じつに　いい　なまえだ！",
+    "translation": "Emma, is it?\nIndeed, a pretty name!"
+  },
+  {
+    "index": 91,
+    "key": "XY_Story_0140_0091",
+    "original": "さて　[VAR 0100(0000)]クン！\nこんかいの　いらいは　これにて\\r\nいっけんらくちゃくと　しよう！\\c\nマチエールが　ここに　いれば\nわざわざ　こどもたちが　ろじうらに\\r\nたまることも　ないだろうからな！\\c\nまた　いらいが　あるときは\nきみの　ホロキャスターに\\r\nメールする！　よろしく　たのむぞ！",
+    "translation": "Ahem. The case of the kids\nin the alleys is now closed.\\c\nWith Emma staying here instead,\nkids will stop making the alleys\\r\ntheir second home!\\c\n[VAR 0100(0000)], I will send a\nmessage on your Holo Caster\\r\nthe next time we get a case!\\r\nI look forward to it indeed."
+  },
+  {
+    "index": 92,
+    "key": "XY_Story_0140_0092",
+    "original": "マチエールに　もこお……\\c\nいきおいで　まねいたは　いいが\nふたりを　くわせるほど　たんていの\\r\nしごとが　あるとも　おもえん……\\c\n……となれば　にんむを\nいそぐしか　ないか……\\c\nフッ……\nこいつは　ハードボイルドだな",
+    "translation": "Emma and Mimi...\\c\nI was absolutely right to invite them\nto stay here. Truly genius, no doubt.\\c\nWhat I don’t know is if enough work\nwill appear to keep food on our table.\\c\n... ... ...\\c\nI-I guess I’ll roll up my sleeves and\nconcentrate on my mission!\\c\nTh-this is what it means to be\na hard-boiled detective."
+  },
+  {
+    "index": 93,
+    "key": "XY_Story_0140_0093",
+    "original": "おお　[VAR 0100(0000)]クンか\nいまは　いらいもなく　ヒマなもんでな\\c\nマチエールに　よみ　かき　そろばんを\nおしえている　ところ　なのだよ\\c\nしごとの　いらいが　あったときは\nホロキャスターに　メールする！\\c\nどうか　よろしく　たのむぞ！",
+    "translation": "Hello, [VAR 0100(0000)].\nI don’t have any cases at the moment.\\c\nI’m teaching Emma to read and write\nand do basic arithmetic.\\c\nWhen a new case appears,\nI’ll contact you via Holo Caster!\\c\nI look forward to it indeed."
+  },
+  {
+    "index": 94,
+    "key": "XY_Story_0140_0094",
+    "original": "あ！\n[VAR 0100(0000)]！\\c\n[VAR 0100(0000)]は\nがっこうに　いったこと　あるの？\\c\nがっこうは　おべんきょう　を\nおしえてくれる　とこ　なんでしょ？\\c\nあたしがね　いままで　がっこうに\nいったことないって　いったら\\c\nハンサムおじさんが　おべんきょう\nおしえてくれる　って！",
+    "translation": "Oh, hi, [VAR 0100(0000)]!\nDid you ever go to school?\\c\nSchool is a place where they teach\nyou all kinds of things, so I heard.\\c\nGuess what?\\c\nI told Mr. Looker I’d never gone to school,\nand he said he’d teach me himself!"
+  },
+  {
+    "index": 95,
+    "key": "XY_Story_0140_0095",
+    "original": "ふんにゃああ～",
+    "translation": "Mrrrawwwrrr!"
+  },
+  {
+    "index": 96,
+    "key": "XY_Story_0140_0096",
+    "original": "ハンサム　シークレットファイル\\c\nぼうがつ　ぼうじつ\\c\nそだちざかりで　たべざかりの\nしょうじょと　ポケモンとの　ひび\\c\nしょくたくを　かこみ　かのじょらの\nえがおを　ながめていて　おもう\\c\nアクションちょうたいさく　の　ごとし\nわが　ハードボイルドじんせい　が\\r\nホームドラマに　かわったようだ\\c\nだが　しょうじき　ふところぐあいは\nなかなか　サスペンス　である……",
+    "translation": "LOOKER’S TOP-SECRET JOURNAL\n･ The XXth day of the XXth month...\\c\nEvery day is filled with taking\ncare of Emma and Mimi.\\c\nSeeing their shining faces across\nthe table, I can’t help but think...\\c\nThe action-packed life of a\nhard-boiled detective has\\r\nturned into a family story...\\c\nBut there is a new source of suspense...\nin the thinness of my wallet."
+  },
+  {
+    "index": 97,
+    "key": "XY_Story_0140_0097",
+    "original": "はい",
+    "translation": "Yes"
+  },
+  {
+    "index": 98,
+    "key": "XY_Story_0140_0098",
+    "original": "いいえ",
+    "translation": "No"
+  },
+  {
+    "index": 99,
+    "key": "XY_Story_0140_0099",
+    "original": "つつく",
+    "translation": "Nudge it"
+  },
+  {
+    "index": 100,
+    "key": "XY_Story_0140_0100",
+    "original": "ほほえむ",
+    "translation": "Smile"
+  },
+  {
+    "index": 101,
+    "key": "XY_Story_0140_0101",
+    "original": "おどる",
+    "translation": "Dance"
+  },
+  {
+    "index": 102,
+    "key": "XY_Story_0140_0102",
+    "original": "なでる",
+    "translation": "Pet it"
+  },
+  {
+    "index": 103,
+    "key": "XY_Story_0140_0103",
+    "original": "うたう",
+    "translation": "Sing"
+  },
+  {
+    "index": 104,
+    "key": "XY_Story_0140_0104",
+    "original": "ホロキャスターが\nメッセージを　じゅしんした！",
+    "translation": "You got a message on your Holo Caster!"
+  }
+]

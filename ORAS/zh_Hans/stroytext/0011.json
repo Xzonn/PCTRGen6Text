@@ -1,0 +1,97 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Story_0011_0000",
+    "original": "れんらくせんを　ごようぼう　ですか？\\c\nもうしわけ　ございません\nげんざい　うんこうを　きゅうし　しております",
+    "translation": "您好，您是来这里\n坐船的吗？\\c\n不好意思，我们的船员还\n没有准备好呢……"
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Story_0011_0001",
+    "original": "れんらくせんを　ごりよう　ですね！\nチケットは　おもち　でしょうか？",
+    "translation": "您好，您是来这里\n坐船的吗？\\c\n可以让我看一下您的船票吗？"
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Story_0011_0002",
+    "original": "[VAR 0100(0000)]は\nチケットを　もっていない！",
+    "translation": "[VAR 0100(0000)]的身上一张船票\n也没有呢。"
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Story_0011_0003",
+    "original": "……もうしわけ　ありません！\\c\nふねに　のれるのは\nチケットを　おもちのかた　だけです",
+    "translation": "不好意思，您要是没有船票的话，\n我们就不能让您登船了。"
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Story_0011_0004",
+    "original": "[VAR 0100(0000)]は\nふねのチケットを　みせた！",
+    "translation": "[VAR 0100(0000)]给验票的女士展示了\n一下船票。"
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Story_0011_0005",
+    "original": "はい！　けっこう　です！\\c\nいきさきは　どちらでしょう？",
+    "translation": "好的，谢谢您了！\\c\n那您是想要坐船\n去那里呢？"
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Story_0011_0006",
+    "original": "バトルリゾート",
+    "translation": "对战名胜区"
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Story_0011_0007",
+    "original": "カイナシティ",
+    "translation": "凯那市"
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Story_0011_0008",
+    "original": "ミナモシティ",
+    "translation": "水静市"
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Story_0011_0009",
+    "original": "やめる",
+    "translation": "哪里也不去"
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Story_0011_0010",
+    "original": "バトルリゾート　ですね？",
+    "translation": "您是要去对战名胜区吗？"
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Story_0011_0011",
+    "original": "ミナモ　ですね？",
+    "translation": "您是要去水静市吗？"
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Story_0011_0012",
+    "original": "カイナ　ですね？",
+    "translation": "您是要去凯那市吗？"
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Story_0011_0013",
+    "original": "また　ごりよう　ください！",
+    "translation": "谢谢您对我们的支持啦，希望您下次\n继续选乘我们的联络船。"
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Story_0011_0014",
+    "original": "れんらくせんに　のって　おまちください",
+    "translation": "好的，那您就先上船吧，\n船很快就会开了。"
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Story_0011_0015",
+    "trash": true
+  }
+]

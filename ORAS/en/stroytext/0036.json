@@ -1,0 +1,368 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Story_0036_0000",
+    "trash": true
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Story_0036_0001",
+    "trash": true
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Story_0036_0002",
+    "trash": true
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Story_0036_0003",
+    "trash": true
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Story_0036_0004",
+    "trash": true
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Story_0036_0005",
+    "trash": true
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Story_0036_0006",
+    "trash": true
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Story_0036_0007",
+    "trash": true
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Story_0036_0008",
+    "trash": true
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Story_0036_0009",
+    "trash": true
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Story_0036_0010",
+    "original": "ソライシはかせが　つれていかれたのは\n１１４ばんどうろに　ある\\r\nりゅうせいのたき　です……\\c\nはかせのこと　マグマだんから\nまもって　ください！　おねがいします！",
+    "translation": "Professor Cozmo was\ntaken to Meteor Falls,\\r\nbeyond Route 114.\\c\nPlease save the professor\nfrom that Team Magma!"
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Story_0036_0011",
+    "original": "ソライシはかせが　つれていかれたのは\n１１４ばんどうろに　ある\\r\nりゅうせいのたき　です……\\c\nはかせのこと　アクアだんから\nまもって　ください！　おねがいします！",
+    "translation": "Professor Cozmo was\ntaken to Meteor Falls,\\r\nbeyond Route 114.\\c\nPlease save the professor\nfrom that Team Aqua!"
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Story_0036_0012",
+    "trash": true
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Story_0036_0013",
+    "trash": true
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Story_0036_0014",
+    "original": "あのね\nソライシはかせ　がね……",
+    "translation": "Y-you see...\\c\nProfessor Cozmo..."
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Story_0036_0015",
+    "original": "じつは\nソライシはかせ　が……",
+    "translation": "It’s ridiculous...\nProfessor Cozmo..."
+  },
+  {
+    "index": 16,
+    "key": "ORAS_Story_0036_0016",
+    "original": "ナントカだん　っていう　あやしい　ひとたちに\nさらわれちゃった　みたいなの……",
+    "translation": "He got abducted by some weird guys calling\nthemselves Team Something or Other..."
+  },
+  {
+    "index": 17,
+    "key": "ORAS_Story_0036_0017",
+    "original": "ナントカだん　とかいう\nあやしい　やつらに　さらわれたらしい……",
+    "translation": "They say that he was just up and kidnapped by some\nnuts calling themselves Team Something or Other..."
+  },
+  {
+    "index": 18,
+    "key": "ORAS_Story_0036_0018",
+    "original": "あやしい　れんちゅう……\nマグマだん　って　なのってました",
+    "translation": "Those shady characters...\nThey called themselves Team Magma."
+  },
+  {
+    "index": 19,
+    "key": "ORAS_Story_0036_0019",
+    "original": "あやしい　れんちゅう……\nアクアだん　って　なのってました",
+    "translation": "Those shady characters...\nThey called themselves Team Aqua."
+  },
+  {
+    "index": 20,
+    "key": "ORAS_Story_0036_0020",
+    "original": "ソライシはかせが　けんきゅう　なさっている\nいんせきに　ついて\\r\nなにか　たくらんでいる　みたいで……\\c\nはかせったら　じぶんの　けんきゅうに\nきょうみ　もっているって　いわれたら\\r\nホイホイ　ついて　いっちゃって……",
+    "translation": "It seems as though they plan to do\nsomething with the Meteorite that\\r\nthe professor has been researching.\\c\nThe professor is just too gullible.\nIf you show the least bit of interest\\r\nin his research, he would happily go\\r\nwith you anywhere, without question."
+  },
+  {
+    "index": 21,
+    "key": "ORAS_Story_0036_0021",
+    "original": "[VAR 0100(0000)]くん　おねがい！\nちからを　かして！\\c\nソライシはかせの　けんきゅう\nぜったい　よくないことに　つかわれちゃう……\\c\nなんとか　しなきゃ！",
+    "translation": "[VAR 0100(0000)], please...\nYou’ve got to help me save him!\\c\nThey can’t be planning to do anything\ngood with Professor Cozmo’s research.\\c\nWe have to do something!"
+  },
+  {
+    "index": 22,
+    "key": "ORAS_Story_0036_0022",
+    "original": "[VAR 0100(0000)]……\nたのむ！　ちからを　かしてくれ\\c\nはかせの　けんきゅう\nぜったいに　あくよう　されちまう\\r\nなんとか　しないと……",
+    "translation": "[VAR 0100(0000)]...\nI know it’s a lot to ask, but we’ve gotta help Cozmo!\\c\nI can’t just stand by here and watch them use his\nlife’s work for their own corrupt reasons!"
+  },
+  {
+    "index": 23,
+    "key": "ORAS_Story_0036_0023",
+    "original": "……あたし　さきに　いくね！\nりゅうせいのたき　で　ごうりゅう　しようね！",
+    "translation": "I...I’m going to head after them right away!\nLet’s meet up at Meteor Falls!"
+  },
+  {
+    "index": 24,
+    "key": "ORAS_Story_0036_0024",
+    "original": "オレは　さきに　いく\nりゅうせいのたき　で　ごうりゅう　しよう",
+    "translation": "I’m going to head to Meteor Falls right away.\nCome catch up to me as soon as you can."
+  },
+  {
+    "index": 25,
+    "key": "ORAS_Story_0036_0025",
+    "original": "よろしくね　[VAR 0100(0000)]くん！",
+    "translation": "I’m counting on you, [VAR 0100(0000)]!"
+  },
+  {
+    "index": 26,
+    "key": "ORAS_Story_0036_0026",
+    "original": "たのむぜ　[VAR 0100(0000)]……！",
+    "translation": "I’m counting on you, [VAR 0100(0000)]!"
+  },
+  {
+    "index": 27,
+    "key": "ORAS_Story_0036_0027",
+    "original": "ああ！　はかせ！\\c\nよかった！　はかせ！\nああ！　はかせ！",
+    "translation": "Ahhh! Professor!\\c\nThank the stars above!\nProfessor, you’re back!"
+  },
+  {
+    "index": 28,
+    "key": "ORAS_Story_0036_0028",
+    "original": "ハ…ハハ……\nこのコたちの　おかげで　なんとかね",
+    "translation": "Hah...haha...\nThanks to these children, I have somehow returned."
+  },
+  {
+    "index": 29,
+    "key": "ORAS_Story_0036_0029",
+    "original": "さっきの　あいつら……\\c\nはかせの　いんせきを　つかって\nなにする　つもり　なんだろ？",
+    "translation": "Those crazy jerks...\\c\nWhat do you think they wanted with the professor’s\nMeteorite anyway?"
+  },
+  {
+    "index": 30,
+    "key": "ORAS_Story_0036_0030",
+    "original": "さっきの　ひとたち……\\c\nはかせの　いんせきを　つかって\nなにする　つもり　なのかな？",
+    "translation": "Those nuts back there...\\c\nWhat do you think they’re hoping to do with the\nprofessor’s Meteorite?"
+  },
+  {
+    "index": 31,
+    "key": "ORAS_Story_0036_0031",
+    "original": "なんか　みるからに\nわるそうな　ヤツら　だったよな……",
+    "translation": "I’ve gotta say, they sure didn’t look like the\ngood guys...but..."
+  },
+  {
+    "index": 32,
+    "key": "ORAS_Story_0036_0032",
+    "original": "なんだか　みるからに\nわるものって　かんじ　だったよね……",
+    "translation": "From the look of them, they kind of seem like\nbad guys, but..."
+  },
+  {
+    "index": 33,
+    "key": "ORAS_Story_0036_0033",
+    "original": "ま　おたがい　きをつけような\\c\n[VAR 0100(0000)]と　ポケモンたちなら\nそんな　しんぱい　してないけど",
+    "translation": "I guess we’d both better be careful from here on out.\\c\nNot that I’m really worried about you, [VAR 0100(0000)].\nYou and your team’d be fine for sure."
+  },
+  {
+    "index": 34,
+    "key": "ORAS_Story_0036_0034",
+    "original": "おたがい　きをつけようね！\\c\n[VAR 0100(0000)]くんと　ポケモンたちなら\nぜんぜん　しんぱい　してないけど！",
+    "translation": "We’ve both got to be careful.\\c\nThough I’m not worried a bit if it’s you and\nyour team, [VAR 0100(0000)]!"
+  },
+  {
+    "index": 35,
+    "key": "ORAS_Story_0036_0035",
+    "trash": true
+  },
+  {
+    "index": 36,
+    "key": "ORAS_Story_0036_0036",
+    "trash": true
+  },
+  {
+    "index": 37,
+    "key": "ORAS_Story_0036_0037",
+    "trash": true
+  },
+  {
+    "index": 38,
+    "key": "ORAS_Story_0036_0038",
+    "trash": true
+  },
+  {
+    "index": 39,
+    "key": "ORAS_Story_0036_0039",
+    "trash": true
+  },
+  {
+    "index": 40,
+    "key": "ORAS_Story_0036_0040",
+    "original": "いんせきを　うばった　やつら……\n[VAR FF00(0002)]えんとつやま[VAR FF00(0000)]で　なにをする　つもり　なのか……",
+    "translation": "Those crooks who took my Meteorite...\nWhat will they do next at [VAR FF00(0002)]Mt. Chimney[VAR FF00(0000)]?"
+  },
+  {
+    "index": 41,
+    "key": "ORAS_Story_0036_0041",
+    "trash": true
+  },
+  {
+    "index": 42,
+    "key": "ORAS_Story_0036_0042",
+    "original": "とにかく　きみたち　ありがとうね\nほんとうに　たすかったよ\\c\nそうだな　おれいに\nこの　わざマシンを　うけとって　ちょうだい",
+    "translation": "But I need to thank you, as well.\nYou truly saved me from disaster.\\c\nI hope you’ll take this TM as some small form\nof repayment."
+  },
+  {
+    "index": 43,
+    "key": "ORAS_Story_0036_0043",
+    "original": "はかせが　ぶじで　いてくれたら\nほかには　なんにも　いらないもの",
+    "translation": "As long as the professor is safe and sound,\nI don’t need anything else..."
+  },
+  {
+    "index": 44,
+    "key": "ORAS_Story_0036_0044",
+    "original": "さいしんの　てんたいぼうえんきょう　だ！\\c\nどこかの　ちゅういき　に\nピントを　あわせてある　みたい！",
+    "translation": "It’s a cutting-edge telescope!\\c\nIt seems to be focused on some\nparticular sector of space!"
+  },
+  {
+    "index": 45,
+    "key": "ORAS_Story_0036_0045",
+    "original": "いんせきに　かんする　ほん　や\nしりょうが　たくさん　ならんでいる！\\c\n『いんせきと　エネルギーの　かんけいせい\nだい１かん　～ポケモン～』\\c\n『いんせきと　エネルギーの　かんけいせい\nだい２かん　～にんげん～』\\c\n『いんせきと　エネルギーの　かんけいせい\nだい３かん　～しぜん～』",
+    "translation": "There are many books and papers\nabout Meteorites!\\c\n“Relativity of Meteorites and Energy\nVol. 1: Pokémon”\\c\n“Relativity of Meteorites and Energy\nVol. 2: Humanity”\\c\n“Relativity of Meteorites and Energy\nVol. 3: Nature”"
+  },
+  {
+    "index": 46,
+    "key": "ORAS_Story_0036_0046",
+    "original": "はかせ　ありがとうございます",
+    "translation": "Thank you, Professor."
+  },
+  {
+    "index": 47,
+    "key": "ORAS_Story_0036_0047",
+    "original": "わあ！　ありがとうございます！\nはかせ！",
+    "translation": "Wow! Thanks, Professor!"
+  },
+  {
+    "index": 48,
+    "key": "ORAS_Story_0036_0048",
+    "original": "……さてと\\c\n[VAR 0100(0000)]は\nこれから　どうするんだ？",
+    "translation": "Now that that’s over with...\\c\nWhat’re you planning to do next, [VAR 0100(0000)]?"
+  },
+  {
+    "index": 49,
+    "key": "ORAS_Story_0036_0049",
+    "original": "……さーてと\\c\n[VAR 0100(0000)]くんは\nこれから　どうするの？",
+    "translation": "We-e-ell...\\c\nWhat’re you gonna do next, [VAR 0100(0000)]?"
+  },
+  {
+    "index": 50,
+    "key": "ORAS_Story_0036_0050",
+    "original": "オレは　つぎの　ジムを\nめざそうと　おもってるよ\\r\nキンセツシティの　ジムをさ",
+    "translation": "I’m thinking of going for my next Gym Badge.\\c\nThe one from Mauville City."
+  },
+  {
+    "index": 51,
+    "key": "ORAS_Story_0036_0051",
+    "original": "あたしはね　つぎの　ジムを\nめざそうと　おもってるんだ\\r\nキンセツシティの　ジムをね",
+    "translation": "I’m thinking of checking out the next Gym on my list.\\c\nIt’s the one in Mauville City."
+  },
+  {
+    "index": 52,
+    "key": "ORAS_Story_0036_0052",
+    "original": "よかったら　[VAR 0100(0000)]も\nいっしょに　いくか？　キンセツシティに",
+    "translation": "Wanna make the trip together, [VAR 0100(0000)]?\nTo Mauville, that is."
+  },
+  {
+    "index": 53,
+    "key": "ORAS_Story_0036_0053",
+    "original": "よかったら　[VAR 0100(0000)]くんも\nいっしょに　いかない？　キンセツシティに！",
+    "translation": "Why don’t you come with me, [VAR 0100(0000)]?\nTo Mauville!"
+  },
+  {
+    "index": 54,
+    "key": "ORAS_Story_0036_0054",
+    "original": "そっか\nきが　かわったら　おしえてよ\\c\nキンセツシティって　ホウエンの\nちゅうしんに　あるから\\r\nいろんな　ところに　いきやすいんだよね\\c\nそういえば　りゅうせいのたきの　やつらが\nいってた　えんとつやまも\\r\nあそこから　なら　ちかいな",
+    "translation": "Ah, right.\nWell, tell me if you change your mind.\\c\nMauville’s right in the middle of Hoenn,\nso you can go to all sorts of places from there.\\c\nEven Mt. Chimney, the place those guys\nwere talking about at Meteor Falls, is\\r\na pretty short trip from Mauville."
+  },
+  {
+    "index": 55,
+    "key": "ORAS_Story_0036_0055",
+    "original": "そっか\nきが　かわったら　おしえてよ\\c\nキンセツシティって　ホウエンの\nちゅうしんに　あるから\\r\nいろんな　ところに　いきやすいよね\\c\n……そういえば　りゅうせいのたきの\nひとたちが　いってた　えんとつやまも\\r\nあそこから　なら　ちかいね",
+    "translation": "Oh. Right.\nWell, tell me if you change your mind!\\c\nMauville’s right in the middle of Hoenn,\nso you can go to all sorts of places from there.\\c\nEven Mt. Chimney, the place those guys\nwere talking about at Meteor Falls, in fact.\\r\nIt’s just a short trip from Mauville."
+  },
+  {
+    "index": 56,
+    "key": "ORAS_Story_0036_0056",
+    "original": "うん　それじゃ　いこうか",
+    "translation": "Cool. Let’s go then."
+  },
+  {
+    "index": 57,
+    "key": "ORAS_Story_0036_0057",
+    "original": "りょうかい！\nじゃ　しゅっぱつ　しよっか！",
+    "translation": "Right on!\nLet’s hit the road!"
+  },
+  {
+    "index": 58,
+    "key": "ORAS_Story_0036_0058",
+    "original": "おや　いらっしゃい",
+    "translation": "Oh! Why, hello again!"
+  },
+  {
+    "index": 59,
+    "key": "ORAS_Story_0036_0059",
+    "original": "……そうそう\\c\nきみに　さいかい　したら\nわたそうと　おもっていたものが　あったんだ",
+    "translation": "What good fortune...\\c\nI’d been thinking that if I saw you again,\nI would want to give you this..."
+  },
+  {
+    "index": 60,
+    "key": "ORAS_Story_0036_0060",
+    "original": "せんじつ　りゅうせいのたきで\nさいくつ　さぎょうを　していたら\\r\nぐうぜん　はっけん　してね\\c\nきみたちの　たびの\nおやくに　たてれば　うれしいな\\c\nしかし　それにしても……",
+    "translation": "I happened to pick this up some\ntime ago, while doing excavation\\r\nat Meteor Falls.\\c\nI hoped it might help you and your\nteam along on your journey.\\c\nBut I’m still astounded by it all."
+  },
+  {
+    "index": 61,
+    "key": "ORAS_Story_0036_0061",
+    "original": "メガストーンや　キーストーンと\nいんせきの　かんれんせい……\\c\nまいにち　あたらしい　じじつが\nあきらかに　なっていてね\\r\nじつに　けんきゅう　しがいが　あるよ",
+    "translation": "A relationship between the Mega Stones, Key\nStones, and the Meteorites...\\c\nMy, but new facts do come to light every day!\nThis is what makes my research feel worthwhile!"
+  },
+  {
+    "index": 62,
+    "key": "ORAS_Story_0036_0062",
+    "original": "カロスちほうの　ゆうじんに\nメガシンカの　けんきゅうを　している\\r\nおとこが　いてね\\c\nすうねんまえ　りゅうせいのたき　を\nちゅうしんに　いんせきの　けんきゅうを\\r\nいっしょに　した　なか　なんだけれど\\c\nさっそく　かれにも　じょうほうを\nきょうゆうした　ところ　なんだよ\\c\nかれの　けんきゅうが　はかどり\nのちの　トレーナーや　ポケモンの\\r\nたすけに　なれば　うれしいなあ",
+    "translation": "I know a man, a dear friend in the Kalos region, who\nhas been researching Mega Evolution.\\c\nWe worked together a few years back here at Meteor Falls\nresearching Meteorites.\\c\nI’ll have to share this information with him at once.\\c\nIt might propel his research forward, and help future\nTrainers and Pokémon. I hope it does."
+  },
+  {
+    "index": 63,
+    "key": "ORAS_Story_0036_0063",
+    "original": "おやおや　いらっしゃい\nゆっくり　していってね",
+    "translation": "Oh, welcome, welcome!\nMake yourself at home."
+  }
+]

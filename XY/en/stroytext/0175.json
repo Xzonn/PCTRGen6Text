@@ -1,0 +1,134 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Story_0175_0000",
+    "original": "あら　[VAR 0100(0000)]\nあなたの　しゃくいは　なに？\\c\nえっ？\nしゃくい　ないの！？\\c\nあなたの　つよさなら　もっていても\nぜんぜん　おかしくないのに……！",
+    "translation": "Oh, if it isn’t [VAR 0100(0000)].\nWhat is your title in the nobility?\\c\nWhat?\nYou don’t have a title?!\\c\nThat’s a surprise. No one could doubt that\na kid as strong as you should have one."
+  },
+  {
+    "index": 1,
+    "key": "XY_Story_0175_0001",
+    "original": "しゃくい　って　いうのはね\\c\nここ　バトルシャトーで\nじつりょくが　みとめられた\\c\nひとにぎりの　トレーナーにのみ\nあたえられる　しょうごう　なの！",
+    "translation": "See, your title here at the Battle Chateau\nshows everyone just how strong you are.\\c\nOnly a handful of Trainers can join the\nranks of the nobility and earn these titles!"
+  },
+  {
+    "index": 2,
+    "key": "XY_Story_0175_0002",
+    "original": "ビオラさん　こちらは？\\c\nおお！\nバグバッジを　おもち　ということは\\c\nビオラさんに　みとめられた\nトレーナーさんの　ようですね",
+    "translation": "Lady Viola, are you acquainted with the\nyoung [VAR 1100(00FF,0409)]gentlemanlady?\\c\nAhh, I see you carry the Bug Badge, young [VAR 1100(00FF,0403)]sirmiss.\\c\nIt appears that Lady Viola has recognized\nyour ability as a Trainer, then."
+  },
+  {
+    "index": 3,
+    "key": "XY_Story_0175_0003",
+    "original": "はじめまして\nわたくし　イッコンと　もうします\\c\nあなたは？\\c\n……　……　……\n……　……　……\\c\nほう！\n[VAR 0100(0000)]さん　とな",
+    "translation": "It is a pleasure to meet you, my l[VAR 1100(00FF,0303)]ordady.\nMy name is Hennessy.\\c\nMight I ask your name?\\c\n... ... ...\\c\n[VAR 1100(00FF,0403)]SirLady [VAR 0100(0000)]? A fine name."
+  },
+  {
+    "index": 4,
+    "key": "XY_Story_0175_0004",
+    "original": "わたし　すいせん　しますから\n[VAR 0100(0000)]　に\\r\nしゃくいを　あたえると　いうのは？\\c\nつよい　トレーナー　ですから　きっと\nバトルシャトーの　ために　なります",
+    "translation": "I will gladly recommend [VAR 0100(0000)],\nso will you grant h[VAR 1100(00FF,0202)]imer a beginning title?\\c\n[VAR 1100(00FF,0201)]HShe has the makings of a very strong Trainer, so\nI’m sure [VAR 1100(00FF,0100)]she will contribute to the Battle Chateau."
+  },
+  {
+    "index": 5,
+    "key": "XY_Story_0175_0005",
+    "original": "ほう　なるほど……！\\c\nビオラさんの　すいせん　でしたら\nしかくとしては　じゅうぶん　でしょう\\c\nそれに……\\c\nわたしも　ただならぬ　なにかを\n[VAR 0100(0000)]さんから　かんじます",
+    "translation": "Of course, ma’am!\\c\nIf you are willing to speak for h[VAR 1100(00FF,0202)]imer,\nLady Viola, then that is more than sufficient.\\c\nAnd besides...\\c\nI, too, sense extraordinary potential emanating\nfrom young [VAR 1100(00FF,0403)]SirLady [VAR 0100(0000)]."
+  },
+  {
+    "index": 6,
+    "key": "XY_Story_0175_0006",
+    "original": "[VAR 0100(0000)]さん！\\c\nバロンの　しゃくいを\nいまから　あなたに　あたえましょう！",
+    "translation": "Sir [VAR 0100(0000)]!\nYou are hereby granted the title of Baron!"
+  },
+  {
+    "index": 7,
+    "key": "XY_Story_0175_0007",
+    "original": "[VAR 0100(0000)]さん！\\c\nバロネスの　しゃくいを\nいまから　あなたに　あたえましょう！",
+    "translation": "Lady [VAR 0100(0000)]!\nYou are hereby granted the title of Baroness!"
+  },
+  {
+    "index": 8,
+    "key": "XY_Story_0175_0008",
+    "original": "[VAR 0100(0000)]は\nバロンの　しゃくいを　てにいれた！",
+    "translation": "[VAR 0100(0000)] received the title of [VAR FF00(0001)]Baron[VAR FF00(0000)]!"
+  },
+  {
+    "index": 9,
+    "key": "XY_Story_0175_0009",
+    "original": "[VAR 0100(0000)]は\nバロネスの　しゃくいを　てにいれた！",
+    "translation": "[VAR 0100(0000)] received the title of [VAR FF00(0001)]Baroness[VAR FF00(0000)]!"
+  },
+  {
+    "index": 10,
+    "key": "XY_Story_0175_0010",
+    "original": "しゃくいを　おもちの　かたは\nおなじく　しゃくいを　おもちの\\r\nかたがたと　しょうぶ　できます\\c\nだんせいなら　バロン\nじょせいなら　バロネスは\\c\nしゃくい　としては\nいちばん　した　ですが\\c\nここで　しょうぶを　くりかえし\nかつことで　しゃくいも　あがります\\c\nそうすれば　より　たかい　しゃくいの\nかたがたが　あなたに　きょうみをもち\\r\nここに　つどうように　なるでしょう",
+    "translation": "Trainers with noble titles can do battle against\nother Trainers with titles in the nobility here\\r\nat the Battle Chateau.\\c\nThe title of Baron or Baroness places you at the\nlowest rank of nobility. Continue to battle here, and\\r\nyour victories will increase your rank and your title.\\c\nThen it’s likely that higher-ranking members of the\nnobility will appear in hope of fighting you, sir."
+  },
+  {
+    "index": 11,
+    "key": "XY_Story_0175_0011",
+    "original": "しゃくいを　おもちの　かたは\nおなじく　しゃくいを　おもちの\\r\nかたがたと　しょうぶ　できます\\c\nじょせいなら　バロネス\nだんせいなら　バロンは\\c\nしゃくい　としては\nいちばん　した　ですが\\c\nここで　しょうぶを　くりかえし\nかつことで　しゃくいも　あがります\\c\nそうすれば　より　たかい　しゃくいの\nかたがたが　あなたに　きょうみをもち\\r\nここに　つどうように　なるでしょう",
+    "translation": "Trainers with noble titles can do battle against\nother Trainers with titles in the nobility here\\r\nat the Battle Chateau.\\c\nThe title of Baron or Baroness places you at the\nlowest rank of nobility. Continue to battle here, and\\r\nyour victories will increase your rank and your title.\\c\nThen it’s likely that higher-ranking members of the\nnobility will appear in hope of fighting you, my lady."
+  },
+  {
+    "index": 12,
+    "key": "XY_Story_0175_0012",
+    "original": "わからないことが　あれば　いりぐちの\nふたりに　おたずねください\\c\nでは　[VAR 0100(0000)]さん　ビオラさん\nしつれい　いたします",
+    "translation": "If you ever have any questions, please direct\nyour inquiries to the two clerks at the door.\\c\nWell then, [VAR 1100(00FF,0403)]SirLady [VAR 0100(0000)], Lady Viola.\nI will take my leave now."
+  },
+  {
+    "index": 13,
+    "key": "XY_Story_0175_0013",
+    "original": "あたしも\nしゃくいを　もっているの！\\c\nサイコーの　しゃくいを　めざして\nおたがい　きそいあえたら　いいよね！",
+    "translation": "I’m also a member of the nobility, so let’s battle\nagain if we get the chance!"
+  },
+  {
+    "index": 14,
+    "key": "XY_Story_0175_0014",
+    "original": "おお！\nよい　タイミングで　きてくださった\\c\nさきほど　すべての\nデュークと　ダッチェスが\\c\n[VAR 0100(0000)]さんの\nグランデューク　しょうかくを\\r\nみとめて　くださいました\\c\nこれより　[VAR 0100(0000)]さんは\nしゃくいの　ちょうてん\\r\nグランデュークを　おなのり　ください",
+    "translation": "Oh my! You have come at a fantastic time,\nSir [VAR 0100(0000)].\\c\nAll those with the title of Duke or Duchess have\ndiscussed the issue and come to a decision...\\c\nThey have agreed that you should be awarded\nthe title of Grand Duke.\\c\nYou have now achieved the highest rank in all\nof the nobility, Sir [VAR 0100(0000)].\\c\nPlease proudly use your new title of Grand Duke."
+  },
+  {
+    "index": 15,
+    "key": "XY_Story_0175_0015",
+    "original": "おお！\nよい　タイミングで　きてくださった\\c\nさきほど　すべての\nデュークと　ダッチェスが\\c\n[VAR 0100(0000)]さんの\nグランダッチェス　しょうかくを\\r\nみとめて　くださいました\\c\nこれより　[VAR 0100(0000)]さんは\nしゃくいの　ちょうてん\\r\nグランダッチェスを　おなのり　ください",
+    "translation": "Oh my! You have come at a fantastic time,\nLady [VAR 0100(0000)].\\c\nAll those with the title of Duke or Duchess have\ndiscussed the issue and come to a decision...\\c\nThey have agreed that you should be awarded\nthe title of Grand Duchess.\\c\nYou have now achieved the highest rank in all\nof the nobility, Lady [VAR 0100(0000)].\\r\nPlease proudly use this new title of Grand Duchess."
+  },
+  {
+    "index": 16,
+    "key": "XY_Story_0175_0016",
+    "original": "[VAR 0100(0000)]は\nグランデュークの\\r\nしゃくいを　てにいれた！",
+    "translation": "[VAR 0100(0000)] received the title of [VAR FF00(0001)]Grand Duke[VAR FF00(0000)]!"
+  },
+  {
+    "index": 17,
+    "key": "XY_Story_0175_0017",
+    "original": "[VAR 0100(0000)]は\nグランダッチェスの\\r\nしゃくいを　てにいれた！",
+    "translation": "[VAR 0100(0000)] gained the title of [VAR FF00(0001)]Grand Duchess[VAR FF00(0000)]!"
+  },
+  {
+    "index": 18,
+    "key": "XY_Story_0175_0018",
+    "original": "それと　グランデュークだけが\nつかえる　ちょうせんじょうを\\r\nてはい　させて　いただきました\\c\n[VAR 0100(0000)]さん　なら\nうまく　つかいこなせるでしょう",
+    "translation": "Let me provide you with a special Writ of\nChallenge, which only the Grand Duke may use.\\c\nI’m sure that you’ll be able to use it to\nits fullest, Master [VAR 0100(0000)]."
+  },
+  {
+    "index": 19,
+    "key": "XY_Story_0175_0019",
+    "original": "それと　グランダッチェスだけが\nつかえる　ちょうせんじょうを\\r\nてはい　させて　いただきました\\c\n[VAR 0100(0000)]さん　なら\nうまく　つかいこなせるでしょう",
+    "translation": "Let me provide you with a special Writ of\nChallenge, which only the Grand Duchess may use.\\c\nI’m sure that you’ll be able to use it to\nthe fullest, Lady [VAR 0100(0000)]."
+  },
+  {
+    "index": 20,
+    "key": "XY_Story_0175_0020",
+    "original": "グランデューク　[VAR 0100(0000)]！\\c\nこれからも　われらの\nよき　おてほんで　あってください\\c\nそれでは　しつれい　いたします",
+    "translation": "Grand Duke [VAR 0100(0000)]!\\c\nI hope that you will continue to serve as an\nexample to us all, sir.\\c\nNow, if you will excuse me..."
+  },
+  {
+    "index": 21,
+    "key": "XY_Story_0175_0021",
+    "original": "グランダッチェス　[VAR 0100(0000)]！\\c\nこれからも　われらの\nよき　おてほんで　あってください\\c\nそれでは　しつれい　いたします",
+    "translation": "Grand Duchess [VAR 0100(0000)]!\\c\nI hope that you will continue to serve as an\nexample to us all, my lady.\\c\nNow, if you will excuse me..."
+  }
+]

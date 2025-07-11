@@ -1,0 +1,2016 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Game_0057_0000",
+    "original": "ともだち",
+    "translation": "Friends"
+  },
+  {
+    "index": 1,
+    "key": "XY_Game_0057_0001",
+    "original": "しりあい",
+    "translation": "Acquaintances"
+  },
+  {
+    "index": 2,
+    "key": "XY_Game_0057_0002",
+    "original": "とおりすがり",
+    "translation": "Passersby"
+  },
+  {
+    "index": 3,
+    "key": "XY_Game_0057_0003",
+    "trash": true
+  },
+  {
+    "index": 4,
+    "key": "XY_Game_0057_0004",
+    "original": "ルールを　えらぶ",
+    "translation": "Select rules"
+  },
+  {
+    "index": 5,
+    "key": "XY_Game_0057_0005",
+    "original": "あいてに　えらんでもらう",
+    "translation": "Let the other player select the rules"
+  },
+  {
+    "index": 6,
+    "key": "XY_Game_0057_0006",
+    "original": "3DSほんたいが　かわったので\nともだちを　こうしん　します！",
+    "translation": "The Nintendo 3DS system has been changed.\nUpdating Friends!"
+  },
+  {
+    "index": 7,
+    "key": "XY_Game_0057_0007",
+    "original": "[VAR 0124(0000)]",
+    "translation": "[VAR 0124(0000)]",
+    "trash": true
+  },
+  {
+    "index": 8,
+    "key": "XY_Game_0057_0008",
+    "original": "[VAR 0124(0000)]…",
+    "translation": "[VAR 0124(0000)]..."
+  },
+  {
+    "index": 9,
+    "key": "XY_Game_0057_0009",
+    "original": "[VAR 0100(0000)]",
+    "translation": "[VAR 0100(0000)]",
+    "trash": true
+  },
+  {
+    "index": 10,
+    "key": "XY_Game_0057_0010",
+    "original": "ちかくの　ひとと　たいせん",
+    "translation": "Battle with Someone Nearby"
+  },
+  {
+    "index": 11,
+    "key": "XY_Game_0057_0011",
+    "original": "まわりの　ひとと　たいせん",
+    "translation": "Battle with Someone in the Area"
+  },
+  {
+    "index": 12,
+    "key": "XY_Game_0057_0012",
+    "original": "とおくの　ひとと　たいせん",
+    "translation": "Battle with Someone Far Away"
+  },
+  {
+    "index": 13,
+    "key": "XY_Game_0057_0013",
+    "original": "ちかくの　ひとと　こうかん",
+    "translation": "Trade with Someone Nearby"
+  },
+  {
+    "index": 14,
+    "key": "XY_Game_0057_0014",
+    "original": "まわりの　ひとと　こうかん",
+    "translation": "Trade with Someone in the Area"
+  },
+  {
+    "index": 15,
+    "key": "XY_Game_0057_0015",
+    "original": "とおくの　ひとと　こうかん",
+    "translation": "Trade with Someone Far Away"
+  },
+  {
+    "index": 16,
+    "key": "XY_Game_0057_0016",
+    "original": "せきがいせんつうしん",
+    "translation": "Infrared Connection"
+  },
+  {
+    "index": 17,
+    "key": "XY_Game_0057_0017",
+    "original": "ローカルつうしん",
+    "translation": "Local Wireless"
+  },
+  {
+    "index": 18,
+    "key": "XY_Game_0057_0018",
+    "original": "インターネット",
+    "translation": "Internet"
+  },
+  {
+    "index": 19,
+    "key": "XY_Game_0057_0019",
+    "trash": true
+  },
+  {
+    "index": 20,
+    "key": "XY_Game_0057_0020",
+    "trash": true
+  },
+  {
+    "index": 21,
+    "key": "XY_Game_0057_0021",
+    "original": "はい",
+    "translation": "Yes"
+  },
+  {
+    "index": 22,
+    "key": "XY_Game_0057_0022",
+    "original": "いいえ",
+    "translation": "No"
+  },
+  {
+    "index": 23,
+    "key": "XY_Game_0057_0023",
+    "trash": true
+  },
+  {
+    "index": 24,
+    "key": "XY_Game_0057_0024",
+    "original": "ハッピーな　きもちや　できごとを\nみんなに　おくってみよう！",
+    "translation": "Tell everyone you’re feeling happy!"
+  },
+  {
+    "index": 25,
+    "key": "XY_Game_0057_0025",
+    "original": "[VAR 018B(0000)]\nと　みんなに　おくりました！",
+    "translation": "You told everyone:\n[VAR 018B(0000)]!"
+  },
+  {
+    "index": 26,
+    "key": "XY_Game_0057_0026",
+    "original": "[VAR 018B(0000)]\nの　メッセージを　かえますか？",
+    "translation": "Change your message from\n[VAR 018B(0000)]?"
+  },
+  {
+    "index": 27,
+    "key": "XY_Game_0057_0027",
+    "original": "しばらく　おまち　ください……",
+    "translation": "Please wait..."
+  },
+  {
+    "index": 28,
+    "key": "XY_Game_0057_0028",
+    "original": "あいての　じゅんびが　できたら\nせきがいせんを　あわせて　ください！",
+    "translation": "Line up infrared transceivers."
+  },
+  {
+    "index": 29,
+    "key": "XY_Game_0057_0029",
+    "original": "あいてと　ちがう　あそびを\nえらんで　います",
+    "translation": "You’ve selected a different way\nto play from the other player."
+  },
+  {
+    "index": 30,
+    "key": "XY_Game_0057_0030",
+    "original": "どちらかが　たいせんルールを\nえらんで　ください！",
+    "translation": "One player must select\nthe rules for the battle."
+  },
+  {
+    "index": 31,
+    "key": "XY_Game_0057_0031",
+    "original": "せきがいせんを　はなして\nしばらく　おまち　ください……",
+    "translation": "You may now separate the infrared\ntransceivers... Please wait."
+  },
+  {
+    "index": 32,
+    "key": "XY_Game_0057_0032",
+    "trash": true
+  },
+  {
+    "index": 33,
+    "key": "XY_Game_0057_0033",
+    "trash": true
+  },
+  {
+    "index": 34,
+    "key": "XY_Game_0057_0034",
+    "trash": true
+  },
+  {
+    "index": 35,
+    "key": "XY_Game_0057_0035",
+    "trash": true
+  },
+  {
+    "index": 36,
+    "key": "XY_Game_0057_0036",
+    "trash": true
+  },
+  {
+    "index": 37,
+    "key": "XY_Game_0057_0037",
+    "original": "あいての　にんずうが　おおいので\nいっしょに　あそべません",
+    "translation": "There are too many players,\nso you cannot play together."
+  },
+  {
+    "index": 38,
+    "key": "XY_Game_0057_0038",
+    "trash": true
+  },
+  {
+    "index": 39,
+    "key": "XY_Game_0057_0039",
+    "original": "あいてを　えらんで　ください！",
+    "translation": "Whom will you choose?"
+  },
+  {
+    "index": 40,
+    "key": "XY_Game_0057_0040",
+    "trash": true
+  },
+  {
+    "index": 41,
+    "key": "XY_Game_0057_0041",
+    "original": "ともだち／しりあいの　だれか",
+    "translation": "Invite Friends/Acquaintances"
+  },
+  {
+    "index": 42,
+    "key": "XY_Game_0057_0042",
+    "trash": true
+  },
+  {
+    "index": 43,
+    "key": "XY_Game_0057_0043",
+    "trash": true
+  },
+  {
+    "index": 44,
+    "key": "XY_Game_0057_0044",
+    "original": "この　メンバーを　さそいますが\nよろしい　ですか？",
+    "translation": "These members will be invited.\nIs this OK?"
+  },
+  {
+    "index": 45,
+    "key": "XY_Game_0057_0045",
+    "original": "ともだちの　[VAR 0100(0000)]さんに\nたいせんを　もうしこんでいます！",
+    "translation": "Challenging your Friend\n[VAR 0100(0000)] to a battle!"
+  },
+  {
+    "index": 46,
+    "key": "XY_Game_0057_0046",
+    "original": "しりあいの　[VAR 0100(0000)]さんに\nたいせんを　もうしこんでいます！",
+    "translation": "Challenging your Acquaintance\n[VAR 0100(0000)] to a battle!"
+  },
+  {
+    "index": 47,
+    "key": "XY_Game_0057_0047",
+    "original": "とおりすがりの　[VAR 0100(0000)]さんに\nたいせんを　もうしこんでいます！",
+    "translation": "Challenging the Passerby\n[VAR 0100(0000)] to a battle!"
+  },
+  {
+    "index": 48,
+    "key": "XY_Game_0057_0048",
+    "original": "たいせん　あいてを　ぼしゅうちゅう！",
+    "translation": "Seeking battle opponents!"
+  },
+  {
+    "index": 49,
+    "key": "XY_Game_0057_0049",
+    "original": "たいせんを　ちゅうし　しますか？",
+    "translation": "Call off the battle?"
+  },
+  {
+    "index": 50,
+    "key": "XY_Game_0057_0050",
+    "original": "[VAR 0100(0000)]さんと　あそぶ！",
+    "translation": "Play with [VAR 0100(0000)]!"
+  },
+  {
+    "index": 51,
+    "key": "XY_Game_0057_0051",
+    "original": "シングルバトルの\nノーマルルールで　もうしこみますか？",
+    "translation": "Ask for a Single Battle\nwith normal rules?"
+  },
+  {
+    "index": 52,
+    "key": "XY_Game_0057_0052",
+    "original": "シングルバトルの\nフラットルールで　もうしこみますか？",
+    "translation": "Ask for a Single Battle\nwith flat rules?"
+  },
+  {
+    "index": 53,
+    "key": "XY_Game_0057_0053",
+    "original": "シングルバトルの\nせいげんなしで　もうしこみますか？",
+    "translation": "Ask for a Single Battle\nwith no restrictions?"
+  },
+  {
+    "index": 54,
+    "key": "XY_Game_0057_0054",
+    "original": "ダブルバトルの\nノーマルルールで　もうしこみますか？",
+    "translation": "Ask for a Double Battle\nwith normal rules?"
+  },
+  {
+    "index": 55,
+    "key": "XY_Game_0057_0055",
+    "original": "ダブルバトルの\nフラットルールで　もうしこみますか？",
+    "translation": "Ask for a Double Battle\nwith flat rules?"
+  },
+  {
+    "index": 56,
+    "key": "XY_Game_0057_0056",
+    "original": "ダブルバトルの\nせいげんなしで　もうしこみますか？",
+    "translation": "Ask for a Double Battle\nwith no restrictions?"
+  },
+  {
+    "index": 57,
+    "key": "XY_Game_0057_0057",
+    "original": "トリプルバトルの\nノーマルルールで　もうしこみますか？",
+    "translation": "Ask for a Triple Battle\nwith normal rules?"
+  },
+  {
+    "index": 58,
+    "key": "XY_Game_0057_0058",
+    "original": "トリプルバトルの\nフラットルールで　もうしこみますか？",
+    "translation": "Ask for a Triple Battle\nwith flat rules?"
+  },
+  {
+    "index": 59,
+    "key": "XY_Game_0057_0059",
+    "original": "トリプルバトルの\nせいげんなしで　もうしこみますか？",
+    "translation": "Ask for a Triple Battle\nwith no restrictions?"
+  },
+  {
+    "index": 60,
+    "key": "XY_Game_0057_0060",
+    "original": "ローテーションバトルの\nノーマルルールで　もうしこみますか？",
+    "translation": "Ask for a Rotation Battle\nwith normal rules?"
+  },
+  {
+    "index": 61,
+    "key": "XY_Game_0057_0061",
+    "original": "ローテーションバトルの\nフラットルールで　もうしこみますか？",
+    "translation": "Ask for a Rotation Battle\nwith flat rules?"
+  },
+  {
+    "index": 62,
+    "key": "XY_Game_0057_0062",
+    "original": "ローテーションバトルの\nせいげんなしで　もうしこみますか？",
+    "translation": "Ask for a Rotation Battle\nwith no restrictions?"
+  },
+  {
+    "index": 63,
+    "key": "XY_Game_0057_0063",
+    "trash": true
+  },
+  {
+    "index": 64,
+    "key": "XY_Game_0057_0064",
+    "trash": true
+  },
+  {
+    "index": 65,
+    "key": "XY_Game_0057_0065",
+    "trash": true
+  },
+  {
+    "index": 66,
+    "key": "XY_Game_0057_0066",
+    "original": "ともだちの　[VAR 0100(0000)]さんから\n[VAR 0110(0001)]を　もらった！",
+    "translation": "Received [VAR 0110(0001)] from your\nFriend [VAR 0100(0000)]!"
+  },
+  {
+    "index": 67,
+    "key": "XY_Game_0057_0067",
+    "original": "しりあいの　[VAR 0100(0000)]さんから\n[VAR 0110(0001)]を　もらった！",
+    "translation": "Received [VAR 0110(0001)] from your\nAcquaintance [VAR 0100(0000)]!"
+  },
+  {
+    "index": 68,
+    "key": "XY_Game_0057_0068",
+    "original": "とおりすがりの　[VAR 0100(0000)]さんから\n[VAR 0110(0001)]を　もらった！",
+    "translation": "Received [VAR 0110(0001)] from\nthe Passerby [VAR 0100(0000)]!"
+  },
+  {
+    "index": 69,
+    "key": "XY_Game_0057_0069",
+    "original": "[VAR 0110(0001)]を\nつかった！",
+    "translation": "Used [VAR 0110(0001)]!"
+  },
+  {
+    "index": 70,
+    "key": "XY_Game_0057_0070",
+    "original": "[VAR 0100(0000)]さんの\n[VAR 0110(0001)]を　つかった！",
+    "translation": "Used [VAR 0100(0000)]’s\n[VAR 0110(0001)]!"
+  },
+  {
+    "index": 71,
+    "key": "XY_Game_0057_0071",
+    "trash": true
+  },
+  {
+    "index": 72,
+    "key": "XY_Game_0057_0072",
+    "original": "[VAR 0100(0000)]さんに　つかう？",
+    "translation": "Use on [VAR 0100(0000)]?"
+  },
+  {
+    "index": 73,
+    "key": "XY_Game_0057_0073",
+    "original": "[VAR 0110(0001)]の\nレベルが　あがった！",
+    "translation": "[VAR 0110(0001)]’s level went up!"
+  },
+  {
+    "index": 74,
+    "key": "XY_Game_0057_0074",
+    "original": "[VAR 0100(0000)]は　あらたに\n[VAR 0110(0001)]を　おぼえた！",
+    "translation": "[VAR 0100(0000)] learned\n[VAR 0110(0001)]!"
+  },
+  {
+    "index": 75,
+    "key": "XY_Game_0057_0075",
+    "original": "[VAR 0100(0000)]さん　から　うけとる？",
+    "translation": "Receive power from [VAR 0100(0000)]?"
+  },
+  {
+    "index": 76,
+    "key": "XY_Game_0057_0076",
+    "original": "どの　たいせんを　するか\nきめてください！",
+    "translation": "Decide which kind of\nbattle to have!"
+  },
+  {
+    "index": 77,
+    "key": "XY_Game_0057_0077",
+    "original": "たいせん",
+    "translation": "Battle"
+  },
+  {
+    "index": 78,
+    "key": "XY_Game_0057_0078",
+    "original": "あそぶにんずう",
+    "translation": "Number of Players"
+  },
+  {
+    "index": 79,
+    "key": "XY_Game_0057_0079",
+    "original": "ふたりで　たいせん",
+    "translation": "Two-Player Match"
+  },
+  {
+    "index": 80,
+    "key": "XY_Game_0057_0080",
+    "original": "よにんで　たいせん",
+    "translation": "Four-Player Match"
+  },
+  {
+    "index": 81,
+    "key": "XY_Game_0057_0081",
+    "original": "たいせんけいしき",
+    "translation": "Battle Format"
+  },
+  {
+    "index": 82,
+    "key": "XY_Game_0057_0082",
+    "original": "シングルバトル",
+    "translation": "Single Battle"
+  },
+  {
+    "index": 83,
+    "key": "XY_Game_0057_0083",
+    "original": "ダブルバトル",
+    "translation": "Double Battle"
+  },
+  {
+    "index": 84,
+    "key": "XY_Game_0057_0084",
+    "original": "トリプルバトル",
+    "translation": "Triple Battle"
+  },
+  {
+    "index": 85,
+    "key": "XY_Game_0057_0085",
+    "original": "ローテーションバトル",
+    "translation": "Rotation Battle"
+  },
+  {
+    "index": 86,
+    "key": "XY_Game_0057_0086",
+    "original": "マルチバトル",
+    "translation": "Multi Battle"
+  },
+  {
+    "index": 87,
+    "key": "XY_Game_0057_0087",
+    "original": "たいせんルール",
+    "translation": "Battle Rules"
+  },
+  {
+    "index": 88,
+    "key": "XY_Game_0057_0088",
+    "original": "ノーマルルール",
+    "translation": "Normal Rules"
+  },
+  {
+    "index": 89,
+    "key": "XY_Game_0057_0089",
+    "original": "フラットルール",
+    "translation": "Flat Rules"
+  },
+  {
+    "index": 90,
+    "key": "XY_Game_0057_0090",
+    "original": "せいげんなし",
+    "translation": "No Restrictions"
+  },
+  {
+    "index": 91,
+    "key": "XY_Game_0057_0091",
+    "trash": true
+  },
+  {
+    "index": 92,
+    "key": "XY_Game_0057_0092",
+    "original": "ハンデあり",
+    "translation": "Handicap on"
+  },
+  {
+    "index": 93,
+    "key": "XY_Game_0057_0093",
+    "original": "ハンデなし",
+    "translation": "Handicap off"
+  },
+  {
+    "index": 94,
+    "key": "XY_Game_0057_0094",
+    "original": "けってい",
+    "translation": "Confirm"
+  },
+  {
+    "index": 95,
+    "key": "XY_Game_0057_0095",
+    "trash": true
+  },
+  {
+    "index": 96,
+    "key": "XY_Game_0057_0096",
+    "trash": true
+  },
+  {
+    "index": 97,
+    "key": "XY_Game_0057_0097",
+    "trash": true
+  },
+  {
+    "index": 98,
+    "key": "XY_Game_0057_0098",
+    "trash": true
+  },
+  {
+    "index": 99,
+    "key": "XY_Game_0057_0099",
+    "original": "ともだちの　[VAR 0100(0000)]さんが\nたいせんを　もうしこんで　きました！",
+    "translation": "Your Friend [VAR 0100(0000)]\nhas challenged you to battle!"
+  },
+  {
+    "index": 100,
+    "key": "XY_Game_0057_0100",
+    "original": "しりあいの　[VAR 0100(0000)]さんが\nたいせんを　もうしこんで　きました！",
+    "translation": "Your Acquaintance [VAR 0100(0000)]\nhas challenged you to battle!"
+  },
+  {
+    "index": 101,
+    "key": "XY_Game_0057_0101",
+    "original": "とおりすがりの　[VAR 0100(0000)]さんが\nたいせんを　もうしこんで　きました！",
+    "translation": "The Passerby [VAR 0100(0000)]\nhas challenged you to battle!"
+  },
+  {
+    "index": 102,
+    "key": "XY_Game_0057_0102",
+    "original": "この　ルールで　しょうぶします！\nよろしいですか？",
+    "translation": "The battle will use these rules.\nIs this OK?"
+  },
+  {
+    "index": 103,
+    "key": "XY_Game_0057_0103",
+    "original": "あいての　つごうが　わるいので\nたいせんを　ちゅうし　します",
+    "translation": "There appears to be a problem.\nThe battle will be canceled."
+  },
+  {
+    "index": 104,
+    "key": "XY_Game_0057_0104",
+    "original": "じょうけんを　みたして　いないので\nさんか　できません",
+    "translation": "You don’t meet the conditions,\nso you cannot participate."
+  },
+  {
+    "index": 105,
+    "key": "XY_Game_0057_0105",
+    "trash": true
+  },
+  {
+    "index": 106,
+    "key": "XY_Game_0057_0106",
+    "trash": true
+  },
+  {
+    "index": 107,
+    "key": "XY_Game_0057_0107",
+    "original": "シングルバトルの\nノーマルルールで　しょうぶ　しよう！",
+    "translation": "Let’s have a Single Battle with\nnormal rules!"
+  },
+  {
+    "index": 108,
+    "key": "XY_Game_0057_0108",
+    "original": "シングルバトルの\nフラットルールで　しょうぶ　しよう！",
+    "translation": "Let’s have a Single Battle with\nflat rules!"
+  },
+  {
+    "index": 109,
+    "key": "XY_Game_0057_0109",
+    "original": "シングルバトルの\nせいげんなしで　しょうぶ　しよう！",
+    "translation": "Let’s have a Single Battle with\nno restrictions!"
+  },
+  {
+    "index": 110,
+    "key": "XY_Game_0057_0110",
+    "original": "ダブルバトルの\nノーマルルールで　しょうぶ　しよう！",
+    "translation": "Let’s have a Double Battle with\nnormal rules!"
+  },
+  {
+    "index": 111,
+    "key": "XY_Game_0057_0111",
+    "original": "ダブルバトルの\nフラットルールで　しょうぶ　しよう！",
+    "translation": "Let’s have a Double Battle with\nflat rules!"
+  },
+  {
+    "index": 112,
+    "key": "XY_Game_0057_0112",
+    "original": "ダブルバトルの\nせいげんなしで　しょうぶ　しよう！",
+    "translation": "Let’s have a Double Battle with\nno restrictions!"
+  },
+  {
+    "index": 113,
+    "key": "XY_Game_0057_0113",
+    "original": "トリプルバトルの\nノーマルルールで　しょうぶ　しよう！",
+    "translation": "Let’s have a Triple Battle with\nnormal rules!"
+  },
+  {
+    "index": 114,
+    "key": "XY_Game_0057_0114",
+    "original": "トリプルバトルの\nフラットルールで　しょうぶ　しよう！",
+    "translation": "Let’s have a Triple Battle with\nflat rules!"
+  },
+  {
+    "index": 115,
+    "key": "XY_Game_0057_0115",
+    "original": "トリプルバトルの\nせいげんなしで　しょうぶ　しよう！",
+    "translation": "Let’s have a Triple Battle with\nno restrictions!"
+  },
+  {
+    "index": 116,
+    "key": "XY_Game_0057_0116",
+    "original": "ローテーションバトルの\nノーマルルールで　しょうぶ　しよう！",
+    "translation": "Let’s have a Rotation Battle with\nnormal rules!"
+  },
+  {
+    "index": 117,
+    "key": "XY_Game_0057_0117",
+    "original": "ローテーションバトルの\nフラットルールで　しょうぶ　しよう！",
+    "translation": "Let’s have a Rotation Battle with\nflat rules!"
+  },
+  {
+    "index": 118,
+    "key": "XY_Game_0057_0118",
+    "original": "ローテーションバトルの\nせいげんなしで　しょうぶ　しよう！",
+    "translation": "Let’s have a Rotation Battle with\nno restrictions!"
+  },
+  {
+    "index": 119,
+    "key": "XY_Game_0057_0119",
+    "original": "マルチバトルの\nノーマルルールで　しょうぶ　しよう！",
+    "translation": "Let’s have a Multi Battle with\nnormal rules!"
+  },
+  {
+    "index": 120,
+    "key": "XY_Game_0057_0120",
+    "original": "マルチバトルの\nフラットルールで　しょうぶ　しよう！",
+    "translation": "Let’s have a Multi Battle with\nflat rules!"
+  },
+  {
+    "index": 121,
+    "key": "XY_Game_0057_0121",
+    "original": "マルチバトルの\nせいげんなしで　しょうぶ　しよう！",
+    "translation": "Let’s have a Multi Battle with\nno restrictions!"
+  },
+  {
+    "index": 122,
+    "key": "XY_Game_0057_0122",
+    "original": "じゅんびが　できるまで\nしばらく　おまちください",
+    "translation": "Please wait until preparations\nare complete."
+  },
+  {
+    "index": 123,
+    "key": "XY_Game_0057_0123",
+    "trash": true
+  },
+  {
+    "index": 124,
+    "key": "XY_Game_0057_0124",
+    "original": "[VAR 0100(0000)]さんが　たいせんを\nぼしゅう　しています！",
+    "translation": "[VAR 0100(0000)] is looking for\npeople to battle with!"
+  },
+  {
+    "index": 125,
+    "key": "XY_Game_0057_0125",
+    "original": "マルチバトル　ぼしゅうちゅう！",
+    "translation": "Seeking Multi Battle participants!"
+  },
+  {
+    "index": 126,
+    "key": "XY_Game_0057_0126",
+    "trash": true
+  },
+  {
+    "index": 127,
+    "key": "XY_Game_0057_0127",
+    "original": "[VAR 0100(0000)]",
+    "translation": "[VAR 0100(0000)]",
+    "trash": true
+  },
+  {
+    "index": 128,
+    "key": "XY_Game_0057_0128",
+    "original": "：リーダー",
+    "translation": "Leader"
+  },
+  {
+    "index": 129,
+    "key": "XY_Game_0057_0129",
+    "original": "：よびだしちゅう",
+    "translation": "Calling..."
+  },
+  {
+    "index": 130,
+    "key": "XY_Game_0057_0130",
+    "original": "：たいきちゅう",
+    "translation": "Standing by..."
+  },
+  {
+    "index": 131,
+    "key": "XY_Game_0057_0131",
+    "original": "ポケモンのかず",
+    "translation": "No. of Pokémon:"
+  },
+  {
+    "index": 132,
+    "key": "XY_Game_0057_0132",
+    "original": "：せいげんなし",
+    "translation": "No restrictions"
+  },
+  {
+    "index": 133,
+    "key": "XY_Game_0057_0133",
+    "original": "：２ひきいじょう",
+    "translation": "2 or more"
+  },
+  {
+    "index": 134,
+    "key": "XY_Game_0057_0134",
+    "original": "：３ひきいじょう",
+    "translation": "3 or more"
+  },
+  {
+    "index": 135,
+    "key": "XY_Game_0057_0135",
+    "trash": true
+  },
+  {
+    "index": 136,
+    "key": "XY_Game_0057_0136",
+    "original": "：３ひき",
+    "translation": "3"
+  },
+  {
+    "index": 137,
+    "key": "XY_Game_0057_0137",
+    "original": "：４ひき",
+    "translation": "4"
+  },
+  {
+    "index": 138,
+    "key": "XY_Game_0057_0138",
+    "original": "：６ひき",
+    "translation": "6"
+  },
+  {
+    "index": 139,
+    "key": "XY_Game_0057_0139",
+    "original": "：１～３ひき",
+    "translation": "1 to 3"
+  },
+  {
+    "index": 140,
+    "key": "XY_Game_0057_0140",
+    "original": "ポケモンのレベル",
+    "translation": "Pokémon level:"
+  },
+  {
+    "index": 141,
+    "key": "XY_Game_0057_0141",
+    "original": "：すべて５０にする",
+    "translation": "Set all to Lv. 50"
+  },
+  {
+    "index": 142,
+    "key": "XY_Game_0057_0142",
+    "original": "：５０までにする",
+    "translation": "Up to Lv. 50"
+  },
+  {
+    "index": 143,
+    "key": "XY_Game_0057_0143",
+    "original": "：せいげんなし",
+    "translation": "No restrictions"
+  },
+  {
+    "index": 144,
+    "key": "XY_Game_0057_0144",
+    "original": "とくべつなポケモン",
+    "translation": "Special Pokémon:"
+  },
+  {
+    "index": 145,
+    "key": "XY_Game_0057_0145",
+    "original": "：さんかできる",
+    "translation": "Permitted"
+  },
+  {
+    "index": 146,
+    "key": "XY_Game_0057_0146",
+    "original": "：さんかできない",
+    "translation": "Banned"
+  },
+  {
+    "index": 147,
+    "key": "XY_Game_0057_0147",
+    "original": "おなじどうぐ",
+    "translation": "Same items:"
+  },
+  {
+    "index": 148,
+    "key": "XY_Game_0057_0148",
+    "original": "：もたせられる",
+    "translation": "Permitted"
+  },
+  {
+    "index": 149,
+    "key": "XY_Game_0057_0149",
+    "original": "：もたせられない",
+    "translation": "Banned"
+  },
+  {
+    "index": 150,
+    "key": "XY_Game_0057_0150",
+    "original": "おなじポケモン",
+    "translation": "Same Pokémon:"
+  },
+  {
+    "index": 151,
+    "key": "XY_Game_0057_0151",
+    "original": "：さんかできる",
+    "translation": "Permitted"
+  },
+  {
+    "index": 152,
+    "key": "XY_Game_0057_0152",
+    "original": "：さんかできない",
+    "translation": "Banned"
+  },
+  {
+    "index": 153,
+    "key": "XY_Game_0057_0153",
+    "original": "ハンデ",
+    "translation": "Handicap:"
+  },
+  {
+    "index": 154,
+    "key": "XY_Game_0057_0154",
+    "original": "：あり",
+    "translation": "On"
+  },
+  {
+    "index": 155,
+    "key": "XY_Game_0057_0155",
+    "original": "：なし",
+    "translation": "Off"
+  },
+  {
+    "index": 156,
+    "key": "XY_Game_0057_0156",
+    "trash": true
+  },
+  {
+    "index": 157,
+    "key": "XY_Game_0057_0157",
+    "trash": true
+  },
+  {
+    "index": 158,
+    "key": "XY_Game_0057_0158",
+    "original": "ともだちの　[VAR 0100(0000)]さんに\nこうかんを　もうしこんでいます！",
+    "translation": "Asking your Friend [VAR 0100(0000)]\nif they want to trade!"
+  },
+  {
+    "index": 159,
+    "key": "XY_Game_0057_0159",
+    "original": "しりあいの　[VAR 0100(0000)]さんに\nこうかんを　もうしこんでいます！",
+    "translation": "Asking your Acquaintance [VAR 0100(0000)]\nif they want to trade!"
+  },
+  {
+    "index": 160,
+    "key": "XY_Game_0057_0160",
+    "original": "とおりすがりの　[VAR 0100(0000)]さんに\nこうかんを　もうしこんでいます！",
+    "translation": "Asking the Passerby [VAR 0100(0000)]\nif they want to trade!"
+  },
+  {
+    "index": 161,
+    "key": "XY_Game_0057_0161",
+    "original": "こうかんあいてを　ぼしゅうちゅう！",
+    "translation": "Looking for someone to trade with!"
+  },
+  {
+    "index": 162,
+    "key": "XY_Game_0057_0162",
+    "original": "こうかんを　ちゅうし　しますか？",
+    "translation": "Call off the trade?"
+  },
+  {
+    "index": 163,
+    "key": "XY_Game_0057_0163",
+    "trash": true
+  },
+  {
+    "index": 164,
+    "key": "XY_Game_0057_0164",
+    "trash": true
+  },
+  {
+    "index": 165,
+    "key": "XY_Game_0057_0165",
+    "original": "ポケモンこうかんを　する？",
+    "translation": "Trade Pokémon?"
+  },
+  {
+    "index": 166,
+    "key": "XY_Game_0057_0166",
+    "trash": true
+  },
+  {
+    "index": 167,
+    "key": "XY_Game_0057_0167",
+    "trash": true
+  },
+  {
+    "index": 168,
+    "key": "XY_Game_0057_0168",
+    "original": "こうかんには　ポケモンが\n2ひき　いじょう　ひつようです",
+    "translation": "You need two or more Pokémon\nin your party to trade!"
+  },
+  {
+    "index": 169,
+    "key": "XY_Game_0057_0169",
+    "original": "てもちと　ボックスが　いっぱいで\nこうかん　できません",
+    "translation": "Your party and Boxes are full.\nYou cannot trade."
+  },
+  {
+    "index": 170,
+    "key": "XY_Game_0057_0170",
+    "original": "てもちに　つれていけない\nポケモンが　います",
+    "translation": "You have a Pokémon you can’t\ntrade in your party."
+  },
+  {
+    "index": 171,
+    "key": "XY_Game_0057_0171",
+    "original": "あいての　つごうが　わるいので\nこうかんを　ちゅうし　します",
+    "translation": "The other player isn’t available.\nCanceling trade..."
+  },
+  {
+    "index": 172,
+    "key": "XY_Game_0057_0172",
+    "original": "ともだちの　[VAR 0100(0000)]さんが\nこうかんを　もうしこんで　きました！",
+    "translation": "Your Friend [VAR 0100(0000)]\nwants to trade!"
+  },
+  {
+    "index": 173,
+    "key": "XY_Game_0057_0173",
+    "original": "しりあいの　[VAR 0100(0000)]さんが\nこうかんを　もうしこんで　きました！",
+    "translation": "Your Acquaintance [VAR 0100(0000)]\nwants to trade!"
+  },
+  {
+    "index": 174,
+    "key": "XY_Game_0057_0174",
+    "original": "とおりすがりの　[VAR 0100(0000)]さんが\nこうかんを　もうしこんで　きました！",
+    "translation": "The Passerby [VAR 0100(0000)]\nwants to trade!"
+  },
+  {
+    "index": 175,
+    "key": "XY_Game_0057_0175",
+    "original": "[VAR 0100(0000)]さんが　こうかんを\nぼしゅう　しています！",
+    "translation": "[VAR 0100(0000)] is looking for\nsomeone to trade with!"
+  },
+  {
+    "index": 176,
+    "key": "XY_Game_0057_0176",
+    "original": "ポケモンを　こうかん　しよう！",
+    "translation": "Let’s trade Pokémon!"
+  },
+  {
+    "index": 177,
+    "key": "XY_Game_0057_0177",
+    "original": "[VAR 0100(0000)]さんと　あそぶ！",
+    "translation": "Play with [VAR 0100(0000)]!"
+  },
+  {
+    "index": 178,
+    "key": "XY_Game_0057_0178",
+    "original": "ボイスチャットを　もうしこみますか？",
+    "translation": "Ask someone to Game Chat?"
+  },
+  {
+    "index": 179,
+    "key": "XY_Game_0057_0179",
+    "original": "ともだちの　[VAR 0100(0000)]さんに\nボイスチャットを　もうしこんでいます",
+    "translation": "Inviting your Friend [VAR 0100(0000)]\nto talk over Game Chat!"
+  },
+  {
+    "index": 180,
+    "key": "XY_Game_0057_0180",
+    "trash": true
+  },
+  {
+    "index": 181,
+    "key": "XY_Game_0057_0181",
+    "trash": true
+  },
+  {
+    "index": 182,
+    "key": "XY_Game_0057_0182",
+    "original": "ボイスチャットを\nちゅうし　しますか？",
+    "translation": "Cancel Game Chat invitation?"
+  },
+  {
+    "index": 183,
+    "key": "XY_Game_0057_0183",
+    "trash": true
+  },
+  {
+    "index": 184,
+    "key": "XY_Game_0057_0184",
+    "original": "[VAR 0100(0000)]さんと\nボイスチャットを　しています！",
+    "translation": "Talking to [VAR 0100(0000)]\nusing Game Chat."
+  },
+  {
+    "index": 185,
+    "key": "XY_Game_0057_0185",
+    "original": "ボイスチャットを\nしゅうりょう　しますか？",
+    "translation": "Would you like to end\nthis Game Chat?"
+  },
+  {
+    "index": 186,
+    "key": "XY_Game_0057_0186",
+    "original": "それでは　ボイスチャットを\nしゅうりょう　します",
+    "translation": "Ending this Game Chat..."
+  },
+  {
+    "index": 187,
+    "key": "XY_Game_0057_0187",
+    "original": "[VAR 0100(0000)]さんが　ボイスチャットを\nしゅうりょう　しました",
+    "translation": "[VAR 0100(0000)] ended the Game Chat."
+  },
+  {
+    "index": 188,
+    "key": "XY_Game_0057_0188",
+    "original": "[VAR 0100(0000)]さんが　ボイスチャットを\nもうしこんで　きました！",
+    "translation": "[VAR 0100(0000)] invites you for\na Game Chat!"
+  },
+  {
+    "index": 189,
+    "key": "XY_Game_0057_0189",
+    "original": "ボイスチャットを　しましょう！",
+    "translation": "Let’s use Game Chat!"
+  },
+  {
+    "index": 190,
+    "key": "XY_Game_0057_0190",
+    "original": "じゅんびが　できるまで\nしばらく　おまちください",
+    "translation": "Please wait until preparations\nare complete."
+  },
+  {
+    "index": 191,
+    "key": "XY_Game_0057_0191",
+    "original": "あいての　つごうが　わるいので\nボイスチャットを　ちゅうし　します",
+    "translation": "The other person had to drop out.\nEnding Game Chat..."
+  },
+  {
+    "index": 192,
+    "key": "XY_Game_0057_0192",
+    "original": "[VAR 0100(0000)]さんが\nトレーナープロモを　こうかいちゅう！",
+    "translation": "[VAR 0100(0000)]’s Trainer PR Video!"
+  },
+  {
+    "index": 193,
+    "key": "XY_Game_0057_0193",
+    "original": "トレーナープロモを\nみせて　もらいますか？",
+    "translation": "See the Trainer PR Video?"
+  },
+  {
+    "index": 194,
+    "key": "XY_Game_0057_0194",
+    "original": "ともだちの　[VAR 0100(0000)]さんに\nといあわせちゅう　です…",
+    "translation": "Asking to see your Friend\n[VAR 0100(0000)]’s Trainer PR Video."
+  },
+  {
+    "index": 195,
+    "key": "XY_Game_0057_0195",
+    "original": "しりあいの　[VAR 0100(0000)]さんに\nといあわせちゅう　です…",
+    "translation": "Asking to see your Acquaintance\n[VAR 0100(0000)]’s Trainer PR Video."
+  },
+  {
+    "index": 196,
+    "key": "XY_Game_0057_0196",
+    "original": "とおりすがりの　[VAR 0100(0000)]さんに\nといあわせちゅう　です…",
+    "translation": "Asking to see the Passerby\n[VAR 0100(0000)]’s Trainer PR Video."
+  },
+  {
+    "index": 197,
+    "key": "XY_Game_0057_0197",
+    "original": "トレーナープロモの　うけわたしを\nちゅうし　しますか？",
+    "translation": "Cancel Trainer PR Video transfer?"
+  },
+  {
+    "index": 198,
+    "key": "XY_Game_0057_0198",
+    "trash": true
+  },
+  {
+    "index": 199,
+    "key": "XY_Game_0057_0199",
+    "trash": true
+  },
+  {
+    "index": 200,
+    "key": "XY_Game_0057_0200",
+    "original": "あいての　つごうが\nわるい　ようです",
+    "translation": "The other party isn’t available."
+  },
+  {
+    "index": 201,
+    "key": "XY_Game_0057_0201",
+    "original": "ともだちの　[VAR 0100(0000)]さんが\nトレーナープロモを　みにきました！",
+    "translation": "Your Friend [VAR 0100(0000)] came\nto see your Trainer PR Video!"
+  },
+  {
+    "index": 202,
+    "key": "XY_Game_0057_0202",
+    "original": "しりあいの　[VAR 0100(0000)]さんが\nトレーナープロモを　みにきました！",
+    "translation": "Your Acquaintance [VAR 0100(0000)] came\nto see your Trainer PR Video!"
+  },
+  {
+    "index": 203,
+    "key": "XY_Game_0057_0203",
+    "original": "とおりすがりの　[VAR 0100(0000)]さんが\nトレーナープロモを　みにきました！",
+    "translation": "The Passerby [VAR 0100(0000)] came\nto see your Trainer PR Video!"
+  },
+  {
+    "index": 204,
+    "key": "XY_Game_0057_0204",
+    "original": "トレーナープロモを　みせますか？",
+    "translation": "Show your Trainer PR Video?"
+  },
+  {
+    "index": 205,
+    "key": "XY_Game_0057_0205",
+    "original": "トレーナープロモを　おくりました！",
+    "translation": "Sent your Trainer PR Video!"
+  },
+  {
+    "index": 206,
+    "key": "XY_Game_0057_0206",
+    "original": "あいての　つごうが　わるいので\nちゅうし　します",
+    "translation": "The other person had to drop out.\nCanceling..."
+  },
+  {
+    "index": 207,
+    "key": "XY_Game_0057_0207",
+    "original": "[VAR 0100(0000)]さんと　Ｏパワー！",
+    "translation": "[VAR 0100(0000)] and an O-Power!"
+  },
+  {
+    "index": 208,
+    "key": "XY_Game_0057_0208",
+    "original": "パワーを　つかう！",
+    "translation": "Use an O-Power!"
+  },
+  {
+    "index": 209,
+    "key": "XY_Game_0057_0209",
+    "original": "パワーを　うけとる！",
+    "translation": "Receive an O-Power!"
+  },
+  {
+    "index": 210,
+    "key": "XY_Game_0057_0210",
+    "original": "やめる",
+    "translation": "Quit"
+  },
+  {
+    "index": 211,
+    "key": "XY_Game_0057_0211",
+    "original": "ポケモンが　いないため\nOパワーは　つかえません",
+    "translation": "You don’t have any Pokémon,\nso you can’t use any O-Powers."
+  },
+  {
+    "index": 212,
+    "key": "XY_Game_0057_0212",
+    "original": "[VAR 018B(0000)]",
+    "translation": "[VAR 018B(0000)]",
+    "trash": true
+  },
+  {
+    "index": 213,
+    "key": "XY_Game_0057_0213",
+    "original": "[VAR 0100(0000)]さんを\nおきにいりに　とうろく　しますか？",
+    "translation": "Add [VAR 0100(0000)] to\nyour Favorites List?"
+  },
+  {
+    "index": 214,
+    "key": "XY_Game_0057_0214",
+    "original": "おきにいりの　とうろくが\nいっぱい　です！",
+    "translation": "Your Favorites List is full!"
+  },
+  {
+    "index": 215,
+    "key": "XY_Game_0057_0215",
+    "original": "[VAR 0100(0000)]さんを\nおきにいりから　かいじょ　しますか？",
+    "translation": "Remove [VAR 0100(0000)]\nfrom your Favorites List?"
+  },
+  {
+    "index": 216,
+    "key": "XY_Game_0057_0216",
+    "original": "とうろくしたかず　[VAR 0202(0000)]/100",
+    "translation": "Number of Favorites [VAR 0202(0000)]/100"
+  },
+  {
+    "index": 217,
+    "key": "XY_Game_0057_0217",
+    "original": "おきにいり　とうろくは　ありません\nおきにいりの　ひとを　みつけたら\nプロフィールを　とうろく　しましょう",
+    "translation": "You don’t have anyone in your Favorites\nList. When you find someone you like,\nregister that person’s profile to the list."
+  },
+  {
+    "index": 218,
+    "key": "XY_Game_0057_0218",
+    "original": "バッテリーが　ありません",
+    "translation": "Your battery is about to run out."
+  },
+  {
+    "index": 219,
+    "key": "XY_Game_0057_0219",
+    "original": "ゲームき　ほんたいの　バッテリーが\nのこりすくない　じょうたい　です！",
+    "translation": "Your Nintendo 3DS system’s\nbattery is low!"
+  },
+  {
+    "index": 220,
+    "key": "XY_Game_0057_0220",
+    "original": "あそんでいる　ひとと　であう",
+    "translation": "Meet Other Players"
+  },
+  {
+    "index": 221,
+    "key": "XY_Game_0057_0221",
+    "original": "インターネットに　せつぞく　するか\nひとが　たくさんいる　ばしょへ\nいけば　ほかの　ひとに\nもっと　であえますよ！",
+    "translation": "Connect to the Internet or go\nto a crowded place, and you\ncan meet other players!"
+  },
+  {
+    "index": 222,
+    "key": "XY_Game_0057_0222",
+    "original": "ひと　から　えらぶ",
+    "translation": "Select People"
+  },
+  {
+    "index": 223,
+    "key": "XY_Game_0057_0223",
+    "original": "プレイヤーの　アイコンを　タッチすると\nその　ひとと　あそぶことが　できます！\nきになるひとを　みつけたら\nタッチしてみよう！",
+    "translation": "Tap the face icon, and you\ncan play with that person!\nIf you see someone you’re\ninterested in, tap that icon!"
+  },
+  {
+    "index": 224,
+    "key": "XY_Game_0057_0224",
+    "original": "ともだち",
+    "translation": "Friends"
+  },
+  {
+    "index": 225,
+    "key": "XY_Game_0057_0225",
+    "original": "「ともだち」は　3DS　ほんたいの\nフレンドリストに　とうろく　されている\nひと　です。\nともだちと　あそんでみよう！",
+    "translation": "Friends are people on your\nNintendo 3DS system’s friend list!\nPlay together with your Friends!"
+  },
+  {
+    "index": 226,
+    "key": "XY_Game_0057_0226",
+    "original": "しりあい",
+    "translation": "Acquaintances"
+  },
+  {
+    "index": 227,
+    "key": "XY_Game_0057_0227",
+    "original": "「しりあい」は　つうしんで\nあそんだ　ことの　ある　ひと　です。\nもういちど　あそぶと\nフレンドリストに　とうろく　できます。\nしりあいと　あそんでみよう！",
+    "translation": "Acquaintances are people you’ve\ncommunicated with before.\nPlay together again, and you can\nregister them in your friend list!\nTry playing with your Acquaintances!"
+  },
+  {
+    "index": 228,
+    "key": "XY_Game_0057_0228",
+    "original": "とおりすがり",
+    "translation": "Passersby"
+  },
+  {
+    "index": 229,
+    "key": "XY_Game_0057_0229",
+    "original": "「とおりすがり」は　いま　せかいの\nどこかで　あそんでいる　ひと　です。\nつうしんで　いっしょに　あそぶと\n「しりあい」に　なれますよ！\nいっしょに　あそんでみよう！",
+    "translation": "Passersby are people who are\nplaying somewhere in the world.\nIf you play together, they will\nbecome Acquaintances!\nTry playing with many people!"
+  },
+  {
+    "index": 230,
+    "key": "XY_Game_0057_0230",
+    "original": "あそび　から　えらぶ",
+    "translation": "Choose What to Do"
+  },
+  {
+    "index": 231,
+    "key": "XY_Game_0057_0231",
+    "original": "メニューアイコンを　タッチすると\nたいせんや　こうかんなど\nいろんな　あそびを\nえらぶことが　できますよ！",
+    "translation": "Tap the menu icon, and you can\nselect many different ways to play,\nsuch as battling or trading!"
+  },
+  {
+    "index": 232,
+    "key": "XY_Game_0057_0232",
+    "original": "つうしんこうかん",
+    "translation": "Link Trade"
+  },
+  {
+    "index": 233,
+    "key": "XY_Game_0057_0233",
+    "original": "つうしんを　つかって\nいろいろな　ひとと　ポケモンを\nこうかん　することが　できます！\nつうしん　こうかんを　しますか？",
+    "translation": "You can trade with all kinds of\npeople using the communication\nfeatures. Do you want to\nLink Trade with someone?"
+  },
+  {
+    "index": 234,
+    "key": "XY_Game_0057_0234",
+    "original": "つうしんたいせん",
+    "translation": "Link Battles"
+  },
+  {
+    "index": 235,
+    "key": "XY_Game_0057_0235",
+    "original": "つうしんを　つかって　いろいろな\nひとと　ポケモンしょうぶを\nすることが　できます！\nつうしん　たいせんを　しますか？",
+    "translation": "Use the communication features to\nhave Pokémon battles with many\ndifferent people! Do you want to\nhave a Link Battle with someone?"
+  },
+  {
+    "index": 236,
+    "key": "XY_Game_0057_0236",
+    "original": "ボイスチャット",
+    "translation": "Game Chat"
+  },
+  {
+    "index": 237,
+    "key": "XY_Game_0057_0237",
+    "original": "あいてが　「ともだち」なら\nボイスチャットが　できますよ！\nおしゃべりしながら　たいせんや\nこうかんを　やってみよう！",
+    "translation": "If a player is one of your Friends,\nyou can use Game Chat to talk.\nBattle or trade while chatting\nwith your Friends!"
+  },
+  {
+    "index": 238,
+    "key": "XY_Game_0057_0238",
+    "original": "ＧＴＳ",
+    "translation": "GTS"
+  },
+  {
+    "index": 239,
+    "key": "XY_Game_0057_0239",
+    "original": "ＧＴＳを　つかえば\nせかいじゅうの　ひとと\nポケモンを　こうかん　できますよ！\n\nＧＴＳを　つかいますか？",
+    "translation": "Use the GTS to trade Pokémon\nwith people all over the world!\n\nDo you want to go to the GTS?"
+  },
+  {
+    "index": 240,
+    "key": "XY_Game_0057_0240",
+    "original": "トレーナープロモ",
+    "translation": "Trainer PR Video"
+  },
+  {
+    "index": 241,
+    "key": "XY_Game_0057_0241",
+    "original": "プレイヤーの　アイコンを　タッチして\nいろんな　ひとの　トレーナープロモを\nみせてもらいましょう！",
+    "translation": "Tap the icon of a player’s face\nto have that player show you\na Trainer PR Video!"
+  },
+  {
+    "index": 242,
+    "key": "XY_Game_0057_0242",
+    "trash": true
+  },
+  {
+    "index": 243,
+    "key": "XY_Game_0057_0243",
+    "trash": true
+  },
+  {
+    "index": 244,
+    "key": "XY_Game_0057_0244",
+    "original": "Ｏパワー",
+    "translation": "O-Power"
+  },
+  {
+    "index": 245,
+    "key": "XY_Game_0057_0245",
+    "original": "Ｏパワーが　たまっています！\n\nぼうけんに　やくだつ　Ｏパワーを\nじぶんや　つうしん　あいてに\nつかいますか？",
+    "translation": "You have energy for O-Powers\nstored up! O-Powers can be a big\nhelp on an adventure! Use an\nO-Power on yourself or a Friend?"
+  },
+  {
+    "index": 246,
+    "key": "XY_Game_0057_0246",
+    "original": "おきにいりリスト",
+    "translation": "Favorites List"
+  },
+  {
+    "index": 247,
+    "key": "XY_Game_0057_0247",
+    "original": "おきにいりに　とうろくした　ひとの\nプロフィールは　100にんまで\nほぞんできます！\nリストを　みますか？",
+    "translation": "You can save up to 100 profiles\nin your Favorites List!\nDo you want to see the list?"
+  },
+  {
+    "index": 248,
+    "key": "XY_Game_0057_0248",
+    "original": "ハッピーサイン",
+    "translation": "Shout-Out"
+  },
+  {
+    "index": 249,
+    "key": "XY_Game_0057_0249",
+    "original": "たのしい　できごとに　であったり\nきもちが　はずむ　ときは\nハッピーサインを　タッチして\nみんなに　きもちを　つたえよう！\nなにか　たのしいこと　ありましたか？",
+    "translation": "When something fun happens or\nyou’re feeling good, let everybody\nknow with a Shout-Out!\nDo you want to let everybody know\nthat something fun happened?"
+  },
+  {
+    "index": 250,
+    "key": "XY_Game_0057_0250",
+    "original": "インターネットで　あそぶ",
+    "translation": "Internet Play"
+  },
+  {
+    "index": 251,
+    "key": "XY_Game_0057_0251",
+    "original": "インターネットに　せつぞく　すると\nせかいじゅうの　ひとと\nあそぶ　ことが　できます！\n\nインターネットに　せつぞく　する？",
+    "translation": "Connect to the Internet\nto play with people worldwide!\n\nConnect to the Internet?"
+  },
+  {
+    "index": 252,
+    "key": "XY_Game_0057_0252",
+    "original": "ゲームシンク",
+    "translation": "Game Sync"
+  },
+  {
+    "index": 253,
+    "key": "XY_Game_0057_0253",
+    "original": "ゲームシンクを　すると\nインターネットに　せつぞくして\nＰＧＬの　サービスを\nうけられるように　なります。\nゲームシンクを　やってみますか？",
+    "translation": "When you use Game Sync,\nyou connect to the Internet\nand you can use the features of\nthe Pokémon Global Link (PGL).\nWould you like to use Game Sync?"
+  },
+  {
+    "index": 254,
+    "key": "XY_Game_0057_0254",
+    "trash": true
+  },
+  {
+    "index": 255,
+    "key": "XY_Game_0057_0255",
+    "trash": true
+  },
+  {
+    "index": 256,
+    "key": "XY_Game_0057_0256",
+    "trash": true
+  },
+  {
+    "index": 257,
+    "key": "XY_Game_0057_0257",
+    "trash": true
+  },
+  {
+    "index": 258,
+    "key": "XY_Game_0057_0258",
+    "original": "バトルスポット",
+    "translation": "Battle Spot"
+  },
+  {
+    "index": 259,
+    "key": "XY_Game_0057_0259",
+    "original": "うでに　おぼえのある\nせかいじゅうの　トレーナーたちが\nあつまり　たたかう　ところです。\nバトルスポットに\nちょうせん　しますか？",
+    "translation": "This is where Trainers who are\nconfident in their abilities battle.\nBattle in the Battle Spot?"
+  },
+  {
+    "index": 260,
+    "key": "XY_Game_0057_0260",
+    "original": "MYプロフィール",
+    "translation": "Profile"
+  },
+  {
+    "index": 261,
+    "key": "XY_Game_0057_0261",
+    "original": "あなたに　おススメの\nしつもんが　あります！\nしつもんに　こたえて　プロフィールを\nあたらしく　しますか？",
+    "translation": "There are some questions\nfor you to answer!\nAnswer these questions and\nupdate your profile?"
+  },
+  {
+    "index": 262,
+    "key": "XY_Game_0057_0262",
+    "original": "PSSせってい",
+    "translation": "PSS Settings"
+  },
+  {
+    "index": 263,
+    "key": "XY_Game_0057_0263",
+    "original": "PSSの　つうしん　せっていを\nへんこうできます。\n\nいまの　せっていを　かくにんしますか？",
+    "translation": "Change PSS settings here!\n\nCheck your current settings?"
+  },
+  {
+    "index": 264,
+    "key": "XY_Game_0057_0264",
+    "original": "ホロキャスター",
+    "translation": "Holo Caster"
+  },
+  {
+    "index": 265,
+    "key": "XY_Game_0057_0265",
+    "original": "しんちゃく　メッセージが　あります！\n\nホロキャスターを　かくにん　しますか？",
+    "translation": "A new message has arrived!\n\nOpen the Holo Caster?"
+  },
+  {
+    "index": 266,
+    "key": "XY_Game_0057_0266",
+    "original": "ミラクルこうかん",
+    "translation": "Wonder Trade"
+  },
+  {
+    "index": 267,
+    "key": "XY_Game_0057_0267",
+    "original": "せかいの　どこかに　いる\nプレイヤーと　ポケモンを　こうかん！\nどんな　ポケモンが　やってくるか\nうけとるまで　わからない！\nミラクルこうかんを　やってみますか？",
+    "translation": "Trade Pokémon with a player\nsomewhere in the world!\nYou won’t know what you will\nget until it arrives!\nWill you make a Wonder Trade?"
+  },
+  {
+    "index": 268,
+    "key": "XY_Game_0057_0268",
+    "trash": true
+  },
+  {
+    "index": 269,
+    "key": "XY_Game_0057_0269",
+    "trash": true
+  },
+  {
+    "index": 270,
+    "key": "XY_Game_0057_0270",
+    "trash": true
+  },
+  {
+    "index": 271,
+    "key": "XY_Game_0057_0271",
+    "trash": true
+  },
+  {
+    "index": 272,
+    "key": "XY_Game_0057_0272",
+    "trash": true
+  },
+  {
+    "index": 273,
+    "key": "XY_Game_0057_0273",
+    "trash": true
+  },
+  {
+    "index": 274,
+    "key": "XY_Game_0057_0274",
+    "trash": true
+  },
+  {
+    "index": 275,
+    "key": "XY_Game_0057_0275",
+    "trash": true
+  },
+  {
+    "index": 276,
+    "key": "XY_Game_0057_0276",
+    "trash": true
+  },
+  {
+    "index": 277,
+    "key": "XY_Game_0057_0277",
+    "trash": true
+  },
+  {
+    "index": 278,
+    "key": "XY_Game_0057_0278",
+    "trash": true
+  },
+  {
+    "index": 279,
+    "key": "XY_Game_0057_0279",
+    "original": "[VAR 0100(0000)]さんを\nしりあいから　さくじょ　しますか？",
+    "translation": "Remove [VAR 0100(0000)] from\nyour Acquaintances?"
+  },
+  {
+    "index": 280,
+    "key": "XY_Game_0057_0280",
+    "original": "[VAR 0100(0000)]さんを\nしりあいから　さくじょ　しました",
+    "translation": "[VAR 0100(0000)] was removed\nfrom your Acquaintances."
+  },
+  {
+    "index": 281,
+    "key": "XY_Game_0057_0281",
+    "trash": true
+  },
+  {
+    "index": 282,
+    "key": "XY_Game_0057_0282",
+    "trash": true
+  },
+  {
+    "index": 283,
+    "key": "XY_Game_0057_0283",
+    "original": "たいせん",
+    "translation": "Battle"
+  },
+  {
+    "index": 284,
+    "key": "XY_Game_0057_0284",
+    "original": "こうかん",
+    "translation": "Trade"
+  },
+  {
+    "index": 285,
+    "key": "XY_Game_0057_0285",
+    "original": "バトルスポット",
+    "translation": "Battle Spot"
+  },
+  {
+    "index": 286,
+    "key": "XY_Game_0057_0286",
+    "original": "MYプロフィール",
+    "translation": "Profile"
+  },
+  {
+    "index": 287,
+    "key": "XY_Game_0057_0287",
+    "original": "おきにいりリスト",
+    "translation": "Favorites List"
+  },
+  {
+    "index": 288,
+    "key": "XY_Game_0057_0288",
+    "original": "ハッピーサイン",
+    "translation": "Shout-Out"
+  },
+  {
+    "index": 289,
+    "key": "XY_Game_0057_0289",
+    "original": "GTS",
+    "translation": "GTS"
+  },
+  {
+    "index": 290,
+    "key": "XY_Game_0057_0290",
+    "original": "Oパワー",
+    "translation": "O-Power"
+  },
+  {
+    "index": 291,
+    "key": "XY_Game_0057_0291",
+    "original": "ホロキャスター",
+    "translation": "Holo Caster"
+  },
+  {
+    "index": 292,
+    "key": "XY_Game_0057_0292",
+    "original": "ゲームシンク",
+    "translation": "Game Sync"
+  },
+  {
+    "index": 293,
+    "key": "XY_Game_0057_0293",
+    "original": "ミラクルこうかん",
+    "translation": "Wonder Trade"
+  },
+  {
+    "index": 294,
+    "key": "XY_Game_0057_0294",
+    "original": "PSSせってい",
+    "translation": "PSS Settings"
+  },
+  {
+    "index": 295,
+    "key": "XY_Game_0057_0295",
+    "original": "ボイスチャット",
+    "translation": "Game Chat"
+  },
+  {
+    "index": 296,
+    "key": "XY_Game_0057_0296",
+    "original": "トレーナープロモ",
+    "translation": "Trainer PR Video"
+  },
+  {
+    "index": 297,
+    "key": "XY_Game_0057_0297",
+    "original": "ナイス！",
+    "translation": "Nice!"
+  },
+  {
+    "index": 298,
+    "key": "XY_Game_0057_0298",
+    "original": "おめでとう！",
+    "translation": "Congrats!"
+  },
+  {
+    "index": 299,
+    "key": "XY_Game_0057_0299",
+    "original": "ともだちの　[VAR 0100(0000)]さんが　たんじょうびを　いわって　くれました！",
+    "translation": "Your Friend [VAR 0100(0000)] wished you a happy birthday!"
+  },
+  {
+    "index": 300,
+    "key": "XY_Game_0057_0300",
+    "original": "しりあいの　[VAR 0100(0000)]さんが　たんじょうびを　いわって　くれました！",
+    "translation": "Your Acquaintance [VAR 0100(0000)] wished you a happy birthday!"
+  },
+  {
+    "index": 301,
+    "key": "XY_Game_0057_0301",
+    "original": "とおりすがりの　[VAR 0100(0000)]さんが　たんじょうびを　いわって　くれました！",
+    "translation": "The Passerby [VAR 0100(0000)] wished you a happy birthday!"
+  },
+  {
+    "index": 302,
+    "key": "XY_Game_0057_0302",
+    "original": "ともだちの　[VAR 0100(0000)]さんが　あなたを　ナイスと　いってました！",
+    "translation": "Your Friend [VAR 0100(0000)] complimented you!"
+  },
+  {
+    "index": 303,
+    "key": "XY_Game_0057_0303",
+    "original": "しりあいの　[VAR 0100(0000)]さんが　あなたを　ナイスと　いってました！",
+    "translation": "Your Acquaintance [VAR 0100(0000)] complimented you!"
+  },
+  {
+    "index": 304,
+    "key": "XY_Game_0057_0304",
+    "original": "とおりすがりの　[VAR 0100(0000)]さんが　あなたを　ナイスと　いってました！",
+    "translation": "The Passerby [VAR 0100(0000)] complimented you!"
+  },
+  {
+    "index": 305,
+    "key": "XY_Game_0057_0305",
+    "trash": true
+  },
+  {
+    "index": 306,
+    "key": "XY_Game_0057_0306",
+    "original": "PSSせってい",
+    "translation": "PSS Settings"
+  },
+  {
+    "index": 307,
+    "key": "XY_Game_0057_0307",
+    "original": "つうしんリクエストの　せってい",
+    "translation": "Communication-Request Settings"
+  },
+  {
+    "index": 308,
+    "key": "XY_Game_0057_0308",
+    "trash": true
+  },
+  {
+    "index": 309,
+    "key": "XY_Game_0057_0309",
+    "original": "PSSの　つうしんを　とめる",
+    "translation": "Disable PSS Communication"
+  },
+  {
+    "index": 310,
+    "key": "XY_Game_0057_0310",
+    "original": "トレーナープロモ：　[VAR FF00(0002)]みせる[VAR FF00(0000)]",
+    "translation": "Trainer PR Video: [VAR FF00(0002)]Public[VAR FF00(0000)]"
+  },
+  {
+    "index": 311,
+    "key": "XY_Game_0057_0311",
+    "original": "トレーナープロモ：　[VAR FF00(0001)]みせない[VAR FF00(0000)]",
+    "translation": "Trainer PR Video: [VAR FF00(0001)]Private[VAR FF00(0000)]"
+  },
+  {
+    "index": 312,
+    "key": "XY_Game_0057_0312",
+    "original": "ボイスチャット：　[VAR FF00(0002)]つかう[VAR FF00(0000)]",
+    "translation": "Game Chat: [VAR FF00(0002)]Enabled[VAR FF00(0000)]"
+  },
+  {
+    "index": 313,
+    "key": "XY_Game_0057_0313",
+    "original": "ボイスチャット：　[VAR FF00(0001)]つかわない[VAR FF00(0000)]",
+    "translation": "Game Chat: [VAR FF00(0001)]Disabled[VAR FF00(0000)]"
+  },
+  {
+    "index": 314,
+    "key": "XY_Game_0057_0314",
+    "original": "つうしんで　あそぶ　ひとたちを\nへんこう　できます",
+    "translation": "Tap to change which people you can\nuse communication features with."
+  },
+  {
+    "index": 315,
+    "key": "XY_Game_0057_0315",
+    "original": "ともだちから　あそびの　さそいを\nうけるように　なりますが\nよろしいですか？",
+    "translation": "You can receive requests from Friends.\nIs this OK?"
+  },
+  {
+    "index": 316,
+    "key": "XY_Game_0057_0316",
+    "original": "ともだちから　あそびの　さそいを\nうけなく　なりますが\nよろしいですか？",
+    "translation": "You can no longer receive requests\nfrom Friends. Is this OK?"
+  },
+  {
+    "index": 317,
+    "key": "XY_Game_0057_0317",
+    "original": "しりあいから　あそびの　さそいを\nうけるように　なりますが\nよろしいですか？",
+    "translation": "You can receive requests from\nAcquaintances. Is this OK?"
+  },
+  {
+    "index": 318,
+    "key": "XY_Game_0057_0318",
+    "original": "しりあいから　あそびの　さそいを\nうけなく　なりますが\nよろしいですか？",
+    "translation": "You can no longer receive requests\nfrom Acquaintances. Is this OK?"
+  },
+  {
+    "index": 319,
+    "key": "XY_Game_0057_0319",
+    "original": "とおりすがりの　あいてから　あそびの\nさそいを　うけるように　なりますが\nよろしいですか？",
+    "translation": "You can receive requests from Passersby.\nIs this OK?"
+  },
+  {
+    "index": 320,
+    "key": "XY_Game_0057_0320",
+    "original": "とおりすがりの　あいてから　あそびの\nさそいを　うけなく　なりますが\nよろしいですか？",
+    "translation": "You can no longer receive requests\nfrom Passersby. Is this OK?"
+  },
+  {
+    "index": 321,
+    "key": "XY_Game_0057_0321",
+    "original": "PSSの　つうしんを　ていし　します\nとめている　あいだは　PSSで\nあそべませんが　よろしいですか？",
+    "translation": "This will disable PSS communications.\nYou will not be able to use PSS\nwhile it is disabled. Is this OK?"
+  },
+  {
+    "index": 322,
+    "key": "XY_Game_0057_0322",
+    "original": "PSSのつうしんを　ていし　しました\nニンテンドー3DSほんたいの\nつうしんを　じっこう　できます",
+    "translation": "Disabling PSS communications and\nenabling the Nintendo 3DS system’s\ncommunication features."
+  },
+  {
+    "index": 323,
+    "key": "XY_Game_0057_0323",
+    "original": "PSS　つうしんを　さいかいする",
+    "translation": "Restart PSS Communications"
+  },
+  {
+    "index": 324,
+    "key": "XY_Game_0057_0324",
+    "original": "おすすめの　プロモを　みんなに\nみせるか　どうか　えらべます\nどちらに　しますか？",
+    "translation": "Would you like to make your favorite\nTrainer PR Video public or private?"
+  },
+  {
+    "index": 325,
+    "key": "XY_Game_0057_0325",
+    "original": "みんなに　みせる",
+    "translation": "Public"
+  },
+  {
+    "index": 326,
+    "key": "XY_Game_0057_0326",
+    "original": "みんなに　みせない",
+    "translation": "Private"
+  },
+  {
+    "index": 327,
+    "key": "XY_Game_0057_0327",
+    "original": "ボイスチャットを　つかうと　はなれた\nともだちと　かいわ　できます\nボイスチャットを　つかいますか？",
+    "translation": "You can use Game Chat to talk to\nyour Friends.\nUse Game Chat?"
+  },
+  {
+    "index": 328,
+    "key": "XY_Game_0057_0328",
+    "original": "ボイスチャットを　つかう",
+    "translation": "Enable Game Chat"
+  },
+  {
+    "index": 329,
+    "key": "XY_Game_0057_0329",
+    "original": "ボイスチャットを　つかわない",
+    "translation": "Disable Game Chat"
+  },
+  {
+    "index": 330,
+    "key": "XY_Game_0057_0330",
+    "original": "この　ともだちと　あそぶ　あいだは\nボイスチャットを　ONにしてよい？",
+    "translation": "Turn on Game Chat when playing\nwith this Friend?"
+  },
+  {
+    "index": 331,
+    "key": "XY_Game_0057_0331",
+    "original": "この　ともだちと　あそぶ　あいだは\nボイスチャットを　OFFにしてよい？",
+    "translation": "Turn off Game Chat when playing\nwith this Friend?"
+  },
+  {
+    "index": 332,
+    "key": "XY_Game_0057_0332",
+    "original": "ほごしゃによる　しようせいげんのため\nボイスチャットを　へんこうできません",
+    "translation": "Game Chat settings are restricted by\nParental Controls. You cannot change them."
+  },
+  {
+    "index": 333,
+    "key": "XY_Game_0057_0333",
+    "original": "[VAR 0100(0000)]さんに\nナイス！　と　つたえました",
+    "translation": "You said “Nice!” to [VAR 0100(0000)]!"
+  },
+  {
+    "index": 334,
+    "key": "XY_Game_0057_0334",
+    "original": "[VAR 0100(0000)]さんに\nおめでとう！　と　つたえました",
+    "translation": "You said “Congrats!” to [VAR 0100(0000)]!"
+  },
+  {
+    "index": 335,
+    "key": "XY_Game_0057_0335",
+    "original": "むせんつうしん　が\nOFFに　なっています",
+    "translation": "Wireless communication is currently disabled.\nPlease push the wireless switch to enable\nwireless communication."
+  },
+  {
+    "index": 336,
+    "key": "XY_Game_0057_0336",
+    "original": "ボイスチャットを　つかいますか？",
+    "translation": "Use Game Chat?"
+  },
+  {
+    "index": 337,
+    "key": "XY_Game_0057_0337",
+    "original": "ともだちが　きたら　ボイスチャットを\nつかいますか？",
+    "translation": "Use Game Chat when a Friend\nreplies to your request?"
+  },
+  {
+    "index": 338,
+    "key": "XY_Game_0057_0338",
+    "original": "あいての　つごうにより\nボイスチャットOFFで　もうしこみます",
+    "translation": "The other player cannot use Game Chat,\nso it will be turned OFF."
+  },
+  {
+    "index": 339,
+    "key": "XY_Game_0057_0339",
+    "original": "ほごしゃによる　しようせいげんのため\nインターネットに　せつぞくできません",
+    "translation": "Cannot connect to the Internet\ndue to Parental Control settings."
+  },
+  {
+    "index": 340,
+    "key": "XY_Game_0057_0340",
+    "original": "？？？",
+    "translation": "???"
+  },
+  {
+    "index": 341,
+    "key": "XY_Game_0057_0341",
+    "original": "ほごしゃによる　しようせいげんを\nかいじょするため\nあんしょうばんごうを　いれてください",
+    "translation": "Please input your PIN if you want to remove\nthe limitations set by your Parental Controls."
+  },
+  {
+    "index": 342,
+    "key": "XY_Game_0057_0342",
+    "original": "ほんたいせっていで\n「ほごしゃによる　しようせいげん」の\n「Child Online Privacy Protection」を\nせってい　してください",
+    "translation": "Set children’s online privacy permissions\nin the Child Online Privacy Protection section\nof the system’s Parental Controls."
+  },
+  {
+    "index": 343,
+    "key": "XY_Game_0057_0343",
+    "trash": true
+  },
+  {
+    "index": 344,
+    "key": "XY_Game_0057_0344",
+    "original": "あんしょうばんごうが　ちがいます\nボイスチャットを　つかうことは\nできません",
+    "translation": "Game Chat settings are restricted by\nParental Controls. You cannot change them."
+  }
+]

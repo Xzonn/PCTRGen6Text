@@ -1,0 +1,564 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Story_0395_0000",
+    "original": "はじめまして！　ぼくは　コンシ！\nルームサービスを　たんとう　してます\\c\nきみに　やってもらいたいのは\nおきゃくさんの　オーダーを\\r\nただしく　つたえること！　よろしく",
+    "translation": "Nice to meet ya! I’m the concierge, Stew.\nI’m in charge of room service around here.\\c\nWhat I’d like you to do today is correctly\nremember our guests’ orders. You got that?"
+  },
+  {
+    "index": 1,
+    "key": "XY_Story_0395_0001",
+    "original": "おきゃくさんの　オーダーを\nただしく　つたえてね！　よろしく！",
+    "translation": "Keep the guests’ orders straight.\nYou can handle that, right?"
+  },
+  {
+    "index": 2,
+    "key": "XY_Story_0395_0002",
+    "original": "おお　[VAR 0100(0000)]！\\c\nこの　いそがしさ！　まさに\nきみを　まっていた　ようだね！",
+    "translation": "Hey, if it ain’t my old pal [VAR 0100(0000)]!\\c\nThey’ve been working me to the bone lately.\nI’m glad you’re here to help again!"
+  },
+  {
+    "index": 3,
+    "key": "XY_Story_0395_0003",
+    "original": "きたきたー！　オーダーきた！\nんじゃ　よろしく　たのむよ！",
+    "translation": "Here we go! We’ve got an order!\nMake sure you get it all down!"
+  },
+  {
+    "index": 4,
+    "key": "XY_Story_0395_0004",
+    "original": "もしもし！\nちゅうもん　いいですか？\\c\n[VAR 0108(0000)]な　[VAR 0107(0001)]ふう\n[VAR 0109(0002)]の　[VAR 0199(0003)]を\\r\nよろしく　おねがいします！",
+    "translation": "Hello? May I place an order?\\c\nI’d like [VAR 1302(0000)][VAR 0108(0000)] [VAR 0109(0002)]\n[VAR 0199(0003)], [VAR 0107(0001)] style.\\r\nDid you get all that?"
+  },
+  {
+    "index": 5,
+    "key": "XY_Story_0395_0005",
+    "original": "もしもし　もしもし　もしもし\\c\nきみさ　ルームサービスの　ひと\nだよね　だよね　だよねー！\\c\n[VAR 0108(0000)]な　[VAR 0107(0001)]ふう\n[VAR 0109(0002)]の　[VAR 0199(0003)]を\\r\nたのむね　たのむね　たのむねー！",
+    "translation": "Hello, hello, hello!\\c\nYou’re the room service fella, aren’t ya?\nAren’t ya? Aren’t ya?\\c\nI want [VAR 1302(0000)][VAR 0108(0000)] [VAR 0109(0002)]\n[VAR 0199(0003)], [VAR 0107(0001)] style.\\r\nI do, I do, I do!"
+  },
+  {
+    "index": 6,
+    "key": "XY_Story_0395_0006",
+    "original": "もしもし\nオーダーします\\c\n[VAR 0108(0000)]な　[VAR 0107(0001)]ふう\n[VAR 0109(0002)]の　[VAR 0199(0003)]です",
+    "translation": "Hullo?\nI’m placing an order.\\c\nI’d like [VAR 1302(0000)][VAR 0108(0000)] [VAR 0109(0002)]\n[VAR 0199(0003)], [VAR 0107(0001)] style."
+  },
+  {
+    "index": 7,
+    "key": "XY_Story_0395_0007",
+    "original": "もしもし……\nじんせい　さいごの　しょくじ\\c\n[VAR 0108(0000)]な　[VAR 0107(0001)]ふう\n[VAR 0109(0002)]の　[VAR 0199(0003)]を\\r\nもってきて　くれないかね？",
+    "translation": "Hello...\nThis will be the last meal before I go.\\c\nI’d like [VAR 1302(0000)][VAR 0108(0000)] [VAR 0109(0002)]\n[VAR 0199(0003)], [VAR 0107(0001)] style.\\r\nDo you think you can bring me that?"
+  },
+  {
+    "index": 8,
+    "key": "XY_Story_0395_0008",
+    "original": "……\nもしもし\\c\n[VAR 0108(0000)]な　[VAR 0107(0001)]ふう\n[VAR 0109(0002)]の　[VAR 0199(0003)]だ",
+    "translation": "...\nHello.\\c\n[VAR 1303(0000)][VAR 0108(0000)] [VAR 0109(0002)]\n[VAR 0199(0003)], [VAR 0107(0001)] style.\\r\nThat’s all."
+  },
+  {
+    "index": 9,
+    "key": "XY_Story_0395_0009",
+    "original": "もしもし　あのね\\c\n[VAR 0108(0000)]な　[VAR 0107(0001)]ふう\n[VAR 0109(0002)]の　[VAR 0199(0003)]が\\r\nたべたいの\\r\nシャワーを　あびて　まってるね",
+    "translation": "Hi, um, I...\\c\nI’d like [VAR 1302(0000)][VAR 0108(0000)] [VAR 0109(0002)]\n[VAR 0199(0003)], [VAR 0107(0001)] style.\\r\nI’ll go get showered and be waiting for you!"
+  },
+  {
+    "index": 10,
+    "key": "XY_Story_0395_0010",
+    "original": "もしもし　よろしいでしょうか\nちゅうもん　させていただきますね\\c\n[VAR 0108(0000)]な　[VAR 0107(0001)]ふう\n[VAR 0109(0002)]の　[VAR 0199(0003)]\\r\nいちにんまえ……　ほしいの\\r\nでは　よろしく　おねがいしますね",
+    "translation": "Hello? Are you ready for me?\nI’d like to place an order for room service.\\c\nI’d like [VAR 1302(0000)][VAR 0108(0000)] [VAR 0109(0002)]\n[VAR 0199(0003)], [VAR 0107(0001)] style.\\r\nFor one, please.\\r\nJust one..."
+  },
+  {
+    "index": 11,
+    "key": "XY_Story_0395_0011",
+    "original": "もしもし？\nもしもし？　つながってるのか\\c\nまあいいや\nルームサービス　たのんじゃうね\\c\n[VAR 0108(0000)]な　[VAR 0107(0001)]ふう\n[VAR 0109(0002)]の　[VAR 0199(0003)]\\c\nうーん\nもういっかい　いうね\\c\n[VAR 0108(0000)]な　[VAR 0107(0001)]ふう\n[VAR 0109(0002)]の　[VAR 0199(0003)]\\c\nこれで　いいかな？",
+    "translation": "Hello?\nHello? Anybody there?\\c\nWell, I’m calling to order some room\nservice, so I hope you’re listening.\\c\nI’d like [VAR 1302(0000)][VAR 0108(0000)] [VAR 0109(0002)]\n[VAR 0199(0003)], [VAR 0107(0001)] style.\\c\nOK? Look, I’ll repeat it for ya.\\c\n[VAR 1303(0000)][VAR 0108(0000)] [VAR 0109(0002)]\n[VAR 0199(0003)], [VAR 0107(0001)] style.\\r\nYou’re not going to mess it up, right?"
+  },
+  {
+    "index": 12,
+    "key": "XY_Story_0395_0012",
+    "original": "ねえねえ……\nもしもし……\\c\n[VAR 0108(0000)]な　[VAR 0107(0001)]ふう\n[VAR 0109(0002)]の　[VAR 0199(0003)]が\\r\nたべたいのお……",
+    "translation": "Hey, hey...\nAnybody there?\\c\nI want [VAR 1302(0000)][VAR 0108(0000)] [VAR 0109(0002)]\n[VAR 0199(0003)], [VAR 0107(0001)] style...\\r\nI really, really want some..."
+  },
+  {
+    "index": 13,
+    "key": "XY_Story_0395_0013",
+    "original": "あはん……\nいくわよ……\\c\n[VAR 0108(0000)]な　[VAR 0107(0001)]ふう\n[VAR 0109(0002)]の　[VAR 0199(0003)]\\c\nんじゃ\nおへやで　まってるわ",
+    "translation": "Yawn...\nOK, here goes...\\c\nI’d like [VAR 1302(0000)][VAR 0108(0000)] [VAR 0109(0002)]\n[VAR 0199(0003)], [VAR 0107(0001)] style.\\c\nYa-a-a-awn. I’ll be waitin’."
+  },
+  {
+    "index": 14,
+    "key": "XY_Story_0395_0014",
+    "original": "それでは\nオーダー　よろしくね",
+    "translation": "All right! I’m counting on you for the order!"
+  },
+  {
+    "index": 15,
+    "key": "XY_Story_0395_0015",
+    "original": "[VAR 0200(0000)]にんめの\nおきゃくさまの　オーダーは？",
+    "translation": "What was guest number [VAR 0200(0000)]’s order?"
+  },
+  {
+    "index": 16,
+    "key": "XY_Story_0395_0016",
+    "original": "[VAR 0108(0000)]な",
+    "translation": "[VAR 1303(0000)][VAR 0108(0000)]"
+  },
+  {
+    "index": 17,
+    "key": "XY_Story_0395_0017",
+    "original": "[VAR 0108(0001)]な",
+    "translation": "[VAR 1303(0001)][VAR 0108(0001)]"
+  },
+  {
+    "index": 18,
+    "key": "XY_Story_0395_0018",
+    "original": "[VAR 0108(0002)]な",
+    "translation": "[VAR 1303(0002)][VAR 0108(0002)]"
+  },
+  {
+    "index": 19,
+    "key": "XY_Story_0395_0019",
+    "original": "[VAR 0108(0003)]な",
+    "translation": "[VAR 1303(0003)][VAR 0108(0003)]"
+  },
+  {
+    "index": 20,
+    "key": "XY_Story_0395_0020",
+    "original": "[VAR 0107(0000)]ふう",
+    "translation": "[VAR 0107(0000)] style"
+  },
+  {
+    "index": 21,
+    "key": "XY_Story_0395_0021",
+    "original": "[VAR 0107(0001)]ふう",
+    "translation": "[VAR 0107(0001)] style"
+  },
+  {
+    "index": 22,
+    "key": "XY_Story_0395_0022",
+    "original": "[VAR 0107(0002)]ふう",
+    "translation": "[VAR 0107(0002)] style"
+  },
+  {
+    "index": 23,
+    "key": "XY_Story_0395_0023",
+    "original": "[VAR 0107(0003)]ふう",
+    "translation": "[VAR 0107(0003)] style"
+  },
+  {
+    "index": 24,
+    "key": "XY_Story_0395_0024",
+    "original": "[VAR 0109(0000)]の",
+    "translation": "[VAR 0109(0000)]"
+  },
+  {
+    "index": 25,
+    "key": "XY_Story_0395_0025",
+    "original": "[VAR 0109(0001)]の",
+    "translation": "[VAR 0109(0001)]"
+  },
+  {
+    "index": 26,
+    "key": "XY_Story_0395_0026",
+    "original": "[VAR 0109(0002)]の",
+    "translation": "[VAR 0109(0002)]"
+  },
+  {
+    "index": 27,
+    "key": "XY_Story_0395_0027",
+    "original": "[VAR 0109(0003)]の",
+    "translation": "[VAR 0109(0003)]"
+  },
+  {
+    "index": 28,
+    "key": "XY_Story_0395_0028",
+    "original": "[VAR 0199(0000)]",
+    "translation": "[VAR 0199(0000)]",
+    "trash": true
+  },
+  {
+    "index": 29,
+    "key": "XY_Story_0395_0029",
+    "original": "[VAR 0199(0001)]",
+    "translation": "[VAR 0199(0001)]",
+    "trash": true
+  },
+  {
+    "index": 30,
+    "key": "XY_Story_0395_0030",
+    "original": "[VAR 0199(0002)]",
+    "translation": "[VAR 0199(0002)]",
+    "trash": true
+  },
+  {
+    "index": 31,
+    "key": "XY_Story_0395_0031",
+    "original": "[VAR 0199(0003)]",
+    "translation": "[VAR 0199(0003)]",
+    "trash": true
+  },
+  {
+    "index": 32,
+    "key": "XY_Story_0395_0032",
+    "original": "[VAR 0108(0000)]な　[VAR 0107(0001)]ふう\n[VAR 0109(0002)]の　[VAR 0199(0003)]\\r\nで　まちがい　ないかい？",
+    "translation": "So [VAR 1302(0000)][VAR 0108(0000)] [VAR 0109(0002)]\n[VAR 0199(0003)], [VAR 0107(0001)] style...\\r\nThat’s right, is it?"
+  },
+  {
+    "index": 33,
+    "key": "XY_Story_0395_0033",
+    "original": "それじゃ　オーダーするね",
+    "translation": "Then I’ll call the order in!"
+  },
+  {
+    "index": 34,
+    "key": "XY_Story_0395_0034",
+    "original": "はやいですね！",
+    "translation": "Wow, that was quick!"
+  },
+  {
+    "index": 35,
+    "key": "XY_Story_0395_0035",
+    "original": "おつかれさまです\nありがとうございます！",
+    "translation": "Thanks for bringing it up!"
+  },
+  {
+    "index": 36,
+    "key": "XY_Story_0395_0036",
+    "original": "あれ？　オーダーしたのって\n[VAR 0108(0000)]な　[VAR 0107(0001)]ふう\\r\n[VAR 0109(0002)]の　[VAR 0199(0003)]だよ",
+    "translation": "Huh? I said [VAR 0108(0000)] [VAR 0109(0002)]\n[VAR 0199(0003)], [VAR 0107(0001)] style."
+  },
+  {
+    "index": 37,
+    "key": "XY_Story_0395_0037",
+    "original": "まってた　まってた　まってたよー！",
+    "translation": "I’ve been waiting, waiting, waiting!"
+  },
+  {
+    "index": 38,
+    "key": "XY_Story_0395_0038",
+    "original": "これ　これ　これー！",
+    "translation": "Yes, yes, yes! This is it! This is it!"
+  },
+  {
+    "index": 39,
+    "key": "XY_Story_0395_0039",
+    "original": "ちがう　ちがう　ちがうよー！\\c\n[VAR 0108(0000)]な　[VAR 0107(0001)]ふう\n[VAR 0109(0002)]の　[VAR 0199(0003)]を\\r\nたのんだ　たのんだ　たのんだよー！",
+    "translation": "No, no, no! This is wrong! This is wrong!\\c\nI wanted [VAR 1302(0000)][VAR 0108(0000)] [VAR 0109(0002)]\n[VAR 0199(0003)], [VAR 0107(0001)] style.\\r\nI did, I did, I did!"
+  },
+  {
+    "index": 40,
+    "key": "XY_Story_0395_0040",
+    "original": "やあ",
+    "translation": "Hey..."
+  },
+  {
+    "index": 41,
+    "key": "XY_Story_0395_0041",
+    "original": "いい　かおり……\nこれを　のぞんでいました",
+    "translation": "Smells good...\nThis should hit the spot..."
+  },
+  {
+    "index": 42,
+    "key": "XY_Story_0395_0042",
+    "original": "[VAR 0108(0000)]な　[VAR 0107(0001)]ふう\n[VAR 0109(0002)]の　[VAR 0199(0003)]と\\r\nちがうようですが……？",
+    "translation": "This isn’t [VAR 1302(0000)][VAR 0108(0000)] [VAR 0109(0002)]\n[VAR 0199(0003)], [VAR 0107(0001)] style...\\r\nIs it?"
+  },
+  {
+    "index": 43,
+    "key": "XY_Story_0395_0043",
+    "original": "じんせい　さいごの　しょくじ……\nきてしまったか",
+    "translation": "So it’s come at last...\nThe last meal before I go."
+  },
+  {
+    "index": 44,
+    "key": "XY_Story_0395_0044",
+    "original": "じんせい　さいごの　しょくじ……\nそうおもうと　より　おいしいのだよ",
+    "translation": "This is the last meal I’ll eat before I go...\nIf you tell yourself that, it tastes even better."
+  },
+  {
+    "index": 45,
+    "key": "XY_Story_0395_0045",
+    "original": "[VAR 0108(0000)]な　[VAR 0107(0001)]ふう\n[VAR 0109(0002)]の　[VAR 0199(0003)]\\c\nじんせい　さいごの　しょくじも\nたべられないとは　なんという……",
+    "translation": "But I said [VAR 1302(0000)][VAR 0108(0000)] [VAR 0109(0002)]\n[VAR 0199(0003)], [VAR 0107(0001)] style.\\c\nSo, I won’t even get the last meal before I go.\nCruel, cruel fate..."
+  },
+  {
+    "index": 46,
+    "key": "XY_Story_0395_0046",
+    "original": "……まちわびたよ",
+    "translation": "...I’ve been waiting."
+  },
+  {
+    "index": 47,
+    "key": "XY_Story_0395_0047",
+    "original": "……これだよ\nありがとうと　いわざるを　えない",
+    "translation": "...This is what I asked for.\nI suppose I have to thank you."
+  },
+  {
+    "index": 48,
+    "key": "XY_Story_0395_0048",
+    "original": "[VAR 0108(0000)]な　[VAR 0107(0001)]ふう\n[VAR 0109(0002)]の　[VAR 0199(0003)]だ！",
+    "translation": "No, it was [VAR 1302(0000)][VAR 0108(0000)] [VAR 0109(0002)]\n[VAR 0199(0003)], [VAR 0107(0001)] style!"
+  },
+  {
+    "index": 49,
+    "key": "XY_Story_0395_0049",
+    "original": "おいしいものを　いただく　まえに\nからだを　きれいに　していたの！",
+    "translation": "I wanted to feel all refreshed and ready\nfor my delicious meal, you see!"
+  },
+  {
+    "index": 50,
+    "key": "XY_Story_0395_0050",
+    "original": "そうです　これです！\nあたしが　オーダーしたとおりです",
+    "translation": "Yes! Yes, right there!\nThat’s exactly what I ordered!"
+  },
+  {
+    "index": 51,
+    "key": "XY_Story_0395_0051",
+    "original": "これも　おいしそうだけど\nあたしが　オーダーしたのは\\c\n[VAR 0108(0000)]な　[VAR 0107(0001)]ふう\n[VAR 0109(0002)]の　[VAR 0199(0003)]です",
+    "translation": "Um, this also looks good, I suppose...\\c\nBut I said [VAR 1302(0000)][VAR 0108(0000)] [VAR 0109(0002)]\n[VAR 0199(0003)], [VAR 0107(0001)] style."
+  },
+  {
+    "index": 52,
+    "key": "XY_Story_0395_0052",
+    "original": "はいはーい",
+    "translation": "Yup, yup, I’m here!"
+  },
+  {
+    "index": 53,
+    "key": "XY_Story_0395_0053",
+    "original": "これよ　これ！\\c\nダイエットしてなきゃ\nじゅうにんまえ　ペロリなのに！",
+    "translation": "This is it!\\c\nIf only I weren’t on this stupid diet,\nI could eat 10 servings of this!"
+  },
+  {
+    "index": 54,
+    "key": "XY_Story_0395_0054",
+    "original": "……やさしいのね\\c\nダイエットする　あたしの　ために\nわざと　ちがうものを　もってきたのね\\c\nでも　あたしが　ほしかったのは\n[VAR 0108(0000)]な　[VAR 0107(0001)]ふう\\r\n[VAR 0109(0002)]の　[VAR 0199(0003)]よ",
+    "translation": "You’re sweet, aren’t you?\\c\nYou knew I was on a diet, so you brought\nme a different dish on purpose, but...\\c\nDash the calories!\\c\nI want [VAR 1302(0000)][VAR 0108(0000)] [VAR 0109(0002)]\n[VAR 0199(0003)], [VAR 0107(0001)] style."
+  },
+  {
+    "index": 55,
+    "key": "XY_Story_0395_0055",
+    "original": "はーい",
+    "translation": "Hallooo!"
+  },
+  {
+    "index": 56,
+    "key": "XY_Story_0395_0056",
+    "original": "うーん　あたしが　たのんだのと\nたぶん　おなじだと　おもうけど\\c\nおなじよ　おなじ！\nたぶん　おいしそうだもん！",
+    "translation": "Hmm, yeah, I guess this is probably what I\nordered. Yeah, probably.\\c\nSure! It’s definitely what I ordered!\nAnd it’s probably good. Right!"
+  },
+  {
+    "index": 57,
+    "key": "XY_Story_0395_0057",
+    "original": "あれ……？\nあたし　たのんだのって……\\c\n[VAR 0108(0000)]な　[VAR 0107(0001)]ふう\n[VAR 0109(0002)]の　[VAR 0199(0003)]\\r\nでしたっけ……？\\r\nだから　これ　ちがうかも……",
+    "translation": "Um...\nBut didn’t I order...\\c\nWell, [VAR 1302(0000)][VAR 0108(0000)] [VAR 0109(0002)]\n[VAR 0199(0003)], [VAR 0107(0001)] style?\\r\nI think I did...\\r\nSo this might be wrong...right?"
+  },
+  {
+    "index": 58,
+    "key": "XY_Story_0395_0058",
+    "original": "いまの　あたし……　いとしの\nこいびとよりも　あなたを　まってたの！",
+    "translation": "Oh! I could kiss you for bringing this!\nAt this moment, you’re number one in my heart!"
+  },
+  {
+    "index": 59,
+    "key": "XY_Story_0395_0059",
+    "original": "もう　たべちゃう！",
+    "translation": "I could just eat you right up!"
+  },
+  {
+    "index": 60,
+    "key": "XY_Story_0395_0060",
+    "original": "いやいや！\\c\nあたしが　まちこがれていたのは\n[VAR 0108(0000)]な　[VAR 0107(0001)]ふう\\r\n[VAR 0109(0002)]の　[VAR 0199(0003)]！",
+    "translation": "No, no, no! What heartbreak! What betrayal!\\c\nI long for [VAR 1302(0000)][VAR 0108(0000)] [VAR 0109(0002)]\n[VAR 0199(0003)], [VAR 0107(0001)] style!"
+  },
+  {
+    "index": 61,
+    "key": "XY_Story_0395_0061",
+    "original": "トレビアン！",
+    "translation": "Très bien!"
+  },
+  {
+    "index": 62,
+    "key": "XY_Story_0395_0062",
+    "original": "これを　いただくため\nここを　えらんだのよ",
+    "translation": "I chose this hotel just so I could get this!"
+  },
+  {
+    "index": 63,
+    "key": "XY_Story_0395_0063",
+    "original": "ノンノン！\\c\n[VAR 0108(0000)]な　[VAR 0107(0001)]ふう\n[VAR 0109(0002)]の　[VAR 0199(0003)]\\r\nが　せいかい　だわ",
+    "translation": "Non, non, non!\\c\nIt was [VAR 1302(0000)][VAR 0108(0000)] [VAR 0109(0002)]\n[VAR 0199(0003)], [VAR 0107(0001)] style!"
+  },
+  {
+    "index": 64,
+    "key": "XY_Story_0395_0064",
+    "original": "ここで　ひとくぎり　つけましょうよ\nおつかれさまですよ",
+    "translation": "I suppose this is a good time to wrap\nthings up. You’re all done for today!"
+  },
+  {
+    "index": 65,
+    "key": "XY_Story_0395_0065",
+    "original": "あーはは\nなんと　すばらしい！\\c\nよし！　きめました！　また\nいっしょに　しごと　しましょうよ！",
+    "translation": "That was really amazing work! Really!\\c\nAll right, that settles it! You’ve definitely\ngot to come back and work here again!"
+  },
+  {
+    "index": 66,
+    "key": "XY_Story_0395_0066",
+    "original": "あーはは\nかなり　たすけられたよ\\c\nよし！　また　こんど\nよろしく　おねがいしますよ",
+    "translation": "Uh-huh! You’ve been quite a help!\\c\nAll right! I hope you’ll come again!"
+  },
+  {
+    "index": 67,
+    "key": "XY_Story_0395_0067",
+    "original": "あーはは\nかなり　ざんねんな　けっかだね……\\c\nよし！　きりかえて\nつぎ　いっちゃいましょうよ！",
+    "translation": "Ah...huh. That was some kind\nof performance, all right.\\c\nWell, we’ll start fresh next time!\nCome back again anytime!"
+  },
+  {
+    "index": 68,
+    "key": "XY_Story_0395_0068",
+    "original": "スープ",
+    "translation": "Hot Soup"
+  },
+  {
+    "index": 69,
+    "key": "XY_Story_0395_0069",
+    "original": "テリーヌ",
+    "translation": "Terrine"
+  },
+  {
+    "index": 70,
+    "key": "XY_Story_0395_0070",
+    "original": "ポタージュ",
+    "translation": "Pottage"
+  },
+  {
+    "index": 71,
+    "key": "XY_Story_0395_0071",
+    "original": "ビシソワーズ",
+    "translation": "Chilled Soup"
+  },
+  {
+    "index": 72,
+    "key": "XY_Story_0395_0072",
+    "original": "パテ",
+    "translation": "Pâté"
+  },
+  {
+    "index": 73,
+    "key": "XY_Story_0395_0073",
+    "original": "サンドイッチ",
+    "translation": "Sandwich"
+  },
+  {
+    "index": 74,
+    "key": "XY_Story_0395_0074",
+    "original": "キッシュ",
+    "translation": "Quiche"
+  },
+  {
+    "index": 75,
+    "key": "XY_Story_0395_0075",
+    "original": "フリット",
+    "translation": "Fritters"
+  },
+  {
+    "index": 76,
+    "key": "XY_Story_0395_0076",
+    "original": "オムレット",
+    "translation": "Omelette"
+  },
+  {
+    "index": 77,
+    "key": "XY_Story_0395_0077",
+    "original": "サラダ",
+    "translation": "Salad"
+  },
+  {
+    "index": 78,
+    "key": "XY_Story_0395_0078",
+    "original": "ストロガノフ",
+    "translation": "Stroganoff"
+  },
+  {
+    "index": 79,
+    "key": "XY_Story_0395_0079",
+    "original": "カルパッチョ",
+    "translation": "Carpaccio"
+  },
+  {
+    "index": 80,
+    "key": "XY_Story_0395_0080",
+    "original": "グラタン",
+    "translation": "Gratin"
+  },
+  {
+    "index": 81,
+    "key": "XY_Story_0395_0081",
+    "original": "ステーキ",
+    "translation": "Steak"
+  },
+  {
+    "index": 82,
+    "key": "XY_Story_0395_0082",
+    "original": "スヴァロフ",
+    "translation": "Souvaroff"
+  },
+  {
+    "index": 83,
+    "key": "XY_Story_0395_0083",
+    "original": "テルミドール",
+    "translation": "Thermidor"
+  },
+  {
+    "index": 84,
+    "key": "XY_Story_0395_0084",
+    "original": "カナッペ",
+    "translation": "Canapés"
+  },
+  {
+    "index": 85,
+    "key": "XY_Story_0395_0085",
+    "original": "アイゴブリド",
+    "translation": "Aigo Boulido"
+  },
+  {
+    "index": 86,
+    "key": "XY_Story_0395_0086",
+    "original": "クロケット",
+    "translation": "Croquettes"
+  },
+  {
+    "index": 87,
+    "key": "XY_Story_0395_0087",
+    "original": "ちゃわんむし",
+    "translation": "Chawanmushi"
+  },
+  {
+    "index": 88,
+    "key": "XY_Story_0395_0088",
+    "original": "ニョッキ",
+    "translation": "Gnocchi"
+  },
+  {
+    "index": 89,
+    "key": "XY_Story_0395_0089",
+    "original": "ラーメン",
+    "translation": "Ramen"
+  },
+  {
+    "index": 90,
+    "key": "XY_Story_0395_0090",
+    "original": "ラタトゥイユ",
+    "translation": "Ratatouille"
+  },
+  {
+    "index": 91,
+    "key": "XY_Story_0395_0091",
+    "original": "ポトフ",
+    "translation": "Pot-au-Feu"
+  },
+  {
+    "index": 92,
+    "key": "XY_Story_0395_0092",
+    "original": "しつれいします\nルームサービス　です\\c\nごちゅうもん　いただいた\\c\n[VAR 0108(0000)]な　[VAR 0107(0001)]ふう\n[VAR 0109(0002)]の　[VAR 0199(0003)]を\\r\nおもち　しました……",
+    "translation": "Room service! I’m here with your order!\\c\nOne [VAR 0108(0000)] [VAR 0109(0002)]\n[VAR 0199(0003)], [VAR 0107(0001)] style!"
+  }
+]

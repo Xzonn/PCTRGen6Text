@@ -1,0 +1,406 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Story_0226_0000",
+    "original": "たっ　たすけて　くれーっ！！",
+    "translation": "H-help me!"
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Story_0226_0001",
+    "original": "おーい！　そこの　きみ！\nたすけて　おくれーっ！！\\c\nそこに　ある　カバンに\nモンスターボールが　はいってる！",
+    "translation": "Halloo! You over there!\nPlease! Help me out!\\c\nIn my Bag!\nThere are some Poké Balls!"
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Story_0226_0002",
+    "original": "どっ　どこへ　いくんだ！？\nわたしを　みすてないで　おくれーっ！",
+    "translation": "Wh-where are you going?!\nDon’t leave me like this!"
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Story_0226_0003",
+    "original": "はあ　はあ……\\c\nやせいの　ポケモンを　ちょうさ　しようと\nくさむらに　はいったら\\r\nとつぜん　ポケモンに　おそわれて……\\c\nとにかく　たすかったよ　ありがとう！",
+    "translation": "Whew...\\c\nI went into the tall grass to survey wild\nPokémon when I was suddenly jumped!\\c\nYou saved my hide. Thanks a lot!"
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Story_0226_0004",
+    "original": "……おや？\\c\nきみは　センリさんの　ところの\n[VAR 0100(0000)]くん　じゃないか！\\r\nすっかり　おおきく　なったなあ！\\c\n……ふむ\nこんな　ところでは　なんだから\\r\nちょっと　けんきゅうじょ　まで　きておくれ",
+    "translation": "Oh?\\c\nBut you’re Norman’s boy, [VAR 0100(0000)]!\\c\nI didn’t even realize who you were at first.\nYou’ve grown into quite the young man.\\c\nThis isn’t the place for a chat, though.\nCome along to my lab."
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Story_0226_0005",
+    "original": "……おや？\\c\nきみは　センリさんの　ところの\n[VAR 0100(0000)]ちゃん　じゃないか！\\r\nすっかり　おおきく　なったなあ！\\c\n……ふむ\nこんな　ところでは　なんだから\\r\nちょっと　けんきゅうじょ　まで　きておくれ",
+    "translation": "Oh?\\c\nBut you’re Norman’s girl, [VAR 0100(0000)]!\\c\nI didn’t even realize who you were at first.\nYou’ve grown into quite the young lady.\\c\nThis isn’t the place for a chat, though.\nCome along to my lab."
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Story_0226_0006",
+    "original": "ポケモンが　よわってきたら\nポケモンセンターに　いくと　いいよ！\\c\nポケモンセンターなら　すぐ　ちかく\nコトキタウンに　あるからね",
+    "translation": "If your Pokémon get tired, take\nthem to a Pokémon Center.\\c\nThere’s a Pokémon Center in\nOldale Town right close by."
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Story_0226_0007",
+    "original": "やせいの　ポケモンは\nくさむらから　とびだしてくる　からな！\\c\nこうして　くさむらの　なかに　はいって\nつかまえたい　ポケモンを　さがすんだよ！",
+    "translation": "Wild Pokémon will jump out at you\nwhen you’re walking in the tall grass.\\c\nSo dive right in when you’re trying to\nfind that Pokémon you want to catch!"
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Story_0226_0008",
+    "original": "ここは　１０１ばん　どうろ\n↑　コトキタウン",
+    "translation": "Route 101\n↑ Oldale Town"
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Story_0226_0009",
+    "original": "やせいの　ポチエナは　にげだした！",
+    "translation": "The wild Poochyena fled!"
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Story_0226_0010",
+    "trash": true
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Story_0226_0011",
+    "trash": true
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Story_0226_0012",
+    "trash": true
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Story_0226_0013",
+    "trash": true
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Story_0226_0014",
+    "trash": true
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Story_0226_0015",
+    "trash": true
+  },
+  {
+    "index": 16,
+    "key": "ORAS_Story_0226_0016",
+    "trash": true
+  },
+  {
+    "index": 17,
+    "key": "ORAS_Story_0226_0017",
+    "trash": true
+  },
+  {
+    "index": 18,
+    "key": "ORAS_Story_0226_0018",
+    "trash": true
+  },
+  {
+    "index": 19,
+    "key": "ORAS_Story_0226_0019",
+    "trash": true
+  },
+  {
+    "index": 20,
+    "key": "ORAS_Story_0226_0020",
+    "trash": true
+  },
+  {
+    "index": 21,
+    "key": "ORAS_Story_0226_0021",
+    "trash": true
+  },
+  {
+    "index": 22,
+    "key": "ORAS_Story_0226_0022",
+    "trash": true
+  },
+  {
+    "index": 23,
+    "key": "ORAS_Story_0226_0023",
+    "trash": true
+  },
+  {
+    "index": 24,
+    "key": "ORAS_Story_0226_0024",
+    "trash": true
+  },
+  {
+    "index": 25,
+    "key": "ORAS_Story_0226_0025",
+    "trash": true
+  },
+  {
+    "index": 26,
+    "key": "ORAS_Story_0226_0026",
+    "original": "[VAR 0100(0000)]！",
+    "translation": "[VAR 0100(0000)]!"
+  },
+  {
+    "index": 27,
+    "key": "ORAS_Story_0226_0027",
+    "original": "[VAR 0100(0000)]くん！",
+    "translation": "[VAR 0100(0000)]!"
+  },
+  {
+    "index": 28,
+    "key": "ORAS_Story_0226_0028",
+    "original": "これ　とうさんから\nさっき　わたすの　わすれてたって",
+    "translation": "This is from my dad.\nHe said he forgot to give it to you before."
+  },
+  {
+    "index": 29,
+    "key": "ORAS_Story_0226_0029",
+    "original": "これ　おとうさんから！\nさっき　わたすの　わすれちゃってたみたい！",
+    "translation": "This is from my dad.\nHe said he forgot to give it to you before."
+  },
+  {
+    "index": 30,
+    "key": "ORAS_Story_0226_0030",
+    "original": "ポケモンマルチナビを\nアップデートしてもらった！\\c\nポケモンマルチナビに\n『ずかんナビ』きのうが　ついか　された！",
+    "translation": "Your PokéNav Plus\nhas been updated!\\c\nThe DexNav function has been\nadded to your PokéNav Plus!"
+  },
+  {
+    "index": 31,
+    "key": "ORAS_Story_0226_0031",
+    "original": "いま　ついか　したのは\nポケモンマルチナビの　アプリの　ひとつ\\r\n『ずかんナビ』っていうんだ",
+    "translation": "The app I just added to your PokéNav Plus\nis called the DexNav."
+  },
+  {
+    "index": 32,
+    "key": "ORAS_Story_0226_0032",
+    "original": "いま　ついか　したのは\nポケモンマルチナビの　アプリの　ひとつ\\r\n『ずかんナビ』っていうんだよ！",
+    "translation": "The app I just added to your PokéNav Plus\nis called the DexNav."
+  },
+  {
+    "index": 33,
+    "key": "ORAS_Story_0226_0033",
+    "original": "それぞれの　ばしょに　すんでいる\nポケモンの　じょうほう　とかが　わかる\\c\nポケモンを　あつめるのに\nとっても　べんりな　ナビアプリ　なんだよ",
+    "translation": "It can tell you lots about the Pokémon living in\neach area and that kind of stuff.\\c\nIt’s a handy app to have if you’re trying to catch\nlots of different Pokémon."
+  },
+  {
+    "index": 34,
+    "key": "ORAS_Story_0226_0034",
+    "original": "それぞれの　ばしょに　すんでいる\nポケモンの　じょうほう　とかが　わかっちゃう\\c\nポケモンを　あつめるのに\nとっても　べんりな　ナビきのう　なの",
+    "translation": "It can tell you lots about the Pokémon living in\neach area and that kind of stuff.\\c\nIt’s a handy app to have if you’re trying to catch\nlots of different Pokémon."
+  },
+  {
+    "index": 35,
+    "key": "ORAS_Story_0226_0035",
+    "original": "……じゃ　オレ\nむこうで　ポケモン　さがしてくるね\\r\nずかんナビも　つかいこなしたいし\\c\n[VAR 0100(0000)]も　さっき　わたした\nモンスターボール　つかって\\r\nポケモン　つかまえてみなよ",
+    "translation": "Guess it’s about time I use the DexNav to\ndo a little more catching myself!\\r\nI’m gonna head that way and see what I find.\\c\n[VAR 0100(0000)], you should use those Poké Balls\nI gave you earlier to do a bit of catching, too!"
+  },
+  {
+    "index": 36,
+    "key": "ORAS_Story_0226_0036",
+    "original": "よーし！\\c\nさっそく　ずかんナビ　つかって\nポケモン　あつめちゃうんだから！\\c\n[VAR 0100(0000)]くんも　さっき　わたした\nモンスターボール　つかって\\r\nポケモン　つかまえてみなよ！",
+    "translation": "All right! Guess it’s about time I use the DexNav\nto do some more Pokémon catching myself!\\c\n[VAR 0100(0000)], you should use those Poké Balls\nI gave you earlier to do a bit of catching, too!"
+  },
+  {
+    "index": 37,
+    "key": "ORAS_Story_0226_0037",
+    "original": "[VAR 0100(0000)]　こっちこっち",
+    "translation": "Hey, [VAR 0100(0000)]! Over here!"
+  },
+  {
+    "index": 38,
+    "key": "ORAS_Story_0226_0038",
+    "original": "[VAR 0100(0000)]くん！\nこっちこっち！",
+    "translation": "[VAR 0100(0000)]! Over here!"
+  },
+  {
+    "index": 39,
+    "key": "ORAS_Story_0226_0039",
+    "original": "ほら　あそこ！\nしっぽが　でちゃってる　とこ！\\r\nポケモンが　かくれてるんだ！",
+    "translation": "See that? Right there?\nThere’s a tail sticking out!\\r\nThere’s a Pokémon hiding there!"
+  },
+  {
+    "index": 40,
+    "key": "ORAS_Story_0226_0040",
+    "original": "ねえ　あそこ！\nしっぽが　でちゃってる　でしょ！\\r\nポケモンが　かくれてるんだよ！",
+    "translation": "See that? Right there?\nThere’s a tail sticking out!\\r\nThere’s a Pokémon hiding there!"
+  },
+  {
+    "index": 41,
+    "key": "ORAS_Story_0226_0041",
+    "original": "でさ　ずかんナビ　みてるんだけど……\\c\nどうやら　あの　ポケモン\nめずらしい　わざを\\r\nおぼえてる　みたいなんだ……！",
+    "translation": "And look here, if you check your DexNav...\\c\nScore! It looks like that Pokémon knows\na pretty rare move, too!"
+  },
+  {
+    "index": 42,
+    "key": "ORAS_Story_0226_0042",
+    "original": "それでね\nずかんナビ　みてるんだけど……\\c\nなんだか　あの　ポケモン\nめずらしい　わざ\\r\nおぼえてる　みたいなの……！",
+    "translation": "And look here, if you check your DexNav...\\c\nAll right! It looks like that Pokémon knows\na pretty rare move, too!"
+  },
+  {
+    "index": 43,
+    "key": "ORAS_Story_0226_0043",
+    "original": "[VAR 0100(0000)]\nゆっくり　ちかづいて　みようぜ……\\c\n『[VAR FF00(0002)]スライドパッドを　すこしだけ　たおせば[VAR FF00(0000)]\n[VAR FF00(0002)]しのびあしで　ポケモンに　ちかづける[VAR FF00(0000)]』\\r\n……って　たしか　ほんに　かいて　あったよ",
+    "translation": "[VAR 0100(0000)]!\\c\nTry getting closer, real nice and slow!\\c\n[VAR FF00(0002)]Push lightly on the Circle Pad to sneak[VAR FF00(0000)]\n[VAR FF00(0002)]close to Pokémon hiding in the grass.[VAR FF00(0000)]\\r\nThat’s what it said in some book."
+  },
+  {
+    "index": 44,
+    "key": "ORAS_Story_0226_0044",
+    "original": "[VAR 0100(0000)]くん……！\nゆっくり　ちかづいてみよ……！\\c\n『[VAR FF00(0002)]スライドパッドを　すこしだけ　たおせば[VAR FF00(0000)]\n[VAR FF00(0002)]しのびあしで　ポケモンに　ちかづける[VAR FF00(0000)]』\\r\n……ってね\\r\nたしか　ほんに　かいて　あったよ……！",
+    "translation": "[VAR 0100(0000)]!\\c\nTry getting closer, real nice and slow!\\c\n[VAR FF00(0002)]Push lightly on the Circle Pad to sneak[VAR FF00(0000)]\n[VAR FF00(0002)]close to Pokémon hiding in the grass.[VAR FF00(0000)]\\r\nThat’s what it said in a book I read!"
+  },
+  {
+    "index": 45,
+    "key": "ORAS_Story_0226_0045",
+    "original": "あと　もうちょっと　だな\n[VAR 0100(0000)]　ゆっくり　ちかづくんだぞ\\c\n『[VAR FF00(0002)]スライドパッドを　すこしだけ　たおせば[VAR FF00(0000)]\n[VAR FF00(0002)]しのびあしで　ポケモンに　ちかづける[VAR FF00(0000)]』\\r\n……だからな！",
+    "translation": "You’re almost there...!\\c\nSlowly...slooowly...\\c\nRemember...[VAR FF00(0002)]you press lightly[VAR FF00(0000)]\n[VAR FF00(0002)]on the Circle Pad to sneak[VAR FF00(0000)]!"
+  },
+  {
+    "index": 46,
+    "key": "ORAS_Story_0226_0046",
+    "original": "あと　もうちょっと　だね……！\\c\n[VAR 0100(0000)]くん\nゆっくり　ゆーっくり　ちかづいてね……！\\c\n『[VAR FF00(0002)]スライドパッドを　すこしだけ　たおせば[VAR FF00(0000)]\n[VAR FF00(0002)]しのびあしで　ポケモンに　ちかづける[VAR FF00(0000)]』\\r\n……だからね！",
+    "translation": "You’re almost there...!\\c\nSlowly...slooowly...\\c\nRemember...[VAR FF00(0002)]you press lightly[VAR FF00(0000)]\n[VAR FF00(0002)]on the Circle Pad to sneak[VAR FF00(0000)]!"
+  },
+  {
+    "index": 47,
+    "key": "ORAS_Story_0226_0047",
+    "original": "すごいな！\n[VAR 0100(0000)]！\\c\nせんぱいの　オレでも\nかくれてる　ポケモンには\\r\nなかなか　ちかづけないのに！",
+    "translation": "That was awesome, [VAR 0100(0000)]!\\c\nI’ve been at this way longer than you,\nand even I have a hard time sneaking\\r\nup like that without being noticed!"
+  },
+  {
+    "index": 48,
+    "key": "ORAS_Story_0226_0048",
+    "original": "すごいよ！\n[VAR 0100(0000)]くん！\\c\nせんぱいの　あたしでも\nかくれてる　ポケモンには\\r\nなかなか　ちかづけないのに！",
+    "translation": "That was amazing, [VAR 0100(0000)]!\\c\nI’ve been at this way longer than you,\nand even I have a hard time sneaking\\r\nup like that without being noticed!"
+  },
+  {
+    "index": 49,
+    "key": "ORAS_Story_0226_0049",
+    "original": "ざんねん……\\c\nいそいで　ちかづくと\nかくれてる　ポケモンは　にげちゃうんだよな",
+    "translation": "Hah hah! Too bad...\\c\nIf you try to get close in a rush, a hiding\nPokémon will just run away from you."
+  },
+  {
+    "index": 50,
+    "key": "ORAS_Story_0226_0050",
+    "original": "ざんねん　だったね……\\c\nいそいで　ちかづくと\nかくれてる　ポケモンは　にげちゃうんだよね",
+    "translation": "Oooh, too bad!\\c\nIf you try to get close in a rush, a hiding\nPokémon will just run away from you."
+  },
+  {
+    "index": 51,
+    "key": "ORAS_Story_0226_0051",
+    "original": "おお！　そこに　いるのは\n[VAR 0100(0000)]くん！",
+    "translation": "Oh!\nWhy, if it isn’t [VAR 0100(0000)]!"
+  },
+  {
+    "index": 52,
+    "key": "ORAS_Story_0226_0052",
+    "original": "おお！　そこに　いるのは\n[VAR 0100(0000)]ちゃん！",
+    "translation": "Oh!\nWhy, if it isn’t [VAR 0100(0000)]!"
+  },
+  {
+    "index": 53,
+    "key": "ORAS_Story_0226_0053",
+    "original": "おお！　また　そこに　いるのは\n[VAR 0100(0000)]くん！",
+    "translation": "Oh!\nWhy, if it isn’t [VAR 0100(0000)] again!"
+  },
+  {
+    "index": 54,
+    "key": "ORAS_Story_0226_0054",
+    "original": "おお！　また　そこに　いるのは\n[VAR 0100(0000)]ちゃん！",
+    "translation": "Oh!\nWhy, if it isn’t [VAR 0100(0000)] again!"
+  },
+  {
+    "index": 55,
+    "key": "ORAS_Story_0226_0055",
+    "original": "おお！　またまた　そこに　いるのは\n[VAR 0100(0000)]くん！",
+    "translation": "Oh!\nWhy, if it isn’t [VAR 0100(0000)] yet again!"
+  },
+  {
+    "index": 56,
+    "key": "ORAS_Story_0226_0056",
+    "original": "おお！　またまた　そこに　いるのは\n[VAR 0100(0000)]ちゃん！",
+    "translation": "Oh!\nWhy, if it isn’t [VAR 0100(0000)] yet again!"
+  },
+  {
+    "index": 57,
+    "key": "ORAS_Story_0226_0057",
+    "original": "たすけて　おくれーっ！！\\c\nそこに　ある　カバンに\nモンスターボールが　はいってる！",
+    "translation": "H-help a professor out!\\c\nI’ve got some Poké Balls\nin my Bag there!"
+  },
+  {
+    "index": 58,
+    "key": "ORAS_Story_0226_0058",
+    "original": "いやあ　おもったよりも\nおとなしい　キノココで　よかったよ\\c\nわたしを　たすけてくれようと　した\nきもちに　かんしゃ　して\\r\nさきほどの　ポケモンは　きみに　たくそう！\\c\nジョウトちほうの　そのこ　をね！",
+    "translation": "My, my! Good thing that Shroomish wasn’t as fierce\nas it seemed!\\c\nI sure do appreciate your trying to help me out, though.\nIn fact...\\r\nWhy don’t you keep that Pokémon?\\c\nYes, that one from the Johto region!"
+  },
+  {
+    "index": 59,
+    "key": "ORAS_Story_0226_0059",
+    "original": "いやあ　わたしと　したことが\nかんちがい　してしまったよ\\c\nポケモンたくはいびんの　ゴーリキーを\nやせいの　ゴーリキーと\\r\nかんちがい　して　しまってね\\c\n……うむ　そうだな！\\c\nわたしを　たすけてくれようと　した\nきもちに　かんしゃ　して\\r\nさきほどの　ポケモンは　きみに　たくそう！\\c\nイッシュちほうの　そのこ　をね！",
+    "translation": "My goodness, I sure misread\nthat situation, didn’t I?\\c\nI thought that Machoke from\nthe Pokémon Postal Service\\r\nwas a wild Machoke!\\c\nMy, my, what a slipup...\\c\nI sure do appreciate your trying to\nhelp me out, though. In fact...\\r\nWhy don’t you keep that Pokémon?\\c\nYes, that one from the Unova region!"
+  },
+  {
+    "index": 60,
+    "key": "ORAS_Story_0226_0060",
+    "original": "いやあ　わたしと　したことが\nかんちがい　してしまったよ！\\c\nここで　おいかけられたから\nてっきり　ポケモンかと　おもってしまってね！\\r\nまさか　ウチの　おくさん　だったとは！\\c\n……うむ　そうだな！\\c\nわたしを　たすけてくれようと　した\nきもちに　かんしゃ　して\\r\nさきほどの　ポケモンは　きみに　たくそう！\\c\nシンオウちほうの　そのこ　をね！",
+    "translation": "Oh my! I sure did misread that\nsituation, now didn’t I?\\c\nI assumed it was a Pokémon chasing\nafter me, but it was just my own wife!\\r\nMy, my, what a slipup...\\c\nI sure do appreciate your trying to\nhelp me out, though. In fact...\\r\nWhy don’t you keep that Pokémon?\\c\nYes, that one from the Sinnoh region!"
+  },
+  {
+    "index": 61,
+    "key": "ORAS_Story_0226_0061",
+    "original": "ニックネームをつけるかね？",
+    "translation": "Will you be giving it a nickname?"
+  },
+  {
+    "index": 62,
+    "key": "ORAS_Story_0226_0062",
+    "original": "おお！　いい　なまえだ！",
+    "translation": "Oho! That’s a fine name!"
+  },
+  {
+    "index": 63,
+    "key": "ORAS_Story_0226_0063",
+    "original": "そうか　ニックネームを　つけないんだな",
+    "translation": "No nickname for this one, eh?"
+  },
+  {
+    "index": 64,
+    "key": "ORAS_Story_0226_0064",
+    "original": "それじゃあね\\c\nきみとは　また\nここで　あえそうな　きが　するよ",
+    "translation": "Well, I hope to see you later.\\c\nI somehow get the feeling that I will, if I stick\naround here!"
+  },
+  {
+    "index": 65,
+    "key": "ORAS_Story_0226_0065",
+    "original": "それじゃあね\\c\nきみとは　またまた\nここで　あえそうな　きが　するよ",
+    "translation": "Well, I hope to see you later.\\c\nI somehow get the feeling that I will again, if I stick\naround here!"
+  },
+  {
+    "index": 66,
+    "key": "ORAS_Story_0226_0066",
+    "original": "それじゃあね\\c\nまた　けんきゅうじょに\nたちよって　くれると　うれしいぞ",
+    "translation": "Well, I hope to see you later.\\c\nStop by the lab anytime.\nAlways happy to see you!"
+  },
+  {
+    "index": 67,
+    "key": "ORAS_Story_0226_0067",
+    "original": "また　あそびに　きてね！",
+    "translation": "Come play at our house again sometime!"
+  },
+  {
+    "index": 68,
+    "key": "ORAS_Story_0226_0068",
+    "original": "[VAR 0101(0001)]を\nボックスに　おくった！",
+    "translation": "[VAR 0101(0001)] has been\ntransferred to your Box."
+  },
+  {
+    "index": 69,
+    "key": "ORAS_Story_0226_0069",
+    "original": "[VAR 0100(0000)]は\n[VAR 0101(0001)]を　もらった！",
+    "translation": "[VAR 0100(0000)] received\n[VAR 0101(0001)]!"
+  }
+]

@@ -1,0 +1,404 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Story_0136_0000",
+    "original": "もおー！　おそいよー！\n[VAR 0100(0000)]！\\c\nさっき　メールでも　いったけど\nいい　ニュースが　あるんだよー！\\c\nあのね！　あのね！\\c\nハンサムおじさん　たいいん　して\nかえってくるんだってー！！\\c\nだからね　みんなで　おじさんを\nおむかえして　おかえりなさい　って\\r\nいって　あげようよー！",
+    "translation": "Finally, [VAR 0100(0000)]!\nWhat took you so long?\\c\nGuess what!\\c\nMr. Looker is getting\nout of the hospital! Finally!\\c\nI wanted us all to be here\nto welcome him home!"
+  },
+  {
+    "index": 1,
+    "key": "XY_Story_0136_0001",
+    "original": "ふんにゃにゃ～",
+    "translation": "Murrr-murrrrrr..."
+  },
+  {
+    "index": 2,
+    "key": "XY_Story_0136_0002",
+    "original": "あ！　もこお　おかえりー！\\c\nもこお　も　いっしょに\nおじさんの　おむかえ　しようね！",
+    "translation": "Oh! Mimi, you’re back!\\c\nCome on, Mimi! You’re part\nof the welcome party, too!"
+  },
+  {
+    "index": 3,
+    "key": "XY_Story_0136_0003",
+    "original": "ふんにゃっ！\nふんにゃにゃっ！！",
+    "translation": "Mrawr! Murrr-rrrawr!"
+  },
+  {
+    "index": 4,
+    "key": "XY_Story_0136_0004",
+    "original": "あれ……　なにかな……\nもこおが　なんか　もってる……",
+    "translation": "Huh? What’s wrong with Mimi?\\c\nI think it’s holding something..."
+  },
+  {
+    "index": 5,
+    "key": "XY_Story_0136_0005",
+    "original": "ふんにゃっ！",
+    "translation": "Mrrrawr!"
+  },
+  {
+    "index": 6,
+    "key": "XY_Story_0136_0006",
+    "original": "これって……　おてがみ……？\\c\nハンサムおじさん　から　みたい……\\c\n[VAR 0100(0000)]……\nあたし　よむね……",
+    "translation": "It’s...a letter?\\c\nIt’s from Mr. Looker.\\c\n[VAR 0100(0000)]...\nI’ll read it out loud, OK?"
+  },
+  {
+    "index": 7,
+    "key": "XY_Story_0136_0007",
+    "original": "しんあいなる　なかま　たちへ\\c\nとつぜんの　てがみで　しつれいする\nわたしだ　ハンサムだ\\c\nきょうは　みなに　つたえなければ\nならないことが　あり　ふでを　とった\\c\nどうか　こころして　よんでほしい\\c\n……まず　このハンサム\nじつは　こくさいけいさつ　なのだ！\\c\nおどろいた　だろうか？\nおどろいた　だろうな！\\c\nそして　みなは\nいま　にゅういん　する　わたしを\\r\nしんぱい　していることだろう\\c\n……だが　じつは　にゅういんは　ウソ\nわたしは　けんこう　そのもの　なのだ\\c\nにゅういんを　よそおったのは　みなに\nきけんが　およばないための　さくせん\\c\nとはいえ　だましたことは　じじつ……\nほんとうに　もうしわけなかった",
+    "translation": "“To my dearest friends...\nI must have but a moment of your time.\\c\nIt is I, the great detective Looker.\\c\nI write today because there is\nsomething I must confess to you.\\c\nThis is confidential! Top secret!\\c\nI am not a private detective at all but\nan officer of the International Police!\\c\nYou are shocked, of course. My hard-boiled\ndetective act was brilliantly flawless, after all.\\c\nBut I know you have been worrying about\nmy long ‘hospital stay’ and the strange\\r\n‘illness’ that kept me there.\\c\nThe truth is--I am the very picture of health!\\c\nMy hospital stay was a ruse to\nkeep you all out of harm’s way.\\c\nMy intentions were only the best, but it\nwas still a lie, for which I humbly apologize.”"
+  },
+  {
+    "index": 8,
+    "key": "XY_Story_0136_0008",
+    "original": "というところで\nほんだいに　はいろう\\c\nとある　ヤマが　かいけつ　したので\nわたしは　まもなく\\r\nカロスを　たびだつ\\c\nさみしいが　みなとも　おわかれだ\\c\nいままで　ありがとう\nそして　さらば\\c\nP.S.　[VAR 0100(0000)]クン\\c\nいままでの　おれい　として　きみには\nわたしの　いかした　コードネーム\\r\nハンサムの　なを　おくろう\\c\nそして　マチエールに　もこお\\c\nきみたちに　ハンサムハウスを　ゆずる\nぶっけん　まるごと　かいとったので\\r\nやちんの　しんぱいは　むようだ\\r\nどうか　すきに　つかってくれ",
+    "translation": "“However, my friends, there\nis another reason for this letter.\\c\nAnd so I must request of you\njust a minute or two more.\\c\nI came to this region for an investigation.\nDetective Officer Looker was on the case!\\c\nAnd, indeed...\nThanks to yours truly, the case is now closed.\\c\nMy greatness prevailed! I cheer! And yet...\nIt also means my time in Kalos is done.\\c\nI must say good-bye to this lovely region.\nAnd, more painfully, to you, my friends.\\c\nThank you for all your assistance...\nAnd adieu.\\c\nP.S. To [VAR 0100(0000)], my colleague...\\c\nYou have been the perfect partner.\\c\nFor all that you have done for me in\nour time together, I would like to present\\r\nyou with my cherished code name, ‘Looker.’\\c\nAnd for Emma and Mimi...\\c\nTo the two of you, I leave the Looker Bureau.\nI purchased the whole building, so never\\r\nagain will you have to worry about rent.\\r\nIt is now yours to do with as you will.”"
+  },
+  {
+    "index": 9,
+    "key": "XY_Story_0136_0009",
+    "original": "……ちっ　ちょっと\nなんなの　これ……\\c\nこくさいけいさつ　って　なに……？\\c\nいっちゃう　って　なんで……？\\c\nなんで……？\\c\nなんで　だまって　いっちゃうの……？\\c\nやだよ……\\c\nあたし　ハンサムおじさん　が\nいなくなっちゃうなんて　やだ……\\c\n……たぶん　まだ　そんなに\nとおくには　いってないよね……\\c\n[VAR 0100(0000)]！\nあたし　さがしに　いってくるっ！！",
+    "translation": "Wh-what is this...\nIs he joking?\\c\nWhat’s this “International Police”?\\c\nH-he wouldn’t go and leave us,\nwould he? Why...?\\c\nCould he leave without even\nsaying a word to us?!\\c\nIt can’t be...\nHe can’t go...\\c\nI don’t want him to go\noff somewhere without us!\\c\nHe can’t have gotten far yet, right?\\c\n[VAR 0100(0000)]!\nI’m going after him!"
+  },
+  {
+    "index": 10,
+    "key": "XY_Story_0136_0010",
+    "original": "ふんにゃにゃーっ！！",
+    "translation": "Mrrraaawwwrrr!!!"
+  },
+  {
+    "index": 11,
+    "key": "XY_Story_0136_0011",
+    "original": "チース！　[VAR 0100(0000)]さん！\nヒマだから　あそびに　きたぜ！！",
+    "translation": "Wotcher! How’s it going, [VAR 0100(0000)]?\nI was bored, so I came over!"
+  },
+  {
+    "index": 12,
+    "key": "XY_Story_0136_0012",
+    "original": "あっ！　そうそう！\\c\nマチエールと　あいましたけど\nスゲー　あわててた　みてえでしたよ？\\r\nあいつ　なんか　あったんすか？",
+    "translation": "Eh, when I was comin’ in just now,\nEmma were tearin’ out in a hurry!\\c\nSomethink happenin’?"
+  },
+  {
+    "index": 13,
+    "key": "XY_Story_0136_0013",
+    "original": "って　[VAR 0100(0000)]さん　まで\nどっか　いっちゃうんすかー？\\c\nせっかく　あそびに　きたってのに\nみんな　マジ　つめたいっすよ！\\c\nさっきは　さっきで\nハンサムの　おじきも　これから\\r\nミアレびじゅつかん　だ！　って\\r\nかまってくれなかったし　さびしいなー",
+    "translation": "Now you’re gonna up and leave, too?!\\c\nI came all the way over here to visit!\nWhy you all gotta be so cold like that?\\c\nAn’ even old man Looker!\\c\nWhen I just ran into him, he said he had\nto go to the Lumiose Museum and totally\\r\nblew me off without another word!"
+  },
+  {
+    "index": 14,
+    "key": "XY_Story_0136_0014",
+    "original": "……あーあ　ヒマ　っすよー\\c\nこんなことなら　ハンサムの　おじきと\nびじゅつかんに　いけば　よかったなー",
+    "translation": "Gah, I’m bored outta me skull.\nHappen I shoulda gone to the museum\\r\nwith our Looker, after all..."
+  },
+  {
+    "index": 15,
+    "key": "XY_Story_0136_0015",
+    "original": "ハンサムメモ\n[VAR 0100(0000)]クンへ\\c\nもこおに　わたした　てがみは\nよんでもらえた　だろうか？\\c\nこちらには　あらためて　きみへの\nかんしゃと　しゃざいを　しるす\\c\nバディである　キミを\nだます　かたちに　なったこと\\r\nほんとうに　もうしわけない\\c\nこくさいけいさつの　ルールに　より\nわたしは　どうしても　しょうたいを\\r\nあかすわけには　いかなかったのだ\\c\nわたしの　バディに　なってくれたこと\nこころから　かんしゃ　する\\c\nみじかい　あいだ　だったが　きみと\nコンビを　くんだ　おもいで　は\\r\nわたしの　いっしょうの　たから　だ",
+    "translation": "LOOKER’S NOTEBOOK\nTo [VAR 0100(0000)], my friend--\\c\nI imagine that you must have read the letter\nI entrusted to Mimi by now.\\c\nHere, in my private notes, I must express\nto you my gratitude and my regrets.\\c\nMy greatest regret is that I had to lie to you,\nmy worthy partner.\\c\nIn adherence to the guidelines of the\nInternational Police, I was strictly\\r\nforbidden to reveal my identity.\\c\nBut I am grateful from the bottom of my heart\nthat you were my partner.\\c\nOur time together was brief, but I will treasure\nthe memories of working with you for always."
+  },
+  {
+    "index": 16,
+    "key": "XY_Story_0136_0016",
+    "original": "さきの　てがみに　かいたとおり\nわたしの　にんむは　おわった\\c\nホシである　クセロシキを　ごそう　し\nこの　ちを　さらねば　ならない\\c\nマチエールは　あわてるだろうが\nバディで　ある　きみ　ならば\\r\nわかってくれること　と　おもう\\c\nいままで　ありがとう\\c\nきみの　バディ　ハンサム",
+    "translation": "As I wrote in the letter, my task here is complete.\\c\nI must escort the suspected criminal Xerosic to\nhis trial and bid farewell to this land.\\c\nI’m sure Emma must be distraught, but I know\nyou of all people will understand why I must go.\\r\nYou are my partner, after all.\\c\nThank you for working at my side.\\c\n                                          Ever your partner,\n                                                  Looker"
+  },
+  {
+    "index": 17,
+    "key": "XY_Story_0136_0017",
+    "original": "……ああ　キミは　いつかの\nものずきな　おきゃくさん……\\c\nいぜん　よごされた　へきが　の\nしゅうふくが　おわったんだよね\\c\nそれにね　つい　さきほどまで\nけいさつの　かたが　みえていてね\\r\nこの　じけんの　はんにんも\\r\nたいほ　したと　うかがったよ",
+    "translation": "Oh! You’re that curious young\n[VAR 1100(00FF,0403)]manlady who came the last time...\\c\nWell, the repairs to that mural\nhave been completed now.\\c\nAnd the police officer who just\nleft told me that the suspect\\r\nhas been apprehended."
+  },
+  {
+    "index": 18,
+    "key": "XY_Story_0136_0018",
+    "original": "あ！　こないだ　へきがを\nみに　きてた　こ　じゃん！\\c\nしってる？\\c\nラクガキの　はんにん　が\nつかまったんだってさ！\\c\nかんちょう　と　けいさつの　ひとが\nはなしてるの　きこえちゃって！\\c\n……ただ　なんか　へん　だったな\\c\nその　けいさつの　ひと　と　さっき\nすれちがったんだけどさ　なんだか\\r\nさびしそうな　かお　してたんだよね",
+    "translation": "Oh! You’re that same kid who\ncame before to see the mural!\\c\nThe criminal responsible was\ncaught--did you know?\\c\nI overheard the director of the\nmuseum talking with the police!\\c\nBut still...it sure was odd...\\c\nWhy do you think that police\nofficer looked so sad when he\\r\nwalked out of here?"
+  },
+  {
+    "index": 19,
+    "key": "XY_Story_0136_0019",
+    "original": "……だから　かえした！\nもう　すべて　かえしたゾ！",
+    "translation": "I’m telling you I gave them back!\nEvery last one of them!"
+  },
+  {
+    "index": 20,
+    "key": "XY_Story_0136_0020",
+    "original": "……そうか\\c\nエスプリが　ぬすんだ　ボールは\nすべて　もちぬしに　かえったか……",
+    "translation": "...Fine.\\c\nIf you really say that you returned all\nthe Poké Balls that Essentia stole..."
+  },
+  {
+    "index": 21,
+    "key": "XY_Story_0136_0021",
+    "original": "そのとおり！　もとどおり！\\c\nいっしょに　しゅっとう　してやるから\nもう　ちょっと　ここで　まて！",
+    "translation": "And I did! I returned them!\\c\nAnd I’m turning myself in without\na fight, so just give me a minute!"
+  },
+  {
+    "index": 22,
+    "key": "XY_Story_0136_0022",
+    "original": "いったい　なんだと　いうんだ\\c\nでんしゃの　じかんも\nそろそろ　だと　いうのに……",
+    "translation": "There is no minute to give you!\nOur train is about to depart!"
+  },
+  {
+    "index": 23,
+    "key": "XY_Story_0136_0023",
+    "original": "きてる！　きてるゾ！",
+    "translation": "Haha! Here they come!"
+  },
+  {
+    "index": 24,
+    "key": "XY_Story_0136_0024",
+    "original": "ぬおっ！！　[VAR 0100(0000)]クン！！\nどっ　どうして　ここに……！？",
+    "translation": "What? [VAR 0100(0000)]!\nWh-why are you here?!"
+  },
+  {
+    "index": 25,
+    "key": "XY_Story_0136_0025",
+    "original": "わたしが　マチエールに\nれんらく　したからだゾ！\\c\nだから　きっと　すぐに\nマチエールも　くるゾ！",
+    "translation": "Because I contacted\nEmma, of course!\\c\nI’m sure she’ll be here\nany minute, too!"
+  },
+  {
+    "index": 26,
+    "key": "XY_Story_0136_0026",
+    "original": "どこっ！？\nどこに　いるのっ！？\\r\nハンサムおじさーんっ！？",
+    "translation": "Where is he? Hold on!\nWait for me, Mr. Looker!"
+  },
+  {
+    "index": 27,
+    "key": "XY_Story_0136_0027",
+    "original": "よく　きた　マチエール！",
+    "translation": "Good timing, Emma!"
+  },
+  {
+    "index": 28,
+    "key": "XY_Story_0136_0028",
+    "original": "ああ！　クセロシキおじさん！\nれんらく　ありがとね！",
+    "translation": "Oh, Dr. Xerosic!\nThanks for your message!"
+  },
+  {
+    "index": 29,
+    "key": "XY_Story_0136_0029",
+    "original": "ちょっと　ハンサムおじさん！！\nすっごく　さがしたんだから！！\\c\nねえ……\nどうして……？\\c\nどうして　うそ　つくの……？\\c\nどうして　あたしたちの　こと\nおいて　いっちゃうの……？",
+    "translation": "Mr. Looker, I’ve been searching\neverywhere for you!\\c\nPlease t-tell me why, please...\\c\nWhy did you lie to us?\nWhy are you leaving us behind?"
+  },
+  {
+    "index": 30,
+    "key": "XY_Story_0136_0030",
+    "original": "す……\nすまん……\\c\nだが　てがみにも　かいたとおり\nわたしは　こくさいけいさつ　なんだ\\c\nじけんが　あれば　せかいの　どこでも\nかけつけるのが　しごと……\\c\nつぎの　にんむが\nわたしを　まっているんだ……",
+    "translation": "I...I’m sorry, Emma...\nBut my letter explains everything.\\c\nI work for the International Police!\nI am a globe-trotting, crime-fighting elite!\\r\nWherever there is a case, I must go!\\r\nJustice awaits!"
+  },
+  {
+    "index": 31,
+    "key": "XY_Story_0136_0031",
+    "original": "じゃあ　じゃあ！\nあたしと　もこおも　いく！\\c\nハンサムおじさんと　いっしょに\nけーさつ　でも　なんでも　する！",
+    "translation": "Then take me and Mimi with you.\nWe’ll join whatever police!\\c\nWe can be police or anything--\nif only we can just stay together!"
+  },
+  {
+    "index": 32,
+    "key": "XY_Story_0136_0032",
+    "original": "ありがとう……\nマチエール\\c\nだが　おまえたちを\nつれていくことは　できない",
+    "translation": "Emma, I wish it could be like that.\\c\nYou can’t come. It’s not possible at all."
+  },
+  {
+    "index": 33,
+    "key": "XY_Story_0136_0033",
+    "original": "なんで！\nなんで！！\\c\nあたし　ハンサムおじさんの\nじょしゅ　だよ！",
+    "translation": "Why not?! Why can’t we?!\\c\nI’m part of the Looker Bureau, too!\nI’m your assistant, aren’t I?!"
+  },
+  {
+    "index": 34,
+    "key": "XY_Story_0136_0034",
+    "original": "では　マチエール……\\c\nいまを　もって\nおまえは　わたしの\\r\nじょしゅ　そつぎょうだ……\\c\n……そして\\c\nこの　しゅんかんから　おまえを\nハンサムハウス　にだいめ\\r\nしょちょうに　にんめい　しようっ！！",
+    "translation": "In fact, the time has come for you to\ngraduate from being my assistant.\\c\nAs of this moment, I name you the\nnew head of the Looker Bureau!"
+  },
+  {
+    "index": 35,
+    "key": "XY_Story_0136_0035",
+    "original": "えっ……",
+    "translation": "Wh-what?"
+  },
+  {
+    "index": 36,
+    "key": "XY_Story_0136_0036",
+    "original": "いいか　マチエール……\\c\nおまえは　この　まちに　うまれ\nそだち　くらしてきた……\\c\nずっと　ミアレシティを　みつめてきた\nおまえに　だから　こそ\\r\nまちのために　できることが　ある！\\c\nだから　どうか　わたしに　かわって\nミアレの　へいわを　まもってくれ！",
+    "translation": "Listen to me, Emma.\\c\nYou were born and raised in this fair city.\nEvery day of your life, you have been here.\\c\nYou are the only one who knows this\ncity inside and out. No one else could\\r\ndo the things you can do for it!\\c\nI pass my torch of brilliant detective-ing\nto you! Take my place, and keep\\r\nprotecting the peace of Lumiose City!"
+  },
+  {
+    "index": 37,
+    "key": "XY_Story_0136_0037",
+    "original": "そんなの　かって　だよっ！！",
+    "translation": "But that’s not fair at all!"
+  },
+  {
+    "index": 38,
+    "key": "XY_Story_0136_0038",
+    "original": "ねえ\n[VAR 0100(0000)]！！\\c\nハンサムおじさんに\nなんか　いってよ！！",
+    "translation": "Come on, [VAR 0100(0000)]!\nSay something! Tell him he’s wrong!"
+  },
+  {
+    "index": 39,
+    "key": "XY_Story_0136_0039",
+    "original": "よすんだ\nマチエール……\\c\n[VAR 0100(0000)]クンは\nもう　すべて　わかっている……\\c\nなんといっても　[VAR 0100(0000)]クンは\nわたしの　バディ……\\c\nふたりの　こころは　いつでも\nいしんでんしん　なんだ……",
+    "translation": "Emma, please. I must ask you to\nrespect the necessity of my decision.\\c\n[VAR 0100(0000)] understands\nperfectly why I must go.\\c\nIt is the way of partners. [VAR 1100(00FF,0201)]HShe is my\npartner. We understand each other."
+  },
+  {
+    "index": 40,
+    "key": "XY_Story_0136_0040",
+    "original": "ふんにゃ……",
+    "translation": "Mrrrawrrr..."
+  },
+  {
+    "index": 41,
+    "key": "XY_Story_0136_0041",
+    "original": "もこお……\\c\nおまえも　そんなに　かなしそうな\nかおを　しないで　くれ……\\c\nたとえ　はなればなれに　なっても\nわたしたちは　つながっている……\\c\nハンサムハウスで　くらした\nさいこうの　なかま　としてな……",
+    "translation": "Oh, Mimi...\\c\nPlease don’t make a\nsad face on my account.\\c\nNo matter where I go,\nour bonds will never change.\\c\nYou will be my dear friends from the\nLooker Bureau, always and forever."
+  },
+  {
+    "index": 42,
+    "key": "XY_Story_0136_0042",
+    "original": "キズナ！　キズナ　だな！\\c\nみることも　そんざいすることも\nできない　ありえない　がいねん\\c\nだが　わたしは\nキズナを　ひてい　しないゾ！\\c\nこくさいけいさつと　マチエールは\nキズナで　リンク　している！",
+    "translation": "Yes! That is it! Bonds!\\c\nThe preposterous notion which\ncannot be seen nor measured!\\c\nAnd yet I cannot deny that they\ndo still exist!\\c\nFear not, Emma, for I suspect\nthat you will always be tied to the\\r\nInternational Police by your bonds!"
+  },
+  {
+    "index": 43,
+    "key": "XY_Story_0136_0043",
+    "original": "……クセロシキおじさん",
+    "translation": "Dr. Xerosic..."
+  },
+  {
+    "index": 44,
+    "key": "XY_Story_0136_0044",
+    "original": "マチエール！　ワタシの\nイクスパンションスーツを　やるゾ！\\c\nリモートコントロールきのう　は\nはずしたから　もんだい　ないゾ！\\c\nにだいめ　しょちょう　として\nエスプリに　なり\\r\nミアレを　まもるが　いいのだ\\c\nそして　わたしの　ポケモンも\nみんな　おまえに　やるゾ！",
+    "translation": "Emma! I give you my Expansion Suit!\\c\nI have removed the remote-control\nfunctionality, so you needn’t worry!\\c\nAs the new head detective in town,\nplease use your powers as Essentia\\r\nto protect your beloved Lumiose City!\\c\nAnd...and...\\c\nPlease take all of the Pokémon that I\nraised for so long! They are yours now!"
+  },
+  {
+    "index": 45,
+    "key": "XY_Story_0136_0045",
+    "original": "クセロシキおじさん……\\c\nクセロシキおじさんは　とっても\nわるいこと　した　ひと　なんだよね\\c\nでも　あたしは\nおじさんの　こと　すきだよ……\\c\nおじさんの　ポケモンと　スーツ……\nずっとずっと　たいせつに　するね\\c\nクセロシキおじさんと　あたしの\nだいじな　キズナ　だもん……",
+    "translation": "Dr. Xerosic...\\c\nDr. Xerosic, you’ve tried to do\nterrible things to the world, I guess.\\c\nI find it hard to see you as that\nkind of person.\\c\nI only became a Pokémon Trainer\nthanks to your being there for me.\\c\n... ... ...\\c\nI will always cherish your Pokémon\nand your suit, Dr. Xerosic.\\c\nI won’t forget our bonds, either..."
+  },
+  {
+    "index": 46,
+    "key": "XY_Story_0136_0046",
+    "original": "みんな……　すまない……\nそろそろ　タイムオーバー\\r\nでんしゃの　じかんだ……",
+    "translation": "Everyone... I’m sorry, but...\nWe are nearly out of time.\\r\nOur train is due to depart."
+  },
+  {
+    "index": 47,
+    "key": "XY_Story_0136_0047",
+    "original": "……ハンサムおじさん\\c\nあたし　わかった……\nあたし　きめたよ……\\c\nハンサムおじさんの\nぶんまで　がんばる！\\c\nもこおも　[VAR 0100(0000)]も　いるし\nそれに　クセロシキおじさんが　くれた\\r\nポケモンも　スーツも　あるもん……\\c\nあたし　ハンサムハウスの\nにだいめ　しょちょうに　なるよ！",
+    "translation": "Mr. Looker...\nI think I understand...\\c\nAnd I know what I’m gonna do.\nI’ll keep on working hard for you.\\c\nI’ve got Mimi and [VAR 0100(0000)]\nto help me. With Dr. Xerosic’s Pokémon\\r\nand Expansion Suit, I will become the new\\r\nhead of the Looker Bureau!"
+  },
+  {
+    "index": 48,
+    "key": "XY_Story_0136_0048",
+    "original": "たのんだぞ！\nマチエール！！\\c\nこれで　わたしも　あんしん　して\nたびだつことが　できる！",
+    "translation": "I leave it in your hands, Emma!\\c\nI’ll rest easy, knowing you’re on the case!"
+  },
+  {
+    "index": 49,
+    "key": "XY_Story_0136_0049",
+    "original": "マチエール！\nヘマを　やらかすんじゃ　ないゾ！",
+    "translation": "Emma!\nDon’t you mess this up, my girl!"
+  },
+  {
+    "index": 50,
+    "key": "XY_Story_0136_0050",
+    "original": "では　あらためて……\\c\n[VAR 0100(0000)]クン！\nマチエール！　もこお！\\c\nミアレの　へいわは\nきみたちに　まかせた！",
+    "translation": "Ahem...\\c\n[VAR 0100(0000)]! Emma! Mimi!\\c\nI entrust to you three the great task of\nprotecting the peace of Lumiose City!"
+  },
+  {
+    "index": 51,
+    "key": "XY_Story_0136_0051",
+    "original": "いままで　ありがとう！\nいざ！　さらば！",
+    "translation": "Thank you for everything!\nFarewell, my friends!"
+  },
+  {
+    "index": 52,
+    "key": "XY_Story_0136_0052",
+    "original": "ありがとう……\nさよなら……",
+    "translation": "Thank you... And good-bye..."
+  },
+  {
+    "index": 53,
+    "key": "XY_Story_0136_0053",
+    "original": "これで　よしっと……",
+    "translation": "That’s enough..."
+  },
+  {
+    "index": 54,
+    "key": "XY_Story_0136_0054",
+    "original": "ふんにゃ～",
+    "translation": "Muuurrrawr..."
+  },
+  {
+    "index": 55,
+    "key": "XY_Story_0136_0055",
+    "original": "ねえ……　もこお……\\c\nちょっとの　あいだで　あたしたち\nなかよしさんが　いっぱい　できたね……\\c\n[VAR 0100(0000)]に\nハンサムおじさん……\\r\nそれに　クセロシキおじさん……",
+    "translation": "Hey, Mimi?\\c\nYou know, we’ve made a lot of really\ngood friends since we left the alleys...\\c\nM[VAR 1100(00FF,0302)]r.iss [VAR 0100(0000)] and Mr. Looker...\nAnd Dr. Xerosic, too..."
+  },
+  {
+    "index": 56,
+    "key": "XY_Story_0136_0056",
+    "original": "ふんにゃ！\nふんにゃ！",
+    "translation": "Mrawr! Mrawwwr!"
+  },
+  {
+    "index": 57,
+    "key": "XY_Story_0136_0057",
+    "original": "もこお……\\c\nおとうさん　って\nあの　おじさんたち　みたいな\\r\nかんじの　ひと　なのかなあ……？",
+    "translation": "Mimi...\\c\nThose two old guys really\ndid everything for us...\\c\nDo you think that’s what\nit’s like...to have a father?"
+  },
+  {
+    "index": 58,
+    "key": "XY_Story_0136_0058",
+    "original": "ふんにゃ？",
+    "translation": "Mrawr?"
+  },
+  {
+    "index": 59,
+    "key": "XY_Story_0136_0059",
+    "original": "うふふ……\\c\nごめん　ごめん\\c\nそんなこと　いわれても\nもこお　だって　わかんないよね\\c\nでも……　よかったな……\nいい　ひと　たちに　であえて……",
+    "translation": "Hehehe...\\c\nNothing. Never mind.\\c\nOf course you wouldn’t know\nany better than me, Mimi.\\c\nBut...I’m still glad.\nI’m glad we got to meet them."
+  },
+  {
+    "index": 60,
+    "key": "XY_Story_0136_0060",
+    "original": "ふんにゃ～♪",
+    "translation": "Mrrrrrrawr! ♪"
+  },
+  {
+    "index": 61,
+    "key": "XY_Story_0136_0061",
+    "original": "ホロキャスターが\nメッセージを　じゅしんした！",
+    "translation": "You got a message on your Holo Caster!"
+  },
+  {
+    "index": 62,
+    "key": "XY_Story_0136_0062",
+    "original": "あ　[VAR 0100(0000)]　げんき？\\c\nきょうは　ハンサムハウスの　おしごと\nとっても　ひま　なんだよ\\c\nもこおと　おさんぽに　いきたいけど\nもしかしたら　だれか　くるかも……\\c\nねえ　[VAR 0100(0000)]\nすこし　おるすばん　してくれないかな？",
+    "translation": "Oh! [VAR 0100(0000)]!\nHow’re you doing?\\c\nWe’ve got no new cases in\nthe Looker Bureau today!\\c\nI was thinking of going for a\nwalk with Mimi, but what if a\\r\nclient came while I was gone?\\c\nDo you think you could hold\ndown the fort for a while?"
+  },
+  {
+    "index": 63,
+    "key": "XY_Story_0136_0063",
+    "original": "ふふふ……　ありがと\n[VAR 0100(0000)]は　やさしいね\\c\nでも　やっぱり　だいじょうぶ！\nおさんぽは　がまんがまん！\\c\nハンサムおじさんに\nまかされたんだもん！\\c\nちゃんと　あたしが\nハンサムハウスの　にだいめ\\r\nしょちょう　として　がんばんないと！",
+    "translation": "Hehehe... Thank you, [VAR 0100(0000)].\nYou’re always so sweet.\\c\nBut never mind--I think I’ll\nstay in. I can take a walk later.\\c\nMr. Looker entrusted me\nwith the Looker Bureau, and\\r\nI’ve got to be a good head!"
+  },
+  {
+    "index": 64,
+    "key": "XY_Story_0136_0064",
+    "original": "……そっか\nそうだよね\\c\n[VAR 0100(0000)]　って　ほんとうは\nすごく　いそがしい　ひと　だもんね\\c\nむりな　こと　いって　ごめん\nおるすばんの　おねがいは　なしなし！\\c\nでも　[VAR 0100(0000)]も\nハンサムハウスの　なかま　だよ！\\c\nじかんが　あるときで　いいから\nときどき　ここに　あそびに　きてね！",
+    "translation": "Oh, really?\nO-of course... I see...\\c\nYou’re a really busy person,\nof course. Right, [VAR 0100(0000)]?\\c\nSorry for asking too much.\nJust forget about it, OK?\\c\nBut don’t forget that you are\nalso part of the Looker Bureau!\\c\nSo feel free to drop by for a\nvisit any time!"
+  },
+  {
+    "index": 65,
+    "key": "XY_Story_0136_0065",
+    "original": "ふんにゃにゃ～♪",
+    "translation": "Mraaawwwr-r-r-r. ♪ ♪"
+  },
+  {
+    "index": 66,
+    "key": "XY_Story_0136_0066",
+    "original": "まっさらな　ノートだ",
+    "translation": "It is an empty notebook."
+  }
+]

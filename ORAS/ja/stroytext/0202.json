@@ -1,0 +1,476 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Story_0202_0000",
+    "original": "とびらには　カギが　かかっている！\\c\n……よくみると　とびらに　もじが　かいてある\n「ここに　あいことばを　かきつけよ」",
+    "translation": "とびらには　カギが　かかっている！\\c\n……よくみると　とびらに　もじが　かいてある\n「ここに　あいことばを　かきつけよ」"
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Story_0202_0001",
+    "original": "[VAR 0100(0000)]は　あいことばを\nとびらに　かきつけた！\\c\n「カラクリだいおう　さま　だきしめたい」\\c\n……　……　……\\c\nとびらの　カギが　はずれた！",
+    "translation": "[VAR 0100(0000)]は　あいことばを\nとびらに　かきつけた！\\c\n「カラクリだいおう　さま　だきしめたい」\\c\n……　……　……\\c\nとびらの　カギが　はずれた！"
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Story_0202_0002",
+    "original": "[VAR 0100(0000)]は　まきものを　みつけた！",
+    "translation": "[VAR 0100(0000)]は　まきものを　みつけた！"
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Story_0202_0003",
+    "original": "[VAR 0100(0000)]は　まきものに　かいてある\nあいことばを　おぼえた！",
+    "translation": "[VAR 0100(0000)]は　まきものに　かいてある\nあいことばを　おぼえた！"
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Story_0202_0004",
+    "original": "あいことばが　かいてある",
+    "translation": "あいことばが　かいてある"
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Story_0202_0005",
+    "original": "カタカタ…\nワガハイ　ハ　からくりニンギョウ　１ゴウ！\\c\nからくりニンギョウ　５ゴウノ　トコロマデ\nツヅケテ　くいずニ　セイカイ　スレバ\\r\nあいことばニ　タドリツケルゾ！",
+    "translation": "カタカタ…\nワガハイ　ハ　からくりニンギョウ　１ゴウ！\\c\nからくりニンギョウ　５ゴウノ　トコロマデ\nツヅケテ　くいずニ　セイカイ　スレバ\\r\nあいことばニ　タドリツケルゾ！"
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Story_0202_0006",
+    "original": "からくりニンギョウ　１ゴウ　くいず！\\c\nこのなかで　１０３ばんどうろに\nいない　ポケモンは　どれ？",
+    "translation": "からくりニンギョウ　１ゴウ　くいず！\\c\nこのなかで　１０３ばんどうろに\nいない　ポケモンは　どれ？"
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Story_0202_0007",
+    "original": "ジグザグマ",
+    "translation": "ジグザグマ"
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Story_0202_0008",
+    "original": "ツチニン",
+    "translation": "ツチニン"
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Story_0202_0009",
+    "original": "ポチエナ",
+    "translation": "ポチエナ"
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Story_0202_0010",
+    "original": "からくりニンギョウ　１ゴウ　くいず！\\c\nこのなかで　くさタイプが　はいっていない\nポケモンは　どれ？",
+    "translation": "からくりニンギョウ　１ゴウ　くいず！\\c\nこのなかで　くさタイプが　はいっていない\nポケモンは　どれ？"
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Story_0202_0011",
+    "original": "ツチニン",
+    "translation": "ツチニン"
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Story_0202_0012",
+    "original": "ハスボー",
+    "translation": "ハスボー"
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Story_0202_0013",
+    "original": "ロゼリア",
+    "translation": "ロゼリア"
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Story_0202_0014",
+    "original": "からくりニンギョウ　１ゴウ　くいず！\\c\nこのなかで　ひっかくを\nつかう　ポケモンは　どれ？",
+    "translation": "からくりニンギョウ　１ゴウ　くいず！\\c\nこのなかで　ひっかくを\nつかう　ポケモンは　どれ？"
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Story_0202_0015",
+    "original": "キノココ",
+    "translation": "キノココ"
+  },
+  {
+    "index": 16,
+    "key": "ORAS_Story_0202_0016",
+    "original": "ツチニン",
+    "translation": "ツチニン"
+  },
+  {
+    "index": 17,
+    "key": "ORAS_Story_0202_0017",
+    "original": "アメタマ",
+    "translation": "アメタマ"
+  },
+  {
+    "index": 18,
+    "key": "ORAS_Story_0202_0018",
+    "original": "オメデトウ　セイカイ　デース！\nオクヘ　ドウゾ！",
+    "translation": "オメデトウ　セイカイ　デース！\nオクヘ　ドウゾ！"
+  },
+  {
+    "index": 19,
+    "key": "ORAS_Story_0202_0019",
+    "original": "ザンネン！\nマチガイ　デーーース！",
+    "translation": "ザンネン！\nマチガイ　デーーース！"
+  },
+  {
+    "index": 20,
+    "key": "ORAS_Story_0202_0020",
+    "original": "ワハハハハ！　ワハハハハ！　カタカタ！",
+    "translation": "ワハハハハ！　ワハハハハ！　カタカタ！"
+  },
+  {
+    "index": 21,
+    "key": "ORAS_Story_0202_0021",
+    "original": "マタノ　ちゃれんじ　オマチシテマース！",
+    "translation": "マタノ　ちゃれんじ　オマチシテマース！"
+  },
+  {
+    "index": 22,
+    "key": "ORAS_Story_0202_0022",
+    "original": "カタカタ……\nワガハイ　ハ　からくりニンギョウ　２ゴウ！\\r\n１ゴウノ　くいずハ　ヤサシスギルヨ！",
+    "translation": "カタカタ……\nワガハイ　ハ　からくりニンギョウ　２ゴウ！\\r\n１ゴウノ　くいずハ　ヤサシスギルヨ！"
+  },
+  {
+    "index": 23,
+    "key": "ORAS_Story_0202_0023",
+    "original": "からくりニンギョウ　２ゴウ　くいず！\\c\nオダマキはかせの　かばんの\nいちばん　みぎの　ポケモンは　なんだった？",
+    "translation": "からくりニンギョウ　２ゴウ　くいず！\\c\nオダマキはかせの　かばんの\nいちばん　みぎの　ポケモンは　なんだった？"
+  },
+  {
+    "index": 24,
+    "key": "ORAS_Story_0202_0024",
+    "original": "キモリ",
+    "translation": "キモリ"
+  },
+  {
+    "index": 25,
+    "key": "ORAS_Story_0202_0025",
+    "original": "アチャモ",
+    "translation": "アチャモ"
+  },
+  {
+    "index": 26,
+    "key": "ORAS_Story_0202_0026",
+    "original": "ミズゴロウ",
+    "translation": "ミズゴロウ"
+  },
+  {
+    "index": 27,
+    "key": "ORAS_Story_0202_0027",
+    "original": "からくりニンギョウ　２ゴウ　くいず！\\c\nポケモン　トレーナーズ　スクールで\nこうかん　していた　ポケモンは？",
+    "translation": "からくりニンギョウ　２ゴウ　くいず！\\c\nポケモン　トレーナーズ　スクールで\nこうかん　していた　ポケモンは？"
+  },
+  {
+    "index": 28,
+    "key": "ORAS_Story_0202_0028",
+    "original": "タネボー",
+    "translation": "タネボー"
+  },
+  {
+    "index": 29,
+    "key": "ORAS_Story_0202_0029",
+    "original": "キノココ",
+    "translation": "キノココ"
+  },
+  {
+    "index": 30,
+    "key": "ORAS_Story_0202_0030",
+    "original": "パッチール",
+    "translation": "パッチール"
+  },
+  {
+    "index": 31,
+    "key": "ORAS_Story_0202_0031",
+    "original": "からくりニンギョウ　２ゴウ　くいず！\\c\nトウカのもりで　デボンの　しゃいんが\nさがしていた　ポケモンは　なんだった？",
+    "translation": "からくりニンギョウ　２ゴウ　くいず！\\c\nトウカのもりで　デボンの　しゃいんが\nさがしていた　ポケモンは　なんだった？"
+  },
+  {
+    "index": 32,
+    "key": "ORAS_Story_0202_0032",
+    "original": "キノココ",
+    "translation": "キノココ"
+  },
+  {
+    "index": 33,
+    "key": "ORAS_Story_0202_0033",
+    "original": "ジグザグマ",
+    "translation": "ジグザグマ"
+  },
+  {
+    "index": 34,
+    "key": "ORAS_Story_0202_0034",
+    "original": "ケムッソ",
+    "translation": "ケムッソ"
+  },
+  {
+    "index": 35,
+    "key": "ORAS_Story_0202_0035",
+    "original": "オメデトウ　セイカイ　デース！\nオクヘ　ドウゾ！",
+    "translation": "オメデトウ　セイカイ　デース！\nオクヘ　ドウゾ！"
+  },
+  {
+    "index": 36,
+    "key": "ORAS_Story_0202_0036",
+    "original": "カタカタ……\nワガハイ　ハ　からくりニンギョウ　３ゴウ！\\r\nオカネニハ　ウルサイノダ！",
+    "translation": "カタカタ……\nワガハイ　ハ　からくりニンギョウ　３ゴウ！\\r\nオカネニハ　ウルサイノダ！"
+  },
+  {
+    "index": 37,
+    "key": "ORAS_Story_0202_0037",
+    "original": "からくりニンギョウ　３ゴウ　くいず！\\c\nモンスターボール　３つ　かうのと\nいいキズぐすり　１つ　かうのと\\r\nどっちが　たかい？",
+    "translation": "からくりニンギョウ　３ゴウ　くいず！\\c\nモンスターボール　３つ　かうのと\nいいキズぐすり　１つ　かうのと\\r\nどっちが　たかい？"
+  },
+  {
+    "index": 38,
+    "key": "ORAS_Story_0202_0038",
+    "original": "モンスターボール",
+    "translation": "モンスターボール"
+  },
+  {
+    "index": 39,
+    "key": "ORAS_Story_0202_0039",
+    "original": "いいキズぐすり",
+    "translation": "いいキズぐすり"
+  },
+  {
+    "index": 40,
+    "key": "ORAS_Story_0202_0040",
+    "original": "おなじねだん",
+    "translation": "おなじねだん"
+  },
+  {
+    "index": 41,
+    "key": "ORAS_Story_0202_0041",
+    "original": "からくりニンギョウ　３ゴウ　くいず！\\c\nあなぬけのヒモを　うって\nどくけしを　かうと　いくら　のこる？",
+    "translation": "からくりニンギョウ　３ゴウ　くいず！\\c\nあなぬけのヒモを　うって\nどくけしを　かうと　いくら　のこる？"
+  },
+  {
+    "index": 42,
+    "key": "ORAS_Story_0202_0042",
+    "original": "１３５えん",
+    "translation": "１３５えん"
+  },
+  {
+    "index": 43,
+    "key": "ORAS_Story_0202_0043",
+    "original": "１５５えん",
+    "translation": "１５５えん"
+  },
+  {
+    "index": 44,
+    "key": "ORAS_Story_0202_0044",
+    "original": "１７５えん",
+    "translation": "１７５えん"
+  },
+  {
+    "index": 45,
+    "key": "ORAS_Story_0202_0045",
+    "original": "からくりニンギョウ　３ゴウ　くいず！\\c\nなんでもなおし　と　スーパーボールを　かうと\nげんきのかけら　より　たかくなる？",
+    "translation": "からくりニンギョウ　３ゴウ　くいず！\\c\nなんでもなおし　と　スーパーボールを　かうと\nげんきのかけら　より　たかくなる？"
+  },
+  {
+    "index": 46,
+    "key": "ORAS_Story_0202_0046",
+    "original": "たかくなる",
+    "translation": "たかくなる"
+  },
+  {
+    "index": 47,
+    "key": "ORAS_Story_0202_0047",
+    "original": "やすくなる",
+    "translation": "やすくなる"
+  },
+  {
+    "index": 48,
+    "key": "ORAS_Story_0202_0048",
+    "original": "おなじねだん",
+    "translation": "おなじねだん"
+  },
+  {
+    "index": 49,
+    "key": "ORAS_Story_0202_0049",
+    "original": "オメデトウ　セイカイ　デース！\nコレ　ゴホウビ　デース！",
+    "translation": "オメデトウ　セイカイ　デース！\nコレ　ゴホウビ　デース！"
+  },
+  {
+    "index": 50,
+    "key": "ORAS_Story_0202_0050",
+    "original": "オメデトウ　セイカイ　デース！\nオクヘ　ドウゾ！",
+    "translation": "オメデトウ　セイカイ　デース！\nオクヘ　ドウゾ！"
+  },
+  {
+    "index": 51,
+    "key": "ORAS_Story_0202_0051",
+    "original": "カタカタ……\nからくりニンギョウ　４ゴウ　ヨーン！\\r\nウツクシイ　ワタシノ　くいず　イクワヨ！",
+    "translation": "カタカタ……\nからくりニンギョウ　４ゴウ　ヨーン！\\r\nウツクシイ　ワタシノ　くいず　イクワヨ！"
+  },
+  {
+    "index": 52,
+    "key": "ORAS_Story_0202_0052",
+    "original": "からくりニンギョウ　４ゴウ　くいずヨ！\\c\nカナズミジムリーダー　ツツジの　ポケモン\nイシツブテは　メス　オス　どっち？",
+    "translation": "からくりニンギョウ　４ゴウ　くいずヨ！\\c\nカナズミジムリーダー　ツツジの　ポケモン\nイシツブテは　メス　オス　どっち？"
+  },
+  {
+    "index": 53,
+    "key": "ORAS_Story_0202_0053",
+    "original": "メス",
+    "translation": "メス"
+  },
+  {
+    "index": 54,
+    "key": "ORAS_Story_0202_0054",
+    "original": "オス",
+    "translation": "オス"
+  },
+  {
+    "index": 55,
+    "key": "ORAS_Story_0202_0055",
+    "original": "どっちでもない",
+    "translation": "どっちでもない"
+  },
+  {
+    "index": 56,
+    "key": "ORAS_Story_0202_0056",
+    "original": "からくりニンギョウ　４ゴウ　くいずヨ！\\c\nムロタウンの　しゅうかいじょでは\nだんせい　じょせい　どっちが　おおい？",
+    "translation": "からくりニンギョウ　４ゴウ　くいずヨ！\\c\nムロタウンの　しゅうかいじょでは\nだんせい　じょせい　どっちが　おおい？"
+  },
+  {
+    "index": 57,
+    "key": "ORAS_Story_0202_0057",
+    "original": "だんせい",
+    "translation": "だんせい"
+  },
+  {
+    "index": 58,
+    "key": "ORAS_Story_0202_0058",
+    "original": "じょせい",
+    "translation": "じょせい"
+  },
+  {
+    "index": 59,
+    "key": "ORAS_Story_0202_0059",
+    "original": "おなじかず",
+    "translation": "おなじかず"
+  },
+  {
+    "index": 60,
+    "key": "ORAS_Story_0202_0060",
+    "original": "からくりニンギョウ　４ゴウ　くいずヨ！\\c\nムロタウンの　ジムで　さいしょに　たたかう\nトレーナーは　だんせい？　じょせい？",
+    "translation": "からくりニンギョウ　４ゴウ　くいずヨ！\\c\nムロタウンの　ジムで　さいしょに　たたかう\nトレーナーは　だんせい？　じょせい？"
+  },
+  {
+    "index": 61,
+    "key": "ORAS_Story_0202_0061",
+    "original": "だんせい",
+    "translation": "だんせい"
+  },
+  {
+    "index": 62,
+    "key": "ORAS_Story_0202_0062",
+    "original": "じょせい",
+    "translation": "じょせい"
+  },
+  {
+    "index": 63,
+    "key": "ORAS_Story_0202_0063",
+    "original": "きまってない",
+    "translation": "きまってない"
+  },
+  {
+    "index": 64,
+    "key": "ORAS_Story_0202_0064",
+    "original": "オメデトウ　セイカイ　ヨー！\nウフッ　オクヘ　ドウゾ！",
+    "translation": "オメデトウ　セイカイ　ヨー！\nウフッ　オクヘ　ドウゾ！"
+  },
+  {
+    "index": 65,
+    "key": "ORAS_Story_0202_0065",
+    "original": "カタカタ……\nワガハイ　ハ　からくりニンギョウ　５ゴウ！\\r\nダイオウノ　サイコウ　ケッサク！",
+    "translation": "カタカタ……\nワガハイ　ハ　からくりニンギョウ　５ゴウ！\\r\nダイオウノ　サイコウ　ケッサク！"
+  },
+  {
+    "index": 66,
+    "key": "ORAS_Story_0202_0066",
+    "original": "からくりニンギョウ　５ゴウ　くいず！\\c\nミスターカゼノが　おもてに\nかざっている　じてんしゃは　なんだい？",
+    "translation": "からくりニンギョウ　５ゴウ　くいず！\\c\nミスターカゼノが　おもてに\nかざっている　じてんしゃは　なんだい？"
+  },
+  {
+    "index": 67,
+    "key": "ORAS_Story_0202_0067",
+    "original": "１だい",
+    "translation": "１だい"
+  },
+  {
+    "index": 68,
+    "key": "ORAS_Story_0202_0068",
+    "original": "２だい",
+    "translation": "２だい"
+  },
+  {
+    "index": 69,
+    "key": "ORAS_Story_0202_0069",
+    "original": "３だい",
+    "translation": "３だい"
+  },
+  {
+    "index": 70,
+    "key": "ORAS_Story_0202_0070",
+    "original": "からくりニンギョウ　５ゴウ　くいず！\\c\nフラワーショップ　サン・トウカで\nきのみを　くれるのは　なんにん？",
+    "translation": "からくりニンギョウ　５ゴウ　くいず！\\c\nフラワーショップ　サン・トウカで\nきのみを　くれるのは　なんにん？"
+  },
+  {
+    "index": 71,
+    "key": "ORAS_Story_0202_0071",
+    "original": "ひとり",
+    "translation": "ひとり"
+  },
+  {
+    "index": 72,
+    "key": "ORAS_Story_0202_0072",
+    "original": "ふたり",
+    "translation": "ふたり"
+  },
+  {
+    "index": 73,
+    "key": "ORAS_Story_0202_0073",
+    "original": "さんにん",
+    "translation": "さんにん"
+  },
+  {
+    "index": 74,
+    "key": "ORAS_Story_0202_0074",
+    "original": "からくりニンギョウ　５ゴウ　くいず！\\c\nミナモシティに　かんばんは　いくつ　ある？",
+    "translation": "からくりニンギョウ　５ゴウ　くいず！\\c\nミナモシティに　かんばんは　いくつ　ある？"
+  },
+  {
+    "index": 75,
+    "key": "ORAS_Story_0202_0075",
+    "original": "６つ",
+    "translation": "６つ"
+  },
+  {
+    "index": 76,
+    "key": "ORAS_Story_0202_0076",
+    "original": "７つ",
+    "translation": "７つ"
+  },
+  {
+    "index": 77,
+    "key": "ORAS_Story_0202_0077",
+    "original": "８つ",
+    "translation": "８つ"
+  },
+  {
+    "index": 78,
+    "key": "ORAS_Story_0202_0078",
+    "original": "オメデトウ　セイカイ　デース！\nオクヘ　ドウゾ！",
+    "translation": "オメデトウ　セイカイ　デース！\nオクヘ　ドウゾ！"
+  }
+]

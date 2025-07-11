@@ -1,0 +1,153 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Game_0085_0000",
+    "original": "\nゲームを　はじめるための　じゅんびと\nついかデータの　さくせいを\nしています\n\nSDカードを　ぬいたり\nでんげんを　きったり\nしないで　ください",
+    "translation": "\n游戏加载中，\n正在创建外部数据。\n\n请不要取出SD卡或关闭电源。"
+  },
+  {
+    "index": 1,
+    "key": "XY_Game_0085_0001",
+    "original": "じゅうじボタンで　げんごを　えらんで\nAボタンで　けってい　します\n\n[VAR FF00(0001)]いちど　けっていした　げんごは\nとちゅうで　へんこう　できません[VAR FF00(0000)]\n\nよくわからない　ときは\nほごしゃと　いっしょに\nえらんでください",
+    "translation": "请使用十字键选择一个语言，并按A键确认。\n\n[VAR FF00(0001)]友情提示：语言一经设定，将无法在游戏中更改。\n如果您想联网，请使用英文或日文精灵名称。\n请优先使用日文版存档。[VAR FF00(0000)]\n\n如果您不确定该如何选择语言，请向他人寻求帮助。"
+  },
+  {
+    "index": 2,
+    "key": "XY_Game_0085_0002",
+    "original": "\n\nこの　げんごで\nゲームを　はじめますか？\n\n\n[VAR FF00(0001)]いちど　けっていした　げんごは\nとちゅうで　へんこう　できません[VAR FF00(0000)]",
+    "translation": "\n\n确定要选择这种语言吗？\n\n[VAR FF00(0001)]友情提示：语言一经设定，将无法在游戏中更改。[VAR FF00(0000)]"
+  },
+  {
+    "index": 3,
+    "key": "XY_Game_0085_0003",
+    "trash": true
+  },
+  {
+    "index": 4,
+    "key": "XY_Game_0085_0004",
+    "original": "ポケットモンスターＸ　を",
+    "translation": "您想玩哪种文字的精灵宝可梦X呢？"
+  },
+  {
+    "index": 5,
+    "key": "XY_Game_0085_0005",
+    "original": "ポケットモンスターＹ　を",
+    "translation": "您想玩哪种文字的精灵宝可梦Y呢？"
+  },
+  {
+    "index": 6,
+    "key": "XY_Game_0085_0006",
+    "original": "英語　で　あそぶ",
+    "translation": "简体中文（英文版存档）（不推荐）"
+  },
+  {
+    "index": 7,
+    "key": "XY_Game_0085_0007",
+    "original": "スペイン語　で　あそぶ",
+    "translation": "西班牙文"
+  },
+  {
+    "index": 8,
+    "key": "XY_Game_0085_0008",
+    "original": "フランス語　で　あそぶ",
+    "translation": "法文"
+  },
+  {
+    "index": 9,
+    "key": "XY_Game_0085_0009",
+    "original": "ドイツ語　で　あそぶ",
+    "translation": "德文"
+  },
+  {
+    "index": 10,
+    "key": "XY_Game_0085_0010",
+    "original": "イタリア語　で　あそぶ",
+    "translation": "意大利文"
+  },
+  {
+    "index": 11,
+    "key": "XY_Game_0085_0011",
+    "original": "にほんご　で　あそぶ",
+    "translation": "简体中文（日文版存档）（推荐）"
+  },
+  {
+    "index": 12,
+    "key": "XY_Game_0085_0012",
+    "original": "韓国語　で　あそぶ",
+    "translation": "韩文"
+  },
+  {
+    "index": 13,
+    "key": "XY_Game_0085_0013",
+    "original": "ゲームを　はじめる",
+    "translation": "开始游戏"
+  },
+  {
+    "index": 14,
+    "key": "XY_Game_0085_0014",
+    "original": "げんごを　えらびなおす",
+    "translation": "重新选择语言文字"
+  },
+  {
+    "index": 15,
+    "key": "XY_Game_0085_0015",
+    "original": "レポートが　こわれています\n\nくわしくは\nとりあつかい　せつめいしょ　を\nごらん　ください",
+    "translation": "存档已损坏，\n\n详情请查看使用说明书。"
+  },
+  {
+    "index": 16,
+    "key": "XY_Game_0085_0016",
+    "original": "SDカードの\nついかデータが　こわれています\n\nAボタンを　おすと\nついかデータを　しょきか　します",
+    "translation": "SD卡中的数据已损坏，\n\n请按A键初始化数据。"
+  },
+  {
+    "index": 17,
+    "key": "XY_Game_0085_0017",
+    "original": "SDカードを\nにんしき　できませんでした\n\nゲームを　しゅうりょうして\nやりなおして　ください",
+    "translation": "SD卡无法被识别，\n\n请退出游戏并重新进入。"
+  },
+  {
+    "index": 18,
+    "key": "XY_Game_0085_0018",
+    "original": "セーブデータが\nさいごに　セーブされたもの\nではないので　つかえません\n\nくわしくは\nとりあつかい　せつめいしょを\nごらん　ください",
+    "translation": "您的存档并不适用于这个游戏版本。\n\n详情请查看电子说明书。"
+  },
+  {
+    "index": 19,
+    "key": "XY_Game_0085_0019",
+    "original": "レポートを　しゅうふく　しています\n\nでんげんを　きらないで　ください",
+    "translation": "正在修复存档，\n\n请不要关闭电源。"
+  },
+  {
+    "index": 20,
+    "key": "XY_Game_0085_0020",
+    "original": "SDカードの\nあきようりょうが　たりないので\nゲームを　はじめることが　できません\n\nくわしくは\nとりあつかい　せつめいしょを\nごらん　ください",
+    "translation": "SD卡空间不足，无法开始游戏。\n\n详情请查看电子说明书。"
+  },
+  {
+    "index": 21,
+    "key": "XY_Game_0085_0021",
+    "trash": true
+  },
+  {
+    "index": 22,
+    "key": "XY_Game_0085_0022",
+    "trash": true
+  },
+  {
+    "index": 23,
+    "key": "XY_Game_0085_0023",
+    "trash": true
+  },
+  {
+    "index": 24,
+    "key": "XY_Game_0085_0024",
+    "trash": true
+  },
+  {
+    "index": 25,
+    "key": "XY_Game_0085_0025",
+    "original": "Ver. 1.5",
+    "translation": "Ver. 1.5 21/9/6"
+  }
+]

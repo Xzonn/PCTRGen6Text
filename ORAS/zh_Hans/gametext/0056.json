@@ -1,0 +1,1131 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Game_0056_0000",
+    "original": "ちいさいつくえ",
+    "translation": "小型桌子"
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Game_0056_0001",
+    "original": "ポケモンつくえ",
+    "translation": "精灵球桌子"
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Game_0056_0002",
+    "original": "ずっしりつくえ",
+    "translation": "沉重桌子"
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Game_0056_0003",
+    "original": "ゴツゴツつくえ",
+    "translation": "粗糙桌子"
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Game_0056_0004",
+    "original": "ふわふわつくえ",
+    "translation": "松软桌子"
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Game_0056_0005",
+    "original": "きれいなつくえ",
+    "translation": "漂亮桌子"
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Game_0056_0006",
+    "original": "レンガのつくえ",
+    "translation": "砖块桌子"
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Game_0056_0007",
+    "original": "キャンプつくえ",
+    "translation": "露营桌子"
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Game_0056_0008",
+    "original": "かたいつくえ",
+    "translation": "坚硬桌子"
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Game_0056_0009",
+    "original": "ひんやりつくえ",
+    "translation": "冰岩桌子"
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Game_0056_0010",
+    "original": "ちいさいイス",
+    "translation": "小型椅子"
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Game_0056_0011",
+    "original": "ポケモンイス",
+    "translation": "精灵球椅子"
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Game_0056_0012",
+    "original": "ずっしりイス",
+    "translation": "沉重椅子"
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Game_0056_0013",
+    "original": "きれいなイス",
+    "translation": "漂亮椅子"
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Game_0056_0014",
+    "original": "ふわふわのイス",
+    "translation": "松软椅子"
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Game_0056_0015",
+    "original": "ゴツゴツのイス",
+    "translation": "粗糙椅子"
+  },
+  {
+    "index": 16,
+    "key": "ORAS_Game_0056_0016",
+    "original": "レンガのイス",
+    "translation": "砖块椅子"
+  },
+  {
+    "index": 17,
+    "key": "ORAS_Game_0056_0017",
+    "original": "キャンプイス",
+    "translation": "露营椅子"
+  },
+  {
+    "index": 18,
+    "key": "ORAS_Game_0056_0018",
+    "original": "かたいイス",
+    "translation": "坚硬椅子"
+  },
+  {
+    "index": 19,
+    "key": "ORAS_Game_0056_0019",
+    "original": "おまねきマット",
+    "translation": "欢迎地毯"
+  },
+  {
+    "index": 20,
+    "key": "ORAS_Game_0056_0020",
+    "original": "おまねきマット",
+    "translation": "欢迎地毯"
+  },
+  {
+    "index": 21,
+    "key": "ORAS_Game_0056_0021",
+    "original": "おまねきマット",
+    "translation": "欢迎地毯"
+  },
+  {
+    "index": 22,
+    "key": "ORAS_Game_0056_0022",
+    "original": "おまねきマット",
+    "translation": "欢迎地毯"
+  },
+  {
+    "index": 23,
+    "key": "ORAS_Game_0056_0023",
+    "original": "おまねきマット",
+    "translation": "欢迎地毯"
+  },
+  {
+    "index": 24,
+    "key": "ORAS_Game_0056_0024",
+    "original": "なみのりマット",
+    "translation": "冲浪地毯"
+  },
+  {
+    "index": 25,
+    "key": "ORAS_Game_0056_0025",
+    "original": "かみなりマット",
+    "translation": "打雷地毯"
+  },
+  {
+    "index": 26,
+    "key": "ORAS_Game_0056_0026",
+    "original": "だいもんじマット",
+    "translation": "大字爆炎地毯"
+  },
+  {
+    "index": 27,
+    "key": "ORAS_Game_0056_0027",
+    "original": "こなゆきマット",
+    "translation": "细雪地毯"
+  },
+  {
+    "index": 28,
+    "key": "ORAS_Game_0056_0028",
+    "original": "メロメロマット",
+    "translation": "迷人地毯"
+  },
+  {
+    "index": 29,
+    "key": "ORAS_Game_0056_0029",
+    "original": "じわれマット",
+    "translation": "地裂地毯"
+  },
+  {
+    "index": 30,
+    "key": "ORAS_Game_0056_0030",
+    "original": "まきびしマット",
+    "translation": "撒菱地毯"
+  },
+  {
+    "index": 31,
+    "key": "ORAS_Game_0056_0031",
+    "original": "みどりのマット",
+    "translation": "绿色地毯"
+  },
+  {
+    "index": 32,
+    "key": "ORAS_Game_0056_0032",
+    "original": "あかいマット",
+    "translation": "红色地毯"
+  },
+  {
+    "index": 33,
+    "key": "ORAS_Game_0056_0033",
+    "original": "みずいろのマット",
+    "translation": "蓝色地毯"
+  },
+  {
+    "index": 34,
+    "key": "ORAS_Game_0056_0034",
+    "original": "ひらたいマット",
+    "translation": "扁平地毯"
+  },
+  {
+    "index": 35,
+    "key": "ORAS_Game_0056_0035",
+    "original": "まっかなうえき",
+    "translation": "鲜红盆栽"
+  },
+  {
+    "index": 36,
+    "key": "ORAS_Game_0056_0036",
+    "original": "なんごくのうえき",
+    "translation": "南国盆栽"
+  },
+  {
+    "index": 37,
+    "key": "ORAS_Game_0056_0037",
+    "original": "かわいいはな",
+    "translation": "可爱的花"
+  },
+  {
+    "index": 38,
+    "key": "ORAS_Game_0056_0038",
+    "original": "カラフルなうえき",
+    "translation": "鲜艳盆栽"
+  },
+  {
+    "index": 39,
+    "key": "ORAS_Game_0056_0039",
+    "original": "おっきなうえき",
+    "translation": "大盆栽"
+  },
+  {
+    "index": 40,
+    "key": "ORAS_Game_0056_0040",
+    "original": "りっぱなうえき",
+    "translation": "漂亮盆栽"
+  },
+  {
+    "index": 41,
+    "key": "ORAS_Game_0056_0041",
+    "original": "きのみのき",
+    "translation": "果树"
+  },
+  {
+    "index": 42,
+    "key": "ORAS_Game_0056_0042",
+    "original": "あかいレンガ",
+    "translation": "红色砖块"
+  },
+  {
+    "index": 43,
+    "key": "ORAS_Game_0056_0043",
+    "original": "きいろいレンガ",
+    "translation": "黄色砖块"
+  },
+  {
+    "index": 44,
+    "key": "ORAS_Game_0056_0044",
+    "original": "あおいレンガ",
+    "translation": "蓝色砖块"
+  },
+  {
+    "index": 45,
+    "key": "ORAS_Game_0056_0045",
+    "original": "すなのおきもの",
+    "translation": "沙子装饰"
+  },
+  {
+    "index": 46,
+    "key": "ORAS_Game_0056_0046",
+    "original": "ジムのせきぞう",
+    "translation": "道馆雕塑"
+  },
+  {
+    "index": 47,
+    "key": "ORAS_Game_0056_0047",
+    "original": "すてきなベッド",
+    "translation": "极好的床"
+  },
+  {
+    "index": 48,
+    "key": "ORAS_Game_0056_0048",
+    "original": "さく",
+    "translation": "栅栏"
+  },
+  {
+    "index": 49,
+    "key": "ORAS_Game_0056_0049",
+    "original": "すべりだい",
+    "translation": "滑梯"
+  },
+  {
+    "index": 50,
+    "key": "ORAS_Game_0056_0050",
+    "original": "おおきなだい",
+    "translation": "大平台"
+  },
+  {
+    "index": 51,
+    "key": "ORAS_Game_0056_0051",
+    "original": "タイヤ",
+    "translation": "轮胎"
+  },
+  {
+    "index": 52,
+    "key": "ORAS_Game_0056_0052",
+    "original": "じょうぶないた",
+    "translation": "结实木板"
+  },
+  {
+    "index": 53,
+    "key": "ORAS_Game_0056_0053",
+    "original": "かいだん",
+    "translation": "梯子"
+  },
+  {
+    "index": 54,
+    "key": "ORAS_Game_0056_0054",
+    "original": "まきわら",
+    "translation": "卷藁"
+  },
+  {
+    "index": 55,
+    "key": "ORAS_Game_0056_0055",
+    "original": "つっぱりくん",
+    "translation": "猛推君"
+  },
+  {
+    "index": 56,
+    "key": "ORAS_Game_0056_0056",
+    "original": "おふれがき",
+    "translation": "告示栏"
+  },
+  {
+    "index": 57,
+    "key": "ORAS_Game_0056_0057",
+    "original": "こくばん",
+    "translation": "黑板"
+  },
+  {
+    "index": 58,
+    "key": "ORAS_Game_0056_0058",
+    "original": "くすだま",
+    "translation": "花绣球"
+  },
+  {
+    "index": 59,
+    "key": "ORAS_Game_0056_0059",
+    "original": "ろうそくスタンド",
+    "translation": "蜡烛台"
+  },
+  {
+    "index": 60,
+    "key": "ORAS_Game_0056_0060",
+    "original": "ポケモンのふえ",
+    "translation": "宝可梦之笛"
+  },
+  {
+    "index": 61,
+    "key": "ORAS_Game_0056_0061",
+    "original": "きのみブレンダー",
+    "translation": "树果混合器"
+  },
+  {
+    "index": 62,
+    "key": "ORAS_Game_0056_0062",
+    "original": "ちきゅうぎ",
+    "translation": "地球仪"
+  },
+  {
+    "index": 63,
+    "key": "ORAS_Game_0056_0063",
+    "original": "ダンボール",
+    "translation": "纸箱"
+  },
+  {
+    "index": 64,
+    "key": "ORAS_Game_0056_0064",
+    "original": "ゴミばこ",
+    "translation": "垃圾桶"
+  },
+  {
+    "index": 65,
+    "key": "ORAS_Game_0056_0065",
+    "original": "おおきなはしら",
+    "translation": "立石"
+  },
+  {
+    "index": 66,
+    "key": "ORAS_Game_0056_0066",
+    "original": "ガラスのオブジェ",
+    "translation": "玻璃工艺品"
+  },
+  {
+    "index": 67,
+    "key": "ORAS_Game_0056_0067",
+    "original": "スタースタンド",
+    "translation": "星灯"
+  },
+  {
+    "index": 68,
+    "key": "ORAS_Game_0056_0068",
+    "original": "なゆたのけしき",
+    "translation": "那由他的景色"
+  },
+  {
+    "index": 69,
+    "key": "ORAS_Game_0056_0069",
+    "original": "るてんのわだち",
+    "translation": "轮回的车辙"
+  },
+  {
+    "index": 70,
+    "key": "ORAS_Game_0056_0070",
+    "original": "あかいテント",
+    "translation": "红色帐篷"
+  },
+  {
+    "index": 71,
+    "key": "ORAS_Game_0056_0071",
+    "original": "あおいテント",
+    "translation": "蓝色帐篷"
+  },
+  {
+    "index": 72,
+    "key": "ORAS_Game_0056_0072",
+    "original": "まちのもけいH",
+    "translation": "模型城市H"
+  },
+  {
+    "index": 73,
+    "key": "ORAS_Game_0056_0073",
+    "original": "まちのもけいM",
+    "translation": "模型城市M"
+  },
+  {
+    "index": 74,
+    "key": "ORAS_Game_0056_0074",
+    "original": "ボールポスター",
+    "translation": "精灵球海报"
+  },
+  {
+    "index": 75,
+    "key": "ORAS_Game_0056_0075",
+    "original": "みどりのポスター",
+    "translation": "绿色海报"
+  },
+  {
+    "index": 76,
+    "key": "ORAS_Game_0056_0076",
+    "original": "あかいポスター",
+    "translation": "红色海报"
+  },
+  {
+    "index": 77,
+    "key": "ORAS_Game_0056_0077",
+    "original": "みずいろポスター",
+    "translation": "浅蓝色海报"
+  },
+  {
+    "index": 78,
+    "key": "ORAS_Game_0056_0078",
+    "original": "かわいいポスター",
+    "translation": "可爱海报"
+  },
+  {
+    "index": 79,
+    "key": "ORAS_Game_0056_0079",
+    "original": "ピカピカポスター",
+    "translation": "皮卡皮卡海报"
+  },
+  {
+    "index": 80,
+    "key": "ORAS_Game_0056_0080",
+    "original": "ながいポスター",
+    "translation": "长的海报"
+  },
+  {
+    "index": 81,
+    "key": "ORAS_Game_0056_0081",
+    "original": "うみのポスター",
+    "translation": "大海海报"
+  },
+  {
+    "index": 82,
+    "key": "ORAS_Game_0056_0082",
+    "original": "そらのポスター",
+    "translation": "天空海报"
+  },
+  {
+    "index": 83,
+    "key": "ORAS_Game_0056_0083",
+    "original": "キッスポスター",
+    "translation": "飞吻海报"
+  },
+  {
+    "index": 84,
+    "key": "ORAS_Game_0056_0084",
+    "original": "あかいかけじく",
+    "translation": "红色卷轴"
+  },
+  {
+    "index": 85,
+    "key": "ORAS_Game_0056_0085",
+    "original": "あおいかけじく",
+    "translation": "蓝色卷轴"
+  },
+  {
+    "index": 86,
+    "key": "ORAS_Game_0056_0086",
+    "original": "みどりのかけじく",
+    "translation": "绿色卷轴"
+  },
+  {
+    "index": 87,
+    "key": "ORAS_Game_0056_0087",
+    "original": "ちちのかけじく",
+    "translation": "爸爸的卷轴"
+  },
+  {
+    "index": 88,
+    "key": "ORAS_Game_0056_0088",
+    "original": "こくうのむげん",
+    "translation": "虚空的无限"
+  },
+  {
+    "index": 89,
+    "key": "ORAS_Game_0056_0089",
+    "original": "ちほうのあかし",
+    "translation": "地区奖状"
+  },
+  {
+    "index": 90,
+    "key": "ORAS_Game_0056_0090",
+    "original": "ぜんこくのあかし",
+    "translation": "全国奖状"
+  },
+  {
+    "index": 91,
+    "key": "ORAS_Game_0056_0091",
+    "original": "ときをかけたあかし",
+    "translation": "时空之旅奖状"
+  },
+  {
+    "index": 92,
+    "key": "ORAS_Game_0056_0092",
+    "original": "ピチュードール",
+    "translation": "皮丘玩偶"
+  },
+  {
+    "index": 93,
+    "key": "ORAS_Game_0056_0093",
+    "original": "ピカチュウドール",
+    "translation": "皮卡丘玩偶"
+  },
+  {
+    "index": 94,
+    "key": "ORAS_Game_0056_0094",
+    "original": "マリルドール",
+    "translation": "玛力露玩偶"
+  },
+  {
+    "index": 95,
+    "key": "ORAS_Game_0056_0095",
+    "original": "トゲピードール",
+    "translation": "波克比玩偶"
+  },
+  {
+    "index": 96,
+    "key": "ORAS_Game_0056_0096",
+    "original": "ヒノアラシドール",
+    "translation": "火球鼠玩偶"
+  },
+  {
+    "index": 97,
+    "key": "ORAS_Game_0056_0097",
+    "original": "チコリータドール",
+    "translation": "菊草叶玩偶"
+  },
+  {
+    "index": 98,
+    "key": "ORAS_Game_0056_0098",
+    "original": "ワニノコドール",
+    "translation": "小锯鳄玩偶"
+  },
+  {
+    "index": 99,
+    "key": "ORAS_Game_0056_0099",
+    "original": "プリンドール",
+    "translation": "胖丁玩偶"
+  },
+  {
+    "index": 100,
+    "key": "ORAS_Game_0056_0100",
+    "original": "ニャースドール",
+    "translation": "喵喵玩偶"
+  },
+  {
+    "index": 101,
+    "key": "ORAS_Game_0056_0101",
+    "original": "ピッピドール",
+    "translation": "皮皮玩偶"
+  },
+  {
+    "index": 102,
+    "key": "ORAS_Game_0056_0102",
+    "original": "メタモンドール",
+    "translation": "百变怪玩偶"
+  },
+  {
+    "index": 103,
+    "key": "ORAS_Game_0056_0103",
+    "original": "ムチュールドール",
+    "translation": "迷唇娃玩偶"
+  },
+  {
+    "index": 104,
+    "key": "ORAS_Game_0056_0104",
+    "original": "キモリドール",
+    "translation": "木守宫玩偶"
+  },
+  {
+    "index": 105,
+    "key": "ORAS_Game_0056_0105",
+    "original": "アチャモドール",
+    "translation": "火稚鸡玩偶"
+  },
+  {
+    "index": 106,
+    "key": "ORAS_Game_0056_0106",
+    "original": "ミズゴロウドール",
+    "translation": "水跃鱼玩偶"
+  },
+  {
+    "index": 107,
+    "key": "ORAS_Game_0056_0107",
+    "original": "ヨマワルドール",
+    "translation": "夜巡灵玩偶"
+  },
+  {
+    "index": 108,
+    "key": "ORAS_Game_0056_0108",
+    "original": "ソーナノドール",
+    "translation": "小果然玩偶"
+  },
+  {
+    "index": 109,
+    "key": "ORAS_Game_0056_0109",
+    "original": "ヤジロンドール",
+    "translation": "天秤偶玩偶"
+  },
+  {
+    "index": 110,
+    "key": "ORAS_Game_0056_0110",
+    "original": "カクレオンドール",
+    "translation": "变隐龙玩偶"
+  },
+  {
+    "index": 111,
+    "key": "ORAS_Game_0056_0111",
+    "original": "ルリリドール",
+    "translation": "露力丽玩偶"
+  },
+  {
+    "index": 112,
+    "key": "ORAS_Game_0056_0112",
+    "original": "エネコドール",
+    "translation": "向尾喵玩偶"
+  },
+  {
+    "index": 113,
+    "key": "ORAS_Game_0056_0113",
+    "original": "チルットドール",
+    "translation": "青绵鸟玩偶"
+  },
+  {
+    "index": 114,
+    "key": "ORAS_Game_0056_0114",
+    "original": "ゴクリンドール",
+    "translation": "溶食兽玩偶"
+  },
+  {
+    "index": 115,
+    "key": "ORAS_Game_0056_0115",
+    "original": "ハスボードール",
+    "translation": "莲叶童子玩偶"
+  },
+  {
+    "index": 116,
+    "key": "ORAS_Game_0056_0116",
+    "original": "タネボードール",
+    "translation": "橡实果玩偶"
+  },
+  {
+    "index": 117,
+    "key": "ORAS_Game_0056_0117",
+    "original": "みがわりドール",
+    "translation": "替身玩偶"
+  },
+  {
+    "index": 118,
+    "key": "ORAS_Game_0056_0118",
+    "original": "カビゴンドール",
+    "translation": "卡比兽玩偶"
+  },
+  {
+    "index": 119,
+    "key": "ORAS_Game_0056_0119",
+    "original": "サイドンドール",
+    "translation": "钻角犀兽玩偶"
+  },
+  {
+    "index": 120,
+    "key": "ORAS_Game_0056_0120",
+    "original": "ラプラスドール",
+    "translation": "拉普拉斯玩偶"
+  },
+  {
+    "index": 121,
+    "key": "ORAS_Game_0056_0121",
+    "original": "フシギバナドール",
+    "translation": "妙蛙花玩偶"
+  },
+  {
+    "index": 122,
+    "key": "ORAS_Game_0056_0122",
+    "original": "リザードンドール",
+    "translation": "喷火龙玩偶"
+  },
+  {
+    "index": 123,
+    "key": "ORAS_Game_0056_0123",
+    "original": "カメックスドール",
+    "translation": "水箭龟玩偶"
+  },
+  {
+    "index": 124,
+    "key": "ORAS_Game_0056_0124",
+    "original": "ホエルコドール",
+    "translation": "吼吼鲸玩偶"
+  },
+  {
+    "index": 125,
+    "key": "ORAS_Game_0056_0125",
+    "original": "レジアイスドール",
+    "translation": "雷吉艾斯玩偶"
+  },
+  {
+    "index": 126,
+    "key": "ORAS_Game_0056_0126",
+    "original": "レジロックドール",
+    "translation": "雷吉洛克玩偶"
+  },
+  {
+    "index": 127,
+    "key": "ORAS_Game_0056_0127",
+    "original": "レジスチルドール",
+    "translation": "雷吉斯奇鲁玩偶"
+  },
+  {
+    "index": 128,
+    "key": "ORAS_Game_0056_0128",
+    "original": "ボールクッション",
+    "translation": "宝贝球垫子"
+  },
+  {
+    "index": 129,
+    "key": "ORAS_Game_0056_0129",
+    "original": "ピカクッション",
+    "translation": "皮卡垫子"
+  },
+  {
+    "index": 130,
+    "key": "ORAS_Game_0056_0130",
+    "original": "まるいクッション",
+    "translation": "圆形垫子"
+  },
+  {
+    "index": 131,
+    "key": "ORAS_Game_0056_0131",
+    "original": "キッスクッション",
+    "translation": "迷唇垫子"
+  },
+  {
+    "index": 132,
+    "key": "ORAS_Game_0056_0132",
+    "original": "ジグザクッション",
+    "translation": "蛇纹垫子"
+  },
+  {
+    "index": 133,
+    "key": "ORAS_Game_0056_0133",
+    "original": "グルルクッション",
+    "translation": "晃晃垫子"
+  },
+  {
+    "index": 134,
+    "key": "ORAS_Game_0056_0134",
+    "original": "ダイヤクッション",
+    "translation": "钻石垫子"
+  },
+  {
+    "index": 135,
+    "key": "ORAS_Game_0056_0135",
+    "original": "くさクッション",
+    "translation": "草之垫子"
+  },
+  {
+    "index": 136,
+    "key": "ORAS_Game_0056_0136",
+    "original": "ほのおクッション",
+    "translation": "火之垫子"
+  },
+  {
+    "index": 137,
+    "key": "ORAS_Game_0056_0137",
+    "original": "みずクッション",
+    "translation": "水之垫子"
+  },
+  {
+    "index": 138,
+    "key": "ORAS_Game_0056_0138",
+    "original": "テレビ",
+    "translation": "电视机"
+  },
+  {
+    "index": 139,
+    "key": "ORAS_Game_0056_0139",
+    "original": "まるいテレビ",
+    "translation": "圆形电视机"
+  },
+  {
+    "index": 140,
+    "key": "ORAS_Game_0056_0140",
+    "original": "かわいいテレビ",
+    "translation": "可爱电视机"
+  },
+  {
+    "index": 141,
+    "key": "ORAS_Game_0056_0141",
+    "original": "おんぼろライト",
+    "translation": "破旧的灯"
+  },
+  {
+    "index": 142,
+    "key": "ORAS_Game_0056_0142",
+    "original": "イロいろライト",
+    "translation": "彩色的灯"
+  },
+  {
+    "index": 143,
+    "key": "ORAS_Game_0056_0143",
+    "original": "ジュークBOX",
+    "translation": "自动电唱机"
+  },
+  {
+    "index": 144,
+    "key": "ORAS_Game_0056_0144",
+    "original": "じどうはんばいき",
+    "translation": "自动贩卖机"
+  },
+  {
+    "index": 145,
+    "key": "ORAS_Game_0056_0145",
+    "original": "レベルブレイカー",
+    "translation": "等级切断器"
+  },
+  {
+    "index": 146,
+    "key": "ORAS_Game_0056_0146",
+    "original": "あかいふうせん",
+    "translation": "红色气球"
+  },
+  {
+    "index": 147,
+    "key": "ORAS_Game_0056_0147",
+    "original": "きいろいふうせん",
+    "translation": "黄色气球"
+  },
+  {
+    "index": 148,
+    "key": "ORAS_Game_0056_0148",
+    "original": "あおいふうせん",
+    "translation": "蓝色气球"
+  },
+  {
+    "index": 149,
+    "key": "ORAS_Game_0056_0149",
+    "original": "どろだんご",
+    "translation": "泥巴丸子"
+  },
+  {
+    "index": 150,
+    "key": "ORAS_Game_0056_0150",
+    "original": "やぶれるドア",
+    "translation": "穿墙门"
+  },
+  {
+    "index": 151,
+    "key": "ORAS_Game_0056_0151",
+    "original": "くさむら",
+    "translation": "草丛"
+  },
+  {
+    "index": 152,
+    "key": "ORAS_Game_0056_0152",
+    "original": "スケスケドール",
+    "translation": "透明玩偶"
+  },
+  {
+    "index": 153,
+    "key": "ORAS_Game_0056_0153",
+    "original": "きらきらマット",
+    "translation": "光辉地毯"
+  },
+  {
+    "index": 154,
+    "key": "ORAS_Game_0056_0154",
+    "original": "ジャンプマット",
+    "translation": "跳跃地毯"
+  },
+  {
+    "index": 155,
+    "key": "ORAS_Game_0056_0155",
+    "original": "くるっとマット",
+    "translation": "旋转地毯"
+  },
+  {
+    "index": 156,
+    "key": "ORAS_Game_0056_0156",
+    "original": "あなマット",
+    "translation": "洞穴地毯"
+  },
+  {
+    "index": 157,
+    "key": "ORAS_Game_0056_0157",
+    "original": "ふりだしマット",
+    "translation": "起点地毯"
+  },
+  {
+    "index": 158,
+    "key": "ORAS_Game_0056_0158",
+    "original": "おんぷマットＣＬ",
+    "translation": "音符地毯低音C"
+  },
+  {
+    "index": 159,
+    "key": "ORAS_Game_0056_0159",
+    "original": "おんぷマットＤ",
+    "translation": "音符地毯D"
+  },
+  {
+    "index": 160,
+    "key": "ORAS_Game_0056_0160",
+    "original": "おんぷマットＥ",
+    "translation": "音符地毯E"
+  },
+  {
+    "index": 161,
+    "key": "ORAS_Game_0056_0161",
+    "original": "おんぷマットＦ",
+    "translation": "音符地毯F"
+  },
+  {
+    "index": 162,
+    "key": "ORAS_Game_0056_0162",
+    "original": "おんぷマットＧ",
+    "translation": "音符地毯G"
+  },
+  {
+    "index": 163,
+    "key": "ORAS_Game_0056_0163",
+    "original": "おんぷマットＡ",
+    "translation": "音符地毯A"
+  },
+  {
+    "index": 164,
+    "key": "ORAS_Game_0056_0164",
+    "original": "おんぷマットＢ",
+    "translation": "音符地毯B"
+  },
+  {
+    "index": 165,
+    "key": "ORAS_Game_0056_0165",
+    "original": "おんぷマットＣＨ",
+    "translation": "音符地毯高音C"
+  },
+  {
+    "index": 166,
+    "key": "ORAS_Game_0056_0166",
+    "original": "くるくるパネルR",
+    "translation": "转转板R"
+  },
+  {
+    "index": 167,
+    "key": "ORAS_Game_0056_0167",
+    "original": "くるくるパネルB",
+    "translation": "转转板B"
+  },
+  {
+    "index": 168,
+    "key": "ORAS_Game_0056_0168",
+    "original": "くるくるパネルY",
+    "translation": "转转板Y"
+  },
+  {
+    "index": 169,
+    "key": "ORAS_Game_0056_0169",
+    "original": "ワープパネルR",
+    "translation": "传送板R"
+  },
+  {
+    "index": 170,
+    "key": "ORAS_Game_0056_0170",
+    "original": "ワープパネルB",
+    "translation": "传送板B"
+  },
+  {
+    "index": 171,
+    "key": "ORAS_Game_0056_0171",
+    "original": "ワープパネルY",
+    "translation": "传送板Y"
+  },
+  {
+    "index": 172,
+    "key": "ORAS_Game_0056_0172",
+    "original": "パソコンもどき",
+    "translation": "模型电脑"
+  },
+  {
+    "index": 173,
+    "key": "ORAS_Game_0056_0173",
+    "original": "じぶんのいばしょ",
+    "translation": "你自己的位置"
+  },
+  {
+    "index": 174,
+    "key": "ORAS_Game_0056_0174",
+    "trash": true
+  },
+  {
+    "index": 175,
+    "key": "ORAS_Game_0056_0175",
+    "trash": true
+  },
+  {
+    "index": 176,
+    "key": "ORAS_Game_0056_0176",
+    "trash": true
+  },
+  {
+    "index": 177,
+    "key": "ORAS_Game_0056_0177",
+    "trash": true
+  },
+  {
+    "index": 178,
+    "key": "ORAS_Game_0056_0178",
+    "trash": true
+  },
+  {
+    "index": 179,
+    "key": "ORAS_Game_0056_0179",
+    "trash": true
+  },
+  {
+    "index": 180,
+    "key": "ORAS_Game_0056_0180",
+    "trash": true
+  },
+  {
+    "index": 181,
+    "key": "ORAS_Game_0056_0181",
+    "trash": true
+  },
+  {
+    "index": 182,
+    "key": "ORAS_Game_0056_0182",
+    "trash": true
+  },
+  {
+    "index": 183,
+    "key": "ORAS_Game_0056_0183",
+    "trash": true
+  },
+  {
+    "index": 184,
+    "key": "ORAS_Game_0056_0184",
+    "trash": true
+  },
+  {
+    "index": 185,
+    "key": "ORAS_Game_0056_0185",
+    "trash": true
+  },
+  {
+    "index": 186,
+    "key": "ORAS_Game_0056_0186",
+    "trash": true
+  },
+  {
+    "index": 187,
+    "key": "ORAS_Game_0056_0187",
+    "trash": true
+  },
+  {
+    "index": 188,
+    "key": "ORAS_Game_0056_0188",
+    "trash": true
+  },
+  {
+    "index": 189,
+    "key": "ORAS_Game_0056_0189",
+    "trash": true
+  },
+  {
+    "index": 190,
+    "key": "ORAS_Game_0056_0190",
+    "trash": true
+  }
+]

@@ -1,0 +1,24 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Game_0107_0000",
+    "trash": true
+  },
+  {
+    "index": 1,
+    "key": "XY_Game_0107_0001",
+    "trash": true
+  },
+  {
+    "index": 2,
+    "key": "XY_Game_0107_0002",
+    "original": "つかれて　うごけなくなった　ひんしの\nポケモンたちを　かばいながら\n[VAR 0100(0001)]は　いそいで\nポケモンセンターに　もどるのであった",
+    "translation": "[VAR 0100(0001)] scurried to a Pokémon Center,\nprotecting the exhausted Pokémon from any\nfurther harm..."
+  },
+  {
+    "index": 3,
+    "key": "XY_Game_0107_0003",
+    "original": "つかれて　うごけなくなった　ひんしの\nポケモンたちを　かばいながら\n[VAR 0100(0001)]は　いそいで\nじたくに　もどるのであった",
+    "translation": "[VAR 0100(0001)] scurried back home,\nprotecting the exhausted Pokémon from\nany further harm..."
+  }
+]

@@ -1,0 +1,1445 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Game_0043_0000",
+    "original": "Lv.?",
+    "translation": "Lv.?"
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Game_0043_0001",
+    "original": "Lv.1",
+    "translation": "Lv.1"
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Game_0043_0002",
+    "original": "Lv.2",
+    "translation": "Lv.2"
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Game_0043_0003",
+    "original": "Lv.3",
+    "translation": "Lv.3"
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Game_0043_0004",
+    "original": "Lv.4",
+    "translation": "Lv.4"
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Game_0043_0005",
+    "original": "Lv.5",
+    "translation": "Lv.5"
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Game_0043_0006",
+    "original": "Lv.6",
+    "translation": "Lv.6"
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Game_0043_0007",
+    "original": "Lv.7",
+    "translation": "Lv.7"
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Game_0043_0008",
+    "original": "Lv.8",
+    "translation": "Lv.8"
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Game_0043_0009",
+    "original": "Lv.9",
+    "translation": "Lv.9"
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Game_0043_0010",
+    "original": "Lv.X",
+    "translation": "Lv.X"
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Game_0043_0011",
+    "original": "[VAR 0197(0000)]",
+    "translation": "[VAR 0197(0000)]",
+    "trash": true
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Game_0043_0012",
+    "original": "かくとくした　きそポイント",
+    "translation": "かくとくした　きそポイント"
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Game_0043_0013",
+    "original": "かくとくした　トレーニンググッズ",
+    "translation": "かくとくした　トレーニンググッズ"
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Game_0043_0014",
+    "original": "[VAR 010A(0001)]",
+    "translation": "[VAR 010A(0001)]",
+    "trash": true
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Game_0043_0015",
+    "original": "かくとくした　どうぐ",
+    "translation": "かくとくした　どうぐ"
+  },
+  {
+    "index": 16,
+    "key": "ORAS_Game_0043_0016",
+    "original": "[VAR 0109(0002)]",
+    "translation": "[VAR 0109(0002)]",
+    "trash": true
+  },
+  {
+    "index": 17,
+    "key": "ORAS_Game_0043_0017",
+    "original": "HP",
+    "translation": "HP"
+  },
+  {
+    "index": 18,
+    "key": "ORAS_Game_0043_0018",
+    "original": "こうげき",
+    "translation": "こうげき"
+  },
+  {
+    "index": 19,
+    "key": "ORAS_Game_0043_0019",
+    "original": "ぼうぎょ",
+    "translation": "ぼうぎょ"
+  },
+  {
+    "index": 20,
+    "key": "ORAS_Game_0043_0020",
+    "original": "とくこう",
+    "translation": "とくこう"
+  },
+  {
+    "index": 21,
+    "key": "ORAS_Game_0043_0021",
+    "original": "とくぼう",
+    "translation": "とくぼう"
+  },
+  {
+    "index": 22,
+    "key": "ORAS_Game_0043_0022",
+    "original": "すばやさ",
+    "translation": "すばやさ"
+  },
+  {
+    "index": 23,
+    "key": "ORAS_Game_0043_0023",
+    "original": "+[VAR 0202(0003)]",
+    "translation": "+[VAR 0202(0003)]"
+  },
+  {
+    "index": 24,
+    "key": "ORAS_Game_0043_0024",
+    "original": "+[VAR 0202(0004)]",
+    "translation": "+[VAR 0202(0004)]"
+  },
+  {
+    "index": 25,
+    "key": "ORAS_Game_0043_0025",
+    "original": "+[VAR 0202(0005)]",
+    "translation": "+[VAR 0202(0005)]"
+  },
+  {
+    "index": 26,
+    "key": "ORAS_Game_0043_0026",
+    "original": "+[VAR 0202(0006)]",
+    "translation": "+[VAR 0202(0006)]"
+  },
+  {
+    "index": 27,
+    "key": "ORAS_Game_0043_0027",
+    "original": "+[VAR 0202(0007)]",
+    "translation": "+[VAR 0202(0007)]"
+  },
+  {
+    "index": 28,
+    "key": "ORAS_Game_0043_0028",
+    "original": "+[VAR 0202(0008)]",
+    "translation": "+[VAR 0202(0008)]"
+  },
+  {
+    "index": 29,
+    "key": "ORAS_Game_0043_0029",
+    "original": "クリアタイム",
+    "translation": "クリアタイム"
+  },
+  {
+    "index": 30,
+    "key": "ORAS_Game_0043_0030",
+    "original": "[VAR 0202(000C)].[VAR 0200(000D)]びょう",
+    "translation": "[VAR 0202(000C)].[VAR 0200(000D)]びょう"
+  },
+  {
+    "index": 31,
+    "key": "ORAS_Game_0043_0031",
+    "original": "もくひょうきろく　たっせい！",
+    "translation": "もくひょうきろく　たっせい！"
+  },
+  {
+    "index": 32,
+    "key": "ORAS_Game_0043_0032",
+    "original": "もくひょうきろく　みたっせい",
+    "translation": "もくひょうきろく　みたっせい"
+  },
+  {
+    "index": 33,
+    "key": "ORAS_Game_0043_0033",
+    "original": "さいこうきろく　こうしん！",
+    "translation": "さいこうきろく　こうしん！"
+  },
+  {
+    "index": 34,
+    "key": "ORAS_Game_0043_0034",
+    "original": "くんしょう　かくとく！",
+    "translation": "くんしょう　かくとく！"
+  },
+  {
+    "index": 35,
+    "key": "ORAS_Game_0043_0035",
+    "original": "[VAR 0102(0009)]は\n[VAR 010D(000A)]が　きたえられ\\r\nスパーリングでの　たいりょくアップ！",
+    "translation": "[VAR 0102(0009)]は\n[VAR 010D(000A)]が　きたえられ\\r\nスパーリングでの　たいりょくアップ！"
+  },
+  {
+    "index": 36,
+    "key": "ORAS_Game_0043_0036",
+    "original": "[VAR 0102(0009)]は\n[VAR 010D(000A)]が　きたえられ\\r\nたまの　ちから　アップ！",
+    "translation": "[VAR 0102(0009)]は\n[VAR 010D(000A)]が　きたえられ\\r\nたまの　ちから　アップ！"
+  },
+  {
+    "index": 37,
+    "key": "ORAS_Game_0043_0037",
+    "original": "[VAR 0102(0009)]は\n[VAR 010D(000A)]が　きたえられ\\r\nガッツの　たまりやすさ　アップ！",
+    "translation": "[VAR 0102(0009)]は\n[VAR 010D(000A)]が　きたえられ\\r\nガッツの　たまりやすさ　アップ！"
+  },
+  {
+    "index": 38,
+    "key": "ORAS_Game_0043_0038",
+    "original": "[VAR 0102(0009)]は\n[VAR 010D(000A)]が　きたえられ\\r\nいどうスピード　アップ！",
+    "translation": "[VAR 0102(0009)]は\n[VAR 010D(000A)]が　きたえられ\\r\nいどうスピード　アップ！"
+  },
+  {
+    "index": 39,
+    "key": "ORAS_Game_0043_0039",
+    "original": "[VAR 0102(0009)]は\nバランスよく　きたえられ\\r\nぜんたいてきに　つよくなった！",
+    "translation": "[VAR 0102(0009)]は\nバランスよく　きたえられ\\r\nぜんたいてきに　つよくなった！"
+  },
+  {
+    "index": 40,
+    "key": "ORAS_Game_0043_0040",
+    "original": "[VAR 0102(0009)]の　[VAR 010D(000A)]の\nきそポイントは　もう　あがらない！\\r\nイッツ　ア　[VAR 010D(000A)]マスター！",
+    "translation": "[VAR 0102(0009)]の　[VAR 010D(000A)]の\nきそポイントは　もう　あがらない！\\r\nイッツ　ア　[VAR 010D(000A)]マスター！"
+  },
+  {
+    "index": 41,
+    "key": "ORAS_Game_0043_0041",
+    "original": "[VAR 0102(0009)]の\nきそポイントは　もう　あがらない！",
+    "translation": "[VAR 0102(0009)]の\nきそポイントは　もう　あがらない！"
+  },
+  {
+    "index": 42,
+    "key": "ORAS_Game_0043_0042",
+    "original": "[VAR 0102(0009)]の\nきそポイントは　もう　あがらない！\\c\nしかも　すべての　スパーリングで\nくんしょうを　かくとくしている！？",
+    "translation": "[VAR 0102(0009)]の\nきそポイントは　もう　あがらない！\\c\nしかも　すべての　スパーリングで\nくんしょうを　かくとくしている！？"
+  },
+  {
+    "index": 43,
+    "key": "ORAS_Game_0043_0043",
+    "original": "さすがは　[VAR 0102(0009)]！\nなんかん　うらスパーリングでも\\r\nかわらない　つよさ！",
+    "translation": "さすがは　[VAR 0102(0009)]！\nなんかん　うらスパーリングでも\\r\nかわらない　つよさ！"
+  },
+  {
+    "index": 44,
+    "key": "ORAS_Game_0043_0044",
+    "original": "パーフェクトポケモンに　なるまで\nきそポイント　あと　[VAR 0202(000B)]",
+    "translation": "パーフェクトポケモンに　なるまで\nきそポイント　あと　[VAR 0202(000B)]"
+  },
+  {
+    "index": 45,
+    "key": "ORAS_Game_0043_0045",
+    "original": "きそポイントが　さいこうだ！\nイッツ　ア　パーフェクトポケモン！",
+    "translation": "きそポイントが　さいこうだ！\nイッツ　ア　パーフェクトポケモン！"
+  },
+  {
+    "index": 46,
+    "key": "ORAS_Game_0043_0046",
+    "original": "さすが　パーフェクトポケモン！",
+    "translation": "さすが　パーフェクトポケモン！"
+  },
+  {
+    "index": 47,
+    "key": "ORAS_Game_0043_0047",
+    "original": "すべての　スパーリングで\nくんしょうを　かくとくし\\c\nめざせ！\nちょうパーフェクトポケモン！",
+    "translation": "すべての　スパーリングで\nくんしょうを　かくとくし\\c\nめざせ！\nちょうパーフェクトポケモン！"
+  },
+  {
+    "index": 48,
+    "key": "ORAS_Game_0043_0048",
+    "original": "ファンタスティック！　イッツ　ア\nちょうパーフェクトポケモン！\\c\nビクトリーー！！",
+    "translation": "ファンタスティック！　イッツ　ア\nちょうパーフェクトポケモン！\\c\nビクトリーー！！"
+  },
+  {
+    "index": 49,
+    "key": "ORAS_Game_0043_0049",
+    "original": "さすが　ちょうパーフェクトポケモン！",
+    "translation": "さすが　ちょうパーフェクトポケモン！"
+  },
+  {
+    "index": 50,
+    "key": "ORAS_Game_0043_0050",
+    "original": "ステージ00\nしっぱい",
+    "translation": "ステージ00\nしっぱい"
+  },
+  {
+    "index": 51,
+    "key": "ORAS_Game_0043_0051",
+    "original": "ステージ00\nせいこう・もくひょうみたっせい",
+    "translation": "ステージ00\nせいこう・もくひょうみたっせい"
+  },
+  {
+    "index": 52,
+    "key": "ORAS_Game_0043_0052",
+    "original": "ステージ00\nせいこう・もくひょうたっせい",
+    "translation": "ステージ00\nせいこう・もくひょうたっせい"
+  },
+  {
+    "index": 53,
+    "key": "ORAS_Game_0043_0053",
+    "original": "ステージ00\nせいこう・もくひょうたっせい\nベストきろくこうしんならず",
+    "translation": "ステージ00\nせいこう・もくひょうたっせい\nベストきろくこうしんならず"
+  },
+  {
+    "index": 54,
+    "key": "ORAS_Game_0043_0054",
+    "original": "ステージ00\nせいこう・もくひょうたっせい\nベストきろくこうしん！",
+    "translation": "ステージ00\nせいこう・もくひょうたっせい\nベストきろくこうしん！"
+  },
+  {
+    "index": 55,
+    "key": "ORAS_Game_0043_0055",
+    "original": "ステージ01\nしっぱい",
+    "translation": "ステージ01\nしっぱい"
+  },
+  {
+    "index": 56,
+    "key": "ORAS_Game_0043_0056",
+    "original": "ステージ01\nせいこう・もくひょうみたっせい",
+    "translation": "ステージ01\nせいこう・もくひょうみたっせい"
+  },
+  {
+    "index": 57,
+    "key": "ORAS_Game_0043_0057",
+    "original": "ステージ01\nせいこう・もくひょうたっせい",
+    "translation": "ステージ01\nせいこう・もくひょうたっせい"
+  },
+  {
+    "index": 58,
+    "key": "ORAS_Game_0043_0058",
+    "original": "ステージ01\nせいこう・もくひょうたっせい\nベストきろくこうしんならず",
+    "translation": "ステージ01\nせいこう・もくひょうたっせい\nベストきろくこうしんならず"
+  },
+  {
+    "index": 59,
+    "key": "ORAS_Game_0043_0059",
+    "original": "ステージ01\nせいこう・もくひょうたっせい\nベストきろくこうしん！",
+    "translation": "ステージ01\nせいこう・もくひょうたっせい\nベストきろくこうしん！"
+  },
+  {
+    "index": 60,
+    "key": "ORAS_Game_0043_0060",
+    "original": "ステージ02\nしっぱい",
+    "translation": "ステージ02\nしっぱい"
+  },
+  {
+    "index": 61,
+    "key": "ORAS_Game_0043_0061",
+    "original": "ステージ02\nせいこう・もくひょうみたっせい",
+    "translation": "ステージ02\nせいこう・もくひょうみたっせい"
+  },
+  {
+    "index": 62,
+    "key": "ORAS_Game_0043_0062",
+    "original": "ステージ02\nせいこう・もくひょうたっせい",
+    "translation": "ステージ02\nせいこう・もくひょうたっせい"
+  },
+  {
+    "index": 63,
+    "key": "ORAS_Game_0043_0063",
+    "original": "ステージ02\nせいこう・もくひょうたっせい\nベストきろくこうしんならず",
+    "translation": "ステージ02\nせいこう・もくひょうたっせい\nベストきろくこうしんならず"
+  },
+  {
+    "index": 64,
+    "key": "ORAS_Game_0043_0064",
+    "original": "ステージ02\nせいこう・もくひょうたっせい\nベストきろくこうしん！",
+    "translation": "ステージ02\nせいこう・もくひょうたっせい\nベストきろくこうしん！"
+  },
+  {
+    "index": 65,
+    "key": "ORAS_Game_0043_0065",
+    "original": "ステージ03\nしっぱい",
+    "translation": "ステージ03\nしっぱい"
+  },
+  {
+    "index": 66,
+    "key": "ORAS_Game_0043_0066",
+    "original": "ステージ03\nせいこう・もくひょうみたっせい",
+    "translation": "ステージ03\nせいこう・もくひょうみたっせい"
+  },
+  {
+    "index": 67,
+    "key": "ORAS_Game_0043_0067",
+    "original": "ステージ03\nせいこう・もくひょうたっせい",
+    "translation": "ステージ03\nせいこう・もくひょうたっせい"
+  },
+  {
+    "index": 68,
+    "key": "ORAS_Game_0043_0068",
+    "original": "ステージ03\nせいこう・もくひょうたっせい\nベストきろくこうしんならず",
+    "translation": "ステージ03\nせいこう・もくひょうたっせい\nベストきろくこうしんならず"
+  },
+  {
+    "index": 69,
+    "key": "ORAS_Game_0043_0069",
+    "original": "ステージ03\nせいこう・もくひょうたっせい\nベストきろくこうしん！",
+    "translation": "ステージ03\nせいこう・もくひょうたっせい\nベストきろくこうしん！"
+  },
+  {
+    "index": 70,
+    "key": "ORAS_Game_0043_0070",
+    "original": "ステージ04\nしっぱい",
+    "translation": "ステージ04\nしっぱい"
+  },
+  {
+    "index": 71,
+    "key": "ORAS_Game_0043_0071",
+    "original": "ステージ04\nせいこう・もくひょうみたっせい",
+    "translation": "ステージ04\nせいこう・もくひょうみたっせい"
+  },
+  {
+    "index": 72,
+    "key": "ORAS_Game_0043_0072",
+    "original": "ステージ04\nせいこう・もくひょうたっせい",
+    "translation": "ステージ04\nせいこう・もくひょうたっせい"
+  },
+  {
+    "index": 73,
+    "key": "ORAS_Game_0043_0073",
+    "original": "ステージ04\nせいこう・もくひょうたっせい\nベストきろくこうしんならず",
+    "translation": "ステージ04\nせいこう・もくひょうたっせい\nベストきろくこうしんならず"
+  },
+  {
+    "index": 74,
+    "key": "ORAS_Game_0043_0074",
+    "original": "ステージ04\nせいこう・もくひょうたっせい\nベストきろくこうしん！",
+    "translation": "ステージ04\nせいこう・もくひょうたっせい\nベストきろくこうしん！"
+  },
+  {
+    "index": 75,
+    "key": "ORAS_Game_0043_0075",
+    "original": "ステージ05\nしっぱい",
+    "translation": "ステージ05\nしっぱい"
+  },
+  {
+    "index": 76,
+    "key": "ORAS_Game_0043_0076",
+    "original": "ステージ05\nせいこう・もくひょうみたっせい",
+    "translation": "ステージ05\nせいこう・もくひょうみたっせい"
+  },
+  {
+    "index": 77,
+    "key": "ORAS_Game_0043_0077",
+    "original": "ステージ05\nせいこう・もくひょうたっせい",
+    "translation": "ステージ05\nせいこう・もくひょうたっせい"
+  },
+  {
+    "index": 78,
+    "key": "ORAS_Game_0043_0078",
+    "original": "ステージ05\nせいこう・もくひょうたっせい\nベストきろくこうしんならず",
+    "translation": "ステージ05\nせいこう・もくひょうたっせい\nベストきろくこうしんならず"
+  },
+  {
+    "index": 79,
+    "key": "ORAS_Game_0043_0079",
+    "original": "ステージ05\nせいこう・もくひょうたっせい\nベストきろくこうしん！",
+    "translation": "ステージ05\nせいこう・もくひょうたっせい\nベストきろくこうしん！"
+  },
+  {
+    "index": 80,
+    "key": "ORAS_Game_0043_0080",
+    "original": "ステージ06\nしっぱい",
+    "translation": "ステージ06\nしっぱい"
+  },
+  {
+    "index": 81,
+    "key": "ORAS_Game_0043_0081",
+    "original": "ステージ06\nせいこう・もくひょうみたっせい",
+    "translation": "ステージ06\nせいこう・もくひょうみたっせい"
+  },
+  {
+    "index": 82,
+    "key": "ORAS_Game_0043_0082",
+    "original": "ステージ06\nせいこう・もくひょうたっせい",
+    "translation": "ステージ06\nせいこう・もくひょうたっせい"
+  },
+  {
+    "index": 83,
+    "key": "ORAS_Game_0043_0083",
+    "original": "ステージ06\nせいこう・もくひょうたっせい\nベストきろくこうしんならず",
+    "translation": "ステージ06\nせいこう・もくひょうたっせい\nベストきろくこうしんならず"
+  },
+  {
+    "index": 84,
+    "key": "ORAS_Game_0043_0084",
+    "original": "ステージ06\nせいこう・もくひょうたっせい\nベストきろくこうしん！",
+    "translation": "ステージ06\nせいこう・もくひょうたっせい\nベストきろくこうしん！"
+  },
+  {
+    "index": 85,
+    "key": "ORAS_Game_0043_0085",
+    "original": "ステージ07\nしっぱい",
+    "translation": "ステージ07\nしっぱい"
+  },
+  {
+    "index": 86,
+    "key": "ORAS_Game_0043_0086",
+    "original": "ステージ07\nせいこう・もくひょうみたっせい",
+    "translation": "ステージ07\nせいこう・もくひょうみたっせい"
+  },
+  {
+    "index": 87,
+    "key": "ORAS_Game_0043_0087",
+    "original": "ステージ07\nせいこう・もくひょうたっせい",
+    "translation": "ステージ07\nせいこう・もくひょうたっせい"
+  },
+  {
+    "index": 88,
+    "key": "ORAS_Game_0043_0088",
+    "original": "ステージ07\nせいこう・もくひょうたっせい\nベストきろくこうしんならず",
+    "translation": "ステージ07\nせいこう・もくひょうたっせい\nベストきろくこうしんならず"
+  },
+  {
+    "index": 89,
+    "key": "ORAS_Game_0043_0089",
+    "original": "ステージ07\nせいこう・もくひょうたっせい\nベストきろくこうしん！",
+    "translation": "ステージ07\nせいこう・もくひょうたっせい\nベストきろくこうしん！"
+  },
+  {
+    "index": 90,
+    "key": "ORAS_Game_0043_0090",
+    "original": "ステージ08\nしっぱい",
+    "translation": "ステージ08\nしっぱい"
+  },
+  {
+    "index": 91,
+    "key": "ORAS_Game_0043_0091",
+    "original": "ステージ08\nせいこう・もくひょうみたっせい",
+    "translation": "ステージ08\nせいこう・もくひょうみたっせい"
+  },
+  {
+    "index": 92,
+    "key": "ORAS_Game_0043_0092",
+    "original": "ステージ08\nせいこう・もくひょうたっせい",
+    "translation": "ステージ08\nせいこう・もくひょうたっせい"
+  },
+  {
+    "index": 93,
+    "key": "ORAS_Game_0043_0093",
+    "original": "ステージ08\nせいこう・もくひょうたっせい\nベストきろくこうしんならず",
+    "translation": "ステージ08\nせいこう・もくひょうたっせい\nベストきろくこうしんならず"
+  },
+  {
+    "index": 94,
+    "key": "ORAS_Game_0043_0094",
+    "original": "ステージ08\nせいこう・もくひょうたっせい\nベストきろくこうしん！",
+    "translation": "ステージ08\nせいこう・もくひょうたっせい\nベストきろくこうしん！"
+  },
+  {
+    "index": 95,
+    "key": "ORAS_Game_0043_0095",
+    "original": "ステージ09\nしっぱい",
+    "translation": "ステージ09\nしっぱい"
+  },
+  {
+    "index": 96,
+    "key": "ORAS_Game_0043_0096",
+    "original": "ステージ09\nせいこう・もくひょうみたっせい",
+    "translation": "ステージ09\nせいこう・もくひょうみたっせい"
+  },
+  {
+    "index": 97,
+    "key": "ORAS_Game_0043_0097",
+    "original": "ステージ09\nせいこう・もくひょうたっせい",
+    "translation": "ステージ09\nせいこう・もくひょうたっせい"
+  },
+  {
+    "index": 98,
+    "key": "ORAS_Game_0043_0098",
+    "original": "ステージ09\nせいこう・もくひょうたっせい\nベストきろくこうしんならず",
+    "translation": "ステージ09\nせいこう・もくひょうたっせい\nベストきろくこうしんならず"
+  },
+  {
+    "index": 99,
+    "key": "ORAS_Game_0043_0099",
+    "original": "ステージ09\nせいこう・もくひょうたっせい\nベストきろくこうしん！",
+    "translation": "ステージ09\nせいこう・もくひょうたっせい\nベストきろくこうしん！"
+  },
+  {
+    "index": 100,
+    "key": "ORAS_Game_0043_0100",
+    "original": "ステージ10\nしっぱい",
+    "translation": "ステージ10\nしっぱい"
+  },
+  {
+    "index": 101,
+    "key": "ORAS_Game_0043_0101",
+    "original": "ステージ10\nせいこう・もくひょうみたっせい",
+    "translation": "ステージ10\nせいこう・もくひょうみたっせい"
+  },
+  {
+    "index": 102,
+    "key": "ORAS_Game_0043_0102",
+    "original": "ステージ10\nせいこう・もくひょうたっせい",
+    "translation": "ステージ10\nせいこう・もくひょうたっせい"
+  },
+  {
+    "index": 103,
+    "key": "ORAS_Game_0043_0103",
+    "original": "ステージ10\nせいこう・もくひょうたっせい\nベストきろくこうしんならず",
+    "translation": "ステージ10\nせいこう・もくひょうたっせい\nベストきろくこうしんならず"
+  },
+  {
+    "index": 104,
+    "key": "ORAS_Game_0043_0104",
+    "original": "ステージ10\nせいこう・もくひょうたっせい\nベストきろくこうしん！",
+    "translation": "ステージ10\nせいこう・もくひょうたっせい\nベストきろくこうしん！"
+  },
+  {
+    "index": 105,
+    "key": "ORAS_Game_0043_0105",
+    "original": "ステージ11\nしっぱい",
+    "translation": "ステージ11\nしっぱい"
+  },
+  {
+    "index": 106,
+    "key": "ORAS_Game_0043_0106",
+    "original": "ステージ11\nせいこう・もくひょうみたっせい",
+    "translation": "ステージ11\nせいこう・もくひょうみたっせい"
+  },
+  {
+    "index": 107,
+    "key": "ORAS_Game_0043_0107",
+    "original": "ステージ11\nせいこう・もくひょうたっせい",
+    "translation": "ステージ11\nせいこう・もくひょうたっせい"
+  },
+  {
+    "index": 108,
+    "key": "ORAS_Game_0043_0108",
+    "original": "ステージ11\nせいこう・もくひょうたっせい\nベストきろくこうしんならず",
+    "translation": "ステージ11\nせいこう・もくひょうたっせい\nベストきろくこうしんならず"
+  },
+  {
+    "index": 109,
+    "key": "ORAS_Game_0043_0109",
+    "original": "ステージ11\nせいこう・もくひょうたっせい\nベストきろくこうしん！",
+    "translation": "ステージ11\nせいこう・もくひょうたっせい\nベストきろくこうしん！"
+  },
+  {
+    "index": 110,
+    "key": "ORAS_Game_0043_0110",
+    "original": "ステージ12\nしっぱい",
+    "translation": "ステージ12\nしっぱい"
+  },
+  {
+    "index": 111,
+    "key": "ORAS_Game_0043_0111",
+    "original": "ステージ12\nせいこう・もくひょうみたっせい",
+    "translation": "ステージ12\nせいこう・もくひょうみたっせい"
+  },
+  {
+    "index": 112,
+    "key": "ORAS_Game_0043_0112",
+    "original": "ステージ12\nせいこう・もくひょうたっせい",
+    "translation": "ステージ12\nせいこう・もくひょうたっせい"
+  },
+  {
+    "index": 113,
+    "key": "ORAS_Game_0043_0113",
+    "original": "ステージ12\nせいこう・もくひょうたっせい\nベストきろくこうしんならず",
+    "translation": "ステージ12\nせいこう・もくひょうたっせい\nベストきろくこうしんならず"
+  },
+  {
+    "index": 114,
+    "key": "ORAS_Game_0043_0114",
+    "original": "ステージ12\nせいこう・もくひょうたっせい\nベストきろくこうしん！",
+    "translation": "ステージ12\nせいこう・もくひょうたっせい\nベストきろくこうしん！"
+  },
+  {
+    "index": 115,
+    "key": "ORAS_Game_0043_0115",
+    "original": "ステージ13\nしっぱい",
+    "translation": "ステージ13\nしっぱい"
+  },
+  {
+    "index": 116,
+    "key": "ORAS_Game_0043_0116",
+    "original": "ステージ13\nせいこう・もくひょうみたっせい",
+    "translation": "ステージ13\nせいこう・もくひょうみたっせい"
+  },
+  {
+    "index": 117,
+    "key": "ORAS_Game_0043_0117",
+    "original": "ステージ13\nせいこう・もくひょうたっせい",
+    "translation": "ステージ13\nせいこう・もくひょうたっせい"
+  },
+  {
+    "index": 118,
+    "key": "ORAS_Game_0043_0118",
+    "original": "ステージ13\nせいこう・もくひょうたっせい\nベストきろくこうしんならず",
+    "translation": "ステージ13\nせいこう・もくひょうたっせい\nベストきろくこうしんならず"
+  },
+  {
+    "index": 119,
+    "key": "ORAS_Game_0043_0119",
+    "original": "ステージ13\nせいこう・もくひょうたっせい\nベストきろくこうしん！",
+    "translation": "ステージ13\nせいこう・もくひょうたっせい\nベストきろくこうしん！"
+  },
+  {
+    "index": 120,
+    "key": "ORAS_Game_0043_0120",
+    "original": "ステージ14\nしっぱい",
+    "translation": "ステージ14\nしっぱい"
+  },
+  {
+    "index": 121,
+    "key": "ORAS_Game_0043_0121",
+    "original": "ステージ14\nせいこう・もくひょうみたっせい",
+    "translation": "ステージ14\nせいこう・もくひょうみたっせい"
+  },
+  {
+    "index": 122,
+    "key": "ORAS_Game_0043_0122",
+    "original": "ステージ14\nせいこう・もくひょうたっせい",
+    "translation": "ステージ14\nせいこう・もくひょうたっせい"
+  },
+  {
+    "index": 123,
+    "key": "ORAS_Game_0043_0123",
+    "original": "ステージ14\nせいこう・もくひょうたっせい\nベストきろくこうしんならず",
+    "translation": "ステージ14\nせいこう・もくひょうたっせい\nベストきろくこうしんならず"
+  },
+  {
+    "index": 124,
+    "key": "ORAS_Game_0043_0124",
+    "original": "ステージ14\nせいこう・もくひょうたっせい\nベストきろくこうしん！",
+    "translation": "ステージ14\nせいこう・もくひょうたっせい\nベストきろくこうしん！"
+  },
+  {
+    "index": 125,
+    "key": "ORAS_Game_0043_0125",
+    "original": "ステージ15\nしっぱい",
+    "translation": "ステージ15\nしっぱい"
+  },
+  {
+    "index": 126,
+    "key": "ORAS_Game_0043_0126",
+    "original": "ステージ15\nせいこう・もくひょうみたっせい",
+    "translation": "ステージ15\nせいこう・もくひょうみたっせい"
+  },
+  {
+    "index": 127,
+    "key": "ORAS_Game_0043_0127",
+    "original": "ステージ15\nせいこう・もくひょうたっせい",
+    "translation": "ステージ15\nせいこう・もくひょうたっせい"
+  },
+  {
+    "index": 128,
+    "key": "ORAS_Game_0043_0128",
+    "original": "ステージ15\nせいこう・もくひょうたっせい\nベストきろくこうしんならず",
+    "translation": "ステージ15\nせいこう・もくひょうたっせい\nベストきろくこうしんならず"
+  },
+  {
+    "index": 129,
+    "key": "ORAS_Game_0043_0129",
+    "original": "ステージ15\nせいこう・もくひょうたっせい\nベストきろくこうしん！",
+    "translation": "ステージ15\nせいこう・もくひょうたっせい\nベストきろくこうしん！"
+  },
+  {
+    "index": 130,
+    "key": "ORAS_Game_0043_0130",
+    "original": "ステージ16\nしっぱい",
+    "translation": "ステージ16\nしっぱい"
+  },
+  {
+    "index": 131,
+    "key": "ORAS_Game_0043_0131",
+    "original": "ステージ16\nせいこう・もくひょうみたっせい",
+    "translation": "ステージ16\nせいこう・もくひょうみたっせい"
+  },
+  {
+    "index": 132,
+    "key": "ORAS_Game_0043_0132",
+    "original": "ステージ16\nせいこう・もくひょうたっせい",
+    "translation": "ステージ16\nせいこう・もくひょうたっせい"
+  },
+  {
+    "index": 133,
+    "key": "ORAS_Game_0043_0133",
+    "original": "ステージ16\nせいこう・もくひょうたっせい\nベストきろくこうしんならず",
+    "translation": "ステージ16\nせいこう・もくひょうたっせい\nベストきろくこうしんならず"
+  },
+  {
+    "index": 134,
+    "key": "ORAS_Game_0043_0134",
+    "original": "ステージ16\nせいこう・もくひょうたっせい\nベストきろくこうしん！",
+    "translation": "ステージ16\nせいこう・もくひょうたっせい\nベストきろくこうしん！"
+  },
+  {
+    "index": 135,
+    "key": "ORAS_Game_0043_0135",
+    "original": "ステージ17\nしっぱい",
+    "translation": "ステージ17\nしっぱい"
+  },
+  {
+    "index": 136,
+    "key": "ORAS_Game_0043_0136",
+    "original": "ステージ17\nせいこう・もくひょうみたっせい",
+    "translation": "ステージ17\nせいこう・もくひょうみたっせい"
+  },
+  {
+    "index": 137,
+    "key": "ORAS_Game_0043_0137",
+    "original": "ステージ17\nせいこう・もくひょうたっせい",
+    "translation": "ステージ17\nせいこう・もくひょうたっせい"
+  },
+  {
+    "index": 138,
+    "key": "ORAS_Game_0043_0138",
+    "original": "ステージ17\nせいこう・もくひょうたっせい\nベストきろくこうしんならず",
+    "translation": "ステージ17\nせいこう・もくひょうたっせい\nベストきろくこうしんならず"
+  },
+  {
+    "index": 139,
+    "key": "ORAS_Game_0043_0139",
+    "original": "ステージ17\nせいこう・もくひょうたっせい\nベストきろくこうしん！",
+    "translation": "ステージ17\nせいこう・もくひょうたっせい\nベストきろくこうしん！"
+  },
+  {
+    "index": 140,
+    "key": "ORAS_Game_0043_0140",
+    "original": "ステージ18\nしっぱい",
+    "translation": "ステージ18\nしっぱい"
+  },
+  {
+    "index": 141,
+    "key": "ORAS_Game_0043_0141",
+    "original": "ステージ18\nせいこう・もくひょうみたっせい",
+    "translation": "ステージ18\nせいこう・もくひょうみたっせい"
+  },
+  {
+    "index": 142,
+    "key": "ORAS_Game_0043_0142",
+    "original": "ステージ18\nせいこう・もくひょうたっせい",
+    "translation": "ステージ18\nせいこう・もくひょうたっせい"
+  },
+  {
+    "index": 143,
+    "key": "ORAS_Game_0043_0143",
+    "original": "ステージ18\nせいこう・もくひょうたっせい\nベストきろくこうしんならず",
+    "translation": "ステージ18\nせいこう・もくひょうたっせい\nベストきろくこうしんならず"
+  },
+  {
+    "index": 144,
+    "key": "ORAS_Game_0043_0144",
+    "original": "ステージ18\nせいこう・もくひょうたっせい\nベストきろくこうしん！",
+    "translation": "ステージ18\nせいこう・もくひょうたっせい\nベストきろくこうしん！"
+  },
+  {
+    "index": 145,
+    "key": "ORAS_Game_0043_0145",
+    "original": "ステージ19\nしっぱい",
+    "translation": "ステージ19\nしっぱい"
+  },
+  {
+    "index": 146,
+    "key": "ORAS_Game_0043_0146",
+    "original": "ステージ19\nせいこう・もくひょうみたっせい",
+    "translation": "ステージ19\nせいこう・もくひょうみたっせい"
+  },
+  {
+    "index": 147,
+    "key": "ORAS_Game_0043_0147",
+    "original": "ステージ19\nせいこう・もくひょうたっせい",
+    "translation": "ステージ19\nせいこう・もくひょうたっせい"
+  },
+  {
+    "index": 148,
+    "key": "ORAS_Game_0043_0148",
+    "original": "ステージ19\nせいこう・もくひょうたっせい\nベストきろくこうしんならず",
+    "translation": "ステージ19\nせいこう・もくひょうたっせい\nベストきろくこうしんならず"
+  },
+  {
+    "index": 149,
+    "key": "ORAS_Game_0043_0149",
+    "original": "ステージ19\nせいこう・もくひょうたっせい\nベストきろくこうしん！",
+    "translation": "ステージ19\nせいこう・もくひょうたっせい\nベストきろくこうしん！"
+  },
+  {
+    "index": 150,
+    "key": "ORAS_Game_0043_0150",
+    "original": "ステージ20\nしっぱい",
+    "translation": "ステージ20\nしっぱい"
+  },
+  {
+    "index": 151,
+    "key": "ORAS_Game_0043_0151",
+    "original": "ステージ20\nせいこう・もくひょうみたっせい",
+    "translation": "ステージ20\nせいこう・もくひょうみたっせい"
+  },
+  {
+    "index": 152,
+    "key": "ORAS_Game_0043_0152",
+    "original": "ステージ20\nせいこう・もくひょうたっせい",
+    "translation": "ステージ20\nせいこう・もくひょうたっせい"
+  },
+  {
+    "index": 153,
+    "key": "ORAS_Game_0043_0153",
+    "original": "ステージ20\nせいこう・もくひょうたっせい\nベストきろくこうしんならず",
+    "translation": "ステージ20\nせいこう・もくひょうたっせい\nベストきろくこうしんならず"
+  },
+  {
+    "index": 154,
+    "key": "ORAS_Game_0043_0154",
+    "original": "ステージ20\nせいこう・もくひょうたっせい\nベストきろくこうしん！",
+    "translation": "ステージ20\nせいこう・もくひょうたっせい\nベストきろくこうしん！"
+  },
+  {
+    "index": 155,
+    "key": "ORAS_Game_0043_0155",
+    "original": "ステージ21\nしっぱい",
+    "translation": "ステージ21\nしっぱい"
+  },
+  {
+    "index": 156,
+    "key": "ORAS_Game_0043_0156",
+    "original": "ステージ21\nせいこう・もくひょうみたっせい",
+    "translation": "ステージ21\nせいこう・もくひょうみたっせい"
+  },
+  {
+    "index": 157,
+    "key": "ORAS_Game_0043_0157",
+    "original": "ステージ21\nせいこう・もくひょうたっせい",
+    "translation": "ステージ21\nせいこう・もくひょうたっせい"
+  },
+  {
+    "index": 158,
+    "key": "ORAS_Game_0043_0158",
+    "original": "ステージ21\nせいこう・もくひょうたっせい\nベストきろくこうしんならず",
+    "translation": "ステージ21\nせいこう・もくひょうたっせい\nベストきろくこうしんならず"
+  },
+  {
+    "index": 159,
+    "key": "ORAS_Game_0043_0159",
+    "original": "ステージ21\nせいこう・もくひょうたっせい\nベストきろくこうしん！",
+    "translation": "ステージ21\nせいこう・もくひょうたっせい\nベストきろくこうしん！"
+  },
+  {
+    "index": 160,
+    "key": "ORAS_Game_0043_0160",
+    "original": "ステージ22\nしっぱい",
+    "translation": "ステージ22\nしっぱい"
+  },
+  {
+    "index": 161,
+    "key": "ORAS_Game_0043_0161",
+    "original": "ステージ22\nせいこう・もくひょうみたっせい",
+    "translation": "ステージ22\nせいこう・もくひょうみたっせい"
+  },
+  {
+    "index": 162,
+    "key": "ORAS_Game_0043_0162",
+    "original": "ステージ22\nせいこう・もくひょうたっせい",
+    "translation": "ステージ22\nせいこう・もくひょうたっせい"
+  },
+  {
+    "index": 163,
+    "key": "ORAS_Game_0043_0163",
+    "original": "ステージ22\nせいこう・もくひょうたっせい\nベストきろくこうしんならず",
+    "translation": "ステージ22\nせいこう・もくひょうたっせい\nベストきろくこうしんならず"
+  },
+  {
+    "index": 164,
+    "key": "ORAS_Game_0043_0164",
+    "original": "ステージ22\nせいこう・もくひょうたっせい\nベストきろくこうしん！",
+    "translation": "ステージ22\nせいこう・もくひょうたっせい\nベストきろくこうしん！"
+  },
+  {
+    "index": 165,
+    "key": "ORAS_Game_0043_0165",
+    "original": "ステージ23\nしっぱい",
+    "translation": "ステージ23\nしっぱい"
+  },
+  {
+    "index": 166,
+    "key": "ORAS_Game_0043_0166",
+    "original": "ステージ23\nせいこう・もくひょうみたっせい",
+    "translation": "ステージ23\nせいこう・もくひょうみたっせい"
+  },
+  {
+    "index": 167,
+    "key": "ORAS_Game_0043_0167",
+    "original": "ステージ23\nせいこう・もくひょうたっせい",
+    "translation": "ステージ23\nせいこう・もくひょうたっせい"
+  },
+  {
+    "index": 168,
+    "key": "ORAS_Game_0043_0168",
+    "original": "ステージ23\nせいこう・もくひょうたっせい\nベストきろくこうしんならず",
+    "translation": "ステージ23\nせいこう・もくひょうたっせい\nベストきろくこうしんならず"
+  },
+  {
+    "index": 169,
+    "key": "ORAS_Game_0043_0169",
+    "original": "ステージ23\nせいこう・もくひょうたっせい\nベストきろくこうしん！",
+    "translation": "ステージ23\nせいこう・もくひょうたっせい\nベストきろくこうしん！"
+  },
+  {
+    "index": 170,
+    "key": "ORAS_Game_0043_0170",
+    "original": "ステージ24\nしっぱい",
+    "translation": "ステージ24\nしっぱい"
+  },
+  {
+    "index": 171,
+    "key": "ORAS_Game_0043_0171",
+    "original": "ステージ24\nせいこう・もくひょうみたっせい",
+    "translation": "ステージ24\nせいこう・もくひょうみたっせい"
+  },
+  {
+    "index": 172,
+    "key": "ORAS_Game_0043_0172",
+    "original": "ステージ24\nせいこう・もくひょうたっせい",
+    "translation": "ステージ24\nせいこう・もくひょうたっせい"
+  },
+  {
+    "index": 173,
+    "key": "ORAS_Game_0043_0173",
+    "original": "ステージ24\nせいこう・もくひょうたっせい\nベストきろくこうしんならず",
+    "translation": "ステージ24\nせいこう・もくひょうたっせい\nベストきろくこうしんならず"
+  },
+  {
+    "index": 174,
+    "key": "ORAS_Game_0043_0174",
+    "original": "ステージ24\nせいこう・もくひょうたっせい\nベストきろくこうしん！",
+    "translation": "ステージ24\nせいこう・もくひょうたっせい\nベストきろくこうしん！"
+  },
+  {
+    "index": 175,
+    "key": "ORAS_Game_0043_0175",
+    "original": "ステージ25\nしっぱい",
+    "translation": "ステージ25\nしっぱい"
+  },
+  {
+    "index": 176,
+    "key": "ORAS_Game_0043_0176",
+    "original": "ステージ25\nせいこう・もくひょうみたっせい",
+    "translation": "ステージ25\nせいこう・もくひょうみたっせい"
+  },
+  {
+    "index": 177,
+    "key": "ORAS_Game_0043_0177",
+    "original": "ステージ25\nせいこう・もくひょうたっせい",
+    "translation": "ステージ25\nせいこう・もくひょうたっせい"
+  },
+  {
+    "index": 178,
+    "key": "ORAS_Game_0043_0178",
+    "original": "ステージ25\nせいこう・もくひょうたっせい\nベストきろくこうしんならず",
+    "translation": "ステージ25\nせいこう・もくひょうたっせい\nベストきろくこうしんならず"
+  },
+  {
+    "index": 179,
+    "key": "ORAS_Game_0043_0179",
+    "original": "ステージ25\nせいこう・もくひょうたっせい\nベストきろくこうしん！",
+    "translation": "ステージ25\nせいこう・もくひょうたっせい\nベストきろくこうしん！"
+  },
+  {
+    "index": 180,
+    "key": "ORAS_Game_0043_0180",
+    "original": "ステージ26\nしっぱい",
+    "translation": "ステージ26\nしっぱい"
+  },
+  {
+    "index": 181,
+    "key": "ORAS_Game_0043_0181",
+    "original": "ステージ26\nせいこう・もくひょうみたっせい",
+    "translation": "ステージ26\nせいこう・もくひょうみたっせい"
+  },
+  {
+    "index": 182,
+    "key": "ORAS_Game_0043_0182",
+    "original": "ステージ26\nせいこう・もくひょうたっせい",
+    "translation": "ステージ26\nせいこう・もくひょうたっせい"
+  },
+  {
+    "index": 183,
+    "key": "ORAS_Game_0043_0183",
+    "original": "ステージ26\nせいこう・もくひょうたっせい\nベストきろくこうしんならず",
+    "translation": "ステージ26\nせいこう・もくひょうたっせい\nベストきろくこうしんならず"
+  },
+  {
+    "index": 184,
+    "key": "ORAS_Game_0043_0184",
+    "original": "ステージ26\nせいこう・もくひょうたっせい\nベストきろくこうしん！",
+    "translation": "ステージ26\nせいこう・もくひょうたっせい\nベストきろくこうしん！"
+  },
+  {
+    "index": 185,
+    "key": "ORAS_Game_0043_0185",
+    "original": "ステージ27\nしっぱい",
+    "translation": "ステージ27\nしっぱい"
+  },
+  {
+    "index": 186,
+    "key": "ORAS_Game_0043_0186",
+    "original": "ステージ27\nせいこう・もくひょうみたっせい",
+    "translation": "ステージ27\nせいこう・もくひょうみたっせい"
+  },
+  {
+    "index": 187,
+    "key": "ORAS_Game_0043_0187",
+    "original": "ステージ27\nせいこう・もくひょうたっせい",
+    "translation": "ステージ27\nせいこう・もくひょうたっせい"
+  },
+  {
+    "index": 188,
+    "key": "ORAS_Game_0043_0188",
+    "original": "ステージ27\nせいこう・もくひょうたっせい\nベストきろくこうしんならず",
+    "translation": "ステージ27\nせいこう・もくひょうたっせい\nベストきろくこうしんならず"
+  },
+  {
+    "index": 189,
+    "key": "ORAS_Game_0043_0189",
+    "original": "ステージ27\nせいこう・もくひょうたっせい\nベストきろくこうしん！",
+    "translation": "ステージ27\nせいこう・もくひょうたっせい\nベストきろくこうしん！"
+  },
+  {
+    "index": 190,
+    "key": "ORAS_Game_0043_0190",
+    "original": "ステージ28\nしっぱい",
+    "translation": "ステージ28\nしっぱい"
+  },
+  {
+    "index": 191,
+    "key": "ORAS_Game_0043_0191",
+    "original": "ステージ28\nせいこう・もくひょうみたっせい",
+    "translation": "ステージ28\nせいこう・もくひょうみたっせい"
+  },
+  {
+    "index": 192,
+    "key": "ORAS_Game_0043_0192",
+    "original": "ステージ28\nせいこう・もくひょうたっせい",
+    "translation": "ステージ28\nせいこう・もくひょうたっせい"
+  },
+  {
+    "index": 193,
+    "key": "ORAS_Game_0043_0193",
+    "original": "ステージ28\nせいこう・もくひょうたっせい\nベストきろくこうしんならず",
+    "translation": "ステージ28\nせいこう・もくひょうたっせい\nベストきろくこうしんならず"
+  },
+  {
+    "index": 194,
+    "key": "ORAS_Game_0043_0194",
+    "original": "ステージ28\nせいこう・もくひょうたっせい\nベストきろくこうしん！",
+    "translation": "ステージ28\nせいこう・もくひょうたっせい\nベストきろくこうしん！"
+  },
+  {
+    "index": 195,
+    "key": "ORAS_Game_0043_0195",
+    "original": "ステージ29\nしっぱい",
+    "translation": "ステージ29\nしっぱい"
+  },
+  {
+    "index": 196,
+    "key": "ORAS_Game_0043_0196",
+    "original": "ステージ29\nせいこう・もくひょうみたっせい",
+    "translation": "ステージ29\nせいこう・もくひょうみたっせい"
+  },
+  {
+    "index": 197,
+    "key": "ORAS_Game_0043_0197",
+    "original": "ステージ29\nせいこう・もくひょうたっせい",
+    "translation": "ステージ29\nせいこう・もくひょうたっせい"
+  },
+  {
+    "index": 198,
+    "key": "ORAS_Game_0043_0198",
+    "original": "ステージ29\nせいこう・もくひょうたっせい\nベストきろくこうしんならず",
+    "translation": "ステージ29\nせいこう・もくひょうたっせい\nベストきろくこうしんならず"
+  },
+  {
+    "index": 199,
+    "key": "ORAS_Game_0043_0199",
+    "original": "ステージ29\nせいこう・もくひょうたっせい\nベストきろくこうしん！",
+    "translation": "ステージ29\nせいこう・もくひょうたっせい\nベストきろくこうしん！"
+  },
+  {
+    "index": 200,
+    "key": "ORAS_Game_0043_0200",
+    "original": "ステージ30\nしっぱい",
+    "translation": "ステージ30\nしっぱい"
+  },
+  {
+    "index": 201,
+    "key": "ORAS_Game_0043_0201",
+    "original": "ステージ30\nせいこう・もくひょうみたっせい",
+    "translation": "ステージ30\nせいこう・もくひょうみたっせい"
+  },
+  {
+    "index": 202,
+    "key": "ORAS_Game_0043_0202",
+    "original": "ステージ30\nせいこう・もくひょうたっせい",
+    "translation": "ステージ30\nせいこう・もくひょうたっせい"
+  },
+  {
+    "index": 203,
+    "key": "ORAS_Game_0043_0203",
+    "original": "ステージ30\nせいこう・もくひょうたっせい\nベストきろくこうしんならず",
+    "translation": "ステージ30\nせいこう・もくひょうたっせい\nベストきろくこうしんならず"
+  },
+  {
+    "index": 204,
+    "key": "ORAS_Game_0043_0204",
+    "original": "ステージ30\nせいこう・もくひょうたっせい\nベストきろくこうしん！",
+    "translation": "ステージ30\nせいこう・もくひょうたっせい\nベストきろくこうしん！"
+  },
+  {
+    "index": 205,
+    "key": "ORAS_Game_0043_0205",
+    "original": "ステージ31\nしっぱい",
+    "translation": "ステージ31\nしっぱい"
+  },
+  {
+    "index": 206,
+    "key": "ORAS_Game_0043_0206",
+    "original": "ステージ31\nせいこう・もくひょうみたっせい",
+    "translation": "ステージ31\nせいこう・もくひょうみたっせい"
+  },
+  {
+    "index": 207,
+    "key": "ORAS_Game_0043_0207",
+    "original": "ステージ31\nせいこう・もくひょうたっせい",
+    "translation": "ステージ31\nせいこう・もくひょうたっせい"
+  },
+  {
+    "index": 208,
+    "key": "ORAS_Game_0043_0208",
+    "original": "ステージ31\nせいこう・もくひょうたっせい\nベストきろくこうしんならず",
+    "translation": "ステージ31\nせいこう・もくひょうたっせい\nベストきろくこうしんならず"
+  },
+  {
+    "index": 209,
+    "key": "ORAS_Game_0043_0209",
+    "original": "ステージ31\nせいこう・もくひょうたっせい\nベストきろくこうしん！",
+    "translation": "ステージ31\nせいこう・もくひょうたっせい\nベストきろくこうしん！"
+  },
+  {
+    "index": 210,
+    "key": "ORAS_Game_0043_0210",
+    "original": "ステージ32\nしっぱい",
+    "translation": "ステージ32\nしっぱい"
+  },
+  {
+    "index": 211,
+    "key": "ORAS_Game_0043_0211",
+    "original": "ステージ32\nせいこう・もくひょうみたっせい",
+    "translation": "ステージ32\nせいこう・もくひょうみたっせい"
+  },
+  {
+    "index": 212,
+    "key": "ORAS_Game_0043_0212",
+    "original": "ステージ32\nせいこう・もくひょうたっせい",
+    "translation": "ステージ32\nせいこう・もくひょうたっせい"
+  },
+  {
+    "index": 213,
+    "key": "ORAS_Game_0043_0213",
+    "original": "ステージ32\nせいこう・もくひょうたっせい\nベストきろくこうしんならず",
+    "translation": "ステージ32\nせいこう・もくひょうたっせい\nベストきろくこうしんならず"
+  },
+  {
+    "index": 214,
+    "key": "ORAS_Game_0043_0214",
+    "original": "ステージ32\nせいこう・もくひょうたっせい\nベストきろくこうしん！",
+    "translation": "ステージ32\nせいこう・もくひょうたっせい\nベストきろくこうしん！"
+  },
+  {
+    "index": 215,
+    "key": "ORAS_Game_0043_0215",
+    "original": "ステージ33\nしっぱい",
+    "translation": "ステージ33\nしっぱい"
+  },
+  {
+    "index": 216,
+    "key": "ORAS_Game_0043_0216",
+    "original": "ステージ33\nせいこう・もくひょうみたっせい",
+    "translation": "ステージ33\nせいこう・もくひょうみたっせい"
+  },
+  {
+    "index": 217,
+    "key": "ORAS_Game_0043_0217",
+    "original": "ステージ33\nせいこう・もくひょうたっせい",
+    "translation": "ステージ33\nせいこう・もくひょうたっせい"
+  },
+  {
+    "index": 218,
+    "key": "ORAS_Game_0043_0218",
+    "original": "ステージ33\nせいこう・もくひょうたっせい\nベストきろくこうしんならず",
+    "translation": "ステージ33\nせいこう・もくひょうたっせい\nベストきろくこうしんならず"
+  },
+  {
+    "index": 219,
+    "key": "ORAS_Game_0043_0219",
+    "original": "ステージ33\nせいこう・もくひょうたっせい\nベストきろくこうしん！",
+    "translation": "ステージ33\nせいこう・もくひょうたっせい\nベストきろくこうしん！"
+  },
+  {
+    "index": 220,
+    "key": "ORAS_Game_0043_0220",
+    "original": "ステージ34\nしっぱい",
+    "translation": "ステージ34\nしっぱい"
+  },
+  {
+    "index": 221,
+    "key": "ORAS_Game_0043_0221",
+    "original": "ステージ34\nせいこう・もくひょうみたっせい",
+    "translation": "ステージ34\nせいこう・もくひょうみたっせい"
+  },
+  {
+    "index": 222,
+    "key": "ORAS_Game_0043_0222",
+    "original": "ステージ34\nせいこう・もくひょうたっせい",
+    "translation": "ステージ34\nせいこう・もくひょうたっせい"
+  },
+  {
+    "index": 223,
+    "key": "ORAS_Game_0043_0223",
+    "original": "ステージ34\nせいこう・もくひょうたっせい\nベストきろくこうしんならず",
+    "translation": "ステージ34\nせいこう・もくひょうたっせい\nベストきろくこうしんならず"
+  },
+  {
+    "index": 224,
+    "key": "ORAS_Game_0043_0224",
+    "original": "ステージ34\nせいこう・もくひょうたっせい\nベストきろくこうしん！",
+    "translation": "ステージ34\nせいこう・もくひょうたっせい\nベストきろくこうしん！"
+  },
+  {
+    "index": 225,
+    "key": "ORAS_Game_0043_0225",
+    "original": "ステージ35\nしっぱい",
+    "translation": "ステージ35\nしっぱい"
+  },
+  {
+    "index": 226,
+    "key": "ORAS_Game_0043_0226",
+    "original": "ステージ35\nせいこう・もくひょうみたっせい",
+    "translation": "ステージ35\nせいこう・もくひょうみたっせい"
+  },
+  {
+    "index": 227,
+    "key": "ORAS_Game_0043_0227",
+    "original": "ステージ35\nせいこう・もくひょうたっせい",
+    "translation": "ステージ35\nせいこう・もくひょうたっせい"
+  },
+  {
+    "index": 228,
+    "key": "ORAS_Game_0043_0228",
+    "original": "ステージ35\nせいこう・もくひょうたっせい\nベストきろくこうしんならず",
+    "translation": "ステージ35\nせいこう・もくひょうたっせい\nベストきろくこうしんならず"
+  },
+  {
+    "index": 229,
+    "key": "ORAS_Game_0043_0229",
+    "original": "ステージ35\nせいこう・もくひょうたっせい\nベストきろくこうしん！",
+    "translation": "ステージ35\nせいこう・もくひょうたっせい\nベストきろくこうしん！"
+  },
+  {
+    "index": 230,
+    "key": "ORAS_Game_0043_0230",
+    "original": "ステージ36\nしっぱい",
+    "translation": "ステージ36\nしっぱい"
+  },
+  {
+    "index": 231,
+    "key": "ORAS_Game_0043_0231",
+    "original": "ステージ36\nせいこう・もくひょうみたっせい",
+    "translation": "ステージ36\nせいこう・もくひょうみたっせい"
+  },
+  {
+    "index": 232,
+    "key": "ORAS_Game_0043_0232",
+    "original": "ステージ36\nせいこう・もくひょうたっせい",
+    "translation": "ステージ36\nせいこう・もくひょうたっせい"
+  },
+  {
+    "index": 233,
+    "key": "ORAS_Game_0043_0233",
+    "original": "ステージ36\nせいこう・もくひょうたっせい\nベストきろくこうしんならず",
+    "translation": "ステージ36\nせいこう・もくひょうたっせい\nベストきろくこうしんならず"
+  },
+  {
+    "index": 234,
+    "key": "ORAS_Game_0043_0234",
+    "original": "ステージ36\nせいこう・もくひょうたっせい\nベストきろくこうしん！",
+    "translation": "ステージ36\nせいこう・もくひょうたっせい\nベストきろくこうしん！"
+  },
+  {
+    "index": 235,
+    "key": "ORAS_Game_0043_0235",
+    "original": "ステージ37\nしっぱい",
+    "translation": "ステージ37\nしっぱい"
+  },
+  {
+    "index": 236,
+    "key": "ORAS_Game_0043_0236",
+    "original": "ステージ37\nせいこう・もくひょうみたっせい",
+    "translation": "ステージ37\nせいこう・もくひょうみたっせい"
+  },
+  {
+    "index": 237,
+    "key": "ORAS_Game_0043_0237",
+    "original": "ステージ37\nせいこう・もくひょうたっせい",
+    "translation": "ステージ37\nせいこう・もくひょうたっせい"
+  },
+  {
+    "index": 238,
+    "key": "ORAS_Game_0043_0238",
+    "original": "ステージ37\nせいこう・もくひょうたっせい\nベストきろくこうしんならず",
+    "translation": "ステージ37\nせいこう・もくひょうたっせい\nベストきろくこうしんならず"
+  },
+  {
+    "index": 239,
+    "key": "ORAS_Game_0043_0239",
+    "original": "ステージ37\nせいこう・もくひょうたっせい\nベストきろくこうしん！",
+    "translation": "ステージ37\nせいこう・もくひょうたっせい\nベストきろくこうしん！"
+  }
+]

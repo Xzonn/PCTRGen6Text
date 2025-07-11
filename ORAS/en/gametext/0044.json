@@ -1,0 +1,657 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Game_0044_0000",
+    "original": "おためしトレーニング！　コフキムシ",
+    "translation": "Practice against Scatterbug!"
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Game_0044_0001",
+    "original": "コフーライ！　きめろ　ガッツシュート",
+    "translation": "Get Spewpa with an Energy Shot!"
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Game_0044_0002",
+    "original": "とくこうトレーニング　VSコイル",
+    "translation": "Hone Sp. Atk with Magnemite!"
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Game_0044_0003",
+    "original": "HPトレーニング　VSホエルコ",
+    "translation": "Raise Your HP with Wailmer!"
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Game_0044_0004",
+    "original": "こうげきトレーニング　VSキバゴ",
+    "translation": "Boost Attack with Axew!"
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Game_0044_0005",
+    "original": "とくぼうトレーニング　VSメノクラゲ",
+    "translation": "Build Up Sp. Def with Tentacool!"
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Game_0044_0006",
+    "original": "すばやさトレーニング　VSオンバット",
+    "translation": "Speed Up with the Noibat Regimen!"
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Game_0044_0007",
+    "original": "ぼうぎょトレーニング　VSイシツブテ",
+    "translation": "Strengthen Defense with Geodude!"
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Game_0044_0008",
+    "original": "ついびシュート！　レアコイル",
+    "translation": "Home In on Magneton!"
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Game_0044_0009",
+    "original": "ジーランスの　チャンスゴール！",
+    "translation": "Hit Relicanth’s Weak Points!"
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Game_0044_0010",
+    "original": "ばらまきシュート！　オノンド",
+    "translation": "Let Loose to Get Fraxure!"
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Game_0044_0011",
+    "original": "ドククラゲと　ビットバルーン！",
+    "translation": "Watch Out for Tentacruel’s Bitbots!"
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Game_0044_0012",
+    "original": "こうそくシュート！　プテラ",
+    "translation": "Hammer Aerodactyl with High-Speed Shots!"
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Game_0044_0013",
+    "original": "ゴローンの　ブロックを　くずせ！",
+    "translation": "Break Down Graveler’s Barrier!"
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Game_0044_0014",
+    "original": "ふりきれ！　まきゅうの　ジバコイル",
+    "translation": "Shake Off That Uncanny Magnezone!"
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Game_0044_0015",
+    "original": "むかえうて！　きょだい　ホエルオー",
+    "translation": "Shoot Back! Get the Giant Wailord!"
+  },
+  {
+    "index": 16,
+    "key": "ORAS_Game_0044_0016",
+    "original": "みきれ！　もうこうの　オノノクス",
+    "translation": "Catch ’Em! Haxorus’s Furious Attacks!"
+  },
+  {
+    "index": 17,
+    "key": "ORAS_Game_0044_0017",
+    "original": "けちらせ！　ドラミドロ　ぐんだん",
+    "translation": "Kick Hard! Get the Dragalge Corps!"
+  },
+  {
+    "index": 18,
+    "key": "ORAS_Game_0044_0018",
+    "original": "とらえろ！　はやての　オンバーン",
+    "translation": "Catch It! Noivern’s Wild Wind!"
+  },
+  {
+    "index": 19,
+    "key": "ORAS_Game_0044_0019",
+    "original": "やぶれ！　ゴローニャ　ぼうえいライン",
+    "translation": "Break It! Golem’s Defensive Line!"
+  },
+  {
+    "index": 20,
+    "key": "ORAS_Game_0044_0020",
+    "original": "いちなん　さって　また　いちなん！？",
+    "translation": "The Troubles Keep on Coming?!"
+  },
+  {
+    "index": 21,
+    "key": "ORAS_Game_0044_0021",
+    "original": "いっとう　しょうひん　リーフのいし！",
+    "translation": "The Leaf Stone Cup Begins!"
+  },
+  {
+    "index": 22,
+    "key": "ORAS_Game_0044_0022",
+    "original": "いっとう　しょうひん　ほのおのいし！",
+    "translation": "The Fire Stone Cup Begins!"
+  },
+  {
+    "index": 23,
+    "key": "ORAS_Game_0044_0023",
+    "original": "いっとう　しょうひん　みずのいし！",
+    "translation": "The Water Stone Cup Begins!"
+  },
+  {
+    "index": 24,
+    "key": "ORAS_Game_0044_0024",
+    "original": "にげる　ゴールを　おえ！",
+    "translation": "Follow Those Fleeing Goals!"
+  },
+  {
+    "index": 25,
+    "key": "ORAS_Game_0044_0025",
+    "original": "はんげきの　こうはんせん！",
+    "translation": "Watch Out! That’s One Tricky Second Half!"
+  },
+  {
+    "index": 26,
+    "key": "ORAS_Game_0044_0026",
+    "original": "そっこうの　ぜんはんせん！",
+    "translation": "An Opening of Lightning-Quick Attacks!"
+  },
+  {
+    "index": 27,
+    "key": "ORAS_Game_0044_0027",
+    "original": "じゅうおう　むじん　ロングシュート！",
+    "translation": "Those Long Shots Are No Long Shot!"
+  },
+  {
+    "index": 28,
+    "key": "ORAS_Game_0044_0028",
+    "original": "ぎゃくしゅうの　コフキムシ！",
+    "translation": "Scatterbug Lugs Back!"
+  },
+  {
+    "index": 29,
+    "key": "ORAS_Game_0044_0029",
+    "original": "だんまく　だんまく　ビットバルーン！",
+    "translation": "A Barrage of Bitbots!"
+  },
+  {
+    "index": 30,
+    "key": "ORAS_Game_0044_0030",
+    "original": "サドンデス　サザンドラ！",
+    "translation": "Drag Down Hydreigon!"
+  },
+  {
+    "index": 31,
+    "key": "ORAS_Game_0044_0031",
+    "original": "さいきょう　けっていせん！",
+    "translation": "The Battle for the Best!"
+  },
+  {
+    "index": 32,
+    "key": "ORAS_Game_0044_0032",
+    "original": "きょうふ！　おおアゴ　ツインテール",
+    "translation": "Fearsome! Twin Tales of Jutting Jaws!"
+  },
+  {
+    "index": 33,
+    "key": "ORAS_Game_0044_0033",
+    "original": "ひらかれる　きんだんの　ジッパー！",
+    "translation": "Danger Zipped Up Tight!"
+  },
+  {
+    "index": 34,
+    "key": "ORAS_Game_0044_0034",
+    "original": "てつわん　ごうわん　ハサミうち！",
+    "translation": "Stuck between the Strong and the Strong!"
+  },
+  {
+    "index": 35,
+    "key": "ORAS_Game_0044_0035",
+    "original": "ねんりき！　スプーン　らんぶ",
+    "translation": "Dazzling! A Dizzying Dance of Spoons!"
+  },
+  {
+    "index": 36,
+    "key": "ORAS_Game_0044_0036",
+    "original": "なりあがり！　しゅっせ　コイキング",
+    "translation": "What an Upstart! Magikarp Is Moving Up!"
+  },
+  {
+    "index": 37,
+    "key": "ORAS_Game_0044_0037",
+    "original": "きょうい！　れんぞく　メガシンカ！",
+    "translation": "Watch It! Multiple Mega Evolutions!"
+  },
+  {
+    "index": 38,
+    "key": "ORAS_Game_0044_0038",
+    "trash": true
+  },
+  {
+    "index": 39,
+    "key": "ORAS_Game_0044_0039",
+    "trash": true
+  },
+  {
+    "index": 40,
+    "key": "ORAS_Game_0044_0040",
+    "trash": true
+  },
+  {
+    "index": 41,
+    "key": "ORAS_Game_0044_0041",
+    "trash": true
+  },
+  {
+    "index": 42,
+    "key": "ORAS_Game_0044_0042",
+    "trash": true
+  },
+  {
+    "index": 43,
+    "key": "ORAS_Game_0044_0043",
+    "trash": true
+  },
+  {
+    "index": 44,
+    "key": "ORAS_Game_0044_0044",
+    "trash": true
+  },
+  {
+    "index": 45,
+    "key": "ORAS_Game_0044_0045",
+    "trash": true
+  },
+  {
+    "index": 46,
+    "key": "ORAS_Game_0044_0046",
+    "trash": true
+  },
+  {
+    "index": 47,
+    "key": "ORAS_Game_0044_0047",
+    "trash": true
+  },
+  {
+    "index": 48,
+    "key": "ORAS_Game_0044_0048",
+    "trash": true
+  },
+  {
+    "index": 49,
+    "key": "ORAS_Game_0044_0049",
+    "original": "さいきょう　けっていせん！",
+    "translation": "The Battle for the Best!"
+  },
+  {
+    "index": 50,
+    "key": "ORAS_Game_0044_0050",
+    "original": "[VAR 0101(0000)]バルーン",
+    "translation": "[VAR 0101(0000)] Balloon"
+  },
+  {
+    "index": 51,
+    "key": "ORAS_Game_0044_0051",
+    "trash": true
+  },
+  {
+    "index": 52,
+    "key": "ORAS_Game_0044_0052",
+    "original": "[VAR 0102(0000)]",
+    "translation": "[VAR 0102(0000)]",
+    "trash": true
+  },
+  {
+    "index": 53,
+    "key": "ORAS_Game_0044_0053",
+    "original": "さいこうきろく",
+    "translation": "Best Time:"
+  },
+  {
+    "index": 54,
+    "key": "ORAS_Game_0044_0054",
+    "original": "[VAR 0200(0000)]:[VAR 0201(0001)].[VAR 0200(0002)]",
+    "translation": "[VAR 0200(0000)]:[VAR 0201(0001)].[VAR 0200(0002)]"
+  },
+  {
+    "index": 55,
+    "key": "ORAS_Game_0044_0055",
+    "trash": true
+  },
+  {
+    "index": 56,
+    "key": "ORAS_Game_0044_0056",
+    "trash": true
+  },
+  {
+    "index": 57,
+    "key": "ORAS_Game_0044_0057",
+    "trash": true
+  },
+  {
+    "index": 58,
+    "key": "ORAS_Game_0044_0058",
+    "trash": true
+  },
+  {
+    "index": 59,
+    "key": "ORAS_Game_0044_0059",
+    "original": "みえますか！？　めのまえに　ある\nポケモンの　かたちを　した\\r\nトレーニングよう　バルーンロボが！\\c\n『スーパートレーニング　こころえ\n　ゴールに　シュート！』\\c\nスライドパッドを　うごかせば\nポケモンが　うごきます！\\c\nしたがめんを　タッチすれば\nポケモンが　シュートを　うちます！\\c\nバルーンロボの　まえに　でる\nしろい　ゴールに\\r\nシュートを　あてて\\r\nとくてんを　ゲットするのです！\\c\nそれでは　じゅんび　オーケイ？\nレッツ　スーパートレーニング！",
+    "translation": "Can you see that? Right in front of you!\nThat giant right there is a Balloon Bot!\\c\n“Secrets to Super Training Success:\nHit those goals before you get hit!”\\c\nUse the Circle Pad on your Nintendo 3DS to\nmove your Pokémon around the virtual space!\\c\nTap and drag on the lower screen to both\naim and shoot a special ball at the goal!\\c\nAim for the white goals that appear in front\nof the Balloon Bots, and shoot like mad!\\c\nGood luck! Time to work out!"
+  },
+  {
+    "index": 60,
+    "key": "ORAS_Game_0044_0060",
+    "original": "まっていましたよ！\\c\nこんかいは　とくべつな\nテクニックを　レクチャーしましょう！\\c\n『スーパートレーニング　こころえ\n　つよいぞ！　ガッツシュート』\\c\nモニターの　まんなか　した　あたりに\nまるい　メーターが　みえるでしょう？\\c\nそれは　ポケモンの　げんきエネルギー\n『ガッツ』の　メーターです！\\c\nじかんが　たって　ガッツが　たまると\nポケモンの　うつ　シュートが\\r\n『ガッツシュート』に\\r\nパワーアップ　するのです！\\c\nガッツシュートは　ポケモンによって\nいろや　とくちょうが　ちがいます！\\c\nそれでは　じゅんび　オーケイ？\nレッツ　スーパートレーニング！",
+    "translation": "Hey, champ! We’ve been waiting for you!\\c\nThis time I’ll teach you about a secret, special\nway to shoot in your Super-Training Regimens!\\c\n“Secrets to Super Training Success:\nEnergy Shots for the win, baby! Get ’em!”\\c\nYou see that round meter down low in the\nmiddle of your Nintendo 3DS system’s\\r\nupper screen?\\c\nThat special meter shows you how much\nenergy your Pokémon has—its oomph!\\c\nWhen you’re full of that energy, the shots\nyou let loose transform into Energy Shots!\\c\nEnergy Shots will vary by Pokémon, and they’ll\neven look different when you see ’em!\\c\nThey’re the way to really win!\nGood luck! Time to work out!"
+  },
+  {
+    "index": 61,
+    "key": "ORAS_Game_0044_0061",
+    "original": "『スーパートレーニング　こころえ\n　あいてのシュートに　ごようじん！』\\c\nバルーンロボの\nシュートに　あたると\\c\nかくとくした　とくてんを\nうばいかえされて　しまいます！\\c\nとくてんを　かさねられずに\nせいげんじかんが　すぎてしまうと\\c\nスーパートレーニングは\nしっぱいに　なって　しまいます……！\\c\nスライドパッドを　そうさして\nあいての　シュートを　よけましょう！\\c\nそれでは　じゅんび　オーケイ？\nレッツ　スーパートレーニング！",
+    "translation": "“Secrets to Super Training Success:\nKeep an eye out for the opponent’s shots!”\\c\nWhen a shot from a Balloon Bot hits you,\nyou’ll lose some of the points you earned!\\c\nIf you reach the time limit without enough\npoints, it’ll be game over for your regimen!\\c\nUse the Circle Pad to move and get away\nfrom incoming shots! Can you dodge ’em all?!\\c\nWell, you’re about to find out!\nGood luck! Time to work out!"
+  },
+  {
+    "index": 62,
+    "key": "ORAS_Game_0044_0062",
+    "original": "『スーパートレーニング　こころえ\n　チャンスゴールを　ねらえ！』\\c\nしろい　ゴールは\nシュートを　1かい　あてると\\r\nきえて　しまいますが\\c\nあかい　ゴールは　きえない\nべつめい　『チャンスゴール』！\\c\nじかんが　たって　ひっこむまでは\nなんども　シュートを　あてられます！\\c\nそれでは　じゅんび　オーケイ？\nレッツ　スーパートレーニング！",
+    "translation": "“Secrets to Super Training Success:\nAim for bonus goals while you still can!”\\c\nThe white goals that appear in front of\nBalloon Bots disappear after one hit, OK?\\c\nBut red goals are special bonus goals you\nearn, and they won’t disappear after one hit!\\c\nHit ’em again and again and again—until\nthey disappear after a set amount of time!\\c\nYou ready for another regimen?\nGood luck! Time to work out!"
+  },
+  {
+    "index": 63,
+    "key": "ORAS_Game_0044_0063",
+    "original": "『スーパートレーニング　こころえ\n　あいてのシュートに　ごようじん！』\\c\nバルーンロボの\nシュートに　あたると\\c\nかくとくした　とくてんを\nうばいかえされて　しまいます！\\c\nとくてんを　かさねられずに\nせいげんじかんが　すぎてしまうと\\c\nスーパートレーニングは\nしっぱいに　なって　しまいます……！\\c\nスライドパッドを　そうさして\nあいての　シュートを　よけましょう！\\c\nそれでは　じゅんび　オーケイ？\nレッツ　スーパートレーニング！",
+    "translation": "“Secrets to Super Training Success:\nKeep an eye out for the opponent’s shots!”\\c\nWhen a shot from a Balloon Bot hits you,\nyou’ll lose some of the points you earned!\\c\nIf you reach the time limit without enough\npoints, it’ll be game over for your regimen!\\c\nUse the Circle Pad to move and get away\nfrom incoming shots! Can you dodge ’em all?!\\c\nWell, you’re about to find out!\nGood luck! Time to work out!"
+  },
+  {
+    "index": 64,
+    "key": "ORAS_Game_0044_0064",
+    "original": "『スーパートレーニング　こころえ\n　あいての　うごきに　ちゅうもく！』\\c\nバルーンロボの　ウデや　ハネなど\nうごく　ところに　ゴールが　でると\\r\nあてるのが　むずかしく　なります！\\c\nうごきを　よんで　ねらいうつか！？\nとにかく　シュートを　うつか！？\\c\nそれでは　じゅんび　オーケイ？\nレッツ　スーパートレーニング！",
+    "translation": "“Secrets to Super Training Success:\nFocus, and predict your opponent’s moves!”\\c\nWhen goals appear on the arms, wings,\nor other moving bits of Balloon Bots,\\r\ntaking aim is no longer a simple matter!\\c\nWill you study how the Balloon Bots\nmove before letting loose your shots?\\c\nOr are you the type to use wild potshots?!\nGood luck! Time to work out!"
+  },
+  {
+    "index": 65,
+    "key": "ORAS_Game_0044_0065",
+    "original": "『スーパートレーニング　こころえ\n　あいての　うごきに　ちゅうもく！』\\c\nバルーンロボの　ウデや　ハネなど\nうごく　ところに　ゴールが　でると\\r\nあてるのが　むずかしく　なります！\\c\nうごきを　よんで　ねらいうつか！？\nとにかく　シュートを　うつか！？\\c\nそれでは　じゅんび　オーケイ？\nレッツ　スーパートレーニング！",
+    "translation": "“Secrets to Super Training Success:\nFocus, and predict your opponent’s moves!”\\c\nWhen goals appear on the arms, wings,\nor other moving bits of Balloon Bots,\\r\ntaking aim is no longer a simple matter!\\c\nWill you study how the Balloon Bots\nmove before letting loose your shots?\\c\nOr are you the type to use wild potshots?!\nGood luck! Time to work out!"
+  },
+  {
+    "index": 66,
+    "key": "ORAS_Game_0044_0066",
+    "original": "『スーパートレーニング　こころえ\n　ゴールを　みのがすな！』\\c\nいちどに　たくさん\nゴールが　あらわれた　ときは\\r\nれんぞく　とくてんの　チャンスです！\\c\nひとつずつ　ねらって\nかくじつに　あてましょう！\\c\nスピーディに　トレーニングを\nせいこう　するための　コツですよ！\\c\nそれでは　じゅんび　オーケイ？\nレッツ　スーパートレーニング！",
+    "translation": "“Secrets to Super Training Success:\nDon’t let a single goal get away unhit!”\\c\nWhen several goals appear at once, it\nis your chance to get in some serial hits!\\c\nTake aim at each, and be sure to hit it! It’s\nthe trick to beating a regimen in a flash!\\c\nI hope you’re ready to go!\nGood luck! Time to work out!"
+  },
+  {
+    "index": 67,
+    "key": "ORAS_Game_0044_0067",
+    "original": "『スーパートレーニング　こころえ\n　ピンチは　ブロックで　ぼうぎょ！』\\c\nどうしても　あいての　シュートが\nよけられない！\\c\nそんな　ときは　Ｌボタンを　おして\nブロック　してみましょう！\\c\nすこしの　あいだ　あいての\nシュートを　ふせぐことが　できます！\\c\nただし　ブロックは\nれんぞく　して　つかえないので\\r\nムダづかい　しないように！\\c\nそれでは　じゅんび　オーケイ？\nレッツ　スーパートレーニング！",
+    "translation": "“Secrets to Super Training Success:\nUse barriers to guard yourself in a pinch!”\\c\nSometimes you simply cannot dodge an\nopponent’s shots. Here’s what to do then!\\c\nPress the L Button, and you’ll be able to\nthrow up a barrier to protect yourself!\\c\nThis barrier will keep any opponent’s shots\nfrom hitting you for a short period of time!\\c\nBut you can’t keep using your barrier nonstop,\nso don’t go wasting it!\\c\nReady that L Button!\nGood luck! Time to work out!"
+  },
+  {
+    "index": 68,
+    "key": "ORAS_Game_0044_0068",
+    "original": "『スーパートレーニング　こころえ\n　はなて！　チャージシュート』\\c\nタッチスクリーンを\nタッチ　しつづけていると\\r\nポケモンが　オーラに　つつまれます！\\c\nオーラを　まとっている　ときに\nタッチを　はなすと\\c\nちょうきょうりょく　な\nチャージシュートを　うちますよ！\\c\nさいだいまで　オーラを　ためると\nなんと　とくてんは　3ばい！\\c\nただし　オーラを　ためすぎると\nチャージが　とかれて　しまいます！\\c\nそれでは　じゅんび　オーケイ？\nレッツ　スーパートレーニング！",
+    "translation": "“Secrets to Super Training Success:\nLet ’er fly! Release that Charged Shot!”\\c\nIf you keep your stylus pressed to the\nTouch Screen, your Pokémon will be\\r\nenveloped by a special, glowing aura!\\c\nWhile that aura is burning bright, lift the\nstylus from the Touch Screen, and boom!\\c\nYou’ll let loose with a super-high-power\nCharged Shot that’ll net you triple points!\\c\nBut be careful—if you wait too long, your\naura will fizzle out and disappear!\\c\nYou ready to give it a shot?\nGood luck! Time to work out!"
+  },
+  {
+    "index": 69,
+    "key": "ORAS_Game_0044_0069",
+    "original": "『スーパートレーニング　こころえ\n　ピンチは　ブロックで　ぼうぎょ！』\\c\nどうしても　あいての　シュートが\nよけられない！\\c\nそんな　ときは　Ｌボタンを　おして\nブロック　してみましょう！\\c\nすこしの　あいだ　あいての\nシュートを　ふせぐことが　できます！\\c\nただし　ブロックは\nれんぞく　して　つかえないので\\r\nムダづかい　しないように！\\c\nそれでは　じゅんび　オーケイ？\nレッツ　スーパートレーニング！",
+    "translation": "“Secrets to Super Training Success:\nUse barriers to guard yourself in a pinch!”\\c\nSometimes you simply cannot dodge an\nopponent’s shots. Here’s what to do then!\\c\nPress the L Button, and you’ll be able to\nthrow up a barrier to protect yourself!\\c\nThis barrier will keep any opponent’s shots\nfrom hitting you for a short period of time!\\c\nBut you can’t keep using your barrier nonstop,\nso don’t go wasting it!\\c\nReady that L Button!\nGood luck! Time to work out!"
+  },
+  {
+    "index": 70,
+    "key": "ORAS_Game_0044_0070",
+    "original": "『スーパートレーニング　こころえ\n　ビットバルーンを　けちらせ！』\\c\nバルーンロボが　よびだす\nじどう　バルーン　ロボ\\r\nその　なも　『ビットバルーン』！\\c\nときに　バルーンロボを\nまもる　たてと　なる\\r\nおジャマな　バルーンです！\\c\nビットバルーンは　たおしても\nしばらく　したら　ふっかつしますよ！\\c\nそれでは　じゅんび　オーケイ？\nレッツ　スーパートレーニング！",
+    "translation": "“Secrets to Super Training Success:\nBust through the Bitbots to win!”\\c\nBitbots are small, AI-powered bots that\nBalloon Bots can summon at will!\\c\nThese lovable little bits of errant data can act\nas a shield to protect their parent Balloon Bot.\\c\nAnd even when you defeat them, give ’em\nenough time, and they’ll regenerate on you!\\c\nDo you think you’re ready for them?\nGood luck! Time to work out!"
+  },
+  {
+    "index": 71,
+    "key": "ORAS_Game_0044_0071",
+    "original": "『スーパートレーニング　こころえ\n　はなて！　チャージシュート』\\c\nタッチスクリーンを\nタッチ　しつづけていると\\r\nポケモンが　オーラに　つつまれます！\\c\nオーラを　まとっている　ときに\nタッチを　はなすと\\c\nちょう　きょうりょくな\nチャージシュートを　うちますよ！\\c\nさいだいまで　オーラを　ためると\nなんと　とくてんは　3ばい！\\c\nただし　オーラを　ためすぎると\nチャージが　とかれて　しまいます！\\c\nそれでは　じゅんび　オーケイ？\nレッツ　スーパートレーニング！",
+    "translation": "“Secrets to Super Training Success:\nLet ’er fly! Release that Charged Shot!”\\c\nIf you keep your stylus pressed to the\nTouch Screen, your Pokémon will be\\r\nenveloped by a special, glowing aura!\\c\nWhile that aura is burning bright, lift the\nstylus from the Touch Screen, and boom!\\c\nYou’ll let loose with a super-high-power\nCharged Shot that’ll net you triple points!\\c\nBut be careful—if you wait too long, your\naura will fizzle out and disappear!\\c\nYou ready to give it a shot?\nGood luck! Time to work out!"
+  },
+  {
+    "index": 72,
+    "key": "ORAS_Game_0044_0072",
+    "original": "『スーパートレーニング　こころえ\n　あいての　ブロックを　やぶれ！』\\c\nバルーンロボが　ブロックの\nぼうぎょフィールドに　つつまれると\\c\nあなたの　ポケモンの　シュートは\nすべて　ふせがれて　しまいます！\\c\nただし　ブロックも\nむてきでは　ありません！\\r\nやぶる　しゅだんは　ありますよ！\\c\nそれでは　じゅんび　オーケイ？\nレッツ　スーパートレーニング！",
+    "translation": "“Secrets to Super Training Success:\nBreak down the opponent’s barriers!”\\c\nWhen a Balloon Bot is surrounded by a barrier,\nnone of your Pokémon’s shots will hit it!\\c\nBut barriers aren’t invincible, and you can\nknock ’em down if you try hard enough!\\c\nReady to find the crack in those defenses?\nGood luck! Time to work out!"
+  },
+  {
+    "index": 73,
+    "key": "ORAS_Game_0044_0073",
+    "original": "ステージかいしまえメッセージ14",
+    "translation": "Stage start msg (TBD)"
+  },
+  {
+    "index": 74,
+    "key": "ORAS_Game_0044_0074",
+    "original": "ステージかいしまえメッセージ15",
+    "translation": "Stage start msg (TBD)"
+  },
+  {
+    "index": 75,
+    "key": "ORAS_Game_0044_0075",
+    "original": "ステージかいしまえメッセージ16",
+    "translation": "Stage start msg (TBD)"
+  },
+  {
+    "index": 76,
+    "key": "ORAS_Game_0044_0076",
+    "original": "ステージかいしまえメッセージ17",
+    "translation": "Stage start msg (TBD)"
+  },
+  {
+    "index": 77,
+    "key": "ORAS_Game_0044_0077",
+    "original": "ステージかいしまえメッセージ18",
+    "translation": "Stage start msg (TBD)"
+  },
+  {
+    "index": 78,
+    "key": "ORAS_Game_0044_0078",
+    "original": "ステージかいしまえメッセージ19",
+    "translation": "Stage start msg (TBD)"
+  },
+  {
+    "index": 79,
+    "key": "ORAS_Game_0044_0079",
+    "original": "『スーパートレーニング　こころえ\n　れんぞく　トレーニング　とは！？』\\c\nれんぞく　トレーニング　それは\n2たい　いじょうの　バルーンと\\r\nじゅんばんに　たいけつする\\r\nトレーニングの　スタイルです！\\c\n1ばんてと　2ばんては\nうごきの　パターンも　ちがいます！\\c\nそれでは　じゅんび　オーケイ？\nレッツ　スーパートレーニング！",
+    "translation": "“Secrets to Super Training Success:\nWhat in the world is Circuit Training?!”\\c\nCircuit Training! It is a brutal regimen that\nfeatures two or more Balloon Bots in a row!\\c\nThe way each Balloon Bot moves may be\ndifferent, so keep your eyes peeled!\\c\nAre you ready to take on this parade?!\nGood luck! Time to work out!"
+  },
+  {
+    "index": 80,
+    "key": "ORAS_Game_0044_0080",
+    "original": "『スーパートレーニング　こころえ\n　はやかろう　うまかろう！』\\c\nもう　おわかりかも　しれませんが\nうらトレーニングを　クリアすると\\c\nごほうびで　サンドバッグ　だけでなく\nどうぐも　もらえるのです！\\c\nしかも　もくひょう　よりも　おおく\nタイムを　のこして　クリアすると\\c\nめずらしい　どうぐを　もらえる\nかくりつが　アップ　するようです！\\c\nそれでは　じゅんび　オーケイ？\nレッツ　スーパートレーニング！",
+    "translation": "“Secrets to Super Training Success:\nTo the speediest go the spoils!”\\c\nYou’ve probably noticed by now, but clearing\na Secret Super-Training Regimen gets you\\r\nitems, as well as regular training bags!\\c\nAnd there’s more—if you clear a regimen a lot\nfaster than the set target time, you’ll have a\\r\nbetter chance at getting a rare item!\\c\nThink you can do it?\nGood luck! Time to work out!"
+  },
+  {
+    "index": 81,
+    "key": "ORAS_Game_0044_0081",
+    "original": "ステージかいしまえメッセージ22",
+    "translation": "Stage start msg (TBD)"
+  },
+  {
+    "index": 82,
+    "key": "ORAS_Game_0044_0082",
+    "original": "ステージかいしまえメッセージ23",
+    "translation": "Stage start msg (TBD)"
+  },
+  {
+    "index": 83,
+    "key": "ORAS_Game_0044_0083",
+    "original": "ステージかいしまえメッセージ24",
+    "translation": "Stage start msg (TBD)"
+  },
+  {
+    "index": 84,
+    "key": "ORAS_Game_0044_0084",
+    "original": "『スーパートレーニング　こころえ\n　はんげきに　ちゅうい！』\\c\nこの　トレーニングで　たいけつする\nバルーンロボは\\c\nこちらが　あるていど\nとくてんを　リードすると\\c\nうごきが　はやくなり\nはげしい　シュートを　うってきます！\\c\nうごきの　パターンが　かわるので\nきもちを　きりかえましょう！\\c\nそれでは　じゅんび　オーケイ？\nレッツ　スーパートレーニング！",
+    "translation": "“Secrets to Super Training Success:\nWatch out for that furious counter!”\\c\nThe Balloon Bot you face in this regimen\nwill get faster as you get more points.\\c\nIts shots get more powerful, too!\\c\nIts moves may change suddenly,\nso keep a steady head!\\c\nI hope you’re ready for this challenge!\nGood luck! Time to work out!"
+  },
+  {
+    "index": 85,
+    "key": "ORAS_Game_0044_0085",
+    "original": "『スーパートレーニング　こころえ\n　せんて　ひっしょう！』\\c\nこの　トレーニングで　たいけつする\nバルーンロボは\\c\nいきなり　はげしく　きょうりょくな\nシュートを　うってきますよ！\\c\nとくてんを　うばっていけば\nすこし　おとなしく　なるので\\r\nせんて　ひっしょう　です！\\c\nそれでは　じゅんび　オーケイ？\nレッツ　スーパートレーニング！",
+    "translation": "“Secrets to Super Training Success:\nStrike first and fast if you want to win big!”\\c\nThe Balloon Bot you face in this regimen\nlets off quick, ferocious shots from the start!\\c\nAs you get more points, though, it will start to\nget a bit sluggish, so hit it first to win!\\c\nI hope you’re ready for this challenge!\nGood luck! Time to work out!"
+  },
+  {
+    "index": 86,
+    "key": "ORAS_Game_0044_0086",
+    "original": "ステージかいしまえメッセージ27",
+    "translation": "Stage start msg (TBD)"
+  },
+  {
+    "index": 87,
+    "key": "ORAS_Game_0044_0087",
+    "original": "ステージかいしまえメッセージ28",
+    "translation": "Stage start msg (TBD)"
+  },
+  {
+    "index": 88,
+    "key": "ORAS_Game_0044_0088",
+    "original": "ステージかいしまえメッセージ29",
+    "translation": "Stage start msg (TBD)"
+  },
+  {
+    "index": 89,
+    "key": "ORAS_Game_0044_0089",
+    "original": "『スーパートレーニング　こころえ\n　1ぱつ　アウトの　スリル！』\\c\nこの　トレーニングで　たいけつする\nバルーンロボは\\c\nとてつもない　いりょくの\nシュートを　うってきますよ！\\c\n1ぱつでも　あたってしまえば\nこちらの　とくてんは　0に！\\c\nひたすら　シュートを　よけるか\nブロックで　ふせいで　かつのです！\\c\nそれでは　じゅんび　オーケイ？\nレッツ　スーパートレーニング！",
+    "translation": "“Secrets to Super Training Success:\nDiscover the thrill of a one-hit game over!”\\c\nThe Balloon Bot you will face in this\nregimen shoots off incredibly strong shots!\\c\nIf you are hit even once, your score will drop\nback down to zero! Nothing at all! Nada!\\c\nThe only way to win this one will be to dodge\nevery shot or to be handy with your barriers!\\c\nAre you ready for this challenge?\nGood luck! Time to work out!"
+  },
+  {
+    "index": 90,
+    "key": "ORAS_Game_0044_0090",
+    "original": "『スーパートレーニング　こころえ\n　ぜんりょくを　つくせ！』\\c\nオーケイ！！　あなたは　ついに\nさいごの　うらスーパートレーニングに\\r\nたどりつきました！\\c\nいうべきことは　ただひとつ！\nぜんりょく　つくして　ファイトです！\\c\nそれでは　じゅんび　オーケイ？\nレッツ　スーパートレーニング！",
+    "translation": "“Secrets to Super Training Success:\nThe time is now! Give it your all!”\\c\nGreat job! You’ve made it to the very last\nSecret Super-Training Regimen!\\c\nThere is nothing more to teach you now—\njust get out there and give it your all!\\c\nAre you ready for the ultimate challenge?\nGood luck! Time to work out!"
+  },
+  {
+    "index": 91,
+    "key": "ORAS_Game_0044_0091",
+    "original": "ステージかいしまえメッセージ32",
+    "translation": "Stage start msg (TBD)"
+  },
+  {
+    "index": 92,
+    "key": "ORAS_Game_0044_0092",
+    "original": "ステージかいしまえメッセージ33",
+    "translation": "Stage start msg (TBD)"
+  },
+  {
+    "index": 93,
+    "key": "ORAS_Game_0044_0093",
+    "original": "ステージかいしまえメッセージ34",
+    "translation": "Stage start msg (TBD)"
+  },
+  {
+    "index": 94,
+    "key": "ORAS_Game_0044_0094",
+    "original": "ステージかいしまえメッセージ35",
+    "translation": "Stage start msg (TBD)"
+  },
+  {
+    "index": 95,
+    "key": "ORAS_Game_0044_0095",
+    "original": "ステージかいしまえメッセージ36",
+    "translation": "Stage start msg (TBD)"
+  },
+  {
+    "index": 96,
+    "key": "ORAS_Game_0044_0096",
+    "original": "ステージかいしまえメッセージ37",
+    "translation": "Stage start msg (TBD)"
+  },
+  {
+    "index": 97,
+    "key": "ORAS_Game_0044_0097",
+    "original": "ステージかいしまえメッセージ38",
+    "translation": "Stage start msg (TBD)"
+  },
+  {
+    "index": 98,
+    "key": "ORAS_Game_0044_0098",
+    "original": "ステージかいしまえメッセージ39",
+    "translation": "Stage start msg (TBD)"
+  },
+  {
+    "index": 99,
+    "key": "ORAS_Game_0044_0099",
+    "original": "ステージかいしまえメッセージ40",
+    "translation": "Stage start msg (TBD)"
+  },
+  {
+    "index": 100,
+    "key": "ORAS_Game_0044_0100",
+    "original": "ステージかいしまえメッセージ41",
+    "translation": "Stage start msg (TBD)"
+  },
+  {
+    "index": 101,
+    "key": "ORAS_Game_0044_0101",
+    "original": "ステージかいしまえメッセージ42",
+    "translation": "Stage start msg (TBD)"
+  },
+  {
+    "index": 102,
+    "key": "ORAS_Game_0044_0102",
+    "original": "ステージかいしまえメッセージ43",
+    "translation": "Stage start msg (TBD)"
+  },
+  {
+    "index": 103,
+    "key": "ORAS_Game_0044_0103",
+    "original": "ステージかいしまえメッセージ44",
+    "translation": "Stage start msg (TBD)"
+  },
+  {
+    "index": 104,
+    "key": "ORAS_Game_0044_0104",
+    "original": "ステージかいしまえメッセージ45",
+    "translation": "Stage start msg (TBD)"
+  },
+  {
+    "index": 105,
+    "key": "ORAS_Game_0044_0105",
+    "original": "ステージかいしまえメッセージ46",
+    "translation": "Stage start msg (TBD)"
+  },
+  {
+    "index": 106,
+    "key": "ORAS_Game_0044_0106",
+    "original": "ステージかいしまえメッセージ47",
+    "translation": "Stage start msg (TBD)"
+  },
+  {
+    "index": 107,
+    "key": "ORAS_Game_0044_0107",
+    "original": "ステージかいしまえメッセージ48",
+    "translation": "Stage start msg (TBD)"
+  },
+  {
+    "index": 108,
+    "key": "ORAS_Game_0044_0108",
+    "original": "『スーパートレーニング　こころえ\n　ぜんりょくを　つくせ！』\\c\nオーケイ！！　あなたは　ついに\nさいごの　うらスーパートレーニングに\\r\nたどりつきました！\\c\nいうべきことは　ただひとつ！\nぜんりょく　つくして　ファイトです！\\c\nそれでは　じゅんび　オーケイ？\nレッツ　スーパートレーニング！",
+    "translation": "“Secrets to Super Training Success:\nThe time is now! Give it your all!”\\c\nGreat job! You’ve made it to the very last\nSecret Super-Training Regimen!\\c\nThere is nothing more to teach you now—\njust get out there and give it your all!\\c\nAre you ready for the ultimate challenge?\nGood luck! Time to work out!"
+  },
+  {
+    "index": 109,
+    "key": "ORAS_Game_0044_0109",
+    "trash": true
+  },
+  {
+    "index": 110,
+    "key": "ORAS_Game_0044_0110",
+    "trash": true
+  },
+  {
+    "index": 111,
+    "key": "ORAS_Game_0044_0111",
+    "original": "SCORE",
+    "translation": "SCORE:"
+  }
+]

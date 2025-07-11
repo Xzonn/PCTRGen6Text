@@ -1,0 +1,1610 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Game_0124_0000",
+    "original": "●●",
+    "translation": "●●"
+  },
+  {
+    "index": 1,
+    "key": "XY_Game_0124_0001",
+    "original": "あっ！　やせいの\n[VAR 0101(0000)]が　とびだしてきた！",
+    "translation": "啊，有只野生的[VAR 0101(0000)]\n扑过来了！"
+  },
+  {
+    "index": 2,
+    "key": "XY_Game_0124_0002",
+    "original": "うわっ！　やせいの\n[VAR 0101(0000)]が　とびかかってきた！",
+    "translation": "哇，有只野生的[VAR 0101(0000)]\n猛扑来了！"
+  },
+  {
+    "index": 3,
+    "key": "XY_Game_0124_0003",
+    "original": "あっ！　やせいの\n[VAR 0101(0000)]が　あらわれた！",
+    "translation": "啊，有只野生的[VAR 0101(0000)]\n出现了！"
+  },
+  {
+    "index": 4,
+    "key": "XY_Game_0124_0004",
+    "original": "やせいの\n[VAR 0101(0000)]が　あらわれた！",
+    "translation": "有只野生的[VAR 0101(0000)]\n出现了！"
+  },
+  {
+    "index": 5,
+    "key": "XY_Game_0124_0005",
+    "original": "うわっ！　ふみつけた\n[VAR 0101(0000)]が　とびかかってきた！",
+    "translation": "哇，被踩到的那只[VAR 0101(0000)]\n攻过来了！"
+  },
+  {
+    "index": 6,
+    "key": "XY_Game_0124_0006",
+    "original": "[VAR 0101(0000)]が　あらわれた！",
+    "translation": "[VAR 0101(0000)]现身了！"
+  },
+  {
+    "index": 7,
+    "key": "XY_Game_0124_0007",
+    "original": "うわっ！　[VAR 0101(0000)]の　むれに\nそうぐうした！",
+    "translation": "哇，有一群[VAR 0101(0000)]\n出现了！"
+  },
+  {
+    "index": 8,
+    "key": "XY_Game_0124_0008",
+    "original": "[VAR 010E(0000)]の　[VAR 0100(0001)]が\nしょうぶを　しかけてきた！\\c",
+    "translation": "[VAR 010E(0000)][VAR 0100(0001)]前来挑战了！\\c"
+  },
+  {
+    "index": 9,
+    "key": "XY_Game_0124_0009",
+    "original": "[VAR 0100(0000)]が\nしょうぶを　しかけてきた！\\c",
+    "translation": "[VAR 0100(0000)]前来挑战了！\\c"
+  },
+  {
+    "index": 10,
+    "key": "XY_Game_0124_0010",
+    "original": "[VAR 010E(0000)]の　[VAR 0100(0001)]と\n[VAR 010E(0002)]の　[VAR 0100(0003)]が\\r\nしょうぶを　しかけてきた！\\c",
+    "translation": "[VAR 010E(0000)][VAR 0100(0001)]和[VAR 010E(0002)][VAR 0100(0003)]\n前来挑战了！\\c"
+  },
+  {
+    "index": 11,
+    "key": "XY_Game_0124_0011",
+    "original": "[VAR 0100(0000)]と　[VAR 0100(0001)]が\nしょうぶを　しかけてきた！\\c",
+    "translation": "[VAR 0100(0000)]和[VAR 0100(0001)]\n前来挑战了！\\c"
+  },
+  {
+    "index": 12,
+    "key": "XY_Game_0124_0012",
+    "original": "ゆけっ！　[VAR 0102(0000)]！\n",
+    "translation": "[VAR 0102(0000)]，就决定是你了！"
+  },
+  {
+    "index": 13,
+    "key": "XY_Game_0124_0013",
+    "original": "ゆけっ！　[VAR 0102(0000)]！\n[VAR 0102(0001)]！",
+    "translation": "[VAR 0102(0000)]和[VAR 0102(0001)]，就决定\n是你们了！"
+  },
+  {
+    "index": 14,
+    "key": "XY_Game_0124_0014",
+    "original": "ゆけっ！　[VAR 0102(0000)]！\n[VAR 0102(0001)]！　[VAR 0102(0002)]！",
+    "translation": "[VAR 0102(0000)]、[VAR 0102(0001)]和[VAR 0102(0002)]，\n就决定是你们了！"
+  },
+  {
+    "index": 15,
+    "key": "XY_Game_0124_0015",
+    "original": "[VAR 010E(0000)]の　[VAR 0100(0001)]は\n[VAR 0102(0002)]を　くりだした！",
+    "translation": "[VAR 010E(0000)][VAR 0100(0001)]派出了\n[VAR 0102(0002)]。"
+  },
+  {
+    "index": 16,
+    "key": "XY_Game_0124_0016",
+    "original": "[VAR 010E(0000)]の　[VAR 0100(0001)]は\n[VAR 0102(0002)]と\\r\n[VAR 0102(0003)]を　くりだした！",
+    "translation": "[VAR 010E(0000)][VAR 0100(0001)]派出了\n[VAR 0102(0002)]和[VAR 0102(0003)]。"
+  },
+  {
+    "index": 17,
+    "key": "XY_Game_0124_0017",
+    "original": "[VAR 010E(0000)]の　[VAR 0100(0001)]は\n[VAR 0102(0002)]と　[VAR 0102(0003)]と\\r\n[VAR 0102(0004)]を　くりだした！",
+    "translation": "[VAR 010E(0000)][VAR 0100(0001)]派出了[VAR 0102(0002)]、\n[VAR 0102(0003)]和[VAR 0102(0004)]。"
+  },
+  {
+    "index": 18,
+    "key": "XY_Game_0124_0018",
+    "original": "[VAR 0100(0000)]は\n[VAR 0102(0001)]を　くりだした！",
+    "translation": "[VAR 0100(0000)]派出了[VAR 0102(0001)]。"
+  },
+  {
+    "index": 19,
+    "key": "XY_Game_0124_0019",
+    "original": "[VAR 0100(0000)]は　[VAR 0102(0001)]と\n[VAR 0102(0002)]を　くりだした！",
+    "translation": "[VAR 0100(0000)]派出了[VAR 0102(0001)]和\n[VAR 0102(0002)]。"
+  },
+  {
+    "index": 20,
+    "key": "XY_Game_0124_0020",
+    "original": "[VAR 0100(0000)]は\n[VAR 0102(0001)]と　[VAR 0102(0002)]と\\r\n[VAR 0102(0003)]を　くりだした！",
+    "translation": "[VAR 0100(0000)]派出了[VAR 0102(0001)]、[VAR 0102(0002)]和\n[VAR 0102(0003)]。"
+  },
+  {
+    "index": 21,
+    "key": "XY_Game_0124_0021",
+    "original": "[VAR 010E(0000)]の　[VAR 0100(0001)]は\n[VAR 0102(0002)]を　くりだそうとしている\\r\nポケモンを　いれかえますか？",
+    "translation": "[VAR 010E(0000)][VAR 0100(0001)]准备派出[VAR 0102(0002)]，\n你要不要换上另一只宝可梦呢？"
+  },
+  {
+    "index": 22,
+    "key": "XY_Game_0124_0022",
+    "original": "まかせた！　[VAR 0102(0000)]！",
+    "translation": "[VAR 0102(0000)]，就交给你了！"
+  },
+  {
+    "index": 23,
+    "key": "XY_Game_0124_0023",
+    "original": "がんばれ！　[VAR 0102(0000)]！",
+    "translation": "[VAR 0102(0000)]，加油！"
+  },
+  {
+    "index": 24,
+    "key": "XY_Game_0124_0024",
+    "original": "あとすこしだ！\nがんばれ！　[VAR 0102(0000)]！",
+    "translation": "还差最后一点了！\\c\n[VAR 0102(0000)]，再坚持一下吧！"
+  },
+  {
+    "index": 25,
+    "key": "XY_Game_0124_0025",
+    "original": "あいてが　よわっている！\nチャンスだ！　[VAR 0102(0000)]！",
+    "translation": "对方已经很虚弱了！\\c\n[VAR 0102(0000)]，我们的机会来了！"
+  },
+  {
+    "index": 26,
+    "key": "XY_Game_0124_0026",
+    "original": "[VAR 0102(0000)]　こうたい！\nもどれ！",
+    "translation": "[VAR 0102(0000)]，交换，快回来吧！"
+  },
+  {
+    "index": 27,
+    "key": "XY_Game_0124_0027",
+    "original": "[VAR 0102(0000)]\nもどれ！",
+    "translation": "[VAR 0102(0000)]，快回来吧！"
+  },
+  {
+    "index": 28,
+    "key": "XY_Game_0124_0028",
+    "original": "[VAR 0102(0000)]　よし！\nもどれ！",
+    "translation": "[VAR 0102(0000)]，你做得已经够好了，\n快回来吧！"
+  },
+  {
+    "index": 29,
+    "key": "XY_Game_0124_0029",
+    "original": "[VAR 0102(0000)]　いいぞ！\nもどれ！",
+    "translation": "好的，[VAR 0102(0000)]，快回来吧！"
+  },
+  {
+    "index": 30,
+    "key": "XY_Game_0124_0030",
+    "original": "[VAR 0102(0000)]　よくやった！\nもどれ！",
+    "translation": "[VAR 0102(0000)]，干得漂亮，\n快回来吧！"
+  },
+  {
+    "index": 31,
+    "key": "XY_Game_0124_0031",
+    "original": "[VAR 010E(0000)]の　[VAR 0100(0001)]は\n[VAR 0102(0002)]を　ひっこめた！",
+    "translation": "[VAR 010E(0000)][VAR 0100(0001)]把[VAR 0102(0002)]\n收了回去。"
+  },
+  {
+    "index": 32,
+    "key": "XY_Game_0124_0032",
+    "original": "[VAR 0100(0000)]は\n[VAR 0102(0001)]を　ひっこめた！",
+    "translation": "[VAR 0100(0000)]把[VAR 0102(0001)]收了回去。"
+  },
+  {
+    "index": 33,
+    "key": "XY_Game_0124_0033",
+    "original": "[VAR 0200(0000)]かい　あたった！",
+    "translation": "击中了[VAR 0200(0000)]次。"
+  },
+  {
+    "index": 34,
+    "key": "XY_Game_0124_0034",
+    "original": "[VAR 0100(0000)]は\n[VAR 0109(0001)]を　つかった！",
+    "translation": "[VAR 0100(0000)]使用了[VAR 0109(0001)]。"
+  },
+  {
+    "index": 35,
+    "key": "XY_Game_0124_0035",
+    "original": "[VAR 0100(0000)]は\n[VAR 0109(0001)]を　つかった！",
+    "translation": "[VAR 0100(0000)]使用了[VAR 0109(0001)]。"
+  },
+  {
+    "index": 36,
+    "key": "XY_Game_0124_0036",
+    "original": "[VAR 010E(0000)]の　[VAR 0100(0001)]は\n[VAR 0109(0002)]を　つかった！",
+    "translation": "[VAR 010E(0000)][VAR 0100(0001)]使用了\n[VAR 0109(0002)]！"
+  },
+  {
+    "index": 37,
+    "key": "XY_Game_0124_0037",
+    "original": "[VAR 0100(0000)]が　[VAR 0102(0001)]に\n[VAR 0109(0002)]を　シュートした！！",
+    "translation": "[VAR 0100(0000)]向[VAR 0102(0001)]发射了\n[VAR 0109(0002)]！"
+  },
+  {
+    "index": 38,
+    "key": "XY_Game_0124_0038",
+    "original": "いまは　ミラクルシューターを\nつかうことが　できない！",
+    "translation": "奇迹发射器现在是\n不能使用的。"
+  },
+  {
+    "index": 39,
+    "key": "XY_Game_0124_0039",
+    "original": "[VAR 0100(0000)]の　ポケモンが\nひだりへ　ローテーション！",
+    "translation": "[VAR 0100(0000)]的宝可梦向左旋转了。"
+  },
+  {
+    "index": 40,
+    "key": "XY_Game_0124_0040",
+    "original": "[VAR 0100(0000)]の　ポケモンが\nひだりへ　ローテーション！",
+    "translation": "[VAR 0100(0000)]的宝可梦向左旋转了。"
+  },
+  {
+    "index": 41,
+    "key": "XY_Game_0124_0041",
+    "original": "[VAR 0100(0000)]の　ポケモンが\nみぎへ　ローテーション！",
+    "translation": "[VAR 0100(0000)]的宝可梦向右旋转了。"
+  },
+  {
+    "index": 42,
+    "key": "XY_Game_0124_0042",
+    "original": "[VAR 0100(0000)]の　ポケモンが\nみぎへ　ローテーション！",
+    "translation": "[VAR 0100(0000)]的宝可梦向右旋转了。"
+  },
+  {
+    "index": 43,
+    "key": "XY_Game_0124_0043",
+    "original": "[VAR 010C(0000)]は\n[VAR 0206(0001,0000)] けいけんちを　もらった！",
+    "translation": "[VAR 010C(0000)]获得了[VAR 0206(0001,0000)]点\n经验值。"
+  },
+  {
+    "index": 44,
+    "key": "XY_Game_0124_0044",
+    "original": "[VAR 010C(0000)]は　おおめに\n[VAR 0206(0001,0000)] けいけんちを　もらった！",
+    "translation": "[VAR 010C(0000)]获得了一大堆经验值，\n有[VAR 0206(0001,0000)]点那么多呢。"
+  },
+  {
+    "index": 45,
+    "key": "XY_Game_0124_0045",
+    "original": "がくしゅうそうちで　それぞれ\nけいけんちを　もらった！",
+    "translation": "学习装置让队伍里的宝可梦\n都获得了经验值。"
+  },
+  {
+    "index": 46,
+    "key": "XY_Game_0124_0046",
+    "original": "[VAR 010E(0000)]の　[VAR 0100(0001)]との\nしょうぶに　かった！",
+    "translation": "[VAR 010E(0000)][VAR 0100(0001)]败在了\n你的手上。"
+  },
+  {
+    "index": 47,
+    "key": "XY_Game_0124_0047",
+    "original": "[VAR 010E(0000)]の　[VAR 0100(0001)]と\n[VAR 010E(0002)]の　[VAR 0100(0003)]との\\r\nしょうぶに　かった！",
+    "translation": "[VAR 010E(0000)][VAR 0100(0001)]和[VAR 010E(0002)][VAR 0100(0003)]\n败在了你的手上。"
+  },
+  {
+    "index": 48,
+    "key": "XY_Game_0124_0048",
+    "original": "[VAR 010E(0000)]の　[VAR 0100(0001)]との\nしょうぶに　まけた！",
+    "translation": "你输给了[VAR 010E(0000)][VAR 0100(0001)]。"
+  },
+  {
+    "index": 49,
+    "key": "XY_Game_0124_0049",
+    "original": "[VAR 010E(0000)]の　[VAR 0100(0001)]との\nしょうぶは　ひきわけだ！",
+    "translation": "你和[VAR 010E(0000)][VAR 0100(0001)]打成了平局。"
+  },
+  {
+    "index": 50,
+    "key": "XY_Game_0124_0050",
+    "original": "[VAR 0100(0000)]との\nしょうぶに　かった！",
+    "translation": "[VAR 0100(0000)]败在了你的手上。"
+  },
+  {
+    "index": 51,
+    "key": "XY_Game_0124_0051",
+    "original": "[VAR 0100(0000)]と　[VAR 0100(0001)]との\nしょうぶに　かった！",
+    "translation": "[VAR 0100(0000)]和[VAR 0100(0001)]\n败在了你的手上。"
+  },
+  {
+    "index": 52,
+    "key": "XY_Game_0124_0052",
+    "original": "[VAR 0100(0000)]との\nしょうぶに　まけた！",
+    "translation": "你输给了[VAR 0100(0000)]。"
+  },
+  {
+    "index": 53,
+    "key": "XY_Game_0124_0053",
+    "original": "[VAR 0100(0000)]と　[VAR 0100(0001)]との\nしょうぶに　まけた！",
+    "translation": "你输给了[VAR 0100(0000)]和[VAR 0100(0001)]。"
+  },
+  {
+    "index": 54,
+    "key": "XY_Game_0124_0054",
+    "original": "[VAR 0100(0000)]との\nしょうぶは　ひきわけだ！",
+    "translation": "你和[VAR 0100(0000)]打成了平局。"
+  },
+  {
+    "index": 55,
+    "key": "XY_Game_0124_0055",
+    "original": "[VAR 0100(0000)]と　[VAR 0100(0001)]との\nしょうぶは　ひきわけだ！",
+    "translation": "你和[VAR 0100(0000)]与[VAR 0100(0001)]\n打成了平局。"
+  },
+  {
+    "index": 56,
+    "key": "XY_Game_0124_0056",
+    "original": "[VAR 0100(0000)]の　てもとには\nたたかえる　ポケモンが　いない！\\c",
+    "translation": "[VAR 0100(0000)]已经没有能\n战斗的宝可梦了。\\c"
+  },
+  {
+    "index": 57,
+    "key": "XY_Game_0124_0057",
+    "original": "[VAR 0100(0000)]は　あわてて\n[VAR 0204(0001,0000)]円　なくしてしまった……",
+    "translation": "[VAR 0100(0000)]狼狈地给了对手\n[VAR 0204(0001,0000)]块钱……"
+  },
+  {
+    "index": 58,
+    "key": "XY_Game_0124_0058",
+    "original": "[VAR 0100(0000)]は　しょうきんとして\n[VAR 0204(0001,0000)]円　しはらった……",
+    "translation": "[VAR 0100(0000)]给了对手[VAR 0204(0001,0000)]块钱……"
+  },
+  {
+    "index": 59,
+    "key": "XY_Game_0124_0059",
+    "original": "……　……　……\n……　……　……\\c\n[VAR 0100(0000)]は\nめのまえが　まっくらに　なった！",
+    "translation": "[VAR 0100(0000)]的眼前突然变得\n一片漆黑了。"
+  },
+  {
+    "index": 60,
+    "key": "XY_Game_0124_0060",
+    "original": "[VAR 0100(0000)]は　しょうきんとして\n[VAR 0205(0001,0000)]円　てにいれた！\\c",
+    "translation": "[VAR 0100(0000)]获得了[VAR 0205(0001,0000)]块钱的奖金！\\c"
+  },
+  {
+    "index": 61,
+    "key": "XY_Game_0124_0061",
+    "original": "[VAR 0100(0000)]は　[VAR 0204(0001,0000)]円　ひろった！",
+    "translation": "[VAR 0100(0000)]捡到了[VAR 0204(0001,0000)]块钱！"
+  },
+  {
+    "index": 62,
+    "key": "XY_Game_0124_0062",
+    "original": "[VAR 010C(0000)]は\nレベル[VAR 0202(0001)]　に　あがった！",
+    "translation": "[VAR 010C(0000)]升到[VAR 0202(0001)]级了！"
+  },
+  {
+    "index": 63,
+    "key": "XY_Game_0124_0063",
+    "original": "だめだ！　ポケモンが\nボールから　でてしまった！",
+    "translation": "不好，宝可梦从球里\n挣脱出来了！"
+  },
+  {
+    "index": 64,
+    "key": "XY_Game_0124_0064",
+    "original": "ああ！\nつかまえたと　おもったのに！",
+    "translation": "啊啊，还以为抓住了呢！"
+  },
+  {
+    "index": 65,
+    "key": "XY_Game_0124_0065",
+    "original": "ざんねん！\nもうすこしで　つかまえられたのに！",
+    "translation": "可恶，差点就能收服了！"
+  },
+  {
+    "index": 66,
+    "key": "XY_Game_0124_0066",
+    "original": "おしい！\nあとちょっとの　ところだったのに！",
+    "translation": "可惜，就差一点点了！"
+  },
+  {
+    "index": 67,
+    "key": "XY_Game_0124_0067",
+    "original": "やったー！\n[VAR 0101(0000)]を　つかまえたぞ！",
+    "translation": "成功了，[VAR 0101(0000)]被收服了！"
+  },
+  {
+    "index": 68,
+    "key": "XY_Game_0124_0068",
+    "original": "[VAR 0101(0000)]の　データが　あたらしく\nポケモンずかんに　とうろく　されます！",
+    "translation": "[VAR 0101(0000)]的资料被添加\n到图鉴中了。"
+  },
+  {
+    "index": 69,
+    "key": "XY_Game_0124_0069",
+    "original": "トレーナーに　ボールをはじかれた！\\c\nひとのものを　とったら　どろぼう！",
+    "translation": "你的精灵球被对方打飞了，\n千万不要当小偷啊！"
+  },
+  {
+    "index": 70,
+    "key": "XY_Game_0124_0070",
+    "original": "しかし　こうかが　なかった！",
+    "translation": "然而并没有什么效果。"
+  },
+  {
+    "index": 71,
+    "key": "XY_Game_0124_0071",
+    "original": "[VAR 010C(0000)]は　どうする？",
+    "translation": "[VAR 010C(0000)]该做什么呢？"
+  },
+  {
+    "index": 72,
+    "key": "XY_Game_0124_0072",
+    "original": "[VAR 0100(0000)]は　どうする？",
+    "translation": "[VAR 0100(0000)]该做什么呢？"
+  },
+  {
+    "index": 73,
+    "key": "XY_Game_0124_0073",
+    "original": "[VAR 010C(0000)]は　[VAR 0100(0001)]の\nしじを　まっている……",
+    "translation": "[VAR 010C(0000)]正在等待[VAR 0100(0001)]的指示……"
+  },
+  {
+    "index": 74,
+    "key": "XY_Game_0124_0074",
+    "original": "しかし　うまく　きまらなかった！！",
+    "translation": "然而它没有想好该不该出击。"
+  },
+  {
+    "index": 75,
+    "key": "XY_Game_0124_0075",
+    "original": "うまく　にげきれた！",
+    "translation": "逃走成功！"
+  },
+  {
+    "index": 76,
+    "key": "XY_Game_0124_0076",
+    "original": "にげられなかった！",
+    "translation": "逃走失败。"
+  },
+  {
+    "index": 77,
+    "key": "XY_Game_0124_0077",
+    "original": "にげることが　できない！",
+    "translation": "你是无法逃走的。"
+  },
+  {
+    "index": 78,
+    "key": "XY_Game_0124_0078",
+    "original": "やせいの　[VAR 0102(0000)]は\nにげだした！",
+    "translation": "野生的[VAR 0102(0000)]逃走了。"
+  },
+  {
+    "index": 79,
+    "key": "XY_Game_0124_0079",
+    "original": "ダメだ！　しょうぶのさいちゅうに\nあいてに　せなかを　みせられない！",
+    "translation": "不行，和训练家对战的时候\n是不能逃走的。"
+  },
+  {
+    "index": 80,
+    "key": "XY_Game_0124_0080",
+    "original": "しょうぶを　あきらめて\nこうさん　しますか？",
+    "translation": "要不要放弃比赛离开呢？"
+  },
+  {
+    "index": 81,
+    "key": "XY_Game_0124_0081",
+    "original": "こうかは　ばつぐんだ！",
+    "translation": "效果绝佳！"
+  },
+  {
+    "index": 82,
+    "key": "XY_Game_0124_0082",
+    "original": "こうかは　いまひとつ　のようだ……",
+    "translation": "效果不好……"
+  },
+  {
+    "index": 83,
+    "key": "XY_Game_0124_0083",
+    "original": "わけも　わからず\nじぶんを　こうげきした！",
+    "translation": "由于混乱，它打中了自己。"
+  },
+  {
+    "index": 84,
+    "key": "XY_Game_0124_0084",
+    "original": "きゅうしょに　あたった！",
+    "translation": "击中了要害！"
+  },
+  {
+    "index": 85,
+    "key": "XY_Game_0124_0085",
+    "original": "しかし　わざの　のこりポイントが\nなかった！",
+    "translation": "然而这个招式的PP\n已经用完了。"
+  },
+  {
+    "index": 86,
+    "key": "XY_Game_0124_0086",
+    "original": "たすけにきた　[VAR 0100(0000)]の　おかげで\n[VAR 0102(0001)]の　たいりょくが　かいふくした！",
+    "translation": "[VAR 0100(0000)]帮助[VAR 0102(0001)]\n恢复了体力。"
+  },
+  {
+    "index": 87,
+    "key": "XY_Game_0124_0087",
+    "original": "ひざしが　つよくなった！",
+    "translation": "阳光开始变得猛烈了。"
+  },
+  {
+    "index": 88,
+    "key": "XY_Game_0124_0088",
+    "original": "あめが　ふりはじめた！",
+    "translation": "开始下雨了。"
+  },
+  {
+    "index": 89,
+    "key": "XY_Game_0124_0089",
+    "original": "すなあらしが　ふきはじめた！",
+    "translation": "开始刮沙尘暴了。"
+  },
+  {
+    "index": 90,
+    "key": "XY_Game_0124_0090",
+    "original": "あられが　ふりはじめた！",
+    "translation": "开始下冰雹了。"
+  },
+  {
+    "index": 91,
+    "key": "XY_Game_0124_0091",
+    "original": "きりが　ただよいはじめた！",
+    "translation": "四周出现了乳白色的浓雾。"
+  },
+  {
+    "index": 92,
+    "key": "XY_Game_0124_0092",
+    "original": "ひざしが　もとに　もどった！",
+    "translation": "阳光减弱了。"
+  },
+  {
+    "index": 93,
+    "key": "XY_Game_0124_0093",
+    "original": "あめが　あがった！",
+    "translation": "雨停了。"
+  },
+  {
+    "index": 94,
+    "key": "XY_Game_0124_0094",
+    "original": "すなあらしが　おさまった！",
+    "translation": "沙尘暴平息了。"
+  },
+  {
+    "index": 95,
+    "key": "XY_Game_0124_0095",
+    "original": "あられが　やんだ！",
+    "translation": "冰雹停了。"
+  },
+  {
+    "index": 96,
+    "key": "XY_Game_0124_0096",
+    "original": "きりが　はれた！",
+    "translation": "大雾已经散去了。"
+  },
+  {
+    "index": 97,
+    "key": "XY_Game_0124_0097",
+    "original": "てんこうの　えいきょうが　なくなった！",
+    "translation": "天气的影响全都消失了。"
+  },
+  {
+    "index": 98,
+    "key": "XY_Game_0124_0098",
+    "original": "すなあらしが　ふきあれる！",
+    "translation": "沙尘暴还在猛烈地刮着。"
+  },
+  {
+    "index": 99,
+    "key": "XY_Game_0124_0099",
+    "original": "あられが　ふきすさぶ！",
+    "translation": "冰雹还在猛烈地下着。"
+  },
+  {
+    "index": 100,
+    "key": "XY_Game_0124_0100",
+    "original": "いちげきひっさつ！",
+    "translation": "一击必杀！"
+  },
+  {
+    "index": 101,
+    "key": "XY_Game_0124_0101",
+    "original": "[VAR 0109(0000)]は\n[VAR 0107(0001)]の　いりょくを　よわめた！",
+    "translation": "[VAR 0109(0000)]让[VAR 0107(0001)]的威力变弱了。"
+  },
+  {
+    "index": 102,
+    "key": "XY_Game_0124_0102",
+    "original": "[VAR 0109(0000)]の　こうかで\n[VAR 0107(0001)]しか　だせない！",
+    "translation": "用了[VAR 0109(0000)]以后，就不能使用\n[VAR 0107(0001)]以外的招式了。"
+  },
+  {
+    "index": 103,
+    "key": "XY_Game_0124_0103",
+    "original": "[VAR 0109(0000)]の　こうかで\nへんかわざが　だせない！",
+    "translation": "用了[VAR 0109(0000)]\\]以后，就不能\n使用变化招式了。"
+  },
+  {
+    "index": 104,
+    "key": "XY_Game_0124_0104",
+    "original": "[VAR 010C(0000)]は\n[VAR 0107(0001)]しか　だせない！",
+    "translation": "[VAR 010C(0000)]不能使用[VAR 0107(0001)]\n以外的招式。"
+  },
+  {
+    "index": 105,
+    "key": "XY_Game_0124_0105",
+    "original": "すべての　ステータスが\nもとに　もどった！",
+    "translation": "所有的能力都变回原样了。"
+  },
+  {
+    "index": 106,
+    "key": "XY_Game_0124_0106",
+    "original": "しかし　なにもおこらない！",
+    "translation": "然而并没有什么效果。"
+  },
+  {
+    "index": 107,
+    "key": "XY_Game_0124_0107",
+    "original": "[VAR 0102(0000)]の\n[VAR 0106(0001)]",
+    "translation": "[VAR 0102(0000)]的[VAR FF00(0001)][VAR 0106(0001)][VAR FF00(0000)]特性\n产生了效果"
+  },
+  {
+    "index": 108,
+    "key": "XY_Game_0124_0108",
+    "original": "マグニチュード4！",
+    "translation": "震级4！"
+  },
+  {
+    "index": 109,
+    "key": "XY_Game_0124_0109",
+    "original": "マグニチュード5！",
+    "translation": "震级5！"
+  },
+  {
+    "index": 110,
+    "key": "XY_Game_0124_0110",
+    "original": "マグニチュード6！",
+    "translation": "震级6！"
+  },
+  {
+    "index": 111,
+    "key": "XY_Game_0124_0111",
+    "original": "マグニチュード7！",
+    "translation": "震级7！"
+  },
+  {
+    "index": 112,
+    "key": "XY_Game_0124_0112",
+    "original": "マグニチュード8！",
+    "translation": "震级8！"
+  },
+  {
+    "index": 113,
+    "key": "XY_Game_0124_0113",
+    "original": "マグニチュード9！",
+    "translation": "震级9！"
+  },
+  {
+    "index": 114,
+    "key": "XY_Game_0124_0114",
+    "original": "マグニチュード10！！！",
+    "translation": "震级10！！！"
+  },
+  {
+    "index": 115,
+    "key": "XY_Game_0124_0115",
+    "original": "すずのねが　ひびきわたった！",
+    "translation": "响起了一阵铃声。"
+  },
+  {
+    "index": 116,
+    "key": "XY_Game_0124_0116",
+    "original": "ここちよい　かおりが　ひろがった！",
+    "translation": "这片区域飘起了一阵\n清新的香味。"
+  },
+  {
+    "index": 117,
+    "key": "XY_Game_0124_0117",
+    "original": "おたがいの　たいりょくを　わかちあった！",
+    "translation": "场上的宝可梦共同分享了\n它们的痛苦。"
+  },
+  {
+    "index": 118,
+    "key": "XY_Game_0124_0118",
+    "original": "ほのおの　いりょくが　よわまった！",
+    "translation": "火属性招式的威力减弱了。"
+  },
+  {
+    "index": 119,
+    "key": "XY_Game_0124_0119",
+    "original": "みずあそびの　こうかが\nなくなった！",
+    "translation": "玩水的效果消失了。"
+  },
+  {
+    "index": 120,
+    "key": "XY_Game_0124_0120",
+    "original": "でんきの　いりょくが　よわまった！",
+    "translation": "电属性招式的威力减弱了。"
+  },
+  {
+    "index": 121,
+    "key": "XY_Game_0124_0121",
+    "original": "どろあそびの　こうかが\nなくなった！",
+    "translation": "玩泥巴的效果消失了！"
+  },
+  {
+    "index": 122,
+    "key": "XY_Game_0124_0122",
+    "original": "ゆがんだ　じくうが　もとに　もどった！",
+    "translation": "扭曲的时空恢复正常了。"
+  },
+  {
+    "index": 123,
+    "key": "XY_Game_0124_0123",
+    "original": "じゅうりょくが　つよくなった！",
+    "translation": "重力加强了。"
+  },
+  {
+    "index": 124,
+    "key": "XY_Game_0124_0124",
+    "original": "じゅうりょくが　もとにもどった！",
+    "translation": "重力恢复正常了。"
+  },
+  {
+    "index": 125,
+    "key": "XY_Game_0124_0125",
+    "original": "ほろびのうたを　きいた　ポケモンは\n３ターンごに　ほろびてしまう！",
+    "translation": "所有听到歌声的宝可梦都将\n会在三回合后倒下。"
+  },
+  {
+    "index": 126,
+    "key": "XY_Game_0124_0126",
+    "original": "ゆびをふったら　[VAR 0107(0000)]がでた！",
+    "translation": "挥了挥手指，使出了[VAR 0107(0000)]。"
+  },
+  {
+    "index": 127,
+    "key": "XY_Game_0124_0127",
+    "original": "しぜんのちからは\n[VAR 0107(0000)]　になった！",
+    "translation": "自然之力的效果是[VAR 0107(0000)]。"
+  },
+  {
+    "index": 128,
+    "key": "XY_Game_0124_0128",
+    "original": "こばんが　あたりに　ちらばった！",
+    "translation": "硬币撒得到处都是了。"
+  },
+  {
+    "index": 129,
+    "key": "XY_Game_0124_0129",
+    "original": "しかし　みがわりを　だすには\nたいりょくが　たりなかった！",
+    "translation": "然而制造替身的HP\n已经不够了。"
+  },
+  {
+    "index": 130,
+    "key": "XY_Game_0124_0130",
+    "original": "みかたは　リフレクターで\nぶつりに　つよくなった！",
+    "translation": "反射壁提高了己方队伍的防御。"
+  },
+  {
+    "index": 131,
+    "key": "XY_Game_0124_0131",
+    "original": "あいては　リフレクターで\nぶつりに　つよくなった！",
+    "translation": "反射壁提高了对方队伍的防御。"
+  },
+  {
+    "index": 132,
+    "key": "XY_Game_0124_0132",
+    "original": "みかたの　リフレクターが\nなくなった！",
+    "translation": "己方队伍的反射壁效果\n已经消失了。"
+  },
+  {
+    "index": 133,
+    "key": "XY_Game_0124_0133",
+    "original": "あいての　リフレクターが\nなくなった！",
+    "translation": "对方队伍的反射壁效果\n已经消失了。"
+  },
+  {
+    "index": 134,
+    "key": "XY_Game_0124_0134",
+    "original": "みかたは　ひかりのかべで\nとくしゅに　つよくなった！",
+    "translation": "光墙提高了己方队伍的特防。"
+  },
+  {
+    "index": 135,
+    "key": "XY_Game_0124_0135",
+    "original": "あいては　ひかりのかべで\nとくしゅに　つよくなった！",
+    "translation": "光墙提高了对方队伍的特防。"
+  },
+  {
+    "index": 136,
+    "key": "XY_Game_0124_0136",
+    "original": "みかたの　ひかりのかべが\nなくなった！",
+    "translation": "己方队伍的光墙已经消失了。"
+  },
+  {
+    "index": 137,
+    "key": "XY_Game_0124_0137",
+    "original": "あいての　ひかりのかべが\nなくなった！",
+    "translation": "对方队伍的光墙已经消失了。"
+  },
+  {
+    "index": 138,
+    "key": "XY_Game_0124_0138",
+    "original": "みかたは\nしんぴのベールに　つつまれた！",
+    "translation": "己方队伍被一种神奇的\n力量包围了。"
+  },
+  {
+    "index": 139,
+    "key": "XY_Game_0124_0139",
+    "original": "あいては\nしんぴのベールに　つつまれた！",
+    "translation": "对方队伍被一种神奇的\n力量包围了。"
+  },
+  {
+    "index": 140,
+    "key": "XY_Game_0124_0140",
+    "original": "みかたを　つつんでいた\nしんぴのベールが　なくなった！",
+    "translation": "己方队伍已经不再受到\n神秘守护的保护了。"
+  },
+  {
+    "index": 141,
+    "key": "XY_Game_0124_0141",
+    "original": "あいてを　つつんでいた\nしんぴのベールが　なくなった！",
+    "translation": "对方队伍已经不再受到\n神秘守护的保护了。"
+  },
+  {
+    "index": 142,
+    "key": "XY_Game_0124_0142",
+    "original": "みかたは\nしろいきりに　つつまれた！",
+    "translation": "己方队伍被一层白雾覆盖了。"
+  },
+  {
+    "index": 143,
+    "key": "XY_Game_0124_0143",
+    "original": "あいては\nしろいきりに　つつまれた！",
+    "translation": "对方队伍被一层白雾覆盖了。"
+  },
+  {
+    "index": 144,
+    "key": "XY_Game_0124_0144",
+    "original": "みかたを　つつんでいた\nしろいきりが　なくなった！",
+    "translation": "你的队伍已经不再受到\n白雾的保护了。"
+  },
+  {
+    "index": 145,
+    "key": "XY_Game_0124_0145",
+    "original": "あいてを　つつんでいた\nしろいきりが　なくなった！",
+    "translation": "对方队伍已经不再受到\n白雾的保护了。"
+  },
+  {
+    "index": 146,
+    "key": "XY_Game_0124_0146",
+    "original": "みかたに\nおいかぜが　ふきはじめた！",
+    "translation": "从己方队伍这里刮过去了\n一阵大风。"
+  },
+  {
+    "index": 147,
+    "key": "XY_Game_0124_0147",
+    "original": "あいてに\nおいかぜが　ふきはじめた！",
+    "translation": "从对方队伍那里刮来了\n一阵大风。"
+  },
+  {
+    "index": 148,
+    "key": "XY_Game_0124_0148",
+    "original": "みかたの\nおいかぜが　やんだ！",
+    "translation": "己方队伍的顺风效果\n逐渐消失了。"
+  },
+  {
+    "index": 149,
+    "key": "XY_Game_0124_0149",
+    "original": "あいての\nおいかぜが　やんだ！",
+    "translation": "对方队伍的顺风效果\n逐渐消失了。"
+  },
+  {
+    "index": 150,
+    "key": "XY_Game_0124_0150",
+    "original": "おまじないの　ちからで\nみかたの　きゅうしょが　かくれた！",
+    "translation": "幸运咒语可以保佑己方队伍\n不被击中要害。"
+  },
+  {
+    "index": 151,
+    "key": "XY_Game_0124_0151",
+    "original": "おまじないの　ちからで\nあいての　きゅうしょが　かくれた！",
+    "translation": "幸运咒语可以保佑对方队伍\n不被击中要害。"
+  },
+  {
+    "index": 152,
+    "key": "XY_Game_0124_0152",
+    "original": "みかたの　おまじないが　とけた！",
+    "translation": "己方队伍的幸运咒语消失了。"
+  },
+  {
+    "index": 153,
+    "key": "XY_Game_0124_0153",
+    "original": "あいての　おまじないが　とけた！",
+    "translation": "对方队伍的幸运咒语消失了。"
+  },
+  {
+    "index": 154,
+    "key": "XY_Game_0124_0154",
+    "original": "みかたの　あしもとに\nまきびしが　ちらばった！",
+    "translation": "己方队伍的脚下撒满了铁菱。"
+  },
+  {
+    "index": 155,
+    "key": "XY_Game_0124_0155",
+    "original": "あいての　あしもとに\nまきびしが　ちらばった！",
+    "translation": "对方队伍的脚下撒满了铁菱。"
+  },
+  {
+    "index": 156,
+    "key": "XY_Game_0124_0156",
+    "original": "みかたの　あしもとの\nまきびしが　きえさった！",
+    "translation": "己方队伍脚下的铁菱消失了。"
+  },
+  {
+    "index": 157,
+    "key": "XY_Game_0124_0157",
+    "original": "あいての　あしもとの\nまきびしが　きえさった！",
+    "translation": "对方队伍脚下的铁菱消失了。"
+  },
+  {
+    "index": 158,
+    "key": "XY_Game_0124_0158",
+    "original": "みかたの　あしもとに\nどくびしが　ちらばった！",
+    "translation": "己方队伍的脚下撒满了毒菱。"
+  },
+  {
+    "index": 159,
+    "key": "XY_Game_0124_0159",
+    "original": "あいての　あしもとに\nどくびしが　ちらばった！",
+    "translation": "对方队伍的脚下撒满了毒菱。"
+  },
+  {
+    "index": 160,
+    "key": "XY_Game_0124_0160",
+    "original": "みかたの　あしもとの\nどくびしが　きえさった！",
+    "translation": "己方队伍脚下的毒菱消失了。"
+  },
+  {
+    "index": 161,
+    "key": "XY_Game_0124_0161",
+    "original": "あいての　あしもとの\nどくびしが　きえさった！",
+    "translation": "对方队伍脚下的毒菱消失了。"
+  },
+  {
+    "index": 162,
+    "key": "XY_Game_0124_0162",
+    "original": "みかたの　まわりに\nとがった　いわが　ただよいはじめた！",
+    "translation": "无数尖锐的岩石悬浮在了\n己方队伍的周围。"
+  },
+  {
+    "index": 163,
+    "key": "XY_Game_0124_0163",
+    "original": "あいての　まわりに\nとがった　いわが　ただよいはじめた！",
+    "translation": "无数尖锐的岩石悬浮在了\n对方队伍的周围。"
+  },
+  {
+    "index": 164,
+    "key": "XY_Game_0124_0164",
+    "original": "みかたの　まわりの\nステルスロックが　きえさった！",
+    "translation": "己方队伍周围的隐形岩消失了。"
+  },
+  {
+    "index": 165,
+    "key": "XY_Game_0124_0165",
+    "original": "あいての　まわりの\nステルスロックが　きえさった！",
+    "translation": "对方队伍周围的隐形岩消失了。"
+  },
+  {
+    "index": 166,
+    "key": "XY_Game_0124_0166",
+    "original": "みかたの　まわりを\nワイドガードが　まもっている！",
+    "translation": "广域防守把己方队伍\n给保护住了。"
+  },
+  {
+    "index": 167,
+    "key": "XY_Game_0124_0167",
+    "original": "あいての　まわりを\nワイドガードが　まもっている！",
+    "translation": "广域防守把对方队伍\n给保护住了。"
+  },
+  {
+    "index": 168,
+    "key": "XY_Game_0124_0168",
+    "original": "みかたの　まわりを\nファストガードが　まもっている！",
+    "translation": "快速防守把己方队伍\n给保护住了。"
+  },
+  {
+    "index": 169,
+    "key": "XY_Game_0124_0169",
+    "original": "あいての　まわりを\nファストガードが　まもっている！",
+    "translation": "快速防守把对方队伍\n给保护住了。"
+  },
+  {
+    "index": 170,
+    "key": "XY_Game_0124_0170",
+    "original": "みかたの　そらに　にじが　かかった！",
+    "translation": "己方队伍上方的天空中\n出现了一道彩虹。"
+  },
+  {
+    "index": 171,
+    "key": "XY_Game_0124_0171",
+    "original": "あいての　そらに　にじが　かかった！",
+    "translation": "对方队伍上方的天空中\n出现了一道彩虹。"
+  },
+  {
+    "index": 172,
+    "key": "XY_Game_0124_0172",
+    "original": "みかたの　そらから　にじが　きえた！",
+    "translation": "己方队伍旁的彩虹消失了。"
+  },
+  {
+    "index": 173,
+    "key": "XY_Game_0124_0173",
+    "original": "あいての　そらから　にじが　きえた！",
+    "translation": "对方队伍旁的彩虹消失了。"
+  },
+  {
+    "index": 174,
+    "key": "XY_Game_0124_0174",
+    "original": "みかたの　まわりが\nひのうみに　つつまれた！",
+    "translation": "己方队伍被一片火海包围了。"
+  },
+  {
+    "index": 175,
+    "key": "XY_Game_0124_0175",
+    "original": "あいての　まわりが\nひのうみに　つつまれた！",
+    "translation": "对方队伍被一片火海包围了。"
+  },
+  {
+    "index": 176,
+    "key": "XY_Game_0124_0176",
+    "original": "みかたの　まわりの\nひのうみが　きえさった！",
+    "translation": "己方队伍周围的火海消失了。"
+  },
+  {
+    "index": 177,
+    "key": "XY_Game_0124_0177",
+    "original": "あいての　まわりの\nひのうみが　きえさった！",
+    "translation": "对方队伍周围的火海消失了。"
+  },
+  {
+    "index": 178,
+    "key": "XY_Game_0124_0178",
+    "original": "みかたの　まわりに\nしつげんが　ひろがった！",
+    "translation": "己方队伍被一片沼泽包围了。"
+  },
+  {
+    "index": 179,
+    "key": "XY_Game_0124_0179",
+    "original": "あいての　まわりに\nしつげんが　ひろがった！",
+    "translation": "对方队伍被一片沼泽包围了。"
+  },
+  {
+    "index": 180,
+    "key": "XY_Game_0124_0180",
+    "original": "みかたの　まわりの\nしつげんが　きえさった！",
+    "translation": "己方队伍的周围沼泽消失了。"
+  },
+  {
+    "index": 181,
+    "key": "XY_Game_0124_0181",
+    "original": "あいての　まわりの\nしつげんが　きえさった！",
+    "translation": "对方队伍周围的沼泽消失了。"
+  },
+  {
+    "index": 182,
+    "key": "XY_Game_0124_0182",
+    "original": "みかたは　きんちょうして\nきのみが　たべられなくなった！",
+    "translation": "己方队伍紧张得连树果\n都吃不了了。"
+  },
+  {
+    "index": 183,
+    "key": "XY_Game_0124_0183",
+    "original": "あいては　きんちょうして\nきのみが　たべられなくなった！",
+    "translation": "对方队伍紧张得连树果\n都吃不了了。"
+  },
+  {
+    "index": 184,
+    "key": "XY_Game_0124_0184",
+    "original": "ぼうぎょと　とくぼうが　いれかわる\nくうかんを　つくりだした！",
+    "translation": "它创造了一个奇异空间，场上宝可梦的\n防御和特防点数互换了。"
+  },
+  {
+    "index": 185,
+    "key": "XY_Game_0124_0185",
+    "original": "ワンダールームが　かいじょされ\nぼうぎょと　とくぼうが　もとにもどった！",
+    "translation": "奇妙空间消失了，宝可梦的防御和\n特防点数都恢复正常了。"
+  },
+  {
+    "index": 186,
+    "key": "XY_Game_0124_0186",
+    "original": "もたせた　どうぐの　こうかが\nなくなる　くうかんを　つくりだした！",
+    "translation": "它创造了一个奇异空间，场上宝可梦\n携带的道具都失去效果了。"
+  },
+  {
+    "index": 187,
+    "key": "XY_Game_0124_0187",
+    "original": "マジックルームが　かいじょされ\nどうぐの　こうかが　もとにもどった！",
+    "translation": "魔法空间消失了，携带道具的\n效果恢复正常。"
+  },
+  {
+    "index": 188,
+    "key": "XY_Game_0124_0188",
+    "original": "[VAR 0109(0000)]は　[VAR 0107(0001)]の\nいりょくを　つよめた！",
+    "translation": "[VAR 0109(0000)]加强了[VAR 0107(0001)]的威力。"
+  },
+  {
+    "index": 189,
+    "key": "XY_Game_0124_0189",
+    "original": "せいげんじかんが　なくなりました！\nたいせんを　しゅうりょう　します！",
+    "translation": "时间到了！\n对战结束！"
+  },
+  {
+    "index": 190,
+    "key": "XY_Game_0124_0190",
+    "original": "しょうぶの　じかんが　ながすぎるため\nさいせいを　ちゅうだん　します！",
+    "translation": "对战时间太长了，回放被取消了。"
+  },
+  {
+    "index": 191,
+    "key": "XY_Game_0124_0191",
+    "original": "ダルマモード　はつどう！",
+    "translation": "达摩模式发动。"
+  },
+  {
+    "index": 192,
+    "key": "XY_Game_0124_0192",
+    "original": "ダルマモード　かいじょ！",
+    "translation": "达摩模式解除。"
+  },
+  {
+    "index": 193,
+    "key": "XY_Game_0124_0193",
+    "original": "2つのわざが　1つになった！\nコンビネーションわざ　だ！",
+    "translation": "两个招式融合成了一个\n组合招式。"
+  },
+  {
+    "index": 194,
+    "key": "XY_Game_0124_0194",
+    "original": "[VAR 010C(0000)]は　いうことを　きかない！",
+    "translation": "[VAR 010C(0000)]没有听你的话。"
+  },
+  {
+    "index": 195,
+    "key": "XY_Game_0124_0195",
+    "original": "[VAR 010C(0000)]は　なまけている！",
+    "translation": "[VAR 010C(0000)]自己去玩了。"
+  },
+  {
+    "index": 196,
+    "key": "XY_Game_0124_0196",
+    "original": "[VAR 010C(0000)]は　そっぽをむいた！",
+    "translation": "[VAR 010C(0000)]没有理睬你。"
+  },
+  {
+    "index": 197,
+    "key": "XY_Game_0124_0197",
+    "original": "[VAR 010C(0000)]は　しらんぷりした！",
+    "translation": "[VAR 010C(0000)]装作了没有听见的样子。"
+  },
+  {
+    "index": 198,
+    "key": "XY_Game_0124_0198",
+    "original": "[VAR 010C(0000)]は　めいれいを　むしした！",
+    "translation": "[VAR 010C(0000)]无视了命令。"
+  },
+  {
+    "index": 199,
+    "key": "XY_Game_0124_0199",
+    "original": "[VAR 010C(0000)]は　ひるねを　はじめた！",
+    "translation": "[VAR 010C(0000)]开始打盹了。"
+  },
+  {
+    "index": 200,
+    "key": "XY_Game_0124_0200",
+    "original": "[VAR 010C(0000)]は　ねむったまま\nめいれいを　むしした！",
+    "translation": "[VAR 010C(0000)]无视了命令，\n继续睡觉了。"
+  },
+  {
+    "index": 201,
+    "key": "XY_Game_0124_0201",
+    "original": "リセットムーブ！！",
+    "translation": "招式重置。"
+  },
+  {
+    "index": 202,
+    "key": "XY_Game_0124_0202",
+    "original": "しかし　この　どうぐを\nつかえる　ばしょに　いなかった！",
+    "translation": "然而这个道具并没有什么效果。"
+  },
+  {
+    "index": 203,
+    "key": "XY_Game_0124_0203",
+    "original": "[VAR 010C(0000)]は　フリーフォールで\nじゆうに　ならない！",
+    "translation": "[VAR 010C(0000)]被自由落体带到天上去了，\n所以它就不能离场了。"
+  },
+  {
+    "index": 204,
+    "key": "XY_Game_0124_0204",
+    "original": "こうさんが　えらばれました",
+    "translation": "对方投降了。"
+  },
+  {
+    "index": 205,
+    "key": "XY_Game_0124_0205",
+    "original": "あしもとに　くさが　おいしげった！",
+    "translation": "草长满了整个战场。"
+  },
+  {
+    "index": 206,
+    "key": "XY_Game_0124_0206",
+    "original": "あしもとの　くさが　きえさった！",
+    "translation": "战场上的草已经消失了。"
+  },
+  {
+    "index": 207,
+    "key": "XY_Game_0124_0207",
+    "original": "あしもとに　きりが　たちこめた！",
+    "translation": "战场上出现了一层薄雾。"
+  },
+  {
+    "index": 208,
+    "key": "XY_Game_0124_0208",
+    "original": "あしもとの　きりが　きえさった！",
+    "translation": "战场上的薄雾已经消退了。"
+  },
+  {
+    "index": 209,
+    "key": "XY_Game_0124_0209",
+    "original": "あしもとに　でんきが　かけめぐる！",
+    "translation": "战场上布满了电流。"
+  },
+  {
+    "index": 210,
+    "key": "XY_Game_0124_0210",
+    "original": "あしもとの　でんきが　きえさった！",
+    "translation": "战场上的电流已经消失了。"
+  },
+  {
+    "index": 211,
+    "key": "XY_Game_0124_0211",
+    "original": "みかたの　まわりを\nトリックガードが　まもっている！",
+    "translation": "戏法防守把己方队伍\n给保护住了。"
+  },
+  {
+    "index": 212,
+    "key": "XY_Game_0124_0212",
+    "original": "あいての　まわりを\nトリックガードが　まもっている！",
+    "translation": "戏法防守把对方队伍\n给保护住了。"
+  },
+  {
+    "index": 213,
+    "key": "XY_Game_0124_0213",
+    "original": "[VAR 0107(0000)]は\nたたみがえしで　ふせがれた！",
+    "translation": "[VAR 0107(0000)]被垫子防御住了。"
+  },
+  {
+    "index": 214,
+    "key": "XY_Game_0124_0214",
+    "original": "みかたの　あしもとに\nねばねばネットが　ひろがった！",
+    "translation": "己方队伍的脚下散落了\n一张黏糊糊的网。"
+  },
+  {
+    "index": 215,
+    "key": "XY_Game_0124_0215",
+    "original": "あいての　あしもとに\nねばねばネットが　ひろがった！",
+    "translation": "对方队伍的脚下散落了\n一张黏糊糊的网。"
+  },
+  {
+    "index": 216,
+    "key": "XY_Game_0124_0216",
+    "original": "みかたの　あしもとの\nねばねばネットが　きえさった！",
+    "translation": "黏糊糊的网已经从己方队伍的\n脚下消失了。"
+  },
+  {
+    "index": 217,
+    "key": "XY_Game_0124_0217",
+    "original": "あいての　あしもとの\nねばねばネットが　きえさった！",
+    "translation": "黏糊糊的网已经从对方队伍的\n脚下消失了。"
+  },
+  {
+    "index": 218,
+    "key": "XY_Game_0124_0218",
+    "original": "きのみを　たべていないので\nわざが　だせない！",
+    "translation": "由于没有吃过树果，你的宝可梦\n不能使用此招式。"
+  },
+  {
+    "index": 219,
+    "key": "XY_Game_0124_0219",
+    "original": "[VAR 0100(0000)]は\n[VAR 0109(0001)]を　ひろった！",
+    "translation": "[VAR 0100(0000)]捡到了[VAR 0109(0001)]。"
+  },
+  {
+    "index": 220,
+    "key": "XY_Game_0124_0220",
+    "original": "[VAR 010C(0000)]は　[VAR 0100(0001)]に\nいいところを　みせようと　ふんばった！",
+    "translation": "[VAR 010C(0000)]向[VAR 0100(0001)]逞了逞强。"
+  },
+  {
+    "index": 221,
+    "key": "XY_Game_0124_0221",
+    "original": "[VAR 010C(0000)]は　[VAR 0100(0001)]に　しんぱいを\nさせまいと　なんとか　めをさました！",
+    "translation": "[VAR 010C(0000)]为了不让[VAR 0100(0001)]担心，\n自己给醒了过来。"
+  },
+  {
+    "index": 222,
+    "key": "XY_Game_0124_0222",
+    "original": "[VAR 010C(0000)]は　[VAR 0100(0001)]に　しんぱいを\nさせまいと　じりきで　どくを　なおした！",
+    "translation": "[VAR 010C(0000)]为了不让[VAR 0100(0001)]担心，\n自己给自己解毒了。"
+  },
+  {
+    "index": 223,
+    "key": "XY_Game_0124_0223",
+    "original": "[VAR 010C(0000)]は　[VAR 0100(0001)]に　しんぱいを\nさせまいと　フーフーして　やけどを　なおした！",
+    "translation": "[VAR 010C(0000)]为了不让[VAR 0100(0001)]担心，\n自己治好了灼伤。"
+  },
+  {
+    "index": 224,
+    "key": "XY_Game_0124_0224",
+    "original": "[VAR 010C(0000)]は　[VAR 0100(0001)]に　しんぱいを\nさせまいと　きあいで　まひを　なおした！",
+    "translation": "[VAR 010C(0000)]为了不让[VAR 0100(0001)]担心，\n解除了麻痹。"
+  },
+  {
+    "index": 225,
+    "key": "XY_Game_0124_0225",
+    "original": "[VAR 010C(0000)]は　[VAR 0100(0001)]に　しんぱいを\nさせまいと　がんばって　こおりを　とかした！",
+    "translation": "[VAR 010C(0000)]为了不让[VAR 0100(0001)]担心，\n自己把冰给融化了。"
+  },
+  {
+    "index": 226,
+    "key": "XY_Game_0124_0226",
+    "original": "[VAR 010C(0000)]は　[VAR 0100(0001)]の　しじに\nいきをあわせて　わざを　よけた！",
+    "translation": "[VAR 010C(0000)]读懂了[VAR 0100(0001)]的想法，\n躲开了对方的招式。"
+  },
+  {
+    "index": 227,
+    "key": "XY_Game_0124_0227",
+    "original": "[VAR 010C(0000)]は　[VAR 0100(0001)]の　しじに\nいきをあわせて　わざを　きゅうしょに　あてた！",
+    "translation": "[VAR 010C(0000)]读懂了[VAR 0100(0001)]的想法，\n击中了对方的要害。"
+  },
+  {
+    "index": 228,
+    "key": "XY_Game_0124_0228",
+    "original": "[VAR 010C(0000)]は\n[VAR 0100(0001)]のほうを　むいて　うなずいた！",
+    "translation": "[VAR 010C(0000)]回过头来朝[VAR 0100(0001)]点了点头。"
+  },
+  {
+    "index": 229,
+    "key": "XY_Game_0124_0229",
+    "original": "[VAR 010C(0000)]は　[VAR 0100(0001)]を\nしんらいの　めで　みている！",
+    "translation": "[VAR 010C(0000)]用信赖的目光看了看[VAR 0100(0001)]。"
+  },
+  {
+    "index": 230,
+    "key": "XY_Game_0124_0230",
+    "original": "[VAR 010C(0000)]は　[VAR 0100(0001)]の\nさくせんを　たよりにしている！",
+    "translation": "[VAR 010C(0000)]相信[VAR 0100(0001)]能想出\n最好的战术。"
+  },
+  {
+    "index": 231,
+    "key": "XY_Game_0124_0231",
+    "original": "[VAR 010C(0000)]は　[VAR 0100(0001)]と\nいきが　ぴったりだ！",
+    "translation": "[VAR 010C(0000)]和[VAR 0100(0001)]彼此之间\n心意相通。"
+  },
+  {
+    "index": 232,
+    "key": "XY_Game_0124_0232",
+    "original": "[VAR 010C(0000)]は　[VAR 0100(0001)]の\nバッグが　きになるみたい……",
+    "translation": "[VAR 010C(0000)]似乎很在意[VAR 0100(0001)]的包包呢……"
+  },
+  {
+    "index": 233,
+    "key": "XY_Game_0124_0233",
+    "original": "[VAR 010C(0000)]は　いつになく\nやるきマンマンだ！",
+    "translation": "[VAR 010C(0000)]对对战充满了干劲。"
+  },
+  {
+    "index": 234,
+    "key": "XY_Game_0124_0234",
+    "original": "[VAR 010C(0000)]は　[VAR 0100(0001)]と\nあそびたいのを　がまんしている……",
+    "translation": "[VAR 010C(0000)]很想和[VAR 0100(0001)]一起玩呢……"
+  },
+  {
+    "index": 235,
+    "key": "XY_Game_0124_0235",
+    "original": "[VAR 010C(0000)]は　あいての　ポケモンの\nにおいが　きになるみたい……",
+    "translation": "[VAR 010C(0000)]似乎很在意对方宝可梦的气味呢……"
+  },
+  {
+    "index": 236,
+    "key": "XY_Game_0124_0236",
+    "original": "[VAR 010C(0000)]は　[VAR 0100(0001)]の\nにおいに　うっとりしている……",
+    "translation": "[VAR 010C(0000)]对[VAR 0100(0001)]身上\n熟悉的气味感到很安心呢……"
+  },
+  {
+    "index": 237,
+    "key": "XY_Game_0124_0237",
+    "original": "[VAR 010C(0000)]は　まわりの\nようすが　きになるみたい……",
+    "translation": "[VAR 010C(0000)]似乎很在意周围的情况呢。"
+  },
+  {
+    "index": 238,
+    "key": "XY_Game_0124_0238",
+    "original": "[VAR 010C(0000)]は　[VAR 0100(0001)]と\nであったときを　おもいだしている……",
+    "translation": "[VAR 010C(0000)]想起了与[VAR 0100(0001)]初次相遇的时候……"
+  },
+  {
+    "index": 239,
+    "key": "XY_Game_0124_0239",
+    "original": "[VAR 010C(0000)]は\nちょっぴり　はりきっている",
+    "translation": "[VAR 010C(0000)]好像有点兴奋呢。"
+  },
+  {
+    "index": 240,
+    "key": "XY_Game_0124_0240",
+    "original": "[VAR 010C(0000)]は\nすこし　ボーッと　している……",
+    "translation": "[VAR 010C(0000)]好像在发呆呢……"
+  },
+  {
+    "index": 241,
+    "key": "XY_Game_0124_0241",
+    "original": "[VAR 010C(0000)]は\nちょっと　ふあんそう……",
+    "translation": "[VAR 010C(0000)]好像有些不安呢……"
+  },
+  {
+    "index": 242,
+    "key": "XY_Game_0124_0242",
+    "original": "[VAR 010C(0000)]の　テンションが\nちょっと　たかい",
+    "translation": "[VAR 010C(0000)]好像有些激动呢。"
+  },
+  {
+    "index": 243,
+    "key": "XY_Game_0124_0243",
+    "original": "[VAR 010C(0000)]は\nうずうず　している……",
+    "translation": "[VAR 010C(0000)]已经跃跃欲试了。"
+  },
+  {
+    "index": 244,
+    "key": "XY_Game_0124_0244",
+    "original": "いっておいで！　[VAR 010C(0000)]！",
+    "translation": "[VAR 010C(0000)]，就决定是你了，\n你一定能行的！"
+  },
+  {
+    "index": 245,
+    "key": "XY_Game_0124_0245",
+    "original": "[VAR 010C(0000)]　こうたい！\nもどっておいで！",
+    "translation": "[VAR 010C(0000)]，快回来吧，你刚才的表现非常出色！"
+  },
+  {
+    "index": 246,
+    "key": "XY_Game_0124_0246",
+    "original": "やったね！",
+    "translation": "干得漂亮，我就知道\n你能行的！"
+  },
+  {
+    "index": 247,
+    "key": "XY_Game_0124_0247",
+    "original": "[VAR 010C(0000)]は　ちょっと\nピンチで　なきそう……",
+    "translation": "[VAR 010C(0000)]伤心得都快要哭出来了……"
+  },
+  {
+    "index": 248,
+    "key": "XY_Game_0124_0248",
+    "original": "[VAR 010C(0000)]は　よろこんでいる！",
+    "translation": "[VAR 010C(0000)]已经欣喜若狂了。"
+  },
+  {
+    "index": 249,
+    "key": "XY_Game_0124_0249",
+    "original": "むにゃむにゃ……",
+    "translation": "呼噜……呼噜……"
+  },
+  {
+    "index": 250,
+    "key": "XY_Game_0124_0250",
+    "original": "[VAR 018D(0000)]から\n[VAR 0110(0001)]が　おくられてきた！",
+    "translation": "[VAR 018D(0000)]传来了[VAR 0110(0001)]。"
+  },
+  {
+    "index": 251,
+    "key": "XY_Game_0124_0251",
+    "original": "[VAR 0200(0000)]ひき　どうじに　たおした！",
+    "translation": "你同时把[VAR 0200(0000)]只宝可梦\n给击倒了呢。"
+  },
+  {
+    "index": 252,
+    "key": "XY_Game_0124_0252",
+    "original": "ブレードフォルム　チェンジ！",
+    "translation": "刀剑形态，变身！"
+  },
+  {
+    "index": 253,
+    "key": "XY_Game_0124_0253",
+    "original": "シールドフォルム　チェンジ！",
+    "translation": "盾牌形态，变身！"
+  },
+  {
+    "index": 254,
+    "key": "XY_Game_0124_0254",
+    "original": "[VAR 0102(0000)]の\n[VAR 0109(0001)]も　おみとおしだ！",
+    "translation": "[VAR 0102(0000)]被搜出来了一个[VAR 0109(0001)]了。"
+  },
+  {
+    "index": 255,
+    "key": "XY_Game_0124_0255",
+    "original": "みんなが　ハッピーなきぶんに\nつつまれた！",
+    "translation": "大家都陷入了一片喜气洋洋的气氛之中。"
+  },
+  {
+    "index": 256,
+    "key": "XY_Game_0124_0256",
+    "original": "この　わざは　スカイバトルで\nうまく　だせない！",
+    "translation": "在空中对战中这个招式不太有效。"
+  },
+  {
+    "index": 257,
+    "key": "XY_Game_0124_0257",
+    "original": "でんしのシャワーが　ふりそそいだ！",
+    "translation": "大量的离子洒落在了战场上。"
+  },
+  {
+    "index": 258,
+    "key": "XY_Game_0124_0258",
+    "original": "つぎのターンは　にげられない！",
+    "translation": "下回合所有的宝可梦都不能逃走。"
+  },
+  {
+    "index": 259,
+    "key": "XY_Game_0124_0259",
+    "original": "[VAR 0107(0000)]に　はんのうして\nふんじんが　ばくはつした！",
+    "translation": "[VAR 0107(0000)]和宝可梦身上的粉尘\n起了反应，发生了爆炸。"
+  },
+  {
+    "index": 260,
+    "key": "XY_Game_0124_0260",
+    "original": "（[VAR 0200(0000)]）のゆびをふる　[VAR 0202(0001)]：[VAR 0107(0002)]",
+    "translation": "[VAR 0200(0000)]的挥指[VAR 0202(0001)]：\n[VAR 0107(0002)]"
+  },
+  {
+    "index": 261,
+    "key": "XY_Game_0124_0261",
+    "original": "うわっ！　やせいの\n[VAR 0101(0000)]が　くさのなかから　でてきた！",
+    "translation": "哇，有只野生的[VAR 0101(0000)]\n从草丛中跳出来了！"
+  },
+  {
+    "index": 262,
+    "key": "XY_Game_0124_0262",
+    "original": "うわっ！　やせいの\n[VAR 0101(0000)]が　つちのなかから　でてきた！",
+    "translation": "哇，有只野生的[VAR 0101(0000)]\n从地下钻出来了！"
+  },
+  {
+    "index": 263,
+    "key": "XY_Game_0124_0263",
+    "original": "うわっ！　やせいの\n[VAR 0101(0000)]が　そらから　とびかかってきた！",
+    "translation": "哇，有只野生的[VAR 0101(0000)]\n从空中俯冲下来了！"
+  },
+  {
+    "index": 264,
+    "key": "XY_Game_0124_0264",
+    "original": "うわっ！　やせいの\n[VAR 0101(0000)]が　てんじょうから　おちてきた！",
+    "translation": "哇，有只野生的[VAR 0101(0000)]\n从上面掉下来了！"
+  },
+  {
+    "index": 265,
+    "key": "XY_Game_0124_0265",
+    "original": "うわっ！　やせいの\n[VAR 0101(0000)]が　ゴミばこから　でてきた！",
+    "translation": "哇，有只野生的[VAR 0101(0000)]\n从垃圾桶里钻出来了！"
+  },
+  {
+    "index": 266,
+    "key": "XY_Game_0124_0266",
+    "original": "[VAR 018D(0000)]が　つかった\n[VAR 0110(0001)]が　はつどうした！",
+    "translation": "[VAR 018D(0000)]使用了[VAR 0110(0001)]。"
+  },
+  {
+    "index": 267,
+    "key": "XY_Game_0124_0267",
+    "original": "おめでとう！\n[VAR 0100(0000)]！！",
+    "translation": "[VAR 0100(0000)]，恭喜你了！"
+  }
+]

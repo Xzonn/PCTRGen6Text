@@ -1,0 +1,98 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Story_0221_0000",
+    "original": "こんにちは！\\c\nはなを　せかいに　ひろめる\nフラワーショップ　サン・トウカです！",
+    "translation": "Hello!\\c\nThis is the Pretty Petal flower shop.\nSpreading flowers throughout the world!"
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Story_0221_0001",
+    "original": "あなたの　なまえは……\\c\n[VAR 0100(0000)]くん　ね！\nとっても　いい　なまえだね！",
+    "translation": "Your name is?\\c\n[VAR 0100(0000)].\nThat’s a nice name."
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Story_0221_0002",
+    "original": "あなたの　なまえは……\\c\n[VAR 0100(0000)]さん　ね！\nとっても　いい　なまえだね！",
+    "translation": "Your name is?\\c\n[VAR 0100(0000)].\nThat’s a nice name."
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Story_0221_0003",
+    "original": "[VAR 0100(0000)]くん\nきのみの　こと　しりたい？",
+    "translation": "[VAR 0100(0000)], would you like to learn\nabout Berries?"
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Story_0221_0004",
+    "original": "[VAR 0100(0000)]さん\nきのみの　こと　しりたい？",
+    "translation": "[VAR 0100(0000)], would you like to learn\nabout Berries?"
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Story_0221_0005",
+    "original": "きのみはね　ふかふかの　つちの\nところで　たまに　とれるの\\r\nでね……\\c\nとったら　その１つを　また　うめるの！\\c\nそうすると　その　きのみ　から\nめがでて　みきが　できて　はながさいて\\r\nまた　きのみ　が　できるの\\c\nそうやって　はなを　ふやして\nせかいじゅうを　はないっぱいに　するのが\\r\nわたしの　ゆめ　なんだ！",
+    "translation": "Berries grow on trees that thrive only in soft soil.\\c\nIf you take some Berries, be sure to plant one in\nsoft soil.\\c\nA planted Berry will soon sprout, grow into a plant,\nflower beautifully, and then grow Berries again.\\c\nI want to see the whole wide world filled with\nbeautiful flowers.\\r\nThat’s my dream."
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Story_0221_0006",
+    "original": "だから　[VAR 0100(0000)]くんも　きのみを　うめて\nせかいに　はなを　ふやしてね！",
+    "translation": "Please help me, [VAR 0100(0000)].\nPlant Berries, and bring more flowers into the world."
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Story_0221_0007",
+    "original": "だから　[VAR 0100(0000)]さんも　きのみを　うめて\nせかいに　はなを　ふやしてね！",
+    "translation": "Please help me, [VAR 0100(0000)].\nPlant Berries, and bring more flowers into the world."
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Story_0221_0008",
+    "original": "おはなって　とっても　しあわせな　きぶんに\nしてくれるよね",
+    "translation": "Flowers bring so much happiness to people, don’t they?"
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Story_0221_0009",
+    "original": "こんにちは！\\c\nおはなは　こころを　こめて　せわを　すれば\nきれいに　さいて　きのみを　たくさん　つけるの\\c\nあなたも　せわを　したく　なった　でしょ？\nこれ　あげるわ",
+    "translation": "Hello!\\c\nFlowers will bloom beautifully and bear many\nBerries if you take good care of them.\\c\nYou’ll like tending flowers, I’m sure.\nYou can have this."
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Story_0221_0010",
+    "original": "きのみが　そだつ　たびに\nじょうろで　みずを　あげてね！\\c\nあとね\\c\nきのみは　ずっと　ずっと　ほうっておくと\nじめんに　おちてしまうの\\r\nでもね　そこから　また　めがでて　くるの！\\c\nすごいよね！\nいきものの　ちからを　かんじるよね",
+    "translation": "While Berry plants are growing,\nwater them with the Wailmer Pail.\\c\nOh, another thing.\\c\nIf you don’t pick Berries for a while,\nthey’ll drop off onto the ground.\\r\nBut they’ll sprout again.\\c\nIsn’t that awesome?\nIt’s like they have the will to live."
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Story_0221_0011",
+    "original": "おねーちゃんたちを　みならって\nがんばって　おはなを　そだててるの\\c\nはい！　これあげる！",
+    "translation": "I’m trying to be like my big sisters.\nI’m growing flowers, too!\\c\nHere you go! It’s for you!"
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Story_0221_0012",
+    "original": "きのみは　うめて　そだてたり\nポケモンに　もたせたり　できるの\\c\nでも　さいきん　きのみを　いくつか　まぜると\nポケモンの　おかしになる　きかいが\\r\nある　らしいんだ\\c\nあたしも　おかし　ほしー",
+    "translation": "You can plant a Berry to grow more Berries,\nor you can have a Pokémon hold it.\\c\nBut now there’s a machine that mixes up\ndifferent Berries to makes candies for Pokémon.\\c\n...I want some candy, too."
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Story_0221_0013",
+    "original": "いろとりどりの　はなが　ならんでいる\nなんだか　とっても　いい　かおり……",
+    "translation": "Flowers of various colors are blooming.\nThey smell wonderful..."
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Story_0221_0014",
+    "original": "じぶんが　うえた　きのみの　ばしょは\nマップナビで　『きのみ』を　えらぶと\\r\nかくにん　できちゃうのよ",
+    "translation": "Select “Berries” on your AreaNav, and you can\ncheck the places where you planted Berries."
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Story_0221_0015",
+    "original": "それとね　うえた　ばしょに\nきのみが　できると\\r\nマップナビの　きのみリストに\\r\nきのみマークが　つくからね\\c\nこまめに　チェックするのが　オススメよ",
+    "translation": "And when the Berry plants sprout Berries, Berry symbols\nwill be shown on the Berry list on your AreaNav.\\c\nSo I recommend you check it often."
+  }
+]

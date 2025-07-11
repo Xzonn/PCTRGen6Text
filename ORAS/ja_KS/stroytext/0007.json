@@ -1,0 +1,85 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Story_0007_0000",
+    "original": "じどう　はんばいき　がある！\nほしい　のみもの　は……",
+    "translation": "自動販売機が　ある！\n欲しい　のみもの　は……"
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Story_0007_0001",
+    "original": "ガゴン！",
+    "translation": "ガゴン！"
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Story_0007_0002",
+    "original": "[VAR 0109(0000)]が　でてきた！",
+    "translation": "[VAR 0109(0000)]が　でてきた！"
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Story_0007_0003",
+    "original": "あたりだ！　もういっぽん\n[VAR 0109(0000)]が　でてきた！",
+    "translation": "当たりだ！　もう一本\n[VAR 0109(0000)]が　でてきた！"
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Story_0007_0004",
+    "original": "おかねが　たりない！",
+    "translation": "お金が　たりない！"
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Story_0007_0005",
+    "original": "……やっぱり　やめた！",
+    "translation": "……やっぱり　やめた！"
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Story_0007_0006",
+    "original": "もういっぽん　かう？",
+    "translation": "もう一本　買う？"
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Story_0007_0007",
+    "trash": true
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Story_0007_0008",
+    "original": "おおあたりだ！　さらに　いっぽん\n[VAR 0109(0000)]が　でてきた！",
+    "translation": "大当たりだ！　さらに　一本\n[VAR 0109(0000)]が　でてきた！"
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Story_0007_0009",
+    "original": "おいしいみず　[VAR BD03(0000)][VAR 0202(0001)]円",
+    "translation": "おいしいみず　[VAR BD03(0000)][VAR 0202(0001)]円"
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Story_0007_0010",
+    "original": "サイコソーダ　[VAR BD03(0000)][VAR 0202(0001)]円",
+    "translation": "サイコソーダ　[VAR BD03(0000)][VAR 0202(0001)]円"
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Story_0007_0011",
+    "original": "ミックスオレ　[VAR BD03(0000)][VAR 0202(0001)]円",
+    "translation": "ミックスオレ　[VAR BD03(0000)][VAR 0202(0001)]円"
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Story_0007_0012",
+    "original": "やめる",
+    "translation": "やめる"
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Story_0007_0013",
+    "original": "これいじょう　もちきれない！",
+    "translation": "これ以上　持ちきれない！"
+  }
+]

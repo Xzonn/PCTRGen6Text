@@ -1,0 +1,485 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Game_0030_0000",
+    "original": "[VAR 0102(0000)]",
+    "translation": "[VAR 0102(0000)]",
+    "trash": true
+  },
+  {
+    "index": 1,
+    "key": "XY_Game_0030_0001",
+    "original": "[VAR FF00(0002)]♂[VAR FF00(0000)]",
+    "translation": "[VAR FF00(0002)]\uE08E[VAR FF00(0000)]"
+  },
+  {
+    "index": 2,
+    "key": "XY_Game_0030_0002",
+    "original": "[VAR FF00(0001)]♀[VAR FF00(0000)]",
+    "translation": "[VAR FF00(0001)]\uE08F[VAR FF00(0000)]"
+  },
+  {
+    "index": 3,
+    "key": "XY_Game_0030_0003",
+    "original": "Lv.",
+    "translation": "Lv."
+  },
+  {
+    "index": 4,
+    "key": "XY_Game_0030_0004",
+    "original": "[VAR 0202(0000)]",
+    "translation": "[VAR 0202(0000)]",
+    "trash": true
+  },
+  {
+    "index": 5,
+    "key": "XY_Game_0030_0005",
+    "original": "[VAR 0109(0000)]",
+    "translation": "[VAR 0109(0000)]",
+    "trash": true
+  },
+  {
+    "index": 6,
+    "key": "XY_Game_0030_0006",
+    "original": "",
+    "translation": "",
+    "trash": true
+  },
+  {
+    "index": 7,
+    "key": "XY_Game_0030_0007",
+    "original": "てもち",
+    "translation": "IN PARTY"
+  },
+  {
+    "index": 8,
+    "key": "XY_Game_0030_0008",
+    "original": "[VAR 010B(0000)]",
+    "translation": "[VAR 010B(0000)]",
+    "trash": true
+  },
+  {
+    "index": 9,
+    "key": "XY_Game_0030_0009",
+    "original": "あいてに　みせる",
+    "translation": "SHOW"
+  },
+  {
+    "index": 10,
+    "key": "XY_Game_0030_0010",
+    "original": "こうかんにだす",
+    "translation": "OFFER"
+  },
+  {
+    "index": 11,
+    "key": "XY_Game_0030_0011",
+    "original": "こうかんする",
+    "translation": "TRADE"
+  },
+  {
+    "index": 12,
+    "key": "XY_Game_0030_0012",
+    "original": "つよさをみる",
+    "translation": "SUMMARY"
+  },
+  {
+    "index": 13,
+    "key": "XY_Game_0030_0013",
+    "original": "やめる",
+    "translation": "CANCEL"
+  },
+  {
+    "index": 14,
+    "key": "XY_Game_0030_0014",
+    "original": "こうかんを　やめますか？",
+    "translation": "Cancel Trade?"
+  },
+  {
+    "index": 15,
+    "key": "XY_Game_0030_0015",
+    "original": "はい",
+    "translation": "YES"
+  },
+  {
+    "index": 16,
+    "key": "XY_Game_0030_0016",
+    "original": "いいえ",
+    "translation": "NO"
+  },
+  {
+    "index": 17,
+    "key": "XY_Game_0030_0017",
+    "original": "あいての　しゅうりょうを\nまっています……",
+    "translation": "Waiting for the other player to finish..."
+  },
+  {
+    "index": 18,
+    "key": "XY_Game_0030_0018",
+    "original": "こうかんを　しゅうりょう　します",
+    "translation": "The trade will be ended."
+  },
+  {
+    "index": 19,
+    "key": "XY_Game_0030_0019",
+    "original": "たいせつな　わざを　おぼえているので\nてもちから　はずせません",
+    "translation": "It has learned an HM move.\nYou cannot let it leave your party."
+  },
+  {
+    "index": 20,
+    "key": "XY_Game_0030_0020",
+    "original": "つうしん　たいきちゅう！\nしばらく　おまちください",
+    "translation": "Communicating. Please stand by..."
+  },
+  {
+    "index": 21,
+    "key": "XY_Game_0030_0021",
+    "original": "[VAR 0101(0000)]と　[VAR 0101(0001)]を\nこうかん　しますか？",
+    "translation": "Trade [VAR 0101(0000)] in return for\n[VAR 0101(0001)]?"
+  },
+  {
+    "index": 22,
+    "key": "XY_Game_0030_0022",
+    "original": "こうかんは\nキャンセルされました",
+    "translation": "The trade has been canceled."
+  },
+  {
+    "index": 23,
+    "key": "XY_Game_0030_0023",
+    "original": "その　ポケモンを　こうかんすると\nぼうけん　できなくなっちゃうよ！",
+    "translation": "You need that Pokémon to\nget through your adventure!"
+  },
+  {
+    "index": 24,
+    "key": "XY_Game_0030_0024",
+    "original": "じぶんが　こうかん　できない\nポケモンを　だしています",
+    "translation": "There is a Pokémon that cannot be\ntraded in your party."
+  },
+  {
+    "index": 25,
+    "key": "XY_Game_0030_0025",
+    "original": "あいてが　こうかん　できない\nポケモンを　だしています",
+    "translation": "There is a Pokémon that cannot be\ntraded in the other Trainer’s party."
+  },
+  {
+    "index": 26,
+    "key": "XY_Game_0030_0026",
+    "original": "あいての　せんたくを　まっています",
+    "translation": "Waiting for the other player’s choice."
+  },
+  {
+    "index": 27,
+    "key": "XY_Game_0030_0027",
+    "original": "みつけたい　ポケモンの\nかしらもじを　えらんでください",
+    "translation": "Select the first letter in the name of\nthe Pokémon you want to find."
+  },
+  {
+    "index": 28,
+    "key": "XY_Game_0030_0028",
+    "original": "えらんだ　かしらもじの\nポケモンは　いません",
+    "translation": "No Pokémon with the selected\nletter was found."
+  },
+  {
+    "index": 29,
+    "key": "XY_Game_0030_0029",
+    "original": "[VAR 0102(0000)]を　[VAR 0100(0002)]へ　おくります！！\nバイバイ　[VAR 0102(0000)]！",
+    "translation": "Sending [VAR 0102(0000)] to [VAR 0100(0002)].\nGood-bye, [VAR 0102(0000)]!"
+  },
+  {
+    "index": 30,
+    "key": "XY_Game_0030_0030",
+    "original": "[VAR 0102(0000)]を　[VAR 0100(0002)]に　かえします！\nありがとう　[VAR 0102(0000)]！",
+    "translation": "Returning [VAR 0102(0000)] to [VAR 0100(0002)].\nGood-bye, [VAR 0102(0000)]!"
+  },
+  {
+    "index": 31,
+    "key": "XY_Game_0030_0031",
+    "original": "[VAR 0100(0002)]から\n[VAR 0102(0001)]が　おくられてきた",
+    "translation": "[VAR 0100(0002)] sent over [VAR 0102(0001)]."
+  },
+  {
+    "index": 32,
+    "key": "XY_Game_0030_0032",
+    "original": "[VAR 0100(0002)]の　ところから\n[VAR 0102(0001)]が　もどってきた！",
+    "translation": "[VAR 0100(0002)] sent over [VAR 0102(0001)]."
+  },
+  {
+    "index": 33,
+    "key": "XY_Game_0030_0033",
+    "original": "[VAR 0102(0001)]を\nかわいがって　あげてね！",
+    "translation": "Take good care of [VAR 0102(0001)]!"
+  },
+  {
+    "index": 34,
+    "key": "XY_Game_0030_0034",
+    "original": "おかえり　[VAR 0102(0001)]！",
+    "translation": "Welcome back, [VAR 0102(0001)]!"
+  },
+  {
+    "index": 35,
+    "key": "XY_Game_0030_0035",
+    "original": "[VAR 0102(0000)]を　GTSに　おくります！！\nバイバイ　[VAR 0102(0000)]！",
+    "translation": "Sending [VAR 0102(0000)] to the GTS!\nGood-bye, [VAR 0102(0000)]!"
+  },
+  {
+    "index": 36,
+    "key": "XY_Game_0030_0036",
+    "original": "[VAR 0102(0000)]を　GTSに　あずけます！！\nバイバイ　[VAR 0102(0000)]！",
+    "translation": "Depositing [VAR 0102(0000)] in the GTS!\nGood-bye, [VAR 0102(0000)]!"
+  },
+  {
+    "index": 37,
+    "key": "XY_Game_0030_0037",
+    "original": "[VAR 0102(0001)]が\nGTSから　もどってきた！",
+    "translation": "[VAR 0102(0001)] came back from the GTS!"
+  },
+  {
+    "index": 38,
+    "key": "XY_Game_0030_0038",
+    "original": "[VAR 0102(0001)]が\nGTSから　やってきた！",
+    "translation": "[VAR 0102(0001)] came from the GTS!"
+  },
+  {
+    "index": 39,
+    "key": "XY_Game_0030_0039",
+    "original": "[VAR 0102(0001)]を　ひきとった！",
+    "translation": "[VAR 0102(0001)] was taken out."
+  },
+  {
+    "index": 40,
+    "key": "XY_Game_0030_0040",
+    "original": "おかえり　[VAR 0102(0001)]！",
+    "translation": "Welcome back, [VAR 0102(0001)]!"
+  },
+  {
+    "index": 41,
+    "key": "XY_Game_0030_0041",
+    "original": "[VAR 0102(0001)]を\nかわいがって　あげてね！",
+    "translation": "Take good care of [VAR 0102(0001)]!"
+  },
+  {
+    "index": 42,
+    "key": "XY_Game_0030_0042",
+    "original": "「やめる」が　えらばれたので\nこうかんを　しゅうりょう　します",
+    "translation": "The other player no longer wants to trade.\nTrade canceled."
+  },
+  {
+    "index": 43,
+    "key": "XY_Game_0030_0043",
+    "trash": true
+  },
+  {
+    "index": 44,
+    "key": "XY_Game_0030_0044",
+    "trash": true
+  },
+  {
+    "index": 45,
+    "key": "XY_Game_0030_0045",
+    "trash": true
+  },
+  {
+    "index": 46,
+    "key": "XY_Game_0030_0046",
+    "trash": true
+  },
+  {
+    "index": 47,
+    "key": "XY_Game_0030_0047",
+    "trash": true
+  },
+  {
+    "index": 48,
+    "key": "XY_Game_0030_0048",
+    "trash": true
+  },
+  {
+    "index": 49,
+    "key": "XY_Game_0030_0049",
+    "trash": true
+  },
+  {
+    "index": 50,
+    "key": "XY_Game_0030_0050",
+    "trash": true
+  },
+  {
+    "index": 51,
+    "key": "XY_Game_0030_0051",
+    "trash": true
+  },
+  {
+    "index": 52,
+    "key": "XY_Game_0030_0052",
+    "trash": true
+  },
+  {
+    "index": 53,
+    "key": "XY_Game_0030_0053",
+    "trash": true
+  },
+  {
+    "index": 54,
+    "key": "XY_Game_0030_0054",
+    "trash": true
+  },
+  {
+    "index": 55,
+    "key": "XY_Game_0030_0055",
+    "trash": true
+  },
+  {
+    "index": 56,
+    "key": "XY_Game_0030_0056",
+    "trash": true
+  },
+  {
+    "index": 57,
+    "key": "XY_Game_0030_0057",
+    "trash": true
+  },
+  {
+    "index": 58,
+    "key": "XY_Game_0030_0058",
+    "trash": true
+  },
+  {
+    "index": 59,
+    "key": "XY_Game_0030_0059",
+    "trash": true
+  },
+  {
+    "index": 60,
+    "key": "XY_Game_0030_0060",
+    "trash": true
+  },
+  {
+    "index": 61,
+    "key": "XY_Game_0030_0061",
+    "trash": true
+  },
+  {
+    "index": 62,
+    "key": "XY_Game_0030_0062",
+    "trash": true
+  },
+  {
+    "index": 63,
+    "key": "XY_Game_0030_0063",
+    "trash": true
+  },
+  {
+    "index": 64,
+    "key": "XY_Game_0030_0064",
+    "trash": true
+  },
+  {
+    "index": 65,
+    "key": "XY_Game_0030_0065",
+    "trash": true
+  },
+  {
+    "index": 66,
+    "key": "XY_Game_0030_0066",
+    "trash": true
+  },
+  {
+    "index": 67,
+    "key": "XY_Game_0030_0067",
+    "trash": true
+  },
+  {
+    "index": 68,
+    "key": "XY_Game_0030_0068",
+    "trash": true
+  },
+  {
+    "index": 69,
+    "key": "XY_Game_0030_0069",
+    "trash": true
+  },
+  {
+    "index": 70,
+    "key": "XY_Game_0030_0070",
+    "trash": true
+  },
+  {
+    "index": 71,
+    "key": "XY_Game_0030_0071",
+    "trash": true
+  },
+  {
+    "index": 72,
+    "key": "XY_Game_0030_0072",
+    "trash": true
+  },
+  {
+    "index": 73,
+    "key": "XY_Game_0030_0073",
+    "trash": true
+  },
+  {
+    "index": 74,
+    "key": "XY_Game_0030_0074",
+    "trash": true
+  },
+  {
+    "index": 75,
+    "key": "XY_Game_0030_0075",
+    "trash": true
+  },
+  {
+    "index": 76,
+    "key": "XY_Game_0030_0076",
+    "trash": true
+  },
+  {
+    "index": 77,
+    "key": "XY_Game_0030_0077",
+    "trash": true
+  },
+  {
+    "index": 78,
+    "key": "XY_Game_0030_0078",
+    "trash": true
+  },
+  {
+    "index": 79,
+    "key": "XY_Game_0030_0079",
+    "trash": true
+  },
+  {
+    "index": 80,
+    "key": "XY_Game_0030_0080",
+    "trash": true
+  },
+  {
+    "index": 81,
+    "key": "XY_Game_0030_0081",
+    "trash": true
+  },
+  {
+    "index": 82,
+    "key": "XY_Game_0030_0082",
+    "trash": true
+  },
+  {
+    "index": 83,
+    "key": "XY_Game_0030_0083",
+    "trash": true
+  },
+  {
+    "index": 84,
+    "key": "XY_Game_0030_0084",
+    "trash": true
+  },
+  {
+    "index": 85,
+    "key": "XY_Game_0030_0085",
+    "trash": true
+  },
+  {
+    "index": 86,
+    "key": "XY_Game_0030_0086",
+    "trash": true
+  }
+]

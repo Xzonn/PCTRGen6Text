@@ -1,0 +1,790 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Game_0161_0000",
+    "original": "バトル　スポット",
+    "translation": "バトル　スポット"
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Game_0161_0001",
+    "original": "フリーバトル",
+    "translation": "フリーバトル"
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Game_0161_0002",
+    "original": "レーティングバトル",
+    "translation": "レーティングバトル"
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Game_0161_0003",
+    "original": "シングル",
+    "translation": "シングル"
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Game_0161_0004",
+    "original": "ダブル",
+    "translation": "ダブル"
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Game_0161_0005",
+    "original": "トリプル",
+    "translation": "トリプル"
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Game_0161_0006",
+    "original": "ローテーション",
+    "translation": "ローテーション"
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Game_0161_0007",
+    "original": "スペシャル",
+    "translation": "スペシャル"
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Game_0161_0008",
+    "original": "インターネットたいかい",
+    "translation": "インターネットたいかい"
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Game_0161_0009",
+    "original": "ここでは　せかいじゅうの　ひとと\nつうしんたいせん　することが　できます\n\nたいせんちゅうに　つうしんが　きれると\nまけたと　はんてい　されるので\nつうしん　かんきょうの　よい　ばしょで\nあそぶことを　おすすめ　します",
+    "translation": "ここでは　せかいじゅうの　ひとと\nつうしんたいせん　することが　できます\n\nたいせんちゅうに　つうしんが　きれると\nまけたと　はんてい　されるので\nつうしん　かんきょうの　よい　ばしょで\nあそぶことを　おすすめ　します"
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Game_0161_0010",
+    "original": "フリーバトルは　じゆうに　さんかできます\n\nレーティングバトルに　さんかする　には\n『ポケモングローバルリンク』への\nとうろくが　ひつよう　です\n[VAR FF00(0002)]http://www.pokemon-gl.com[VAR FF00(0000)]",
+    "translation": "フリーバトルは　じゆうに　さんかできます\n\nレーティングバトルに　さんかする　には\n『ポケモングローバルリンク』への\nとうろくが　ひつよう　です\n[VAR FF00(0002)]http://www.pokemon-gl.com[VAR FF00(0000)]"
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Game_0161_0011",
+    "original": "すべてのポケモンが　さんか　できます\n\nつれていく　ポケモンは　すべて　ちがう\nポケモンで　なくては　なりません\n\nもたせる　どうぐも　すべて　ちがう\nどうぐで　なくては　なりません",
+    "translation": "すべてのポケモンが　さんか　できます\n\nつれていく　ポケモンは　すべて　ちがう\nポケモンで　なくては　なりません\n\nもたせる　どうぐも　すべて　ちがう\nどうぐで　なくては　なりません"
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Game_0161_0012",
+    "original": "とくべつな　ポケモンは　さんか　できません\nつれていく　ポケモンは　すべて　ちがう\nポケモンで　なくては　なりません\nもたせる　どうぐも　すべて　ちがう\nどうぐで　なくては　なりません\n\nスペシャルバトルは　シーズンごとに\nルールが　かわる　バトルです",
+    "translation": "とくべつな　ポケモンは　さんか　できません\nつれていく　ポケモンは　すべて　ちがう\nポケモンで　なくては　なりません\nもたせる　どうぐも　すべて　ちがう\nどうぐで　なくては　なりません\n\nスペシャルバトルは　シーズンごとに\nルールが　かわる　バトルです"
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Game_0161_0013",
+    "original": "インターネットたいかいに　さんかするには\n『ポケモングローバルリンク』への\nとうろくが　ひつようです\n\nたいかいの　じょうほうや　ルールについては\n『ポケモングローバルリンク』を\nごらん　ください\n[VAR FF00(0002)]http://www.pokemon-gl.com[VAR FF00(0000)]",
+    "translation": "インターネットたいかいに　さんかするには\n『ポケモングローバルリンク』への\nとうろくが　ひつようです\n\nたいかいの　じょうほうや　ルールについては\n『ポケモングローバルリンク』を\nごらん　ください\n[VAR FF00(0002)]http://www.pokemon-gl.com[VAR FF00(0000)]"
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Game_0161_0014",
+    "original": "バトルスポットへ　ようこそ！\nモードを　えらんで　ください",
+    "translation": "バトルスポットへ　ようこそ！\nモードを　えらんで　ください"
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Game_0161_0015",
+    "trash": true
+  },
+  {
+    "index": 16,
+    "key": "ORAS_Game_0161_0016",
+    "original": "ランダムマッチ　モード　です\nどのバトルに　ちょうせん　しますか？",
+    "translation": "ランダムマッチ　モード　です\nどのバトルに　ちょうせん　しますか？"
+  },
+  {
+    "index": 17,
+    "key": "ORAS_Game_0161_0017",
+    "original": "フリーバトルに　ちょうせん！\nどのルールで　たたかいますか？",
+    "translation": "フリーバトルに　ちょうせん！\nどのルールで　たたかいますか？"
+  },
+  {
+    "index": 18,
+    "key": "ORAS_Game_0161_0018",
+    "original": "レーティングバトルに　ちょうせん！\nどのルールで　たたかいますか？",
+    "translation": "レーティングバトルに　ちょうせん！\nどのルールで　たたかいますか？"
+  },
+  {
+    "index": 19,
+    "key": "ORAS_Game_0161_0019",
+    "original": "どちらの　ポケモンで\nちょうせん　しますか？",
+    "translation": "どちらの　ポケモンで\nちょうせん　しますか？"
+  },
+  {
+    "index": 20,
+    "key": "ORAS_Game_0161_0020",
+    "original": "この　ポケモンで\nちょうせん　します！",
+    "translation": "この　ポケモンで\nちょうせん　します！"
+  },
+  {
+    "index": 21,
+    "key": "ORAS_Game_0161_0021",
+    "original": "つうしん　しています\nしばらく　おまちください",
+    "translation": "つうしん　しています\nしばらく　おまちください"
+  },
+  {
+    "index": 22,
+    "key": "ORAS_Game_0161_0022",
+    "original": "たいせん　あいてを　さがしています\nしばらく　おまちください",
+    "translation": "たいせん　あいてを　さがしています\nしばらく　おまちください"
+  },
+  {
+    "index": 23,
+    "key": "ORAS_Game_0161_0023",
+    "original": "たいせん　あいてが　みつかりました！\nまもなく　たいせんが　はじまります",
+    "translation": "たいせん　あいてが　みつかりました！\nまもなく　たいせんが　はじまります"
+  },
+  {
+    "index": 24,
+    "key": "ORAS_Game_0161_0024",
+    "original": "たいせんを　つづけますか？",
+    "translation": "たいせんを　つづけますか？"
+  },
+  {
+    "index": 25,
+    "key": "ORAS_Game_0161_0025",
+    "original": "たいせんあいてが　みつかりません\n",
+    "translation": "たいせんあいてが　みつかりません\n"
+  },
+  {
+    "index": 26,
+    "key": "ORAS_Game_0161_0026",
+    "original": "しばらく　じかんを　あけてから\nちょうせん　してください",
+    "translation": "しばらく　じかんを　あけてから\nちょうせん　してください"
+  },
+  {
+    "index": 27,
+    "key": "ORAS_Game_0161_0027",
+    "original": "インターネットたいかいに　ようこそ！",
+    "translation": "インターネットたいかいに　ようこそ！"
+  },
+  {
+    "index": 28,
+    "key": "ORAS_Game_0161_0028",
+    "original": "レーティングバトルに　さんかするには\n『ポケモングローバルリンク』\\r\n[VAR BD00(0006,0000,0000)]http://www.pokemon-gl.com[VAR BD01]　への\\r\nとうろくが　ひつようです",
+    "translation": "レーティングバトルに　さんかするには\n『ポケモングローバルリンク』\\r\n[VAR BD00(0006,0000,0000)]http://www.pokemon-gl.com[VAR BD01]　への\\r\nとうろくが　ひつようです"
+  },
+  {
+    "index": 29,
+    "key": "ORAS_Game_0161_0029",
+    "original": "つうしんエラーが　はっせい　しました\nさいしょから　やりなおして　ください",
+    "translation": "つうしんエラーが　はっせい　しました\nさいしょから　やりなおして　ください"
+  },
+  {
+    "index": 30,
+    "key": "ORAS_Game_0161_0030",
+    "original": "せいせきが　こうしん　されるまで\nすこし　じかんが　かかります\\c\n『ポケモングローバルリンク』　でも\nたいせんけっかを　かくにん　できます\\c\nたいせんを　つづけますか？",
+    "translation": "せいせきが　こうしん　されるまで\nすこし　じかんが　かかります\\c\n『ポケモングローバルリンク』　でも\nたいせんけっかを　かくにん　できます\\c\nたいせんを　つづけますか？"
+  },
+  {
+    "index": 31,
+    "key": "ORAS_Game_0161_0031",
+    "original": "ロックされている　バトルボックスでは\nちょうせん　することが　できません",
+    "translation": "ロックされている　バトルボックスでは\nちょうせん　することが　できません"
+  },
+  {
+    "index": 32,
+    "key": "ORAS_Game_0161_0032",
+    "original": "ランダムマッチ",
+    "translation": "ランダムマッチ"
+  },
+  {
+    "index": 33,
+    "key": "ORAS_Game_0161_0033",
+    "original": "インターネットたいかい",
+    "translation": "インターネットたいかい"
+  },
+  {
+    "index": 34,
+    "key": "ORAS_Game_0161_0034",
+    "original": "しゅうりょう　する",
+    "translation": "しゅうりょう　する"
+  },
+  {
+    "index": 35,
+    "key": "ORAS_Game_0161_0035",
+    "trash": true
+  },
+  {
+    "index": 36,
+    "key": "ORAS_Game_0161_0036",
+    "trash": true
+  },
+  {
+    "index": 37,
+    "key": "ORAS_Game_0161_0037",
+    "original": "フリーバトル",
+    "translation": "フリーバトル"
+  },
+  {
+    "index": 38,
+    "key": "ORAS_Game_0161_0038",
+    "original": "レーティングバトル",
+    "translation": "レーティングバトル"
+  },
+  {
+    "index": 39,
+    "key": "ORAS_Game_0161_0039",
+    "original": "シングル",
+    "translation": "シングル"
+  },
+  {
+    "index": 40,
+    "key": "ORAS_Game_0161_0040",
+    "original": "ダブル",
+    "translation": "ダブル"
+  },
+  {
+    "index": 41,
+    "key": "ORAS_Game_0161_0041",
+    "original": "トリプル",
+    "translation": "トリプル"
+  },
+  {
+    "index": 42,
+    "key": "ORAS_Game_0161_0042",
+    "original": "ローテーション",
+    "translation": "ローテーション"
+  },
+  {
+    "index": 43,
+    "key": "ORAS_Game_0161_0043",
+    "original": "スペシャル",
+    "translation": "スペシャル"
+  },
+  {
+    "index": 44,
+    "key": "ORAS_Game_0161_0044",
+    "original": "もどる",
+    "translation": "もどる"
+  },
+  {
+    "index": 45,
+    "key": "ORAS_Game_0161_0045",
+    "original": "バトルボックス",
+    "translation": "バトルボックス"
+  },
+  {
+    "index": 46,
+    "key": "ORAS_Game_0161_0046",
+    "original": "てもち",
+    "translation": "てもち"
+  },
+  {
+    "index": 47,
+    "key": "ORAS_Game_0161_0047",
+    "original": "ちょうせん　する",
+    "translation": "ちょうせん　する"
+  },
+  {
+    "index": 48,
+    "key": "ORAS_Game_0161_0048",
+    "original": "はい",
+    "translation": "はい"
+  },
+  {
+    "index": 49,
+    "key": "ORAS_Game_0161_0049",
+    "original": "いいえ",
+    "translation": "いいえ"
+  },
+  {
+    "index": 50,
+    "key": "ORAS_Game_0161_0050",
+    "original": "あなたの　せいせき",
+    "translation": "あなたの　せいせき"
+  },
+  {
+    "index": 51,
+    "key": "ORAS_Game_0161_0051",
+    "original": "レート：",
+    "translation": "レート："
+  },
+  {
+    "index": 52,
+    "key": "ORAS_Game_0161_0052",
+    "original": "たいせん　かいすう：",
+    "translation": "たいせん　かいすう："
+  },
+  {
+    "index": 53,
+    "key": "ORAS_Game_0161_0053",
+    "original": "かった　かいすう：",
+    "translation": "かった　かいすう："
+  },
+  {
+    "index": 54,
+    "key": "ORAS_Game_0161_0054",
+    "original": "まけた　かいすう：",
+    "translation": "まけた　かいすう："
+  },
+  {
+    "index": 55,
+    "key": "ORAS_Game_0161_0055",
+    "original": "[VAR 0203(0000,0000)]",
+    "translation": "[VAR 0203(0000,0000)]",
+    "trash": true
+  },
+  {
+    "index": 56,
+    "key": "ORAS_Game_0161_0056",
+    "original": "[VAR 0206(0000,0000)]",
+    "translation": "[VAR 0206(0000,0000)]",
+    "trash": true
+  },
+  {
+    "index": 57,
+    "key": "ORAS_Game_0161_0057",
+    "trash": true
+  },
+  {
+    "index": 58,
+    "key": "ORAS_Game_0161_0058",
+    "original": "レート：",
+    "translation": "レート："
+  },
+  {
+    "index": 59,
+    "key": "ORAS_Game_0161_0059",
+    "original": "[VAR 0203(0000,0000)]",
+    "translation": "[VAR 0203(0000,0000)]",
+    "trash": true
+  },
+  {
+    "index": 60,
+    "key": "ORAS_Game_0161_0060",
+    "trash": true
+  },
+  {
+    "index": 61,
+    "key": "ORAS_Game_0161_0061",
+    "trash": true
+  },
+  {
+    "index": 62,
+    "key": "ORAS_Game_0161_0062",
+    "trash": true
+  },
+  {
+    "index": 63,
+    "key": "ORAS_Game_0161_0063",
+    "original": "タマゴは\nさんかすることが　できません",
+    "translation": "タマゴは\nさんかすることが　できません"
+  },
+  {
+    "index": 64,
+    "key": "ORAS_Game_0161_0064",
+    "original": "さんかできない　ポケモンが\nふくまれています\\c\nくわしくは　ポケモングローバルリンク\n[VAR BD00(0006,0000,0000)]http://www.pokemon-gl.com[VAR BD01]　を\\r\nごかくにん　ください",
+    "translation": "さんかできない　ポケモンが\nふくまれています\\c\nくわしくは　ポケモングローバルリンク\n[VAR BD00(0006,0000,0000)]http://www.pokemon-gl.com[VAR BD01]　を\\r\nごかくにん　ください"
+  },
+  {
+    "index": 65,
+    "key": "ORAS_Game_0161_0065",
+    "original": "おなじ　どうぐを　もっている\nポケモンが　います",
+    "translation": "おなじ　どうぐを　もっている\nポケモンが　います"
+  },
+  {
+    "index": 66,
+    "key": "ORAS_Game_0161_0066",
+    "original": "おなじ　ポケモンは\nさんか　することが　できません",
+    "translation": "おなじ　ポケモンは\nさんか　することが　できません"
+  },
+  {
+    "index": 67,
+    "key": "ORAS_Game_0161_0067",
+    "original": "さんかする　ポケモンの　かずが\nふそく　しています",
+    "translation": "さんかする　ポケモンの　かずが\nふそく　しています"
+  },
+  {
+    "index": 68,
+    "key": "ORAS_Game_0161_0068",
+    "original": "さんかする　ポケモンの　かずが\nおおすぎます",
+    "translation": "さんかする　ポケモンの　かずが\nおおすぎます"
+  },
+  {
+    "index": 69,
+    "key": "ORAS_Game_0161_0069",
+    "original": "もちこむことが　できない　どうぐを\nもっている　ポケモンが　います",
+    "translation": "もちこむことが　できない　どうぐを\nもっている　ポケモンが　います"
+  },
+  {
+    "index": 70,
+    "key": "ORAS_Game_0161_0070",
+    "original": "きんし　されている　わざを\nおぼえている　ポケモンが　います",
+    "translation": "きんし　されている　わざを\nおぼえている　ポケモンが　います"
+  },
+  {
+    "index": 71,
+    "key": "ORAS_Game_0161_0071",
+    "original": "さんかに　ひつような　ポケモンが\nふくまれて　いません",
+    "translation": "さんかに　ひつような　ポケモンが\nふくまれて　いません"
+  },
+  {
+    "index": 72,
+    "key": "ORAS_Game_0161_0072",
+    "original": "さんか　する　とくべつな\nポケモンのかずが　おおすぎます",
+    "translation": "さんか　する　とくべつな\nポケモンのかずが　おおすぎます"
+  },
+  {
+    "index": 73,
+    "key": "ORAS_Game_0161_0073",
+    "original": "さんか　する　ポケモンに\nもんだいが　あります",
+    "translation": "さんか　する　ポケモンに\nもんだいが　あります"
+  },
+  {
+    "index": 74,
+    "key": "ORAS_Game_0161_0074",
+    "original": "L",
+    "translation": "L"
+  },
+  {
+    "index": 75,
+    "key": "ORAS_Game_0161_0075",
+    "original": "[VAR 0202(0000)]",
+    "translation": "[VAR 0202(0000)]",
+    "trash": true
+  },
+  {
+    "index": 76,
+    "key": "ORAS_Game_0161_0076",
+    "original": "[VAR FF00(0002)]♂[VAR FF00(0000)]",
+    "translation": "[VAR FF00(0002)]♂[VAR FF00(0000)]"
+  },
+  {
+    "index": 77,
+    "key": "ORAS_Game_0161_0077",
+    "original": "[VAR FF00(0001)]♀[VAR FF00(0000)]",
+    "translation": "[VAR FF00(0001)]♀[VAR FF00(0000)]"
+  },
+  {
+    "index": 78,
+    "key": "ORAS_Game_0161_0078",
+    "trash": true
+  },
+  {
+    "index": 79,
+    "key": "ORAS_Game_0161_0079",
+    "original": "シーズンが　しゅうりょう　しました",
+    "translation": "シーズンが　しゅうりょう　しました"
+  },
+  {
+    "index": 80,
+    "key": "ORAS_Game_0161_0080",
+    "original": "レーティングバトルを　あそぶためには\nほんたいの　じょうほうを\\r\nとうろく　する　ひつようが　あります\\c\nこの　ほんたいを\nとうろく　しますか？",
+    "translation": "レーティングバトルを　あそぶためには\nほんたいの　じょうほうを\\r\nとうろく　する　ひつようが　あります\\c\nこの　ほんたいを\nとうろく　しますか？"
+  },
+  {
+    "index": 81,
+    "key": "ORAS_Game_0161_0081",
+    "original": "ほんたいを\nとうろく　しています",
+    "translation": "ほんたいを\nとうろく　しています"
+  },
+  {
+    "index": 82,
+    "key": "ORAS_Game_0161_0082",
+    "original": "この　ほんたいを\nとうろく　しました\\c\nことなる　ほんたいで\nレーティングバトルに　さんか　すると\\c\nせいせきが　リセットされるので\nごちゅうい　ください",
+    "translation": "この　ほんたいを\nとうろく　しました\\c\nことなる　ほんたいで\nレーティングバトルに　さんか　すると\\c\nせいせきが　リセットされるので\nごちゅうい　ください"
+  },
+  {
+    "index": 83,
+    "key": "ORAS_Game_0161_0083",
+    "original": "ぜんかいの　ほんたいと\nことなる　ほんたいで\\c\nさんか　しようと　しています\nこれまでの　せいせきが\\c\nリセット　されてしまいますが\nほんとうに　よろしい　ですか？",
+    "translation": "ぜんかいの　ほんたいと\nことなる　ほんたいで\\c\nさんか　しようと　しています\nこれまでの　せいせきが\\c\nリセット　されてしまいますが\nほんとうに　よろしい　ですか？"
+  },
+  {
+    "index": 84,
+    "key": "ORAS_Game_0161_0084",
+    "original": "せいせきを　リセットして\nほんたいを　とうろく　しています",
+    "translation": "せいせきを　リセットして\nほんたいを　とうろく　しています"
+  },
+  {
+    "index": 85,
+    "key": "ORAS_Game_0161_0085",
+    "original": "せいせきを　リセットして\nほんたいを　とうろくしました",
+    "translation": "せいせきを　リセットして\nほんたいを　とうろくしました"
+  },
+  {
+    "index": 86,
+    "key": "ORAS_Game_0161_0086",
+    "original": "SDカードを　かくにん　しています\nでんげんを　きらないで　ください",
+    "translation": "SDカードを　かくにん　しています\nでんげんを　きらないで　ください"
+  },
+  {
+    "index": 87,
+    "key": "ORAS_Game_0161_0087",
+    "original": "レギュレーションが\nこうしん　されました",
+    "translation": "レギュレーションが\nこうしん　されました"
+  },
+  {
+    "index": 88,
+    "key": "ORAS_Game_0161_0088",
+    "original": "レギュレーションが　こわれています\nさいしょから　やりなおして　ください",
+    "translation": "レギュレーションが　こわれています\nさいしょから　やりなおして　ください"
+  },
+  {
+    "index": 89,
+    "key": "ORAS_Game_0161_0089",
+    "original": "こわれていた　レギュレーションを\nしゅうふく　しました",
+    "translation": "こわれていた　レギュレーションを\nしゅうふく　しました"
+  },
+  {
+    "index": 90,
+    "key": "ORAS_Game_0161_0090",
+    "original": "SDカードが　いっぱいで\nレギュレーションを　ほぞんできません",
+    "translation": "SDカードが　いっぱいで\nレギュレーションを　ほぞんできません"
+  },
+  {
+    "index": 91,
+    "key": "ORAS_Game_0161_0091",
+    "original": "レーティングバトルでは　たいせんの　あと\nバトルビデオを　サーバーへ　じどうてきに\nそうしん　することが　あります\nそうしん　された　バトルビデオは\n『ポケモングローバルリンク』で　きろくされます\n\nじどうそうしんを　きょか　しなくても\nレーティングバトルで　あそぶことが　できます",
+    "translation": "レーティングバトルでは　たいせんの　あと\nバトルビデオを　サーバーへ　じどうてきに\nそうしん　することが　あります\nそうしん　された　バトルビデオは\n『ポケモングローバルリンク』で　きろくされます\n\nじどうそうしんを　きょか　しなくても\nレーティングバトルで　あそぶことが　できます"
+  },
+  {
+    "index": 92,
+    "key": "ORAS_Game_0161_0092",
+    "original": "バトルビデオの　じどうそうしんを\nきょか　しますか？",
+    "translation": "バトルビデオの　じどうそうしんを\nきょか　しますか？"
+  },
+  {
+    "index": 93,
+    "key": "ORAS_Game_0161_0093",
+    "original": "はい",
+    "translation": "はい"
+  },
+  {
+    "index": 94,
+    "key": "ORAS_Game_0161_0094",
+    "original": "いいえ",
+    "translation": "いいえ"
+  },
+  {
+    "index": 95,
+    "key": "ORAS_Game_0161_0095",
+    "original": "さんか　する",
+    "translation": "さんか　する"
+  },
+  {
+    "index": 96,
+    "key": "ORAS_Game_0161_0096",
+    "original": "たいせん　する",
+    "translation": "たいせん　する"
+  },
+  {
+    "index": 97,
+    "key": "ORAS_Game_0161_0097",
+    "original": "デジタルせんしゅしょう",
+    "translation": "デジタルせんしゅしょう"
+  },
+  {
+    "index": 98,
+    "key": "ORAS_Game_0161_0098",
+    "original": "ぜんかいの　たいかい",
+    "translation": "ぜんかいの　たいかい"
+  },
+  {
+    "index": 99,
+    "key": "ORAS_Game_0161_0099",
+    "original": "さんかを　かいじょする",
+    "translation": "さんかを　かいじょする"
+  },
+  {
+    "index": 100,
+    "key": "ORAS_Game_0161_0100",
+    "original": "もどる",
+    "translation": "もどる"
+  },
+  {
+    "index": 101,
+    "key": "ORAS_Game_0161_0101",
+    "original": "たいかいの　じょうほう",
+    "translation": "たいかいの　じょうほう"
+  },
+  {
+    "index": 102,
+    "key": "ORAS_Game_0161_0102",
+    "original": "とうろく　する",
+    "translation": "とうろく　する"
+  },
+  {
+    "index": 103,
+    "key": "ORAS_Game_0161_0103",
+    "original": "やめる",
+    "translation": "やめる"
+  },
+  {
+    "index": 104,
+    "key": "ORAS_Game_0161_0104",
+    "original": "さんかちゅうの　たいかい　です",
+    "translation": "さんかちゅうの　たいかい　です"
+  },
+  {
+    "index": 105,
+    "key": "ORAS_Game_0161_0105",
+    "original": "ぜんかい　さんかした　たいかい　です",
+    "translation": "ぜんかい　さんかした　たいかい　です"
+  },
+  {
+    "index": 106,
+    "key": "ORAS_Game_0161_0106",
+    "original": "さんかを　とちゅうでかいじょしました",
+    "translation": "さんかを　とちゅうでかいじょしました"
+  },
+  {
+    "index": 107,
+    "key": "ORAS_Game_0161_0107",
+    "original": "この　たいかいには　さんかできません",
+    "translation": "この　たいかいには　さんかできません"
+  },
+  {
+    "index": 108,
+    "key": "ORAS_Game_0161_0108",
+    "original": "たいかいの　じょうたいを\nかくにん　しています",
+    "translation": "たいかいの　じょうたいを\nかくにん　しています"
+  },
+  {
+    "index": 109,
+    "key": "ORAS_Game_0161_0109",
+    "original": "たいかいに　さんか　するには\n『ポケモングローバルリンク』\\r\n[VAR BD00(0006,0000,0000)]http://www.pokemon-gl.com[VAR BD01]　への\\r\nとうろくが　ひつようです",
+    "translation": "たいかいに　さんか　するには\n『ポケモングローバルリンク』\\r\n[VAR BD00(0006,0000,0000)]http://www.pokemon-gl.com[VAR BD01]　への\\r\nとうろくが　ひつようです"
+  },
+  {
+    "index": 110,
+    "key": "ORAS_Game_0161_0110",
+    "original": "げんざい　さんか　できる\nたいかいは　ありません",
+    "translation": "げんざい　さんか　できる\nたいかいは　ありません"
+  },
+  {
+    "index": 111,
+    "key": "ORAS_Game_0161_0111",
+    "original": "さんか　していた　たいかいは\nしゅうりょう　しました",
+    "translation": "さんか　していた　たいかいは\nしゅうりょう　しました"
+  },
+  {
+    "index": 112,
+    "key": "ORAS_Game_0161_0112",
+    "original": "さんか　していた　たいかいは\nしゅうりょう　しました\\c\nバトルボックスの　ロックを\nかいじょ　しました",
+    "translation": "さんか　していた　たいかいは\nしゅうりょう　しました\\c\nバトルボックスの　ロックを\nかいじょ　しました"
+  },
+  {
+    "index": 113,
+    "key": "ORAS_Game_0161_0113",
+    "original": "デジタルせんしゅしょうを\nダウンロード　しています",
+    "translation": "デジタルせんしゅしょうを\nダウンロード　しています"
+  },
+  {
+    "index": 114,
+    "key": "ORAS_Game_0161_0114",
+    "original": "デジタルせんしゅしょう　の\nダウンロードが　かんりょう　しました",
+    "translation": "デジタルせんしゅしょう　の\nダウンロードが　かんりょう　しました"
+  },
+  {
+    "index": 115,
+    "key": "ORAS_Game_0161_0115",
+    "original": "バトルボックスの　ポケモンを\nたいかいに　とうろく　しますか？",
+    "translation": "バトルボックスの　ポケモンを\nたいかいに　とうろく　しますか？"
+  },
+  {
+    "index": 116,
+    "key": "ORAS_Game_0161_0116",
+    "original": "バトルボックスを　ロックして\nゲームシンクを　おこないました",
+    "translation": "バトルボックスを　ロックして\nゲームシンクを　おこないました"
+  },
+  {
+    "index": 117,
+    "key": "ORAS_Game_0161_0117",
+    "original": "この　たいかいは　とちゅうで\nさんかを　かいじょ　しました",
+    "translation": "この　たいかいは　とちゅうで\nさんかを　かいじょ　しました"
+  },
+  {
+    "index": 118,
+    "key": "ORAS_Game_0161_0118",
+    "original": "この　たいかいの　たいせんは\nまだ　はじまっていません\\c\nたいかいの　かいさい　きかんを\n『ポケモングローバルリンク』\\r\n[VAR BD00(0006,0000,0000)]http://www.pokemon-gl.com[VAR BD01]　で\\r\nかくにん　してください",
+    "translation": "この　たいかいの　たいせんは\nまだ　はじまっていません\\c\nたいかいの　かいさい　きかんを\n『ポケモングローバルリンク』\\r\n[VAR BD00(0006,0000,0000)]http://www.pokemon-gl.com[VAR BD01]　で\\r\nかくにん　してください"
+  },
+  {
+    "index": 119,
+    "key": "ORAS_Game_0161_0119",
+    "original": "たいかいに　とうろくした　ときの\nほんたいと　ことなります\\c\nつかっている　ほんたいを\nかくにん　してください",
+    "translation": "たいかいに　とうろくした　ときの\nほんたいと　ことなります\\c\nつかっている　ほんたいを\nかくにん　してください"
+  },
+  {
+    "index": 120,
+    "key": "ORAS_Game_0161_0120",
+    "original": "げんざいは\nたいせんできない　じかんです\\c\nたいせんが　できる　じかんについては\n『ポケモングローバルリンク』\\r\n[VAR BD00(0006,0000,0000)]http://www.pokemon-gl.com[VAR BD01]　で\\r\nかくにん　してください",
+    "translation": "げんざいは\nたいせんできない　じかんです\\c\nたいせんが　できる　じかんについては\n『ポケモングローバルリンク』\\r\n[VAR BD00(0006,0000,0000)]http://www.pokemon-gl.com[VAR BD01]　で\\r\nかくにん　してください"
+  },
+  {
+    "index": 121,
+    "key": "ORAS_Game_0161_0121",
+    "original": "きょうの　たいせんかいすうが\nきめられた　かいすうに　たっしました\\c\nきょうは　これいじょう\nたいせん　できません",
+    "translation": "きょうの　たいせんかいすうが\nきめられた　かいすうに　たっしました\\c\nきょうは　これいじょう\nたいせん　できません"
+  },
+  {
+    "index": 122,
+    "key": "ORAS_Game_0161_0122",
+    "original": "[VAR 01AF(0000)]\nへの　さんかを　かいじょ　しますか？",
+    "translation": "[VAR 01AF(0000)]\nへの　さんかを　かいじょ　しますか？"
+  },
+  {
+    "index": 123,
+    "key": "ORAS_Game_0161_0123",
+    "original": "[VAR 01AF(0000)]\nに　ふっき　できませんが\\r\nほんとうに　よろしい　ですか？",
+    "translation": "[VAR 01AF(0000)]\nに　ふっき　できませんが\\r\nほんとうに　よろしい　ですか？"
+  },
+  {
+    "index": 124,
+    "key": "ORAS_Game_0161_0124",
+    "original": "たいかいの　さんかを　かいじょして\nバトルボックスを　かいじょ　しました",
+    "translation": "たいかいの　さんかを　かいじょして\nバトルボックスを　かいじょ　しました"
+  },
+  {
+    "index": 125,
+    "key": "ORAS_Game_0161_0125",
+    "original": "たいかいに　さんか　できません\\c\n『ポケモングローバルリンク』\n[VAR BD00(0006,0000,0000)]http://www.pokemon-gl.com[VAR BD01]　を\\r\nごかくにん　ください",
+    "translation": "たいかいに　さんか　できません\\c\n『ポケモングローバルリンク』\n[VAR BD00(0006,0000,0000)]http://www.pokemon-gl.com[VAR BD01]　を\\r\nごかくにん　ください"
+  },
+  {
+    "index": 126,
+    "key": "ORAS_Game_0161_0126",
+    "original": "たいせん　かいすう",
+    "translation": "たいせん　かいすう"
+  },
+  {
+    "index": 127,
+    "key": "ORAS_Game_0161_0127",
+    "original": "とうろく　している　バトルボックス",
+    "translation": "とうろく　している　バトルボックス"
+  },
+  {
+    "index": 128,
+    "key": "ORAS_Game_0161_0128",
+    "original": "さんかする　ポケモンは　さいしょの\nたいせんのまえに　とうろく　します",
+    "translation": "さんかする　ポケモンは　さいしょの\nたいせんのまえに　とうろく　します"
+  },
+  {
+    "index": 129,
+    "key": "ORAS_Game_0161_0129",
+    "original": "バトルボックスの　とうろくは\nかいじょ　されました",
+    "translation": "バトルボックスの　とうろくは\nかいじょ　されました"
+  },
+  {
+    "index": 130,
+    "key": "ORAS_Game_0161_0130",
+    "original": "インターネットブラウザーを\nきどう　できません\\c\nほんたいせっていで\nほんたいの　こうしんを　してください",
+    "translation": "インターネットブラウザーを\nきどう　できません\\c\nほんたいせっていで\nほんたいの　こうしんを　してください"
+  },
+  {
+    "index": 131,
+    "key": "ORAS_Game_0161_0131",
+    "original": "インターネットブラウザーで\nたいかいの　じょうほうを　みますか？",
+    "translation": "インターネットブラウザーで\nたいかいの　じょうほうを　みますか？"
+  }
+]

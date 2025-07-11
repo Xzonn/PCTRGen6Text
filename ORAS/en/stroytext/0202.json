@@ -1,0 +1,476 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Story_0202_0000",
+    "original": "とびらには　カギが　かかっている！\\c\n……よくみると　とびらに　もじが　かいてある\n「ここに　あいことばを　かきつけよ」",
+    "translation": "The door is locked.\\c\nA message is written on the scroll on the door:\n“Write the secret code here.”"
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Story_0202_0001",
+    "original": "[VAR 0100(0000)]は　あいことばを\nとびらに　かきつけた！\\c\n「カラクリだいおう　さま　だきしめたい」\\c\n……　……　……\\c\nとびらの　カギが　はずれた！",
+    "translation": "[VAR 0100(0000)] wrote the secret code on the scroll!\\c\n“I want to hug Trick Master.”\\c\n...\\c\nThe door was unlocked!"
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Story_0202_0002",
+    "original": "[VAR 0100(0000)]は　まきものを　みつけた！",
+    "translation": "[VAR 0100(0000)] found a scroll!"
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Story_0202_0003",
+    "original": "[VAR 0100(0000)]は　まきものに　かいてある\nあいことばを　おぼえた！",
+    "translation": "[VAR 0100(0000)] memorized the secret code\nwritten on the scroll."
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Story_0202_0004",
+    "original": "あいことばが　かいてある",
+    "translation": "A secret code is written on it."
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Story_0202_0005",
+    "original": "カタカタ…\nワガハイ　ハ　からくりニンギョウ　１ゴウ！\\c\nからくりニンギョウ　５ゴウノ　トコロマデ\nツヅケテ　くいずニ　セイカイ　スレバ\\r\nあいことばニ　タドリツケルゾ！",
+    "translation": "CLICKETY-CLACK...\nMECHADOLL 1 AM I!\\c\nIF YOU ANSWER QUIZZES FROM ALL\nFIVE MECHADOLLS CORRECTLY,\\r\nYOU CAN OBTAIN THE SECRET CODE."
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Story_0202_0006",
+    "original": "からくりニンギョウ　１ゴウ　くいず！\\c\nこのなかで　１０３ばんどうろに\nいない　ポケモンは　どれ？",
+    "translation": "MECHADOLL 1 QUIZ\\c\nOne of these Pokémon is not found\non Route 103. Which one is it?"
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Story_0202_0007",
+    "original": "ジグザグマ",
+    "translation": "Zigzagoon"
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Story_0202_0008",
+    "original": "ツチニン",
+    "translation": "Nincada"
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Story_0202_0009",
+    "original": "ポチエナ",
+    "translation": "Poochyena"
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Story_0202_0010",
+    "original": "からくりニンギョウ　１ゴウ　くいず！\\c\nこのなかで　くさタイプが　はいっていない\nポケモンは　どれ？",
+    "translation": "MECHADOLL 1 QUIZ\\c\nOne of these Pokémon is not of the\nGrass type. Which one is it?"
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Story_0202_0011",
+    "original": "ツチニン",
+    "translation": "Nincada"
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Story_0202_0012",
+    "original": "ハスボー",
+    "translation": "Lotad"
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Story_0202_0013",
+    "original": "ロゼリア",
+    "translation": "Roselia"
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Story_0202_0014",
+    "original": "からくりニンギョウ　１ゴウ　くいず！\\c\nこのなかで　ひっかくを\nつかう　ポケモンは　どれ？",
+    "translation": "MECHADOLL 1 QUIZ\\c\nOne of these Pokémon uses Scratch.\nWhich one is it?"
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Story_0202_0015",
+    "original": "キノココ",
+    "translation": "Shroomish"
+  },
+  {
+    "index": 16,
+    "key": "ORAS_Story_0202_0016",
+    "original": "ツチニン",
+    "translation": "Nincada"
+  },
+  {
+    "index": 17,
+    "key": "ORAS_Story_0202_0017",
+    "original": "アメタマ",
+    "translation": "Surskit"
+  },
+  {
+    "index": 18,
+    "key": "ORAS_Story_0202_0018",
+    "original": "オメデトウ　セイカイ　デース！\nオクヘ　ドウゾ！",
+    "translation": "CONGRATULATIONS. CORRECT YOU ARE.\nGO THROUGH, PLEASE."
+  },
+  {
+    "index": 19,
+    "key": "ORAS_Story_0202_0019",
+    "original": "ザンネン！\nマチガイ　デーーース！",
+    "translation": "BZZZT. ERROR.\nDISAPPOINTMENT."
+  },
+  {
+    "index": 20,
+    "key": "ORAS_Story_0202_0020",
+    "original": "ワハハハハ！　ワハハハハ！　カタカタ！",
+    "translation": "WAHAHAHAHA! WAHAHAHAHA!\nCLICKETY-CLACK!"
+  },
+  {
+    "index": 21,
+    "key": "ORAS_Story_0202_0021",
+    "original": "マタノ　ちゃれんじ　オマチシテマース！",
+    "translation": "YOUR NEXT CHALLENGE WE WAIT FOR."
+  },
+  {
+    "index": 22,
+    "key": "ORAS_Story_0202_0022",
+    "original": "カタカタ……\nワガハイ　ハ　からくりニンギョウ　２ゴウ！\\r\n１ゴウノ　くいずハ　ヤサシスギルヨ！",
+    "translation": "CLICKETY-CLACK...\nMECHADOLL 2 AM I!\\c\nMECHADOLL 1’S QUIZ DIFFICULTY LEVEL\nIS SET TOO LOW."
+  },
+  {
+    "index": 23,
+    "key": "ORAS_Story_0202_0023",
+    "original": "からくりニンギョウ　２ゴウ　くいず！\\c\nオダマキはかせの　かばんの\nいちばん　みぎの　ポケモンは　なんだった？",
+    "translation": "MECHADOLL 2 QUIZ\\c\nIn Professor Birch’s Bag, there were three\nPokémon. Which one was at the right?"
+  },
+  {
+    "index": 24,
+    "key": "ORAS_Story_0202_0024",
+    "original": "キモリ",
+    "translation": "Treecko"
+  },
+  {
+    "index": 25,
+    "key": "ORAS_Story_0202_0025",
+    "original": "アチャモ",
+    "translation": "Torchic"
+  },
+  {
+    "index": 26,
+    "key": "ORAS_Story_0202_0026",
+    "original": "ミズゴロウ",
+    "translation": "Mudkip"
+  },
+  {
+    "index": 27,
+    "key": "ORAS_Story_0202_0027",
+    "original": "からくりニンギョウ　２ゴウ　くいず！\\c\nポケモン　トレーナーズ　スクールで\nこうかん　していた　ポケモンは？",
+    "translation": "MECHADOLL 2 QUIZ\\c\nWhich Pokémon was offered for a trade\nat the Pokémon Trainers’ School?"
+  },
+  {
+    "index": 28,
+    "key": "ORAS_Story_0202_0028",
+    "original": "タネボー",
+    "translation": "Seedot"
+  },
+  {
+    "index": 29,
+    "key": "ORAS_Story_0202_0029",
+    "original": "キノココ",
+    "translation": "Shroomish"
+  },
+  {
+    "index": 30,
+    "key": "ORAS_Story_0202_0030",
+    "original": "パッチール",
+    "translation": "Spinda"
+  },
+  {
+    "index": 31,
+    "key": "ORAS_Story_0202_0031",
+    "original": "からくりニンギョウ　２ゴウ　くいず！\\c\nトウカのもりで　デボンの　しゃいんが\nさがしていた　ポケモンは　なんだった？",
+    "translation": "MECHADOLL 2 QUIZ\\c\nWhat Pokémon was the Devon researcher\nlooking for in Petalburg Woods?"
+  },
+  {
+    "index": 32,
+    "key": "ORAS_Story_0202_0032",
+    "original": "キノココ",
+    "translation": "Shroomish"
+  },
+  {
+    "index": 33,
+    "key": "ORAS_Story_0202_0033",
+    "original": "ジグザグマ",
+    "translation": "Zigzagoon"
+  },
+  {
+    "index": 34,
+    "key": "ORAS_Story_0202_0034",
+    "original": "ケムッソ",
+    "translation": "Wurmple"
+  },
+  {
+    "index": 35,
+    "key": "ORAS_Story_0202_0035",
+    "original": "オメデトウ　セイカイ　デース！\nオクヘ　ドウゾ！",
+    "translation": "CONGRATULATIONS. CORRECT YOU ARE.\nGO THROUGH, PLEASE."
+  },
+  {
+    "index": 36,
+    "key": "ORAS_Story_0202_0036",
+    "original": "カタカタ……\nワガハイ　ハ　からくりニンギョウ　３ゴウ！\\r\nオカネニハ　ウルサイノダ！",
+    "translation": "CLICKETY-CLACK...\nMECHADOLL 3 AM I!\\c\nMATTERS OF MONEY ARE MY SOLE FOCUS."
+  },
+  {
+    "index": 37,
+    "key": "ORAS_Story_0202_0037",
+    "original": "からくりニンギョウ　３ゴウ　くいず！\\c\nモンスターボール　３つ　かうのと\nいいキズぐすり　１つ　かうのと\\r\nどっちが　たかい？",
+    "translation": "MECHADOLL 3 QUIZ\\c\nWhich costs more?\nThree Poké Balls or one Super Potion?"
+  },
+  {
+    "index": 38,
+    "key": "ORAS_Story_0202_0038",
+    "original": "モンスターボール",
+    "translation": "The Poké Balls"
+  },
+  {
+    "index": 39,
+    "key": "ORAS_Story_0202_0039",
+    "original": "いいキズぐすり",
+    "translation": "The Super Potion"
+  },
+  {
+    "index": 40,
+    "key": "ORAS_Story_0202_0040",
+    "original": "おなじねだん",
+    "translation": "They’re the same price"
+  },
+  {
+    "index": 41,
+    "key": "ORAS_Story_0202_0041",
+    "original": "からくりニンギョウ　３ゴウ　くいず！\\c\nあなぬけのヒモを　うって\nどくけしを　かうと　いくら　のこる？",
+    "translation": "MECHADOLL 3 QUIZ\\c\nSell one Escape Rope and buy\none Antidote. How much money remains?"
+  },
+  {
+    "index": 42,
+    "key": "ORAS_Story_0202_0042",
+    "original": "１３５えん",
+    "translation": "$135"
+  },
+  {
+    "index": 43,
+    "key": "ORAS_Story_0202_0043",
+    "original": "１５５えん",
+    "translation": "$155"
+  },
+  {
+    "index": 44,
+    "key": "ORAS_Story_0202_0044",
+    "original": "１７５えん",
+    "translation": "$175"
+  },
+  {
+    "index": 45,
+    "key": "ORAS_Story_0202_0045",
+    "original": "からくりニンギョウ　３ゴウ　くいず！\\c\nなんでもなおし　と　スーパーボールを　かうと\nげんきのかけら　より　たかくなる？",
+    "translation": "MECHADOLL 3 QUIZ\\c\nWhich would cost more, a Full Heal plus a Great Ball,\nor one Revive?"
+  },
+  {
+    "index": 46,
+    "key": "ORAS_Story_0202_0046",
+    "original": "たかくなる",
+    "translation": "Full Heal plus Great Ball"
+  },
+  {
+    "index": 47,
+    "key": "ORAS_Story_0202_0047",
+    "original": "やすくなる",
+    "translation": "Revive"
+  },
+  {
+    "index": 48,
+    "key": "ORAS_Story_0202_0048",
+    "original": "おなじねだん",
+    "translation": "They cost the same"
+  },
+  {
+    "index": 49,
+    "key": "ORAS_Story_0202_0049",
+    "original": "オメデトウ　セイカイ　デース！\nコレ　ゴホウビ　デース！",
+    "translation": "CONGRATULATIONS. CORRECT YOU ARE.\nTHIS IS A PRIZE."
+  },
+  {
+    "index": 50,
+    "key": "ORAS_Story_0202_0050",
+    "original": "オメデトウ　セイカイ　デース！\nオクヘ　ドウゾ！",
+    "translation": "CONGRATULATIONS. CORRECT YOU ARE.\nGO THROUGH, PLEASE."
+  },
+  {
+    "index": 51,
+    "key": "ORAS_Story_0202_0051",
+    "original": "カタカタ……\nからくりニンギョウ　４ゴウ　ヨーン！\\r\nウツクシイ　ワタシノ　くいず　イクワヨ！",
+    "translation": "CLICKETY-CLACK...\nMECHADOLL 4, THAT IS ME!\\c\nMY QUIZ IS AN OBJECT OF BEAUTY."
+  },
+  {
+    "index": 52,
+    "key": "ORAS_Story_0202_0052",
+    "original": "からくりニンギョウ　４ゴウ　くいずヨ！\\c\nカナズミジムリーダー　ツツジの　ポケモン\nイシツブテは　メス　オス　どっち？",
+    "translation": "MECHADOLL 4 QUIZ\\c\nRustboro Gym Leader Roxanne used a\nGeodude. Was it female or male?"
+  },
+  {
+    "index": 53,
+    "key": "ORAS_Story_0202_0053",
+    "original": "メス",
+    "translation": "Female"
+  },
+  {
+    "index": 54,
+    "key": "ORAS_Story_0202_0054",
+    "original": "オス",
+    "translation": "Male"
+  },
+  {
+    "index": 55,
+    "key": "ORAS_Story_0202_0055",
+    "original": "どっちでもない",
+    "translation": "Neither"
+  },
+  {
+    "index": 56,
+    "key": "ORAS_Story_0202_0056",
+    "original": "からくりニンギョウ　４ゴウ　くいずヨ！\\c\nムロタウンの　しゅうかいじょでは\nだんせい　じょせい　どっちが　おおい？",
+    "translation": "MECHADOLL 4 QUIZ\\c\nIn Dewford Hall, were there more men\nor women?"
+  },
+  {
+    "index": 57,
+    "key": "ORAS_Story_0202_0057",
+    "original": "だんせい",
+    "translation": "More men"
+  },
+  {
+    "index": 58,
+    "key": "ORAS_Story_0202_0058",
+    "original": "じょせい",
+    "translation": "More women"
+  },
+  {
+    "index": 59,
+    "key": "ORAS_Story_0202_0059",
+    "original": "おなじかず",
+    "translation": "The same number"
+  },
+  {
+    "index": 60,
+    "key": "ORAS_Story_0202_0060",
+    "original": "からくりニンギョウ　４ゴウ　くいずヨ！\\c\nムロタウンの　ジムで　さいしょに　たたかう\nトレーナーは　だんせい？　じょせい？",
+    "translation": "MECHADOLL 4 QUIZ\\c\nWas the first Trainer in Dewford Gym\nmale or female?"
+  },
+  {
+    "index": 61,
+    "key": "ORAS_Story_0202_0061",
+    "original": "だんせい",
+    "translation": "Male"
+  },
+  {
+    "index": 62,
+    "key": "ORAS_Story_0202_0062",
+    "original": "じょせい",
+    "translation": "Female"
+  },
+  {
+    "index": 63,
+    "key": "ORAS_Story_0202_0063",
+    "original": "きまってない",
+    "translation": "Random"
+  },
+  {
+    "index": 64,
+    "key": "ORAS_Story_0202_0064",
+    "original": "オメデトウ　セイカイ　ヨー！\nウフッ　オクヘ　ドウゾ！",
+    "translation": "CONGRATULATIONS. CORRECT YOU ARE.\nGO THROUGH, PLEASE."
+  },
+  {
+    "index": 65,
+    "key": "ORAS_Story_0202_0065",
+    "original": "カタカタ……\nワガハイ　ハ　からくりニンギョウ　５ゴウ！\\r\nダイオウノ　サイコウ　ケッサク！",
+    "translation": "CLICKETY-CLACK...\nMECHADOLL 5 AM I!\\c\nTHE MASTER’S BEST AND PROUDEST\nACHIEVEMENT AM I."
+  },
+  {
+    "index": 66,
+    "key": "ORAS_Story_0202_0066",
+    "original": "からくりニンギョウ　５ゴウ　くいず！\\c\nミスターカゼノが　おもてに\nかざっている　じてんしゃは　なんだい？",
+    "translation": "MECHADOLL 5 QUIZ\\c\nHow many Bikes does Rydel have on\ndisplay outside his cycle shop?"
+  },
+  {
+    "index": 67,
+    "key": "ORAS_Story_0202_0067",
+    "original": "１だい",
+    "translation": "One"
+  },
+  {
+    "index": 68,
+    "key": "ORAS_Story_0202_0068",
+    "original": "２だい",
+    "translation": "Two"
+  },
+  {
+    "index": 69,
+    "key": "ORAS_Story_0202_0069",
+    "original": "３だい",
+    "translation": "Three"
+  },
+  {
+    "index": 70,
+    "key": "ORAS_Story_0202_0070",
+    "original": "からくりニンギョウ　５ゴウ　くいず！\\c\nフラワーショップ　サン・トウカで\nきのみを　くれるのは　なんにん？",
+    "translation": "MECHADOLL 5 QUIZ\\c\nHow many people give you Berries at the\nPretty Petal flower shop?"
+  },
+  {
+    "index": 71,
+    "key": "ORAS_Story_0202_0071",
+    "original": "ひとり",
+    "translation": "One"
+  },
+  {
+    "index": 72,
+    "key": "ORAS_Story_0202_0072",
+    "original": "ふたり",
+    "translation": "Two"
+  },
+  {
+    "index": 73,
+    "key": "ORAS_Story_0202_0073",
+    "original": "さんにん",
+    "translation": "Three"
+  },
+  {
+    "index": 74,
+    "key": "ORAS_Story_0202_0074",
+    "original": "からくりニンギョウ　５ゴウ　くいず！\\c\nミナモシティに　かんばんは　いくつ　ある？",
+    "translation": "MECHADOLL 5 QUIZ\\c\nHow many signs are there in\nLilycove City?"
+  },
+  {
+    "index": 75,
+    "key": "ORAS_Story_0202_0075",
+    "original": "６つ",
+    "translation": "Six"
+  },
+  {
+    "index": 76,
+    "key": "ORAS_Story_0202_0076",
+    "original": "７つ",
+    "translation": "Seven"
+  },
+  {
+    "index": 77,
+    "key": "ORAS_Story_0202_0077",
+    "original": "８つ",
+    "translation": "Eight"
+  },
+  {
+    "index": 78,
+    "key": "ORAS_Story_0202_0078",
+    "original": "オメデトウ　セイカイ　デース！\nオクヘ　ドウゾ！",
+    "translation": "CONGRATULATIONS. CORRECT YOU ARE.\nGO THROUGH, PLEASE."
+  }
+]

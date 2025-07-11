@@ -1,0 +1,158 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Story_0459_0000",
+    "original": "なかに　でんかせいひんの　はいった\nダンボールが　たくさん　おかれている",
+    "translation": "It’s full of cardboard boxes with electrical\nappliances in them."
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Story_0459_0001",
+    "original": "なかに　でんかせいひんの　はいった\nダンボールが　たくさん　おかれている\\c\nおや？　ロトムが　でんかせいひんの\nモーターを　きにしている……\\c\nロトムを\nなかに　いれてあげますか？",
+    "translation": "It’s full of cardboard boxes with electrical\nappliances in them.\\c\nOh? Rotom would like to investigate the motors of\nthe electrical appliances...\\c\nIs that OK?"
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Story_0459_0002",
+    "original": "ロトムは　モーターの　なかに\nはいるのを　あきらめた……",
+    "translation": "Rotom reluctantly gave up on entering a motor..."
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Story_0459_0003",
+    "original": "どの　ロトムを\nモーターに　いれてあげますか？",
+    "translation": "Which Rotom will you allow to enter a motor?"
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Story_0459_0004",
+    "original": "そのポケモンでは　モーターの　なかに\nはいることが　できません",
+    "translation": "That Pokémon can’t enter a motor."
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Story_0459_0005",
+    "original": "タマゴでは　モーターの　なかに\nはいることが　できません",
+    "translation": "An Egg can’t enter a motor."
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Story_0459_0006",
+    "original": "どの　でんかせいひんの　モーターに\n[VAR 0102(0000)]を　いれてあげますか？",
+    "translation": "Which appliance’s motor will you allow\n[VAR 0102(0000)] to enter?"
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Story_0459_0007",
+    "original": "レンジ",
+    "translation": "Microwave oven"
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Story_0459_0008",
+    "original": "せんたくき",
+    "translation": "Washing machine"
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Story_0459_0009",
+    "original": "せんぷうき",
+    "translation": "Electric fan"
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Story_0459_0010",
+    "original": "れいぞうこ",
+    "translation": "Refrigerator"
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Story_0459_0011",
+    "original": "しばかりき",
+    "translation": "Lawnmower"
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Story_0459_0012",
+    "original": "もとにもどす",
+    "translation": "Recall"
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Story_0459_0013",
+    "original": "やめる",
+    "translation": "Cancel"
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Story_0459_0014",
+    "original": "[VAR 0102(0000)]は\nモーターの　なかに　はいりこんだ！",
+    "translation": "[VAR 0102(0000)] entered the motor."
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Story_0459_0015",
+    "original": "[VAR 0102(0000)]は　あたらしく\n[VAR 0107(0001)]を　おぼえたい……！\\c\nしかし　[VAR 0102(0000)]は\nすでに　わざを　４つ　おぼえている！\\c\n[VAR 0107(0001)]の　かわりに\nほかの　わざを　わすれさせますか？",
+    "translation": "[VAR 0102(0000)] is trying to learn\n[VAR 0107(0001)].\\c\nBut [VAR 0102(0000)] can’t learn more than four\nmoves.\\c\nDelete a move to make room for\n[VAR 0107(0001)]?"
+  },
+  {
+    "index": 16,
+    "key": "ORAS_Story_0459_0016",
+    "original": "それでは　[VAR 0107(0001)]を\nおぼえさせるのを　あきらめますか？",
+    "translation": "Give up on learning the move\n[VAR 0107(0001)]?"
+  },
+  {
+    "index": 17,
+    "key": "ORAS_Story_0459_0017",
+    "original": "[VAR 0102(0000)]は　[VAR 0107(0001)]を\nおぼえずに　おわった！\\c\n[VAR 0102(0000)]は\nモーターの　なかから　でてきた！",
+    "translation": "[VAR 0102(0000)] did not learn\n[VAR 0107(0001)].\\c\n[VAR 0102(0000)] emerged from the motor."
+  },
+  {
+    "index": 18,
+    "key": "ORAS_Story_0459_0018",
+    "original": "[VAR 0107(0002)]を\nわすれさせて　よろしいですね？",
+    "translation": "Is it OK to forget the move\n[VAR 0107(0002)]?"
+  },
+  {
+    "index": 19,
+    "key": "ORAS_Story_0459_0019",
+    "original": "１[WAIT 20]　２の[WAIT 20]　…[WAIT 20]…[WAIT 20]　ポカン！[VAR BE05(0003)][VAR BE05(0006)]\\c\n[VAR 0102(0000)]は　[VAR 0107(0002)]の\nつかいかたを　きれいに　わすれた！\\c\nそして……！",
+    "translation": "1, [WAIT 20]2, and[WAIT 20]... [WAIT 20]... [WAIT 20]... Ta-da![VAR BE05(0003)][VAR BE05(0006)]\\c\n[VAR 0102(0000)] forgot how to\nuse [VAR 0107(0002)].\\c\nAnd..."
+  },
+  {
+    "index": 20,
+    "key": "ORAS_Story_0459_0020",
+    "original": "[VAR 0102(0000)]は　あたらしく\n[VAR 0107(0001)]を　おぼえた！",
+    "translation": "[VAR 0102(0000)] learned [VAR 0107(0001)]!"
+  },
+  {
+    "index": 21,
+    "key": "ORAS_Story_0459_0021",
+    "original": "[VAR 0102(0000)]は\n[VAR 0107(0002)]を　わすれた……",
+    "translation": "[VAR 0102(0000)] forgot [VAR 0107(0002)]..."
+  },
+  {
+    "index": 22,
+    "key": "ORAS_Story_0459_0022",
+    "original": "えらんだ　[VAR 0102(0000)]は　すでに\nその　でんかせいひんの\\r\nモーターに　はいっています！",
+    "translation": "This [VAR 0102(0000)] has already entered that\nappliance motor."
+  },
+  {
+    "index": 23,
+    "key": "ORAS_Story_0459_0023",
+    "original": "[VAR 0102(0000)]は\nモーターから　でてきた！",
+    "translation": "[VAR 0102(0000)] emerged from the motor."
+  },
+  {
+    "index": 24,
+    "key": "ORAS_Story_0459_0024",
+    "original": "[VAR 0102(0000)]は\nモーターに　はいっていません！",
+    "translation": "[VAR 0102(0000)] hasn’t entered a motor."
+  },
+  {
+    "index": 25,
+    "key": "ORAS_Story_0459_0025",
+    "original": "[VAR 0102(0000)]は　モーターの　なかに\nはいるのを　あきらめた……",
+    "translation": "[VAR 0102(0000)] reluctantly gave up on entering a\nmotor..."
+  }
+]

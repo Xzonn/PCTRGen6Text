@@ -1,0 +1,242 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Story_0625_0000",
+    "original": "「バトルハウス　レプリカ」\nせいたんの　ちに　カロスを　さいげん！",
+    "translation": "Battle Maison Replica\nKalos comes to life in the birthplace of the Battle Maison!"
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Story_0625_0001",
+    "original": "「バトルフロンティアプロジェクト　しどう！」\\c\nバトルフロンティア　しせつ　だい１だん\nバトルタワー　けんせつイメージモデル",
+    "translation": "The Battle Frontier Project Has Started!\\c\nThe First Battle Frontier Facility\nThe Battle Tower Building Model"
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Story_0625_0002",
+    "original": "おうおう！　なんじゃい　ワレ　コラ！\nさっさと　しょうぶ　はじめんかい！",
+    "translation": "Yo, wassup?\nStart a battle already!"
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Story_0625_0003",
+    "original": "じめんタイプが　なんぼの　もんじゃい！！\\c\nワシの　むしポケモンに　びびっとるなら\nべつの　やつと　しょうぶ　はじめてまうで！",
+    "translation": "Huh! Ground types? See if I care.\\c\nIf y’all are too scared of my\nBug-type Pokémon, I’ll battle\\r\nwith another Trainer instead!"
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Story_0625_0004",
+    "original": "ほおー　おまえ　ええかんじ　やんけ！\\c\nほな　ワシの　むしポケモンの\nじゅんびうんどう　くらいには　なれや！",
+    "translation": "Hey, you and your Pokémon look cool.\\c\nNow be my Bug-type Pokémon’s warm-up,\nwill ya?"
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Story_0625_0005",
+    "original": "なんや　ノリわるいん　ちゃうか？",
+    "translation": "Y’all are so lame."
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Story_0625_0006",
+    "original": "ぬう……　ワレ　つよいのう……\nあの　じめんのと　たたこうとけば　よかったわ\\c\nでも　あしたは　ぜったい　まけへんで！\nぜったい　ワレに　リベンジや！",
+    "translation": "Ugh. Y’all are strong...\nI should’ve battled that Ground-type Trainer.\\c\nBut I won’t lose tomorrow!\nI’ll get ya for this!"
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Story_0625_0007",
+    "original": "おっ　おれが　じめんポケモンの　つかいて\nだと　わかって　しょうぶ　いどんでるのかい！",
+    "translation": "Uh, uh, are you challenging me to battle,\nknowing I’m a Ground-type-Pokémon user?"
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Story_0625_0008",
+    "original": "（うええ……　この　むしポケモンつかい\nガラ　わるいし　なんか　こわいよお……）\\c\nざっ　ざんねん　なんですが　おれは　もう\nしょうぶする　やくそく　しているんだ！　な？",
+    "translation": "(Yikes. This Bug-type-Pokémon user...\nHe’s rude and kinda scary...)\\c\nUh, uh, uh, unfortunately, I’ve already promised\nto battle with h[VAR 1100(00FF,0202)]imer.\\c\nRight?"
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Story_0625_0009",
+    "original": "そっ　そうだよね！　あんた！\nさっそく　はじめようかっ！！",
+    "translation": "Th-th-that’s right!\nLet’s start a battle!"
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Story_0625_0010",
+    "original": "お　おい！　ちょっと～！！\nここはさあ　くうき　よんでおくれよ～！",
+    "translation": "Hey...hey!\nPlease read the situation, please!"
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Story_0625_0011",
+    "original": "ありがとうね！　さっきは　たすかったよ！\nまた　なんかあったら　たのむよ！",
+    "translation": "Thank you! You saved me!\nIf something happens again, help me again."
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Story_0625_0012",
+    "original": "あの　かんばん　みたかい？\\c\nいまも　にんきの　バトルリゾートだけど\nバトルフロンティアって　なまえの\\r\nもっと　スペシャルな　バトルしせつに\\r\nパワーアップする　けいかくが　あるんだ",
+    "translation": "Have you seen the sign?\\c\nThe Battle Resort is still popular,\nbut there is a plan to make it a\\r\nmore special and robust battle\\r\nfacility called the Battle Frontier!"
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Story_0625_0013",
+    "original": "ねんじゅう　あつい　この　とちで\nいつでも　あつい　バトルが　できる\\c\nバトルリゾートを　つくった　かたって\nなかなかの　センスを　おもちですわね",
+    "translation": "This area is always hot, so you can\nhave hot battles anytime you want!\\c\nThe person who created this\nBattle Resort has great taste."
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Story_0625_0014",
+    "original": "ふだん　クールを　よそおっているけど\nここでは　トレーナーの　ちが　さわぐね",
+    "translation": "I usually keep my cool, but I can feel the\nblood pumping through my veins here."
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Story_0625_0015",
+    "original": "かがやく　おひさま……？\nきらめく　ビーチ……？\\c\nそんな　あまっちょろい　もんに\nきょうみは　ねえな……\\c\nオレは　ただ　ヒリヒリと　するような\nしょうぶの　スリルが　あればいいのさ……",
+    "translation": "The shining sun?\nThe sparkling beach?\\c\nMeh. Not my thing at all.\\c\nThe only thing I care about is the\nexcitement of scorching-hot battles!"
+  },
+  {
+    "index": 16,
+    "key": "ORAS_Story_0625_0016",
+    "original": "さいこう！　さいこうですよ　ここは！\\c\nしまを　かこむ　すなはまに\nそだてやさん　まで　あるなんて！",
+    "translation": "This place is the best!\\c\nIn addition to the beach surrounding the\nisland, there’s even a Pokémon Day Care!"
+  },
+  {
+    "index": 17,
+    "key": "ORAS_Story_0625_0017",
+    "original": "バトルリゾート　めいぶつ\nゴニョニョショー　みていかない？",
+    "translation": "Will you come see the Battle Resort’s\nfamous Whismur show?"
+  },
+  {
+    "index": 18,
+    "key": "ORAS_Story_0625_0018",
+    "original": "オッケー　おねえさん\nはりきっちゃうわよー！",
+    "translation": "Yay!\nI’m going to get all fired up!"
+  },
+  {
+    "index": 19,
+    "key": "ORAS_Story_0625_0019",
+    "original": "そっかー……　おもしろさには\nじしんが　あるから　また　きてね！",
+    "translation": "That’s too bad... I guarantee it’s great.\nCome see it next time!"
+  },
+  {
+    "index": 20,
+    "key": "ORAS_Story_0625_0020",
+    "original": "よーし　ゴニョニョちゃーん！\nぜんいん　しゅうごう！",
+    "translation": "OK! Whismur!\nEveryone, gather round!"
+  },
+  {
+    "index": 21,
+    "key": "ORAS_Story_0625_0021",
+    "original": "この　ゴニョニョちゃんの　なかで\nあなたに　あててもらう　こは……",
+    "translation": "The Whismur that you will\nbe following today is..."
+  },
+  {
+    "index": 22,
+    "key": "ORAS_Story_0625_0022",
+    "original": "この　いちばん　つぶらな　おめめの\nゴニョニョちゃん　でーす！",
+    "translation": "Ta-da! The Whismur\nwith the winsome eyes!"
+  },
+  {
+    "index": 23,
+    "key": "ORAS_Story_0625_0023",
+    "original": "この　いちばん　もふもふ　おみみの\nゴニョニョちゃん　でーす！",
+    "translation": "Ta-da! The Whismur\nwith the fluffy ears!"
+  },
+  {
+    "index": 24,
+    "key": "ORAS_Story_0625_0024",
+    "original": "この　いちばん　ぷにぷに　ほっぺの\nゴニョニョちゃん　でーす！",
+    "translation": "Ta-da! The Whismur\nwith the chubby cheeks!"
+  },
+  {
+    "index": 25,
+    "key": "ORAS_Story_0625_0025",
+    "original": "この　いちばん　キュートな　おてての\nゴニョニョちゃん　でーす！",
+    "translation": "Ta-da! The Whismur with\nthe cute little hands!"
+  },
+  {
+    "index": 26,
+    "key": "ORAS_Story_0625_0026",
+    "original": "[VAR 0109(0000)]を　もってまーす！\nでは　スタートッ！",
+    "translation": "It has [VAR 1302(0000)][VAR 0109(0000)].\nAll right. Let’s start!"
+  },
+  {
+    "index": 27,
+    "key": "ORAS_Story_0625_0027",
+    "original": "ゴニョゴニョっ♪",
+    "translation": "Whim, whim. ♪"
+  },
+  {
+    "index": 28,
+    "key": "ORAS_Story_0625_0028",
+    "original": "さあ！　さっきの\nゴニョニョちゃんを　あててみて！",
+    "translation": "OK! Find the Whismur that\nI asked you to follow!"
+  },
+  {
+    "index": 29,
+    "key": "ORAS_Story_0625_0029",
+    "original": "その　ゴニョニョちゃんが\n[VAR 0109(0000)]を　もっているのね？",
+    "translation": "That Whismur is holding\n[VAR 1302(0000)][VAR 0109(0000)], right?"
+  },
+  {
+    "index": 30,
+    "key": "ORAS_Story_0625_0030",
+    "original": "こたえは……！！\\c\n……\n…………\\r\n………………\\r\n……………………",
+    "translation": "You are..."
+  },
+  {
+    "index": 31,
+    "key": "ORAS_Story_0625_0031",
+    "original": "おおあたりー！\\c\nけいひんの　[VAR 0109(0000)]は\nゴニョニョちゃんから　もらえまーす！",
+    "translation": "Totally correct!\\c\nReceive your prize, [VAR 1302(0000)][VAR 0109(0000)]\nfrom the Whismur!"
+  },
+  {
+    "index": 32,
+    "key": "ORAS_Story_0625_0032",
+    "original": "ざんねん！　はずれです……",
+    "translation": "Incorrect!\nI’m sorry."
+  },
+  {
+    "index": 33,
+    "key": "ORAS_Story_0625_0033",
+    "original": "それでは　ゴニョニョショー\nしゅうりょうに　なります！\\r\nありがとう　ございましたー！！",
+    "translation": "That marks the grand finale of\nour Whismur show!\\r\nThank you, one and all!"
+  },
+  {
+    "index": 34,
+    "key": "ORAS_Story_0625_0034",
+    "original": "ゴニョニョたちは　おつかれみたい\\c\nいろいろ　じゅんびも　あるから\nあした　また　きてね！",
+    "translation": "It looks like the Whismur are tired.\\c\nThere are a lot of preparations to make,\nso please come back tomorrow!"
+  },
+  {
+    "index": 35,
+    "key": "ORAS_Story_0625_0035",
+    "original": "ゴニョムニョっ……",
+    "translation": "Whism, mur..."
+  },
+  {
+    "index": 36,
+    "key": "ORAS_Story_0625_0036",
+    "original": "ゴニョニョたちの　うごき……\\c\nみてると　こっちまで\nおどりだしちゃいそうだねえ！！",
+    "translation": "Look at how the Whismur move...\\c\nLooking at them makes\nme feel like dancing!"
+  },
+  {
+    "index": 37,
+    "key": "ORAS_Story_0625_0037",
+    "original": "ナッハッハ！\nおまえは　ダンスが　すきだなあ",
+    "translation": "Wahaha!\nYou really like dancing, don’t you?"
+  },
+  {
+    "index": 38,
+    "key": "ORAS_Story_0625_0038",
+    "original": "めざせ　[VAR FF00(0002)]ポケモンＷＣＳ[VAR FF00(0000)]！　めざせ　せかい！\nおれは　ドラゴンタイプで　せかいを　つかむ！",
+    "translation": "Aim for the[VAR FF00(0002)] Pokémon World Championships[VAR FF00(0000)]! Aim for the\nworld! I’ll conquer the world with Dragon-type Pokémon!"
+  },
+  {
+    "index": 39,
+    "key": "ORAS_Story_0625_0039",
+    "original": "たまったバトルポイントは　１９７ＢＰ……\\c\nあともう　３ＢＰあれば\nクリムガンの　とくせいを　かえてやれる……",
+    "translation": "I’ve collected 197 BP.\\c\nJust 3 more, and I can change\nmy Druddigon’s Ability!"
+  }
+]

@@ -1,0 +1,599 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Game_0143_0000",
+    "original": "ぼうし",
+    "translation": "帽子"
+  },
+  {
+    "index": 1,
+    "key": "XY_Game_0143_0001",
+    "original": "トップス",
+    "translation": "トップス"
+  },
+  {
+    "index": 2,
+    "key": "XY_Game_0143_0002",
+    "original": "ボトムス",
+    "translation": "ボトムス"
+  },
+  {
+    "index": 3,
+    "key": "XY_Game_0143_0003",
+    "original": "ワンピース",
+    "translation": "ワンピース"
+  },
+  {
+    "index": 4,
+    "key": "XY_Game_0143_0004",
+    "original": "くつした",
+    "translation": "靴下"
+  },
+  {
+    "index": 5,
+    "key": "XY_Game_0143_0005",
+    "original": "くつ",
+    "translation": "靴"
+  },
+  {
+    "index": 6,
+    "key": "XY_Game_0143_0006",
+    "original": "バッグ",
+    "translation": "バッグ"
+  },
+  {
+    "index": 7,
+    "key": "XY_Game_0143_0007",
+    "original": "ぼうしかざり",
+    "translation": "帽子かざり"
+  },
+  {
+    "index": 8,
+    "key": "XY_Game_0143_0008",
+    "trash": true
+  },
+  {
+    "index": 9,
+    "key": "XY_Game_0143_0009",
+    "trash": true
+  },
+  {
+    "index": 10,
+    "key": "XY_Game_0143_0010",
+    "trash": true
+  },
+  {
+    "index": 11,
+    "key": "XY_Game_0143_0011",
+    "trash": true
+  },
+  {
+    "index": 12,
+    "key": "XY_Game_0143_0012",
+    "trash": true
+  },
+  {
+    "index": 13,
+    "key": "XY_Game_0143_0013",
+    "original": "あか",
+    "translation": "赤"
+  },
+  {
+    "index": 14,
+    "key": "XY_Game_0143_0014",
+    "original": "オレンジ",
+    "translation": "オレンジ"
+  },
+  {
+    "index": 15,
+    "key": "XY_Game_0143_0015",
+    "original": "きいろ",
+    "translation": "黄色"
+  },
+  {
+    "index": 16,
+    "key": "XY_Game_0143_0016",
+    "original": "きみどり",
+    "translation": "黄緑"
+  },
+  {
+    "index": 17,
+    "key": "XY_Game_0143_0017",
+    "original": "みどり",
+    "translation": "緑"
+  },
+  {
+    "index": 18,
+    "key": "XY_Game_0143_0018",
+    "original": "あお",
+    "translation": "青"
+  },
+  {
+    "index": 19,
+    "key": "XY_Game_0143_0019",
+    "original": "みずいろ",
+    "translation": "水色"
+  },
+  {
+    "index": 20,
+    "key": "XY_Game_0143_0020",
+    "original": "ピンク",
+    "translation": "ピンク"
+  },
+  {
+    "index": 21,
+    "key": "XY_Game_0143_0021",
+    "original": "むらさき",
+    "translation": "紫"
+  },
+  {
+    "index": 22,
+    "key": "XY_Game_0143_0022",
+    "original": "ちゃいろ",
+    "translation": "茶色"
+  },
+  {
+    "index": 23,
+    "key": "XY_Game_0143_0023",
+    "original": "しろ",
+    "translation": "白"
+  },
+  {
+    "index": 24,
+    "key": "XY_Game_0143_0024",
+    "original": "くろ",
+    "translation": "黒"
+  },
+  {
+    "index": 25,
+    "key": "XY_Game_0143_0025",
+    "original": "グレー",
+    "translation": "グレー"
+  },
+  {
+    "index": 26,
+    "key": "XY_Game_0143_0026",
+    "original": "こんいろ",
+    "translation": "紺"
+  },
+  {
+    "index": 27,
+    "key": "XY_Game_0143_0027",
+    "original": "ベージュ",
+    "translation": "ベージュ"
+  },
+  {
+    "index": 28,
+    "key": "XY_Game_0143_0028",
+    "original": "オリーブ",
+    "translation": "オリーブ"
+  },
+  {
+    "index": 29,
+    "key": "XY_Game_0143_0029",
+    "original": "うすピンク",
+    "translation": "薄ピンク"
+  },
+  {
+    "index": 30,
+    "key": "XY_Game_0143_0030",
+    "original": "きん",
+    "translation": "金"
+  },
+  {
+    "index": 31,
+    "key": "XY_Game_0143_0031",
+    "original": "ぎん",
+    "translation": "銀"
+  },
+  {
+    "index": 32,
+    "key": "XY_Game_0143_0032",
+    "trash": true
+  },
+  {
+    "index": 33,
+    "key": "XY_Game_0143_0033",
+    "trash": true
+  },
+  {
+    "index": 34,
+    "key": "XY_Game_0143_0034",
+    "trash": true
+  },
+  {
+    "index": 35,
+    "key": "XY_Game_0143_0035",
+    "trash": true
+  },
+  {
+    "index": 36,
+    "key": "XY_Game_0143_0036",
+    "original": "はいいろ",
+    "translation": "灰色"
+  },
+  {
+    "index": 37,
+    "key": "XY_Game_0143_0037",
+    "original": "フェミニン",
+    "translation": "フェミニン"
+  },
+  {
+    "index": 38,
+    "key": "XY_Game_0143_0038",
+    "original": "スポーティ",
+    "translation": "スポーティ"
+  },
+  {
+    "index": 39,
+    "key": "XY_Game_0143_0039",
+    "original": "クラシック",
+    "translation": "クラシック"
+  },
+  {
+    "index": 40,
+    "key": "XY_Game_0143_0040",
+    "original": "スペシャル",
+    "translation": "スペシャル"
+  },
+  {
+    "index": 41,
+    "key": "XY_Game_0143_0041",
+    "original": "プレーン",
+    "translation": "プレーン"
+  },
+  {
+    "index": 42,
+    "key": "XY_Game_0143_0042",
+    "original": "カラフル",
+    "translation": "カラフル"
+  },
+  {
+    "index": 43,
+    "key": "XY_Game_0143_0043",
+    "original": "エスニック",
+    "translation": "エスニック"
+  },
+  {
+    "index": 44,
+    "key": "XY_Game_0143_0044",
+    "original": "エレガント",
+    "translation": "エレガント"
+  },
+  {
+    "index": 45,
+    "key": "XY_Game_0143_0045",
+    "original": "ベーシック",
+    "translation": "ベーシック"
+  },
+  {
+    "index": 46,
+    "key": "XY_Game_0143_0046",
+    "trash": true
+  },
+  {
+    "index": 47,
+    "key": "XY_Game_0143_0047",
+    "trash": true
+  },
+  {
+    "index": 48,
+    "key": "XY_Game_0143_0048",
+    "trash": true
+  },
+  {
+    "index": 49,
+    "key": "XY_Game_0143_0049",
+    "trash": true
+  },
+  {
+    "index": 50,
+    "key": "XY_Game_0143_0050",
+    "trash": true
+  },
+  {
+    "index": 51,
+    "key": "XY_Game_0143_0051",
+    "trash": true
+  },
+  {
+    "index": 52,
+    "key": "XY_Game_0143_0052",
+    "trash": true
+  },
+  {
+    "index": 53,
+    "key": "XY_Game_0143_0053",
+    "trash": true
+  },
+  {
+    "index": 54,
+    "key": "XY_Game_0143_0054",
+    "trash": true
+  },
+  {
+    "index": 55,
+    "key": "XY_Game_0143_0055",
+    "trash": true
+  },
+  {
+    "index": 56,
+    "key": "XY_Game_0143_0056",
+    "trash": true
+  },
+  {
+    "index": 57,
+    "key": "XY_Game_0143_0057",
+    "trash": true
+  },
+  {
+    "index": 58,
+    "key": "XY_Game_0143_0058",
+    "trash": true
+  },
+  {
+    "index": 59,
+    "key": "XY_Game_0143_0059",
+    "trash": true
+  },
+  {
+    "index": 60,
+    "key": "XY_Game_0143_0060",
+    "trash": true
+  },
+  {
+    "index": 61,
+    "key": "XY_Game_0143_0061",
+    "trash": true
+  },
+  {
+    "index": 62,
+    "key": "XY_Game_0143_0062",
+    "trash": true
+  },
+  {
+    "index": 63,
+    "key": "XY_Game_0143_0063",
+    "trash": true
+  },
+  {
+    "index": 64,
+    "key": "XY_Game_0143_0064",
+    "trash": true
+  },
+  {
+    "index": 65,
+    "key": "XY_Game_0143_0065",
+    "trash": true
+  },
+  {
+    "index": 66,
+    "key": "XY_Game_0143_0066",
+    "trash": true
+  },
+  {
+    "index": 67,
+    "key": "XY_Game_0143_0067",
+    "trash": true
+  },
+  {
+    "index": 68,
+    "key": "XY_Game_0143_0068",
+    "trash": true
+  },
+  {
+    "index": 69,
+    "key": "XY_Game_0143_0069",
+    "trash": true
+  },
+  {
+    "index": 70,
+    "key": "XY_Game_0143_0070",
+    "trash": true
+  },
+  {
+    "index": 71,
+    "key": "XY_Game_0143_0071",
+    "trash": true
+  },
+  {
+    "index": 72,
+    "key": "XY_Game_0143_0072",
+    "trash": true
+  },
+  {
+    "index": 73,
+    "key": "XY_Game_0143_0073",
+    "trash": true
+  },
+  {
+    "index": 74,
+    "key": "XY_Game_0143_0074",
+    "trash": true
+  },
+  {
+    "index": 75,
+    "key": "XY_Game_0143_0075",
+    "trash": true
+  },
+  {
+    "index": 76,
+    "key": "XY_Game_0143_0076",
+    "trash": true
+  },
+  {
+    "index": 77,
+    "key": "XY_Game_0143_0077",
+    "trash": true
+  },
+  {
+    "index": 78,
+    "key": "XY_Game_0143_0078",
+    "trash": true
+  },
+  {
+    "index": 79,
+    "key": "XY_Game_0143_0079",
+    "trash": true
+  },
+  {
+    "index": 80,
+    "key": "XY_Game_0143_0080",
+    "trash": true
+  },
+  {
+    "index": 81,
+    "key": "XY_Game_0143_0081",
+    "trash": true
+  },
+  {
+    "index": 82,
+    "key": "XY_Game_0143_0082",
+    "trash": true
+  },
+  {
+    "index": 83,
+    "key": "XY_Game_0143_0083",
+    "trash": true
+  },
+  {
+    "index": 84,
+    "key": "XY_Game_0143_0084",
+    "trash": true
+  },
+  {
+    "index": 85,
+    "key": "XY_Game_0143_0085",
+    "trash": true
+  },
+  {
+    "index": 86,
+    "key": "XY_Game_0143_0086",
+    "trash": true
+  },
+  {
+    "index": 87,
+    "key": "XY_Game_0143_0087",
+    "trash": true
+  },
+  {
+    "index": 88,
+    "key": "XY_Game_0143_0088",
+    "trash": true
+  },
+  {
+    "index": 89,
+    "key": "XY_Game_0143_0089",
+    "trash": true
+  },
+  {
+    "index": 90,
+    "key": "XY_Game_0143_0090",
+    "trash": true
+  },
+  {
+    "index": 91,
+    "key": "XY_Game_0143_0091",
+    "trash": true
+  },
+  {
+    "index": 92,
+    "key": "XY_Game_0143_0092",
+    "trash": true
+  },
+  {
+    "index": 93,
+    "key": "XY_Game_0143_0093",
+    "trash": true
+  },
+  {
+    "index": 94,
+    "key": "XY_Game_0143_0094",
+    "trash": true
+  },
+  {
+    "index": 95,
+    "key": "XY_Game_0143_0095",
+    "trash": true
+  },
+  {
+    "index": 96,
+    "key": "XY_Game_0143_0096",
+    "trash": true
+  },
+  {
+    "index": 97,
+    "key": "XY_Game_0143_0097",
+    "trash": true
+  },
+  {
+    "index": 98,
+    "key": "XY_Game_0143_0098",
+    "trash": true
+  },
+  {
+    "index": 99,
+    "key": "XY_Game_0143_0099",
+    "trash": true
+  },
+  {
+    "index": 100,
+    "key": "XY_Game_0143_0100",
+    "trash": true
+  },
+  {
+    "index": 101,
+    "key": "XY_Game_0143_0101",
+    "trash": true
+  },
+  {
+    "index": 102,
+    "key": "XY_Game_0143_0102",
+    "trash": true
+  },
+  {
+    "index": 103,
+    "key": "XY_Game_0143_0103",
+    "trash": true
+  },
+  {
+    "index": 104,
+    "key": "XY_Game_0143_0104",
+    "trash": true
+  },
+  {
+    "index": 105,
+    "key": "XY_Game_0143_0105",
+    "trash": true
+  },
+  {
+    "index": 106,
+    "key": "XY_Game_0143_0106",
+    "trash": true
+  },
+  {
+    "index": 107,
+    "key": "XY_Game_0143_0107",
+    "trash": true
+  },
+  {
+    "index": 108,
+    "key": "XY_Game_0143_0108",
+    "trash": true
+  },
+  {
+    "index": 109,
+    "key": "XY_Game_0143_0109",
+    "trash": true
+  },
+  {
+    "index": 110,
+    "key": "XY_Game_0143_0110",
+    "trash": true
+  },
+  {
+    "index": 111,
+    "key": "XY_Game_0143_0111",
+    "trash": true
+  }
+]

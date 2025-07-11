@@ -1,0 +1,308 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Game_0013_0000",
+    "original": "たくさん　アピール　できる\n",
+    "translation": "Quite an appealing move."
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Game_0013_0001",
+    "original": "とても　アピール　できるが\nこのあと　おどろきやすく　なる",
+    "translation": "A very appealing move, but after using this\nmove, the user is more easily startled."
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Game_0013_0002",
+    "original": "すごい　アピールに　なるが　このあと\nさいごまで　なにも　できなくなる",
+    "translation": "A move of huge appeal, but using it prevents\nthe user from taking further contest moves."
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Game_0013_0003",
+    "original": "つづけて　だしても　かんきゃくに\nあきられずに　アピール　できる",
+    "translation": "An appealing move that can be used\nrepeatedly without boring the audience."
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Game_0013_0004",
+    "original": "ほかの　ポケモンに　おどろかされても\n１かい　くらいは　がまんできる",
+    "translation": "Prevents the user from being startled one time\nthis turn."
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Game_0013_0005",
+    "original": "ほかの　ポケモンに　おどろかされても\nがまんできる",
+    "translation": "Prevents the user from being startled until the\nturn ends."
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Game_0013_0006",
+    "original": "じぶんの　まえに　アピールした\nポケモンを　おどろかす",
+    "translation": "Startles the last Pokémon to act before\nthe user."
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Game_0013_0007",
+    "original": "アピールが　おわっている\nポケモン　みんなを　おどろかす",
+    "translation": "Startles all of the Pokémon to act before\nthe user."
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Game_0013_0008",
+    "original": "じぶんの　まえに　アピールした\nポケモンを　かなり　おどろかす",
+    "translation": "Badly startles the last Pokémon to act before\nthe user."
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Game_0013_0009",
+    "original": "アピールが　おわっている　ポケモン\nみんなを　かなり　おどろかす",
+    "translation": "Badly startles all of the Pokémon to act before\nthe user."
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Game_0013_0010",
+    "original": "かんきゃくの　ほかの　ポケモンへの\nきたいを　なくすことが　できる",
+    "translation": "Makes audience expect little of other\ncontestants."
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Game_0013_0011",
+    "original": "かんきゃくに　きたい　されている\nポケモンを　とくに　おどろかす",
+    "translation": "Badly startles Pokémon that the audience\nhas high expectations of."
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Game_0013_0012",
+    "original": "みんなの　じゃまを　しまくって\nつぎの　アピールは　さんか　しない",
+    "translation": "Startles all other Pokémon. User cannot act in\nthe next turn."
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Game_0013_0013",
+    "original": "おなじ　タイプの　アピールを　した\nポケモンを　とくに　おどろかす",
+    "translation": "Badly startles Pokémon that used a move of\nthe same type."
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Game_0013_0014",
+    "original": "このあと　アピールする　ポケモン\nみんなを　きんちょう　させる",
+    "translation": "Makes the remaining Pokémon nervous."
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Game_0013_0015",
+    "original": "アピールが　おわった　ポケモンの\nちょうしを　さげる",
+    "translation": "Brings down the energy of any Pokémon that\nhave already used a move this turn."
+  },
+  {
+    "index": 16,
+    "key": "ORAS_Game_0013_0016",
+    "original": "１ばん　はじめに　アピールすると\nアピールが　すごく　うまくいく",
+    "translation": "Works great if the user goes first this turn."
+  },
+  {
+    "index": 17,
+    "key": "ORAS_Game_0013_0017",
+    "original": "１ばん　さいごに　アピールすると\nアピールが　すごく　うまくいく",
+    "translation": "Works great if the user goes last this turn."
+  },
+  {
+    "index": 18,
+    "key": "ORAS_Game_0013_0018",
+    "original": "それまでの　ポケモンの　アピールと\nおなじくらいの　アピールに　みせる",
+    "translation": "Shows off the Pokémon’s appeal about as\nwell as all the moves before it this turn."
+  },
+  {
+    "index": 19,
+    "key": "ORAS_Game_0013_0019",
+    "original": "１つまえの　ポケモンの　アピールと\nおなじくらい　うまく　できる",
+    "translation": "Shows off the Pokémon’s appeal about as\nwell as the move used just before it."
+  },
+  {
+    "index": 20,
+    "key": "ORAS_Game_0013_0020",
+    "original": "みんなの　あとで　アピールするほど\nすごい　アピールに　みせられる",
+    "translation": "Works better the later it is used in a turn."
+  },
+  {
+    "index": 21,
+    "key": "ORAS_Game_0013_0021",
+    "original": "だすときに　よって　アピールの\nできぐあいが　いろいろと　かわる",
+    "translation": "Effectiveness varies depending on when it\nis used."
+  },
+  {
+    "index": 22,
+    "key": "ORAS_Game_0013_0022",
+    "original": "１つまえの　ポケモンの　アピールと\nタイプが　おなじなら　きにいられる",
+    "translation": "Works well if it is the same type as the move\nused by the last Pokémon."
+  },
+  {
+    "index": 23,
+    "key": "ORAS_Game_0013_0023",
+    "original": "１つまえの　ポケモンの　アピールの\nうまさに　えいきょう　される",
+    "translation": "Affected by how well the previous Pokémon’s\nmove went."
+  },
+  {
+    "index": 24,
+    "key": "ORAS_Game_0013_0024",
+    "original": "アピールの　ちょうしが　あがる\nきんちょうも　しにくくなる",
+    "translation": "Gets the Pokémon pumped up.\nHelps prevent nervousness, too."
+  },
+  {
+    "index": 25,
+    "key": "ORAS_Game_0013_0025",
+    "original": "ちょうしが　いいときに　だすと\nアピールが　とても　うまくいく",
+    "translation": "Works well if the user is pumped up."
+  },
+  {
+    "index": 26,
+    "key": "ORAS_Game_0013_0026",
+    "original": "このつぎの　アピールを\nはじめの　ほうに　だすことが　できる",
+    "translation": "Causes the user to move earlier on the\nnext turn."
+  },
+  {
+    "index": 27,
+    "key": "ORAS_Game_0013_0027",
+    "original": "このつぎの　アピールを\nおわりの　ほうに　だすことが　できる",
+    "translation": "Causes the user to move later on the\nnext turn."
+  },
+  {
+    "index": 28,
+    "key": "ORAS_Game_0013_0028",
+    "original": "このつぎの　アピールの\nじゅんばんを　めちゃくちゃに　する",
+    "translation": "Scrambles the order in which Pokémon will\nmove on the next turn."
+  },
+  {
+    "index": 29,
+    "key": "ORAS_Game_0013_0029",
+    "original": "どの　コンテストで　みせても\nかならず　もりあがる　アピール",
+    "translation": "Excites the audience in any kind of contest."
+  },
+  {
+    "index": 30,
+    "key": "ORAS_Game_0013_0030",
+    "original": "アピールが　うまくいった　ポケモン\nみんなを　かなり　おどろかす",
+    "translation": "Badly startles all Pokémon that successfully\nshowed their appeal."
+  },
+  {
+    "index": 31,
+    "key": "ORAS_Game_0013_0031",
+    "original": "かいじょうが　もりあがっている　ほど\nアピールが　きにいられる",
+    "translation": "Works better the more the crowd is excited."
+  },
+  {
+    "index": 32,
+    "key": "ORAS_Game_0013_0032",
+    "original": "このアピールの　あと　かいじょうが\nしばらく　もりあがらなく　なる",
+    "translation": "Temporarily stops the crowd from\ngrowing excited."
+  },
+  {
+    "index": 33,
+    "key": "ORAS_Game_0013_0033",
+    "original": "１ばん　はじめに　アピールすると\nかいじょうが　とても　もりあがる",
+    "translation": "Excites the audience a lot if used first."
+  },
+  {
+    "index": 34,
+    "key": "ORAS_Game_0013_0034",
+    "original": "１ばん　さいごに　アピールすると\nかいじょうが　とても　もりあがる",
+    "translation": "Excites the audience a lot if used last."
+  },
+  {
+    "index": 35,
+    "key": "ORAS_Game_0013_0035",
+    "original": "もりあがらない　アピールだったとき\nかいじょうが　とても　しらけてしまう",
+    "translation": "Makes the audience quickly grow bored when\nan appeal move has little effect."
+  },
+  {
+    "index": 36,
+    "key": "ORAS_Game_0013_0036",
+    "trash": true
+  },
+  {
+    "index": 37,
+    "key": "ORAS_Game_0013_0037",
+    "trash": true
+  },
+  {
+    "index": 38,
+    "key": "ORAS_Game_0013_0038",
+    "trash": true
+  },
+  {
+    "index": 39,
+    "key": "ORAS_Game_0013_0039",
+    "trash": true
+  },
+  {
+    "index": 40,
+    "key": "ORAS_Game_0013_0040",
+    "trash": true
+  },
+  {
+    "index": 41,
+    "key": "ORAS_Game_0013_0041",
+    "trash": true
+  },
+  {
+    "index": 42,
+    "key": "ORAS_Game_0013_0042",
+    "trash": true
+  },
+  {
+    "index": 43,
+    "key": "ORAS_Game_0013_0043",
+    "trash": true
+  },
+  {
+    "index": 44,
+    "key": "ORAS_Game_0013_0044",
+    "trash": true
+  },
+  {
+    "index": 45,
+    "key": "ORAS_Game_0013_0045",
+    "trash": true
+  },
+  {
+    "index": 46,
+    "key": "ORAS_Game_0013_0046",
+    "trash": true
+  },
+  {
+    "index": 47,
+    "key": "ORAS_Game_0013_0047",
+    "trash": true
+  },
+  {
+    "index": 48,
+    "key": "ORAS_Game_0013_0048",
+    "trash": true
+  },
+  {
+    "index": 49,
+    "key": "ORAS_Game_0013_0049",
+    "trash": true
+  },
+  {
+    "index": 50,
+    "key": "ORAS_Game_0013_0050",
+    "trash": true
+  },
+  {
+    "index": 51,
+    "key": "ORAS_Game_0013_0051",
+    "trash": true
+  },
+  {
+    "index": 52,
+    "key": "ORAS_Game_0013_0052",
+    "trash": true
+  },
+  {
+    "index": 53,
+    "key": "ORAS_Game_0013_0053",
+    "trash": true
+  }
+]

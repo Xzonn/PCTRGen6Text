@@ -1,0 +1,134 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Story_0422_0000",
+    "original": "オウッ！",
+    "translation": "Hey!"
+  },
+  {
+    "index": 1,
+    "key": "XY_Story_0422_0001",
+    "original": "また　おあい　しやしたね\nマイブラザー！\\c\nＯ（オー）パワーの　でんどうしゃ\nキズナおやじ　で　ございやす",
+    "translation": "Hey, how’s it going, friend?\\c\nI’m Mr. Bonding, the expert on O-Powers."
+  },
+  {
+    "index": 2,
+    "key": "XY_Story_0422_0002",
+    "original": "ねんのために　おききしやすが！\\c\nＯパワーに　ついての　せつめいが\nひつようで　いらっしゃいやすか？",
+    "translation": "Let me ask you just in case!\\c\nDo you need to hear an explanation\nabout O-Powers?"
+  },
+  {
+    "index": 3,
+    "key": "XY_Story_0422_0003",
+    "original": "Ｏパワー！　それは\nつかうと　ポケモンが　つよくなったり\\c\nもらえる　おこづかいが　ふえたり　と\nいいことが　おこる　ふしぎな　ちから！\\c\nパワーの　しゅるいに　よっちゃあ\nまわりの　おともだちにも\\c\nいいことを　おすそわけ　できちゃう！\nキズナが　つむぐ　ミラクル　パワー！",
+    "translation": "O-Powers! They’re mysterious forces!\nIf you use them, good things will happen.\\c\nFor example, Pokémon will get stronger\nor you will get more prize money.\\c\nSome O-Powers allow you to share\ngood things with friends around you.\\c\nThey’re wondrous things that nurture bonds!"
+  },
+  {
+    "index": 4,
+    "key": "XY_Story_0422_0004",
+    "original": "オウッ！\nさっすが　マイブラザー！",
+    "translation": "Hey!\nThat’s my friend!"
+  },
+  {
+    "index": 5,
+    "key": "XY_Story_0422_0005",
+    "original": "んじゃま　さくっと\nキズナ　アーップ！",
+    "translation": "Let’s get started, shall we?\nIt’s bonding time!"
+  },
+  {
+    "index": 6,
+    "key": "XY_Story_0422_0006",
+    "original": "キズナおやじ　から\nＯパワーを　わけてもらった！",
+    "translation": "You received an O-Power from Mr. Bonding."
+  },
+  {
+    "index": 7,
+    "key": "XY_Story_0422_0007",
+    "original": "[VAR 0110(0000)]　を\nつかえるように　なった！",
+    "translation": "You can now use [VAR 0110(0000)]!"
+  },
+  {
+    "index": 8,
+    "key": "XY_Story_0422_0008",
+    "original": "とくこうパワーを　つかうと\nとくこう　アップですぜ",
+    "translation": "Sp. Atk Power increases the Sp. Atk stat."
+  },
+  {
+    "index": 9,
+    "key": "XY_Story_0422_0009",
+    "original": "とくぼうパワーを　つかうと\nとくぼう　アップですぜ",
+    "translation": "Sp. Def Power increases the Sp. Def stat."
+  },
+  {
+    "index": 10,
+    "key": "XY_Story_0422_0010",
+    "original": "おこづかいパワーを　つかうと\nせんとうごに　もらえる\\r\nおこづかい　が　アップしやすぜ",
+    "translation": "Prize Money Power increases prize money\nfrom battle."
+  },
+  {
+    "index": 11,
+    "key": "XY_Story_0422_0011",
+    "original": "すばやさパワーを　つかうと\nすばやさ　アップですぜ",
+    "translation": "Speed Power increases the Speed stat."
+  },
+  {
+    "index": 12,
+    "key": "XY_Story_0422_0012",
+    "original": "きゅうしょパワーを　つかうと\nこうげきが　きゅうしょに\\r\nあたりやすく　なりますぜ",
+    "translation": "Critical Power increases the critical-hit ratio."
+  },
+  {
+    "index": 13,
+    "key": "XY_Story_0422_0013",
+    "original": "なつきパワーを　つかうと\nポケモンが　なつきやすく　なりますぜ",
+    "translation": "Befriending Power makes Pokémon grow\nfriendly more easily."
+  },
+  {
+    "index": 14,
+    "key": "XY_Story_0422_0014",
+    "original": "そうぐうパワーを　つかうと\nやせいの　ポケモンに\\r\nそうぐう　しやすく　なりますぜ",
+    "translation": "Encounter Power increases the chance of\nencountering wild Pokémon."
+  },
+  {
+    "index": 15,
+    "key": "XY_Story_0422_0015",
+    "original": "めいちゅうパワーを　つかうと\nめいちゅう　アップですぜ",
+    "translation": "Accuracy Power increases the accuracy."
+  },
+  {
+    "index": 16,
+    "key": "XY_Story_0422_0016",
+    "original": "やすうりパワーを　つかうと\nフレンドリィショップで　どうぐを\\r\nやすく　かえるように　なりますぜ",
+    "translation": "You can buy items cheaply\nat Poké Marts with Bargain Power."
+  },
+  {
+    "index": 17,
+    "key": "XY_Story_0422_0017",
+    "original": "けいけんちパワーを　つかうと\nせんとうごに　もらえる\\r\nけいけんち　が　アップしやすぜ",
+    "translation": "Exp. Point Power increases the Exp. Points\nfrom a battle."
+  },
+  {
+    "index": 18,
+    "key": "XY_Story_0422_0018",
+    "original": "おんみつパワーを　つかうと\nやせいの　ポケモンと\\r\nそうぐう　しづらく　なりやすぜ",
+    "translation": "Stealth Power decreases the chance of\nencountering wild Pokémon."
+  },
+  {
+    "index": 19,
+    "key": "XY_Story_0422_0019",
+    "original": "ＰＰかいふくパワーを　つかうと\nせんとうに　いる　ポケモンの\\r\nＰＰが　かいふく　しやすぜ",
+    "translation": "PP Restoring Power restores the PP\nof the lead Pokémon when you use it."
+  },
+  {
+    "index": 20,
+    "key": "XY_Story_0422_0020",
+    "original": "Ｏパワーは　ＰＳＳから　つかえて\nつかえば　つかうほどに\\c\nレベルアップ　していきやすんで\nガンガン　つかっちゃって　くだせえ！",
+    "translation": "You can use O-Powers from the PSS, and\nthe more you use them, the higher they level up!\\c\nSo use them as often as possible!"
+  },
+  {
+    "index": 21,
+    "key": "XY_Story_0422_0021",
+    "original": "んじゃま　あっしは　このへんで\nドロン　させて　いただきやす！\\r\nまた　どこかで　おあいしやしょう！",
+    "translation": "Well then, I do believe I shall take my leave\nright about now. Hope to see you around!"
+  }
+]

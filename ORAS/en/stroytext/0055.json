@@ -1,0 +1,654 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Story_0055_0000",
+    "original": "ムロタウンって　ちいさな　しま　だから\nなにかが　はやりだすと\\r\nみんな　すぐに　まねを　するのよね",
+    "translation": "Dewford Town is a tiny island community.\nSo if something gets trendy here,\\r\neveryone picks up on it right away."
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Story_0055_0001",
+    "original": "ここは　ムロタウン\nあおい　うみに　うかぶ　ちいさな　しま",
+    "translation": "Dewford Town\nA tiny island in the blue sea."
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Story_0055_0002",
+    "original": "ムロタウン　ポケモンジム\nリーダー　トウキ\\r\nかくとう　ビッグウェーブ！",
+    "translation": "Dewford Town Pokémon Gym\nLeader: Brawly\\r\nA big wave in fighting!"
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Story_0055_0003",
+    "original": "「ムロの　しゅうかいじょ」\nみんなの　じょうほう　こうかんの　ばしょ",
+    "translation": "Dewford Hall\nEveryone exchanges information here!"
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Story_0055_0004",
+    "trash": true
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Story_0055_0005",
+    "trash": true
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Story_0055_0006",
+    "trash": true
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Story_0055_0007",
+    "trash": true
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Story_0055_0008",
+    "trash": true
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Story_0055_0009",
+    "trash": true
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Story_0055_0010",
+    "trash": true
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Story_0055_0011",
+    "trash": true
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Story_0055_0012",
+    "trash": true
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Story_0055_0013",
+    "trash": true
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Story_0055_0014",
+    "trash": true
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Story_0055_0015",
+    "trash": true
+  },
+  {
+    "index": 16,
+    "key": "ORAS_Story_0055_0016",
+    "original": "このへんは　つりの　めいしょ　なんだ\nきみも　つりが　したくなった？",
+    "translation": "This is a renowned fishing spot.\nAre you getting the itch to fish?"
+  },
+  {
+    "index": 17,
+    "key": "ORAS_Story_0055_0017",
+    "original": "うんうん　うれしいな\nわたしの　つりざお　わけてあげよう！",
+    "translation": "I hear you, and I like what you’re saying!\nI’ll give you one of my fishing rods."
+  },
+  {
+    "index": 18,
+    "key": "ORAS_Story_0055_0018",
+    "original": "よーしっ　だいサービス！\nつりの　コツも　せつめい　しておくよ！\\c\nまずは　すいめんに　むかって\nつりざおを　つかう！\\r\nそして　きもちを　しゅうちゅう　させ……\\c\nひいてる　ひいてる！！\nぴっこーん！　っときたら\\r\nすばやく　つりざおを　ひくんだ！\\c\nばっちり　コツを　つかんで\nすばらしい　つりライフを　おくってくれよな！",
+    "translation": "And, as an added bonus, I’ll even throw\nin a little fishing advice!\\c\nFirst, you want to face the water,\nand then use the rod.\\c\nFocus your mind...\nIf you get a bite, pull on the rod.\\c\nSometimes you can snag something\nimmediately, but with bigger catches,\\r\nyou need to time the pulls on your rod\\r\nto haul them in."
+  },
+  {
+    "index": 19,
+    "key": "ORAS_Story_0055_0019",
+    "original": "あらら……\nそれは　ざんねん",
+    "translation": "Oh, is that so?\nThat’s too bad, then."
+  },
+  {
+    "index": 20,
+    "key": "ORAS_Story_0055_0020",
+    "original": "よっ！\nつりの　ちょうしは　どう？",
+    "translation": "Yo!\nHow’s your fishing?"
+  },
+  {
+    "index": 21,
+    "key": "ORAS_Story_0055_0021",
+    "original": "ばつぐん",
+    "translation": "Great!"
+  },
+  {
+    "index": 22,
+    "key": "ORAS_Story_0055_0022",
+    "original": "あんまり",
+    "translation": "Not so great."
+  },
+  {
+    "index": 23,
+    "key": "ORAS_Story_0055_0023",
+    "original": "そうか！　そりゃ　すごい！\nおおものを　つりあげて　くれよ！",
+    "translation": "Is that right! That’s great!\nHaul in some big ones!"
+  },
+  {
+    "index": 24,
+    "key": "ORAS_Story_0055_0024",
+    "original": "なんだよ　ガッカリ　しないでよ！\nつりの　コツを　おしえて　あげるから！\\c\nまずは　すいめんに　むかって\nつりざおを　つかう！\\r\nそして　きもちを　しゅうちゅう　させ……\\c\nひいてる　ひいてる！！\nぴっこーん！　っときたら\\r\nすばやく　つりざおを　ひくんだ！\\c\nばっちり　コツを　つかんで\nすばらしい　つりライフを　おくってくれよな！",
+    "translation": "Oh, hey, don’t get down on yourself!\nI’ll give you a little fishing advice.\\c\nFirst, you want to face the water,\nand then use the rod.\\c\nFocus your mind...\nIf you get a bite, pull the rod.\\c\nSometimes you can snag something\nimmediately, but with bigger catches,\\r\nyou need to time the pulls on your rod\\r\nto haul them in."
+  },
+  {
+    "index": 25,
+    "key": "ORAS_Story_0055_0025",
+    "trash": true
+  },
+  {
+    "index": 26,
+    "key": "ORAS_Story_0055_0026",
+    "trash": true
+  },
+  {
+    "index": 27,
+    "key": "ORAS_Story_0055_0027",
+    "trash": true
+  },
+  {
+    "index": 28,
+    "key": "ORAS_Story_0055_0028",
+    "trash": true
+  },
+  {
+    "index": 29,
+    "key": "ORAS_Story_0055_0029",
+    "trash": true
+  },
+  {
+    "index": 30,
+    "key": "ORAS_Story_0055_0030",
+    "trash": true
+  },
+  {
+    "index": 31,
+    "key": "ORAS_Story_0055_0031",
+    "trash": true
+  },
+  {
+    "index": 32,
+    "key": "ORAS_Story_0055_0032",
+    "trash": true
+  },
+  {
+    "index": 33,
+    "key": "ORAS_Story_0055_0033",
+    "trash": true
+  },
+  {
+    "index": 34,
+    "key": "ORAS_Story_0055_0034",
+    "original": "ぼく　はやってる　ものが　すきで\nいつも　チェック　してるんだ\\c\nねぇ　『[VAR 0109(0000)]　スクール』って\nしってるかい？\\c\nもちろん　しってるよね！\\c\nだって　いま\n『[VAR 0109(0000)]　スクール』が\\r\nだいりゅうこう　してるからね！\\c\nきみの　まわりでも\n『[VAR 0109(0000)]　スクール』が\\r\nはやってる　だろ？",
+    "translation": "I like what’s hip, happening, and trendy.\nI’m always checking it out.\\c\nHey, have you heard about\nthese new [VAR 0109(0000)] schools?\\c\nThat’s right! Of course you know!\\c\nI mean [VAR 0109(0000)] schools\nare the hottest thing in cool!\\c\n[VAR 0109(0000)] schools are the biggest\nthing happening where you’re from, too, right?"
+  },
+  {
+    "index": 35,
+    "key": "ORAS_Story_0055_0035",
+    "original": "ぼく　はやってる　ものが　すきで\nいつも　チェック　してるんだ\\c\nねぇ　『[VAR 0109(0000)]　パーティ』って\nしってるかい？\\c\nもちろん　しってるよね！\\c\nだって　いま\n『[VAR 0109(0000)]　パーティ』が\\r\nだいりゅうこう　してるからね！\\c\nきみの　まわりでも\n『[VAR 0109(0000)]　パーティ』が\\r\nはやってる　だろ？",
+    "translation": "I like what’s hip, happening, and trendy.\nI’m always checking it out.\\c\nHey, have you heard about\nthese new [VAR 0109(0000)] parties?\\c\nThat’s right! Of course you know!\\c\nI mean [VAR 0109(0000)] parties\nare the hottest thing in cool!\\c\n[VAR 0109(0000)] parties are the biggest\nthing happening where you’re from, too, right?"
+  },
+  {
+    "index": 36,
+    "key": "ORAS_Story_0055_0036",
+    "original": "ぼく　はやってる　ものが　すきで\nいつも　チェック　してるんだ\\c\nねぇ　『[VAR 0109(0000)]　マスター』って\nしってるかい？\\c\nもちろん　しってるよね！\\c\nだって　いま\n『[VAR 0109(0000)]　マスター』が\\r\nだいりゅうこう　してるからね！\\c\nきみの　まわりでも\n『[VAR 0109(0000)]　マスター』が\\r\nはやってる　だろ？",
+    "translation": "I like what’s hip, happening, and trendy.\nI’m always checking it out.\\c\nHey, have you heard about\nthese new [VAR 0109(0000)] masters?\\c\nThat’s right! Of course you know!\\c\nI mean [VAR 0109(0000)] masters\nare the hottest thing in cool!\\c\n[VAR 0109(0000)] masters are the biggest\nthing happening where you’re from, too, right?"
+  },
+  {
+    "index": 37,
+    "key": "ORAS_Story_0055_0037",
+    "original": "ぼく　はやってる　ものが　すきで\nいつも　チェック　してるんだ\\c\nねぇ　『[VAR 0109(0000)]　まつり』って\nしってるかい？\\c\nもちろん　しってるよね！\\c\nだって　いま\n『[VAR 0109(0000)]　まつり』が\\r\nだいりゅうこう　してるからね！\\c\nきみの　まわりでも\n『[VAR 0109(0000)]　まつり』が\\r\nはやってる　だろ？",
+    "translation": "I like what’s hip, happening, and trendy.\nI’m always checking it out.\\c\nHey, have you heard about\nthese new [VAR 0109(0000)] festivals?\\c\nThat’s right! Of course you know!\\c\nI mean [VAR 0109(0000)] festivals\nare the hottest thing in cool!\\c\n[VAR 0109(0000)] festivals are the biggest\nthing happening where you’re from, too, right?"
+  },
+  {
+    "index": 38,
+    "key": "ORAS_Story_0055_0038",
+    "original": "ぼく　はやってる　ものが　すきで\nいつも　チェック　してるんだ\\c\nねぇ　『[VAR 0109(0000)]　ダンス』って\nしってるかい？\\c\nもちろん　しってるよね！\\c\nだって　いま\n『[VAR 0109(0000)]　ダンス』が\\r\nだいりゅうこう　してるからね！\\c\nきみの　まわりでも\n『[VAR 0109(0000)]　ダンス』が\\r\nはやってる　だろ？",
+    "translation": "I like what’s hip, happening, and trendy.\nI’m always checking it out.\\c\nHey, have you heard about\nthese new [VAR 0109(0000)] dances?\\c\nThat’s right! Of course you know!\\c\nI mean [VAR 0109(0000)] dances\nare the hottest thing in cool!\\c\n[VAR 0109(0000)] dances are the biggest\nthing happening where you’re from, too, right?"
+  },
+  {
+    "index": 39,
+    "key": "ORAS_Story_0055_0039",
+    "original": "ぼく　はやってる　ものが　すきで\nいつも　チェック　してるんだ\\c\nねぇ　『[VAR 0109(0000)]　ソング』って\nしってるかい？\\c\nもちろん　しってるよね！\\c\nだって　いま\n『[VAR 0109(0000)]　ソング』が\\r\nだいりゅうこう　してるからね！\\c\nきみの　まわりでも\n『[VAR 0109(0000)]　ソング』が\\r\nはやってる　だろ？",
+    "translation": "I like what’s hip, happening, and trendy.\nI’m always checking it out.\\c\nHey, have you heard about\nthese new [VAR 0109(0000)] songs?\\c\nThat’s right! Of course you know!\\c\nI mean [VAR 0109(0000)] songs\nare the hottest thing in cool!\\c\n[VAR 0109(0000)] songs are the biggest\nthing happening where you’re from, too, right?"
+  },
+  {
+    "index": 40,
+    "key": "ORAS_Story_0055_0040",
+    "original": "ぼく　はやってる　ものが　すきで\nいつも　チェック　してるんだ\\c\nねぇ　『[VAR 0109(0000)]　コレクション』って\nしってるかい？\\c\nもちろん　しってるよね！\\c\nだって　いま\n『[VAR 0109(0000)]　コレクション』が\\r\nだいりゅうこう　してるからね！\\c\nきみの　まわりでも\n『[VAR 0109(0000)]　コレクション』が\\r\nはやってる　だろ？",
+    "translation": "I like what’s hip, happening, and trendy.\nI’m always checking it out.\\c\nHey, have you heard about\nthese new [VAR 0109(0000)] collections?\\c\nThat’s right! Of course you know!\\c\nI mean [VAR 0109(0000)] collections\nare the hottest thing in cool!\\c\n[VAR 0109(0000)] collections are the biggest\nthing happening where you’re from, too, right?"
+  },
+  {
+    "index": 41,
+    "key": "ORAS_Story_0055_0041",
+    "original": "ぼく　はやってる　ものが　すきで\nいつも　チェック　してるんだ\\c\nねぇ　『[VAR 0109(0000)]　クオリティ』って\nしってるかい？\\c\nもちろん　しってるよね！\\c\nだって　いま\n『[VAR 0109(0000)]　クオリティ』が\\r\nだいりゅうこう　してるからね！\\c\nきみの　まわりでも\n『[VAR 0109(0000)]　クオリティ』が\\r\nはやってる　だろ？",
+    "translation": "I like what’s hip, happening, and trendy.\nI’m always checking it out.\\c\nHey, have you heard about\nthese new [VAR 0109(0000)] qualities?\\c\nThat’s right! Of course you know!\\c\nI mean [VAR 0109(0000)] qualities\nare the hottest thing in cool!\\c\n[VAR 0109(0000)] qualities are the biggest\nthing happening where you’re from, too, right?"
+  },
+  {
+    "index": 42,
+    "key": "ORAS_Story_0055_0042",
+    "original": "ぼく　はやってる　ものが　すきで\nいつも　チェック　してるんだ\\c\nねぇ　『[VAR 0109(0000)]　ハウス』って\nしってるかい？\\c\nもちろん　しってるよね！\\c\nだって　いま\n『[VAR 0109(0000)]　ハウス』が\\r\nだいりゅうこう　してるからね！\\c\nきみの　まわりでも\n『[VAR 0109(0000)]　ハウス』が\\r\nはやってる　だろ？",
+    "translation": "I like what’s hip, happening, and trendy.\nI’m always checking it out.\\c\nHey, have you heard about\nthese new [VAR 0109(0000)] houses?\\c\nThat’s right! Of course you know!\\c\nI mean [VAR 0109(0000)] houses\nare the hottest thing in cool!\\c\n[VAR 0109(0000)] houses are the biggest\nthing happening where you’re from, too, right?"
+  },
+  {
+    "index": 43,
+    "key": "ORAS_Story_0055_0043",
+    "original": "ぼく　はやってる　ものが　すきで\nいつも　チェック　してるんだ\\c\nねぇ　『[VAR 0109(0000)]　ずかん』って\nしってるかい？\\c\nもちろん　しってるよね！\\c\nだって　いま\n『[VAR 0109(0000)]　ずかん』が\\r\nだいりゅうこう　してるからね！\\c\nきみの　まわりでも\n『[VAR 0109(0000)]　ずかん』が\\r\nはやってる　だろ？",
+    "translation": "I like what’s hip, happening, and trendy.\nI’m always checking it out.\\c\nHey, have you heard about\nthese new [VAR 0109(0000)]-dexes?\\c\nThat’s right! Of course you know!\\c\nI mean [VAR 0109(0000)]-dexes\nare the hottest thing in cool!\\c\n[VAR 0109(0000)]-dexes are the biggest\nthing happening where you’re from, too, right?"
+  },
+  {
+    "index": 44,
+    "key": "ORAS_Story_0055_0044",
+    "original": "そうだろ！\\c\nやっぱり　いまは\n『[VAR 0109(0000)]　スクール』　だよね！",
+    "translation": "Yeah, absolutely right!\\c\n[VAR 0109(0000)] schools are the\ndefinition of “in” right now!"
+  },
+  {
+    "index": 45,
+    "key": "ORAS_Story_0055_0045",
+    "original": "そうだろ！\\c\nやっぱり　いまは\n『[VAR 0109(0000)]　パーティ』　だよね！",
+    "translation": "Yeah, absolutely right!\\c\n[VAR 0109(0000)] parties are the\ndefinition of “in” right now!"
+  },
+  {
+    "index": 46,
+    "key": "ORAS_Story_0055_0046",
+    "original": "そうだろ！\\c\nやっぱり　いまは\n『[VAR 0109(0000)]　マスター』　だよね！",
+    "translation": "Yeah, absolutely right!\\c\n[VAR 0109(0000)] masters are the\ndefinition of “in” right now!"
+  },
+  {
+    "index": 47,
+    "key": "ORAS_Story_0055_0047",
+    "original": "そうだろ！\\c\nやっぱり　いまは\n『[VAR 0109(0000)]　まつり』　だよね！",
+    "translation": "Yeah, absolutely right!\\c\n[VAR 0109(0000)] festivals are the\ndefinition of “in” right now!"
+  },
+  {
+    "index": 48,
+    "key": "ORAS_Story_0055_0048",
+    "original": "そうだろ！\\c\nやっぱり　いまは\n『[VAR 0109(0000)]　ダンス』　だよね！",
+    "translation": "Yeah, absolutely right!\\c\n[VAR 0109(0000)] dances are the\ndefinition of “in” right now!"
+  },
+  {
+    "index": 49,
+    "key": "ORAS_Story_0055_0049",
+    "original": "そうだろ！\\c\nやっぱり　いまは\n『[VAR 0109(0000)]　ソング』　だよね！",
+    "translation": "Yeah, absolutely right!\\c\n[VAR 0109(0000)] songs are the\ndefinition of “in” right now!"
+  },
+  {
+    "index": 50,
+    "key": "ORAS_Story_0055_0050",
+    "original": "そうだろ！\\c\nやっぱり　いまは\n『[VAR 0109(0000)]　コレクション』　だよね！",
+    "translation": "Yeah, absolutely right!\\c\n[VAR 0109(0000)] collections are the\ndefinition of “in” right now!"
+  },
+  {
+    "index": 51,
+    "key": "ORAS_Story_0055_0051",
+    "original": "そうだろ！\\c\nやっぱり　いまは\n『[VAR 0109(0000)]　クオリティ』　だよね！",
+    "translation": "Yeah, absolutely right!\\c\n[VAR 0109(0000)] qualities are the\ndefinition of “in” right now!"
+  },
+  {
+    "index": 52,
+    "key": "ORAS_Story_0055_0052",
+    "original": "そうだろ！\\c\nやっぱり　いまは\n『[VAR 0109(0000)]　ハウス』　だよね！",
+    "translation": "Yeah, absolutely right!\\c\n[VAR 0109(0000)] houses are the\ndefinition of “in” right now!"
+  },
+  {
+    "index": 53,
+    "key": "ORAS_Story_0055_0053",
+    "original": "そうだろ！\\c\nやっぱり　いまは\n『[VAR 0109(0000)]　ずかん』　だよね！",
+    "translation": "Yeah, absolutely right!\\c\n[VAR 0109(0000)]-dexes are the\ndefinition of “in” right now!"
+  },
+  {
+    "index": 54,
+    "key": "ORAS_Story_0055_0054",
+    "original": "え？\nはやって　ないの！？\\c\nじゃあ　いま　なにが　はやってるか\nおしえてよ！",
+    "translation": "Huh?!\nIt’s not the hip and happening thing?\\c\nWell, hey, you have to tell me,\nwhat’s new and what’s “in.”"
+  },
+  {
+    "index": 55,
+    "key": "ORAS_Story_0055_0055",
+    "trash": true
+  },
+  {
+    "index": 56,
+    "key": "ORAS_Story_0055_0056",
+    "original": "ふーん\n[VAR 0109(0000)]か……\\c\nそれが　どんな　かんじに\nはやって　いるの？",
+    "translation": "Hmm...[VAR 1001][VAR 0109(0000)], huh?\nWhat’s popular about them?"
+  },
+  {
+    "index": 57,
+    "key": "ORAS_Story_0055_0057",
+    "original": "スクール",
+    "translation": "Schools"
+  },
+  {
+    "index": 58,
+    "key": "ORAS_Story_0055_0058",
+    "original": "パーティ",
+    "translation": "Parties"
+  },
+  {
+    "index": 59,
+    "key": "ORAS_Story_0055_0059",
+    "original": "マスター",
+    "translation": "Masters"
+  },
+  {
+    "index": 60,
+    "key": "ORAS_Story_0055_0060",
+    "original": "まつり",
+    "translation": "Festivals"
+  },
+  {
+    "index": 61,
+    "key": "ORAS_Story_0055_0061",
+    "original": "ダンス",
+    "translation": "Dances"
+  },
+  {
+    "index": 62,
+    "key": "ORAS_Story_0055_0062",
+    "original": "ソング",
+    "translation": "Songs"
+  },
+  {
+    "index": 63,
+    "key": "ORAS_Story_0055_0063",
+    "original": "コレクション",
+    "translation": "Collections"
+  },
+  {
+    "index": 64,
+    "key": "ORAS_Story_0055_0064",
+    "original": "クオリティ",
+    "translation": "Qualities"
+  },
+  {
+    "index": 65,
+    "key": "ORAS_Story_0055_0065",
+    "original": "ハウス",
+    "translation": "Houses"
+  },
+  {
+    "index": 66,
+    "key": "ORAS_Story_0055_0066",
+    "original": "ずかん",
+    "translation": "-dexes"
+  },
+  {
+    "index": 67,
+    "key": "ORAS_Story_0055_0067",
+    "original": "やめる",
+    "translation": "Quit"
+  },
+  {
+    "index": 68,
+    "key": "ORAS_Story_0055_0068",
+    "original": "え？　『[VAR 0109(0001)]　スクール』？\\c\n……　……\\c\n……あ！　あぁ！\nしってる　しってるよ！\\c\nもっ　もちろん　しってるさ！\n『[VAR 0109(0001)]　スクール』　だろ？\\c\nいいよね！\n『[VAR 0109(0001)]　スクール』　って！\\c\nいま　すごく　はやってる　よね\nぼくが　しらないはず　ないじゃ　ないか！",
+    "translation": "Huh? [VAR 0109(0001)] schools?\\c\n...\\c\n...Oh! Oh yeah! I know about those!\\c\n[VAR 0109(0001)] schools, right?\nThey’re the coolest, aren’t they?\\c\nThey’re the hippest thing in hip these days.\nThere’s no way I wouldn’t know about them!"
+  },
+  {
+    "index": 69,
+    "key": "ORAS_Story_0055_0069",
+    "original": "え？　『[VAR 0109(0001)]　パーティ』？\\c\n……　……\\c\n……あ！　あぁ！\nしってる　しってるよ！\\c\nもっ　もちろん　しってるさ！\n『[VAR 0109(0001)]　パーティ』　だろ？\\c\nいいよね！\n『[VAR 0109(0001)]　パーティ』　って！\\c\nいま　すごく　はやってる　よね\nぼくが　しらないはず　ないじゃ　ないか！",
+    "translation": "Huh? [VAR 0109(0001)] parties?\\c\n...\\c\n...Oh! Oh yeah! I know about those!\\c\n[VAR 0109(0001)] parties, right?\nThey’re the coolest, aren’t they?\\c\nThey’re the hippest thing in hip these days.\nThere’s no way I wouldn’t know about them!"
+  },
+  {
+    "index": 70,
+    "key": "ORAS_Story_0055_0070",
+    "original": "え？　『[VAR 0109(0001)]　マスター』？\\c\n……　……\\c\n……あ！　あぁ！\nしってる　しってるよ！\\c\nもっ　もちろん　しってるさ！\n『[VAR 0109(0001)]　マスター』　だろ？\\c\nいいよね！\n『[VAR 0109(0001)]　マスター』　って！\\c\nいま　すごく　はやってる　よね\nぼくが　しらないはず　ないじゃ　ないか！",
+    "translation": "Huh? [VAR 0109(0001)] masters?\\c\n...\\c\n...Oh! Oh yeah! I know about those!\\c\n[VAR 0109(0001)] masters, right?\nThey’re the coolest, aren’t they?\\c\nThey’re the hippest thing in hip these days.\nThere’s no way I wouldn’t know about them!"
+  },
+  {
+    "index": 71,
+    "key": "ORAS_Story_0055_0071",
+    "original": "え？　『[VAR 0109(0001)]　まつり』？\\c\n……　……\\c\n……あ！　あぁ！\nしってる　しってるよ！\\c\nもっ　もちろん　しってるさ！\n『[VAR 0109(0001)]　まつり』　だろ？\\c\nいいよね！\n『[VAR 0109(0001)]　まつり』　って！\\c\nいま　すごく　はやってる　よね\nぼくが　しらないはず　ないじゃ　ないか！",
+    "translation": "Huh? [VAR 0109(0001)] festivals?\\c\n...\\c\n...Oh! Oh yeah! I know about those!\\c\n[VAR 0109(0001)] festivals, right?\nThey’re the coolest, aren’t they?\\c\nThey’re the hippest thing in hip these days.\nThere’s no way I wouldn’t know about them!"
+  },
+  {
+    "index": 72,
+    "key": "ORAS_Story_0055_0072",
+    "original": "え？　『[VAR 0109(0001)]　ダンス』？\\c\n……　……\\c\n……あ！　あぁ！\nしってる　しってるよ！\\c\nもっ　もちろん　しってるさ！\n『[VAR 0109(0001)]　ダンス』　だろ？\\c\nいいよね！\n『[VAR 0109(0001)]　ダンス』　って！\\c\nいま　すごく　はやってる　よね\nぼくが　しらないはず　ないじゃ　ないか！",
+    "translation": "Huh? [VAR 0109(0001)] dances?\\c\n...\\c\n...Oh! Oh yeah! I know about those!\\c\n[VAR 0109(0001)] dances, right?\nThey’re the coolest, aren’t they?\\c\nThey’re the hippest thing in hip these days.\nThere’s no way I wouldn’t know about them!"
+  },
+  {
+    "index": 73,
+    "key": "ORAS_Story_0055_0073",
+    "original": "え？　『[VAR 0109(0001)]　ソング』？\\c\n……　……\\c\n……あ！　あぁ！\nしってる　しってるよ！\\c\nもっ　もちろん　しってるさ！\n『[VAR 0109(0001)]　ソング』　だろ？\\c\nいいよね！\n『[VAR 0109(0001)]　ソング』　って！\\c\nいま　すごく　はやってる　よね\nぼくが　しらないはず　ないじゃ　ないか！",
+    "translation": "Huh? [VAR 0109(0001)] songs?\\c\n...\\c\n...Oh! Oh yeah! I know about those!\\c\n[VAR 0109(0001)] songs, right?\nThey’re the coolest, aren’t they?\\c\nThey’re the hippest thing in hip these days.\nThere’s no way I wouldn’t know about them!"
+  },
+  {
+    "index": 74,
+    "key": "ORAS_Story_0055_0074",
+    "original": "え？　『[VAR 0109(0001)]　コレクション』？\\c\n……　……\\c\n……あ！　あぁ！\nしってる　しってるよ！\\c\nもっ　もちろん　しってるさ！\n『[VAR 0109(0001)]　コレクション』　だろ？\\c\nいいよね！\n『[VAR 0109(0001)]　コレクション』　って！\\c\nいま　すごく　はやってる　よね\nぼくが　しらないはず　ないじゃ　ないか！",
+    "translation": "Huh? [VAR 0109(0001)] collections?\\c\n...\\c\n...Oh! Oh yeah! I know about those!\\c\n[VAR 0109(0001)] collections, right?\nThey’re the coolest, aren’t they?\\c\nThey’re the hippest thing in hip these days.\nThere’s no way I wouldn’t know about them!"
+  },
+  {
+    "index": 75,
+    "key": "ORAS_Story_0055_0075",
+    "original": "え？　『[VAR 0109(0001)]　クオリティ』？\\c\n……　……\\c\n……あ！　あぁ！\nしってる　しってるよ！\\c\nもっ　もちろん　しってるさ！\n『[VAR 0109(0001)]　クオリティ』　だろ？\\c\nいいよね！\n『[VAR 0109(0001)]　クオリティ』　って！\\c\nいま　すごく　はやってる　よね\nぼくが　しらないはず　ないじゃ　ないか！",
+    "translation": "Huh? [VAR 0109(0001)] qualities?\\c\n...\\c\n...Oh! Oh yeah! I know about those!\\c\n[VAR 0109(0001)] qualities, right?\nThey’re the coolest, aren’t they?\\c\nThey’re the hippest thing in hip these days.\nThere’s no way I wouldn’t know about them!"
+  },
+  {
+    "index": 76,
+    "key": "ORAS_Story_0055_0076",
+    "original": "え？　『[VAR 0109(0001)]　ハウス』？\\c\n……　……\\c\n……あ！　あぁ！\nしってる　しってるよ！\\c\nもっ　もちろん　しってるさ！\n『[VAR 0109(0001)]　ハウス』　だろ？\\c\nいいよね！\n『[VAR 0109(0001)]　ハウス』　って！\\c\nいま　すごく　はやってる　よね\nぼくが　しらないはず　ないじゃ　ないか！",
+    "translation": "Huh? [VAR 0109(0001)] houses?\\c\n...\\c\n...Oh! Oh yeah! I know about those!\\c\n[VAR 0109(0001)] houses, right?\nThey’re the coolest, aren’t they?\\c\nThey’re the hippest thing in hip these days.\nThere’s no way I wouldn’t know about them!"
+  },
+  {
+    "index": 77,
+    "key": "ORAS_Story_0055_0077",
+    "original": "え？　『[VAR 0109(0001)]　ずかん』？\\c\n……　……\\c\n……あ！　あぁ！\nしってる　しってるよ！\\c\nもっ　もちろん　しってるさ！\n『[VAR 0109(0001)]　ずかん』　だろ？\\c\nいいよね！\n『[VAR 0109(0001)]　ずかん』　って！\\c\nいま　すごく　はやってる　よね\nぼくが　しらないはず　ないじゃ　ないか！",
+    "translation": "Huh? [VAR 0109(0001)]-dexes?\\c\n...\\c\n...Oh! Oh yeah! I know about those!\\c\n[VAR 0109(0001)]-dexes, right?\nThey’re the coolest, aren’t they?\\c\nThey’re the hippest thing in hip these days.\nThere’s no way I wouldn’t know about them!"
+  },
+  {
+    "index": 78,
+    "key": "ORAS_Story_0055_0078",
+    "original": "『[VAR 0109(0000)]　スクール』　なんて\nもう　じだいおくれ",
+    "translation": "[VAR 0109(0000)] schools\nare so yesterday’s news."
+  },
+  {
+    "index": 79,
+    "key": "ORAS_Story_0055_0079",
+    "original": "『[VAR 0109(0000)]　パーティ』　なんて\nもう　じだいおくれ",
+    "translation": "[VAR 0109(0000)] parties\nare so yesterday’s news."
+  },
+  {
+    "index": 80,
+    "key": "ORAS_Story_0055_0080",
+    "original": "『[VAR 0109(0000)]　マスター』　なんて\nもう　じだいおくれ",
+    "translation": "[VAR 0109(0000)] masters\nare so yesterday’s news."
+  },
+  {
+    "index": 81,
+    "key": "ORAS_Story_0055_0081",
+    "original": "『[VAR 0109(0000)]　まつり』　なんて\nもう　じだいおくれ",
+    "translation": "[VAR 0109(0000)] festivals\nare so yesterday’s news."
+  },
+  {
+    "index": 82,
+    "key": "ORAS_Story_0055_0082",
+    "original": "『[VAR 0109(0000)]　ダンス』　なんて\nもう　じだいおくれ",
+    "translation": "[VAR 0109(0000)] dances\nare so yesterday’s news."
+  },
+  {
+    "index": 83,
+    "key": "ORAS_Story_0055_0083",
+    "original": "『[VAR 0109(0000)]　ソング』　なんて\nもう　じだいおくれ",
+    "translation": "[VAR 0109(0000)] songs\nare so yesterday’s news."
+  },
+  {
+    "index": 84,
+    "key": "ORAS_Story_0055_0084",
+    "original": "『[VAR 0109(0000)]　コレクション』　なんて\nもう　じだいおくれ",
+    "translation": "[VAR 0109(0000)] collections\nare so yesterday’s news."
+  },
+  {
+    "index": 85,
+    "key": "ORAS_Story_0055_0085",
+    "original": "『[VAR 0109(0000)]　クオリティ』　なんて\nもう　じだいおくれ",
+    "translation": "[VAR 0109(0000)] qualities\nare so yesterday’s news."
+  },
+  {
+    "index": 86,
+    "key": "ORAS_Story_0055_0086",
+    "original": "『[VAR 0109(0000)]　ハウス』　なんて\nもう　じだいおくれ",
+    "translation": "[VAR 0109(0000)] houses\nare so yesterday’s news."
+  },
+  {
+    "index": 87,
+    "key": "ORAS_Story_0055_0087",
+    "original": "『[VAR 0109(0000)]　ずかん』　なんて\nもう　じだいおくれ",
+    "translation": "[VAR 0109(0000)]-dexes\nare so yesterday’s news."
+  },
+  {
+    "index": 88,
+    "key": "ORAS_Story_0055_0088",
+    "original": "いまは　『[VAR 0109(0001)]　スクール』の\nじだい　だね！",
+    "translation": "It’s [VAR 0109(0001)] schools’ time now!"
+  },
+  {
+    "index": 89,
+    "key": "ORAS_Story_0055_0089",
+    "original": "いまは　『[VAR 0109(0001)]　パーティ』の\nじだい　だね！",
+    "translation": "It’s [VAR 0109(0001)] parties’ time now!"
+  },
+  {
+    "index": 90,
+    "key": "ORAS_Story_0055_0090",
+    "original": "いまは　『[VAR 0109(0001)]　マスター』の\nじだい　だね！",
+    "translation": "It’s [VAR 0109(0001)] masters’ time now!"
+  },
+  {
+    "index": 91,
+    "key": "ORAS_Story_0055_0091",
+    "original": "いまは　『[VAR 0109(0001)]　まつり』の\nじだい　だね！",
+    "translation": "It’s [VAR 0109(0001)] festivals’ time now!"
+  },
+  {
+    "index": 92,
+    "key": "ORAS_Story_0055_0092",
+    "original": "いまは　『[VAR 0109(0001)]　ダンス』の\nじだい　だね！",
+    "translation": "It’s [VAR 0109(0001)] dances’ time now!"
+  },
+  {
+    "index": 93,
+    "key": "ORAS_Story_0055_0093",
+    "original": "いまは　『[VAR 0109(0001)]　ソング』の\nじだい　だね！",
+    "translation": "It’s [VAR 0109(0001)] songs’ time now!"
+  },
+  {
+    "index": 94,
+    "key": "ORAS_Story_0055_0094",
+    "original": "いまは　『[VAR 0109(0001)]　コレクション』の\nじだい　だね！",
+    "translation": "It’s [VAR 0109(0001)] collections’ time now!"
+  },
+  {
+    "index": 95,
+    "key": "ORAS_Story_0055_0095",
+    "original": "いまは　『[VAR 0109(0001)]　クオリティ』の\nじだい　だね！",
+    "translation": "It’s [VAR 0109(0001)] qualities’ time now!"
+  },
+  {
+    "index": 96,
+    "key": "ORAS_Story_0055_0096",
+    "original": "いまは　『[VAR 0109(0001)]　ハウス』の\nじだい　だね！",
+    "translation": "It’s [VAR 0109(0001)] houses’ time now!"
+  },
+  {
+    "index": 97,
+    "key": "ORAS_Story_0055_0097",
+    "original": "いまは　『[VAR 0109(0001)]　ずかん』の\nじだい　だね！",
+    "translation": "It’s [VAR 0109(0001)]-dexes’ time now!"
+  },
+  {
+    "index": 98,
+    "key": "ORAS_Story_0055_0098",
+    "trash": true
+  },
+  {
+    "index": 99,
+    "key": "ORAS_Story_0055_0099",
+    "trash": true
+  },
+  {
+    "index": 100,
+    "key": "ORAS_Story_0055_0100",
+    "trash": true
+  },
+  {
+    "index": 101,
+    "key": "ORAS_Story_0055_0101",
+    "trash": true
+  },
+  {
+    "index": 102,
+    "key": "ORAS_Story_0055_0102",
+    "trash": true
+  },
+  {
+    "index": 103,
+    "key": "ORAS_Story_0055_0103",
+    "trash": true
+  },
+  {
+    "index": 104,
+    "key": "ORAS_Story_0055_0104",
+    "trash": true
+  },
+  {
+    "index": 105,
+    "key": "ORAS_Story_0055_0105",
+    "trash": true
+  },
+  {
+    "index": 106,
+    "key": "ORAS_Story_0055_0106",
+    "trash": true
+  },
+  {
+    "index": 107,
+    "key": "ORAS_Story_0055_0107",
+    "trash": true
+  },
+  {
+    "index": 108,
+    "key": "ORAS_Story_0055_0108",
+    "original": "おっす！　ポケモン　きたえてるか？\\c\nポケモン　きたえるなら\nスパトレも　なかなか　おすすめだ！\\c\nさわやか　トレーニングで\nおれのように　きみも　がんばれ！",
+    "translation": "’Sup! Have you been training your Pokémon?\\c\nIf you want to make your Pokémon strong,\nI highly recommend Super Training!\\c\nBe like me, and enjoy some refreshing training!"
+  },
+  {
+    "index": 109,
+    "key": "ORAS_Story_0055_0109",
+    "original": "おっす！\nきみの　[VAR 0101(0000)]！\\r\nかなり　きたえられてるな！\\c\nトウキさんの　ジムで　きたえたのか？\\c\nそれとも　やっぱり\nおれのように　スパトレでか！",
+    "translation": "’Sup!\nYour [VAR 0101(0000)] is pretty well cut!\\c\nDid you train your Pokémon at Brawly’s Gym, or\ndid you use Super Training like me?"
+  },
+  {
+    "index": 110,
+    "key": "ORAS_Story_0055_0110",
+    "original": "おっす！　ポケモン　きたえてるか？\\c\n……む　むっ！？\\c\nきみの　[VAR 0101(0000)]……\nかんぺきに！　きたえられて　いる！！\\r\nスパトレの　せいせきも　すごいぞ！\\r\nこっ　これは　びっくりだ！\\c\nよし！　びっくり　きねんに\nぜひ　[VAR 0127(0001)]を！",
+    "translation": "’Sup! Have you been training your Pokémon?\\c\n...Mm-hmm?!\\c\nYour [VAR 0101(0000)]...has been trained perfectly!\nIts Super Training results are also amazing!\\r\nWhat a surprise!\\c\nAll right! To commemorate this surprise, I’ll give you\nthis [VAR 0127(0001)]!"
+  },
+  {
+    "index": 111,
+    "key": "ORAS_Story_0055_0111",
+    "original": "うんうん！　きみは\nポケモンを　じつに　よく\\r\nきたえて　いるな！\\c\n[VAR 0101(0000)]の\nたのもしさ　など\\r\nトウキさんの　ポケモンに\\r\nまさるとも　おとらない　な！",
+    "translation": "Yes, yes. You’ve trained your\nPokémon very well.\\c\nEspecially that [VAR 0101(0000)]\nof yours. So brawny.\\c\nIt rivals or even surpasses\nBrawly’s Pokémon."
+  },
+  {
+    "index": 112,
+    "key": "ORAS_Story_0055_0112",
+    "original": "[VAR 0100(0000)]は\n[VAR BD00(0007,0000,0000)][VAR 0127(0001)][VAR BD01]を\\r\nもらった！",
+    "translation": "[VAR 0100(0000)] received\nthe [VAR BD00(0007,0000,0000)][VAR 0127(0001)][VAR BD01]!"
+  },
+  {
+    "index": 113,
+    "key": "ORAS_Story_0055_0113",
+    "original": "[VAR 0100(0000)]は　[VAR 0101(0002)]に\n[VAR 0127(0001)]を\\r\nつけてあげた！",
+    "translation": "[VAR 0100(0000)] decorated h[VAR 1100(0000,0202)]iser [VAR 0101(0002)]\nwith the [VAR 0127(0001)]!"
+  }
+]

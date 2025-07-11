@@ -1,0 +1,157 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Story_0072_0000",
+    "original": "かいりゅうを　ものともせず　すすむ\nれんらくせんを　どうぞ　ごらんください",
+    "translation": "This ferry is built to plow through\nfast-running currents.\\c\nWe hope you enjoy your voyage with us.\nFeel free to explore the ship."
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Story_0072_0001",
+    "original": "それでは　れんらくせんに　よる\nふなたびを　おたのしみ　ください",
+    "translation": "We hope you enjoy your voyage on\nour ferry."
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Story_0072_0002",
+    "original": "おつかれさまでした\nまもなく　カイナシティに　とうちゃく　いたします\\c\nふねから　おりられる　さいは\nいりぐちの　せんいんに　おこえがけ　ください",
+    "translation": "We will be landing in Slateport City shortly.\nThank you for sailing with us.\\c\nWhen you get off the ferry, please\nspeak to the crew at the entrance."
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Story_0072_0003",
+    "original": "おつかれさまでした\nまもなく　ミナモシティに　とうちゃく　いたします\\c\nふねから　おりられる　さいは\nいりぐちの　せんいんに　おこえがけ　ください",
+    "translation": "We will be landing in Lilycove City shortly.\nThank you for sailing with us.\\c\nWhen you get off the ferry, please\nspeak to the crew at the entrance."
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Story_0072_0004",
+    "original": "とうちゃくまで　まだまだ　だな\\c\nじぶんの　へやに　もどって　やすんでいなよ\nたしか　きみの　へやは\\r\n２ごうしつ　だったな\\c\nあの　へやの　ベッドは\nふかふか　していて　きもちいいぞ！",
+    "translation": "It’ll be some time before we make land,\nI reckon.\\c\nYou can rest up in your cabin if you’d\nlike. Your cabin’s No. 2.\\c\nThe bed in there is soft and plushy.\nI can attest to how comfy it is!"
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Story_0072_0005",
+    "original": "とうちゃく　したぞ！",
+    "translation": "We’ve arrived!"
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Story_0072_0006",
+    "original": "ふなたびに　あきちゃって\nきゃくしつで　ポケモンで　しょうぶを\\r\nしたがっている　トレーナーも　いるぞ！",
+    "translation": "Go visit other cabins.\nTrainers bored with the boat trip\\r\nwill be itching to battle."
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Story_0072_0007",
+    "original": "まっ　ふなたびを　たのしんでくれよ",
+    "translation": "Enjoy your cruise!"
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Story_0072_0008",
+    "trash": true
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Story_0072_0009",
+    "original": "ハギ『ようこそ！　[VAR 0100(0000)]くん！\\c\nわしが　この　タイドリップごうの\nめいよ　せんちょう　ハギ　じゃよ！\\c\nいやぁ　いちどは　いんたい　したが\nこんな　すごい　ふねを　みてしまうと\\r\nふなのりの　ちが　さわぐのう！！",
+    "translation": "Welcome aboard, [VAR 0100(0000)]!\\c\nThey made me honorary captain of\nthis here S.S. Tidal!\\c\nYou can call me Cap’n Briney now!\\c\nYou know, I retired once before, but\nwhen I saw this fine ship launched...\\c\nLet me say it stirred my old sailor’s\nsoul, aye, it did!"
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Story_0072_0010",
+    "original": "ピーコ『ピひょ　ピひょひょ……！",
+    "translation": "Peeko: Pi pikwee."
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Story_0072_0011",
+    "original": "１ごうしつ",
+    "translation": "Cabin 1"
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Story_0072_0012",
+    "original": "２ごうしつ",
+    "translation": "Cabin 2"
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Story_0072_0013",
+    "original": "３ごうしつ",
+    "translation": "Cabin 3"
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Story_0072_0014",
+    "original": "４ごうしつ",
+    "translation": "Cabin 4"
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Story_0072_0015",
+    "original": "５ごうしつ",
+    "translation": "Cabin 5"
+  },
+  {
+    "index": 16,
+    "key": "ORAS_Story_0072_0016",
+    "original": "６ごうしつ",
+    "translation": "Cabin 6"
+  },
+  {
+    "index": 17,
+    "key": "ORAS_Story_0072_0017",
+    "original": "７ごうしつ",
+    "translation": "Cabin 7"
+  },
+  {
+    "index": 18,
+    "key": "ORAS_Story_0072_0018",
+    "original": "８ごうしつ",
+    "translation": "Cabin 8"
+  },
+  {
+    "index": 19,
+    "key": "ORAS_Story_0072_0019",
+    "original": "……わざわざ\nきてくれて　ありがとうな",
+    "translation": "...But I thank ye for coming along."
+  },
+  {
+    "index": 20,
+    "key": "ORAS_Story_0072_0020",
+    "original": "いや　わしも　ひさびさに　ハギちゃんの\nかじさばきを　あじわえて　かんげきさ\\c\nひさしぶりに　ハギちゃんの\nピーコちゃん　にも　あえたしな",
+    "translation": "Briney, it’s like the good old days, having\nyou guide the rudder again after all this time.\\c\nAnd it’s great to see Peeko again, too!"
+  },
+  {
+    "index": 21,
+    "key": "ORAS_Story_0072_0021",
+    "original": "ピーコ『ピひょ！",
+    "translation": "Peeko: Pi pi!"
+  },
+  {
+    "index": 22,
+    "key": "ORAS_Story_0072_0022",
+    "original": "ほほほっ　ピーコちゃんも\nゲンちゃんに　あえて　よろこんどるよ\\c\nしかし　ゲンちゃんに\nほめられると　むずがゆいのう\\c\nまあ　みじかい　ふなたび　じゃが\nゆっくり　たのしんで　いっておくれ",
+    "translation": "Ohoho! Look how thrilled Peeko\nis to see her old pal Drake!\\c\nBut no need to keep goin’ on\nabout it, mind you. Eh-hrrmm.\\c\nAnyhow, it’s a short crossing,\nso drink it all in, eh?"
+  },
+  {
+    "index": 23,
+    "key": "ORAS_Story_0072_0023",
+    "original": "では　また　あとでな\nヨーソロー！　ハギちゃん！",
+    "translation": "Well then, I’ll see you later on!\nFull speed ahead, Briney!"
+  },
+  {
+    "index": 24,
+    "key": "ORAS_Story_0072_0024",
+    "original": "おうおう　わかったよ\nヨーソロー！　ゲンちゃん！",
+    "translation": "Aye aye, old friend!\nFull speed ahead."
+  },
+  {
+    "index": 25,
+    "key": "ORAS_Story_0072_0025",
+    "original": "ハギ『ようこそ！　[VAR 0100(0000)]ちゃん！\\c\nわしが　この　タイドリップごうの\nめいよ　せんちょう　ハギ　じゃよ！\\c\nいやぁ　いちどは　いんたい　したが\nこんな　すごい　ふねを　みてしまうと\\r\nふなのりの　ちが　さわぐのう！！",
+    "translation": "Welcome aboard, [VAR 0100(0000)]!\\c\nThey made me honorary captain of\nthis here S.S. Tidal!\\c\nYou can call me Cap’n Briney now!\\c\nYou know, I retired once before, but\nwhen I saw this fine ship launched...\\c\nLet me say it stirred my old sailor’s\nsoul, aye, it did!"
+  }
+]

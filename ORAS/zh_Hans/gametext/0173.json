@@ -1,0 +1,163 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Game_0173_0000",
+    "original": "ポケモンリンク",
+    "translation": "宝可梦链接"
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Game_0173_0001",
+    "original": "はい",
+    "translation": "要"
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Game_0173_0002",
+    "original": "いいえ",
+    "translation": "不要"
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Game_0173_0003",
+    "original": "せつめいをきく",
+    "translation": "信息"
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Game_0173_0004",
+    "original": "ポケモンリンクで\nデータを　うけとりますか？",
+    "translation": "要使用宝可梦链接接收数据吗?"
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Game_0173_0005",
+    "trash": true
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Game_0173_0006",
+    "original": "データを　うけとっています\nでんげんを　きらないでください",
+    "translation": "数据接收中……\n请不要关闭电源。"
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Game_0173_0007",
+    "trash": true
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Game_0173_0008",
+    "trash": true
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Game_0173_0009",
+    "trash": true
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Game_0173_0010",
+    "original": "データが　みつかりませんでした\\c\nポケモンリンクを　おこなえる\nニンテンドー3DS\\r\nダウンロードソフトから\\r\nデータを　おくってください\\c",
+    "translation": "没有发现数据，请使用支持宝可梦链接的\n任天堂3DS可下载软件发送数据。\\c"
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Game_0173_0011",
+    "trash": true
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Game_0173_0012",
+    "original": "データを　うけとれません\\c\nデータを　うけとるには\nボックスに　6ひきぶんの　あきが\\r\nひつように　なります\\c\nボックスを　せいりしてから\nもういちど　やりなおして　ください\\c",
+    "translation": "无法接收数据。\\c\n想接收数据的话，盒子里\n至少要有六个空位。\\c\n整理完盒子以后\n再试试吧。\\c"
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Game_0173_0013",
+    "original": "ポケモンを\nボックスに　てんそう　しました[VAR BE05(0000)]\\c",
+    "translation": "有宝可梦被传送到你的盒子里了。[VAR BE05(0000)]\\c"
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Game_0173_0014",
+    "original": "どうぐを\nバッグに　おくりました[VAR BE05(0000)]\\c",
+    "translation": "有道具被发送到你的包包里了。[VAR BE05(0000)]\\c"
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Game_0173_0015",
+    "original": "うけとった　データが\nこわれていました\\c",
+    "translation": "接收到的数据已损坏。\\c"
+  },
+  {
+    "index": 16,
+    "key": "ORAS_Game_0173_0016",
+    "original": "データを\nしょきか　しています",
+    "translation": "数据初始化中……"
+  },
+  {
+    "index": 17,
+    "key": "ORAS_Game_0173_0017",
+    "original": "データを　しょきか　しました\\c\nダウンロードソフトを　きどうして\nもういちど　データを\\r\nおくってください\\c",
+    "translation": "数据已初始化。\\c\n请重新启动可下载软件，\n并再次尝试发送数据。\\c"
+  },
+  {
+    "index": 18,
+    "key": "ORAS_Game_0173_0018",
+    "original": "データを　うけとれません\\c\nデータを　うけとるには\nポケモンずかんを　てにいれるまで\\r\nぼうけんを　すすめて　ください\\c",
+    "translation": "无法接收数据。\\c\n想接收数据的话，你首先\n需要拥有一个图鉴。\\c"
+  },
+  {
+    "index": 19,
+    "key": "ORAS_Game_0173_0019",
+    "trash": true
+  },
+  {
+    "index": 20,
+    "key": "ORAS_Game_0173_0020",
+    "original": "[VAR 0196(0001)]からの\nうけとりを　かんりょう　しました！[VAR BE05(0000)]\\c",
+    "translation": "已成功接收来自[VAR 0196(0001)]的数据![VAR BE05(0000)]\\c"
+  },
+  {
+    "index": 21,
+    "key": "ORAS_Game_0173_0021",
+    "original": "ポケマイルポイント　[VAR 0206(0001,0000)]　を\n[VAR 0100(0002)]さんへ　おくりました！[VAR BE05(0000)]\\c",
+    "translation": "[VAR 0100(0002)]接收到了\n[VAR 0206(0001,0000)]分宝可梦里程！[VAR BE05(0000)]\\c"
+  },
+  {
+    "index": 22,
+    "key": "ORAS_Game_0173_0022",
+    "original": "バトルポイント　[VAR 0206(0001,0000)]　を\n[VAR 0100(0002)]さんへ　おくりました！[VAR BE05(0000)]\\c",
+    "translation": "[VAR 0100(0002)]接收到了\n[VAR 0206(0001,0000)]点对战点数！[VAR BE05(0000)]\\c"
+  },
+  {
+    "index": 23,
+    "key": "ORAS_Game_0173_0023",
+    "original": "ポケモンのタマゴを\nボックスへ　てんそう　しました！[VAR BE05(0000)]\\c",
+    "translation": "有蛋被传送到你的\n盒子里了。[VAR BE05(0000)]\\c"
+  },
+  {
+    "index": 24,
+    "key": "ORAS_Game_0173_0024",
+    "original": "きのみを\nバッグに　おくりました！[VAR BE05(0000)]\\c",
+    "translation": "有树果被传送到你的\n包包里了。[VAR BE05(0000)]\\c"
+  },
+  {
+    "index": 25,
+    "key": "ORAS_Game_0173_0025",
+    "trash": true
+  },
+  {
+    "index": 26,
+    "key": "ORAS_Game_0173_0026",
+    "original": "ポケモンリンクが　おこなえる\nニンテンドー3DS\\r\nダウンロードソフトから\\r\nおくられたデータを　うけとります\\c\nうけとった　ポケモンや\nどうぐは　ちょくせつ　ボックスや\\r\nバッグに　おくられます\\c",
+    "translation": "宝可梦链接可以让你接收来自任天堂\n3DS可下载软件的数据。\\c\n接收到的宝可梦和道具都会被直接\n传送到你的盒子和包包里。\\c"
+  },
+  {
+    "index": 27,
+    "key": "ORAS_Game_0173_0027",
+    "original": "わざマシンを\nバッグに　おくりました！[VAR BE05(0000)]\\c",
+    "translation": "有招式学习器被传送到\n你的包包里了。[VAR BE05(0000)]\\c"
+  }
+]

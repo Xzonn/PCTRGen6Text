@@ -1,0 +1,1277 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Game_0152_0000",
+    "original": "[VAR 0102(0000)]",
+    "translation": "[VAR 0102(0000)]",
+    "trash": true
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Game_0152_0001",
+    "original": "[VAR 0101(0000)]",
+    "translation": "[VAR 0101(0000)]",
+    "trash": true
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Game_0152_0002",
+    "original": "[VAR FF00(0002)]♂[VAR FF00(0000)]",
+    "translation": "[VAR FF00(0002)]♂[VAR FF00(0000)]"
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Game_0152_0003",
+    "original": "[VAR FF00(0001)]♀[VAR FF00(0000)]",
+    "translation": "[VAR FF00(0001)]♀[VAR FF00(0000)]"
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Game_0152_0004",
+    "original": "-",
+    "translation": "-"
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Game_0152_0005",
+    "original": "Lv.",
+    "translation": "Lv."
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Game_0152_0006",
+    "original": "[VAR 0202(0000)]",
+    "translation": "[VAR 0202(0000)]",
+    "trash": true
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Game_0152_0007",
+    "original": "ずかんNo.",
+    "translation": "图鉴No."
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Game_0152_0008",
+    "original": "[VAR 0202(0000)]",
+    "translation": "[VAR 0202(0000)]",
+    "trash": true
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Game_0152_0009",
+    "original": "???",
+    "translation": "???"
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Game_0152_0010",
+    "original": "HP",
+    "translation": "HP"
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Game_0152_0011",
+    "original": "[VAR 0202(0000)]",
+    "translation": "[VAR 0202(0000)]",
+    "trash": true
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Game_0152_0012",
+    "original": "/",
+    "translation": "/"
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Game_0152_0013",
+    "original": "[VAR 0202(0000)]",
+    "translation": "[VAR 0202(0000)]",
+    "trash": true
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Game_0152_0014",
+    "original": "こうげき",
+    "translation": "攻击"
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Game_0152_0015",
+    "original": "[VAR 0202(0000)]",
+    "translation": "[VAR 0202(0000)]",
+    "trash": true
+  },
+  {
+    "index": 16,
+    "key": "ORAS_Game_0152_0016",
+    "original": "ぼうぎょ",
+    "translation": "防御"
+  },
+  {
+    "index": 17,
+    "key": "ORAS_Game_0152_0017",
+    "original": "[VAR 0202(0000)]",
+    "translation": "[VAR 0202(0000)]",
+    "trash": true
+  },
+  {
+    "index": 18,
+    "key": "ORAS_Game_0152_0018",
+    "original": "とくこう",
+    "translation": "特攻"
+  },
+  {
+    "index": 19,
+    "key": "ORAS_Game_0152_0019",
+    "original": "[VAR 0202(0000)]",
+    "translation": "[VAR 0202(0000)]",
+    "trash": true
+  },
+  {
+    "index": 20,
+    "key": "ORAS_Game_0152_0020",
+    "original": "とくぼう",
+    "translation": "特防"
+  },
+  {
+    "index": 21,
+    "key": "ORAS_Game_0152_0021",
+    "original": "[VAR 0202(0000)]",
+    "translation": "[VAR 0202(0000)]",
+    "trash": true
+  },
+  {
+    "index": 22,
+    "key": "ORAS_Game_0152_0022",
+    "original": "すばやさ",
+    "translation": "速度"
+  },
+  {
+    "index": 23,
+    "key": "ORAS_Game_0152_0023",
+    "original": "[VAR 0202(0000)]",
+    "translation": "[VAR 0202(0000)]",
+    "trash": true
+  },
+  {
+    "index": 24,
+    "key": "ORAS_Game_0152_0024",
+    "original": "せいかく",
+    "translation": "性格"
+  },
+  {
+    "index": 25,
+    "key": "ORAS_Game_0152_0025",
+    "original": "[VAR 0108(0000)]",
+    "translation": "[VAR 0108(0000)]",
+    "trash": true
+  },
+  {
+    "index": 26,
+    "key": "ORAS_Game_0152_0026",
+    "original": "とくせい",
+    "translation": "特性"
+  },
+  {
+    "index": 27,
+    "key": "ORAS_Game_0152_0027",
+    "original": "[VAR 0106(0000)]",
+    "translation": "[VAR 0106(0000)]",
+    "trash": true
+  },
+  {
+    "index": 28,
+    "key": "ORAS_Game_0152_0028",
+    "original": "もちもの",
+    "translation": "持有物"
+  },
+  {
+    "index": 29,
+    "key": "ORAS_Game_0152_0029",
+    "original": "[VAR 0109(0000)]",
+    "translation": "[VAR 0109(0000)]",
+    "trash": true
+  },
+  {
+    "index": 30,
+    "key": "ORAS_Game_0152_0030",
+    "original": "もっているわざ",
+    "translation": "已学会的招式"
+  },
+  {
+    "index": 31,
+    "key": "ORAS_Game_0152_0031",
+    "original": "[VAR 0107(0000)]",
+    "translation": "[VAR 0107(0000)]",
+    "trash": true
+  },
+  {
+    "index": 32,
+    "key": "ORAS_Game_0152_0032",
+    "original": "[VAR 0107(0000)]",
+    "translation": "[VAR 0107(0000)]",
+    "trash": true
+  },
+  {
+    "index": 33,
+    "key": "ORAS_Game_0152_0033",
+    "original": "[VAR 0107(0000)]",
+    "translation": "[VAR 0107(0000)]",
+    "trash": true
+  },
+  {
+    "index": 34,
+    "key": "ORAS_Game_0152_0034",
+    "original": "[VAR 0107(0000)]",
+    "translation": "[VAR 0107(0000)]",
+    "trash": true
+  },
+  {
+    "index": 35,
+    "key": "ORAS_Game_0152_0035",
+    "original": "[VAR 010B(0000)]",
+    "translation": "[VAR 010B(0000)]",
+    "trash": true
+  },
+  {
+    "index": 36,
+    "key": "ORAS_Game_0152_0036",
+    "original": "バトルボックス",
+    "translation": "对战盒子"
+  },
+  {
+    "index": 37,
+    "key": "ORAS_Game_0152_0037",
+    "original": "あずける",
+    "translation": "存放"
+  },
+  {
+    "index": 38,
+    "key": "ORAS_Game_0152_0038",
+    "original": "つれていく",
+    "translation": "带走"
+  },
+  {
+    "index": 39,
+    "key": "ORAS_Game_0152_0039",
+    "original": "いどうする",
+    "translation": "移动"
+  },
+  {
+    "index": 40,
+    "key": "ORAS_Game_0152_0040",
+    "original": "もちもの",
+    "translation": "道具"
+  },
+  {
+    "index": 41,
+    "key": "ORAS_Game_0152_0041",
+    "original": "ようすをみる",
+    "translation": "概况"
+  },
+  {
+    "index": 42,
+    "key": "ORAS_Game_0152_0042",
+    "original": "マーキング",
+    "translation": "标记"
+  },
+  {
+    "index": 43,
+    "key": "ORAS_Game_0152_0043",
+    "original": "ジャンプする",
+    "translation": "切换盒子"
+  },
+  {
+    "index": 44,
+    "key": "ORAS_Game_0152_0044",
+    "original": "かべがみ",
+    "translation": "壁纸"
+  },
+  {
+    "index": 45,
+    "key": "ORAS_Game_0152_0045",
+    "original": "なまえ",
+    "translation": "名字"
+  },
+  {
+    "index": 46,
+    "key": "ORAS_Game_0152_0046",
+    "original": "ふうけい１",
+    "translation": "风景1"
+  },
+  {
+    "index": 47,
+    "key": "ORAS_Game_0152_0047",
+    "original": "ふうけい２",
+    "translation": "风景2"
+  },
+  {
+    "index": 48,
+    "key": "ORAS_Game_0152_0048",
+    "original": "ふうけい３",
+    "translation": "风景3"
+  },
+  {
+    "index": 49,
+    "key": "ORAS_Game_0152_0049",
+    "original": "エトセトラ",
+    "translation": "混杂"
+  },
+  {
+    "index": 50,
+    "key": "ORAS_Game_0152_0050",
+    "original": "スペシャル",
+    "translation": "特殊"
+  },
+  {
+    "index": 51,
+    "key": "ORAS_Game_0152_0051",
+    "original": "もり",
+    "translation": "森林"
+  },
+  {
+    "index": 52,
+    "key": "ORAS_Game_0152_0052",
+    "original": "シティ",
+    "translation": "城市"
+  },
+  {
+    "index": 53,
+    "key": "ORAS_Game_0152_0053",
+    "original": "さばく",
+    "translation": "沙漠"
+  },
+  {
+    "index": 54,
+    "key": "ORAS_Game_0152_0054",
+    "original": "サバンナ",
+    "translation": "热带草原"
+  },
+  {
+    "index": 55,
+    "key": "ORAS_Game_0152_0055",
+    "original": "いわやま",
+    "translation": "峭壁"
+  },
+  {
+    "index": 56,
+    "key": "ORAS_Game_0152_0056",
+    "original": "かざん",
+    "translation": "火山"
+  },
+  {
+    "index": 57,
+    "key": "ORAS_Game_0152_0057",
+    "original": "ゆきやま",
+    "translation": "雪地"
+  },
+  {
+    "index": 58,
+    "key": "ORAS_Game_0152_0058",
+    "original": "どうくつ",
+    "translation": "洞穴"
+  },
+  {
+    "index": 59,
+    "key": "ORAS_Game_0152_0059",
+    "original": "うみべ",
+    "translation": "沙滩"
+  },
+  {
+    "index": 60,
+    "key": "ORAS_Game_0152_0060",
+    "original": "かいてい",
+    "translation": "海底"
+  },
+  {
+    "index": 61,
+    "key": "ORAS_Game_0152_0061",
+    "original": "かわ",
+    "translation": "河流"
+  },
+  {
+    "index": 62,
+    "key": "ORAS_Game_0152_0062",
+    "original": "そら",
+    "translation": "天空"
+  },
+  {
+    "index": 63,
+    "key": "ORAS_Game_0152_0063",
+    "original": "ポケセン",
+    "translation": "宝可梦中心"
+  },
+  {
+    "index": 64,
+    "key": "ORAS_Game_0152_0064",
+    "original": "きんぞく",
+    "translation": "机器"
+  },
+  {
+    "index": 65,
+    "key": "ORAS_Game_0152_0065",
+    "original": "チェック",
+    "translation": "格纹"
+  },
+  {
+    "index": 66,
+    "key": "ORAS_Game_0152_0066",
+    "original": "シンプル",
+    "translation": "简约"
+  },
+  {
+    "index": 67,
+    "key": "ORAS_Game_0152_0067",
+    "original": "スペシャル１",
+    "translation": "特殊1"
+  },
+  {
+    "index": 68,
+    "key": "ORAS_Game_0152_0068",
+    "original": "スペシャル２",
+    "translation": "特殊2"
+  },
+  {
+    "index": 69,
+    "key": "ORAS_Game_0152_0069",
+    "original": "スペシャル３",
+    "translation": "特殊3"
+  },
+  {
+    "index": 70,
+    "key": "ORAS_Game_0152_0070",
+    "original": "スペシャル４",
+    "translation": "特殊4"
+  },
+  {
+    "index": 71,
+    "key": "ORAS_Game_0152_0071",
+    "original": "スペシャル５",
+    "translation": "特殊5"
+  },
+  {
+    "index": 72,
+    "key": "ORAS_Game_0152_0072",
+    "original": "スペシャル６",
+    "translation": "特殊6"
+  },
+  {
+    "index": 73,
+    "key": "ORAS_Game_0152_0073",
+    "original": "スペシャル７",
+    "translation": "特殊7"
+  },
+  {
+    "index": 74,
+    "key": "ORAS_Game_0152_0074",
+    "original": "スペシャル８",
+    "translation": "特殊8"
+  },
+  {
+    "index": 75,
+    "key": "ORAS_Game_0152_0075",
+    "original": "つぎへ",
+    "translation": "下一页"
+  },
+  {
+    "index": 76,
+    "key": "ORAS_Game_0152_0076",
+    "original": "まえへ",
+    "translation": "上一页"
+  },
+  {
+    "index": 77,
+    "key": "ORAS_Game_0152_0077",
+    "original": "もどる",
+    "translation": "返回"
+  },
+  {
+    "index": 78,
+    "key": "ORAS_Game_0152_0078",
+    "original": "けってい",
+    "translation": "确定"
+  },
+  {
+    "index": 79,
+    "key": "ORAS_Game_0152_0079",
+    "original": "バッグへ",
+    "translation": "包包"
+  },
+  {
+    "index": 80,
+    "key": "ORAS_Game_0152_0080",
+    "original": "もたせる",
+    "translation": "给予"
+  },
+  {
+    "index": 81,
+    "key": "ORAS_Game_0152_0081",
+    "original": "にがす",
+    "translation": "放生"
+  },
+  {
+    "index": 82,
+    "key": "ORAS_Game_0152_0082",
+    "original": "やめる",
+    "translation": "取消"
+  },
+  {
+    "index": 83,
+    "key": "ORAS_Game_0152_0083",
+    "original": "はい",
+    "translation": "想"
+  },
+  {
+    "index": 84,
+    "key": "ORAS_Game_0152_0084",
+    "original": "いいえ",
+    "translation": "不想"
+  },
+  {
+    "index": 85,
+    "key": "ORAS_Game_0152_0085",
+    "original": "そうさを　つづけますか？",
+    "translation": "你还想继续整理吗？"
+  },
+  {
+    "index": 86,
+    "key": "ORAS_Game_0152_0086",
+    "original": "[VAR 0102(0000)]をどうする？",
+    "translation": "你选中了[VAR 0102(0000)]。"
+  },
+  {
+    "index": 87,
+    "key": "ORAS_Game_0152_0087",
+    "trash": true
+  },
+  {
+    "index": 88,
+    "key": "ORAS_Game_0152_0088",
+    "original": "たたかうポケモンが　いなくなります！",
+    "translation": "你身上至少要带着一只宝可梦的。"
+  },
+  {
+    "index": 89,
+    "key": "ORAS_Game_0152_0089",
+    "original": "どこに　あずける？",
+    "translation": "要把它放进哪个盒子里呢？"
+  },
+  {
+    "index": 90,
+    "key": "ORAS_Game_0152_0090",
+    "original": "このボックスは　いっぱいです！",
+    "translation": "这个盒子已经满了。"
+  },
+  {
+    "index": 91,
+    "key": "ORAS_Game_0152_0091",
+    "original": "てもちが　いっぱいです！",
+    "translation": "队伍已经满了。"
+  },
+  {
+    "index": 92,
+    "key": "ORAS_Game_0152_0092",
+    "original": "この　ボックスを　どうしますか？",
+    "translation": "你想做什么呢？"
+  },
+  {
+    "index": 93,
+    "key": "ORAS_Game_0152_0093",
+    "original": "どこに　ジャンプしますか？",
+    "translation": "你想要跳转到哪里呢？"
+  },
+  {
+    "index": 94,
+    "key": "ORAS_Game_0152_0094",
+    "original": "どの　テーマに　しますか？",
+    "translation": "请选择一个主题。"
+  },
+  {
+    "index": 95,
+    "key": "ORAS_Game_0152_0095",
+    "original": "どの　かべがみに　しますか？",
+    "translation": "请选择一张壁纸。"
+  },
+  {
+    "index": 96,
+    "key": "ORAS_Game_0152_0096",
+    "original": "[VAR 0109(0000)]を　あずかりますか？",
+    "translation": "要拿走[VAR 0109(0000)]吗？"
+  },
+  {
+    "index": 97,
+    "key": "ORAS_Game_0152_0097",
+    "original": "バッグが　いっぱいです！",
+    "translation": "包包已经满了。"
+  },
+  {
+    "index": 98,
+    "key": "ORAS_Game_0152_0098",
+    "original": "[VAR 0109(0000)]を　バッグにいれた！",
+    "translation": "[VAR 0109(0000)]已经被放进包包了。"
+  },
+  {
+    "index": 99,
+    "key": "ORAS_Game_0152_0099",
+    "original": "タマゴは　どうぐを　もてません！",
+    "translation": "蛋是不能携带道具的。"
+  },
+  {
+    "index": 100,
+    "key": "ORAS_Game_0152_0100",
+    "original": "マーキング　してください",
+    "translation": "请选择一个标记。"
+  },
+  {
+    "index": 101,
+    "key": "ORAS_Game_0152_0101",
+    "original": "ほんとうに　にがしますか？",
+    "translation": "你想要把这只宝可梦放生吗？"
+  },
+  {
+    "index": 102,
+    "key": "ORAS_Game_0152_0102",
+    "original": "[VAR 0102(0000)]を　にがしてあげた",
+    "translation": "[VAR 0102(0000)]已经被放生了。"
+  },
+  {
+    "index": 103,
+    "key": "ORAS_Game_0152_0103",
+    "original": "ばいばい　[VAR 0102(0000)]！",
+    "translation": "[VAR 0102(0000)]，再见了！"
+  },
+  {
+    "index": 104,
+    "key": "ORAS_Game_0152_0104",
+    "original": "[VAR 0109(0000)]を　どうしますか？",
+    "translation": "你选中了[VAR 0109(0000)]。"
+  },
+  {
+    "index": 105,
+    "key": "ORAS_Game_0152_0105",
+    "original": "どうぐを　もつことが　できます",
+    "translation": "这只宝可梦是可以携带道具的。"
+  },
+  {
+    "index": 106,
+    "key": "ORAS_Game_0152_0106",
+    "original": "タマゴを　にがすことは　できません！",
+    "translation": "蛋是不能被放生的。"
+  },
+  {
+    "index": 107,
+    "key": "ORAS_Game_0152_0107",
+    "original": "バトルボックスが　ロックされています\nポケモンは　にがせません",
+    "translation": "对战盒子已经被锁定了，你是无法\n移动其中的宝可梦的。"
+  },
+  {
+    "index": 108,
+    "key": "ORAS_Game_0152_0108",
+    "original": "がったいした　キュレムは　にがせない",
+    "translation": "合体后的酋雷姆是不能被放生的。"
+  },
+  {
+    "index": 109,
+    "key": "ORAS_Game_0152_0109",
+    "original": "[VAR 0102(0000)]が　もどってきちゃった！",
+    "translation": "[VAR 0102(0000)]回来了。"
+  },
+  {
+    "index": 110,
+    "key": "ORAS_Game_0152_0110",
+    "original": "しんぱい　だったのかな……",
+    "translation": "它好像在担心你呢……"
+  },
+  {
+    "index": 111,
+    "key": "ORAS_Game_0152_0111",
+    "original": "バトルボックスでは　かえられません！",
+    "translation": "在对战盒子中的宝可梦\n是不能随便改变的。"
+  },
+  {
+    "index": 112,
+    "key": "ORAS_Game_0152_0112",
+    "original": "[VAR 0102(0000)]をどうする？",
+    "translation": "你选中了[VAR 0102(0000)]。"
+  },
+  {
+    "index": 113,
+    "key": "ORAS_Game_0152_0113",
+    "original": "こうかんする",
+    "translation": "交换"
+  },
+  {
+    "index": 114,
+    "key": "ORAS_Game_0152_0114",
+    "original": "あずける",
+    "translation": "存放"
+  },
+  {
+    "index": 115,
+    "key": "ORAS_Game_0152_0115",
+    "original": "やめる",
+    "translation": "取消"
+  },
+  {
+    "index": 116,
+    "key": "ORAS_Game_0152_0116",
+    "original": "たいせつな　わざを　おぼえているので\nてもちから　はずせません",
+    "translation": "这只宝可梦记住了秘传招式，\n所以它就无法离开队伍了。"
+  },
+  {
+    "index": 117,
+    "key": "ORAS_Game_0152_0117",
+    "original": "その　ポケモンを　こうかんすると\nぼうけん　できなくなっちゃうよ！",
+    "translation": "如果这只宝可梦被交换出去了，\n你就没法继续冒险了！"
+  },
+  {
+    "index": 118,
+    "key": "ORAS_Game_0152_0118",
+    "original": "その　ポケモンは\nこうかんに　だせません",
+    "translation": "这只宝可梦是不能被交换的。"
+  },
+  {
+    "index": 119,
+    "key": "ORAS_Game_0152_0119",
+    "original": "こうかんに　だしますか？",
+    "translation": "你想要把这只宝可梦交换出去吗？"
+  },
+  {
+    "index": 120,
+    "key": "ORAS_Game_0152_0120",
+    "original": "はい",
+    "translation": "要"
+  },
+  {
+    "index": 121,
+    "key": "ORAS_Game_0152_0121",
+    "original": "いいえ",
+    "translation": "不要"
+  },
+  {
+    "index": 122,
+    "key": "ORAS_Game_0152_0122",
+    "original": "タマゴは\nこうかんに　だせません",
+    "translation": "蛋是不能被交换出去的。"
+  },
+  {
+    "index": 123,
+    "key": "ORAS_Game_0152_0123",
+    "original": "[VAR 0201(0000)]",
+    "translation": "[VAR 0201(0000)]",
+    "trash": true
+  },
+  {
+    "index": 124,
+    "key": "ORAS_Game_0152_0124",
+    "original": "タマゴは　おけません",
+    "translation": "你是不能把蛋放在对战盒子里的。"
+  },
+  {
+    "index": 125,
+    "key": "ORAS_Game_0152_0125",
+    "original": "バトルボックスが　ロックされています\nポケモンは　いどう　できません",
+    "translation": "对战盒子已经被锁定了，你是\n无法移动里面的宝可梦的。"
+  },
+  {
+    "index": 126,
+    "key": "ORAS_Game_0152_0126",
+    "original": "バトルボックスが　ロックされています\nもちものは　へんこう　できません",
+    "translation": "对战盒子已经被锁定了，你是不能\n让宝可梦携带或者取下物品的。"
+  },
+  {
+    "index": 127,
+    "key": "ORAS_Game_0152_0127",
+    "original": "たいせんで　つかう　ポケモンを　とうろくできます",
+    "translation": "你可以把常用的宝可梦放到对战盒子中。"
+  },
+  {
+    "index": 128,
+    "key": "ORAS_Game_0152_0128",
+    "original": "バトルボックスが　ロックされています\nマーキング　できません",
+    "translation": "对战盒子已经被锁定了，你已经\n无法标记里面的宝可梦了。"
+  },
+  {
+    "index": 129,
+    "key": "ORAS_Game_0152_0129",
+    "original": "リセット",
+    "translation": "重置"
+  },
+  {
+    "index": 130,
+    "key": "ORAS_Game_0152_0130",
+    "original": "さがす",
+    "translation": "搜索"
+  },
+  {
+    "index": 131,
+    "key": "ORAS_Game_0152_0131",
+    "original": "やめる",
+    "translation": "取消"
+  },
+  {
+    "index": 132,
+    "key": "ORAS_Game_0152_0132",
+    "original": "ポケモン",
+    "translation": "宝可梦"
+  },
+  {
+    "index": 133,
+    "key": "ORAS_Game_0152_0133",
+    "original": "[VAR 0101(0000)]",
+    "translation": "[VAR 0101(0000)]",
+    "trash": true
+  },
+  {
+    "index": 134,
+    "key": "ORAS_Game_0152_0134",
+    "original": "タイプ１",
+    "translation": "第1个属性"
+  },
+  {
+    "index": 135,
+    "key": "ORAS_Game_0152_0135",
+    "original": "[VAR 0103(0000)]",
+    "translation": "[VAR 0103(0000)]",
+    "trash": true
+  },
+  {
+    "index": 136,
+    "key": "ORAS_Game_0152_0136",
+    "original": "タイプ２",
+    "translation": "第2个属性"
+  },
+  {
+    "index": 137,
+    "key": "ORAS_Game_0152_0137",
+    "original": "[VAR 0103(0000)]",
+    "translation": "[VAR 0103(0000)]",
+    "trash": true
+  },
+  {
+    "index": 138,
+    "key": "ORAS_Game_0152_0138",
+    "original": "わざ",
+    "translation": "招式"
+  },
+  {
+    "index": 139,
+    "key": "ORAS_Game_0152_0139",
+    "original": "[VAR 0107(0000)]",
+    "translation": "[VAR 0107(0000)]",
+    "trash": true
+  },
+  {
+    "index": 140,
+    "key": "ORAS_Game_0152_0140",
+    "original": "わざマシン",
+    "translation": "招式学习器"
+  },
+  {
+    "index": 141,
+    "key": "ORAS_Game_0152_0141",
+    "original": "[VAR 0107(0000)]",
+    "translation": "[VAR 0107(0000)]",
+    "trash": true
+  },
+  {
+    "index": 142,
+    "key": "ORAS_Game_0152_0142",
+    "original": "とくせい",
+    "translation": "特性"
+  },
+  {
+    "index": 143,
+    "key": "ORAS_Game_0152_0143",
+    "original": "[VAR 0106(0000)]",
+    "translation": "[VAR 0106(0000)]",
+    "trash": true
+  },
+  {
+    "index": 144,
+    "key": "ORAS_Game_0152_0144",
+    "original": "せいかく",
+    "translation": "性格"
+  },
+  {
+    "index": 145,
+    "key": "ORAS_Game_0152_0145",
+    "original": "[VAR 0108(0000)]",
+    "translation": "[VAR 0108(0000)]",
+    "trash": true
+  },
+  {
+    "index": 146,
+    "key": "ORAS_Game_0152_0146",
+    "original": "せいべつ",
+    "translation": "性别"
+  },
+  {
+    "index": 147,
+    "key": "ORAS_Game_0152_0147",
+    "original": "♂",
+    "translation": "♂"
+  },
+  {
+    "index": 148,
+    "key": "ORAS_Game_0152_0148",
+    "original": "♀",
+    "translation": "♀"
+  },
+  {
+    "index": 149,
+    "key": "ORAS_Game_0152_0149",
+    "original": "せいべつなし",
+    "translation": "性别不明"
+  },
+  {
+    "index": 150,
+    "key": "ORAS_Game_0152_0150",
+    "original": "-",
+    "translation": "-"
+  },
+  {
+    "index": 151,
+    "key": "ORAS_Game_0152_0151",
+    "original": "もちもの",
+    "translation": "持有物"
+  },
+  {
+    "index": 152,
+    "key": "ORAS_Game_0152_0152",
+    "original": "[VAR 0109(0000)]",
+    "translation": "[VAR 0109(0000)]",
+    "trash": true
+  },
+  {
+    "index": 153,
+    "key": "ORAS_Game_0152_0153",
+    "original": "マーク",
+    "translation": "标记"
+  },
+  {
+    "index": 154,
+    "key": "ORAS_Game_0152_0154",
+    "original": "もっている",
+    "translation": "已持有道具"
+  },
+  {
+    "index": 155,
+    "key": "ORAS_Game_0152_0155",
+    "original": "もっていない",
+    "translation": "未持有道具"
+  },
+  {
+    "index": 156,
+    "key": "ORAS_Game_0152_0156",
+    "original": "じょうけんを　えらび　「さがす」をおすと\nしぼりこみを　かいし　します！",
+    "translation": "请选择一个条件，然后点击\n“搜索”开始进行筛选。"
+  },
+  {
+    "index": 157,
+    "key": "ORAS_Game_0152_0157",
+    "original": "ポケモンのしぼりこみ：",
+    "translation": "筛选宝可梦"
+  },
+  {
+    "index": 158,
+    "key": "ORAS_Game_0152_0158",
+    "original": "ポケモンの　なまえを\nかしらもじで　えらんでください",
+    "translation": "请选择宝可梦名字的第一个字。"
+  },
+  {
+    "index": 159,
+    "key": "ORAS_Game_0152_0159",
+    "original": "ポケモンを　えらんでください",
+    "translation": "请选择一只宝可梦。"
+  },
+  {
+    "index": 160,
+    "key": "ORAS_Game_0152_0160",
+    "original": "タイプ1を　えらんでください",
+    "translation": "请选择第1个属性"
+  },
+  {
+    "index": 161,
+    "key": "ORAS_Game_0152_0161",
+    "original": "タイプ2を　えらんでください",
+    "translation": "请选择第2个属性"
+  },
+  {
+    "index": 162,
+    "key": "ORAS_Game_0152_0162",
+    "original": "わざの　なまえの\nかしらもじを　えらんでください",
+    "translation": "请选择招式名称的第一个字。"
+  },
+  {
+    "index": 163,
+    "key": "ORAS_Game_0152_0163",
+    "original": "えらんだ　わざマシンを　ポケモンが\nつかえるかどうか　しらべます",
+    "translation": "你可以查看某只宝可梦能否使用\n被选中的招式学习器。"
+  },
+  {
+    "index": 164,
+    "key": "ORAS_Game_0152_0164",
+    "original": "ポケモンの\nせいかくを　えらんでください",
+    "translation": "请选择一个性格。"
+  },
+  {
+    "index": 165,
+    "key": "ORAS_Game_0152_0165",
+    "original": "ポケモンの　とくせいの\nかしらもじを　えらんでください",
+    "translation": "请选择特性的第一个字。"
+  },
+  {
+    "index": 166,
+    "key": "ORAS_Game_0152_0166",
+    "original": "ポケモンの　せいべつを\nえらんでください",
+    "translation": "请选择一个性别。"
+  },
+  {
+    "index": 167,
+    "key": "ORAS_Game_0152_0167",
+    "original": "もちものを　もっている　ポケモンを\nしらべることが　できます",
+    "translation": "你可以查看携带道具的宝可梦。"
+  },
+  {
+    "index": 168,
+    "key": "ORAS_Game_0152_0168",
+    "original": "マークを　つけた　ポケモンを\nしらべることが　できます",
+    "translation": "你可以查看带有标记的宝可梦。"
+  },
+  {
+    "index": 169,
+    "key": "ORAS_Game_0152_0169",
+    "original": "[VAR 0101(0000)]",
+    "translation": "[VAR 0101(0000)]",
+    "trash": true
+  },
+  {
+    "index": 170,
+    "key": "ORAS_Game_0152_0170",
+    "original": "[VAR 0103(0001)]",
+    "translation": "[VAR 0103(0001)]",
+    "trash": true
+  },
+  {
+    "index": 171,
+    "key": "ORAS_Game_0152_0171",
+    "original": "[VAR 0103(0002)]",
+    "translation": "[VAR 0103(0002)]",
+    "trash": true
+  },
+  {
+    "index": 172,
+    "key": "ORAS_Game_0152_0172",
+    "trash": true
+  },
+  {
+    "index": 173,
+    "key": "ORAS_Game_0152_0173",
+    "original": "[VAR 0107(0000)]",
+    "translation": "[VAR 0107(0000)]",
+    "trash": true
+  },
+  {
+    "index": 174,
+    "key": "ORAS_Game_0152_0174",
+    "original": "[VAR 0108(0000)]",
+    "translation": "[VAR 0108(0000)]",
+    "trash": true
+  },
+  {
+    "index": 175,
+    "key": "ORAS_Game_0152_0175",
+    "original": "[VAR 0106(0000)]",
+    "translation": "[VAR 0106(0000)]",
+    "trash": true
+  },
+  {
+    "index": 176,
+    "key": "ORAS_Game_0152_0176",
+    "original": "バランスよく　せいちょう　しやすい。",
+    "translation": "各方面能力的成长比较均衡。"
+  },
+  {
+    "index": 177,
+    "key": "ORAS_Game_0152_0177",
+    "original": "こうげきが　せいちょう　しやすい。\nぼうぎょが　せいちょう　しにくい。",
+    "translation": "攻击成长较快，\n而防御成长较慢。"
+  },
+  {
+    "index": 178,
+    "key": "ORAS_Game_0152_0178",
+    "original": "こうげきが　せいちょう　しやすい。\nすばやさが　せいちょう　しにくい。",
+    "translation": "攻击成长较快，\n而速度成长较慢。"
+  },
+  {
+    "index": 179,
+    "key": "ORAS_Game_0152_0179",
+    "original": "こうげきが　せいちょう　しやすい。\nとくこうが　せいちょう　しにくい。",
+    "translation": "攻击成长较快，\n而特攻成长较慢。"
+  },
+  {
+    "index": 180,
+    "key": "ORAS_Game_0152_0180",
+    "original": "こうげきが　せいちょう　しやすい。\nとくぼうが　せいちょう　しにくい。",
+    "translation": "攻击成长较快，\n而特防成长较慢。"
+  },
+  {
+    "index": 181,
+    "key": "ORAS_Game_0152_0181",
+    "original": "ぼうぎょが　せいちょう　しやすい。\nこうげきが　せいちょう　しにくい。",
+    "translation": "防御成长较快，\n而攻击成长较慢。"
+  },
+  {
+    "index": 182,
+    "key": "ORAS_Game_0152_0182",
+    "original": "バランスよく　せいちょう　しやすい。",
+    "translation": "各方面能力的成长比较均衡。"
+  },
+  {
+    "index": 183,
+    "key": "ORAS_Game_0152_0183",
+    "original": "ぼうぎょが　せいちょう　しやすい。\nすばやさが　せいちょう　しにくい。",
+    "translation": "防御成长较快，\n而速度成长较慢。"
+  },
+  {
+    "index": 184,
+    "key": "ORAS_Game_0152_0184",
+    "original": "ぼうぎょが　せいちょう　しやすい。\nとくこうが　せいちょう　しにくい。",
+    "translation": "防御成长较快，\n而特攻成长较慢。"
+  },
+  {
+    "index": 185,
+    "key": "ORAS_Game_0152_0185",
+    "original": "ぼうぎょが　せいちょう　しやすい。\nとくぼうが　せいちょう　しにくい。",
+    "translation": "防御成长较快，\n而特防成长较慢。"
+  },
+  {
+    "index": 186,
+    "key": "ORAS_Game_0152_0186",
+    "original": "すばやさが　せいちょう　しやすい。\nこうげきが　せいちょう　しにくい。",
+    "translation": "速度成长较快，\n而攻击成长较慢"
+  },
+  {
+    "index": 187,
+    "key": "ORAS_Game_0152_0187",
+    "original": "すばやさが　せいちょう　しやすい。\nぼうぎょが　せいちょう　しにくい。",
+    "translation": "速度成长较快，\n而防御成长较慢。"
+  },
+  {
+    "index": 188,
+    "key": "ORAS_Game_0152_0188",
+    "original": "バランスよく　せいちょう　しやすい。",
+    "translation": "各方面能力的成长比较均衡。"
+  },
+  {
+    "index": 189,
+    "key": "ORAS_Game_0152_0189",
+    "original": "すばやさが　せいちょう　しやすい。\nとくこうが　せいちょう　しにくい。",
+    "translation": "速度成长较快，\n而特攻成长较慢。"
+  },
+  {
+    "index": 190,
+    "key": "ORAS_Game_0152_0190",
+    "original": "すばやさが　せいちょう　しやすい。\nとくぼうが　せいちょう　しにくい。",
+    "translation": "速度成长较快，\n而特防成长较慢。"
+  },
+  {
+    "index": 191,
+    "key": "ORAS_Game_0152_0191",
+    "original": "とくこうが　せいちょう　しやすい。\nこうげきが　せいちょう　しにくい。",
+    "translation": "特攻成长较快，\n而攻击成长较慢。"
+  },
+  {
+    "index": 192,
+    "key": "ORAS_Game_0152_0192",
+    "original": "とくこうが　せいちょう　しやすい。\nぼうぎょが　せいちょう　しにくい。",
+    "translation": "特攻成长较快，\n而防御成长较慢。"
+  },
+  {
+    "index": 193,
+    "key": "ORAS_Game_0152_0193",
+    "original": "とくこうが　せいちょう　しやすい。\nすばやさが　せいちょう　しにくい。",
+    "translation": "特攻成长较快，\n而速度成长较慢。"
+  },
+  {
+    "index": 194,
+    "key": "ORAS_Game_0152_0194",
+    "original": "バランスよく　せいちょう　しやすい。",
+    "translation": "各方面能力的成长比较均衡。"
+  },
+  {
+    "index": 195,
+    "key": "ORAS_Game_0152_0195",
+    "original": "とくこうが　せいちょう　しやすい。\nとくぼうが　せいちょう　しにくい。",
+    "translation": "特攻成长较快，\n而特防成长较慢。"
+  },
+  {
+    "index": 196,
+    "key": "ORAS_Game_0152_0196",
+    "original": "とくぼうが　せいちょう　しやすい。\nこうげきが　せいちょう　しにくい。",
+    "translation": "特防成长较快，\n而攻击成长较慢。"
+  },
+  {
+    "index": 197,
+    "key": "ORAS_Game_0152_0197",
+    "original": "とくぼうが　せいちょう　しやすい。\nぼうぎょが　せいちょう　しにくい。",
+    "translation": "特防成长较快，\n而防御成长较慢。"
+  },
+  {
+    "index": 198,
+    "key": "ORAS_Game_0152_0198",
+    "original": "とくぼうが　せいちょう　しやすい。\nすばやさが　せいちょう　しにくい。",
+    "translation": "特防成长较快，\n而速度成长较慢。"
+  },
+  {
+    "index": 199,
+    "key": "ORAS_Game_0152_0199",
+    "original": "とくぼうが　せいちょう　しやすい。\nとくこうが　せいちょう　しにくい。",
+    "translation": "特防成长较快，\n而特攻成长较慢。"
+  },
+  {
+    "index": 200,
+    "key": "ORAS_Game_0152_0200",
+    "original": "バランスよく　せいちょう　しやすい。",
+    "translation": "各方面能力的成长比较均衡。"
+  },
+  {
+    "index": 201,
+    "key": "ORAS_Game_0152_0201",
+    "original": "とくべつな　ポケモンなので\nこうかんに　だすことは　できません！",
+    "translation": "这是一只很特殊的宝可梦，\n它是不能被交换出去的。"
+  },
+  {
+    "index": 202,
+    "key": "ORAS_Game_0152_0202",
+    "original": "わざを　えらんでください",
+    "translation": "请选择一个招式。"
+  },
+  {
+    "index": 203,
+    "key": "ORAS_Game_0152_0203",
+    "original": "とくせいを　えらんでください",
+    "translation": "请选择一种特性。"
+  },
+  {
+    "index": 204,
+    "key": "ORAS_Game_0152_0204",
+    "original": "とくべつな　どうぐを　もっているので\nこうかんに　だすことが　できません",
+    "translation": "这只宝可梦携带着一件很特殊的物品，\n它现在是不能被交换出去的。"
+  },
+  {
+    "index": 205,
+    "key": "ORAS_Game_0152_0205",
+    "original": "おや",
+    "translation": "初训家"
+  },
+  {
+    "index": 206,
+    "key": "ORAS_Game_0152_0206",
+    "original": "[VAR 0100(0000)]",
+    "translation": "[VAR 0100(0000)]",
+    "trash": true
+  }
+]

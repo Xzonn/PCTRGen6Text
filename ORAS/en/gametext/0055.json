@@ -1,0 +1,1131 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Game_0055_0000",
+    "original": "ちいさいつくえ",
+    "translation": "Small Desks"
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Game_0055_0001",
+    "original": "ポケモンつくえ",
+    "translation": "Poké Ball Desks"
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Game_0055_0002",
+    "original": "ずっしりつくえ",
+    "translation": "Heavy Desks"
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Game_0055_0003",
+    "original": "ゴツゴツつくえ",
+    "translation": "Rough Desks"
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Game_0055_0004",
+    "original": "ふわふわつくえ",
+    "translation": "Soft Desks"
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Game_0055_0005",
+    "original": "きれいなつくえ",
+    "translation": "Elegant Desks"
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Game_0055_0006",
+    "original": "レンガのつくえ",
+    "translation": "Brick Desks"
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Game_0055_0007",
+    "original": "キャンプつくえ",
+    "translation": "Log Desks"
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Game_0055_0008",
+    "original": "かたいつくえ",
+    "translation": "Hard Desks"
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Game_0055_0009",
+    "original": "ひんやりつくえ",
+    "translation": "Icy Desks"
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Game_0055_0010",
+    "original": "ちいさいイス",
+    "translation": "Small Chairs"
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Game_0055_0011",
+    "original": "ポケモンイス",
+    "translation": "Poké Ball Chairs"
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Game_0055_0012",
+    "original": "ずっしりイス",
+    "translation": "Heavy Chairs"
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Game_0055_0013",
+    "original": "きれいなイス",
+    "translation": "Elegant Chairs"
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Game_0055_0014",
+    "original": "ふわふわのイス",
+    "translation": "Soft Chairs"
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Game_0055_0015",
+    "original": "ゴツゴツのイス",
+    "translation": "Rough Chairs"
+  },
+  {
+    "index": 16,
+    "key": "ORAS_Game_0055_0016",
+    "original": "レンガのイス",
+    "translation": "Brick Chairs"
+  },
+  {
+    "index": 17,
+    "key": "ORAS_Game_0055_0017",
+    "original": "キャンプイス",
+    "translation": "Log Chairs"
+  },
+  {
+    "index": 18,
+    "key": "ORAS_Game_0055_0018",
+    "original": "かたいイス",
+    "translation": "Hard Chairs"
+  },
+  {
+    "index": 19,
+    "key": "ORAS_Game_0055_0019",
+    "original": "おまねきマット",
+    "translation": "Welcome Mats"
+  },
+  {
+    "index": 20,
+    "key": "ORAS_Game_0055_0020",
+    "original": "おまねきマット",
+    "translation": "Welcome Mats"
+  },
+  {
+    "index": 21,
+    "key": "ORAS_Game_0055_0021",
+    "original": "おまねきマット",
+    "translation": "Welcome Mats"
+  },
+  {
+    "index": 22,
+    "key": "ORAS_Game_0055_0022",
+    "original": "おまねきマット",
+    "translation": "Welcome Mats"
+  },
+  {
+    "index": 23,
+    "key": "ORAS_Game_0055_0023",
+    "original": "おまねきマット",
+    "translation": "Welcome Mats"
+  },
+  {
+    "index": 24,
+    "key": "ORAS_Game_0055_0024",
+    "original": "なみのりマット",
+    "translation": "Surf Mats"
+  },
+  {
+    "index": 25,
+    "key": "ORAS_Game_0055_0025",
+    "original": "かみなりマット",
+    "translation": "Thunder Mats"
+  },
+  {
+    "index": 26,
+    "key": "ORAS_Game_0055_0026",
+    "original": "だいもんじマット",
+    "translation": "Fire Blast Mats"
+  },
+  {
+    "index": 27,
+    "key": "ORAS_Game_0055_0027",
+    "original": "こなゆきマット",
+    "translation": "Powder Snow Mats"
+  },
+  {
+    "index": 28,
+    "key": "ORAS_Game_0055_0028",
+    "original": "メロメロマット",
+    "translation": "Attract Mats"
+  },
+  {
+    "index": 29,
+    "key": "ORAS_Game_0055_0029",
+    "original": "じわれマット",
+    "translation": "Fissure Mats"
+  },
+  {
+    "index": 30,
+    "key": "ORAS_Game_0055_0030",
+    "original": "まきびしマット",
+    "translation": "Spikes Mats"
+  },
+  {
+    "index": 31,
+    "key": "ORAS_Game_0055_0031",
+    "original": "みどりのマット",
+    "translation": "Green Mats"
+  },
+  {
+    "index": 32,
+    "key": "ORAS_Game_0055_0032",
+    "original": "あかいマット",
+    "translation": "Red Mats"
+  },
+  {
+    "index": 33,
+    "key": "ORAS_Game_0055_0033",
+    "original": "みずいろのマット",
+    "translation": "Blue Mats"
+  },
+  {
+    "index": 34,
+    "key": "ORAS_Game_0055_0034",
+    "original": "ひらたいマット",
+    "translation": "Flat Mats"
+  },
+  {
+    "index": 35,
+    "key": "ORAS_Game_0055_0035",
+    "original": "まっかなうえき",
+    "translation": "Red Flowers"
+  },
+  {
+    "index": 36,
+    "key": "ORAS_Game_0055_0036",
+    "original": "なんごくのうえき",
+    "translation": "Tropical Plants"
+  },
+  {
+    "index": 37,
+    "key": "ORAS_Game_0055_0037",
+    "original": "かわいいはな",
+    "translation": "Flowering Plants"
+  },
+  {
+    "index": 38,
+    "key": "ORAS_Game_0055_0038",
+    "original": "カラフルなうえき",
+    "translation": "Colorful Plants"
+  },
+  {
+    "index": 39,
+    "key": "ORAS_Game_0055_0039",
+    "original": "おっきなうえき",
+    "translation": "Big Plants"
+  },
+  {
+    "index": 40,
+    "key": "ORAS_Game_0055_0040",
+    "original": "りっぱなうえき",
+    "translation": "Elegant Bonsai"
+  },
+  {
+    "index": 41,
+    "key": "ORAS_Game_0055_0041",
+    "original": "きのみのき",
+    "translation": "Berry Trees"
+  },
+  {
+    "index": 42,
+    "key": "ORAS_Game_0055_0042",
+    "original": "あかいレンガ",
+    "translation": "Red Bricks"
+  },
+  {
+    "index": 43,
+    "key": "ORAS_Game_0055_0043",
+    "original": "きいろいレンガ",
+    "translation": "Yellow Bricks"
+  },
+  {
+    "index": 44,
+    "key": "ORAS_Game_0055_0044",
+    "original": "あおいレンガ",
+    "translation": "Blue Bricks"
+  },
+  {
+    "index": 45,
+    "key": "ORAS_Game_0055_0045",
+    "original": "すなのおきもの",
+    "translation": "Sand Ornaments"
+  },
+  {
+    "index": 46,
+    "key": "ORAS_Game_0055_0046",
+    "original": "ジムのせきぞう",
+    "translation": "Gym Statues"
+  },
+  {
+    "index": 47,
+    "key": "ORAS_Game_0055_0047",
+    "original": "すてきなベッド",
+    "translation": "Comfortable Beds"
+  },
+  {
+    "index": 48,
+    "key": "ORAS_Game_0055_0048",
+    "original": "さく",
+    "translation": "Fences"
+  },
+  {
+    "index": 49,
+    "key": "ORAS_Game_0055_0049",
+    "original": "すべりだい",
+    "translation": "Slides"
+  },
+  {
+    "index": 50,
+    "key": "ORAS_Game_0055_0050",
+    "original": "おおきなだい",
+    "translation": "Stands"
+  },
+  {
+    "index": 51,
+    "key": "ORAS_Game_0055_0051",
+    "original": "タイヤ",
+    "translation": "Tires"
+  },
+  {
+    "index": 52,
+    "key": "ORAS_Game_0055_0052",
+    "original": "じょうぶないた",
+    "translation": "Solid Boards"
+  },
+  {
+    "index": 53,
+    "key": "ORAS_Game_0055_0053",
+    "original": "かいだん",
+    "translation": "Stairs"
+  },
+  {
+    "index": 54,
+    "key": "ORAS_Game_0055_0054",
+    "original": "まきわら",
+    "translation": "Makiwara"
+  },
+  {
+    "index": 55,
+    "key": "ORAS_Game_0055_0055",
+    "original": "つっぱりくん",
+    "translation": "Boppoyamas"
+  },
+  {
+    "index": 56,
+    "key": "ORAS_Game_0055_0056",
+    "original": "おふれがき",
+    "translation": "Proclamations"
+  },
+  {
+    "index": 57,
+    "key": "ORAS_Game_0055_0057",
+    "original": "こくばん",
+    "translation": "Blackboards"
+  },
+  {
+    "index": 58,
+    "key": "ORAS_Game_0055_0058",
+    "original": "くすだま",
+    "translation": "Confetti Balls"
+  },
+  {
+    "index": 59,
+    "key": "ORAS_Game_0055_0059",
+    "original": "ろうそくスタンド",
+    "translation": "Candlesticks"
+  },
+  {
+    "index": 60,
+    "key": "ORAS_Game_0055_0060",
+    "original": "ポケモンのふえ",
+    "translation": "Poké Flutes"
+  },
+  {
+    "index": 61,
+    "key": "ORAS_Game_0055_0061",
+    "original": "きのみブレンダー",
+    "translation": "Berry Blenders"
+  },
+  {
+    "index": 62,
+    "key": "ORAS_Game_0055_0062",
+    "original": "ちきゅうぎ",
+    "translation": "Globes"
+  },
+  {
+    "index": 63,
+    "key": "ORAS_Game_0055_0063",
+    "original": "ダンボール",
+    "translation": "Cardboard Boxes"
+  },
+  {
+    "index": 64,
+    "key": "ORAS_Game_0055_0064",
+    "original": "ゴミばこ",
+    "translation": "Trash Cans"
+  },
+  {
+    "index": 65,
+    "key": "ORAS_Game_0055_0065",
+    "original": "おおきなはしら",
+    "translation": "Standing Stones"
+  },
+  {
+    "index": 66,
+    "key": "ORAS_Game_0055_0066",
+    "original": "ガラスのオブジェ",
+    "translation": "Glass Ornaments"
+  },
+  {
+    "index": 67,
+    "key": "ORAS_Game_0055_0067",
+    "original": "スタースタンド",
+    "translation": "Star Lights"
+  },
+  {
+    "index": 68,
+    "key": "ORAS_Game_0055_0068",
+    "original": "なゆたのけしき",
+    "translation": "Meditative Seats"
+  },
+  {
+    "index": 69,
+    "key": "ORAS_Game_0055_0069",
+    "original": "るてんのわだち",
+    "translation": "Heterarchical Loops"
+  },
+  {
+    "index": 70,
+    "key": "ORAS_Game_0055_0070",
+    "original": "あかいテント",
+    "translation": "Red Tents"
+  },
+  {
+    "index": 71,
+    "key": "ORAS_Game_0055_0071",
+    "original": "あおいテント",
+    "translation": "Blue Tents"
+  },
+  {
+    "index": 72,
+    "key": "ORAS_Game_0055_0072",
+    "original": "まちのもけいH",
+    "translation": "Mini Castelias"
+  },
+  {
+    "index": 73,
+    "key": "ORAS_Game_0055_0073",
+    "original": "まちのもけいM",
+    "translation": "Mini Lumioses"
+  },
+  {
+    "index": 74,
+    "key": "ORAS_Game_0055_0074",
+    "original": "ボールポスター",
+    "translation": "Poké Ball Posters"
+  },
+  {
+    "index": 75,
+    "key": "ORAS_Game_0055_0075",
+    "original": "みどりのポスター",
+    "translation": "Green Posters"
+  },
+  {
+    "index": 76,
+    "key": "ORAS_Game_0055_0076",
+    "original": "あかいポスター",
+    "translation": "Red Posters"
+  },
+  {
+    "index": 77,
+    "key": "ORAS_Game_0055_0077",
+    "original": "みずいろポスター",
+    "translation": "Blue Posters"
+  },
+  {
+    "index": 78,
+    "key": "ORAS_Game_0055_0078",
+    "original": "かわいいポスター",
+    "translation": "Cute Posters"
+  },
+  {
+    "index": 79,
+    "key": "ORAS_Game_0055_0079",
+    "original": "ピカピカポスター",
+    "translation": "Pika Posters"
+  },
+  {
+    "index": 80,
+    "key": "ORAS_Game_0055_0080",
+    "original": "ながいポスター",
+    "translation": "Long Posters"
+  },
+  {
+    "index": 81,
+    "key": "ORAS_Game_0055_0081",
+    "original": "うみのポスター",
+    "translation": "Sea Posters"
+  },
+  {
+    "index": 82,
+    "key": "ORAS_Game_0055_0082",
+    "original": "そらのポスター",
+    "translation": "Sky Posters"
+  },
+  {
+    "index": 83,
+    "key": "ORAS_Game_0055_0083",
+    "original": "キッスポスター",
+    "translation": "Kiss Posters"
+  },
+  {
+    "index": 84,
+    "key": "ORAS_Game_0055_0084",
+    "original": "あかいかけじく",
+    "translation": "Red Scrolls"
+  },
+  {
+    "index": 85,
+    "key": "ORAS_Game_0055_0085",
+    "original": "あおいかけじく",
+    "translation": "Blue Scrolls"
+  },
+  {
+    "index": 86,
+    "key": "ORAS_Game_0055_0086",
+    "original": "みどりのかけじく",
+    "translation": "Green Scrolls"
+  },
+  {
+    "index": 87,
+    "key": "ORAS_Game_0055_0087",
+    "original": "ちちのかけじく",
+    "translation": "Dad’s Scrolls"
+  },
+  {
+    "index": 88,
+    "key": "ORAS_Game_0055_0088",
+    "original": "こくうのむげん",
+    "translation": "Paradoxical Poppers"
+  },
+  {
+    "index": 89,
+    "key": "ORAS_Game_0055_0089",
+    "original": "ちほうのあかし",
+    "translation": "Regional Awards"
+  },
+  {
+    "index": 90,
+    "key": "ORAS_Game_0055_0090",
+    "original": "ぜんこくのあかし",
+    "translation": "National Awards"
+  },
+  {
+    "index": 91,
+    "key": "ORAS_Game_0055_0091",
+    "original": "ときをかけたあかし",
+    "translation": "Time Travel Awards"
+  },
+  {
+    "index": 92,
+    "key": "ORAS_Game_0055_0092",
+    "original": "ピチュードール",
+    "translation": "Pichu Dolls"
+  },
+  {
+    "index": 93,
+    "key": "ORAS_Game_0055_0093",
+    "original": "ピカチュウドール",
+    "translation": "Pikachu Dolls"
+  },
+  {
+    "index": 94,
+    "key": "ORAS_Game_0055_0094",
+    "original": "マリルドール",
+    "translation": "Marill Dolls"
+  },
+  {
+    "index": 95,
+    "key": "ORAS_Game_0055_0095",
+    "original": "トゲピードール",
+    "translation": "Togepi Dolls"
+  },
+  {
+    "index": 96,
+    "key": "ORAS_Game_0055_0096",
+    "original": "ヒノアラシドール",
+    "translation": "Cyndaquil Dolls"
+  },
+  {
+    "index": 97,
+    "key": "ORAS_Game_0055_0097",
+    "original": "チコリータドール",
+    "translation": "Chikorita Dolls"
+  },
+  {
+    "index": 98,
+    "key": "ORAS_Game_0055_0098",
+    "original": "ワニノコドール",
+    "translation": "Totodile Dolls"
+  },
+  {
+    "index": 99,
+    "key": "ORAS_Game_0055_0099",
+    "original": "プリンドール",
+    "translation": "Jigglypuff Dolls"
+  },
+  {
+    "index": 100,
+    "key": "ORAS_Game_0055_0100",
+    "original": "ニャースドール",
+    "translation": "Meowth Dolls"
+  },
+  {
+    "index": 101,
+    "key": "ORAS_Game_0055_0101",
+    "original": "ピッピドール",
+    "translation": "Clefairy Dolls"
+  },
+  {
+    "index": 102,
+    "key": "ORAS_Game_0055_0102",
+    "original": "メタモンドール",
+    "translation": "Ditto Dolls"
+  },
+  {
+    "index": 103,
+    "key": "ORAS_Game_0055_0103",
+    "original": "ムチュールドール",
+    "translation": "Smoochum Dolls"
+  },
+  {
+    "index": 104,
+    "key": "ORAS_Game_0055_0104",
+    "original": "キモリドール",
+    "translation": "Treecko Dolls"
+  },
+  {
+    "index": 105,
+    "key": "ORAS_Game_0055_0105",
+    "original": "アチャモドール",
+    "translation": "Torchic Dolls"
+  },
+  {
+    "index": 106,
+    "key": "ORAS_Game_0055_0106",
+    "original": "ミズゴロウドール",
+    "translation": "Mudkip Dolls"
+  },
+  {
+    "index": 107,
+    "key": "ORAS_Game_0055_0107",
+    "original": "ヨマワルドール",
+    "translation": "Duskull Dolls"
+  },
+  {
+    "index": 108,
+    "key": "ORAS_Game_0055_0108",
+    "original": "ソーナノドール",
+    "translation": "Wynaut Dolls"
+  },
+  {
+    "index": 109,
+    "key": "ORAS_Game_0055_0109",
+    "original": "ヤジロンドール",
+    "translation": "Baltoy Dolls"
+  },
+  {
+    "index": 110,
+    "key": "ORAS_Game_0055_0110",
+    "original": "カクレオンドール",
+    "translation": "Kecleon Dolls"
+  },
+  {
+    "index": 111,
+    "key": "ORAS_Game_0055_0111",
+    "original": "ルリリドール",
+    "translation": "Azurill Dolls"
+  },
+  {
+    "index": 112,
+    "key": "ORAS_Game_0055_0112",
+    "original": "エネコドール",
+    "translation": "Skitty Dolls"
+  },
+  {
+    "index": 113,
+    "key": "ORAS_Game_0055_0113",
+    "original": "チルットドール",
+    "translation": "Swablu Dolls"
+  },
+  {
+    "index": 114,
+    "key": "ORAS_Game_0055_0114",
+    "original": "ゴクリンドール",
+    "translation": "Gulpin Dolls"
+  },
+  {
+    "index": 115,
+    "key": "ORAS_Game_0055_0115",
+    "original": "ハスボードール",
+    "translation": "Lotad Dolls"
+  },
+  {
+    "index": 116,
+    "key": "ORAS_Game_0055_0116",
+    "original": "タネボードール",
+    "translation": "Seedot Dolls"
+  },
+  {
+    "index": 117,
+    "key": "ORAS_Game_0055_0117",
+    "original": "みがわりドール",
+    "translation": "Substitute Dolls"
+  },
+  {
+    "index": 118,
+    "key": "ORAS_Game_0055_0118",
+    "original": "カビゴンドール",
+    "translation": "Snorlax Dolls"
+  },
+  {
+    "index": 119,
+    "key": "ORAS_Game_0055_0119",
+    "original": "サイドンドール",
+    "translation": "Rhydon Dolls"
+  },
+  {
+    "index": 120,
+    "key": "ORAS_Game_0055_0120",
+    "original": "ラプラスドール",
+    "translation": "Lapras Dolls"
+  },
+  {
+    "index": 121,
+    "key": "ORAS_Game_0055_0121",
+    "original": "フシギバナドール",
+    "translation": "Venusaur Dolls"
+  },
+  {
+    "index": 122,
+    "key": "ORAS_Game_0055_0122",
+    "original": "リザードンドール",
+    "translation": "Charizard Dolls"
+  },
+  {
+    "index": 123,
+    "key": "ORAS_Game_0055_0123",
+    "original": "カメックスドール",
+    "translation": "Blastoise Dolls"
+  },
+  {
+    "index": 124,
+    "key": "ORAS_Game_0055_0124",
+    "original": "ホエルコドール",
+    "translation": "Wailmer Dolls"
+  },
+  {
+    "index": 125,
+    "key": "ORAS_Game_0055_0125",
+    "original": "レジアイスドール",
+    "translation": "Regice Dolls"
+  },
+  {
+    "index": 126,
+    "key": "ORAS_Game_0055_0126",
+    "original": "レジロックドール",
+    "translation": "Regirock Dolls"
+  },
+  {
+    "index": 127,
+    "key": "ORAS_Game_0055_0127",
+    "original": "レジスチルドール",
+    "translation": "Registeel Dolls"
+  },
+  {
+    "index": 128,
+    "key": "ORAS_Game_0055_0128",
+    "original": "ボールクッション",
+    "translation": "Poké Ball Cushions"
+  },
+  {
+    "index": 129,
+    "key": "ORAS_Game_0055_0129",
+    "original": "ピカクッション",
+    "translation": "Pika Cushions"
+  },
+  {
+    "index": 130,
+    "key": "ORAS_Game_0055_0130",
+    "original": "まるいクッション",
+    "translation": "Round Cushions"
+  },
+  {
+    "index": 131,
+    "key": "ORAS_Game_0055_0131",
+    "original": "キッスクッション",
+    "translation": "Kiss Cushions"
+  },
+  {
+    "index": 132,
+    "key": "ORAS_Game_0055_0132",
+    "original": "ジグザクッション",
+    "translation": "Zigzag Cushions"
+  },
+  {
+    "index": 133,
+    "key": "ORAS_Game_0055_0133",
+    "original": "グルルクッション",
+    "translation": "Spin Cushions"
+  },
+  {
+    "index": 134,
+    "key": "ORAS_Game_0055_0134",
+    "original": "ダイヤクッション",
+    "translation": "Diamond Cushions"
+  },
+  {
+    "index": 135,
+    "key": "ORAS_Game_0055_0135",
+    "original": "くさクッション",
+    "translation": "Grass Cushions"
+  },
+  {
+    "index": 136,
+    "key": "ORAS_Game_0055_0136",
+    "original": "ほのおクッション",
+    "translation": "Fire Cushions"
+  },
+  {
+    "index": 137,
+    "key": "ORAS_Game_0055_0137",
+    "original": "みずクッション",
+    "translation": "Water Cushions"
+  },
+  {
+    "index": 138,
+    "key": "ORAS_Game_0055_0138",
+    "original": "テレビ",
+    "translation": "TVs"
+  },
+  {
+    "index": 139,
+    "key": "ORAS_Game_0055_0139",
+    "original": "まるいテレビ",
+    "translation": "Round TVs"
+  },
+  {
+    "index": 140,
+    "key": "ORAS_Game_0055_0140",
+    "original": "かわいいテレビ",
+    "translation": "Cute TVs"
+  },
+  {
+    "index": 141,
+    "key": "ORAS_Game_0055_0141",
+    "original": "おんぼろライト",
+    "translation": "Worn-Out Lights"
+  },
+  {
+    "index": 142,
+    "key": "ORAS_Game_0055_0142",
+    "original": "イロいろライト",
+    "translation": "Mood Lighting"
+  },
+  {
+    "index": 143,
+    "key": "ORAS_Game_0055_0143",
+    "original": "ジュークBOX",
+    "translation": "Jukeboxes"
+  },
+  {
+    "index": 144,
+    "key": "ORAS_Game_0055_0144",
+    "original": "じどうはんばいき",
+    "translation": "Vending Machines"
+  },
+  {
+    "index": 145,
+    "key": "ORAS_Game_0055_0145",
+    "original": "レベルブレイカー",
+    "translation": "Level Releases"
+  },
+  {
+    "index": 146,
+    "key": "ORAS_Game_0055_0146",
+    "original": "あかいふうせん",
+    "translation": "Red Balloons"
+  },
+  {
+    "index": 147,
+    "key": "ORAS_Game_0055_0147",
+    "original": "きいろいふうせん",
+    "translation": "Yellow Balloons"
+  },
+  {
+    "index": 148,
+    "key": "ORAS_Game_0055_0148",
+    "original": "あおいふうせん",
+    "translation": "Blue Balloons"
+  },
+  {
+    "index": 149,
+    "key": "ORAS_Game_0055_0149",
+    "original": "どろだんご",
+    "translation": "Mud Balls"
+  },
+  {
+    "index": 150,
+    "key": "ORAS_Game_0055_0150",
+    "original": "やぶれるドア",
+    "translation": "Breakable Doors"
+  },
+  {
+    "index": 151,
+    "key": "ORAS_Game_0055_0151",
+    "original": "くさむら",
+    "translation": "Tall Grass"
+  },
+  {
+    "index": 152,
+    "key": "ORAS_Game_0055_0152",
+    "original": "スケスケドール",
+    "translation": "Invisible Dolls"
+  },
+  {
+    "index": 153,
+    "key": "ORAS_Game_0055_0153",
+    "original": "きらきらマット",
+    "translation": "Glitter Mats"
+  },
+  {
+    "index": 154,
+    "key": "ORAS_Game_0055_0154",
+    "original": "ジャンプマット",
+    "translation": "Jump Mats"
+  },
+  {
+    "index": 155,
+    "key": "ORAS_Game_0055_0155",
+    "original": "くるっとマット",
+    "translation": "Spin Mats"
+  },
+  {
+    "index": 156,
+    "key": "ORAS_Game_0055_0156",
+    "original": "あなマット",
+    "translation": "Pitfall Mats"
+  },
+  {
+    "index": 157,
+    "key": "ORAS_Game_0055_0157",
+    "original": "ふりだしマット",
+    "translation": "Square-One Mats"
+  },
+  {
+    "index": 158,
+    "key": "ORAS_Game_0055_0158",
+    "original": "おんぷマットＣＬ",
+    "translation": "Low C Note Mats"
+  },
+  {
+    "index": 159,
+    "key": "ORAS_Game_0055_0159",
+    "original": "おんぷマットＤ",
+    "translation": "D Note Mats"
+  },
+  {
+    "index": 160,
+    "key": "ORAS_Game_0055_0160",
+    "original": "おんぷマットＥ",
+    "translation": "E Note Mats"
+  },
+  {
+    "index": 161,
+    "key": "ORAS_Game_0055_0161",
+    "original": "おんぷマットＦ",
+    "translation": "F Note Mats"
+  },
+  {
+    "index": 162,
+    "key": "ORAS_Game_0055_0162",
+    "original": "おんぷマットＧ",
+    "translation": "G Note Mats"
+  },
+  {
+    "index": 163,
+    "key": "ORAS_Game_0055_0163",
+    "original": "おんぷマットＡ",
+    "translation": "A Note Mats"
+  },
+  {
+    "index": 164,
+    "key": "ORAS_Game_0055_0164",
+    "original": "おんぷマットＢ",
+    "translation": "B Note Mats"
+  },
+  {
+    "index": 165,
+    "key": "ORAS_Game_0055_0165",
+    "original": "おんぷマットＣＨ",
+    "translation": "High C Note Mats"
+  },
+  {
+    "index": 166,
+    "key": "ORAS_Game_0055_0166",
+    "original": "くるくるパネルR",
+    "translation": "Red Spin Panels"
+  },
+  {
+    "index": 167,
+    "key": "ORAS_Game_0055_0167",
+    "original": "くるくるパネルB",
+    "translation": "Blue Spin Panels"
+  },
+  {
+    "index": 168,
+    "key": "ORAS_Game_0055_0168",
+    "original": "くるくるパネルY",
+    "translation": "Yellow Spin Panels"
+  },
+  {
+    "index": 169,
+    "key": "ORAS_Game_0055_0169",
+    "original": "ワープパネルR",
+    "translation": "Red Warp Panels"
+  },
+  {
+    "index": 170,
+    "key": "ORAS_Game_0055_0170",
+    "original": "ワープパネルB",
+    "translation": "Blue Warp Panels"
+  },
+  {
+    "index": 171,
+    "key": "ORAS_Game_0055_0171",
+    "original": "ワープパネルY",
+    "translation": "Yellow Warp Panels"
+  },
+  {
+    "index": 172,
+    "key": "ORAS_Game_0055_0172",
+    "original": "パソコンもどき",
+    "translation": "Toy PCs"
+  },
+  {
+    "index": 173,
+    "key": "ORAS_Game_0055_0173",
+    "original": "じぶんのいばしょ",
+    "translation": "Your Locations"
+  },
+  {
+    "index": 174,
+    "key": "ORAS_Game_0055_0174",
+    "trash": true
+  },
+  {
+    "index": 175,
+    "key": "ORAS_Game_0055_0175",
+    "trash": true
+  },
+  {
+    "index": 176,
+    "key": "ORAS_Game_0055_0176",
+    "trash": true
+  },
+  {
+    "index": 177,
+    "key": "ORAS_Game_0055_0177",
+    "trash": true
+  },
+  {
+    "index": 178,
+    "key": "ORAS_Game_0055_0178",
+    "trash": true
+  },
+  {
+    "index": 179,
+    "key": "ORAS_Game_0055_0179",
+    "trash": true
+  },
+  {
+    "index": 180,
+    "key": "ORAS_Game_0055_0180",
+    "trash": true
+  },
+  {
+    "index": 181,
+    "key": "ORAS_Game_0055_0181",
+    "trash": true
+  },
+  {
+    "index": 182,
+    "key": "ORAS_Game_0055_0182",
+    "trash": true
+  },
+  {
+    "index": 183,
+    "key": "ORAS_Game_0055_0183",
+    "trash": true
+  },
+  {
+    "index": 184,
+    "key": "ORAS_Game_0055_0184",
+    "trash": true
+  },
+  {
+    "index": 185,
+    "key": "ORAS_Game_0055_0185",
+    "trash": true
+  },
+  {
+    "index": 186,
+    "key": "ORAS_Game_0055_0186",
+    "trash": true
+  },
+  {
+    "index": 187,
+    "key": "ORAS_Game_0055_0187",
+    "trash": true
+  },
+  {
+    "index": 188,
+    "key": "ORAS_Game_0055_0188",
+    "trash": true
+  },
+  {
+    "index": 189,
+    "key": "ORAS_Game_0055_0189",
+    "trash": true
+  },
+  {
+    "index": 190,
+    "key": "ORAS_Game_0055_0190",
+    "trash": true
+  }
+]

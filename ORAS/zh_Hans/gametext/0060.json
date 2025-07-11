@@ -1,0 +1,184 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Game_0060_0000",
+    "original": "きちの　もようがえ",
+    "translation": "改变秘密基地的样子"
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Game_0060_0001",
+    "original": "グッズせんたく",
+    "translation": "家具种类"
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Game_0060_0002",
+    "original": "グッズを　はいちして\nひみつきちの　レイアウトを　きめよう",
+    "translation": "根据你的喜好在秘密基地中添加新的家具，\n或是把已有的家具搬到别的地方。"
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Game_0060_0003",
+    "original": "…カーソルいどう",
+    "translation": "调整光标的位置"
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Game_0060_0004",
+    "original": "…ばしょを　えらぶ",
+    "translation": "确定这件家具摆放的地点"
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Game_0060_0005",
+    "original": "…グッズを　もつ",
+    "translation": "选中这件家具"
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Game_0060_0006",
+    "original": "…もようがえを　やめる",
+    "translation": "保存秘密基地的样子"
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Game_0060_0007",
+    "original": "…グッズせんたくを　ひらく",
+    "translation": "展开家具列表"
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Game_0060_0008",
+    "original": "…グッズを　いどう",
+    "translation": "将这件家具搬到别的地方"
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Game_0060_0009",
+    "original": "…グッズを　おく",
+    "translation": "把这件家具摆在这里"
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Game_0060_0010",
+    "original": "…もとのばしょに　もどす",
+    "translation": "把这件家具摆回原处"
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Game_0060_0011",
+    "original": "…グッズせんたくに　もどる",
+    "translation": "返回家具列表"
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Game_0060_0012",
+    "original": "…グッズを　かたづける",
+    "translation": "把这件家具收起来"
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Game_0060_0013",
+    "original": "…グッズを　かいてんさせる",
+    "translation": "把这件家具旋转一下"
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Game_0060_0014",
+    "original": "のこりこすう：",
+    "translation": "剩余的格子数："
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Game_0060_0015",
+    "original": "[VAR 0201(0000)]",
+    "translation": "[VAR 0201(0000)]",
+    "trash": true
+  },
+  {
+    "index": 16,
+    "key": "ORAS_Game_0060_0016",
+    "original": "ここには　おけません！",
+    "translation": "这件家具是不能摆放\n在这里的。"
+  },
+  {
+    "index": 17,
+    "key": "ORAS_Game_0060_0017",
+    "original": "このレイアウトで　よろしいですか？",
+    "translation": "你要将秘密基地保存为\n现在这样吗？"
+  },
+  {
+    "index": 18,
+    "key": "ORAS_Game_0060_0018",
+    "original": "はい",
+    "translation": "要"
+  },
+  {
+    "index": 19,
+    "key": "ORAS_Game_0060_0019",
+    "original": "いいえ",
+    "translation": "不要"
+  },
+  {
+    "index": 20,
+    "key": "ORAS_Game_0060_0020",
+    "original": "グッズの　カテゴリを　えらんでください",
+    "translation": "你想选择哪一种家具呢？"
+  },
+  {
+    "index": 21,
+    "key": "ORAS_Game_0060_0021",
+    "original": "[VAR 01A6(0000)]",
+    "translation": "[VAR 01A6(0000)]",
+    "trash": true
+  },
+  {
+    "index": 22,
+    "key": "ORAS_Game_0060_0022",
+    "original": "じぶんのいばしょは　かたづけられません！",
+    "translation": "你是不能把自己给\n收起来的。"
+  },
+  {
+    "index": 23,
+    "key": "ORAS_Game_0060_0023",
+    "original": "ひみつのなかまが　いるので\nかたづけられません！",
+    "translation": "这可是你的秘密伙伴啊，你是不能\n把秘密伙伴给收起来的。"
+  },
+  {
+    "index": 24,
+    "key": "ORAS_Game_0060_0024",
+    "original": "ライトは　ひとつしか　おけません！",
+    "translation": "秘密基地里最多是只能\n放一盏灯的。"
+  },
+  {
+    "index": 25,
+    "key": "ORAS_Game_0060_0025",
+    "original": "これいじょう　グッズを　おけません！",
+    "translation": "这个秘密基地已经放不下\n其他的家具了。"
+  },
+  {
+    "index": 26,
+    "key": "ORAS_Game_0060_0026",
+    "original": "おける　グッズが　ありません！",
+    "translation": "你已经没有多余的家具了。"
+  },
+  {
+    "index": 27,
+    "key": "ORAS_Game_0060_0027",
+    "original": "このグッズは　かいてん　できません！",
+    "translation": "这件家具是不能\n被旋转的。"
+  },
+  {
+    "index": 28,
+    "key": "ORAS_Game_0060_0028",
+    "original": "このグッズは\nかべに　しか　おけません！",
+    "translation": "这件家具是只能摆在墙边的。"
+  },
+  {
+    "index": 29,
+    "key": "ORAS_Game_0060_0029",
+    "original": "×[VAR 0201(0001)]",
+    "translation": "×[VAR 0201(0001)]"
+  }
+]

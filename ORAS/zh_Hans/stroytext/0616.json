@@ -1,0 +1,678 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Story_0616_0000",
+    "trash": true
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Story_0616_0001",
+    "trash": true
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Story_0616_0002",
+    "original": "それにしても\nよく　ここまで　ひとりで　こられたな",
+    "translation": "你这次能靠自己来到这里，\n我还是挺惊讶的呢。"
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Story_0616_0003",
+    "original": "なるほど……\nポケモンと　いっしょ　なのか",
+    "translation": "哦……\\c\n原来你都已经开始组建自己的\n宝可梦队伍了啊。"
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Story_0616_0004",
+    "original": "ふむ……　じゃあ　[VAR 0100(0000)]も\nわたしの　ように\\r\nポケモントレーナーに　なるのか\\c\nそれは　たのしみ　だな！",
+    "translation": "[VAR 0100(0000)]，你是不是也想成为一个\n像我这样的训练家呢？\\c\n如果是这样，那你以后的生活\n可就会变得有意思多了。"
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Story_0616_0005",
+    "original": "あの……　ぼく……\nポケモンが　ほしいんですけど……",
+    "translation": "那个……\\c\n打搅一下……\\c\n请问您可以给我一只\n宝可梦吗？"
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Story_0616_0006",
+    "original": "ん？　きみは……　たしか\nミツルくんと　いったよね",
+    "translation": "啊……\\c\n你就是那个叫满充的\n小朋友吧。"
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Story_0616_0007",
+    "original": "……あ　はっ　はい！\\c\nぼく　きょうから　シダケタウンの\nしんせきの　うちに　いくんですけど\\c\nひとりじゃ　さみしいから　ポケモンを\nつれて　いこうかと　おもって……",
+    "translation": "没错叔叔，我就是满充……\\c\n我马上要去绿荫镇和亲戚\n住上一段时间了。\\c\n不过我觉着自己一个人在那里\n会挺无聊的。\\c\n所以我就想带只宝可梦\n跟我一起去了。"
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Story_0616_0008",
+    "original": "でも　いままで　じぶんで　ポケモンを\nつかまえた　ことが　ないから\\r\nどう　やったら　いいのか……",
+    "translation": "但是我还从来都没靠自己\n抓过宝可梦呢……\\c\n所以我也不知道自己到底\n能不能做到。"
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Story_0616_0009",
+    "original": "……ふむ　なるほど",
+    "translation": "哦，原来是这样啊。"
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Story_0616_0010",
+    "original": "[VAR 0100(0000)]！　はなしは　きいたね\\c\nミツルくんが　ぶじに\nポケモンを　つかまえられるか\\r\nみまもって　あげるんだ",
+    "translation": "[VAR 0100(0000)]，既然你也在这，那你要不\n就跟满充一起去吧。\\c\n他在抓宝可梦的时候遇到了问题的话，\n你也可以稍微帮帮他。"
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Story_0616_0011",
+    "original": "ミツルくん\nわたしの　ポケモンを　かして　あげよう！",
+    "translation": "满充，过来拿着。\\c\n我就先借给你一只\n宝可梦了。"
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Story_0616_0012",
+    "original": "ミツルは\nジグザグマを　あずかった！",
+    "translation": "满充获得了一只蛇纹熊！"
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Story_0616_0013",
+    "original": "わあ……\nポケモンだぁ……！",
+    "translation": "哇……\\c\n您竟然都把自己的宝可梦借给我了呢，\n我真是太感动了。"
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Story_0616_0014",
+    "original": "うむ……\nモンスターボールは　あげるから\\r\nがんばって　みなさい！",
+    "translation": "哈哈……\\c\n除此之外，我还要再给你一个精灵球呢，\n你就去尽全力收服一只宝可梦吧！"
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Story_0616_0015",
+    "original": "ミツルは\nモンスターボールを　もらった！",
+    "translation": "满充获得了一个精灵球！"
+  },
+  {
+    "index": 16,
+    "key": "ORAS_Story_0616_0016",
+    "original": "ありがとうございます……！\nセンリさん！",
+    "translation": "千里叔叔，谢谢您了！"
+  },
+  {
+    "index": 17,
+    "key": "ORAS_Story_0616_0017",
+    "original": "えっと……\\c\n[VAR 0100(0000)]さん……\nぼくと　いっしょに　きて……\\r\n……くれますよね？",
+    "translation": "那个……\\c\n[VAR 0100(0000)]……\\c\n咱们……\\c\n咱们就一起走吧……"
+  },
+  {
+    "index": 18,
+    "key": "ORAS_Story_0616_0018",
+    "original": "うまく　いったかい？",
+    "translation": "事情都还顺利吧？"
+  },
+  {
+    "index": 19,
+    "key": "ORAS_Story_0616_0019",
+    "original": "はい！　とっても！",
+    "translation": "嗯嗯，特别顺利！\\c\n谢谢您了！"
+  },
+  {
+    "index": 20,
+    "key": "ORAS_Story_0616_0020",
+    "original": "センリさん\nおかりした　ポケモン　おかえし　します",
+    "translation": "叔叔，您的宝可梦我就\n物归原主了。"
+  },
+  {
+    "index": 21,
+    "key": "ORAS_Story_0616_0021",
+    "original": "[VAR 0100(0000)]さん　いっしょに　きてくれて\nどうも　ありがとう……",
+    "translation": "那个，[VAR 0100(0000)]……\\c\n你这次能陪我一起来，\n真是麻烦你了！"
+  },
+  {
+    "index": 22,
+    "key": "ORAS_Story_0616_0022",
+    "original": "ラルトスを　つかまえることが　できたのは\nおふたりの　おかげです！\\c\nぼくの　ラルトス……\nずっとずっと　たいせつに　しますね",
+    "translation": "多亏了你们两个，我才能\n收服拉鲁拉丝的。\\c\n我终于拥有自己的\n宝可梦啦……\\c\n我一定会永远珍惜这只\n拉鲁拉斯的。"
+  },
+  {
+    "index": 23,
+    "key": "ORAS_Story_0616_0023",
+    "original": "……そうだ！\nおれいに　ならないかも　ですけど……\\c\n[VAR 0100(0000)]さんの　ポケモンマルチナビ\nちょっと　みせて　もらえますか？",
+    "translation": "……哦，对了！\\c\n[VAR 0100(0000)]，我有一份微薄的\n礼物想要送给你。\\c\n可以给我看一下你的宝可梦\n多功能导航器吗？"
+  },
+  {
+    "index": 24,
+    "key": "ORAS_Story_0616_0024",
+    "original": "んっ……しょと",
+    "translation": "好的，就先交给我吧。"
+  },
+  {
+    "index": 25,
+    "key": "ORAS_Story_0616_0025",
+    "original": "ミツルは　[VAR 0100(0000)]の\nポケモンマルチナビを　アップデートしてくれた！\\c\nポケモンマルチナビに\n『プレイナビ』きのうが　ついか　された！",
+    "translation": "[VAR 0100(0000)]的宝可梦多功能导航器\n被满充升级了！\\c\n你现在已经可以使用宝可梦多功能\n导航器上的游戏导航功能了。"
+  },
+  {
+    "index": 26,
+    "key": "ORAS_Story_0616_0026",
+    "original": "プレイナビを　つかえば\nポケモンたちを　かわいがれたり\\r\nトレーニング　させられたり\\c\nＰＳＳって　きのうを　つかって\nともだちと　ポケモンしょうぶ　できたり\\c\nなんか　いろんな　ことが　できるって\nほん　で　よみました！\\c\nぼく　ずーっと　まえから\nこうやって　ポケモンと　いっしょに\\r\nすごせるときを　まっていて……\\c\nマルチナビの　アプリも\nじゅんびばんたん　なんです！　へへ……",
+    "translation": "我读过的一本书里说，游戏导航功能\n可以用来培育和训练宝可梦。\\c\n它里面还有一种叫做玩家\n搜索系统的东西。\\c\n你可以通过这个系统联系其他的\n训练家并和他们进行对战。\\c\n我从好久以前就开始想要拥有\n自己的宝可梦了……\\c\n我也是从好久以前就开始想去和其他的\n训练家进行对战的……\\c\n所以说我早就在我的宝可梦多功能导航器上\n装了一大堆这样的应用了。\\c\n唉，不过我这不才刚有了\n自己的宝可梦嘛……"
+  },
+  {
+    "index": 27,
+    "key": "ORAS_Story_0616_0027",
+    "original": "ぼく　ラルトスと　いっしょに\nせいいっぱい　がんばって　みます\\r\n[VAR 0100(0000)]さんも　がんばって　くださいね！",
+    "translation": "我一定会和我的拉鲁拉斯\n一起努力的！\\c\n[VAR 0100(0000)]，你也一定要\n好好努力哦！"
+  },
+  {
+    "index": 28,
+    "key": "ORAS_Story_0616_0028",
+    "original": "……おかあさんが　まってるから\nもう　いかなきゃ！\\c\nじゃあね　[VAR 0100(0000)]さん！\nセンリさん！",
+    "translation": "呀，我妈妈还在等我呢，\n我得赶快回去了。\\c\n[VAR 0100(0000)]，我们就下次再见吧！\\c\n千里叔叔，我先走了！"
+  },
+  {
+    "index": 29,
+    "key": "ORAS_Story_0616_0029",
+    "original": "ふむ\nしょうらいが　たのしみなコ　だな\\c\nさて……",
+    "translation": "嗯，那个小伙子的前途\n肯定无可限量。\\c\n不过我现在还有点别的话\n想跟你说……"
+  },
+  {
+    "index": 30,
+    "key": "ORAS_Story_0616_0030",
+    "original": "[VAR 0100(0000)]！　ポケモントレーナー　として\nつよく　なりたいのなら\\r\nわたしの　アドバイスを　ききなさい",
+    "translation": "[VAR 0100(0000)]啊，你要是想成为一位\n强大的训练家……\\c\n就把我下面的这几句话牢牢地\n记在心里吧。"
+  },
+  {
+    "index": 31,
+    "key": "ORAS_Story_0616_0031",
+    "original": "まずは　この　さきにある\n[VAR FF00(0002)]カナズミシティ[VAR FF00(0000)]に　いくんだ\\c\nそこで　[VAR FF00(0002)]ツツジ[VAR FF00(0000)]　という　[VAR FF00(0002)]ジムリーダー[VAR FF00(0000)]と\nたたかうと　いい！",
+    "translation": "你首先要做的是前往位于这个\n城市北面的[VAR FF00(0002)]卡那兹市[VAR FF00(0000)]。\\c\n你要去挑战那里的[VAR FF00(0002)]道馆[VAR FF00(0000)]\n[VAR FF00(0002)]馆主杜娟[VAR FF00(0000)]。"
+  },
+  {
+    "index": 32,
+    "key": "ORAS_Story_0616_0032",
+    "original": "そうやって　かくちの　ポケモンジムで\nジムリーダーを　たおして\\r\nジムバッジを　あつめて　いくんだ",
+    "translation": "在挑战完她之后，你就要去挑战\n其他道馆中的道馆馆主了。\\c\n你要去从他们手里取得一系列的\n道馆徽章。\\c\n听明白了吗？"
+  },
+  {
+    "index": 33,
+    "key": "ORAS_Story_0616_0033",
+    "original": "もちろん　わたしも　ジムリーダーだ\nいずれ　[VAR 0100(0000)]と　しょうぶ　するだろう\\c\nだが　それは　[VAR 0100(0000)]が\nつよくなってからの　はなし　だよ",
+    "translation": "当然了，我也是一位道馆馆主，所以\n咱们两个迟早也会有一战的。\\c\n不过呢，那还是得等到你变得\n更强一些的时候。"
+  },
+  {
+    "index": 34,
+    "key": "ORAS_Story_0616_0034",
+    "original": "ん？　カナズミの\nポケモンジムには　いかないのか？",
+    "translation": "你怎么还没去卡那兹道馆啊？"
+  },
+  {
+    "index": 35,
+    "key": "ORAS_Story_0616_0035",
+    "original": "まだまだ　かけだしの　トレーナーと\nたたかっても　おもしろく　ないからな\\c\n[VAR 0100(0000)]には　もっと　つよくなって\nわたしの　まえに　あらわれて　ほしいんだ",
+    "translation": "不好意思啊，现在的你还没有\n跟我对战的实力呢。\\c\n快去让自己变得更强一些吧。"
+  },
+  {
+    "index": 36,
+    "key": "ORAS_Story_0616_0036",
+    "original": "そうだな　ジムバッジを\n４つ　あつめられたら　そのときは\\r\n[VAR 0100(0000)]と　しょうぶ　しよう！",
+    "translation": "要想跟我进行对战，你至少\n是得有四枚徽章的。\\c\n然后你就可以来找我对战了。"
+  },
+  {
+    "index": 37,
+    "key": "ORAS_Story_0616_0037",
+    "original": "なるほど……\nカナズミの　ジムリーダーに　かったのか",
+    "translation": "嗯……\\c\n看样子你已经打败卡那兹市的\n道馆馆主了。"
+  },
+  {
+    "index": 38,
+    "key": "ORAS_Story_0616_0038",
+    "original": "だが　まだまだ　[VAR 0100(0000)]より\nつよい　トレーナーは　いっぱい　いる",
+    "translation": "不过呢[VAR 0100(0000)]，还有很多的\n训练家比你更强呢。"
+  },
+  {
+    "index": 39,
+    "key": "ORAS_Story_0616_0039",
+    "original": "うみの　むこう　ムロタウンの　ジムリーダー\nそのなは　トウキ……\\r\nかれとも　しょうぶ　してみると　いい",
+    "translation": "在海的那边有一个叫做武斗镇的小镇，\n那里有个名为藤树的道馆馆主。\\c\n你就先去向他发起挑战吧。"
+  },
+  {
+    "index": 40,
+    "key": "ORAS_Story_0616_0040",
+    "original": "ふむ……\n[VAR 0100(0000)]は　つよくなって　いるな\\c\nその　バッジの　かずを　みれば　わかるよ",
+    "translation": "[VAR 0100(0000)]啊，你已经比原来\n厉害得多了。\\c\n我从你获得的徽章数目上\n就能看得出来。"
+  },
+  {
+    "index": 41,
+    "key": "ORAS_Story_0616_0041",
+    "trash": true
+  },
+  {
+    "index": 42,
+    "key": "ORAS_Story_0616_0042",
+    "trash": true
+  },
+  {
+    "index": 43,
+    "key": "ORAS_Story_0616_0043",
+    "trash": true
+  },
+  {
+    "index": 44,
+    "key": "ORAS_Story_0616_0044",
+    "trash": true
+  },
+  {
+    "index": 45,
+    "key": "ORAS_Story_0616_0045",
+    "trash": true
+  },
+  {
+    "index": 46,
+    "key": "ORAS_Story_0616_0046",
+    "trash": true
+  },
+  {
+    "index": 47,
+    "key": "ORAS_Story_0616_0047",
+    "trash": true
+  },
+  {
+    "index": 48,
+    "key": "ORAS_Story_0616_0048",
+    "trash": true
+  },
+  {
+    "index": 49,
+    "key": "ORAS_Story_0616_0049",
+    "trash": true
+  },
+  {
+    "index": 50,
+    "key": "ORAS_Story_0616_0050",
+    "trash": true
+  },
+  {
+    "index": 51,
+    "key": "ORAS_Story_0616_0051",
+    "trash": true
+  },
+  {
+    "index": 52,
+    "key": "ORAS_Story_0616_0052",
+    "trash": true
+  },
+  {
+    "index": 53,
+    "key": "ORAS_Story_0616_0053",
+    "trash": true
+  },
+  {
+    "index": 54,
+    "key": "ORAS_Story_0616_0054",
+    "trash": true
+  },
+  {
+    "index": 55,
+    "key": "ORAS_Story_0616_0055",
+    "trash": true
+  },
+  {
+    "index": 56,
+    "key": "ORAS_Story_0616_0056",
+    "trash": true
+  },
+  {
+    "index": 57,
+    "key": "ORAS_Story_0616_0057",
+    "trash": true
+  },
+  {
+    "index": 58,
+    "key": "ORAS_Story_0616_0058",
+    "trash": true
+  },
+  {
+    "index": 59,
+    "key": "ORAS_Story_0616_0059",
+    "trash": true
+  },
+  {
+    "index": 60,
+    "key": "ORAS_Story_0616_0060",
+    "trash": true
+  },
+  {
+    "index": 61,
+    "key": "ORAS_Story_0616_0061",
+    "trash": true
+  },
+  {
+    "index": 62,
+    "key": "ORAS_Story_0616_0062",
+    "original": "[VAR 0100(0000)]！　たまには　かあさん　にも\nあいに　いって　あげるんだぞ！",
+    "translation": "[VAR 0100(0000)]，别忘了经常回去\n看看你的妈妈哦。"
+  },
+  {
+    "index": 63,
+    "key": "ORAS_Story_0616_0063",
+    "original": "わたしは　ここで\nじぶんを　きたえなおす！",
+    "translation": "我打算留在这里再多\n做一些训练。"
+  },
+  {
+    "index": 64,
+    "key": "ORAS_Story_0616_0064",
+    "original": "[VAR 0100(0000)]に　まけた　ままでは\nトレーナーとして　くやしすぎる　からな",
+    "translation": "[VAR 0100(0000)]，要是没法在下次对战的时候战胜你，\n我这个当训练家的会很不服气的。"
+  },
+  {
+    "index": 65,
+    "key": "ORAS_Story_0616_0065",
+    "original": "[VAR 0100(0000)]！\nちょうしは　どうだ？",
+    "translation": "[VAR 0100(0000)]，你训练得\n怎么样了啊？"
+  },
+  {
+    "index": 66,
+    "key": "ORAS_Story_0616_0066",
+    "original": "おまえが　チャンピオンに　なったこと\nおやとして　ほこりに　おもうよ",
+    "translation": "自己的[VAR 1100(00FF,0202)]儿子女儿当了冠军，我这个\n当爸爸的还是很骄傲的。"
+  },
+  {
+    "index": 67,
+    "key": "ORAS_Story_0616_0067",
+    "original": "げんき　しとぉや！！\nチャンピオンを　めざす　[VAR 0100(0000)]！！",
+    "translation": "[VAR 0100(0000)]，你最近一切\n都还顺利吗？"
+  },
+  {
+    "index": 68,
+    "key": "ORAS_Story_0616_0068",
+    "original": "この　ジムは　へやにいる　トレーナーを\nたおせば　おくの　とびらが　ひらくッ！",
+    "translation": "你也知道，这个道馆里\n是有很多房间的。\\c\n要想进入下一个房间，你就必须要把\n当前房间中的训练家给打败。"
+  },
+  {
+    "index": 69,
+    "key": "ORAS_Story_0616_0069",
+    "original": "……おっと！　この　へやは　すでに\nとびらが　ひらく　ように　なってるから\\r\nぼくを　たおしたり　しないで　くれよ！\\c\nこの　トウカジムの　トレーナーたちは\nいろんな　どうぐを　つかってくるぞ！",
+    "translation": "后面那两个房间的门已经被打开了，所以\n你根本就没有必要跟我对战。\\c\n对了，我还得提醒你一点……\\c\n橙华道馆里的训练家是会在对战中\n使用各种各样的道具的。"
+  },
+  {
+    "index": 70,
+    "key": "ORAS_Story_0616_0070",
+    "original": "ちなみに　ここから　いけるのは\nひだり……　すばやさの　へや\\r\nみぎ……　めいちゅうの　へや　だ！\\c\nとびらにも　かいてあるから　それを\nよんでから　すすむんだ",
+    "translation": "左边的那个房间是速度之间，而右边的\n那个房间是命中之间。\\c\n这些房间的名字都写在门上呢，你在\n进入之前就多考虑一下吧。"
+  },
+  {
+    "index": 71,
+    "key": "ORAS_Story_0616_0071",
+    "original": "さあ！　すきな　ほうを　えらんだら\nきばってこォー！！",
+    "translation": "决定好要进入哪个房间以后，\n就放心大胆地上吧！"
+  },
+  {
+    "index": 72,
+    "key": "ORAS_Story_0616_0072",
+    "original": "[VAR 0100(0000)]は　じぶんの　パパさえも\nのりこえて　しまったのか！？\\c\nこらァ　びっくり　たまげたッ！！",
+    "translation": "[VAR 0100(0000)]，没想到你都把你\n老爸给打败了呢！\\c\n你真是太了不起了。"
+  },
+  {
+    "index": 73,
+    "key": "ORAS_Story_0616_0073",
+    "trash": true
+  },
+  {
+    "index": 74,
+    "key": "ORAS_Story_0616_0074",
+    "trash": true
+  },
+  {
+    "index": 75,
+    "key": "ORAS_Story_0616_0075",
+    "trash": true
+  },
+  {
+    "index": 76,
+    "key": "ORAS_Story_0616_0076",
+    "trash": true
+  },
+  {
+    "index": 77,
+    "key": "ORAS_Story_0616_0077",
+    "trash": true
+  },
+  {
+    "index": 78,
+    "key": "ORAS_Story_0616_0078",
+    "trash": true
+  },
+  {
+    "index": 79,
+    "key": "ORAS_Story_0616_0079",
+    "trash": true
+  },
+  {
+    "index": 80,
+    "key": "ORAS_Story_0616_0080",
+    "trash": true
+  },
+  {
+    "index": 81,
+    "key": "ORAS_Story_0616_0081",
+    "trash": true
+  },
+  {
+    "index": 82,
+    "key": "ORAS_Story_0616_0082",
+    "trash": true
+  },
+  {
+    "index": 83,
+    "key": "ORAS_Story_0616_0083",
+    "trash": true
+  },
+  {
+    "index": 84,
+    "key": "ORAS_Story_0616_0084",
+    "trash": true
+  },
+  {
+    "index": 85,
+    "key": "ORAS_Story_0616_0085",
+    "trash": true
+  },
+  {
+    "index": 86,
+    "key": "ORAS_Story_0616_0086",
+    "trash": true
+  },
+  {
+    "index": 87,
+    "key": "ORAS_Story_0616_0087",
+    "trash": true
+  },
+  {
+    "index": 88,
+    "key": "ORAS_Story_0616_0088",
+    "trash": true
+  },
+  {
+    "index": 89,
+    "key": "ORAS_Story_0616_0089",
+    "trash": true
+  },
+  {
+    "index": 90,
+    "key": "ORAS_Story_0616_0090",
+    "trash": true
+  },
+  {
+    "index": 91,
+    "key": "ORAS_Story_0616_0091",
+    "trash": true
+  },
+  {
+    "index": 92,
+    "key": "ORAS_Story_0616_0092",
+    "trash": true
+  },
+  {
+    "index": 93,
+    "key": "ORAS_Story_0616_0093",
+    "trash": true
+  },
+  {
+    "index": 94,
+    "key": "ORAS_Story_0616_0094",
+    "trash": true
+  },
+  {
+    "index": 95,
+    "key": "ORAS_Story_0616_0095",
+    "trash": true
+  },
+  {
+    "index": 96,
+    "key": "ORAS_Story_0616_0096",
+    "trash": true
+  },
+  {
+    "index": 97,
+    "key": "ORAS_Story_0616_0097",
+    "trash": true
+  },
+  {
+    "index": 98,
+    "key": "ORAS_Story_0616_0098",
+    "trash": true
+  },
+  {
+    "index": 99,
+    "key": "ORAS_Story_0616_0099",
+    "trash": true
+  },
+  {
+    "index": 100,
+    "key": "ORAS_Story_0616_0100",
+    "trash": true
+  },
+  {
+    "index": 101,
+    "key": "ORAS_Story_0616_0101",
+    "trash": true
+  },
+  {
+    "index": 102,
+    "key": "ORAS_Story_0616_0102",
+    "trash": true
+  },
+  {
+    "index": 103,
+    "key": "ORAS_Story_0616_0103",
+    "trash": true
+  },
+  {
+    "index": 104,
+    "key": "ORAS_Story_0616_0104",
+    "trash": true
+  },
+  {
+    "index": 105,
+    "key": "ORAS_Story_0616_0105",
+    "trash": true
+  },
+  {
+    "index": 106,
+    "key": "ORAS_Story_0616_0106",
+    "trash": true
+  },
+  {
+    "index": 107,
+    "key": "ORAS_Story_0616_0107",
+    "trash": true
+  },
+  {
+    "index": 108,
+    "key": "ORAS_Story_0616_0108",
+    "trash": true
+  },
+  {
+    "index": 109,
+    "key": "ORAS_Story_0616_0109",
+    "trash": true
+  },
+  {
+    "index": 110,
+    "key": "ORAS_Story_0616_0110",
+    "trash": true
+  },
+  {
+    "index": 111,
+    "key": "ORAS_Story_0616_0111",
+    "original": "トウカシティ　ポケモンジム",
+    "translation": "橙华道馆"
+  },
+  {
+    "index": 112,
+    "key": "ORAS_Story_0616_0112",
+    "original": "トウカシティ　ポケモンジム\\c\nセンリ　にんてい　トレーナー！\nミツル　[VAR 0100(0000)]",
+    "translation": "橙华道馆\n千里认可的训练家：满充、[VAR 0100(0000)]"
+  },
+  {
+    "index": 113,
+    "key": "ORAS_Story_0616_0113",
+    "trash": true
+  },
+  {
+    "index": 114,
+    "key": "ORAS_Story_0616_0114",
+    "original": "……むぅ？\nおまえが　もっているのは\\r\nむげんのチケット　か\\c\nじゅうにねん　ぶり　だな\nその　チケットを　みるのは",
+    "translation": "哦？\\c\n你手里拿着的那个不就是\n无限船票吗？\\c\n嗯……\\c\n我都已经有11年没见到过\n这种船票了呢……"
+  },
+  {
+    "index": 115,
+    "key": "ORAS_Story_0616_0115",
+    "original": "むげんのチケットで\nみなみのことうへ　むかう\\r\nしかくを　もつもの……\\c\nそれ　すなわち\nポケモンとの　きずなの　ちから\\r\nメガシンカを　あつかえし　もの……",
+    "translation": "无限船票是可以让你前往\n南方孤岛的……\\c\n不过在那之前，你还必须要学会\n如何进行超级进化。\\c\n要想进行超级进化，宝可梦和训练家\n之间的亲密关系是必不可少的。"
+  },
+  {
+    "index": 116,
+    "key": "ORAS_Story_0616_0116",
+    "original": "……ふむ\n[VAR 0100(0000)]は　まだ\\r\nメガシンカを　あつかえない　ようだな\\c\nこの　ひろい　ホウエンを　たびして\nメガシンカの　ちからを　えられたとき\\r\nここに　きなさい\\c\nあらためて　むげんのチケットに　ついて\nおしえよう",
+    "translation": "你现在好像还没有掌握\n超级进化呢。\\c\n那你就先去在丰缘地区转一转吧，等你\n能进行超级进化了再回来找我。\\c\n那时候我会好好教你该怎么\n使用无限船票的。"
+  },
+  {
+    "index": 117,
+    "key": "ORAS_Story_0616_0117",
+    "original": "……ふむ！\nその　うでに　かがやく　メガバングルは\\r\nメガシンカを　あつかえしもの　の　しるし！\\c\nよし　わかった！\n[VAR 0100(0000)]　ついてきなさい！",
+    "translation": "哦……\\c\n你手腕上的那个东西就是\n超级手镯了吧？\\c\n这么说，你已经能够使用\n超级进化的力量了。\\c\n[VAR 0100(0000)]，那咱们就出发吧。"
+  },
+  {
+    "index": 118,
+    "key": "ORAS_Story_0616_0118",
+    "original": "ラティアスとの　であいは\nいわば　きせきの　ようなもの",
+    "translation": "你能遇见拉帝亚斯绝对可以\n称得上是一个奇迹了。"
+  },
+  {
+    "index": 119,
+    "key": "ORAS_Story_0616_0119",
+    "original": "ラティオスとの　であいは\nいわば　きせきの　ようなもの",
+    "translation": "你能遇见拉帝欧斯绝对可以\n称得上是一个奇迹了。"
+  },
+  {
+    "index": 120,
+    "key": "ORAS_Story_0616_0120",
+    "original": "この　であいを　むだに　することなく\nこれからも　ポケモンたちと　いっしょに\\r\nしょうじん　してくれると　わたしも　うれしいよ",
+    "translation": "千万不要浪费这份难得的礼物哦，希望你能\n将那份对宝可梦的激情继续保持下去。"
+  },
+  {
+    "index": 121,
+    "key": "ORAS_Story_0616_0121",
+    "original": "ただし　これが　トレーナーとしての\nとうたつてんと　おもっては　いけないよ\\c\nたかみに　のぼったから　こそ\nひらかれる　してんを　もって\\r\nなお　いっそうの　こと\\r\nたんれんに　はげんで　ほしい\\c\nおうえん　しているぞ\n[VAR 0100(0000)]！",
+    "translation": "不过，你现在还远远没有达到\n你作为训练家的巅峰呢。\\c\n你也知道，有些东西是只有到达一定的\n高度才能看得清楚的。\\c\n在那之前，我还是希望你可以\n去多多磨练自己的技术。\\c\n[VAR 0100(0000)]，老爸会永远\n支持你的。"
+  },
+  {
+    "index": 122,
+    "key": "ORAS_Story_0616_0122",
+    "original": "トウカシティ　ポケモンジム\\c\nセンリ　にんてい　トレーナー！\nミツル",
+    "translation": "橙华道馆\n千里认可的训练家：满充"
+  }
+]

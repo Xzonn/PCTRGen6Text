@@ -1,0 +1,97 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Story_0264_0000",
+    "original": "なんかいに　いきますか？",
+    "translation": "Which floor would you like to go to?"
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Story_0264_0001",
+    "original": "やめる",
+    "translation": "Quit"
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Story_0264_0002",
+    "original": "１かい",
+    "translation": "1F"
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Story_0264_0003",
+    "original": "２かい",
+    "translation": "2F"
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Story_0264_0004",
+    "original": "３かい",
+    "translation": "3F"
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Story_0264_0005",
+    "original": "４かい",
+    "translation": "4F"
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Story_0264_0006",
+    "original": "５かい",
+    "translation": "5F"
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Story_0264_0007",
+    "trash": true
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Story_0264_0008",
+    "trash": true
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Story_0264_0009",
+    "trash": true
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Story_0264_0010",
+    "trash": true
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Story_0264_0011",
+    "trash": true
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Story_0264_0012",
+    "trash": true
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Story_0264_0013",
+    "trash": true
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Story_0264_0014",
+    "original": "コンピュータ『……ニンショウ　エラー\nコチラハ　キンセツヒルズ　ニュウキョシャ\\r\nセンヨウ　ノ　エレベーター　ト　ナリマス",
+    "translation": "Computer: ...AUTHORIZATION ERROR. THIS IS AN\nELEVATOR FOR MAUVILLE HILLS TENANTS ONLY."
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Story_0264_0015",
+    "original": "コンピュータ『……[VAR 0100(0000)]サマ　デスネ\nニンショウ　ヲ　カンリョウ　シテオリマス\\c\nヨウコソ　キンセツヒルズ　へ\nエレベーター　ニ　オノリクダサイ",
+    "translation": "Computer: WE’VE BEEN EXPECTING YOU,\n[VAR 0100(0000)].\\r\nYOUR AUTHORIZATION HAS BEEN PROCESSED.\\c\nWELCOME TO MAUVILLE HILLS.\nPLEASE ENTER THE ELEVATOR."
+  },
+  {
+    "index": 16,
+    "key": "ORAS_Story_0264_0016",
+    "original": "ヨウコソ　キンセツヒルズ　へ\nエレベーター　ニ　オノリクダサイ",
+    "translation": "WELCOME TO MAUVILLE HILLS.\nPLEASE ENTER THE ELEVATOR."
+  }
+]

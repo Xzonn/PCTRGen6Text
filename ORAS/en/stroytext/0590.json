@@ -1,0 +1,378 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Story_0590_0000",
+    "original": "はい？\nクスノキは　わたし　だが……？\\c\nおお！　それは　デボンの　ツワブキさんに\nたのんで　おいた　パーツだね！\\c\nいやー　どうも　ごくろうさま！\nおかげで　しゅっぱつ　できそうだ……",
+    "translation": "Yes?\\c\nIf you’re looking for Stern, that would be me.\\c\nAh! Those must be the parts I ordered\nfrom Mr. Stone at Devon.\\c\nThank you for bringing the case all this way.\nNow we can prepare for our expedition at last!"
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Story_0590_0001",
+    "original": "へへへ……\\c\nその　パーツ\nおれたちが　いただくぜ！",
+    "translation": "Heh heh heh heh...\\c\nHold up a moment!\nWe’ll be taking those!"
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Story_0590_0002",
+    "original": "フフフ……\\c\nその　パーツ\nわれわれが　いただく！",
+    "translation": "Hah hah hah hah...\\c\nJust a moment!\nWe’ll be taking those parts!"
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Story_0590_0003",
+    "original": "だっ……　だれだ！\nきみたちは！？",
+    "translation": "Wh-what was that?!\nWho are you people?!"
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Story_0590_0004",
+    "original": "おれたち　アクアだん！\\c\nリーダーが　そのパーツを　ほしがってるんだ！\nなにも　いわずに　よこせ！",
+    "translation": "We’re Team Aqua!\\c\nOur boss wants the parts in that case,\nso shut your yap and fork it over!"
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Story_0590_0005",
+    "original": "われわれは　マグマだん！\\c\nリーダーが　そのパーツを\nほしがって　いらっしゃるのだ！\\c\nおとなしく　わたしたまえ！",
+    "translation": "We are Team Magma!\\c\nOur boss has need of the parts in that\ncase, so relinquish it to us at once!"
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Story_0590_0006",
+    "original": "はううう……\nこどもに　やられちまった！",
+    "translation": "Awaaaughhh!\nI got beat by a little brat?"
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Story_0590_0007",
+    "original": "ゲェーー！？\nこどもに　やられてしまった！？",
+    "translation": "Absurd!\nI was defeated by this child?"
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Story_0590_0008",
+    "original": "……やばい！\\c\nこのまま　じゃあ\nリーダーに　おこられちまうぞ……",
+    "translation": "Oh, man, what a disaster...\nThe boss is gonna be furious..."
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Story_0590_0009",
+    "original": "……マズい！\\c\nこのまま　では\nリーダーの　おいかりに　ふれてしまう！",
+    "translation": "This is quite disastrous.\\c\nAt this rate, I will become the\ntarget of the boss’s fury!"
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Story_0590_0010",
+    "original": "ふん！　だらしない　やつめ！\\c\nアクアだんで　２７ばんめに　つよい\nしたっぱの　オレさまに　まかせておけ！",
+    "translation": "Hmph! Sniveling wimp!\\c\nStand back and watch me, the 27th-strongest\nmember of Team Aqua, take care of this kid!"
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Story_0590_0011",
+    "original": "やれやれ　しかたないね……\\c\nマグマだん　エリートしたっぱ　みならいの\nぼくが　ちょちょいと　かたづけて　あげよう！",
+    "translation": "My, you really are incompetent...\\c\nI suggest you observe while a future Ace Grunt of\nTeam Magma makes short work of this infant."
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Story_0590_0012",
+    "original": "アクアだんで　２７ばんめに　つよい\nしたっぱの　オレさまが　まけてしまった！",
+    "translation": "[VAR 1100(00FF,0201)]HShe beat the 27th-strongest Grunt\nin Team Aqua?"
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Story_0590_0013",
+    "original": "マグマだん　エリートしたっぱ　みならいの\nぼくが　まけてしまう　なんて！？",
+    "translation": "How could a future Ace Grunt of\nTeam Magma be defeated?"
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Story_0590_0014",
+    "original": "ど　どうしよう……\nパーツを　うばえないと　まずくないか？",
+    "translation": "N-now what? If we don’t get\nthat case, we’re in for it!"
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Story_0590_0015",
+    "original": "ど　どうする！？\nはやく　パーツを　うばわないと　マズいよな！？",
+    "translation": "Wh-what should we do now?\nWe must obtain that case at once!"
+  },
+  {
+    "index": 16,
+    "key": "ORAS_Story_0590_0016",
+    "original": "うむ……\\c\nまさか　こどもに　じゃま　されるなんて\nこれっぽっちも　おもってなかったぜ",
+    "translation": "Arrgh! I never thought we’d be\nstopped by some meddling kid!"
+  },
+  {
+    "index": 17,
+    "key": "ORAS_Story_0590_0017",
+    "original": "うむぅ……\\c\nこんな　こどもに　じゃま　されるなぞ\nさすがの　ぼくも　よそう　できなかった……",
+    "translation": "Hmph...\\c\nI would never have posited that a\nmere child would prove such an obstacle."
+  },
+  {
+    "index": 18,
+    "key": "ORAS_Story_0590_0018",
+    "original": "やれやれ……\\c\nパーツひとつ　うばうのに\nいつまで　かかっているのかと　おもえば\\c\nこんな　ガキンチョに\nてこずって　いやがったのか",
+    "translation": "What do we have here?\\c\nI came to see what was taking so long just to steal a\nfew parts, and I find you simps getting beat by this kid?"
+  },
+  {
+    "index": 19,
+    "key": "ORAS_Story_0590_0019",
+    "original": "パーツを　うばうのに\nいつまで　かかっているのかと　おもえば\\r\nこんな　こどもに　じゃま　されていたのか？",
+    "translation": "Now here I was wondering how you could be\nheld up in the simple act of seizing a case.\\c\nDo I take it you are being stymied by this child?"
+  },
+  {
+    "index": 20,
+    "key": "ORAS_Story_0590_0020",
+    "original": "……ほう！\\c\nガキンチョの　くせして\nなかなか　いいツラがまえ　していやがる\\r\nただの　オコサマトレーナーじゃねえって　わけか",
+    "translation": "Heh!\\c\nThat’s quite a fierce expression for such a wee\nlittle scamp.\\c\nThat face tells me you’re not just another mindless\nTrainer brat."
+  },
+  {
+    "index": 21,
+    "key": "ORAS_Story_0590_0021",
+    "original": "オレの　なまえは　アオギリ\\c\nそこの　やろうども　みてえな　ヤツらと\nアクアだんって　チームで\\r\nかつどう　してる　モンだ",
+    "translation": "The name is Archie.\\c\nThe rough-looking lot you see here are members of\nmy team—Team Aqua."
+  },
+  {
+    "index": 22,
+    "key": "ORAS_Story_0590_0022",
+    "original": "……オマエは　しっているか？\\c\nポケモンも　ひとも　すべての　いのちは\nうみから　うまれたって　ことを……\\c\n……そう\\c\nうみは　すべての　いきものに　とって\nかけがえの　ない　たいせつな　ばしょ　なのさ",
+    "translation": "So tell me, [VAR 1100(00FF,0604)]boyogirlie...\\c\nDo you know that Pokémon, people, and all\nlife in this world depend on the sea for life?\\c\nThat’s right.\\c\nThe sea is an irreplaceable treasure for every\nliving thing on this planet."
+  },
+  {
+    "index": 23,
+    "key": "ORAS_Story_0590_0023",
+    "original": "しかし　にんげんは\nじぶんたちの　エゴのために\\r\nうみを　よごし　うみを　つぶし……\\c\nそんな　たいせつな　ばしょを\nどんどんと　はかい　していきやがる！",
+    "translation": "But with our selfish extravagance, humanity dirties\nthe great ocean, destroying this source of all life...\\c\nDay by day, we’re all destroying our most\nprecious resource!"
+  },
+  {
+    "index": 24,
+    "key": "ORAS_Story_0590_0024",
+    "original": "それによって　オレたち　にんげんが\nくるしむのは　まあ　いいさ……\\r\nしかし　ポケモンたちは　どうだ？\\c\nうみを　うばわれることで\nすむ　ばしょを　うしなう　ポケモン……\\c\nあらたな　いのちを　はぐくむ　ことが\nできなくなった　ポケモン……\\c\nつみのない　ポケモンたちが\nくるしむ　せかい……\\r\nそんなモン　ゆるされる　ワケが　ねえ！",
+    "translation": "If we humans suffer from our actions, well,\nmaybe we’ll end up getting what we deserve.\\r\nBut what about the Pokémon in our world?\\c\nThe Pokémon that no longer have a place to\nlive because we stole and soiled their seas?\\c\nThe Pokémon that won’t have a place to raise\ntheir young and watch them grow?\\c\nWe are creating a world in which innocent\nPokémon suffer as a result of our actions...\\r\nAnd that is something that I can’t forgive!"
+  },
+  {
+    "index": 25,
+    "key": "ORAS_Story_0590_0025",
+    "original": "……だから　オレは　きめた\\c\nにんげんたちの　おろかな　こうどうも\nはかいされた　うみも　しぜんも\\r\nすべてを　はじまりに　かえす……とな！",
+    "translation": "That’s why I came to a decision, see?\\c\nThe foolish actions of my fellow humans, the seas we\nhave blighted, nature itself...\\r\nI will return everything to its unspoiled beginnings!"
+  },
+  {
+    "index": 26,
+    "key": "ORAS_Story_0590_0026",
+    "original": "……っと\nガラにもなく　かたっちまったぜ",
+    "translation": "...\\c\nHeh!\\c\nIt’s not like me to talk so much."
+  },
+  {
+    "index": 27,
+    "key": "ORAS_Story_0590_0027",
+    "original": "ガキンチョ\nきょうの　ところは　ひきあげてやる\\c\nだが　つぎに　オレの　ジャマを　しやがったら\nただじゃ　すまさねえ",
+    "translation": "Never mind, little scamp...\nI’ll withdraw for now and leave you be.\\r\nBut understand this...\\c\nGet in my way again, and you won’t\nwalk away unscathed next time."
+  },
+  {
+    "index": 28,
+    "key": "ORAS_Story_0590_0028",
+    "original": "それだけは　おぼえておけ！",
+    "translation": "Remember that, at least!"
+  },
+  {
+    "index": 29,
+    "key": "ORAS_Story_0590_0029",
+    "original": "……いくぞ　やろうどもっ！",
+    "translation": "We’re moving out, lads!"
+  },
+  {
+    "index": 30,
+    "key": "ORAS_Story_0590_0030",
+    "original": "……フム\\c\nこども　ながらに\nなかなか　よいめを　している……\\c\nこの　わたしの　むねを\nざわつかせる　とは……\\c\n……なるほど　たしかに\nこのものたち　ていどでは\\r\n１ぷん　たりとも　あらがえぬ　かもしれん",
+    "translation": "Hmm.\\c\nThough you are but a child, your eyes\ntell me of your fierce determination.\\c\nMy heart is pounding in my chest...\\c\nYes, I think I can see why my lowly Grunts\ncould not stand one minute against you."
+  },
+  {
+    "index": 31,
+    "key": "ORAS_Story_0590_0031",
+    "original": "……わがなは　マツブサ\\c\nじんるいの　さらなる　はってんと\nしんかを　かなえる　ための　そしき\\r\nマグマだんの　おさを　つとめる　ものだ",
+    "translation": "I am called Maxie.\\c\nI stand as the head of Team Magma, a noble\norganization whose goal is to propel humanity to\\r\neven greater heights of progress and evolution."
+  },
+  {
+    "index": 32,
+    "key": "ORAS_Story_0590_0032",
+    "original": "……そうだな\\c\nキサマも　また\nみらいある　わこうどの　ひとり\\c\nすこしだけ　ために　なる\nはなしを　してやろうか",
+    "translation": "Indeed.\\c\nAnd you are one of the young persons who may shape\nour society’s future.\\c\nConsidering that fact, I believe I shall educate you in the\nways of the world."
+  },
+  {
+    "index": 33,
+    "key": "ORAS_Story_0590_0033",
+    "original": "だいち……\\c\nそれは　われら　じんるいが\nつぎなる　ステップへ　すすむために\\r\nそんざいする　ステージ……\\c\nじんるいが　かつやくし\nさらなる　しんかを　とげるためには\\r\nステージの　かくだいが　ひつようなのだ\\c\nみずからの　あしで　ふみしめ……\nかいたくし……　はってんさせる……\\r\nその　きばん　がな",
+    "translation": "The land...\\c\nIt is the stage upon which humanity stands.\nThe land exists so we humans might continue\\r\nonward and upward, stepping into the future...\\c\nFor us to continue growing and evolving, humans\nrequire a grand stage upon which to stand.\\c\nA land upon which we can stride forward...\nA land we can explore...develop...exploit...\\c\nThis is the basis for the growth of all human endeavor."
+  },
+  {
+    "index": 34,
+    "key": "ORAS_Story_0590_0034",
+    "original": "ゆえに　われわれ　マグマだんは\nだいちを　ふやす……！",
+    "translation": "That is why we, Team Magma, must increase the\nlandmass of this world!"
+  },
+  {
+    "index": 35,
+    "key": "ORAS_Story_0590_0035",
+    "original": "それが　じんるいの……　ひいては\nすべての　せいめいに　とっての\\c\nみらい　えいごうの　しあわせに\nつながると　しんじて　な……",
+    "translation": "Believe that this will lead to a future of eternal\nhappiness for humanity...\\r\nAnd consequently for all life!"
+  },
+  {
+    "index": 36,
+    "key": "ORAS_Story_0590_0036",
+    "original": "……フフ\\c\nこどもには\nすこし　むずかしい　はなしだったか",
+    "translation": "Humph.\\c\nI suppose the concept may still be too difficult\nfor a child to comprehend. Is that the case?"
+  },
+  {
+    "index": 37,
+    "key": "ORAS_Story_0590_0037",
+    "original": "……まあ　いい\nきょうの　ところは　ひきあげよう\\c\nだが　これから　さきも\nわれら　マグマだんに　たてつこう　ものなら\\r\nこの　マツブサ　ようしゃは　せぬぞ",
+    "translation": "At least I have tried to open your mind.\nI will take my leave for now.\\c\nI suggest you take care that you never again stand\nagainst Team Magma.\\c\nI will not be so lenient the next time."
+  },
+  {
+    "index": 38,
+    "key": "ORAS_Story_0590_0038",
+    "original": "ゆめゆめ　わすれぬ　ことだ……",
+    "translation": "I implore you to remember that."
+  },
+  {
+    "index": 39,
+    "key": "ORAS_Story_0590_0039",
+    "original": "……ゆくぞ",
+    "translation": "We are done here."
+  },
+  {
+    "index": 40,
+    "key": "ORAS_Story_0590_0040",
+    "original": "きみは……\nそうか　[VAR 0100(0000)]くん　というのか……\\c\nいやあ　あぶない　ところ　だった！\nたすけてくれて　ありがとうよ！\\c\nおっと　そうだった！\nデボンに　たのんでおいた　パーツを\\r\nもってきて　くれたの　わすれていたよ！",
+    "translation": "Young man...\\c\nAh, [VAR 0100(0000)], is it?\\c\nThat was quite a tense situation!\nThank you for helping me out!\\c\nOh, yes, I almost forgot that you brought the parts\nfrom Devon!"
+  },
+  {
+    "index": 41,
+    "key": "ORAS_Story_0590_0041",
+    "original": "きみは……\nそうか　[VAR 0100(0000)]ちゃん　というのか……\\c\nいやあ　あぶない　ところ　だった！\nたすけてくれて　ありがとうよ！\\c\nおっと　そうだった！\nデボンに　たのんでおいた　パーツを\\r\nもってきて　くれたの　わすれていたよ！",
+    "translation": "Young lady...\\c\nAh, [VAR 0100(0000)], is it?\\c\nThat was quite a tense situation!\nThank you for helping me out!\\c\nOh, yes, I almost forgot that you brought the parts\nfrom Devon!"
+  },
+  {
+    "index": 42,
+    "key": "ORAS_Story_0590_0042",
+    "original": "[VAR 0100(0000)]は　クスノキかんちょうに\nデボンのにもつを　わたした！",
+    "translation": "[VAR 0100(0000)] handed over the Devon Parts\nto Captain Stern."
+  },
+  {
+    "index": 43,
+    "key": "ORAS_Story_0590_0043",
+    "original": "おっと！\nこうしちゃ　いられない！\\c\nそろそろ　かいてい　ちょうさに\nしゅっぱつ　する　じかんだ！\\c\nじゃあ　これで　しつれい　するよ！",
+    "translation": "This is it!\nI can’t be standing around here!\\c\nIt’s finally time for us to set out on our\nocean-floor expedition!\\c\nThanks for this, and excuse me!"
+  },
+  {
+    "index": 44,
+    "key": "ORAS_Story_0590_0044",
+    "original": "ふねの　もけいを　みておると\n１０４ばんどうろの\\r\nハギさんを　おもいだすのう……",
+    "translation": "Looking at this model of a ship here reminds\nme of Mr. Briney on Route 104."
+  },
+  {
+    "index": 45,
+    "key": "ORAS_Story_0590_0045",
+    "original": "はくぶつかんの　なかを\nはしり　まわるんじゃ　ありませんよッ！",
+    "translation": "Don’t run around inside\nthe museum!"
+  },
+  {
+    "index": 46,
+    "key": "ORAS_Story_0590_0046",
+    "original": "せんすいてい　かっこいー！\nおれも　のりてーよ！",
+    "translation": "Wow, the submarine’s awesome!\nI want to go for a ride!"
+  },
+  {
+    "index": 47,
+    "key": "ORAS_Story_0590_0047",
+    "original": "「カントーの　すいしつ　サンプル」\nと　かかれた　ラベルが　はってある！\\c\nうみは　みんな　つながって　いるのに\nちいきに　よって　すこし　ちがうらしい",
+    "translation": "“Kanto Water Quality Sample,”\nthe label says.\\c\nThe sea is all connected, but the\nwater seems to differ by region."
+  },
+  {
+    "index": 48,
+    "key": "ORAS_Story_0590_0048",
+    "original": "「ジョウトの　すいしつ　サンプル」\nと　かかれた　ラベルが　はってある！\\c\nちいきが　ちがえば　うみの　みずの\nしょっぱさも　ちがったり　するのかな？",
+    "translation": "“Johto Water Quality Sample,”\nthe label says.\\c\nMaybe the water’s saltiness differs\nfrom one region to another..."
+  },
+  {
+    "index": 49,
+    "key": "ORAS_Story_0590_0049",
+    "original": "「シンオウの　すいしつ　サンプル」\nと　かかれた　ラベルが　はってある！\\c\nゆきどけみず　には　ミネラルなどの\nえいようが　ほうふに　ふくまれて　います",
+    "translation": "“Sinnoh Water Quality Sample,”\nthe label says.\\c\n“The water from melted snow contains a lot\nof nutrients, such as minerals, for example.”"
+  },
+  {
+    "index": 50,
+    "key": "ORAS_Story_0590_0050",
+    "original": "「イッシュの　すいしつ　サンプル」\nと　かかれた　ラベルが　はってある！\\c\nカルシウムと　マグネシウムの　りょうを\nあらわした　すうちを　こうど　といいます",
+    "translation": "“Unova Water Quality Sample,”\nthe label says.\\c\n“Water hardness is a measure of the\namount of calcium and magnesium it contains.”"
+  },
+  {
+    "index": 51,
+    "key": "ORAS_Story_0590_0051",
+    "original": "「カロスの　すいしつ　サンプル」\nと　かかれた　ラベルが　はってある！\\c\nカロスの　みずは　こうど　３００　をこえる\nこうすいが　おおいことが　とくちょうです",
+    "translation": "“Kalos Water Quality Sample,”\nthe label says.\\c\n“The hardness of Kalos’s water often exceeds 300 ppm.\nThat’s characteristic of the water in Kalos.”"
+  },
+  {
+    "index": 52,
+    "key": "ORAS_Story_0590_0052",
+    "trash": true
+  },
+  {
+    "index": 53,
+    "key": "ORAS_Story_0590_0053",
+    "original": "「ホウエン　ちほうの　もけい」\\c\nホウエンちほう　ぜんたいの　ミニチュアだ！\nミシロタウンは　どのへん　だろう？",
+    "translation": "“Model of Hoenn Region”\\c\nIt’s a miniature diorama of the\nHoenn region.\\c\nWhere is Littleroot Town on this?"
+  },
+  {
+    "index": 54,
+    "key": "ORAS_Story_0590_0054",
+    "original": "かいすいの　ながれに　ついての　てんじだ！\\c\n「うみの　そこに　ちかい　ところ　では\n　みずの　おんどや　えんぶんの　ちがいで\\r\n　うみの　みずが　ながれて　いきます」",
+    "translation": "It’s a display on the flow of seawater.\\c\n“Near the bottom of the sea, water\nflows due to differences in such\\r\nfactors as temperature and salinity.”"
+  },
+  {
+    "index": 55,
+    "key": "ORAS_Story_0590_0055",
+    "original": "かいすいの　ながれに　ついての　てんじだ！\\c\n「うみの　ひょうめん　あたり　では\n　かぜの　ちからに　よって\\r\n　うみの　みずが　ながれて　いきます」",
+    "translation": "It’s a display on the flow of seawater.\\c\n“Toward the surface, seawater flows\nas currents driven by the winds.”"
+  },
+  {
+    "index": 56,
+    "key": "ORAS_Story_0590_0056",
+    "original": "「れんらくせん　タイドリップごう」\\c\nこれは　げんざい　クスノキ　ぞうせんじょで\nつくられている　ふねの　もけい　です！",
+    "translation": "“The Ferry S.S. Tidal”\\c\n“A scale replica of the ship under\nconstruction at Stern’s Shipyard.”"
+  },
+  {
+    "index": 57,
+    "key": "ORAS_Story_0590_0057",
+    "original": "「せんすいてい　かいえん　０ごう」\\c\nうみの　そこを　ちょうさ　するための\nこうせいのう　せんすいていの　もけいです！\\c\nげんざいは　しさくき　０ごうを　かいりょうした\nかいえん　１ごう　が　かつやく　しています！",
+    "translation": "“Prototype Submarine Explorer 0”\\c\n“A replica of the high-performance\nsubmarine for ocean-floor exploration.\\c\nAn improved model of Submarine Explorer 0—\nSubmarine Explorer 1—is in use now.”"
+  },
+  {
+    "index": 58,
+    "key": "ORAS_Story_0590_0058",
+    "original": "「せんすい　ポッド」\\c\nかいていで　さぎょうを　するための\nむじん　こがたポッドの　もけい　です！",
+    "translation": "“Submersible Pod”\\c\n“A replica of a compact, unmanned\npod for seafloor exploration.”"
+  },
+  {
+    "index": 59,
+    "key": "ORAS_Story_0590_0059",
+    "original": "「サント・アンヌごう」\\c\nせかいを　いっしゅう　している\nごうか　きゃくせんの　もけい　です！",
+    "translation": "“The S.S. Anne”\\c\n“A replica of the luxury liner\nthat circles the globe.”"
+  },
+  {
+    "index": 60,
+    "key": "ORAS_Story_0590_0060",
+    "original": "「ロイヤルイッシュ　ごう」\\c\nげんざい　イッシュちほうで　つくられている\nサンセット　クルーザー　の　もけいです！\\r\nかんせいは　……ねんご　を　よてい\\c\nもじが　かすれていて　よめない…",
+    "translation": "“The Royal Unova”\\c\n“A model of the sunset cruiser\ncurrently being built in the Unova region.\\r\nIt’s scheduled to be complete in — years.”\\c\nThe number is too faint to be read."
+  },
+  {
+    "index": 61,
+    "key": "ORAS_Story_0590_0061",
+    "trash": true
+  },
+  {
+    "index": 62,
+    "key": "ORAS_Story_0590_0062",
+    "original": "ふしぎな　かみがたを　した\nがくしゃふうの　おとこ　が\\r\nなにかの　きかいで　じっけんを　する\\r\nえいぞうが　ながれている……\\c\n……　……　……\n……という　げんりに　よって…\\r\nうみに　もぐったときに\\r\nひとは　みみが　ツーンと　するのです\\r\n……　……　……",
+    "translation": "A video is playing of a guy with a\nwacky hairstyle, who could be a\\r\nscientist conducting an experiment\\r\nwith some sort of machine...\\c\n“Because of this...\nwhen you dive into the sea,\\r\nyou feel discomfort in your ears...”"
+  }
+]

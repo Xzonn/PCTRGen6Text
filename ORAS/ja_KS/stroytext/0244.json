@@ -1,0 +1,148 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Story_0244_0000",
+    "original": "わたし　ここで　ポケモンの\nカセキの　けんきゅうを　しています\\c",
+    "translation": "わたし　ここで　ポケモンの\nカセキの　研究を　しています\\c"
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Story_0244_0001",
+    "original": "あなた　カセキ　もっていますね\nポケモンに　もどしますか？",
+    "translation": "あなた　カセキ　持っていますね\nポケモンに　戻しますか？"
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Story_0244_0002",
+    "original": "あら？　あなた　たくさん\nポケモンを　つれていますが　それでも\\r\nカセキを　ふくげん　しますか？",
+    "translation": "あら？　あなた　たくさん\nポケモンを　連れていますが　それでも\\r\nカセキを　復元しますか？"
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Story_0244_0003",
+    "original": "どの　カセキを\nポケモンに　ふくげん　しますか？",
+    "translation": "どの　カセキを\nポケモンに　復元しますか？"
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Story_0244_0004",
+    "original": "わかりました！\\c\nその　[VAR 0109(0000)]を\nポケモンに　もどしますね！\\c",
+    "translation": "わかりました！\\c\nその　[VAR 0109(0000)]を\nポケモンに　戻しますね！\\c"
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Story_0244_0005",
+    "original": "カセキを　ふくげん　しないのですね\nわかりました！",
+    "translation": "カセキを　復元しないのですね\nわかりました！"
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Story_0244_0006",
+    "original": "いま　カセキを\nポケモンに　ふくげん　しています！",
+    "translation": "いま　カセキを\nポケモンに　復元しています！"
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Story_0244_0007",
+    "original": "あなたから　おあずかりした　カセキは\nポケモンに　もどりました！！\\c\nこれが　[VAR 0101(0001)]ですよ！\nだいじに　してあげて　ください\\c",
+    "translation": "あなたから　お預かりした　カセキは\nポケモンに　戻りました！！\\c\nこれが　[VAR 0101(0001)]ですよ！\n大事に　してあげて　ください\\c"
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Story_0244_0008",
+    "original": "[VAR 0100(0002)]は\n[VAR 0101(0001)]を　てにいれた！",
+    "translation": "[VAR 0100(0002)]は\n[VAR 0101(0001)]を　手に入れた！"
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Story_0244_0009",
+    "original": "てにいれた　[VAR 0101(0001)]に\nニックネームを　つけますか？",
+    "translation": "手に入れた　[VAR 0101(0001)]に\nニックネームを　つけますか？"
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Story_0244_0010",
+    "original": "と　おもいましたが\nポケモンが　いっぱい　ですね\\c\nたいせつに　あずかっておくので\nまた　とりに　きてくださいね！",
+    "translation": "と　思いましたが\nポケモンが　一杯ですね\\c\n大切に　預かっておくので\nまた　取りに　来てくださいね！"
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Story_0244_0011",
+    "original": "カセキを　もっていたら\nここに　きてくださいね！",
+    "translation": "カセキを　持っていたら\nここに　来てくださいね！"
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Story_0244_0012",
+    "original": "[VAR 0109(0003)]",
+    "translation": "[VAR 0109(0003)]",
+    "trash": true
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Story_0244_0013",
+    "original": "[VAR 0109(0004)]",
+    "translation": "[VAR 0109(0004)]",
+    "trash": true
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Story_0244_0014",
+    "original": "ねっこのカセキ",
+    "translation": "ねっこのカセキ"
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Story_0244_0015",
+    "original": "ツメのカセキ",
+    "translation": "ツメのカセキ"
+  },
+  {
+    "index": 16,
+    "key": "ORAS_Story_0244_0016",
+    "original": "かいのカセキ",
+    "translation": "かいのカセキ"
+  },
+  {
+    "index": 17,
+    "key": "ORAS_Story_0244_0017",
+    "original": "こうらのカセキ",
+    "translation": "こうらのカセキ"
+  },
+  {
+    "index": 18,
+    "key": "ORAS_Story_0244_0018",
+    "original": "ひみつのコハク",
+    "translation": "ひみつのコハク"
+  },
+  {
+    "index": 19,
+    "key": "ORAS_Story_0244_0019",
+    "original": "たてのカセキ",
+    "translation": "たてのカセキ"
+  },
+  {
+    "index": 20,
+    "key": "ORAS_Story_0244_0020",
+    "original": "ずがいのカセキ",
+    "translation": "ずがいのカセキ"
+  },
+  {
+    "index": 21,
+    "key": "ORAS_Story_0244_0021",
+    "original": "ふたのカセキ",
+    "translation": "ふたのカセキ"
+  },
+  {
+    "index": 22,
+    "key": "ORAS_Story_0244_0022",
+    "original": "はねのカセキ",
+    "translation": "はねのカセキ"
+  },
+  {
+    "index": 23,
+    "key": "ORAS_Story_0244_0023",
+    "original": "やめる",
+    "translation": "やめる"
+  }
+]

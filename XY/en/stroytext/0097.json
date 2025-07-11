@@ -1,0 +1,96 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Story_0097_0000",
+    "original": "おはようございます！\nポケモンセンター　です\\c\nこちらでは　ポケモンの\nたいりょくを　かいふく　します\\c\nあなたの　ポケモンを\nやすませて　あげますか？",
+    "translation": "Good morning! Welcome to the Pokémon Center.\nWould you like to rest your Pokémon?"
+  },
+  {
+    "index": 1,
+    "key": "XY_Story_0097_0001",
+    "original": "こんにちは！\nポケモンセンター　です\\c\nこちらでは　ポケモンの\nたいりょくを　かいふく　します\\c\nあなたの　ポケモンを\nやすませて　あげますか？",
+    "translation": "Hello, and welcome to the Pokémon Center.\nWould you like to rest your Pokémon?"
+  },
+  {
+    "index": 2,
+    "key": "XY_Story_0097_0002",
+    "original": "おつかれさまです！\nポケモンセンター　です\\c\nこちらでは　ポケモンの\nたいりょくを　かいふく　します\\c\nあなたの　ポケモンを\nやすませて　あげますか？",
+    "translation": "Good evening! Welcome to the Pokémon Center.\nWould you like to rest your Pokémon?"
+  },
+  {
+    "index": 3,
+    "key": "XY_Story_0097_0003",
+    "original": "それでは\nおあずかり　いたします！",
+    "translation": "OK. I’ll take your Pokémon for\na few seconds, then."
+  },
+  {
+    "index": 4,
+    "key": "XY_Story_0097_0004",
+    "original": "おまちどおさま！\\c\nおあずかりした　ポケモンは\nみんな　げんきに　なりましたよ！",
+    "translation": "Thank you for waiting.\\c\nWe’ve restored your\nPokémon to full health."
+  },
+  {
+    "index": 5,
+    "key": "XY_Story_0097_0005",
+    "original": "またの\nごりようを　おまち　してます！",
+    "translation": "We hope to see you again!"
+  },
+  {
+    "index": 6,
+    "key": "XY_Story_0097_0006",
+    "trash": true
+  },
+  {
+    "index": 7,
+    "key": "XY_Story_0097_0007",
+    "original": "おたんじょうび\nおめでとうございます！！\\c\nこれからも　ポケモンセンターを\nごりように　なってくださいね\\c\nそれでは　あなたの　ポケモンを\nやすませて　あげますか？",
+    "translation": "Happy birthday!\\c\nPlease keep visiting the Pokémon Center\nfor many years to come!\\c\nNow, would you like to rest\nyour Pokémon?"
+  },
+  {
+    "index": 8,
+    "key": "XY_Story_0097_0008",
+    "trash": true
+  },
+  {
+    "index": 9,
+    "key": "XY_Story_0097_0009",
+    "original": "おつかれさまです！\nポケモン　センター　です\\c\nここでは　ポケモンの\nたいりょく　かいふくを　します\\c\nあなたの　ポケモンを……",
+    "translation": "Hello, and welcome to\nthe Pokémon Center.\\c\nHere we restore your tired\nPokémon to full health.\\c\nWould you like to..."
+  },
+  {
+    "index": 10,
+    "key": "XY_Story_0097_0010",
+    "original": "そ　その　カードは！？\\c\nその　いろ！！\nその　かがやき！！\\c\nわたしも　これまでに\nシルバーカードの　トレーナーさんなら\\r\nなんにんか　みてきましたが\\c\nそれより　すごい\nトレーナーカードを　おもちの　かたは\\r\n[VAR 0100(0000)]さんが　はじめて　です！\\c\nさあ　[VAR 0100(0000)]さんの　ポケモンを\nやすませて　あげましょう！",
+    "translation": "Th-that Trainer Card!\nThat wonderful shade! That sparkle!\\c\nI’ve seen several Trainers with\nSilver Trainer Cards already...\\c\nBut you’re the first to top them all with\nthat impressive Trainer Card.\\c\nOh, [VAR 0100(0000)], may I please heal\nyour Pokémon?"
+  },
+  {
+    "index": 11,
+    "key": "XY_Story_0097_0011",
+    "original": "[VAR 0100(0000)]さん　おつかれさまです！\nいつもので　よろしい　ですね！",
+    "translation": "Great to see you, [VAR 0100(0000)]!\nYou want the usual, right?"
+  },
+  {
+    "index": 12,
+    "key": "XY_Story_0097_0012",
+    "original": "おあずかりした　ポケモンに\nポケルスが　ついて　いるようです\\c\nくわしいことは　わかって　いませんが\nポケルスと　いうのは\\r\nポケモンに　くっつく\\r\nちいさな　せいめいたい　だそうです\\c\nこれが　ついている　あいだ\nポケモンが　よく　そだつ　みたいです",
+    "translation": "Oh... It looks like your Pokémon may be\ninfected with the Pokérus.\\c\nLittle is known about the Pokérus,\nexcept that it is a microscopic life-form\\r\nthat attaches to Pokémon.\\c\nWhile infected, Pokémon are said to\ngrow exceptionally well."
+  },
+  {
+    "index": 13,
+    "key": "XY_Story_0097_0013",
+    "original": "[VAR 0100(0000)]さん　おたんじょうび\nおめでとう　ございます！",
+    "translation": "Happy birthday to you, [VAR 0100(0000)]!"
+  },
+  {
+    "index": 14,
+    "key": "XY_Story_0097_0014",
+    "original": "[VAR 0100(0000)]さん！\\c\nあなたにとって　この　1ねんが\nステキな　まいにちに　なりますように",
+    "translation": "Many happy returns, [VAR 0100(0000)]!\\c\nI hope this will be a wonderful year for you!"
+  },
+  {
+    "index": 15,
+    "key": "XY_Story_0097_0015",
+    "original": "[VAR 0100(0000)]さん\nきょうは　とくべつです！\\c\nいちにち　はやいですが\\c\nおたんじょうび\nおめでとう　ございます！",
+    "translation": "Oh, [VAR 0100(0000)]!\nIt’s a little unusual, but let me say...\\c\nHappy birthday to you!\\c\nI know it’s a day early still, but I wanted to say it\nwhile I had the chance to!"
+  }
+]

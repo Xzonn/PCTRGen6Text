@@ -1,0 +1,186 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Story_0259_0000",
+    "original": "ほい！　ムロに　とうちゃく！\\c\nたしか　だれかさんに\nてがみを　とどけるんだったな\\c\nもし　どこにいけば　いいのか\nわからなくなったら\\r\nこのまちの　ポケモンジムに\\r\nいって　みるのが　よいぞ\\c\nジムリーダーは　そのまちの　ことなら\nなんでも　しっておるからの！",
+    "translation": "Ahoy! We’ve struck land in Dewford, la[VAR 1100(00FF,0201)]dss.\\c\nI suppose you’ll be heading ashore to deliver\nthat letter to what’s-his-name or whomever.\\c\nIf you’re ever feeling lost and adrift though, try\ncalling in on the island’s Pokémon Gym.\\c\nThe Leader, Brawly, surely knows everyone\nand everything that goes on in his town!"
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Story_0259_0001",
+    "original": "てがみは　とどけたのかい？\\c\nそれとも　トウカに　もどるのかね？",
+    "translation": "Have you delivered that letter yet?\\c\nOr were you meaning to sail back Petalburg way, maybe?"
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Story_0259_0002",
+    "original": "では　トウカに　もどると　しよう！\\c\nよっしゃ！　いくぞ　ピーコちゃん！",
+    "translation": "To Petalburg and environs! Anchors aweigh!\\c\nPeeko, we’re setting sail, my darling!"
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Story_0259_0003",
+    "original": "では　てがみを　とどけておいで\\c\nもし　どこに　いけばいいのか\nわからなくなったら\\r\nこのまちの　ポケモンジムに\\r\nいって　みるのが　よいぞ\\c\nジムリーダーは　そのまちの　ことなら\nなんでも　しっておるからの！",
+    "translation": "Then you go on and deliver that letter. I have the deck.\\c\nIf you’re ever feeling lost and adrift though, try calling in\non the island’s Pokémon Gym.\\c\nThe Leader, Brawly, surely knows about everything that\ngoes on here in his town!"
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Story_0259_0004",
+    "original": "ほい！　ムロタウンに　とうちゃく！\\c\nふねに　のりたくなったら\nまた　わしに　こえを　かけておくれ！",
+    "translation": "Ahoy! We’ve hit land in Dewford!\\c\nYou just go on and tell me whenever\nyou want to set sail again, la[VAR 1100(00FF,0201)]dss!"
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Story_0259_0005",
+    "original": "やあ！　きみのため　なら\nいつでも　ふねを　だそう！\\c\nきみが　いきたいのは　どこ　かな？",
+    "translation": "Ahoy! We’ll lift anchor anytime for you!\nSo tell me, my friend, where are we bound?"
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Story_0259_0006",
+    "original": "トウカシティ　か\\c\nよっしゃ！　いくぞ　ピーコちゃん！",
+    "translation": "Petalburg City, or thereabouts? Anchors aweigh!\\c\nPeeko, we’re setting sail, my darling!"
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Story_0259_0007",
+    "original": "カイナシティ　か\\c\nよっしゃ！　いくぞ　ピーコちゃん！",
+    "translation": "Slateport City, is it? Anchors aweigh!\\c\nPeeko, we’re setting sail, my darling!"
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Story_0259_0008",
+    "original": "ふねに　のる　ひつようが　あるときは\nいつでも　こえを　かけておくれ",
+    "translation": "Just tell me whenever you\nwant to hoist anchor again."
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Story_0259_0009",
+    "original": "トウカにむかう",
+    "translation": "Route 104 (near Petalburg)"
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Story_0259_0010",
+    "original": "ムロにむかう",
+    "translation": "Head to Dewford"
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Story_0259_0011",
+    "original": "カイナにむかう",
+    "translation": "Route 109 (near Slateport)"
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Story_0259_0012",
+    "original": "やめる",
+    "translation": "Never mind"
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Story_0259_0013",
+    "original": "ほい！　カイナに　とうちゃく！\\c\nたしか　クスノキさんに\nデボンのにもつを　とどけるんだったな！",
+    "translation": "Ahoy! We’ve made land in Slateport!\\c\nI suppose you’re off to visit Captain Stern\nand deliver those Devon Parts?"
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Story_0259_0014",
+    "original": "にもつを　とどけないのかい？\\c\nそれとも　ムロに　もどるのかね？",
+    "translation": "Aren’t you about delivering those Devon Parts?\\c\nOr were you meaning to sail back to Dewford?"
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Story_0259_0015",
+    "original": "ムロタウン　か\\c\nよっしゃ！　いくぞ　ピーコちゃん！",
+    "translation": "Dewford it is, then! Anchors aweigh!\\c\nPeeko, we’re setting sail, my darling!"
+  },
+  {
+    "index": 16,
+    "key": "ORAS_Story_0259_0016",
+    "original": "では　にもつを　とどけておいで\nわしは　ここに　いるから",
+    "translation": "Then you go on and deliver those Devon Parts.\nI’ll wait till all’s blue."
+  },
+  {
+    "index": 17,
+    "key": "ORAS_Story_0259_0017",
+    "original": "ほい！　カイナに　とうちゃく！\\c\nふねに　のりたくなったら\nまた　わしに　こえを　かけておくれ！",
+    "translation": "Ahoy! We’ve hit land in Slateport!\\c\nYou go on and tell me if-an’-ever\nyou want to set sail again, la[VAR 1100(00FF,0201)]dss!"
+  },
+  {
+    "index": 18,
+    "key": "ORAS_Story_0259_0018",
+    "trash": true
+  },
+  {
+    "index": 19,
+    "key": "ORAS_Story_0259_0019",
+    "original": "ふねに　のる　ひつようが　あるときは\nいつでも　こえを　かけておくれ",
+    "translation": "You just tell me if-an’-ever\nyou need to set sail again!"
+  },
+  {
+    "index": 20,
+    "key": "ORAS_Story_0259_0020",
+    "original": "こらこら！\nまて　まて　ピーコちゃん！",
+    "translation": "Hold on, lass!\nBelay that, Peeko!"
+  },
+  {
+    "index": 21,
+    "key": "ORAS_Story_0259_0021",
+    "original": "おや？　きみは　たしか　ピーコちゃんを\nたすけて　くれた　[VAR 0100(0000)]くん！\\r\nそのせつは　せわに　なったのう！\\c\n……なぬ？　ふねに　のりたい　とな？\\c\nふむふむ？\nムロまで　てがみを　とどけたいと……\\c\nそれくらい　おやすい　ごようだ！\nわしに　まかせて　おきなさい！\\r\nでは　さっそく　ムロに　むかうとするか！",
+    "translation": "Oh, if it ain’t [VAR 0100(0000)]!\nYou’re the one who saved my Peeko!\\r\nAye, but we owe you for that day!\\c\nWhat’s that? You want to sail with me?\\c\nWhat’s this all about, then?\\c\nA letter bound for Dewford?\nCertainly, that’d be no problem at all.\\c\nYou’ve come to the right man!\nShall we hoist sail for Dewford at once?"
+  },
+  {
+    "index": 22,
+    "key": "ORAS_Story_0259_0022",
+    "original": "おや？　きみは　たしか　ピーコちゃんを\nたすけて　くれた　[VAR 0100(0000)]ちゃん！\\r\nそのせつは　せわに　なったのう！\\c\n……なぬ？　ふねに　のりたい　とな？\\c\nふむふむ？\nムロまで　てがみを　とどけたいと……\\c\nそれくらい　おやすい　ごようだ！\nわしに　まかせて　おきなさい！\\r\nでは　さっそく　ムロに　むかうとするか！",
+    "translation": "Oh, if it ain’t [VAR 0100(0000)]!\nYou’re the one who saved my Peeko!\\r\nAye, but we owe you for that day!\\c\nWhat’s that? You want to sail with me?\\c\nWhat’s this all about then?\\c\nA letter bound for Dewford?\nCertainly, that’d be no problem at all.\\c\nYou’ve come to the right man!\nShall we hoist sail for Dewford at once?"
+  },
+  {
+    "index": 23,
+    "key": "ORAS_Story_0259_0023",
+    "original": "ムロタウン　か\\c\nよっしゃ！　いくぞ　ピーコちゃん！",
+    "translation": "Dewford, we’re a-coming!\nAnchors aweigh!\\c\nPeeko, we’re setting sail, my darling!"
+  },
+  {
+    "index": 24,
+    "key": "ORAS_Story_0259_0024",
+    "original": "そうかね\nたのまれごとは　いいのかね？\\c\nまあ　ふねに　のる　ひつようが　あるときは\nいつでも　えんりょなく　いっておくれ！",
+    "translation": "Your delivery can wait?\nYou’re one to gaff off!\\c\nYou just go on and tell me whenever you\nwant to set sail."
+  },
+  {
+    "index": 25,
+    "key": "ORAS_Story_0259_0025",
+    "original": "きみの　いいたいことは　わかっとる！\nムロに　てがみを　とどけるんだろう\\c\nそれくらい　おやすい　ごようだ！\nわしに　まかせて　おきなさい！",
+    "translation": "Ahoy! I know exactly what you want to say!\\c\nYou’re to deliver that letter to Dewford, or\nain’t that so?\\c\nYou’ve come to the right man if that’s the case!\nShall we hoist anchor for Dewford first?"
+  },
+  {
+    "index": 26,
+    "key": "ORAS_Story_0259_0026",
+    "original": "きみの　いいたいことは　わかっとる！\\c\nカイナの　クスノキさんに\nにもつを　とどけるんだろう\\c\nそれくらい　おやすい　ごようだ！\nわしに　まかせて　おきなさい！\\c\nぜんは　いそげ！\nさっそく　しゅっぱつ　しようか！",
+    "translation": "Ahoy! I know exactly what you want to say!\\c\nYou’ve still got to deliver that case to\nyoung Stern in Slateport. Ain’t that so?\\c\nYou just leave it up to this old seadog!\nWeigh anchors! We’re for Slateport today!"
+  },
+  {
+    "index": 27,
+    "key": "ORAS_Story_0259_0027",
+    "original": "やあ！　きみのため　なら\nいつでも　ふねを　だそう！\\c\nきみが　いきたいのは　どこかな？",
+    "translation": "Ahoy! We’ll lift anchor anytime for you!\nSo tell me, my friend, where are we bound?"
+  },
+  {
+    "index": 28,
+    "key": "ORAS_Story_0259_0028",
+    "original": "そうか……　きみは\nピーコちゃんの　いのちの　おんじんだ\\c\nふねに　のる　ひつようが　あるときは\nいつでも　えんりょなく　いっておくれ！",
+    "translation": "You sure about that?\nWell, Peeko owes her life to you, la[VAR 1100(00FF,0201)]dss.\\c\nYou just go on and tell me anytime you\nwant to set sail. I’ll brave any tide for you!"
+  },
+  {
+    "index": 29,
+    "key": "ORAS_Story_0259_0029",
+    "trash": true
+  },
+  {
+    "index": 30,
+    "key": "ORAS_Story_0259_0030",
+    "original": "おっ　ぶじに　てがみを\nとどけられた　ようじゃな\\c\n……そうそう　ツワブキしゃちょう　から\nついかの　おねがいが　きとるぞ\\c\nおまえさんが　とりもどしてくれた\n[VAR FF00(0002)]デボンのにもつ　[VAR FF00(0000)]をな\\c\n[VAR FF00(0002)]カイナの　ぞうせんじょ[VAR FF00(0000)]に　いる\n[VAR FF00(0002)]クスノキ[VAR FF00(0000)]っちゅう　ひとに\\r\nとどけて　ほしい　そうじゃ\\c\nぜんは　いそげ！\nさっそく　しゅっぱつ　しようか！",
+    "translation": "Oho! It looks as though you have delivered your chit\ngood and proper.\\c\nAh, but that reminds me! I’ve had a message from\nPresident Stone, saying he has another favor to ask.\\c\nIt’s about them [VAR FF00(0002)]Devon Parts [VAR FF00(0000)]that you recovered for\nhim before.\\c\nSeems as though they should go to some fellow called\n[VAR FF00(0002)]Stern[VAR FF00(0000)] at [VAR FF00(0002)]Slateport’s shipyard[VAR FF00(0000)].\\c\nThis old seadog will see you there safely!\nWeigh anchors! We’re for Slateport!"
+  }
+]

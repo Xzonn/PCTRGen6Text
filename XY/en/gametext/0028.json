@@ -1,0 +1,134 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Game_0028_0000",
+    "original": "どの　せいせきを　みますか？",
+    "translation": "Which records would you like to view?"
+  },
+  {
+    "index": 1,
+    "key": "XY_Game_0028_0001",
+    "original": "まだ　その　せいせきは　ありません！",
+    "translation": "You don’t have any records yet!"
+  },
+  {
+    "index": 2,
+    "key": "XY_Game_0028_0002",
+    "original": "シングルバトルけんてい　せいせき",
+    "translation": "Single Battle Test records"
+  },
+  {
+    "index": 3,
+    "key": "XY_Game_0028_0003",
+    "original": "ダブルバトルけんてい　せいせき",
+    "translation": "Double Battle Test records"
+  },
+  {
+    "index": 4,
+    "key": "XY_Game_0028_0004",
+    "original": "ダウンロードけんてい　せいせき",
+    "translation": "Download Test records"
+  },
+  {
+    "index": 5,
+    "key": "XY_Game_0028_0005",
+    "original": "シングルバトル　けんていけっか",
+    "translation": "Single Battle Test Results"
+  },
+  {
+    "index": 6,
+    "key": "XY_Game_0028_0006",
+    "original": "ダブルバトル　けんていけっか",
+    "translation": "Double Battle Test Results"
+  },
+  {
+    "index": 7,
+    "key": "XY_Game_0028_0007",
+    "trash": true
+  },
+  {
+    "index": 8,
+    "key": "XY_Game_0028_0008",
+    "original": "[VAR 0203(0000,0000)]",
+    "translation": "[VAR 0203(0000,002C)]",
+    "trash": true
+  },
+  {
+    "index": 9,
+    "key": "XY_Game_0028_0009",
+    "original": "[VAR 0203(0000,0000)]/[VAR 0201(0001)]/[VAR 0201(0002)]",
+    "translation": "[VAR 0201(0001)]/[VAR 0201(0002)]/[VAR 0203(0000,0000)]"
+  },
+  {
+    "index": 10,
+    "key": "XY_Game_0028_0010",
+    "original": "[VAR 0193(0000)]　けんていけっか",
+    "translation": "[VAR 0193(0000)] Test Results"
+  },
+  {
+    "index": 11,
+    "key": "XY_Game_0028_0011",
+    "original": "ポイント",
+    "translation": "Points"
+  },
+  {
+    "index": 12,
+    "key": "XY_Game_0028_0012",
+    "original": "ビギナーランク",
+    "translation": "Beginner"
+  },
+  {
+    "index": 13,
+    "key": "XY_Game_0028_0013",
+    "original": "ノービスランク",
+    "translation": "Novice"
+  },
+  {
+    "index": 14,
+    "key": "XY_Game_0028_0014",
+    "original": "ノーマルランク",
+    "translation": "Normal"
+  },
+  {
+    "index": 15,
+    "key": "XY_Game_0028_0015",
+    "original": "スーパーランク",
+    "translation": "Super"
+  },
+  {
+    "index": 16,
+    "key": "XY_Game_0028_0016",
+    "original": "ハイパーランク",
+    "translation": "Hyper"
+  },
+  {
+    "index": 17,
+    "key": "XY_Game_0028_0017",
+    "original": "エリートランク",
+    "translation": "Elite"
+  },
+  {
+    "index": 18,
+    "key": "XY_Game_0028_0018",
+    "original": "マスターランク",
+    "translation": "Master"
+  },
+  {
+    "index": 19,
+    "key": "XY_Game_0028_0019",
+    "original": "ダウンロードけんてい　せいせき",
+    "translation": "Download Test Results"
+  },
+  {
+    "index": 20,
+    "key": "XY_Game_0028_0020",
+    "original": "シングルバトル　けんていけっか",
+    "translation": "Single Battle Test Results"
+  },
+  {
+    "index": 21,
+    "key": "XY_Game_0028_0021",
+    "original": "ダブルバトル　けんていけっか",
+    "translation": "Double Battle Test Results"
+  }
+]

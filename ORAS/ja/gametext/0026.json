@@ -1,0 +1,278 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Game_0026_0000",
+    "original": "なまえ",
+    "translation": "なまえ"
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Game_0026_0001",
+    "original": "[VAR 0100(0000)]",
+    "translation": "[VAR 0100(0000)]",
+    "trash": true
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Game_0026_0002",
+    "original": "IDNo.",
+    "translation": "IDNo."
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Game_0026_0003",
+    "original": "[VAR 0204(0000,0000)]",
+    "translation": "[VAR 0204(0000,0000)]",
+    "trash": true
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Game_0026_0004",
+    "original": "ホウエンずかん",
+    "translation": "ホウエンずかん"
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Game_0026_0005",
+    "original": "[VAR 0202(0000)]",
+    "translation": "[VAR 0202(0000)]",
+    "trash": true
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Game_0026_0006",
+    "original": "ひき",
+    "translation": "ひき"
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Game_0026_0007",
+    "original": "おこづかい",
+    "translation": "おこづかい"
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Game_0026_0008",
+    "original": "[VAR 0206(0000,0000)]円",
+    "translation": "[VAR 0206(0000,0000)]円"
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Game_0026_0009",
+    "trash": true
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Game_0026_0010",
+    "original": "プレイじかん",
+    "translation": "プレイじかん"
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Game_0026_0011",
+    "original": "[VAR 0202(0000)]",
+    "translation": "[VAR 0202(0000)]",
+    "trash": true
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Game_0026_0012",
+    "original": ":",
+    "translation": ":"
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Game_0026_0013",
+    "original": "[VAR 0201(0001)]",
+    "translation": "[VAR 0201(0001)]",
+    "trash": true
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Game_0026_0014",
+    "original": "ぼうけんをはじめたとき",
+    "translation": "ぼうけんをはじめたとき"
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Game_0026_0015",
+    "original": "[VAR 0203(0000,0000)]/[VAR 0201(0001)]/[VAR 0201(0002)]",
+    "translation": "[VAR 0203(0000,0000)]/[VAR 0201(0001)]/[VAR 0201(0002)]"
+  },
+  {
+    "index": 16,
+    "key": "ORAS_Game_0026_0016",
+    "original": "Trainer Information",
+    "translation": "Trainer Information"
+  },
+  {
+    "index": 17,
+    "key": "ORAS_Game_0026_0017",
+    "trash": true
+  },
+  {
+    "index": 18,
+    "key": "ORAS_Game_0026_0018",
+    "trash": true
+  },
+  {
+    "index": 19,
+    "key": "ORAS_Game_0026_0019",
+    "trash": true
+  },
+  {
+    "index": 20,
+    "key": "ORAS_Game_0026_0020",
+    "trash": true
+  },
+  {
+    "index": 21,
+    "key": "ORAS_Game_0026_0021",
+    "trash": true
+  },
+  {
+    "index": 22,
+    "key": "ORAS_Game_0026_0022",
+    "trash": true
+  },
+  {
+    "index": 23,
+    "key": "ORAS_Game_0026_0023",
+    "original": "はじめてのでんどういり",
+    "translation": "はじめてのでんどういり"
+  },
+  {
+    "index": 24,
+    "key": "ORAS_Game_0026_0024",
+    "original": "ポケマイル",
+    "translation": "ポケマイル"
+  },
+  {
+    "index": 25,
+    "key": "ORAS_Game_0026_0025",
+    "original": "[VAR 0206(0000,0000)]",
+    "translation": "[VAR 0206(0000,0000)]",
+    "trash": true
+  },
+  {
+    "index": 26,
+    "key": "ORAS_Game_0026_0026",
+    "original": "バトルポイント",
+    "translation": "バトルポイント"
+  },
+  {
+    "index": 27,
+    "key": "ORAS_Game_0026_0027",
+    "original": "[VAR 0206(0000,0000)]",
+    "translation": "[VAR 0206(0000,0000)]",
+    "trash": true
+  },
+  {
+    "index": 28,
+    "key": "ORAS_Game_0026_0028",
+    "original": "バッジをみる",
+    "translation": "バッジをみる"
+  },
+  {
+    "index": 29,
+    "key": "ORAS_Game_0026_0029",
+    "original": "ストーンバッジ\nジムリーダー　ツツジ",
+    "translation": "ストーンバッジ\nジムリーダー　ツツジ"
+  },
+  {
+    "index": 30,
+    "key": "ORAS_Game_0026_0030",
+    "original": "ナックルバッジ\nジムリーダー　トウキ",
+    "translation": "ナックルバッジ\nジムリーダー　トウキ"
+  },
+  {
+    "index": 31,
+    "key": "ORAS_Game_0026_0031",
+    "original": "ダイナモバッジ\nジムリーダー　テッセン",
+    "translation": "ダイナモバッジ\nジムリーダー　テッセン"
+  },
+  {
+    "index": 32,
+    "key": "ORAS_Game_0026_0032",
+    "original": "ヒートバッジ\nジムリーダー　アスナ",
+    "translation": "ヒートバッジ\nジムリーダー　アスナ"
+  },
+  {
+    "index": 33,
+    "key": "ORAS_Game_0026_0033",
+    "original": "バランスバッジ\nジムリーダー　センリ",
+    "translation": "バランスバッジ\nジムリーダー　センリ"
+  },
+  {
+    "index": 34,
+    "key": "ORAS_Game_0026_0034",
+    "original": "フェザーバッジ\nジムリーダー　ナギ",
+    "translation": "フェザーバッジ\nジムリーダー　ナギ"
+  },
+  {
+    "index": 35,
+    "key": "ORAS_Game_0026_0035",
+    "original": "マインドバッジ\nジムリーダー　フウとラン",
+    "translation": "マインドバッジ\nジムリーダー　フウとラン"
+  },
+  {
+    "index": 36,
+    "key": "ORAS_Game_0026_0036",
+    "original": "レインバッジ\nジムリーダー　ミクリ",
+    "translation": "レインバッジ\nジムリーダー　ミクリ"
+  },
+  {
+    "index": 37,
+    "key": "ORAS_Game_0026_0037",
+    "original": "ジムリーダー　ツツジ",
+    "translation": "ジムリーダー　ツツジ"
+  },
+  {
+    "index": 38,
+    "key": "ORAS_Game_0026_0038",
+    "original": "ジムリーダー　トウキ",
+    "translation": "ジムリーダー　トウキ"
+  },
+  {
+    "index": 39,
+    "key": "ORAS_Game_0026_0039",
+    "original": "ジムリーダー　テッセン",
+    "translation": "ジムリーダー　テッセン"
+  },
+  {
+    "index": 40,
+    "key": "ORAS_Game_0026_0040",
+    "original": "ジムリーダー　アスナ",
+    "translation": "ジムリーダー　アスナ"
+  },
+  {
+    "index": 41,
+    "key": "ORAS_Game_0026_0041",
+    "original": "ジムリーダー　センリ",
+    "translation": "ジムリーダー　センリ"
+  },
+  {
+    "index": 42,
+    "key": "ORAS_Game_0026_0042",
+    "original": "ジムリーダー　ナギ",
+    "translation": "ジムリーダー　ナギ"
+  },
+  {
+    "index": 43,
+    "key": "ORAS_Game_0026_0043",
+    "original": "ジムリーダー　フウとラン",
+    "translation": "ジムリーダー　フウとラン"
+  },
+  {
+    "index": 44,
+    "key": "ORAS_Game_0026_0044",
+    "original": "ジムリーダー　ミクリ",
+    "translation": "ジムリーダー　ミクリ"
+  },
+  {
+    "index": 45,
+    "key": "ORAS_Game_0026_0045",
+    "original": "ぜんこくずかん",
+    "translation": "ぜんこくずかん"
+  }
+]

@@ -1,0 +1,3734 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Game_0015_0000",
+    "original": "―――――",
+    "translation": "———"
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Game_0015_0001",
+    "original": "はたく",
+    "translation": "Pound"
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Game_0015_0002",
+    "original": "からてチョップ",
+    "translation": "Karate Chop"
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Game_0015_0003",
+    "original": "おうふくビンタ",
+    "translation": "Double Slap"
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Game_0015_0004",
+    "original": "れんぞくパンチ",
+    "translation": "Comet Punch"
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Game_0015_0005",
+    "original": "メガトンパンチ",
+    "translation": "Mega Punch"
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Game_0015_0006",
+    "original": "ネコにこばん",
+    "translation": "Pay Day"
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Game_0015_0007",
+    "original": "ほのおのパンチ",
+    "translation": "Fire Punch"
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Game_0015_0008",
+    "original": "れいとうパンチ",
+    "translation": "Ice Punch"
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Game_0015_0009",
+    "original": "かみなりパンチ",
+    "translation": "Thunder Punch"
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Game_0015_0010",
+    "original": "ひっかく",
+    "translation": "Scratch"
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Game_0015_0011",
+    "original": "はさむ",
+    "translation": "Vice Grip"
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Game_0015_0012",
+    "original": "ハサミギロチン",
+    "translation": "Guillotine"
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Game_0015_0013",
+    "original": "かまいたち",
+    "translation": "Razor Wind"
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Game_0015_0014",
+    "original": "つるぎのまい",
+    "translation": "Swords Dance"
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Game_0015_0015",
+    "original": "いあいぎり",
+    "translation": "Cut"
+  },
+  {
+    "index": 16,
+    "key": "ORAS_Game_0015_0016",
+    "original": "かぜおこし",
+    "translation": "Gust"
+  },
+  {
+    "index": 17,
+    "key": "ORAS_Game_0015_0017",
+    "original": "つばさでうつ",
+    "translation": "Wing Attack"
+  },
+  {
+    "index": 18,
+    "key": "ORAS_Game_0015_0018",
+    "original": "ふきとばし",
+    "translation": "Whirlwind"
+  },
+  {
+    "index": 19,
+    "key": "ORAS_Game_0015_0019",
+    "original": "そらをとぶ",
+    "translation": "Fly"
+  },
+  {
+    "index": 20,
+    "key": "ORAS_Game_0015_0020",
+    "original": "しめつける",
+    "translation": "Bind"
+  },
+  {
+    "index": 21,
+    "key": "ORAS_Game_0015_0021",
+    "original": "たたきつける",
+    "translation": "Slam"
+  },
+  {
+    "index": 22,
+    "key": "ORAS_Game_0015_0022",
+    "original": "つるのムチ",
+    "translation": "Vine Whip"
+  },
+  {
+    "index": 23,
+    "key": "ORAS_Game_0015_0023",
+    "original": "ふみつけ",
+    "translation": "Stomp"
+  },
+  {
+    "index": 24,
+    "key": "ORAS_Game_0015_0024",
+    "original": "にどげり",
+    "translation": "Double Kick"
+  },
+  {
+    "index": 25,
+    "key": "ORAS_Game_0015_0025",
+    "original": "メガトンキック",
+    "translation": "Mega Kick"
+  },
+  {
+    "index": 26,
+    "key": "ORAS_Game_0015_0026",
+    "original": "とびげり",
+    "translation": "Jump Kick"
+  },
+  {
+    "index": 27,
+    "key": "ORAS_Game_0015_0027",
+    "original": "まわしげり",
+    "translation": "Rolling Kick"
+  },
+  {
+    "index": 28,
+    "key": "ORAS_Game_0015_0028",
+    "original": "すなかけ",
+    "translation": "Sand Attack"
+  },
+  {
+    "index": 29,
+    "key": "ORAS_Game_0015_0029",
+    "original": "ずつき",
+    "translation": "Headbutt"
+  },
+  {
+    "index": 30,
+    "key": "ORAS_Game_0015_0030",
+    "original": "つのでつく",
+    "translation": "Horn Attack"
+  },
+  {
+    "index": 31,
+    "key": "ORAS_Game_0015_0031",
+    "original": "みだれづき",
+    "translation": "Fury Attack"
+  },
+  {
+    "index": 32,
+    "key": "ORAS_Game_0015_0032",
+    "original": "つのドリル",
+    "translation": "Horn Drill"
+  },
+  {
+    "index": 33,
+    "key": "ORAS_Game_0015_0033",
+    "original": "たいあたり",
+    "translation": "Tackle"
+  },
+  {
+    "index": 34,
+    "key": "ORAS_Game_0015_0034",
+    "original": "のしかかり",
+    "translation": "Body Slam"
+  },
+  {
+    "index": 35,
+    "key": "ORAS_Game_0015_0035",
+    "original": "まきつく",
+    "translation": "Wrap"
+  },
+  {
+    "index": 36,
+    "key": "ORAS_Game_0015_0036",
+    "original": "とっしん",
+    "translation": "Take Down"
+  },
+  {
+    "index": 37,
+    "key": "ORAS_Game_0015_0037",
+    "original": "あばれる",
+    "translation": "Thrash"
+  },
+  {
+    "index": 38,
+    "key": "ORAS_Game_0015_0038",
+    "original": "すてみタックル",
+    "translation": "Double-Edge"
+  },
+  {
+    "index": 39,
+    "key": "ORAS_Game_0015_0039",
+    "original": "しっぽをふる",
+    "translation": "Tail Whip"
+  },
+  {
+    "index": 40,
+    "key": "ORAS_Game_0015_0040",
+    "original": "どくばり",
+    "translation": "Poison Sting"
+  },
+  {
+    "index": 41,
+    "key": "ORAS_Game_0015_0041",
+    "original": "ダブルニードル",
+    "translation": "Twineedle"
+  },
+  {
+    "index": 42,
+    "key": "ORAS_Game_0015_0042",
+    "original": "ミサイルばり",
+    "translation": "Pin Missile"
+  },
+  {
+    "index": 43,
+    "key": "ORAS_Game_0015_0043",
+    "original": "にらみつける",
+    "translation": "Leer"
+  },
+  {
+    "index": 44,
+    "key": "ORAS_Game_0015_0044",
+    "original": "かみつく",
+    "translation": "Bite"
+  },
+  {
+    "index": 45,
+    "key": "ORAS_Game_0015_0045",
+    "original": "なきごえ",
+    "translation": "Growl"
+  },
+  {
+    "index": 46,
+    "key": "ORAS_Game_0015_0046",
+    "original": "ほえる",
+    "translation": "Roar"
+  },
+  {
+    "index": 47,
+    "key": "ORAS_Game_0015_0047",
+    "original": "うたう",
+    "translation": "Sing"
+  },
+  {
+    "index": 48,
+    "key": "ORAS_Game_0015_0048",
+    "original": "ちょうおんぱ",
+    "translation": "Supersonic"
+  },
+  {
+    "index": 49,
+    "key": "ORAS_Game_0015_0049",
+    "original": "ソニックブーム",
+    "translation": "Sonic Boom"
+  },
+  {
+    "index": 50,
+    "key": "ORAS_Game_0015_0050",
+    "original": "かなしばり",
+    "translation": "Disable"
+  },
+  {
+    "index": 51,
+    "key": "ORAS_Game_0015_0051",
+    "original": "ようかいえき",
+    "translation": "Acid"
+  },
+  {
+    "index": 52,
+    "key": "ORAS_Game_0015_0052",
+    "original": "ひのこ",
+    "translation": "Ember"
+  },
+  {
+    "index": 53,
+    "key": "ORAS_Game_0015_0053",
+    "original": "かえんほうしゃ",
+    "translation": "Flamethrower"
+  },
+  {
+    "index": 54,
+    "key": "ORAS_Game_0015_0054",
+    "original": "しろいきり",
+    "translation": "Mist"
+  },
+  {
+    "index": 55,
+    "key": "ORAS_Game_0015_0055",
+    "original": "みずでっぽう",
+    "translation": "Water Gun"
+  },
+  {
+    "index": 56,
+    "key": "ORAS_Game_0015_0056",
+    "original": "ハイドロポンプ",
+    "translation": "Hydro Pump"
+  },
+  {
+    "index": 57,
+    "key": "ORAS_Game_0015_0057",
+    "original": "なみのり",
+    "translation": "Surf"
+  },
+  {
+    "index": 58,
+    "key": "ORAS_Game_0015_0058",
+    "original": "れいとうビーム",
+    "translation": "Ice Beam"
+  },
+  {
+    "index": 59,
+    "key": "ORAS_Game_0015_0059",
+    "original": "ふぶき",
+    "translation": "Blizzard"
+  },
+  {
+    "index": 60,
+    "key": "ORAS_Game_0015_0060",
+    "original": "サイケこうせん",
+    "translation": "Psybeam"
+  },
+  {
+    "index": 61,
+    "key": "ORAS_Game_0015_0061",
+    "original": "バブルこうせん",
+    "translation": "Bubble Beam"
+  },
+  {
+    "index": 62,
+    "key": "ORAS_Game_0015_0062",
+    "original": "オーロラビーム",
+    "translation": "Aurora Beam"
+  },
+  {
+    "index": 63,
+    "key": "ORAS_Game_0015_0063",
+    "original": "はかいこうせん",
+    "translation": "Hyper Beam"
+  },
+  {
+    "index": 64,
+    "key": "ORAS_Game_0015_0064",
+    "original": "つつく",
+    "translation": "Peck"
+  },
+  {
+    "index": 65,
+    "key": "ORAS_Game_0015_0065",
+    "original": "ドリルくちばし",
+    "translation": "Drill Peck"
+  },
+  {
+    "index": 66,
+    "key": "ORAS_Game_0015_0066",
+    "original": "じごくぐるま",
+    "translation": "Submission"
+  },
+  {
+    "index": 67,
+    "key": "ORAS_Game_0015_0067",
+    "original": "けたぐり",
+    "translation": "Low Kick"
+  },
+  {
+    "index": 68,
+    "key": "ORAS_Game_0015_0068",
+    "original": "カウンター",
+    "translation": "Counter"
+  },
+  {
+    "index": 69,
+    "key": "ORAS_Game_0015_0069",
+    "original": "ちきゅうなげ",
+    "translation": "Seismic Toss"
+  },
+  {
+    "index": 70,
+    "key": "ORAS_Game_0015_0070",
+    "original": "かいりき",
+    "translation": "Strength"
+  },
+  {
+    "index": 71,
+    "key": "ORAS_Game_0015_0071",
+    "original": "すいとる",
+    "translation": "Absorb"
+  },
+  {
+    "index": 72,
+    "key": "ORAS_Game_0015_0072",
+    "original": "メガドレイン",
+    "translation": "Mega Drain"
+  },
+  {
+    "index": 73,
+    "key": "ORAS_Game_0015_0073",
+    "original": "やどりぎのタネ",
+    "translation": "Leech Seed"
+  },
+  {
+    "index": 74,
+    "key": "ORAS_Game_0015_0074",
+    "original": "せいちょう",
+    "translation": "Growth"
+  },
+  {
+    "index": 75,
+    "key": "ORAS_Game_0015_0075",
+    "original": "はっぱカッター",
+    "translation": "Razor Leaf"
+  },
+  {
+    "index": 76,
+    "key": "ORAS_Game_0015_0076",
+    "original": "ソーラービーム",
+    "translation": "Solar Beam"
+  },
+  {
+    "index": 77,
+    "key": "ORAS_Game_0015_0077",
+    "original": "どくのこな",
+    "translation": "Poison Powder"
+  },
+  {
+    "index": 78,
+    "key": "ORAS_Game_0015_0078",
+    "original": "しびれごな",
+    "translation": "Stun Spore"
+  },
+  {
+    "index": 79,
+    "key": "ORAS_Game_0015_0079",
+    "original": "ねむりごな",
+    "translation": "Sleep Powder"
+  },
+  {
+    "index": 80,
+    "key": "ORAS_Game_0015_0080",
+    "original": "はなびらのまい",
+    "translation": "Petal Dance"
+  },
+  {
+    "index": 81,
+    "key": "ORAS_Game_0015_0081",
+    "original": "いとをはく",
+    "translation": "String Shot"
+  },
+  {
+    "index": 82,
+    "key": "ORAS_Game_0015_0082",
+    "original": "りゅうのいかり",
+    "translation": "Dragon Rage"
+  },
+  {
+    "index": 83,
+    "key": "ORAS_Game_0015_0083",
+    "original": "ほのおのうず",
+    "translation": "Fire Spin"
+  },
+  {
+    "index": 84,
+    "key": "ORAS_Game_0015_0084",
+    "original": "でんきショック",
+    "translation": "Thunder Shock"
+  },
+  {
+    "index": 85,
+    "key": "ORAS_Game_0015_0085",
+    "original": "１０まんボルト",
+    "translation": "Thunderbolt"
+  },
+  {
+    "index": 86,
+    "key": "ORAS_Game_0015_0086",
+    "original": "でんじは",
+    "translation": "Thunder Wave"
+  },
+  {
+    "index": 87,
+    "key": "ORAS_Game_0015_0087",
+    "original": "かみなり",
+    "translation": "Thunder"
+  },
+  {
+    "index": 88,
+    "key": "ORAS_Game_0015_0088",
+    "original": "いわおとし",
+    "translation": "Rock Throw"
+  },
+  {
+    "index": 89,
+    "key": "ORAS_Game_0015_0089",
+    "original": "じしん",
+    "translation": "Earthquake"
+  },
+  {
+    "index": 90,
+    "key": "ORAS_Game_0015_0090",
+    "original": "じわれ",
+    "translation": "Fissure"
+  },
+  {
+    "index": 91,
+    "key": "ORAS_Game_0015_0091",
+    "original": "あなをほる",
+    "translation": "Dig"
+  },
+  {
+    "index": 92,
+    "key": "ORAS_Game_0015_0092",
+    "original": "どくどく",
+    "translation": "Toxic"
+  },
+  {
+    "index": 93,
+    "key": "ORAS_Game_0015_0093",
+    "original": "ねんりき",
+    "translation": "Confusion"
+  },
+  {
+    "index": 94,
+    "key": "ORAS_Game_0015_0094",
+    "original": "サイコキネシス",
+    "translation": "Psychic"
+  },
+  {
+    "index": 95,
+    "key": "ORAS_Game_0015_0095",
+    "original": "さいみんじゅつ",
+    "translation": "Hypnosis"
+  },
+  {
+    "index": 96,
+    "key": "ORAS_Game_0015_0096",
+    "original": "ヨガのポーズ",
+    "translation": "Meditate"
+  },
+  {
+    "index": 97,
+    "key": "ORAS_Game_0015_0097",
+    "original": "こうそくいどう",
+    "translation": "Agility"
+  },
+  {
+    "index": 98,
+    "key": "ORAS_Game_0015_0098",
+    "original": "でんこうせっか",
+    "translation": "Quick Attack"
+  },
+  {
+    "index": 99,
+    "key": "ORAS_Game_0015_0099",
+    "original": "いかり",
+    "translation": "Rage"
+  },
+  {
+    "index": 100,
+    "key": "ORAS_Game_0015_0100",
+    "original": "テレポート",
+    "translation": "Teleport"
+  },
+  {
+    "index": 101,
+    "key": "ORAS_Game_0015_0101",
+    "original": "ナイトヘッド",
+    "translation": "Night Shade"
+  },
+  {
+    "index": 102,
+    "key": "ORAS_Game_0015_0102",
+    "original": "ものまね",
+    "translation": "Mimic"
+  },
+  {
+    "index": 103,
+    "key": "ORAS_Game_0015_0103",
+    "original": "いやなおと",
+    "translation": "Screech"
+  },
+  {
+    "index": 104,
+    "key": "ORAS_Game_0015_0104",
+    "original": "かげぶんしん",
+    "translation": "Double Team"
+  },
+  {
+    "index": 105,
+    "key": "ORAS_Game_0015_0105",
+    "original": "じこさいせい",
+    "translation": "Recover"
+  },
+  {
+    "index": 106,
+    "key": "ORAS_Game_0015_0106",
+    "original": "かたくなる",
+    "translation": "Harden"
+  },
+  {
+    "index": 107,
+    "key": "ORAS_Game_0015_0107",
+    "original": "ちいさくなる",
+    "translation": "Minimize"
+  },
+  {
+    "index": 108,
+    "key": "ORAS_Game_0015_0108",
+    "original": "えんまく",
+    "translation": "Smokescreen"
+  },
+  {
+    "index": 109,
+    "key": "ORAS_Game_0015_0109",
+    "original": "あやしいひかり",
+    "translation": "Confuse Ray"
+  },
+  {
+    "index": 110,
+    "key": "ORAS_Game_0015_0110",
+    "original": "からにこもる",
+    "translation": "Withdraw"
+  },
+  {
+    "index": 111,
+    "key": "ORAS_Game_0015_0111",
+    "original": "まるくなる",
+    "translation": "Defense Curl"
+  },
+  {
+    "index": 112,
+    "key": "ORAS_Game_0015_0112",
+    "original": "バリアー",
+    "translation": "Barrier"
+  },
+  {
+    "index": 113,
+    "key": "ORAS_Game_0015_0113",
+    "original": "ひかりのかべ",
+    "translation": "Light Screen"
+  },
+  {
+    "index": 114,
+    "key": "ORAS_Game_0015_0114",
+    "original": "くろいきり",
+    "translation": "Haze"
+  },
+  {
+    "index": 115,
+    "key": "ORAS_Game_0015_0115",
+    "original": "リフレクター",
+    "translation": "Reflect"
+  },
+  {
+    "index": 116,
+    "key": "ORAS_Game_0015_0116",
+    "original": "きあいだめ",
+    "translation": "Focus Energy"
+  },
+  {
+    "index": 117,
+    "key": "ORAS_Game_0015_0117",
+    "original": "がまん",
+    "translation": "Bide"
+  },
+  {
+    "index": 118,
+    "key": "ORAS_Game_0015_0118",
+    "original": "ゆびをふる",
+    "translation": "Metronome"
+  },
+  {
+    "index": 119,
+    "key": "ORAS_Game_0015_0119",
+    "original": "オウムがえし",
+    "translation": "Mirror Move"
+  },
+  {
+    "index": 120,
+    "key": "ORAS_Game_0015_0120",
+    "original": "じばく",
+    "translation": "Self-Destruct"
+  },
+  {
+    "index": 121,
+    "key": "ORAS_Game_0015_0121",
+    "original": "タマゴばくだん",
+    "translation": "Egg Bomb"
+  },
+  {
+    "index": 122,
+    "key": "ORAS_Game_0015_0122",
+    "original": "したでなめる",
+    "translation": "Lick"
+  },
+  {
+    "index": 123,
+    "key": "ORAS_Game_0015_0123",
+    "original": "スモッグ",
+    "translation": "Smog"
+  },
+  {
+    "index": 124,
+    "key": "ORAS_Game_0015_0124",
+    "original": "ヘドロこうげき",
+    "translation": "Sludge"
+  },
+  {
+    "index": 125,
+    "key": "ORAS_Game_0015_0125",
+    "original": "ホネこんぼう",
+    "translation": "Bone Club"
+  },
+  {
+    "index": 126,
+    "key": "ORAS_Game_0015_0126",
+    "original": "だいもんじ",
+    "translation": "Fire Blast"
+  },
+  {
+    "index": 127,
+    "key": "ORAS_Game_0015_0127",
+    "original": "たきのぼり",
+    "translation": "Waterfall"
+  },
+  {
+    "index": 128,
+    "key": "ORAS_Game_0015_0128",
+    "original": "からではさむ",
+    "translation": "Clamp"
+  },
+  {
+    "index": 129,
+    "key": "ORAS_Game_0015_0129",
+    "original": "スピードスター",
+    "translation": "Swift"
+  },
+  {
+    "index": 130,
+    "key": "ORAS_Game_0015_0130",
+    "original": "ロケットずつき",
+    "translation": "Skull Bash"
+  },
+  {
+    "index": 131,
+    "key": "ORAS_Game_0015_0131",
+    "original": "とげキャノン",
+    "translation": "Spike Cannon"
+  },
+  {
+    "index": 132,
+    "key": "ORAS_Game_0015_0132",
+    "original": "からみつく",
+    "translation": "Constrict"
+  },
+  {
+    "index": 133,
+    "key": "ORAS_Game_0015_0133",
+    "original": "ドわすれ",
+    "translation": "Amnesia"
+  },
+  {
+    "index": 134,
+    "key": "ORAS_Game_0015_0134",
+    "original": "スプーンまげ",
+    "translation": "Kinesis"
+  },
+  {
+    "index": 135,
+    "key": "ORAS_Game_0015_0135",
+    "original": "タマゴうみ",
+    "translation": "Soft-Boiled"
+  },
+  {
+    "index": 136,
+    "key": "ORAS_Game_0015_0136",
+    "original": "とびひざげり",
+    "translation": "High Jump Kick"
+  },
+  {
+    "index": 137,
+    "key": "ORAS_Game_0015_0137",
+    "original": "へびにらみ",
+    "translation": "Glare"
+  },
+  {
+    "index": 138,
+    "key": "ORAS_Game_0015_0138",
+    "original": "ゆめくい",
+    "translation": "Dream Eater"
+  },
+  {
+    "index": 139,
+    "key": "ORAS_Game_0015_0139",
+    "original": "どくガス",
+    "translation": "Poison Gas"
+  },
+  {
+    "index": 140,
+    "key": "ORAS_Game_0015_0140",
+    "original": "たまなげ",
+    "translation": "Barrage"
+  },
+  {
+    "index": 141,
+    "key": "ORAS_Game_0015_0141",
+    "original": "きゅうけつ",
+    "translation": "Leech Life"
+  },
+  {
+    "index": 142,
+    "key": "ORAS_Game_0015_0142",
+    "original": "あくまのキッス",
+    "translation": "Lovely Kiss"
+  },
+  {
+    "index": 143,
+    "key": "ORAS_Game_0015_0143",
+    "original": "ゴッドバード",
+    "translation": "Sky Attack"
+  },
+  {
+    "index": 144,
+    "key": "ORAS_Game_0015_0144",
+    "original": "へんしん",
+    "translation": "Transform"
+  },
+  {
+    "index": 145,
+    "key": "ORAS_Game_0015_0145",
+    "original": "あわ",
+    "translation": "Bubble"
+  },
+  {
+    "index": 146,
+    "key": "ORAS_Game_0015_0146",
+    "original": "ピヨピヨパンチ",
+    "translation": "Dizzy Punch"
+  },
+  {
+    "index": 147,
+    "key": "ORAS_Game_0015_0147",
+    "original": "キノコのほうし",
+    "translation": "Spore"
+  },
+  {
+    "index": 148,
+    "key": "ORAS_Game_0015_0148",
+    "original": "フラッシュ",
+    "translation": "Flash"
+  },
+  {
+    "index": 149,
+    "key": "ORAS_Game_0015_0149",
+    "original": "サイコウェーブ",
+    "translation": "Psywave"
+  },
+  {
+    "index": 150,
+    "key": "ORAS_Game_0015_0150",
+    "original": "はねる",
+    "translation": "Splash"
+  },
+  {
+    "index": 151,
+    "key": "ORAS_Game_0015_0151",
+    "original": "とける",
+    "translation": "Acid Armor"
+  },
+  {
+    "index": 152,
+    "key": "ORAS_Game_0015_0152",
+    "original": "クラブハンマー",
+    "translation": "Crabhammer"
+  },
+  {
+    "index": 153,
+    "key": "ORAS_Game_0015_0153",
+    "original": "だいばくはつ",
+    "translation": "Explosion"
+  },
+  {
+    "index": 154,
+    "key": "ORAS_Game_0015_0154",
+    "original": "みだれひっかき",
+    "translation": "Fury Swipes"
+  },
+  {
+    "index": 155,
+    "key": "ORAS_Game_0015_0155",
+    "original": "ホネブーメラン",
+    "translation": "Bonemerang"
+  },
+  {
+    "index": 156,
+    "key": "ORAS_Game_0015_0156",
+    "original": "ねむる",
+    "translation": "Rest"
+  },
+  {
+    "index": 157,
+    "key": "ORAS_Game_0015_0157",
+    "original": "いわなだれ",
+    "translation": "Rock Slide"
+  },
+  {
+    "index": 158,
+    "key": "ORAS_Game_0015_0158",
+    "original": "ひっさつまえば",
+    "translation": "Hyper Fang"
+  },
+  {
+    "index": 159,
+    "key": "ORAS_Game_0015_0159",
+    "original": "かくばる",
+    "translation": "Sharpen"
+  },
+  {
+    "index": 160,
+    "key": "ORAS_Game_0015_0160",
+    "original": "テクスチャー",
+    "translation": "Conversion"
+  },
+  {
+    "index": 161,
+    "key": "ORAS_Game_0015_0161",
+    "original": "トライアタック",
+    "translation": "Tri Attack"
+  },
+  {
+    "index": 162,
+    "key": "ORAS_Game_0015_0162",
+    "original": "いかりのまえば",
+    "translation": "Super Fang"
+  },
+  {
+    "index": 163,
+    "key": "ORAS_Game_0015_0163",
+    "original": "きりさく",
+    "translation": "Slash"
+  },
+  {
+    "index": 164,
+    "key": "ORAS_Game_0015_0164",
+    "original": "みがわり",
+    "translation": "Substitute"
+  },
+  {
+    "index": 165,
+    "key": "ORAS_Game_0015_0165",
+    "original": "わるあがき",
+    "translation": "Struggle"
+  },
+  {
+    "index": 166,
+    "key": "ORAS_Game_0015_0166",
+    "original": "スケッチ",
+    "translation": "Sketch"
+  },
+  {
+    "index": 167,
+    "key": "ORAS_Game_0015_0167",
+    "original": "トリプルキック",
+    "translation": "Triple Kick"
+  },
+  {
+    "index": 168,
+    "key": "ORAS_Game_0015_0168",
+    "original": "どろぼう",
+    "translation": "Thief"
+  },
+  {
+    "index": 169,
+    "key": "ORAS_Game_0015_0169",
+    "original": "クモのす",
+    "translation": "Spider Web"
+  },
+  {
+    "index": 170,
+    "key": "ORAS_Game_0015_0170",
+    "original": "こころのめ",
+    "translation": "Mind Reader"
+  },
+  {
+    "index": 171,
+    "key": "ORAS_Game_0015_0171",
+    "original": "あくむ",
+    "translation": "Nightmare"
+  },
+  {
+    "index": 172,
+    "key": "ORAS_Game_0015_0172",
+    "original": "かえんぐるま",
+    "translation": "Flame Wheel"
+  },
+  {
+    "index": 173,
+    "key": "ORAS_Game_0015_0173",
+    "original": "いびき",
+    "translation": "Snore"
+  },
+  {
+    "index": 174,
+    "key": "ORAS_Game_0015_0174",
+    "original": "のろい",
+    "translation": "Curse"
+  },
+  {
+    "index": 175,
+    "key": "ORAS_Game_0015_0175",
+    "original": "じたばた",
+    "translation": "Flail"
+  },
+  {
+    "index": 176,
+    "key": "ORAS_Game_0015_0176",
+    "original": "テクスチャー２",
+    "translation": "Conversion 2"
+  },
+  {
+    "index": 177,
+    "key": "ORAS_Game_0015_0177",
+    "original": "エアロブラスト",
+    "translation": "Aeroblast"
+  },
+  {
+    "index": 178,
+    "key": "ORAS_Game_0015_0178",
+    "original": "わたほうし",
+    "translation": "Cotton Spore"
+  },
+  {
+    "index": 179,
+    "key": "ORAS_Game_0015_0179",
+    "original": "きしかいせい",
+    "translation": "Reversal"
+  },
+  {
+    "index": 180,
+    "key": "ORAS_Game_0015_0180",
+    "original": "うらみ",
+    "translation": "Spite"
+  },
+  {
+    "index": 181,
+    "key": "ORAS_Game_0015_0181",
+    "original": "こなゆき",
+    "translation": "Powder Snow"
+  },
+  {
+    "index": 182,
+    "key": "ORAS_Game_0015_0182",
+    "original": "まもる",
+    "translation": "Protect"
+  },
+  {
+    "index": 183,
+    "key": "ORAS_Game_0015_0183",
+    "original": "マッハパンチ",
+    "translation": "Mach Punch"
+  },
+  {
+    "index": 184,
+    "key": "ORAS_Game_0015_0184",
+    "original": "こわいかお",
+    "translation": "Scary Face"
+  },
+  {
+    "index": 185,
+    "key": "ORAS_Game_0015_0185",
+    "original": "だましうち",
+    "translation": "Feint Attack"
+  },
+  {
+    "index": 186,
+    "key": "ORAS_Game_0015_0186",
+    "original": "てんしのキッス",
+    "translation": "Sweet Kiss"
+  },
+  {
+    "index": 187,
+    "key": "ORAS_Game_0015_0187",
+    "original": "はらだいこ",
+    "translation": "Belly Drum"
+  },
+  {
+    "index": 188,
+    "key": "ORAS_Game_0015_0188",
+    "original": "ヘドロばくだん",
+    "translation": "Sludge Bomb"
+  },
+  {
+    "index": 189,
+    "key": "ORAS_Game_0015_0189",
+    "original": "どろかけ",
+    "translation": "Mud-Slap"
+  },
+  {
+    "index": 190,
+    "key": "ORAS_Game_0015_0190",
+    "original": "オクタンほう",
+    "translation": "Octazooka"
+  },
+  {
+    "index": 191,
+    "key": "ORAS_Game_0015_0191",
+    "original": "まきびし",
+    "translation": "Spikes"
+  },
+  {
+    "index": 192,
+    "key": "ORAS_Game_0015_0192",
+    "original": "でんじほう",
+    "translation": "Zap Cannon"
+  },
+  {
+    "index": 193,
+    "key": "ORAS_Game_0015_0193",
+    "original": "みやぶる",
+    "translation": "Foresight"
+  },
+  {
+    "index": 194,
+    "key": "ORAS_Game_0015_0194",
+    "original": "みちづれ",
+    "translation": "Destiny Bond"
+  },
+  {
+    "index": 195,
+    "key": "ORAS_Game_0015_0195",
+    "original": "ほろびのうた",
+    "translation": "Perish Song"
+  },
+  {
+    "index": 196,
+    "key": "ORAS_Game_0015_0196",
+    "original": "こごえるかぜ",
+    "translation": "Icy Wind"
+  },
+  {
+    "index": 197,
+    "key": "ORAS_Game_0015_0197",
+    "original": "みきり",
+    "translation": "Detect"
+  },
+  {
+    "index": 198,
+    "key": "ORAS_Game_0015_0198",
+    "original": "ボーンラッシュ",
+    "translation": "Bone Rush"
+  },
+  {
+    "index": 199,
+    "key": "ORAS_Game_0015_0199",
+    "original": "ロックオン",
+    "translation": "Lock-On"
+  },
+  {
+    "index": 200,
+    "key": "ORAS_Game_0015_0200",
+    "original": "げきりん",
+    "translation": "Outrage"
+  },
+  {
+    "index": 201,
+    "key": "ORAS_Game_0015_0201",
+    "original": "すなあらし",
+    "translation": "Sandstorm"
+  },
+  {
+    "index": 202,
+    "key": "ORAS_Game_0015_0202",
+    "original": "ギガドレイン",
+    "translation": "Giga Drain"
+  },
+  {
+    "index": 203,
+    "key": "ORAS_Game_0015_0203",
+    "original": "こらえる",
+    "translation": "Endure"
+  },
+  {
+    "index": 204,
+    "key": "ORAS_Game_0015_0204",
+    "original": "あまえる",
+    "translation": "Charm"
+  },
+  {
+    "index": 205,
+    "key": "ORAS_Game_0015_0205",
+    "original": "ころがる",
+    "translation": "Rollout"
+  },
+  {
+    "index": 206,
+    "key": "ORAS_Game_0015_0206",
+    "original": "みねうち",
+    "translation": "False Swipe"
+  },
+  {
+    "index": 207,
+    "key": "ORAS_Game_0015_0207",
+    "original": "いばる",
+    "translation": "Swagger"
+  },
+  {
+    "index": 208,
+    "key": "ORAS_Game_0015_0208",
+    "original": "ミルクのみ",
+    "translation": "Milk Drink"
+  },
+  {
+    "index": 209,
+    "key": "ORAS_Game_0015_0209",
+    "original": "スパーク",
+    "translation": "Spark"
+  },
+  {
+    "index": 210,
+    "key": "ORAS_Game_0015_0210",
+    "original": "れんぞくぎり",
+    "translation": "Fury Cutter"
+  },
+  {
+    "index": 211,
+    "key": "ORAS_Game_0015_0211",
+    "original": "はがねのつばさ",
+    "translation": "Steel Wing"
+  },
+  {
+    "index": 212,
+    "key": "ORAS_Game_0015_0212",
+    "original": "くろいまなざし",
+    "translation": "Mean Look"
+  },
+  {
+    "index": 213,
+    "key": "ORAS_Game_0015_0213",
+    "original": "メロメロ",
+    "translation": "Attract"
+  },
+  {
+    "index": 214,
+    "key": "ORAS_Game_0015_0214",
+    "original": "ねごと",
+    "translation": "Sleep Talk"
+  },
+  {
+    "index": 215,
+    "key": "ORAS_Game_0015_0215",
+    "original": "いやしのすず",
+    "translation": "Heal Bell"
+  },
+  {
+    "index": 216,
+    "key": "ORAS_Game_0015_0216",
+    "original": "おんがえし",
+    "translation": "Return"
+  },
+  {
+    "index": 217,
+    "key": "ORAS_Game_0015_0217",
+    "original": "プレゼント",
+    "translation": "Present"
+  },
+  {
+    "index": 218,
+    "key": "ORAS_Game_0015_0218",
+    "original": "やつあたり",
+    "translation": "Frustration"
+  },
+  {
+    "index": 219,
+    "key": "ORAS_Game_0015_0219",
+    "original": "しんぴのまもり",
+    "translation": "Safeguard"
+  },
+  {
+    "index": 220,
+    "key": "ORAS_Game_0015_0220",
+    "original": "いたみわけ",
+    "translation": "Pain Split"
+  },
+  {
+    "index": 221,
+    "key": "ORAS_Game_0015_0221",
+    "original": "せいなるほのお",
+    "translation": "Sacred Fire"
+  },
+  {
+    "index": 222,
+    "key": "ORAS_Game_0015_0222",
+    "original": "マグニチュード",
+    "translation": "Magnitude"
+  },
+  {
+    "index": 223,
+    "key": "ORAS_Game_0015_0223",
+    "original": "ばくれつパンチ",
+    "translation": "Dynamic Punch"
+  },
+  {
+    "index": 224,
+    "key": "ORAS_Game_0015_0224",
+    "original": "メガホーン",
+    "translation": "Megahorn"
+  },
+  {
+    "index": 225,
+    "key": "ORAS_Game_0015_0225",
+    "original": "りゅうのいぶき",
+    "translation": "Dragon Breath"
+  },
+  {
+    "index": 226,
+    "key": "ORAS_Game_0015_0226",
+    "original": "バトンタッチ",
+    "translation": "Baton Pass"
+  },
+  {
+    "index": 227,
+    "key": "ORAS_Game_0015_0227",
+    "original": "アンコール",
+    "translation": "Encore"
+  },
+  {
+    "index": 228,
+    "key": "ORAS_Game_0015_0228",
+    "original": "おいうち",
+    "translation": "Pursuit"
+  },
+  {
+    "index": 229,
+    "key": "ORAS_Game_0015_0229",
+    "original": "こうそくスピン",
+    "translation": "Rapid Spin"
+  },
+  {
+    "index": 230,
+    "key": "ORAS_Game_0015_0230",
+    "original": "あまいかおり",
+    "translation": "Sweet Scent"
+  },
+  {
+    "index": 231,
+    "key": "ORAS_Game_0015_0231",
+    "original": "アイアンテール",
+    "translation": "Iron Tail"
+  },
+  {
+    "index": 232,
+    "key": "ORAS_Game_0015_0232",
+    "original": "メタルクロー",
+    "translation": "Metal Claw"
+  },
+  {
+    "index": 233,
+    "key": "ORAS_Game_0015_0233",
+    "original": "あてみなげ",
+    "translation": "Vital Throw"
+  },
+  {
+    "index": 234,
+    "key": "ORAS_Game_0015_0234",
+    "original": "あさのひざし",
+    "translation": "Morning Sun"
+  },
+  {
+    "index": 235,
+    "key": "ORAS_Game_0015_0235",
+    "original": "こうごうせい",
+    "translation": "Synthesis"
+  },
+  {
+    "index": 236,
+    "key": "ORAS_Game_0015_0236",
+    "original": "つきのひかり",
+    "translation": "Moonlight"
+  },
+  {
+    "index": 237,
+    "key": "ORAS_Game_0015_0237",
+    "original": "めざめるパワー",
+    "translation": "Hidden Power"
+  },
+  {
+    "index": 238,
+    "key": "ORAS_Game_0015_0238",
+    "original": "クロスチョップ",
+    "translation": "Cross Chop"
+  },
+  {
+    "index": 239,
+    "key": "ORAS_Game_0015_0239",
+    "original": "たつまき",
+    "translation": "Twister"
+  },
+  {
+    "index": 240,
+    "key": "ORAS_Game_0015_0240",
+    "original": "あまごい",
+    "translation": "Rain Dance"
+  },
+  {
+    "index": 241,
+    "key": "ORAS_Game_0015_0241",
+    "original": "にほんばれ",
+    "translation": "Sunny Day"
+  },
+  {
+    "index": 242,
+    "key": "ORAS_Game_0015_0242",
+    "original": "かみくだく",
+    "translation": "Crunch"
+  },
+  {
+    "index": 243,
+    "key": "ORAS_Game_0015_0243",
+    "original": "ミラーコート",
+    "translation": "Mirror Coat"
+  },
+  {
+    "index": 244,
+    "key": "ORAS_Game_0015_0244",
+    "original": "じこあんじ",
+    "translation": "Psych Up"
+  },
+  {
+    "index": 245,
+    "key": "ORAS_Game_0015_0245",
+    "original": "しんそく",
+    "translation": "Extreme Speed"
+  },
+  {
+    "index": 246,
+    "key": "ORAS_Game_0015_0246",
+    "original": "げんしのちから",
+    "translation": "Ancient Power"
+  },
+  {
+    "index": 247,
+    "key": "ORAS_Game_0015_0247",
+    "original": "シャドーボール",
+    "translation": "Shadow Ball"
+  },
+  {
+    "index": 248,
+    "key": "ORAS_Game_0015_0248",
+    "original": "みらいよち",
+    "translation": "Future Sight"
+  },
+  {
+    "index": 249,
+    "key": "ORAS_Game_0015_0249",
+    "original": "いわくだき",
+    "translation": "Rock Smash"
+  },
+  {
+    "index": 250,
+    "key": "ORAS_Game_0015_0250",
+    "original": "うずしお",
+    "translation": "Whirlpool"
+  },
+  {
+    "index": 251,
+    "key": "ORAS_Game_0015_0251",
+    "original": "ふくろだたき",
+    "translation": "Beat Up"
+  },
+  {
+    "index": 252,
+    "key": "ORAS_Game_0015_0252",
+    "original": "ねこだまし",
+    "translation": "Fake Out"
+  },
+  {
+    "index": 253,
+    "key": "ORAS_Game_0015_0253",
+    "original": "さわぐ",
+    "translation": "Uproar"
+  },
+  {
+    "index": 254,
+    "key": "ORAS_Game_0015_0254",
+    "original": "たくわえる",
+    "translation": "Stockpile"
+  },
+  {
+    "index": 255,
+    "key": "ORAS_Game_0015_0255",
+    "original": "はきだす",
+    "translation": "Spit Up"
+  },
+  {
+    "index": 256,
+    "key": "ORAS_Game_0015_0256",
+    "original": "のみこむ",
+    "translation": "Swallow"
+  },
+  {
+    "index": 257,
+    "key": "ORAS_Game_0015_0257",
+    "original": "ねっぷう",
+    "translation": "Heat Wave"
+  },
+  {
+    "index": 258,
+    "key": "ORAS_Game_0015_0258",
+    "original": "あられ",
+    "translation": "Hail"
+  },
+  {
+    "index": 259,
+    "key": "ORAS_Game_0015_0259",
+    "original": "いちゃもん",
+    "translation": "Torment"
+  },
+  {
+    "index": 260,
+    "key": "ORAS_Game_0015_0260",
+    "original": "おだてる",
+    "translation": "Flatter"
+  },
+  {
+    "index": 261,
+    "key": "ORAS_Game_0015_0261",
+    "original": "おにび",
+    "translation": "Will-O-Wisp"
+  },
+  {
+    "index": 262,
+    "key": "ORAS_Game_0015_0262",
+    "original": "おきみやげ",
+    "translation": "Memento"
+  },
+  {
+    "index": 263,
+    "key": "ORAS_Game_0015_0263",
+    "original": "からげんき",
+    "translation": "Facade"
+  },
+  {
+    "index": 264,
+    "key": "ORAS_Game_0015_0264",
+    "original": "きあいパンチ",
+    "translation": "Focus Punch"
+  },
+  {
+    "index": 265,
+    "key": "ORAS_Game_0015_0265",
+    "original": "きつけ",
+    "translation": "Smelling Salts"
+  },
+  {
+    "index": 266,
+    "key": "ORAS_Game_0015_0266",
+    "original": "このゆびとまれ",
+    "translation": "Follow Me"
+  },
+  {
+    "index": 267,
+    "key": "ORAS_Game_0015_0267",
+    "original": "しぜんのちから",
+    "translation": "Nature Power"
+  },
+  {
+    "index": 268,
+    "key": "ORAS_Game_0015_0268",
+    "original": "じゅうでん",
+    "translation": "Charge"
+  },
+  {
+    "index": 269,
+    "key": "ORAS_Game_0015_0269",
+    "original": "ちょうはつ",
+    "translation": "Taunt"
+  },
+  {
+    "index": 270,
+    "key": "ORAS_Game_0015_0270",
+    "original": "てだすけ",
+    "translation": "Helping Hand"
+  },
+  {
+    "index": 271,
+    "key": "ORAS_Game_0015_0271",
+    "original": "トリック",
+    "translation": "Trick"
+  },
+  {
+    "index": 272,
+    "key": "ORAS_Game_0015_0272",
+    "original": "なりきり",
+    "translation": "Role Play"
+  },
+  {
+    "index": 273,
+    "key": "ORAS_Game_0015_0273",
+    "original": "ねがいごと",
+    "translation": "Wish"
+  },
+  {
+    "index": 274,
+    "key": "ORAS_Game_0015_0274",
+    "original": "ねこのて",
+    "translation": "Assist"
+  },
+  {
+    "index": 275,
+    "key": "ORAS_Game_0015_0275",
+    "original": "ねをはる",
+    "translation": "Ingrain"
+  },
+  {
+    "index": 276,
+    "key": "ORAS_Game_0015_0276",
+    "original": "ばかぢから",
+    "translation": "Superpower"
+  },
+  {
+    "index": 277,
+    "key": "ORAS_Game_0015_0277",
+    "original": "マジックコート",
+    "translation": "Magic Coat"
+  },
+  {
+    "index": 278,
+    "key": "ORAS_Game_0015_0278",
+    "original": "リサイクル",
+    "translation": "Recycle"
+  },
+  {
+    "index": 279,
+    "key": "ORAS_Game_0015_0279",
+    "original": "リベンジ",
+    "translation": "Revenge"
+  },
+  {
+    "index": 280,
+    "key": "ORAS_Game_0015_0280",
+    "original": "かわらわり",
+    "translation": "Brick Break"
+  },
+  {
+    "index": 281,
+    "key": "ORAS_Game_0015_0281",
+    "original": "あくび",
+    "translation": "Yawn"
+  },
+  {
+    "index": 282,
+    "key": "ORAS_Game_0015_0282",
+    "original": "はたきおとす",
+    "translation": "Knock Off"
+  },
+  {
+    "index": 283,
+    "key": "ORAS_Game_0015_0283",
+    "original": "がむしゃら",
+    "translation": "Endeavor"
+  },
+  {
+    "index": 284,
+    "key": "ORAS_Game_0015_0284",
+    "original": "ふんか",
+    "translation": "Eruption"
+  },
+  {
+    "index": 285,
+    "key": "ORAS_Game_0015_0285",
+    "original": "スキルスワップ",
+    "translation": "Skill Swap"
+  },
+  {
+    "index": 286,
+    "key": "ORAS_Game_0015_0286",
+    "original": "ふういん",
+    "translation": "Imprison"
+  },
+  {
+    "index": 287,
+    "key": "ORAS_Game_0015_0287",
+    "original": "リフレッシュ",
+    "translation": "Refresh"
+  },
+  {
+    "index": 288,
+    "key": "ORAS_Game_0015_0288",
+    "original": "おんねん",
+    "translation": "Grudge"
+  },
+  {
+    "index": 289,
+    "key": "ORAS_Game_0015_0289",
+    "original": "よこどり",
+    "translation": "Snatch"
+  },
+  {
+    "index": 290,
+    "key": "ORAS_Game_0015_0290",
+    "original": "ひみつのちから",
+    "translation": "Secret Power"
+  },
+  {
+    "index": 291,
+    "key": "ORAS_Game_0015_0291",
+    "original": "ダイビング",
+    "translation": "Dive"
+  },
+  {
+    "index": 292,
+    "key": "ORAS_Game_0015_0292",
+    "original": "つっぱり",
+    "translation": "Arm Thrust"
+  },
+  {
+    "index": 293,
+    "key": "ORAS_Game_0015_0293",
+    "original": "ほごしょく",
+    "translation": "Camouflage"
+  },
+  {
+    "index": 294,
+    "key": "ORAS_Game_0015_0294",
+    "original": "ほたるび",
+    "translation": "Tail Glow"
+  },
+  {
+    "index": 295,
+    "key": "ORAS_Game_0015_0295",
+    "original": "ラスターパージ",
+    "translation": "Luster Purge"
+  },
+  {
+    "index": 296,
+    "key": "ORAS_Game_0015_0296",
+    "original": "ミストボール",
+    "translation": "Mist Ball"
+  },
+  {
+    "index": 297,
+    "key": "ORAS_Game_0015_0297",
+    "original": "フェザーダンス",
+    "translation": "Feather Dance"
+  },
+  {
+    "index": 298,
+    "key": "ORAS_Game_0015_0298",
+    "original": "フラフラダンス",
+    "translation": "Teeter Dance"
+  },
+  {
+    "index": 299,
+    "key": "ORAS_Game_0015_0299",
+    "original": "ブレイズキック",
+    "translation": "Blaze Kick"
+  },
+  {
+    "index": 300,
+    "key": "ORAS_Game_0015_0300",
+    "original": "どろあそび",
+    "translation": "Mud Sport"
+  },
+  {
+    "index": 301,
+    "key": "ORAS_Game_0015_0301",
+    "original": "アイスボール",
+    "translation": "Ice Ball"
+  },
+  {
+    "index": 302,
+    "key": "ORAS_Game_0015_0302",
+    "original": "ニードルアーム",
+    "translation": "Needle Arm"
+  },
+  {
+    "index": 303,
+    "key": "ORAS_Game_0015_0303",
+    "original": "なまける",
+    "translation": "Slack Off"
+  },
+  {
+    "index": 304,
+    "key": "ORAS_Game_0015_0304",
+    "original": "ハイパーボイス",
+    "translation": "Hyper Voice"
+  },
+  {
+    "index": 305,
+    "key": "ORAS_Game_0015_0305",
+    "original": "どくどくのキバ",
+    "translation": "Poison Fang"
+  },
+  {
+    "index": 306,
+    "key": "ORAS_Game_0015_0306",
+    "original": "ブレイククロー",
+    "translation": "Crush Claw"
+  },
+  {
+    "index": 307,
+    "key": "ORAS_Game_0015_0307",
+    "original": "ブラストバーン",
+    "translation": "Blast Burn"
+  },
+  {
+    "index": 308,
+    "key": "ORAS_Game_0015_0308",
+    "original": "ハイドロカノン",
+    "translation": "Hydro Cannon"
+  },
+  {
+    "index": 309,
+    "key": "ORAS_Game_0015_0309",
+    "original": "コメットパンチ",
+    "translation": "Meteor Mash"
+  },
+  {
+    "index": 310,
+    "key": "ORAS_Game_0015_0310",
+    "original": "おどろかす",
+    "translation": "Astonish"
+  },
+  {
+    "index": 311,
+    "key": "ORAS_Game_0015_0311",
+    "original": "ウェザーボール",
+    "translation": "Weather Ball"
+  },
+  {
+    "index": 312,
+    "key": "ORAS_Game_0015_0312",
+    "original": "アロマセラピー",
+    "translation": "Aromatherapy"
+  },
+  {
+    "index": 313,
+    "key": "ORAS_Game_0015_0313",
+    "original": "うそなき",
+    "translation": "Fake Tears"
+  },
+  {
+    "index": 314,
+    "key": "ORAS_Game_0015_0314",
+    "original": "エアカッター",
+    "translation": "Air Cutter"
+  },
+  {
+    "index": 315,
+    "key": "ORAS_Game_0015_0315",
+    "original": "オーバーヒート",
+    "translation": "Overheat"
+  },
+  {
+    "index": 316,
+    "key": "ORAS_Game_0015_0316",
+    "original": "かぎわける",
+    "translation": "Odor Sleuth"
+  },
+  {
+    "index": 317,
+    "key": "ORAS_Game_0015_0317",
+    "original": "がんせきふうじ",
+    "translation": "Rock Tomb"
+  },
+  {
+    "index": 318,
+    "key": "ORAS_Game_0015_0318",
+    "original": "ぎんいろのかぜ",
+    "translation": "Silver Wind"
+  },
+  {
+    "index": 319,
+    "key": "ORAS_Game_0015_0319",
+    "original": "きんぞくおん",
+    "translation": "Metal Sound"
+  },
+  {
+    "index": 320,
+    "key": "ORAS_Game_0015_0320",
+    "original": "くさぶえ",
+    "translation": "Grass Whistle"
+  },
+  {
+    "index": 321,
+    "key": "ORAS_Game_0015_0321",
+    "original": "くすぐる",
+    "translation": "Tickle"
+  },
+  {
+    "index": 322,
+    "key": "ORAS_Game_0015_0322",
+    "original": "コスモパワー",
+    "translation": "Cosmic Power"
+  },
+  {
+    "index": 323,
+    "key": "ORAS_Game_0015_0323",
+    "original": "しおふき",
+    "translation": "Water Spout"
+  },
+  {
+    "index": 324,
+    "key": "ORAS_Game_0015_0324",
+    "original": "シグナルビーム",
+    "translation": "Signal Beam"
+  },
+  {
+    "index": 325,
+    "key": "ORAS_Game_0015_0325",
+    "original": "シャドーパンチ",
+    "translation": "Shadow Punch"
+  },
+  {
+    "index": 326,
+    "key": "ORAS_Game_0015_0326",
+    "original": "じんつうりき",
+    "translation": "Extrasensory"
+  },
+  {
+    "index": 327,
+    "key": "ORAS_Game_0015_0327",
+    "original": "スカイアッパー",
+    "translation": "Sky Uppercut"
+  },
+  {
+    "index": 328,
+    "key": "ORAS_Game_0015_0328",
+    "original": "すなじごく",
+    "translation": "Sand Tomb"
+  },
+  {
+    "index": 329,
+    "key": "ORAS_Game_0015_0329",
+    "original": "ぜったいれいど",
+    "translation": "Sheer Cold"
+  },
+  {
+    "index": 330,
+    "key": "ORAS_Game_0015_0330",
+    "original": "だくりゅう",
+    "translation": "Muddy Water"
+  },
+  {
+    "index": 331,
+    "key": "ORAS_Game_0015_0331",
+    "original": "タネマシンガン",
+    "translation": "Bullet Seed"
+  },
+  {
+    "index": 332,
+    "key": "ORAS_Game_0015_0332",
+    "original": "つばめがえし",
+    "translation": "Aerial Ace"
+  },
+  {
+    "index": 333,
+    "key": "ORAS_Game_0015_0333",
+    "original": "つららばり",
+    "translation": "Icicle Spear"
+  },
+  {
+    "index": 334,
+    "key": "ORAS_Game_0015_0334",
+    "original": "てっぺき",
+    "translation": "Iron Defense"
+  },
+  {
+    "index": 335,
+    "key": "ORAS_Game_0015_0335",
+    "original": "とおせんぼう",
+    "translation": "Block"
+  },
+  {
+    "index": 336,
+    "key": "ORAS_Game_0015_0336",
+    "original": "とおぼえ",
+    "translation": "Howl"
+  },
+  {
+    "index": 337,
+    "key": "ORAS_Game_0015_0337",
+    "original": "ドラゴンクロー",
+    "translation": "Dragon Claw"
+  },
+  {
+    "index": 338,
+    "key": "ORAS_Game_0015_0338",
+    "original": "ハードプラント",
+    "translation": "Frenzy Plant"
+  },
+  {
+    "index": 339,
+    "key": "ORAS_Game_0015_0339",
+    "original": "ビルドアップ",
+    "translation": "Bulk Up"
+  },
+  {
+    "index": 340,
+    "key": "ORAS_Game_0015_0340",
+    "original": "とびはねる",
+    "translation": "Bounce"
+  },
+  {
+    "index": 341,
+    "key": "ORAS_Game_0015_0341",
+    "original": "マッドショット",
+    "translation": "Mud Shot"
+  },
+  {
+    "index": 342,
+    "key": "ORAS_Game_0015_0342",
+    "original": "ポイズンテール",
+    "translation": "Poison Tail"
+  },
+  {
+    "index": 343,
+    "key": "ORAS_Game_0015_0343",
+    "original": "ほしがる",
+    "translation": "Covet"
+  },
+  {
+    "index": 344,
+    "key": "ORAS_Game_0015_0344",
+    "original": "ボルテッカー",
+    "translation": "Volt Tackle"
+  },
+  {
+    "index": 345,
+    "key": "ORAS_Game_0015_0345",
+    "original": "マジカルリーフ",
+    "translation": "Magical Leaf"
+  },
+  {
+    "index": 346,
+    "key": "ORAS_Game_0015_0346",
+    "original": "みずあそび",
+    "translation": "Water Sport"
+  },
+  {
+    "index": 347,
+    "key": "ORAS_Game_0015_0347",
+    "original": "めいそう",
+    "translation": "Calm Mind"
+  },
+  {
+    "index": 348,
+    "key": "ORAS_Game_0015_0348",
+    "original": "リーフブレード",
+    "translation": "Leaf Blade"
+  },
+  {
+    "index": 349,
+    "key": "ORAS_Game_0015_0349",
+    "original": "りゅうのまい",
+    "translation": "Dragon Dance"
+  },
+  {
+    "index": 350,
+    "key": "ORAS_Game_0015_0350",
+    "original": "ロックブラスト",
+    "translation": "Rock Blast"
+  },
+  {
+    "index": 351,
+    "key": "ORAS_Game_0015_0351",
+    "original": "でんげきは",
+    "translation": "Shock Wave"
+  },
+  {
+    "index": 352,
+    "key": "ORAS_Game_0015_0352",
+    "original": "みずのはどう",
+    "translation": "Water Pulse"
+  },
+  {
+    "index": 353,
+    "key": "ORAS_Game_0015_0353",
+    "original": "はめつのねがい",
+    "translation": "Doom Desire"
+  },
+  {
+    "index": 354,
+    "key": "ORAS_Game_0015_0354",
+    "original": "サイコブースト",
+    "translation": "Psycho Boost"
+  },
+  {
+    "index": 355,
+    "key": "ORAS_Game_0015_0355",
+    "original": "はねやすめ",
+    "translation": "Roost"
+  },
+  {
+    "index": 356,
+    "key": "ORAS_Game_0015_0356",
+    "original": "じゅうりょく",
+    "translation": "Gravity"
+  },
+  {
+    "index": 357,
+    "key": "ORAS_Game_0015_0357",
+    "original": "ミラクルアイ",
+    "translation": "Miracle Eye"
+  },
+  {
+    "index": 358,
+    "key": "ORAS_Game_0015_0358",
+    "original": "めざましビンタ",
+    "translation": "Wake-Up Slap"
+  },
+  {
+    "index": 359,
+    "key": "ORAS_Game_0015_0359",
+    "original": "アームハンマー",
+    "translation": "Hammer Arm"
+  },
+  {
+    "index": 360,
+    "key": "ORAS_Game_0015_0360",
+    "original": "ジャイロボール",
+    "translation": "Gyro Ball"
+  },
+  {
+    "index": 361,
+    "key": "ORAS_Game_0015_0361",
+    "original": "いやしのねがい",
+    "translation": "Healing Wish"
+  },
+  {
+    "index": 362,
+    "key": "ORAS_Game_0015_0362",
+    "original": "しおみず",
+    "translation": "Brine"
+  },
+  {
+    "index": 363,
+    "key": "ORAS_Game_0015_0363",
+    "original": "しぜんのめぐみ",
+    "translation": "Natural Gift"
+  },
+  {
+    "index": 364,
+    "key": "ORAS_Game_0015_0364",
+    "original": "フェイント",
+    "translation": "Feint"
+  },
+  {
+    "index": 365,
+    "key": "ORAS_Game_0015_0365",
+    "original": "ついばむ",
+    "translation": "Pluck"
+  },
+  {
+    "index": 366,
+    "key": "ORAS_Game_0015_0366",
+    "original": "おいかぜ",
+    "translation": "Tailwind"
+  },
+  {
+    "index": 367,
+    "key": "ORAS_Game_0015_0367",
+    "original": "つぼをつく",
+    "translation": "Acupressure"
+  },
+  {
+    "index": 368,
+    "key": "ORAS_Game_0015_0368",
+    "original": "メタルバースト",
+    "translation": "Metal Burst"
+  },
+  {
+    "index": 369,
+    "key": "ORAS_Game_0015_0369",
+    "original": "とんぼがえり",
+    "translation": "U-turn"
+  },
+  {
+    "index": 370,
+    "key": "ORAS_Game_0015_0370",
+    "original": "インファイト",
+    "translation": "Close Combat"
+  },
+  {
+    "index": 371,
+    "key": "ORAS_Game_0015_0371",
+    "original": "しっぺがえし",
+    "translation": "Payback"
+  },
+  {
+    "index": 372,
+    "key": "ORAS_Game_0015_0372",
+    "original": "ダメおし",
+    "translation": "Assurance"
+  },
+  {
+    "index": 373,
+    "key": "ORAS_Game_0015_0373",
+    "original": "さしおさえ",
+    "translation": "Embargo"
+  },
+  {
+    "index": 374,
+    "key": "ORAS_Game_0015_0374",
+    "original": "なげつける",
+    "translation": "Fling"
+  },
+  {
+    "index": 375,
+    "key": "ORAS_Game_0015_0375",
+    "original": "サイコシフト",
+    "translation": "Psycho Shift"
+  },
+  {
+    "index": 376,
+    "key": "ORAS_Game_0015_0376",
+    "original": "きりふだ",
+    "translation": "Trump Card"
+  },
+  {
+    "index": 377,
+    "key": "ORAS_Game_0015_0377",
+    "original": "かいふくふうじ",
+    "translation": "Heal Block"
+  },
+  {
+    "index": 378,
+    "key": "ORAS_Game_0015_0378",
+    "original": "しぼりとる",
+    "translation": "Wring Out"
+  },
+  {
+    "index": 379,
+    "key": "ORAS_Game_0015_0379",
+    "original": "パワートリック",
+    "translation": "Power Trick"
+  },
+  {
+    "index": 380,
+    "key": "ORAS_Game_0015_0380",
+    "original": "いえき",
+    "translation": "Gastro Acid"
+  },
+  {
+    "index": 381,
+    "key": "ORAS_Game_0015_0381",
+    "original": "おまじない",
+    "translation": "Lucky Chant"
+  },
+  {
+    "index": 382,
+    "key": "ORAS_Game_0015_0382",
+    "original": "さきどり",
+    "translation": "Me First"
+  },
+  {
+    "index": 383,
+    "key": "ORAS_Game_0015_0383",
+    "original": "まねっこ",
+    "translation": "Copycat"
+  },
+  {
+    "index": 384,
+    "key": "ORAS_Game_0015_0384",
+    "original": "パワースワップ",
+    "translation": "Power Swap"
+  },
+  {
+    "index": 385,
+    "key": "ORAS_Game_0015_0385",
+    "original": "ガードスワップ",
+    "translation": "Guard Swap"
+  },
+  {
+    "index": 386,
+    "key": "ORAS_Game_0015_0386",
+    "original": "おしおき",
+    "translation": "Punishment"
+  },
+  {
+    "index": 387,
+    "key": "ORAS_Game_0015_0387",
+    "original": "とっておき",
+    "translation": "Last Resort"
+  },
+  {
+    "index": 388,
+    "key": "ORAS_Game_0015_0388",
+    "original": "なやみのタネ",
+    "translation": "Worry Seed"
+  },
+  {
+    "index": 389,
+    "key": "ORAS_Game_0015_0389",
+    "original": "ふいうち",
+    "translation": "Sucker Punch"
+  },
+  {
+    "index": 390,
+    "key": "ORAS_Game_0015_0390",
+    "original": "どくびし",
+    "translation": "Toxic Spikes"
+  },
+  {
+    "index": 391,
+    "key": "ORAS_Game_0015_0391",
+    "original": "ハートスワップ",
+    "translation": "Heart Swap"
+  },
+  {
+    "index": 392,
+    "key": "ORAS_Game_0015_0392",
+    "original": "アクアリング",
+    "translation": "Aqua Ring"
+  },
+  {
+    "index": 393,
+    "key": "ORAS_Game_0015_0393",
+    "original": "でんじふゆう",
+    "translation": "Magnet Rise"
+  },
+  {
+    "index": 394,
+    "key": "ORAS_Game_0015_0394",
+    "original": "フレアドライブ",
+    "translation": "Flare Blitz"
+  },
+  {
+    "index": 395,
+    "key": "ORAS_Game_0015_0395",
+    "original": "はっけい",
+    "translation": "Force Palm"
+  },
+  {
+    "index": 396,
+    "key": "ORAS_Game_0015_0396",
+    "original": "はどうだん",
+    "translation": "Aura Sphere"
+  },
+  {
+    "index": 397,
+    "key": "ORAS_Game_0015_0397",
+    "original": "ロックカット",
+    "translation": "Rock Polish"
+  },
+  {
+    "index": 398,
+    "key": "ORAS_Game_0015_0398",
+    "original": "どくづき",
+    "translation": "Poison Jab"
+  },
+  {
+    "index": 399,
+    "key": "ORAS_Game_0015_0399",
+    "original": "あくのはどう",
+    "translation": "Dark Pulse"
+  },
+  {
+    "index": 400,
+    "key": "ORAS_Game_0015_0400",
+    "original": "つじぎり",
+    "translation": "Night Slash"
+  },
+  {
+    "index": 401,
+    "key": "ORAS_Game_0015_0401",
+    "original": "アクアテール",
+    "translation": "Aqua Tail"
+  },
+  {
+    "index": 402,
+    "key": "ORAS_Game_0015_0402",
+    "original": "タネばくだん",
+    "translation": "Seed Bomb"
+  },
+  {
+    "index": 403,
+    "key": "ORAS_Game_0015_0403",
+    "original": "エアスラッシュ",
+    "translation": "Air Slash"
+  },
+  {
+    "index": 404,
+    "key": "ORAS_Game_0015_0404",
+    "original": "シザークロス",
+    "translation": "X-Scissor"
+  },
+  {
+    "index": 405,
+    "key": "ORAS_Game_0015_0405",
+    "original": "むしのさざめき",
+    "translation": "Bug Buzz"
+  },
+  {
+    "index": 406,
+    "key": "ORAS_Game_0015_0406",
+    "original": "りゅうのはどう",
+    "translation": "Dragon Pulse"
+  },
+  {
+    "index": 407,
+    "key": "ORAS_Game_0015_0407",
+    "original": "ドラゴンダイブ",
+    "translation": "Dragon Rush"
+  },
+  {
+    "index": 408,
+    "key": "ORAS_Game_0015_0408",
+    "original": "パワージェム",
+    "translation": "Power Gem"
+  },
+  {
+    "index": 409,
+    "key": "ORAS_Game_0015_0409",
+    "original": "ドレインパンチ",
+    "translation": "Drain Punch"
+  },
+  {
+    "index": 410,
+    "key": "ORAS_Game_0015_0410",
+    "original": "しんくうは",
+    "translation": "Vacuum Wave"
+  },
+  {
+    "index": 411,
+    "key": "ORAS_Game_0015_0411",
+    "original": "きあいだま",
+    "translation": "Focus Blast"
+  },
+  {
+    "index": 412,
+    "key": "ORAS_Game_0015_0412",
+    "original": "エナジーボール",
+    "translation": "Energy Ball"
+  },
+  {
+    "index": 413,
+    "key": "ORAS_Game_0015_0413",
+    "original": "ブレイブバード",
+    "translation": "Brave Bird"
+  },
+  {
+    "index": 414,
+    "key": "ORAS_Game_0015_0414",
+    "original": "だいちのちから",
+    "translation": "Earth Power"
+  },
+  {
+    "index": 415,
+    "key": "ORAS_Game_0015_0415",
+    "original": "すりかえ",
+    "translation": "Switcheroo"
+  },
+  {
+    "index": 416,
+    "key": "ORAS_Game_0015_0416",
+    "original": "ギガインパクト",
+    "translation": "Giga Impact"
+  },
+  {
+    "index": 417,
+    "key": "ORAS_Game_0015_0417",
+    "original": "わるだくみ",
+    "translation": "Nasty Plot"
+  },
+  {
+    "index": 418,
+    "key": "ORAS_Game_0015_0418",
+    "original": "バレットパンチ",
+    "translation": "Bullet Punch"
+  },
+  {
+    "index": 419,
+    "key": "ORAS_Game_0015_0419",
+    "original": "ゆきなだれ",
+    "translation": "Avalanche"
+  },
+  {
+    "index": 420,
+    "key": "ORAS_Game_0015_0420",
+    "original": "こおりのつぶて",
+    "translation": "Ice Shard"
+  },
+  {
+    "index": 421,
+    "key": "ORAS_Game_0015_0421",
+    "original": "シャドークロー",
+    "translation": "Shadow Claw"
+  },
+  {
+    "index": 422,
+    "key": "ORAS_Game_0015_0422",
+    "original": "かみなりのキバ",
+    "translation": "Thunder Fang"
+  },
+  {
+    "index": 423,
+    "key": "ORAS_Game_0015_0423",
+    "original": "こおりのキバ",
+    "translation": "Ice Fang"
+  },
+  {
+    "index": 424,
+    "key": "ORAS_Game_0015_0424",
+    "original": "ほのおのキバ",
+    "translation": "Fire Fang"
+  },
+  {
+    "index": 425,
+    "key": "ORAS_Game_0015_0425",
+    "original": "かげうち",
+    "translation": "Shadow Sneak"
+  },
+  {
+    "index": 426,
+    "key": "ORAS_Game_0015_0426",
+    "original": "どろばくだん",
+    "translation": "Mud Bomb"
+  },
+  {
+    "index": 427,
+    "key": "ORAS_Game_0015_0427",
+    "original": "サイコカッター",
+    "translation": "Psycho Cut"
+  },
+  {
+    "index": 428,
+    "key": "ORAS_Game_0015_0428",
+    "original": "しねんのずつき",
+    "translation": "Zen Headbutt"
+  },
+  {
+    "index": 429,
+    "key": "ORAS_Game_0015_0429",
+    "original": "ミラーショット",
+    "translation": "Mirror Shot"
+  },
+  {
+    "index": 430,
+    "key": "ORAS_Game_0015_0430",
+    "original": "ラスターカノン",
+    "translation": "Flash Cannon"
+  },
+  {
+    "index": 431,
+    "key": "ORAS_Game_0015_0431",
+    "original": "ロッククライム",
+    "translation": "Rock Climb"
+  },
+  {
+    "index": 432,
+    "key": "ORAS_Game_0015_0432",
+    "original": "きりばらい",
+    "translation": "Defog"
+  },
+  {
+    "index": 433,
+    "key": "ORAS_Game_0015_0433",
+    "original": "トリックルーム",
+    "translation": "Trick Room"
+  },
+  {
+    "index": 434,
+    "key": "ORAS_Game_0015_0434",
+    "original": "りゅうせいぐん",
+    "translation": "Draco Meteor"
+  },
+  {
+    "index": 435,
+    "key": "ORAS_Game_0015_0435",
+    "original": "ほうでん",
+    "translation": "Discharge"
+  },
+  {
+    "index": 436,
+    "key": "ORAS_Game_0015_0436",
+    "original": "ふんえん",
+    "translation": "Lava Plume"
+  },
+  {
+    "index": 437,
+    "key": "ORAS_Game_0015_0437",
+    "original": "リーフストーム",
+    "translation": "Leaf Storm"
+  },
+  {
+    "index": 438,
+    "key": "ORAS_Game_0015_0438",
+    "original": "パワーウィップ",
+    "translation": "Power Whip"
+  },
+  {
+    "index": 439,
+    "key": "ORAS_Game_0015_0439",
+    "original": "がんせきほう",
+    "translation": "Rock Wrecker"
+  },
+  {
+    "index": 440,
+    "key": "ORAS_Game_0015_0440",
+    "original": "クロスポイズン",
+    "translation": "Cross Poison"
+  },
+  {
+    "index": 441,
+    "key": "ORAS_Game_0015_0441",
+    "original": "ダストシュート",
+    "translation": "Gunk Shot"
+  },
+  {
+    "index": 442,
+    "key": "ORAS_Game_0015_0442",
+    "original": "アイアンヘッド",
+    "translation": "Iron Head"
+  },
+  {
+    "index": 443,
+    "key": "ORAS_Game_0015_0443",
+    "original": "マグネットボム",
+    "translation": "Magnet Bomb"
+  },
+  {
+    "index": 444,
+    "key": "ORAS_Game_0015_0444",
+    "original": "ストーンエッジ",
+    "translation": "Stone Edge"
+  },
+  {
+    "index": 445,
+    "key": "ORAS_Game_0015_0445",
+    "original": "ゆうわく",
+    "translation": "Captivate"
+  },
+  {
+    "index": 446,
+    "key": "ORAS_Game_0015_0446",
+    "original": "ステルスロック",
+    "translation": "Stealth Rock"
+  },
+  {
+    "index": 447,
+    "key": "ORAS_Game_0015_0447",
+    "original": "くさむすび",
+    "translation": "Grass Knot"
+  },
+  {
+    "index": 448,
+    "key": "ORAS_Game_0015_0448",
+    "original": "おしゃべり",
+    "translation": "Chatter"
+  },
+  {
+    "index": 449,
+    "key": "ORAS_Game_0015_0449",
+    "original": "さばきのつぶて",
+    "translation": "Judgment"
+  },
+  {
+    "index": 450,
+    "key": "ORAS_Game_0015_0450",
+    "original": "むしくい",
+    "translation": "Bug Bite"
+  },
+  {
+    "index": 451,
+    "key": "ORAS_Game_0015_0451",
+    "original": "チャージビーム",
+    "translation": "Charge Beam"
+  },
+  {
+    "index": 452,
+    "key": "ORAS_Game_0015_0452",
+    "original": "ウッドハンマー",
+    "translation": "Wood Hammer"
+  },
+  {
+    "index": 453,
+    "key": "ORAS_Game_0015_0453",
+    "original": "アクアジェット",
+    "translation": "Aqua Jet"
+  },
+  {
+    "index": 454,
+    "key": "ORAS_Game_0015_0454",
+    "original": "こうげきしれい",
+    "translation": "Attack Order"
+  },
+  {
+    "index": 455,
+    "key": "ORAS_Game_0015_0455",
+    "original": "ぼうぎょしれい",
+    "translation": "Defend Order"
+  },
+  {
+    "index": 456,
+    "key": "ORAS_Game_0015_0456",
+    "original": "かいふくしれい",
+    "translation": "Heal Order"
+  },
+  {
+    "index": 457,
+    "key": "ORAS_Game_0015_0457",
+    "original": "もろはのずつき",
+    "translation": "Head Smash"
+  },
+  {
+    "index": 458,
+    "key": "ORAS_Game_0015_0458",
+    "original": "ダブルアタック",
+    "translation": "Double Hit"
+  },
+  {
+    "index": 459,
+    "key": "ORAS_Game_0015_0459",
+    "original": "ときのほうこう",
+    "translation": "Roar of Time"
+  },
+  {
+    "index": 460,
+    "key": "ORAS_Game_0015_0460",
+    "original": "あくうせつだん",
+    "translation": "Spacial Rend"
+  },
+  {
+    "index": 461,
+    "key": "ORAS_Game_0015_0461",
+    "original": "みかづきのまい",
+    "translation": "Lunar Dance"
+  },
+  {
+    "index": 462,
+    "key": "ORAS_Game_0015_0462",
+    "original": "にぎりつぶす",
+    "translation": "Crush Grip"
+  },
+  {
+    "index": 463,
+    "key": "ORAS_Game_0015_0463",
+    "original": "マグマストーム",
+    "translation": "Magma Storm"
+  },
+  {
+    "index": 464,
+    "key": "ORAS_Game_0015_0464",
+    "original": "ダークホール",
+    "translation": "Dark Void"
+  },
+  {
+    "index": 465,
+    "key": "ORAS_Game_0015_0465",
+    "original": "シードフレア",
+    "translation": "Seed Flare"
+  },
+  {
+    "index": 466,
+    "key": "ORAS_Game_0015_0466",
+    "original": "あやしいかぜ",
+    "translation": "Ominous Wind"
+  },
+  {
+    "index": 467,
+    "key": "ORAS_Game_0015_0467",
+    "original": "シャドーダイブ",
+    "translation": "Shadow Force"
+  },
+  {
+    "index": 468,
+    "key": "ORAS_Game_0015_0468",
+    "original": "つめとぎ",
+    "translation": "Hone Claws"
+  },
+  {
+    "index": 469,
+    "key": "ORAS_Game_0015_0469",
+    "original": "ワイドガード",
+    "translation": "Wide Guard"
+  },
+  {
+    "index": 470,
+    "key": "ORAS_Game_0015_0470",
+    "original": "ガードシェア",
+    "translation": "Guard Split"
+  },
+  {
+    "index": 471,
+    "key": "ORAS_Game_0015_0471",
+    "original": "パワーシェア",
+    "translation": "Power Split"
+  },
+  {
+    "index": 472,
+    "key": "ORAS_Game_0015_0472",
+    "original": "ワンダールーム",
+    "translation": "Wonder Room"
+  },
+  {
+    "index": 473,
+    "key": "ORAS_Game_0015_0473",
+    "original": "サイコショック",
+    "translation": "Psyshock"
+  },
+  {
+    "index": 474,
+    "key": "ORAS_Game_0015_0474",
+    "original": "ベノムショック",
+    "translation": "Venoshock"
+  },
+  {
+    "index": 475,
+    "key": "ORAS_Game_0015_0475",
+    "original": "ボディパージ",
+    "translation": "Autotomize"
+  },
+  {
+    "index": 476,
+    "key": "ORAS_Game_0015_0476",
+    "original": "いかりのこな",
+    "translation": "Rage Powder"
+  },
+  {
+    "index": 477,
+    "key": "ORAS_Game_0015_0477",
+    "original": "テレキネシス",
+    "translation": "Telekinesis"
+  },
+  {
+    "index": 478,
+    "key": "ORAS_Game_0015_0478",
+    "original": "マジックルーム",
+    "translation": "Magic Room"
+  },
+  {
+    "index": 479,
+    "key": "ORAS_Game_0015_0479",
+    "original": "うちおとす",
+    "translation": "Smack Down"
+  },
+  {
+    "index": 480,
+    "key": "ORAS_Game_0015_0480",
+    "original": "やまあらし",
+    "translation": "Storm Throw"
+  },
+  {
+    "index": 481,
+    "key": "ORAS_Game_0015_0481",
+    "original": "はじけるほのお",
+    "translation": "Flame Burst"
+  },
+  {
+    "index": 482,
+    "key": "ORAS_Game_0015_0482",
+    "original": "ヘドロウェーブ",
+    "translation": "Sludge Wave"
+  },
+  {
+    "index": 483,
+    "key": "ORAS_Game_0015_0483",
+    "original": "ちょうのまい",
+    "translation": "Quiver Dance"
+  },
+  {
+    "index": 484,
+    "key": "ORAS_Game_0015_0484",
+    "original": "ヘビーボンバー",
+    "translation": "Heavy Slam"
+  },
+  {
+    "index": 485,
+    "key": "ORAS_Game_0015_0485",
+    "original": "シンクロノイズ",
+    "translation": "Synchronoise"
+  },
+  {
+    "index": 486,
+    "key": "ORAS_Game_0015_0486",
+    "original": "エレキボール",
+    "translation": "Electro Ball"
+  },
+  {
+    "index": 487,
+    "key": "ORAS_Game_0015_0487",
+    "original": "みずびたし",
+    "translation": "Soak"
+  },
+  {
+    "index": 488,
+    "key": "ORAS_Game_0015_0488",
+    "original": "ニトロチャージ",
+    "translation": "Flame Charge"
+  },
+  {
+    "index": 489,
+    "key": "ORAS_Game_0015_0489",
+    "original": "とぐろをまく",
+    "translation": "Coil"
+  },
+  {
+    "index": 490,
+    "key": "ORAS_Game_0015_0490",
+    "original": "ローキック",
+    "translation": "Low Sweep"
+  },
+  {
+    "index": 491,
+    "key": "ORAS_Game_0015_0491",
+    "original": "アシッドボム",
+    "translation": "Acid Spray"
+  },
+  {
+    "index": 492,
+    "key": "ORAS_Game_0015_0492",
+    "original": "イカサマ",
+    "translation": "Foul Play"
+  },
+  {
+    "index": 493,
+    "key": "ORAS_Game_0015_0493",
+    "original": "シンプルビーム",
+    "translation": "Simple Beam"
+  },
+  {
+    "index": 494,
+    "key": "ORAS_Game_0015_0494",
+    "original": "なかまづくり",
+    "translation": "Entrainment"
+  },
+  {
+    "index": 495,
+    "key": "ORAS_Game_0015_0495",
+    "original": "おさきにどうぞ",
+    "translation": "After You"
+  },
+  {
+    "index": 496,
+    "key": "ORAS_Game_0015_0496",
+    "original": "りんしょう",
+    "translation": "Round"
+  },
+  {
+    "index": 497,
+    "key": "ORAS_Game_0015_0497",
+    "original": "エコーボイス",
+    "translation": "Echoed Voice"
+  },
+  {
+    "index": 498,
+    "key": "ORAS_Game_0015_0498",
+    "original": "なしくずし",
+    "translation": "Chip Away"
+  },
+  {
+    "index": 499,
+    "key": "ORAS_Game_0015_0499",
+    "original": "クリアスモッグ",
+    "translation": "Clear Smog"
+  },
+  {
+    "index": 500,
+    "key": "ORAS_Game_0015_0500",
+    "original": "アシストパワー",
+    "translation": "Stored Power"
+  },
+  {
+    "index": 501,
+    "key": "ORAS_Game_0015_0501",
+    "original": "ファストガード",
+    "translation": "Quick Guard"
+  },
+  {
+    "index": 502,
+    "key": "ORAS_Game_0015_0502",
+    "original": "サイドチェンジ",
+    "translation": "Ally Switch"
+  },
+  {
+    "index": 503,
+    "key": "ORAS_Game_0015_0503",
+    "original": "ねっとう",
+    "translation": "Scald"
+  },
+  {
+    "index": 504,
+    "key": "ORAS_Game_0015_0504",
+    "original": "からをやぶる",
+    "translation": "Shell Smash"
+  },
+  {
+    "index": 505,
+    "key": "ORAS_Game_0015_0505",
+    "original": "いやしのはどう",
+    "translation": "Heal Pulse"
+  },
+  {
+    "index": 506,
+    "key": "ORAS_Game_0015_0506",
+    "original": "たたりめ",
+    "translation": "Hex"
+  },
+  {
+    "index": 507,
+    "key": "ORAS_Game_0015_0507",
+    "original": "フリーフォール",
+    "translation": "Sky Drop"
+  },
+  {
+    "index": 508,
+    "key": "ORAS_Game_0015_0508",
+    "original": "ギアチェンジ",
+    "translation": "Shift Gear"
+  },
+  {
+    "index": 509,
+    "key": "ORAS_Game_0015_0509",
+    "original": "ともえなげ",
+    "translation": "Circle Throw"
+  },
+  {
+    "index": 510,
+    "key": "ORAS_Game_0015_0510",
+    "original": "やきつくす",
+    "translation": "Incinerate"
+  },
+  {
+    "index": 511,
+    "key": "ORAS_Game_0015_0511",
+    "original": "さきおくり",
+    "translation": "Quash"
+  },
+  {
+    "index": 512,
+    "key": "ORAS_Game_0015_0512",
+    "original": "アクロバット",
+    "translation": "Acrobatics"
+  },
+  {
+    "index": 513,
+    "key": "ORAS_Game_0015_0513",
+    "original": "ミラータイプ",
+    "translation": "Reflect Type"
+  },
+  {
+    "index": 514,
+    "key": "ORAS_Game_0015_0514",
+    "original": "かたきうち",
+    "translation": "Retaliate"
+  },
+  {
+    "index": 515,
+    "key": "ORAS_Game_0015_0515",
+    "original": "いのちがけ",
+    "translation": "Final Gambit"
+  },
+  {
+    "index": 516,
+    "key": "ORAS_Game_0015_0516",
+    "original": "ギフトパス",
+    "translation": "Bestow"
+  },
+  {
+    "index": 517,
+    "key": "ORAS_Game_0015_0517",
+    "original": "れんごく",
+    "translation": "Inferno"
+  },
+  {
+    "index": 518,
+    "key": "ORAS_Game_0015_0518",
+    "original": "みずのちかい",
+    "translation": "Water Pledge"
+  },
+  {
+    "index": 519,
+    "key": "ORAS_Game_0015_0519",
+    "original": "ほのおのちかい",
+    "translation": "Fire Pledge"
+  },
+  {
+    "index": 520,
+    "key": "ORAS_Game_0015_0520",
+    "original": "くさのちかい",
+    "translation": "Grass Pledge"
+  },
+  {
+    "index": 521,
+    "key": "ORAS_Game_0015_0521",
+    "original": "ボルトチェンジ",
+    "translation": "Volt Switch"
+  },
+  {
+    "index": 522,
+    "key": "ORAS_Game_0015_0522",
+    "original": "むしのていこう",
+    "translation": "Struggle Bug"
+  },
+  {
+    "index": 523,
+    "key": "ORAS_Game_0015_0523",
+    "original": "じならし",
+    "translation": "Bulldoze"
+  },
+  {
+    "index": 524,
+    "key": "ORAS_Game_0015_0524",
+    "original": "こおりのいぶき",
+    "translation": "Frost Breath"
+  },
+  {
+    "index": 525,
+    "key": "ORAS_Game_0015_0525",
+    "original": "ドラゴンテール",
+    "translation": "Dragon Tail"
+  },
+  {
+    "index": 526,
+    "key": "ORAS_Game_0015_0526",
+    "original": "ふるいたてる",
+    "translation": "Work Up"
+  },
+  {
+    "index": 527,
+    "key": "ORAS_Game_0015_0527",
+    "original": "エレキネット",
+    "translation": "Electroweb"
+  },
+  {
+    "index": 528,
+    "key": "ORAS_Game_0015_0528",
+    "original": "ワイルドボルト",
+    "translation": "Wild Charge"
+  },
+  {
+    "index": 529,
+    "key": "ORAS_Game_0015_0529",
+    "original": "ドリルライナー",
+    "translation": "Drill Run"
+  },
+  {
+    "index": 530,
+    "key": "ORAS_Game_0015_0530",
+    "original": "ダブルチョップ",
+    "translation": "Dual Chop"
+  },
+  {
+    "index": 531,
+    "key": "ORAS_Game_0015_0531",
+    "original": "ハートスタンプ",
+    "translation": "Heart Stamp"
+  },
+  {
+    "index": 532,
+    "key": "ORAS_Game_0015_0532",
+    "original": "ウッドホーン",
+    "translation": "Horn Leech"
+  },
+  {
+    "index": 533,
+    "key": "ORAS_Game_0015_0533",
+    "original": "せいなるつるぎ",
+    "translation": "Sacred Sword"
+  },
+  {
+    "index": 534,
+    "key": "ORAS_Game_0015_0534",
+    "original": "シェルブレード",
+    "translation": "Razor Shell"
+  },
+  {
+    "index": 535,
+    "key": "ORAS_Game_0015_0535",
+    "original": "ヒートスタンプ",
+    "translation": "Heat Crash"
+  },
+  {
+    "index": 536,
+    "key": "ORAS_Game_0015_0536",
+    "original": "グラスミキサー",
+    "translation": "Leaf Tornado"
+  },
+  {
+    "index": 537,
+    "key": "ORAS_Game_0015_0537",
+    "original": "ハードローラー",
+    "translation": "Steamroller"
+  },
+  {
+    "index": 538,
+    "key": "ORAS_Game_0015_0538",
+    "original": "コットンガード",
+    "translation": "Cotton Guard"
+  },
+  {
+    "index": 539,
+    "key": "ORAS_Game_0015_0539",
+    "original": "ナイトバースト",
+    "translation": "Night Daze"
+  },
+  {
+    "index": 540,
+    "key": "ORAS_Game_0015_0540",
+    "original": "サイコブレイク",
+    "translation": "Psystrike"
+  },
+  {
+    "index": 541,
+    "key": "ORAS_Game_0015_0541",
+    "original": "スイープビンタ",
+    "translation": "Tail Slap"
+  },
+  {
+    "index": 542,
+    "key": "ORAS_Game_0015_0542",
+    "original": "ぼうふう",
+    "translation": "Hurricane"
+  },
+  {
+    "index": 543,
+    "key": "ORAS_Game_0015_0543",
+    "original": "アフロブレイク",
+    "translation": "Head Charge"
+  },
+  {
+    "index": 544,
+    "key": "ORAS_Game_0015_0544",
+    "original": "ギアソーサー",
+    "translation": "Gear Grind"
+  },
+  {
+    "index": 545,
+    "key": "ORAS_Game_0015_0545",
+    "original": "かえんだん",
+    "translation": "Searing Shot"
+  },
+  {
+    "index": 546,
+    "key": "ORAS_Game_0015_0546",
+    "original": "テクノバスター",
+    "translation": "Techno Blast"
+  },
+  {
+    "index": 547,
+    "key": "ORAS_Game_0015_0547",
+    "original": "いにしえのうた",
+    "translation": "Relic Song"
+  },
+  {
+    "index": 548,
+    "key": "ORAS_Game_0015_0548",
+    "original": "しんぴのつるぎ",
+    "translation": "Secret Sword"
+  },
+  {
+    "index": 549,
+    "key": "ORAS_Game_0015_0549",
+    "original": "こごえるせかい",
+    "translation": "Glaciate"
+  },
+  {
+    "index": 550,
+    "key": "ORAS_Game_0015_0550",
+    "original": "らいげき",
+    "translation": "Bolt Strike"
+  },
+  {
+    "index": 551,
+    "key": "ORAS_Game_0015_0551",
+    "original": "あおいほのお",
+    "translation": "Blue Flare"
+  },
+  {
+    "index": 552,
+    "key": "ORAS_Game_0015_0552",
+    "original": "ほのおのまい",
+    "translation": "Fiery Dance"
+  },
+  {
+    "index": 553,
+    "key": "ORAS_Game_0015_0553",
+    "original": "フリーズボルト",
+    "translation": "Freeze Shock"
+  },
+  {
+    "index": 554,
+    "key": "ORAS_Game_0015_0554",
+    "original": "コールドフレア",
+    "translation": "Ice Burn"
+  },
+  {
+    "index": 555,
+    "key": "ORAS_Game_0015_0555",
+    "original": "バークアウト",
+    "translation": "Snarl"
+  },
+  {
+    "index": 556,
+    "key": "ORAS_Game_0015_0556",
+    "original": "つららおとし",
+    "translation": "Icicle Crash"
+  },
+  {
+    "index": 557,
+    "key": "ORAS_Game_0015_0557",
+    "original": "Ｖジェネレート",
+    "translation": "V-create"
+  },
+  {
+    "index": 558,
+    "key": "ORAS_Game_0015_0558",
+    "original": "クロスフレイム",
+    "translation": "Fusion Flare"
+  },
+  {
+    "index": 559,
+    "key": "ORAS_Game_0015_0559",
+    "original": "クロスサンダー",
+    "translation": "Fusion Bolt"
+  },
+  {
+    "index": 560,
+    "key": "ORAS_Game_0015_0560",
+    "original": "フライングプレス",
+    "translation": "Flying Press"
+  },
+  {
+    "index": 561,
+    "key": "ORAS_Game_0015_0561",
+    "original": "たたみがえし",
+    "translation": "Mat Block"
+  },
+  {
+    "index": 562,
+    "key": "ORAS_Game_0015_0562",
+    "original": "ゲップ",
+    "translation": "Belch"
+  },
+  {
+    "index": 563,
+    "key": "ORAS_Game_0015_0563",
+    "original": "たがやす",
+    "translation": "Rototiller"
+  },
+  {
+    "index": 564,
+    "key": "ORAS_Game_0015_0564",
+    "original": "ねばねばネット",
+    "translation": "Sticky Web"
+  },
+  {
+    "index": 565,
+    "key": "ORAS_Game_0015_0565",
+    "original": "とどめばり",
+    "translation": "Fell Stinger"
+  },
+  {
+    "index": 566,
+    "key": "ORAS_Game_0015_0566",
+    "original": "ゴーストダイブ",
+    "translation": "Phantom Force"
+  },
+  {
+    "index": 567,
+    "key": "ORAS_Game_0015_0567",
+    "original": "ハロウィン",
+    "translation": "Trick-or-Treat"
+  },
+  {
+    "index": 568,
+    "key": "ORAS_Game_0015_0568",
+    "original": "おたけび",
+    "translation": "Noble Roar"
+  },
+  {
+    "index": 569,
+    "key": "ORAS_Game_0015_0569",
+    "original": "プラズマシャワー",
+    "translation": "Ion Deluge"
+  },
+  {
+    "index": 570,
+    "key": "ORAS_Game_0015_0570",
+    "original": "パラボラチャージ",
+    "translation": "Parabolic Charge"
+  },
+  {
+    "index": 571,
+    "key": "ORAS_Game_0015_0571",
+    "original": "もりののろい",
+    "translation": "Forest’s Curse"
+  },
+  {
+    "index": 572,
+    "key": "ORAS_Game_0015_0572",
+    "original": "はなふぶき",
+    "translation": "Petal Blizzard"
+  },
+  {
+    "index": 573,
+    "key": "ORAS_Game_0015_0573",
+    "original": "フリーズドライ",
+    "translation": "Freeze-Dry"
+  },
+  {
+    "index": 574,
+    "key": "ORAS_Game_0015_0574",
+    "original": "チャームボイス",
+    "translation": "Disarming Voice"
+  },
+  {
+    "index": 575,
+    "key": "ORAS_Game_0015_0575",
+    "original": "すてゼリフ",
+    "translation": "Parting Shot"
+  },
+  {
+    "index": 576,
+    "key": "ORAS_Game_0015_0576",
+    "original": "ひっくりかえす",
+    "translation": "Topsy-Turvy"
+  },
+  {
+    "index": 577,
+    "key": "ORAS_Game_0015_0577",
+    "original": "ドレインキッス",
+    "translation": "Draining Kiss"
+  },
+  {
+    "index": 578,
+    "key": "ORAS_Game_0015_0578",
+    "original": "トリックガード",
+    "translation": "Crafty Shield"
+  },
+  {
+    "index": 579,
+    "key": "ORAS_Game_0015_0579",
+    "original": "フラワーガード",
+    "translation": "Flower Shield"
+  },
+  {
+    "index": 580,
+    "key": "ORAS_Game_0015_0580",
+    "original": "グラスフィールド",
+    "translation": "Grassy Terrain"
+  },
+  {
+    "index": 581,
+    "key": "ORAS_Game_0015_0581",
+    "original": "ミストフィールド",
+    "translation": "Misty Terrain"
+  },
+  {
+    "index": 582,
+    "key": "ORAS_Game_0015_0582",
+    "original": "そうでん",
+    "translation": "Electrify"
+  },
+  {
+    "index": 583,
+    "key": "ORAS_Game_0015_0583",
+    "original": "じゃれつく",
+    "translation": "Play Rough"
+  },
+  {
+    "index": 584,
+    "key": "ORAS_Game_0015_0584",
+    "original": "ようせいのかぜ",
+    "translation": "Fairy Wind"
+  },
+  {
+    "index": 585,
+    "key": "ORAS_Game_0015_0585",
+    "original": "ムーンフォース",
+    "translation": "Moonblast"
+  },
+  {
+    "index": 586,
+    "key": "ORAS_Game_0015_0586",
+    "original": "ばくおんぱ",
+    "translation": "Boomburst"
+  },
+  {
+    "index": 587,
+    "key": "ORAS_Game_0015_0587",
+    "original": "フェアリーロック",
+    "translation": "Fairy Lock"
+  },
+  {
+    "index": 588,
+    "key": "ORAS_Game_0015_0588",
+    "original": "キングシールド",
+    "translation": "King’s Shield"
+  },
+  {
+    "index": 589,
+    "key": "ORAS_Game_0015_0589",
+    "original": "なかよくする",
+    "translation": "Play Nice"
+  },
+  {
+    "index": 590,
+    "key": "ORAS_Game_0015_0590",
+    "original": "ないしょばなし",
+    "translation": "Confide"
+  },
+  {
+    "index": 591,
+    "key": "ORAS_Game_0015_0591",
+    "original": "ダイヤストーム",
+    "translation": "Diamond Storm"
+  },
+  {
+    "index": 592,
+    "key": "ORAS_Game_0015_0592",
+    "original": "スチームバースト",
+    "translation": "Steam Eruption"
+  },
+  {
+    "index": 593,
+    "key": "ORAS_Game_0015_0593",
+    "original": "いじげんホール",
+    "translation": "Hyperspace Hole"
+  },
+  {
+    "index": 594,
+    "key": "ORAS_Game_0015_0594",
+    "original": "みずしゅりけん",
+    "translation": "Water Shuriken"
+  },
+  {
+    "index": 595,
+    "key": "ORAS_Game_0015_0595",
+    "original": "マジカルフレイム",
+    "translation": "Mystical Fire"
+  },
+  {
+    "index": 596,
+    "key": "ORAS_Game_0015_0596",
+    "original": "ニードルガード",
+    "translation": "Spiky Shield"
+  },
+  {
+    "index": 597,
+    "key": "ORAS_Game_0015_0597",
+    "original": "アロマミスト",
+    "translation": "Aromatic Mist"
+  },
+  {
+    "index": 598,
+    "key": "ORAS_Game_0015_0598",
+    "original": "かいでんぱ",
+    "translation": "Eerie Impulse"
+  },
+  {
+    "index": 599,
+    "key": "ORAS_Game_0015_0599",
+    "original": "ベノムトラップ",
+    "translation": "Venom Drench"
+  },
+  {
+    "index": 600,
+    "key": "ORAS_Game_0015_0600",
+    "original": "ふんじん",
+    "translation": "Powder"
+  },
+  {
+    "index": 601,
+    "key": "ORAS_Game_0015_0601",
+    "original": "ジオコントロール",
+    "translation": "Geomancy"
+  },
+  {
+    "index": 602,
+    "key": "ORAS_Game_0015_0602",
+    "original": "じばそうさ",
+    "translation": "Magnetic Flux"
+  },
+  {
+    "index": 603,
+    "key": "ORAS_Game_0015_0603",
+    "original": "ハッピータイム",
+    "translation": "Happy Hour"
+  },
+  {
+    "index": 604,
+    "key": "ORAS_Game_0015_0604",
+    "original": "エレキフィールド",
+    "translation": "Electric Terrain"
+  },
+  {
+    "index": 605,
+    "key": "ORAS_Game_0015_0605",
+    "original": "マジカルシャイン",
+    "translation": "Dazzling Gleam"
+  },
+  {
+    "index": 606,
+    "key": "ORAS_Game_0015_0606",
+    "original": "おいわい",
+    "translation": "Celebrate"
+  },
+  {
+    "index": 607,
+    "key": "ORAS_Game_0015_0607",
+    "original": "てをつなぐ",
+    "translation": "Hold Hands"
+  },
+  {
+    "index": 608,
+    "key": "ORAS_Game_0015_0608",
+    "original": "つぶらなひとみ",
+    "translation": "Baby-Doll Eyes"
+  },
+  {
+    "index": 609,
+    "key": "ORAS_Game_0015_0609",
+    "original": "ほっぺすりすり",
+    "translation": "Nuzzle"
+  },
+  {
+    "index": 610,
+    "key": "ORAS_Game_0015_0610",
+    "original": "てかげん",
+    "translation": "Hold Back"
+  },
+  {
+    "index": 611,
+    "key": "ORAS_Game_0015_0611",
+    "original": "まとわりつく",
+    "translation": "Infestation"
+  },
+  {
+    "index": 612,
+    "key": "ORAS_Game_0015_0612",
+    "original": "グロウパンチ",
+    "translation": "Power-Up Punch"
+  },
+  {
+    "index": 613,
+    "key": "ORAS_Game_0015_0613",
+    "original": "デスウイング",
+    "translation": "Oblivion Wing"
+  },
+  {
+    "index": 614,
+    "key": "ORAS_Game_0015_0614",
+    "original": "サウザンアロー",
+    "translation": "Thousand Arrows"
+  },
+  {
+    "index": 615,
+    "key": "ORAS_Game_0015_0615",
+    "original": "サウザンウェーブ",
+    "translation": "Thousand Waves"
+  },
+  {
+    "index": 616,
+    "key": "ORAS_Game_0015_0616",
+    "original": "グランドフォース",
+    "translation": "Land’s Wrath"
+  },
+  {
+    "index": 617,
+    "key": "ORAS_Game_0015_0617",
+    "original": "はめつのひかり",
+    "translation": "Light of Ruin"
+  },
+  {
+    "index": 618,
+    "key": "ORAS_Game_0015_0618",
+    "original": "こんげんのはどう",
+    "translation": "Origin Pulse"
+  },
+  {
+    "index": 619,
+    "key": "ORAS_Game_0015_0619",
+    "original": "だんがいのつるぎ",
+    "translation": "Precipice Blades"
+  },
+  {
+    "index": 620,
+    "key": "ORAS_Game_0015_0620",
+    "original": "ガリョウテンセイ",
+    "translation": "Dragon Ascent"
+  },
+  {
+    "index": 621,
+    "key": "ORAS_Game_0015_0621",
+    "original": "いじげんラッシュ",
+    "translation": "Hyperspace Fury"
+  }
+]

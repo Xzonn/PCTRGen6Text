@@ -1,0 +1,150 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Story_0183_0000",
+    "original": "この　あたりは\nかざんばい　だらけ　ペコペコ！\\r\nわたし　すごいよ　ペコペコ\\c\nかざんばいを　ガラスに　してね\nそれで　どうぐ　つくるよ　ペコペコ！",
+    "translation": "This area is covered in volcanic ash. Plink! ♪ Plink! ♪\\c\nI’m specially gifted. Plink! ♪ Plink! ♪\nI make glass out of volcanic ash and then use\\r\nthe glass to make items. Plink! ♪ Plink! ♪"
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Story_0183_0001",
+    "original": "きみも　これで\nかざんばいを　あつめなさい　ペコペコ！",
+    "translation": "Go collect ash with this. Plink! ♪ Plink! ♪"
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Story_0183_0002",
+    "original": "その　ふくろを　もって\nはいの　つもった　やまに　はいると\\r\nあら　ふしぎ！\\c\nふくろの　なかに　かざんばいが\nたまっていくよ　ペコペコ！\\c\nかざんばいが　たまったと　おもったら\nわたしの　ところに　きなさい　ペコペコ！",
+    "translation": "Just take that Soot Sack and walk through\npiles of volcanic ash. Plink! ♪ Plink! ♪\\c\nIt will fill up with volcanic ash. Plink! ♪ Plink! ♪\\c\nOnce you think you’ve collected a good amount,\ncome and find me. Plink! ♪ Plink! ♪"
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Story_0183_0003",
+    "original": "かざんばい　あるのかね　ペコペコ！\nどれどれ　みせてごらん　ペコポコ！",
+    "translation": "Have you collected some ash? Plink! ♪ Plink! ♪\nLet me see. Plink! ♪ Plink! ♪"
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Story_0183_0004",
+    "original": "うーん……\nかざんばいが　すくないよ　ペコペコ！\\r\nガラスのどうぐ　できないよ　ペコペコ！\\c\nあと　[VAR 0204(0001,0000)]グラム　あれば\n[VAR 0109(0000)]　つくれるよ　ペコペコ！",
+    "translation": "Hmm...\nThere’s not enough ash here. Plink! ♪ Plink! ♪\\r\nI can’t make any glass items. Plink! ♪ Plink! ♪\\c\nIf you have [VAR 0204(0001,002C)] more gram[VAR 1101(0001,0100)]s, I can make\n[VAR 1302(0000)][VAR 0109(0000)]!"
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Story_0183_0005",
+    "original": "おほっ\nかざんばい　あつまってるよ　ペコペコ！\\r\nガラスのどうぐ　つくるよ　ペコペコ！",
+    "translation": "Oh!\nYou’ve got a lot of ash. Plink! ♪ Plink! ♪\\c\nI’ll make you a glass item. Plink! ♪ Plink! ♪"
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Story_0183_0006",
+    "trash": true
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Story_0183_0007",
+    "trash": true
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Story_0183_0008",
+    "trash": true
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Story_0183_0009",
+    "trash": true
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Story_0183_0010",
+    "trash": true
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Story_0183_0011",
+    "trash": true
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Story_0183_0012",
+    "trash": true
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Story_0183_0013",
+    "original": "[VAR 0109(0000)]　だね　ペコペコ！\nほんとうに　それで　いいんだね？　ペコペコ",
+    "translation": "[VAR 1303(0000)][VAR 0109(0000)]? Plink! ♪ Plink! ♪\nIs that the one you want? Plink! ♪ Plink! ♪"
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Story_0183_0014",
+    "original": "どれが　いいかね　ペコペコ",
+    "translation": "Which one would you like? Plink! ♪ Plink! ♪"
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Story_0183_0015",
+    "original": "[VAR 0109(0000)]　だね　ペコペコ！\\c\nよしっ！　どうぐを　つくるよ　ペコペコ！\nちょっと　まってなさいよ　ペコペコ",
+    "translation": "Then [VAR 1302(0000)][VAR 0109(0000)] it is! Plink! ♪\\c\nOK! I’ll make it for you. Plink! ♪ Plink! ♪\nJust wait a little while. Plink! ♪ Plink! ♪"
+  },
+  {
+    "index": 16,
+    "key": "ORAS_Story_0183_0016",
+    "original": "[VAR 0109(0000)]　だね　ペコペコ！\\c\nだけど　それを　つくるには\nかざんばいが　たりないよ　ペコペコ！\\c\nかざんばいが　あと\n[VAR 0203(0001,0000)]グラム　ないとね　ペコペコ！",
+    "translation": "[VAR 1303(0000)][VAR 0109(0000)]? Plink! ♪ Plink! ♪\\c\nThere’s not enough ash here to make that, though. Plink!\\c\nLet’s see... If you have [VAR 0203(0001,002C)] more gram[VAR 1101(0001,0100)]s,\nI can make that item for you. Plink! ♪ Plink! ♪"
+  },
+  {
+    "index": 17,
+    "key": "ORAS_Story_0183_0017",
+    "original": "せっかく　かざんばいを　あつめたのに\nほしい　ものは　ないのかね　ペコペコ……",
+    "translation": "You’ve collected all that ash, but you still\ndon’t want anything? Plink! ♪ Plink! ♪"
+  },
+  {
+    "index": 18,
+    "key": "ORAS_Story_0183_0018",
+    "original": "おお　[VAR 0109(0000)]　できたよ\nもって　いきなさいよ　ペコペコ",
+    "translation": "Ah, I’ve finished your [VAR 0109(0000)]!\nHere, take it. Plink! ♪ Plink! ♪"
+  },
+  {
+    "index": 19,
+    "key": "ORAS_Story_0183_0019",
+    "original": "[VAR 0109(0000)]",
+    "translation": "[VAR 0109(0000)]",
+    "trash": true
+  },
+  {
+    "index": 20,
+    "key": "ORAS_Story_0183_0020",
+    "original": "やめる",
+    "translation": "Quit"
+  },
+  {
+    "index": 21,
+    "key": "ORAS_Story_0183_0021",
+    "original": "あら？　[VAR 0109(0000)]\nそれいじょう　もてないよ　ペコペコ",
+    "translation": "Oh?\nYou have no room in your Bag. Plink! ♪ Plink! ♪"
+  },
+  {
+    "index": 22,
+    "key": "ORAS_Story_0183_0022",
+    "trash": true
+  },
+  {
+    "index": 23,
+    "key": "ORAS_Story_0183_0023",
+    "trash": true
+  },
+  {
+    "index": 24,
+    "key": "ORAS_Story_0183_0024",
+    "original": "おやかたが　はなすのに　あわせて\nビードロ　ふくと　たのしか！\\c\nペコペコ！　ペコポコ！",
+    "translation": "It’s fun to blow my glass flute\nin time to my boss’s nattering!\\c\nPlink! ♪ Plink! ♪"
+  },
+  {
+    "index": 25,
+    "key": "ORAS_Story_0183_0025",
+    "original": "ガラスざいくを　つくるための\nこうぐが　おかれてる！",
+    "translation": "Tools for glasswork are placed on the desk."
+  }
+]

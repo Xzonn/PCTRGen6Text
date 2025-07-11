@@ -1,0 +1,217 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Story_0315_0000",
+    "original": "[VAR 0189(0000)]♪",
+    "translation": "[VAR 0189(0000)]! ♪"
+  },
+  {
+    "index": 1,
+    "key": "XY_Story_0315_0001",
+    "original": "うしろすがた　みかけたから\nすごい　はしっちゃった！",
+    "translation": "I ran after you like crazy when\nI spotted you up ahead!"
+  },
+  {
+    "index": 2,
+    "key": "XY_Story_0315_0002",
+    "original": "あのね！　ミアレの　ていでん\nふっきゅう　したんだって！",
+    "translation": "Know what? I heard the power’s\nback on here in Lumiose City!"
+  },
+  {
+    "index": 3,
+    "key": "XY_Story_0315_0003",
+    "original": "カロスはつでんしょの　でんきを\nうばっていた　わるーい　ひとたちを\\r\nだれかが　こらしめたんだって！\\c\nそんな　すごい　ひとって\nいったい　だれかしら？",
+    "translation": "Some really bad people were stealing\nelectricity from the Kalos Power Plant...\\r\nand then somebody came and stopped ’em!\\c\nNo one knows who, but they must be\nawesome! Who do you think it was?"
+  },
+  {
+    "index": 4,
+    "key": "XY_Story_0315_0004",
+    "original": "じぶん",
+    "translation": "It was me!"
+  },
+  {
+    "index": 5,
+    "key": "XY_Story_0315_0005",
+    "original": "さあ？",
+    "translation": "Who knows?"
+  },
+  {
+    "index": 6,
+    "key": "XY_Story_0315_0006",
+    "original": "えー！　すごーい！\n[VAR 0189(0000)]　なんだ！",
+    "translation": "Whoa! NO WAY!\nYou, [VAR 0189(0000)]?!"
+  },
+  {
+    "index": 7,
+    "key": "XY_Story_0315_0007",
+    "original": "よのなかには　[VAR 0189(0000)]みたいに\nつよい　ひとが　いるんだね！",
+    "translation": "I guess there’s someone else out\nthere as strong as you, [VAR 0189(0000)]!"
+  },
+  {
+    "index": 8,
+    "key": "XY_Story_0315_0008",
+    "original": "でね　きいてきいて！\nタワーに　あかりが　ともるの！\\c\nいこ！　[VAR 0189(0000)]\nミアレの　めいぶつ　なんだよ",
+    "translation": "And get this!\\c\nThey’re gonna light the tower!\\c\nLet’s go see it, [VAR 0189(0000)]!\\c\nIt’s Lumiose City’s most famous sight!"
+  },
+  {
+    "index": 9,
+    "key": "XY_Story_0315_0009",
+    "original": "ほら！　まっすぐ　いけば\nプリズムタワー　だからね♪",
+    "translation": "This way! Straight ahead you’ll\nrun smack into Prism Tower! ♪"
+  },
+  {
+    "index": 10,
+    "key": "XY_Story_0315_0010",
+    "original": "ええー！？\nプリズムタワー　みようよ！！",
+    "translation": "Hey! What are you doing?\nLet’s go see Prism Tower!"
+  },
+  {
+    "index": 11,
+    "key": "XY_Story_0315_0011",
+    "trash": true
+  },
+  {
+    "index": 12,
+    "key": "XY_Story_0315_0012",
+    "original": "ミアレが　そだてた　カロスの　あじ！\nめいか　ミアレガレットは　いかが\\c\nひとつ　100円　ちょうだいします\nおかいあげに　なりますか？",
+    "translation": "The famous flavor of Kalos that’s\nbaked right here in Lumiose City!\\c\nWon’t you try one of our famous\nLumiose Galettes--or a dozen?\\c\nAll we ask is $100 per galette!\nWill you be buying any today?"
+  },
+  {
+    "index": 13,
+    "key": "XY_Story_0315_0013",
+    "original": "ごめんなさい！\nミアレガレットは　うりきれです",
+    "translation": "Sorry, sorry, we’re just too popular!\nWe’ve sold out of Lumiose Galettes!"
+  },
+  {
+    "index": 14,
+    "key": "XY_Story_0315_0014",
+    "original": "あなたが　そだてる　カロスの　あじ！\nめいか　ミアレガレットは　いかが\\c\nとくべつに　80円で　おゆずりします\nおかいあげに　なりますか？",
+    "translation": "The famous flavor of Kalos that\nis famous thanks to you, [VAR 1100(00FF,0403)]sirmiss!\\c\nWon’t you try one of our famous\nLumiose Galettes--or a dozen?\\c\nThe special price for you is $80!\nWill you be buying any today?"
+  },
+  {
+    "index": 15,
+    "key": "XY_Story_0315_0015",
+    "original": "おかいあげ　ありがとうございます！\nやきたて　あつあつの　うちに　どうぞ",
+    "translation": "Thank you so much for your purchase!\nPlease enjoy them while they’re fresh!"
+  },
+  {
+    "index": 16,
+    "key": "XY_Story_0315_0016",
+    "original": "おかいあげ　ありがとうございます！\nこちら　しょうひんに　なります",
+    "translation": "Thanks a lot!\nHere you go!"
+  },
+  {
+    "index": 17,
+    "key": "XY_Story_0315_0017",
+    "original": "おきゃくさま！　いまの　おじかん\nサービスタイムに　なります！\\c\nあまじょっぱい　ガレットに　よくあう\nモーモーミルクも　どうぞ！",
+    "translation": "[VAR 1100(00FF,0403)]SirMiss, you’ve arrived just in\nthe middle of our special!\\c\nHere’s a free Moomoo Milk\nfor you! It goes perfectly\\r\nwith a salty-sweet galette!"
+  },
+  {
+    "index": 18,
+    "key": "XY_Story_0315_0018",
+    "original": "あなたと　そだてる　カロスの　あじ！\nまたの　おこしを　おまちしてます",
+    "translation": "We owe all of our success to you!\nPlease come visit us again soon!"
+  },
+  {
+    "index": 19,
+    "key": "XY_Story_0315_0019",
+    "original": "サービスは　いちにち　いっかいです\nまたの　おこしを　おまちしてますね！",
+    "translation": "Unfortunately, we’re already out\nof our special for today.\\c\nBut please do come again!"
+  },
+  {
+    "index": 20,
+    "key": "XY_Story_0315_0020",
+    "original": "あなたも　そだてて　カロスの　あじ！\nまたの　おこしを　おまちしてますね",
+    "translation": "Help us spread our famous flavor!\nCome back to visit us again soon!"
+  },
+  {
+    "index": 21,
+    "key": "XY_Story_0315_0021",
+    "original": "あらら\nおかねが　たりないみたいです……",
+    "translation": "Uh oh...\nThat’s not enough!"
+  },
+  {
+    "index": 22,
+    "key": "XY_Story_0315_0022",
+    "original": "ミアレガレット　やきあがりじかん\\c\n15じ　21じ　3じ　9じ\nなくなりしだい　しゅうりょう",
+    "translation": "Freshly baked Lumiose Galettes at\n03:00, 09:00, 15:00, and 21:00!\\c\nSales stop once we’re all sold out!"
+  },
+  {
+    "index": 23,
+    "key": "XY_Story_0315_0023",
+    "original": "カロスの　あめは　とおりあめ\nいつのまにか　さっていくのさ",
+    "translation": "We only ever get showers here in Lumiose\nCity. They always pass before you know it."
+  },
+  {
+    "index": 24,
+    "key": "XY_Story_0315_0024",
+    "original": "ポケモンにね　せがまれるんですよ\nびじゅつかんに　いきたいって\\c\nことば　じゃない\nなにかを　かんじとっているのかね",
+    "translation": "My Pokémon keeps pestering\nme to take it to the art museum.\\c\nNot in words, of course. It’s just a\nsort of feeling, know what I mean?"
+  },
+  {
+    "index": 25,
+    "key": "XY_Story_0315_0025",
+    "original": "ミアレで　ショッピング　するのって\nじぶんを　みがくのと　おなじなの！",
+    "translation": "Shopping here in Lumiose City should\ncount as a form of self-improvement!"
+  },
+  {
+    "index": 26,
+    "key": "XY_Story_0315_0026",
+    "original": "たびさき……　ろじうら……\nいったい　なにが　あるのかしら……？",
+    "translation": "There’s where I should go...\nAnd then there’s where the alleys lead...\\c\nDon’t you wonder what you\nmight find if you took them?"
+  },
+  {
+    "index": 27,
+    "key": "XY_Story_0315_0027",
+    "original": "ミアレガレットと　シャラサブレの\nつめあわせは　てっぱん　よね！",
+    "translation": "The combo of Lumiose Galettes and\nShalour Sables is the ultimate!"
+  },
+  {
+    "index": 28,
+    "key": "XY_Story_0315_0028",
+    "original": "ここは　ノースサイド　ストリート\\c\nトライアルハウス　や\nグランドホテル　シュールリッシュ\\c\nＴＭＶの　ミアレステーションが\nならぶ　おおどおり",
+    "translation": "This is the North Boulevard.\\c\nIt’s a main street and has the Battle Institute,\nHotel Richissime, and Lumiose Station, where\\r\nyou can catch the TMV super high-speed rail."
+  },
+  {
+    "index": 29,
+    "key": "XY_Story_0315_0029",
+    "original": "ミアレびじゅつかん",
+    "translation": "Lumiose Museum"
+  },
+  {
+    "index": 30,
+    "key": "XY_Story_0315_0030",
+    "original": "カフェ・カンコドール",
+    "translation": "Café Triste"
+  },
+  {
+    "index": 31,
+    "key": "XY_Story_0315_0031",
+    "original": "ポケモンセンター",
+    "translation": "Pokémon Center"
+  },
+  {
+    "index": 32,
+    "key": "XY_Story_0315_0032",
+    "original": "このさき　サウスサイド　ストリート\\c\nポケモンけんきゅうじょ　や\nトレーナープロモ　スタジオが　ならぶ\\r\nミアレ　みなみの　おおどおり",
+    "translation": "South Boulevard Ahead\\c\nLooping around Lumiose City,\nthis major street provides access to the\\r\nSycamore Pokémon Lab and the PR Video Studio."
+  },
+  {
+    "index": 33,
+    "key": "XY_Story_0315_0033",
+    "original": "このさき　オトンヌ　アベニュー\\c\nボールせんもんてん　の　たまや\nきのみジュース　の　しるや\\r\nリストランテ　ニ・リューは　こちら",
+    "translation": "Autumnal Avenue Ahead\\c\nHome to the Poké Ball specialty shop,\nPoké Ball Boutique, the Juice Shoppe--\\r\nfor all of your Berry Juice needs--and\\r\nfine dining at Restaurant Le Yeah."
+  },
+  {
+    "index": 34,
+    "key": "XY_Story_0315_0034",
+    "original": "すぱあ",
+    "translation": "Hsssah!"
+  },
+  {
+    "index": 35,
+    "key": "XY_Story_0315_0035",
+    "original": "ごめんなさい！\nバッグが　いっぱい　みたいですね！",
+    "translation": "Oh. I’m sorry.\nIt looks like your Bag is full!"
+  }
+]

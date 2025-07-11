@@ -1,0 +1,30 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Story_0110_0000",
+    "original": "あなたが　[VAR 0100(0000)]　ね\nようこそ　ポケモンリーグへ\\c\nわたし　してんのうの　ひとり\nほのおの　ポケモンつかい　パキラ",
+    "translation": "You’re the illustrious [VAR 0100(0000)], are you?\nWelcome at last to the Pokémon League.\\c\nI am one of the Elite Four. People know me\nas the Fire-type-Pokémon user, Malva."
+  },
+  {
+    "index": 1,
+    "key": "XY_Story_0110_0001",
+    "original": "ポケモンリーグには\nわたしを　ふくめた　してんのうと\\r\nチャンピオンが　います",
+    "translation": "Here in the Pokémon League, you’ll encounter\nthe four of us--the Elite Four--and our Champion."
+  },
+  {
+    "index": 2,
+    "key": "XY_Story_0110_0002",
+    "original": "チャンピオンに　いどむのであれば\nしてんのうに　しょうりし\\r\nつよさを　しめさねば　なりません\\c\nとはいえ　フレアだんを　くいとめた\nあなたなら　らくしょう　でしょうけど",
+    "translation": "If you hope to meet the Champion and challenge\nher here, you must first defeat the four of us.\\c\nDo your best, because if you can’t impress us with\nyour real strength, you’ll never get to battle her.\\c\nBut it should be a walk in the park for you, right?\nThe “hero[VAR 1100(00FF,0300)]ine” who destroyed big, bad Team Flare."
+  },
+  {
+    "index": 3,
+    "key": "XY_Story_0110_0003",
+    "trash": true
+  },
+  {
+    "index": 4,
+    "key": "XY_Story_0110_0004",
+    "trash": true
+  }
+]

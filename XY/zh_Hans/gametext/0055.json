@@ -1,0 +1,1506 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Game_0055_0000",
+    "trash": true
+  },
+  {
+    "index": 1,
+    "key": "XY_Game_0055_0001",
+    "original": "[VAR 0100(0000)]",
+    "translation": "[VAR 0100(0000)]",
+    "trash": true
+  },
+  {
+    "index": 2,
+    "key": "XY_Game_0055_0002",
+    "original": "おきにいり　とうろく",
+    "translation": "加入收藏列表"
+  },
+  {
+    "index": 3,
+    "key": "XY_Game_0055_0003",
+    "original": "おきにいりリストに\nとうろく　しました！",
+    "translation": "已成功加入收藏列表中！"
+  },
+  {
+    "index": 4,
+    "key": "XY_Game_0055_0004",
+    "original": "おきにいりから　はずす",
+    "translation": "从收藏列表中删除"
+  },
+  {
+    "index": 5,
+    "key": "XY_Game_0055_0005",
+    "original": "おきにいりリストから\nはずしました",
+    "translation": "已从收藏列表中删除！"
+  },
+  {
+    "index": 6,
+    "key": "XY_Game_0055_0006",
+    "original": "であったひと　ごうけい",
+    "translation": "总共遇到的人数："
+  },
+  {
+    "index": 7,
+    "key": "XY_Game_0055_0007",
+    "original": "きょう　であったひと",
+    "translation": "今天遇到的人数："
+  },
+  {
+    "index": 8,
+    "key": "XY_Game_0055_0008",
+    "original": "[VAR 0208(0000,0000)]",
+    "translation": "[VAR 0208(0000,0000)]",
+    "trash": true
+  },
+  {
+    "index": 9,
+    "key": "XY_Game_0055_0009",
+    "original": "しつもんを　えらんで　ください！",
+    "translation": "请选择一个问题。"
+  },
+  {
+    "index": 10,
+    "key": "XY_Game_0055_0010",
+    "original": "こたえを　えらんで　ください！",
+    "translation": "请选择一个回答。"
+  },
+  {
+    "index": 11,
+    "key": "XY_Game_0055_0011",
+    "trash": true
+  },
+  {
+    "index": 12,
+    "key": "XY_Game_0055_0012",
+    "original": "すんでいる　ばしょ１",
+    "translation": "居住地点1"
+  },
+  {
+    "index": 13,
+    "key": "XY_Game_0055_0013",
+    "original": "すんでいる　ばしょ２",
+    "translation": "居住地点2"
+  },
+  {
+    "index": 14,
+    "key": "XY_Game_0055_0014",
+    "original": "ひとことメッセージ",
+    "translation": "信息"
+  },
+  {
+    "index": 15,
+    "key": "XY_Game_0055_0015",
+    "original": "ハッピーサイン",
+    "translation": "签名"
+  },
+  {
+    "index": 16,
+    "key": "XY_Game_0055_0016",
+    "original": "[VAR 018B(0000)]",
+    "translation": "[VAR 018B(0000)]",
+    "trash": true
+  },
+  {
+    "index": 17,
+    "key": "XY_Game_0055_0017",
+    "original": "りれき",
+    "translation": "履历"
+  },
+  {
+    "index": 18,
+    "key": "XY_Game_0055_0018",
+    "original": "つうしん　たいせんで　かったかず",
+    "translation": "通信对战胜利次数"
+  },
+  {
+    "index": 19,
+    "key": "XY_Game_0055_0019",
+    "original": "[VAR 0208(0000,0000)]かい",
+    "translation": "[VAR 0208(0000,0000)]"
+  },
+  {
+    "index": 20,
+    "key": "XY_Game_0055_0020",
+    "original": "つうしん　こうかんした　かいすう",
+    "translation": "通信交换次数"
+  },
+  {
+    "index": 21,
+    "key": "XY_Game_0055_0021",
+    "original": "[VAR 0208(0000,0000)]かい",
+    "translation": "[VAR 0208(0000,0000)]"
+  },
+  {
+    "index": 22,
+    "key": "XY_Game_0055_0022",
+    "trash": true
+  },
+  {
+    "index": 23,
+    "key": "XY_Game_0055_0023",
+    "trash": true
+  },
+  {
+    "index": 24,
+    "key": "XY_Game_0055_0024",
+    "trash": true
+  },
+  {
+    "index": 25,
+    "key": "XY_Game_0055_0025",
+    "trash": true
+  },
+  {
+    "index": 26,
+    "key": "XY_Game_0055_0026",
+    "trash": true
+  },
+  {
+    "index": 27,
+    "key": "XY_Game_0055_0027",
+    "trash": true
+  },
+  {
+    "index": 28,
+    "key": "XY_Game_0055_0028",
+    "trash": true
+  },
+  {
+    "index": 29,
+    "key": "XY_Game_0055_0029",
+    "trash": true
+  },
+  {
+    "index": 30,
+    "key": "XY_Game_0055_0030",
+    "trash": true
+  },
+  {
+    "index": 31,
+    "key": "XY_Game_0055_0031",
+    "trash": true
+  },
+  {
+    "index": 32,
+    "key": "XY_Game_0055_0032",
+    "trash": true
+  },
+  {
+    "index": 33,
+    "key": "XY_Game_0055_0033",
+    "trash": true
+  },
+  {
+    "index": 34,
+    "key": "XY_Game_0055_0034",
+    "trash": true
+  },
+  {
+    "index": 35,
+    "key": "XY_Game_0055_0035",
+    "trash": true
+  },
+  {
+    "index": 36,
+    "key": "XY_Game_0055_0036",
+    "trash": true
+  },
+  {
+    "index": 37,
+    "key": "XY_Game_0055_0037",
+    "trash": true
+  },
+  {
+    "index": 38,
+    "key": "XY_Game_0055_0038",
+    "trash": true
+  },
+  {
+    "index": 39,
+    "key": "XY_Game_0055_0039",
+    "trash": true
+  },
+  {
+    "index": 40,
+    "key": "XY_Game_0055_0040",
+    "trash": true
+  },
+  {
+    "index": 41,
+    "key": "XY_Game_0055_0041",
+    "trash": true
+  },
+  {
+    "index": 42,
+    "key": "XY_Game_0055_0042",
+    "trash": true
+  },
+  {
+    "index": 43,
+    "key": "XY_Game_0055_0043",
+    "trash": true
+  },
+  {
+    "index": 44,
+    "key": "XY_Game_0055_0044",
+    "trash": true
+  },
+  {
+    "index": 45,
+    "key": "XY_Game_0055_0045",
+    "trash": true
+  },
+  {
+    "index": 46,
+    "key": "XY_Game_0055_0046",
+    "trash": true
+  },
+  {
+    "index": 47,
+    "key": "XY_Game_0055_0047",
+    "trash": true
+  },
+  {
+    "index": 48,
+    "key": "XY_Game_0055_0048",
+    "trash": true
+  },
+  {
+    "index": 49,
+    "key": "XY_Game_0055_0049",
+    "trash": true
+  },
+  {
+    "index": 50,
+    "key": "XY_Game_0055_0050",
+    "trash": true
+  },
+  {
+    "index": 51,
+    "key": "XY_Game_0055_0051",
+    "trash": true
+  },
+  {
+    "index": 52,
+    "key": "XY_Game_0055_0052",
+    "trash": true
+  },
+  {
+    "index": 53,
+    "key": "XY_Game_0055_0053",
+    "trash": true
+  },
+  {
+    "index": 54,
+    "key": "XY_Game_0055_0054",
+    "trash": true
+  },
+  {
+    "index": 55,
+    "key": "XY_Game_0055_0055",
+    "trash": true
+  },
+  {
+    "index": 56,
+    "key": "XY_Game_0055_0056",
+    "trash": true
+  },
+  {
+    "index": 57,
+    "key": "XY_Game_0055_0057",
+    "trash": true
+  },
+  {
+    "index": 58,
+    "key": "XY_Game_0055_0058",
+    "trash": true
+  },
+  {
+    "index": 59,
+    "key": "XY_Game_0055_0059",
+    "trash": true
+  },
+  {
+    "index": 60,
+    "key": "XY_Game_0055_0060",
+    "trash": true
+  },
+  {
+    "index": 61,
+    "key": "XY_Game_0055_0061",
+    "trash": true
+  },
+  {
+    "index": 62,
+    "key": "XY_Game_0055_0062",
+    "trash": true
+  },
+  {
+    "index": 63,
+    "key": "XY_Game_0055_0063",
+    "trash": true
+  },
+  {
+    "index": 64,
+    "key": "XY_Game_0055_0064",
+    "original": "ミニアンケート",
+    "translation": "小调查"
+  },
+  {
+    "index": 65,
+    "key": "XY_Game_0055_0065",
+    "original": "タッチして　こたえる",
+    "translation": "请点击你想选择的答案。"
+  },
+  {
+    "index": 66,
+    "key": "XY_Game_0055_0066",
+    "original": "すきな　ファッション",
+    "translation": "您最喜爱的时尚风格是什么样的呢？"
+  },
+  {
+    "index": 67,
+    "key": "XY_Game_0055_0067",
+    "original": "ベーシック",
+    "translation": "普通的"
+  },
+  {
+    "index": 68,
+    "key": "XY_Game_0055_0068",
+    "original": "カラフル",
+    "translation": "色彩斑斓的"
+  },
+  {
+    "index": 69,
+    "key": "XY_Game_0055_0069",
+    "original": "クラシック",
+    "translation": "经典的"
+  },
+  {
+    "index": 70,
+    "key": "XY_Game_0055_0070",
+    "original": "フェミニン",
+    "translation": "有女性气质的"
+  },
+  {
+    "index": 71,
+    "key": "XY_Game_0055_0071",
+    "original": "スポーティ",
+    "translation": "运动系"
+  },
+  {
+    "index": 72,
+    "key": "XY_Game_0055_0072",
+    "original": "エスニック",
+    "translation": "奇异的"
+  },
+  {
+    "index": 73,
+    "key": "XY_Game_0055_0073",
+    "original": "エレガント",
+    "translation": "优雅的"
+  },
+  {
+    "index": 74,
+    "key": "XY_Game_0055_0074",
+    "original": "すきな　いろ",
+    "translation": "您最喜欢的颜色是什么呢？"
+  },
+  {
+    "index": 75,
+    "key": "XY_Game_0055_0075",
+    "original": "あか",
+    "translation": "红色"
+  },
+  {
+    "index": 76,
+    "key": "XY_Game_0055_0076",
+    "original": "ピンク",
+    "translation": "粉色"
+  },
+  {
+    "index": 77,
+    "key": "XY_Game_0055_0077",
+    "original": "オレンジ",
+    "translation": "橙色"
+  },
+  {
+    "index": 78,
+    "key": "XY_Game_0055_0078",
+    "original": "きいろ",
+    "translation": "黄色"
+  },
+  {
+    "index": 79,
+    "key": "XY_Game_0055_0079",
+    "original": "きみどり",
+    "translation": "石灰绿"
+  },
+  {
+    "index": 80,
+    "key": "XY_Game_0055_0080",
+    "original": "みどり",
+    "translation": "绿色"
+  },
+  {
+    "index": 81,
+    "key": "XY_Game_0055_0081",
+    "original": "みずいろ",
+    "translation": "水绿色"
+  },
+  {
+    "index": 82,
+    "key": "XY_Game_0055_0082",
+    "original": "あお",
+    "translation": "品蓝色"
+  },
+  {
+    "index": 83,
+    "key": "XY_Game_0055_0083",
+    "original": "むらさき",
+    "translation": "紫色"
+  },
+  {
+    "index": 84,
+    "key": "XY_Game_0055_0084",
+    "original": "ちゃいろ",
+    "translation": "棕色"
+  },
+  {
+    "index": 85,
+    "key": "XY_Game_0055_0085",
+    "original": "くろ",
+    "translation": "黑色"
+  },
+  {
+    "index": 86,
+    "key": "XY_Game_0055_0086",
+    "original": "しろ",
+    "translation": "白色"
+  },
+  {
+    "index": 87,
+    "key": "XY_Game_0055_0087",
+    "original": "グレー",
+    "translation": "灰色"
+  },
+  {
+    "index": 88,
+    "key": "XY_Game_0055_0088",
+    "original": "すきな　ポケモンの　タイプ",
+    "translation": "您最喜欢的宝可梦的属性是什么呢？"
+  },
+  {
+    "index": 89,
+    "key": "XY_Game_0055_0089",
+    "original": "ノーマル",
+    "translation": "一般属性"
+  },
+  {
+    "index": 90,
+    "key": "XY_Game_0055_0090",
+    "original": "ほのお",
+    "translation": "火属性"
+  },
+  {
+    "index": 91,
+    "key": "XY_Game_0055_0091",
+    "original": "みず",
+    "translation": "水属性"
+  },
+  {
+    "index": 92,
+    "key": "XY_Game_0055_0092",
+    "original": "くさ",
+    "translation": "草属性"
+  },
+  {
+    "index": 93,
+    "key": "XY_Game_0055_0093",
+    "original": "でんき",
+    "translation": "电属性"
+  },
+  {
+    "index": 94,
+    "key": "XY_Game_0055_0094",
+    "original": "こおり",
+    "translation": "冰属性"
+  },
+  {
+    "index": 95,
+    "key": "XY_Game_0055_0095",
+    "original": "かくとう",
+    "translation": "格斗属性"
+  },
+  {
+    "index": 96,
+    "key": "XY_Game_0055_0096",
+    "original": "どく",
+    "translation": "毒属性"
+  },
+  {
+    "index": 97,
+    "key": "XY_Game_0055_0097",
+    "original": "じめん",
+    "translation": "地面属性"
+  },
+  {
+    "index": 98,
+    "key": "XY_Game_0055_0098",
+    "original": "ひこう",
+    "translation": "飞行属性"
+  },
+  {
+    "index": 99,
+    "key": "XY_Game_0055_0099",
+    "original": "エスパー",
+    "translation": "超能力属性"
+  },
+  {
+    "index": 100,
+    "key": "XY_Game_0055_0100",
+    "original": "むし",
+    "translation": "虫属性"
+  },
+  {
+    "index": 101,
+    "key": "XY_Game_0055_0101",
+    "original": "いわ",
+    "translation": "岩石属性"
+  },
+  {
+    "index": 102,
+    "key": "XY_Game_0055_0102",
+    "original": "ゴースト",
+    "translation": "幽灵属性"
+  },
+  {
+    "index": 103,
+    "key": "XY_Game_0055_0103",
+    "original": "ドラゴン",
+    "translation": "龙属性"
+  },
+  {
+    "index": 104,
+    "key": "XY_Game_0055_0104",
+    "original": "あく",
+    "translation": "恶属性"
+  },
+  {
+    "index": 105,
+    "key": "XY_Game_0055_0105",
+    "original": "はがね",
+    "translation": "钢属性"
+  },
+  {
+    "index": 106,
+    "key": "XY_Game_0055_0106",
+    "original": "フェアリー",
+    "translation": "妖精属性"
+  },
+  {
+    "index": 107,
+    "key": "XY_Game_0055_0107",
+    "original": "なにを　するひと？",
+    "translation": "您的工作是什么呢？"
+  },
+  {
+    "index": 108,
+    "key": "XY_Game_0055_0108",
+    "original": "べんきょうする",
+    "translation": "学生"
+  },
+  {
+    "index": 109,
+    "key": "XY_Game_0055_0109",
+    "original": "オフィスではたらく",
+    "translation": "办公室白领"
+  },
+  {
+    "index": 110,
+    "key": "XY_Game_0055_0110",
+    "original": "そとではたらく",
+    "translation": "户外工作者"
+  },
+  {
+    "index": 111,
+    "key": "XY_Game_0055_0111",
+    "original": "いえではたらく",
+    "translation": "在家工作"
+  },
+  {
+    "index": 112,
+    "key": "XY_Game_0055_0112",
+    "original": "なにかをつくる",
+    "translation": "制造物品"
+  },
+  {
+    "index": 113,
+    "key": "XY_Game_0055_0113",
+    "original": "けいえいする",
+    "translation": "管理事务"
+  },
+  {
+    "index": 114,
+    "key": "XY_Game_0055_0114",
+    "original": "アーティスト",
+    "translation": "搞艺术"
+  },
+  {
+    "index": 115,
+    "key": "XY_Game_0055_0115",
+    "original": "アルバイト",
+    "translation": "做兼职"
+  },
+  {
+    "index": 116,
+    "key": "XY_Game_0055_0116",
+    "original": "ものを　なおす",
+    "translation": "修理"
+  },
+  {
+    "index": 117,
+    "key": "XY_Game_0055_0117",
+    "original": "ひとをなおす",
+    "translation": "医疗工作"
+  },
+  {
+    "index": 118,
+    "key": "XY_Game_0055_0118",
+    "original": "けんきゅうする",
+    "translation": "研究工作"
+  },
+  {
+    "index": 119,
+    "key": "XY_Game_0055_0119",
+    "original": "きゅうじつの　すごしかた",
+    "translation": "您空闲的时候喜欢做些什么呢？"
+  },
+  {
+    "index": 120,
+    "key": "XY_Game_0055_0120",
+    "original": "スポーツ",
+    "translation": "做运动"
+  },
+  {
+    "index": 121,
+    "key": "XY_Game_0055_0121",
+    "original": "どくしょ",
+    "translation": "读书"
+  },
+  {
+    "index": 122,
+    "key": "XY_Game_0055_0122",
+    "original": "えいが",
+    "translation": "看电影"
+  },
+  {
+    "index": 123,
+    "key": "XY_Game_0055_0123",
+    "original": "ショッピング",
+    "translation": "购物"
+  },
+  {
+    "index": 124,
+    "key": "XY_Game_0055_0124",
+    "original": "おしゃべり",
+    "translation": "聊天"
+  },
+  {
+    "index": 125,
+    "key": "XY_Game_0055_0125",
+    "original": "インターネット",
+    "translation": "上网"
+  },
+  {
+    "index": 126,
+    "key": "XY_Game_0055_0126",
+    "original": "ゲーム",
+    "translation": "玩电子游戏"
+  },
+  {
+    "index": 127,
+    "key": "XY_Game_0055_0127",
+    "original": "べんきょう",
+    "translation": "学习"
+  },
+  {
+    "index": 128,
+    "key": "XY_Game_0055_0128",
+    "original": "かじ",
+    "translation": "做家务"
+  },
+  {
+    "index": 129,
+    "key": "XY_Game_0055_0129",
+    "original": "ねている",
+    "translation": "睡觉"
+  },
+  {
+    "index": 130,
+    "key": "XY_Game_0055_0130",
+    "original": "たべる",
+    "translation": "吃东西"
+  },
+  {
+    "index": 131,
+    "key": "XY_Game_0055_0131",
+    "original": "せいかく",
+    "translation": "您的性格是怎么样的呢？"
+  },
+  {
+    "index": 132,
+    "key": "XY_Game_0055_0132",
+    "original": "がんばりや",
+    "translation": "勤奋"
+  },
+  {
+    "index": 133,
+    "key": "XY_Game_0055_0133",
+    "original": "さみしがり",
+    "translation": "怕寂寞"
+  },
+  {
+    "index": 134,
+    "key": "XY_Game_0055_0134",
+    "original": "ゆうかん",
+    "translation": "勇敢"
+  },
+  {
+    "index": 135,
+    "key": "XY_Game_0055_0135",
+    "original": "いじっぱり",
+    "translation": "固执"
+  },
+  {
+    "index": 136,
+    "key": "XY_Game_0055_0136",
+    "original": "やんちゃ",
+    "translation": "顽皮"
+  },
+  {
+    "index": 137,
+    "key": "XY_Game_0055_0137",
+    "original": "ずぶとい",
+    "translation": "大胆"
+  },
+  {
+    "index": 138,
+    "key": "XY_Game_0055_0138",
+    "original": "すなお",
+    "translation": "坦率"
+  },
+  {
+    "index": 139,
+    "key": "XY_Game_0055_0139",
+    "original": "のんき",
+    "translation": "悠闲"
+  },
+  {
+    "index": 140,
+    "key": "XY_Game_0055_0140",
+    "original": "わんぱく",
+    "translation": "淘气"
+  },
+  {
+    "index": 141,
+    "key": "XY_Game_0055_0141",
+    "original": "のうてんき",
+    "translation": "乐天"
+  },
+  {
+    "index": 142,
+    "key": "XY_Game_0055_0142",
+    "original": "おくびょう",
+    "translation": "胆小"
+  },
+  {
+    "index": 143,
+    "key": "XY_Game_0055_0143",
+    "original": "せっかち",
+    "translation": "急躁"
+  },
+  {
+    "index": 144,
+    "key": "XY_Game_0055_0144",
+    "original": "まじめ",
+    "translation": "认真"
+  },
+  {
+    "index": 145,
+    "key": "XY_Game_0055_0145",
+    "original": "ようき",
+    "translation": "爽朗"
+  },
+  {
+    "index": 146,
+    "key": "XY_Game_0055_0146",
+    "original": "むじゃき",
+    "translation": "天真"
+  },
+  {
+    "index": 147,
+    "key": "XY_Game_0055_0147",
+    "original": "ひかえめ",
+    "translation": "内敛"
+  },
+  {
+    "index": 148,
+    "key": "XY_Game_0055_0148",
+    "original": "おっとり",
+    "translation": "慢吞吞"
+  },
+  {
+    "index": 149,
+    "key": "XY_Game_0055_0149",
+    "original": "れいせい",
+    "translation": "冷静"
+  },
+  {
+    "index": 150,
+    "key": "XY_Game_0055_0150",
+    "original": "てれや",
+    "translation": "害羞"
+  },
+  {
+    "index": 151,
+    "key": "XY_Game_0055_0151",
+    "original": "うっかりや",
+    "translation": "马虎"
+  },
+  {
+    "index": 152,
+    "key": "XY_Game_0055_0152",
+    "original": "おだやか",
+    "translation": "温和"
+  },
+  {
+    "index": 153,
+    "key": "XY_Game_0055_0153",
+    "original": "おとなしい",
+    "translation": "温顺"
+  },
+  {
+    "index": 154,
+    "key": "XY_Game_0055_0154",
+    "original": "なまいき",
+    "translation": "自大"
+  },
+  {
+    "index": 155,
+    "key": "XY_Game_0055_0155",
+    "original": "しんちょう",
+    "translation": "慎重"
+  },
+  {
+    "index": 156,
+    "key": "XY_Game_0055_0156",
+    "original": "きまぐれ",
+    "translation": "浮躁"
+  },
+  {
+    "index": 157,
+    "key": "XY_Game_0055_0157",
+    "original": "すきな　おんがく",
+    "translation": "您最喜爱的音乐类型是什么呢？"
+  },
+  {
+    "index": 158,
+    "key": "XY_Game_0055_0158",
+    "original": "ポップス",
+    "translation": "流行"
+  },
+  {
+    "index": 159,
+    "key": "XY_Game_0055_0159",
+    "original": "ロック",
+    "translation": "摇滚"
+  },
+  {
+    "index": 160,
+    "key": "XY_Game_0055_0160",
+    "original": "ジャズ",
+    "translation": "爵士"
+  },
+  {
+    "index": 161,
+    "key": "XY_Game_0055_0161",
+    "original": "クラシック",
+    "translation": "经典"
+  },
+  {
+    "index": 162,
+    "key": "XY_Game_0055_0162",
+    "original": "エレクトロニック",
+    "translation": "电子乐"
+  },
+  {
+    "index": 163,
+    "key": "XY_Game_0055_0163",
+    "original": "ソウル",
+    "translation": "灵魂音乐"
+  },
+  {
+    "index": 164,
+    "key": "XY_Game_0055_0164",
+    "original": "ヒップホップ",
+    "translation": "嘻哈乐"
+  },
+  {
+    "index": 165,
+    "key": "XY_Game_0055_0165",
+    "original": "ワールド",
+    "translation": "世界"
+  },
+  {
+    "index": 166,
+    "key": "XY_Game_0055_0166",
+    "original": "ダンス",
+    "translation": "舞曲"
+  },
+  {
+    "index": 167,
+    "key": "XY_Game_0055_0167",
+    "original": "アニメ",
+    "translation": "电视剧主题曲"
+  },
+  {
+    "index": 168,
+    "key": "XY_Game_0055_0168",
+    "original": "ゲーム",
+    "translation": "游戏音乐"
+  },
+  {
+    "index": 169,
+    "key": "XY_Game_0055_0169",
+    "original": "ポケモンの　すきな　ところ",
+    "translation": "您最喜欢《精灵宝可梦》的哪个方面呢？"
+  },
+  {
+    "index": 170,
+    "key": "XY_Game_0055_0170",
+    "original": "おはなし",
+    "translation": "故事情节"
+  },
+  {
+    "index": 171,
+    "key": "XY_Game_0055_0171",
+    "original": "キャラクター",
+    "translation": "人物"
+  },
+  {
+    "index": 172,
+    "key": "XY_Game_0055_0172",
+    "original": "しょうぶ",
+    "translation": "对战"
+  },
+  {
+    "index": 173,
+    "key": "XY_Game_0055_0173",
+    "original": "こうかん",
+    "translation": "交换"
+  },
+  {
+    "index": 174,
+    "key": "XY_Game_0055_0174",
+    "original": "ずかん",
+    "translation": "图鉴"
+  },
+  {
+    "index": 175,
+    "key": "XY_Game_0055_0175",
+    "original": "そだてる",
+    "translation": "培养宝可梦的过程"
+  },
+  {
+    "index": 176,
+    "key": "XY_Game_0055_0176",
+    "original": "ポケパルレ",
+    "translation": "宝可拍乐乐"
+  },
+  {
+    "index": 177,
+    "key": "XY_Game_0055_0177",
+    "original": "つうしんであそぶ",
+    "translation": "通讯"
+  },
+  {
+    "index": 178,
+    "key": "XY_Game_0055_0178",
+    "original": "スパトレ",
+    "translation": "超级特训"
+  },
+  {
+    "index": 179,
+    "key": "XY_Game_0055_0179",
+    "original": "すきな　おはなし",
+    "translation": "您喜欢哪种故事呢？"
+  },
+  {
+    "index": 180,
+    "key": "XY_Game_0055_0180",
+    "original": "コメディ",
+    "translation": "喜剧"
+  },
+  {
+    "index": 181,
+    "key": "XY_Game_0055_0181",
+    "original": "アクション",
+    "translation": "动作"
+  },
+  {
+    "index": 182,
+    "key": "XY_Game_0055_0182",
+    "original": "ラブストーリー",
+    "translation": "爱情"
+  },
+  {
+    "index": 183,
+    "key": "XY_Game_0055_0183",
+    "original": "ヒューマン",
+    "translation": "人生剧"
+  },
+  {
+    "index": 184,
+    "key": "XY_Game_0055_0184",
+    "original": "ドキュメンタリー",
+    "translation": "纪录片"
+  },
+  {
+    "index": 185,
+    "key": "XY_Game_0055_0185",
+    "original": "アート",
+    "translation": "艺术"
+  },
+  {
+    "index": 186,
+    "key": "XY_Game_0055_0186",
+    "original": "ＳＦ",
+    "translation": "科幻"
+  },
+  {
+    "index": 187,
+    "key": "XY_Game_0055_0187",
+    "original": "ホラー",
+    "translation": "恐怖"
+  },
+  {
+    "index": 188,
+    "key": "XY_Game_0055_0188",
+    "original": "バラエティ",
+    "translation": "闹剧"
+  },
+  {
+    "index": 189,
+    "key": "XY_Game_0055_0189",
+    "original": "だいじに　していること",
+    "translation": "什么对您最重要呢？"
+  },
+  {
+    "index": 190,
+    "key": "XY_Game_0055_0190",
+    "original": "じぶん",
+    "translation": "自己"
+  },
+  {
+    "index": 191,
+    "key": "XY_Game_0055_0191",
+    "original": "かぞく",
+    "translation": "家庭"
+  },
+  {
+    "index": 192,
+    "key": "XY_Game_0055_0192",
+    "original": "ゆうじょう",
+    "translation": "友谊"
+  },
+  {
+    "index": 193,
+    "key": "XY_Game_0055_0193",
+    "original": "あいじょう",
+    "translation": "爱情"
+  },
+  {
+    "index": 194,
+    "key": "XY_Game_0055_0194",
+    "original": "しごと",
+    "translation": "工作"
+  },
+  {
+    "index": 195,
+    "key": "XY_Game_0055_0195",
+    "original": "しゅみ",
+    "translation": "爱好"
+  },
+  {
+    "index": 196,
+    "key": "XY_Game_0055_0196",
+    "original": "べんきょう",
+    "translation": "学习"
+  },
+  {
+    "index": 197,
+    "key": "XY_Game_0055_0197",
+    "original": "おかね",
+    "translation": "金钱"
+  },
+  {
+    "index": 198,
+    "key": "XY_Game_0055_0198",
+    "original": "じかん",
+    "translation": "时间"
+  },
+  {
+    "index": 199,
+    "key": "XY_Game_0055_0199",
+    "original": "しょうぶの　スタイル",
+    "translation": "您通常喜欢怎么对战呢？"
+  },
+  {
+    "index": 200,
+    "key": "XY_Game_0055_0200",
+    "original": "ダメージじゅうし",
+    "translation": "注重攻击"
+  },
+  {
+    "index": 201,
+    "key": "XY_Game_0055_0201",
+    "original": "トリッキーにたたかう",
+    "translation": "使用很多花招"
+  },
+  {
+    "index": 202,
+    "key": "XY_Game_0055_0202",
+    "original": "うんまかせ",
+    "translation": "碰运气"
+  },
+  {
+    "index": 203,
+    "key": "XY_Game_0055_0203",
+    "original": "こだわりのポケモン",
+    "translation": "用我最喜爱的宝可梦"
+  },
+  {
+    "index": 204,
+    "key": "XY_Game_0055_0204",
+    "original": "ひみつ！",
+    "translation": "这是秘密！"
+  },
+  {
+    "index": 205,
+    "key": "XY_Game_0055_0205",
+    "original": "すきな　じかん",
+    "translation": "您最喜欢一天中的哪段时间呢？"
+  },
+  {
+    "index": 206,
+    "key": "XY_Game_0055_0206",
+    "original": "あさ",
+    "translation": "早晨"
+  },
+  {
+    "index": 207,
+    "key": "XY_Game_0055_0207",
+    "original": "ひる",
+    "translation": "中午"
+  },
+  {
+    "index": 208,
+    "key": "XY_Game_0055_0208",
+    "original": "ゆうがた",
+    "translation": "晚上"
+  },
+  {
+    "index": 209,
+    "key": "XY_Game_0055_0209",
+    "original": "よる",
+    "translation": "夜里"
+  },
+  {
+    "index": 210,
+    "key": "XY_Game_0055_0210",
+    "original": "よくつかう　どうぐ",
+    "translation": "以下哪种道具是您最经常使用的呢？"
+  },
+  {
+    "index": 211,
+    "key": "XY_Game_0055_0211",
+    "original": "タウンマップ",
+    "translation": "城镇地图"
+  },
+  {
+    "index": 212,
+    "key": "XY_Game_0055_0212",
+    "original": "ダウジングマシン",
+    "translation": "探宝器"
+  },
+  {
+    "index": 213,
+    "key": "XY_Game_0055_0213",
+    "original": "じてんしゃ",
+    "translation": "自行车"
+  },
+  {
+    "index": 214,
+    "key": "XY_Game_0055_0214",
+    "original": "ローラースケート",
+    "translation": "轮滑鞋"
+  },
+  {
+    "index": 215,
+    "key": "XY_Game_0055_0215",
+    "original": "つりざお",
+    "translation": "钓竿"
+  },
+  {
+    "index": 216,
+    "key": "XY_Game_0055_0216",
+    "original": "ポケトレ",
+    "translation": "宝可追踪"
+  },
+  {
+    "index": 217,
+    "key": "XY_Game_0055_0217",
+    "original": "バトルレコーダー",
+    "translation": "对战记录器"
+  },
+  {
+    "index": 218,
+    "key": "XY_Game_0055_0218",
+    "original": "すきな　ばしょ",
+    "translation": "您最喜欢的地点是哪里呢？"
+  },
+  {
+    "index": 219,
+    "key": "XY_Game_0055_0219",
+    "original": "じぶんのへや",
+    "translation": "我自己的房间"
+  },
+  {
+    "index": 220,
+    "key": "XY_Game_0055_0220",
+    "original": "がっこう",
+    "translation": "学校"
+  },
+  {
+    "index": 221,
+    "key": "XY_Game_0055_0221",
+    "original": "しょくば",
+    "translation": "工作地点"
+  },
+  {
+    "index": 222,
+    "key": "XY_Game_0055_0222",
+    "original": "こうえん",
+    "translation": "公园"
+  },
+  {
+    "index": 223,
+    "key": "XY_Game_0055_0223",
+    "original": "えき",
+    "translation": "车站"
+  },
+  {
+    "index": 224,
+    "key": "XY_Game_0055_0224",
+    "original": "デパート",
+    "translation": "商店"
+  },
+  {
+    "index": 225,
+    "key": "XY_Game_0055_0225",
+    "original": "カフェ",
+    "translation": "咖啡厅"
+  },
+  {
+    "index": 226,
+    "key": "XY_Game_0055_0226",
+    "original": "とかい",
+    "translation": "城市"
+  },
+  {
+    "index": 227,
+    "key": "XY_Game_0055_0227",
+    "original": "いなか",
+    "translation": "乡村"
+  },
+  {
+    "index": 228,
+    "key": "XY_Game_0055_0228",
+    "original": "ポケモンセンター",
+    "translation": "宝可梦中心"
+  },
+  {
+    "index": 229,
+    "key": "XY_Game_0055_0229",
+    "original": "わたしの　ひみつ",
+    "translation": "您有什么秘密呢？"
+  },
+  {
+    "index": 230,
+    "key": "XY_Game_0055_0230",
+    "original": "ほんとは　おとこのこ！",
+    "translation": "我其实是个汉子啦！"
+  },
+  {
+    "index": 231,
+    "key": "XY_Game_0055_0231",
+    "original": "ほんとは　おんなのこ！",
+    "translation": "人家其实是个妹子啦！"
+  },
+  {
+    "index": 232,
+    "key": "XY_Game_0055_0232",
+    "original": "じつは　こどもが　います",
+    "translation": "我其实已经有自己的孩子了！"
+  },
+  {
+    "index": 233,
+    "key": "XY_Game_0055_0233",
+    "original": "じつは　まごが　います",
+    "translation": "我其实已经有自己的孙子了！"
+  },
+  {
+    "index": 234,
+    "key": "XY_Game_0055_0234",
+    "original": "すきなひとが　います",
+    "translation": "我有喜欢的人了！"
+  },
+  {
+    "index": 235,
+    "key": "XY_Game_0055_0235",
+    "original": "ボーイフレンドが　います",
+    "translation": "我其实有个男朋友！"
+  },
+  {
+    "index": 236,
+    "key": "XY_Game_0055_0236",
+    "original": "ガールフレンドが　います",
+    "translation": "我其实有个女朋友！"
+  },
+  {
+    "index": 237,
+    "key": "XY_Game_0055_0237",
+    "original": "みんなに　おねがい！",
+    "translation": "您想让其他人做些什么呢？"
+  },
+  {
+    "index": 238,
+    "key": "XY_Game_0055_0238",
+    "original": "たいせん　したいです！",
+    "translation": "和我对战"
+  },
+  {
+    "index": 239,
+    "key": "XY_Game_0055_0239",
+    "original": "こうかん　したいです！",
+    "translation": "和我交换宝可梦"
+  },
+  {
+    "index": 240,
+    "key": "XY_Game_0055_0240",
+    "original": "おしゃれに　ちゅうもく　して！",
+    "translation": "关注我的时尚风格"
+  },
+  {
+    "index": 241,
+    "key": "XY_Game_0055_0241",
+    "original": "トレーナープロモを　みて！",
+    "translation": "看看我的训练家宣传影片"
+  },
+  {
+    "index": 242,
+    "key": "XY_Game_0055_0242",
+    "original": "きがるに　なんでも　さそってね！",
+    "translation": "邀请我出去玩"
+  },
+  {
+    "index": 243,
+    "key": "XY_Game_0055_0243",
+    "original": "ひとりに　してください……",
+    "translation": "不要管我……"
+  },
+  {
+    "index": 244,
+    "key": "XY_Game_0055_0244",
+    "trash": true
+  },
+  {
+    "index": 245,
+    "key": "XY_Game_0055_0245",
+    "trash": true
+  },
+  {
+    "index": 246,
+    "key": "XY_Game_0055_0246",
+    "trash": true
+  },
+  {
+    "index": 247,
+    "key": "XY_Game_0055_0247",
+    "trash": true
+  },
+  {
+    "index": 248,
+    "key": "XY_Game_0055_0248",
+    "trash": true
+  },
+  {
+    "index": 249,
+    "key": "XY_Game_0055_0249",
+    "original": "じぶんの　プロフィールを\nへんしゅう　することが　できます",
+    "translation": "您可以在这里编辑您的个人简介。"
+  },
+  {
+    "index": 250,
+    "key": "XY_Game_0055_0250",
+    "original": "[VAR 0204(0000,0000)]",
+    "translation": "[VAR 0204(0000,0000)]",
+    "trash": true
+  },
+  {
+    "index": 251,
+    "key": "XY_Game_0055_0251",
+    "original": "[VAR 0204(0000,0000)]",
+    "translation": "[VAR 0204(0000,0000)]",
+    "trash": true
+  },
+  {
+    "index": 252,
+    "key": "XY_Game_0055_0252",
+    "original": "プレイじかん",
+    "translation": "游戏时间"
+  },
+  {
+    "index": 253,
+    "key": "XY_Game_0055_0253",
+    "original": "[VAR 0202(0000)]:[VAR 0201(0001)]",
+    "translation": "[VAR 0202(0000)]:[VAR 0201(0001)]"
+  },
+  {
+    "index": 254,
+    "key": "XY_Game_0055_0254",
+    "original": "みんなに　つたえたい\nひとことメッセージ　は？",
+    "translation": "您想对大家说什么呢？"
+  },
+  {
+    "index": 255,
+    "key": "XY_Game_0055_0255",
+    "original": "フリーワード　にゅうりょく",
+    "translation": "输入您想说的话"
+  },
+  {
+    "index": 256,
+    "key": "XY_Game_0055_0256",
+    "original": "SDカードの ファイルに\nはそんが　みつかりました……",
+    "translation": "SD卡上的数据已经损坏了……"
+  },
+  {
+    "index": 257,
+    "key": "XY_Game_0055_0257",
+    "original": "データを　けしています\nSDカードを　ぬかないで　ください……",
+    "translation": "正在删除数据……\n请不要拔掉SD卡……"
+  }
+]

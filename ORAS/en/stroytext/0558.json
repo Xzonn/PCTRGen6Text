@@ -1,0 +1,254 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Story_0558_0000",
+    "original": "こくばんに\nポケモンが　たたかってるときに　おこる\\r\nじょうたいの　へんかに　ついて　かかれてる",
+    "translation": "The blackboard lists status changes\nthat may affect Pokémon in battle."
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Story_0558_0001",
+    "original": "どの　こうもくを　みますか？",
+    "translation": "Which topic do you want to read about?"
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Story_0558_0002",
+    "original": "どく",
+    "translation": "Poisoned"
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Story_0558_0003",
+    "original": "まひ",
+    "translation": "Paralysis"
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Story_0558_0004",
+    "original": "ねむり",
+    "translation": "Sleep"
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Story_0558_0005",
+    "original": "やけど",
+    "translation": "Burned"
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Story_0558_0006",
+    "original": "こおり",
+    "translation": "Frozen"
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Story_0558_0007",
+    "original": "やめる",
+    "translation": "Cancel"
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Story_0558_0008",
+    "original": "どくを　うけると\nたいりょくが　へっていきます\\c\nせんとうの　あとも　どくは　のこってしまいます\nどくけしで　なおしましょう",
+    "translation": "If a Pokémon is poisoned, it will steadily lose HP.\nThe poison won’t disappear after the battle, either.\\c\nHeal the condition using an Antidote."
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Story_0558_0009",
+    "original": "まひすると　すばやさが　さがり\nときどき　わざが　だせなくなります\\c\nたたかい　おわっても　まひした　ままです\nまひなおしで　なおしましょう",
+    "translation": "Paralysis reduces the Speed stat of a Pokémon\nand may prevent it from making any moves.\\c\nParalysis also lingers after battle, so use a\nParalyze Heal to free your Pokémon from it."
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Story_0558_0010",
+    "original": "ねむって　しまうと\nその　あいだ　こうげき　できません\\c\nじぶんで　めざめることも　ありますが\nねむったまま　せんとうが　おわると\\r\nそのあとも　ずっと　ねむっています\\c\nねむけざましで　おこして　あげましょう",
+    "translation": "If a Pokémon falls asleep, it will be unable to\nattack as long as it is sleeping.\\c\nThe Pokémon may wake up on its own, but if the\nbattle ends while it is sleeping, it will stay asleep.\\c\nYou can wake it up using an Awakening."
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Story_0558_0011",
+    "original": "やけどは　こうげきりょくが　さがるだけでなく\nたいりょくも　どんどん　へっていきます\\c\nせんとうが　おわっても　やけどの　ままです\nやけどなおしで　なおしましょう",
+    "translation": "A burn reduces a Pokémon’s Attack stat and\nsteadily reduces its HP. It will remain after battle.\\c\nYou can cure a burn using a Burn Heal."
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Story_0558_0012",
+    "original": "こおって　しまうと　なにも　できなくなります\\c\nたたかい　おわっても　こおりついた　ままです\nこおりなおしで　とかしましょう",
+    "translation": "If a Pokémon is frozen, it becomes\ncompletely helpless.\\c\nIt will remain frozen after battle.\nThaw it out using an Ice Heal."
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Story_0558_0013",
+    "original": "べんきょうを　しない　せいと　には\nわたくしの　ツメの　あかを\\r\nせんじて　のませちゃるわい！\\c\nきみが　べんきょう　する　しないは\nこの　どうぐを　つかいこなせるか　どうかで\\r\nわかること　ぢゃろう！",
+    "translation": "Students who don’t study get a little\ntaste of my Quick Claw, you see.\\c\nWhether or not you are a good student\nwill be evident from the way you use\\r\nthis item."
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Story_0558_0014",
+    "original": "ポケモンに　せんせいのツメを　もたせると\nときどき　すばやくなって\\r\nせんせい　こうげきを　するのぢゃ！\\c\nこのように　ポケモンに　もたせる\nどうぐの　こと　だけでも\\r\nべんきょう　することは　いっぱい　なんぢゃぞ！",
+    "translation": "A Pokémon holding the Quick Claw will\noccasionally speed up and get to move\\r\nbefore its opponent, you see.\\c\nThere are many other items that are\nmeant to be held by Pokémon.\\c\nJust those alone will give you many\ntopics to study!"
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Story_0558_0015",
+    "original": "いま　ともだちと\nポケモンを　こうかん　してるんだ！",
+    "translation": "I’m trading Pokémon with my friend\nright now."
+  },
+  {
+    "index": 16,
+    "key": "ORAS_Story_0558_0016",
+    "original": "ほしかった　タネボーちゃん　が\nやっと　てに　はいるよ！",
+    "translation": "I always wanted a Seedot, and\nI’m finally getting one!"
+  },
+  {
+    "index": 17,
+    "key": "ORAS_Story_0558_0017",
+    "original": "ポケモンも　どうぐ　もてるけど\nキズぐすりとか　どくけしとか\\r\nひとが　つくった　どうぐは\\r\nつかいかたが　わからない　みたい",
+    "translation": "Pokémon can hold items, but they\ndon’t know what to do with man-made\\r\nitems like Potions and Antidotes."
+  },
+  {
+    "index": 18,
+    "key": "ORAS_Story_0558_0018",
+    "original": "ポケモンの　わざで\nこんらん　することが　あるでしょ？\\c\nこんらん　すると　たまに　まちがえて\nじぶんを　こうげき　しちゃうの……\\c\nでも　いちどでも　せんとうから　はなれると\nもとに　もどるわよ！",
+    "translation": "You know how some Pokémon moves\ncan confuse a Pokémon?\\c\nA confused Pokémon will sometimes\nattack itself without meaning to.\\c\nBut once it leaves battle,\nit will return to normal."
+  },
+  {
+    "index": 19,
+    "key": "ORAS_Story_0558_0019",
+    "original": "……ポケモンに　きのみを　もたせると\nじぶんで　たいりょくを　かいふくする\\c\nポケモンが　もてる　どうぐは\nほかにも　たくさん……\\c\nノートを　ちゃんと　とるのは\nたいへんだなあ……",
+    "translation": "A Pokémon holding a Berry will\nheal itself...\\c\nThere are many kinds of items that\nPokémon can hold...\\c\nBoy, it sure is hard taking all\nthese notes..."
+  },
+  {
+    "index": 20,
+    "key": "ORAS_Story_0558_0020",
+    "original": "このコの　ノートだ　……\\c\n『ポケモンは　モンスターボールで　つかまえて\nどうじに　６ぴき　もちあるける\\c\nそうして　つかまえた　ポケモンを\nそだてて　たたかわせる　ひとを\\r\nポケモントレーナーと　いう\\c\nかくちの　ポケモンジムに　いる\nつよい　トレーナーや\\r\nジムリーダーに　かつこと！\\c\nそれが　ポケモントレーナーの\nおおきな　もくひょうの　ひとつ",
+    "translation": "It’s this student’s notebook...\\c\nPokémon are to be caught using Poké Balls.\nUp to six Pokémon can accompany a Trainer.\\c\nA Trainer is someone who catches Pokémon, raises them,\nand battles with them.\\c\nA Trainer’s mission is to defeat the strong Trainers and\nGym Leaders who await challengers in Pokémon Gyms."
+  },
+  {
+    "index": 21,
+    "key": "ORAS_Story_0558_0021",
+    "original": "おっと　へんなおじさん　じゃない\nぼくは　ここの　こうちょう　だよ\\c\nその　しょうこに　ぼくの　ちしきを\nひろうして　あげちゃおう",
+    "translation": "Hey. I’m not a weird man.\nI’m the head of this school.\\c\nTo prove that, I’ll share some\nknowledge with you."
+  },
+  {
+    "index": 22,
+    "key": "ORAS_Story_0558_0022",
+    "original": "ホウエンちほうで　もらえる\nかずかずの　ジムバッジ！\\r\nせつめい　しちゃうぞ？",
+    "translation": "I’ll explain about various Badges\nyou can get in the Hoenn region!"
+  },
+  {
+    "index": 23,
+    "key": "ORAS_Story_0558_0023",
+    "original": "つまんないな　さびしいな\nしりたくなったら　またきてね！",
+    "translation": "I feel a bit bored and lonely.\\c\nIf you want to know about them,\nplease come back!"
+  },
+  {
+    "index": 24,
+    "key": "ORAS_Story_0558_0024",
+    "original": "ストーンバッジを　もっていると\nレベル２０までの　ポケモンが\\r\nすなおに　めいれいを　きいてくれちゃうのだ",
+    "translation": "If you have a Stone Badge, Pokémon up to\nLv. 20 will obey your every command."
+  },
+  {
+    "index": 25,
+    "key": "ORAS_Story_0558_0025",
+    "original": "ナックルバッジを　もっていると\nレベル３０までの　ポケモンが\\r\nすなおに　めいれいを　きいてくれちゃうのだ",
+    "translation": "If you have a Knuckle Badge, Pokémon up to\nLv. 30 will obey your every command."
+  },
+  {
+    "index": 26,
+    "key": "ORAS_Story_0558_0026",
+    "original": "ダイナモバッジを　もっていると\nレベル４０までの　ポケモンが\\r\nすなおに　めいれいを　きいてくれちゃうのだ",
+    "translation": "If you have a Dynamo Badge, Pokémon up to\nLv. 40 will obey your every command."
+  },
+  {
+    "index": 27,
+    "key": "ORAS_Story_0558_0027",
+    "original": "ヒートバッジを　もっていると\nレベル５０までの　ポケモンが\\r\nすなおに　めいれいを　きいてくれちゃうのだ",
+    "translation": "If you have a Heat Badge, Pokémon up to\nLv. 50 will obey your every command."
+  },
+  {
+    "index": 28,
+    "key": "ORAS_Story_0558_0028",
+    "original": "バランスバッジを　もっていると\nレベル６０までの　ポケモンが\\r\nすなおに　めいれいを　きいてくれちゃうのだ",
+    "translation": "If you have a Balance Badge, Pokémon up to\nLv. 60 will obey your every command."
+  },
+  {
+    "index": 29,
+    "key": "ORAS_Story_0558_0029",
+    "original": "フェザーバッジを　もっていると\nレベル７０までの　ポケモンが\\r\nすなおに　めいれいを　きいてくれちゃうのだ",
+    "translation": "If you have a Feather Badge, Pokémon up to\nLv. 70 will obey your every command."
+  },
+  {
+    "index": 30,
+    "key": "ORAS_Story_0558_0030",
+    "original": "マインドバッジを　もっていると\nレベル８０までの　ポケモンが\\r\nすなおに　めいれいを　きいてくれちゃうのだ",
+    "translation": "If you have a Mind Badge, Pokémon up to\nLv. 80 will obey your every command."
+  },
+  {
+    "index": 31,
+    "key": "ORAS_Story_0558_0031",
+    "original": "レインバッジを　もっていると\nすべての　ポケモンが\\r\nすなおに　めいれいを　きいてくれちゃうのだ",
+    "translation": "If you have a Rain Badge, all Pokémon\nwill obey your every command."
+  },
+  {
+    "index": 32,
+    "key": "ORAS_Story_0558_0032",
+    "original": "どの　バッジの\nせつめいを　ききたいの？",
+    "translation": "Which Badge do you want me to explain?"
+  },
+  {
+    "index": 33,
+    "key": "ORAS_Story_0558_0033",
+    "original": "ストーンバッジ",
+    "translation": "Stone Badge"
+  },
+  {
+    "index": 34,
+    "key": "ORAS_Story_0558_0034",
+    "original": "ナックルバッジ",
+    "translation": "Knuckle Badge"
+  },
+  {
+    "index": 35,
+    "key": "ORAS_Story_0558_0035",
+    "original": "ダイナモバッジ",
+    "translation": "Dynamo Badge"
+  },
+  {
+    "index": 36,
+    "key": "ORAS_Story_0558_0036",
+    "original": "ヒートバッジ",
+    "translation": "Heat Badge"
+  },
+  {
+    "index": 37,
+    "key": "ORAS_Story_0558_0037",
+    "original": "バランスバッジ",
+    "translation": "Balance Badge"
+  },
+  {
+    "index": 38,
+    "key": "ORAS_Story_0558_0038",
+    "original": "フェザーバッジ",
+    "translation": "Feather Badge"
+  },
+  {
+    "index": 39,
+    "key": "ORAS_Story_0558_0039",
+    "original": "マインドバッジ",
+    "translation": "Mind Badge"
+  },
+  {
+    "index": 40,
+    "key": "ORAS_Story_0558_0040",
+    "original": "レインバッジ",
+    "translation": "Rain Badge"
+  },
+  {
+    "index": 41,
+    "key": "ORAS_Story_0558_0041",
+    "original": "やめる",
+    "translation": "No thanks."
+  }
+]

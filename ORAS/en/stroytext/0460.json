@@ -1,0 +1,218 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Story_0460_0000",
+    "original": "[VAR FF00(0002)]おきがえピカチュウ[VAR FF00(0000)]を　すてきな　いしょうに\nきがえさせて　あげるね！",
+    "translation": "I’ll have [VAR FF00(0002)]Cosplay Pikachu[VAR FF00(0000)] change\ninto a great costume!"
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Story_0460_0001",
+    "original": "あら！　おきがえピカチュウを\nつれて　きたのね\\c\nどう？　ピカチュウは\nいしょうを　きがえたい　みたい？",
+    "translation": "Oh, you’ve come with\nCosplay Pikachu!\\c\nDo you think your Pikachu\nwants to change costumes?"
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Story_0460_0002",
+    "original": "そう？\nいしょうを　かえたいときは\\r\nまた　きてね！",
+    "translation": "Really?\nCome back and see me\\r\nif you change your mind!"
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Story_0460_0003",
+    "original": "どの　おきがえピカチュウを\nきがえさせて　あげる？",
+    "translation": "Change which Cosplay Pikachu?"
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Story_0460_0004",
+    "original": "あら！　でも　そのコは\nいしょうを　きられない　みたいよ",
+    "translation": "Oh my! That Pokémon\ncan’t wear a costume."
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Story_0460_0005",
+    "original": "ざんねん！\nタマゴは　いしょうを　きられないのよ",
+    "translation": "Sorry, Eggs can’t\nwear a costume."
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Story_0460_0006",
+    "original": "オーケー！　[VAR 0102(0000)]は\nどんな　いしょうに　きがえたいのかな？",
+    "translation": "OK! What type of costume does\n[VAR 0102(0000)] want to wear?"
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Story_0460_0007",
+    "original": "かっこいい",
+    "translation": "Cool"
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Story_0460_0008",
+    "original": "うつくしい",
+    "translation": "Beautiful"
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Story_0460_0009",
+    "original": "かわいい",
+    "translation": "Cute"
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Story_0460_0010",
+    "original": "かしこい",
+    "translation": "Clever"
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Story_0460_0011",
+    "original": "たくましい",
+    "translation": "Tough"
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Story_0460_0012",
+    "original": "いしょうを　ぬぐ",
+    "translation": "Remove costume"
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Story_0460_0013",
+    "original": "やめる",
+    "translation": "Quit"
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Story_0460_0014",
+    "original": "[VAR 0102(0000)]は\nうれしそうに　きがえた！",
+    "translation": "[VAR 0102(0000)] happily\nchanged its costume!"
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Story_0460_0015",
+    "original": "[VAR 0102(0000)]は　あたらしく\n[VAR 0107(0001)]を　おぼえたい……！\\c\nしかし　[VAR 0102(0000)]は\nすでに　わざを　４つ　おぼえている！\\c\n[VAR 0107(0001)]の　かわりに\nほかの　わざを　わすれさせますか？",
+    "translation": "[VAR 0102(0000)] wants to learn the\nmove [VAR 0107(0001)].\\c\nHowever, [VAR 0102(0000)] already\nknows four moves.\\c\nShould a move be deleted and\nreplaced with [VAR 0107(0001)]?"
+  },
+  {
+    "index": 16,
+    "key": "ORAS_Story_0460_0016",
+    "original": "それでは　[VAR 0107(0001)]を\nおぼえさせるのを　あきらめますか？",
+    "translation": "Give up on learning the move\n[VAR 0107(0001)]?"
+  },
+  {
+    "index": 17,
+    "key": "ORAS_Story_0460_0017",
+    "original": "[VAR 0102(0000)]は　[VAR 0107(0001)]を\nおぼえずに　おわった！\\c\n[VAR 0102(0000)]は\nきがえるのを　あきらめた",
+    "translation": "[VAR 0102(0000)] did not learn\n[VAR 0107(0001)].\\c\n[VAR 0102(0000)] gave up on\nchanging its costume."
+  },
+  {
+    "index": 18,
+    "key": "ORAS_Story_0460_0018",
+    "original": "[VAR 0107(0002)]を\nわすれさせて　よろしいですね？",
+    "translation": "Is it OK to forget the move [VAR 0107(0002)]?"
+  },
+  {
+    "index": 19,
+    "key": "ORAS_Story_0460_0019",
+    "original": "１[WAIT 20]　２の[WAIT 20]　…[WAIT 20]…[WAIT 20]　ポカン！[VAR BE05(0003)][VAR BE05(0006)]\\c\n[VAR 0102(0000)]は　[VAR 0107(0002)]の\nつかいかたを　きれいに　わすれた！\\c\nそして……！",
+    "translation": "1, [WAIT 20]2, and[WAIT 20]... [WAIT 20]... [WAIT 20]...\nTa-da![VAR BE05(0003)][VAR BE05(0006)]\\c\n[VAR 0102(0000)] forgot how to\nuse [VAR 0107(0002)].\\c\nAnd..."
+  },
+  {
+    "index": 20,
+    "key": "ORAS_Story_0460_0020",
+    "original": "[VAR 0102(0000)]は　あたらしく\n[VAR 0107(0001)]を　おぼえた！",
+    "translation": "[VAR 0102(0000)] learned [VAR 0107(0001)]!"
+  },
+  {
+    "index": 21,
+    "key": "ORAS_Story_0460_0021",
+    "original": "[VAR 0102(0000)]は\n[VAR 0107(0002)]を　わすれた……",
+    "translation": "[VAR 0102(0000)] forgot [VAR 0107(0002)]..."
+  },
+  {
+    "index": 22,
+    "key": "ORAS_Story_0460_0022",
+    "original": "あら？　それなら　[VAR 0102(0000)]は\nきがえる　ひつようが　ないみたいよ",
+    "translation": "Oh, [VAR 0102(0000)] is already wearing that costume.\nBut you want a change, right?"
+  },
+  {
+    "index": 23,
+    "key": "ORAS_Story_0460_0023",
+    "original": "[VAR 0102(0000)]は\nいしょうを　ぬいだ！",
+    "translation": "[VAR 0102(0000)]\ntook off its costume!"
+  },
+  {
+    "index": 24,
+    "key": "ORAS_Story_0460_0024",
+    "original": "あら！　[VAR 0102(0000)]は\nなにも　きてない　じゃない！",
+    "translation": "Oh! [VAR 0102(0000)] isn’t\nwearing a costume!"
+  },
+  {
+    "index": 25,
+    "key": "ORAS_Story_0460_0025",
+    "original": "[VAR 0102(0000)]は\nきがえるのを　あきらめた",
+    "translation": "[VAR 0102(0000)] gave up\non changing its costume."
+  },
+  {
+    "index": 26,
+    "key": "ORAS_Story_0460_0026",
+    "original": "あの！　ちょっと　いいかな！",
+    "translation": "Hi! Have you got a minute?"
+  },
+  {
+    "index": 27,
+    "key": "ORAS_Story_0460_0027",
+    "original": "いまの　コンテストライブ\nいしょうが　すごく　にあってたね！\\c\nあたし　あなたを　みていて\nビビッっと　きちゃって！\\c\nおおいそぎで　おそろいの　いしょうを\nポケモンように　つくっちゃったの！",
+    "translation": "I just saw the Contest Spectacular.\nYour costume in the contest suited you perfectly!\\c\nYour look inspired me. I rushed out and created a\nmatching costume for a Pokémon!"
+  },
+  {
+    "index": 28,
+    "key": "ORAS_Story_0460_0028",
+    "original": "すっっっごく　おしゃれが　だいすきな\n[VAR FF00(0002)]おきがえピカチュウ　[VAR FF00(0000)]って　いうコが　いてね\\r\nそのコに　きせて　みたんだ！\\c\nおきがえピカチュウ　はね！\nとーっっっても　おしゃれで\\r\nどんな　いしょうも　にあっちゃう！\\r\nとくべつな　ピカチュウ　なんだー！\\c\nおそろいの　いしょうで\nコンテストに　でれば　ちょう　めだつよ！\\r\nゆうしょう　まちがいなし！",
+    "translation": "I know a very fashion-conscious Pikachu\ncalled [VAR FF00(0002)]Cosplay Pikachu[VAR FF00(0000)], and I let it\\r\nwear the costume!\\c\nCosplay Pikachu is a special Pikachu!\nIt’s very, very, very fashionable, and any\\r\ncostume looks fantastic on the Pikachu!\\c\nYou’ll really, really, really stand out if you\ntwo go on stage with matching costumes!"
+  },
+  {
+    "index": 29,
+    "key": "ORAS_Story_0460_0029",
+    "original": "あたし　コンテストライブようの\nいしょうを　つくってるの！\\c\nおきがえピカチュウの　いしょうは\nほかにも　あるから\\r\nひかえしつに　みに　きてね！\\c\nそれじゃ　そのコを　よろしくねー！",
+    "translation": "I’m making costumes for the\nContest Spectacular!\\c\nThere are more costumes for\nCosplay Pikachu, so please\\r\ndrop by the dressing room!\\c\nTake good care of Pikachu!"
+  },
+  {
+    "index": 30,
+    "key": "ORAS_Story_0460_0030",
+    "original": "えー　ボックス　いっぱいなのかー\nじゃあ　つぎに　あったときに　あげるから！\\r\nまた　こんどね！",
+    "translation": "Uh... Your Box is full...\nI’ll let you have the Pikachu next time!\\r\nSee you!"
+  },
+  {
+    "index": 31,
+    "key": "ORAS_Story_0460_0031",
+    "original": "あっ！　おしゃれな\nおきがえピカチュウを　もらいに\\r\nきて　くれたのね！\\c\nおそろいで　コンテストライブに　でてみてね！",
+    "translation": "Oh! You came here to get the\nfashion-conscious Cosplay Pikachu.\\c\nGo on stage with matching costumes!"
+  },
+  {
+    "index": 32,
+    "key": "ORAS_Story_0460_0032",
+    "original": "これから　そのコを　よろしくね！",
+    "translation": "Take good care of that Pikachu!"
+  },
+  {
+    "index": 33,
+    "key": "ORAS_Story_0460_0033",
+    "original": "おきがえピカチュウに\nニックネームを　つける？",
+    "translation": "Would you like to give your\nCosplay Pikachu a nickname?"
+  },
+  {
+    "index": 34,
+    "key": "ORAS_Story_0460_0034",
+    "original": "うーん　こまったわ……\\c\nとっても　おしゃれな　ピカチュウに\nきせてあげる　いしょうの\\r\nアイディアが　うかばないのよ……\\c\nコンテストライブで　すてきな\nトレーナーさんを　みれば\\r\nいしょうの　アイディアが　わくかしら……？",
+    "translation": "Hmmm. What should I do?\\c\nI can’t come up with an idea for a\nreally fashionable Pikachu costume...\\c\nI wonder if I could get some inspiration\nfrom seeing a wonderful Trainer in a\\r\nContest Spectacular."
+  },
+  {
+    "index": 35,
+    "key": "ORAS_Story_0460_0035",
+    "original": "いしょうケースが　ある！",
+    "translation": "It’s a wardrobe!"
+  }
+]

@@ -1,0 +1,75 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Game_0111_0000",
+    "original": "ほんたいフレンドリストに　とうろくする\nあいてを　タッチして　ください",
+    "translation": "本体フレンドリストに　登録する\n相手を　タッチして　ください"
+  },
+  {
+    "index": 1,
+    "key": "XY_Game_0111_0001",
+    "original": "[VAR 0100(0000)]さんの\nフレンドコードを　とうろくしました！",
+    "translation": "[VAR 0100(0000)]さんの\nフレンドコードを　登録しました！"
+  },
+  {
+    "index": 2,
+    "key": "XY_Game_0111_0002",
+    "original": "あいての　へんじを　まっています\nしばらく　おまち　ください",
+    "translation": "相手の　返事を　待っています\nしばらく　お待ちください"
+  },
+  {
+    "index": 3,
+    "key": "XY_Game_0111_0003",
+    "original": "[VAR 0100(0000)]さんは\nとうろく　できませんでした",
+    "translation": "[VAR 0100(0000)]さんは\n登録できませんでした"
+  },
+  {
+    "index": 4,
+    "key": "XY_Game_0111_0004",
+    "original": "しばらく　おまち　ください",
+    "translation": "しばらく　お待ちください"
+  },
+  {
+    "index": 5,
+    "key": "XY_Game_0111_0005",
+    "original": "ほんたいの　フレンドリストが\nいっぱいで　とうろく　できません",
+    "translation": "本体の　フレンドリストが\nいっぱいで　登録できません"
+  },
+  {
+    "index": 6,
+    "key": "XY_Game_0111_0006",
+    "original": "ほごしゃによる　しようせいげんのため\nともだちを　とうろく　できません",
+    "translation": "保護者による　使用制限のため\n友達を　登録できません"
+  },
+  {
+    "index": 7,
+    "key": "XY_Game_0111_0007",
+    "original": "あいての　つごうにより\nともだちを　とうろく　できません",
+    "translation": "相手の　都合により\n友達を　登録できません"
+  },
+  {
+    "index": 8,
+    "key": "XY_Game_0111_0008",
+    "original": "[VAR 0100(0000)]",
+    "translation": "[VAR 0100(0000)]",
+    "trash": true
+  },
+  {
+    "index": 9,
+    "key": "XY_Game_0111_0009",
+    "original": "つぎへ　すすむ",
+    "translation": "次へ進む"
+  },
+  {
+    "index": 10,
+    "key": "XY_Game_0111_0010",
+    "original": "とうろく　する",
+    "translation": "登録する"
+  },
+  {
+    "index": 11,
+    "key": "XY_Game_0111_0011",
+    "original": "フレンドコードが　ないので\nともだちを　とうろく　できません",
+    "translation": "フレンドコードが　ないので\n友達を　登録できません"
+  }
+]

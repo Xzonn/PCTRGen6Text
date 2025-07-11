@@ -1,0 +1,1424 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Story_0399_0000",
+    "original": "まいど　ミアレタクシー　です\nはつのり　710円！　のっていきます？",
+    "translation": "毎度　ミアレタクシー　です\n初乗り　710円！　乗っていきます？"
+  },
+  {
+    "index": 1,
+    "key": "XY_Story_0399_0001",
+    "original": "じゃあ　どんなところに　いきます？",
+    "translation": "じゃあ　どんなところに　行きます？"
+  },
+  {
+    "index": 2,
+    "key": "XY_Story_0399_0002",
+    "original": "それで　どこ　いきましょうか？",
+    "translation": "それで　どこ　行きましょうか？"
+  },
+  {
+    "index": 3,
+    "key": "XY_Story_0399_0003",
+    "original": "そこで　いいですかね？",
+    "translation": "そこで　いいですかね？"
+  },
+  {
+    "index": 4,
+    "key": "XY_Story_0399_0004",
+    "original": "そんじゃ　いきますよー！",
+    "translation": "そんじゃ　行きますよー！"
+  },
+  {
+    "index": 5,
+    "key": "XY_Story_0399_0005",
+    "original": "はいはい　つきましたよ\n[VAR 019B(0001)]\\c\nええ……\nりょうきんは　[VAR 0203(0000,0000)]円ね",
+    "translation": "はいはい　着きましたよ\n[VAR 019B(0001)]\\c\nええ……\n料金は　[VAR 0203(0000,0000)]円ね"
+  },
+  {
+    "index": 6,
+    "key": "XY_Story_0399_0006",
+    "original": "それでは　また！",
+    "translation": "それでは　また！"
+  },
+  {
+    "index": 7,
+    "key": "XY_Story_0399_0007",
+    "original": "まいど　ありがとね！\nでは　おきを　つけて！",
+    "translation": "毎度　ありがとね！\nでは　お気を　つけて！"
+  },
+  {
+    "index": 8,
+    "key": "XY_Story_0399_0008",
+    "original": "はいはい　つきましたよ\n[VAR 019B(0001)]\\c\nええ……　りょうきん　ほんとは\n[VAR 0203(0002,0000)]円　なんだけど\\r\nおきゃくさん　スタイリッシュだからね\\r\n[VAR 0203(0000,0000)]円に　オマケしとくよ！",
+    "translation": "はいはい　着きましたよ\n[VAR 019B(0001)]\\c\nええ……　料金　ほんとは\n[VAR 0203(0002,0000)]円　なんだけど\\r\nお客さん　スタイリッシュだからね\\r\n[VAR 0203(0000,0000)]円に　オマケしとくよ！"
+  },
+  {
+    "index": 9,
+    "key": "XY_Story_0399_0009",
+    "original": "ちょっと　ちょっと　おきゃくさん　さ！\nおかね　たりないじゃないの！",
+    "translation": "ちょっと　ちょっと　お客さん　さ！\nお金　足りないじゃないの！"
+  },
+  {
+    "index": 10,
+    "key": "XY_Story_0399_0010",
+    "original": "……ありがとう　ございました",
+    "translation": "……ありがとう　ございました"
+  },
+  {
+    "index": 11,
+    "key": "XY_Story_0399_0011",
+    "original": "[VAR 019B(0001)]か\\c\nサウスサイド　ストリートに　ある\nポケモンセンター　ですね",
+    "translation": "[VAR 019B(0001)]か\\c\nサウスサイド　ストリートに　ある\nポケモンセンター　ですね"
+  },
+  {
+    "index": 12,
+    "key": "XY_Story_0399_0012",
+    "original": "[VAR 019B(0001)]か\\c\nノースサイド　ストリートに　ある\nポケモンセンター　ですね",
+    "translation": "[VAR 019B(0001)]か\\c\nノースサイド　ストリートに　ある\nポケモンセンター　ですね"
+  },
+  {
+    "index": 13,
+    "key": "XY_Story_0399_0013",
+    "original": "[VAR 019B(0001)]か\\c\nサウスサイド　ストリートに　ある\nプロモを　とる　スタジオですね",
+    "translation": "[VAR 019B(0001)]か\\c\nサウスサイド　ストリートに　ある\nプロモを　撮る　スタジオですね"
+  },
+  {
+    "index": 14,
+    "key": "XY_Story_0399_0014",
+    "original": "[VAR 019B(0001)]か\\c\nプランタン　アベニューに　ある\nポケモン　トリミングの　みせ　ですね",
+    "translation": "[VAR 019B(0001)]か\\c\nプランタン　アベニューに　ある\nポケモン　トリミングの　店ですね"
+  },
+  {
+    "index": 15,
+    "key": "XY_Story_0399_0015",
+    "original": "[VAR 019B(0001)]か\\c\nサウスサイド　ストリートに　ある\nさんぱつ　する　みせ　ですね",
+    "translation": "[VAR 019B(0001)]か\\c\nサウスサイド　ストリートに　ある\n散髪する　店　ですね"
+  },
+  {
+    "index": 16,
+    "key": "XY_Story_0399_0016",
+    "original": "[VAR 019B(0001)]か\\c\nエテ　アベニューに　ある\nくじが　ひける　ところ　ですね",
+    "translation": "[VAR 019B(0001)]か\\c\nエテ　アベニューに　ある\nくじが　ひける　ところ　ですね"
+  },
+  {
+    "index": 17,
+    "key": "XY_Story_0399_0017",
+    "original": "[VAR 019B(0001)]か\\c\nノースサイド　ストリートに　ある\nやったら　たかそうな　ホテルですね",
+    "translation": "[VAR 019B(0001)]か\\c\nノースサイド　ストリートに　ある\nやったら　高そうな　ホテルですね"
+  },
+  {
+    "index": 18,
+    "key": "XY_Story_0399_0018",
+    "original": "[VAR 019B(0001)]か\\c\nサウスサイド　ストリートに　ある\n４ばんどうろに　つながる　ゲートですね",
+    "translation": "[VAR 019B(0001)]か\\c\nサウスサイド　ストリートに　ある\n４番道路に　つながる　ゲートですね"
+  },
+  {
+    "index": 19,
+    "key": "XY_Story_0399_0019",
+    "original": "[VAR 019B(0001)]か\\c\nサウスサイド　ストリートに　ある\n５ばんどうろに　つながる　ゲートですね",
+    "translation": "[VAR 019B(0001)]か\\c\nサウスサイド　ストリートに　ある\n５番道路に　つながる　ゲートですね"
+  },
+  {
+    "index": 20,
+    "key": "XY_Story_0399_0020",
+    "original": "[VAR 019B(0001)]か\\c\nノースサイド　ストリートに　ある\n１３ばんどうろに　つながる　ゲートですね",
+    "translation": "[VAR 019B(0001)]か\\c\nノースサイド　ストリートに　ある\n１３番道路に　つながる　ゲートですね"
+  },
+  {
+    "index": 21,
+    "key": "XY_Story_0399_0021",
+    "original": "[VAR 019B(0001)]か\\c\nノースサイド　ストリートに　ある\n１４ばんどうろに　つながる　ゲートですね",
+    "translation": "[VAR 019B(0001)]か\\c\nノースサイド　ストリートに　ある\n１４番道路に　つながる　ゲートですね"
+  },
+  {
+    "index": 22,
+    "key": "XY_Story_0399_0022",
+    "original": "[VAR 019B(0001)]か\\c\nノースサイド　ストリートに　ある\n１６ばんどうろに　つながる　ゲートですね",
+    "translation": "[VAR 019B(0001)]か\\c\nノースサイド　ストリートに　ある\n１６番道路に　つながる　ゲートですね"
+  },
+  {
+    "index": 23,
+    "key": "XY_Story_0399_0023",
+    "original": "[VAR 019B(0001)]か\\c\nノースサイド　ストリートに　ある\nＴＭＶに　のれる　えき　ですね",
+    "translation": "[VAR 019B(0001)]か\\c\nノースサイド　ストリートに　ある\nＴＭＶに　乗れる　駅　ですね"
+  },
+  {
+    "index": 24,
+    "key": "XY_Story_0399_0024",
+    "original": "[VAR 019B(0001)]か\\c\nサウスサイド　ストリートに　ある\nけんきゅう　しせつ　ですね",
+    "translation": "[VAR 019B(0001)]か\\c\nサウスサイド　ストリートに　ある\n研究施設ですね"
+  },
+  {
+    "index": 25,
+    "key": "XY_Story_0399_0025",
+    "original": "[VAR 019B(0001)]か\\c\nエテ　アベニューに　ある\nほんを　つくってる　ところ　ですね",
+    "translation": "[VAR 019B(0001)]か\\c\nエテ　アベニューに　ある\n本を　つくってる　ところ　ですね"
+  },
+  {
+    "index": 26,
+    "key": "XY_Story_0399_0026",
+    "original": "[VAR 019B(0001)]か\\c\nノースサイド　ストリートに　ある\nえが　かざってある　ところ　ですね",
+    "translation": "[VAR 019B(0001)]か\\c\nノースサイド　ストリートに　ある\n絵が　飾ってある　ところ　ですね"
+  },
+  {
+    "index": 27,
+    "key": "XY_Story_0399_0027",
+    "original": "[VAR 019B(0001)]か\\c\nノースサイド　ストリートに　ある\nバトルけんてい　できる　とこですね",
+    "translation": "[VAR 019B(0001)]か\\c\nノースサイド　ストリートに　ある\nバトル検定　できる　とこ　ですね"
+  },
+  {
+    "index": 28,
+    "key": "XY_Story_0399_0028",
+    "original": "[VAR 019B(0001)]か\\c\nどんな　ところだか　しりませんが\nばしょ　だけなら　わかりますよ",
+    "translation": "[VAR 019B(0001)]か\\c\nどんな　ところだか　知りませんが\n場所だけなら　わかりますよ"
+  },
+  {
+    "index": 29,
+    "key": "XY_Story_0399_0029",
+    "original": "[VAR 019B(0001)]か\\c\nプランタン　アベニューに　ある\nこうきゅう　ブランドてん　ですね",
+    "translation": "[VAR 019B(0001)]か\\c\nプランタン　アベニューに　ある\n高級ブランド店　ですね"
+  },
+  {
+    "index": 30,
+    "key": "XY_Story_0399_0030",
+    "original": "[VAR 019B(0001)]か\\c\nプランタン　アベニューに　ある\nクスリ　うってる　みせ　ですね",
+    "translation": "[VAR 019B(0001)]か\\c\nプランタン　アベニューに　ある\nクスリ　売ってる　店　ですね"
+  },
+  {
+    "index": 31,
+    "key": "XY_Story_0399_0031",
+    "original": "[VAR 019B(0001)]か\\c\nプランタン　アベニューに　ある\nいしころ　うってる　みせ　ですね",
+    "translation": "[VAR 019B(0001)]か\\c\nプランタン　アベニューに　ある\n石ころ　売ってる　店　ですね"
+  },
+  {
+    "index": 32,
+    "key": "XY_Story_0399_0032",
+    "original": "[VAR 019B(0001)]か\\c\nオトンヌ　アベニューに　ある\nボール　うってる　みせ　ですね",
+    "translation": "[VAR 019B(0001)]か\\c\nオトンヌ　アベニューに　ある\nボール　売ってる　店　ですね"
+  },
+  {
+    "index": 33,
+    "key": "XY_Story_0399_0033",
+    "original": "[VAR 019B(0001)]か\\c\nサウスサイド　ストリートに　ある\nフツーの　メシや　ですね",
+    "translation": "[VAR 019B(0001)]か\\c\nサウスサイド　ストリートに　ある\nフツーの　メシ屋　ですね"
+  },
+  {
+    "index": 34,
+    "key": "XY_Story_0399_0034",
+    "original": "[VAR 019B(0001)]か\\c\nオトンヌ　アベニューに　ある\nたかいけど　うまい　メシや　ですね",
+    "translation": "[VAR 019B(0001)]か\\c\nオトンヌ　アベニューに　ある\n高いけど　美味い　メシ屋　ですね"
+  },
+  {
+    "index": 35,
+    "key": "XY_Story_0399_0035",
+    "original": "[VAR 019B(0001)]か\\c\nイベール　アベニューに　ある\nさいこうきゅうの　メシや　ですね",
+    "translation": "[VAR 019B(0001)]か\\c\nイベール　アベニューに　ある\n最高級の　メシ屋　ですね"
+  },
+  {
+    "index": 36,
+    "key": "XY_Story_0399_0036",
+    "original": "[VAR 019B(0001)]か\\c\nたしか　かいいんせいの　メシや　ですね\nばしょ　だけだったら　わかりますよ",
+    "translation": "[VAR 019B(0001)]か\\c\nたしか　会員制の　メシ屋　ですね\n場所だけだったら　わかりますよ"
+  },
+  {
+    "index": 37,
+    "key": "XY_Story_0399_0037",
+    "original": "[VAR 019B(0001)]か\\c\nノースサイド　ストリートに　ある\nガレット　うってる　やたい　ですね",
+    "translation": "[VAR 019B(0001)]か\\c\nノースサイド　ストリートに　ある\nガレット　売ってる　屋台　ですね"
+  },
+  {
+    "index": 38,
+    "key": "XY_Story_0399_0038",
+    "original": "[VAR 019B(0001)]か\\c\nオトンヌ　アベニューに　ある\nジュースを　のめる　みせ　ですね",
+    "translation": "[VAR 019B(0001)]か\\c\nオトンヌ　アベニューに　ある\nジュースを　飲める　店　ですね"
+  },
+  {
+    "index": 39,
+    "key": "XY_Story_0399_0039",
+    "original": "[VAR 019B(0001)]か\\c\nサウスサイド　ストリートに　ある\nつうしんマニアの　たまりば　ですね",
+    "translation": "[VAR 019B(0001)]か\\c\nサウスサイド　ストリートに　ある\n通信マニアの　たまり場　ですね"
+  },
+  {
+    "index": 40,
+    "key": "XY_Story_0399_0040",
+    "original": "[VAR 019B(0001)]か\\c\nベールひろばの　ちかくに　ある\nなんか　けったいな　カフェ　ですね",
+    "translation": "[VAR 019B(0001)]か\\c\nベール広場の　近くに　ある\nなんか　けったいな　カフェ　ですね"
+  },
+  {
+    "index": 41,
+    "key": "XY_Story_0399_0041",
+    "original": "[VAR 019B(0001)]か\\c\nプランタン　アベニューに　ある\nファッションファンの　たまりば　ですね",
+    "translation": "[VAR 019B(0001)]か\\c\nプランタン　アベニューに　ある\nファッションファンの　たまり場　ですね"
+  },
+  {
+    "index": 42,
+    "key": "XY_Story_0399_0042",
+    "original": "[VAR 019B(0001)]か\\c\nプランタン　アベニューに　ある\nトリミアンずきの　たまりば　ですね",
+    "translation": "[VAR 019B(0001)]か\\c\nプランタン　アベニューに　ある\nトリミアン好きの　たまり場　ですね"
+  },
+  {
+    "index": 43,
+    "key": "XY_Story_0399_0043",
+    "original": "[VAR 019B(0001)]か\\c\nサウスサイド　ストリートに　ある\nきわめて　ふつうの　カフェ　ですね",
+    "translation": "[VAR 019B(0001)]か\\c\nサウスサイド　ストリートに　ある\n極めて　普通の　カフェ　ですね"
+  },
+  {
+    "index": 44,
+    "key": "XY_Story_0399_0044",
+    "original": "[VAR 019B(0001)]か\\c\nサウスサイド　ストリートに　ある\nカメラこぞうの　かくれが　ですね",
+    "translation": "[VAR 019B(0001)]か\\c\nサウスサイド　ストリートに　ある\nカメラ小僧の　隠れ家　ですね"
+  },
+  {
+    "index": 45,
+    "key": "XY_Story_0399_0045",
+    "original": "[VAR 019B(0001)]か\\c\nエテ　アベニューに　ある\nスケーターの　たまりば　ですね",
+    "translation": "[VAR 019B(0001)]か\\c\nエテ　アベニューに　ある\nスケーターの　たまり場　ですね"
+  },
+  {
+    "index": 46,
+    "key": "XY_Story_0399_0046",
+    "original": "[VAR 019B(0001)]か\\c\nエテ　アベニューに　ある\nよく　わからない　カフェ　ですね",
+    "translation": "[VAR 019B(0001)]か\\c\nエテ　アベニューに　ある\nよく　わからない　カフェ　ですね"
+  },
+  {
+    "index": 47,
+    "key": "XY_Story_0399_0047",
+    "original": "[VAR 019B(0001)]か\\c\nノースサイド　ストリートに　ある\nつぶれそうな　カフェ　ですね",
+    "translation": "[VAR 019B(0001)]か\\c\nノースサイド　ストリートに　ある\nつぶれそうな　カフェ　ですね"
+  },
+  {
+    "index": 48,
+    "key": "XY_Story_0399_0048",
+    "original": "[VAR 019B(0001)]か\\c\nたしか　ローズひろば　ちかくに\nそんな　カフェ　あった　きが　しますね",
+    "translation": "[VAR 019B(0001)]か\\c\n確か　ローズ広場　近くに\nそんな　カフェ　あった気が　しますね"
+  },
+  {
+    "index": 49,
+    "key": "XY_Story_0399_0049",
+    "original": "[VAR 019B(0001)]か\\c\nオトンヌ　アベニューに　ある\nポケモンずきの　たまりば　ですね",
+    "translation": "[VAR 019B(0001)]か\\c\nオトンヌ　アベニューに　ある\nポケモン好きの　たまり場　ですね"
+  },
+  {
+    "index": 50,
+    "key": "XY_Story_0399_0050",
+    "original": "[VAR 019B(0001)]か\\c\nノースサイド　ストリートに　ある\nスパトレバカの　たまりば　ですね",
+    "translation": "[VAR 019B(0001)]か\\c\nノースサイド　ストリートに　ある\nスパトレバカの　たまり場　ですね"
+  },
+  {
+    "index": 51,
+    "key": "XY_Story_0399_0051",
+    "original": "[VAR 019B(0001)]か\\c\nイベール　アベニューに　ある\nあかるくない　カフェ　ですね",
+    "translation": "[VAR 019B(0001)]か\\c\nイベール　アベニューに　ある\n明るくない　カフェ　ですね"
+  },
+  {
+    "index": 52,
+    "key": "XY_Story_0399_0052",
+    "original": "[VAR 019B(0001)]か\\c\nノースサイド　ストリートに　ある\nプロモずきが　あつまる　カフェですね",
+    "translation": "[VAR 019B(0001)]か\\c\nノースサイド　ストリートに　ある\nプロモ好きが　集まる　カフェですね"
+  },
+  {
+    "index": 53,
+    "key": "XY_Story_0399_0053",
+    "original": "[VAR 019B(0001)]か\\c\nノースサイド　ストリートに　ある\nバトルマニアの　たまりば　ですね",
+    "translation": "[VAR 019B(0001)]か\\c\nノースサイド　ストリートに　ある\nバトルマニアの　たまり場　ですね"
+  },
+  {
+    "index": 54,
+    "key": "XY_Story_0399_0054",
+    "original": "[VAR 019B(0001)]か\\c\nメディオプラザに　たってる\nポケモンジム　ですね",
+    "translation": "[VAR 019B(0001)]か\\c\nメディオプラザに　建ってる\nポケモンジム　ですね"
+  },
+  {
+    "index": 55,
+    "key": "XY_Story_0399_0055",
+    "original": "まいど　ミアレタクシー　です\\c\nのって　いってくださいよ！　って\nいいたい　ところ　なんだけどさ\\c\nまちの　きたがわ　のね\nいちぶがさ　げんいんふめいの\\r\nていでんに　なっちゃってるらしくて……\\c\nいまは　あんぜんの　ために\nえいぎょうを　みあわせてるんですよ",
+    "translation": "毎度　ミアレタクシー　です\\c\n乗って　いってくださいよ！　って\nいいたい　ところ　なんだけどさ\\c\n街の　北側のね\n一部がさ　原因不明の\\r\n停電に　なっちゃってるらしくて……\\c\nいまは　安全の　ために\n営業を　見合わせてるんですよ"
+  },
+  {
+    "index": 56,
+    "key": "XY_Story_0399_0056",
+    "original": "[VAR 019B(0001)]か\\c\nローズひろば　あたりの\nポケモンセンター　ですね",
+    "translation": "[VAR 019B(0001)]か\\c\nローズ広場　あたりの\nポケモンセンター　ですね"
+  },
+  {
+    "index": 57,
+    "key": "XY_Story_0399_0057",
+    "trash": true
+  },
+  {
+    "index": 58,
+    "key": "XY_Story_0399_0058",
+    "trash": true
+  },
+  {
+    "index": 59,
+    "key": "XY_Story_0399_0059",
+    "trash": true
+  },
+  {
+    "index": 60,
+    "key": "XY_Story_0399_0060",
+    "trash": true
+  },
+  {
+    "index": 61,
+    "key": "XY_Story_0399_0061",
+    "trash": true
+  },
+  {
+    "index": 62,
+    "key": "XY_Story_0399_0062",
+    "trash": true
+  },
+  {
+    "index": 63,
+    "key": "XY_Story_0399_0063",
+    "trash": true
+  },
+  {
+    "index": 64,
+    "key": "XY_Story_0399_0064",
+    "trash": true
+  },
+  {
+    "index": 65,
+    "key": "XY_Story_0399_0065",
+    "trash": true
+  },
+  {
+    "index": 66,
+    "key": "XY_Story_0399_0066",
+    "trash": true
+  },
+  {
+    "index": 67,
+    "key": "XY_Story_0399_0067",
+    "trash": true
+  },
+  {
+    "index": 68,
+    "key": "XY_Story_0399_0068",
+    "trash": true
+  },
+  {
+    "index": 69,
+    "key": "XY_Story_0399_0069",
+    "trash": true
+  },
+  {
+    "index": 70,
+    "key": "XY_Story_0399_0070",
+    "trash": true
+  },
+  {
+    "index": 71,
+    "key": "XY_Story_0399_0071",
+    "trash": true
+  },
+  {
+    "index": 72,
+    "key": "XY_Story_0399_0072",
+    "trash": true
+  },
+  {
+    "index": 73,
+    "key": "XY_Story_0399_0073",
+    "trash": true
+  },
+  {
+    "index": 74,
+    "key": "XY_Story_0399_0074",
+    "trash": true
+  },
+  {
+    "index": 75,
+    "key": "XY_Story_0399_0075",
+    "trash": true
+  },
+  {
+    "index": 76,
+    "key": "XY_Story_0399_0076",
+    "trash": true
+  },
+  {
+    "index": 77,
+    "key": "XY_Story_0399_0077",
+    "trash": true
+  },
+  {
+    "index": 78,
+    "key": "XY_Story_0399_0078",
+    "trash": true
+  },
+  {
+    "index": 79,
+    "key": "XY_Story_0399_0079",
+    "trash": true
+  },
+  {
+    "index": 80,
+    "key": "XY_Story_0399_0080",
+    "trash": true
+  },
+  {
+    "index": 81,
+    "key": "XY_Story_0399_0081",
+    "trash": true
+  },
+  {
+    "index": 82,
+    "key": "XY_Story_0399_0082",
+    "trash": true
+  },
+  {
+    "index": 83,
+    "key": "XY_Story_0399_0083",
+    "trash": true
+  },
+  {
+    "index": 84,
+    "key": "XY_Story_0399_0084",
+    "trash": true
+  },
+  {
+    "index": 85,
+    "key": "XY_Story_0399_0085",
+    "trash": true
+  },
+  {
+    "index": 86,
+    "key": "XY_Story_0399_0086",
+    "trash": true
+  },
+  {
+    "index": 87,
+    "key": "XY_Story_0399_0087",
+    "trash": true
+  },
+  {
+    "index": 88,
+    "key": "XY_Story_0399_0088",
+    "trash": true
+  },
+  {
+    "index": 89,
+    "key": "XY_Story_0399_0089",
+    "trash": true
+  },
+  {
+    "index": 90,
+    "key": "XY_Story_0399_0090",
+    "trash": true
+  },
+  {
+    "index": 91,
+    "key": "XY_Story_0399_0091",
+    "trash": true
+  },
+  {
+    "index": 92,
+    "key": "XY_Story_0399_0092",
+    "trash": true
+  },
+  {
+    "index": 93,
+    "key": "XY_Story_0399_0093",
+    "trash": true
+  },
+  {
+    "index": 94,
+    "key": "XY_Story_0399_0094",
+    "trash": true
+  },
+  {
+    "index": 95,
+    "key": "XY_Story_0399_0095",
+    "trash": true
+  },
+  {
+    "index": 96,
+    "key": "XY_Story_0399_0096",
+    "trash": true
+  },
+  {
+    "index": 97,
+    "key": "XY_Story_0399_0097",
+    "trash": true
+  },
+  {
+    "index": 98,
+    "key": "XY_Story_0399_0098",
+    "trash": true
+  },
+  {
+    "index": 99,
+    "key": "XY_Story_0399_0099",
+    "trash": true
+  },
+  {
+    "index": 100,
+    "key": "XY_Story_0399_0100",
+    "trash": true
+  },
+  {
+    "index": 101,
+    "key": "XY_Story_0399_0101",
+    "trash": true
+  },
+  {
+    "index": 102,
+    "key": "XY_Story_0399_0102",
+    "trash": true
+  },
+  {
+    "index": 103,
+    "key": "XY_Story_0399_0103",
+    "trash": true
+  },
+  {
+    "index": 104,
+    "key": "XY_Story_0399_0104",
+    "trash": true
+  },
+  {
+    "index": 105,
+    "key": "XY_Story_0399_0105",
+    "trash": true
+  },
+  {
+    "index": 106,
+    "key": "XY_Story_0399_0106",
+    "trash": true
+  },
+  {
+    "index": 107,
+    "key": "XY_Story_0399_0107",
+    "trash": true
+  },
+  {
+    "index": 108,
+    "key": "XY_Story_0399_0108",
+    "trash": true
+  },
+  {
+    "index": 109,
+    "key": "XY_Story_0399_0109",
+    "trash": true
+  },
+  {
+    "index": 110,
+    "key": "XY_Story_0399_0110",
+    "trash": true
+  },
+  {
+    "index": 111,
+    "key": "XY_Story_0399_0111",
+    "trash": true
+  },
+  {
+    "index": 112,
+    "key": "XY_Story_0399_0112",
+    "trash": true
+  },
+  {
+    "index": 113,
+    "key": "XY_Story_0399_0113",
+    "trash": true
+  },
+  {
+    "index": 114,
+    "key": "XY_Story_0399_0114",
+    "trash": true
+  },
+  {
+    "index": 115,
+    "key": "XY_Story_0399_0115",
+    "trash": true
+  },
+  {
+    "index": 116,
+    "key": "XY_Story_0399_0116",
+    "trash": true
+  },
+  {
+    "index": 117,
+    "key": "XY_Story_0399_0117",
+    "trash": true
+  },
+  {
+    "index": 118,
+    "key": "XY_Story_0399_0118",
+    "trash": true
+  },
+  {
+    "index": 119,
+    "key": "XY_Story_0399_0119",
+    "trash": true
+  },
+  {
+    "index": 120,
+    "key": "XY_Story_0399_0120",
+    "trash": true
+  },
+  {
+    "index": 121,
+    "key": "XY_Story_0399_0121",
+    "trash": true
+  },
+  {
+    "index": 122,
+    "key": "XY_Story_0399_0122",
+    "trash": true
+  },
+  {
+    "index": 123,
+    "key": "XY_Story_0399_0123",
+    "trash": true
+  },
+  {
+    "index": 124,
+    "key": "XY_Story_0399_0124",
+    "trash": true
+  },
+  {
+    "index": 125,
+    "key": "XY_Story_0399_0125",
+    "trash": true
+  },
+  {
+    "index": 126,
+    "key": "XY_Story_0399_0126",
+    "trash": true
+  },
+  {
+    "index": 127,
+    "key": "XY_Story_0399_0127",
+    "trash": true
+  },
+  {
+    "index": 128,
+    "key": "XY_Story_0399_0128",
+    "trash": true
+  },
+  {
+    "index": 129,
+    "key": "XY_Story_0399_0129",
+    "original": "サウスサイドＳｔ．ポケモンセンター",
+    "translation": "サウスサイドＳｔ．ポケモンセンター"
+  },
+  {
+    "index": 130,
+    "key": "XY_Story_0399_0130",
+    "original": "レストラン・ド・フツー",
+    "translation": "レストラン・ド・フツー"
+  },
+  {
+    "index": 131,
+    "key": "XY_Story_0399_0131",
+    "original": "カフェ・ツイスター",
+    "translation": "カフェ・ツイスター"
+  },
+  {
+    "index": 132,
+    "key": "XY_Story_0399_0132",
+    "original": "サウスサイドＳｔ．タクシーのりば1",
+    "translation": "サウスサイドＳｔ．タクシー乗り場1"
+  },
+  {
+    "index": 133,
+    "key": "XY_Story_0399_0133",
+    "original": "４ばんどうろがわゲート",
+    "translation": "４番道路側ゲート"
+  },
+  {
+    "index": 134,
+    "key": "XY_Story_0399_0134",
+    "original": "ベールひろば",
+    "translation": "ベール広場"
+  },
+  {
+    "index": 135,
+    "key": "XY_Story_0399_0135",
+    "original": "メゾン・ド・ポルテ",
+    "translation": "メゾン・ド・ポルテ"
+  },
+  {
+    "index": 136,
+    "key": "XY_Story_0399_0136",
+    "original": "カフェ・ひとみしり",
+    "translation": "カフェ・ひとみしり"
+  },
+  {
+    "index": 137,
+    "key": "XY_Story_0399_0137",
+    "original": "カフェ・アラモード",
+    "translation": "カフェ・アラモード"
+  },
+  {
+    "index": 138,
+    "key": "XY_Story_0399_0138",
+    "original": "プランタンAve.タクシーのりば",
+    "translation": "プランタンAve.タクシー乗り場"
+  },
+  {
+    "index": 139,
+    "key": "XY_Story_0399_0139",
+    "original": "ポケモンけんきゅうしょ",
+    "translation": "ポケモン研究所"
+  },
+  {
+    "index": 140,
+    "key": "XY_Story_0399_0140",
+    "original": "トレーナープロモ　スタジオ",
+    "translation": "トレーナープロモ　スタジオ"
+  },
+  {
+    "index": 141,
+    "key": "XY_Story_0399_0141",
+    "original": "ポケサロン　グルーミング",
+    "translation": "ポケサロン　グルーミング"
+  },
+  {
+    "index": 142,
+    "key": "XY_Story_0399_0142",
+    "original": "サロン・ド・ロージュ",
+    "translation": "サロン・ド・ロージュ"
+  },
+  {
+    "index": 143,
+    "key": "XY_Story_0399_0143",
+    "original": "ミアレしゅっぱん",
+    "translation": "ミアレ出版"
+  },
+  {
+    "index": 144,
+    "key": "XY_Story_0399_0144",
+    "original": "かんぽうやっきょく",
+    "translation": "漢方薬局"
+  },
+  {
+    "index": 145,
+    "key": "XY_Story_0399_0145",
+    "original": "カフェ・トウトウ",
+    "translation": "カフェ・トウトウ"
+  },
+  {
+    "index": 146,
+    "key": "XY_Story_0399_0146",
+    "original": "サウスサイドＳｔ．タクシーのりば2",
+    "translation": "サウスサイドＳｔ．タクシー乗り2"
+  },
+  {
+    "index": 147,
+    "key": "XY_Story_0399_0147",
+    "original": "ブルーひろば",
+    "translation": "ブルー広場"
+  },
+  {
+    "index": 148,
+    "key": "XY_Story_0399_0148",
+    "original": "５ばんどうろがわゲート",
+    "translation": "５番道路側ゲート"
+  },
+  {
+    "index": 149,
+    "key": "XY_Story_0399_0149",
+    "original": "サウスサイドＳｔ．タクシーのりば3",
+    "translation": "サウスサイドＳｔ．タクシー乗り場3"
+  },
+  {
+    "index": 150,
+    "key": "XY_Story_0399_0150",
+    "original": "ＩＤくじセンター",
+    "translation": "ＩＤくじセンター"
+  },
+  {
+    "index": 151,
+    "key": "XY_Story_0399_0151",
+    "original": "いしや",
+    "translation": "いしや"
+  },
+  {
+    "index": 152,
+    "key": "XY_Story_0399_0152",
+    "original": "カフェ・ソレイユ",
+    "translation": "カフェ・ソレイユ"
+  },
+  {
+    "index": 153,
+    "key": "XY_Story_0399_0153",
+    "original": "カフェ・フォーカス",
+    "translation": "カフェ・フォーカス"
+  },
+  {
+    "index": 154,
+    "key": "XY_Story_0399_0154",
+    "original": "エテAve.　タクシーのりば",
+    "translation": "エテAve.　タクシー乗り場"
+  },
+  {
+    "index": 155,
+    "key": "XY_Story_0399_0155",
+    "original": "サウスサイドＳｔ．タクシーのりば4",
+    "translation": "サウスサイドＳｔ．タクシー乗り場4"
+  },
+  {
+    "index": 156,
+    "key": "XY_Story_0399_0156",
+    "original": "カフェ・スラローム",
+    "translation": "カフェ・スラローム"
+  },
+  {
+    "index": 157,
+    "key": "XY_Story_0399_0157",
+    "original": "カフェ・おとこまえ",
+    "translation": "カフェ・おとこまえ"
+  },
+  {
+    "index": 158,
+    "key": "XY_Story_0399_0158",
+    "original": "ノースサイドＳｔ．ポケモンセンター",
+    "translation": "ノースサイドＳｔ．ポケモンセンター"
+  },
+  {
+    "index": 159,
+    "key": "XY_Story_0399_0159",
+    "original": "１３ばんどうろがわゲート",
+    "translation": "１３番道路側ゲート"
+  },
+  {
+    "index": 160,
+    "key": "XY_Story_0399_0160",
+    "original": "カフェ・カンコドール",
+    "translation": "カフェ・カンコドール"
+  },
+  {
+    "index": 161,
+    "key": "XY_Story_0399_0161",
+    "original": "フラダリカフェ",
+    "translation": "フラダリカフェ"
+  },
+  {
+    "index": 162,
+    "key": "XY_Story_0399_0162",
+    "original": "カフェ・かわいがり",
+    "translation": "カフェ・かわいがり"
+  },
+  {
+    "index": 163,
+    "key": "XY_Story_0399_0163",
+    "original": "ローズひろば",
+    "translation": "ローズ広場"
+  },
+  {
+    "index": 164,
+    "key": "XY_Story_0399_0164",
+    "original": "ノースサイドＳｔ．タクシーのりば1",
+    "translation": "ノースサイドＳｔ．タクシー乗り場1"
+  },
+  {
+    "index": 165,
+    "key": "XY_Story_0399_0165",
+    "original": "ガレットや",
+    "translation": "ガレット屋"
+  },
+  {
+    "index": 166,
+    "key": "XY_Story_0399_0166",
+    "original": "オトンヌAve.　タクシーのりば",
+    "translation": "オトンヌAve.　タクシー乗り場"
+  },
+  {
+    "index": 167,
+    "key": "XY_Story_0399_0167",
+    "original": "しるや",
+    "translation": "しるや"
+  },
+  {
+    "index": 168,
+    "key": "XY_Story_0399_0168",
+    "original": "ハンサムハウス",
+    "translation": "ハンサムハウス"
+  },
+  {
+    "index": 169,
+    "key": "XY_Story_0399_0169",
+    "original": "たまや",
+    "translation": "たまや"
+  },
+  {
+    "index": 170,
+    "key": "XY_Story_0399_0170",
+    "original": "リストランテ　ニ・リュー",
+    "translation": "リストランテ　ニ・リュー"
+  },
+  {
+    "index": 171,
+    "key": "XY_Story_0399_0171",
+    "original": "ノースサイドＳｔ．タクシーのりば2",
+    "translation": "ノースサイドＳｔ．タクシー乗り場2"
+  },
+  {
+    "index": 172,
+    "key": "XY_Story_0399_0172",
+    "original": "ルージュひろば",
+    "translation": "ルージュ広場"
+  },
+  {
+    "index": 173,
+    "key": "XY_Story_0399_0173",
+    "original": "１４ばんどうろがわゲート",
+    "translation": "１４番道路側ゲート"
+  },
+  {
+    "index": 174,
+    "key": "XY_Story_0399_0174",
+    "original": "レストラン・ド・キワミ",
+    "translation": "レストラン・ド・キワミ"
+  },
+  {
+    "index": 175,
+    "key": "XY_Story_0399_0175",
+    "original": "レストラン　ローリングドリーマー",
+    "translation": "レストラン　ローリングドリーマー"
+  },
+  {
+    "index": 176,
+    "key": "XY_Story_0399_0176",
+    "original": "ミアレびじゅつかん",
+    "translation": "ミアレ美術館"
+  },
+  {
+    "index": 177,
+    "key": "XY_Story_0399_0177",
+    "original": "ノースサイドＳｔ．タクシーのりば3",
+    "translation": "ノースサイドＳｔ．タクシー乗り場3"
+  },
+  {
+    "index": 178,
+    "key": "XY_Story_0399_0178",
+    "original": "グランドホテル　シュールリッシュ",
+    "translation": "グランドホテル　シュールリッシュ"
+  },
+  {
+    "index": 179,
+    "key": "XY_Story_0399_0179",
+    "original": "ノースサイドＳｔ．タクシーのりば4",
+    "translation": "ノースサイドＳｔ．タクシー乗り場4"
+  },
+  {
+    "index": 180,
+    "key": "XY_Story_0399_0180",
+    "original": "カフェ・アルティメット",
+    "translation": "カフェ・アルティメット"
+  },
+  {
+    "index": 181,
+    "key": "XY_Story_0399_0181",
+    "original": "カフェ・パルトネール",
+    "translation": "カフェ・パルトネール"
+  },
+  {
+    "index": 182,
+    "key": "XY_Story_0399_0182",
+    "original": "カフェ・リテイク",
+    "translation": "カフェ・リテイク"
+  },
+  {
+    "index": 183,
+    "key": "XY_Story_0399_0183",
+    "original": "カフェ・バタイユ",
+    "translation": "カフェ・バタイユ"
+  },
+  {
+    "index": 184,
+    "key": "XY_Story_0399_0184",
+    "original": "ジョーヌひろば",
+    "translation": "ジョーヌ広場"
+  },
+  {
+    "index": 185,
+    "key": "XY_Story_0399_0185",
+    "original": "１６ばんどうろがわゲート",
+    "translation": "１６番道路側ゲート"
+  },
+  {
+    "index": 186,
+    "key": "XY_Story_0399_0186",
+    "original": "トライアルハウス",
+    "translation": "トライアルハウス"
+  },
+  {
+    "index": 187,
+    "key": "XY_Story_0399_0187",
+    "original": "ミアレステーション",
+    "translation": "ミアレステーション"
+  },
+  {
+    "index": 188,
+    "key": "XY_Story_0399_0188",
+    "original": "プリズムタワー",
+    "translation": "プリズムタワー"
+  },
+  {
+    "index": 189,
+    "key": "XY_Story_0399_0189",
+    "original": "あきテナント",
+    "translation": "空きテナント"
+  },
+  {
+    "index": 190,
+    "key": "XY_Story_0399_0190",
+    "original": "ローズひろばまえ　ポケモンセンター",
+    "translation": "ローズ広場前　ポケモンセンター"
+  },
+  {
+    "index": 191,
+    "key": "XY_Story_0399_0191",
+    "original": "サウスサイドひがし　ていりゅうしょ",
+    "translation": "サウスサイド東　停留所"
+  },
+  {
+    "index": 192,
+    "key": "XY_Story_0399_0192",
+    "original": "４ばんどうろゲート　ていりゅうしょ",
+    "translation": "４番道路ゲート　停留所"
+  },
+  {
+    "index": 193,
+    "key": "XY_Story_0399_0193",
+    "original": "プロモスタジオまえ　ていりゅうしょ",
+    "translation": "プロモスタジオ前　停留所"
+  },
+  {
+    "index": 194,
+    "key": "XY_Story_0399_0194",
+    "original": "カフェ・ソレイユまえ　ていりゅうしょ",
+    "translation": "カフェ・ソレイユ前　停留所"
+  },
+  {
+    "index": 195,
+    "key": "XY_Story_0399_0195",
+    "original": "エテAve．まえ　ていりゅうしょ",
+    "translation": "エテAve．前　停留所"
+  },
+  {
+    "index": 196,
+    "key": "XY_Story_0399_0196",
+    "original": "サウスサイドにし　ていりゅうしょ",
+    "translation": "サウスサイド西　停留所"
+  },
+  {
+    "index": 197,
+    "key": "XY_Story_0399_0197",
+    "original": "ノースサイドひがし　ていりゅうしょ",
+    "translation": "ノースサイド東　停留所"
+  },
+  {
+    "index": 198,
+    "key": "XY_Story_0399_0198",
+    "original": "１６ばんどうろゲート　ていりゅうしょ",
+    "translation": "１６番道路ゲート　停留所"
+  },
+  {
+    "index": 199,
+    "key": "XY_Story_0399_0199",
+    "original": "シュールリッシュまえ　ていりゅうしょ",
+    "translation": "シュールリッシュ前　停留所"
+  },
+  {
+    "index": 200,
+    "key": "XY_Story_0399_0200",
+    "original": "１４ばんどうろゲート　ていりゅうしょ",
+    "translation": "１４番道路ゲート　停留所"
+  },
+  {
+    "index": 201,
+    "key": "XY_Story_0399_0201",
+    "original": "オトンヌAve．まえ　ていりゅうしょ",
+    "translation": "オトンヌAve．前　停留所"
+  },
+  {
+    "index": 202,
+    "key": "XY_Story_0399_0202",
+    "original": "ノースサイドにし　ていりゅうしょ",
+    "translation": "ノースサイド西　停留所"
+  },
+  {
+    "index": 203,
+    "key": "XY_Story_0399_0203",
+    "original": "サービス",
+    "translation": "サービス"
+  },
+  {
+    "index": 204,
+    "key": "XY_Story_0399_0204",
+    "original": "こうつう",
+    "translation": "交通"
+  },
+  {
+    "index": 205,
+    "key": "XY_Story_0399_0205",
+    "original": "しせつ",
+    "translation": "施設"
+  },
+  {
+    "index": 206,
+    "key": "XY_Story_0399_0206",
+    "original": "ショッピング",
+    "translation": "ショッピング"
+  },
+  {
+    "index": 207,
+    "key": "XY_Story_0399_0207",
+    "original": "グルメ",
+    "translation": "グルメ"
+  },
+  {
+    "index": 208,
+    "key": "XY_Story_0399_0208",
+    "original": "カフェ",
+    "translation": "カフェ"
+  },
+  {
+    "index": 209,
+    "key": "XY_Story_0399_0209",
+    "original": "やめる",
+    "translation": "やめる"
+  },
+  {
+    "index": 210,
+    "key": "XY_Story_0399_0210",
+    "original": "はい",
+    "translation": "はい"
+  },
+  {
+    "index": 211,
+    "key": "XY_Story_0399_0211",
+    "original": "いいえ",
+    "translation": "いいえ"
+  },
+  {
+    "index": 212,
+    "key": "XY_Story_0399_0212",
+    "original": "べつの　ばしょ",
+    "translation": "別の場所"
+  },
+  {
+    "index": 213,
+    "key": "XY_Story_0399_0213",
+    "original": "みちをきく",
+    "translation": "道をきく"
+  },
+  {
+    "index": 214,
+    "key": "XY_Story_0399_0214",
+    "original": "サウスサイドひがし",
+    "translation": "サウスサイド東"
+  },
+  {
+    "index": 215,
+    "key": "XY_Story_0399_0215",
+    "original": "サウスサイドにし",
+    "translation": "サウスサイド西"
+  },
+  {
+    "index": 216,
+    "key": "XY_Story_0399_0216",
+    "original": "ノースサイドひがし",
+    "translation": "ノースサイド東"
+  },
+  {
+    "index": 217,
+    "key": "XY_Story_0399_0217",
+    "original": "ノースサイドにし",
+    "translation": "ノースサイド西"
+  },
+  {
+    "index": 218,
+    "key": "XY_Story_0399_0218",
+    "original": "おんせいガイダンス『こちらは\nゴーゴーシャトル　ていりゅうしょ\\r\nサービスたんまつ　です",
+    "translation": "音声ガイダンス『こちらは\nゴーゴーシャトル　停留所\\r\nサービス端末　です"
+  },
+  {
+    "index": 219,
+    "key": "XY_Story_0399_0219",
+    "original": "どこまで　いっても　200円\nゴーゴーシャトルに　のりますか？",
+    "translation": "どこまで　いっても　200円\nゴーゴーシャトルに　乗りますか？"
+  },
+  {
+    "index": 220,
+    "key": "XY_Story_0399_0220",
+    "original": "げんざい\n[VAR 019B(0001)]\\r\nで　ございます\\c\nどちらに　むかいますか？",
+    "translation": "現在\n[VAR 019B(0001)]\\r\nで　ございます\\c\nどちらに　向かいますか？"
+  },
+  {
+    "index": 221,
+    "key": "XY_Story_0399_0221",
+    "original": "りょうきんを　いただきました\\c\nまもなく　しゅっぱつ　します\nゴーゴートに　おのりください",
+    "translation": "料金を　いただきました\\c\nまもなく　出発します\nゴーゴートに　お乗りください"
+  },
+  {
+    "index": 222,
+    "key": "XY_Story_0399_0222",
+    "original": "おんせいガイダンス『こちら\n[VAR 019B(0001)]\\c\nゴーゴーシャトルから　おりますか？",
+    "translation": "音声ガイダンス『こちら\n[VAR 019B(0001)]\\c\nゴーゴーシャトルから　降りますか？"
+  },
+  {
+    "index": 223,
+    "key": "XY_Story_0399_0223",
+    "original": "ありがとう　ございました\\c\nまたの　ごりようを\nこころより　おまちしております",
+    "translation": "ありがとう　ございました\\c\nまたの　ご利用を\n心より　お待ちしております"
+  },
+  {
+    "index": 224,
+    "key": "XY_Story_0399_0224",
+    "original": "うんちんが　たりません",
+    "translation": "運賃が　たりません"
+  },
+  {
+    "index": 225,
+    "key": "XY_Story_0399_0225",
+    "original": "おんせいガイダンス『こちらは\nゴーゴーシャトル　ていりゅうしょ\\r\nサービス　たんまつ　です\\c\nただいま　こちらの　たんまつは\nあんぜんてんけんを　しております",
+    "translation": "音声ガイダンス『こちらは\nゴーゴーシャトル　停留所\\r\nサービス　端末　です\\c\nただいま　こちらの　端末は\n安全点検を　しております"
+  },
+  {
+    "index": 226,
+    "key": "XY_Story_0399_0226",
+    "original": "おんせいガイダンス『こちら\n[VAR 019B(0001)]\\c\nしゅうてんで　ございます",
+    "translation": "音声ガイダンス『こちら\n[VAR 019B(0001)]\\c\n終点で　ございます"
+  },
+  {
+    "index": 227,
+    "key": "XY_Story_0399_0227",
+    "original": "どーして　ただのり　すんのかなっ！？\nちゃんと　だいきん　ちょーだいっ！！",
+    "translation": "どーして　ただ乗り　すんのかなっ！？\nちゃんと　代金　ちょーだいっ！！"
+  },
+  {
+    "index": 228,
+    "key": "XY_Story_0399_0228",
+    "original": "これじゃあ　ノルマ　はたせませーん！！\nひじょーに　くるしーっ！！！",
+    "translation": "これじゃあ　ノルマ　果たせませーん！！\nひじょーに　苦しーっ！！！"
+  },
+  {
+    "index": 229,
+    "key": "XY_Story_0399_0229",
+    "original": "テメー！　ぜったい　ゆるさねえっ！\nオレの　せいかつ　かかってんだぞ！",
+    "translation": "テメー！　絶対　許さねえ！\nオレの　生活が　かかってんだぞ！"
+  },
+  {
+    "index": 230,
+    "key": "XY_Story_0399_0230",
+    "original": "もう　いいよ！　わかったよ！\nかねは　いいから　おりてくれ！",
+    "translation": "もう　いいよ！　わかったよ！\n金は　いいから　降りてくれ！"
+  },
+  {
+    "index": 231,
+    "key": "XY_Story_0399_0231",
+    "original": "このまま　にがしは　しないぞう……\nこんにゃろ！　おもいしらせて　やる！",
+    "translation": "このまま　逃がしは　しないぞう……\nこんにゃろ！　思い知らせて　やる！"
+  },
+  {
+    "index": 232,
+    "key": "XY_Story_0399_0232",
+    "original": "もう　いいです　けっこう　です\nごりよう　ありがとう　ございました",
+    "translation": "もう　いいです　結構です\nご利用　ありがとう　ございました"
+  },
+  {
+    "index": 233,
+    "key": "XY_Story_0399_0233",
+    "original": "ちょうしに　のっとったら　アカンで\nポケモンで　はらっても　ええんやぞ？",
+    "translation": "調子に　乗っとったら　アカンで\nポケモンで　払っても　ええんやぞ？"
+  },
+  {
+    "index": 234,
+    "key": "XY_Story_0399_0234",
+    "original": "ワシも　おとこ　やっちゅうねん！\nもう　ロハで　ええ！　いってくれ！",
+    "translation": "ワシも　男やっちゅうねん！\nもう　ロハで　ええ！　行ってくれ！"
+  },
+  {
+    "index": 235,
+    "key": "XY_Story_0399_0235",
+    "original": "へへ！　ちょうど　よかったぜ！\nねむけざましにも　なりそうだしな！",
+    "translation": "へへ！　ちょうど　よかったぜ！\nねむけざましにも　なりそうだしな！"
+  },
+  {
+    "index": 236,
+    "key": "XY_Story_0399_0236",
+    "original": "たのしかったぜ！　またな！\nただし　かねは　もってこいよ！",
+    "translation": "楽しかったぜ！　またな！\nただし　金は　持ってこいよ！"
+  },
+  {
+    "index": 237,
+    "key": "XY_Story_0399_0237",
+    "original": "でかせぎに　きとるっちゅうのに\nなんで　こげんこつに　なると……",
+    "translation": "出稼ぎに　きとるっちゅうのに\nなんで　こげんこつに　なると……"
+  },
+  {
+    "index": 238,
+    "key": "XY_Story_0399_0238",
+    "original": "ホウエンに　のこした　かぞく　に\nしおくり　できんこと　なったばい……",
+    "translation": "ホウエンに　残した　家族に\n仕送り　できんこと　なったばい……"
+  },
+  {
+    "index": 239,
+    "key": "XY_Story_0399_0239",
+    "original": "キッズ　だから　といって　ゆるさん！\nくらえ！　ワシの　さばきのつぶて！",
+    "translation": "キッズ　だから　といって　許さん！\nくらえ！　ワシの　さばきのつぶて！"
+  },
+  {
+    "index": 240,
+    "key": "XY_Story_0399_0240",
+    "original": "キッズよ　こんな　ごうとう　チックな\nわるさは　もう　せんでくれよ",
+    "translation": "キッズよ　こんな　強盗チックな\n悪さは　もう　せんでくれよ"
+  },
+  {
+    "index": 241,
+    "key": "XY_Story_0399_0241",
+    "original": "むちんじょうしゃ　は　じゅうざい！\nあんたに　はっしゃ　オーライ！！",
+    "translation": "無賃乗車は　重罪！\nあんたに　発車　オーライ！！"
+  },
+  {
+    "index": 242,
+    "key": "XY_Story_0399_0242",
+    "original": "おいらの　ポケモンは　つうこうどめ……\nアイドリングも　ストップだべ……",
+    "translation": "おいらの　ポケモンは　通行止め……\nアイドリングも　ストップだべ……"
+  },
+  {
+    "index": 243,
+    "key": "XY_Story_0399_0243",
+    "original": "ブン！　ブン！　ブルルンッ！！\nもと　ぼうそうぞくの　ちが　さわぐわ！",
+    "translation": "ブン！　ブン！　ブルルンッ！！\n元暴走族の　血が　騒ぐわ！"
+  },
+  {
+    "index": 244,
+    "key": "XY_Story_0399_0244",
+    "original": "サイフに　ふくのは　からっかぜ……\nよきんつうちょう　も　こごえとる……",
+    "translation": "サイフに　吹くのは　からっ風……\n預金通帳も　凍えとる……"
+  },
+  {
+    "index": 245,
+    "key": "XY_Story_0399_0245",
+    "original": "ドライバーだったら　ウデっぷし！！\nうんてん　ぎじゅつも　ちから　もな！",
+    "translation": "ドライバーだったら　ウデっぷし！！\n運転技術も　力もな！"
+  },
+  {
+    "index": 246,
+    "key": "XY_Story_0399_0246",
+    "original": "いいウデだ　ウチに　はいらないか？\nがんばり　しだいで　かせげるぜ！",
+    "translation": "いいウデだ　ウチに　入らないか？\nがんばり　次第で　かせげるぜ！"
+  },
+  {
+    "index": 247,
+    "key": "XY_Story_0399_0247",
+    "original": "ヘッ……　こうかい　させてやらァ\nちゅうおうぶんりたい　でよォ……",
+    "translation": "フッ……　後悔させてやらァ\n中央分離帯　でよォ……"
+  },
+  {
+    "index": 248,
+    "key": "XY_Story_0399_0248",
+    "original": "ケッ……　いのちびろい　したなァ……\nオレも　ポケモンも　ガスけつ　よ……",
+    "translation": "ケッ……　命拾い　したなァ……\nオレも　ポケモンも　ガス欠　よ……"
+  }
+]

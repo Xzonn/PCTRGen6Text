@@ -1,0 +1,1136 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Game_0033_0000",
+    "original": "―\n―",
+    "translation": "―\n―"
+  },
+  {
+    "index": 1,
+    "key": "XY_Game_0033_0001",
+    "original": "くさくて　あいてが\nひるむ　ことがある。",
+    "translation": "身上产生的恶臭可能\n会使对方畏缩。"
+  },
+  {
+    "index": 2,
+    "key": "XY_Game_0033_0002",
+    "original": "せんとうに　でると\nあめを　ふらす。",
+    "translation": "宝可梦出场时下雨。"
+  },
+  {
+    "index": 3,
+    "key": "XY_Game_0033_0003",
+    "original": "ちょっとずつ\nすばやく　なっていく。",
+    "translation": "宝可梦的速度在对战中\n逐渐提升。"
+  },
+  {
+    "index": 4,
+    "key": "XY_Game_0033_0004",
+    "original": "あいての　こうげきが\nきゅうしょに　あたらない。",
+    "translation": "免受击中要害的攻击。"
+  },
+  {
+    "index": 5,
+    "key": "XY_Game_0033_0005",
+    "original": "いちげきで\nたおされない。",
+    "translation": "不会受到一击必杀类\n招式攻击。"
+  },
+  {
+    "index": 6,
+    "key": "XY_Game_0033_0006",
+    "original": "だれも　ばくはつが\nできなくなる。",
+    "translation": "阻止自爆类型招式发动。"
+  },
+  {
+    "index": 7,
+    "key": "XY_Game_0033_0007",
+    "original": "まひ　じょうたいに\nならない。",
+    "translation": "不会陷入麻痹状态。"
+  },
+  {
+    "index": 8,
+    "key": "XY_Game_0033_0008",
+    "original": "すなあらしで\nかいひりつが　あがる。",
+    "translation": "在沙暴天气中回避率提升。"
+  },
+  {
+    "index": 9,
+    "key": "XY_Game_0033_0009",
+    "original": "さわった　あいてを\nまひさせる　ことがある。",
+    "translation": "受到近身攻击时对手可能\n陷入麻痹状态。"
+  },
+  {
+    "index": 10,
+    "key": "XY_Game_0033_0010",
+    "original": "でんきを　うけると\nかいふくする。",
+    "translation": "受到电属性招式攻击时\n恢复HP。"
+  },
+  {
+    "index": 11,
+    "key": "XY_Game_0033_0011",
+    "original": "みずを　うけると\nかいふくする。",
+    "translation": "受到水属性招式攻击时\n恢复HP。"
+  },
+  {
+    "index": 12,
+    "key": "XY_Game_0033_0012",
+    "original": "メロメロや　ちょうはつ\nじょうたいに　ならない。",
+    "translation": "不会陷入着迷和\n挑衅状态。"
+  },
+  {
+    "index": 13,
+    "key": "XY_Game_0033_0013",
+    "original": "てんきの　えいきょうが\nなくなる。",
+    "translation": "不受天气的影响。"
+  },
+  {
+    "index": 14,
+    "key": "XY_Game_0033_0014",
+    "original": "わざの　めいちゅうりつが\nあがる。",
+    "translation": "命中提升。"
+  },
+  {
+    "index": 15,
+    "key": "XY_Game_0033_0015",
+    "original": "ねむり　じょうたいに\nならない。",
+    "translation": "不会陷入睡眠状态。"
+  },
+  {
+    "index": 16,
+    "key": "XY_Game_0033_0016",
+    "original": "うけた　わざの　タイプに\nへんかする。",
+    "translation": "根据对手使用的招式来\n改变自身的属性。"
+  },
+  {
+    "index": 17,
+    "key": "XY_Game_0033_0017",
+    "original": "どく　じょうたいに\nならない。",
+    "translation": "不会陷入中毒状态。"
+  },
+  {
+    "index": 18,
+    "key": "XY_Game_0033_0018",
+    "original": "ほのおを　うけると\nほのおわざが　つよくなる。",
+    "translation": "受到火属性招式攻击时提升\n自身的火属性招式伤害。"
+  },
+  {
+    "index": 19,
+    "key": "XY_Game_0033_0019",
+    "original": "わざの　ついかこうかを\nうけない。",
+    "translation": "不受对方招式的追加\n效果影响。"
+  },
+  {
+    "index": 20,
+    "key": "XY_Game_0033_0020",
+    "original": "こんらん　じょうたいに\nならない。",
+    "translation": "不会陷入混乱状态。"
+  },
+  {
+    "index": 21,
+    "key": "XY_Game_0033_0021",
+    "original": "いれかえさせる　わざや\nどうぐが　きかない。",
+    "translation": "不会受到强制交换\n招式影响。"
+  },
+  {
+    "index": 22,
+    "key": "XY_Game_0033_0022",
+    "original": "あいての　こうげきを\nさげる。",
+    "translation": "降低对方的攻击。"
+  },
+  {
+    "index": 23,
+    "key": "XY_Game_0033_0023",
+    "original": "あいての　かげをふみ\nにげられなくする。",
+    "translation": "阻止对方逃跑。"
+  },
+  {
+    "index": 24,
+    "key": "XY_Game_0033_0024",
+    "original": "ふれた　あいてを\nキズつける。",
+    "translation": "受到近身攻击时会\n伤害对手。"
+  },
+  {
+    "index": 25,
+    "key": "XY_Game_0033_0025",
+    "original": "こうかばつぐん　しか\nあたらない。",
+    "translation": "只会受到效果绝佳的\n招式的攻击。"
+  },
+  {
+    "index": 26,
+    "key": "XY_Game_0033_0026",
+    "original": "じめんタイプの　わざを\nうけない。",
+    "translation": "对地面属性招式免疫。"
+  },
+  {
+    "index": 27,
+    "key": "XY_Game_0033_0027",
+    "original": "ふれると　どく　まひ\nねむりに　することがある。",
+    "translation": "受到近身攻击时可能造成\n麻痹、中毒或睡眠状态。"
+  },
+  {
+    "index": 28,
+    "key": "XY_Game_0033_0028",
+    "original": "どく　まひ　やけどを\nあいてに　うつす。",
+    "translation": "自身的中毒、麻痹和灼伤\n状态也会影响对手。"
+  },
+  {
+    "index": 29,
+    "key": "XY_Game_0033_0029",
+    "original": "あいてに　のうりょくを\nさげられない。",
+    "translation": "自身能力值不会被降低。"
+  },
+  {
+    "index": 30,
+    "key": "XY_Game_0033_0030",
+    "original": "じょうたい　いじょうが\nひっこむと　なおる。",
+    "translation": "在收回后自动解除\n异常状态。"
+  },
+  {
+    "index": 31,
+    "key": "XY_Game_0033_0031",
+    "original": "でんきを　よびこんで\nとくこうを　あげる。",
+    "translation": "吸收所有电属性攻击\n并且提升特攻。"
+  },
+  {
+    "index": 32,
+    "key": "XY_Game_0033_0032",
+    "original": "わざの　ついかこうかが\nでやすい。",
+    "translation": "提高招式追加效果的出现率。"
+  },
+  {
+    "index": 33,
+    "key": "XY_Game_0033_0033",
+    "original": "あめのとき　すばやさが\nあがる。",
+    "translation": "下雨时速度提升。"
+  },
+  {
+    "index": 34,
+    "key": "XY_Game_0033_0034",
+    "original": "はれのとき　すばやさが\nあがる。",
+    "translation": "阳光下速度提升。"
+  },
+  {
+    "index": 35,
+    "key": "XY_Game_0033_0035",
+    "original": "やせいの　ポケモンに\nそうぐう　しやすくなる。",
+    "translation": "提高遇到野生宝可梦的概率。"
+  },
+  {
+    "index": 36,
+    "key": "XY_Game_0033_0036",
+    "original": "あいてと　おなじ\nとくせいに　なる。",
+    "translation": "复制对手的特性。"
+  },
+  {
+    "index": 37,
+    "key": "XY_Game_0033_0037",
+    "original": "ぶつり　こうげきの\nいりょくが　あがる。",
+    "translation": "攻击提升。"
+  },
+  {
+    "index": 38,
+    "key": "XY_Game_0033_0038",
+    "original": "ふれた　あいてに　どくを\nおわせる　ことがある。",
+    "translation": "受到近身攻击时对手\n可能中毒。"
+  },
+  {
+    "index": 39,
+    "key": "XY_Game_0033_0039",
+    "original": "ひるまない。\n",
+    "translation": "不会陷入畏缩状态。"
+  },
+  {
+    "index": 40,
+    "key": "XY_Game_0033_0040",
+    "original": "こおり　じょうたいに\nならない。",
+    "translation": "不会陷入冰冻状态。"
+  },
+  {
+    "index": 41,
+    "key": "XY_Game_0033_0041",
+    "original": "やけど　じょうたいに\nならない。",
+    "translation": "不会陷入灼伤状态。"
+  },
+  {
+    "index": 42,
+    "key": "XY_Game_0033_0042",
+    "original": "はがねの　ポケモンを\nにげられなくする。",
+    "translation": "阻止钢属性宝可梦逃跑。"
+  },
+  {
+    "index": 43,
+    "key": "XY_Game_0033_0043",
+    "original": "おとの　わざを\nうけない。",
+    "translation": "对声音类招式免疫。"
+  },
+  {
+    "index": 44,
+    "key": "XY_Game_0033_0044",
+    "original": "あめのとき　すこしずつ\nＨＰを　かいふくする。",
+    "translation": "在下雨时HP将会\n缓慢恢复。"
+  },
+  {
+    "index": 45,
+    "key": "XY_Game_0033_0045",
+    "original": "せんとうで　すなあらしを\nおこす。",
+    "translation": "宝可梦登场时开始刮沙暴。"
+  },
+  {
+    "index": 46,
+    "key": "XY_Game_0033_0046",
+    "original": "あいての　つかう　わざの\nＰＰを　おおく　へらす。",
+    "translation": "增加对手的PP消耗量。"
+  },
+  {
+    "index": 47,
+    "key": "XY_Game_0033_0047",
+    "original": "ほのおと　こおりタイプの\nわざに　つよい。",
+    "translation": "减少冰属性或火属性\n招式的伤害。"
+  },
+  {
+    "index": 48,
+    "key": "XY_Game_0033_0048",
+    "original": "おきるのが　はやくなる。\n",
+    "translation": "当宝可梦进入睡眠的时候\n将会迅速苏醒。"
+  },
+  {
+    "index": 49,
+    "key": "XY_Game_0033_0049",
+    "original": "ふれた　あいてを　やけど\nさせることがある。",
+    "translation": "接触这只宝可梦可能会灼伤。"
+  },
+  {
+    "index": 50,
+    "key": "XY_Game_0033_0050",
+    "original": "やせいの　ポケモンから\nかならず　にげられる。",
+    "translation": "与野生宝可梦相遇时\n一定可以逃跑。"
+  },
+  {
+    "index": 51,
+    "key": "XY_Game_0033_0051",
+    "original": "めいちゅうりつを\nさげられない。",
+    "translation": "命中不会降低。"
+  },
+  {
+    "index": 52,
+    "key": "XY_Game_0033_0052",
+    "original": "あいてに　こうげきを\nさげられない。",
+    "translation": "攻击不会被降低。"
+  },
+  {
+    "index": 53,
+    "key": "XY_Game_0033_0053",
+    "original": "どうぐを　ひろってくる\nことが　ある。",
+    "translation": "对战结束后可能\n捡到道具。"
+  },
+  {
+    "index": 54,
+    "key": "XY_Game_0033_0054",
+    "original": "こうげきが　れんぞくで\nだせない。",
+    "translation": "宝可梦将不能连续\n使用招式。"
+  },
+  {
+    "index": 55,
+    "key": "XY_Game_0033_0055",
+    "original": "こうげきは　たかいが\nはずれやすい。",
+    "translation": "攻击将会提升，但是\n命中降低。"
+  },
+  {
+    "index": 56,
+    "key": "XY_Game_0033_0056",
+    "original": "ふれると　メロメロに\nすることがある。",
+    "translation": "受到近身攻击时异性对手\n可能陷入着迷状态。"
+  },
+  {
+    "index": 57,
+    "key": "XY_Game_0033_0057",
+    "original": "プラスかマイナスがいると\nとくこうが　あがる。",
+    "translation": "己方同伴中有负电或正电\n特性时，特攻提升。"
+  },
+  {
+    "index": 58,
+    "key": "XY_Game_0033_0058",
+    "original": "プラスかマイナスがいると\nとくこうが　あがる。",
+    "translation": "己方同伴中有负电或正电\n特性时，特攻提升。"
+  },
+  {
+    "index": 59,
+    "key": "XY_Game_0033_0059",
+    "original": "てんきで　ポワルンが\nへんかする。",
+    "translation": "受到天气影响改变型态。"
+  },
+  {
+    "index": 60,
+    "key": "XY_Game_0033_0060",
+    "original": "ねんちゃくして\nどうぐを　まもる。",
+    "translation": "保护宝可梦不被\n偷取物品。"
+  },
+  {
+    "index": 61,
+    "key": "XY_Game_0033_0061",
+    "original": "じょうたい　いじょうを\nなおす　ことがある。",
+    "translation": "宝可梦有机率在战斗中治愈\n自身异常状态。"
+  },
+  {
+    "index": 62,
+    "key": "XY_Game_0033_0062",
+    "original": "じょうたい　いじょうで\nこうげきが　あがる。",
+    "translation": "状态异常时宝可梦\n攻击提升。"
+  },
+  {
+    "index": 63,
+    "key": "XY_Game_0033_0063",
+    "original": "じょうたい　いじょうで\nぼうぎょが　あがる。",
+    "translation": "状态异常时宝可梦\n防御提升。"
+  },
+  {
+    "index": 64,
+    "key": "XY_Game_0033_0064",
+    "original": "すいとった　あいての\nＨＰを　へらす。",
+    "translation": "被吸收类招式攻击时\n将会伤害对手。"
+  },
+  {
+    "index": 65,
+    "key": "XY_Game_0033_0065",
+    "original": "ピンチのとき　くさの\nいりょくが　あがる。",
+    "translation": "当宝可梦体力不支时草属性\n招式威力提升。"
+  },
+  {
+    "index": 66,
+    "key": "XY_Game_0033_0066",
+    "original": "ピンチのとき　ほのおの\nいりょくが　あがる。",
+    "translation": "当宝可梦体力不支时火属性\n招式威力提升。"
+  },
+  {
+    "index": 67,
+    "key": "XY_Game_0033_0067",
+    "original": "ピンチのとき　みずの\nいりょくが　あがる。",
+    "translation": "当宝可梦体力不支时水属性\n招式威力提升。"
+  },
+  {
+    "index": 68,
+    "key": "XY_Game_0033_0068",
+    "original": "ピンチのとき　むしの\nいりょくが　あがる。",
+    "translation": "当宝可梦体力不支时虫属性\n招式威力提升。"
+  },
+  {
+    "index": 69,
+    "key": "XY_Game_0033_0069",
+    "original": "ぶつかっても\nはんどうを　うけない。",
+    "translation": "不会受到反弹伤害。"
+  },
+  {
+    "index": 70,
+    "key": "XY_Game_0033_0070",
+    "original": "せんとうに　でると\nひざしが　つよくなる。",
+    "translation": "宝可梦登场时阳光\n变得强烈。"
+  },
+  {
+    "index": 71,
+    "key": "XY_Game_0033_0071",
+    "original": "せんとうで　あいてを\nにげられなくする。",
+    "translation": "阻止对手宝可梦离场。"
+  },
+  {
+    "index": 72,
+    "key": "XY_Game_0033_0072",
+    "original": "ねむり　じょうたいに\nならない。",
+    "translation": "不会陷入睡眠状态。"
+  },
+  {
+    "index": 73,
+    "key": "XY_Game_0033_0073",
+    "original": "あいてに　のうりょくを\nさげられない。",
+    "translation": "宝可梦的能力值\n不会降低。"
+  },
+  {
+    "index": 74,
+    "key": "XY_Game_0033_0074",
+    "original": "ぶつり　こうげきの\nいりょくが　あがる。",
+    "translation": "提升宝可梦的攻击。"
+  },
+  {
+    "index": 75,
+    "key": "XY_Game_0033_0075",
+    "original": "あいての　こうげきが\nきゅうしょに　あたらない。",
+    "translation": "受到攻击时不会被\n击中要害。"
+  },
+  {
+    "index": 76,
+    "key": "XY_Game_0033_0076",
+    "original": "てんきの　えいきょうが\nなくなる。",
+    "translation": "不会受到天气的影响。"
+  },
+  {
+    "index": 77,
+    "key": "XY_Game_0033_0077",
+    "original": "こんらん　していると\nかいひ　しやすくなる。",
+    "translation": "在混乱时，提升\n宝可梦的逃脱率。"
+  },
+  {
+    "index": 78,
+    "key": "XY_Game_0033_0078",
+    "original": "でんきを　うけると\nすばやさが　あがる。",
+    "translation": "受到电属性攻击时\n提升速度。"
+  },
+  {
+    "index": 79,
+    "key": "XY_Game_0033_0079",
+    "original": "あいてと　せいべつが\nおなじだと　つよくなる。",
+    "translation": "对手是同性时攻击提升，\n反之下降。"
+  },
+  {
+    "index": 80,
+    "key": "XY_Game_0033_0080",
+    "original": "ひるむ　たびに\nすばやさが　あがる。",
+    "translation": "陷入畏缩状态时宝可梦\n速度提升。"
+  },
+  {
+    "index": 81,
+    "key": "XY_Game_0033_0081",
+    "original": "てんきが　あられのとき\nかいひりつが　あがる。",
+    "translation": "在冰雹天气时\n回避率提升。"
+  },
+  {
+    "index": 82,
+    "key": "XY_Game_0033_0082",
+    "original": "きのみを　いつもより\nはやく　つかう。",
+    "translation": "携带的树果会被\n较早吃掉。"
+  },
+  {
+    "index": 83,
+    "key": "XY_Game_0033_0083",
+    "original": "きゅうしょに　うけると\nこうげきが　あがる。",
+    "translation": "当被击中要害时攻击\n提升至最大。"
+  },
+  {
+    "index": 84,
+    "key": "XY_Game_0033_0084",
+    "original": "どうぐが　なくなると\nすばやさが　あがる。",
+    "translation": "使用持有物之后宝可梦\n速度提升。"
+  },
+  {
+    "index": 85,
+    "key": "XY_Game_0033_0085",
+    "original": "ほのお　わざの\nいりょくを　よわめる。",
+    "translation": "减弱火属性招式的威力。"
+  },
+  {
+    "index": 86,
+    "key": "XY_Game_0033_0086",
+    "original": "のうりょく　へんかが\nいつもより　はげしい。",
+    "translation": "使用能力变化招式时\n效果增强。"
+  },
+  {
+    "index": 87,
+    "key": "XY_Game_0033_0087",
+    "original": "あついと　ＨＰが　へる。\nみずで　ＨＰを　かいふく。",
+    "translation": "炎热时减少HP，\n接触到水时恢复HP。"
+  },
+  {
+    "index": 88,
+    "key": "XY_Game_0033_0088",
+    "original": "あいての　のうりょくを\nみて　つよさを　かえる。",
+    "translation": "根据对手较强防御类型提升\n相应攻击类型的威力。"
+  },
+  {
+    "index": 89,
+    "key": "XY_Game_0033_0089",
+    "original": "パンチを　つかう　わざの\nいりょくが　あがる。",
+    "translation": "拳击类招式威力提升。"
+  },
+  {
+    "index": 90,
+    "key": "XY_Game_0033_0090",
+    "original": "どくじょうたいに　なると\nＨＰを　かいふくする。",
+    "translation": "宝可梦中毒时恢复HP。"
+  },
+  {
+    "index": 91,
+    "key": "XY_Game_0033_0091",
+    "original": "タイプが　おなじ　わざの\nいりょくが　あがる。",
+    "translation": "增加本属性招式威力。"
+  },
+  {
+    "index": 92,
+    "key": "XY_Game_0033_0092",
+    "original": "れんぞく　わざを\nたくさん　だせる。",
+    "translation": "提升多次攻击招式的\n攻击次数。"
+  },
+  {
+    "index": 93,
+    "key": "XY_Game_0033_0093",
+    "original": "じょうたい　いじょうが\nあめの　とき　なおる。",
+    "translation": "下雨时解除异常状态。"
+  },
+  {
+    "index": 94,
+    "key": "XY_Game_0033_0094",
+    "original": "はれると　ＨＰが　へるが\nとくこうが　あがる。",
+    "translation": "在阳光下特攻提升，\n但体力会下降。"
+  },
+  {
+    "index": 95,
+    "key": "XY_Game_0033_0095",
+    "original": "じょうたい　いじょうで\nすばやさが　あがる。",
+    "translation": "异常状态下速度提升。"
+  },
+  {
+    "index": 96,
+    "key": "XY_Game_0033_0096",
+    "original": "だしたわざが　すべて\nノーマルタイプに　なる。",
+    "translation": "自身使用的招式变为\n一般属性。"
+  },
+  {
+    "index": 97,
+    "key": "XY_Game_0033_0097",
+    "original": "きゅうしょに　あてたとき\nいりょくが　あがる。",
+    "translation": "会心一击时威力提升。"
+  },
+  {
+    "index": 98,
+    "key": "XY_Game_0033_0098",
+    "original": "こうげき　いがいでは\nダメージを　うけない。",
+    "translation": "宝可梦将不会受到\n间接伤害。"
+  },
+  {
+    "index": 99,
+    "key": "XY_Game_0033_0099",
+    "original": "おたがいの　わざが\nかならず　あたる。",
+    "translation": "自身和对手的攻击\n绝对会命中。"
+  },
+  {
+    "index": 100,
+    "key": "XY_Game_0033_0100",
+    "original": "あいてより　すばやくても\nこうどうが　おそくなる。",
+    "translation": "始终会比对方后出手。"
+  },
+  {
+    "index": 101,
+    "key": "XY_Game_0033_0101",
+    "original": "よわい　わざの\nいりょくが　あがる。",
+    "translation": "提升威力较小的招式的威力。"
+  },
+  {
+    "index": 102,
+    "key": "XY_Game_0033_0102",
+    "original": "じょうたい　いじょうに\nはれのとき　ならない。",
+    "translation": "在阳光下不会陷入\n异常状态。"
+  },
+  {
+    "index": 103,
+    "key": "XY_Game_0033_0103",
+    "original": "もっている　どうぐを\nつかうことが　できない。",
+    "translation": "宝可梦不能使用持有物。"
+  },
+  {
+    "index": 104,
+    "key": "XY_Game_0033_0104",
+    "original": "とくせいに　かんけいなく\nあいてに　わざを　だせる。",
+    "translation": "招式发动时不受对方\n特性的影响。"
+  },
+  {
+    "index": 105,
+    "key": "XY_Game_0033_0105",
+    "original": "あいての　きゅうしょに\nこうげきが　あたりやすい。",
+    "translation": "提升击中要害的概率。"
+  },
+  {
+    "index": 106,
+    "key": "XY_Game_0033_0106",
+    "original": "ひんしの　ときに　ふれた\nあいてに　ダメージ。",
+    "translation": "在受到最后一击时给予\n对手伤害。"
+  },
+  {
+    "index": 107,
+    "key": "XY_Game_0033_0107",
+    "original": "あいての　もつ　きけんな\nわざを　さっちする。",
+    "translation": "预知对手的危险招式。"
+  },
+  {
+    "index": 108,
+    "key": "XY_Game_0033_0108",
+    "original": "あいての　もつ　わざを\nよみとることが　できる。",
+    "translation": "预知对手的最强招式。"
+  },
+  {
+    "index": 109,
+    "key": "XY_Game_0033_0109",
+    "original": "あいての　のうりょくの\nへんかを　むしする。",
+    "translation": "无视对手的能力变化。"
+  },
+  {
+    "index": 110,
+    "key": "XY_Game_0033_0110",
+    "original": "こうかいまひとつ　のとき\nわざを　つよめる。",
+    "translation": "增强效果不理想的\n招式的威力。"
+  },
+  {
+    "index": 111,
+    "key": "XY_Game_0033_0111",
+    "original": "こうかばつぐん　のとき\nいりょくを　よわめる。",
+    "translation": "减少效果绝佳招式\n造成的伤害。"
+  },
+  {
+    "index": 112,
+    "key": "XY_Game_0033_0112",
+    "original": "こうげきと　すばやさが\nしばらく　はんぶんになる。",
+    "translation": "短时间内宝可梦速度\n和攻击降低。"
+  },
+  {
+    "index": 113,
+    "key": "XY_Game_0033_0113",
+    "original": "ゴーストタイプに\nノーマルわざが　あたる。",
+    "translation": "使一般和格斗属性的招式\n可以攻击幽灵属性。"
+  },
+  {
+    "index": 114,
+    "key": "XY_Game_0033_0114",
+    "original": "みずを　よびこんで\nとくこうを　あげる。",
+    "translation": "吸收所有水属性攻击\n并且提升特攻。"
+  },
+  {
+    "index": 115,
+    "key": "XY_Game_0033_0115",
+    "original": "あられのとき　HPを\nすこしずつ　かいふく。",
+    "translation": "在冰雹状态下，体力\n逐渐恢复。"
+  },
+  {
+    "index": 116,
+    "key": "XY_Game_0033_0116",
+    "original": "こうかばつぐん　のとき\nいりょくを　よわめる。",
+    "translation": "减少效果绝佳招式的伤害。"
+  },
+  {
+    "index": 117,
+    "key": "XY_Game_0033_0117",
+    "original": "せんとうに　でると\nあられを　ふらす。",
+    "translation": "宝可梦登场时开始下冰雹。"
+  },
+  {
+    "index": 118,
+    "key": "XY_Game_0033_0118",
+    "original": "あまいミツを　あつめて\nくることが　ある。",
+    "translation": "对战结束后可能采到甜甜蜜。"
+  },
+  {
+    "index": 119,
+    "key": "XY_Game_0033_0119",
+    "original": "あいての　もちものを\nしることが　できる。",
+    "translation": "察觉对手是否持有道具。"
+  },
+  {
+    "index": 120,
+    "key": "XY_Game_0033_0120",
+    "original": "はんどうで　ダメージを\nうけるわざが　つよくなる。",
+    "translation": "反弹类型招式的威力会提升。"
+  },
+  {
+    "index": 121,
+    "key": "XY_Game_0033_0121",
+    "original": "もっている　プレートで\nタイプが　かわる。",
+    "translation": "携带相应石板时改变\n自身的属性。"
+  },
+  {
+    "index": 122,
+    "key": "XY_Game_0033_0122",
+    "original": "はれのとき　じぶんと\nみかたが　つよくなる。",
+    "translation": "在阳光下提升己方\n宝可梦的力量。"
+  },
+  {
+    "index": 123,
+    "key": "XY_Game_0033_0123",
+    "original": "ねむっている　あいての\nＨＰを　へらす。",
+    "translation": "减少在睡眠状态下\n对手的体力。"
+  },
+  {
+    "index": 124,
+    "key": "XY_Game_0033_0124",
+    "original": "さわられた　あいてから\nどうぐを　ぬすむ。",
+    "translation": "近身攻击时偷取对手的道具。"
+  },
+  {
+    "index": 125,
+    "key": "XY_Game_0033_0125",
+    "original": "ちからが　つよくなるが\nついかこうかが　なくなる。",
+    "translation": "提升招式的威力，但附加\n效果消失。"
+  },
+  {
+    "index": 126,
+    "key": "XY_Game_0033_0126",
+    "original": "のうりょくの　へんかが\nぎゃくてんする。",
+    "translation": "能力值变化将会逆转。"
+  },
+  {
+    "index": 127,
+    "key": "XY_Game_0033_0127",
+    "original": "あいてを　きんちょうさせ\nきのみを　たべさせない。",
+    "translation": "使对手宝可梦无法\n食用树果。"
+  },
+  {
+    "index": 128,
+    "key": "XY_Game_0033_0128",
+    "original": "のうりょくが　さがると\nこうげきが　あがる。",
+    "translation": "当能力值下降时提升\n宝可梦的攻击。"
+  },
+  {
+    "index": 129,
+    "key": "XY_Game_0033_0129",
+    "original": "ＨＰが　はんぶんになると\nのうりょくが　さがる。",
+    "translation": "当HP少于一半时能力值下降。"
+  },
+  {
+    "index": 130,
+    "key": "XY_Game_0033_0130",
+    "original": "こうげきされると　たまに\nかなしばりにする。",
+    "translation": "受到攻击时可能禁用\n对手招式。"
+  },
+  {
+    "index": 131,
+    "key": "XY_Game_0033_0131",
+    "original": "じょうたい　いじょうの\nみかたを　たまに　なおす。",
+    "translation": "有时可以治愈同伴的\n异常状态。"
+  },
+  {
+    "index": 132,
+    "key": "XY_Game_0033_0132",
+    "original": "みかたの　ダメージを\nへらすことができる。",
+    "translation": "减轻同伴受到的伤害。"
+  },
+  {
+    "index": 133,
+    "key": "XY_Game_0033_0133",
+    "original": "ぶつりわざで　ぼうぎょが\nさがり　すばやさがあがる。",
+    "translation": "受到物理攻击时降低防御\n并提升速度。"
+  },
+  {
+    "index": 134,
+    "key": "XY_Game_0033_0134",
+    "original": "じぶんの　おもさが\n２ばいに　なる。",
+    "translation": "自身体重加倍。"
+  },
+  {
+    "index": 135,
+    "key": "XY_Game_0033_0135",
+    "original": "じぶんの　おもさが\nはんぶんに　なる。",
+    "translation": "自身体重减半。"
+  },
+  {
+    "index": 136,
+    "key": "XY_Game_0033_0136",
+    "original": "ＨＰが　まんたんのときに\nダメージが　すくなくなる。",
+    "translation": "当宝可梦HP满时，减少\n所受到的伤害。"
+  },
+  {
+    "index": 137,
+    "key": "XY_Game_0033_0137",
+    "original": "どくのとき　ぶつりの\nいりょくが　あがる。",
+    "translation": "宝可梦中毒时，物理\n招式威力提升。"
+  },
+  {
+    "index": 138,
+    "key": "XY_Game_0033_0138",
+    "original": "やけどのとき　とくしゅの\nいりょくが　あがる。",
+    "translation": "宝可梦灼伤时，特殊\n招式威力提升。"
+  },
+  {
+    "index": 139,
+    "key": "XY_Game_0033_0139",
+    "original": "つかった　きのみを\nなんかいも　つくりだす。",
+    "translation": "使用过的树果可能被收回。"
+  },
+  {
+    "index": 140,
+    "key": "XY_Game_0033_0140",
+    "original": "みかたの　こうげきを\nよみとって　うけない。",
+    "translation": "避免受到来自同伴的攻击。"
+  },
+  {
+    "index": 141,
+    "key": "XY_Game_0033_0141",
+    "original": "のうりょくが　あがったり\nさがったりする。",
+    "translation": "降低一种能力，大量提升\n另一种能力。"
+  },
+  {
+    "index": 142,
+    "key": "XY_Game_0033_0142",
+    "original": "ちりや　こなを\nふせぐ。",
+    "translation": "不会受到天气的伤害。"
+  },
+  {
+    "index": 143,
+    "key": "XY_Game_0033_0143",
+    "original": "さわるだけで　あいてを\nどくにすることがある。",
+    "translation": "近身攻击时可能使\n对手中毒。"
+  },
+  {
+    "index": 144,
+    "key": "XY_Game_0033_0144",
+    "original": "ひっこめると ＨＰが\nすこし　かいふくする。",
+    "translation": "交换下场时恢复\n部分的HP。"
+  },
+  {
+    "index": 145,
+    "key": "XY_Game_0033_0145",
+    "original": "ぼうぎょを　さげる\nこうげきを　うけない。",
+    "translation": "自身防御不会下降。"
+  },
+  {
+    "index": 146,
+    "key": "XY_Game_0033_0146",
+    "original": "すなあらしで\nすばやさが　あがる。",
+    "translation": "在沙暴天气下，宝可梦的\n速度有所提升。"
+  },
+  {
+    "index": 147,
+    "key": "XY_Game_0033_0147",
+    "original": "へんかわざを　うけにくい\nからだに　なっている。",
+    "translation": "有可能不受到变化\n招式的影响。"
+  },
+  {
+    "index": 148,
+    "key": "XY_Game_0033_0148",
+    "original": "いちばん　さいごに\nわざをだすと　つよくなる。",
+    "translation": "自身后出手时，招式的\n威力会增强。"
+  },
+  {
+    "index": 149,
+    "key": "XY_Game_0033_0149",
+    "original": "うしろの　ポケモンに\nなりきって　でてくる。",
+    "translation": "变身成队伍末尾的\n宝可梦的样子。"
+  },
+  {
+    "index": 150,
+    "key": "XY_Game_0033_0150",
+    "original": "めのまえの　ポケモンに\nへんしん　してしまう。",
+    "translation": "变身成对手的样子。"
+  },
+  {
+    "index": 151,
+    "key": "XY_Game_0033_0151",
+    "original": "あいての　かべを\nすりぬけて　こうげき。",
+    "translation": "不会受到反射壁与\n光墙的影响。"
+  },
+  {
+    "index": 152,
+    "key": "XY_Game_0033_0152",
+    "original": "あいてに　さわられると\nあいてを　ミイラにする。",
+    "translation": "受到近身攻击时，对方的\n特性变为木乃伊。"
+  },
+  {
+    "index": 153,
+    "key": "XY_Game_0033_0153",
+    "original": "あいてを　たおすと\nこうげきが　あがる。",
+    "translation": "打倒一只宝可梦后，\n攻击将会提升。"
+  },
+  {
+    "index": 154,
+    "key": "XY_Game_0033_0154",
+    "original": "あくを　うけると\nこうげきが　あがる。",
+    "translation": "受到恶属性攻击时，\n攻击将会提升。"
+  },
+  {
+    "index": 155,
+    "key": "XY_Game_0033_0155",
+    "original": "びびって　すばやさが\nあがる　タイプがある。",
+    "translation": "受到一些属性的攻击时，\n速度提升。"
+  },
+  {
+    "index": 156,
+    "key": "XY_Game_0033_0156",
+    "original": "へんかわざを　かえす\nことが　できる。",
+    "translation": "反弹受到的变化招式。"
+  },
+  {
+    "index": 157,
+    "key": "XY_Game_0033_0157",
+    "original": "くさの　わざを　うけると\nこうげきが　あがる。",
+    "translation": "受到草属性攻击时，\n攻击将会提升。"
+  },
+  {
+    "index": 158,
+    "key": "XY_Game_0033_0158",
+    "original": "へんかわざを　せんせいで\nだすことが　できる。",
+    "translation": "使用变化招式将会先出。"
+  },
+  {
+    "index": 159,
+    "key": "XY_Game_0033_0159",
+    "original": "すなあらしで　いりょくが\nあがる　わざがある。",
+    "translation": "在沙暴天气下，招式的\n威力提升。"
+  },
+  {
+    "index": 160,
+    "key": "XY_Game_0033_0160",
+    "original": "ふれた　あいてを\nキズつける。",
+    "translation": "受到近身攻击时，将会\n反弹伤害。"
+  },
+  {
+    "index": 161,
+    "key": "XY_Game_0033_0161",
+    "original": "ピンチに　なると\nすがたが　へんかする。",
+    "translation": "当宝可梦HP少于一半时，\n变为达摩模式。"
+  },
+  {
+    "index": 162,
+    "key": "XY_Game_0033_0162",
+    "original": "じぶんや　みかたの\nめいちゅうが　あがる。",
+    "translation": "提升己方宝可梦的命中。"
+  },
+  {
+    "index": 163,
+    "key": "XY_Game_0033_0163",
+    "original": "とくせいに　かんけいなく\nあいてに　わざを　だせる。",
+    "translation": "招式可以无视特性地\n命中对手。"
+  },
+  {
+    "index": 164,
+    "key": "XY_Game_0033_0164",
+    "original": "とくせいに　かんけいなく\nあいてに　わざを　だせる。",
+    "translation": "招式可以无视特性地\n命中对手。"
+  },
+  {
+    "index": 165,
+    "key": "XY_Game_0033_0165",
+    "original": "みかたへの　メンタル\nこうげきを　ふせぐ。",
+    "translation": "保护同伴不受心灵\n攻击的影响。"
+  },
+  {
+    "index": 166,
+    "key": "XY_Game_0033_0166",
+    "original": "みかたの　くさポケモンは\nのうりょくが　さがらない。",
+    "translation": "防止草属性同伴的\n能力值下降。"
+  },
+  {
+    "index": 167,
+    "key": "XY_Game_0033_0167",
+    "original": "きのみを　たべると\nＨＰも　かいふくする。",
+    "translation": "吃下树果，可以恢复HP，\n并附带树果效果。"
+  },
+  {
+    "index": 168,
+    "key": "XY_Game_0033_0168",
+    "original": "だした　わざと　おなじ\nタイプに　へんかする。",
+    "translation": "改变宝可梦的属性为\n所使用招式的属性。"
+  },
+  {
+    "index": 169,
+    "key": "XY_Game_0033_0169",
+    "original": "ぶつりわざの　ダメージが\nはんぶんになる。",
+    "translation": "受到物理招式攻击\n损伤减半。"
+  },
+  {
+    "index": 170,
+    "key": "XY_Game_0033_0170",
+    "original": "わざを　あてた　あいての\nどうぐを　うばってしまう。",
+    "translation": "击中对方时，偷取\n其持有物。"
+  },
+  {
+    "index": 171,
+    "key": "XY_Game_0033_0171",
+    "original": "たまや　ばくだんに\nあたらない。",
+    "translation": "避免宝可梦受到\n爆炸伤害。"
+  },
+  {
+    "index": 172,
+    "key": "XY_Game_0033_0172",
+    "original": "のうりょくが　さがると\nとくこうが　あがる。",
+    "translation": "能力下降时特攻提升。"
+  },
+  {
+    "index": 173,
+    "key": "XY_Game_0033_0173",
+    "original": "あごが　がんじょうで\nかむ　ちからが　つよい。",
+    "translation": "能提升咬类和牙类\n招式的威力。"
+  },
+  {
+    "index": 174,
+    "key": "XY_Game_0033_0174",
+    "original": "ノーマルタイプの　わざが\nこおりタイプになる。",
+    "translation": "将一般属性招式变为冰属性。"
+  },
+  {
+    "index": 175,
+    "key": "XY_Game_0033_0175",
+    "original": "みかたの　ポケモンは\nねむらなくなる。",
+    "translation": "保护同伴不陷入睡眠。"
+  },
+  {
+    "index": 176,
+    "key": "XY_Game_0033_0176",
+    "original": "せんとうモードで\nすがたが　かわる。",
+    "translation": "在战斗时改变自身型态。"
+  },
+  {
+    "index": 177,
+    "key": "XY_Game_0033_0177",
+    "original": "ひこうタイプの　わざが\nせんせいで　だせる。",
+    "translation": "使用飞行属性招式\n优先出手。"
+  },
+  {
+    "index": 178,
+    "key": "XY_Game_0033_0178",
+    "original": "はどうの　わざの\nいりょくが　たかい。",
+    "translation": "波动类招式威力提升。"
+  },
+  {
+    "index": 179,
+    "key": "XY_Game_0033_0179",
+    "original": "グラスフィールドのとき\nぼうぎょが　あがる。",
+    "translation": "在草地上时防御提升。"
+  },
+  {
+    "index": 180,
+    "key": "XY_Game_0033_0180",
+    "original": "みかたに　どうぐを\nわたせるように　なる。",
+    "translation": "可以将携带道具\n交给队友。"
+  },
+  {
+    "index": 181,
+    "key": "XY_Game_0033_0181",
+    "original": "せっしょくする　わざの\nいりょくが　あがる。",
+    "translation": "近身攻击时威力上升。"
+  },
+  {
+    "index": 182,
+    "key": "XY_Game_0033_0182",
+    "original": "ノーマルタイプの　わざが\nフェアリータイプになる。",
+    "translation": "一般属性招式将会变为\n妖精属性。"
+  },
+  {
+    "index": 183,
+    "key": "XY_Game_0033_0183",
+    "original": "ふれた　あいての\nすばやさを　さげる。",
+    "translation": "受到近身攻击时对方\n速度下降。"
+  },
+  {
+    "index": 184,
+    "key": "XY_Game_0033_0184",
+    "original": "ノーマルタイプの　わざが\nひこうタイプになる。",
+    "translation": "一般属性招式将会变为\n飞行属性。"
+  },
+  {
+    "index": 185,
+    "key": "XY_Game_0033_0185",
+    "original": "おやこ　２ひきで\nこうげきする。",
+    "translation": "可以在一回合内使用\n同一招式两次。"
+  },
+  {
+    "index": 186,
+    "key": "XY_Game_0033_0186",
+    "original": "ぜんいんの　あくタイプの\nわざが　つよくなる。",
+    "translation": "提升恶属性招式的威力。"
+  },
+  {
+    "index": 187,
+    "key": "XY_Game_0033_0187",
+    "original": "ぜんいんの　フェアリー\nわざが　つよくなる。",
+    "translation": "提升妖精属性招式的威力。"
+  },
+  {
+    "index": 188,
+    "key": "XY_Game_0033_0188",
+    "original": "オーラの　こうかが\nぎゃくに　なる。",
+    "translation": "反转妖精气场和暗黑\n气场的效果。"
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Game_0117_0000",
+    "original": "[VAR 0100(0000)]さんと\nつづけて　あそびますか？",
+    "translation": "Would you like to do something\nelse with [VAR 0100(0000)]?"
+  },
+  {
+    "index": 1,
+    "key": "XY_Game_0117_0001",
+    "original": "あいての　つごうが\nわるい　ようです",
+    "translation": "The other party isn’t available."
+  },
+  {
+    "index": 2,
+    "key": "XY_Game_0117_0002",
+    "original": "しばらく　おまちください……",
+    "translation": "Please wait a moment..."
+  },
+  {
+    "index": 3,
+    "key": "XY_Game_0117_0003",
+    "original": "[VAR 0100(0000)]さんとの\nハンデさが　[VAR 0201(0001)]になった！",
+    "translation": "The handicap (or the skill difference) between\nyou and [VAR 0100(0000)] has become [VAR 0201(0001)]!"
+  },
+  {
+    "index": 4,
+    "key": "XY_Game_0117_0004",
+    "original": "はい",
+    "translation": "Yes"
+  },
+  {
+    "index": 5,
+    "key": "XY_Game_0117_0005",
+    "original": "いいえ",
+    "translation": "No"
+  }
+]

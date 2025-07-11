@@ -1,0 +1,124 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Game_0083_0000",
+    "original": "はじめての　クリア",
+    "translation": "初次通关"
+  },
+  {
+    "index": 1,
+    "key": "XY_Game_0083_0001",
+    "original": "だい[VAR 0203(0000,0000)]かい",
+    "translation": "第[VAR 0203(0000,0000)]次进入名人堂"
+  },
+  {
+    "index": 2,
+    "key": "XY_Game_0083_0002",
+    "original": "でんどういり",
+    "translation": "进入名人堂时间"
+  },
+  {
+    "index": 3,
+    "key": "XY_Game_0083_0003",
+    "original": "[VAR 0203(0000,0000)]/[VAR 0201(0001)]/[VAR 0201(0002)]",
+    "translation": "[VAR 0203(0000,0000)]/[VAR 0201(0001)]/[VAR 0201(0002)]"
+  },
+  {
+    "index": 4,
+    "key": "XY_Game_0083_0004",
+    "original": "[VAR 0101(0000)]",
+    "translation": "[VAR 0101(0000)]",
+    "trash": true
+  },
+  {
+    "index": 5,
+    "key": "XY_Game_0083_0005",
+    "original": "[VAR FF00(0002)]♂[VAR FF00(0000)]",
+    "translation": "[VAR FF00(0002)]♂[VAR FF00(0000)]"
+  },
+  {
+    "index": 6,
+    "key": "XY_Game_0083_0006",
+    "original": "[VAR FF00(0001)]♀[VAR FF00(0000)]",
+    "translation": "[VAR FF00(0001)]♀[VAR FF00(0000)]"
+  },
+  {
+    "index": 7,
+    "key": "XY_Game_0083_0007",
+    "original": "-",
+    "translation": "-"
+  },
+  {
+    "index": 8,
+    "key": "XY_Game_0083_0008",
+    "original": "Lv.[VAR 0202(0000)]",
+    "translation": "[VAR 0202(0000)]级"
+  },
+  {
+    "index": 9,
+    "key": "XY_Game_0083_0009",
+    "original": "なまえ",
+    "translation": "名字"
+  },
+  {
+    "index": 10,
+    "key": "XY_Game_0083_0010",
+    "original": "おや",
+    "translation": "初训家"
+  },
+  {
+    "index": 11,
+    "key": "XY_Game_0083_0011",
+    "original": "[VAR 0107(0000)]",
+    "translation": "[VAR 0107(0000)]",
+    "trash": true
+  },
+  {
+    "index": 12,
+    "key": "XY_Game_0083_0012",
+    "original": "[VAR 0107(0000)]",
+    "translation": "[VAR 0107(0000)]",
+    "trash": true
+  },
+  {
+    "index": 13,
+    "key": "XY_Game_0083_0013",
+    "original": "[VAR 0107(0000)]",
+    "translation": "[VAR 0107(0000)]",
+    "trash": true
+  },
+  {
+    "index": 14,
+    "key": "XY_Game_0083_0014",
+    "original": "[VAR 0107(0000)]",
+    "translation": "[VAR 0107(0000)]",
+    "trash": true
+  },
+  {
+    "index": 15,
+    "key": "XY_Game_0083_0015",
+    "original": "[VAR 0109(0000)]",
+    "translation": "[VAR 0109(0000)]",
+    "trash": true
+  },
+  {
+    "index": 16,
+    "key": "XY_Game_0083_0016",
+    "original": "[VAR 0201(0000)]",
+    "translation": "[VAR 0201(0000)]",
+    "trash": true
+  },
+  {
+    "index": 17,
+    "key": "XY_Game_0083_0017",
+    "original": "[VAR 0201(0000)]",
+    "translation": "[VAR 0201(0000)]",
+    "trash": true
+  },
+  {
+    "index": 18,
+    "key": "XY_Game_0083_0018",
+    "original": "/",
+    "translation": "/"
+  }
+]

@@ -1,0 +1,720 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Game_0105_0000",
+    "original": "あそびかた",
+    "translation": "あそびかた"
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Game_0105_0001",
+    "original": "パネルを　ふたつ　タッチすると\nパネルが　いれかわるよ",
+    "translation": "パネルを　ふたつ　タッチすると\nパネルが　いれかわるよ"
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Game_0105_0002",
+    "original": "Bボタン　：　やめる",
+    "translation": "Bボタン　：　やめる"
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Game_0105_0003",
+    "trash": true
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Game_0105_0004",
+    "original": "タイム",
+    "translation": "タイム"
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Game_0105_0005",
+    "original": "[VAR 0201(0000)]:[VAR 0201(0001)]",
+    "translation": "[VAR 0201(0000)]:[VAR 0201(0001)]"
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Game_0105_0006",
+    "trash": true
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Game_0105_0007",
+    "trash": true
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Game_0105_0008",
+    "trash": true
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Game_0105_0009",
+    "original": "HIGH SCORE",
+    "translation": "HIGH SCORE"
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Game_0105_0010",
+    "original": "1.",
+    "translation": "1."
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Game_0105_0011",
+    "original": "2.",
+    "translation": "2."
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Game_0105_0012",
+    "original": "3.",
+    "translation": "3."
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Game_0105_0013",
+    "original": "4.",
+    "translation": "4."
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Game_0105_0014",
+    "original": "5.",
+    "translation": "5."
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Game_0105_0015",
+    "original": "NEW",
+    "translation": "NEW"
+  },
+  {
+    "index": 16,
+    "key": "ORAS_Game_0105_0016",
+    "original": "[VAR 0204(0000,0000)]ポイント",
+    "translation": "[VAR 0204(0000,0000)]ポイント"
+  },
+  {
+    "index": 17,
+    "key": "ORAS_Game_0105_0017",
+    "original": "[VAR 0204(0000,0000)]ポイント",
+    "translation": "[VAR 0204(0000,0000)]ポイント"
+  },
+  {
+    "index": 18,
+    "key": "ORAS_Game_0105_0018",
+    "original": "[VAR 0204(0000,0000)]ポイント",
+    "translation": "[VAR 0204(0000,0000)]ポイント"
+  },
+  {
+    "index": 19,
+    "key": "ORAS_Game_0105_0019",
+    "original": "[VAR 0204(0000,0000)]ポイント",
+    "translation": "[VAR 0204(0000,0000)]ポイント"
+  },
+  {
+    "index": 20,
+    "key": "ORAS_Game_0105_0020",
+    "original": "[VAR 0204(0000,0000)]ポイント",
+    "translation": "[VAR 0204(0000,0000)]ポイント"
+  },
+  {
+    "index": 21,
+    "key": "ORAS_Game_0105_0021",
+    "original": "[VAR 0204(0000,0000)]ポイント",
+    "translation": "[VAR 0204(0000,0000)]ポイント"
+  },
+  {
+    "index": 22,
+    "key": "ORAS_Game_0105_0022",
+    "trash": true
+  },
+  {
+    "index": 23,
+    "key": "ORAS_Game_0105_0023",
+    "trash": true
+  },
+  {
+    "index": 24,
+    "key": "ORAS_Game_0105_0024",
+    "trash": true
+  },
+  {
+    "index": 25,
+    "key": "ORAS_Game_0105_0025",
+    "trash": true
+  },
+  {
+    "index": 26,
+    "key": "ORAS_Game_0105_0026",
+    "trash": true
+  },
+  {
+    "index": 27,
+    "key": "ORAS_Game_0105_0027",
+    "trash": true
+  },
+  {
+    "index": 28,
+    "key": "ORAS_Game_0105_0028",
+    "original": "1.",
+    "translation": "1."
+  },
+  {
+    "index": 29,
+    "key": "ORAS_Game_0105_0029",
+    "original": "2.",
+    "translation": "2."
+  },
+  {
+    "index": 30,
+    "key": "ORAS_Game_0105_0030",
+    "original": "3.",
+    "translation": "3."
+  },
+  {
+    "index": 31,
+    "key": "ORAS_Game_0105_0031",
+    "original": "4.",
+    "translation": "4."
+  },
+  {
+    "index": 32,
+    "key": "ORAS_Game_0105_0032",
+    "original": "5.",
+    "translation": "5."
+  },
+  {
+    "index": 33,
+    "key": "ORAS_Game_0105_0033",
+    "original": "NEW",
+    "translation": "NEW"
+  },
+  {
+    "index": 34,
+    "key": "ORAS_Game_0105_0034",
+    "original": "[VAR 0201(0000)]:[VAR 0201(0001)]",
+    "translation": "[VAR 0201(0000)]:[VAR 0201(0001)]"
+  },
+  {
+    "index": 35,
+    "key": "ORAS_Game_0105_0035",
+    "original": "[VAR 0201(0000)]:[VAR 0201(0001)]",
+    "translation": "[VAR 0201(0000)]:[VAR 0201(0001)]"
+  },
+  {
+    "index": 36,
+    "key": "ORAS_Game_0105_0036",
+    "original": "[VAR 0201(0000)]:[VAR 0201(0001)]",
+    "translation": "[VAR 0201(0000)]:[VAR 0201(0001)]"
+  },
+  {
+    "index": 37,
+    "key": "ORAS_Game_0105_0037",
+    "original": "[VAR 0201(0000)]:[VAR 0201(0001)]",
+    "translation": "[VAR 0201(0000)]:[VAR 0201(0001)]"
+  },
+  {
+    "index": 38,
+    "key": "ORAS_Game_0105_0038",
+    "original": "[VAR 0201(0000)]:[VAR 0201(0001)]",
+    "translation": "[VAR 0201(0000)]:[VAR 0201(0001)]"
+  },
+  {
+    "index": 39,
+    "key": "ORAS_Game_0105_0039",
+    "original": "[VAR 0201(0000)]:[VAR 0201(0001)]",
+    "translation": "[VAR 0201(0000)]:[VAR 0201(0001)]"
+  },
+  {
+    "index": 40,
+    "key": "ORAS_Game_0105_0040",
+    "trash": true
+  },
+  {
+    "index": 41,
+    "key": "ORAS_Game_0105_0041",
+    "trash": true
+  },
+  {
+    "index": 42,
+    "key": "ORAS_Game_0105_0042",
+    "trash": true
+  },
+  {
+    "index": 43,
+    "key": "ORAS_Game_0105_0043",
+    "trash": true
+  },
+  {
+    "index": 44,
+    "key": "ORAS_Game_0105_0044",
+    "trash": true
+  },
+  {
+    "index": 45,
+    "key": "ORAS_Game_0105_0045",
+    "trash": true
+  },
+  {
+    "index": 46,
+    "key": "ORAS_Game_0105_0046",
+    "trash": true
+  },
+  {
+    "index": 47,
+    "key": "ORAS_Game_0105_0047",
+    "trash": true
+  },
+  {
+    "index": 48,
+    "key": "ORAS_Game_0105_0048",
+    "trash": true
+  },
+  {
+    "index": 49,
+    "key": "ORAS_Game_0105_0049",
+    "trash": true
+  },
+  {
+    "index": 50,
+    "key": "ORAS_Game_0105_0050",
+    "trash": true
+  },
+  {
+    "index": 51,
+    "key": "ORAS_Game_0105_0051",
+    "trash": true
+  },
+  {
+    "index": 52,
+    "key": "ORAS_Game_0105_0052",
+    "trash": true
+  },
+  {
+    "index": 53,
+    "key": "ORAS_Game_0105_0053",
+    "trash": true
+  },
+  {
+    "index": 54,
+    "key": "ORAS_Game_0105_0054",
+    "trash": true
+  },
+  {
+    "index": 55,
+    "key": "ORAS_Game_0105_0055",
+    "trash": true
+  },
+  {
+    "index": 56,
+    "key": "ORAS_Game_0105_0056",
+    "trash": true
+  },
+  {
+    "index": 57,
+    "key": "ORAS_Game_0105_0057",
+    "trash": true
+  },
+  {
+    "index": 58,
+    "key": "ORAS_Game_0105_0058",
+    "original": "パズルを　やめますか？",
+    "translation": "パズルを　やめますか？"
+  },
+  {
+    "index": 59,
+    "key": "ORAS_Game_0105_0059",
+    "original": "はい",
+    "translation": "はい"
+  },
+  {
+    "index": 60,
+    "key": "ORAS_Game_0105_0060",
+    "original": "いいえ",
+    "translation": "いいえ"
+  },
+  {
+    "index": 61,
+    "key": "ORAS_Game_0105_0061",
+    "original": "はじめる",
+    "translation": "はじめる"
+  },
+  {
+    "index": 62,
+    "key": "ORAS_Game_0105_0062",
+    "original": "START!",
+    "translation": "START!"
+  },
+  {
+    "index": 63,
+    "key": "ORAS_Game_0105_0063",
+    "original": "パズルを　みる",
+    "translation": "パズルを　みる"
+  },
+  {
+    "index": 64,
+    "key": "ORAS_Game_0105_0064",
+    "original": "もういっかい",
+    "translation": "もういっかい"
+  },
+  {
+    "index": 65,
+    "key": "ORAS_Game_0105_0065",
+    "original": "やめる",
+    "translation": "やめる"
+  },
+  {
+    "index": 66,
+    "key": "ORAS_Game_0105_0066",
+    "trash": true
+  },
+  {
+    "index": 67,
+    "key": "ORAS_Game_0105_0067",
+    "trash": true
+  },
+  {
+    "index": 68,
+    "key": "ORAS_Game_0105_0068",
+    "trash": true
+  },
+  {
+    "index": 69,
+    "key": "ORAS_Game_0105_0069",
+    "trash": true
+  },
+  {
+    "index": 70,
+    "key": "ORAS_Game_0105_0070",
+    "original": "NEXT!",
+    "translation": "NEXT!"
+  },
+  {
+    "index": 71,
+    "key": "ORAS_Game_0105_0071",
+    "original": "FINISH!",
+    "translation": "FINISH!"
+  },
+  {
+    "index": 72,
+    "key": "ORAS_Game_0105_0072",
+    "original": "のこりじかん",
+    "translation": "のこりじかん"
+  },
+  {
+    "index": 73,
+    "key": "ORAS_Game_0105_0073",
+    "original": "[VAR 0201(0000)]:[VAR 0201(0001)]",
+    "translation": "[VAR 0201(0000)]:[VAR 0201(0001)]"
+  },
+  {
+    "index": 74,
+    "key": "ORAS_Game_0105_0074",
+    "original": "[VAR 0204(0000,0000)]ポイント",
+    "translation": "[VAR 0204(0000,0000)]ポイント"
+  },
+  {
+    "index": 75,
+    "key": "ORAS_Game_0105_0075",
+    "trash": true
+  },
+  {
+    "index": 76,
+    "key": "ORAS_Game_0105_0076",
+    "original": "＋",
+    "translation": "＋"
+  },
+  {
+    "index": 77,
+    "key": "ORAS_Game_0105_0077",
+    "original": "[VAR 0204(0000,0000)]Pt",
+    "translation": "[VAR 0204(0000,0000)]Pt"
+  },
+  {
+    "index": 78,
+    "key": "ORAS_Game_0105_0078",
+    "trash": true
+  },
+  {
+    "index": 79,
+    "key": "ORAS_Game_0105_0079",
+    "original": "＋",
+    "translation": "＋"
+  },
+  {
+    "index": 80,
+    "key": "ORAS_Game_0105_0080",
+    "original": "[VAR 0202(0000)]びょう",
+    "translation": "[VAR 0202(0000)]びょう"
+  },
+  {
+    "index": 81,
+    "key": "ORAS_Game_0105_0081",
+    "trash": true
+  },
+  {
+    "index": 82,
+    "key": "ORAS_Game_0105_0082",
+    "trash": true
+  },
+  {
+    "index": 83,
+    "key": "ORAS_Game_0105_0083",
+    "original": "[VAR 0201(0000)]まい",
+    "translation": "[VAR 0201(0000)]まい"
+  },
+  {
+    "index": 84,
+    "key": "ORAS_Game_0105_0084",
+    "original": "[VAR 0201(0000)]まい",
+    "translation": "[VAR 0201(0000)]まい"
+  },
+  {
+    "index": 85,
+    "key": "ORAS_Game_0105_0085",
+    "original": "[VAR 0201(0000)]まい",
+    "translation": "[VAR 0201(0000)]まい"
+  },
+  {
+    "index": 86,
+    "key": "ORAS_Game_0105_0086",
+    "original": "[VAR 0201(0000)]まい",
+    "translation": "[VAR 0201(0000)]まい"
+  },
+  {
+    "index": 87,
+    "key": "ORAS_Game_0105_0087",
+    "original": "[VAR 0201(0000)]まい",
+    "translation": "[VAR 0201(0000)]まい"
+  },
+  {
+    "index": 88,
+    "key": "ORAS_Game_0105_0088",
+    "trash": true
+  },
+  {
+    "index": 89,
+    "key": "ORAS_Game_0105_0089",
+    "trash": true
+  },
+  {
+    "index": 90,
+    "key": "ORAS_Game_0105_0090",
+    "trash": true
+  },
+  {
+    "index": 91,
+    "key": "ORAS_Game_0105_0091",
+    "trash": true
+  },
+  {
+    "index": 92,
+    "key": "ORAS_Game_0105_0092",
+    "trash": true
+  },
+  {
+    "index": 93,
+    "key": "ORAS_Game_0105_0093",
+    "original": "[VAR 0201(0000)]まいめ",
+    "translation": "[VAR 0201(0000)]まいめ"
+  },
+  {
+    "index": 94,
+    "key": "ORAS_Game_0105_0094",
+    "trash": true
+  },
+  {
+    "index": 95,
+    "key": "ORAS_Game_0105_0095",
+    "original": "TIME UP!",
+    "translation": "TIME UP!"
+  },
+  {
+    "index": 96,
+    "key": "ORAS_Game_0105_0096",
+    "original": "パズル　アマチュア",
+    "translation": "パズル　アマチュア"
+  },
+  {
+    "index": 97,
+    "key": "ORAS_Game_0105_0097",
+    "trash": true
+  },
+  {
+    "index": 98,
+    "key": "ORAS_Game_0105_0098",
+    "trash": true
+  },
+  {
+    "index": 99,
+    "key": "ORAS_Game_0105_0099",
+    "trash": true
+  },
+  {
+    "index": 100,
+    "key": "ORAS_Game_0105_0100",
+    "trash": true
+  },
+  {
+    "index": 101,
+    "key": "ORAS_Game_0105_0101",
+    "trash": true
+  },
+  {
+    "index": 102,
+    "key": "ORAS_Game_0105_0102",
+    "original": "パズル　スター",
+    "translation": "パズル　スター"
+  },
+  {
+    "index": 103,
+    "key": "ORAS_Game_0105_0103",
+    "original": "パズル　セミプロ",
+    "translation": "パズル　セミプロ"
+  },
+  {
+    "index": 104,
+    "key": "ORAS_Game_0105_0104",
+    "trash": true
+  },
+  {
+    "index": 105,
+    "key": "ORAS_Game_0105_0105",
+    "trash": true
+  },
+  {
+    "index": 106,
+    "key": "ORAS_Game_0105_0106",
+    "trash": true
+  },
+  {
+    "index": 107,
+    "key": "ORAS_Game_0105_0107",
+    "trash": true
+  },
+  {
+    "index": 108,
+    "key": "ORAS_Game_0105_0108",
+    "trash": true
+  },
+  {
+    "index": 109,
+    "key": "ORAS_Game_0105_0109",
+    "original": "パズル　チャンピオン",
+    "translation": "パズル　チャンピオン"
+  },
+  {
+    "index": 110,
+    "key": "ORAS_Game_0105_0110",
+    "original": "パズル　プロ",
+    "translation": "パズル　プロ"
+  },
+  {
+    "index": 111,
+    "key": "ORAS_Game_0105_0111",
+    "trash": true
+  },
+  {
+    "index": 112,
+    "key": "ORAS_Game_0105_0112",
+    "trash": true
+  },
+  {
+    "index": 113,
+    "key": "ORAS_Game_0105_0113",
+    "trash": true
+  },
+  {
+    "index": 114,
+    "key": "ORAS_Game_0105_0114",
+    "trash": true
+  },
+  {
+    "index": 115,
+    "key": "ORAS_Game_0105_0115",
+    "trash": true
+  },
+  {
+    "index": 116,
+    "key": "ORAS_Game_0105_0116",
+    "original": "パズル　ヒーロー",
+    "translation": "パズル　ヒーロー"
+  },
+  {
+    "index": 117,
+    "key": "ORAS_Game_0105_0117",
+    "original": "パズル　エリート",
+    "translation": "パズル　エリート"
+  },
+  {
+    "index": 118,
+    "key": "ORAS_Game_0105_0118",
+    "trash": true
+  },
+  {
+    "index": 119,
+    "key": "ORAS_Game_0105_0119",
+    "trash": true
+  },
+  {
+    "index": 120,
+    "key": "ORAS_Game_0105_0120",
+    "trash": true
+  },
+  {
+    "index": 121,
+    "key": "ORAS_Game_0105_0121",
+    "trash": true
+  },
+  {
+    "index": 122,
+    "key": "ORAS_Game_0105_0122",
+    "trash": true
+  },
+  {
+    "index": 123,
+    "key": "ORAS_Game_0105_0123",
+    "original": "パズル　レジェンド",
+    "translation": "パズル　レジェンド"
+  },
+  {
+    "index": 124,
+    "key": "ORAS_Game_0105_0124",
+    "original": "タッチで　パネルを　いれかえて\nしゃしんを　かんせい　させよう！",
+    "translation": "タッチで　パネルを　いれかえて\nしゃしんを　かんせい　させよう！"
+  },
+  {
+    "index": 125,
+    "key": "ORAS_Game_0105_0125",
+    "original": "せいげんじかん　いないに\nパズルを　かんせい　させよう！",
+    "translation": "せいげんじかん　いないに\nパズルを　かんせい　させよう！"
+  },
+  {
+    "index": 126,
+    "key": "ORAS_Game_0105_0126",
+    "original": "ポフレを　てにいれました！",
+    "translation": "ポフレを　てにいれました！"
+  },
+  {
+    "index": 127,
+    "key": "ORAS_Game_0105_0127",
+    "original": "ポフレを　てにいれました！",
+    "translation": "ポフレを　てにいれました！"
+  },
+  {
+    "index": 128,
+    "key": "ORAS_Game_0105_0128",
+    "original": "つぎの　ランクで　あそべるよ！",
+    "translation": "つぎの　ランクで　あそべるよ！"
+  },
+  {
+    "index": 129,
+    "key": "ORAS_Game_0105_0129",
+    "original": "ポフレが　いっぱいに　なったよ！",
+    "translation": "ポフレが　いっぱいに　なったよ！"
+  }
+]

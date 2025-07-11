@@ -1,0 +1,562 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Game_0104_0000",
+    "original": "GTSの　じょうたいを\nかくにんちゅう...",
+    "translation": "正在检查全球贸易中心的\n服务器情况……"
+  },
+  {
+    "index": 1,
+    "key": "XY_Game_0104_0001",
+    "original": "あずけていた　ポケモンが\nこうかん　されました！",
+    "translation": "您寄存的宝可梦已经\n被交换出去了！"
+  },
+  {
+    "index": 2,
+    "key": "XY_Game_0104_0002",
+    "original": "GTSへ　ようこそ！\nなにを　しますか？",
+    "translation": "欢迎来到全球贸易中心系统，\n请问您想要做什么呢？"
+  },
+  {
+    "index": 3,
+    "key": "XY_Game_0104_0003",
+    "original": "ポケモンを　さがす",
+    "translation": "搜索宝可梦"
+  },
+  {
+    "index": 4,
+    "key": "XY_Game_0104_0004",
+    "original": "ポケモンを　あずける",
+    "translation": "存放宝可梦"
+  },
+  {
+    "index": 5,
+    "key": "XY_Game_0104_0005",
+    "original": "[VAR 0102(0000)]の　ようすをみる",
+    "translation": "查看[VAR 0102(0000)]的能力值"
+  },
+  {
+    "index": 6,
+    "key": "XY_Game_0104_0006",
+    "original": "GTSを　しゅうりょう　する",
+    "translation": "退出全球贸易中心系统"
+  },
+  {
+    "index": 7,
+    "key": "XY_Game_0104_0007",
+    "original": "ポケモンを　さがす",
+    "translation": "搜索宝可梦"
+  },
+  {
+    "index": 8,
+    "key": "XY_Game_0104_0008",
+    "original": "ほしいポケモン",
+    "translation": "您想要的宝可梦"
+  },
+  {
+    "index": 9,
+    "key": "XY_Game_0104_0009",
+    "original": "せいべつ",
+    "translation": "性别"
+  },
+  {
+    "index": 10,
+    "key": "XY_Game_0104_0010",
+    "original": "レベル",
+    "translation": "等级"
+  },
+  {
+    "index": 11,
+    "key": "XY_Game_0104_0011",
+    "original": "この　じょうけんで　さがす！",
+    "translation": "就通过这些条件搜索吧！"
+  },
+  {
+    "index": 12,
+    "key": "XY_Game_0104_0012",
+    "original": "オプション",
+    "translation": "选项"
+  },
+  {
+    "index": 13,
+    "key": "XY_Game_0104_0013",
+    "original": "もどる",
+    "translation": "返回"
+  },
+  {
+    "index": 14,
+    "key": "XY_Game_0104_0014",
+    "original": "",
+    "translation": "",
+    "trash": true
+  },
+  {
+    "index": 15,
+    "key": "XY_Game_0104_0015",
+    "original": "なまえを　にゅうりょく　したときは\nせいべつを　えらぶことは　できません",
+    "translation": "输入了名字以后您就\n不能选择性别了。"
+  },
+  {
+    "index": 16,
+    "key": "XY_Game_0104_0016",
+    "original": "ポケモンを　さがして　います...",
+    "translation": "正在搜索您想要的宝可梦……"
+  },
+  {
+    "index": 17,
+    "key": "XY_Game_0104_0017",
+    "original": "どの　ポケモンを　さがしますか？",
+    "translation": "您想找那种宝可梦呢？"
+  },
+  {
+    "index": 18,
+    "key": "XY_Game_0104_0018",
+    "original": "にゅうりょく",
+    "translation": "自行输入"
+  },
+  {
+    "index": 19,
+    "key": "XY_Game_0104_0019",
+    "original": "ガギグゲゴザジズゼゾダヂヅデドバビブベボパピプペポァィゥェォッ\n",
+    "translation": "ガギグゲゴザジズゼゾダヂヅデドバビブベボパピプペポァィゥェォッ"
+  },
+  {
+    "index": 20,
+    "key": "XY_Game_0104_0020",
+    "original": "カキクケコサシスセソタチツテトハヒフヘホハヒフヘホアイウエオツ",
+    "translation": "カキクケコサシスセソタチツテトハヒフヘホハヒフヘホアイウエオツ"
+  },
+  {
+    "index": 21,
+    "key": "XY_Game_0104_0021",
+    "original": "アイウエオカキクケコサシスセソタチツテトナニヌネノハヒフヘホマミムメモヤユヨラリルレロワ",
+    "translation": "アイウエオカキクケコサシスセソタチツテトナニヌネノハヒフヘホマミムメモヤユヨラリルレロワ"
+  },
+  {
+    "index": 22,
+    "key": "XY_Game_0104_0022",
+    "original": "[VAR 0101(0001)]",
+    "translation": "[VAR 0101(0001)]",
+    "trash": true
+  },
+  {
+    "index": 23,
+    "key": "XY_Game_0104_0023",
+    "original": "せいべつを　えらんでください",
+    "translation": "请选择它的性别。"
+  },
+  {
+    "index": 24,
+    "key": "XY_Game_0104_0024",
+    "original": "きにしない",
+    "translation": "无限制"
+  },
+  {
+    "index": 25,
+    "key": "XY_Game_0104_0025",
+    "original": "[VAR FF00(0002)]♂[VAR FF00(0000)]",
+    "translation": "[VAR FF00(0002)]♂[VAR FF00(0000)]"
+  },
+  {
+    "index": 26,
+    "key": "XY_Game_0104_0026",
+    "original": "[VAR FF00(0001)]♀[VAR FF00(0000)]",
+    "translation": "[VAR FF00(0001)]♀[VAR FF00(0000)]"
+  },
+  {
+    "index": 27,
+    "key": "XY_Game_0104_0027",
+    "original": "レベルを　えらんでください",
+    "translation": "请选择它的等级。"
+  },
+  {
+    "index": 28,
+    "key": "XY_Game_0104_0028",
+    "original": "きにしない",
+    "translation": "无限制"
+  },
+  {
+    "index": 29,
+    "key": "XY_Game_0104_0029",
+    "original": "1から10",
+    "translation": "1到10级"
+  },
+  {
+    "index": 30,
+    "key": "XY_Game_0104_0030",
+    "original": "11から20",
+    "translation": "11到20级"
+  },
+  {
+    "index": 31,
+    "key": "XY_Game_0104_0031",
+    "original": "21から30",
+    "translation": "21到30级"
+  },
+  {
+    "index": 32,
+    "key": "XY_Game_0104_0032",
+    "original": "31から40",
+    "translation": "31到40级"
+  },
+  {
+    "index": 33,
+    "key": "XY_Game_0104_0033",
+    "original": "41から50",
+    "translation": "41到50级"
+  },
+  {
+    "index": 34,
+    "key": "XY_Game_0104_0034",
+    "original": "51から60",
+    "translation": "51到60级"
+  },
+  {
+    "index": 35,
+    "key": "XY_Game_0104_0035",
+    "original": "61から70",
+    "translation": "61到70级"
+  },
+  {
+    "index": 36,
+    "key": "XY_Game_0104_0036",
+    "original": "71から80",
+    "translation": "71到80级"
+  },
+  {
+    "index": 37,
+    "key": "XY_Game_0104_0037",
+    "original": "81から90",
+    "translation": "81到90级"
+  },
+  {
+    "index": 38,
+    "key": "XY_Game_0104_0038",
+    "original": "91いじょう",
+    "translation": "91级或更高"
+  },
+  {
+    "index": 39,
+    "key": "XY_Game_0104_0039",
+    "original": "オプションを　してい　します",
+    "translation": "请设置筛选选项。"
+  },
+  {
+    "index": 40,
+    "key": "XY_Game_0104_0040",
+    "original": "とくべつな　ポケモンを\nほしがっている　ひとを",
+    "translation": "您想不想考虑那些正在寻找\n特殊宝可梦的人呢？"
+  },
+  {
+    "index": 41,
+    "key": "XY_Game_0104_0041",
+    "original": "さがす",
+    "translation": "想"
+  },
+  {
+    "index": 42,
+    "key": "XY_Game_0104_0042",
+    "original": "さがさない",
+    "translation": "不想"
+  },
+  {
+    "index": 43,
+    "key": "XY_Game_0104_0043",
+    "original": "こうかんあいてを　えらんでください",
+    "translation": "请选择您的交换对象。"
+  },
+  {
+    "index": 44,
+    "key": "XY_Game_0104_0044",
+    "original": "Lv.",
+    "translation": "Lv."
+  },
+  {
+    "index": 45,
+    "key": "XY_Game_0104_0045",
+    "original": "さらに　けんさく　しています\nしばらく　おまちください",
+    "translation": "搜索中……\n请耐心等待。"
+  },
+  {
+    "index": 46,
+    "key": "XY_Game_0104_0046",
+    "original": "じょうけんを　えらんでください",
+    "translation": "请选择筛选条件。"
+  },
+  {
+    "index": 47,
+    "key": "XY_Game_0104_0047",
+    "original": "あいてが　ほしい　ポケモン",
+    "translation": "对方想要的宝可梦"
+  },
+  {
+    "index": 48,
+    "key": "XY_Game_0104_0048",
+    "original": "ちいき",
+    "translation": "地区"
+  },
+  {
+    "index": 49,
+    "key": "XY_Game_0104_0049",
+    "original": "この　じょうけんで　しぼりこむ",
+    "translation": "通过这些条件进行筛选。"
+  },
+  {
+    "index": 50,
+    "key": "XY_Game_0104_0050",
+    "original": "もどる",
+    "translation": "返回"
+  },
+  {
+    "index": 51,
+    "key": "XY_Game_0104_0051",
+    "original": "このじょうけんでは　みつかりません！",
+    "translation": "抱歉，没有找到符合\n这些条件的结果。"
+  },
+  {
+    "index": 52,
+    "key": "XY_Game_0104_0052",
+    "original": "あいてが　ほしいポケモンで　しぼる",
+    "translation": "通过对方想要的宝可梦进行筛选。"
+  },
+  {
+    "index": 53,
+    "key": "XY_Game_0104_0053",
+    "original": "きにしない",
+    "translation": "无限制"
+  },
+  {
+    "index": 54,
+    "key": "XY_Game_0104_0054",
+    "original": "じぶんが　もっている　ポケモン",
+    "translation": "自己拥有的宝可梦"
+  },
+  {
+    "index": 55,
+    "key": "XY_Game_0104_0055",
+    "original": "もどる",
+    "translation": "返回"
+  },
+  {
+    "index": 56,
+    "key": "XY_Game_0104_0056",
+    "original": "あいての　ちいきで　しぼる",
+    "translation": "通过地区进行筛选。"
+  },
+  {
+    "index": 57,
+    "key": "XY_Game_0104_0057",
+    "original": "きにしない",
+    "translation": "无限制"
+  },
+  {
+    "index": 58,
+    "key": "XY_Game_0104_0058",
+    "original": "じぶんと　おなじ　ちいき",
+    "translation": "跟自己所在的地区一致"
+  },
+  {
+    "index": 59,
+    "key": "XY_Game_0104_0059",
+    "original": "じぶんと　ことなる　ちいき",
+    "translation": "跟自己所在的地区不同"
+  },
+  {
+    "index": 60,
+    "key": "XY_Game_0104_0060",
+    "original": "もどる",
+    "translation": "返回"
+  },
+  {
+    "index": 61,
+    "key": "XY_Game_0104_0061",
+    "trash": true
+  },
+  {
+    "index": 62,
+    "key": "XY_Game_0104_0062",
+    "trash": true
+  },
+  {
+    "index": 63,
+    "key": "XY_Game_0104_0063",
+    "trash": true
+  },
+  {
+    "index": 64,
+    "key": "XY_Game_0104_0064",
+    "trash": true
+  },
+  {
+    "index": 65,
+    "key": "XY_Game_0104_0065",
+    "trash": true
+  },
+  {
+    "index": 66,
+    "key": "XY_Game_0104_0066",
+    "trash": true
+  },
+  {
+    "index": 67,
+    "key": "XY_Game_0104_0067",
+    "trash": true
+  },
+  {
+    "index": 68,
+    "key": "XY_Game_0104_0068",
+    "trash": true
+  },
+  {
+    "index": 69,
+    "key": "XY_Game_0104_0069",
+    "trash": true
+  },
+  {
+    "index": 70,
+    "key": "XY_Game_0104_0070",
+    "trash": true
+  },
+  {
+    "index": 71,
+    "key": "XY_Game_0104_0071",
+    "trash": true
+  },
+  {
+    "index": 72,
+    "key": "XY_Game_0104_0072",
+    "trash": true
+  },
+  {
+    "index": 73,
+    "key": "XY_Game_0104_0073",
+    "trash": true
+  },
+  {
+    "index": 74,
+    "key": "XY_Game_0104_0074",
+    "original": "メッセージ",
+    "translation": "消息"
+  },
+  {
+    "index": 75,
+    "key": "XY_Game_0104_0075",
+    "original": "この　じょうけんで　あずける！",
+    "translation": "就通过这个条件寄存吧。"
+  },
+  {
+    "index": 76,
+    "key": "XY_Game_0104_0076",
+    "original": "もどる",
+    "translation": "返回"
+  },
+  {
+    "index": 77,
+    "key": "XY_Game_0104_0077",
+    "original": "ほしい　ポケモンを　えらんでください",
+    "translation": "请选择您想要的宝可梦。"
+  },
+  {
+    "index": 78,
+    "key": "XY_Game_0104_0078",
+    "original": "[VAR 0102(0000)]を　ひきとりますか？",
+    "translation": "您想要取回[VAR 0102(0000)]吗？"
+  },
+  {
+    "index": 79,
+    "key": "XY_Game_0104_0079",
+    "original": "ひきとる",
+    "translation": "取回"
+  },
+  {
+    "index": 80,
+    "key": "XY_Game_0104_0080",
+    "original": "[VAR 0202(0000)]",
+    "translation": "[VAR 0202(0000)]",
+    "trash": true
+  },
+  {
+    "index": 81,
+    "key": "XY_Game_0104_0081",
+    "original": "[VAR 0109(0000)]",
+    "translation": "[VAR 0109(0000)]",
+    "trash": true
+  },
+  {
+    "index": 82,
+    "key": "XY_Game_0104_0082",
+    "original": "GTSは　メンテナンスちゅう　です",
+    "translation": "全球贸易中心系统正在维护中。"
+  },
+  {
+    "index": 83,
+    "key": "XY_Game_0104_0083",
+    "original": "GTSは　げんざい　こみあっています\\c\nしばらく　じかんを　あけて\nごりよう　ください",
+    "translation": "全球贸易中心系统繁忙，\n请稍后再试。"
+  },
+  {
+    "index": 84,
+    "key": "XY_Game_0104_0084",
+    "original": "けんさく　できませんでした",
+    "translation": "搜索失败……"
+  },
+  {
+    "index": 85,
+    "key": "XY_Game_0104_0085",
+    "original": "つうしんエラーが　はっせいしました",
+    "translation": "通讯发生错误。"
+  },
+  {
+    "index": 86,
+    "key": "XY_Game_0104_0086",
+    "original": "GTSに　せつぞく　できませんでした",
+    "translation": "无法连接到全球贸易中心系统。"
+  },
+  {
+    "index": 87,
+    "key": "XY_Game_0104_0087",
+    "original": "GTSとの　つうしんが\nせつだん　されました",
+    "translation": "与全球贸易中心系统的连接中断。"
+  },
+  {
+    "index": 88,
+    "key": "XY_Game_0104_0088",
+    "original": "けんさく　しましたが\nみつかりませんでした",
+    "translation": "没有搜索到相关结果。"
+  },
+  {
+    "index": 89,
+    "key": "XY_Game_0104_0089",
+    "original": "ほしいポケモンを　きめないと\nＧＴＳに　あずけられません",
+    "translation": "在寄存宝可梦之前，您必须\n想好您想要哪些宝可梦。"
+  },
+  {
+    "index": 90,
+    "key": "XY_Game_0104_0090",
+    "original": "ほしいポケモンを　きめてください！",
+    "translation": "请选择您想要的宝可梦。"
+  },
+  {
+    "index": 91,
+    "key": "XY_Game_0104_0091",
+    "trash": true
+  },
+  {
+    "index": 92,
+    "key": "XY_Game_0104_0092",
+    "original": "このポケモンは\nすでに　こうかん　されていました",
+    "translation": "这只宝可梦已经被交换出去了。"
+  },
+  {
+    "index": 93,
+    "key": "XY_Game_0104_0093",
+    "original": "あずけていた　ポケモンが\nかえって　きました！",
+    "translation": "被寄存的宝可梦回到了你的身边。"
+  },
+  {
+    "index": 94,
+    "key": "XY_Game_0104_0094",
+    "original": "この　ポケモンを\nこうかんに　だすことは　できません",
+    "translation": "这只宝可梦是不能交换出去的。"
+  }
+]

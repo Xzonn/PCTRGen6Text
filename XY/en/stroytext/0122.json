@@ -1,0 +1,86 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Story_0122_0000",
+    "original": "こちら　ＩＤくじセンター\nちゅうせん　コーナー！\\c\nひいた　くじの　ナンバーと\nあなたの　ポケモンの　ＩＤが\\c\nみごと　あっていれば　なんとなんと\nステキな　しょうひんを　プレゼント！\\c\nほんじつの　うんを　ためすべく\nくじを　ひいてみませんか？",
+    "translation": "This is the Loto-ID Center!\\c\nIf your drawn number matches\nthe ID No. of any of your Pokémon,\\r\nyou could win fabulous prizes!\\c\nTry your luck today!\nWould you like to draw a Loto Ticket?"
+  },
+  {
+    "index": 1,
+    "key": "XY_Story_0122_0001",
+    "original": "かしこまりました！\nでは　はりきって　どうぞ！",
+    "translation": "Certainly!\nGood luck!"
+  },
+  {
+    "index": 2,
+    "key": "XY_Story_0122_0002",
+    "original": "……[WAIT 10]　……[WAIT 10]　……",
+    "translation": "...[WAIT 10] ...[WAIT 10] ..."
+  },
+  {
+    "index": 3,
+    "key": "XY_Story_0122_0003",
+    "original": "ハイ！　でました！\nくじの　ナンバーは　[VAR 0204(0000,0000)]！\\c\nあなたの　ポケモンの　ＩＤと\nどれだけ　あっているか\\r\nしらべて　みましょう！",
+    "translation": "Here’s the result!\nYour Loto Ticket number is [VAR 0204(0000,0000)]!\\c\nLet’s see if it matches the ID No. of\nany of your Pokémon!"
+  },
+  {
+    "index": 4,
+    "key": "XY_Story_0122_0004",
+    "original": "おめでとう　ございます！\\c\nあなたが　つれている\n[VAR 0102(0001)]ちゃんの　ＩＤが　みごと\\r\nくじの　ナンバーと　あいました！",
+    "translation": "Congratulations!\\c\nThe ID No. of your team’s\n[VAR 0102(0001)]\\r\nmatches your Loto Ticket number!"
+  },
+  {
+    "index": 5,
+    "key": "XY_Story_0122_0005",
+    "original": "おめでとう　ございます！\\c\nパソコンに　あずけている\n[VAR 0102(0001)]ちゃんの　ＩＤが　みごと\\r\nくじの　ナンバーと　あいました！",
+    "translation": "Congratulations!\\c\nThe ID No. of the [VAR 0102(0001)]\nin your PC Box matches your Loto\\r\nTicket number!"
+  },
+  {
+    "index": 6,
+    "key": "XY_Story_0122_0006",
+    "original": "なんと！　5ケタ　すべてが　おなじ！\\c\nそんな　マーベラスな　きせきには\nとくとう　の　しょうひん\\r\nマスターボールを　さしあげます！",
+    "translation": "Oh my goodness, all five digits matched!\\c\nYou have incredible luck!\nYou’ve won the jackpot prize,\\r\na Master Ball!"
+  },
+  {
+    "index": 7,
+    "key": "XY_Story_0122_0007",
+    "original": "すごい！　4ケタも　おなじ！\\c\nそんな　エクセレントな　きせきには\n1とう　の　しょうひん\\r\nふしぎなアメを　さしあげます！",
+    "translation": "Great! Four digits matched!\\c\nYou have excellent luck!\nYou’ve won the first prize,\\r\na Rare Candy!"
+  },
+  {
+    "index": 8,
+    "key": "XY_Story_0122_0008",
+    "original": "おお！　3ケタが　おなじです！\\c\nそんな　スペシャルな　きせきには\n2とう　の　しょうひん\\r\nポイントマックスを　さしあげます！",
+    "translation": "Oh! Three digits matched!\\c\nYour luck is really special!\nYou’ve won the second prize,\\r\na PP Max!"
+  },
+  {
+    "index": 9,
+    "key": "XY_Story_0122_0009",
+    "original": "おなじだったのは　2ケタ　でした！\\c\nそんな　グッドな　きせきには\n3とう　の　しょうひん\\r\nポイントアップを　さしあげます！",
+    "translation": "Two digits matched!\\c\nYou have good luck!\nYou’ve won the third prize,\\r\na PP Up!"
+  },
+  {
+    "index": 10,
+    "key": "XY_Story_0122_0010",
+    "original": "はい！　1ケタ　おなじですね！\\c\nそんな　ソーソーな　きせきには\n4とう　の　しょうひん\\r\nモーモーミルクを　さしあげます！",
+    "translation": "OK. One digit matched.\\c\nYour luck is OK, I guess!\nYou’ve won the fourth prize,\\r\na Moomoo Milk!"
+  },
+  {
+    "index": 11,
+    "key": "XY_Story_0122_0011",
+    "original": "ざんねん　ですが\nハズレ　です……！",
+    "translation": "I’m sorry.\nYou didn’t get a match..."
+  },
+  {
+    "index": 12,
+    "key": "XY_Story_0122_0012",
+    "original": "それでは　またの　ごりようを\nおまち　いたして　おります！",
+    "translation": "Please do visit again!"
+  },
+  {
+    "index": 13,
+    "key": "XY_Story_0122_0013",
+    "original": "とうセンターの　ごりようは\n1にち1かい　までと　なります\\r\nまた　あした　きてくださいね！",
+    "translation": "You can draw a Loto Ticket once a day.\nPlease come back tomorrow!"
+  }
+]

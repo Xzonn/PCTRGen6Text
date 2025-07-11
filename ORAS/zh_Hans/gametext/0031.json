@@ -1,0 +1,485 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Game_0031_0000",
+    "original": "[VAR 0102(0000)]",
+    "translation": "[VAR 0102(0000)]",
+    "trash": true
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Game_0031_0001",
+    "original": "[VAR FF00(0002)]♂[VAR FF00(0000)]",
+    "translation": "[VAR FF00(0002)]♂[VAR FF00(0000)]"
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Game_0031_0002",
+    "original": "[VAR FF00(0001)]♀[VAR FF00(0000)]",
+    "translation": "[VAR FF00(0001)]♀[VAR FF00(0000)]"
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Game_0031_0003",
+    "original": "Lv.",
+    "translation": "Lv."
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Game_0031_0004",
+    "original": "[VAR 0202(0000)]",
+    "translation": "[VAR 0202(0000)]",
+    "trash": true
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Game_0031_0005",
+    "original": "[VAR 0109(0000)]",
+    "translation": "[VAR 0109(0000)]",
+    "trash": true
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Game_0031_0006",
+    "original": "",
+    "translation": "",
+    "trash": true
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Game_0031_0007",
+    "original": "てもち",
+    "translation": "在队伍中"
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Game_0031_0008",
+    "original": "[VAR 010B(0000)]",
+    "translation": "[VAR 010B(0000)]",
+    "trash": true
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Game_0031_0009",
+    "original": "あいてに　みせる",
+    "translation": "让对方看到"
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Game_0031_0010",
+    "original": "こうかんにだす",
+    "translation": "准备交换"
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Game_0031_0011",
+    "original": "こうかんする",
+    "translation": "交换"
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Game_0031_0012",
+    "original": "つよさをみる",
+    "translation": "概况"
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Game_0031_0013",
+    "original": "やめる",
+    "translation": "取消"
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Game_0031_0014",
+    "original": "こうかんを　やめますか？",
+    "translation": "您想要放弃交换了吗？"
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Game_0031_0015",
+    "original": "はい",
+    "translation": "想"
+  },
+  {
+    "index": 16,
+    "key": "ORAS_Game_0031_0016",
+    "original": "いいえ",
+    "translation": "不想"
+  },
+  {
+    "index": 17,
+    "key": "ORAS_Game_0031_0017",
+    "original": "あいての　しゅうりょうを\nまっています……",
+    "translation": "正在等待对方完成……"
+  },
+  {
+    "index": 18,
+    "key": "ORAS_Game_0031_0018",
+    "original": "こうかんを　しゅうりょう　します",
+    "translation": "交换结束。"
+  },
+  {
+    "index": 19,
+    "key": "ORAS_Game_0031_0019",
+    "original": "たいせつな　わざを　おぼえているので\nてもちから　はずせません",
+    "translation": "这只宝可梦会秘传招式，\n所以它不能离开队伍。"
+  },
+  {
+    "index": 20,
+    "key": "ORAS_Game_0031_0020",
+    "original": "つうしん　たいきちゅう！\nしばらく　おまちください",
+    "translation": "正在通信，请稍候……"
+  },
+  {
+    "index": 21,
+    "key": "ORAS_Game_0031_0021",
+    "original": "[VAR 0101(0000)]と　[VAR 0101(0001)]を\nこうかん　しますか？",
+    "translation": "要用[VAR 0101(0000)]交换[VAR 0101(0001)]吗？"
+  },
+  {
+    "index": 22,
+    "key": "ORAS_Game_0031_0022",
+    "original": "こうかんは\nキャンセルされました",
+    "translation": "交换已取消。"
+  },
+  {
+    "index": 23,
+    "key": "ORAS_Game_0031_0023",
+    "original": "その　ポケモンを　こうかんすると\nぼうけん　できなくなっちゃうよ！",
+    "translation": "交换了这只宝可梦就没法\n继续冒险了！"
+  },
+  {
+    "index": 24,
+    "key": "ORAS_Game_0031_0024",
+    "original": "じぶんが　こうかん　できない\nポケモンを　だしています",
+    "translation": "自己的队伍中有不能\n交换的宝可梦。"
+  },
+  {
+    "index": 25,
+    "key": "ORAS_Game_0031_0025",
+    "original": "あいてが　こうかん　できない\nポケモンを　だしています",
+    "translation": "对方的队伍中有不能\n交换的宝可梦。"
+  },
+  {
+    "index": 26,
+    "key": "ORAS_Game_0031_0026",
+    "original": "あいての　せんたくを　まっています",
+    "translation": "正在等待对方选择。"
+  },
+  {
+    "index": 27,
+    "key": "ORAS_Game_0031_0027",
+    "original": "みつけたい　ポケモンの\nかしらもじを　えらんでください",
+    "translation": "请选择想要查找的宝可梦\n名字中的第一个字。"
+  },
+  {
+    "index": 28,
+    "key": "ORAS_Game_0031_0028",
+    "original": "えらんだ　かしらもじの\nポケモンは　いません",
+    "translation": "没有找到以选定的字\n开头的宝可梦。"
+  },
+  {
+    "index": 29,
+    "key": "ORAS_Game_0031_0029",
+    "original": "[VAR 0102(0000)]を　[VAR 0100(0002)]へ　おくります！！\nバイバイ　[VAR 0102(0000)]！",
+    "translation": "正在将[VAR 0102(0000)]传送给[VAR 0100(0002)]。\n[VAR 0102(0000)]，再见了！"
+  },
+  {
+    "index": 30,
+    "key": "ORAS_Game_0031_0030",
+    "original": "[VAR 0102(0000)]を　[VAR 0100(0002)]に　かえします！\nありがとう　[VAR 0102(0000)]！",
+    "translation": "正在将[VAR 0102(0000)]归还给[VAR 0100(0002)]。\n[VAR 0102(0000)]，再见了！"
+  },
+  {
+    "index": 31,
+    "key": "ORAS_Game_0031_0031",
+    "original": "[VAR 0100(0002)]から\n[VAR 0102(0001)]が　おくられてきた",
+    "translation": "[VAR 0100(0002)]已经将[VAR 0102(0001)]传送过来了。"
+  },
+  {
+    "index": 32,
+    "key": "ORAS_Game_0031_0032",
+    "original": "[VAR 0100(0002)]の　ところから\n[VAR 0102(0001)]が　もどってきた！",
+    "translation": "[VAR 0100(0002)]已经将[VAR 0102(0001)]传送回来了。"
+  },
+  {
+    "index": 33,
+    "key": "ORAS_Game_0031_0033",
+    "original": "[VAR 0102(0001)]を\nかわいがって　あげてね！",
+    "translation": "一定要好好照顾[VAR 0102(0001)]啊！"
+  },
+  {
+    "index": 34,
+    "key": "ORAS_Game_0031_0034",
+    "original": "おかえり　[VAR 0102(0001)]！",
+    "translation": "[VAR 0102(0001)]，欢迎回来！"
+  },
+  {
+    "index": 35,
+    "key": "ORAS_Game_0031_0035",
+    "original": "[VAR 0102(0000)]を　GTSに　おくります！！\nバイバイ　[VAR 0102(0000)]！",
+    "translation": "正在将[VAR 0102(0000)]传送到全球贸易中心。\n[VAR 0102(0000)]，再见了！"
+  },
+  {
+    "index": 36,
+    "key": "ORAS_Game_0031_0036",
+    "original": "[VAR 0102(0000)]を　GTSに　あずけます！！\nバイバイ　[VAR 0102(0000)]！",
+    "translation": "正在将[VAR 0102(0000)]存放到全球贸易中心。\n[VAR 0102(0000)]，再见了！"
+  },
+  {
+    "index": 37,
+    "key": "ORAS_Game_0031_0037",
+    "original": "[VAR 0102(0001)]が\nGTSから　もどってきた！",
+    "translation": "[VAR 0102(0001)]从全球贸易中心回来了！"
+  },
+  {
+    "index": 38,
+    "key": "ORAS_Game_0031_0038",
+    "original": "[VAR 0102(0001)]が\nGTSから　やってきた！",
+    "translation": "[VAR 0102(0001)]从全球贸易中心来了！"
+  },
+  {
+    "index": 39,
+    "key": "ORAS_Game_0031_0039",
+    "original": "[VAR 0102(0001)]を　ひきとった！",
+    "translation": "[VAR 0102(0001)]被取出来了。"
+  },
+  {
+    "index": 40,
+    "key": "ORAS_Game_0031_0040",
+    "original": "おかえり　[VAR 0102(0001)]！",
+    "translation": "[VAR 0102(0001)]，欢迎回来！"
+  },
+  {
+    "index": 41,
+    "key": "ORAS_Game_0031_0041",
+    "original": "[VAR 0102(0001)]を\nかわいがって　あげてね！",
+    "translation": "一定要好好照顾[VAR 0102(0001)]啊！"
+  },
+  {
+    "index": 42,
+    "key": "ORAS_Game_0031_0042",
+    "original": "「やめる」が　えらばれたので\nこうかんを　しゅうりょう　します",
+    "translation": "对方取消了交换，\n交换结束。"
+  },
+  {
+    "index": 43,
+    "key": "ORAS_Game_0031_0043",
+    "trash": true
+  },
+  {
+    "index": 44,
+    "key": "ORAS_Game_0031_0044",
+    "trash": true
+  },
+  {
+    "index": 45,
+    "key": "ORAS_Game_0031_0045",
+    "trash": true
+  },
+  {
+    "index": 46,
+    "key": "ORAS_Game_0031_0046",
+    "trash": true
+  },
+  {
+    "index": 47,
+    "key": "ORAS_Game_0031_0047",
+    "trash": true
+  },
+  {
+    "index": 48,
+    "key": "ORAS_Game_0031_0048",
+    "trash": true
+  },
+  {
+    "index": 49,
+    "key": "ORAS_Game_0031_0049",
+    "trash": true
+  },
+  {
+    "index": 50,
+    "key": "ORAS_Game_0031_0050",
+    "trash": true
+  },
+  {
+    "index": 51,
+    "key": "ORAS_Game_0031_0051",
+    "trash": true
+  },
+  {
+    "index": 52,
+    "key": "ORAS_Game_0031_0052",
+    "trash": true
+  },
+  {
+    "index": 53,
+    "key": "ORAS_Game_0031_0053",
+    "trash": true
+  },
+  {
+    "index": 54,
+    "key": "ORAS_Game_0031_0054",
+    "trash": true
+  },
+  {
+    "index": 55,
+    "key": "ORAS_Game_0031_0055",
+    "trash": true
+  },
+  {
+    "index": 56,
+    "key": "ORAS_Game_0031_0056",
+    "trash": true
+  },
+  {
+    "index": 57,
+    "key": "ORAS_Game_0031_0057",
+    "trash": true
+  },
+  {
+    "index": 58,
+    "key": "ORAS_Game_0031_0058",
+    "trash": true
+  },
+  {
+    "index": 59,
+    "key": "ORAS_Game_0031_0059",
+    "trash": true
+  },
+  {
+    "index": 60,
+    "key": "ORAS_Game_0031_0060",
+    "trash": true
+  },
+  {
+    "index": 61,
+    "key": "ORAS_Game_0031_0061",
+    "trash": true
+  },
+  {
+    "index": 62,
+    "key": "ORAS_Game_0031_0062",
+    "trash": true
+  },
+  {
+    "index": 63,
+    "key": "ORAS_Game_0031_0063",
+    "trash": true
+  },
+  {
+    "index": 64,
+    "key": "ORAS_Game_0031_0064",
+    "trash": true
+  },
+  {
+    "index": 65,
+    "key": "ORAS_Game_0031_0065",
+    "trash": true
+  },
+  {
+    "index": 66,
+    "key": "ORAS_Game_0031_0066",
+    "trash": true
+  },
+  {
+    "index": 67,
+    "key": "ORAS_Game_0031_0067",
+    "trash": true
+  },
+  {
+    "index": 68,
+    "key": "ORAS_Game_0031_0068",
+    "trash": true
+  },
+  {
+    "index": 69,
+    "key": "ORAS_Game_0031_0069",
+    "trash": true
+  },
+  {
+    "index": 70,
+    "key": "ORAS_Game_0031_0070",
+    "trash": true
+  },
+  {
+    "index": 71,
+    "key": "ORAS_Game_0031_0071",
+    "trash": true
+  },
+  {
+    "index": 72,
+    "key": "ORAS_Game_0031_0072",
+    "trash": true
+  },
+  {
+    "index": 73,
+    "key": "ORAS_Game_0031_0073",
+    "trash": true
+  },
+  {
+    "index": 74,
+    "key": "ORAS_Game_0031_0074",
+    "trash": true
+  },
+  {
+    "index": 75,
+    "key": "ORAS_Game_0031_0075",
+    "trash": true
+  },
+  {
+    "index": 76,
+    "key": "ORAS_Game_0031_0076",
+    "trash": true
+  },
+  {
+    "index": 77,
+    "key": "ORAS_Game_0031_0077",
+    "trash": true
+  },
+  {
+    "index": 78,
+    "key": "ORAS_Game_0031_0078",
+    "trash": true
+  },
+  {
+    "index": 79,
+    "key": "ORAS_Game_0031_0079",
+    "trash": true
+  },
+  {
+    "index": 80,
+    "key": "ORAS_Game_0031_0080",
+    "trash": true
+  },
+  {
+    "index": 81,
+    "key": "ORAS_Game_0031_0081",
+    "trash": true
+  },
+  {
+    "index": 82,
+    "key": "ORAS_Game_0031_0082",
+    "trash": true
+  },
+  {
+    "index": 83,
+    "key": "ORAS_Game_0031_0083",
+    "trash": true
+  },
+  {
+    "index": 84,
+    "key": "ORAS_Game_0031_0084",
+    "trash": true
+  },
+  {
+    "index": 85,
+    "key": "ORAS_Game_0031_0085",
+    "trash": true
+  },
+  {
+    "index": 86,
+    "key": "ORAS_Game_0031_0086",
+    "trash": true
+  }
+]

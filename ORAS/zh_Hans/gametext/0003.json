@@ -1,0 +1,743 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Game_0003_0000",
+    "trash": true
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Game_0003_0001",
+    "original": "みつけた",
+    "translation": "已发现"
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Game_0003_0002",
+    "original": "[VAR 0202(0000)]",
+    "translation": "[VAR 0202(0000)]",
+    "trash": true
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Game_0003_0003",
+    "original": "つかまえた",
+    "translation": "已收服"
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Game_0003_0004",
+    "original": "[VAR 0202(0000)]",
+    "translation": "[VAR 0202(0000)]",
+    "trash": true
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Game_0003_0005",
+    "original": "No.",
+    "translation": "No."
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Game_0003_0006",
+    "original": "[VAR 0202(0000)]",
+    "translation": "[VAR 0202(0000)]",
+    "trash": true
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Game_0003_0007",
+    "trash": true
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Game_0003_0008",
+    "trash": true
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Game_0003_0009",
+    "original": "タイプ",
+    "translation": "属性"
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Game_0003_0010",
+    "original": "たかさ",
+    "translation": "身高"
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Game_0003_0011",
+    "trash": true
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Game_0003_0012",
+    "original": "おもさ",
+    "translation": "体重"
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Game_0003_0013",
+    "trash": true
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Game_0003_0014",
+    "original": "？？？？？？",
+    "translation": "？？？？？？"
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Game_0003_0015",
+    "trash": true
+  },
+  {
+    "index": 16,
+    "key": "ORAS_Game_0003_0016",
+    "original": "???.?m",
+    "translation": "???.?m"
+  },
+  {
+    "index": 17,
+    "key": "ORAS_Game_0003_0017",
+    "original": "???.?kg",
+    "translation": "???.?kg"
+  },
+  {
+    "index": 18,
+    "key": "ORAS_Game_0003_0018",
+    "original": "とうろく　かんりょう！",
+    "translation": "添加完成！"
+  },
+  {
+    "index": 19,
+    "key": "ORAS_Game_0003_0019",
+    "original": "ホウエンでは　みかくにんの　ポケモンです",
+    "translation": "这只宝可梦还没有在丰缘地区被发现过呢。"
+  },
+  {
+    "index": 20,
+    "key": "ORAS_Game_0003_0020",
+    "original": "つぎへ",
+    "translation": "继续"
+  },
+  {
+    "index": 21,
+    "key": "ORAS_Game_0003_0021",
+    "trash": true
+  },
+  {
+    "index": 22,
+    "key": "ORAS_Game_0003_0022",
+    "trash": true
+  },
+  {
+    "index": 23,
+    "key": "ORAS_Game_0003_0023",
+    "original": "[VAR 0101(0000)]の　ぶんぷ",
+    "translation": "[VAR 0101(0000)]的栖息地"
+  },
+  {
+    "index": 24,
+    "key": "ORAS_Game_0003_0024",
+    "original": "[VAR 0105(0000)]",
+    "translation": "[VAR 0105(0000)]",
+    "trash": true
+  },
+  {
+    "index": 25,
+    "key": "ORAS_Game_0003_0025",
+    "original": "せいそくち　ふめい",
+    "translation": "栖息地不明"
+  },
+  {
+    "index": 26,
+    "key": "ORAS_Game_0003_0026",
+    "original": "はっけんほうこく　なし",
+    "translation": "从未被发现"
+  },
+  {
+    "index": 27,
+    "key": "ORAS_Game_0003_0027",
+    "trash": true
+  },
+  {
+    "index": 28,
+    "key": "ORAS_Game_0003_0028",
+    "trash": true
+  },
+  {
+    "index": 29,
+    "key": "ORAS_Game_0003_0029",
+    "trash": true
+  },
+  {
+    "index": 30,
+    "key": "ORAS_Game_0003_0030",
+    "original": "けんさく",
+    "translation": "搜索"
+  },
+  {
+    "index": 31,
+    "key": "ORAS_Game_0003_0031",
+    "original": "じょうけんを　えらんで\n「みる」で　かくにん　できます",
+    "translation": "请设定条件并点击“搜索”按钮。"
+  },
+  {
+    "index": 32,
+    "key": "ORAS_Game_0003_0032",
+    "original": "ならびじゅん",
+    "translation": "排序方法"
+  },
+  {
+    "index": 33,
+    "key": "ORAS_Game_0003_0033",
+    "original": "なまえ",
+    "translation": "名字"
+  },
+  {
+    "index": 34,
+    "key": "ORAS_Game_0003_0034",
+    "original": "タイプ",
+    "translation": "属性"
+  },
+  {
+    "index": 35,
+    "key": "ORAS_Game_0003_0035",
+    "original": "いろ",
+    "translation": "颜色"
+  },
+  {
+    "index": 36,
+    "key": "ORAS_Game_0003_0036",
+    "original": "かたち",
+    "translation": "外形"
+  },
+  {
+    "index": 37,
+    "key": "ORAS_Game_0003_0037",
+    "original": "みる",
+    "translation": "搜索"
+  },
+  {
+    "index": 38,
+    "key": "ORAS_Game_0003_0038",
+    "original": "ばんごうじゅん",
+    "translation": "按编号"
+  },
+  {
+    "index": 39,
+    "key": "ORAS_Game_0003_0039",
+    "original": "ごじゅうおん",
+    "translation": "按五十音顺序"
+  },
+  {
+    "index": 40,
+    "key": "ORAS_Game_0003_0040",
+    "original": "おもいじゅん",
+    "translation": "从重到轻"
+  },
+  {
+    "index": 41,
+    "key": "ORAS_Game_0003_0041",
+    "original": "かるいじゅん",
+    "translation": "从轻到重"
+  },
+  {
+    "index": 42,
+    "key": "ORAS_Game_0003_0042",
+    "original": "たかいじゅん",
+    "translation": "从高到矮"
+  },
+  {
+    "index": 43,
+    "key": "ORAS_Game_0003_0043",
+    "original": "ひくいじゅん",
+    "translation": "从矮到高"
+  },
+  {
+    "index": 44,
+    "key": "ORAS_Game_0003_0044",
+    "original": "つかまえていない",
+    "translation": "未收服"
+  },
+  {
+    "index": 45,
+    "key": "ORAS_Game_0003_0045",
+    "original": "あか",
+    "translation": "红色"
+  },
+  {
+    "index": 46,
+    "key": "ORAS_Game_0003_0046",
+    "original": "あお",
+    "translation": "蓝色"
+  },
+  {
+    "index": 47,
+    "key": "ORAS_Game_0003_0047",
+    "original": "き",
+    "translation": "黄色"
+  },
+  {
+    "index": 48,
+    "key": "ORAS_Game_0003_0048",
+    "original": "みどり",
+    "translation": "绿色"
+  },
+  {
+    "index": 49,
+    "key": "ORAS_Game_0003_0049",
+    "original": "くろ",
+    "translation": "黑色"
+  },
+  {
+    "index": 50,
+    "key": "ORAS_Game_0003_0050",
+    "original": "ちゃ",
+    "translation": "棕色"
+  },
+  {
+    "index": 51,
+    "key": "ORAS_Game_0003_0051",
+    "original": "むらさき",
+    "translation": "紫色"
+  },
+  {
+    "index": 52,
+    "key": "ORAS_Game_0003_0052",
+    "original": "はい",
+    "translation": "灰色"
+  },
+  {
+    "index": 53,
+    "key": "ORAS_Game_0003_0053",
+    "original": "しろ",
+    "translation": "白色"
+  },
+  {
+    "index": 54,
+    "key": "ORAS_Game_0003_0054",
+    "original": "もも",
+    "translation": "粉色"
+  },
+  {
+    "index": 55,
+    "key": "ORAS_Game_0003_0055",
+    "original": "－",
+    "translation": "－－－"
+  },
+  {
+    "index": 56,
+    "key": "ORAS_Game_0003_0056",
+    "original": "－－－",
+    "translation": "---"
+  },
+  {
+    "index": 57,
+    "key": "ORAS_Game_0003_0057",
+    "original": "－－－",
+    "translation": "－－－"
+  },
+  {
+    "index": 58,
+    "key": "ORAS_Game_0003_0058",
+    "trash": true
+  },
+  {
+    "index": 59,
+    "key": "ORAS_Game_0003_0059",
+    "trash": true
+  },
+  {
+    "index": 60,
+    "key": "ORAS_Game_0003_0060",
+    "trash": true
+  },
+  {
+    "index": 61,
+    "key": "ORAS_Game_0003_0061",
+    "trash": true
+  },
+  {
+    "index": 62,
+    "key": "ORAS_Game_0003_0062",
+    "original": "[VAR 0101(0000)]",
+    "translation": "[VAR 0101(0000)]",
+    "trash": true
+  },
+  {
+    "index": 63,
+    "key": "ORAS_Game_0003_0063",
+    "original": "[VAR 0105(0001)]",
+    "translation": "[VAR 0105(0001)]",
+    "trash": true
+  },
+  {
+    "index": 64,
+    "key": "ORAS_Game_0003_0064",
+    "trash": true
+  },
+  {
+    "index": 65,
+    "key": "ORAS_Game_0003_0065",
+    "trash": true
+  },
+  {
+    "index": 66,
+    "key": "ORAS_Game_0003_0066",
+    "original": "[VAR 0202(0000)]",
+    "translation": "[VAR 0202(0000)]",
+    "trash": true
+  },
+  {
+    "index": 67,
+    "key": "ORAS_Game_0003_0067",
+    "original": "[VAR 0202(0000)]",
+    "translation": "[VAR 0202(0000)]",
+    "trash": true
+  },
+  {
+    "index": 68,
+    "key": "ORAS_Game_0003_0068",
+    "original": "いろちがい",
+    "translation": "异色"
+  },
+  {
+    "index": 69,
+    "key": "ORAS_Game_0003_0069",
+    "original": "メガシンカ",
+    "translation": "超级进化"
+  },
+  {
+    "index": 70,
+    "key": "ORAS_Game_0003_0070",
+    "original": "メガシンカいろちがい",
+    "translation": "异色超级进化"
+  },
+  {
+    "index": 71,
+    "key": "ORAS_Game_0003_0071",
+    "original": "オスのすがた",
+    "translation": "雄性的样子"
+  },
+  {
+    "index": 72,
+    "key": "ORAS_Game_0003_0072",
+    "original": "メスのすがた",
+    "translation": "雌性的样子"
+  },
+  {
+    "index": 73,
+    "key": "ORAS_Game_0003_0073",
+    "original": "[VAR 0101(0000)]のすがた",
+    "translation": "[VAR 0101(0000)]"
+  },
+  {
+    "index": 74,
+    "key": "ORAS_Game_0003_0074",
+    "original": "ゲンシカイキ",
+    "translation": "原始回归的样子"
+  },
+  {
+    "index": 75,
+    "key": "ORAS_Game_0003_0075",
+    "trash": true
+  },
+  {
+    "index": 76,
+    "key": "ORAS_Game_0003_0076",
+    "original": "[VAR 0101(0000)]",
+    "translation": "[VAR 0101(0000)]",
+    "trash": true
+  },
+  {
+    "index": 77,
+    "key": "ORAS_Game_0003_0077",
+    "trash": true
+  },
+  {
+    "index": 78,
+    "key": "ORAS_Game_0003_0078",
+    "trash": true
+  },
+  {
+    "index": 79,
+    "key": "ORAS_Game_0003_0079",
+    "trash": true
+  },
+  {
+    "index": 80,
+    "key": "ORAS_Game_0003_0080",
+    "trash": true
+  },
+  {
+    "index": 81,
+    "key": "ORAS_Game_0003_0081",
+    "trash": true
+  },
+  {
+    "index": 82,
+    "key": "ORAS_Game_0003_0082",
+    "trash": true
+  },
+  {
+    "index": 83,
+    "key": "ORAS_Game_0003_0083",
+    "trash": true
+  },
+  {
+    "index": 84,
+    "key": "ORAS_Game_0003_0084",
+    "trash": true
+  },
+  {
+    "index": 85,
+    "key": "ORAS_Game_0003_0085",
+    "original": "セントラルカロスずかん",
+    "translation": "卡洛斯中央图鉴"
+  },
+  {
+    "index": 86,
+    "key": "ORAS_Game_0003_0086",
+    "original": "コーストカロスずかん",
+    "translation": "卡洛斯海岸图鉴"
+  },
+  {
+    "index": 87,
+    "key": "ORAS_Game_0003_0087",
+    "original": "マウンテンカロスずかん",
+    "translation": "卡洛斯山岳图鉴"
+  },
+  {
+    "index": 88,
+    "key": "ORAS_Game_0003_0088",
+    "original": "ぜんこくずかん",
+    "translation": "全国图鉴"
+  },
+  {
+    "index": 89,
+    "key": "ORAS_Game_0003_0089",
+    "original": "[VAR 0202(0000)]",
+    "translation": "[VAR 0202(0000)]",
+    "trash": true
+  },
+  {
+    "index": 90,
+    "key": "ORAS_Game_0003_0090",
+    "original": "ホウエンずかん",
+    "translation": "丰缘图鉴"
+  },
+  {
+    "index": 91,
+    "key": "ORAS_Game_0003_0091",
+    "original": "みつけたかず",
+    "translation": "发现的数量"
+  },
+  {
+    "index": 92,
+    "key": "ORAS_Game_0003_0092",
+    "original": "つかまえたかず",
+    "translation": "收服的数量"
+  },
+  {
+    "index": 93,
+    "key": "ORAS_Game_0003_0093",
+    "original": "けんさく／ならび",
+    "translation": "搜索/排序"
+  },
+  {
+    "index": 94,
+    "key": "ORAS_Game_0003_0094",
+    "original": "くわしく",
+    "translation": "详情"
+  },
+  {
+    "index": 95,
+    "key": "ORAS_Game_0003_0095",
+    "original": "ぶんぷ",
+    "translation": "栖息地"
+  },
+  {
+    "index": 96,
+    "key": "ORAS_Game_0003_0096",
+    "original": "ばんごうじゅん",
+    "translation": "按编号"
+  },
+  {
+    "index": 97,
+    "key": "ORAS_Game_0003_0097",
+    "original": "ごじゅうおん",
+    "translation": "按五十音顺序"
+  },
+  {
+    "index": 98,
+    "key": "ORAS_Game_0003_0098",
+    "original": "おもいじゅん",
+    "translation": "从重到轻"
+  },
+  {
+    "index": 99,
+    "key": "ORAS_Game_0003_0099",
+    "original": "かるいじゅん",
+    "translation": "从轻到重"
+  },
+  {
+    "index": 100,
+    "key": "ORAS_Game_0003_0100",
+    "original": "たかいじゅん",
+    "translation": "从高到矮"
+  },
+  {
+    "index": 101,
+    "key": "ORAS_Game_0003_0101",
+    "original": "ひくいじゅん",
+    "translation": "从矮到高"
+  },
+  {
+    "index": 102,
+    "key": "ORAS_Game_0003_0102",
+    "original": "つかまえた？",
+    "translation": "是否收服"
+  },
+  {
+    "index": 103,
+    "key": "ORAS_Game_0003_0103",
+    "original": "つかまえた",
+    "translation": "已收服"
+  },
+  {
+    "index": 104,
+    "key": "ORAS_Game_0003_0104",
+    "original": "つかまえていない",
+    "translation": "未收服"
+  },
+  {
+    "index": 105,
+    "key": "ORAS_Game_0003_0105",
+    "original": "すがた",
+    "translation": "样子"
+  },
+  {
+    "index": 106,
+    "key": "ORAS_Game_0003_0106",
+    "original": "メガシンカ",
+    "translation": "超级进化型态"
+  },
+  {
+    "index": 107,
+    "key": "ORAS_Game_0003_0107",
+    "original": "いろちがい",
+    "translation": "不同颜色"
+  },
+  {
+    "index": 108,
+    "key": "ORAS_Game_0003_0108",
+    "original": "であったかいすう",
+    "translation": "遇见次数"
+  },
+  {
+    "index": 109,
+    "key": "ORAS_Game_0003_0109",
+    "original": "[VAR 0203(0000,0000)]",
+    "translation": "[VAR 0203(0000,0000)]",
+    "trash": true
+  },
+  {
+    "index": 110,
+    "key": "ORAS_Game_0003_0110",
+    "original": "すがた／なきごえ",
+    "translation": "样子/叫声"
+  },
+  {
+    "index": 111,
+    "key": "ORAS_Game_0003_0111",
+    "original": "げんごせんたく",
+    "translation": "其他语言"
+  },
+  {
+    "index": 112,
+    "key": "ORAS_Game_0003_0112",
+    "original": "やめる",
+    "translation": "取消"
+  },
+  {
+    "index": 113,
+    "key": "ORAS_Game_0003_0113",
+    "original": "けんさくけっか",
+    "translation": "搜索结果"
+  },
+  {
+    "index": 114,
+    "key": "ORAS_Game_0003_0114",
+    "original": "[VAR 0202(0000)]/[VAR 0202(0001)]",
+    "translation": "[VAR 0202(0000)]/[VAR 0202(0001)]"
+  },
+  {
+    "index": 115,
+    "key": "ORAS_Game_0003_0115",
+    "original": "リセット",
+    "translation": "重置"
+  },
+  {
+    "index": 116,
+    "key": "ORAS_Game_0003_0116",
+    "original": "けってい",
+    "translation": "确定"
+  },
+  {
+    "index": 117,
+    "key": "ORAS_Game_0003_0117",
+    "original": "???",
+    "translation": "???"
+  },
+  {
+    "index": 118,
+    "key": "ORAS_Game_0003_0118",
+    "original": "せっていを　へんこうせずに\nしゅうりょう　しますか？",
+    "translation": "您想不保存设置就退出吗？"
+  },
+  {
+    "index": 119,
+    "key": "ORAS_Game_0003_0119",
+    "trash": true
+  },
+  {
+    "index": 120,
+    "key": "ORAS_Game_0003_0120",
+    "trash": true
+  },
+  {
+    "index": 121,
+    "key": "ORAS_Game_0003_0121",
+    "trash": true
+  },
+  {
+    "index": 122,
+    "key": "ORAS_Game_0003_0122",
+    "trash": true
+  },
+  {
+    "index": 123,
+    "key": "ORAS_Game_0003_0123",
+    "trash": true
+  },
+  {
+    "index": 124,
+    "key": "ORAS_Game_0003_0124",
+    "trash": true
+  },
+  {
+    "index": 125,
+    "key": "ORAS_Game_0003_0125",
+    "original": "かいてん",
+    "translation": "旋转"
+  },
+  {
+    "index": 126,
+    "key": "ORAS_Game_0003_0126",
+    "original": "ズーム",
+    "translation": "缩放"
+  }
+]

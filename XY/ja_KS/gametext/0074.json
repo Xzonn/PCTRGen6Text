@@ -1,0 +1,241 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Game_0074_0000",
+    "original": "[VAR 0100(0000)]は\nパソコンの　スイッチを　いれた！\\c",
+    "translation": "[VAR 0100(0000)]は\nパソコンの　スイッチを　いれた！\\c"
+  },
+  {
+    "index": 1,
+    "key": "XY_Game_0074_0001",
+    "original": "どこの　パソコンに　せつぞくして\nつうしんを　しますか？",
+    "translation": "どこの　パソコンに　接続して\n通信を　しますか？"
+  },
+  {
+    "index": 2,
+    "key": "XY_Game_0074_0002",
+    "original": "だれかのパソコン",
+    "translation": "だれかのパソコン"
+  },
+  {
+    "index": 3,
+    "key": "XY_Game_0074_0003",
+    "original": "クロケアのパソコン",
+    "translation": "クロケアのパソコン"
+  },
+  {
+    "index": 4,
+    "key": "XY_Game_0074_0004",
+    "original": "きろくをみる",
+    "translation": "記録をみる"
+  },
+  {
+    "index": 5,
+    "key": "XY_Game_0074_0005",
+    "original": "トレーナープロモ",
+    "translation": "トレーナープロモ"
+  },
+  {
+    "index": 6,
+    "key": "XY_Game_0074_0006",
+    "original": "はかせのパソコン",
+    "translation": "博士のパソコン"
+  },
+  {
+    "index": 7,
+    "key": "XY_Game_0074_0007",
+    "original": "スイッチをきる",
+    "translation": "スイッチをきる"
+  },
+  {
+    "index": 8,
+    "key": "XY_Game_0074_0008",
+    "original": "ポケモンを　あずける",
+    "translation": "ポケモンを　預ける"
+  },
+  {
+    "index": 9,
+    "key": "XY_Game_0074_0009",
+    "original": "ポケモンを　つれていく",
+    "translation": "ポケモンを　連れていく"
+  },
+  {
+    "index": 10,
+    "key": "XY_Game_0074_0010",
+    "original": "ボックスを　せいりする",
+    "translation": "ボックスを　整理する"
+  },
+  {
+    "index": 11,
+    "key": "XY_Game_0074_0011",
+    "original": "もちものを　せいりする",
+    "translation": "持ち物を　整理する"
+  },
+  {
+    "index": 12,
+    "key": "XY_Game_0074_0012",
+    "original": "さようなら",
+    "translation": "さようなら"
+  },
+  {
+    "index": 13,
+    "key": "XY_Game_0074_0013",
+    "original": "てもち　ポケモンを\nボックスに　あずけることが　できます",
+    "translation": "手持ちの　ポケモンを\nボックスに　預けることが　できます"
+  },
+  {
+    "index": 14,
+    "key": "XY_Game_0074_0014",
+    "original": "ボックスに　あずけている　ポケモンを\nてもちに　くわえることが　できます",
+    "translation": "ボックスに　預けている　ポケモンを\n手持ちに　くわえることが　できます"
+  },
+  {
+    "index": 15,
+    "key": "XY_Game_0074_0015",
+    "original": "ボックスに　あずけている　ポケモンや\nてもちのポケモンを　せいり　できます",
+    "translation": "ボックスに　預けている　ポケモンや\n手持ちのポケモンを　整理できます"
+  },
+  {
+    "index": 16,
+    "key": "XY_Game_0074_0016",
+    "original": "ポケモンが　もっている　どうぐを\nせいり　できます",
+    "translation": "ポケモンが　持っている\n道具を　整理できます"
+  },
+  {
+    "index": 17,
+    "key": "XY_Game_0074_0017",
+    "original": "ボックスへの\nつうしんを　せつだん　します",
+    "translation": "ボックスへの\n通信を　切断します"
+  },
+  {
+    "index": 18,
+    "key": "XY_Game_0074_0018",
+    "original": "おめでとうございます！\\c\nはじめて　クリアした　きねんとして\nかべがみが　ついか　されました！[VAR BE05(0000)][VAR BE05(0001)]\\c",
+    "translation": "おめでとうございます！\\c\n初めて　クリアした　記念として\n壁紙が　追加されました！[VAR BE05(0000)][VAR BE05(0001)]\\c"
+  },
+  {
+    "index": 19,
+    "key": "XY_Game_0074_0019",
+    "trash": true
+  },
+  {
+    "index": 20,
+    "key": "XY_Game_0074_0020",
+    "original": "はじめてのクリア",
+    "translation": "初めてのクリア"
+  },
+  {
+    "index": 21,
+    "key": "XY_Game_0074_0021",
+    "original": "しゃしんをみる",
+    "translation": "写真をみる"
+  },
+  {
+    "index": 22,
+    "key": "XY_Game_0074_0022",
+    "original": "でんどういり",
+    "translation": "殿堂入り"
+  },
+  {
+    "index": 23,
+    "key": "XY_Game_0074_0023",
+    "original": "せつぞくを　きる",
+    "translation": "接続を　きる"
+  },
+  {
+    "index": 24,
+    "key": "XY_Game_0074_0024",
+    "original": "はじめて　クリアしたときの\nメンバーを　みることが　できます",
+    "translation": "初めて　クリアしたときの\nメンバーを　みることが　できます"
+  },
+  {
+    "index": 25,
+    "key": "XY_Game_0074_0025",
+    "original": "さつえいした　しゃしんを\nみることが　できます",
+    "translation": "撮影した　写真を\nみることが　できます"
+  },
+  {
+    "index": 26,
+    "key": "XY_Game_0074_0026",
+    "original": "でんどういり　したときの\nメンバーを　みることが　できます",
+    "translation": "殿堂入り　したときの\nメンバーを　みることが　できます"
+  },
+  {
+    "index": 27,
+    "key": "XY_Game_0074_0027",
+    "original": "きろくシステム　への\nつうしんを　せつだん　します",
+    "translation": "記録システム　への\n通信を　切断します"
+  },
+  {
+    "index": 28,
+    "key": "XY_Game_0074_0028",
+    "original": "でんどういりの\nデータが　こわれています\\c\nもういちど　でんどういり　すれば\nだいじょうぶ　です\\c",
+    "translation": "殿堂入りの\nデータが　壊れています\\c\nもう一度　殿堂入り　すれば\n大丈夫　です\\c"
+  },
+  {
+    "index": 29,
+    "key": "XY_Game_0074_0029",
+    "original": "セントラルカロスの　ひょうか",
+    "translation": "セントラルカロスの　評価"
+  },
+  {
+    "index": 30,
+    "key": "XY_Game_0074_0030",
+    "original": "コーストカロスの　ひょうか",
+    "translation": "コーストカロスの　評価"
+  },
+  {
+    "index": 31,
+    "key": "XY_Game_0074_0031",
+    "original": "マウンテンカロスの　ひょうか",
+    "translation": "マウンテンカロスの　評価"
+  },
+  {
+    "index": 32,
+    "key": "XY_Game_0074_0032",
+    "original": "ぜんこくずかんの　ひょうか",
+    "translation": "全国図鑑の　評価"
+  },
+  {
+    "index": 33,
+    "key": "XY_Game_0074_0033",
+    "original": "さようなら",
+    "translation": "さようなら"
+  },
+  {
+    "index": 34,
+    "key": "XY_Game_0074_0034",
+    "original": "セントラルカロスの　ずかんを\nはかせに　ひょうか　してもらえます",
+    "translation": "セントラルカロスの　図鑑を\n博士に　評価してもらえます"
+  },
+  {
+    "index": 35,
+    "key": "XY_Game_0074_0035",
+    "original": "コーストカロスの　ずかんを\nはかせに　ひょうか　してもらえます",
+    "translation": "コーストカロスの　図鑑を\n博士に　評価してもらえます"
+  },
+  {
+    "index": 36,
+    "key": "XY_Game_0074_0036",
+    "original": "マウンテンカロスの　ずかんを\nはかせに　ひょうか　してもらえます",
+    "translation": "マウンテンカロスの　図鑑を\n博士に　評価してもらえます"
+  },
+  {
+    "index": 37,
+    "key": "XY_Game_0074_0037",
+    "original": "カロスちほうの　ぜんこくずかんを\nはかせに　ひょうか　してもらえます",
+    "translation": "カロス地方の　全国図鑑を\n博士に　評価してもらえます"
+  },
+  {
+    "index": 38,
+    "key": "XY_Game_0074_0038",
+    "original": "はかせのパソコンへの\nつうしんを　せつだん　します",
+    "translation": "博士のパソコンへの\n通信を　切断します"
+  },
+  {
+    "index": 39,
+    "key": "XY_Game_0074_0039",
+    "original": "ほかの　ずかんも　ひょうか　する？",
+    "translation": "他の　図鑑も　評価する？"
+  }
+]

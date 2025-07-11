@@ -1,0 +1,85 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Story_0007_0000",
+    "original": "じどう　はんばいき　がある！\nほしい　のみもの　は……",
+    "translation": "It’s a Vending Machine.\nWhich drink would you like?"
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Story_0007_0001",
+    "original": "ガゴン！",
+    "translation": "Clunk!"
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Story_0007_0002",
+    "original": "[VAR 0109(0000)]が　でてきた！",
+    "translation": "A bottle of [VAR 0109(0000)] dropped down."
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Story_0007_0003",
+    "original": "あたりだ！　もういっぽん\n[VAR 0109(0000)]が　でてきた！",
+    "translation": "Score! You got a bonus drink!\nAn extra bottle of [VAR 0109(0000)] dropped down."
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Story_0007_0004",
+    "original": "おかねが　たりない！",
+    "translation": "You don’t have enough money!"
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Story_0007_0005",
+    "original": "……やっぱり　やめた！",
+    "translation": "Naw...never mind!"
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Story_0007_0006",
+    "original": "もういっぽん　かう？",
+    "translation": "Would you like to buy another one?"
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Story_0007_0007",
+    "trash": true
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Story_0007_0008",
+    "original": "おおあたりだ！　さらに　いっぽん\n[VAR 0109(0000)]が　でてきた！",
+    "translation": "Score big time! Another bottle of\n[VAR 0109(0000)] dropped down."
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Story_0007_0009",
+    "original": "おいしいみず　[VAR BD03(0000)][VAR 0202(0001)]円",
+    "translation": "Fresh Water [VAR BD03(0000)]$[VAR 0202(0001)]"
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Story_0007_0010",
+    "original": "サイコソーダ　[VAR BD03(0000)][VAR 0202(0001)]円",
+    "translation": "Soda Pop [VAR BD03(0000)]$[VAR 0202(0001)]"
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Story_0007_0011",
+    "original": "ミックスオレ　[VAR BD03(0000)][VAR 0202(0001)]円",
+    "translation": "Lemonade [VAR BD03(0000)]$[VAR 0202(0001)]"
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Story_0007_0012",
+    "original": "やめる",
+    "translation": "Cancel"
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Story_0007_0013",
+    "original": "これいじょう　もちきれない！",
+    "translation": "You can’t take any more of this item."
+  }
+]

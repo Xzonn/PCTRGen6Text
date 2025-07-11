@@ -1,0 +1,600 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Game_0116_0000",
+    "original": "ようこそ　バトルシャトーへ\\c\n[VAR FF00(0001)]バロン[VAR FF00(0000)]の　[VAR 0100(0000)]さま\nほんじつは　いかが　いたしましょう？",
+    "translation": "Welcome to the Battle Chateau, my good sir.\\c\nHow might I be able to assist you on this fine\nday, [VAR FF00(0001)]Baron [VAR 0100(0000)][VAR FF00(0000)]?"
+  },
+  {
+    "index": 1,
+    "key": "XY_Game_0116_0001",
+    "original": "こちらから　バトルシャトーに\nおとずれるトレーナーの　みなさまに\\c\nあんないじょうを　おおくりすることが\nできるので　ございます\\c\nおおくりする　あんないじょうによって\nトレーナーの　みなさまに\\r\nさまざまな　へんかが　ございます\\c\nなお　ごりように　あたりましては\nてはいりょうが　ひつよう　ですので\\r\nよろしく　おねがいいたします",
+    "translation": "Of course. It would be my pleasure to explain.\\c\nFrom this reception, you will find yourself able to\nissue a Writ of Invitation to the other Trainers who\\r\nfrequent our humble Battle Chateau.\\c\nYou will discover that there are some differences in\nthe types of Trainers that will respond to your Writ,\\r\ndepending on its variety.\\c\nIt is my duty to inform you, however, that we do\nask for a slight compensation for this service."
+  },
+  {
+    "index": 2,
+    "key": "XY_Game_0116_0002",
+    "original": "では　どちらの　あんないじょうを\nおおくり　いたしましょうか？",
+    "translation": "I would be delighted to assist you.\nWhich Writ of Invitation would you like issued?"
+  },
+  {
+    "index": 3,
+    "key": "XY_Game_0116_0003",
+    "original": "あんないじょうを　おおくりしますと\nトレーナーの　みなさまが　いつもより\\c\nはやく　バトルシャトーに\nおみえに　なります\\c\nこちら　てはいりょう　として\n[VAR 0205(0004,0000)]えん　ほど\\r\nいただきますが　よろしいですか？",
+    "translation": "If we issue this Writ of Invitation, other Trainers\nwill come to patronize our fair Battle Chateau with\\r\ngreater frequency than they usually do.\\c\nIn return for this service, we would ask you to pay\nthe modest fee of $[VAR 0205(0004,002C)].\\c\nAre these terms agreeable to you?"
+  },
+  {
+    "index": 4,
+    "key": "XY_Game_0116_0004",
+    "original": "ぎんの　あんないじょうを\nおおくりしますと　トレーナーの\\r\nみなさまが　おおいそぎに\\r\nなられて　バトルシャトーに\\r\nおみえに　なります\\c\nこちら　てはいりょう　として\n[VAR 0205(0004,0000)]えん　ほど\\r\nいただきますが　よろしいですか？",
+    "translation": "If we issue this silver Writ of Invitation, Trainers will\nflock to our fair Battle Chateau with all due haste.\\c\nIn return for this service, we would ask you to pay\nthe modest fee of $[VAR 0205(0004,002C)].\\c\nAre these terms agreeable to you?"
+  },
+  {
+    "index": 5,
+    "key": "XY_Game_0116_0005",
+    "original": "きんの　あんないじょうを\nおおくりしますと　いつもよりも\\r\nおリッチな　トレーナーの\\r\nみなさまが　おみえに　なります\\c\nこちら　てはいりょう　として\n[VAR 0205(0004,0000)]えん　ほど\\r\nいただきますが　よろしいですか？",
+    "translation": "If we issue this gold Writ of Invitation, you could\nexpect a particularly affluent class of Trainers to\\r\nlikely patronize our fair Battle Chateau.\\c\nIn return for this service, we would ask you to pay\nthe modest fee of $[VAR 0205(0004,002C)].\\c\nAre these terms agreeable to you?"
+  },
+  {
+    "index": 6,
+    "key": "XY_Game_0116_0006",
+    "original": "ちょうせんじょうを\nおおくりしますと　いつもよりも\\r\nじゃっかん　やるきに　なった\\r\nトレーナーの　みなさまが\\r\nおみえに　なります\\c\nこちら　てはいりょう　として\n[VAR 0205(0004,0000)]えん　ほど\\r\nいただきますが　よろしいですか？",
+    "translation": "If we issue this Writ of Challenge on your behalf,\nyou will find that rather more motivated Trainers\\r\nwill come to patronize our fair Battle Chateau.\\c\nIn return for this service, we would ask you to pay\nthe modest fee of $[VAR 0205(0004,002C)].\\c\nAre these terms agreeable to you?"
+  },
+  {
+    "index": 7,
+    "key": "XY_Game_0116_0007",
+    "original": "あおい　ちょうせんじょうを\nおおくりしますと　いつもよりも\\r\nのんびり　バトルを　たのしみたい\\r\nトレーナーの　みなさまが\\r\nおみえに　なります\\c\nこちら　てはいりょう　として\n[VAR 0205(0004,0000)]えん　ほど\\r\nいただきますが　よろしいですか？",
+    "translation": "If we issue this blue Writ of Challenge on your\nbehalf, you can expect rather more sedate and\\r\nserene battles with your fellow Trainers than you\\r\nmight usually experience.\\c\nIn return for this service, we ask you to pay\nthe modest fee of $[VAR 0205(0004,002C)].\\c\nAre these terms agreeable to you?"
+  },
+  {
+    "index": 8,
+    "key": "XY_Game_0116_0008",
+    "original": "あかい　ちょうせんじょうを\nおおくりしますと　いつもよりも\\r\nやるきを　たぎらせた\\r\nトレーナーの　みなさまが\\r\nおみえに　なります\\c\nこちら　てはいりょう　として\n[VAR 0205(0004,0000)]えん　ほど\\r\nいただきますが　よろしいですか？",
+    "translation": "If we issue this red Writ of Challenge on your\nbehalf, you will experience fierce and competitive\\r\nbattles that go beyond your usual milieu.\\c\nIn return for this service, we ask you to pay\nthe modest fee of $[VAR 0205(0004,002C)].\\c\nAre these terms agreeable to you?"
+  },
+  {
+    "index": 9,
+    "key": "XY_Game_0116_0009",
+    "original": "それでは　みなさまに\nおおくり　いたして　おきます",
+    "translation": "Very good. Then I will issue this Writ at once."
+  },
+  {
+    "index": 10,
+    "key": "XY_Game_0116_0010",
+    "original": "たいへん　もうしあげにくいのですが\nおかねが　たりないようで　ございます",
+    "translation": "It is my great sorrow to inform you that\nyou appear to lack sufficient funds."
+  },
+  {
+    "index": 11,
+    "key": "XY_Game_0116_0011",
+    "original": "また　なにか　ございましたら\nごえんりょ　なく　わたくしめに\\r\nおもうしつけ　くださいませ",
+    "translation": "If there is anything else that I can possibly help\nyou with, please do not hesitate to call on me."
+  },
+  {
+    "index": 12,
+    "key": "XY_Game_0116_0012",
+    "original": "くろい　ちょうせんじょうを\nおおくりしますと\\c\nたいへんに　やるきを　たぎらせた\nトレーナーの　みなさまが\\r\nおみえに　なります\\c\nこちら　てはいりょう　として\n[VAR 0205(0004,0000)]えん　ほど\\r\nいただきますが　よろしいですか？",
+    "translation": "If we issue this black Writ of Challenge on your\nbehalf, it will draw the most competitive and\\r\nmost competent of opponents to you.\\c\nIn return for this service, we would ask you to pay\nthe modest fee of $[VAR 0205(0004,002C)].\\c\nAre these terms agreeable to you?"
+  },
+  {
+    "index": 13,
+    "key": "XY_Game_0116_0013",
+    "original": "これはこれは　[VAR 019F(0005)]\n[VAR 0100(0000)]さま\\c\nすばらしい　ごほうこくが　ございます\\c\nいままでの　ごけんとうが　みとめられ\n[VAR 0100(0000)]さま　には\\r\nしゃくい　[VAR 019F(0006)]の\\r\nしょうごうが　さずけられましたわ",
+    "translation": "[VAR 019F(0005)] [VAR 0100(0000)].\nFarewell, my good sir.\\c\nBefore you leave, I have pleasing news to share.\\c\nDue to your recent excellence in battle,\nyou have been granted the title of\\r\n[VAR FF00(0001)][VAR 019F(0006)][VAR FF00(0000)].\\c\nMy heartiest congratulations, sir."
+  },
+  {
+    "index": 14,
+    "key": "XY_Game_0116_0014",
+    "original": "これはこれは　[VAR 019F(0005)]\n[VAR 0100(0000)]さま\\c\nすばらしい　ごほうこくが　ございます\\c\nいままでの　ごけんとうが　みとめられ\n[VAR 0100(0000)]さま　には\\r\nしゃくい　[VAR 019F(0006)]の\\r\nしょうごうが　さずけられましたわ",
+    "translation": "[VAR 019F(0005)] [VAR 0100(0000)].\nFarewell, my lady.\\c\nBefore you leave, I have pleasing news to share.\\c\nDue to your recent excellence in battle,\nyou have been granted the title of\\r\n[VAR FF00(0001)][VAR 019F(0006)][VAR FF00(0000)].\\c\nMy heartiest congratulations."
+  },
+  {
+    "index": 15,
+    "key": "XY_Game_0116_0015",
+    "trash": true
+  },
+  {
+    "index": 16,
+    "key": "XY_Game_0116_0016",
+    "trash": true
+  },
+  {
+    "index": 17,
+    "key": "XY_Game_0116_0017",
+    "original": "おめでとうございます\\c\nこんごとも　バトルシャトーでの\nごかつやく　たのしみに　しております",
+    "translation": "I hope that you will accept my most humble\ncompliments on this wonderful day.\\c\nI look forward to having the opportunity to see you\nbattle again here at the Battle Chateau."
+  },
+  {
+    "index": 18,
+    "key": "XY_Game_0116_0018",
+    "original": "うっ……　うう……\nながかったですね……\\c\nわたくしめも　かんきわまって……\nことばに　つまります……\\c\nうっ……　ほんとうに……\nおめでとうございます……\\c\n[VAR FF00(0001)]グランデューク[VAR FF00(0000)]　としての\nいっそうの　ごかつやく……\\c\nわたくし　こころより\nおいのり　いたしております",
+    "translation": "Sniff... Sniffle.\nOh, sir. After all this time...\\c\nEven I, your humble servant, am so overcome with\nemotion that...it is hard to even say the words.\\c\nSniff... Oh, sir, congratulations. My most humble\nand unworthy congratulations to you...\\c\nI wish from the bottom of my heart for your success\nin your new position...as [VAR FF00(0001)]Grand Duke[VAR FF00(0000)]!"
+  },
+  {
+    "index": 19,
+    "key": "XY_Game_0116_0019",
+    "original": "あんないじょうは\nすでに　はっそうずみ　です",
+    "translation": "I’m afraid that we have already\nissued a standard Writ of Invitation."
+  },
+  {
+    "index": 20,
+    "key": "XY_Game_0116_0020",
+    "original": "おかねが　たりないようです",
+    "translation": "I am so terribly sorry, but it seems that your\ncurrent funds would not cover that Writ."
+  },
+  {
+    "index": 21,
+    "key": "XY_Game_0116_0021",
+    "original": "ようこそ　バトルシャトーへ……\nなにか　おこまり　でしょうか？",
+    "translation": "Welcome to the Battle Chateau.\nIs there anything I can help elucidate for you?"
+  },
+  {
+    "index": 22,
+    "key": "XY_Game_0116_0022",
+    "original": "こちらは　しんし　しゅくじょの\nトレーナーの　みなさまに　ごくじょうの\\r\nたたかいを　ていきょう　する\\r\nヒミツの　しゃこうばで　ございます……\\c\nこの　しろに　おとずれる　みなさまは\nいずれも　なにかを　もとめ\\r\nギラギラされた　かた　ばかり……\\c\nたたかいに　うえた　かた……\\c\nめいせいに　うえた　かた……\\c\nげんきんに　うえた　かた……\\c\nもちろん　どなたさまが　あいて　でも\nごえんりょ　など　いっさい　むよう……\\c\nこころゆくまで　ぞんぶんに\nたたかいに　よいしれて　くださいませ\\c\nなお　こちらでは　みなさまを\nしゃくい　と　よばれる　しょうごうで\\r\nかくづけさせて　いただいております\\c\nぜひとも　じょういの　しゃくいを\nめざして　たたかい　くださいませ……",
+    "translation": "This is an exclusive social club and battle arena\nthat only the chosen few know about.\\c\nGentlemen and lady Trainers of good character\nare here to provide an exquisite battle experience.\\c\nThe Trainers who pass through our doors\nare the dazzling elite of Pokémon society,\\r\nall in search of something they lack.\\c\nSome come in search of a challenge...\\c\nSome come in search of glory...\\c\nSome come in search of the prize...\\c\nNo matter the standing of your opponent, there is\nno holding back in the battles we hold here!\\c\nWe wish our patrons to fulfill their wildest dreams\nof battle within these privileged walls.\\c\nWe also take the liberty of awarding our patrons\nan aristocratic rank in keeping with their merits.\\c\nI hope that you will fight to your utmost and aim\nto elevate yourself to the highest of titles."
+  },
+  {
+    "index": 23,
+    "key": "XY_Game_0116_0023",
+    "original": "しゃくい　とは　トレーナーの　つよさを\nしめす　えいよある　しょうごう……\\c\nこの　バトルシャトーに　おきましては\nしゃくい　こそ　すべてで　ございます\\c\nおみえに　なられる　トレーナーの\nみなさまと　たたかって　いただき\\r\nしょうりを　かさねて　いくことで\\r\nしゃくいは　あがるので　ございます\\c\nあなたさまの　しゃくいが　あがりますと\nここに　おとずれる　かたがたの\\r\nかずも　ふえて　まいります\\c\nさらには　たかい　しゃくいを　おもちの\nみなさまも　おみえに　なることでしょう",
+    "translation": "The nobility system is the way we\nrespectfully mark our Trainers’ strength.\\c\nHere in this Battle Chateau, your noble rank\nis the only thing that matters about you.\\c\nBy battling the Trainers who patronize our\nBattle Chateau and achieving many victories,\\r\nyou will be able to earn ever-loftier titles.\\c\nAs your title improves, you will find even more\nTrainers flocking to our Battle Chateau.\\c\nYou may also find yourself meeting some of the\nmost esteemed members of the nobility."
+  },
+  {
+    "index": 24,
+    "key": "XY_Game_0116_0024",
+    "original": "バトルシャトーを　こころゆくまで\nおたのしみ　くださいませ……",
+    "translation": "We sincerely hope that you will enjoy\nall that the Battle Chateau has to offer."
+  },
+  {
+    "index": 25,
+    "key": "XY_Game_0116_0025",
+    "original": "じょうないの　みなさま……\\c\nしゃくい　[VAR FF00(0001)]バロン[VAR FF00(0000)]の\n[VAR 0100(0002)]さまが\\r\nごらいじょうに　なられました……\\c\nみなさま　ぞんぶんに　かわいがって\nさしあげて　くださいませ……",
+    "translation": "Ladies and gentlemen...\\c\nPlease turn your attention to the entrance and\nwelcome the new [VAR FF00(0001)]Baron [VAR 0100(0002)][VAR FF00(0000)].\\c\nWe hope that you will all welcome him\ninto our midst and train him in our ways."
+  },
+  {
+    "index": 26,
+    "key": "XY_Game_0116_0026",
+    "original": "じょうないの　みなさま……\\c\nしゃくい　[VAR FF00(0001)]ヴァイカウント[VAR FF00(0000)]の\n[VAR 0100(0002)]さまが\\r\nごらいじょうに　なられました……",
+    "translation": "Ladies and gentlemen...\\c\nI am pleased to announce the arrival of\n[VAR FF00(0001)]Viscount [VAR 0100(0002)][VAR FF00(0000)] in the hall."
+  },
+  {
+    "index": 27,
+    "key": "XY_Game_0116_0027",
+    "original": "じょうないの　みなさま……\\c\nしゃくい　[VAR FF00(0001)]アール[VAR FF00(0000)]で　あらせられる\n[VAR 0100(0002)]さまが\\r\nごらいじょうに　なられました……\\c\nどなたさまも　ゆだん　なされぬよう\nおねがい　もうしあげます……",
+    "translation": "Ladies and gentlemen...\\c\nI am pleased to announce the arrival of\nthe esteemed [VAR FF00(0001)]Earl [VAR 0100(0002)][VAR FF00(0000)] in our hall.\\c\nWe hope that you will all face him squarely in\nbattle and not let your guard down."
+  },
+  {
+    "index": 28,
+    "key": "XY_Game_0116_0028",
+    "original": "じょうないの　みなさま……\\c\nなんと　しゃくい　[VAR FF00(0001)]マーキス[VAR FF00(0000)]で\nあらせられる　[VAR 0100(0002)]さまが\\r\nごらいじょうに　なられました……\\c\nうでに　おぼえの　ある　みなさま\nふるって　ちょうせん　くださいませ……",
+    "translation": "Ladies and gentlemen...\\c\nI am pleased to announce the arrival of\nthe esteemed [VAR FF00(0001)]Marquis [VAR 0100(0002)][VAR FF00(0000)] in our hall.\\c\nI hope that those of you with sufficient confidence\nin your own ability will take up his challenge."
+  },
+  {
+    "index": 29,
+    "key": "XY_Game_0116_0029",
+    "original": "じょうないの　みなさま……\nおよろこび　ください……\\c\nなんと　しゃくい　[VAR FF00(0001)]デューク[VAR FF00(0000)]で\nあらせられる　[VAR 0100(0002)]さまが\\r\nごらいじょうに　なられました……\\c\nどうか　せいだいな　はくしゅと\nかくごで　おむかえ　くださいませ……",
+    "translation": "Ladies and gentlemen...\\c\nIt is my great honor to announce the arrival of\nthe noble [VAR FF00(0001)]Duke [VAR 0100(0002)][VAR FF00(0000)] in our hall.\\c\nPlease give him a round of applause and prepare\nyourselves for the battle of a lifetime."
+  },
+  {
+    "index": 30,
+    "key": "XY_Game_0116_0030",
+    "original": "あんないじょうを　おくる",
+    "translation": "Send a Writ"
+  },
+  {
+    "index": 31,
+    "key": "XY_Game_0116_0031",
+    "original": "あんないじょうに　ついて1",
+    "translation": "About Writs 1"
+  },
+  {
+    "index": 32,
+    "key": "XY_Game_0116_0032",
+    "original": "やめる",
+    "translation": "Cancel"
+  },
+  {
+    "index": 33,
+    "key": "XY_Game_0116_0033",
+    "original": "あんないじょう",
+    "translation": "Writ of Invitation"
+  },
+  {
+    "index": 34,
+    "key": "XY_Game_0116_0034",
+    "original": "ぎんの　あんないじょう",
+    "translation": "Silver Writ of Invitation"
+  },
+  {
+    "index": 35,
+    "key": "XY_Game_0116_0035",
+    "original": "きんの　あんないじょう",
+    "translation": "Gold Writ of Invitation"
+  },
+  {
+    "index": 36,
+    "key": "XY_Game_0116_0036",
+    "original": "ちょうせんじょう",
+    "translation": "Writ of Challenge"
+  },
+  {
+    "index": 37,
+    "key": "XY_Game_0116_0037",
+    "original": "あおい　ちょうせんじょう",
+    "translation": "Blue Writ of Challenge"
+  },
+  {
+    "index": 38,
+    "key": "XY_Game_0116_0038",
+    "original": "あかい　ちょうせんじょう",
+    "translation": "Red Writ of Challenge"
+  },
+  {
+    "index": 39,
+    "key": "XY_Game_0116_0039",
+    "original": "ここ　は？",
+    "translation": "This place"
+  },
+  {
+    "index": 40,
+    "key": "XY_Game_0116_0040",
+    "original": "しゃくい　って？",
+    "translation": "The nobility"
+  },
+  {
+    "index": 41,
+    "key": "XY_Game_0116_0041",
+    "original": "はい",
+    "translation": "Yes"
+  },
+  {
+    "index": 42,
+    "key": "XY_Game_0116_0042",
+    "original": "いいえ",
+    "translation": "No"
+  },
+  {
+    "index": 43,
+    "key": "XY_Game_0116_0043",
+    "original": "－－－",
+    "translation": "---"
+  },
+  {
+    "index": 44,
+    "key": "XY_Game_0116_0044",
+    "original": "くろい　ちょうせんじょう",
+    "translation": "Black Writ of Challenge"
+  },
+  {
+    "index": 45,
+    "key": "XY_Game_0116_0045",
+    "original": "あんないじょう　つきまして\nごちゅうい　いただきたいことが\\r\n2てん　ほど　ございます\\c\nまず　1てんめで　ございます\\c\nこちらで　ごりよう　いただいた\nあんないじょうの　こうか　ですが\\c\nおおくりした　その　ひの\nよる12じ　までと　なっております\\c\nそして　2てんめで　ございます\\c\nあんないじょうは　なんつうでも\nおおくり　することが　できますが\\c\nおなじ　こうかの　ばあいは\nさいごに　ごりよう　いただいた\\r\nものが　はんえい　されます",
+    "translation": "There are two things of which it is my duty\nto inform you regarding Writs of Invitation.\\c\nThe first is that any Writ you choose to issue\nfrom the Battle Chateau will remain active\\r\nuntil midnight on the day of its issue.\\c\nThe second is that while you may issue\nas many Writs as you desire, only the\\r\nlast Writ you issue will be in effect."
+  },
+  {
+    "index": 46,
+    "key": "XY_Game_0116_0046",
+    "original": "あんないじょうに　ついて2",
+    "translation": "About Writs 2"
+  },
+  {
+    "index": 47,
+    "key": "XY_Game_0116_0047",
+    "original": "じょうないの　みなさま……\\c\nしゃくい　[VAR FF00(0001)]バロネス[VAR FF00(0000)]の\n[VAR 0100(0002)]さま　が\\r\nごらいじょうに　なられました……\\c\nみなさま　ぞんぶんに　かわいがって\nさしあげて　くださいませ……",
+    "translation": "Ladies and gentlemen...\\c\nPlease turn your attention to the entryway\nand welcome the new [VAR FF00(0001)]Baroness [VAR 0100(0002)][VAR FF00(0000)].\\c\nWe hope that you will all welcome her into\nour midst and train her in our ways."
+  },
+  {
+    "index": 48,
+    "key": "XY_Game_0116_0048",
+    "original": "じょうないの　みなさま……\\c\nしゃくい　[VAR FF00(0001)]ヴァイカウンテス[VAR FF00(0000)]の\n[VAR 0100(0002)]さまが\\r\nごらいじょうに　なられました……",
+    "translation": "Ladies and gentlemen...\\c\nI am pleased to announce the arrival of\n[VAR FF00(0001)]Viscountess [VAR 0100(0002)][VAR FF00(0000)] in our hall."
+  },
+  {
+    "index": 49,
+    "key": "XY_Game_0116_0049",
+    "original": "じょうないの　みなさま……\\c\nしゃくい　[VAR FF00(0001)]カウンテス[VAR FF00(0000)]で　あらせられる\n[VAR 0100(0002)]さまが\\r\nごらいじょうに　なられました……\\c\nどなたさまも　ゆだん　なされぬよう\nおねがい　もうしあげます……",
+    "translation": "Ladies and gentlemen...\\c\nI am pleased to announce the arrival of\nthe esteemed [VAR FF00(0001)]Countess [VAR 0100(0002)][VAR FF00(0000)] in our hall.\\c\nWe hope that you will all face her squarely in\nbattle and not let your guard down."
+  },
+  {
+    "index": 50,
+    "key": "XY_Game_0116_0050",
+    "original": "じょうないの　みなさま……\\c\nなんと　しゃくい　[VAR FF00(0001)]マーショネス[VAR FF00(0000)]で\nあらせられる　[VAR 0100(0002)]さまが\\r\nごらいじょうに　なられました……\\c\nうでに　おぼえの　ある　みなさま\nふるって　ちょうせん　くださいませ……",
+    "translation": "Ladies and gentlemen...\\c\nI am pleased to announce the arrival of the\nesteemed [VAR FF00(0001)]Marchioness [VAR 0100(0002)][VAR FF00(0000)] in our hall.\\c\nI hope that those of you with sufficient confidence\nin your own ability will take up her challenge."
+  },
+  {
+    "index": 51,
+    "key": "XY_Game_0116_0051",
+    "original": "じょうないの　みなさま……\nおよろこび　ください……\\c\nなんと　しゃくい　[VAR FF00(0001)]ダッチェス[VAR FF00(0000)]で\nあらせられる　[VAR 0100(0002)]さまが\\r\nごらいじょうに　なられました……\\c\nどうか　せいだいな　はくしゅと\nかくごで　おむかえ　くださいませ……",
+    "translation": "Ladies and gentlemen...\\c\nIt is my great honor to announce the arrival of\nthe noble [VAR FF00(0001)]Duchess [VAR 0100(0002)][VAR FF00(0000)] in our hall.\\c\nPlease give her a round of applause and prepare\nyourselves for the battle of a lifetime."
+  },
+  {
+    "index": 52,
+    "key": "XY_Game_0116_0052",
+    "trash": true
+  },
+  {
+    "index": 53,
+    "key": "XY_Game_0116_0053",
+    "trash": true
+  },
+  {
+    "index": 54,
+    "key": "XY_Game_0116_0054",
+    "trash": true
+  },
+  {
+    "index": 55,
+    "key": "XY_Game_0116_0055",
+    "trash": true
+  },
+  {
+    "index": 56,
+    "key": "XY_Game_0116_0056",
+    "original": "うっ……　うう……\nながかったですね……\\c\nわたくしめも　かんきわまって……\nことばに　つまります……\\c\nうっ……　ほんとうに……\nおめでとうございます……\\c\n[VAR FF00(0001)]グランダッチェス[VAR FF00(0000)]　としての\nいっそうの　ごかつやく……\\c\nわたくし　こころより\nおいのり　いたしております",
+    "translation": "Sniff... Sniffle.\nOh, my lady. After all this time...\\c\nEven I, your humble servant, am so overcome with\nemotion that...it is hard to even say the words...\\c\nSniff... Oh, my lady, congratulations! My most\nhumble and unworthy congratulations to you...\\c\nI wish from the bottom of my heart for your success\nin your new position...as [VAR FF00(0001)]Grand Duchess[VAR FF00(0000)]."
+  },
+  {
+    "index": 57,
+    "key": "XY_Game_0116_0057",
+    "original": "ようこそ　バトルシャトーへ\n[VAR FF00(0001)]ヴァイカウント[VAR FF00(0000)]の　[VAR 0100(0000)]さま\\r\nほんじつは　いかが　いたしましょう？",
+    "translation": "Welcome to the Battle Chateau.\nHow might I be of service to you today,\\r\n[VAR FF00(0001)]Viscount [VAR 0100(0000)][VAR FF00(0000)]?"
+  },
+  {
+    "index": 58,
+    "key": "XY_Game_0116_0058",
+    "original": "ようこそ　バトルシャトーへ\\c\nこれは　これは\n[VAR FF00(0001)]アール[VAR FF00(0000)]の　[VAR 0100(0000)]さま\\r\nほんじつは　いかが　いたしましょう？",
+    "translation": "Welcome to the Battle Chateau.\\c\nIf it is not the good [VAR FF00(0001)]Earl [VAR 0100(0000)][VAR FF00(0000)]!\nHow might I be of service today?"
+  },
+  {
+    "index": 59,
+    "key": "XY_Game_0116_0059",
+    "original": "ようこそ　バトルシャトーへ\\c\nおまちして　おりましたわ\n[VAR FF00(0001)]マーキス[VAR FF00(0000)]の　[VAR 0100(0000)]さま\\r\nほんじつは　いかが　いたしましょう？",
+    "translation": "Welcome to the Battle Chateau.\\c\nMy apologies for any delay,\n[VAR FF00(0001)]Marquis [VAR 0100(0000)][VAR FF00(0000)]. How may I be of service?"
+  },
+  {
+    "index": 60,
+    "key": "XY_Game_0116_0060",
+    "original": "ようこそ　バトルシャトーへ\\c\nおこしいただき　ありがとうございます\n[VAR FF00(0001)]デューク[VAR FF00(0000)]の　[VAR 0100(0000)]さま\\r\nほんじつは　いかが　いたしましょう？",
+    "translation": "Welcome to the Battle Chateau.\\c\nWe are delighted to welcome you back today,\n[VAR FF00(0001)]Duke [VAR 0100(0000)][VAR FF00(0000)]. How might I be of service?"
+  },
+  {
+    "index": 61,
+    "key": "XY_Game_0116_0061",
+    "original": "ようこそ　バトルシャトーへ\n[VAR FF00(0001)]バロネス[VAR FF00(0000)]の　[VAR 0100(0000)]さま\\r\nほんじつは　いかが　いたしましょう？",
+    "translation": "Welcome to the Battle Chateau.\n[VAR FF00(0001)]Baroness [VAR 0100(0000)][VAR FF00(0000)], how might I be of\\r\nservice to you today?"
+  },
+  {
+    "index": 62,
+    "key": "XY_Game_0116_0062",
+    "original": "ようこそ　バトルシャトーへ\n[VAR FF00(0001)]ヴァイカウンテス[VAR FF00(0000)]の　[VAR 0100(0000)]さま\\r\nほんじつは　いかが　いたしましょう？",
+    "translation": "Welcome to the Battle Chateau.\nHow might I be of service to you today,\\r\n[VAR FF00(0001)]Viscountess [VAR 0100(0000)][VAR FF00(0000)]?"
+  },
+  {
+    "index": 63,
+    "key": "XY_Game_0116_0063",
+    "original": "ようこそ　バトルシャトーへ\\c\nこれは　これは\n[VAR FF00(0001)]カウンテス[VAR FF00(0000)]の　[VAR 0100(0000)]さま\\r\nほんじつは　いかが　いたしましょう？",
+    "translation": "Welcome to the Battle Chateau.\\c\nIf it is not the good [VAR FF00(0001)]Countess [VAR 0100(0000)][VAR FF00(0000)]!\nHow might I be of service today?"
+  },
+  {
+    "index": 64,
+    "key": "XY_Game_0116_0064",
+    "original": "ようこそ　バトルシャトーへ\\c\nおまちして　おりましたわ\n[VAR FF00(0001)]マーショネス[VAR FF00(0000)]の　[VAR 0100(0000)]さま\\r\nほんじつは　いかが　いたしましょう？",
+    "translation": "Welcome to the Battle Chateau.\\c\nI do apologize for any possible delay,\n[VAR FF00(0001)]Marchioness [VAR 0100(0000)][VAR FF00(0000)].\\r\nHow may I be of service?"
+  },
+  {
+    "index": 65,
+    "key": "XY_Game_0116_0065",
+    "original": "ようこそ　バトルシャトーへ\\c\nおこしいただき　ありがとうございます\n[VAR FF00(0001)]ダッチェス[VAR FF00(0000)]の　[VAR 0100(0000)]さま\\r\nほんじつは　いかが　いたしましょう？",
+    "translation": "Welcome to the Battle Chateau.\\c\nWe are delighted to welcome you back today,\n[VAR FF00(0001)]Duchess [VAR 0100(0000)][VAR FF00(0000)]. How can I be of service?"
+  },
+  {
+    "index": 66,
+    "key": "XY_Game_0116_0066",
+    "trash": true
+  },
+  {
+    "index": 67,
+    "key": "XY_Game_0116_0067",
+    "trash": true
+  },
+  {
+    "index": 68,
+    "key": "XY_Game_0116_0068",
+    "original": "ようこそ　バトルシャトーへ\\c\nおあいできて　こうえいで　ございます\n[VAR FF00(0001)]グランデューク[VAR FF00(0000)]の　[VAR 0100(0000)]さま\\r\nほんじつは　いかが　いたしましょう？",
+    "translation": "Welcome to the Battle Chateau.\\c\nIt is an absolute honor to welcome you back,\n[VAR FF00(0001)]Grand Duke [VAR 0100(0000)][VAR FF00(0000)].\\c\nHow might I be of service today, sir?"
+  },
+  {
+    "index": 69,
+    "key": "XY_Game_0116_0069",
+    "original": "ようこそ　バトルシャトーへ\\c\nおあいできて　こうえいで　ございます\n[VAR FF00(0001)]グランダッチェス[VAR FF00(0000)]の　[VAR 0100(0000)]さま\\r\nほんじつは　いかが　いたしましょう？",
+    "translation": "Welcome to the Battle Chateau.\\c\nIt is an absolute honor to welcome you back,\n[VAR FF00(0001)]Grand Duchess [VAR 0100(0000)][VAR FF00(0000)].\\c\nHow might I be of service today, my lady?"
+  },
+  {
+    "index": 70,
+    "key": "XY_Game_0116_0070",
+    "original": "ぎんの　あんないじょうは\nすでに　はっそうずみ　です",
+    "translation": "I’m afraid that we have already\nissued a silver Writ of Invitation."
+  },
+  {
+    "index": 71,
+    "key": "XY_Game_0116_0071",
+    "original": "きんの　あんないじょうは\nすでに　はっそうずみ　です",
+    "translation": "I’m afraid that we have already\nissued a gold Writ of Invitation."
+  },
+  {
+    "index": 72,
+    "key": "XY_Game_0116_0072",
+    "original": "ちょうせんじょうは\nすでに　はっそうずみ　です",
+    "translation": "I’m afraid that we have already\nissued a Writ of Challenge."
+  },
+  {
+    "index": 73,
+    "key": "XY_Game_0116_0073",
+    "original": "あおい　ちょうせんじょうは\nすでに　はっそうずみ　です",
+    "translation": "I’m afraid that we have already\nissued a blue Writ of Challenge."
+  },
+  {
+    "index": 74,
+    "key": "XY_Game_0116_0074",
+    "original": "あかい　ちょうせんじょうは\nすでに　はっそうずみ　です",
+    "translation": "I’m afraid that we have already\nissued a red Writ of Challenge."
+  },
+  {
+    "index": 75,
+    "key": "XY_Game_0116_0075",
+    "original": "くろい　ちょうせんじょうは\nすでに　はっそうずみ　です",
+    "translation": "I’m afraid that we have already\nissued a black Writ of Challenge."
+  },
+  {
+    "index": 76,
+    "key": "XY_Game_0116_0076",
+    "original": "じょうないの　みなさま……\nついに　このときが　まいりました……\\c\nさいこう　にして　さいきょうの\nしゃくい　[VAR FF00(0001)]グランダッチェス[VAR FF00(0000)]で\\r\nあらせられる　[VAR 0100(0002)]さまが\\r\nごらいじょうに　なられました……\\c\nもはや　つぐ　ことばは　ございません\n[VAR FF00(0001)]グランダッチェス[VAR FF00(0000)]の　ひんかく……\\r\nぜひとも　ごたいけん　くださいませ……",
+    "translation": "Ladies and gentlemen...\nThe time has come at last...\\c\nTo meet the holder of the grandest\ntitle of nobility in the Kalos region...\\c\nShe is the best of battlers and\nthe queen of all our hearts...\\c\nThe [VAR FF00(0001)]Grand Duchess [VAR 0100(0002)][VAR FF00(0000)] has\nentered our hall!\\c\nThere are no words that can capture the grace\nand elegance of Her Grand Ducal Highness!\\r\nI urge you all to experience her power!"
+  },
+  {
+    "index": 77,
+    "key": "XY_Game_0116_0077",
+    "original": "さすがは　しゃくいを　おもちの　かた\nはいりょを　いただき　こうえい　です",
+    "translation": "No less than I would expect from such an esteemed\npeer of the realm. I humbly accept your kindness."
+  },
+  {
+    "index": 78,
+    "key": "XY_Game_0116_0078",
+    "original": "……　……　……\n……　……　……",
+    "translation": "... ... ..."
+  },
+  {
+    "index": 79,
+    "key": "XY_Game_0116_0079",
+    "original": "わたくしごときに　こころづけ　とは\nさすが　[VAR 0100(0000)]さま……",
+    "translation": "To spare even a moment’s thought for a humble\nservant like me! You are too kind, [VAR 1100(00FF,0908)]good sirfair lady..."
+  },
+  {
+    "index": 80,
+    "key": "XY_Game_0116_0080",
+    "original": "……　……　……\n……　……　……",
+    "translation": "... ... ..."
+  },
+  {
+    "index": 81,
+    "key": "XY_Game_0116_0081",
+    "original": "すでに　あんないじょうを\nおおくりして　おります\\c\nこちらを　おおくりしても\nよろしいですか？",
+    "translation": "I’m afraid that we have already\nissued one Writ of Invitation.\\c\nAre you sure you would like to\nproceed with issuing this one?"
+  },
+  {
+    "index": 82,
+    "key": "XY_Game_0116_0082",
+    "original": "すでに　ぎんの　あんないじょうを\nおおくりして　おります\\c\nこちらを　おおくりしても\nよろしいですか？",
+    "translation": "I’m afraid that we have already\nissued a silver Writ of Invitation.\\c\nAre you sure you would like to\nproceed with issuing this one?"
+  },
+  {
+    "index": 83,
+    "key": "XY_Game_0116_0083",
+    "original": "すでに　ちょうせんじょうを\nおおくりして　おります\\c\nこちらを　おおくりしても\nよろしいですか？",
+    "translation": "I’m afraid that we have already\nissued a Writ of Challenge.\\c\nAre you sure you would like to\nproceed with issuing this one?"
+  },
+  {
+    "index": 84,
+    "key": "XY_Game_0116_0084",
+    "original": "すでに　あおい　ちょうせんじょうを\nおおくりして　おります\\c\nこちらを　おおくりしても\nよろしいですか？",
+    "translation": "I’m afraid that we have already\nissued a blue Writ of Challenge.\\c\nAre you sure you would like to\nproceed with issuing this one?"
+  },
+  {
+    "index": 85,
+    "key": "XY_Game_0116_0085",
+    "original": "すでに　あかい　ちょうせんじょうを\nおおくりして　おります\\c\nこちらを　おおくりしても\nよろしいですか？",
+    "translation": "I’m afraid that we have already\nissued a red Writ of Challenge.\\c\nAre you sure you would like to\nproceed with issuing this one?"
+  },
+  {
+    "index": 86,
+    "key": "XY_Game_0116_0086",
+    "original": "すでに　くろい　ちょうせんじょうを\nおおくりして　おります\\c\nこちらを　おおくりしても\nよろしいですか？",
+    "translation": "I’m afraid that we have already\nissued a black Writ of Challenge.\\c\nAre you sure you would like to\nproceed with issuing this one?"
+  },
+  {
+    "index": 87,
+    "key": "XY_Game_0116_0087",
+    "original": "ほんじつは　いかがいたしましょう？",
+    "translation": "How might I be of service today?"
+  },
+  {
+    "index": 88,
+    "key": "XY_Game_0116_0088",
+    "original": "なにか　おこまりでしょうか？",
+    "translation": "Is there anything I can help you with?"
+  },
+  {
+    "index": 89,
+    "key": "XY_Game_0116_0089",
+    "original": "[VAR FF00(0001)]バロン[VAR FF00(0000)]",
+    "translation": "Baron"
+  },
+  {
+    "index": 90,
+    "key": "XY_Game_0116_0090",
+    "original": "[VAR FF00(0001)]ヴァイカウント[VAR FF00(0000)]",
+    "translation": "Viscount"
+  },
+  {
+    "index": 91,
+    "key": "XY_Game_0116_0091",
+    "original": "[VAR FF00(0001)]アール[VAR FF00(0000)]",
+    "translation": "Earl"
+  },
+  {
+    "index": 92,
+    "key": "XY_Game_0116_0092",
+    "original": "[VAR FF00(0001)]マーキス[VAR FF00(0000)]",
+    "translation": "Marquis"
+  },
+  {
+    "index": 93,
+    "key": "XY_Game_0116_0093",
+    "original": "[VAR FF00(0001)]デューク[VAR FF00(0000)]",
+    "translation": "Duke"
+  },
+  {
+    "index": 94,
+    "key": "XY_Game_0116_0094",
+    "original": "[VAR FF00(0001)]グランデューク[VAR FF00(0000)]",
+    "translation": "Grand Duke"
+  },
+  {
+    "index": 95,
+    "key": "XY_Game_0116_0095",
+    "original": "[VAR FF00(0001)]バロネス[VAR FF00(0000)]",
+    "translation": "Baroness"
+  },
+  {
+    "index": 96,
+    "key": "XY_Game_0116_0096",
+    "original": "[VAR FF00(0001)]ヴァイカウンテス[VAR FF00(0000)]",
+    "translation": "Viscountess"
+  },
+  {
+    "index": 97,
+    "key": "XY_Game_0116_0097",
+    "original": "[VAR FF00(0001)]カウンテス[VAR FF00(0000)]",
+    "translation": "Countess"
+  },
+  {
+    "index": 98,
+    "key": "XY_Game_0116_0098",
+    "original": "[VAR FF00(0001)]マーショネス[VAR FF00(0000)]",
+    "translation": "Marchioness"
+  },
+  {
+    "index": 99,
+    "key": "XY_Game_0116_0099",
+    "original": "[VAR FF00(0001)]ダッチェス[VAR FF00(0000)]",
+    "translation": "Duchess"
+  },
+  {
+    "index": 100,
+    "key": "XY_Game_0116_0100",
+    "original": "[VAR FF00(0001)]グランダッチェス[VAR FF00(0000)]",
+    "translation": "Grand Duchess"
+  }
+]

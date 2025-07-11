@@ -1,0 +1,80 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Game_0059_0000",
+    "original": "はい",
+    "translation": "はい"
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Game_0059_0001",
+    "original": "いいえ",
+    "translation": "いいえ"
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Game_0059_0002",
+    "original": "さつえいした　しゃしんを\nSDカードに　ほぞん　しますか？",
+    "translation": "撮影した　写真を\nSDカードに　保存　しますか？"
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Game_0059_0003",
+    "original": "ほぞん　しないと　しゃしんは\nきえますが　よろしいですか？",
+    "translation": "保存　しないと　写真は\n消えますが　よろしいですか？"
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Game_0059_0004",
+    "original": "ほぞん　しています\nでんげんを　きらないでください……",
+    "translation": "保存　しています\n電源を　切らないでください……"
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Game_0059_0005",
+    "original": "ニンテンドー3DSカメラに\nしゃしんを　ほぞん　しました！",
+    "translation": "ニンテンドー3DSカメラに\n写真を　保存　しました！"
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Game_0059_0006",
+    "original": "SDカードの　ようりょうが\nたりません\\c\nしゃしんの　ほぞんに\nしっぱい　しました",
+    "translation": "SDカードの　容量が\n足りません\\c\n写真の　保存に\n失敗　しました"
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Game_0059_0007",
+    "original": "ニンテンドー3DSカメラの\nしゃしんが　いっぱいで\\r\nこれいじょう　ほぞんできません\\c\nしゃしんの　ほぞんに\nしっぱい　しました",
+    "translation": "ニンテンドー3DSカメラの\n写真が　いっぱいで\\r\nこれ以上　保存できません\\c\n写真の　保存に\n失敗　しました"
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Game_0059_0008",
+    "original": "SDカードの　ファイルに\nはそんが　みつかったため\\r\nデータを　さくじょしました\\c\nしゃしんの　ほぞんに\nしっぱい　しました",
+    "translation": "SDカードの　ファイルに\n破損が　見つかったため\\r\nデータを　削除しました\\c\n写真の　保存に\n失敗　しました"
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Game_0059_0009",
+    "original": "しゃしんの　ほぞんに\nしっぱい　しました",
+    "translation": "写真の　保存に\n失敗　しました"
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Game_0059_0010",
+    "original": "20[VAR 0201(0000)]/[VAR 0201(0001)]/[VAR 0201(0002)]　[VAR 0201(0003)]：[VAR 0201(0004)]",
+    "translation": "20[VAR 0201(0000)]/[VAR 0201(0001)]/[VAR 0201(0002)]　[VAR 0201(0003)]：[VAR 0201(0004)]"
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Game_0059_0011",
+    "trash": true
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Game_0059_0012",
+    "original": "[VAR 0205(0005,0000)]",
+    "translation": "[VAR 0205(0005,0000)]",
+    "trash": true
+  }
+]

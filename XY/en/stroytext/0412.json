@@ -1,0 +1,122 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Story_0412_0000",
+    "original": "むむっ！　きみは　しんがお　ですな！\nよろしい！　これを　もっていきなさい",
+    "translation": "Oho! A new face in town! Yes, indeed!\nTake this with you on your way."
+  },
+  {
+    "index": 1,
+    "key": "XY_Story_0412_0001",
+    "original": "ほら　これも！",
+    "translation": "Oh, and take this as well."
+  },
+  {
+    "index": 2,
+    "key": "XY_Story_0412_0002",
+    "original": "ポケモンしょうぶの　とき！\\c\nトレーナーが　いろんな　どうぐを\nどの　タイミングで　つかうかで\\r\nパートナーを　たすけられるのです！",
+    "translation": "Yes, they are for Pokémon battles!\\c\nBy knowing which items to use\nduring the right moment in battle,\\r\na Trainer can save his or her partner in a pinch!"
+  },
+  {
+    "index": 3,
+    "key": "XY_Story_0412_0003",
+    "original": "タイプあいしょう　かあ\\c\nみずは　ほのおに　バッチリで\nほのおは　くさに　よく　きいて\\r\nくさは　みずに　つよいんヨ",
+    "translation": "Type matchups, huh?\\c\nSo, Water is good for Fire, and Fire works well\nagainst Grass...\\r\nAnd Grass is strong against Water--right!"
+  },
+  {
+    "index": 4,
+    "key": "XY_Story_0412_0004",
+    "original": "きみも　しってるように\nポケモンは　どうぐを　もてるんだ！",
+    "translation": "You’ve got your Pokémon holding items\nlike you know what’s going on, right?"
+  },
+  {
+    "index": 5,
+    "key": "XY_Story_0412_0005",
+    "original": "わざにも　タイプが　あるの！\\c\nわざの　タイプと\nポケモンの　タイプが　おなじなら\\r\nわざの　いりょくが　アップするの！",
+    "translation": "Moves have types, too, you know?\\c\nIf your Pokémon uses a move that’s the same type\nas the Pokémon, that move’s power will go up!"
+  },
+  {
+    "index": 6,
+    "key": "XY_Story_0412_0006",
+    "original": "やせいの　ポケモンを　つかまえても\nなかまの　ポケモンが　そだつんだね！\\c\nたたかおうとしていた　ボクの\nポケモン　レベルアップ　したもん！",
+    "translation": "Even if you catch a wild Pokémon, your team’s\nPokémon will still grow.\\c\nI know it because one of my Pokémon leveled up\nwhen it was fighting a battle like that!"
+  },
+  {
+    "index": 7,
+    "key": "XY_Story_0412_0007",
+    "original": "ホワイトボードに　ポケモンが\nたたかっているときに　おこる\\c\nたいちょうの　へんかに\nついて　かかれてます",
+    "translation": "The whiteboard explains Pokémon status\nchanges that can occur in battle."
+  },
+  {
+    "index": 8,
+    "key": "XY_Story_0412_0008",
+    "original": "どれについて　みますか？",
+    "translation": "What do you want to read about?"
+  },
+  {
+    "index": 9,
+    "key": "XY_Story_0412_0009",
+    "original": "どくを　うけると\nたたかっている　あいだ\\r\nたいりょくが　へっていきます\\c\nせんとうが　おわっても\nどくの　ままです\\c\nどくけしで　なおしましょう",
+    "translation": "If a Pokémon is poisoned, it will steadily lose HP\nwhen battling.\\c\nThe poison won’t disappear after the battle either.\nTo cure it, you will need to use an Antidote."
+  },
+  {
+    "index": 10,
+    "key": "XY_Story_0412_0010",
+    "original": "まひすると　すばやさが　さがり\nときどき　わざが　だせなくなります\\c\nせんとうの　あとも\nまひした　ままです\\c\nまひなおしで　なおしましょう",
+    "translation": "Paralysis reduces the Speed stat of a Pokémon\nand may prevent it from making any moves.\\c\nParalysis also lingers after battle, so use a\nParalyze Heal to free your Pokémon from it."
+  },
+  {
+    "index": 11,
+    "key": "XY_Story_0412_0011",
+    "original": "ねむって　しまうと\nその　あいだ　こうげき　できません\\c\nじぶんで　おきることも　ありますが\nねむったまま　せんとうが　おわると\\r\nずっと　ねむっています\\c\nねむけざましで　おこしましょう",
+    "translation": "If a Pokémon falls asleep, it will be unable to\nattack as long as it is sleeping.\\c\nThe Pokémon may wake up on its own, but if the\nbattle ends while it is sleeping, it will stay asleep.\\c\nYou can wake it up using an Awakening."
+  },
+  {
+    "index": 12,
+    "key": "XY_Story_0412_0012",
+    "original": "やけどに　なると\nこうげきりょくが　さがるだけでなく\\r\nたいりょくも　どんどん　へります\\c\nせんとうが　おわっても\nやけどの　ままです\\c\nやけどなおしで　なおしましょう",
+    "translation": "A burn reduces a Pokémon’s Attack stat and\nsteadily reduces its HP. It will remain after battle.\\c\nYou can cure a burn using a Burn Heal."
+  },
+  {
+    "index": 13,
+    "key": "XY_Story_0412_0013",
+    "original": "こおって　しまうと\nなにも　できなくなります\\c\nしぜんに　とけることも　ありますが\nこおったまま　せんとうが　おわると\\r\nこおりついた　ままです\\c\nこおりなおしで　とかしましょう",
+    "translation": "If a Pokémon is frozen, it becomes completely\nhelpless--it won’t be able to do a thing.\\c\nThe Pokémon may thaw out on its own, but if the\nbattle ends while it is frozen, it will stay frozen.\\c\nThaw it out using an Ice Heal."
+  },
+  {
+    "index": 14,
+    "key": "XY_Story_0412_0014",
+    "original": "どく",
+    "translation": "Poison"
+  },
+  {
+    "index": 15,
+    "key": "XY_Story_0412_0015",
+    "original": "まひ",
+    "translation": "Paralysis"
+  },
+  {
+    "index": 16,
+    "key": "XY_Story_0412_0016",
+    "original": "ねむり",
+    "translation": "Sleep"
+  },
+  {
+    "index": 17,
+    "key": "XY_Story_0412_0017",
+    "original": "やけど",
+    "translation": "Burned"
+  },
+  {
+    "index": 18,
+    "key": "XY_Story_0412_0018",
+    "original": "こおり",
+    "translation": "Frozen"
+  },
+  {
+    "index": 19,
+    "key": "XY_Story_0412_0019",
+    "original": "やめる",
+    "translation": "Cancel"
+  }
+]

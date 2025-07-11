@@ -1,0 +1,562 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Game_0104_0000",
+    "original": "GTSの　じょうたいを\nかくにんちゅう...",
+    "translation": "GTSの状態を　確認中..."
+  },
+  {
+    "index": 1,
+    "key": "XY_Game_0104_0001",
+    "original": "あずけていた　ポケモンが\nこうかん　されました！",
+    "translation": "預けていた　ポケモンが\n交換されました！"
+  },
+  {
+    "index": 2,
+    "key": "XY_Game_0104_0002",
+    "original": "GTSへ　ようこそ！\nなにを　しますか？",
+    "translation": "GTSへ　ようこそ！\nなにを　しますか？"
+  },
+  {
+    "index": 3,
+    "key": "XY_Game_0104_0003",
+    "original": "ポケモンを　さがす",
+    "translation": "ポケモンを　探す"
+  },
+  {
+    "index": 4,
+    "key": "XY_Game_0104_0004",
+    "original": "ポケモンを　あずける",
+    "translation": "ポケモンを　預ける"
+  },
+  {
+    "index": 5,
+    "key": "XY_Game_0104_0005",
+    "original": "[VAR 0102(0000)]の　ようすをみる",
+    "translation": "[VAR 0102(0000)]の　様子をみる"
+  },
+  {
+    "index": 6,
+    "key": "XY_Game_0104_0006",
+    "original": "GTSを　しゅうりょう　する",
+    "translation": "GTSを　終了する"
+  },
+  {
+    "index": 7,
+    "key": "XY_Game_0104_0007",
+    "original": "ポケモンを　さがす",
+    "translation": "ポケモンを　探す"
+  },
+  {
+    "index": 8,
+    "key": "XY_Game_0104_0008",
+    "original": "ほしいポケモン",
+    "translation": "欲しいポケモン"
+  },
+  {
+    "index": 9,
+    "key": "XY_Game_0104_0009",
+    "original": "せいべつ",
+    "translation": "性別"
+  },
+  {
+    "index": 10,
+    "key": "XY_Game_0104_0010",
+    "original": "レベル",
+    "translation": "レベル"
+  },
+  {
+    "index": 11,
+    "key": "XY_Game_0104_0011",
+    "original": "この　じょうけんで　さがす！",
+    "translation": "この条件で　探す！"
+  },
+  {
+    "index": 12,
+    "key": "XY_Game_0104_0012",
+    "original": "オプション",
+    "translation": "オプション"
+  },
+  {
+    "index": 13,
+    "key": "XY_Game_0104_0013",
+    "original": "もどる",
+    "translation": "戻る"
+  },
+  {
+    "index": 14,
+    "key": "XY_Game_0104_0014",
+    "original": "",
+    "translation": "",
+    "trash": true
+  },
+  {
+    "index": 15,
+    "key": "XY_Game_0104_0015",
+    "original": "なまえを　にゅうりょく　したときは\nせいべつを　えらぶことは　できません",
+    "translation": "名前を入力したときは\n性別を選ぶことは　できません"
+  },
+  {
+    "index": 16,
+    "key": "XY_Game_0104_0016",
+    "original": "ポケモンを　さがして　います...",
+    "translation": "ポケモンを　探しています..."
+  },
+  {
+    "index": 17,
+    "key": "XY_Game_0104_0017",
+    "original": "どの　ポケモンを　さがしますか？",
+    "translation": "どの　ポケモンを　探しますか？"
+  },
+  {
+    "index": 18,
+    "key": "XY_Game_0104_0018",
+    "original": "にゅうりょく",
+    "translation": "入力"
+  },
+  {
+    "index": 19,
+    "key": "XY_Game_0104_0019",
+    "original": "ガギグゲゴザジズゼゾダヂヅデドバビブベボパピプペポァィゥェォッ\n",
+    "translation": "ガギグゲゴザジズゼゾダヂヅデドバビブベボパピプペポァィゥェォッ\n"
+  },
+  {
+    "index": 20,
+    "key": "XY_Game_0104_0020",
+    "original": "カキクケコサシスセソタチツテトハヒフヘホハヒフヘホアイウエオツ",
+    "translation": "カキクケコサシスセソタチツテトハヒフヘホハヒフヘホアイウエオツ"
+  },
+  {
+    "index": 21,
+    "key": "XY_Game_0104_0021",
+    "original": "アイウエオカキクケコサシスセソタチツテトナニヌネノハヒフヘホマミムメモヤユヨラリルレロワ",
+    "translation": "アイウエオカキクケコサシスセソタチツテトナニヌネノハヒフヘホマミムメモヤユヨラリルレロワ"
+  },
+  {
+    "index": 22,
+    "key": "XY_Game_0104_0022",
+    "original": "[VAR 0101(0001)]",
+    "translation": "[VAR 0101(0001)]",
+    "trash": true
+  },
+  {
+    "index": 23,
+    "key": "XY_Game_0104_0023",
+    "original": "せいべつを　えらんでください",
+    "translation": "性別を　選んでください"
+  },
+  {
+    "index": 24,
+    "key": "XY_Game_0104_0024",
+    "original": "きにしない",
+    "translation": "気にしない"
+  },
+  {
+    "index": 25,
+    "key": "XY_Game_0104_0025",
+    "original": "[VAR FF00(0002)]♂[VAR FF00(0000)]",
+    "translation": "[VAR FF00(0002)]♂[VAR FF00(0000)]"
+  },
+  {
+    "index": 26,
+    "key": "XY_Game_0104_0026",
+    "original": "[VAR FF00(0001)]♀[VAR FF00(0000)]",
+    "translation": "[VAR FF00(0001)]♀[VAR FF00(0000)]"
+  },
+  {
+    "index": 27,
+    "key": "XY_Game_0104_0027",
+    "original": "レベルを　えらんでください",
+    "translation": "レベルを　選んでください"
+  },
+  {
+    "index": 28,
+    "key": "XY_Game_0104_0028",
+    "original": "きにしない",
+    "translation": "気にしない"
+  },
+  {
+    "index": 29,
+    "key": "XY_Game_0104_0029",
+    "original": "1から10",
+    "translation": "1から10"
+  },
+  {
+    "index": 30,
+    "key": "XY_Game_0104_0030",
+    "original": "11から20",
+    "translation": "11から20"
+  },
+  {
+    "index": 31,
+    "key": "XY_Game_0104_0031",
+    "original": "21から30",
+    "translation": "21から30"
+  },
+  {
+    "index": 32,
+    "key": "XY_Game_0104_0032",
+    "original": "31から40",
+    "translation": "31から40"
+  },
+  {
+    "index": 33,
+    "key": "XY_Game_0104_0033",
+    "original": "41から50",
+    "translation": "41から50"
+  },
+  {
+    "index": 34,
+    "key": "XY_Game_0104_0034",
+    "original": "51から60",
+    "translation": "51から60"
+  },
+  {
+    "index": 35,
+    "key": "XY_Game_0104_0035",
+    "original": "61から70",
+    "translation": "61から70"
+  },
+  {
+    "index": 36,
+    "key": "XY_Game_0104_0036",
+    "original": "71から80",
+    "translation": "71から80"
+  },
+  {
+    "index": 37,
+    "key": "XY_Game_0104_0037",
+    "original": "81から90",
+    "translation": "81から90"
+  },
+  {
+    "index": 38,
+    "key": "XY_Game_0104_0038",
+    "original": "91いじょう",
+    "translation": "91以上"
+  },
+  {
+    "index": 39,
+    "key": "XY_Game_0104_0039",
+    "original": "オプションを　してい　します",
+    "translation": "オプションを　指定します"
+  },
+  {
+    "index": 40,
+    "key": "XY_Game_0104_0040",
+    "original": "とくべつな　ポケモンを\nほしがっている　ひとを",
+    "translation": "特別なポケモンを　欲しがっている人を"
+  },
+  {
+    "index": 41,
+    "key": "XY_Game_0104_0041",
+    "original": "さがす",
+    "translation": "探す"
+  },
+  {
+    "index": 42,
+    "key": "XY_Game_0104_0042",
+    "original": "さがさない",
+    "translation": "探さない"
+  },
+  {
+    "index": 43,
+    "key": "XY_Game_0104_0043",
+    "original": "こうかんあいてを　えらんでください",
+    "translation": "交換相手を　選んでください"
+  },
+  {
+    "index": 44,
+    "key": "XY_Game_0104_0044",
+    "original": "Lv.",
+    "translation": "Lv."
+  },
+  {
+    "index": 45,
+    "key": "XY_Game_0104_0045",
+    "original": "さらに　けんさく　しています\nしばらく　おまちください",
+    "translation": "さらに　検索しています\nしばらく　お待ちください"
+  },
+  {
+    "index": 46,
+    "key": "XY_Game_0104_0046",
+    "original": "じょうけんを　えらんでください",
+    "translation": "条件を　選んでください"
+  },
+  {
+    "index": 47,
+    "key": "XY_Game_0104_0047",
+    "original": "あいてが　ほしい　ポケモン",
+    "translation": "相手が　欲しい　ポケモン"
+  },
+  {
+    "index": 48,
+    "key": "XY_Game_0104_0048",
+    "original": "ちいき",
+    "translation": "地域"
+  },
+  {
+    "index": 49,
+    "key": "XY_Game_0104_0049",
+    "original": "この　じょうけんで　しぼりこむ",
+    "translation": "この条件で　しぼりこむ"
+  },
+  {
+    "index": 50,
+    "key": "XY_Game_0104_0050",
+    "original": "もどる",
+    "translation": "戻る"
+  },
+  {
+    "index": 51,
+    "key": "XY_Game_0104_0051",
+    "original": "このじょうけんでは　みつかりません！",
+    "translation": "この条件では　みつかりません！"
+  },
+  {
+    "index": 52,
+    "key": "XY_Game_0104_0052",
+    "original": "あいてが　ほしいポケモンで　しぼる",
+    "translation": "相手が欲しいポケモンで　しぼる"
+  },
+  {
+    "index": 53,
+    "key": "XY_Game_0104_0053",
+    "original": "きにしない",
+    "translation": "気にしない"
+  },
+  {
+    "index": 54,
+    "key": "XY_Game_0104_0054",
+    "original": "じぶんが　もっている　ポケモン",
+    "translation": "自分が持っている　ポケモン"
+  },
+  {
+    "index": 55,
+    "key": "XY_Game_0104_0055",
+    "original": "もどる",
+    "translation": "戻る"
+  },
+  {
+    "index": 56,
+    "key": "XY_Game_0104_0056",
+    "original": "あいての　ちいきで　しぼる",
+    "translation": "相手の地域で　しぼる"
+  },
+  {
+    "index": 57,
+    "key": "XY_Game_0104_0057",
+    "original": "きにしない",
+    "translation": "気にしない"
+  },
+  {
+    "index": 58,
+    "key": "XY_Game_0104_0058",
+    "original": "じぶんと　おなじ　ちいき",
+    "translation": "自分と同じ地域"
+  },
+  {
+    "index": 59,
+    "key": "XY_Game_0104_0059",
+    "original": "じぶんと　ことなる　ちいき",
+    "translation": "自分と異なる地域"
+  },
+  {
+    "index": 60,
+    "key": "XY_Game_0104_0060",
+    "original": "もどる",
+    "translation": "戻る"
+  },
+  {
+    "index": 61,
+    "key": "XY_Game_0104_0061",
+    "trash": true
+  },
+  {
+    "index": 62,
+    "key": "XY_Game_0104_0062",
+    "trash": true
+  },
+  {
+    "index": 63,
+    "key": "XY_Game_0104_0063",
+    "trash": true
+  },
+  {
+    "index": 64,
+    "key": "XY_Game_0104_0064",
+    "trash": true
+  },
+  {
+    "index": 65,
+    "key": "XY_Game_0104_0065",
+    "trash": true
+  },
+  {
+    "index": 66,
+    "key": "XY_Game_0104_0066",
+    "trash": true
+  },
+  {
+    "index": 67,
+    "key": "XY_Game_0104_0067",
+    "trash": true
+  },
+  {
+    "index": 68,
+    "key": "XY_Game_0104_0068",
+    "trash": true
+  },
+  {
+    "index": 69,
+    "key": "XY_Game_0104_0069",
+    "trash": true
+  },
+  {
+    "index": 70,
+    "key": "XY_Game_0104_0070",
+    "trash": true
+  },
+  {
+    "index": 71,
+    "key": "XY_Game_0104_0071",
+    "trash": true
+  },
+  {
+    "index": 72,
+    "key": "XY_Game_0104_0072",
+    "trash": true
+  },
+  {
+    "index": 73,
+    "key": "XY_Game_0104_0073",
+    "trash": true
+  },
+  {
+    "index": 74,
+    "key": "XY_Game_0104_0074",
+    "original": "メッセージ",
+    "translation": "メッセージ"
+  },
+  {
+    "index": 75,
+    "key": "XY_Game_0104_0075",
+    "original": "この　じょうけんで　あずける！",
+    "translation": "この条件で　預ける！"
+  },
+  {
+    "index": 76,
+    "key": "XY_Game_0104_0076",
+    "original": "もどる",
+    "translation": "戻る"
+  },
+  {
+    "index": 77,
+    "key": "XY_Game_0104_0077",
+    "original": "ほしい　ポケモンを　えらんでください",
+    "translation": "欲しいポケモンを　選んでください"
+  },
+  {
+    "index": 78,
+    "key": "XY_Game_0104_0078",
+    "original": "[VAR 0102(0000)]を　ひきとりますか？",
+    "translation": "[VAR 0102(0000)]を　引き取りますか？"
+  },
+  {
+    "index": 79,
+    "key": "XY_Game_0104_0079",
+    "original": "ひきとる",
+    "translation": "引き取る"
+  },
+  {
+    "index": 80,
+    "key": "XY_Game_0104_0080",
+    "original": "[VAR 0202(0000)]",
+    "translation": "[VAR 0202(0000)]",
+    "trash": true
+  },
+  {
+    "index": 81,
+    "key": "XY_Game_0104_0081",
+    "original": "[VAR 0109(0000)]",
+    "translation": "[VAR 0109(0000)]",
+    "trash": true
+  },
+  {
+    "index": 82,
+    "key": "XY_Game_0104_0082",
+    "original": "GTSは　メンテナンスちゅう　です",
+    "translation": "GTSは　メンテナンス中です"
+  },
+  {
+    "index": 83,
+    "key": "XY_Game_0104_0083",
+    "original": "GTSは　げんざい　こみあっています\\c\nしばらく　じかんを　あけて\nごりよう　ください",
+    "translation": "GTSは　現在　混みあっています\\c\nしばらく　時間をあけて\nご利用ください"
+  },
+  {
+    "index": 84,
+    "key": "XY_Game_0104_0084",
+    "original": "けんさく　できませんでした",
+    "translation": "検索できませんでした"
+  },
+  {
+    "index": 85,
+    "key": "XY_Game_0104_0085",
+    "original": "つうしんエラーが　はっせいしました",
+    "translation": "通信エラーが　発生しました"
+  },
+  {
+    "index": 86,
+    "key": "XY_Game_0104_0086",
+    "original": "GTSに　せつぞく　できませんでした",
+    "translation": "GTSに　接続できませんでした"
+  },
+  {
+    "index": 87,
+    "key": "XY_Game_0104_0087",
+    "original": "GTSとの　つうしんが\nせつだん　されました",
+    "translation": "GTSとの　通信が\n切断されました"
+  },
+  {
+    "index": 88,
+    "key": "XY_Game_0104_0088",
+    "original": "けんさく　しましたが\nみつかりませんでした",
+    "translation": "検索しましたが\nみつかりませんでした"
+  },
+  {
+    "index": 89,
+    "key": "XY_Game_0104_0089",
+    "original": "ほしいポケモンを　きめないと\nＧＴＳに　あずけられません",
+    "translation": "欲しいポケモンを　決めないと\nＧＴＳに　預けられません"
+  },
+  {
+    "index": 90,
+    "key": "XY_Game_0104_0090",
+    "original": "ほしいポケモンを　きめてください！",
+    "translation": "欲しいポケモンを　決めてください！"
+  },
+  {
+    "index": 91,
+    "key": "XY_Game_0104_0091",
+    "trash": true
+  },
+  {
+    "index": 92,
+    "key": "XY_Game_0104_0092",
+    "original": "このポケモンは\nすでに　こうかん　されていました",
+    "translation": "このポケモンは\nすでに　交換されていました"
+  },
+  {
+    "index": 93,
+    "key": "XY_Game_0104_0093",
+    "original": "あずけていた　ポケモンが\nかえって　きました！",
+    "translation": "預けていた　ポケモンが\n帰ってきました！"
+  },
+  {
+    "index": 94,
+    "key": "XY_Game_0104_0094",
+    "original": "この　ポケモンを\nこうかんに　だすことは　できません",
+    "translation": "この　ポケモンを\n交換にだすことは　できません"
+  }
+]

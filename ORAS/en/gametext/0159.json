@@ -1,0 +1,33 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Game_0159_0000",
+    "original": "[VAR 0202(0000)]",
+    "translation": "[VAR 0202(0000)]",
+    "trash": true
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Game_0159_0001",
+    "original": "スキップ　しています！\nしばらく　おまちください",
+    "translation": "Skipping video...\nPlease wait a moment."
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Game_0159_0002",
+    "original": "ちゅうだん　しています！\nしばらく　おまちください",
+    "translation": "Playback canceled.\nPlease wait a moment."
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Game_0159_0003",
+    "original": "しょうぶの　じかんが　ながすぎるため\nさいせいを　ちゅうだん　します！",
+    "translation": "The battle is too long.\nPlayback canceled."
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Game_0159_0004",
+    "original": "データが　こわれているので\nさいせいを　ちゅうだん　します！",
+    "translation": "Data is corrupted.\nPlayback canceled."
+  }
+]

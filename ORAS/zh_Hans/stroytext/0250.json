@@ -1,0 +1,166 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Story_0250_0000",
+    "original": "こちらは　ポケモンくじ\nちゅうせん　コーナーです\\c\nとうデパートに　おこし　いただいた　かたに\nもれなく　ポケモンくじを\\r\nひいて　いただいて　います！\\c\nひいた　くじの　ナンバーと\nおきゃくさまの　ポケモンの　ＩＤが\\r\nあっていましたら　すてきな　しょうひんを\\r\nプレゼント　いたします！\\c\nポケモンくじを　ひかれますか？",
+    "translation": "欢迎来到ID抽奖小店。\\c\n每一位来我们百货公司购物的顾客都\n可以来抽一张宝可梦ID彩票。\\c\n如果您抽出的号码与您任何一只宝可梦的\nID No.含有相同的数字。\\c\n那么您就将会获得一份\n丰厚的大礼。\\c\n要不要来试一下呢？"
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Story_0250_0001",
+    "original": "では　くじを　ひいて　ください\n………",
+    "translation": "请抽取一张ID彩票……"
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Story_0250_0002",
+    "original": "……[WAIT 10]　……[WAIT 10]　……",
+    "translation": "……[WAIT 10] ……[WAIT 10] ……"
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Story_0250_0003",
+    "original": "くじの　ナンバーは　[VAR 0204(0000,0000)]です！\\c\nナンバーが　あなたの　ポケモンの　ＩＤと\nあっているか　おしらべ　いたしますので\\r\nしょうしょう　おまちください",
+    "translation": "您的ID彩票号码是[VAR 0204(0000,0000)]。\\c\n我就来看一下您有没有宝可梦拥有与这个\n号码含有相同数字的ID No.吧。\\c\n请稍等一下。"
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Story_0250_0004",
+    "original": "おめでとう　ございます！\\c\nあなたが　つれている\n[VAR 0102(0001)]ちゃんの　ＩＤが　みごと\\r\nくじの　ナンバーと　あっています！",
+    "translation": "恭喜！\\c\n您队里的[VAR 0102(0001)]的ID No.与您的\nID彩票号码含有相同的数字。"
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Story_0250_0005",
+    "original": "おめでとう　ございます！\\c\nパソコンに　あずけている\n[VAR 0102(0001)]ちゃんの　ＩＤが　みごと\\r\nくじの　ナンバーと　あっています！",
+    "translation": "恭喜！\\c\n您电脑盒子里的[VAR 0102(0001)]的ID No.\n与您的ID彩票号码含有相同的数字。"
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Story_0250_0006",
+    "original": "なんと！　５ケタ　すべて\nあっています！\\c\nとくとうです！\nマスターボールを　さしあげます！",
+    "translation": "我的神呐，五个数字竟然全部都相同，\n这运气是好得简直不可思议啊！\\c\n您获得了头奖，奖品\n是一个大师球。"
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Story_0250_0007",
+    "original": "４ケタ　あっていますので\n１とうです！\\r\nふしぎなアメを　さしあげます！",
+    "translation": "一致的数字有四位呢！\\c\n您获得了一等奖，奖品\n是一颗神奇糖果。"
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Story_0250_0008",
+    "original": "３ケタ　あっていますので\n２とうです！\\r\nポイントマックスを　さしあげます！",
+    "translation": "一致的数字有三位呢！\\c\n您获得了二等奖，奖品\n是一个PP增加剂。"
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Story_0250_0009",
+    "original": "２ケタ　あっていますので\n３とうです！\\r\nポイントアップを　さしあげます！",
+    "translation": "一致的数字有两位呢！\\c\n您获得了三等奖，奖品\n是一个PP提升剂。"
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Story_0250_0010",
+    "original": "１ケタ　あっていますので\n４とうです！\\r\nモーモーミルクを　さしあげます！",
+    "translation": "一致的数字总共有一位。\\c\n您获得了四等奖，奖品\n是一瓶哞哞鲜奶。"
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Story_0250_0011",
+    "original": "ざんねんでした\nすべて　はずれの　ようです……",
+    "translation": "不好意思。\\c\n您抽出的号码没有一个数字跟您所持有的\n任何一只宝可梦的ID No.一致……"
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Story_0250_0012",
+    "original": "それでは　またの　ごりようを\nおまち　してます！",
+    "translation": "您就明天再来试试手气吧！"
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Story_0250_0013",
+    "original": "くじは　１にち　１かいまで　です\nまたあした　おこし　くださいませ！",
+    "translation": "一个人一天是只能抽一张ID彩票的，\n您就请明天再来吧。"
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Story_0250_0014",
+    "trash": true
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Story_0250_0015",
+    "trash": true
+  },
+  {
+    "index": 16,
+    "key": "ORAS_Story_0250_0016",
+    "trash": true
+  },
+  {
+    "index": 17,
+    "key": "ORAS_Story_0250_0017",
+    "trash": true
+  },
+  {
+    "index": 18,
+    "key": "ORAS_Story_0250_0018",
+    "trash": true
+  },
+  {
+    "index": 19,
+    "key": "ORAS_Story_0250_0019",
+    "trash": true
+  },
+  {
+    "index": 20,
+    "key": "ORAS_Story_0250_0020",
+    "trash": true
+  },
+  {
+    "index": 21,
+    "key": "ORAS_Story_0250_0021",
+    "trash": true
+  },
+  {
+    "index": 22,
+    "key": "ORAS_Story_0250_0022",
+    "trash": true
+  },
+  {
+    "index": 23,
+    "key": "ORAS_Story_0250_0023",
+    "trash": true
+  },
+  {
+    "index": 24,
+    "key": "ORAS_Story_0250_0024",
+    "trash": true
+  },
+  {
+    "index": 25,
+    "key": "ORAS_Story_0250_0025",
+    "trash": true
+  },
+  {
+    "index": 26,
+    "key": "ORAS_Story_0250_0026",
+    "trash": true
+  },
+  {
+    "index": 27,
+    "key": "ORAS_Story_0250_0027",
+    "trash": true
+  },
+  {
+    "index": 28,
+    "key": "ORAS_Story_0250_0028",
+    "trash": true
+  },
+  {
+    "index": 29,
+    "key": "ORAS_Story_0250_0029",
+    "trash": true
+  }
+]

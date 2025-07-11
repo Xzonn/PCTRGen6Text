@@ -1,0 +1,1106 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Story_0225_0000",
+    "original": "ようこそ　おこしくださいました\nこちら　バトルハウスうけつけ　です",
+    "translation": "Welcome to the Battle Maison.\nI’m the receptionist."
+  },
+  {
+    "index": 1,
+    "key": "XY_Story_0225_0001",
+    "original": "ほんじつは　どうなさいますか？",
+    "translation": "What would you like to do today?"
+  },
+  {
+    "index": 2,
+    "key": "XY_Story_0225_0002",
+    "original": "では　どちらに　ついて\nごせつめい　いたしましょうか？",
+    "translation": "What would you like to hear about?"
+  },
+  {
+    "index": 3,
+    "key": "XY_Story_0225_0003",
+    "original": "こちら　バトルハウス　では\nたくさんの　トレーナーとの\\r\nさまざまな　しゅるいの　バトルを\\r\nごていきょう　しております\\c\nえらべる　ルールは\\c\nシングル　ダブル　トリプル\nローテーション　マルチと\\r\nなって　おります\\c\nおきゃくさま　には　たたかいつづけ\nいったい　なんにん　かちぬけるかを\\r\nきそって　いただいております\\c\nいちどでも　まけてしまいますと\nれんしょうは　そこで　ストップ\\c\n0からの　スタートと　なってしまうので\nごちゅうい　くださいませ\\c\nなお　トレーナーに　かつたびに\nＢＰと　よばれる　ポイントを\\r\nプレゼントさせて　いただいております\\c\nなお　ＢＰは　れんしょう　するほど\nおおく　さしあげますので\\r\nがんばって　くださいませね",
+    "translation": "This Battle Maison provides various\nbattles with many Trainers.\\c\nYou can choose from the following\nbattle formats:\\c\nSingle, Double, Triple, Rotation, or\nMulti Battles.\\c\nYou’ll keep battling until you lose,\nand compete based on how many\\r\npeople you can defeat.\\c\nPlease note that if you lose even\nonce, your winning streak will end,\\r\nand you’ll start from zero again.\\c\nEvery time you defeat a Trainer,\nwe’ll give you points called BP.\\c\nYou’ll earn more BP as you keep\nwinning, so do your best!"
+  },
+  {
+    "index": 4,
+    "key": "XY_Story_0225_0004",
+    "original": "ここ　バトルハウスを　たのしんで\nいただくため　ごちゅういが　ございます\\c\nまず　ここのバトルに　さんか　している\nあいだは　レベル50を　こえている\\r\nポケモンも　すべて　レベル50まで\\r\nひきさげられますので　ごちゅういを\\c\nつぎに　チャレンジに　ひつような\nポケモンの　かずに　ごちゅういを\\c\nシングルバトルでは　3ひき\\c\nダブルバトルでは　4ひき\\c\nトリプルバトルでは　6ひき\\c\nローテーションバトルでは　4ひき\\c\nマルチバトルでは　トレーナー\nひとりにつき　2ひき　ずつが\\r\nチャレンジに　ひつよう　です\\c\nそして　さいごの　ごちゅうい　です\\c\nチャレンジ　させる　ポケモン\nおよび　どうぐは　すべて　ちがう\\r\nしゅるいに　して　くださいませね\\c\nただし　マルチバトルでは\nおたがいの　ポケモンや　どうぐが\\r\nいっしょでも　もんだい　ごさいません",
+    "translation": "Please note the following three points\nwhen you battle in the Battle Maison.\\c\nFirst, while you participate in battles here,\nPokémon at levels higher than 50\\r\nwill be reduced temporarily to Lv. 50.\\c\nSecond, please note the number of\nPokémon you need for a challenge.\\c\nYou need three Pokémon for\nSingle Battles,\\r\nfour Pokémon for Double Battles,\\r\nsix Pokémon for Triple Battles, and\\r\nfour Pokémon for Rotation Battles.\\c\nFor Multi Battles, each Trainer needs\ntwo Pokémon.\\c\nThird, and lastly, all Pokémon and their items\nshould be different.\\c\nBut for Multi Battles, it’s OK for two players\nto have the same Pokémon or item."
+  },
+  {
+    "index": 5,
+    "key": "XY_Story_0225_0005",
+    "original": "それでは　またの　ごりようを\nおまちして　おります",
+    "translation": "We hope to see you again."
+  },
+  {
+    "index": 6,
+    "key": "XY_Story_0225_0006",
+    "original": "どちらの　ルールで\nチャレンジ　なさいますか？",
+    "translation": "Which battle format would\nyou like to choose?"
+  },
+  {
+    "index": 7,
+    "key": "XY_Story_0225_0007",
+    "original": "げんざい　[VAR 0100(0000)]さまは\n[VAR 0203(0001,0000)]れんしょうちゅう　です",
+    "translation": "M[VAR 1100(00FF,0302)]r.iss [VAR 0100(0000)] has\n[VAR 0203(0001,002C)] [VAR 1101(0001,0D03)]winstraight wins."
+  },
+  {
+    "index": 8,
+    "key": "XY_Story_0225_0008",
+    "original": "シングル　バトルに\nチャレンジ　なさいますか？",
+    "translation": "So, would you like to try the\nSingle Battle challenge?"
+  },
+  {
+    "index": 9,
+    "key": "XY_Story_0225_0009",
+    "original": "スーパーシングル　バトルに\nチャレンジ　なさいますか？",
+    "translation": "So, would you like to try the\nSuper Single Battle challenge?"
+  },
+  {
+    "index": 10,
+    "key": "XY_Story_0225_0010",
+    "original": "ダブル　バトルに\nチャレンジ　なさいますか？",
+    "translation": "So, would you like to try the\nDouble Battle challenge?"
+  },
+  {
+    "index": 11,
+    "key": "XY_Story_0225_0011",
+    "original": "スーパーダブル　バトルに\nチャレンジ　なさいますか？",
+    "translation": "So, would you like to try the\nSuper Double Battle challenge?"
+  },
+  {
+    "index": 12,
+    "key": "XY_Story_0225_0012",
+    "original": "トリプル　バトルに\nチャレンジ　なさいますか？",
+    "translation": "So, would you like to try the\nTriple Battle challenge?"
+  },
+  {
+    "index": 13,
+    "key": "XY_Story_0225_0013",
+    "original": "スーパートリプル　バトルに\nチャレンジ　なさいますか？",
+    "translation": "So, would you like to try the\nSuper Triple Battle challenge?"
+  },
+  {
+    "index": 14,
+    "key": "XY_Story_0225_0014",
+    "original": "ローテーション　バトルに\nチャレンジ　なさいますか？",
+    "translation": "So, would you like to try the\nRotation Battle challenge?"
+  },
+  {
+    "index": 15,
+    "key": "XY_Story_0225_0015",
+    "original": "スーパーローテーション　バトルに\nチャレンジ　なさいますか？",
+    "translation": "So, would you like to try the\nSuper Rotation Battle challenge?"
+  },
+  {
+    "index": 16,
+    "key": "XY_Story_0225_0016",
+    "original": "マルチ　バトルに\nチャレンジ　なさいますか？",
+    "translation": "So, would you like to try the\nMulti Battle challenge?"
+  },
+  {
+    "index": 17,
+    "key": "XY_Story_0225_0017",
+    "original": "スーパーマルチ　バトルに\nチャレンジ　なさいますか？",
+    "translation": "So, would you like to try the\nSuper Multi Battle challenge?"
+  },
+  {
+    "index": 18,
+    "key": "XY_Story_0225_0018",
+    "original": "つうしんで　おともだちと　いっしょに\nチャレンジ　なさいますか？",
+    "translation": "Would you like to communicate with a\nFriend and accept this challenge together?"
+  },
+  {
+    "index": 19,
+    "key": "XY_Story_0225_0019",
+    "original": "おともだちと　えらんだ\nルールが　ちがって　います\\c\nおともだちと　ごそうだん　してから\nあらためて　おこしくださいませ",
+    "translation": "You and your Friend have\nchosen different battle formats.\\c\nPlease confer with your\nFriend and come back again."
+  },
+  {
+    "index": 20,
+    "key": "XY_Story_0225_0020",
+    "original": "パートナーとなる　トレーナーを\nおえらび　くださいませ",
+    "translation": "Please choose your\npartner Trainer."
+  },
+  {
+    "index": 21,
+    "key": "XY_Story_0225_0021",
+    "original": "それでは　れんぞくバトル\nシングルの　スタートです",
+    "translation": "All right. Let the consecutive\nSingle Battle challenge begin."
+  },
+  {
+    "index": 22,
+    "key": "XY_Story_0225_0022",
+    "original": "それでは　れんぞくバトル\nスーパーシングルを　スタートします",
+    "translation": "All right. Let the consecutive\nSuper Single Battle challenge begin."
+  },
+  {
+    "index": 23,
+    "key": "XY_Story_0225_0023",
+    "original": "それでは　れんぞくバトル\nダブルの　スタートです",
+    "translation": "All right. Let the consecutive\nDouble Battle challenge begin."
+  },
+  {
+    "index": 24,
+    "key": "XY_Story_0225_0024",
+    "original": "それでは　れんぞくバトル\nスーパーダブルを　スタートします",
+    "translation": "All right. Let the consecutive\nSuper Double Battle challenge begin."
+  },
+  {
+    "index": 25,
+    "key": "XY_Story_0225_0025",
+    "original": "それでは　れんぞくバトル\nトリプルの　スタートです",
+    "translation": "All right. Let the consecutive\nTriple Battle challenge begin."
+  },
+  {
+    "index": 26,
+    "key": "XY_Story_0225_0026",
+    "original": "それでは　れんぞくバトル\nスーパートリプルを　スタートします",
+    "translation": "All right. Let the consecutive\nSuper Triple Battle challenge begin."
+  },
+  {
+    "index": 27,
+    "key": "XY_Story_0225_0027",
+    "original": "それでは　れんぞくバトル\nローテーションの　スタートです",
+    "translation": "All right. Let the consecutive\nRotation Battle challenge begin."
+  },
+  {
+    "index": 28,
+    "key": "XY_Story_0225_0028",
+    "original": "それでは　れんぞくバトル\nスーパーローテーションを\\r\nスタートします",
+    "translation": "All right. Let the consecutive\nSuper Rotation Battle challenge begin."
+  },
+  {
+    "index": 29,
+    "key": "XY_Story_0225_0029",
+    "original": "それでは　れんぞくバトル\nマルチの　スタートです",
+    "translation": "All right. Let the consecutive\nMulti Battle challenge begin."
+  },
+  {
+    "index": 30,
+    "key": "XY_Story_0225_0030",
+    "original": "それでは　れんぞくバトル\nスーパーマルチを　スタートします",
+    "translation": "All right. Let the consecutive\nSuper Multi Battle challenge begin."
+  },
+  {
+    "index": 31,
+    "key": "XY_Story_0225_0031",
+    "original": "レポートを　かきますので\nしょうしょう　おまちください",
+    "translation": "Saving...\nPlease wait."
+  },
+  {
+    "index": 32,
+    "key": "XY_Story_0225_0032",
+    "original": "おめでとう　ございます！\\c\nみごと　バトルシャトレーヌを\nたおされましたので　きねんの\\r\nバトルポイントを　さしあげます！",
+    "translation": "Congratulations!\\c\nI present you with these Battle\nPoints for your victory against\\r\nthe Battle Chatelaine!"
+  },
+  {
+    "index": 33,
+    "key": "XY_Story_0225_0033",
+    "original": "おめでとう　ございます！！\\c\nみごと　ほんきのバトルシャトレーヌを\nたおされましたので　きねんの\\r\nバトルポイントを　さしあげます！！",
+    "translation": "Congratulations!\\c\nI present you with these Battle\nPoints for your super victory\\r\nagainst the Battle Chatelaine!"
+  },
+  {
+    "index": 34,
+    "key": "XY_Story_0225_0034",
+    "original": "[VAR 0100(0000)]は　バトルポイントを\n[VAR 0201(0005)]ＢＰ　てにいれた！",
+    "translation": "[VAR 0100(0000)] received\n[VAR 0201(0005)] BP!"
+  },
+  {
+    "index": 35,
+    "key": "XY_Story_0225_0035",
+    "original": "そして　[VAR 0100(0000)]さまは\nれんぞくバトル\\r\nスーパーシングルに\\r\nチャレンジできるように　なりました",
+    "translation": "M[VAR 1100(00FF,0302)]r.iss [VAR 0100(0000)],\nnow you can take on the consecutive\\r\nSuper Single Battles."
+  },
+  {
+    "index": 36,
+    "key": "XY_Story_0225_0036",
+    "original": "そして　[VAR 0100(0000)]さまは\nれんぞくバトル\\r\nスーパーダブルに\\r\nチャレンジできるように　なりました",
+    "translation": "M[VAR 1100(00FF,0302)]r.iss [VAR 0100(0000)],\nnow you can take on the consecutive\\r\nSuper Double Battles."
+  },
+  {
+    "index": 37,
+    "key": "XY_Story_0225_0037",
+    "original": "そして　[VAR 0100(0000)]さまは\nれんぞくバトル\\r\nスーパートリプルに\\r\nチャレンジできるように　なりました",
+    "translation": "M[VAR 1100(00FF,0302)]r.iss [VAR 0100(0000)],\nnow you can take on the consecutive\\r\nSuper Triple Battles."
+  },
+  {
+    "index": 38,
+    "key": "XY_Story_0225_0038",
+    "original": "そして　[VAR 0100(0000)]さまは\nれんぞくバトル\\r\nスーパーローテーションに\\r\nチャレンジできるように　なりました",
+    "translation": "M[VAR 1100(00FF,0302)]r.iss [VAR 0100(0000)],\nnow you can take on the consecutive\\r\nSuper Rotation Battles."
+  },
+  {
+    "index": 39,
+    "key": "XY_Story_0225_0039",
+    "original": "そして　[VAR 0100(0000)]さまは\nれんぞくバトル\\r\nスーパーマルチに\\r\nチャレンジできるように　なりました",
+    "translation": "M[VAR 1100(00FF,0302)]r.iss [VAR 0100(0000)],\nnow you can take on the consecutive\\r\nSuper Multi Battles."
+  },
+  {
+    "index": 40,
+    "key": "XY_Story_0225_0040",
+    "original": "おつかれさまで　ございました\\c\nシングルバトルの　たいせんは\nいじょうを　もって　しゅうりょうです\\c\nここから　さきの　チャレンジは\nスーパーシングル　バトルで\\r\nおたのしみ　くださいませ",
+    "translation": "Thank you for participating.\\c\nThe challenge for Single\nBattles has ended.\\c\nNext, please challenge\nSuper Single Battles."
+  },
+  {
+    "index": 41,
+    "key": "XY_Story_0225_0041",
+    "original": "おつかれさまで　ございました\\c\nダブルバトルの　たいせんは\nいじょうを　もって　しゅうりょうです\\c\nここから　さきの　チャレンジは\nスーパーダブル　バトルで\\r\nおたのしみ　くださいませ",
+    "translation": "Thank you for participating.\\c\nThe challenge for Double\nBattles has ended.\\c\nNext, please challenge\nSuper Double Battles."
+  },
+  {
+    "index": 42,
+    "key": "XY_Story_0225_0042",
+    "original": "おつかれさまで　ございました\\c\nトリプルバトルの　たいせんは\nいじょうを　もって　しゅうりょうです\\c\nここから　さきの　チャレンジは\nスーパートリプル　バトルで\\r\nおたのしみ　くださいませ",
+    "translation": "Thank you for participating.\\c\nThe challenge for Triple\nBattles has ended.\\c\nNext, please challenge\nSuper Triple Battles."
+  },
+  {
+    "index": 43,
+    "key": "XY_Story_0225_0043",
+    "original": "おつかれさまで　ございました\\c\nローテーションバトルの　たいせんは\nいじょうを　もって　しゅうりょうです\\c\nここから　さきの　チャレンジは\nスーパーローテーション　バトルで\\r\nおたのしみ　くださいませ",
+    "translation": "Thank you for participating.\\c\nThe challenge for Rotation\nBattles has ended.\\c\nNext, please challenge\nSuper Rotation Battles."
+  },
+  {
+    "index": 44,
+    "key": "XY_Story_0225_0044",
+    "original": "おつかれさまで　ございました\\c\nマルチバトルの　たいせんは\nいじょうを　もって　しゅうりょうです\\c\nここから　さきの　チャレンジは\nスーパーマルチ　バトルで\\r\nおたのしみ　くださいませ",
+    "translation": "Thank you for participating.\\c\nThe challenge for Multi\nBattles has ended.\\c\nNext, please challenge\nSuper Multi Battles."
+  },
+  {
+    "index": 45,
+    "key": "XY_Story_0225_0045",
+    "original": "[VAR 0100(0000)]さま！！\nなんと　ほんきの　バトルシャトレーヌを\\r\nみごとに　たおされましたね！\\c\nこの　いぎょうを　たたえ\\c\nバトルハウスに　モニュメントを\nたてさせて　いただきます！",
+    "translation": "M[VAR 1100(00FF,0302)]r.iss [VAR 0100(0000)]!\nYou won superbly!\\c\nTo recognize your great achievement,\nwe will erect a monument in the Battle Maison!"
+  },
+  {
+    "index": 46,
+    "key": "XY_Story_0225_0046",
+    "original": "つぎは　[VAR 0203(0001,0000)]せんめと　なります\nたいせんを　つづけますか？",
+    "translation": "Next is Battle No. [VAR 0203(0001,0000)].\nWould you like to keep battling?"
+  },
+  {
+    "index": 47,
+    "key": "XY_Story_0225_0047",
+    "original": "つぎは　[VAR 0203(0001,0000)]せんめ\nバトルシャトレーヌとの　たいせんと\\r\nなりますが　よろしいですか？",
+    "translation": "Next is Battle No. [VAR 0203(0001,0000)],\na battle against a Battle Chatelaine.\\r\nNow... Are you ready?"
+  },
+  {
+    "index": 48,
+    "key": "XY_Story_0225_0048",
+    "original": "ちょうせんを　いったん\nちゅうだん　なさいますか？",
+    "translation": "Would you like to interrupt\nyour challenge?"
+  },
+  {
+    "index": 49,
+    "key": "XY_Story_0225_0049",
+    "original": "ちょうせんが　キャンセルされました",
+    "translation": "The challenge was interrupted."
+  },
+  {
+    "index": 50,
+    "key": "XY_Story_0225_0050",
+    "original": "つうしん　たいきちゅう……",
+    "translation": "Communicating. Please stand by..."
+  },
+  {
+    "index": 51,
+    "key": "XY_Story_0225_0051",
+    "original": "げんざいは　おんがく[VAR 0200(0000)]　です\nどの　おんがくに　しますか？",
+    "translation": "The current selection is Music [VAR 0200(0000)].\nWhich music would you like to choose?"
+  },
+  {
+    "index": 52,
+    "key": "XY_Story_0225_0052",
+    "original": "おんがくを　セットしました",
+    "translation": "The music has been set."
+  },
+  {
+    "index": 53,
+    "key": "XY_Story_0225_0053",
+    "original": "ちょうせんする",
+    "translation": "Challenge"
+  },
+  {
+    "index": 54,
+    "key": "XY_Story_0225_0054",
+    "original": "せつめいを　きく",
+    "translation": "Info"
+  },
+  {
+    "index": 55,
+    "key": "XY_Story_0225_0055",
+    "original": "やめる",
+    "translation": "Quit"
+  },
+  {
+    "index": 56,
+    "key": "XY_Story_0225_0056",
+    "original": "バトルハウスについて",
+    "translation": "The Battle Maison"
+  },
+  {
+    "index": 57,
+    "key": "XY_Story_0225_0057",
+    "original": "ルールについて",
+    "translation": "The rules"
+  },
+  {
+    "index": 58,
+    "key": "XY_Story_0225_0058",
+    "original": "チャレンジする",
+    "translation": "Challenge"
+  },
+  {
+    "index": 59,
+    "key": "XY_Story_0225_0059",
+    "original": "シングルバトル",
+    "translation": "Single Battle"
+  },
+  {
+    "index": 60,
+    "key": "XY_Story_0225_0060",
+    "original": "スーパーシングルバトル",
+    "translation": "Super Single Battle"
+  },
+  {
+    "index": 61,
+    "key": "XY_Story_0225_0061",
+    "original": "ダブルバトル",
+    "translation": "Double Battle"
+  },
+  {
+    "index": 62,
+    "key": "XY_Story_0225_0062",
+    "original": "スーパーダブルバトル",
+    "translation": "Super Double Battle"
+  },
+  {
+    "index": 63,
+    "key": "XY_Story_0225_0063",
+    "original": "トリプルバトル",
+    "translation": "Triple Battle"
+  },
+  {
+    "index": 64,
+    "key": "XY_Story_0225_0064",
+    "original": "スーパートリプルバトル",
+    "translation": "Super Triple Battle"
+  },
+  {
+    "index": 65,
+    "key": "XY_Story_0225_0065",
+    "original": "マルチバトル",
+    "translation": "Multi Battle"
+  },
+  {
+    "index": 66,
+    "key": "XY_Story_0225_0066",
+    "original": "スーパーマルチバトル",
+    "translation": "Super Multi Battle"
+  },
+  {
+    "index": 67,
+    "key": "XY_Story_0225_0067",
+    "original": "つづける",
+    "translation": "Continue"
+  },
+  {
+    "index": 68,
+    "key": "XY_Story_0225_0068",
+    "original": "きろくする",
+    "translation": "Save"
+  },
+  {
+    "index": 69,
+    "key": "XY_Story_0225_0069",
+    "original": "ちゅうだんする",
+    "translation": "Interrupt"
+  },
+  {
+    "index": 70,
+    "key": "XY_Story_0225_0070",
+    "original": "おんがく１",
+    "translation": "Music 1"
+  },
+  {
+    "index": 71,
+    "key": "XY_Story_0225_0071",
+    "original": "おんがく２",
+    "translation": "Music 2"
+  },
+  {
+    "index": 72,
+    "key": "XY_Story_0225_0072",
+    "original": "おんがく３",
+    "translation": "Music 3"
+  },
+  {
+    "index": 73,
+    "key": "XY_Story_0225_0073",
+    "original": "おんがく４",
+    "translation": "Music 4"
+  },
+  {
+    "index": 74,
+    "key": "XY_Story_0225_0074",
+    "original": "おんがくをかえる",
+    "translation": "Change music"
+  },
+  {
+    "index": 75,
+    "key": "XY_Story_0225_0075",
+    "original": "ボ　ボク　[VAR 0134(0000)]さんの\nいちばんでしを　させて　いただいてます\\c\nせいいっぱい　がんばりますから\nぜったい　みすてないで　くださいね",
+    "translation": "I’m the number one apprentice of [VAR 0134(0000)].\\c\nI’ll do my best, so don’t give up on me."
+  },
+  {
+    "index": 76,
+    "key": "XY_Story_0225_0076",
+    "original": "オイラ　[VAR 0134(0000)]の\nしりあいってか　ツレ　やってんだ！\\c\nオマエに　ちから　かしてやるけど\nあし　ひっぱるんじゃ　ないぜ！！",
+    "translation": "Hey, I know [VAR 0134(0000)].\nWell, I’m kinda [VAR 0134(0000)]’s pal!\\c\nI’ll help ya out, but don’t drag me down!"
+  },
+  {
+    "index": 77,
+    "key": "XY_Story_0225_0077",
+    "original": "キミは　[VAR 0134(0000)]という\nすばらしい　トレーナーを　しっているか？\\c\nわたくしは　あのかたの　なかまの　もの\\c\nきょうは　キサマのため　この　うでを\nふるって　さしあげようでは　ないか",
+    "translation": "Do you know an awesome Trainer\nnamed [VAR 0134(0000)]?\\c\nI’m a friend of the awesome Trainer.\\c\nToday, I’ll lend you my amazing muscle\nand help you out."
+  },
+  {
+    "index": 78,
+    "key": "XY_Story_0225_0078",
+    "original": "[VAR 0134(0000)]……\nオレノ　マブダチ……\\c\nオレ　オマエト　タタカウ……\nオマエノ　テキ　ミンナ　ツブス……",
+    "translation": "[VAR 0134(0000)]...\nis my BEST friend...\\c\nI WILL FIGHT BESIDE YOU...\nI WILL KNOCK ALL YOUR ENEMIES DOWN..."
+  },
+  {
+    "index": 79,
+    "key": "XY_Story_0225_0079",
+    "original": "チース！　アタイは　なく　こも　だまる\nあの　[VAR 0134(0000)]の\\r\nまなでし　っス　よ！\\c\nししょうの　フェイスに　ドロぬれないんで\nマジきあい　いれて　よろしくっス！",
+    "translation": "Hey! I’m a favorite apprentice of [VAR 0134(0000)],\nwhose name quiets a screaming child!\\c\nI can’t bring disgrace on my teacher,\nso I’ll get psyched up for battle!"
+  },
+  {
+    "index": 80,
+    "key": "XY_Story_0225_0080",
+    "original": "わたし　[VAR 0134(0000)]さんと\nたにん　いじょうで　しんゆう　みまんな\\r\nあいまいな　かんけい　なんだよね\\c\nキミと　どんな　かんけいに　なるかな？\nとりあえずは　ふたりで　がんばろっか！",
+    "translation": "Me and [VAR 0134(0000)]?\nWe have a rather ambivalent relationship.\\c\nWe’re more than strangers but less than best\nfriends.\\c\nWhat kind of relationship will you and I have?\nAnyway, let’s do our best together!"
+  },
+  {
+    "index": 81,
+    "key": "XY_Story_0225_0081",
+    "original": "ウチは　[VAR 0134(0000)]と\nたましいで　つながっとる　なかま　や……\\c\nせいぜい　よろしゅう　たのんます……",
+    "translation": "[VAR 0134(0000)] and I are kindred souls...\\c\nA pleasure to meet you."
+  },
+  {
+    "index": 82,
+    "key": "XY_Story_0225_0082",
+    "original": "わたくし　[VAR 0134(0000)]の\nだいしんゆうで　ございますの！\\c\nともの　なに　はじぬよう　あなたを\nしょうりに　みちびいて　さしあげます！",
+    "translation": "I’m [VAR 0134(0000)]’s best friend!\\c\nI’ll lead you to victory so I won’t disgrace\nmy friend’s name."
+  },
+  {
+    "index": 83,
+    "key": "XY_Story_0225_0083",
+    "original": "ひいいい……　こんな　けっかを\n[VAR 0134(0000)]さん　に\\r\nほうこく　したら　おしおき　だあ……",
+    "translation": "Eek! If I report this kind of result to\n[VAR 0134(0000)],\\r\nI’ll be in trouble."
+  },
+  {
+    "index": 84,
+    "key": "XY_Story_0225_0084",
+    "original": "ざんねん　だけど　しかたねえ！\\c\n[VAR 0134(0000)]　なら\nそういって　わらいとばす　だろうぜ！",
+    "translation": "That’s too bad, but these things happen!\\c\n[VAR 0134(0000)] would say so and laugh it off!"
+  },
+  {
+    "index": 85,
+    "key": "XY_Story_0225_0085",
+    "original": "クッ……　じぶんが　なさけない……\n[VAR 0134(0000)]　と\\r\nいちから　トレーニング　だな……",
+    "translation": "Ugh... I’m so ashamed...\nI’ll start my training with [VAR 0134(0000)]\\r\nover from the beginning."
+  },
+  {
+    "index": 86,
+    "key": "XY_Story_0225_0086",
+    "original": "グムム……　モウ　ヤダ……\n[VAR 0134(0000)]　ノ\\r\nトコロ　ニ　カエルゾ……",
+    "translation": "GRR... I’M FED UP.\nI’m going BACK to [VAR 0134(0000)]’s place..."
+  },
+  {
+    "index": 87,
+    "key": "XY_Story_0225_0087",
+    "original": "チクショウ……　すんません……\n[VAR 0134(0000)]ししょう……",
+    "translation": "Argh... I’m so sorry...\nMy teacher, [VAR 0134(0000)]..."
+  },
+  {
+    "index": 88,
+    "key": "XY_Story_0225_0088",
+    "original": "うーん　ざんねん　だったねー\\c\n……まあ　こんな　けっかでも\nわたしは　[VAR 0134(0000)]さんに\\r\nなぐさめてもらえるから　いいんだけど",
+    "translation": "Ahh. That’s too bad.\\c\nWell, even with a poor result,\nI’m sure [VAR 0134(0000)] will cheer me up,\\r\nso I’m OK."
+  },
+  {
+    "index": 89,
+    "key": "XY_Story_0225_0089",
+    "original": "くうう……　むねん　や……\\c\n[VAR 0134(0000)]……\nかんにん　な……",
+    "translation": "Gah... Bitterly disappointing...\\c\n[VAR 0134(0000)]...\nSorry..."
+  },
+  {
+    "index": 90,
+    "key": "XY_Story_0225_0090",
+    "original": "[VAR 0134(0000)]に\nかおむけ　できませんわ！！\\c\nさっさと　つぎの　チャレンジを！！\nこんどは　かちまくりますわよ！",
+    "translation": "I’m too embarrassed to face [VAR 0134(0000)]!\\c\nPlease start the next challenge already!\nWe’ll start winning next fight!"
+  },
+  {
+    "index": 91,
+    "key": "XY_Story_0225_0091",
+    "original": "ス……　スーパー　マルチに\nチャレンジできるように　なるだなんて！\\c\n[VAR 0134(0000)]さんに\nけっかを　ほうこくに　いってきます！",
+    "translation": "We...we...can challenge the\nSuper Multi Battles!\\c\nI’ll let [VAR 0134(0000)]\nknow the result!"
+  },
+  {
+    "index": 92,
+    "key": "XY_Story_0225_0092",
+    "original": "マルチ　クリア　だってよ！\nはは！　やったな　オイ！！\\c\nこりゃ　[VAR 0134(0000)]に\nじまん　しに　いかなきゃな！！",
+    "translation": "We cleared the Multi Battles!\nHaha! We did it!\\c\nI should go brag about this to [VAR 0134(0000)]!"
+  },
+  {
+    "index": 93,
+    "key": "XY_Story_0225_0093",
+    "original": "ほぼ　わたしの　かつやくの　おかげ……\nありがたく　おもってくれ　たまえ\\c\nでは　[VAR 0134(0000)]と\nかたらいに　いくと　しようか……",
+    "translation": "We made it mainly because of me...\nYou should thank me, of course.\\c\nI’m going to tell [VAR 0134(0000)] about this."
+  },
+  {
+    "index": 94,
+    "key": "XY_Story_0225_0094",
+    "original": "オマエ　ツヨイ！　オマエ　スゴイ！\\c\n[VAR 0134(0000)]ノ\nハンブン　クライ　スゴイナ！",
+    "translation": "You’re STRONG! You’re GREAT!\\c\nYou’re HALF as good as [VAR 0134(0000)]!"
+  },
+  {
+    "index": 95,
+    "key": "XY_Story_0225_0095",
+    "original": "アンタ　マジ　さいこうっス！！\nまた　いっしょに　たたかいたいっス！\\c\n[VAR 0134(0000)]ししょう　と\nおんなじくらい　リスペクト　っスよ！",
+    "translation": "You’re seriously awesome!\nI wanna battle with you again!\\c\nI respect you as much as I\nrespect [VAR 0134(0000)]!"
+  },
+  {
+    "index": 96,
+    "key": "XY_Story_0225_0096",
+    "original": "わーい！　キミの　おかげ　だよ！\\c\nじゃあ　わたしは　この　きろくを\n[VAR 0134(0000)]さんに\\r\nじまん　しに　いってこよっと！",
+    "translation": "Yay! I owe it all to you!\\c\nWell, I’m gonna go to [VAR 0134(0000)]’s place\nto brag about this!"
+  },
+  {
+    "index": 97,
+    "key": "XY_Story_0225_0097",
+    "original": "アンタと　ウチ……\nふたりの　たましいが\\r\nみちびきだした　こたえ　やな……",
+    "translation": "You and I...\nOur two spirits led us to this answer..."
+  },
+  {
+    "index": 98,
+    "key": "XY_Story_0225_0098",
+    "original": "[VAR 0134(0000)]に\nおとらぬ　つよさ　でしたわよ！\\c\nまた　あなたと　タッグを　くんで\nさしあげても　よろしくってよ！",
+    "translation": "You were as strong as [VAR 0134(0000)]!\\c\nI wouldn’t mind teaming up with you again!"
+  },
+  {
+    "index": 99,
+    "key": "XY_Story_0225_0099",
+    "original": "え？　え？　いっちゃうんですか？\nそんな……　ボク　どうすれば……",
+    "translation": "Eh? Eh? Are you leaving?\nNo... What shall I..."
+  },
+  {
+    "index": 100,
+    "key": "XY_Story_0225_0100",
+    "original": "なんか　ようでも　あんのか？\nま　いいや　また　さそえよな！",
+    "translation": "Do you have some errands to run?\nOh well. Let’s battle together again!"
+  },
+  {
+    "index": 101,
+    "key": "XY_Story_0225_0101",
+    "original": "こんかいは　ここまで　ですか……\nそれでは　また　おあいしましょう……",
+    "translation": "So, we’re stopping here this time?\nAll right. See you again..."
+  },
+  {
+    "index": 102,
+    "key": "XY_Story_0225_0102",
+    "original": "オマエ　カエル……\nオレモ　カエル……",
+    "translation": "YOU GO HOME...\nI GO HOME..."
+  },
+  {
+    "index": 103,
+    "key": "XY_Story_0225_0103",
+    "original": "こんかいは　この　くらいで\nカンベンしといて　やるって　ことスね",
+    "translation": "Well, that wasn’t bad! Guess we should lay off of\nthem for a bit."
+  },
+  {
+    "index": 104,
+    "key": "XY_Story_0225_0104",
+    "original": "あれ？　もう　オシマイ　なの？\nなんか　ものたりない　かんじ！",
+    "translation": "What? Is that all?\nI could keep fighting!"
+  },
+  {
+    "index": 105,
+    "key": "XY_Story_0225_0105",
+    "original": "たましいが　つきたんか……\nしゃあないわ　また　こんどな……",
+    "translation": "Are you exhausted body and soul?\nOK, then, next time..."
+  },
+  {
+    "index": 106,
+    "key": "XY_Story_0225_0106",
+    "original": "どうしましたの？　いいところですのに\nおてあらいてきな　ごよう　ですの？",
+    "translation": "What’s the matter? We’re on a roll!\nDo you have to go to the restroom?"
+  },
+  {
+    "index": 107,
+    "key": "XY_Story_0225_0107",
+    "original": "それぞれ　めざす　ほうこうの　ちがう\nオレと　キミが　かみあえば\\r\nせかいの　だれにも　まけないだろうね",
+    "translation": "You and I have very different goals,\nbut if we come together and click,\\r\nnobody can beat us!"
+  },
+  {
+    "index": 108,
+    "key": "XY_Story_0225_0108",
+    "original": "うまく　かみあわなかったね\\c\nおたがいの　やりたいことが\nつかめないまま　エゴを　とおしたかな",
+    "translation": "We didn’t really click, did we?\\c\nDid our egos get in the way of understanding\nwhat the other wanted to do?"
+  },
+  {
+    "index": 109,
+    "key": "XY_Story_0225_0109",
+    "original": "ちがうからこそ　くみあわせたとき\nそれまでに　じぶんに　なかった\\r\nパワーや　スタイルが　あふれるね",
+    "translation": "It’s exactly because we’re so different,\nthat when we click, both of us have a power\\r\nand style we don’t have when we’re alone."
+  },
+  {
+    "index": 110,
+    "key": "XY_Story_0225_0110",
+    "original": "うーん……　そうだね\nざんねんだけど　おわりにしよう",
+    "translation": "That’s OK, I guess...\nIt’s a shame, but let’s call it quits."
+  },
+  {
+    "index": 111,
+    "key": "XY_Story_0225_0111",
+    "original": "おたがいを　リスペクトしあい\nベストを　つくせば\\c\nアナタと　アタシですもの\nだれにも　まけっこ　ないはず",
+    "translation": "If we both respect one another and\ndo our very best, no one will be able to beat us!"
+  },
+  {
+    "index": 112,
+    "key": "XY_Story_0225_0112",
+    "original": "けっかとしては　いまいちだけど\nアナタのこと　わかろうと　してたのよ",
+    "translation": "The battle may not have turned out great,\nbut I tried my best to get to know you better."
+  },
+  {
+    "index": 113,
+    "key": "XY_Story_0225_0113",
+    "original": "ポケモンと　こころを　つうじあわせ\nしょうりを　おさめるのも　すきだし\\c\nアナタと　いきを　あわせて\nかつのも　とっても　たのしいの",
+    "translation": "I really like fighting as one with my\nPokémon and winning battles.\\c\nI enjoyed working as a team\nwith you to win, too."
+  },
+  {
+    "index": 114,
+    "key": "XY_Story_0225_0114",
+    "original": "そうね……\nしかたないけど　おわり　よね",
+    "translation": "All right... Can’t be helped, I suppose.\nMight as well call it good."
+  },
+  {
+    "index": 115,
+    "key": "XY_Story_0225_0115",
+    "original": "[VAR 0189(0001)]となら\nなんだって　たのしいよね♪",
+    "translation": "If it’s with you, [VAR 0189(0001)],\neverything is fun! ♪"
+  },
+  {
+    "index": 116,
+    "key": "XY_Story_0225_0116",
+    "original": "あっ……　サナ\nこんどは　うまく　やるからね！",
+    "translation": "Oh... I’ll do better next time!"
+  },
+  {
+    "index": 117,
+    "key": "XY_Story_0225_0117",
+    "original": "[VAR 0189(0001)]の　おかげだね！\\c\nともだちが　すごいと\nじぶんまで　すごくなった　かんじ♪",
+    "translation": "[VAR 0189(0001)], you’re really great!\\c\nHaving amazing friends like you makes\nme feel like I’ve become great, too!♪"
+  },
+  {
+    "index": 118,
+    "key": "XY_Story_0225_0118",
+    "original": "むう……\nしょうがないな",
+    "translation": "Aww...\nIf you say so..."
+  },
+  {
+    "index": 119,
+    "key": "XY_Story_0225_0119",
+    "original": "わっ　[VAR 0189(0001)]と\nちからを　あわせるなら\\r\nまける　きが　しないよねえ",
+    "translation": "When I join forces with you, [VAR 0189(0001)],\nI feel like we can beat anybody!"
+  },
+  {
+    "index": 120,
+    "key": "XY_Story_0225_0120",
+    "original": "ごめんねえ\\c\nポケモンの　ムーブに　みとれて\nたたかいが　おろそか　だったかも",
+    "translation": "Sorry ’bout that!\\c\nThose cool Pokémon moves might’ve\ndistracted me from the battle a little..."
+  },
+  {
+    "index": 121,
+    "key": "XY_Story_0225_0121",
+    "original": "たくさん　たくさんの\nポケモンの　ムーブを　みたからねえ\\r\nぼく　おなかいっぱい　だよ",
+    "translation": "I saw tons and tons of Pokémon moves!\nI’ve had my fill for now!"
+  },
+  {
+    "index": 122,
+    "key": "XY_Story_0225_0122",
+    "original": "あれれ？　おわりに　するの？\nじゃあ　また　こんどだねえ",
+    "translation": "Hey what? Done already?\nSome other time, then, ’K?"
+  },
+  {
+    "index": 123,
+    "key": "XY_Story_0225_0123",
+    "original": "[VAR 0189(0001)]さん\\c\nずかんを　あつめて　えた　ちしき\nおひろめ　させてくださいね",
+    "translation": "[VAR 0189(0001)].\\c\nLet me demonstrate the knowledge I’ve\ngained from filling up the Pokédex."
+  },
+  {
+    "index": 124,
+    "key": "XY_Story_0225_0124",
+    "original": "よく　いわれることですが\\c\nちしきが　あることと\nじっせんで　うまく　できることは\\r\nぜんぜん　ちがうんですね……",
+    "translation": "I’ve heard it a lot, but...\\c\nIt’s one thing to know something,\nbut it’s another thing entirely\\r\nto put it to good use..."
+  },
+  {
+    "index": 125,
+    "key": "XY_Story_0225_0125",
+    "original": "[VAR 0189(0001)]さんは\nポケモンに　くわしいですね\\c\nうーん　ちがいますね\\c\nポケモンに　やさしいんです　きっと\nだから　うまく　たたかえるんです",
+    "translation": "[VAR 0189(0001)], you really\nknow a great deal about Pokémon.\\c\nActually, that’s not why you’re good, is it?\\c\nI’m sure the real reason you’re such a great\nbattler is that you’re kind to Pokémon."
+  },
+  {
+    "index": 126,
+    "key": "XY_Story_0225_0126",
+    "original": "えっ？　おわり　ですか？\\c\nこれから　ちょうしが　あがる……\nそんな　かんじ　でしたのに……",
+    "translation": "Oh? Done already?\\c\nAnd I thought we were just\nabout to really get going, too..."
+  },
+  {
+    "index": 127,
+    "key": "XY_Story_0225_0127",
+    "original": "あーあ　てんじょうさえ　なければ\nスカイバトルせんもんの　オイラも\\r\nちょうせん　できるんだけどなあ",
+    "translation": "Sigh... I do Sky Battles only.\nIf there were no roof, I could\\r\ntake on the challengers, too..."
+  },
+  {
+    "index": 128,
+    "key": "XY_Story_0225_0128",
+    "original": "2かいも　たたかわない　ひとの　ための\nかんらんスペースに　なってるんだよ\\c\nわたしも　ここで　けんがく　しててね\nかちのこる　ひとを　よそう　してるんだ",
+    "translation": "The second floor is a viewing area\nfor people who don’t battle.\\c\nI’m watching battles and guessing\nwho will make it to the end."
+  },
+  {
+    "index": 129,
+    "key": "XY_Story_0225_0129",
+    "original": "ボクも　かのじょと　みてるだけ\\c\nキミみたいな　チャレンジャーは\nしらないんだろう　けれどさ\\c\nただ　みてるだけの　かんらんしゃは\nにゅうじょうりょうを　とられるんだぜ",
+    "translation": "I’m just watching battles with my girlfriend.\\c\nChallengers like you don’t know this, but\nspectators have to pay an admission fee."
+  },
+  {
+    "index": 130,
+    "key": "XY_Story_0225_0130",
+    "original": "おぬしは　もう　バトルシャトレーヌの\nみなさまに　おあいに　なられたか？\\c\nバトルハウスの　オーナーにして\nつよく　かれんな　よんしまい！！\\c\nかちぬきバトルで　れんしょう　すれば\nわれらの　まえに　こうりん　されますぞ！\\c\nしょうせいの　おしシャトレーヌは\nもちろん　ローテーションバトルの\\r\nちょうじょ　ルミタンさま　いったく！！\\c\nひとめ　みれば　おぬしも　しょうせいの\nどうしに　なること　ひっし　ですぞ！",
+    "translation": "Have you already met the four\nBattle Chatelaines?\\c\nThey’re the owners of the Battle Maison.\nThey’re four strong yet elegant sisters!\\c\nIf you keep winning in battles,\nthey’ll appear in front of you!\\c\nMy favorite Chatelaine is, of course,\nthe first daughter, Mademoiselle Morgan,\\r\nwho specializes in Rotation Battles!\\r\nNo one else!\\c\nThe minute you see her, I guarantee that\nyou’ll feel the same way!"
+  },
+  {
+    "index": 131,
+    "key": "XY_Story_0225_0131",
+    "original": "しゃー",
+    "translation": "Hisssss"
+  },
+  {
+    "index": 132,
+    "key": "XY_Story_0225_0132",
+    "original": "ハァ？\nポケモン　げんきに　して　って？\\c\n……あのねえ　ごらんの　とおり\nわたし　いま　オフ　なんですけど？\\c\nわたし　だってさ　ポケセン　はなれりゃ\nフツーの　おんなのこ　なんだよ？\\c\nきょうはさ　ふだんの　しごとで\nたまりに　たまった　ストレスを\\r\nバトル　みて　はっさん　してるの\\c\nしごと　もどったら　ちゃんと　するし\nだからさ　きょうは　そっと　しといて？",
+    "translation": "Huh? Do you want me to restore\nyour Pokémon’s health?\\c\n...Listen. As you can see,\nI’m taking a day off today.\\c\nOnce I leave the Pokémon Center,\nI’m an ordinary girl, OK?\\c\nI’m quite stressed out from work.\nToday, I’m letting the stress out\\r\nby watching battles.\\c\nWhen I go back to work, I’ll do my job,\nso please leave me alone today, OK?"
+  },
+  {
+    "index": 133,
+    "key": "XY_Story_0225_0133",
+    "original": "くっ　くぬっ……　くぬぬぬぅ……\\c\nわが　めがみ　ルスワールじょう　が\nステージに　あらわれぬ……\\c\nあの　かよわき　すがたを　みぬことには\nあす　レジうつ　ゆびも　おどらぬ……\\c\nおたく　トレーナーで　あろう！！\nダブルバトルで　かちまくってくれぬか！\\c\nステージに　さく　ルスワールじょうを\nみぬことには　せっしゃ　かえれんのだっ！",
+    "translation": "Ugh...ugh...\\c\nMy muse, Mademoiselle Evelyn, won’t show up\non the stage...\\c\nIf I can’t see her dainty face, my fingers won’t\ndance on the cash register tomorrow...\\c\nYou! You’re a Trainer, right?\nPlease keep winning in Double Battles!\\c\nI can’t go home unless I see Mademoiselle\nEvelyn, who flourishes on the stage!"
+  },
+  {
+    "index": 134,
+    "key": "XY_Story_0225_0134",
+    "original": "スゴうで　トレーナーと　ポケモンの\nいっしみだれぬ　コンビネーション\\c\nここの　ポケモンしょうぶは　まさに\nしんけんしょうぶ　って　かんじです",
+    "translation": "Perfect combinations between\nstrong Trainers and Pokémon.\\c\nPokémon battles here are\nserious battles."
+  },
+  {
+    "index": 135,
+    "key": "XY_Story_0225_0135",
+    "original": "ボ……　ボクは　ですね\n[VAR 0134(0000)]さんの\\r\nでしに　なりたい　もの　です\\c\nがんばって　たたかい　ぬきますから\nごしどう　よろしく　おねがいしますね",
+    "translation": "I...I...want to be...\n[VAR 0134(0000)]’s apprentice.\\c\nI’ll do my best and battle it out,\nso, um...thank you in advance\\r\nfor your guidance."
+  },
+  {
+    "index": 136,
+    "key": "XY_Story_0225_0136",
+    "original": "オイラ　[VAR 0134(0000)]の\nツレに　なりたいと　おもってんだよな\\c\nまあ　それは　それとして\nきょうは　よろしく　たのむぜ！",
+    "translation": "I wanna be [VAR 0134(0000)]’s pal.\\c\nAnyway, let’s do our best today!"
+  },
+  {
+    "index": 137,
+    "key": "XY_Story_0225_0137",
+    "original": "[VAR 0134(0000)]の　なかまに\nなるべく　にちや　きたえているのだ\\c\nきょうは　トレーニング　がわりに\nここに　ちょうせん　するのだよ",
+    "translation": "I’m training every day to be\n[VAR 0134(0000)]’s friend.\\c\nToday, I’ll battle here\ninstead of training."
+  },
+  {
+    "index": 138,
+    "key": "XY_Story_0225_0138",
+    "original": "オレ　[VAR 0134(0000)]　ト\nマブダチ　ニ　ナレソウ……\\c\nデモ　キョウ　ハ　オレ\nオマエト　イッショ　タタカウ……",
+    "translation": "I think I can be [VAR 0134(0000)]’s\nBEST friend.\\c\nBut today, I will battle\nwith YOU..."
+  },
+  {
+    "index": 139,
+    "key": "XY_Story_0225_0139",
+    "original": "アタイ　[VAR 0134(0000)]の\nでし　に　なるのが　ドリーム　っス！\\c\nきょうは　しゅぎょうの　つもりで\nがんばるんで　おねがい　しまっス！",
+    "translation": "My dream is to be [VAR 0134(0000)]’s\napprentice!\\c\nToday, I use this battle as training\nand do my best!"
+  },
+  {
+    "index": 140,
+    "key": "XY_Story_0225_0140",
+    "original": "わたし　[VAR 0134(0000)]さんと\nしんみつな　かんけいに　なりたいんだ\\c\nここで　がんばれば　ふりむいて　くれる\nかも　しれないし　がんばっちゃうよ！",
+    "translation": "I want to have a close relationship\nwith [VAR 0134(0000)].\\c\nIf I do well here, I might get noticed.\nSo, I’ll get psyched up!"
+  },
+  {
+    "index": 141,
+    "key": "XY_Story_0225_0141",
+    "original": "ウチは　[VAR 0134(0000)]と\nたましいで　つながっとるような……\\r\nきずな　かんじとんのや……\\c\nいまも　[VAR 0134(0000)]の\nこえが　きこえる　きが　するで……\\c\nたたかえ　ってな……",
+    "translation": "I’m feeling that [VAR 0134(0000)]’s and\nmy minds are connected...\\r\nI feel the bond between us...\\c\nEven now, I feel I can hear\n[VAR 0134(0000)]’s voice, saying “Fight...”"
+  },
+  {
+    "index": 142,
+    "key": "XY_Story_0225_0142",
+    "original": "わたくし　[VAR 0134(0000)]と\nじき　しんゆうに　なると　しんじてますの\\c\nみらいの　ともに　はじぬよう　あなたを\nしょうりに　みちびいて　さしあげます！",
+    "translation": "I believe that [VAR 0134(0000)] and I\nwill be best friends very soon.\\c\nI will lead you to victory so\nI won’t disgrace my future friend!"
+  },
+  {
+    "index": 143,
+    "key": "XY_Story_0225_0143",
+    "original": "うう……　こんな　けっか　じゃ\n[VAR 0134(0000)]さん　に\\r\nでしいり　できない　ですよね",
+    "translation": "Hee... I can’t be [VAR 0134(0000)]’s\napprentice with such a result."
+  },
+  {
+    "index": 144,
+    "key": "XY_Story_0225_0144",
+    "original": "……こんな　ざま　じゃ\n[VAR 0134(0000)]は　オイラを\\r\nみとめてくれねえ　だろうな",
+    "translation": "With such a pathetic result,\n[VAR 0134(0000)] won’t approve me\\r\nas a pal."
+  },
+  {
+    "index": 145,
+    "key": "XY_Story_0225_0145",
+    "original": "ああ……　なんて　ことだ……\\c\nこんな　けっか　では\n[VAR 0134(0000)]に\\r\nみとめて　もらえない……",
+    "translation": "Ahh... This is terrible...\\c\nWith such a result, [VAR 0134(0000)]\nwon’t accept me as a friend..."
+  },
+  {
+    "index": 146,
+    "key": "XY_Story_0225_0146",
+    "original": "グムム……　モウ　ツカレタ……\n[VAR 0134(0000)]……\\r\nオレ　モウ　ハラヘッタゾ……",
+    "translation": "ARGH... I’m tired...\n[VAR 0134(0000)]...\\r\nI’m hungry..."
+  },
+  {
+    "index": 147,
+    "key": "XY_Story_0225_0147",
+    "original": "[VAR 0134(0000)]みたいに\nもっと　つよく　なりたい　っスね",
+    "translation": "I want to be strong just like\n[VAR 0134(0000)]."
+  },
+  {
+    "index": 148,
+    "key": "XY_Story_0225_0148",
+    "original": "[VAR 0134(0000)]さん　みたいに\nわたしも　つよかったら　よかったんだけど",
+    "translation": "I wish I could be strong like\n[VAR 0134(0000)]..."
+  },
+  {
+    "index": 149,
+    "key": "XY_Story_0225_0149",
+    "original": "[VAR 0134(0000)]の\nたましいの　こえを　かんじるわ……\\c\nもう　かえり　ってな……",
+    "translation": "I feel [VAR 0134(0000)]’s soulful voice\nsaying, “Go home...”"
+  },
+  {
+    "index": 150,
+    "key": "XY_Story_0225_0150",
+    "original": "[VAR 0134(0000)]……\nみらいの　ともに　かおむけ　できませんわ",
+    "translation": "[VAR 0134(0000)]... I’m too embarrassed\nto face my future friend."
+  },
+  {
+    "index": 151,
+    "key": "XY_Story_0225_0151",
+    "original": "ス……　スーパー　マルチに\nチャレンジできるように　なったぞ！\\c\n[VAR 0134(0000)]さん\nボクを　でしに　してくれますかね！",
+    "translation": "We...we can now challenge\nSuper Multi Battles!\\c\nI wonder if [VAR 0134(0000)] will\naccept me as an apprentice!"
+  },
+  {
+    "index": 152,
+    "key": "XY_Story_0225_0152",
+    "original": "マルチ　クリア　か……\nオレたち　いいコンビに　なれそうだな",
+    "translation": "We cleared Multi Battles...\nI think we can be a good team."
+  },
+  {
+    "index": 153,
+    "key": "XY_Story_0225_0153",
+    "original": "……わたしの　かつやくは　もちろん\nおうえん　してくれているで　あろう\\r\n[VAR 0134(0000)]の\\r\nおかげと　しか　いいようが　ないな……",
+    "translation": "Not only my great performance\nbut also [VAR 0134(0000)],\\r\nwho’s probably cheering for me,\\r\nbrought this awesome result..."
+  },
+  {
+    "index": 154,
+    "key": "XY_Story_0225_0154",
+    "original": "[VAR 0134(0000)]　クライ\nオレ　ツヨイ　ダロ？",
+    "translation": "I am as strong as\n[VAR 0134(0000)], RIGHT?"
+  },
+  {
+    "index": 155,
+    "key": "XY_Story_0225_0155",
+    "original": "[VAR 0134(0000)]ししょう……\nアタイの　こと　みてくれてたかな？",
+    "translation": "Teacher, [VAR 0134(0000)]...\nWere you watching me?"
+  },
+  {
+    "index": 156,
+    "key": "XY_Story_0225_0156",
+    "original": "[VAR 0134(0000)]さんに\nじまん　できる　けっか　かな？",
+    "translation": "I guess this is the result that I can\nbrag about to [VAR 0134(0000)]."
+  },
+  {
+    "index": 157,
+    "key": "XY_Story_0225_0157",
+    "original": "[VAR 0134(0000)]の\nたましいの　こえが　きこえるで……\\c\nおめでとさん　ってな……",
+    "translation": "I can hear [VAR 0134(0000)]’s soulful voice\nsaying, “Congratulations...”"
+  },
+  {
+    "index": 158,
+    "key": "XY_Story_0225_0158",
+    "original": "[VAR 0134(0000)]は\nとも　として　わたくしを\\r\nみとめてくれる　かしら？",
+    "translation": "I wonder if [VAR 0134(0000)] accepts\nme as a friend."
+  },
+  {
+    "index": 159,
+    "key": "XY_Story_0225_0159",
+    "original": "え？　え？　いっちゃうんですか？\nそんな……　ボク　どうすれば……",
+    "translation": "Eh? Eh? Are you leaving?\nNo... What shall I..."
+  },
+  {
+    "index": 160,
+    "key": "XY_Story_0225_0160",
+    "original": "なんか　ようでも　あんのか？\nま　いいや　また　さそえよな！",
+    "translation": "Do you have some errands to run?\nOh well. Let’s battle together again!"
+  },
+  {
+    "index": 161,
+    "key": "XY_Story_0225_0161",
+    "original": "こんかいは　ここまで　ですか……\nそれでは　また　おあいしましょう……",
+    "translation": "Are we going to stop here?\nAll right. See you again..."
+  },
+  {
+    "index": 162,
+    "key": "XY_Story_0225_0162",
+    "original": "オマエ　カエル……\nオレモ　カエル……",
+    "translation": "YOU GO HOME...\nI GO HOME..."
+  },
+  {
+    "index": 163,
+    "key": "XY_Story_0225_0163",
+    "original": "こんかいは　この　くらいで\nカンベンしといて　やるって　ことスね",
+    "translation": "Well, that wasn’t bad! Guess we should lay off of\nthem for a bit."
+  },
+  {
+    "index": 164,
+    "key": "XY_Story_0225_0164",
+    "original": "あれ？　もう　オシマイ　なの？\nなんか　ものたりない　かんじ！",
+    "translation": "What? Is that all?\nI could fight more!"
+  },
+  {
+    "index": 165,
+    "key": "XY_Story_0225_0165",
+    "original": "たましいが　つきたんか……\nしゃあないわ　また　こんどな……",
+    "translation": "Are you exhausted in body and mind?\nOK, then, next time..."
+  },
+  {
+    "index": 166,
+    "key": "XY_Story_0225_0166",
+    "original": "どうしましたの？　いいところですのに\nおてあらいてきな　ごよう　ですの？",
+    "translation": "What’s the matter? We’re on a roll!\nDo you have to go to the restroom?"
+  },
+  {
+    "index": 167,
+    "key": "XY_Story_0225_0167",
+    "original": "バトルシャトレーヌ\nラニュイさまの　とうじょう　です！",
+    "translation": "Here she comes,\nBattle Chatelaine Nita!"
+  },
+  {
+    "index": 168,
+    "key": "XY_Story_0225_0168",
+    "original": "バトルシャトレーヌ\nルスワールさまの　とうじょう　です！",
+    "translation": "Here she comes,\nBattle Chatelaine Evelyn!"
+  },
+  {
+    "index": 169,
+    "key": "XY_Story_0225_0169",
+    "original": "バトルシャトレーヌ\nラジュルネさまの　とうじょう　です！",
+    "translation": "Here she comes,\nBattle Chatelaine Dana!"
+  },
+  {
+    "index": 170,
+    "key": "XY_Story_0225_0170",
+    "original": "バトルシャトレーヌ\nルミタンさまの　とうじょう　です！",
+    "translation": "Here she comes,\nBattle Chatelaine Morgan!"
+  },
+  {
+    "index": 171,
+    "key": "XY_Story_0225_0171",
+    "original": "バトルシャトレーヌ\nルスワールさま　＆　ラジュルネさま\\r\nコンビの　とうじょう　です！",
+    "translation": "Here they come, Battle Chatelaines\nEvelyn and Dana!"
+  },
+  {
+    "index": 172,
+    "key": "XY_Story_0225_0172",
+    "original": "バトルシャトレーヌ\nルミタンさま　＆　ルスワールさま\\r\nコンビの　とうじょう　です！",
+    "translation": "Here they come, Battle Chatelaines\nMorgan and Evelyn!"
+  },
+  {
+    "index": 173,
+    "key": "XY_Story_0225_0173",
+    "original": "バトルシャトレーヌ\nルミタンさま　＆　ラニュイさま\\r\nコンビの　とうじょう　です！",
+    "translation": "Here they come, Battle Chatelaines\nMorgan and Nita!"
+  },
+  {
+    "index": 174,
+    "key": "XY_Story_0225_0174",
+    "original": "バトルシャトレーヌ\nラニュイさま　＆　ラジュルネさま\\r\nコンビの　とうじょう　です！",
+    "translation": "Here they come, Battle Chatelaines\nNita and Dana!"
+  },
+  {
+    "index": 175,
+    "key": "XY_Story_0225_0175",
+    "original": "おきゃくさま！\\c\nぜんかい　ちゃんと　レポートをかいて\nしゅうりょう　しませんでしたね？\\c\nもうしわけ　ありませんが　そのばあい\nちょうせんは　むこうと　なります",
+    "translation": "Excuse me!\\c\nYou didn’t save before you quit your\nchallenge last time.\\c\nI am sorry, but you’ll have to start\nyour challenge over again."
+  },
+  {
+    "index": 176,
+    "key": "XY_Story_0225_0176",
+    "original": "わたしは　バトルハウスの　きろくがかり\nあなたの　せいせき　みてみる？",
+    "translation": "I’m keeping records in the Battle Maison.\nDo you want to see your results?"
+  },
+  {
+    "index": 177,
+    "key": "XY_Story_0225_0177",
+    "original": "どの　せいせきを　みてみたい？",
+    "translation": "Which result do you want to see?"
+  },
+  {
+    "index": 178,
+    "key": "XY_Story_0225_0178",
+    "original": "げんざい　[VAR 0203(0000,0000)]れんしょう　ちゅう\nさいこう　きろく　[VAR 0203(0001,0000)]れんしょう",
+    "translation": "Current record: [VAR 0203(0000,002C)] straight win[VAR 1101(0000,0100)]s\nBest record: [VAR 0203(0001,002C)] straight win[VAR 1101(0001,0100)]s"
+  },
+  {
+    "index": 179,
+    "key": "XY_Story_0225_0179",
+    "original": "ローテーションバトル",
+    "translation": "Rotation Battle"
+  },
+  {
+    "index": 180,
+    "key": "XY_Story_0225_0180",
+    "original": "スーパーローテーションバトル",
+    "translation": "Super Rotation Battle"
+  },
+  {
+    "index": 181,
+    "key": "XY_Story_0225_0181",
+    "original": "むせんつうしん　が\nOFFに　なっています\\c\nむせんつうしん　を\nONに　してください",
+    "translation": "Wireless communication is currently disabled.\\c\nPlease push the wireless switch to enable\nwireless communication."
+  },
+  {
+    "index": 182,
+    "key": "XY_Story_0225_0182",
+    "original": "あいての　もっている　ポケモンと\nいっしょに　たたかうことは\\r\nできません",
+    "translation": "You can’t battle together with the Pokémon\nthat the other Trainer has."
+  },
+  {
+    "index": 183,
+    "key": "XY_Story_0225_0183",
+    "original": "この　あいてとは　いっしょに\nたたかうことは　できません",
+    "translation": "You can’t battle together with this Trainer."
+  }
+]

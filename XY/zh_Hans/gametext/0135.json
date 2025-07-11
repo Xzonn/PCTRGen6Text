@@ -1,0 +1,33 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Game_0135_0000",
+    "original": "[VAR 0202(0000)]",
+    "translation": "[VAR 0202(0000)]",
+    "trash": true
+  },
+  {
+    "index": 1,
+    "key": "XY_Game_0135_0001",
+    "original": "スキップ　しています！\nしばらく　おまちください",
+    "translation": "正在跳过录像……\n请稍等。"
+  },
+  {
+    "index": 2,
+    "key": "XY_Game_0135_0002",
+    "original": "ちゅうだん　しています！\nしばらく　おまちください",
+    "translation": "回放已被取消，\n请稍等。"
+  },
+  {
+    "index": 3,
+    "key": "XY_Game_0135_0003",
+    "original": "しょうぶの　じかんが　ながすぎるため\nさいせいを　ちゅうだん　します！",
+    "translation": "这场对战太长了，\n回放已被取消。"
+  },
+  {
+    "index": 4,
+    "key": "XY_Game_0135_0004",
+    "original": "データが　こわれているので\nさいせいを　ちゅうだん　します！",
+    "translation": "数据已损坏，回放已被取消。"
+  }
+]

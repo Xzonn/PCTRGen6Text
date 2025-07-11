@@ -1,0 +1,789 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Story_0132_0000",
+    "original": "ポケモンしょうぶ　かんげい！\nルールは　[VAR 01AC(0001)]！\\r\nと　かいてある\\c\nルールを　かきかえますか？",
+    "translation": "这上面写着这么的一段话：\\c\n“欢迎你前来进行宝可梦对战，现在\n　进行的是[VAR 01AC(0001)]。”\\c\n你想要更换一下对战种类吗？"
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Story_0132_0001",
+    "original": "シングルバトル",
+    "translation": "单打对战"
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Story_0132_0002",
+    "original": "ダブルバトル",
+    "translation": "双打对战"
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Story_0132_0003",
+    "original": "トリプルバトル",
+    "translation": "三打对战"
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Story_0132_0004",
+    "original": "ローテーションバトル",
+    "translation": "轮盘对战"
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Story_0132_0005",
+    "original": "さかさバトル",
+    "translation": "反转对战"
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Story_0132_0006",
+    "original": "かきかえない",
+    "translation": "不更换"
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Story_0132_0007",
+    "original": "ポケモンしょうぶの　ルールを\n[VAR 01AC(0001)]　に　かきかえた！",
+    "translation": "对战种类已经被更换为\n[VAR 01AC(0001)]了。"
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Story_0132_0008",
+    "original": "すでに　[VAR 01AC(0001)]　と\nかかれている！",
+    "translation": "现在的对战种类已经是\n[VAR 01AC(0001)]了。"
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Story_0132_0009",
+    "original": "ポケモンしょうぶ　かんげい！\nルールは　[VAR 01AC(0001)]！\\r\nと　かいてある",
+    "translation": "这上面写着这么的一段话：\\c\n“欢迎你前来进行宝可梦对战，现在\n　进行的是[VAR 01AC(0001)]。”"
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Story_0132_0010",
+    "original": "シングルバトル",
+    "translation": "单打对战"
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Story_0132_0011",
+    "original": "ダブルバトル",
+    "translation": "双打对战"
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Story_0132_0012",
+    "original": "トリプルバトル",
+    "translation": "三打对战"
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Story_0132_0013",
+    "original": "ローテーションバトル",
+    "translation": "轮盘对战"
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Story_0132_0014",
+    "original": "さかさバトル",
+    "translation": "反转对战"
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Story_0132_0015",
+    "original": "タイセン　レベル　ヲ\n[VAR 01AD(0002)]　ニ\\r\nセイゲン　チュウ……\\c\nそうさ　しますか？",
+    "translation": "现在的对战等级是[VAR 01AD(0002)]……\\c\n你想要更改对战等级吗？"
+  },
+  {
+    "index": 16,
+    "key": "ORAS_Story_0132_0016",
+    "original": "タイセン　レベル　ヲ\n[VAR 01AD(0002)]　ニ\\r\nセイゲン　シマシタ",
+    "translation": "对战等级已经被更改为\n[VAR 01AD(0002)]了。"
+  },
+  {
+    "index": 17,
+    "key": "ORAS_Story_0132_0017",
+    "original": "『ふしぎな　でんぱで　ポケモンしょうぶの\nレベルを　せいげん　します\\c\nへんこうしたい　せいげんを\nえらんで　ください\\c\nまた　レベル30フラット　や\nレベル50フラット　では　けいけんちが\\r\nもらえないので　ごちゅうい　ください』\\c\nと　かいてある！",
+    "translation": "这上面写着这么的一段话：\\c\n“在这里进行的对战中，宝可梦的等级将会\n　被一种不可思议的无线电波控制。\\c\n你就去选一个你最喜欢的\n对战等级吧。\\c\n友情提示，你要是选择将宝可梦的等级\n限制为30级或者50级的话。\\c\n那你在对战中就获得不了\n任何经验了。”"
+  },
+  {
+    "index": 18,
+    "key": "ORAS_Story_0132_0018",
+    "original": "スデニ　[VAR 01AD(0002)]　ニ\nセイゲン　シテイマス",
+    "translation": "对战等级已经被更改为\n[VAR 01AD(0002)]了。"
+  },
+  {
+    "index": 19,
+    "key": "ORAS_Story_0132_0019",
+    "original": "タイセン　レベル　ヲ\n[VAR 01AD(0002)]　ニ\\r\nセイゲン　チュウ\\c\n……と　かいてある！\nせつめいを　よみますか？",
+    "translation": "这上面写着这么的一段话：\\c\n“现在的对战等级是[VAR 01AD(0002)]。”\\c\n你想要阅读一下上面的介绍吗？"
+  },
+  {
+    "index": 20,
+    "key": "ORAS_Story_0132_0020",
+    "original": "『ふしぎな　でんぱで　ポケモンしょうぶの\nレベルを　せいげん　します\\c\nレベル30フラット　や　レベル50フラット　では\nけいけんちが　もらえないので\\r\nごちゅうい　ください』\\c\nと　かいてある！",
+    "translation": "这上面写着这么的一段话：\\c\n“在这里进行的对战中，宝可梦的等级将会\n　被一种不可思议的无线电波控制。\\c\n友情提示，你要是选择将宝可梦的等级\n限制为30级或者50级的话。\\c\n那你在对战中就获得不了\n任何经验了。”"
+  },
+  {
+    "index": 21,
+    "key": "ORAS_Story_0132_0021",
+    "original": "レベルむせいげん",
+    "translation": "无等级限制"
+  },
+  {
+    "index": 22,
+    "key": "ORAS_Story_0132_0022",
+    "original": "レベル30フラット",
+    "translation": "等级限制为30级"
+  },
+  {
+    "index": 23,
+    "key": "ORAS_Story_0132_0023",
+    "original": "レベル50フラット",
+    "translation": "等级限制为50级"
+  },
+  {
+    "index": 24,
+    "key": "ORAS_Story_0132_0024",
+    "original": "せつめいを　よむ",
+    "translation": "阅读一下介绍"
+  },
+  {
+    "index": 25,
+    "key": "ORAS_Story_0132_0025",
+    "original": "そうさしない",
+    "translation": "先算了吧"
+  },
+  {
+    "index": 26,
+    "key": "ORAS_Story_0132_0026",
+    "original": "レベルむせいげん",
+    "translation": "无等级限制"
+  },
+  {
+    "index": 27,
+    "key": "ORAS_Story_0132_0027",
+    "original": "レベル30フラット",
+    "translation": "等级限制为30级"
+  },
+  {
+    "index": 28,
+    "key": "ORAS_Story_0132_0028",
+    "original": "レベル50フラット",
+    "translation": "等级限制为50级"
+  },
+  {
+    "index": 29,
+    "key": "ORAS_Story_0132_0029",
+    "original": "[VAR 01AB(0003)]\nと　かいてある！\\c\nかきかえますか？",
+    "translation": "这上面写着这么的一段话：\\c\n“[VAR 01AB(0003)]”\\c\n你想要把上面的话改成别的吗？"
+  },
+  {
+    "index": 30,
+    "key": "ORAS_Story_0132_0030",
+    "original": "[VAR 01AB(0003)]\nと　かきました！",
+    "translation": "这上面的话被你改成\n“[VAR 01AB(0003)]”了。"
+  },
+  {
+    "index": 31,
+    "key": "ORAS_Story_0132_0031",
+    "original": "[VAR 01AB(0003)]\nと　かいてある！",
+    "translation": "这上面写着这么的一段话：\\c\n“[VAR 01AB(0003)]”"
+  },
+  {
+    "index": 32,
+    "key": "ORAS_Story_0132_0032",
+    "original": "[VAR 01AB(0004)]\\c\nかきかえますか？",
+    "translation": "这上面写着这么的一段话：\\c\n“[VAR 01AB(0004)]”\\c\n你想要把上面的话改成别的吗？"
+  },
+  {
+    "index": 33,
+    "key": "ORAS_Story_0132_0033",
+    "original": "[VAR 01AB(0004)]\\c\nと　かきかえた！",
+    "translation": "这上面的话被你改成\n“[VAR 01AB(0004)]”了。"
+  },
+  {
+    "index": 34,
+    "key": "ORAS_Story_0132_0034",
+    "original": "[VAR 01AB(0004)]",
+    "translation": "[VAR 01AB(0004)]",
+    "trash": true
+  },
+  {
+    "index": 35,
+    "key": "ORAS_Story_0132_0035",
+    "original": "でんきが　きえて　しまった！",
+    "translation": "灯已经被关上了。"
+  },
+  {
+    "index": 36,
+    "key": "ORAS_Story_0132_0036",
+    "original": "でんきが　ついた！",
+    "translation": "灯已经被打开了。"
+  },
+  {
+    "index": 37,
+    "key": "ORAS_Story_0132_0037",
+    "original": "さわったら　こわれそう！",
+    "translation": "这个东西好像一碰就坏了。"
+  },
+  {
+    "index": 38,
+    "key": "ORAS_Story_0132_0038",
+    "original": "いろの　ついた　ライトが\nあたりを　てらしている！",
+    "translation": "这附近全都在彩色灯光的\n照耀之下呢。"
+  },
+  {
+    "index": 39,
+    "key": "ORAS_Story_0132_0039",
+    "original": "[VAR 0100(0000)]　の　ジム！",
+    "translation": "这里就是[VAR 0100(0000)]的道馆了。"
+  },
+  {
+    "index": 40,
+    "key": "ORAS_Story_0132_0040",
+    "original": "[VAR 0100(0000)] 　の　さいこう　きろく\n[VAR 0202(0007)]　かい！\\c\nつっぱりますか？",
+    "translation": "[VAR 0100(0000)]在猛推君这的最高\n纪录是[VAR 0202(0007)]拳。\\c\n你想要挑战一下吗？\n"
+  },
+  {
+    "index": 41,
+    "key": "ORAS_Story_0132_0041",
+    "original": "よーい……\\c\nつっぱり　スタート！",
+    "translation": "准备好了吗？\\c\n挑战现在开始！"
+  },
+  {
+    "index": 42,
+    "key": "ORAS_Story_0132_0042",
+    "original": "タイムアップ！",
+    "translation": "时间到了！"
+  },
+  {
+    "index": 43,
+    "key": "ORAS_Story_0132_0043",
+    "original": "いま　つっぱった　かず\n[VAR 0202(0002)]　かい！\\r\nしんきろく　たっせい！",
+    "translation": "这次你一共打了猛推君[VAR 0202(0002)]拳呢，\n你已经破纪录了！"
+  },
+  {
+    "index": 44,
+    "key": "ORAS_Story_0132_0044",
+    "original": "いま　つっぱった　かず\n[VAR 0202(0002)]　かい！",
+    "translation": "这次你一共打了猛推君\n[VAR 0202(0002)]拳呢！"
+  },
+  {
+    "index": 45,
+    "key": "ORAS_Story_0132_0045",
+    "original": "[VAR 0100(0005)]　の　さいこう　きろくは\n[VAR 0202(0001)]　かい！\\c\n[VAR 0100(0000)]　の　さいこう　きろくは\n[VAR 0202(0007)]　かい！\\c\n[VAR 0100(0006)]の　かち！\\c\nつっぱりますか？",
+    "translation": "[VAR 0100(0005)]在猛推君这的最高\n纪录是[VAR 0202(0007)]拳。\\c\n而[VAR 0100(0000)]在猛推君这的最高\n纪录是[VAR 0202(0007)]拳。\\c\n是[VAR 0100(0006)]赢了。\\c\n你想要挑战一下吗？\n"
+  },
+  {
+    "index": 46,
+    "key": "ORAS_Story_0132_0046",
+    "original": "[VAR 0100(0005)]　の　さいこう　きろくは\n[VAR 0202(0001)]　かい！\\c\n[VAR 0100(0000)]　の　さいこう　きろくは\n[VAR 0202(0007)]　かい！\\c\nひきわけ！\\c\nつっぱりますか？",
+    "translation": "[VAR 0100(0005)]在猛推君这的最高\n纪录是[VAR 0202(0007)]拳。\\c\n而[VAR 0100(0000)]在猛推君这的最高\n纪录是[VAR 0202(0007)]拳。\\c\n两个人水平相当嘛。\\c\n你想要挑战一下吗？\n"
+  },
+  {
+    "index": 47,
+    "key": "ORAS_Story_0132_0047",
+    "original": "すきな　おんがくを　えらんで　ください\n……と　かいてある\\c\nおんがくを　へんこう　しますか？",
+    "translation": "这上面写着这么的一段话：\\c\n“请选择一首你最喜欢的音乐。”\\c\n你想要更换一下音乐吗？"
+  },
+  {
+    "index": 48,
+    "key": "ORAS_Story_0132_0048",
+    "original": "スピーカーから　きこえる\nおんがくが　かわった！",
+    "translation": "扬声器已经开始播放\n另一首音乐了。"
+  },
+  {
+    "index": 49,
+    "key": "ORAS_Story_0132_0049",
+    "original": "いま　ながれている　おんがくだ！",
+    "translation": "扬声器里播放的已经是\n这一首音乐了。"
+  },
+  {
+    "index": 50,
+    "key": "ORAS_Story_0132_0050",
+    "original": "おんがく１",
+    "translation": "音乐1"
+  },
+  {
+    "index": 51,
+    "key": "ORAS_Story_0132_0051",
+    "original": "おんがく２",
+    "translation": "音乐2"
+  },
+  {
+    "index": 52,
+    "key": "ORAS_Story_0132_0052",
+    "original": "おんがく３",
+    "translation": "音乐3"
+  },
+  {
+    "index": 53,
+    "key": "ORAS_Story_0132_0053",
+    "original": "おんがく４",
+    "translation": "音乐4"
+  },
+  {
+    "index": 54,
+    "key": "ORAS_Story_0132_0054",
+    "original": "おんがく５",
+    "translation": "音乐5"
+  },
+  {
+    "index": 55,
+    "key": "ORAS_Story_0132_0055",
+    "original": "かえない",
+    "translation": "算了吧"
+  },
+  {
+    "index": 56,
+    "key": "ORAS_Story_0132_0056",
+    "original": "ジュークBOX　だ！",
+    "translation": "这是一台自动电唱机。"
+  },
+  {
+    "index": 57,
+    "key": "ORAS_Story_0132_0057",
+    "original": "かたく　まかれた　わら　だ！\nポケモンの　わざなら　きれるかも？\\c\nいあいぎりで　きりますか？",
+    "translation": "这里有一捆稻草，它好像可以\n被宝可梦给切开呢。\\c\n你想要使用居合斩吗？"
+  },
+  {
+    "index": 58,
+    "key": "ORAS_Story_0132_0058",
+    "original": "かたく　まかれた　わら　だ！\nポケモンの　わざなら　きれるかも？",
+    "translation": "这里有一捆稻草，它好像可以\n被宝可梦给切开呢。"
+  },
+  {
+    "index": 59,
+    "key": "ORAS_Story_0132_0059",
+    "original": "みごとな　きりくち！",
+    "translation": "哇，切得可真好啊！"
+  },
+  {
+    "index": 60,
+    "key": "ORAS_Story_0132_0060",
+    "original": "……　……　……\n……　……　……\\c\n……　……　……\n……　……　……",
+    "translation": "……"
+  },
+  {
+    "index": 61,
+    "key": "ORAS_Story_0132_0061",
+    "original": "ふかふかの　ベッドだ！\nやすんで　いこう",
+    "translation": "这张床看起来好舒服啊，\n就稍微休息一下吧。"
+  },
+  {
+    "index": 62,
+    "key": "ORAS_Story_0132_0062",
+    "original": "よくみたら　おもちゃだ！\nほんもの　そっくり！",
+    "translation": "仔细一瞧才发现，这原来\n只是个玩具啊。\\c\n它看起来就像是个真正的\n电脑似的。"
+  },
+  {
+    "index": 63,
+    "key": "ORAS_Story_0132_0063",
+    "original": "ゴミばこの　なかは　からっぽ！",
+    "translation": "这个垃圾桶里什么也没有。"
+  },
+  {
+    "index": 64,
+    "key": "ORAS_Story_0132_0064",
+    "original": "りっぱな　しょうじょうだ！\\c\nちほうずかんの　かんせいを　たたえ\nここに　しょうめい　する\\r\n……と　かいてある！",
+    "translation": "这个奖状好像很厉害的样子，这上面\n写了这么的一段话：\\c\n“我们特此证明这位训练家已经\n　完成了区域图鉴。”"
+  },
+  {
+    "index": 65,
+    "key": "ORAS_Story_0132_0065",
+    "original": "りっぱな　しょうじょうだ！\\c\nぜんこくずかんの　かんせいを　たたえ\nここに　しょうめい　する\\r\n……と　かいてある！",
+    "translation": "这个奖状好像很厉害的样子，这上面\n写了这么的一段话：\\c\n“我们特此证明这位训练家已经\n　完成了全国图鉴。”"
+  },
+  {
+    "index": 66,
+    "key": "ORAS_Story_0132_0066",
+    "original": "りっぱな　しょうじょうだ！\\c\nときを　かけて　やってきた　ポケモンを\nたたえ　ここに　しょうめい　する\\r\n……と　かいてある！",
+    "translation": "这个奖状好像很厉害的样子，这上面\n写了这么的一段话：\\c\n“我们特此表彰这位训练家的宝可梦\n　穿越了时空来到了这里。”"
+  },
+  {
+    "index": 67,
+    "key": "ORAS_Story_0132_0067",
+    "original": "おもちゃの　テレビだ！\nほんもの　そっくり！",
+    "translation": "这是一台电视机模型，看上去\n好像就和真的似的。"
+  },
+  {
+    "index": 68,
+    "key": "ORAS_Story_0132_0068",
+    "original": "タネボー　みたいな　おもちゃの　テレビだ！\nなんだか　ころがりだしそう！？",
+    "translation": "这台电视机模型看起来就像是只橡实果似的，\n它好像也会滚来滚去呢。"
+  },
+  {
+    "index": 69,
+    "key": "ORAS_Story_0132_0069",
+    "original": "エネコ　みたいな　おもちゃの　テレビだ！\nなんだか　あるきだしそう！？",
+    "translation": "这台电视机模型看起来就像是只向尾喵似的，\n它好像也会走来走去呢。"
+  },
+  {
+    "index": 70,
+    "key": "ORAS_Story_0132_0070",
+    "original": "モンスターボールの　ポスターだ！",
+    "translation": "这张海报上画着一个\n精灵球呢。"
+  },
+  {
+    "index": 71,
+    "key": "ORAS_Story_0132_0071",
+    "original": "キモリの　ポスターだ！",
+    "translation": "这张海报上画着一只\n木守宫呢。"
+  },
+  {
+    "index": 72,
+    "key": "ORAS_Story_0132_0072",
+    "original": "アチャモの　ポスターだ！",
+    "translation": "这张海报上画着一只\n火稚鸡呢。"
+  },
+  {
+    "index": 73,
+    "key": "ORAS_Story_0132_0073",
+    "original": "ミズゴロウの　ポスターだ！",
+    "translation": "这张海报上画着一只\n水跃鱼呢。"
+  },
+  {
+    "index": 74,
+    "key": "ORAS_Story_0132_0074",
+    "original": "ルリリの　ポスターだ！",
+    "translation": "这张海报上画着一只\n露力丽呢。"
+  },
+  {
+    "index": 75,
+    "key": "ORAS_Story_0132_0075",
+    "original": "ピカチュウ　と　ピチューだ！",
+    "translation": "这张海报上画着一只皮卡丘\n和一只皮丘呢。"
+  },
+  {
+    "index": 76,
+    "key": "ORAS_Story_0132_0076",
+    "original": "ハブネークの　ポスターだ！",
+    "translation": "这张海报上画着一只\n饭匙蛇呢。"
+  },
+  {
+    "index": 77,
+    "key": "ORAS_Story_0132_0077",
+    "original": "ジーランスの　ポスターだ！",
+    "translation": "这张海报上画着一只\n古空棘鱼呢。"
+  },
+  {
+    "index": 78,
+    "key": "ORAS_Story_0132_0078",
+    "original": "キャモメの　ポスターだ！",
+    "translation": "这张海报上画着一只\n长翅鸥呢。"
+  },
+  {
+    "index": 79,
+    "key": "ORAS_Story_0132_0079",
+    "original": "ムチュールの　ポスターだ！",
+    "translation": "这张海报上画着一只\n迷唇娃呢。"
+  },
+  {
+    "index": 80,
+    "key": "ORAS_Story_0132_0080",
+    "original": "りっぱな　かけじくだ！\nどうどうと　グラードンが　えがかれている！",
+    "translation": "这个卷轴好像很了不起呢，它把固拉多的\n雄姿完美地描绘了出来。"
+  },
+  {
+    "index": 81,
+    "key": "ORAS_Story_0132_0081",
+    "original": "りっぱな　かけじくだ！\nどうどうと　カイオーガが　えがかれている！",
+    "translation": "这个卷轴好像很了不起呢，它把盖欧卡的\n英姿完美地描绘了出来。"
+  },
+  {
+    "index": 82,
+    "key": "ORAS_Story_0132_0082",
+    "original": "りっぱな　かけじくだ！\nどうどうと　レックウザが　えがかれている！",
+    "translation": "这个卷轴好像很了不起呢，它把烈空坐的\n英姿完美地描绘了出来。"
+  },
+  {
+    "index": 83,
+    "key": "ORAS_Story_0132_0083",
+    "original": "りっぱな　かけじくだ！\nパパの　ジムで　みたことがある！",
+    "translation": "这个卷轴好像很了不起呢，它和老爸\n道馆里的卷轴一模一样。"
+  },
+  {
+    "index": 84,
+    "key": "ORAS_Story_0132_0084",
+    "original": "ピチューの　ぬいぐるみだ！",
+    "translation": "这是一个皮丘玩偶。"
+  },
+  {
+    "index": 85,
+    "key": "ORAS_Story_0132_0085",
+    "original": "ピカチュウの　ぬいぐるみだ！",
+    "translation": "这是一个皮卡丘玩偶。"
+  },
+  {
+    "index": 86,
+    "key": "ORAS_Story_0132_0086",
+    "original": "マリルの　ぬいぐるみだ！",
+    "translation": "这是一个玛力露玩偶。"
+  },
+  {
+    "index": 87,
+    "key": "ORAS_Story_0132_0087",
+    "original": "トゲピーの　ぬいぐるみだ！",
+    "translation": "这是一个波克比玩偶。"
+  },
+  {
+    "index": 88,
+    "key": "ORAS_Story_0132_0088",
+    "original": "ヒノアラシの　ぬいぐるみだ！",
+    "translation": "这是一个火球鼠玩偶。"
+  },
+  {
+    "index": 89,
+    "key": "ORAS_Story_0132_0089",
+    "original": "チコリータの　ぬいぐるみだ！",
+    "translation": "这是一个菊草叶玩偶。"
+  },
+  {
+    "index": 90,
+    "key": "ORAS_Story_0132_0090",
+    "original": "ワニノコの　ぬいぐるみだ！",
+    "translation": "这是一个小锯鳄玩偶。"
+  },
+  {
+    "index": 91,
+    "key": "ORAS_Story_0132_0091",
+    "original": "プリンの　ぬいぐるみだ！",
+    "translation": "这是一个胖丁玩偶。"
+  },
+  {
+    "index": 92,
+    "key": "ORAS_Story_0132_0092",
+    "original": "ニャースの　ぬいぐるみだ！",
+    "translation": "这是一个喵喵玩偶。"
+  },
+  {
+    "index": 93,
+    "key": "ORAS_Story_0132_0093",
+    "original": "ピッピの　ぬいぐるみだ！",
+    "translation": "这是一个皮皮玩偶。"
+  },
+  {
+    "index": 94,
+    "key": "ORAS_Story_0132_0094",
+    "original": "メタモンの　ぬいぐるみだ！",
+    "translation": "这是一个百变怪玩偶。"
+  },
+  {
+    "index": 95,
+    "key": "ORAS_Story_0132_0095",
+    "original": "ムチュールの　ぬいぐるみだ！",
+    "translation": "这是一个迷唇娃玩偶。"
+  },
+  {
+    "index": 96,
+    "key": "ORAS_Story_0132_0096",
+    "original": "キモリの　ぬいぐるみだ！",
+    "translation": "这是一个木守宫玩偶。"
+  },
+  {
+    "index": 97,
+    "key": "ORAS_Story_0132_0097",
+    "original": "アチャモの　ぬいぐるみだ！",
+    "translation": "这是一个火稚鸡玩偶。"
+  },
+  {
+    "index": 98,
+    "key": "ORAS_Story_0132_0098",
+    "original": "ミズゴロウの　ぬいぐるみだ！",
+    "translation": "这是一个水跃鱼玩偶。"
+  },
+  {
+    "index": 99,
+    "key": "ORAS_Story_0132_0099",
+    "original": "ヨマワルの　ぬいぐるみだ！",
+    "translation": "这是一个夜巡灵玩偶。"
+  },
+  {
+    "index": 100,
+    "key": "ORAS_Story_0132_0100",
+    "original": "ソーナノの　ぬいぐるみだ！",
+    "translation": "这是一个小果然玩偶。"
+  },
+  {
+    "index": 101,
+    "key": "ORAS_Story_0132_0101",
+    "original": "ヤジロンの　ぬいぐるみだ！",
+    "translation": "这是一个天秤偶玩偶。"
+  },
+  {
+    "index": 102,
+    "key": "ORAS_Story_0132_0102",
+    "original": "カクレオンの　ぬいぐるみだ！",
+    "translation": "这是一个变隐龙玩偶。"
+  },
+  {
+    "index": 103,
+    "key": "ORAS_Story_0132_0103",
+    "original": "ルリリの　ぬいぐるみだ！",
+    "translation": "这是一个露力丽玩偶。"
+  },
+  {
+    "index": 104,
+    "key": "ORAS_Story_0132_0104",
+    "original": "エネコの　ぬいぐるみだ！",
+    "translation": "这是一个向尾喵玩偶。"
+  },
+  {
+    "index": 105,
+    "key": "ORAS_Story_0132_0105",
+    "original": "チルットの　ぬいぐるみだ！",
+    "translation": "这是一个青绵鸟玩偶。"
+  },
+  {
+    "index": 106,
+    "key": "ORAS_Story_0132_0106",
+    "original": "ゴクリンの　ぬいぐるみだ！",
+    "translation": "这是一个溶食兽玩偶。"
+  },
+  {
+    "index": 107,
+    "key": "ORAS_Story_0132_0107",
+    "original": "ハスボーの　ぬいぐるみだ！",
+    "translation": "这是一个莲叶童子玩偶。"
+  },
+  {
+    "index": 108,
+    "key": "ORAS_Story_0132_0108",
+    "original": "タネボーの　ぬいぐるみだ！",
+    "translation": "这是一个橡实果玩偶。"
+  },
+  {
+    "index": 109,
+    "key": "ORAS_Story_0132_0109",
+    "original": "みがわり　にんぎょうだ！",
+    "translation": "这是一个替身玩偶。"
+  },
+  {
+    "index": 110,
+    "key": "ORAS_Story_0132_0110",
+    "original": "カビゴンの　ぬいぐるみだ！",
+    "translation": "这是一个卡比兽玩偶。"
+  },
+  {
+    "index": 111,
+    "key": "ORAS_Story_0132_0111",
+    "original": "サイドンの　ぬいぐるみだ！",
+    "translation": "这是一个钻角犀兽玩偶。"
+  },
+  {
+    "index": 112,
+    "key": "ORAS_Story_0132_0112",
+    "original": "ラプラスの　ぬいぐるみだ！",
+    "translation": "这是一个拉普拉斯玩偶。"
+  },
+  {
+    "index": 113,
+    "key": "ORAS_Story_0132_0113",
+    "original": "フシギバナの　ぬいぐるみだ！",
+    "translation": "这是一个妙蛙花玩偶。"
+  },
+  {
+    "index": 114,
+    "key": "ORAS_Story_0132_0114",
+    "original": "リザードンの　ぬいぐるみだ！",
+    "translation": "这是一个喷火龙玩偶。"
+  },
+  {
+    "index": 115,
+    "key": "ORAS_Story_0132_0115",
+    "original": "カメックスの　ぬいぐるみだ！",
+    "translation": "这是一个水箭龟玩偶。"
+  },
+  {
+    "index": 116,
+    "key": "ORAS_Story_0132_0116",
+    "original": "ホエルコの　ぬいぐるみだ！",
+    "translation": "这是一个吼吼鲸玩偶。"
+  },
+  {
+    "index": 117,
+    "key": "ORAS_Story_0132_0117",
+    "original": "レジアイスの　ぬいぐるみだ！",
+    "translation": "这是一个雷吉艾斯玩偶。"
+  },
+  {
+    "index": 118,
+    "key": "ORAS_Story_0132_0118",
+    "original": "レジロックの　ぬいぐるみだ！",
+    "translation": "这是一个雷吉洛克玩偶。"
+  },
+  {
+    "index": 119,
+    "key": "ORAS_Story_0132_0119",
+    "original": "レジスチルの　ぬいぐるみだ！",
+    "translation": "这是一个雷吉斯奇鲁玩偶。"
+  },
+  {
+    "index": 120,
+    "key": "ORAS_Story_0132_0120",
+    "original": "カクレオンの　ぬいぐるみだ！\nさわると　とうめいに　なるみたい！",
+    "translation": "这是一个变隐龙玩偶，它好像\n一摸就会消失。"
+  },
+  {
+    "index": 121,
+    "key": "ORAS_Story_0132_0121",
+    "original": "カクレオンの　ぬいぐるみが\nあらわれた！",
+    "translation": "变隐龙玩偶又出现了呢。"
+  },
+  {
+    "index": 122,
+    "key": "ORAS_Story_0132_0122",
+    "original": "なんだか　あやしい　きかい！\nいまは　まだ　つかえない　みたい……",
+    "translation": "这个机器看起来有点怪怪的，它现在\n好像还不能用呢……"
+  },
+  {
+    "index": 123,
+    "key": "ORAS_Story_0132_0123",
+    "original": "レベルブレイカーだ！\nきどう　しますか？",
+    "translation": "这是一台等级切断器，你想要\n把它打开吗？"
+  },
+  {
+    "index": 124,
+    "key": "ORAS_Story_0132_0124",
+    "original": "レベルブレイカーを\nていし　させますか？",
+    "translation": "你想要把等级切断器关掉吗？"
+  },
+  {
+    "index": 125,
+    "key": "ORAS_Story_0132_0125",
+    "original": "レベルブレイカーが　きどうした！\\c\nしょうぶする　あいての　てもちレベルに\nせいげんが　なくなった！",
+    "translation": "等级切断器已开启。\\c\n对方训练家的宝可梦已经\n没有等级限制了。"
+  },
+  {
+    "index": 126,
+    "key": "ORAS_Story_0132_0126",
+    "original": "レベルブレイカーが　ていしした！\\c\nしょうぶする　あいての　てもちレベルに\nせいげんが　あたえられた！",
+    "translation": "等级切断器已关闭。\\c\n对方训练家的宝可梦开始\n有等级限制了。"
+  },
+  {
+    "index": 127,
+    "key": "ORAS_Story_0132_0127",
+    "original": "おとしあなに　はまった！",
+    "translation": "你掉到陷阱里了。"
+  },
+  {
+    "index": 128,
+    "key": "ORAS_Story_0132_0128",
+    "original": "おんがく６",
+    "translation": "音乐6"
+  },
+  {
+    "index": 129,
+    "key": "ORAS_Story_0132_0129",
+    "original": "おんがく７",
+    "translation": "音乐7"
+  },
+  {
+    "index": 130,
+    "key": "ORAS_Story_0132_0130",
+    "original": "ならさない",
+    "translation": "不放音乐"
+  }
+]

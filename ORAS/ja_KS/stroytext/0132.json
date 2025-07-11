@@ -1,0 +1,789 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Story_0132_0000",
+    "original": "ポケモンしょうぶ　かんげい！\nルールは　[VAR 01AC(0001)]！\\r\nと　かいてある\\c\nルールを　かきかえますか？",
+    "translation": "ポケモン勝負　歓迎！\nルールは　[VAR 01AC(0001)]！\\r\nと　書いてある\\c\nルールを　書き換えますか？"
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Story_0132_0001",
+    "original": "シングルバトル",
+    "translation": "シングルバトル"
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Story_0132_0002",
+    "original": "ダブルバトル",
+    "translation": "ダブルバトル"
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Story_0132_0003",
+    "original": "トリプルバトル",
+    "translation": "トリプルバトル"
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Story_0132_0004",
+    "original": "ローテーションバトル",
+    "translation": "ローテーションバトル"
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Story_0132_0005",
+    "original": "さかさバトル",
+    "translation": "さかさバトル"
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Story_0132_0006",
+    "original": "かきかえない",
+    "translation": "書き換えない"
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Story_0132_0007",
+    "original": "ポケモンしょうぶの　ルールを\n[VAR 01AC(0001)]　に　かきかえた！",
+    "translation": "ポケモン勝負の　ルールを\n[VAR 01AC(0001)]　に　書き換えた！"
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Story_0132_0008",
+    "original": "すでに　[VAR 01AC(0001)]　と\nかかれている！",
+    "translation": "すでに　[VAR 01AC(0001)]　と\n書かれている！"
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Story_0132_0009",
+    "original": "ポケモンしょうぶ　かんげい！\nルールは　[VAR 01AC(0001)]！\\r\nと　かいてある",
+    "translation": "ポケモン勝負　歓迎！\nルールは　[VAR 01AC(0001)]！\\r\nと　書いてある"
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Story_0132_0010",
+    "original": "シングルバトル",
+    "translation": "シングルバトル"
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Story_0132_0011",
+    "original": "ダブルバトル",
+    "translation": "ダブルバトル"
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Story_0132_0012",
+    "original": "トリプルバトル",
+    "translation": "トリプルバトル"
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Story_0132_0013",
+    "original": "ローテーションバトル",
+    "translation": "ローテーションバトル"
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Story_0132_0014",
+    "original": "さかさバトル",
+    "translation": "さかさバトル"
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Story_0132_0015",
+    "original": "タイセン　レベル　ヲ\n[VAR 01AD(0002)]　ニ\\r\nセイゲン　チュウ……\\c\nそうさ　しますか？",
+    "translation": "対戦　レベル　ヲ\n[VAR 01AD(0002)]　ニ\\r\n制限中……\\c\n操作　しますか？"
+  },
+  {
+    "index": 16,
+    "key": "ORAS_Story_0132_0016",
+    "original": "タイセン　レベル　ヲ\n[VAR 01AD(0002)]　ニ\\r\nセイゲン　シマシタ",
+    "translation": "対戦　レベル　ヲ\n[VAR 01AD(0002)]　ニ\\r\n制限　シマシタ"
+  },
+  {
+    "index": 17,
+    "key": "ORAS_Story_0132_0017",
+    "original": "『ふしぎな　でんぱで　ポケモンしょうぶの\nレベルを　せいげん　します\\c\nへんこうしたい　せいげんを\nえらんで　ください\\c\nまた　レベル30フラット　や\nレベル50フラット　では　けいけんちが\\r\nもらえないので　ごちゅうい　ください』\\c\nと　かいてある！",
+    "translation": "『不思議な　電波で　ポケモン勝負の\nレベルを　制限　します\\c\n変更したい　制限を\n選んで　ください\\c\nまた　レベル30フラット　や\nレベル50フラット　では　経験値が\\r\nもらえないので　ご注意　ください』\\c\nと　書いてある！"
+  },
+  {
+    "index": 18,
+    "key": "ORAS_Story_0132_0018",
+    "original": "スデニ　[VAR 01AD(0002)]　ニ\nセイゲン　シテイマス",
+    "translation": "スデニ　[VAR 01AD(0002)]　ニ\n制限　シテイマス"
+  },
+  {
+    "index": 19,
+    "key": "ORAS_Story_0132_0019",
+    "original": "タイセン　レベル　ヲ\n[VAR 01AD(0002)]　ニ\\r\nセイゲン　チュウ\\c\n……と　かいてある！\nせつめいを　よみますか？",
+    "translation": "対戦　レベル　ヲ\n[VAR 01AD(0002)]　ニ\\r\n制限中\\c\n……と　書いてある！\n説明を　読みますか？"
+  },
+  {
+    "index": 20,
+    "key": "ORAS_Story_0132_0020",
+    "original": "『ふしぎな　でんぱで　ポケモンしょうぶの\nレベルを　せいげん　します\\c\nレベル30フラット　や　レベル50フラット　では\nけいけんちが　もらえないので\\r\nごちゅうい　ください』\\c\nと　かいてある！",
+    "translation": "『不思議な　電波で　ポケモン勝負の\nレベルを　制限　します\\c\nレベル30フラット　や　レベル50フラット　では\n経験値が　もらえないので\\r\nご注意　ください』\\c\nと　書いてある！"
+  },
+  {
+    "index": 21,
+    "key": "ORAS_Story_0132_0021",
+    "original": "レベルむせいげん",
+    "translation": "レベル無制限"
+  },
+  {
+    "index": 22,
+    "key": "ORAS_Story_0132_0022",
+    "original": "レベル30フラット",
+    "translation": "レベル30フラット"
+  },
+  {
+    "index": 23,
+    "key": "ORAS_Story_0132_0023",
+    "original": "レベル50フラット",
+    "translation": "レベル50フラット"
+  },
+  {
+    "index": 24,
+    "key": "ORAS_Story_0132_0024",
+    "original": "せつめいを　よむ",
+    "translation": "説明を　読む"
+  },
+  {
+    "index": 25,
+    "key": "ORAS_Story_0132_0025",
+    "original": "そうさしない",
+    "translation": "操作しない"
+  },
+  {
+    "index": 26,
+    "key": "ORAS_Story_0132_0026",
+    "original": "レベルむせいげん",
+    "translation": "レベル無制限"
+  },
+  {
+    "index": 27,
+    "key": "ORAS_Story_0132_0027",
+    "original": "レベル30フラット",
+    "translation": "レベル30フラット"
+  },
+  {
+    "index": 28,
+    "key": "ORAS_Story_0132_0028",
+    "original": "レベル50フラット",
+    "translation": "レベル50フラット"
+  },
+  {
+    "index": 29,
+    "key": "ORAS_Story_0132_0029",
+    "original": "[VAR 01AB(0003)]\nと　かいてある！\\c\nかきかえますか？",
+    "translation": "[VAR 01AB(0003)]\nと　書いてある！\\c\n書き換えますか？"
+  },
+  {
+    "index": 30,
+    "key": "ORAS_Story_0132_0030",
+    "original": "[VAR 01AB(0003)]\nと　かきました！",
+    "translation": "[VAR 01AB(0003)]\nと　書きました！"
+  },
+  {
+    "index": 31,
+    "key": "ORAS_Story_0132_0031",
+    "original": "[VAR 01AB(0003)]\nと　かいてある！",
+    "translation": "[VAR 01AB(0003)]\nと　書いてある！"
+  },
+  {
+    "index": 32,
+    "key": "ORAS_Story_0132_0032",
+    "original": "[VAR 01AB(0004)]\\c\nかきかえますか？",
+    "translation": "[VAR 01AB(0004)]\\c\n書き換えますか？"
+  },
+  {
+    "index": 33,
+    "key": "ORAS_Story_0132_0033",
+    "original": "[VAR 01AB(0004)]\\c\nと　かきかえた！",
+    "translation": "[VAR 01AB(0004)]\\c\nと　書き換えた！"
+  },
+  {
+    "index": 34,
+    "key": "ORAS_Story_0132_0034",
+    "original": "[VAR 01AB(0004)]",
+    "translation": "[VAR 01AB(0004)]",
+    "trash": true
+  },
+  {
+    "index": 35,
+    "key": "ORAS_Story_0132_0035",
+    "original": "でんきが　きえて　しまった！",
+    "translation": "電気が　消えて　しまった！"
+  },
+  {
+    "index": 36,
+    "key": "ORAS_Story_0132_0036",
+    "original": "でんきが　ついた！",
+    "translation": "電気が　点いた！"
+  },
+  {
+    "index": 37,
+    "key": "ORAS_Story_0132_0037",
+    "original": "さわったら　こわれそう！",
+    "translation": "触ったら　壊れそう！"
+  },
+  {
+    "index": 38,
+    "key": "ORAS_Story_0132_0038",
+    "original": "いろの　ついた　ライトが\nあたりを　てらしている！",
+    "translation": "色の　ついた　ライトが\nあたりを　照らしている！"
+  },
+  {
+    "index": 39,
+    "key": "ORAS_Story_0132_0039",
+    "original": "[VAR 0100(0000)]　の　ジム！",
+    "translation": "[VAR 0100(0000)]　の　ジム！"
+  },
+  {
+    "index": 40,
+    "key": "ORAS_Story_0132_0040",
+    "original": "[VAR 0100(0000)] 　の　さいこう　きろく\n[VAR 0202(0007)]　かい！\\c\nつっぱりますか？",
+    "translation": "[VAR 0100(0000)] 　の　最高　記録\n[VAR 0202(0007)]　回！\\c\nつっぱりますか？"
+  },
+  {
+    "index": 41,
+    "key": "ORAS_Story_0132_0041",
+    "original": "よーい……\\c\nつっぱり　スタート！",
+    "translation": "よーい……\\c\nつっぱり　スタート！"
+  },
+  {
+    "index": 42,
+    "key": "ORAS_Story_0132_0042",
+    "original": "タイムアップ！",
+    "translation": "タイムアップ！"
+  },
+  {
+    "index": 43,
+    "key": "ORAS_Story_0132_0043",
+    "original": "いま　つっぱった　かず\n[VAR 0202(0002)]　かい！\\r\nしんきろく　たっせい！",
+    "translation": "いま　つっぱった　数\n[VAR 0202(0002)]　回！\\r\n新記録　たっせい！"
+  },
+  {
+    "index": 44,
+    "key": "ORAS_Story_0132_0044",
+    "original": "いま　つっぱった　かず\n[VAR 0202(0002)]　かい！",
+    "translation": "いま　つっぱった　数\n[VAR 0202(0002)]　回！"
+  },
+  {
+    "index": 45,
+    "key": "ORAS_Story_0132_0045",
+    "original": "[VAR 0100(0005)]　の　さいこう　きろくは\n[VAR 0202(0001)]　かい！\\c\n[VAR 0100(0000)]　の　さいこう　きろくは\n[VAR 0202(0007)]　かい！\\c\n[VAR 0100(0006)]の　かち！\\c\nつっぱりますか？",
+    "translation": "[VAR 0100(0005)]　の　最高　記録は\n[VAR 0202(0001)]　回！\\c\n[VAR 0100(0000)]　の　最高　記録は\n[VAR 0202(0007)]　回！\\c\n[VAR 0100(0006)]の　勝ち！\\c\nつっぱりますか？"
+  },
+  {
+    "index": 46,
+    "key": "ORAS_Story_0132_0046",
+    "original": "[VAR 0100(0005)]　の　さいこう　きろくは\n[VAR 0202(0001)]　かい！\\c\n[VAR 0100(0000)]　の　さいこう　きろくは\n[VAR 0202(0007)]　かい！\\c\nひきわけ！\\c\nつっぱりますか？",
+    "translation": "[VAR 0100(0005)]　の　最高　記録は\n[VAR 0202(0001)]　回！\\c\n[VAR 0100(0000)]　の　最高　記録は\n[VAR 0202(0007)]　回！\\c\n引き分け！\\c\nつっぱりますか？"
+  },
+  {
+    "index": 47,
+    "key": "ORAS_Story_0132_0047",
+    "original": "すきな　おんがくを　えらんで　ください\n……と　かいてある\\c\nおんがくを　へんこう　しますか？",
+    "translation": "好きな　音楽を　選んで　ください\n……と　書いてある\\c\n音楽を　変更　しますか？"
+  },
+  {
+    "index": 48,
+    "key": "ORAS_Story_0132_0048",
+    "original": "スピーカーから　きこえる\nおんがくが　かわった！",
+    "translation": "スピーカーから　聴こえる\n音楽が　変わった！"
+  },
+  {
+    "index": 49,
+    "key": "ORAS_Story_0132_0049",
+    "original": "いま　ながれている　おんがくだ！",
+    "translation": "今　流れている　音楽だ！"
+  },
+  {
+    "index": 50,
+    "key": "ORAS_Story_0132_0050",
+    "original": "おんがく１",
+    "translation": "音楽１"
+  },
+  {
+    "index": 51,
+    "key": "ORAS_Story_0132_0051",
+    "original": "おんがく２",
+    "translation": "音楽２"
+  },
+  {
+    "index": 52,
+    "key": "ORAS_Story_0132_0052",
+    "original": "おんがく３",
+    "translation": "音楽３"
+  },
+  {
+    "index": 53,
+    "key": "ORAS_Story_0132_0053",
+    "original": "おんがく４",
+    "translation": "音楽４"
+  },
+  {
+    "index": 54,
+    "key": "ORAS_Story_0132_0054",
+    "original": "おんがく５",
+    "translation": "音楽５"
+  },
+  {
+    "index": 55,
+    "key": "ORAS_Story_0132_0055",
+    "original": "かえない",
+    "translation": "変えない"
+  },
+  {
+    "index": 56,
+    "key": "ORAS_Story_0132_0056",
+    "original": "ジュークBOX　だ！",
+    "translation": "ジュークBOX　だ！"
+  },
+  {
+    "index": 57,
+    "key": "ORAS_Story_0132_0057",
+    "original": "かたく　まかれた　わら　だ！\nポケモンの　わざなら　きれるかも？\\c\nいあいぎりで　きりますか？",
+    "translation": "硬く　巻かれた　わら　だ！\nポケモンの　わざなら　きれるかも？\\c\nいあいぎりで　きりますか？"
+  },
+  {
+    "index": 58,
+    "key": "ORAS_Story_0132_0058",
+    "original": "かたく　まかれた　わら　だ！\nポケモンの　わざなら　きれるかも？",
+    "translation": "硬く　巻かれた　わら　だ！\nポケモンの　わざなら　きれるかも？"
+  },
+  {
+    "index": 59,
+    "key": "ORAS_Story_0132_0059",
+    "original": "みごとな　きりくち！",
+    "translation": "見事な　切り口！"
+  },
+  {
+    "index": 60,
+    "key": "ORAS_Story_0132_0060",
+    "original": "……　……　……\n……　……　……\\c\n……　……　……\n……　……　……",
+    "translation": "……　……　……\n……　……　……\\c\n……　……　……\n……　……　……"
+  },
+  {
+    "index": 61,
+    "key": "ORAS_Story_0132_0061",
+    "original": "ふかふかの　ベッドだ！\nやすんで　いこう",
+    "translation": "ふかふかの　ベッドだ！\n休んで　いこう"
+  },
+  {
+    "index": 62,
+    "key": "ORAS_Story_0132_0062",
+    "original": "よくみたら　おもちゃだ！\nほんもの　そっくり！",
+    "translation": "よくみたら　おもちゃだ！\n本物　そっくり！"
+  },
+  {
+    "index": 63,
+    "key": "ORAS_Story_0132_0063",
+    "original": "ゴミばこの　なかは　からっぽ！",
+    "translation": "ゴミ箱の　中は　空っぽ！"
+  },
+  {
+    "index": 64,
+    "key": "ORAS_Story_0132_0064",
+    "original": "りっぱな　しょうじょうだ！\\c\nちほうずかんの　かんせいを　たたえ\nここに　しょうめい　する\\r\n……と　かいてある！",
+    "translation": "立派な　賞状だ！\\c\n地方図鑑の　完成を　たたえ\nここに　証明　する\\r\n……と　書いてある！"
+  },
+  {
+    "index": 65,
+    "key": "ORAS_Story_0132_0065",
+    "original": "りっぱな　しょうじょうだ！\\c\nぜんこくずかんの　かんせいを　たたえ\nここに　しょうめい　する\\r\n……と　かいてある！",
+    "translation": "立派な　賞状だ！\\c\n全国図鑑の　完成を　たたえ\nここに　証明　する\\r\n……と　書いてある！"
+  },
+  {
+    "index": 66,
+    "key": "ORAS_Story_0132_0066",
+    "original": "りっぱな　しょうじょうだ！\\c\nときを　かけて　やってきた　ポケモンを\nたたえ　ここに　しょうめい　する\\r\n……と　かいてある！",
+    "translation": "立派な　賞状だ！\\c\n時を　かけて　やってきた　ポケモンを\nたたえ　ここに　証明　する\\r\n……と　書いてある！"
+  },
+  {
+    "index": 67,
+    "key": "ORAS_Story_0132_0067",
+    "original": "おもちゃの　テレビだ！\nほんもの　そっくり！",
+    "translation": "おもちゃの　テレビだ！\n本物　そっくり！"
+  },
+  {
+    "index": 68,
+    "key": "ORAS_Story_0132_0068",
+    "original": "タネボー　みたいな　おもちゃの　テレビだ！\nなんだか　ころがりだしそう！？",
+    "translation": "タネボー　みたいな　おもちゃの　テレビだ！\nなんだか　転がりだしそう！？"
+  },
+  {
+    "index": 69,
+    "key": "ORAS_Story_0132_0069",
+    "original": "エネコ　みたいな　おもちゃの　テレビだ！\nなんだか　あるきだしそう！？",
+    "translation": "エネコ　みたいな　おもちゃの　テレビだ！\nなんだか　歩きだしそう！？"
+  },
+  {
+    "index": 70,
+    "key": "ORAS_Story_0132_0070",
+    "original": "モンスターボールの　ポスターだ！",
+    "translation": "モンスターボールの　ポスターだ！"
+  },
+  {
+    "index": 71,
+    "key": "ORAS_Story_0132_0071",
+    "original": "キモリの　ポスターだ！",
+    "translation": "キモリの　ポスターだ！"
+  },
+  {
+    "index": 72,
+    "key": "ORAS_Story_0132_0072",
+    "original": "アチャモの　ポスターだ！",
+    "translation": "アチャモの　ポスターだ！"
+  },
+  {
+    "index": 73,
+    "key": "ORAS_Story_0132_0073",
+    "original": "ミズゴロウの　ポスターだ！",
+    "translation": "ミズゴロウの　ポスターだ！"
+  },
+  {
+    "index": 74,
+    "key": "ORAS_Story_0132_0074",
+    "original": "ルリリの　ポスターだ！",
+    "translation": "ルリリの　ポスターだ！"
+  },
+  {
+    "index": 75,
+    "key": "ORAS_Story_0132_0075",
+    "original": "ピカチュウ　と　ピチューだ！",
+    "translation": "ピカチュウ　と　ピチューだ！"
+  },
+  {
+    "index": 76,
+    "key": "ORAS_Story_0132_0076",
+    "original": "ハブネークの　ポスターだ！",
+    "translation": "ハブネークの　ポスターだ！"
+  },
+  {
+    "index": 77,
+    "key": "ORAS_Story_0132_0077",
+    "original": "ジーランスの　ポスターだ！",
+    "translation": "ジーランスの　ポスターだ！"
+  },
+  {
+    "index": 78,
+    "key": "ORAS_Story_0132_0078",
+    "original": "キャモメの　ポスターだ！",
+    "translation": "キャモメの　ポスターだ！"
+  },
+  {
+    "index": 79,
+    "key": "ORAS_Story_0132_0079",
+    "original": "ムチュールの　ポスターだ！",
+    "translation": "ムチュールの　ポスターだ！"
+  },
+  {
+    "index": 80,
+    "key": "ORAS_Story_0132_0080",
+    "original": "りっぱな　かけじくだ！\nどうどうと　グラードンが　えがかれている！",
+    "translation": "立派な　掛け軸だ！\n堂々と　グラードンが　描かれている！"
+  },
+  {
+    "index": 81,
+    "key": "ORAS_Story_0132_0081",
+    "original": "りっぱな　かけじくだ！\nどうどうと　カイオーガが　えがかれている！",
+    "translation": "立派な　掛け軸だ！\n堂々と　カイオーガが　描かれている！"
+  },
+  {
+    "index": 82,
+    "key": "ORAS_Story_0132_0082",
+    "original": "りっぱな　かけじくだ！\nどうどうと　レックウザが　えがかれている！",
+    "translation": "立派な　掛け軸だ！\n堂々と　レックウザが　描かれている！"
+  },
+  {
+    "index": 83,
+    "key": "ORAS_Story_0132_0083",
+    "original": "りっぱな　かけじくだ！\nパパの　ジムで　みたことがある！",
+    "translation": "立派な　掛け軸だ！\nパパの　ジムで　みたことがある！"
+  },
+  {
+    "index": 84,
+    "key": "ORAS_Story_0132_0084",
+    "original": "ピチューの　ぬいぐるみだ！",
+    "translation": "ピチューの　ぬいぐるみだ！"
+  },
+  {
+    "index": 85,
+    "key": "ORAS_Story_0132_0085",
+    "original": "ピカチュウの　ぬいぐるみだ！",
+    "translation": "ピカチュウの　ぬいぐるみだ！"
+  },
+  {
+    "index": 86,
+    "key": "ORAS_Story_0132_0086",
+    "original": "マリルの　ぬいぐるみだ！",
+    "translation": "マリルの　ぬいぐるみだ！"
+  },
+  {
+    "index": 87,
+    "key": "ORAS_Story_0132_0087",
+    "original": "トゲピーの　ぬいぐるみだ！",
+    "translation": "トゲピーの　ぬいぐるみだ！"
+  },
+  {
+    "index": 88,
+    "key": "ORAS_Story_0132_0088",
+    "original": "ヒノアラシの　ぬいぐるみだ！",
+    "translation": "ヒノアラシの　ぬいぐるみだ！"
+  },
+  {
+    "index": 89,
+    "key": "ORAS_Story_0132_0089",
+    "original": "チコリータの　ぬいぐるみだ！",
+    "translation": "チコリータの　ぬいぐるみだ！"
+  },
+  {
+    "index": 90,
+    "key": "ORAS_Story_0132_0090",
+    "original": "ワニノコの　ぬいぐるみだ！",
+    "translation": "ワニノコの　ぬいぐるみだ！"
+  },
+  {
+    "index": 91,
+    "key": "ORAS_Story_0132_0091",
+    "original": "プリンの　ぬいぐるみだ！",
+    "translation": "プリンの　ぬいぐるみだ！"
+  },
+  {
+    "index": 92,
+    "key": "ORAS_Story_0132_0092",
+    "original": "ニャースの　ぬいぐるみだ！",
+    "translation": "ニャースの　ぬいぐるみだ！"
+  },
+  {
+    "index": 93,
+    "key": "ORAS_Story_0132_0093",
+    "original": "ピッピの　ぬいぐるみだ！",
+    "translation": "ピッピの　ぬいぐるみだ！"
+  },
+  {
+    "index": 94,
+    "key": "ORAS_Story_0132_0094",
+    "original": "メタモンの　ぬいぐるみだ！",
+    "translation": "メタモンの　ぬいぐるみだ！"
+  },
+  {
+    "index": 95,
+    "key": "ORAS_Story_0132_0095",
+    "original": "ムチュールの　ぬいぐるみだ！",
+    "translation": "ムチュールの　ぬいぐるみだ！"
+  },
+  {
+    "index": 96,
+    "key": "ORAS_Story_0132_0096",
+    "original": "キモリの　ぬいぐるみだ！",
+    "translation": "キモリの　ぬいぐるみだ！"
+  },
+  {
+    "index": 97,
+    "key": "ORAS_Story_0132_0097",
+    "original": "アチャモの　ぬいぐるみだ！",
+    "translation": "アチャモの　ぬいぐるみだ！"
+  },
+  {
+    "index": 98,
+    "key": "ORAS_Story_0132_0098",
+    "original": "ミズゴロウの　ぬいぐるみだ！",
+    "translation": "ミズゴロウの　ぬいぐるみだ！"
+  },
+  {
+    "index": 99,
+    "key": "ORAS_Story_0132_0099",
+    "original": "ヨマワルの　ぬいぐるみだ！",
+    "translation": "ヨマワルの　ぬいぐるみだ！"
+  },
+  {
+    "index": 100,
+    "key": "ORAS_Story_0132_0100",
+    "original": "ソーナノの　ぬいぐるみだ！",
+    "translation": "ソーナノの　ぬいぐるみだ！"
+  },
+  {
+    "index": 101,
+    "key": "ORAS_Story_0132_0101",
+    "original": "ヤジロンの　ぬいぐるみだ！",
+    "translation": "ヤジロンの　ぬいぐるみだ！"
+  },
+  {
+    "index": 102,
+    "key": "ORAS_Story_0132_0102",
+    "original": "カクレオンの　ぬいぐるみだ！",
+    "translation": "カクレオンの　ぬいぐるみだ！"
+  },
+  {
+    "index": 103,
+    "key": "ORAS_Story_0132_0103",
+    "original": "ルリリの　ぬいぐるみだ！",
+    "translation": "ルリリの　ぬいぐるみだ！"
+  },
+  {
+    "index": 104,
+    "key": "ORAS_Story_0132_0104",
+    "original": "エネコの　ぬいぐるみだ！",
+    "translation": "エネコの　ぬいぐるみだ！"
+  },
+  {
+    "index": 105,
+    "key": "ORAS_Story_0132_0105",
+    "original": "チルットの　ぬいぐるみだ！",
+    "translation": "チルットの　ぬいぐるみだ！"
+  },
+  {
+    "index": 106,
+    "key": "ORAS_Story_0132_0106",
+    "original": "ゴクリンの　ぬいぐるみだ！",
+    "translation": "ゴクリンの　ぬいぐるみだ！"
+  },
+  {
+    "index": 107,
+    "key": "ORAS_Story_0132_0107",
+    "original": "ハスボーの　ぬいぐるみだ！",
+    "translation": "ハスボーの　ぬいぐるみだ！"
+  },
+  {
+    "index": 108,
+    "key": "ORAS_Story_0132_0108",
+    "original": "タネボーの　ぬいぐるみだ！",
+    "translation": "タネボーの　ぬいぐるみだ！"
+  },
+  {
+    "index": 109,
+    "key": "ORAS_Story_0132_0109",
+    "original": "みがわり　にんぎょうだ！",
+    "translation": "みがわり　にんぎょうだ！"
+  },
+  {
+    "index": 110,
+    "key": "ORAS_Story_0132_0110",
+    "original": "カビゴンの　ぬいぐるみだ！",
+    "translation": "カビゴンの　ぬいぐるみだ！"
+  },
+  {
+    "index": 111,
+    "key": "ORAS_Story_0132_0111",
+    "original": "サイドンの　ぬいぐるみだ！",
+    "translation": "サイドンの　ぬいぐるみだ！"
+  },
+  {
+    "index": 112,
+    "key": "ORAS_Story_0132_0112",
+    "original": "ラプラスの　ぬいぐるみだ！",
+    "translation": "ラプラスの　ぬいぐるみだ！"
+  },
+  {
+    "index": 113,
+    "key": "ORAS_Story_0132_0113",
+    "original": "フシギバナの　ぬいぐるみだ！",
+    "translation": "フシギバナの　ぬいぐるみだ！"
+  },
+  {
+    "index": 114,
+    "key": "ORAS_Story_0132_0114",
+    "original": "リザードンの　ぬいぐるみだ！",
+    "translation": "リザードンの　ぬいぐるみだ！"
+  },
+  {
+    "index": 115,
+    "key": "ORAS_Story_0132_0115",
+    "original": "カメックスの　ぬいぐるみだ！",
+    "translation": "カメックスの　ぬいぐるみだ！"
+  },
+  {
+    "index": 116,
+    "key": "ORAS_Story_0132_0116",
+    "original": "ホエルコの　ぬいぐるみだ！",
+    "translation": "ホエルコの　ぬいぐるみだ！"
+  },
+  {
+    "index": 117,
+    "key": "ORAS_Story_0132_0117",
+    "original": "レジアイスの　ぬいぐるみだ！",
+    "translation": "レジアイスの　ぬいぐるみだ！"
+  },
+  {
+    "index": 118,
+    "key": "ORAS_Story_0132_0118",
+    "original": "レジロックの　ぬいぐるみだ！",
+    "translation": "レジロックの　ぬいぐるみだ！"
+  },
+  {
+    "index": 119,
+    "key": "ORAS_Story_0132_0119",
+    "original": "レジスチルの　ぬいぐるみだ！",
+    "translation": "レジスチルの　ぬいぐるみだ！"
+  },
+  {
+    "index": 120,
+    "key": "ORAS_Story_0132_0120",
+    "original": "カクレオンの　ぬいぐるみだ！\nさわると　とうめいに　なるみたい！",
+    "translation": "カクレオンの　ぬいぐるみだ！\n触ると　透明に　なるみたい！"
+  },
+  {
+    "index": 121,
+    "key": "ORAS_Story_0132_0121",
+    "original": "カクレオンの　ぬいぐるみが\nあらわれた！",
+    "translation": "カクレオンの　ぬいぐるみが\n現れた！"
+  },
+  {
+    "index": 122,
+    "key": "ORAS_Story_0132_0122",
+    "original": "なんだか　あやしい　きかい！\nいまは　まだ　つかえない　みたい……",
+    "translation": "なんだか　怪しい　機械！\n今は　まだ　使えない　みたい……"
+  },
+  {
+    "index": 123,
+    "key": "ORAS_Story_0132_0123",
+    "original": "レベルブレイカーだ！\nきどう　しますか？",
+    "translation": "レベルブレイカーだ！\n起動　しますか？"
+  },
+  {
+    "index": 124,
+    "key": "ORAS_Story_0132_0124",
+    "original": "レベルブレイカーを\nていし　させますか？",
+    "translation": "レベルブレイカーを\n停止　させますか？"
+  },
+  {
+    "index": 125,
+    "key": "ORAS_Story_0132_0125",
+    "original": "レベルブレイカーが　きどうした！\\c\nしょうぶする　あいての　てもちレベルに\nせいげんが　なくなった！",
+    "translation": "レベルブレイカーが　起動した！\\c\n勝負する　相手の　手持ちレベルに\n制限が　なくなった！"
+  },
+  {
+    "index": 126,
+    "key": "ORAS_Story_0132_0126",
+    "original": "レベルブレイカーが　ていしした！\\c\nしょうぶする　あいての　てもちレベルに\nせいげんが　あたえられた！",
+    "translation": "レベルブレイカーが　停止した！\\c\n勝負する　相手の　手持ちレベルに\n制限が　あたえられた！"
+  },
+  {
+    "index": 127,
+    "key": "ORAS_Story_0132_0127",
+    "original": "おとしあなに　はまった！",
+    "translation": "落とし穴に　はまった！"
+  },
+  {
+    "index": 128,
+    "key": "ORAS_Story_0132_0128",
+    "original": "おんがく６",
+    "translation": "音楽６"
+  },
+  {
+    "index": 129,
+    "key": "ORAS_Story_0132_0129",
+    "original": "おんがく７",
+    "translation": "音楽７"
+  },
+  {
+    "index": 130,
+    "key": "ORAS_Story_0132_0130",
+    "original": "ならさない",
+    "translation": "鳴らさない"
+  }
+]

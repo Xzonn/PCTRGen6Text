@@ -1,0 +1,4724 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Game_0080_0000",
+    "original": "タマゴ",
+    "translation": "蛋"
+  },
+  {
+    "index": 1,
+    "key": "XY_Game_0080_0001",
+    "original": "フシギダネ",
+    "translation": "妙蛙种子"
+  },
+  {
+    "index": 2,
+    "key": "XY_Game_0080_0002",
+    "original": "フシギソウ",
+    "translation": "妙蛙草"
+  },
+  {
+    "index": 3,
+    "key": "XY_Game_0080_0003",
+    "original": "フシギバナ",
+    "translation": "妙蛙花"
+  },
+  {
+    "index": 4,
+    "key": "XY_Game_0080_0004",
+    "original": "ヒトカゲ",
+    "translation": "小火龙"
+  },
+  {
+    "index": 5,
+    "key": "XY_Game_0080_0005",
+    "original": "リザード",
+    "translation": "火恐龙"
+  },
+  {
+    "index": 6,
+    "key": "XY_Game_0080_0006",
+    "original": "リザードン",
+    "translation": "喷火龙"
+  },
+  {
+    "index": 7,
+    "key": "XY_Game_0080_0007",
+    "original": "ゼニガメ",
+    "translation": "杰尼龟"
+  },
+  {
+    "index": 8,
+    "key": "XY_Game_0080_0008",
+    "original": "カメール",
+    "translation": "卡咪龟"
+  },
+  {
+    "index": 9,
+    "key": "XY_Game_0080_0009",
+    "original": "カメックス",
+    "translation": "水箭龟"
+  },
+  {
+    "index": 10,
+    "key": "XY_Game_0080_0010",
+    "original": "キャタピー",
+    "translation": "绿毛虫"
+  },
+  {
+    "index": 11,
+    "key": "XY_Game_0080_0011",
+    "original": "トランセル",
+    "translation": "铁甲蛹"
+  },
+  {
+    "index": 12,
+    "key": "XY_Game_0080_0012",
+    "original": "バタフリー",
+    "translation": "巴大蝶"
+  },
+  {
+    "index": 13,
+    "key": "XY_Game_0080_0013",
+    "original": "ビードル",
+    "translation": "独角虫"
+  },
+  {
+    "index": 14,
+    "key": "XY_Game_0080_0014",
+    "original": "コクーン",
+    "translation": "铁壳蛹"
+  },
+  {
+    "index": 15,
+    "key": "XY_Game_0080_0015",
+    "original": "スピアー",
+    "translation": "大针蜂"
+  },
+  {
+    "index": 16,
+    "key": "XY_Game_0080_0016",
+    "original": "ポッポ",
+    "translation": "波波"
+  },
+  {
+    "index": 17,
+    "key": "XY_Game_0080_0017",
+    "original": "ピジョン",
+    "translation": "比比鸟"
+  },
+  {
+    "index": 18,
+    "key": "XY_Game_0080_0018",
+    "original": "ピジョット",
+    "translation": "大比鸟"
+  },
+  {
+    "index": 19,
+    "key": "XY_Game_0080_0019",
+    "original": "コラッタ",
+    "translation": "小拉达"
+  },
+  {
+    "index": 20,
+    "key": "XY_Game_0080_0020",
+    "original": "ラッタ",
+    "translation": "拉达"
+  },
+  {
+    "index": 21,
+    "key": "XY_Game_0080_0021",
+    "original": "オニスズメ",
+    "translation": "烈雀"
+  },
+  {
+    "index": 22,
+    "key": "XY_Game_0080_0022",
+    "original": "オニドリル",
+    "translation": "大嘴雀"
+  },
+  {
+    "index": 23,
+    "key": "XY_Game_0080_0023",
+    "original": "アーボ",
+    "translation": "阿柏蛇"
+  },
+  {
+    "index": 24,
+    "key": "XY_Game_0080_0024",
+    "original": "アーボック",
+    "translation": "阿柏怪"
+  },
+  {
+    "index": 25,
+    "key": "XY_Game_0080_0025",
+    "original": "ピカチュウ",
+    "translation": "皮卡丘"
+  },
+  {
+    "index": 26,
+    "key": "XY_Game_0080_0026",
+    "original": "ライチュウ",
+    "translation": "雷丘"
+  },
+  {
+    "index": 27,
+    "key": "XY_Game_0080_0027",
+    "original": "サンド",
+    "translation": "穿山鼠"
+  },
+  {
+    "index": 28,
+    "key": "XY_Game_0080_0028",
+    "original": "サンドパン",
+    "translation": "穿山王"
+  },
+  {
+    "index": 29,
+    "key": "XY_Game_0080_0029",
+    "original": "ニドラン♀",
+    "translation": "尼多兰"
+  },
+  {
+    "index": 30,
+    "key": "XY_Game_0080_0030",
+    "original": "ニドリーナ",
+    "translation": "尼多娜"
+  },
+  {
+    "index": 31,
+    "key": "XY_Game_0080_0031",
+    "original": "ニドクイン",
+    "translation": "尼多后"
+  },
+  {
+    "index": 32,
+    "key": "XY_Game_0080_0032",
+    "original": "ニドラン♂",
+    "translation": "尼多朗"
+  },
+  {
+    "index": 33,
+    "key": "XY_Game_0080_0033",
+    "original": "ニドリーノ",
+    "translation": "尼多力诺"
+  },
+  {
+    "index": 34,
+    "key": "XY_Game_0080_0034",
+    "original": "ニドキング",
+    "translation": "尼多王"
+  },
+  {
+    "index": 35,
+    "key": "XY_Game_0080_0035",
+    "original": "ピッピ",
+    "translation": "皮皮"
+  },
+  {
+    "index": 36,
+    "key": "XY_Game_0080_0036",
+    "original": "ピクシー",
+    "translation": "皮可西"
+  },
+  {
+    "index": 37,
+    "key": "XY_Game_0080_0037",
+    "original": "ロコン",
+    "translation": "六尾"
+  },
+  {
+    "index": 38,
+    "key": "XY_Game_0080_0038",
+    "original": "キュウコン",
+    "translation": "九尾"
+  },
+  {
+    "index": 39,
+    "key": "XY_Game_0080_0039",
+    "original": "プリン",
+    "translation": "胖丁"
+  },
+  {
+    "index": 40,
+    "key": "XY_Game_0080_0040",
+    "original": "プクリン",
+    "translation": "胖可丁"
+  },
+  {
+    "index": 41,
+    "key": "XY_Game_0080_0041",
+    "original": "ズバット",
+    "translation": "超音蝠"
+  },
+  {
+    "index": 42,
+    "key": "XY_Game_0080_0042",
+    "original": "ゴルバット",
+    "translation": "大嘴蝠"
+  },
+  {
+    "index": 43,
+    "key": "XY_Game_0080_0043",
+    "original": "ナゾノクサ",
+    "translation": "走路草"
+  },
+  {
+    "index": 44,
+    "key": "XY_Game_0080_0044",
+    "original": "クサイハナ",
+    "translation": "臭臭花"
+  },
+  {
+    "index": 45,
+    "key": "XY_Game_0080_0045",
+    "original": "ラフレシア",
+    "translation": "霸王花"
+  },
+  {
+    "index": 46,
+    "key": "XY_Game_0080_0046",
+    "original": "パラス",
+    "translation": "派拉斯"
+  },
+  {
+    "index": 47,
+    "key": "XY_Game_0080_0047",
+    "original": "パラセクト",
+    "translation": "派拉斯特"
+  },
+  {
+    "index": 48,
+    "key": "XY_Game_0080_0048",
+    "original": "コンパン",
+    "translation": "毛球"
+  },
+  {
+    "index": 49,
+    "key": "XY_Game_0080_0049",
+    "original": "モルフォン",
+    "translation": "摩鲁蛾"
+  },
+  {
+    "index": 50,
+    "key": "XY_Game_0080_0050",
+    "original": "ディグダ",
+    "translation": "地鼠"
+  },
+  {
+    "index": 51,
+    "key": "XY_Game_0080_0051",
+    "original": "ダグトリオ",
+    "translation": "三地鼠"
+  },
+  {
+    "index": 52,
+    "key": "XY_Game_0080_0052",
+    "original": "ニャース",
+    "translation": "喵喵"
+  },
+  {
+    "index": 53,
+    "key": "XY_Game_0080_0053",
+    "original": "ペルシアン",
+    "translation": "猫老大"
+  },
+  {
+    "index": 54,
+    "key": "XY_Game_0080_0054",
+    "original": "コダック",
+    "translation": "可达鸭"
+  },
+  {
+    "index": 55,
+    "key": "XY_Game_0080_0055",
+    "original": "ゴルダック",
+    "translation": "哥达鸭"
+  },
+  {
+    "index": 56,
+    "key": "XY_Game_0080_0056",
+    "original": "マンキー",
+    "translation": "猴怪"
+  },
+  {
+    "index": 57,
+    "key": "XY_Game_0080_0057",
+    "original": "オコリザル",
+    "translation": "火暴猴"
+  },
+  {
+    "index": 58,
+    "key": "XY_Game_0080_0058",
+    "original": "ガーディ",
+    "translation": "卡蒂狗"
+  },
+  {
+    "index": 59,
+    "key": "XY_Game_0080_0059",
+    "original": "ウインディ",
+    "translation": "风速狗"
+  },
+  {
+    "index": 60,
+    "key": "XY_Game_0080_0060",
+    "original": "ニョロモ",
+    "translation": "蚊香蝌蚪"
+  },
+  {
+    "index": 61,
+    "key": "XY_Game_0080_0061",
+    "original": "ニョロゾ",
+    "translation": "蚊香君"
+  },
+  {
+    "index": 62,
+    "key": "XY_Game_0080_0062",
+    "original": "ニョロボン",
+    "translation": "蚊香泳士"
+  },
+  {
+    "index": 63,
+    "key": "XY_Game_0080_0063",
+    "original": "ケーシィ",
+    "translation": "凯西"
+  },
+  {
+    "index": 64,
+    "key": "XY_Game_0080_0064",
+    "original": "ユンゲラー",
+    "translation": "勇基拉"
+  },
+  {
+    "index": 65,
+    "key": "XY_Game_0080_0065",
+    "original": "フーディン",
+    "translation": "胡地"
+  },
+  {
+    "index": 66,
+    "key": "XY_Game_0080_0066",
+    "original": "ワンリキー",
+    "translation": "腕力"
+  },
+  {
+    "index": 67,
+    "key": "XY_Game_0080_0067",
+    "original": "ゴーリキー",
+    "translation": "豪力"
+  },
+  {
+    "index": 68,
+    "key": "XY_Game_0080_0068",
+    "original": "カイリキー",
+    "translation": "怪力"
+  },
+  {
+    "index": 69,
+    "key": "XY_Game_0080_0069",
+    "original": "マダツボミ",
+    "translation": "喇叭芽"
+  },
+  {
+    "index": 70,
+    "key": "XY_Game_0080_0070",
+    "original": "ウツドン",
+    "translation": "口呆花"
+  },
+  {
+    "index": 71,
+    "key": "XY_Game_0080_0071",
+    "original": "ウツボット",
+    "translation": "大食花"
+  },
+  {
+    "index": 72,
+    "key": "XY_Game_0080_0072",
+    "original": "メノクラゲ",
+    "translation": "玛瑙水母"
+  },
+  {
+    "index": 73,
+    "key": "XY_Game_0080_0073",
+    "original": "ドククラゲ",
+    "translation": "毒刺水母"
+  },
+  {
+    "index": 74,
+    "key": "XY_Game_0080_0074",
+    "original": "イシツブテ",
+    "translation": "小拳石"
+  },
+  {
+    "index": 75,
+    "key": "XY_Game_0080_0075",
+    "original": "ゴローン",
+    "translation": "隆隆石"
+  },
+  {
+    "index": 76,
+    "key": "XY_Game_0080_0076",
+    "original": "ゴローニャ",
+    "translation": "隆隆岩"
+  },
+  {
+    "index": 77,
+    "key": "XY_Game_0080_0077",
+    "original": "ポニータ",
+    "translation": "小火马"
+  },
+  {
+    "index": 78,
+    "key": "XY_Game_0080_0078",
+    "original": "ギャロップ",
+    "translation": "烈焰马"
+  },
+  {
+    "index": 79,
+    "key": "XY_Game_0080_0079",
+    "original": "ヤドン",
+    "translation": "呆呆兽"
+  },
+  {
+    "index": 80,
+    "key": "XY_Game_0080_0080",
+    "original": "ヤドラン",
+    "translation": "呆壳兽"
+  },
+  {
+    "index": 81,
+    "key": "XY_Game_0080_0081",
+    "original": "コイル",
+    "translation": "小磁怪"
+  },
+  {
+    "index": 82,
+    "key": "XY_Game_0080_0082",
+    "original": "レアコイル",
+    "translation": "三合一磁怪"
+  },
+  {
+    "index": 83,
+    "key": "XY_Game_0080_0083",
+    "original": "カモネギ",
+    "translation": "大葱鸭"
+  },
+  {
+    "index": 84,
+    "key": "XY_Game_0080_0084",
+    "original": "ドードー",
+    "translation": "嘟嘟"
+  },
+  {
+    "index": 85,
+    "key": "XY_Game_0080_0085",
+    "original": "ドードリオ",
+    "translation": "嘟嘟利"
+  },
+  {
+    "index": 86,
+    "key": "XY_Game_0080_0086",
+    "original": "パウワウ",
+    "translation": "小海狮"
+  },
+  {
+    "index": 87,
+    "key": "XY_Game_0080_0087",
+    "original": "ジュゴン",
+    "translation": "白海狮"
+  },
+  {
+    "index": 88,
+    "key": "XY_Game_0080_0088",
+    "original": "ベトベター",
+    "translation": "臭泥"
+  },
+  {
+    "index": 89,
+    "key": "XY_Game_0080_0089",
+    "original": "ベトベトン",
+    "translation": "臭臭泥"
+  },
+  {
+    "index": 90,
+    "key": "XY_Game_0080_0090",
+    "original": "シェルダー",
+    "translation": "大舌贝"
+  },
+  {
+    "index": 91,
+    "key": "XY_Game_0080_0091",
+    "original": "パルシェン",
+    "translation": "刺甲贝"
+  },
+  {
+    "index": 92,
+    "key": "XY_Game_0080_0092",
+    "original": "ゴース",
+    "translation": "鬼斯"
+  },
+  {
+    "index": 93,
+    "key": "XY_Game_0080_0093",
+    "original": "ゴースト",
+    "translation": "鬼斯通"
+  },
+  {
+    "index": 94,
+    "key": "XY_Game_0080_0094",
+    "original": "ゲンガー",
+    "translation": "耿鬼"
+  },
+  {
+    "index": 95,
+    "key": "XY_Game_0080_0095",
+    "original": "イワーク",
+    "translation": "大岩蛇"
+  },
+  {
+    "index": 96,
+    "key": "XY_Game_0080_0096",
+    "original": "スリープ",
+    "translation": "催眠貘"
+  },
+  {
+    "index": 97,
+    "key": "XY_Game_0080_0097",
+    "original": "スリーパー",
+    "translation": "引梦貘人"
+  },
+  {
+    "index": 98,
+    "key": "XY_Game_0080_0098",
+    "original": "クラブ",
+    "translation": "大钳蟹"
+  },
+  {
+    "index": 99,
+    "key": "XY_Game_0080_0099",
+    "original": "キングラー",
+    "translation": "巨钳蟹"
+  },
+  {
+    "index": 100,
+    "key": "XY_Game_0080_0100",
+    "original": "ビリリダマ",
+    "translation": "霹雳电球"
+  },
+  {
+    "index": 101,
+    "key": "XY_Game_0080_0101",
+    "original": "マルマイン",
+    "translation": "顽皮雷弹"
+  },
+  {
+    "index": 102,
+    "key": "XY_Game_0080_0102",
+    "original": "タマタマ",
+    "translation": "蛋蛋"
+  },
+  {
+    "index": 103,
+    "key": "XY_Game_0080_0103",
+    "original": "ナッシー",
+    "translation": "椰蛋树"
+  },
+  {
+    "index": 104,
+    "key": "XY_Game_0080_0104",
+    "original": "カラカラ",
+    "translation": "卡拉卡拉"
+  },
+  {
+    "index": 105,
+    "key": "XY_Game_0080_0105",
+    "original": "ガラガラ",
+    "translation": "嘎啦嘎啦"
+  },
+  {
+    "index": 106,
+    "key": "XY_Game_0080_0106",
+    "original": "サワムラー",
+    "translation": "飞腿郎"
+  },
+  {
+    "index": 107,
+    "key": "XY_Game_0080_0107",
+    "original": "エビワラー",
+    "translation": "快拳郎"
+  },
+  {
+    "index": 108,
+    "key": "XY_Game_0080_0108",
+    "original": "ベロリンガ",
+    "translation": "大舌头"
+  },
+  {
+    "index": 109,
+    "key": "XY_Game_0080_0109",
+    "original": "ドガース",
+    "translation": "瓦斯弹"
+  },
+  {
+    "index": 110,
+    "key": "XY_Game_0080_0110",
+    "original": "マタドガス",
+    "translation": "双弹瓦斯"
+  },
+  {
+    "index": 111,
+    "key": "XY_Game_0080_0111",
+    "original": "サイホーン",
+    "translation": "独角犀牛"
+  },
+  {
+    "index": 112,
+    "key": "XY_Game_0080_0112",
+    "original": "サイドン",
+    "translation": "钻角犀兽"
+  },
+  {
+    "index": 113,
+    "key": "XY_Game_0080_0113",
+    "original": "ラッキー",
+    "translation": "吉利蛋"
+  },
+  {
+    "index": 114,
+    "key": "XY_Game_0080_0114",
+    "original": "モンジャラ",
+    "translation": "蔓藤怪"
+  },
+  {
+    "index": 115,
+    "key": "XY_Game_0080_0115",
+    "original": "ガルーラ",
+    "translation": "袋兽"
+  },
+  {
+    "index": 116,
+    "key": "XY_Game_0080_0116",
+    "original": "タッツー",
+    "translation": "墨海马"
+  },
+  {
+    "index": 117,
+    "key": "XY_Game_0080_0117",
+    "original": "シードラ",
+    "translation": "海刺龙"
+  },
+  {
+    "index": 118,
+    "key": "XY_Game_0080_0118",
+    "original": "トサキント",
+    "translation": "角金鱼"
+  },
+  {
+    "index": 119,
+    "key": "XY_Game_0080_0119",
+    "original": "アズマオウ",
+    "translation": "金鱼王"
+  },
+  {
+    "index": 120,
+    "key": "XY_Game_0080_0120",
+    "original": "ヒトデマン",
+    "translation": "海星星"
+  },
+  {
+    "index": 121,
+    "key": "XY_Game_0080_0121",
+    "original": "スターミー",
+    "translation": "宝石海星"
+  },
+  {
+    "index": 122,
+    "key": "XY_Game_0080_0122",
+    "original": "バリヤード",
+    "translation": "魔墙人偶"
+  },
+  {
+    "index": 123,
+    "key": "XY_Game_0080_0123",
+    "original": "ストライク",
+    "translation": "飞天螳螂"
+  },
+  {
+    "index": 124,
+    "key": "XY_Game_0080_0124",
+    "original": "ルージュラ",
+    "translation": "迷唇姐"
+  },
+  {
+    "index": 125,
+    "key": "XY_Game_0080_0125",
+    "original": "エレブー",
+    "translation": "电击兽"
+  },
+  {
+    "index": 126,
+    "key": "XY_Game_0080_0126",
+    "original": "ブーバー",
+    "translation": "鸭嘴火兽"
+  },
+  {
+    "index": 127,
+    "key": "XY_Game_0080_0127",
+    "original": "カイロス",
+    "translation": "凯罗斯"
+  },
+  {
+    "index": 128,
+    "key": "XY_Game_0080_0128",
+    "original": "ケンタロス",
+    "translation": "肯泰罗"
+  },
+  {
+    "index": 129,
+    "key": "XY_Game_0080_0129",
+    "original": "コイキング",
+    "translation": "鲤鱼王"
+  },
+  {
+    "index": 130,
+    "key": "XY_Game_0080_0130",
+    "original": "ギャラドス",
+    "translation": "暴鲤龙"
+  },
+  {
+    "index": 131,
+    "key": "XY_Game_0080_0131",
+    "original": "ラプラス",
+    "translation": "拉普拉斯"
+  },
+  {
+    "index": 132,
+    "key": "XY_Game_0080_0132",
+    "original": "メタモン",
+    "translation": "百变怪"
+  },
+  {
+    "index": 133,
+    "key": "XY_Game_0080_0133",
+    "original": "イーブイ",
+    "translation": "伊布"
+  },
+  {
+    "index": 134,
+    "key": "XY_Game_0080_0134",
+    "original": "シャワーズ",
+    "translation": "水伊布"
+  },
+  {
+    "index": 135,
+    "key": "XY_Game_0080_0135",
+    "original": "サンダース",
+    "translation": "雷伊布"
+  },
+  {
+    "index": 136,
+    "key": "XY_Game_0080_0136",
+    "original": "ブースター",
+    "translation": "火伊布"
+  },
+  {
+    "index": 137,
+    "key": "XY_Game_0080_0137",
+    "original": "ポリゴン",
+    "translation": "多边兽"
+  },
+  {
+    "index": 138,
+    "key": "XY_Game_0080_0138",
+    "original": "オムナイト",
+    "translation": "菊石兽"
+  },
+  {
+    "index": 139,
+    "key": "XY_Game_0080_0139",
+    "original": "オムスター",
+    "translation": "多刺菊石兽"
+  },
+  {
+    "index": 140,
+    "key": "XY_Game_0080_0140",
+    "original": "カブト",
+    "translation": "化石盔"
+  },
+  {
+    "index": 141,
+    "key": "XY_Game_0080_0141",
+    "original": "カブトプス",
+    "translation": "镰刀盔"
+  },
+  {
+    "index": 142,
+    "key": "XY_Game_0080_0142",
+    "original": "プテラ",
+    "translation": "化石翼龙"
+  },
+  {
+    "index": 143,
+    "key": "XY_Game_0080_0143",
+    "original": "カビゴン",
+    "translation": "卡比兽"
+  },
+  {
+    "index": 144,
+    "key": "XY_Game_0080_0144",
+    "original": "フリーザー",
+    "translation": "急冻鸟"
+  },
+  {
+    "index": 145,
+    "key": "XY_Game_0080_0145",
+    "original": "サンダー",
+    "translation": "闪电鸟"
+  },
+  {
+    "index": 146,
+    "key": "XY_Game_0080_0146",
+    "original": "ファイヤー",
+    "translation": "火焰鸟"
+  },
+  {
+    "index": 147,
+    "key": "XY_Game_0080_0147",
+    "original": "ミニリュウ",
+    "translation": "迷你龙"
+  },
+  {
+    "index": 148,
+    "key": "XY_Game_0080_0148",
+    "original": "ハクリュー",
+    "translation": "哈克龙"
+  },
+  {
+    "index": 149,
+    "key": "XY_Game_0080_0149",
+    "original": "カイリュー",
+    "translation": "快龙"
+  },
+  {
+    "index": 150,
+    "key": "XY_Game_0080_0150",
+    "original": "ミュウツー",
+    "translation": "超梦"
+  },
+  {
+    "index": 151,
+    "key": "XY_Game_0080_0151",
+    "original": "ミュウ",
+    "translation": "梦幻"
+  },
+  {
+    "index": 152,
+    "key": "XY_Game_0080_0152",
+    "original": "チコリータ",
+    "translation": "菊草叶"
+  },
+  {
+    "index": 153,
+    "key": "XY_Game_0080_0153",
+    "original": "ベイリーフ",
+    "translation": "月桂叶"
+  },
+  {
+    "index": 154,
+    "key": "XY_Game_0080_0154",
+    "original": "メガニウム",
+    "translation": "大竺葵"
+  },
+  {
+    "index": 155,
+    "key": "XY_Game_0080_0155",
+    "original": "ヒノアラシ",
+    "translation": "火球鼠"
+  },
+  {
+    "index": 156,
+    "key": "XY_Game_0080_0156",
+    "original": "マグマラシ",
+    "translation": "火岩鼠"
+  },
+  {
+    "index": 157,
+    "key": "XY_Game_0080_0157",
+    "original": "バクフーン",
+    "translation": "火暴兽"
+  },
+  {
+    "index": 158,
+    "key": "XY_Game_0080_0158",
+    "original": "ワニノコ",
+    "translation": "小锯鳄"
+  },
+  {
+    "index": 159,
+    "key": "XY_Game_0080_0159",
+    "original": "アリゲイツ",
+    "translation": "蓝鳄"
+  },
+  {
+    "index": 160,
+    "key": "XY_Game_0080_0160",
+    "original": "オーダイル",
+    "translation": "大力鳄"
+  },
+  {
+    "index": 161,
+    "key": "XY_Game_0080_0161",
+    "original": "オタチ",
+    "translation": "尾立"
+  },
+  {
+    "index": 162,
+    "key": "XY_Game_0080_0162",
+    "original": "オオタチ",
+    "translation": "大尾立"
+  },
+  {
+    "index": 163,
+    "key": "XY_Game_0080_0163",
+    "original": "ホーホー",
+    "translation": "咕咕"
+  },
+  {
+    "index": 164,
+    "key": "XY_Game_0080_0164",
+    "original": "ヨルノズク",
+    "translation": "猫头夜鹰"
+  },
+  {
+    "index": 165,
+    "key": "XY_Game_0080_0165",
+    "original": "レディバ",
+    "translation": "芭瓢虫"
+  },
+  {
+    "index": 166,
+    "key": "XY_Game_0080_0166",
+    "original": "レディアン",
+    "translation": "安瓢虫"
+  },
+  {
+    "index": 167,
+    "key": "XY_Game_0080_0167",
+    "original": "イトマル",
+    "translation": "圆丝蛛"
+  },
+  {
+    "index": 168,
+    "key": "XY_Game_0080_0168",
+    "original": "アリアドス",
+    "translation": "阿利多斯"
+  },
+  {
+    "index": 169,
+    "key": "XY_Game_0080_0169",
+    "original": "クロバット",
+    "translation": "叉字蝠"
+  },
+  {
+    "index": 170,
+    "key": "XY_Game_0080_0170",
+    "original": "チョンチー",
+    "translation": "灯笼鱼"
+  },
+  {
+    "index": 171,
+    "key": "XY_Game_0080_0171",
+    "original": "ランターン",
+    "translation": "电灯怪"
+  },
+  {
+    "index": 172,
+    "key": "XY_Game_0080_0172",
+    "original": "ピチュー",
+    "translation": "皮丘"
+  },
+  {
+    "index": 173,
+    "key": "XY_Game_0080_0173",
+    "original": "ピィ",
+    "translation": "皮宝宝"
+  },
+  {
+    "index": 174,
+    "key": "XY_Game_0080_0174",
+    "original": "ププリン",
+    "translation": "宝宝丁"
+  },
+  {
+    "index": 175,
+    "key": "XY_Game_0080_0175",
+    "original": "トゲピー",
+    "translation": "波克比"
+  },
+  {
+    "index": 176,
+    "key": "XY_Game_0080_0176",
+    "original": "トゲチック",
+    "translation": "波克基古"
+  },
+  {
+    "index": 177,
+    "key": "XY_Game_0080_0177",
+    "original": "ネイティ",
+    "translation": "天然雀"
+  },
+  {
+    "index": 178,
+    "key": "XY_Game_0080_0178",
+    "original": "ネイティオ",
+    "translation": "天然鸟"
+  },
+  {
+    "index": 179,
+    "key": "XY_Game_0080_0179",
+    "original": "メリープ",
+    "translation": "咩利羊"
+  },
+  {
+    "index": 180,
+    "key": "XY_Game_0080_0180",
+    "original": "モココ",
+    "translation": "茸茸羊"
+  },
+  {
+    "index": 181,
+    "key": "XY_Game_0080_0181",
+    "original": "デンリュウ",
+    "translation": "电龙"
+  },
+  {
+    "index": 182,
+    "key": "XY_Game_0080_0182",
+    "original": "キレイハナ",
+    "translation": "美丽花"
+  },
+  {
+    "index": 183,
+    "key": "XY_Game_0080_0183",
+    "original": "マリル",
+    "translation": "玛力露"
+  },
+  {
+    "index": 184,
+    "key": "XY_Game_0080_0184",
+    "original": "マリルリ",
+    "translation": "玛力露丽"
+  },
+  {
+    "index": 185,
+    "key": "XY_Game_0080_0185",
+    "original": "ウソッキー",
+    "translation": "树才怪"
+  },
+  {
+    "index": 186,
+    "key": "XY_Game_0080_0186",
+    "original": "ニョロトノ",
+    "translation": "蚊香蛙皇"
+  },
+  {
+    "index": 187,
+    "key": "XY_Game_0080_0187",
+    "original": "ハネッコ",
+    "translation": "毽子草"
+  },
+  {
+    "index": 188,
+    "key": "XY_Game_0080_0188",
+    "original": "ポポッコ",
+    "translation": "毽子花"
+  },
+  {
+    "index": 189,
+    "key": "XY_Game_0080_0189",
+    "original": "ワタッコ",
+    "translation": "毽子棉"
+  },
+  {
+    "index": 190,
+    "key": "XY_Game_0080_0190",
+    "original": "エイパム",
+    "translation": "长尾怪手"
+  },
+  {
+    "index": 191,
+    "key": "XY_Game_0080_0191",
+    "original": "ヒマナッツ",
+    "translation": "向日种子"
+  },
+  {
+    "index": 192,
+    "key": "XY_Game_0080_0192",
+    "original": "キマワリ",
+    "translation": "向日花怪"
+  },
+  {
+    "index": 193,
+    "key": "XY_Game_0080_0193",
+    "original": "ヤンヤンマ",
+    "translation": "蜻蜻蜓"
+  },
+  {
+    "index": 194,
+    "key": "XY_Game_0080_0194",
+    "original": "ウパー",
+    "translation": "乌波"
+  },
+  {
+    "index": 195,
+    "key": "XY_Game_0080_0195",
+    "original": "ヌオー",
+    "translation": "沼王"
+  },
+  {
+    "index": 196,
+    "key": "XY_Game_0080_0196",
+    "original": "エーフィ",
+    "translation": "太阳伊布"
+  },
+  {
+    "index": 197,
+    "key": "XY_Game_0080_0197",
+    "original": "ブラッキー",
+    "translation": "月亮伊布"
+  },
+  {
+    "index": 198,
+    "key": "XY_Game_0080_0198",
+    "original": "ヤミカラス",
+    "translation": "黑暗鸦"
+  },
+  {
+    "index": 199,
+    "key": "XY_Game_0080_0199",
+    "original": "ヤドキング",
+    "translation": "呆呆王"
+  },
+  {
+    "index": 200,
+    "key": "XY_Game_0080_0200",
+    "original": "ムウマ",
+    "translation": "梦妖"
+  },
+  {
+    "index": 201,
+    "key": "XY_Game_0080_0201",
+    "original": "アンノーン",
+    "translation": "未知图腾"
+  },
+  {
+    "index": 202,
+    "key": "XY_Game_0080_0202",
+    "original": "ソーナンス",
+    "translation": "果然翁"
+  },
+  {
+    "index": 203,
+    "key": "XY_Game_0080_0203",
+    "original": "キリンリキ",
+    "translation": "麒麟奇"
+  },
+  {
+    "index": 204,
+    "key": "XY_Game_0080_0204",
+    "original": "クヌギダマ",
+    "translation": "榛果球"
+  },
+  {
+    "index": 205,
+    "key": "XY_Game_0080_0205",
+    "original": "フォレトス",
+    "translation": "佛烈托斯"
+  },
+  {
+    "index": 206,
+    "key": "XY_Game_0080_0206",
+    "original": "ノコッチ",
+    "translation": "土龙弟弟"
+  },
+  {
+    "index": 207,
+    "key": "XY_Game_0080_0207",
+    "original": "グライガー",
+    "translation": "天蝎"
+  },
+  {
+    "index": 208,
+    "key": "XY_Game_0080_0208",
+    "original": "ハガネール",
+    "translation": "大钢蛇"
+  },
+  {
+    "index": 209,
+    "key": "XY_Game_0080_0209",
+    "original": "ブルー",
+    "translation": "布鲁"
+  },
+  {
+    "index": 210,
+    "key": "XY_Game_0080_0210",
+    "original": "グランブル",
+    "translation": "布鲁皇"
+  },
+  {
+    "index": 211,
+    "key": "XY_Game_0080_0211",
+    "original": "ハリーセン",
+    "translation": "千针鱼"
+  },
+  {
+    "index": 212,
+    "key": "XY_Game_0080_0212",
+    "original": "ハッサム",
+    "translation": "巨钳螳螂"
+  },
+  {
+    "index": 213,
+    "key": "XY_Game_0080_0213",
+    "original": "ツボツボ",
+    "translation": "壶壶"
+  },
+  {
+    "index": 214,
+    "key": "XY_Game_0080_0214",
+    "original": "ヘラクロス",
+    "translation": "赫拉克罗斯"
+  },
+  {
+    "index": 215,
+    "key": "XY_Game_0080_0215",
+    "original": "ニューラ",
+    "translation": "狃拉"
+  },
+  {
+    "index": 216,
+    "key": "XY_Game_0080_0216",
+    "original": "ヒメグマ",
+    "translation": "熊宝宝"
+  },
+  {
+    "index": 217,
+    "key": "XY_Game_0080_0217",
+    "original": "リングマ",
+    "translation": "圈圈熊"
+  },
+  {
+    "index": 218,
+    "key": "XY_Game_0080_0218",
+    "original": "マグマッグ",
+    "translation": "熔岩虫"
+  },
+  {
+    "index": 219,
+    "key": "XY_Game_0080_0219",
+    "original": "マグカルゴ",
+    "translation": "熔岩蜗牛"
+  },
+  {
+    "index": 220,
+    "key": "XY_Game_0080_0220",
+    "original": "ウリムー",
+    "translation": "小山猪"
+  },
+  {
+    "index": 221,
+    "key": "XY_Game_0080_0221",
+    "original": "イノムー",
+    "translation": "长毛猪"
+  },
+  {
+    "index": 222,
+    "key": "XY_Game_0080_0222",
+    "original": "サニーゴ",
+    "translation": "太阳珊瑚"
+  },
+  {
+    "index": 223,
+    "key": "XY_Game_0080_0223",
+    "original": "テッポウオ",
+    "translation": "铁炮鱼"
+  },
+  {
+    "index": 224,
+    "key": "XY_Game_0080_0224",
+    "original": "オクタン",
+    "translation": "章鱼桶"
+  },
+  {
+    "index": 225,
+    "key": "XY_Game_0080_0225",
+    "original": "デリバード",
+    "translation": "信使鸟"
+  },
+  {
+    "index": 226,
+    "key": "XY_Game_0080_0226",
+    "original": "マンタイン",
+    "translation": "巨翅飞鱼"
+  },
+  {
+    "index": 227,
+    "key": "XY_Game_0080_0227",
+    "original": "エアームド",
+    "translation": "盔甲鸟"
+  },
+  {
+    "index": 228,
+    "key": "XY_Game_0080_0228",
+    "original": "デルビル",
+    "translation": "戴鲁比"
+  },
+  {
+    "index": 229,
+    "key": "XY_Game_0080_0229",
+    "original": "ヘルガー",
+    "translation": "黑鲁加"
+  },
+  {
+    "index": 230,
+    "key": "XY_Game_0080_0230",
+    "original": "キングドラ",
+    "translation": "刺龙王"
+  },
+  {
+    "index": 231,
+    "key": "XY_Game_0080_0231",
+    "original": "ゴマゾウ",
+    "translation": "小小象"
+  },
+  {
+    "index": 232,
+    "key": "XY_Game_0080_0232",
+    "original": "ドンファン",
+    "translation": "顿甲"
+  },
+  {
+    "index": 233,
+    "key": "XY_Game_0080_0233",
+    "original": "ポリゴン２",
+    "translation": "多边兽II"
+  },
+  {
+    "index": 234,
+    "key": "XY_Game_0080_0234",
+    "original": "オドシシ",
+    "translation": "惊角鹿"
+  },
+  {
+    "index": 235,
+    "key": "XY_Game_0080_0235",
+    "original": "ドーブル",
+    "translation": "图图犬"
+  },
+  {
+    "index": 236,
+    "key": "XY_Game_0080_0236",
+    "original": "バルキー",
+    "translation": "无畏小子"
+  },
+  {
+    "index": 237,
+    "key": "XY_Game_0080_0237",
+    "original": "カポエラー",
+    "translation": "战舞郎"
+  },
+  {
+    "index": 238,
+    "key": "XY_Game_0080_0238",
+    "original": "ムチュール",
+    "translation": "迷唇娃"
+  },
+  {
+    "index": 239,
+    "key": "XY_Game_0080_0239",
+    "original": "エレキッド",
+    "translation": "电击怪"
+  },
+  {
+    "index": 240,
+    "key": "XY_Game_0080_0240",
+    "original": "ブビィ",
+    "translation": "鸭嘴宝宝"
+  },
+  {
+    "index": 241,
+    "key": "XY_Game_0080_0241",
+    "original": "ミルタンク",
+    "translation": "大奶罐"
+  },
+  {
+    "index": 242,
+    "key": "XY_Game_0080_0242",
+    "original": "ハピナス",
+    "translation": "幸福蛋"
+  },
+  {
+    "index": 243,
+    "key": "XY_Game_0080_0243",
+    "original": "ライコウ",
+    "translation": "雷公"
+  },
+  {
+    "index": 244,
+    "key": "XY_Game_0080_0244",
+    "original": "エンテイ",
+    "translation": "炎帝"
+  },
+  {
+    "index": 245,
+    "key": "XY_Game_0080_0245",
+    "original": "スイクン",
+    "translation": "水君"
+  },
+  {
+    "index": 246,
+    "key": "XY_Game_0080_0246",
+    "original": "ヨーギラス",
+    "translation": "幼基拉斯"
+  },
+  {
+    "index": 247,
+    "key": "XY_Game_0080_0247",
+    "original": "サナギラス",
+    "translation": "沙基拉斯"
+  },
+  {
+    "index": 248,
+    "key": "XY_Game_0080_0248",
+    "original": "バンギラス",
+    "translation": "班基拉斯"
+  },
+  {
+    "index": 249,
+    "key": "XY_Game_0080_0249",
+    "original": "ルギア",
+    "translation": "洛奇亚"
+  },
+  {
+    "index": 250,
+    "key": "XY_Game_0080_0250",
+    "original": "ホウオウ",
+    "translation": "凤王"
+  },
+  {
+    "index": 251,
+    "key": "XY_Game_0080_0251",
+    "original": "セレビィ",
+    "translation": "时拉比"
+  },
+  {
+    "index": 252,
+    "key": "XY_Game_0080_0252",
+    "original": "キモリ",
+    "translation": "木守宫"
+  },
+  {
+    "index": 253,
+    "key": "XY_Game_0080_0253",
+    "original": "ジュプトル",
+    "translation": "森林蜥蜴"
+  },
+  {
+    "index": 254,
+    "key": "XY_Game_0080_0254",
+    "original": "ジュカイン",
+    "translation": "蜥蜴王"
+  },
+  {
+    "index": 255,
+    "key": "XY_Game_0080_0255",
+    "original": "アチャモ",
+    "translation": "火稚鸡"
+  },
+  {
+    "index": 256,
+    "key": "XY_Game_0080_0256",
+    "original": "ワカシャモ",
+    "translation": "力壮鸡"
+  },
+  {
+    "index": 257,
+    "key": "XY_Game_0080_0257",
+    "original": "バシャーモ",
+    "translation": "火焰鸡"
+  },
+  {
+    "index": 258,
+    "key": "XY_Game_0080_0258",
+    "original": "ミズゴロウ",
+    "translation": "水跃鱼"
+  },
+  {
+    "index": 259,
+    "key": "XY_Game_0080_0259",
+    "original": "ヌマクロー",
+    "translation": "沼跃鱼"
+  },
+  {
+    "index": 260,
+    "key": "XY_Game_0080_0260",
+    "original": "ラグラージ",
+    "translation": "巨沼怪"
+  },
+  {
+    "index": 261,
+    "key": "XY_Game_0080_0261",
+    "original": "ポチエナ",
+    "translation": "土狼犬"
+  },
+  {
+    "index": 262,
+    "key": "XY_Game_0080_0262",
+    "original": "グラエナ",
+    "translation": "大狼犬"
+  },
+  {
+    "index": 263,
+    "key": "XY_Game_0080_0263",
+    "original": "ジグザグマ",
+    "translation": "蛇纹熊"
+  },
+  {
+    "index": 264,
+    "key": "XY_Game_0080_0264",
+    "original": "マッスグマ",
+    "translation": "直冲熊"
+  },
+  {
+    "index": 265,
+    "key": "XY_Game_0080_0265",
+    "original": "ケムッソ",
+    "translation": "刺尾虫"
+  },
+  {
+    "index": 266,
+    "key": "XY_Game_0080_0266",
+    "original": "カラサリス",
+    "translation": "甲壳茧"
+  },
+  {
+    "index": 267,
+    "key": "XY_Game_0080_0267",
+    "original": "アゲハント",
+    "translation": "狩猎凤蝶"
+  },
+  {
+    "index": 268,
+    "key": "XY_Game_0080_0268",
+    "original": "マユルド",
+    "translation": "盾甲茧"
+  },
+  {
+    "index": 269,
+    "key": "XY_Game_0080_0269",
+    "original": "ドクケイル",
+    "translation": "毒粉蛾"
+  },
+  {
+    "index": 270,
+    "key": "XY_Game_0080_0270",
+    "original": "ハスボー",
+    "translation": "莲叶童子"
+  },
+  {
+    "index": 271,
+    "key": "XY_Game_0080_0271",
+    "original": "ハスブレロ",
+    "translation": "莲帽小童"
+  },
+  {
+    "index": 272,
+    "key": "XY_Game_0080_0272",
+    "original": "ルンパッパ",
+    "translation": "乐天河童"
+  },
+  {
+    "index": 273,
+    "key": "XY_Game_0080_0273",
+    "original": "タネボー",
+    "translation": "橡实果"
+  },
+  {
+    "index": 274,
+    "key": "XY_Game_0080_0274",
+    "original": "コノハナ",
+    "translation": "长鼻叶"
+  },
+  {
+    "index": 275,
+    "key": "XY_Game_0080_0275",
+    "original": "ダーテング",
+    "translation": "狡猾天狗"
+  },
+  {
+    "index": 276,
+    "key": "XY_Game_0080_0276",
+    "original": "スバメ",
+    "translation": "傲骨燕"
+  },
+  {
+    "index": 277,
+    "key": "XY_Game_0080_0277",
+    "original": "オオスバメ",
+    "translation": "大王燕"
+  },
+  {
+    "index": 278,
+    "key": "XY_Game_0080_0278",
+    "original": "キャモメ",
+    "translation": "长翅鸥"
+  },
+  {
+    "index": 279,
+    "key": "XY_Game_0080_0279",
+    "original": "ペリッパー",
+    "translation": "大嘴鸥"
+  },
+  {
+    "index": 280,
+    "key": "XY_Game_0080_0280",
+    "original": "ラルトス",
+    "translation": "拉鲁拉丝"
+  },
+  {
+    "index": 281,
+    "key": "XY_Game_0080_0281",
+    "original": "キルリア",
+    "translation": "奇鲁莉安"
+  },
+  {
+    "index": 282,
+    "key": "XY_Game_0080_0282",
+    "original": "サーナイト",
+    "translation": "沙奈朵"
+  },
+  {
+    "index": 283,
+    "key": "XY_Game_0080_0283",
+    "original": "アメタマ",
+    "translation": "溜溜糖球"
+  },
+  {
+    "index": 284,
+    "key": "XY_Game_0080_0284",
+    "original": "アメモース",
+    "translation": "雨翅蛾"
+  },
+  {
+    "index": 285,
+    "key": "XY_Game_0080_0285",
+    "original": "キノココ",
+    "translation": "蘑蘑菇"
+  },
+  {
+    "index": 286,
+    "key": "XY_Game_0080_0286",
+    "original": "キノガッサ",
+    "translation": "斗笠菇"
+  },
+  {
+    "index": 287,
+    "key": "XY_Game_0080_0287",
+    "original": "ナマケロ",
+    "translation": "懒人獭"
+  },
+  {
+    "index": 288,
+    "key": "XY_Game_0080_0288",
+    "original": "ヤルキモノ",
+    "translation": "过动猿"
+  },
+  {
+    "index": 289,
+    "key": "XY_Game_0080_0289",
+    "original": "ケッキング",
+    "translation": "请假王"
+  },
+  {
+    "index": 290,
+    "key": "XY_Game_0080_0290",
+    "original": "ツチニン",
+    "translation": "土居忍士"
+  },
+  {
+    "index": 291,
+    "key": "XY_Game_0080_0291",
+    "original": "テッカニン",
+    "translation": "铁面忍者"
+  },
+  {
+    "index": 292,
+    "key": "XY_Game_0080_0292",
+    "original": "ヌケニン",
+    "translation": "脱壳忍者"
+  },
+  {
+    "index": 293,
+    "key": "XY_Game_0080_0293",
+    "original": "ゴニョニョ",
+    "translation": "咕妞妞"
+  },
+  {
+    "index": 294,
+    "key": "XY_Game_0080_0294",
+    "original": "ドゴーム",
+    "translation": "吼爆弹"
+  },
+  {
+    "index": 295,
+    "key": "XY_Game_0080_0295",
+    "original": "バクオング",
+    "translation": "爆音怪"
+  },
+  {
+    "index": 296,
+    "key": "XY_Game_0080_0296",
+    "original": "マクノシタ",
+    "translation": "幕下力士"
+  },
+  {
+    "index": 297,
+    "key": "XY_Game_0080_0297",
+    "original": "ハリテヤマ",
+    "translation": "铁掌力士"
+  },
+  {
+    "index": 298,
+    "key": "XY_Game_0080_0298",
+    "original": "ルリリ",
+    "translation": "露力丽"
+  },
+  {
+    "index": 299,
+    "key": "XY_Game_0080_0299",
+    "original": "ノズパス",
+    "translation": "朝北鼻"
+  },
+  {
+    "index": 300,
+    "key": "XY_Game_0080_0300",
+    "original": "エネコ",
+    "translation": "向尾喵"
+  },
+  {
+    "index": 301,
+    "key": "XY_Game_0080_0301",
+    "original": "エネコロロ",
+    "translation": "优雅猫"
+  },
+  {
+    "index": 302,
+    "key": "XY_Game_0080_0302",
+    "original": "ヤミラミ",
+    "translation": "勾魂眼"
+  },
+  {
+    "index": 303,
+    "key": "XY_Game_0080_0303",
+    "original": "クチート",
+    "translation": "大嘴娃"
+  },
+  {
+    "index": 304,
+    "key": "XY_Game_0080_0304",
+    "original": "ココドラ",
+    "translation": "可可多拉"
+  },
+  {
+    "index": 305,
+    "key": "XY_Game_0080_0305",
+    "original": "コドラ",
+    "translation": "可多拉"
+  },
+  {
+    "index": 306,
+    "key": "XY_Game_0080_0306",
+    "original": "ボスゴドラ",
+    "translation": "波士可多拉"
+  },
+  {
+    "index": 307,
+    "key": "XY_Game_0080_0307",
+    "original": "アサナン",
+    "translation": "玛沙那"
+  },
+  {
+    "index": 308,
+    "key": "XY_Game_0080_0308",
+    "original": "チャーレム",
+    "translation": "恰雷姆"
+  },
+  {
+    "index": 309,
+    "key": "XY_Game_0080_0309",
+    "original": "ラクライ",
+    "translation": "落雷兽"
+  },
+  {
+    "index": 310,
+    "key": "XY_Game_0080_0310",
+    "original": "ライボルト",
+    "translation": "雷电兽"
+  },
+  {
+    "index": 311,
+    "key": "XY_Game_0080_0311",
+    "original": "プラスル",
+    "translation": "正电拍拍"
+  },
+  {
+    "index": 312,
+    "key": "XY_Game_0080_0312",
+    "original": "マイナン",
+    "translation": "负电拍拍"
+  },
+  {
+    "index": 313,
+    "key": "XY_Game_0080_0313",
+    "original": "バルビート",
+    "translation": "电萤虫"
+  },
+  {
+    "index": 314,
+    "key": "XY_Game_0080_0314",
+    "original": "イルミーゼ",
+    "translation": "甜甜萤"
+  },
+  {
+    "index": 315,
+    "key": "XY_Game_0080_0315",
+    "original": "ロゼリア",
+    "translation": "毒蔷薇"
+  },
+  {
+    "index": 316,
+    "key": "XY_Game_0080_0316",
+    "original": "ゴクリン",
+    "translation": "溶食兽"
+  },
+  {
+    "index": 317,
+    "key": "XY_Game_0080_0317",
+    "original": "マルノーム",
+    "translation": "吞食兽"
+  },
+  {
+    "index": 318,
+    "key": "XY_Game_0080_0318",
+    "original": "キバニア",
+    "translation": "利牙鱼"
+  },
+  {
+    "index": 319,
+    "key": "XY_Game_0080_0319",
+    "original": "サメハダー",
+    "translation": "巨牙鲨"
+  },
+  {
+    "index": 320,
+    "key": "XY_Game_0080_0320",
+    "original": "ホエルコ",
+    "translation": "吼吼鲸"
+  },
+  {
+    "index": 321,
+    "key": "XY_Game_0080_0321",
+    "original": "ホエルオー",
+    "translation": "吼鲸王"
+  },
+  {
+    "index": 322,
+    "key": "XY_Game_0080_0322",
+    "original": "ドンメル",
+    "translation": "呆火驼"
+  },
+  {
+    "index": 323,
+    "key": "XY_Game_0080_0323",
+    "original": "バクーダ",
+    "translation": "喷火驼"
+  },
+  {
+    "index": 324,
+    "key": "XY_Game_0080_0324",
+    "original": "コータス",
+    "translation": "煤炭龟"
+  },
+  {
+    "index": 325,
+    "key": "XY_Game_0080_0325",
+    "original": "バネブー",
+    "translation": "跳跳猪"
+  },
+  {
+    "index": 326,
+    "key": "XY_Game_0080_0326",
+    "original": "ブーピッグ",
+    "translation": "噗噗猪"
+  },
+  {
+    "index": 327,
+    "key": "XY_Game_0080_0327",
+    "original": "パッチール",
+    "translation": "晃晃斑"
+  },
+  {
+    "index": 328,
+    "key": "XY_Game_0080_0328",
+    "original": "ナックラー",
+    "translation": "大颚蚁"
+  },
+  {
+    "index": 329,
+    "key": "XY_Game_0080_0329",
+    "original": "ビブラーバ",
+    "translation": "超音波幼虫"
+  },
+  {
+    "index": 330,
+    "key": "XY_Game_0080_0330",
+    "original": "フライゴン",
+    "translation": "沙漠蜻蜓"
+  },
+  {
+    "index": 331,
+    "key": "XY_Game_0080_0331",
+    "original": "サボネア",
+    "translation": "刺球仙人掌"
+  },
+  {
+    "index": 332,
+    "key": "XY_Game_0080_0332",
+    "original": "ノクタス",
+    "translation": "梦歌仙人掌"
+  },
+  {
+    "index": 333,
+    "key": "XY_Game_0080_0333",
+    "original": "チルット",
+    "translation": "青绵鸟"
+  },
+  {
+    "index": 334,
+    "key": "XY_Game_0080_0334",
+    "original": "チルタリス",
+    "translation": "七夕青鸟"
+  },
+  {
+    "index": 335,
+    "key": "XY_Game_0080_0335",
+    "original": "ザングース",
+    "translation": "猫鼬斩"
+  },
+  {
+    "index": 336,
+    "key": "XY_Game_0080_0336",
+    "original": "ハブネーク",
+    "translation": "饭匙蛇"
+  },
+  {
+    "index": 337,
+    "key": "XY_Game_0080_0337",
+    "original": "ルナトーン",
+    "translation": "月石"
+  },
+  {
+    "index": 338,
+    "key": "XY_Game_0080_0338",
+    "original": "ソルロック",
+    "translation": "太阳岩"
+  },
+  {
+    "index": 339,
+    "key": "XY_Game_0080_0339",
+    "original": "ドジョッチ",
+    "translation": "泥泥鳅"
+  },
+  {
+    "index": 340,
+    "key": "XY_Game_0080_0340",
+    "original": "ナマズン",
+    "translation": "鲶鱼王"
+  },
+  {
+    "index": 341,
+    "key": "XY_Game_0080_0341",
+    "original": "ヘイガニ",
+    "translation": "龙虾小兵"
+  },
+  {
+    "index": 342,
+    "key": "XY_Game_0080_0342",
+    "original": "シザリガー",
+    "translation": "铁螯龙虾"
+  },
+  {
+    "index": 343,
+    "key": "XY_Game_0080_0343",
+    "original": "ヤジロン",
+    "translation": "天秤偶"
+  },
+  {
+    "index": 344,
+    "key": "XY_Game_0080_0344",
+    "original": "ネンドール",
+    "translation": "念力土偶"
+  },
+  {
+    "index": 345,
+    "key": "XY_Game_0080_0345",
+    "original": "リリーラ",
+    "translation": "触手百合"
+  },
+  {
+    "index": 346,
+    "key": "XY_Game_0080_0346",
+    "original": "ユレイドル",
+    "translation": "摇篮百合"
+  },
+  {
+    "index": 347,
+    "key": "XY_Game_0080_0347",
+    "original": "アノプス",
+    "translation": "太古羽虫"
+  },
+  {
+    "index": 348,
+    "key": "XY_Game_0080_0348",
+    "original": "アーマルド",
+    "translation": "太古盔甲"
+  },
+  {
+    "index": 349,
+    "key": "XY_Game_0080_0349",
+    "original": "ヒンバス",
+    "translation": "丑丑鱼"
+  },
+  {
+    "index": 350,
+    "key": "XY_Game_0080_0350",
+    "original": "ミロカロス",
+    "translation": "美纳斯"
+  },
+  {
+    "index": 351,
+    "key": "XY_Game_0080_0351",
+    "original": "ポワルン",
+    "translation": "飘浮泡泡"
+  },
+  {
+    "index": 352,
+    "key": "XY_Game_0080_0352",
+    "original": "カクレオン",
+    "translation": "变隐龙"
+  },
+  {
+    "index": 353,
+    "key": "XY_Game_0080_0353",
+    "original": "カゲボウズ",
+    "translation": "怨影娃娃"
+  },
+  {
+    "index": 354,
+    "key": "XY_Game_0080_0354",
+    "original": "ジュペッタ",
+    "translation": "诅咒娃娃"
+  },
+  {
+    "index": 355,
+    "key": "XY_Game_0080_0355",
+    "original": "ヨマワル",
+    "translation": "夜巡灵"
+  },
+  {
+    "index": 356,
+    "key": "XY_Game_0080_0356",
+    "original": "サマヨール",
+    "translation": "彷徨夜灵"
+  },
+  {
+    "index": 357,
+    "key": "XY_Game_0080_0357",
+    "original": "トロピウス",
+    "translation": "热带龙"
+  },
+  {
+    "index": 358,
+    "key": "XY_Game_0080_0358",
+    "original": "チリーン",
+    "translation": "风铃铃"
+  },
+  {
+    "index": 359,
+    "key": "XY_Game_0080_0359",
+    "original": "アブソル",
+    "translation": "阿勃梭鲁"
+  },
+  {
+    "index": 360,
+    "key": "XY_Game_0080_0360",
+    "original": "ソーナノ",
+    "translation": "小果然"
+  },
+  {
+    "index": 361,
+    "key": "XY_Game_0080_0361",
+    "original": "ユキワラシ",
+    "translation": "雪童子"
+  },
+  {
+    "index": 362,
+    "key": "XY_Game_0080_0362",
+    "original": "オニゴーリ",
+    "translation": "冰鬼护"
+  },
+  {
+    "index": 363,
+    "key": "XY_Game_0080_0363",
+    "original": "タマザラシ",
+    "translation": "海豹球"
+  },
+  {
+    "index": 364,
+    "key": "XY_Game_0080_0364",
+    "original": "トドグラー",
+    "translation": "海魔狮"
+  },
+  {
+    "index": 365,
+    "key": "XY_Game_0080_0365",
+    "original": "トドゼルガ",
+    "translation": "帝牙海狮"
+  },
+  {
+    "index": 366,
+    "key": "XY_Game_0080_0366",
+    "original": "パールル",
+    "translation": "珍珠贝"
+  },
+  {
+    "index": 367,
+    "key": "XY_Game_0080_0367",
+    "original": "ハンテール",
+    "translation": "猎斑鱼"
+  },
+  {
+    "index": 368,
+    "key": "XY_Game_0080_0368",
+    "original": "サクラビス",
+    "translation": "樱花鱼"
+  },
+  {
+    "index": 369,
+    "key": "XY_Game_0080_0369",
+    "original": "ジーランス",
+    "translation": "古空棘鱼"
+  },
+  {
+    "index": 370,
+    "key": "XY_Game_0080_0370",
+    "original": "ラブカス",
+    "translation": "爱心鱼"
+  },
+  {
+    "index": 371,
+    "key": "XY_Game_0080_0371",
+    "original": "タツベイ",
+    "translation": "宝贝龙"
+  },
+  {
+    "index": 372,
+    "key": "XY_Game_0080_0372",
+    "original": "コモルー",
+    "translation": "甲壳龙"
+  },
+  {
+    "index": 373,
+    "key": "XY_Game_0080_0373",
+    "original": "ボーマンダ",
+    "translation": "暴飞龙"
+  },
+  {
+    "index": 374,
+    "key": "XY_Game_0080_0374",
+    "original": "ダンバル",
+    "translation": "铁哑铃"
+  },
+  {
+    "index": 375,
+    "key": "XY_Game_0080_0375",
+    "original": "メタング",
+    "translation": "金属怪"
+  },
+  {
+    "index": 376,
+    "key": "XY_Game_0080_0376",
+    "original": "メタグロス",
+    "translation": "巨金怪"
+  },
+  {
+    "index": 377,
+    "key": "XY_Game_0080_0377",
+    "original": "レジロック",
+    "translation": "雷吉洛克"
+  },
+  {
+    "index": 378,
+    "key": "XY_Game_0080_0378",
+    "original": "レジアイス",
+    "translation": "雷吉艾斯"
+  },
+  {
+    "index": 379,
+    "key": "XY_Game_0080_0379",
+    "original": "レジスチル",
+    "translation": "雷吉斯奇鲁"
+  },
+  {
+    "index": 380,
+    "key": "XY_Game_0080_0380",
+    "original": "ラティアス",
+    "translation": "拉帝亚斯"
+  },
+  {
+    "index": 381,
+    "key": "XY_Game_0080_0381",
+    "original": "ラティオス",
+    "translation": "拉帝欧斯"
+  },
+  {
+    "index": 382,
+    "key": "XY_Game_0080_0382",
+    "original": "カイオーガ",
+    "translation": "盖欧卡"
+  },
+  {
+    "index": 383,
+    "key": "XY_Game_0080_0383",
+    "original": "グラードン",
+    "translation": "固拉多"
+  },
+  {
+    "index": 384,
+    "key": "XY_Game_0080_0384",
+    "original": "レックウザ",
+    "translation": "烈空坐"
+  },
+  {
+    "index": 385,
+    "key": "XY_Game_0080_0385",
+    "original": "ジラーチ",
+    "translation": "基拉祈"
+  },
+  {
+    "index": 386,
+    "key": "XY_Game_0080_0386",
+    "original": "デオキシス",
+    "translation": "代欧奇希斯"
+  },
+  {
+    "index": 387,
+    "key": "XY_Game_0080_0387",
+    "original": "ナエトル",
+    "translation": "草苗龟"
+  },
+  {
+    "index": 388,
+    "key": "XY_Game_0080_0388",
+    "original": "ハヤシガメ",
+    "translation": "树林龟"
+  },
+  {
+    "index": 389,
+    "key": "XY_Game_0080_0389",
+    "original": "ドダイトス",
+    "translation": "土台龟"
+  },
+  {
+    "index": 390,
+    "key": "XY_Game_0080_0390",
+    "original": "ヒコザル",
+    "translation": "小火焰猴"
+  },
+  {
+    "index": 391,
+    "key": "XY_Game_0080_0391",
+    "original": "モウカザル",
+    "translation": "猛火猴"
+  },
+  {
+    "index": 392,
+    "key": "XY_Game_0080_0392",
+    "original": "ゴウカザル",
+    "translation": "烈焰猴"
+  },
+  {
+    "index": 393,
+    "key": "XY_Game_0080_0393",
+    "original": "ポッチャマ",
+    "translation": "波加曼"
+  },
+  {
+    "index": 394,
+    "key": "XY_Game_0080_0394",
+    "original": "ポッタイシ",
+    "translation": "波皇子"
+  },
+  {
+    "index": 395,
+    "key": "XY_Game_0080_0395",
+    "original": "エンペルト",
+    "translation": "帝王拿波"
+  },
+  {
+    "index": 396,
+    "key": "XY_Game_0080_0396",
+    "original": "ムックル",
+    "translation": "姆克儿"
+  },
+  {
+    "index": 397,
+    "key": "XY_Game_0080_0397",
+    "original": "ムクバード",
+    "translation": "姆克鸟"
+  },
+  {
+    "index": 398,
+    "key": "XY_Game_0080_0398",
+    "original": "ムクホーク",
+    "translation": "姆克鹰"
+  },
+  {
+    "index": 399,
+    "key": "XY_Game_0080_0399",
+    "original": "ビッパ",
+    "translation": "大牙狸"
+  },
+  {
+    "index": 400,
+    "key": "XY_Game_0080_0400",
+    "original": "ビーダル",
+    "translation": "大尾狸"
+  },
+  {
+    "index": 401,
+    "key": "XY_Game_0080_0401",
+    "original": "コロボーシ",
+    "translation": "圆法师"
+  },
+  {
+    "index": 402,
+    "key": "XY_Game_0080_0402",
+    "original": "コロトック",
+    "translation": "音箱蟀"
+  },
+  {
+    "index": 403,
+    "key": "XY_Game_0080_0403",
+    "original": "コリンク",
+    "translation": "小猫怪"
+  },
+  {
+    "index": 404,
+    "key": "XY_Game_0080_0404",
+    "original": "ルクシオ",
+    "translation": "勒克猫"
+  },
+  {
+    "index": 405,
+    "key": "XY_Game_0080_0405",
+    "original": "レントラー",
+    "translation": "伦琴猫"
+  },
+  {
+    "index": 406,
+    "key": "XY_Game_0080_0406",
+    "original": "スボミー",
+    "translation": "含羞苞"
+  },
+  {
+    "index": 407,
+    "key": "XY_Game_0080_0407",
+    "original": "ロズレイド",
+    "translation": "罗丝雷朵"
+  },
+  {
+    "index": 408,
+    "key": "XY_Game_0080_0408",
+    "original": "ズガイドス",
+    "translation": "头盖龙"
+  },
+  {
+    "index": 409,
+    "key": "XY_Game_0080_0409",
+    "original": "ラムパルド",
+    "translation": "战槌龙"
+  },
+  {
+    "index": 410,
+    "key": "XY_Game_0080_0410",
+    "original": "タテトプス",
+    "translation": "盾甲龙"
+  },
+  {
+    "index": 411,
+    "key": "XY_Game_0080_0411",
+    "original": "トリデプス",
+    "translation": "护城龙"
+  },
+  {
+    "index": 412,
+    "key": "XY_Game_0080_0412",
+    "original": "ミノムッチ",
+    "translation": "结草儿"
+  },
+  {
+    "index": 413,
+    "key": "XY_Game_0080_0413",
+    "original": "ミノマダム",
+    "translation": "结草贵妇"
+  },
+  {
+    "index": 414,
+    "key": "XY_Game_0080_0414",
+    "original": "ガーメイル",
+    "translation": "绅士蛾"
+  },
+  {
+    "index": 415,
+    "key": "XY_Game_0080_0415",
+    "original": "ミツハニー",
+    "translation": "三蜜蜂"
+  },
+  {
+    "index": 416,
+    "key": "XY_Game_0080_0416",
+    "original": "ビークイン",
+    "translation": "蜂女王"
+  },
+  {
+    "index": 417,
+    "key": "XY_Game_0080_0417",
+    "original": "パチリス",
+    "translation": "帕奇利兹"
+  },
+  {
+    "index": 418,
+    "key": "XY_Game_0080_0418",
+    "original": "ブイゼル",
+    "translation": "泳圈鼬"
+  },
+  {
+    "index": 419,
+    "key": "XY_Game_0080_0419",
+    "original": "フローゼル",
+    "translation": "浮潜鼬"
+  },
+  {
+    "index": 420,
+    "key": "XY_Game_0080_0420",
+    "original": "チェリンボ",
+    "translation": "樱花宝"
+  },
+  {
+    "index": 421,
+    "key": "XY_Game_0080_0421",
+    "original": "チェリム",
+    "translation": "樱花儿"
+  },
+  {
+    "index": 422,
+    "key": "XY_Game_0080_0422",
+    "original": "カラナクシ",
+    "translation": "无壳海兔"
+  },
+  {
+    "index": 423,
+    "key": "XY_Game_0080_0423",
+    "original": "トリトドン",
+    "translation": "海兔兽"
+  },
+  {
+    "index": 424,
+    "key": "XY_Game_0080_0424",
+    "original": "エテボース",
+    "translation": "双尾怪手"
+  },
+  {
+    "index": 425,
+    "key": "XY_Game_0080_0425",
+    "original": "フワンテ",
+    "translation": "飘飘球"
+  },
+  {
+    "index": 426,
+    "key": "XY_Game_0080_0426",
+    "original": "フワライド",
+    "translation": "随风球"
+  },
+  {
+    "index": 427,
+    "key": "XY_Game_0080_0427",
+    "original": "ミミロル",
+    "translation": "卷卷耳"
+  },
+  {
+    "index": 428,
+    "key": "XY_Game_0080_0428",
+    "original": "ミミロップ",
+    "translation": "长耳兔"
+  },
+  {
+    "index": 429,
+    "key": "XY_Game_0080_0429",
+    "original": "ムウマージ",
+    "translation": "梦妖魔"
+  },
+  {
+    "index": 430,
+    "key": "XY_Game_0080_0430",
+    "original": "ドンカラス",
+    "translation": "乌鸦头头"
+  },
+  {
+    "index": 431,
+    "key": "XY_Game_0080_0431",
+    "original": "ニャルマー",
+    "translation": "魅力喵"
+  },
+  {
+    "index": 432,
+    "key": "XY_Game_0080_0432",
+    "original": "ブニャット",
+    "translation": "东施喵"
+  },
+  {
+    "index": 433,
+    "key": "XY_Game_0080_0433",
+    "original": "リーシャン",
+    "translation": "铃铛响"
+  },
+  {
+    "index": 434,
+    "key": "XY_Game_0080_0434",
+    "original": "スカンプー",
+    "translation": "臭鼬噗"
+  },
+  {
+    "index": 435,
+    "key": "XY_Game_0080_0435",
+    "original": "スカタンク",
+    "translation": "坦克臭鼬"
+  },
+  {
+    "index": 436,
+    "key": "XY_Game_0080_0436",
+    "original": "ドーミラー",
+    "translation": "铜镜怪"
+  },
+  {
+    "index": 437,
+    "key": "XY_Game_0080_0437",
+    "original": "ドータクン",
+    "translation": "青铜钟"
+  },
+  {
+    "index": 438,
+    "key": "XY_Game_0080_0438",
+    "original": "ウソハチ",
+    "translation": "盆才怪"
+  },
+  {
+    "index": 439,
+    "key": "XY_Game_0080_0439",
+    "original": "マネネ",
+    "translation": "魔尼尼"
+  },
+  {
+    "index": 440,
+    "key": "XY_Game_0080_0440",
+    "original": "ピンプク",
+    "translation": "小福蛋"
+  },
+  {
+    "index": 441,
+    "key": "XY_Game_0080_0441",
+    "original": "ペラップ",
+    "translation": "聒噪鸟"
+  },
+  {
+    "index": 442,
+    "key": "XY_Game_0080_0442",
+    "original": "ミカルゲ",
+    "translation": "花岩怪"
+  },
+  {
+    "index": 443,
+    "key": "XY_Game_0080_0443",
+    "original": "フカマル",
+    "translation": "圆陆鲨"
+  },
+  {
+    "index": 444,
+    "key": "XY_Game_0080_0444",
+    "original": "ガバイト",
+    "translation": "尖牙陆鲨"
+  },
+  {
+    "index": 445,
+    "key": "XY_Game_0080_0445",
+    "original": "ガブリアス",
+    "translation": "烈咬陆鲨"
+  },
+  {
+    "index": 446,
+    "key": "XY_Game_0080_0446",
+    "original": "ゴンベ",
+    "translation": "小卡比兽"
+  },
+  {
+    "index": 447,
+    "key": "XY_Game_0080_0447",
+    "original": "リオル",
+    "translation": "利欧路"
+  },
+  {
+    "index": 448,
+    "key": "XY_Game_0080_0448",
+    "original": "ルカリオ",
+    "translation": "路卡利欧"
+  },
+  {
+    "index": 449,
+    "key": "XY_Game_0080_0449",
+    "original": "ヒポポタス",
+    "translation": "沙河马"
+  },
+  {
+    "index": 450,
+    "key": "XY_Game_0080_0450",
+    "original": "カバルドン",
+    "translation": "河马兽"
+  },
+  {
+    "index": 451,
+    "key": "XY_Game_0080_0451",
+    "original": "スコルピ",
+    "translation": "钳尾蝎"
+  },
+  {
+    "index": 452,
+    "key": "XY_Game_0080_0452",
+    "original": "ドラピオン",
+    "translation": "龙王蝎"
+  },
+  {
+    "index": 453,
+    "key": "XY_Game_0080_0453",
+    "original": "グレッグル",
+    "translation": "不良蛙"
+  },
+  {
+    "index": 454,
+    "key": "XY_Game_0080_0454",
+    "original": "ドクロッグ",
+    "translation": "毒骷蛙"
+  },
+  {
+    "index": 455,
+    "key": "XY_Game_0080_0455",
+    "original": "マスキッパ",
+    "translation": "尖牙笼"
+  },
+  {
+    "index": 456,
+    "key": "XY_Game_0080_0456",
+    "original": "ケイコウオ",
+    "translation": "荧光鱼"
+  },
+  {
+    "index": 457,
+    "key": "XY_Game_0080_0457",
+    "original": "ネオラント",
+    "translation": "霓虹鱼"
+  },
+  {
+    "index": 458,
+    "key": "XY_Game_0080_0458",
+    "original": "タマンタ",
+    "translation": "小球飞鱼"
+  },
+  {
+    "index": 459,
+    "key": "XY_Game_0080_0459",
+    "original": "ユキカブリ",
+    "translation": "雪笠怪"
+  },
+  {
+    "index": 460,
+    "key": "XY_Game_0080_0460",
+    "original": "ユキノオー",
+    "translation": "暴雪王"
+  },
+  {
+    "index": 461,
+    "key": "XY_Game_0080_0461",
+    "original": "マニューラ",
+    "translation": "玛狃拉"
+  },
+  {
+    "index": 462,
+    "key": "XY_Game_0080_0462",
+    "original": "ジバコイル",
+    "translation": "自爆磁怪"
+  },
+  {
+    "index": 463,
+    "key": "XY_Game_0080_0463",
+    "original": "ベロベルト",
+    "translation": "大舌舔"
+  },
+  {
+    "index": 464,
+    "key": "XY_Game_0080_0464",
+    "original": "ドサイドン",
+    "translation": "超甲狂犀"
+  },
+  {
+    "index": 465,
+    "key": "XY_Game_0080_0465",
+    "original": "モジャンボ",
+    "translation": "巨蔓藤"
+  },
+  {
+    "index": 466,
+    "key": "XY_Game_0080_0466",
+    "original": "エレキブル",
+    "translation": "电击魔兽"
+  },
+  {
+    "index": 467,
+    "key": "XY_Game_0080_0467",
+    "original": "ブーバーン",
+    "translation": "鸭嘴炎兽"
+  },
+  {
+    "index": 468,
+    "key": "XY_Game_0080_0468",
+    "original": "トゲキッス",
+    "translation": "波克基斯"
+  },
+  {
+    "index": 469,
+    "key": "XY_Game_0080_0469",
+    "original": "メガヤンマ",
+    "translation": "远古巨蜓"
+  },
+  {
+    "index": 470,
+    "key": "XY_Game_0080_0470",
+    "original": "リーフィア",
+    "translation": "叶伊布"
+  },
+  {
+    "index": 471,
+    "key": "XY_Game_0080_0471",
+    "original": "グレイシア",
+    "translation": "冰伊布"
+  },
+  {
+    "index": 472,
+    "key": "XY_Game_0080_0472",
+    "original": "グライオン",
+    "translation": "天蝎王"
+  },
+  {
+    "index": 473,
+    "key": "XY_Game_0080_0473",
+    "original": "マンムー",
+    "translation": "象牙猪"
+  },
+  {
+    "index": 474,
+    "key": "XY_Game_0080_0474",
+    "original": "ポリゴンＺ",
+    "translation": "多边兽Z"
+  },
+  {
+    "index": 475,
+    "key": "XY_Game_0080_0475",
+    "original": "エルレイド",
+    "translation": "艾路雷朵"
+  },
+  {
+    "index": 476,
+    "key": "XY_Game_0080_0476",
+    "original": "ダイノーズ",
+    "translation": "大朝北鼻"
+  },
+  {
+    "index": 477,
+    "key": "XY_Game_0080_0477",
+    "original": "ヨノワール",
+    "translation": "黑夜魔灵"
+  },
+  {
+    "index": 478,
+    "key": "XY_Game_0080_0478",
+    "original": "ユキメノコ",
+    "translation": "雪妖女"
+  },
+  {
+    "index": 479,
+    "key": "XY_Game_0080_0479",
+    "original": "ロトム",
+    "translation": "洛托姆"
+  },
+  {
+    "index": 480,
+    "key": "XY_Game_0080_0480",
+    "original": "ユクシー",
+    "translation": "由克希"
+  },
+  {
+    "index": 481,
+    "key": "XY_Game_0080_0481",
+    "original": "エムリット",
+    "translation": "艾姆利多"
+  },
+  {
+    "index": 482,
+    "key": "XY_Game_0080_0482",
+    "original": "アグノム",
+    "translation": "亚克诺姆"
+  },
+  {
+    "index": 483,
+    "key": "XY_Game_0080_0483",
+    "original": "ディアルガ",
+    "translation": "帝牙卢卡"
+  },
+  {
+    "index": 484,
+    "key": "XY_Game_0080_0484",
+    "original": "パルキア",
+    "translation": "帕路奇亚"
+  },
+  {
+    "index": 485,
+    "key": "XY_Game_0080_0485",
+    "original": "ヒードラン",
+    "translation": "席多蓝恩"
+  },
+  {
+    "index": 486,
+    "key": "XY_Game_0080_0486",
+    "original": "レジギガス",
+    "translation": "雷吉奇卡斯"
+  },
+  {
+    "index": 487,
+    "key": "XY_Game_0080_0487",
+    "original": "ギラティナ",
+    "translation": "骑拉帝纳"
+  },
+  {
+    "index": 488,
+    "key": "XY_Game_0080_0488",
+    "original": "クレセリア",
+    "translation": "克雷色利亚"
+  },
+  {
+    "index": 489,
+    "key": "XY_Game_0080_0489",
+    "original": "フィオネ",
+    "translation": "霏欧纳"
+  },
+  {
+    "index": 490,
+    "key": "XY_Game_0080_0490",
+    "original": "マナフィ",
+    "translation": "玛纳霏"
+  },
+  {
+    "index": 491,
+    "key": "XY_Game_0080_0491",
+    "original": "ダークライ",
+    "translation": "达克莱伊"
+  },
+  {
+    "index": 492,
+    "key": "XY_Game_0080_0492",
+    "original": "シェイミ",
+    "translation": "谢米"
+  },
+  {
+    "index": 493,
+    "key": "XY_Game_0080_0493",
+    "original": "アルセウス",
+    "translation": "阿尔宙斯"
+  },
+  {
+    "index": 494,
+    "key": "XY_Game_0080_0494",
+    "original": "ビクティニ",
+    "translation": "比克提尼"
+  },
+  {
+    "index": 495,
+    "key": "XY_Game_0080_0495",
+    "original": "ツタージャ",
+    "translation": "藤藤蛇"
+  },
+  {
+    "index": 496,
+    "key": "XY_Game_0080_0496",
+    "original": "ジャノビー",
+    "translation": "青藤蛇"
+  },
+  {
+    "index": 497,
+    "key": "XY_Game_0080_0497",
+    "original": "ジャローダ",
+    "translation": "君主蛇"
+  },
+  {
+    "index": 498,
+    "key": "XY_Game_0080_0498",
+    "original": "ポカブ",
+    "translation": "暖暖猪"
+  },
+  {
+    "index": 499,
+    "key": "XY_Game_0080_0499",
+    "original": "チャオブー",
+    "translation": "炒炒猪"
+  },
+  {
+    "index": 500,
+    "key": "XY_Game_0080_0500",
+    "original": "エンブオー",
+    "translation": "炎武王"
+  },
+  {
+    "index": 501,
+    "key": "XY_Game_0080_0501",
+    "original": "ミジュマル",
+    "translation": "水水獭"
+  },
+  {
+    "index": 502,
+    "key": "XY_Game_0080_0502",
+    "original": "フタチマル",
+    "translation": "双刃丸"
+  },
+  {
+    "index": 503,
+    "key": "XY_Game_0080_0503",
+    "original": "ダイケンキ",
+    "translation": "大剑鬼"
+  },
+  {
+    "index": 504,
+    "key": "XY_Game_0080_0504",
+    "original": "ミネズミ",
+    "translation": "探探鼠"
+  },
+  {
+    "index": 505,
+    "key": "XY_Game_0080_0505",
+    "original": "ミルホッグ",
+    "translation": "步哨鼠"
+  },
+  {
+    "index": 506,
+    "key": "XY_Game_0080_0506",
+    "original": "ヨーテリー",
+    "translation": "小约克"
+  },
+  {
+    "index": 507,
+    "key": "XY_Game_0080_0507",
+    "original": "ハーデリア",
+    "translation": "哈约克"
+  },
+  {
+    "index": 508,
+    "key": "XY_Game_0080_0508",
+    "original": "ムーランド",
+    "translation": "长毛狗"
+  },
+  {
+    "index": 509,
+    "key": "XY_Game_0080_0509",
+    "original": "チョロネコ",
+    "translation": "扒手猫"
+  },
+  {
+    "index": 510,
+    "key": "XY_Game_0080_0510",
+    "original": "レパルダス",
+    "translation": "酷豹"
+  },
+  {
+    "index": 511,
+    "key": "XY_Game_0080_0511",
+    "original": "ヤナップ",
+    "translation": "花椰猴"
+  },
+  {
+    "index": 512,
+    "key": "XY_Game_0080_0512",
+    "original": "ヤナッキー",
+    "translation": "花椰猿"
+  },
+  {
+    "index": 513,
+    "key": "XY_Game_0080_0513",
+    "original": "バオップ",
+    "translation": "爆香猴"
+  },
+  {
+    "index": 514,
+    "key": "XY_Game_0080_0514",
+    "original": "バオッキー",
+    "translation": "爆香猿"
+  },
+  {
+    "index": 515,
+    "key": "XY_Game_0080_0515",
+    "original": "ヒヤップ",
+    "translation": "冷水猴"
+  },
+  {
+    "index": 516,
+    "key": "XY_Game_0080_0516",
+    "original": "ヒヤッキー",
+    "translation": "冷水猿"
+  },
+  {
+    "index": 517,
+    "key": "XY_Game_0080_0517",
+    "original": "ムンナ",
+    "translation": "食梦梦"
+  },
+  {
+    "index": 518,
+    "key": "XY_Game_0080_0518",
+    "original": "ムシャーナ",
+    "translation": "梦梦蚀"
+  },
+  {
+    "index": 519,
+    "key": "XY_Game_0080_0519",
+    "original": "マメパト",
+    "translation": "豆豆鸽"
+  },
+  {
+    "index": 520,
+    "key": "XY_Game_0080_0520",
+    "original": "ハトーボー",
+    "translation": "咕咕鸽"
+  },
+  {
+    "index": 521,
+    "key": "XY_Game_0080_0521",
+    "original": "ケンホロウ",
+    "translation": "高傲雉鸡"
+  },
+  {
+    "index": 522,
+    "key": "XY_Game_0080_0522",
+    "original": "シママ",
+    "translation": "斑斑马"
+  },
+  {
+    "index": 523,
+    "key": "XY_Game_0080_0523",
+    "original": "ゼブライカ",
+    "translation": "雷电斑马"
+  },
+  {
+    "index": 524,
+    "key": "XY_Game_0080_0524",
+    "original": "ダンゴロ",
+    "translation": "石丸子"
+  },
+  {
+    "index": 525,
+    "key": "XY_Game_0080_0525",
+    "original": "ガントル",
+    "translation": "地幔岩"
+  },
+  {
+    "index": 526,
+    "key": "XY_Game_0080_0526",
+    "original": "ギガイアス",
+    "translation": "庞岩怪"
+  },
+  {
+    "index": 527,
+    "key": "XY_Game_0080_0527",
+    "original": "コロモリ",
+    "translation": "滚滚蝙蝠"
+  },
+  {
+    "index": 528,
+    "key": "XY_Game_0080_0528",
+    "original": "ココロモリ",
+    "translation": "心蝙蝠"
+  },
+  {
+    "index": 529,
+    "key": "XY_Game_0080_0529",
+    "original": "モグリュー",
+    "translation": "螺钉地鼠"
+  },
+  {
+    "index": 530,
+    "key": "XY_Game_0080_0530",
+    "original": "ドリュウズ",
+    "translation": "龙头地鼠"
+  },
+  {
+    "index": 531,
+    "key": "XY_Game_0080_0531",
+    "original": "タブンネ",
+    "translation": "差不多娃娃"
+  },
+  {
+    "index": 532,
+    "key": "XY_Game_0080_0532",
+    "original": "ドッコラー",
+    "translation": "搬运小匠"
+  },
+  {
+    "index": 533,
+    "key": "XY_Game_0080_0533",
+    "original": "ドテッコツ",
+    "translation": "铁骨土人"
+  },
+  {
+    "index": 534,
+    "key": "XY_Game_0080_0534",
+    "original": "ローブシン",
+    "translation": "修建老匠"
+  },
+  {
+    "index": 535,
+    "key": "XY_Game_0080_0535",
+    "original": "オタマロ",
+    "translation": "圆蝌蚪"
+  },
+  {
+    "index": 536,
+    "key": "XY_Game_0080_0536",
+    "original": "ガマガル",
+    "translation": "蓝蟾蜍"
+  },
+  {
+    "index": 537,
+    "key": "XY_Game_0080_0537",
+    "original": "ガマゲロゲ",
+    "translation": "蟾蜍王"
+  },
+  {
+    "index": 538,
+    "key": "XY_Game_0080_0538",
+    "original": "ナゲキ",
+    "translation": "投摔鬼"
+  },
+  {
+    "index": 539,
+    "key": "XY_Game_0080_0539",
+    "original": "ダゲキ",
+    "translation": "打击鬼"
+  },
+  {
+    "index": 540,
+    "key": "XY_Game_0080_0540",
+    "original": "クルミル",
+    "translation": "虫宝包"
+  },
+  {
+    "index": 541,
+    "key": "XY_Game_0080_0541",
+    "original": "クルマユ",
+    "translation": "宝包茧"
+  },
+  {
+    "index": 542,
+    "key": "XY_Game_0080_0542",
+    "original": "ハハコモリ",
+    "translation": "保姆虫"
+  },
+  {
+    "index": 543,
+    "key": "XY_Game_0080_0543",
+    "original": "フシデ",
+    "translation": "百足蜈蚣"
+  },
+  {
+    "index": 544,
+    "key": "XY_Game_0080_0544",
+    "original": "ホイーガ",
+    "translation": "车轮球"
+  },
+  {
+    "index": 545,
+    "key": "XY_Game_0080_0545",
+    "original": "ペンドラー",
+    "translation": "蜈蚣王"
+  },
+  {
+    "index": 546,
+    "key": "XY_Game_0080_0546",
+    "original": "モンメン",
+    "translation": "木棉球"
+  },
+  {
+    "index": 547,
+    "key": "XY_Game_0080_0547",
+    "original": "エルフーン",
+    "translation": "风妖精"
+  },
+  {
+    "index": 548,
+    "key": "XY_Game_0080_0548",
+    "original": "チュリネ",
+    "translation": "百合根娃娃"
+  },
+  {
+    "index": 549,
+    "key": "XY_Game_0080_0549",
+    "original": "ドレディア",
+    "translation": "裙儿小姐"
+  },
+  {
+    "index": 550,
+    "key": "XY_Game_0080_0550",
+    "original": "バスラオ",
+    "translation": "野蛮鲈鱼"
+  },
+  {
+    "index": 551,
+    "key": "XY_Game_0080_0551",
+    "original": "メグロコ",
+    "translation": "黑眼鳄"
+  },
+  {
+    "index": 552,
+    "key": "XY_Game_0080_0552",
+    "original": "ワルビル",
+    "translation": "混混鳄"
+  },
+  {
+    "index": 553,
+    "key": "XY_Game_0080_0553",
+    "original": "ワルビアル",
+    "translation": "流氓鳄"
+  },
+  {
+    "index": 554,
+    "key": "XY_Game_0080_0554",
+    "original": "ダルマッカ",
+    "translation": "火红不倒翁"
+  },
+  {
+    "index": 555,
+    "key": "XY_Game_0080_0555",
+    "original": "ヒヒダルマ",
+    "translation": "达摩狒狒"
+  },
+  {
+    "index": 556,
+    "key": "XY_Game_0080_0556",
+    "original": "マラカッチ",
+    "translation": "沙铃仙人掌"
+  },
+  {
+    "index": 557,
+    "key": "XY_Game_0080_0557",
+    "original": "イシズマイ",
+    "translation": "石居蟹"
+  },
+  {
+    "index": 558,
+    "key": "XY_Game_0080_0558",
+    "original": "イワパレス",
+    "translation": "岩殿居蟹"
+  },
+  {
+    "index": 559,
+    "key": "XY_Game_0080_0559",
+    "original": "ズルッグ",
+    "translation": "滑滑小子"
+  },
+  {
+    "index": 560,
+    "key": "XY_Game_0080_0560",
+    "original": "ズルズキン",
+    "translation": "头巾混混"
+  },
+  {
+    "index": 561,
+    "key": "XY_Game_0080_0561",
+    "original": "シンボラー",
+    "translation": "象征鸟"
+  },
+  {
+    "index": 562,
+    "key": "XY_Game_0080_0562",
+    "original": "デスマス",
+    "translation": "哭哭面具"
+  },
+  {
+    "index": 563,
+    "key": "XY_Game_0080_0563",
+    "original": "デスカーン",
+    "translation": "死神棺"
+  },
+  {
+    "index": 564,
+    "key": "XY_Game_0080_0564",
+    "original": "プロトーガ",
+    "translation": "原盖海龟"
+  },
+  {
+    "index": 565,
+    "key": "XY_Game_0080_0565",
+    "original": "アバゴーラ",
+    "translation": "肋骨海龟"
+  },
+  {
+    "index": 566,
+    "key": "XY_Game_0080_0566",
+    "original": "アーケン",
+    "translation": "始祖小鸟"
+  },
+  {
+    "index": 567,
+    "key": "XY_Game_0080_0567",
+    "original": "アーケオス",
+    "translation": "始祖大鸟"
+  },
+  {
+    "index": 568,
+    "key": "XY_Game_0080_0568",
+    "original": "ヤブクロン",
+    "translation": "破破袋"
+  },
+  {
+    "index": 569,
+    "key": "XY_Game_0080_0569",
+    "original": "ダストダス",
+    "translation": "灰尘山"
+  },
+  {
+    "index": 570,
+    "key": "XY_Game_0080_0570",
+    "original": "ゾロア",
+    "translation": "索罗亚"
+  },
+  {
+    "index": 571,
+    "key": "XY_Game_0080_0571",
+    "original": "ゾロアーク",
+    "translation": "索罗亚克"
+  },
+  {
+    "index": 572,
+    "key": "XY_Game_0080_0572",
+    "original": "チラーミィ",
+    "translation": "泡沫栗鼠"
+  },
+  {
+    "index": 573,
+    "key": "XY_Game_0080_0573",
+    "original": "チラチーノ",
+    "translation": "奇诺栗鼠"
+  },
+  {
+    "index": 574,
+    "key": "XY_Game_0080_0574",
+    "original": "ゴチム",
+    "translation": "哥德宝宝"
+  },
+  {
+    "index": 575,
+    "key": "XY_Game_0080_0575",
+    "original": "ゴチミル",
+    "translation": "哥德小童"
+  },
+  {
+    "index": 576,
+    "key": "XY_Game_0080_0576",
+    "original": "ゴチルゼル",
+    "translation": "哥德小姐"
+  },
+  {
+    "index": 577,
+    "key": "XY_Game_0080_0577",
+    "original": "ユニラン",
+    "translation": "单卵细胞球"
+  },
+  {
+    "index": 578,
+    "key": "XY_Game_0080_0578",
+    "original": "ダブラン",
+    "translation": "双卵细胞球"
+  },
+  {
+    "index": 579,
+    "key": "XY_Game_0080_0579",
+    "original": "ランクルス",
+    "translation": "人造细胞卵"
+  },
+  {
+    "index": 580,
+    "key": "XY_Game_0080_0580",
+    "original": "コアルヒー",
+    "translation": "鸭宝宝"
+  },
+  {
+    "index": 581,
+    "key": "XY_Game_0080_0581",
+    "original": "スワンナ",
+    "translation": "舞天鹅"
+  },
+  {
+    "index": 582,
+    "key": "XY_Game_0080_0582",
+    "original": "バニプッチ",
+    "translation": "迷你冰"
+  },
+  {
+    "index": 583,
+    "key": "XY_Game_0080_0583",
+    "original": "バニリッチ",
+    "translation": "多多冰"
+  },
+  {
+    "index": 584,
+    "key": "XY_Game_0080_0584",
+    "original": "バイバニラ",
+    "translation": "双倍多多冰"
+  },
+  {
+    "index": 585,
+    "key": "XY_Game_0080_0585",
+    "original": "シキジカ",
+    "translation": "四季鹿"
+  },
+  {
+    "index": 586,
+    "key": "XY_Game_0080_0586",
+    "original": "メブキジカ",
+    "translation": "萌芽鹿"
+  },
+  {
+    "index": 587,
+    "key": "XY_Game_0080_0587",
+    "original": "エモンガ",
+    "translation": "电飞鼠"
+  },
+  {
+    "index": 588,
+    "key": "XY_Game_0080_0588",
+    "original": "カブルモ",
+    "translation": "盖盖虫"
+  },
+  {
+    "index": 589,
+    "key": "XY_Game_0080_0589",
+    "original": "シュバルゴ",
+    "translation": "骑士蜗牛"
+  },
+  {
+    "index": 590,
+    "key": "XY_Game_0080_0590",
+    "original": "タマゲタケ",
+    "translation": "哎呀球菇"
+  },
+  {
+    "index": 591,
+    "key": "XY_Game_0080_0591",
+    "original": "モロバレル",
+    "translation": "败露球菇"
+  },
+  {
+    "index": 592,
+    "key": "XY_Game_0080_0592",
+    "original": "プルリル",
+    "translation": "轻飘飘"
+  },
+  {
+    "index": 593,
+    "key": "XY_Game_0080_0593",
+    "original": "ブルンゲル",
+    "translation": "胖嘟嘟"
+  },
+  {
+    "index": 594,
+    "key": "XY_Game_0080_0594",
+    "original": "ママンボウ",
+    "translation": "保姆曼波"
+  },
+  {
+    "index": 595,
+    "key": "XY_Game_0080_0595",
+    "original": "バチュル",
+    "translation": "电电虫"
+  },
+  {
+    "index": 596,
+    "key": "XY_Game_0080_0596",
+    "original": "デンチュラ",
+    "translation": "电蜘蛛"
+  },
+  {
+    "index": 597,
+    "key": "XY_Game_0080_0597",
+    "original": "テッシード",
+    "translation": "种子铁球"
+  },
+  {
+    "index": 598,
+    "key": "XY_Game_0080_0598",
+    "original": "ナットレイ",
+    "translation": "坚果哑铃"
+  },
+  {
+    "index": 599,
+    "key": "XY_Game_0080_0599",
+    "original": "ギアル",
+    "translation": "齿轮儿"
+  },
+  {
+    "index": 600,
+    "key": "XY_Game_0080_0600",
+    "original": "ギギアル",
+    "translation": "齿轮组"
+  },
+  {
+    "index": 601,
+    "key": "XY_Game_0080_0601",
+    "original": "ギギギアル",
+    "translation": "齿轮怪"
+  },
+  {
+    "index": 602,
+    "key": "XY_Game_0080_0602",
+    "original": "シビシラス",
+    "translation": "麻麻小鱼"
+  },
+  {
+    "index": 603,
+    "key": "XY_Game_0080_0603",
+    "original": "シビビール",
+    "translation": "麻麻鳗"
+  },
+  {
+    "index": 604,
+    "key": "XY_Game_0080_0604",
+    "original": "シビルドン",
+    "translation": "麻麻鳗鱼王"
+  },
+  {
+    "index": 605,
+    "key": "XY_Game_0080_0605",
+    "original": "リグレー",
+    "translation": "小灰怪"
+  },
+  {
+    "index": 606,
+    "key": "XY_Game_0080_0606",
+    "original": "オーベム",
+    "translation": "大宇怪"
+  },
+  {
+    "index": 607,
+    "key": "XY_Game_0080_0607",
+    "original": "ヒトモシ",
+    "translation": "烛光灵"
+  },
+  {
+    "index": 608,
+    "key": "XY_Game_0080_0608",
+    "original": "ランプラー",
+    "translation": "灯火幽灵"
+  },
+  {
+    "index": 609,
+    "key": "XY_Game_0080_0609",
+    "original": "シャンデラ",
+    "translation": "水晶灯火灵"
+  },
+  {
+    "index": 610,
+    "key": "XY_Game_0080_0610",
+    "original": "キバゴ",
+    "translation": "牙牙"
+  },
+  {
+    "index": 611,
+    "key": "XY_Game_0080_0611",
+    "original": "オノンド",
+    "translation": "斧牙龙"
+  },
+  {
+    "index": 612,
+    "key": "XY_Game_0080_0612",
+    "original": "オノノクス",
+    "translation": "双斧战龙"
+  },
+  {
+    "index": 613,
+    "key": "XY_Game_0080_0613",
+    "original": "クマシュン",
+    "translation": "喷嚏熊"
+  },
+  {
+    "index": 614,
+    "key": "XY_Game_0080_0614",
+    "original": "ツンベアー",
+    "translation": "冻原熊"
+  },
+  {
+    "index": 615,
+    "key": "XY_Game_0080_0615",
+    "original": "フリージオ",
+    "translation": "几何雪花"
+  },
+  {
+    "index": 616,
+    "key": "XY_Game_0080_0616",
+    "original": "チョボマキ",
+    "translation": "小嘴蜗"
+  },
+  {
+    "index": 617,
+    "key": "XY_Game_0080_0617",
+    "original": "アギルダー",
+    "translation": "敏捷虫"
+  },
+  {
+    "index": 618,
+    "key": "XY_Game_0080_0618",
+    "original": "マッギョ",
+    "translation": "泥巴鱼"
+  },
+  {
+    "index": 619,
+    "key": "XY_Game_0080_0619",
+    "original": "コジョフー",
+    "translation": "功夫鼬"
+  },
+  {
+    "index": 620,
+    "key": "XY_Game_0080_0620",
+    "original": "コジョンド",
+    "translation": "师父鼬"
+  },
+  {
+    "index": 621,
+    "key": "XY_Game_0080_0621",
+    "original": "クリムガン",
+    "translation": "赤面龙"
+  },
+  {
+    "index": 622,
+    "key": "XY_Game_0080_0622",
+    "original": "ゴビット",
+    "translation": "泥偶小人"
+  },
+  {
+    "index": 623,
+    "key": "XY_Game_0080_0623",
+    "original": "ゴルーグ",
+    "translation": "泥偶巨人"
+  },
+  {
+    "index": 624,
+    "key": "XY_Game_0080_0624",
+    "original": "コマタナ",
+    "translation": "驹刀小兵"
+  },
+  {
+    "index": 625,
+    "key": "XY_Game_0080_0625",
+    "original": "キリキザン",
+    "translation": "劈斩司令"
+  },
+  {
+    "index": 626,
+    "key": "XY_Game_0080_0626",
+    "original": "バッフロン",
+    "translation": "爆炸头水牛"
+  },
+  {
+    "index": 627,
+    "key": "XY_Game_0080_0627",
+    "original": "ワシボン",
+    "translation": "毛头小鹰"
+  },
+  {
+    "index": 628,
+    "key": "XY_Game_0080_0628",
+    "original": "ウォーグル",
+    "translation": "勇士雄鹰"
+  },
+  {
+    "index": 629,
+    "key": "XY_Game_0080_0629",
+    "original": "バルチャイ",
+    "translation": "秃鹰丫头"
+  },
+  {
+    "index": 630,
+    "key": "XY_Game_0080_0630",
+    "original": "バルジーナ",
+    "translation": "秃鹰娜"
+  },
+  {
+    "index": 631,
+    "key": "XY_Game_0080_0631",
+    "original": "クイタラン",
+    "translation": "熔蚁兽"
+  },
+  {
+    "index": 632,
+    "key": "XY_Game_0080_0632",
+    "original": "アイアント",
+    "translation": "铁蚁"
+  },
+  {
+    "index": 633,
+    "key": "XY_Game_0080_0633",
+    "original": "モノズ",
+    "translation": "单首龙"
+  },
+  {
+    "index": 634,
+    "key": "XY_Game_0080_0634",
+    "original": "ジヘッド",
+    "translation": "双首暴龙"
+  },
+  {
+    "index": 635,
+    "key": "XY_Game_0080_0635",
+    "original": "サザンドラ",
+    "translation": "三首恶龙"
+  },
+  {
+    "index": 636,
+    "key": "XY_Game_0080_0636",
+    "original": "メラルバ",
+    "translation": "燃烧虫"
+  },
+  {
+    "index": 637,
+    "key": "XY_Game_0080_0637",
+    "original": "ウルガモス",
+    "translation": "火神蛾"
+  },
+  {
+    "index": 638,
+    "key": "XY_Game_0080_0638",
+    "original": "コバルオン",
+    "translation": "勾帕路翁"
+  },
+  {
+    "index": 639,
+    "key": "XY_Game_0080_0639",
+    "original": "テラキオン",
+    "translation": "代拉基翁"
+  },
+  {
+    "index": 640,
+    "key": "XY_Game_0080_0640",
+    "original": "ビリジオン",
+    "translation": "毕力吉翁"
+  },
+  {
+    "index": 641,
+    "key": "XY_Game_0080_0641",
+    "original": "トルネロス",
+    "translation": "龙卷云"
+  },
+  {
+    "index": 642,
+    "key": "XY_Game_0080_0642",
+    "original": "ボルトロス",
+    "translation": "雷电云"
+  },
+  {
+    "index": 643,
+    "key": "XY_Game_0080_0643",
+    "original": "レシラム",
+    "translation": "莱希拉姆"
+  },
+  {
+    "index": 644,
+    "key": "XY_Game_0080_0644",
+    "original": "ゼクロム",
+    "translation": "捷克罗姆"
+  },
+  {
+    "index": 645,
+    "key": "XY_Game_0080_0645",
+    "original": "ランドロス",
+    "translation": "土地云"
+  },
+  {
+    "index": 646,
+    "key": "XY_Game_0080_0646",
+    "original": "キュレム",
+    "translation": "酋雷姆"
+  },
+  {
+    "index": 647,
+    "key": "XY_Game_0080_0647",
+    "original": "ケルディオ",
+    "translation": "凯路迪欧"
+  },
+  {
+    "index": 648,
+    "key": "XY_Game_0080_0648",
+    "original": "メロエッタ",
+    "translation": "美洛耶塔"
+  },
+  {
+    "index": 649,
+    "key": "XY_Game_0080_0649",
+    "original": "ゲノセクト",
+    "translation": "盖诺赛克特"
+  },
+  {
+    "index": 650,
+    "key": "XY_Game_0080_0650",
+    "original": "ハリマロン",
+    "translation": "哈力栗"
+  },
+  {
+    "index": 651,
+    "key": "XY_Game_0080_0651",
+    "original": "ハリボーグ",
+    "translation": "胖胖哈力"
+  },
+  {
+    "index": 652,
+    "key": "XY_Game_0080_0652",
+    "original": "ブリガロン",
+    "translation": "布里卡隆"
+  },
+  {
+    "index": 653,
+    "key": "XY_Game_0080_0653",
+    "original": "フォッコ",
+    "translation": "火狐狸"
+  },
+  {
+    "index": 654,
+    "key": "XY_Game_0080_0654",
+    "original": "テールナー",
+    "translation": "长尾火狐"
+  },
+  {
+    "index": 655,
+    "key": "XY_Game_0080_0655",
+    "original": "マフォクシー",
+    "translation": "妖火红狐"
+  },
+  {
+    "index": 656,
+    "key": "XY_Game_0080_0656",
+    "original": "ケロマツ",
+    "translation": "呱呱泡蛙"
+  },
+  {
+    "index": 657,
+    "key": "XY_Game_0080_0657",
+    "original": "ゲコガシラ",
+    "translation": "呱头蛙"
+  },
+  {
+    "index": 658,
+    "key": "XY_Game_0080_0658",
+    "original": "ゲッコウガ",
+    "translation": "甲贺忍蛙"
+  },
+  {
+    "index": 659,
+    "key": "XY_Game_0080_0659",
+    "original": "ホルビー",
+    "translation": "掘掘兔"
+  },
+  {
+    "index": 660,
+    "key": "XY_Game_0080_0660",
+    "original": "ホルード",
+    "translation": "掘地兔"
+  },
+  {
+    "index": 661,
+    "key": "XY_Game_0080_0661",
+    "original": "ヤヤコマ",
+    "translation": "小箭雀"
+  },
+  {
+    "index": 662,
+    "key": "XY_Game_0080_0662",
+    "original": "ヒノヤコマ",
+    "translation": "火箭雀"
+  },
+  {
+    "index": 663,
+    "key": "XY_Game_0080_0663",
+    "original": "ファイアロー",
+    "translation": "烈箭鹰"
+  },
+  {
+    "index": 664,
+    "key": "XY_Game_0080_0664",
+    "original": "コフキムシ",
+    "translation": "粉蝶虫"
+  },
+  {
+    "index": 665,
+    "key": "XY_Game_0080_0665",
+    "original": "コフーライ",
+    "translation": "粉蝶蛹"
+  },
+  {
+    "index": 666,
+    "key": "XY_Game_0080_0666",
+    "original": "ビビヨン",
+    "translation": "彩粉蝶"
+  },
+  {
+    "index": 667,
+    "key": "XY_Game_0080_0667",
+    "original": "シシコ",
+    "translation": "小狮狮"
+  },
+  {
+    "index": 668,
+    "key": "XY_Game_0080_0668",
+    "original": "カエンジシ",
+    "translation": "火炎狮"
+  },
+  {
+    "index": 669,
+    "key": "XY_Game_0080_0669",
+    "original": "フラベベ",
+    "translation": "花蓓蓓"
+  },
+  {
+    "index": 670,
+    "key": "XY_Game_0080_0670",
+    "original": "フラエッテ",
+    "translation": "花叶蒂"
+  },
+  {
+    "index": 671,
+    "key": "XY_Game_0080_0671",
+    "original": "フラージェス",
+    "translation": "花洁夫人"
+  },
+  {
+    "index": 672,
+    "key": "XY_Game_0080_0672",
+    "original": "メェークル",
+    "translation": "坐骑小羊"
+  },
+  {
+    "index": 673,
+    "key": "XY_Game_0080_0673",
+    "original": "ゴーゴート",
+    "translation": "坐骑山羊"
+  },
+  {
+    "index": 674,
+    "key": "XY_Game_0080_0674",
+    "original": "ヤンチャム",
+    "translation": "顽皮熊猫"
+  },
+  {
+    "index": 675,
+    "key": "XY_Game_0080_0675",
+    "original": "ゴロンダ",
+    "translation": "流氓熊猫"
+  },
+  {
+    "index": 676,
+    "key": "XY_Game_0080_0676",
+    "original": "トリミアン",
+    "translation": "多丽米亚"
+  },
+  {
+    "index": 677,
+    "key": "XY_Game_0080_0677",
+    "original": "ニャスパー",
+    "translation": "妙喵"
+  },
+  {
+    "index": 678,
+    "key": "XY_Game_0080_0678",
+    "original": "ニャオニクス",
+    "translation": "超能妙喵"
+  },
+  {
+    "index": 679,
+    "key": "XY_Game_0080_0679",
+    "original": "ヒトツキ",
+    "translation": "独剑鞘"
+  },
+  {
+    "index": 680,
+    "key": "XY_Game_0080_0680",
+    "original": "ニダンギル",
+    "translation": "双剑鞘"
+  },
+  {
+    "index": 681,
+    "key": "XY_Game_0080_0681",
+    "original": "ギルガルド",
+    "translation": "坚盾剑怪"
+  },
+  {
+    "index": 682,
+    "key": "XY_Game_0080_0682",
+    "original": "シュシュプ",
+    "translation": "粉香香"
+  },
+  {
+    "index": 683,
+    "key": "XY_Game_0080_0683",
+    "original": "フレフワン",
+    "translation": "芳香精"
+  },
+  {
+    "index": 684,
+    "key": "XY_Game_0080_0684",
+    "original": "ペロッパフ",
+    "translation": "绵绵泡芙"
+  },
+  {
+    "index": 685,
+    "key": "XY_Game_0080_0685",
+    "original": "ペロリーム",
+    "translation": "胖甜妮"
+  },
+  {
+    "index": 686,
+    "key": "XY_Game_0080_0686",
+    "original": "マーイーカ",
+    "translation": "好啦鱿"
+  },
+  {
+    "index": 687,
+    "key": "XY_Game_0080_0687",
+    "original": "カラマネロ",
+    "translation": "乌贼王"
+  },
+  {
+    "index": 688,
+    "key": "XY_Game_0080_0688",
+    "original": "カメテテ",
+    "translation": "龟脚脚"
+  },
+  {
+    "index": 689,
+    "key": "XY_Game_0080_0689",
+    "original": "ガメノデス",
+    "translation": "龟足巨铠"
+  },
+  {
+    "index": 690,
+    "key": "XY_Game_0080_0690",
+    "original": "クズモー",
+    "translation": "垃垃藻"
+  },
+  {
+    "index": 691,
+    "key": "XY_Game_0080_0691",
+    "original": "ドラミドロ",
+    "translation": "毒藻龙"
+  },
+  {
+    "index": 692,
+    "key": "XY_Game_0080_0692",
+    "original": "ウデッポウ",
+    "translation": "铁臂枪虾"
+  },
+  {
+    "index": 693,
+    "key": "XY_Game_0080_0693",
+    "original": "ブロスター",
+    "translation": "钢炮臂虾"
+  },
+  {
+    "index": 694,
+    "key": "XY_Game_0080_0694",
+    "original": "エリキテル",
+    "translation": "伞电蜥"
+  },
+  {
+    "index": 695,
+    "key": "XY_Game_0080_0695",
+    "original": "エレザード",
+    "translation": "光电伞蜥"
+  },
+  {
+    "index": 696,
+    "key": "XY_Game_0080_0696",
+    "original": "チゴラス",
+    "translation": "宝宝暴龙"
+  },
+  {
+    "index": 697,
+    "key": "XY_Game_0080_0697",
+    "original": "ガチゴラス",
+    "translation": "怪颚龙"
+  },
+  {
+    "index": 698,
+    "key": "XY_Game_0080_0698",
+    "original": "アマルス",
+    "translation": "冰雪龙"
+  },
+  {
+    "index": 699,
+    "key": "XY_Game_0080_0699",
+    "original": "アマルルガ",
+    "translation": "冰雪巨龙"
+  },
+  {
+    "index": 700,
+    "key": "XY_Game_0080_0700",
+    "original": "ニンフィア",
+    "translation": "仙子伊布"
+  },
+  {
+    "index": 701,
+    "key": "XY_Game_0080_0701",
+    "original": "ルチャブル",
+    "translation": "摔角鹰人"
+  },
+  {
+    "index": 702,
+    "key": "XY_Game_0080_0702",
+    "original": "デデンネ",
+    "translation": "咚咚鼠"
+  },
+  {
+    "index": 703,
+    "key": "XY_Game_0080_0703",
+    "original": "メレシー",
+    "translation": "小碎钻"
+  },
+  {
+    "index": 704,
+    "key": "XY_Game_0080_0704",
+    "original": "ヌメラ",
+    "translation": "黏黏宝"
+  },
+  {
+    "index": 705,
+    "key": "XY_Game_0080_0705",
+    "original": "ヌメイル",
+    "translation": "黏美儿"
+  },
+  {
+    "index": 706,
+    "key": "XY_Game_0080_0706",
+    "original": "ヌメルゴン",
+    "translation": "黏美龙"
+  },
+  {
+    "index": 707,
+    "key": "XY_Game_0080_0707",
+    "original": "クレッフィ",
+    "translation": "钥圈儿"
+  },
+  {
+    "index": 708,
+    "key": "XY_Game_0080_0708",
+    "original": "ボクレー",
+    "translation": "小木灵"
+  },
+  {
+    "index": 709,
+    "key": "XY_Game_0080_0709",
+    "original": "オーロット",
+    "translation": "朽木妖"
+  },
+  {
+    "index": 710,
+    "key": "XY_Game_0080_0710",
+    "original": "バケッチャ",
+    "translation": "南瓜精"
+  },
+  {
+    "index": 711,
+    "key": "XY_Game_0080_0711",
+    "original": "パンプジン",
+    "translation": "南瓜怪人"
+  },
+  {
+    "index": 712,
+    "key": "XY_Game_0080_0712",
+    "original": "カチコール",
+    "translation": "冰宝"
+  },
+  {
+    "index": 713,
+    "key": "XY_Game_0080_0713",
+    "original": "クレベース",
+    "translation": "冰岩怪"
+  },
+  {
+    "index": 714,
+    "key": "XY_Game_0080_0714",
+    "original": "オンバット",
+    "translation": "嗡蝠"
+  },
+  {
+    "index": 715,
+    "key": "XY_Game_0080_0715",
+    "original": "オンバーン",
+    "translation": "音波龙"
+  },
+  {
+    "index": 716,
+    "key": "XY_Game_0080_0716",
+    "original": "ゼルネアス",
+    "translation": "哲尔尼亚斯"
+  },
+  {
+    "index": 717,
+    "key": "XY_Game_0080_0717",
+    "original": "イベルタル",
+    "translation": "伊裴尔塔尔"
+  },
+  {
+    "index": 718,
+    "key": "XY_Game_0080_0718",
+    "original": "ジガルデ",
+    "translation": "基格尔德"
+  },
+  {
+    "index": 719,
+    "key": "XY_Game_0080_0719",
+    "original": "ディアンシー",
+    "translation": "蒂安希"
+  },
+  {
+    "index": 720,
+    "key": "XY_Game_0080_0720",
+    "original": "フーパ",
+    "translation": "胡帕"
+  },
+  {
+    "index": 721,
+    "key": "XY_Game_0080_0721",
+    "original": "ボルケニオン",
+    "translation": "波尔凯尼恩"
+  },
+  {
+    "index": 722,
+    "key": "XY_Game_0080_0722",
+    "trash": true
+  },
+  {
+    "index": 723,
+    "key": "XY_Game_0080_0723",
+    "trash": true
+  },
+  {
+    "index": 724,
+    "key": "XY_Game_0080_0724",
+    "trash": true
+  },
+  {
+    "index": 725,
+    "key": "XY_Game_0080_0725",
+    "trash": true
+  },
+  {
+    "index": 726,
+    "key": "XY_Game_0080_0726",
+    "trash": true
+  },
+  {
+    "index": 727,
+    "key": "XY_Game_0080_0727",
+    "trash": true
+  },
+  {
+    "index": 728,
+    "key": "XY_Game_0080_0728",
+    "trash": true
+  },
+  {
+    "index": 729,
+    "key": "XY_Game_0080_0729",
+    "trash": true
+  },
+  {
+    "index": 730,
+    "key": "XY_Game_0080_0730",
+    "trash": true
+  },
+  {
+    "index": 731,
+    "key": "XY_Game_0080_0731",
+    "trash": true
+  },
+  {
+    "index": 732,
+    "key": "XY_Game_0080_0732",
+    "trash": true
+  },
+  {
+    "index": 733,
+    "key": "XY_Game_0080_0733",
+    "trash": true
+  },
+  {
+    "index": 734,
+    "key": "XY_Game_0080_0734",
+    "trash": true
+  },
+  {
+    "index": 735,
+    "key": "XY_Game_0080_0735",
+    "trash": true
+  },
+  {
+    "index": 736,
+    "key": "XY_Game_0080_0736",
+    "trash": true
+  },
+  {
+    "index": 737,
+    "key": "XY_Game_0080_0737",
+    "trash": true
+  },
+  {
+    "index": 738,
+    "key": "XY_Game_0080_0738",
+    "trash": true
+  },
+  {
+    "index": 739,
+    "key": "XY_Game_0080_0739",
+    "trash": true
+  },
+  {
+    "index": 740,
+    "key": "XY_Game_0080_0740",
+    "trash": true
+  },
+  {
+    "index": 741,
+    "key": "XY_Game_0080_0741",
+    "trash": true
+  },
+  {
+    "index": 742,
+    "key": "XY_Game_0080_0742",
+    "trash": true
+  },
+  {
+    "index": 743,
+    "key": "XY_Game_0080_0743",
+    "trash": true
+  },
+  {
+    "index": 744,
+    "key": "XY_Game_0080_0744",
+    "trash": true
+  },
+  {
+    "index": 745,
+    "key": "XY_Game_0080_0745",
+    "trash": true
+  },
+  {
+    "index": 746,
+    "key": "XY_Game_0080_0746",
+    "trash": true
+  },
+  {
+    "index": 747,
+    "key": "XY_Game_0080_0747",
+    "trash": true
+  },
+  {
+    "index": 748,
+    "key": "XY_Game_0080_0748",
+    "trash": true
+  },
+  {
+    "index": 749,
+    "key": "XY_Game_0080_0749",
+    "trash": true
+  },
+  {
+    "index": 750,
+    "key": "XY_Game_0080_0750",
+    "trash": true
+  },
+  {
+    "index": 751,
+    "key": "XY_Game_0080_0751",
+    "trash": true
+  },
+  {
+    "index": 752,
+    "key": "XY_Game_0080_0752",
+    "trash": true
+  },
+  {
+    "index": 753,
+    "key": "XY_Game_0080_0753",
+    "trash": true
+  },
+  {
+    "index": 754,
+    "key": "XY_Game_0080_0754",
+    "trash": true
+  },
+  {
+    "index": 755,
+    "key": "XY_Game_0080_0755",
+    "trash": true
+  },
+  {
+    "index": 756,
+    "key": "XY_Game_0080_0756",
+    "trash": true
+  },
+  {
+    "index": 757,
+    "key": "XY_Game_0080_0757",
+    "trash": true
+  },
+  {
+    "index": 758,
+    "key": "XY_Game_0080_0758",
+    "trash": true
+  },
+  {
+    "index": 759,
+    "key": "XY_Game_0080_0759",
+    "trash": true
+  },
+  {
+    "index": 760,
+    "key": "XY_Game_0080_0760",
+    "trash": true
+  },
+  {
+    "index": 761,
+    "key": "XY_Game_0080_0761",
+    "trash": true
+  },
+  {
+    "index": 762,
+    "key": "XY_Game_0080_0762",
+    "trash": true
+  },
+  {
+    "index": 763,
+    "key": "XY_Game_0080_0763",
+    "trash": true
+  },
+  {
+    "index": 764,
+    "key": "XY_Game_0080_0764",
+    "trash": true
+  },
+  {
+    "index": 765,
+    "key": "XY_Game_0080_0765",
+    "trash": true
+  },
+  {
+    "index": 766,
+    "key": "XY_Game_0080_0766",
+    "trash": true
+  },
+  {
+    "index": 767,
+    "key": "XY_Game_0080_0767",
+    "trash": true
+  },
+  {
+    "index": 768,
+    "key": "XY_Game_0080_0768",
+    "trash": true
+  },
+  {
+    "index": 769,
+    "key": "XY_Game_0080_0769",
+    "trash": true
+  },
+  {
+    "index": 770,
+    "key": "XY_Game_0080_0770",
+    "trash": true
+  },
+  {
+    "index": 771,
+    "key": "XY_Game_0080_0771",
+    "trash": true
+  },
+  {
+    "index": 772,
+    "key": "XY_Game_0080_0772",
+    "trash": true
+  },
+  {
+    "index": 773,
+    "key": "XY_Game_0080_0773",
+    "trash": true
+  },
+  {
+    "index": 774,
+    "key": "XY_Game_0080_0774",
+    "trash": true
+  },
+  {
+    "index": 775,
+    "key": "XY_Game_0080_0775",
+    "trash": true
+  },
+  {
+    "index": 776,
+    "key": "XY_Game_0080_0776",
+    "trash": true
+  },
+  {
+    "index": 777,
+    "key": "XY_Game_0080_0777",
+    "trash": true
+  },
+  {
+    "index": 778,
+    "key": "XY_Game_0080_0778",
+    "trash": true
+  },
+  {
+    "index": 779,
+    "key": "XY_Game_0080_0779",
+    "trash": true
+  },
+  {
+    "index": 780,
+    "key": "XY_Game_0080_0780",
+    "trash": true
+  },
+  {
+    "index": 781,
+    "key": "XY_Game_0080_0781",
+    "trash": true
+  },
+  {
+    "index": 782,
+    "key": "XY_Game_0080_0782",
+    "trash": true
+  },
+  {
+    "index": 783,
+    "key": "XY_Game_0080_0783",
+    "trash": true
+  },
+  {
+    "index": 784,
+    "key": "XY_Game_0080_0784",
+    "trash": true
+  },
+  {
+    "index": 785,
+    "key": "XY_Game_0080_0785",
+    "trash": true
+  },
+  {
+    "index": 786,
+    "key": "XY_Game_0080_0786",
+    "trash": true
+  },
+  {
+    "index": 787,
+    "key": "XY_Game_0080_0787",
+    "trash": true
+  },
+  {
+    "index": 788,
+    "key": "XY_Game_0080_0788",
+    "trash": true
+  },
+  {
+    "index": 789,
+    "key": "XY_Game_0080_0789",
+    "trash": true
+  },
+  {
+    "index": 790,
+    "key": "XY_Game_0080_0790",
+    "trash": true
+  },
+  {
+    "index": 791,
+    "key": "XY_Game_0080_0791",
+    "trash": true
+  },
+  {
+    "index": 792,
+    "key": "XY_Game_0080_0792",
+    "trash": true
+  },
+  {
+    "index": 793,
+    "key": "XY_Game_0080_0793",
+    "trash": true
+  },
+  {
+    "index": 794,
+    "key": "XY_Game_0080_0794",
+    "trash": true
+  },
+  {
+    "index": 795,
+    "key": "XY_Game_0080_0795",
+    "trash": true
+  },
+  {
+    "index": 796,
+    "key": "XY_Game_0080_0796",
+    "trash": true
+  },
+  {
+    "index": 797,
+    "key": "XY_Game_0080_0797",
+    "trash": true
+  },
+  {
+    "index": 798,
+    "key": "XY_Game_0080_0798",
+    "trash": true
+  },
+  {
+    "index": 799,
+    "key": "XY_Game_0080_0799",
+    "trash": true
+  }
+]

@@ -1,0 +1,75 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Game_0047_0000",
+    "original": "ここに　ちゃくりく　しますか？",
+    "translation": "Would you like to land here?"
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Game_0047_0001",
+    "original": "[VAR 0105(0000)]",
+    "translation": "[VAR 0105(0000)]",
+    "trash": true
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Game_0047_0002",
+    "original": "くろくもの　むこうから　けはいを　かんじる……\\c\nつよいかぜが　ふきつけてくるが\nくもの　なかに　とびこんでみますか？",
+    "translation": "You feel a presence behind the black clouds.\nA strong wind is blowing...\\c\nDespite that, do you want to fly into the clouds?"
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Game_0047_0003",
+    "original": "くろくもの　むこうから　けはいを　かんじる……\\c\nいまにも　かみなりが　おちそうだが\nくもの　なかに　とびこんでみますか？",
+    "translation": "You feel a presence behind the black clouds.\nIt looks as though lightning could strike at any moment...\\c\nDespite that, do you want to fly into the clouds?"
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Game_0047_0004",
+    "original": "くろくもの　むこうから　けはいを　かんじる……\\c\nおくから　つよいちからを　かんじるが\nくもの　なかに　とびこんでみますか？",
+    "translation": "You feel a presence and a strong power\nbehind the black clouds...\\c\nDo you want to fly into the clouds?"
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Game_0047_0005",
+    "original": "そらに　おおきな　さけめが　ある……\\c\nそのまわりだけ　じかんが\nとまったように　しずか　だ……\\c\nさけめの　おくに　とびこんでみますか？",
+    "translation": "There’s a huge gap in the sky. The area surrounding\nthe gap is very quiet, as if time had somehow stopped...\\c\nDo you want to fly into the gap?"
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Game_0047_0006",
+    "original": "そらに　おおきな　さけめが　ある……\\c\nそのまわりだけ　くうかんが\nねじれたように　ゆがんでいる……\\c\nさけめの　おくに　とびこんでみますか？",
+    "translation": "There’s a huge gap in the sky. The space surrounding\nthe gap is distorted, as if it had somehow been twisted...\\c\nDo you want to fly into the gap?"
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Game_0047_0007",
+    "original": "そらに　おおきな　さけめが　ある……\\c\nそのむこうには　みたこともない\nきみょうな　けしきが　ひろがっている……\\c\nさけめの　おくに　とびこんでみますか？",
+    "translation": "There’s a huge gap in the sky. Peculiar scenery that\nyou’ve never seen before stretches beyond the gap...\\c\nDo you want to fly into the gap?"
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Game_0047_0008",
+    "original": "はい",
+    "translation": "Yes"
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Game_0047_0009",
+    "original": "いいえ",
+    "translation": "No"
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Game_0047_0010",
+    "original": "おりる",
+    "translation": "Land"
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Game_0047_0011",
+    "original": "くろくもの　むこうから　けはいを　かんじる……\\c\nつよいかぜが　ふきつけてくるが\nくもの　なかに　とびこんでみますか？",
+    "translation": "You feel a presence behind the black clouds.\nA strong wind is blowing...\\c\nDespite that, do you want to fly into the clouds?"
+  }
+]

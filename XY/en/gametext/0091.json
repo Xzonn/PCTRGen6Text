@@ -1,0 +1,113 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Game_0091_0000",
+    "original": "かべがみか　グッズを　えらんでね",
+    "translation": "Pick a wallpaper or some Décor!"
+  },
+  {
+    "index": 1,
+    "key": "XY_Game_0091_0001",
+    "original": "グッズを　どうする？",
+    "translation": "What do you want to do with your Décor?"
+  },
+  {
+    "index": 2,
+    "key": "XY_Game_0091_0002",
+    "original": "グッズを　すきなところに　おいてね",
+    "translation": "Put it wherever you’d like!"
+  },
+  {
+    "index": 3,
+    "key": "XY_Game_0091_0003",
+    "original": "[VAR 018C(0000)]",
+    "translation": "[VAR 018C(0000)]",
+    "trash": true
+  },
+  {
+    "index": 4,
+    "key": "XY_Game_0091_0004",
+    "original": "[VAR 0201(0000)]",
+    "translation": "[VAR 0201(0000)]",
+    "trash": true
+  },
+  {
+    "index": 5,
+    "key": "XY_Game_0091_0005",
+    "original": "グッズ",
+    "translation": "Décor"
+  },
+  {
+    "index": 6,
+    "key": "XY_Game_0091_0006",
+    "original": "インテリア",
+    "translation": "Interior Items"
+  },
+  {
+    "index": 7,
+    "key": "XY_Game_0091_0007",
+    "original": "ポフレ",
+    "translation": "Poké Puffs"
+  },
+  {
+    "index": 8,
+    "key": "XY_Game_0091_0008",
+    "original": "グッズか　ポフレを　えらんでね",
+    "translation": "Choose a Poké Puff or a Décor item!"
+  },
+  {
+    "index": 9,
+    "key": "XY_Game_0091_0009",
+    "original": "ポフレを　おきますか？",
+    "translation": "Do you want to set down a Poké Puff?"
+  },
+  {
+    "index": 10,
+    "key": "XY_Game_0091_0010",
+    "original": "つかった　ポフレは　なくなります",
+    "translation": "Once you use a Poké Puff, it’ll disappear!"
+  },
+  {
+    "index": 11,
+    "key": "XY_Game_0091_0011",
+    "original": "ポフレを　たなに　もどしますか？",
+    "translation": "Want to return your Poké Puff to the shelf?"
+  },
+  {
+    "index": 12,
+    "key": "XY_Game_0091_0012",
+    "original": "つかった　ポフレは　もどせません",
+    "translation": "Used Poké Puffs can’t be put back."
+  },
+  {
+    "index": 13,
+    "key": "XY_Game_0091_0013",
+    "original": "ポケモンが　あそびにきてるので\nもどせません",
+    "translation": "A visiting Pokémon has come to play, so you\ncannot put it back now!"
+  },
+  {
+    "index": 14,
+    "key": "XY_Game_0091_0014",
+    "original": "これいじょう　グッズを　おけません",
+    "translation": "You cannot put out any more Décor!"
+  },
+  {
+    "index": 15,
+    "key": "XY_Game_0091_0015",
+    "original": "ポフレのいれかえ",
+    "translation": "Set down a Poké Puff"
+  },
+  {
+    "index": 16,
+    "key": "XY_Game_0091_0016",
+    "original": "ポフレを　いれかえると\nちかくにいる　ポケモンが\nいなくなりますが　いいですか？",
+    "translation": "If you set down a new Poké Puff, the Pokémon\nvisiting from nearby games will leave.\nWould you still like to set down a Poké Puff?"
+  },
+  {
+    "index": 17,
+    "key": "XY_Game_0091_0017",
+    "original": "[VAR 01A0(0000)]",
+    "translation": "[VAR 01A0(0000)]",
+    "trash": true
+  }
+]

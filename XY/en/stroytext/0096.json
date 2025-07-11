@@ -1,0 +1,314 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Story_0096_0000",
+    "original": "えーと……\nわしは　だれ　じゃったっけっか？\\c\n……　……　……\n……　……　……\\c\nおお　そうじゃ！\nわしは　わすれジイさん　じゃ！",
+    "translation": "Er...\nWho was I again?\\c\n...\n...\\c\n...Oh, that’s right!\nI am the Move Deleter!"
+  },
+  {
+    "index": 1,
+    "key": "XY_Story_0096_0001",
+    "original": "おぬし　ポケモンの　わざを\nわすれさせに　きたのじゃな？",
+    "translation": "You’ve come to make me force your\nPokémon to forget some moves?"
+  },
+  {
+    "index": 2,
+    "key": "XY_Story_0096_0002",
+    "original": "どの　ポケモンに　するのじゃ？",
+    "translation": "Which Pokémon should forget a move?"
+  },
+  {
+    "index": 3,
+    "key": "XY_Story_0096_0003",
+    "original": "わざを　わすれさせたく　なったら\nわしのことを　おもいだすのじゃぞ！",
+    "translation": "Remember me if there are moves that\nneed to be forgotten."
+  },
+  {
+    "index": 4,
+    "key": "XY_Story_0096_0004",
+    "original": "なぬ？　そのポケモンは　ひとつしか\nわざを　おぼえておらんよ？",
+    "translation": "That Pokémon knows only one move,\nso it can’t be forgotten..."
+  },
+  {
+    "index": 5,
+    "key": "XY_Story_0096_0005",
+    "original": "なぬ？　それは　タマゴ　じゃからな\nなにも　わざを　おぼえておらんよ……",
+    "translation": "What? That’s an Egg.\nNo Egg should know any moves."
+  },
+  {
+    "index": 6,
+    "key": "XY_Story_0096_0006",
+    "original": "ふむ……　そして\nどの　わざを　わすれさせるのじゃ？",
+    "translation": "OK, then.\nWhich move should be forgotten?"
+  },
+  {
+    "index": 7,
+    "key": "XY_Story_0096_0007",
+    "original": "[VAR 0107(0000)]を\nわすれさせて　よいのじゃな？",
+    "translation": "Hm! The move [VAR 0107(0000)]?\nShould that move be forgotten?"
+  },
+  {
+    "index": 8,
+    "key": "XY_Story_0096_0008",
+    "original": "だいせいこう　じゃ！\\c\nおぬしの　ポケモンは\n[VAR 0107(0000)]を　わすれおったぞ！",
+    "translation": "It worked perfectly!\\c\nYour Pokémon has forgotten the move\n[VAR 0107(0000)] completely."
+  },
+  {
+    "index": 9,
+    "key": "XY_Story_0096_0009",
+    "original": "[VAR 0102(0000)]に\nどの　わざを　おぼえさせる？",
+    "translation": "Which move should [VAR 0102(0000)]\nlearn?"
+  },
+  {
+    "index": 10,
+    "key": "XY_Story_0096_0010",
+    "original": "[VAR 0107(0001)]　を\nおぼえさせますか？",
+    "translation": "Should the move [VAR 0107(0001)]\nbe learned?"
+  },
+  {
+    "index": 11,
+    "key": "XY_Story_0096_0011",
+    "original": "[VAR 0102(0000)]に　わざを\nおぼえさせるのを　あきらめますか？",
+    "translation": "Give up trying to make\n[VAR 0102(0000)] learn a move?"
+  },
+  {
+    "index": 12,
+    "key": "XY_Story_0096_0012",
+    "original": "[VAR 0102(0000)]は　あたらしく\n[VAR 0107(0001)]を　おぼえた！",
+    "translation": "[VAR 0102(0000)] learned [VAR 0107(0001)]!"
+  },
+  {
+    "index": 13,
+    "key": "XY_Story_0096_0013",
+    "original": "[VAR 0102(0000)]は　あたらしく\n[VAR 0107(0001)]を　おぼえたい……\\c\nしかし　[VAR 0102(0000)]は　わざを　４つ\nおぼえるので　せいいっぱいだ！\\c\n[VAR 0107(0001)]の　かわりに\nほかの　わざを　わすれさせますか？",
+    "translation": "[VAR 0102(0000)] wants to learn the\nmove [VAR 0107(0001)].\\c\nHowever, [VAR 0102(0000)] already\nknows four moves.\\c\nShould a move be deleted and\nreplaced with [VAR 0107(0001)]?"
+  },
+  {
+    "index": 14,
+    "key": "XY_Story_0096_0014",
+    "original": "１[WAIT 20]　２の[WAIT 20]…[WAIT 20]…[WAIT 20]　ポカン！[VAR BE05(0003)][VAR BE05(0006)]\\c\n[VAR 0102(0000)]は　[VAR 0107(0001)]の\nつかいかたを　きれいにわすれた！\\c\nそして……！",
+    "translation": "1, [WAIT 20]2, and[WAIT 20]... [WAIT 20]... [WAIT 20]... Ta-da![VAR BE05(0003)][VAR BE05(0006)]\\c\n[VAR 0102(0000)] forgot how to\nuse [VAR 0107(0001)].\\c\nAnd..."
+  },
+  {
+    "index": 15,
+    "key": "XY_Story_0096_0015",
+    "original": "[VAR 0102(0000)]は　あたらしく\n[VAR 0107(0001)]を　おぼえた！",
+    "translation": "[VAR 0102(0000)] learned [VAR 0107(0001)]!"
+  },
+  {
+    "index": 16,
+    "key": "XY_Story_0096_0016",
+    "original": "それでは……　[VAR 0107(0001)]を\nおぼえるのを　あきらめますか？",
+    "translation": "Give up on learning the move\n[VAR 0107(0001)]?"
+  },
+  {
+    "index": 17,
+    "key": "XY_Story_0096_0017",
+    "original": "[VAR 0102(0000)]は　[VAR 0107(0001)]を\nおぼえずに　おわった！",
+    "translation": "[VAR 0102(0000)] did not learn\n[VAR 0107(0001)]."
+  },
+  {
+    "index": 18,
+    "key": "XY_Story_0096_0018",
+    "original": "[VAR 0100(0002)]は　おれいに\nハートのウロコを　１まい　あげた！",
+    "translation": "[VAR 0100(0002)] handed over one\nHeart Scale in exchange."
+  },
+  {
+    "index": 19,
+    "key": "XY_Story_0096_0019",
+    "original": "[VAR 0107(0000)]を\nわすれさせて　よろしいですね？",
+    "translation": "Is it OK to forget the\nmove [VAR 0107(0000)]?"
+  },
+  {
+    "index": 20,
+    "key": "XY_Story_0096_0020",
+    "original": "[VAR 0102(0000)]に\nどの　わざを　おもいださせる？",
+    "translation": "Which move should\n[VAR 0102(0000)] remember?"
+  },
+  {
+    "index": 21,
+    "key": "XY_Story_0096_0021",
+    "original": "[VAR 0107(0001)]　を\nおもいだしますか？",
+    "translation": "Should the move [VAR 0107(0001)]\nbe remembered?"
+  },
+  {
+    "index": 22,
+    "key": "XY_Story_0096_0022",
+    "original": "[VAR 0102(0000)]に　わざを\nおもいださせるのを　あきらめますか？",
+    "translation": "Give up trying to make\n[VAR 0102(0000)] remember a move?"
+  },
+  {
+    "index": 23,
+    "key": "XY_Story_0096_0023",
+    "original": "[VAR 0102(0000)]は　わすれていた\n[VAR 0107(0001)]を　おもいだした！",
+    "translation": "[VAR 0102(0000)] remembered the move\n[VAR 0107(0001)]!"
+  },
+  {
+    "index": 24,
+    "key": "XY_Story_0096_0024",
+    "original": "[VAR 0102(0000)]は\n[VAR 0107(0001)]を　おもいだしたい…\\c\nしかし　[VAR 0102(0000)]は　わざを　４つ\nおぼえるので　せいいっぱいだ！\\c\n[VAR 0107(0001)]の　かわりに\nほかの　わざを　わすれさせますか？",
+    "translation": "[VAR 0102(0000)] wants to remember\nthe move [VAR 0107(0001)].\\c\nBut [VAR 0102(0000)] can’t learn more\nthan four moves.\\c\nDelete an existing move to make\nroom for [VAR 0107(0001)]?"
+  },
+  {
+    "index": 25,
+    "key": "XY_Story_0096_0025",
+    "original": "１[WAIT 20]　２の[WAIT 20]…[WAIT 20]…[WAIT 20]　ポカン！[VAR BE05(0003)][VAR BE05(0005)]\\c\n[VAR 0102(0000)]は　[VAR 0107(0001)]の\nつかいかたを　きれいにわすれた！\\c\nそして……！",
+    "translation": "1, [WAIT 20]2, and[WAIT 20]... [WAIT 20]... [WAIT 20]... Ta-da![VAR BE05(0003)][VAR BE05(0005)]\\c\n[VAR 0102(0000)] forgot how to\nuse [VAR 0107(0001)].\\c\nAnd..."
+  },
+  {
+    "index": 26,
+    "key": "XY_Story_0096_0026",
+    "original": "[VAR 0102(0000)]は　わすれていた\n[VAR 0107(0001)]を　おもいだした！",
+    "translation": "[VAR 0102(0000)] remembered the move\n[VAR 0107(0001)]!"
+  },
+  {
+    "index": 27,
+    "key": "XY_Story_0096_0027",
+    "original": "それでは……　[VAR 0107(0001)]を\nおもいだすのを　あきらめますか？",
+    "translation": "Give up making the Pokémon\nremember [VAR 0107(0001)]?"
+  },
+  {
+    "index": 28,
+    "key": "XY_Story_0096_0028",
+    "original": "[VAR 0102(0000)]は　[VAR 0107(0001)]を\nおもいださずに　おわった！",
+    "translation": "[VAR 0102(0000)] did not remember\nthe move [VAR 0107(0001)]."
+  },
+  {
+    "index": 29,
+    "key": "XY_Story_0096_0029",
+    "original": "[VAR 0100(0000)]は　おれいに\nハートのウロコを　１まい　あげた！",
+    "translation": "[VAR 0100(0000)] handed over one\nHeart Scale in exchange."
+  },
+  {
+    "index": 30,
+    "key": "XY_Story_0096_0030",
+    "original": "[VAR 0107(0000)]を\nわすれさせて　よろしいですね？",
+    "translation": "Is it OK to forget the\nmove [VAR 0107(0000)]?"
+  },
+  {
+    "index": 31,
+    "key": "XY_Story_0096_0031",
+    "original": "みんな　あたしの　ことを\nマダム　メモリアル　と　よぶの\\c\nポケモンが　せいちょうして　おぼえる\nわざを　すべて　しっていてね\\c\nその　わざを　ポケモンに\nおもいださせることが　できるのよ！\\c\nハートのウロコと　いう\nどうぐを　くれたら　あなたの\\r\nポケモンに　わざを　おもいださせるわ",
+    "translation": "Everybody calls me Madam Reminder.\\c\nI know every move that Pokémon learn\nwhile they’re leveling up.\\c\nAnd I can make Pokémon remember\nthose moves!\\c\nIf you bring me a Heart Scale, I’ll make\na Pokémon remember a move."
+  },
+  {
+    "index": 32,
+    "key": "XY_Story_0096_0032",
+    "original": "わざを　おもいださせますか？",
+    "translation": "Should a move be remembered?"
+  },
+  {
+    "index": 33,
+    "key": "XY_Story_0096_0033",
+    "original": "どの　ポケモンにしますか？",
+    "translation": "Which Pokémon should remember a move?"
+  },
+  {
+    "index": 34,
+    "key": "XY_Story_0096_0034",
+    "original": "ポケモンに　おもいださせたい\nわざが　あったら\\r\nハートのウロコを　もってきてね！",
+    "translation": "If any of your Pokémon needs to\nremember a move, bring me a Heart Scale!"
+  },
+  {
+    "index": 35,
+    "key": "XY_Story_0096_0035",
+    "original": "タマゴですよ",
+    "translation": "Eggs can’t remember moves!"
+  },
+  {
+    "index": 36,
+    "key": "XY_Story_0096_0036",
+    "original": "わすれている　わざは　ありませんよ",
+    "translation": "This Pokémon hasn’t forgotten\nany moves."
+  },
+  {
+    "index": 37,
+    "key": "XY_Story_0096_0037",
+    "trash": true
+  },
+  {
+    "index": 38,
+    "key": "XY_Story_0096_0038",
+    "trash": true
+  },
+  {
+    "index": 39,
+    "key": "XY_Story_0096_0039",
+    "trash": true
+  },
+  {
+    "index": 40,
+    "key": "XY_Story_0096_0040",
+    "trash": true
+  },
+  {
+    "index": 41,
+    "key": "XY_Story_0096_0041",
+    "trash": true
+  },
+  {
+    "index": 42,
+    "key": "XY_Story_0096_0042",
+    "trash": true
+  },
+  {
+    "index": 43,
+    "key": "XY_Story_0096_0043",
+    "trash": true
+  },
+  {
+    "index": 44,
+    "key": "XY_Story_0096_0044",
+    "trash": true
+  },
+  {
+    "index": 45,
+    "key": "XY_Story_0096_0045",
+    "trash": true
+  },
+  {
+    "index": 46,
+    "key": "XY_Story_0096_0046",
+    "trash": true
+  },
+  {
+    "index": 47,
+    "key": "XY_Story_0096_0047",
+    "trash": true
+  },
+  {
+    "index": 48,
+    "key": "XY_Story_0096_0048",
+    "trash": true
+  },
+  {
+    "index": 49,
+    "key": "XY_Story_0096_0049",
+    "trash": true
+  },
+  {
+    "index": 50,
+    "key": "XY_Story_0096_0050",
+    "trash": true
+  },
+  {
+    "index": 51,
+    "key": "XY_Story_0096_0051",
+    "trash": true
+  },
+  {
+    "index": 52,
+    "key": "XY_Story_0096_0052",
+    "trash": true
+  },
+  {
+    "index": 53,
+    "key": "XY_Story_0096_0053",
+    "trash": true
+  },
+  {
+    "index": 54,
+    "key": "XY_Story_0096_0054",
+    "trash": true
+  }
+]

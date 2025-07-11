@@ -1,0 +1,48 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Game_0077_0000",
+    "original": "ポケモンを　えらんでください",
+    "translation": "Choose a Pokémon."
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Game_0077_0001",
+    "original": "くさタイプの　ポケモン\n[VAR 0101(0000)]",
+    "translation": "The Grass-type Pokémon\n[VAR 0101(0000)]"
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Game_0077_0002",
+    "original": "ほのおタイプの　ポケモン\n[VAR 0101(0000)]",
+    "translation": "The Fire-type Pokémon\n[VAR 0101(0000)]"
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Game_0077_0003",
+    "original": "みずタイプの　ポケモン\n[VAR 0101(0000)]",
+    "translation": "The Water-type Pokémon\n[VAR 0101(0000)]"
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Game_0077_0004",
+    "original": "この　ポケモンに　きめますか？",
+    "translation": "Choose this Pokémon?"
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Game_0077_0005",
+    "original": "[VAR 0101(0000)]に　きめた！",
+    "translation": "You chose [VAR 0101(0000)]!"
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Game_0077_0006",
+    "trash": true
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Game_0077_0007",
+    "trash": true
+  }
+]

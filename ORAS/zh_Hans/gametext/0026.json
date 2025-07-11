@@ -1,0 +1,278 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Game_0026_0000",
+    "original": "なまえ",
+    "translation": "名字"
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Game_0026_0001",
+    "original": "[VAR 0100(0000)]",
+    "translation": "[VAR 0100(0000)]",
+    "trash": true
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Game_0026_0002",
+    "original": "IDNo.",
+    "translation": "ID No."
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Game_0026_0003",
+    "original": "[VAR 0204(0000,0000)]",
+    "translation": "[VAR 0204(0000,0000)]",
+    "trash": true
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Game_0026_0004",
+    "original": "ホウエンずかん",
+    "translation": "丰缘图鉴"
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Game_0026_0005",
+    "original": "[VAR 0202(0000)]",
+    "translation": "[VAR 0202(0000)]",
+    "trash": true
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Game_0026_0006",
+    "original": "ひき",
+    "translation": "页"
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Game_0026_0007",
+    "original": "おこづかい",
+    "translation": "零花钱"
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Game_0026_0008",
+    "original": "[VAR 0206(0000,0000)]円",
+    "translation": "[VAR 0206(0000,0000)]元"
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Game_0026_0009",
+    "trash": true
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Game_0026_0010",
+    "original": "プレイじかん",
+    "translation": "游戏时间"
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Game_0026_0011",
+    "original": "[VAR 0202(0000)]",
+    "translation": "[VAR 0202(0000)]",
+    "trash": true
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Game_0026_0012",
+    "original": ":",
+    "translation": ":"
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Game_0026_0013",
+    "original": "[VAR 0201(0001)]",
+    "translation": "[VAR 0201(0001)]",
+    "trash": true
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Game_0026_0014",
+    "original": "ぼうけんをはじめたとき",
+    "translation": "开始冒险的时间"
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Game_0026_0015",
+    "original": "[VAR 0203(0000,0000)]/[VAR 0201(0001)]/[VAR 0201(0002)]",
+    "translation": "[VAR 0203(0000,0000)]/[VAR 0201(0001)]/[VAR 0201(0002)]"
+  },
+  {
+    "index": 16,
+    "key": "ORAS_Game_0026_0016",
+    "original": "Trainer Information",
+    "translation": "训练家信息"
+  },
+  {
+    "index": 17,
+    "key": "ORAS_Game_0026_0017",
+    "trash": true
+  },
+  {
+    "index": 18,
+    "key": "ORAS_Game_0026_0018",
+    "trash": true
+  },
+  {
+    "index": 19,
+    "key": "ORAS_Game_0026_0019",
+    "trash": true
+  },
+  {
+    "index": 20,
+    "key": "ORAS_Game_0026_0020",
+    "trash": true
+  },
+  {
+    "index": 21,
+    "key": "ORAS_Game_0026_0021",
+    "trash": true
+  },
+  {
+    "index": 22,
+    "key": "ORAS_Game_0026_0022",
+    "trash": true
+  },
+  {
+    "index": 23,
+    "key": "ORAS_Game_0026_0023",
+    "original": "はじめてのでんどういり",
+    "translation": "初次进入名人堂的时间"
+  },
+  {
+    "index": 24,
+    "key": "ORAS_Game_0026_0024",
+    "original": "ポケマイル",
+    "translation": "宝可梦里程数"
+  },
+  {
+    "index": 25,
+    "key": "ORAS_Game_0026_0025",
+    "original": "[VAR 0206(0000,0000)]",
+    "translation": "[VAR 0206(0000,0000)]",
+    "trash": true
+  },
+  {
+    "index": 26,
+    "key": "ORAS_Game_0026_0026",
+    "original": "バトルポイント",
+    "translation": "对战点数"
+  },
+  {
+    "index": 27,
+    "key": "ORAS_Game_0026_0027",
+    "original": "[VAR 0206(0000,0000)]",
+    "translation": "[VAR 0206(0000,0000)]",
+    "trash": true
+  },
+  {
+    "index": 28,
+    "key": "ORAS_Game_0026_0028",
+    "original": "バッジをみる",
+    "translation": "查看徽章"
+  },
+  {
+    "index": 29,
+    "key": "ORAS_Game_0026_0029",
+    "original": "ストーンバッジ\nジムリーダー　ツツジ",
+    "translation": "岩石徽章\n道馆馆主　杜娟"
+  },
+  {
+    "index": 30,
+    "key": "ORAS_Game_0026_0030",
+    "original": "ナックルバッジ\nジムリーダー　トウキ",
+    "translation": "拳击徽章\n道馆馆主　藤树"
+  },
+  {
+    "index": 31,
+    "key": "ORAS_Game_0026_0031",
+    "original": "ダイナモバッジ\nジムリーダー　テッセン",
+    "translation": "电力徽章\n道馆馆主　铁旋"
+  },
+  {
+    "index": 32,
+    "key": "ORAS_Game_0026_0032",
+    "original": "ヒートバッジ\nジムリーダー　アスナ",
+    "translation": "烈焰徽章\n道馆馆主　亚莎"
+  },
+  {
+    "index": 33,
+    "key": "ORAS_Game_0026_0033",
+    "original": "バランスバッジ\nジムリーダー　センリ",
+    "translation": "天秤徽章\n道馆馆主　千里"
+  },
+  {
+    "index": 34,
+    "key": "ORAS_Game_0026_0034",
+    "original": "フェザーバッジ\nジムリーダー　ナギ",
+    "translation": "白羽徽章\n道馆馆主　娜琪"
+  },
+  {
+    "index": 35,
+    "key": "ORAS_Game_0026_0035",
+    "original": "マインドバッジ\nジムリーダー　フウとラン",
+    "translation": "心灵徽章\n道馆馆主　小南和小枫"
+  },
+  {
+    "index": 36,
+    "key": "ORAS_Game_0026_0036",
+    "original": "レインバッジ\nジムリーダー　ミクリ",
+    "translation": "雨滴徽章\n道馆馆主　米可利"
+  },
+  {
+    "index": 37,
+    "key": "ORAS_Game_0026_0037",
+    "original": "ジムリーダー　ツツジ",
+    "translation": "道馆馆主　杜娟"
+  },
+  {
+    "index": 38,
+    "key": "ORAS_Game_0026_0038",
+    "original": "ジムリーダー　トウキ",
+    "translation": "道馆馆主　藤树"
+  },
+  {
+    "index": 39,
+    "key": "ORAS_Game_0026_0039",
+    "original": "ジムリーダー　テッセン",
+    "translation": "道馆馆主　铁旋"
+  },
+  {
+    "index": 40,
+    "key": "ORAS_Game_0026_0040",
+    "original": "ジムリーダー　アスナ",
+    "translation": "道馆馆主　亚莎"
+  },
+  {
+    "index": 41,
+    "key": "ORAS_Game_0026_0041",
+    "original": "ジムリーダー　センリ",
+    "translation": "道馆馆主　千里"
+  },
+  {
+    "index": 42,
+    "key": "ORAS_Game_0026_0042",
+    "original": "ジムリーダー　ナギ",
+    "translation": "道馆馆主　娜琪"
+  },
+  {
+    "index": 43,
+    "key": "ORAS_Game_0026_0043",
+    "original": "ジムリーダー　フウとラン",
+    "translation": "道馆馆主　小南和小枫"
+  },
+  {
+    "index": 44,
+    "key": "ORAS_Game_0026_0044",
+    "original": "ジムリーダー　ミクリ",
+    "translation": "道馆馆主　米可利"
+  },
+  {
+    "index": 45,
+    "key": "ORAS_Game_0026_0045",
+    "original": "ぜんこくずかん",
+    "translation": "全国图鉴"
+  }
+]

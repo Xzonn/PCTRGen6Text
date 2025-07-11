@@ -1,0 +1,241 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Game_0074_0000",
+    "original": "[VAR 0100(0000)]は\nパソコンの　スイッチを　いれた！\\c",
+    "translation": "[VAR 0100(0000)]启动了这台电脑！\\c"
+  },
+  {
+    "index": 1,
+    "key": "XY_Game_0074_0001",
+    "original": "どこの　パソコンに　せつぞくして\nつうしんを　しますか？",
+    "translation": "要连接哪台电脑呢？"
+  },
+  {
+    "index": 2,
+    "key": "XY_Game_0074_0002",
+    "original": "だれかのパソコン",
+    "translation": "某人的电脑"
+  },
+  {
+    "index": 3,
+    "key": "XY_Game_0074_0003",
+    "original": "クロケアのパソコン",
+    "translation": "酷罗凯尔的电脑"
+  },
+  {
+    "index": 4,
+    "key": "XY_Game_0074_0004",
+    "original": "きろくをみる",
+    "translation": "记录"
+  },
+  {
+    "index": 5,
+    "key": "XY_Game_0074_0005",
+    "original": "トレーナープロモ",
+    "translation": "训练家宣传影片"
+  },
+  {
+    "index": 6,
+    "key": "XY_Game_0074_0006",
+    "original": "はかせのパソコン",
+    "translation": "博士的电脑"
+  },
+  {
+    "index": 7,
+    "key": "XY_Game_0074_0007",
+    "original": "スイッチをきる",
+    "translation": "关机"
+  },
+  {
+    "index": 8,
+    "key": "XY_Game_0074_0008",
+    "original": "ポケモンを　あずける",
+    "translation": "存放宝可梦"
+  },
+  {
+    "index": 9,
+    "key": "XY_Game_0074_0009",
+    "original": "ポケモンを　つれていく",
+    "translation": "带走宝可梦"
+  },
+  {
+    "index": 10,
+    "key": "XY_Game_0074_0010",
+    "original": "ボックスを　せいりする",
+    "translation": "整理盒子"
+  },
+  {
+    "index": 11,
+    "key": "XY_Game_0074_0011",
+    "original": "もちものを　せいりする",
+    "translation": "整理道具"
+  },
+  {
+    "index": 12,
+    "key": "XY_Game_0074_0012",
+    "original": "さようなら",
+    "translation": "注销"
+  },
+  {
+    "index": 13,
+    "key": "XY_Game_0074_0013",
+    "original": "てもち　ポケモンを\nボックスに　あずけることが　できます",
+    "translation": "把队伍中的宝可梦存放到\n传送系统的盒子里。"
+  },
+  {
+    "index": 14,
+    "key": "XY_Game_0074_0014",
+    "original": "ボックスに　あずけている　ポケモンを\nてもちに　くわえることが　できます",
+    "translation": "让盒子里的宝可梦加入队伍中。"
+  },
+  {
+    "index": 15,
+    "key": "XY_Game_0074_0015",
+    "original": "ボックスに　あずけている　ポケモンや\nてもちのポケモンを　せいり　できます",
+    "translation": "整理盒子和队伍中的宝可梦。"
+  },
+  {
+    "index": 16,
+    "key": "XY_Game_0074_0016",
+    "original": "ポケモンが　もっている　どうぐを\nせいり　できます",
+    "translation": "整理盒子和队伍中的宝可梦\n所携带的道具。"
+  },
+  {
+    "index": 17,
+    "key": "XY_Game_0074_0017",
+    "original": "ボックスへの\nつうしんを　せつだん　します",
+    "translation": "断开传送系统。"
+  },
+  {
+    "index": 18,
+    "key": "XY_Game_0074_0018",
+    "original": "おめでとうございます！\\c\nはじめて　クリアした　きねんとして\nかべがみが　ついか　されました！[VAR BE05(0000)][VAR BE05(0001)]\\c",
+    "translation": "为了祝贺你初次通关，我们送给了你\n一些新的壁纸。[VAR BE05(0000)][VAR BE05(0001)]\\c"
+  },
+  {
+    "index": 19,
+    "key": "XY_Game_0074_0019",
+    "trash": true
+  },
+  {
+    "index": 20,
+    "key": "XY_Game_0074_0020",
+    "original": "はじめてのクリア",
+    "translation": "初次通关"
+  },
+  {
+    "index": 21,
+    "key": "XY_Game_0074_0021",
+    "original": "しゃしんをみる",
+    "translation": "查看最新的照片"
+  },
+  {
+    "index": 22,
+    "key": "XY_Game_0074_0022",
+    "original": "でんどういり",
+    "translation": "进入名人堂"
+  },
+  {
+    "index": 23,
+    "key": "XY_Game_0074_0023",
+    "original": "せつぞくを　きる",
+    "translation": "注销"
+  },
+  {
+    "index": 24,
+    "key": "XY_Game_0074_0024",
+    "original": "はじめて　クリアしたときの\nメンバーを　みることが　できます",
+    "translation": "查看初次通关时的队伍。"
+  },
+  {
+    "index": 25,
+    "key": "XY_Game_0074_0025",
+    "original": "さつえいした　しゃしんを\nみることが　できます",
+    "translation": "查看旅程中的最新拍摄的照片。"
+  },
+  {
+    "index": 26,
+    "key": "XY_Game_0074_0026",
+    "original": "でんどういり　したときの\nメンバーを　みることが　できます",
+    "translation": "查看进入名人堂时的队伍。"
+  },
+  {
+    "index": 27,
+    "key": "XY_Game_0074_0027",
+    "original": "きろくシステム　への\nつうしんを　せつだん　します",
+    "translation": "断开记录系统。"
+  },
+  {
+    "index": 28,
+    "key": "XY_Game_0074_0028",
+    "original": "でんどういりの\nデータが　こわれています\\c\nもういちど　でんどういり　すれば\nだいじょうぶ　です\\c",
+    "translation": "名人堂数据损坏。\\c\n再次进入名人堂时，数据\n将会被自动修复。\\c"
+  },
+  {
+    "index": 29,
+    "key": "XY_Game_0074_0029",
+    "original": "セントラルカロスの　ひょうか",
+    "translation": "卡洛斯中央图鉴"
+  },
+  {
+    "index": 30,
+    "key": "XY_Game_0074_0030",
+    "original": "コーストカロスの　ひょうか",
+    "translation": "卡洛斯海岸图鉴"
+  },
+  {
+    "index": 31,
+    "key": "XY_Game_0074_0031",
+    "original": "マウンテンカロスの　ひょうか",
+    "translation": "卡洛斯山岳图鉴"
+  },
+  {
+    "index": 32,
+    "key": "XY_Game_0074_0032",
+    "original": "ぜんこくずかんの　ひょうか",
+    "translation": "全国图鉴"
+  },
+  {
+    "index": 33,
+    "key": "XY_Game_0074_0033",
+    "original": "さようなら",
+    "translation": "注销"
+  },
+  {
+    "index": 34,
+    "key": "XY_Game_0074_0034",
+    "original": "セントラルカロスの　ずかんを\nはかせに　ひょうか　してもらえます",
+    "translation": "让博士评价你的卡洛斯中央图鉴的\n收集进度。"
+  },
+  {
+    "index": 35,
+    "key": "XY_Game_0074_0035",
+    "original": "コーストカロスの　ずかんを\nはかせに　ひょうか　してもらえます",
+    "translation": "让博士评价你的卡洛斯海岸图鉴的\n收集进度。"
+  },
+  {
+    "index": 36,
+    "key": "XY_Game_0074_0036",
+    "original": "マウンテンカロスの　ずかんを\nはかせに　ひょうか　してもらえます",
+    "translation": "让博士评价你的卡洛斯山岳图鉴的\n收集进度。"
+  },
+  {
+    "index": 37,
+    "key": "XY_Game_0074_0037",
+    "original": "カロスちほうの　ぜんこくずかんを\nはかせに　ひょうか　してもらえます",
+    "translation": "让博士评价你的全国图鉴的\n收集进度。"
+  },
+  {
+    "index": 38,
+    "key": "XY_Game_0074_0038",
+    "original": "はかせのパソコンへの\nつうしんを　せつだん　します",
+    "translation": "注销博士的电脑。"
+  },
+  {
+    "index": 39,
+    "key": "XY_Game_0074_0039",
+    "original": "ほかの　ずかんも　ひょうか　する？",
+    "translation": "要不要让博士评价其他的图鉴呢？"
+  }
+]

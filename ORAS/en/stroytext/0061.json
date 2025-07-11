@@ -1,0 +1,286 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Story_0061_0000",
+    "original": "え？　オダマキはかせ？\\c\nはかせ　なら　フィールドワークに\nでかけていて　いませんよ\\c\n……あ　フィールドワークって　いうのは\\c\nじっさいに　のやまへ　でかけていって\nけんきゅうを　すること　ですね！\\c\nはかせは　つくえのうえで　けんきゅうを\nするよりも　じっさいに　そとへ　とびだして\\r\nたいけんする　タイプのひと　なんです！\\c\nたぶん　このまちの　さきにある\n[VAR FF00(0002)]１０１ばんどうろ[VAR FF00(0000)]を\\r\nちょうさ　しているんじゃ　ないかな",
+    "translation": "Huh? You’re looking for Professor Birch?\\c\nThe prof’s away on fieldwork. Ergo, not here.\\c\nOh, I guess I have to tell you what fieldwork is?\\c\nFieldwork is when you study things in their\nnatural environments, like out in the fields and\\r\nmountains, instead of in a laboratory.\\c\nThe prof isn’t one for doing desk work, really.\nHe’s the type who would rather go outside and\\r\nexperience things than read about them here.\\c\nHe’s probably doing a survey of [VAR FF00(0002)]Route 101[VAR FF00(0000)] now.\nIt’s just outside of the town."
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Story_0061_0001",
+    "original": "はかせは　つくえのうえで　けんきゅうを\nするよりも　じっさいに　そとへ　とびだして\\r\nたいけんする　タイプのひと　なんです！",
+    "translation": "The professor isn’t one for doing desk work.\nHe’s the type of person who would\\r\nrather go outside and experience\\r\nthings than read about them here."
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Story_0061_0002",
+    "original": "オダマキはかせは\nポケモンが　どこに　すんでいるのか\\r\nぶんぷの　ちょうさを　なさっています\\c\nハルカさんは　すきな　おとうさんの\nおてつだいを　なさって　いるのですよ",
+    "translation": "Professor Birch is studying the habitats\nand distribution of Pokémon.\\c\nThe professor enjoys May’s help, too.\nThere’s a lot of love there."
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Story_0061_0003",
+    "original": "オダマキはかせは\nポケモンが　どこに　すんでいるのか\\r\nぶんぷの　ちょうさを　なさっています\\c\nユウキさんは　すきな　おとうさんの\nおてつだいを　なさって　いるのですよ",
+    "translation": "Professor Birch is studying the habitats\nand distribution of Pokémon.\\c\nThe professor enjoys Brendan’s help, too.\nThere’s a lot of love there."
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Story_0061_0004",
+    "original": "……さて　[VAR 0100(0000)]くん！\\c\nきみのことは　おとうさん　から\nいつも　きかされていたよ！\\c\nきみは　まだ　じぶんの　ポケモンを\nもったことが　ないんだって？\\c\nそれにしては　さっきの　たたかいぶり\nなかなか　みごと　だったよ！\\c\nやっぱり　きみには　おとうさんの\nちが　ながれて　いるんだな！",
+    "translation": "So, [VAR 0100(0000)]!\\c\nI’ve heard so much about you from your father.\\c\nBut he said that you don’t have your own Pokémon yet.\nIf that’s true, that was quite the performance back there!\\c\nLooks like you really are your father’s son!"
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Story_0061_0005",
+    "original": "……さて　[VAR 0100(0000)]ちゃん！\\c\nきみのことは　おとうさん　から\nいつも　きかされていたよ！\\c\nきみは　まだ　じぶんの　ポケモンを\nもったことが　ないんだって？\\c\nそれにしては　さっきの　たたかいぶり\nなかなか　みごと　だったよ！\\c\nやっぱり　きみには　おとうさんの\nちが　ながれて　いるんだな！",
+    "translation": "So, [VAR 0100(0000)]!\\c\nI’ve heard so much about you from your father.\\c\nBut he said that you don’t have your own Pokémon yet.\nIf that’s true, that was quite the performance back there!\\c\nLooks like you really are your father’s daughter!"
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Story_0061_0006",
+    "original": "そうそう！　たすけてくれた　おれいに\nさっきの　ポケモンは　わたしから\\r\nきみへの　プレゼントに　しよう！",
+    "translation": "Oh, yes! To say thanks for rescuing me out there,\nhow about I give you that Pokémon you used earlier?"
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Story_0061_0007",
+    "original": "[VAR 0100(0000)]は\n[VAR 0101(0001)]を　もらった！",
+    "translation": "[VAR 0100(0000)] received [VAR 0101(0001)]!"
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Story_0061_0008",
+    "original": "せっかく　だから　[VAR 0101(0001)]に\nニックネームを　つけてみては　どうだい？",
+    "translation": "While you’re at it, why not give a nickname to\nthat [VAR 0101(0001)]?"
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Story_0061_0009",
+    "original": "うん　それがいい！\nどんな　ニックネームに　するんだい？",
+    "translation": "Yup! That’s the spirit!\nSo what kind of name will you go with?"
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Story_0061_0010",
+    "original": "おや　そうかい\nニックネームは　つけないんだね",
+    "translation": "Oh, so that’s how you like to do things?\nNot even going to give it a nickname, are you?"
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Story_0061_0011",
+    "original": "これから　さらに\nけいけんを　つんで　いけば\\r\nいい　トレーナーに　なれそうだ！\\c\nちょうど　うちの　ハルカが\n[VAR FF00(0002)]１０３ばんどうろで[VAR FF00(0000)]\\r\nポケモンの　ちょうさを　しているから\\r\nあいに　いったら　どうだろう？",
+    "translation": "You know, if you work with your Pokémon and gain\nexperience, I think you’ll make a pretty excellent Trainer.\\c\nMy girl, May, happens to be out on [VAR FF00(0002)]Route 103[VAR FF00(0000)] right\nnow, surveying Pokémon for me.\\c\nIt might not be a bad idea for you to head out that\nway yourself. What do you think?"
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Story_0061_0012",
+    "original": "これから　さらに\nけいけんを　つんで　いけば\\r\nいい　トレーナーに　なれそうだ！\\c\nちょうど　うちの　ユウキが\n[VAR FF00(0002)]１０３ばんどうろ[VAR FF00(0000)]で\\r\nポケモンの　ちょうさを　しているから\\r\nあいに　いったら　どうだろう？",
+    "translation": "You know, if you work with your Pokémon and gain\nexperience, I think you’ll make a pretty excellent Trainer.\\c\nMy boy, Brendan, happens to be out on [VAR FF00(0002)]Route 103[VAR FF00(0000)]\nright now, surveying Pokémon for me.\\c\nIt might not be a bad idea for you to head out that\nway yourself. What do you think?"
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Story_0061_0013",
+    "original": "そうか！\nそれは　ハルカも　よろこぶぞ！\\c\nトレーナーが　どんな　ものか\nおしえてもらうと　いいぞ！",
+    "translation": "Great! I’m sure May’ll be happy to hear that, too.\nShe can help teach you what it means to be a Trainer."
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Story_0061_0014",
+    "original": "そうか！\nそれは　ユウキも　よろこぶぞ！\\c\nトレーナーが　どんな　ものか\nおしえてもらうと　いいぞ！",
+    "translation": "Great! I’m sure Brendan’ll be happy to hear that, too.\nHe can help teach you what it means to be a Trainer."
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Story_0061_0015",
+    "original": "そんなこと　いわずに\nあいに　いったら　どうだろう？",
+    "translation": "Oh, don’t be that way!\nYou should go meet my kid."
+  },
+  {
+    "index": 16,
+    "key": "ORAS_Story_0061_0016",
+    "original": "……そうそう！\\c\nもし　みちに　まようことが　あったら\nきみの　もっている　[VAR FF00(0002)]ポケモンマルチナビ[VAR FF00(0000)]の\\r\n『[VAR FF00(0002)]マップナビ[VAR FF00(0000)]』を　みてみよう！\\c\nいま　きみが　いる　ばしょや\nハルカの　いる　[VAR FF00(0002)]１０３ばんどうろ[VAR FF00(0000)]の　ばしょが\\r\nわかるように　なっているからね\\c\nあと　ポケモンが　キズついたら\nじぶんの　いえで　やすむと　いいぞ！",
+    "translation": "Oh, yes!\\c\nAnd if you’re ever lost along the way, use the [VAR FF00(0002)]AreaNav[VAR FF00(0000)]\non your [VAR FF00(0002)]PokéNav Plus[VAR FF00(0000)]!\\c\nYou can use it to see how to get to [VAR FF00(0002)]Route 103[VAR FF00(0000)],\nwhere May ought to be.\\c\nAnd if you or your Pokémon get tired, get some rest\nback at your new house."
+  },
+  {
+    "index": 17,
+    "key": "ORAS_Story_0061_0017",
+    "original": "……そうそう！\\c\nもし　みちに　まようことが　あったら\nきみの　もっている　[VAR FF00(0002)]ポケモンマルチナビ[VAR FF00(0000)]の\\r\n『[VAR FF00(0002)]マップナビ[VAR FF00(0000)]』を　みてみよう！\\c\nいま　きみが　いる　ばしょや\nユウキの　いる　[VAR FF00(0002)]１０３ばんどうろ[VAR FF00(0000)]の　ばしょが\\r\nわかるように　なっているからね\\c\nあと　ポケモンが　キズついたら\nじぶんの　いえで　やすむと　いいぞ！",
+    "translation": "...Oh, yes!\\c\nAnd if you’re ever lost along the way, just use the\n[VAR FF00(0002)]AreaNav[VAR FF00(0000)] on your [VAR FF00(0002)]PokéNav Plus[VAR FF00(0000)]!\\c\nYou can use it to see how to get to [VAR FF00(0002)]Route 103[VAR FF00(0000)],\nwhere Brendan should be.\\c\nAnd if you or your Pokémon get tired, get some rest\nback at your new house."
+  },
+  {
+    "index": 18,
+    "key": "ORAS_Story_0061_0018",
+    "original": "おっ　[VAR 0100(0000)]くん！\nこっちへ　いらっしゃい！",
+    "translation": "Oh! [VAR 0100(0000)]!\nOver here!"
+  },
+  {
+    "index": 19,
+    "key": "ORAS_Story_0061_0019",
+    "original": "おっ　[VAR 0100(0000)]ちゃん！\nこっちへ　いらっしゃい！",
+    "translation": "Oh! [VAR 0100(0000)]!\nOver here!"
+  },
+  {
+    "index": 20,
+    "key": "ORAS_Story_0061_0020",
+    "original": "はじめてで　ハルカに\nかつ　だなんて　すごいじゃないか！\\c\nハルカは　かなり　まえから\nわたしの　けんきゅうを　てつだっていて\\r\nトレーナーれきは　けっこう　ながいんだよ！\\c\nうむ！　[VAR 0100(0000)]くん　にも\nけんきゅうの　ために　とりよせた\\r\nこの　ポケモンずかんを　あげよう！",
+    "translation": "So I hear you beat May on your first try. That’s amazing!\\c\nMay’s been helping with my research for a long time, so\nshe has a pretty long history as a Trainer already.\\c\nMm-hmm! I think that settles it!\\c\n[VAR 0100(0000)], I ordered this Pokédex for my research,\nbut I think you should take it."
+  },
+  {
+    "index": 21,
+    "key": "ORAS_Story_0061_0021",
+    "original": "はじめてで　ユウキに\nかつ　だなんて　すごいじゃないか！\\c\nユウキは　かなり　まえから\nわたしの　けんきゅうを　てつだっていて\\r\nトレーナーれきは　けっこう　ながいんだよ！\\c\nうむ！　[VAR 0100(0000)]ちゃん　にも\nけんきゅうの　ために　とりよせた\\r\nこの　ポケモンずかんを　あげよう！",
+    "translation": "So I hear you beat Brendan on your first try. Amazing!\\c\nBrendan’s been helping with my research for a long time,\nso he has a pretty long history as a Trainer already.\\c\nMm-hmm! I think that settles it!\\c\n[VAR 0100(0000)], I ordered this Pokédex for my research,\nbut I think you should take it."
+  },
+  {
+    "index": 22,
+    "key": "ORAS_Story_0061_0022",
+    "original": "[VAR 0100(0000)]は\n[VAR BD00(0007,0000,0000)]ポケモンずかん[VAR BD01]を　もらった！",
+    "translation": "[VAR 0100(0000)] received a [VAR BD00(0007,0000,0000)]Pokédex[VAR BD01]!"
+  },
+  {
+    "index": 23,
+    "key": "ORAS_Story_0061_0023",
+    "original": "その　ポケモンずかんは\nきみが　であった　ポケモンを\\r\nじどうてきに　きろく　していってくれる\\r\nハイテクな　どうぐ　なんだ！\\c\nハルカも　その　ずかんを　もって\nあちこちに　あそびに　いくんだな\\c\nで　めずらしい　ポケモンを　つかまえて\nずかんに　きろく　できるとだね\\c\nフィールドワークを　している　わたしを\nさがしだしては　みせて　くれるんだよ！",
+    "translation": "That Pokédex is a high-tech tool that automatically\nmakes a record of any Pokémon you meet or catch.\\c\nMy girl May takes hers with her everywhere she goes.\\c\nWhenever she catches a rare Pokémon and records\nits data in the Pokédex, why, she comes to seek me\\r\nout wherever I am in the field and show me!"
+  },
+  {
+    "index": 24,
+    "key": "ORAS_Story_0061_0024",
+    "original": "その　ポケモンずかんは\nきみが　であった　ポケモンを\\r\nじどうてきに　きろく　していってくれる\\r\nハイテクな　どうぐ　なんだ！\\c\nユウキも　その　ずかんを　もって\nあちこちに　あそびに　いくんだな\\c\nで　めずらしい　ポケモンを　つかまえて\nずかんに　きろく　できるとだね\\c\nフィールドワークを　している　わたしを\nさがしだしては　みせて　くれるんだよ！",
+    "translation": "That Pokédex is a high-tech tool that automatically\nmakes a record of any Pokémon you meet or catch.\\c\nMy boy Brendan takes his with him everywhere he goes.\\c\nWhenever he catches a rare Pokémon and records\nits data in the Pokédex, why, he comes to seek me\\r\nout wherever I am in the field and show me!"
+  },
+  {
+    "index": 25,
+    "key": "ORAS_Story_0061_0025",
+    "trash": true
+  },
+  {
+    "index": 26,
+    "key": "ORAS_Story_0061_0026",
+    "trash": true
+  },
+  {
+    "index": 27,
+    "key": "ORAS_Story_0061_0027",
+    "original": "ポケモンや　ひとびと　との　であい！\nめのまえに　ひろがる　だいしぜん！\\c\nポケモンずかんを　うめながら\nそれらを　けいけん　して\\r\nきみじしんの　せかいを\\r\nひろげて　くれると　うれしいよ！\\c\nでもって　たまには　ここへ\nずかんを　みせに　きてくれれば\\r\nうれしさ　ばいぞう　だな！\\c\n……あー！　ぼくも　はやく\nフィールドワークに　いきたく　なってきたぞ！",
+    "translation": "The Pokémon and people you will meet...\nAnd the great expanse of nature that lies before you!\\c\nExperience them both while you fill in your Pokédex.\nI’d love it if your world seemed wider than ever!\\c\nThough I’d love it even more if you came back from\ntime to time to show me what progress you’ve made.\\c\n...Arghhh!\nI’m getting the itch to get out and do fieldwork again!"
+  },
+  {
+    "index": 28,
+    "key": "ORAS_Story_0061_0028",
+    "original": "[VAR 0100(0000)]くんも\nポケモンずかん　もらったんだね！\\c\nよかったね！　あたしと　いっしょだよ！\nじゃあ　あたしは　これを　あげる！\\c\nやせいの　ポケモンを\nつかまえられちゃう　モンスターボール！",
+    "translation": "Oh, wow, [VAR 0100(0000)]! Now you’ve got a\nPokédex, too!\\r\nThat’s great. Just like me!\\c\nThen here... I’ll give you something, too!\\c\nSome Poké Balls that you can use to catch wild Pokémon!"
+  },
+  {
+    "index": 29,
+    "key": "ORAS_Story_0061_0029",
+    "original": "やせいの　ポケモンを　つかまえても\nいっしょに　たたかって　くれた\\r\nポケモンは　せいちょう　するんだよ！\\r\nこれ　せんぱい　からの　マメちしきね！\\c\n……あたしも　これから　じゅんび　して\nこの　まちを　しゅっぱつ　するの\\c\nどんな　ポケモンと　であえるのか\nたのしみだなあ\\c\nおたがい　がんばろうね！\n[VAR 0100(0000)]くん！",
+    "translation": "If you catch a Pokémon in the wild and\nbattle together with it for a while,\\r\nit will grow stronger for you!\\c\nTake that as a bit of advice from a\nmore experienced Trainer like me!\\c\nI’m going to get ready to head out\nfrom Littleroot soon myself.\\c\nI can’t wait to see what kind of\nPokémon I’m going to meet...\\c\nLet’s both do our best on our\njourneys, [VAR 0100(0000)]!"
+  },
+  {
+    "index": 30,
+    "key": "ORAS_Story_0061_0030",
+    "trash": true
+  },
+  {
+    "index": 31,
+    "key": "ORAS_Story_0061_0031",
+    "original": "こんどは　どこまで\nポケモンを　さがしに　いこうかな？",
+    "translation": "I wonder where I should go\nto look for Pokémon next?"
+  },
+  {
+    "index": 32,
+    "key": "ORAS_Story_0061_0032",
+    "original": "ふうん　[VAR 0100(0000)]も\nポケモンずかん　もらったんだね\\c\nじゃあ　オレからは\nモンスターボールを　あげるよ\\c\nこれを　つかえば\nやせいの　ポケモンを　つかまえられるんだ",
+    "translation": "Huh...\nSo you got a Pokédex, too, [VAR 0100(0000)].\\c\nWell then here. Have some Poké Balls on me.\\c\nYou can use them to catch wild Pokémon."
+  },
+  {
+    "index": 33,
+    "key": "ORAS_Story_0061_0033",
+    "original": "やせいの　ポケモンを　つかまえても\nいっしょに　たたかって　くれた\\r\nポケモンは　せいちょう　するよ\\r\nこれ　せんぱい　からの　マメちしきな\\c\n……オレも　これから　じゅんび　して\nこの　まちを　しゅっぱつ　するんだ\\c\nうまく　いえないけど\nなんだか　ワクワクする\\c\nおたがい　がんばろうな\n[VAR 0100(0000)]！",
+    "translation": "If you catch a Pokémon in the wild and battle together\nwith it for a while, it will grow stronger for you!\\c\nTake that as a bit of advice from a more experienced\nTrainer like me!\\c\nI’m going to get ready to head out from Littleroot\nsoon myself.\\c\nIt’s like...I don’t know... It really gets you\npumped up, right?\\c\nWe’ve both gotta give it our all out\nthere, [VAR 0100(0000)]!"
+  },
+  {
+    "index": 34,
+    "key": "ORAS_Story_0061_0034",
+    "trash": true
+  },
+  {
+    "index": 35,
+    "key": "ORAS_Story_0061_0035",
+    "original": "こんどは　どこに\nポケモン　さがしに　いこうかな……",
+    "translation": "I wonder where I should go\nto look for Pokémon next..."
+  },
+  {
+    "index": 36,
+    "key": "ORAS_Story_0061_0036",
+    "original": "なんだか　すごそうな　マシンだ！\\c\nホウエンちほうの　マップに\nこまかく　ポケモンの　せいそくリストが\\r\nひょうじ　されている！",
+    "translation": "It’s a serious-looking machine.\\c\nA detailed list of Pokémon that inhabit\nthe Hoenn region is displayed on the map."
+  },
+  {
+    "index": 37,
+    "key": "ORAS_Story_0061_0037",
+    "original": "けんきゅうに　つかわれている　パソコンだ！\\c\nモニターの　なかには\nみたこともない　ポケモンが　うつしだされている\\r\n……　さわるのは　やめておこう",
+    "translation": "It’s a PC used for research.\\c\nOn the monitor is an image\nof a never-before-seen Pokémon.\\r\nBetter not mess around with it."
+  },
+  {
+    "index": 38,
+    "key": "ORAS_Story_0061_0038",
+    "original": "ひらきっぱなしの　ノートには\nきれいな　もじで　メモが　のこされている！\\c\n『すうせんねんまえの　ホウエンちほうには\nいまよりも　おおくの　しゅるいの　ポケモンが\\r\nせいそく　していたのでは　ないだろうか……』",
+    "translation": "There are still some notes written in neat\nhandwriting in the notebook that’s been left wide open!\\c\n“Could it be that several thousand years ago\nthe Pokémon population of the Hoenn region\\r\nwas even more diverse?”"
+  },
+  {
+    "index": 39,
+    "key": "ORAS_Story_0061_0039",
+    "original": "『ホウエンちほうの　れきし』\n『３０００ねんまえの　ポケモンの　せいたい』\\c\n『カロスの　ポケモン　ホウエンの　ポケモン』\n『ぞく　ヒトと　ポケモンの　きょうぞん』\\c\n『ポケモンの　しゅるいと　ぶんぷ\n　　　　　　　～　ぜんこくばん　～』\\c\nオダマキはかせが　かいた　ほんが\nたくさん　ならんでいる！",
+    "translation": "“The History of the Hoenn Region,”\n“The Ecosystem of Pokémon 3,000 Years Ago,”\\r\n“The Pokémon of Kalos and Hoenn,”\\r\n“The Coexistence of People and Pokémon,”\\r\n“Distribution of Pokémon Species, National Edition.”\\c\nThere are a lot books written by Professor Birch here!"
+  },
+  {
+    "index": 40,
+    "key": "ORAS_Story_0061_0040",
+    "original": "やあ　[VAR 0100(0000)]くん！\nこのあいだは　ほんとうに　おつかれさま！\\c\nきみの　かつやくは\nハルカから　たくさん　きいているよ！\\c\nきょうはね　そんな　きみに　ぜひぜひ\nつたえたいことが　あるんだ！",
+    "translation": "Welcome back, [VAR 0100(0000)]!\nYou must be tired after all your recent exploits.\\c\nMay has been keeping me updated about all of\nyour grand adventures around Hoenn.\\c\nAfter hearing all that you’ve been up to, there is\nsomething I’d definitely like to share with you."
+  },
+  {
+    "index": 41,
+    "key": "ORAS_Story_0061_0041",
+    "original": "やあ　[VAR 0100(0000)]ちゃん！\nこのあいだは　ほんとうに　おつかれさま！\\c\nきみの　かつやくは\nユウキから　たくさん　きいているよ！\\c\nきょうはね　そんな　きみに　ぜひぜひ\nつたえたいことが　あるんだ！",
+    "translation": "Welcome back, [VAR 0100(0000)]!\nYou must be tired after all your recent exploits.\\c\nBrendan has been keeping me updated about all\nof your grand adventures around Hoenn.\\c\nAfter hearing all that you’ve been up to, there is\nsomething I’d definitely like to share with you."
+  },
+  {
+    "index": 42,
+    "key": "ORAS_Story_0061_0042",
+    "original": "じつはね……！\\c\nきみが　ルネの　じけんを\nかいけつ　してくれた　あとから\\r\nホウエンの　いたるところに\\r\nいままで　みたことのない　ポケモンが\\r\nあらわれ　はじめたんだ！\\c\nその　ポケモンたちはね\nわたしが　ながねん\\r\nけんきゅうを　つづけてきた　もの……\\c\nすうせんねんまえに\nホウエンに　せいそくしていたと　される\\r\nポケモンたち　なんだよ！",
+    "translation": "The fact of the matter is that after you resolved\nthat kerfuffle with the super-ancient Pokémon,\\r\na number of Pokémon never before recorded in\\r\nthe Hoenn region began to appear all over!\\c\nThose Pokémon are precisely the subject of my\nmany long years of research...\\c\nThey are Pokémon which are thought to have\nresided in Hoenn thousands of years ago!"
+  },
+  {
+    "index": 43,
+    "key": "ORAS_Story_0061_0043",
+    "original": "ながねん　おいかけてきた\nみたこともない　ポケモンたちとの　であい！\\r\nもう　うれしくて　うれしくて！\\c\nいきおい　ポケモンずかんを\nパワーアップ　させてしまった　わけさ！",
+    "translation": "We’ll finally be able to meet Pokémon never before seen,\nthe very Pokémon I’ve pursued all these years!\\r\nI’m so excited I feel like I’m about to burst!\\c\nSo excited that I went right ahead and upgraded the\nPokédex to be ready for all of them!"
+  },
+  {
+    "index": 44,
+    "key": "ORAS_Story_0061_0044",
+    "original": "ほら！　きみの　ずかんも\nパワーアップ　してあげよう！",
+    "translation": "Now, let me upgrade your\nPokédex while you’re here!"
+  },
+  {
+    "index": 45,
+    "key": "ORAS_Story_0061_0045",
+    "original": "[VAR 0100(0000)]の　ポケモンずかんに\nぜんこくずかんが　あたらしく　ついか　された！",
+    "translation": "The National Pokédex has now been added to\n[VAR 0100(0000)]’s Pokédex!"
+  },
+  {
+    "index": 46,
+    "key": "ORAS_Story_0061_0046",
+    "original": "ポケモンずかんの　メニューに\nぜんこくずかんが　ふえているからね\\r\nぜひ　つかい　こなして　ほしいね！",
+    "translation": "You’ll now find the National Pokédex on\nyour Pokédex’s menu, so use it well!"
+  },
+  {
+    "index": 47,
+    "key": "ORAS_Story_0061_0047",
+    "original": "ルネの　じけん　いらい\nこの　ホウエンは　ポケモンに　とって\\r\nすみやすい　かんきょうに\\r\nうまれかわったと　おもわれるんだ\\c\nただね　それが　イコール\nわたしたち　にんげんに　とっても\\r\nすみやすい　かんきょうに\\r\nなったわけじゃ　ないんだよね\\c\nひと　ポケモン　しぜん……\\c\nことなる　せいめいの　バランスが\nおおきく　へんか　した　せかいを\\r\nいまいちど　ぼうけん　して　ほしい\\c\nそうして　これからさき\nどのように　ポケモンたちと\\r\nきょうぞん　していくのか……\\c\nぜんこくずかんと　ともに\nきみじしんの　こたえを\\r\nみつけだして　くれると　うれしいな！",
+    "translation": "It is being suggested that Hoenn is\nnow more hospitable to Pokémon\\r\nafter that incident in Sootopolis.\\c\nHowever, that does not necessarily\nmean the environment has become\\r\nany more hospitable to humanity.\\c\nPeople, Pokémon, and nature...\\c\nThe balance between these three\ngreat ecosystems has shifted greatly.\\r\nI can’t wait for you to start exploring this new world!\\c\nExploration may help us learn how best to\ncoexist with Pokémon from this time forward.\\c\nI hope you will find your own answers\nto this great question, as you continue\\r\nyour journey with your Pokédex!"
+  }
+]

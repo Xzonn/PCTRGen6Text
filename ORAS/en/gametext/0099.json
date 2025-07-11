@@ -1,0 +1,114 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Game_0099_0000",
+    "original": "ミラクルこうかん",
+    "translation": "Wonder Trade"
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Game_0099_0001",
+    "original": "ミラクルこうかん　では\nせかいじゅうの　だれとでも\nかんたんに　ポケモンを　こうかん　できます",
+    "translation": "With Wonder Trade, you can quickly\nand easily trade your Pokémon with\nanyone from anywhere in the world!\nPlease note that the Pokémon you offer up\nwill be randomly traded once you select it."
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Game_0099_0002",
+    "original": "ミラクルこうかんを\nかいし　しますか？",
+    "translation": "Do you want to start a Wonder Trade?"
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Game_0099_0003",
+    "original": "[VAR 0102(0000)]を\nこうかんに　だしますか？",
+    "translation": "Are you sure you would like to\ntrade [VAR 0102(0000)]?"
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Game_0099_0004",
+    "original": "こうかんあいてを　さがしています\nしばらく　おまちください",
+    "translation": "Searching for a trade partner...\nPlease wait a moment."
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Game_0099_0005",
+    "original": "こうかんあいてが　みつかりました！\nしばらく　おまちください",
+    "translation": "We’ve found you a trade partner!\nPlease wait a moment."
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Game_0099_0006",
+    "original": "こうかんあいてが\nみつかりませんでした\\c\nじかんを　あけてから\nもういちど　ためしてください",
+    "translation": "We could not find a trade partner for you...\\c\nPlease wait a little while, and then try again!"
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Game_0099_0007",
+    "original": "つうしんを　せつだん　しています\nしばらく　おまちください",
+    "translation": "Ending communication.\nPlease wait."
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Game_0099_0008",
+    "original": "はい",
+    "translation": "Yes"
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Game_0099_0009",
+    "original": "いいえ",
+    "translation": "No"
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Game_0099_0010",
+    "original": "この　ポケモンを\nこうかんに　だすことは　できません",
+    "translation": "This Pokémon cannot be offered for trade!"
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Game_0099_0011",
+    "original": "[VAR 0202(0000)]",
+    "translation": "[VAR 0202(0000)]",
+    "trash": true
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Game_0099_0012",
+    "original": "[VAR 0109(0001)]",
+    "translation": "[VAR 0109(0001)]",
+    "trash": true
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Game_0099_0013",
+    "original": "[VAR 0102(0002)]",
+    "translation": "[VAR 0102(0002)]",
+    "trash": true
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Game_0099_0014",
+    "original": "[VAR 0100(0004)]",
+    "translation": "[VAR 0100(0004)]",
+    "trash": true
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Game_0099_0015",
+    "original": "Lv.",
+    "translation": "Lv."
+  },
+  {
+    "index": 16,
+    "key": "ORAS_Game_0099_0016",
+    "original": "[VAR FF00(0002)]♂[VAR FF00(0000)]",
+    "translation": "[VAR FF00(0002)]\uE08E[VAR FF00(0000)]"
+  },
+  {
+    "index": 17,
+    "key": "ORAS_Game_0099_0017",
+    "original": "[VAR FF00(0001)]♀[VAR FF00(0000)]",
+    "translation": "[VAR FF00(0001)]\uE08F[VAR FF00(0000)]"
+  }
+]

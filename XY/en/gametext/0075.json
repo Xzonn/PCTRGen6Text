@@ -1,0 +1,321 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Game_0075_0000",
+    "original": "せっていを　かえる",
+    "translation": "OPTIONS"
+  },
+  {
+    "index": 1,
+    "key": "XY_Game_0075_0001",
+    "original": "けってい",
+    "translation": "CONFIRM"
+  },
+  {
+    "index": 2,
+    "key": "XY_Game_0075_0002",
+    "original": "やめる",
+    "translation": "QUIT"
+  },
+  {
+    "index": 3,
+    "key": "XY_Game_0075_0003",
+    "original": "はなしの　はやさ",
+    "translation": "TEXT SPEED"
+  },
+  {
+    "index": 4,
+    "key": "XY_Game_0075_0004",
+    "original": "おそい",
+    "translation": "SLOW"
+  },
+  {
+    "index": 5,
+    "key": "XY_Game_0075_0005",
+    "original": "ふつう",
+    "translation": "NORMAL"
+  },
+  {
+    "index": 6,
+    "key": "XY_Game_0075_0006",
+    "original": "はやい",
+    "translation": "FAST"
+  },
+  {
+    "index": 7,
+    "key": "XY_Game_0075_0007",
+    "original": "メッセージの　はやさを\n3しゅるいから　えらべます",
+    "translation": "You can choose from three different text-scrolling speeds\nto control how quickly messages appear."
+  },
+  {
+    "index": 8,
+    "key": "XY_Game_0075_0008",
+    "original": "せんとうアニメ",
+    "translation": "BATTLE EFFECTS"
+  },
+  {
+    "index": 9,
+    "key": "XY_Game_0075_0009",
+    "original": "みる",
+    "translation": "ON"
+  },
+  {
+    "index": 10,
+    "key": "XY_Game_0075_0010",
+    "original": "みない",
+    "translation": "OFF"
+  },
+  {
+    "index": 11,
+    "key": "XY_Game_0075_0011",
+    "original": "せんとうのとき　すべての\nアニメを　みるかどうか　えらべます",
+    "translation": "You can choose whether you wish to see move\nanimations during battles or not."
+  },
+  {
+    "index": 12,
+    "key": "XY_Game_0075_0012",
+    "original": "しあいのルール",
+    "translation": "BATTLE STYLE"
+  },
+  {
+    "index": 13,
+    "key": "XY_Game_0075_0013",
+    "original": "いれかえ",
+    "translation": "SWITCH"
+  },
+  {
+    "index": 14,
+    "key": "XY_Game_0075_0014",
+    "original": "かちぬき",
+    "translation": "SET"
+  },
+  {
+    "index": 15,
+    "key": "XY_Game_0075_0015",
+    "original": "しょうぶの　ルールを\nえらぶことが　できます",
+    "translation": "You can choose whether to be asked about switching\nPokémon when an opposing Pokémon faints."
+  },
+  {
+    "index": 16,
+    "key": "XY_Game_0075_0016",
+    "trash": true
+  },
+  {
+    "index": 17,
+    "key": "XY_Game_0075_0017",
+    "trash": true
+  },
+  {
+    "index": 18,
+    "key": "XY_Game_0075_0018",
+    "trash": true
+  },
+  {
+    "index": 19,
+    "key": "XY_Game_0075_0019",
+    "trash": true
+  },
+  {
+    "index": 20,
+    "key": "XY_Game_0075_0020",
+    "trash": true
+  },
+  {
+    "index": 21,
+    "key": "XY_Game_0075_0021",
+    "original": "もじモード",
+    "translation": "CHARACTERS"
+  },
+  {
+    "index": 22,
+    "key": "XY_Game_0075_0022",
+    "original": "ひらがな",
+    "translation": "Hiragana"
+  },
+  {
+    "index": 23,
+    "key": "XY_Game_0075_0023",
+    "original": "漢字",
+    "translation": "Kanji"
+  },
+  {
+    "index": 24,
+    "key": "XY_Game_0075_0024",
+    "original": "もじの　ひょうじを\nきりかえることが　できます",
+    "translation": "Switch JP characters."
+  },
+  {
+    "index": 25,
+    "key": "XY_Game_0075_0025",
+    "original": "せんとうかべがみ",
+    "translation": "BATTLE BG"
+  },
+  {
+    "index": 26,
+    "key": "XY_Game_0075_0026",
+    "original": "デフォルト",
+    "translation": "DEFAULT"
+  },
+  {
+    "index": 27,
+    "key": "XY_Game_0075_0027",
+    "original": "レッド",
+    "translation": "RED"
+  },
+  {
+    "index": 28,
+    "key": "XY_Game_0075_0028",
+    "original": "ブルー",
+    "translation": "BLUE"
+  },
+  {
+    "index": 29,
+    "key": "XY_Game_0075_0029",
+    "original": "ピカチュウ",
+    "translation": "PIKACHU"
+  },
+  {
+    "index": 30,
+    "key": "XY_Game_0075_0030",
+    "original": "はじめての３たい",
+    "translation": "STARTERS"
+  },
+  {
+    "index": 31,
+    "key": "XY_Game_0075_0031",
+    "original": "イーブイ",
+    "translation": "EEVEE"
+  },
+  {
+    "index": 32,
+    "key": "XY_Game_0075_0032",
+    "original": "モノトーン",
+    "translation": "MONOCHROME"
+  },
+  {
+    "index": 33,
+    "key": "XY_Game_0075_0033",
+    "original": "ポケモンシール",
+    "translation": "STICKERS"
+  },
+  {
+    "index": 34,
+    "key": "XY_Game_0075_0034",
+    "original": "わふう",
+    "translation": "TATAMI"
+  },
+  {
+    "index": 35,
+    "key": "XY_Game_0075_0035",
+    "original": "はながら",
+    "translation": "FLORAL PRINT"
+  },
+  {
+    "index": 36,
+    "key": "XY_Game_0075_0036",
+    "original": "エレガント",
+    "translation": "ELEGANT"
+  },
+  {
+    "index": 37,
+    "key": "XY_Game_0075_0037",
+    "original": "くさむら",
+    "translation": "TALL GRASS"
+  },
+  {
+    "index": 38,
+    "key": "XY_Game_0075_0038",
+    "original": "ドット",
+    "translation": "POLKA BALLS"
+  },
+  {
+    "index": 39,
+    "key": "XY_Game_0075_0039",
+    "original": "コックピット",
+    "translation": "COCKPIT"
+  },
+  {
+    "index": 40,
+    "key": "XY_Game_0075_0040",
+    "original": "カーボン",
+    "translation": "CARBON"
+  },
+  {
+    "index": 41,
+    "key": "XY_Game_0075_0041",
+    "original": "せんとう　したがめんの　かべがみを\nかえることが　できます",
+    "translation": "You can select a different wallpaper to be used on the\nlower screen during battles."
+  },
+  {
+    "index": 42,
+    "key": "XY_Game_0075_0042",
+    "original": "ボタンモード",
+    "translation": "BUTTON MODE"
+  },
+  {
+    "index": 43,
+    "key": "XY_Game_0075_0043",
+    "original": "ノーマル",
+    "translation": "DEFAULT"
+  },
+  {
+    "index": 44,
+    "key": "XY_Game_0075_0044",
+    "original": "L=A",
+    "translation": "L=A"
+  },
+  {
+    "index": 45,
+    "key": "XY_Game_0075_0045",
+    "original": "LRボタン　きんし",
+    "translation": "NO L/R BUTTON"
+  },
+  {
+    "index": 46,
+    "key": "XY_Game_0075_0046",
+    "original": "Lボタン=Aボタンや　LRボタンを　つかわないに\nせってい　することが　できます",
+    "translation": "You can disable the L and R Buttons, or set the L Button\nto function as the A Button. This also disables the R Button."
+  },
+  {
+    "index": 47,
+    "key": "XY_Game_0075_0047",
+    "original": "つうしんレポート",
+    "translation": "FORCED SAVE"
+  },
+  {
+    "index": 48,
+    "key": "XY_Game_0075_0048",
+    "original": "かく",
+    "translation": "SAVE"
+  },
+  {
+    "index": 49,
+    "key": "XY_Game_0075_0049",
+    "original": "かかない",
+    "translation": "DON’T SAVE"
+  },
+  {
+    "index": 50,
+    "key": "XY_Game_0075_0050",
+    "original": "PSSで　つうしんたいせんなどを　するまえに\nレポートを　かくかどうか　えらべます",
+    "translation": "You can choose whether or not you must save before\nPSS battles and other communication features."
+  },
+  {
+    "index": 51,
+    "key": "XY_Game_0075_0051",
+    "original": "えらんだ　せっていに　かえますか？",
+    "translation": "Would you like to make these changes?"
+  },
+  {
+    "index": 52,
+    "key": "XY_Game_0075_0052",
+    "original": "はい",
+    "translation": "Yes"
+  },
+  {
+    "index": 53,
+    "key": "XY_Game_0075_0053",
+    "original": "いいえ",
+    "translation": "No"
+  }
+]

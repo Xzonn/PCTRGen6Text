@@ -1,0 +1,3734 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Game_0016_0000",
+    "original": "―\n―\n―",
+    "translation": ""
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Game_0016_0001",
+    "original": "ながい　しっぽや　てなどを　つかって\nあいてを　はたいて　こうげきする。\n",
+    "translation": "The target is physically pounded with\na long tail, a foreleg, or the like."
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Game_0016_0002",
+    "original": "するどい　チョップで\nあいてを　たたいて　こうげきする。\nきゅうしょに　あたりやすい。",
+    "translation": "The target is attacked with a sharp chop.\nCritical hits land more easily."
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Game_0016_0003",
+    "original": "おうふく　ビンタで\nあいてを　たたいて　こうげきする。\n２ー５かいの　あいだ　れんぞくで　だす。",
+    "translation": "The target is slapped repeatedly, back\nand forth, two to five times in a row."
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Game_0016_0004",
+    "original": "どとうの　パンチで\nあいてを　なぐりつけて　こうげきする。\n２ー５かいの　あいだ　れんぞくで　だす。",
+    "translation": "The target is hit with a flurry of punches\nthat strike two to five times in a row."
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Game_0016_0005",
+    "original": "ちからを　こめた　パンチで\nあいてを　こうげきする。\n",
+    "translation": "The target is slugged by a punch thrown\nwith muscle-packed power."
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Game_0016_0006",
+    "original": "あいての　からだに\nこばんを　なげつけて　こうげきする。\nせんとうの　あとで　おかねが　もらえる。",
+    "translation": "Numerous coins are hurled at the\ntarget to inflict damage.\nMoney is earned after the battle."
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Game_0016_0007",
+    "original": "ほのおを　こめた　パンチで\nあいてを　こうげきする。\nやけど　じょうたいに　することが　ある。",
+    "translation": "The target is punched with a fiery fist.\nThis may also leave the target with a burn."
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Game_0016_0008",
+    "original": "れいきを　こめた　パンチで\nあいてを　こうげきする。\nこおり　じょうたいに　することが　ある。",
+    "translation": "The target is punched with an icy fist.\nThis may also leave the target frozen."
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Game_0016_0009",
+    "original": "でんげきを　こめた　パンチで\nあいてを　こうげきする。\nまひ　じょうたいに　することが　ある。",
+    "translation": "The target is punched with an electrified\nfist. This may also leave the target\nwith paralysis."
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Game_0016_0010",
+    "original": "かたく　とがった　するどい　ツメで\nあいてを　ひっかいて　こうげきする。\n",
+    "translation": "Hard, pointed, sharp claws rake\nthe target to inflict damage."
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Game_0016_0011",
+    "original": "あいてを　りょうがわから　はさんで\nダメージを　あたえる。\n",
+    "translation": "The target is gripped and squeezed from\nboth sides to inflict damage."
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Game_0016_0012",
+    "original": "おおきな　ハサミで\nあいてを　きりさいて　こうげきする。\nあたれば　いちげきで　ひんしに　する。",
+    "translation": "A vicious, tearing attack with big pincers.\nThe target faints instantly if this attack hits."
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Game_0016_0013",
+    "original": "かぜの　やいばを　つくり\n２ターンめに　あいてを　こうげきする。\nきゅうしょに　あたりやすい。",
+    "translation": "A two-turn attack. Blades of wind hit\nopposing Pokémon on the second turn.\nCritical hits land more easily."
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Game_0016_0014",
+    "original": "たたかいのまいを　はげしく　おどって\nきあいを　たかめる。\nじぶんの　こうげきを　ぐーんと　あげる。",
+    "translation": "A frenetic dance to uplift the fighting\nspirit. This sharply raises the user’s\nAttack stat."
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Game_0016_0015",
+    "original": "カマや　ツメなどで\nあいてを　きりつけて　こうげきする。\nほそいきも　きることが　できる。",
+    "translation": "The target is cut with a scythe or claw.\nThis can also be used to cut down thin trees."
+  },
+  {
+    "index": 16,
+    "key": "ORAS_Game_0016_0016",
+    "original": "つばさで　おこした　はげしい　かぜを\nあいてに　ぶつけて　こうげきする。\n",
+    "translation": "A gust of wind is whipped up by wings and\nlaunched at the target to inflict damage."
+  },
+  {
+    "index": 17,
+    "key": "ORAS_Game_0016_0017",
+    "original": "おおきく　ひろげた　りっぱな　つばさを\nあいてに　ぶつけて　こうげきする。\n",
+    "translation": "The target is struck with large, imposing\nwings spread wide to inflict damage."
+  },
+  {
+    "index": 18,
+    "key": "ORAS_Game_0016_0018",
+    "original": "あいてを　ふきとばして\nひかえの　ポケモンを　ひきずりだす。\nやせいの　ばあいは　せんとうが　おわる。",
+    "translation": "The target is blown away, and a different\nPokémon is dragged out. In the wild,\nthis ends a battle against a single Pokémon."
+  },
+  {
+    "index": 19,
+    "key": "ORAS_Game_0016_0019",
+    "original": "１ターンめで　そらへ　とび\n２ターンめに　あいてを　こうげきする。\nしっている　まちに　とぶことも　できる。",
+    "translation": "The user soars and then strikes\nits target on the next turn. This can\nalso be used to fly to any familiar town."
+  },
+  {
+    "index": 20,
+    "key": "ORAS_Game_0016_0020",
+    "original": "ながい　からだや　つるなどを　つかい\n４ー５ターンの　あいだ\nあいてを　しめつけて　こうげきする。",
+    "translation": "Things such as long bodies or tentacles\nare used to bind and squeeze\nthe target for four to five turns."
+  },
+  {
+    "index": 21,
+    "key": "ORAS_Game_0016_0021",
+    "original": "ながい　しっぽや　つるなどを　つかい\nあいてを　たたきつけて　こうげきする。\n",
+    "translation": "The target is slammed with a long tail,\nvines, or the like to inflict damage."
+  },
+  {
+    "index": 22,
+    "key": "ORAS_Game_0016_0022",
+    "original": "ムチのように　しなる　ほそながい　つるで\nあいてを　たたきつけて　こうげきする。\n",
+    "translation": "The target is struck with slender,\nwhiplike vines to inflict damage."
+  },
+  {
+    "index": 23,
+    "key": "ORAS_Game_0016_0023",
+    "original": "おおきな　あしで\nあいてを　ふみつけて　こうげきする。\nあいてを　ひるませる　ことが　ある。",
+    "translation": "The target is stomped with a big foot.\nThis may also make the target flinch."
+  },
+  {
+    "index": 24,
+    "key": "ORAS_Game_0016_0024",
+    "original": "２ほんの　あしで　あいてを　けとばして\nこうげきする。２かい　れんぞくで\nダメージを　あたえる。",
+    "translation": "The target is quickly kicked twice in\nsuccession using both feet."
+  },
+  {
+    "index": 25,
+    "key": "ORAS_Game_0016_0025",
+    "original": "ものすごい　ちからを　こめた　キックで\nあいてを　けとばして　こうげきする。\n",
+    "translation": "The target is attacked by a kick launched\nwith muscle-packed power."
+  },
+  {
+    "index": 26,
+    "key": "ORAS_Game_0016_0026",
+    "original": "たかい　ジャンプからの　キックで\nあいてを　こうげきする。\nはずすと　じぶんが　ダメージを　うける。",
+    "translation": "The user jumps up high, then strikes\nwith a kick. If the kick misses, the\nuser hurts itself."
+  },
+  {
+    "index": 27,
+    "key": "ORAS_Game_0016_0027",
+    "original": "からだを　すばやく　かいてん　させながら\nけとばして　こうげきする。\nあいてを　ひるませる　ことが　ある。",
+    "translation": "The user lashes out with a quick, spinning\nkick. This may also make the target flinch."
+  },
+  {
+    "index": 28,
+    "key": "ORAS_Game_0016_0028",
+    "original": "あいての　かおに　すなを　かけて\nめいちゅうりつを　さげる。\n",
+    "translation": "Sand is hurled in the target’s face,\nreducing the target’s accuracy."
+  },
+  {
+    "index": 29,
+    "key": "ORAS_Game_0016_0029",
+    "original": "あたまを　つきだして\nまっすぐ　つっこんで　こうげきする。\nあいてを　ひるませる　ことが　ある。",
+    "translation": "The user sticks out its head and attacks\nby charging straight into the target.\nThis may also make the target flinch."
+  },
+  {
+    "index": 30,
+    "key": "ORAS_Game_0016_0030",
+    "original": "するどく　とがった　つので\nあいてを　こうげきする。\n",
+    "translation": "The target is jabbed with a sharply\npointed horn to inflict damage."
+  },
+  {
+    "index": 31,
+    "key": "ORAS_Game_0016_0031",
+    "original": "つのや　くちばしで\nあいてを　つついて　こうげきする。\n２ー５かいの　あいだ　れんぞくで　だす。",
+    "translation": "The target is jabbed repeatedly with a\nhorn or beak two to five times in a row."
+  },
+  {
+    "index": 32,
+    "key": "ORAS_Game_0016_0032",
+    "original": "かいてんする　つのを\nあいてに　つきさして　こうげきする。\nあたれば　いちげきで　ひんしに　する。",
+    "translation": "The user stabs the target with a horn\nthat rotates like a drill. The target\nfaints instantly if this attack hits."
+  },
+  {
+    "index": 33,
+    "key": "ORAS_Game_0016_0033",
+    "original": "あいてに　むかって　からだ　ぜんたいで\nぶつかって　いき　こうげきする。\n",
+    "translation": "A physical attack in which the user\ncharges and slams into the target\nwith its whole body."
+  },
+  {
+    "index": 34,
+    "key": "ORAS_Game_0016_0034",
+    "original": "からだ　ぜんたいで\nあいてに　のしかかり　こうげきする。\nまひ　じょうたいに　することが　ある。",
+    "translation": "The user drops onto the target\nwith its full body weight. This may also\nleave the target with paralysis."
+  },
+  {
+    "index": 35,
+    "key": "ORAS_Game_0016_0035",
+    "original": "ながい　からだや　つるなどを　つかって\n４ー５ターンの　あいだ\nあいてに　まきついて　こうげきする。",
+    "translation": "A long body or vines are used to wrap and\nsqueeze the target for four to five turns."
+  },
+  {
+    "index": 36,
+    "key": "ORAS_Game_0016_0036",
+    "original": "すごい　いきおいで\nあいてに　ぶつかって　こうげきする。\nじぶんも　すこし　ダメージを　うける。",
+    "translation": "A reckless, full-body charge attack for\nslamming into the target.\nThis also damages the user a little."
+  },
+  {
+    "index": 37,
+    "key": "ORAS_Game_0016_0037",
+    "original": "２ー３ターンの　あいだ\nあばれまくって　あいてを　こうげきする。\nあばれた　あとは　こんらん　する。",
+    "translation": "The user rampages and attacks\nfor two to three turns.\nThe user then becomes confused."
+  },
+  {
+    "index": 38,
+    "key": "ORAS_Game_0016_0038",
+    "original": "いのちを　かけて\nあいてに　とっしんして　こうげきする。\nじぶんも　かなり　ダメージを　うける。",
+    "translation": "A reckless, life-risking tackle.\nThis also damages the user\nquite a lot."
+  },
+  {
+    "index": 39,
+    "key": "ORAS_Game_0016_0039",
+    "original": "しっぽを　さゆうに　かわいく　ふって\nゆだんを　さそう。\nあいての　ぼうぎょを　さげる。",
+    "translation": "The user wags its tail cutely, making\nopposing Pokémon less wary and\nlowering their Defense stat."
+  },
+  {
+    "index": 40,
+    "key": "ORAS_Game_0016_0040",
+    "original": "どくの　ある　ハリを\nあいてに　つきさして　こうげきする。\nどく　じょうたいに　することが　ある。",
+    "translation": "The user stabs the target\nwith a poisonous stinger.\nThis may also poison the target."
+  },
+  {
+    "index": 41,
+    "key": "ORAS_Game_0016_0041",
+    "original": "２ほんの　ハリを　あいてに　つきさし\n２かい　れんぞくで　ダメージ。\nどく　じょうたいに　することが　ある。",
+    "translation": "The user damages the target twice in\nsuccession by jabbing it with two spikes.\nThis may also poison the target."
+  },
+  {
+    "index": 42,
+    "key": "ORAS_Game_0016_0042",
+    "original": "するどい　ハリを\nあいてに　はっしゃして　こうげきする。\n２ー５かいの　あいだ　れんぞくで　だす。",
+    "translation": "Sharp spikes are shot at the target\nin rapid succession.\nThey hit two to five times in a row."
+  },
+  {
+    "index": 43,
+    "key": "ORAS_Game_0016_0043",
+    "original": "するどい　めつきで　おびえさせて\nあいての　ぼうぎょを　さげる。\n",
+    "translation": "The user gives opposing Pokémon\nan intimidating leer that lowers the Defense stat."
+  },
+  {
+    "index": 44,
+    "key": "ORAS_Game_0016_0044",
+    "original": "するどく　とがった　はで\nかみついて　こうげきする。\nあいてを　ひるませる　ことが　ある。",
+    "translation": "The target is bitten\nwith viciously sharp fangs.\nThis may also make the target flinch."
+  },
+  {
+    "index": 45,
+    "key": "ORAS_Game_0016_0045",
+    "original": "かわいい　なきごえを　きかせて\nきを　ひき　ゆだんを　させて\nあいての　こうげきを　さげる。",
+    "translation": "The user growls in an endearing way,\nmaking opposing Pokémon less wary.\nThis lowers their Attack stats."
+  },
+  {
+    "index": 46,
+    "key": "ORAS_Game_0016_0046",
+    "original": "あいてを　にがして\nひかえの　ポケモンを　ひきずりだす。\nやせいの　ばあいは　せんとうが　おわる。",
+    "translation": "The target is scared off, and a different\nPokémon is dragged out. In the wild,\nthis ends a battle against a single Pokémon."
+  },
+  {
+    "index": 47,
+    "key": "ORAS_Game_0016_0047",
+    "original": "ここちよい　きれいな\nうたごえを　きかせて\nあいてを　ねむり　じょうたいに　する。",
+    "translation": "A soothing lullaby is sung in a calming\nvoice that puts the target into a\ndeep slumber."
+  },
+  {
+    "index": 48,
+    "key": "ORAS_Game_0016_0048",
+    "original": "とくしゅな　おんぱを\nからだから　はっして\nあいてを　こんらん　させる。",
+    "translation": "The user generates odd sound waves from\nits body that confuse the target."
+  },
+  {
+    "index": 49,
+    "key": "ORAS_Game_0016_0049",
+    "original": "しょうげきはを\nあいてに　ぶつけて　こうげきする。\n２０の　ダメージを　きまって　あたえる。",
+    "translation": "The target is hit with a destructive shock\nwave that always inflicts 20 HP damage."
+  },
+  {
+    "index": 50,
+    "key": "ORAS_Game_0016_0050",
+    "original": "あいての　うごきを　とめて\nちょくぜんに　だしていた　わざを\n４ターンの　あいだ　つかえなく　する。",
+    "translation": "For four turns, this move prevents the\ntarget from using the move it last used."
+  },
+  {
+    "index": 51,
+    "key": "ORAS_Game_0016_0051",
+    "original": "つよい　さんを　あいてに　かけて\nこうげきする。あいての　とくぼうを\nさげることが　ある。",
+    "translation": "The opposing Pokémon are attacked\nwith a spray of harsh acid. This may\nalso lower their Sp. Def stats."
+  },
+  {
+    "index": 52,
+    "key": "ORAS_Game_0016_0052",
+    "original": "ちいさな　ほのおを\nあいてに　はっしゃして　こうげきする。\nやけど　じょうたいに　することが　ある。",
+    "translation": "The target is attacked with small flames.\nThis may also leave the target with a burn."
+  },
+  {
+    "index": 53,
+    "key": "ORAS_Game_0016_0053",
+    "original": "はげしい　ほのおを\nあいてに　はっしゃして　こうげきする。\nやけど　じょうたいに　することが　ある。",
+    "translation": "The target is scorched with an intense\nblast of fire. This may also leave the target\nwith a burn."
+  },
+  {
+    "index": 54,
+    "key": "ORAS_Game_0016_0054",
+    "original": "しろいきりで　からだを　おおう。\n５ターンの　あいだ　あいてに\nのうりょくを　さげられなく　なる。",
+    "translation": "The user cloaks itself and its allies in a\nwhite mist that prevents any of their stats\nfrom being lowered for five turns."
+  },
+  {
+    "index": 55,
+    "key": "ORAS_Game_0016_0055",
+    "original": "みずを　いきおいよく\nあいてに　はっしゃして　こうげきする。\n",
+    "translation": "The target is blasted with a\nforceful shot of water."
+  },
+  {
+    "index": 56,
+    "key": "ORAS_Game_0016_0056",
+    "original": "たいりょうの　みずを\nはげしい　いきおいで\nあいてに　はっしゃして　こうげきする。",
+    "translation": "The target is blasted by a huge volume\nof water launched under great pressure."
+  },
+  {
+    "index": 57,
+    "key": "ORAS_Game_0016_0057",
+    "original": "おおきな　なみで　じぶんの\nまわりに　いるものを　こうげきする。\nみずの　うえも　およいで　すすめる。",
+    "translation": "The user attacks everything around it by\nswamping its surroundings with a giant wave.\nThis can also be used for crossing water."
+  },
+  {
+    "index": 58,
+    "key": "ORAS_Game_0016_0058",
+    "original": "こごえる　ビームを\nあいてに　はっしゃして　こうげきする。\nこおり　じょうたいに　することが　ある。",
+    "translation": "The target is struck with an icy-cold\nbeam of energy.\nThis may also leave the target frozen."
+  },
+  {
+    "index": 59,
+    "key": "ORAS_Game_0016_0059",
+    "original": "はげしい　ふぶきを\nあいてに　ふきつけて　こうげきする。\nこおり　じょうたいに　することが　ある。",
+    "translation": "A howling blizzard is summoned to strike\nopposing Pokémon. This may also leave\nthe opposing Pokémon frozen."
+  },
+  {
+    "index": 60,
+    "key": "ORAS_Game_0016_0060",
+    "original": "ふしぎな　こうせんを\nあいてに　はっしゃして　こうげきする。\nこんらん　させることが　ある。",
+    "translation": "The target is attacked with a peculiar ray.\nThis may also leave the target confused."
+  },
+  {
+    "index": 61,
+    "key": "ORAS_Game_0016_0061",
+    "original": "あわを　いきおいよく\nあいてに　はっしゃして　こうげきする。\nすばやさを　さげる　ことが　ある。",
+    "translation": "A spray of bubbles is forcefully ejected\nat the target. This may also lower\nits Speed stat."
+  },
+  {
+    "index": 62,
+    "key": "ORAS_Game_0016_0062",
+    "original": "にじいろの　ビームを\nあいてに　はっしゃして　こうげきする。\nこうげきを　さげる　ことが　ある。",
+    "translation": "The target is hit with a rainbow-colored\nbeam. This may also lower the target’s\nAttack stat."
+  },
+  {
+    "index": 63,
+    "key": "ORAS_Game_0016_0063",
+    "original": "つよい　こうせんを\nあいてに　はっしゃして　こうげきする。\nつぎの　ターンは　うごけなく　なる。",
+    "translation": "The target is attacked with a powerful\nbeam. The user can’t move on the next turn."
+  },
+  {
+    "index": 64,
+    "key": "ORAS_Game_0016_0064",
+    "original": "するどく　とがった　くちばしや　つので\nあいてを　つついて　こうげきする。\n",
+    "translation": "The target is jabbed with a sharply\npointed beak or horn."
+  },
+  {
+    "index": 65,
+    "key": "ORAS_Game_0016_0065",
+    "original": "かいてん　しながら　とがった　くちばしを\nあいてに　つきさして　こうげきする。\n",
+    "translation": "A corkscrewing attack with a\nsharp beak acting as a drill."
+  },
+  {
+    "index": 66,
+    "key": "ORAS_Game_0016_0066",
+    "original": "じめんに　じぶんごと\nあいてを　なげつけて　こうげきする。\nじぶんも　すこし　ダメージを　うける。",
+    "translation": "The user grabs the target and recklessly\ndives for the ground. This also damages\nthe user a little."
+  },
+  {
+    "index": 67,
+    "key": "ORAS_Game_0016_0067",
+    "original": "あしを　つよく　けり　あいてを\nころばせて　こうげきする。あいてが\nおもいほど　いりょくが　あがる。",
+    "translation": "A powerful low kick that makes the target\nfall over. The heavier the target,\nthe greater the move’s power."
+  },
+  {
+    "index": 68,
+    "key": "ORAS_Game_0016_0068",
+    "original": "あいてから　うけた　ぶつり　こうげきの\nダメージを　２ばいに　して\nおなじ　あいてに　かえす。",
+    "translation": "A retaliation move that counters any\nphysical attack, inflicting double the\ndamage taken."
+  },
+  {
+    "index": 69,
+    "key": "ORAS_Game_0016_0069",
+    "original": "いんりょくを　つかい　なげとばす。\nじぶんの　レベルと　おなじ　ダメージを\nあいてに　あたえる。",
+    "translation": "The target is thrown using the power of\ngravity. It inflicts damage equal to\nthe user’s level."
+  },
+  {
+    "index": 70,
+    "key": "ORAS_Game_0016_0070",
+    "original": "こんしんの　ちからで\nあいてを　なぐりつけて　こうげきする。\nおもたい　いわを　おすことも　できる。",
+    "translation": "The target is slugged with a punch thrown\nat maximum power. This can also be used\nto move heavy boulders."
+  },
+  {
+    "index": 71,
+    "key": "ORAS_Game_0016_0071",
+    "original": "ようぶんを　すいとり　こうげきする。\nあいてに　あたえた　ダメージの\nはんぶんの　ＨＰを　かいふくできる。",
+    "translation": "A nutrient-draining attack. The user’s\nHP is restored by half the damage taken\nby the target."
+  },
+  {
+    "index": 72,
+    "key": "ORAS_Game_0016_0072",
+    "original": "ようぶんを　すいとり　こうげきする。\nあいてに　あたえた　ダメージの\nはんぶんの　ＨＰを　かいふくできる。",
+    "translation": "A nutrient-draining attack. The user’s\nHP is restored by half the damage taken\nby the target."
+  },
+  {
+    "index": 73,
+    "key": "ORAS_Game_0016_0073",
+    "original": "うえつけた　あいての　ＨＰを\nまいターン　すこしだけ　すいとり\nじぶんの　ＨＰを　かいふく　する。",
+    "translation": "A seed is planted on the target. It steals\nsome HP from the target every turn."
+  },
+  {
+    "index": 74,
+    "key": "ORAS_Game_0016_0074",
+    "original": "からだを　いっきに\nおおきく　せいちょう　させて\nこうげきと　とくこうを　あげる。",
+    "translation": "The user’s body grows all at once,\nraising the Attack and Sp. Atk stats."
+  },
+  {
+    "index": 75,
+    "key": "ORAS_Game_0016_0075",
+    "original": "はっぱを　とばして\nあいてを　きりつけて　こうげきする。\nきゅうしょに　あたりやすい。",
+    "translation": "Sharp-edged leaves are launched\nto slash at the opposing Pokémon.\nCritical hits land more easily."
+  },
+  {
+    "index": 76,
+    "key": "ORAS_Game_0016_0076",
+    "original": "１ターンめに　ひかりを　いっぱいに\nあつめ　２ターンめに　ひかりの　たばを\nはっしゃして　こうげきする。",
+    "translation": "A two-turn attack. The user gathers\nlight, then blasts a bundled beam on the\nnext turn."
+  },
+  {
+    "index": 77,
+    "key": "ORAS_Game_0016_0077",
+    "original": "どくの　ある　こなを\nたくさん　ふりまいて\nあいてを　どく　じょうたいに　する。",
+    "translation": "The user scatters a cloud of poisonous\ndust on the target. This may also poison\nthe target."
+  },
+  {
+    "index": 78,
+    "key": "ORAS_Game_0016_0078",
+    "original": "しびれる　こなを\nたくさん　ふりまいて\nあいてを　まひ　じょうたいに　する。",
+    "translation": "The user scatters a cloud of numbing\npowder that paralyzes the target."
+  },
+  {
+    "index": 79,
+    "key": "ORAS_Game_0016_0079",
+    "original": "ねむくなる　こなを\nたくさん　ふりまいて\nあいてを　ねむり　じょうたいに　する。",
+    "translation": "The user scatters a big cloud\nof sleep-inducing dust\naround the target."
+  },
+  {
+    "index": 80,
+    "key": "ORAS_Game_0016_0080",
+    "original": "２ー３ターンの　あいだ　はなを\nまきちらして　あいてを　こうげきする。\nまきちらした　あとは　こんらん　する。",
+    "translation": "The user attacks the target by scattering\npetals for two to three turns.\nThe user then becomes confused."
+  },
+  {
+    "index": 81,
+    "key": "ORAS_Game_0016_0081",
+    "original": "くちから　ふきだした\nいとを　まきつけて　あいての\nすばやさを　がくっと　さげる。",
+    "translation": "The opposing Pokémon are bound\nwith silk blown from the user’s mouth\nthat harshly lowers the Speed stat."
+  },
+  {
+    "index": 82,
+    "key": "ORAS_Game_0016_0082",
+    "original": "いかりの　しょうげきはを\nあいてに　ぶつけて　こうげきする。\n４０の　ダメージを　きまって　あたえる。",
+    "translation": "This attack hits the target with a shock\nwave of pure rage. This attack always\ninflicts 40 HP damage."
+  },
+  {
+    "index": 83,
+    "key": "ORAS_Game_0016_0083",
+    "original": "はげしく　うずをまく　ほのおの　なかに\n４ー５ターンの　あいだ\nあいてを　とじこめて　こうげきする。",
+    "translation": "The target becomes trapped within a\nfierce vortex of fire that rages for four\nto five turns."
+  },
+  {
+    "index": 84,
+    "key": "ORAS_Game_0016_0084",
+    "original": "でんきの　しげきを\nあいてに　あびせて　こうげきする。\nまひ　じょうたいに　することが　ある。",
+    "translation": "A jolt of electricity crashes down on\nthe target to inflict damage. This may\nalso leave the target with paralysis."
+  },
+  {
+    "index": 85,
+    "key": "ORAS_Game_0016_0085",
+    "original": "つよい　でんげきを\nあいてに　あびせて　こうげきする。\nまひ　じょうたいに　することが　ある。",
+    "translation": "A strong electric blast crashes down on the\ntarget. This may also leave the target\nwith paralysis."
+  },
+  {
+    "index": 86,
+    "key": "ORAS_Game_0016_0086",
+    "original": "よわい　でんげきを　あびせる　ことで\nあいてを　まひ　じょうたいに　する。\n",
+    "translation": "The user launches a weak jolt\nof electricity that paralyzes the target."
+  },
+  {
+    "index": 87,
+    "key": "ORAS_Game_0016_0087",
+    "original": "はげしい　かみなりを\nあいてに　おとして　こうげきする。\nまひ　じょうたいに　することが　ある。",
+    "translation": "A wicked thunderbolt is dropped\non the target to inflict damage.\nThis may also leave the target with paralysis."
+  },
+  {
+    "index": 88,
+    "key": "ORAS_Game_0016_0088",
+    "original": "ちいさな　いわを　もちあげて\nあいてに　なげつけて　こうげきする。\n",
+    "translation": "The user picks up and throws a small\nrock at the target to attack."
+  },
+  {
+    "index": 89,
+    "key": "ORAS_Game_0016_0089",
+    "original": "じしんの　しょうげきで　じぶんの\nまわりに　いるものを　こうげきする。\n",
+    "translation": "The user sets off an earthquake that\nstrikes every Pokémon around it.\n"
+  },
+  {
+    "index": 90,
+    "key": "ORAS_Game_0016_0090",
+    "original": "じわれの　さけめに\nあいてを　おとして　こうげきする。\nあたれば　いちげきで　ひんしに　する。",
+    "translation": "The user opens up a fissure in the ground\nand drops the target in.\nThe target faints instantly if this attack hits."
+  },
+  {
+    "index": 91,
+    "key": "ORAS_Game_0016_0091",
+    "original": "１ターンめに　もぐり　２ターンめで\nあいてを　こうげきする。どうくつ\nからの　だっしゅつも　できる。",
+    "translation": "The user burrows, then attacks\non the next turn.\nIt can also be used to exit dungeons."
+  },
+  {
+    "index": 92,
+    "key": "ORAS_Game_0016_0092",
+    "original": "あいてを　もうどくの\nじょうたいに　する。ターンが　すすむほど\nどくの　ダメージが　ふえていく。",
+    "translation": "A move that leaves the target\nbadly poisoned.\nIts poison damage worsens every turn."
+  },
+  {
+    "index": 93,
+    "key": "ORAS_Game_0016_0093",
+    "original": "よわい　ねんりきを\nあいてに　おくって　こうげきする。\nあいてを　こんらん　させることが　ある。",
+    "translation": "The target is hit by a weak telekinetic\nforce. This may also confuse the target."
+  },
+  {
+    "index": 94,
+    "key": "ORAS_Game_0016_0094",
+    "original": "つよい　ねんりきを　あいてに　おくって\nこうげきする。あいての　とくぼうを\nさげることが　ある。",
+    "translation": "The target is hit by a strong telekinetic\nforce. This may also lower the target’s\nSp. Def stat."
+  },
+  {
+    "index": 95,
+    "key": "ORAS_Game_0016_0095",
+    "original": "ねむけを　さそう　あんじを　かけて\nあいてを　ねむり　じょうたいに　する。\n",
+    "translation": "The user employs hypnotic suggestion\nto make the target fall into a deep sleep."
+  },
+  {
+    "index": 96,
+    "key": "ORAS_Game_0016_0096",
+    "original": "ねむっている　ちからを\nからだの　おくから　ひきだして\nじぶんの　こうげきを　あげる。",
+    "translation": "The user meditates to awaken the power\ndeep within its body and raise its\nAttack stat."
+  },
+  {
+    "index": 97,
+    "key": "ORAS_Game_0016_0097",
+    "original": "ちからを　ぬいて　からだを　かるくして\nこうそくで　うごく。\nじぶんの　すばやさを　ぐーんと　あげる。",
+    "translation": "The user relaxes and lightens its body to\nmove faster. This sharply raises the Speed stat."
+  },
+  {
+    "index": 98,
+    "key": "ORAS_Game_0016_0098",
+    "original": "めにも　とまらぬ　ものすごい　はやさで\nあいてに　つっこむ。\nかならず　せんせい　こうげき　できる。",
+    "translation": "The user lunges at the target at a speed\nthat makes it almost invisible.\nThis move always goes first."
+  },
+  {
+    "index": 99,
+    "key": "ORAS_Game_0016_0099",
+    "original": "わざを　だしたときに　こうげきを\nうけると　いかりの　ちからで\nこうげきが　あがる。",
+    "translation": "As long as this move is in use, the power\nof rage raises the Attack stat each\ntime the user is hit in battle."
+  },
+  {
+    "index": 100,
+    "key": "ORAS_Game_0016_0100",
+    "original": "やせい　ポケモンとの　せんとうを\nやめる。さいごに　はいった\nポケセンの　ある　まちにも　いける。",
+    "translation": "Use it to flee from any wild Pokémon.\nIt can also warp to the last Pokémon\nCenter visited."
+  },
+  {
+    "index": 101,
+    "key": "ORAS_Game_0016_0101",
+    "original": "おそろしい　まぼろしを　みせて\nじぶんの　レベルと　おなじ　だけの\nダメージを　あいてに　あたえる。",
+    "translation": "The user makes the target see a\nfrightening mirage. It inflicts damage\nequal to the user’s level."
+  },
+  {
+    "index": 102,
+    "key": "ORAS_Game_0016_0102",
+    "original": "あいてが　さいごに　つかった　わざを\nせんとうの　あいだ\nじぶんの　わざに　することが　できる。",
+    "translation": "The user copies the target’s last move.\nThe move can be used during battle\nuntil the Pokémon is switched out."
+  },
+  {
+    "index": 103,
+    "key": "ORAS_Game_0016_0103",
+    "original": "おもわず　みみを　ふさぎたくなる\nいやなおとを　だして\nあいての　ぼうぎょを　がくっと　さげる。",
+    "translation": "An earsplitting screech harshly lowers\nthe target’s Defense stat."
+  },
+  {
+    "index": 104,
+    "key": "ORAS_Game_0016_0104",
+    "original": "すばやい　うごきで　ぶんしんを　つくり\nあいてを　まどわせて\nかいひりつを　あげる。",
+    "translation": "By moving rapidly, the user makes illusory\ncopies of itself to raise its evasiveness."
+  },
+  {
+    "index": 105,
+    "key": "ORAS_Game_0016_0105",
+    "original": "さいぼうを　さいせい　させて\nじぶんの　さいだい　ＨＰの\nはんぶんの　ＨＰを　かいふく　する。",
+    "translation": "Restoring its own cells, the user\nrestores its own HP by half of\nits max HP."
+  },
+  {
+    "index": 106,
+    "key": "ORAS_Game_0016_0106",
+    "original": "ぜんしんに　ちからを　こめて\nからだを　かたくして\nじぶんの　ぼうぎょを　あげる。",
+    "translation": "The user stiffens all the muscles in its\nbody to raise its Defense stat."
+  },
+  {
+    "index": 107,
+    "key": "ORAS_Game_0016_0107",
+    "original": "からだを　ちぢめて　ちいさく　みせて\nじぶんの　かいひりつを\nぐーんと　あげる。",
+    "translation": "The user compresses its body\nto make itself look smaller,\nwhich sharply raises its evasiveness."
+  },
+  {
+    "index": 108,
+    "key": "ORAS_Game_0016_0108",
+    "original": "けむりや　スミなどを　ふきかけて\nあいての　めいちゅうりつを　さげる。\n",
+    "translation": "The user releases an obscuring cloud\nof smoke or ink. This lowers the\ntarget’s accuracy."
+  },
+  {
+    "index": 109,
+    "key": "ORAS_Game_0016_0109",
+    "original": "あやしい　ひかりを\nあいてに　みせて　まどわせる。\nあいてを　こんらん　させる。",
+    "translation": "The target is exposed to a sinister\nray that triggers confusion."
+  },
+  {
+    "index": 110,
+    "key": "ORAS_Game_0016_0110",
+    "original": "からに　もぐりこんで　みをまもり\nじぶんの　ぼうぎょを　あげる。\n",
+    "translation": "The user withdraws its body into its hard\nshell, raising its Defense stat."
+  },
+  {
+    "index": 111,
+    "key": "ORAS_Game_0016_0111",
+    "original": "からだを　まるめて　ちぢこまり\nじぶんの　ぼうぎょを　あげる。\n",
+    "translation": "The user curls up to conceal weak spots\nand raise its Defense stat."
+  },
+  {
+    "index": 112,
+    "key": "ORAS_Game_0016_0112",
+    "original": "がんじょうな　かべを　つくって\nじぶんの　ぼうぎょを　ぐーんと　あげる。\n",
+    "translation": "The user throws up a sturdy wall that\nsharply raises its Defense stat."
+  },
+  {
+    "index": 113,
+    "key": "ORAS_Game_0016_0113",
+    "original": "５ターンの　あいだ　ふしぎな　かべで\nあいてから　うける　とくしゅ　こうげきの\nダメージを　よわめる。",
+    "translation": "A wondrous wall of light is put up to\nreduce damage from special attacks\nfor five turns."
+  },
+  {
+    "index": 114,
+    "key": "ORAS_Game_0016_0114",
+    "original": "くろいきりを　だして　せんとうに\nでている　ポケモン　ぜんいんの\nのうりょく　へんかを　もとに　もどす。",
+    "translation": "The user creates a haze that eliminates\nevery stat change among all the Pokémon\nengaged in battle."
+  },
+  {
+    "index": 115,
+    "key": "ORAS_Game_0016_0115",
+    "original": "５ターンの　あいだ　ふしぎな　かべで\nあいてから　うける　ぶつり　こうげきの\nダメージを　よわめる。",
+    "translation": "A wondrous wall of light is put up to\nreduce damage from physical attacks\nfor five turns."
+  },
+  {
+    "index": 116,
+    "key": "ORAS_Game_0016_0116",
+    "original": "ふかく　いきを　すい　きあいを　こめる。\nじぶんの　こうげきが\nきゅうしょに　あたりやすく　なる。",
+    "translation": "The user takes a deep breath and\nfocuses so that critical hits land\nmore easily."
+  },
+  {
+    "index": 117,
+    "key": "ORAS_Game_0016_0117",
+    "original": "２ターンの　あいだ　こうげきに　たえて\nうけた　ダメージを　２ばいに　して\nあいてに　かえす。",
+    "translation": "The user endures attacks for two\nturns, then strikes back to cause\ndouble the damage taken."
+  },
+  {
+    "index": 118,
+    "key": "ORAS_Game_0016_0118",
+    "original": "ゆびをふり　じぶんの　のうを　しげきして\nすべての　わざの　なかから\nどれか　１つを　くりだす。",
+    "translation": "The user waggles a finger and stimulates\nits brain into randomly using nearly\nany move."
+  },
+  {
+    "index": 119,
+    "key": "ORAS_Game_0016_0119",
+    "original": "あいての　つかった　わざを　まねして\nじぶんも　おなじ　わざを　つかう。\n",
+    "translation": "The user counters the target by mimicking\nthe target’s last move."
+  },
+  {
+    "index": 120,
+    "key": "ORAS_Game_0016_0120",
+    "original": "ばくはつを　おこして　じぶんの\nまわりに　いるものを　こうげきする。\nつかった　あとに　ひんしに　なる。",
+    "translation": "The user attacks everything around it\nby causing an explosion.\nThe user faints upon using this move."
+  },
+  {
+    "index": 121,
+    "key": "ORAS_Game_0016_0121",
+    "original": "おおきな　タマゴを　ちから　いっぱい\nあいてに　なげつけて　こうげきする。\n",
+    "translation": "A large egg is hurled at the target\nwith maximum force to inflict damage."
+  },
+  {
+    "index": 122,
+    "key": "ORAS_Game_0016_0122",
+    "original": "ながい　したで\nあいてを　なめまわして　こうげきする。\nまひ　じょうたいに　することが　ある。",
+    "translation": "The target is licked with a long tongue,\ncausing damage. This may also leave\nthe target with paralysis."
+  },
+  {
+    "index": 123,
+    "key": "ORAS_Game_0016_0123",
+    "original": "よごれた　ガスを\nあいてに　ふきつけて　こうげきする。\nどく　じょうたいに　することが　ある。",
+    "translation": "The target is attacked with a\ndischarge of filthy gases.\nThis may also poison the target."
+  },
+  {
+    "index": 124,
+    "key": "ORAS_Game_0016_0124",
+    "original": "きたない　ヘドロを\nあいてに　なげつけて　こうげきする。\nどく　じょうたいに　することが　ある。",
+    "translation": "Unsanitary sludge is hurled at the target.\nThis may also poison the target."
+  },
+  {
+    "index": 125,
+    "key": "ORAS_Game_0016_0125",
+    "original": "てに　もった　ホネで\nあいてを　なぐりつけて　こうげきする。\nあいてを　ひるませる　ことが　ある。",
+    "translation": "The user clubs the target with a bone.\nThis may also make the target flinch."
+  },
+  {
+    "index": 126,
+    "key": "ORAS_Game_0016_0126",
+    "original": "だいのじの　ほのおで\nあいてを　やきつくす。\nやけど　じょうたいに　することが　ある。",
+    "translation": "The target is attacked with an intense\nblast of all-consuming fire.\nThis may also leave the target with a burn."
+  },
+  {
+    "index": 127,
+    "key": "ORAS_Game_0016_0127",
+    "original": "すごい　いきおいで　あいてに　つっこむ。\nあいてを　ひるませる　ことが　ある。\nたきも　およいで　のぼれる。",
+    "translation": "The user charges at the target and may make it\nflinch. This can also be used to climb a waterfall."
+  },
+  {
+    "index": 128,
+    "key": "ORAS_Game_0016_0128",
+    "original": "とても　がんじょうな　ぶあつい　からに\n４ー５ターンの　あいだ\nあいてを　はさんで　こうげきする。",
+    "translation": "The target is clamped and squeezed by\nthe user’s very thick and sturdy shell for\nfour to five turns."
+  },
+  {
+    "index": 129,
+    "key": "ORAS_Game_0016_0129",
+    "original": "ほしがたの　ひかりを　はっしゃして\nあいてを　こうげきする。\nこうげきは　かならず　めいちゅう　する。",
+    "translation": "Star-shaped rays are shot at the opposing\nPokémon. This attack never misses."
+  },
+  {
+    "index": 130,
+    "key": "ORAS_Game_0016_0130",
+    "original": "１ターンめに　あたまを　ひっこめて\nぼうぎょを　あげる。\n２ターンめに　あいてを　こうげきする。",
+    "translation": "The user tucks in its head to raise its\nDefense in the first turn, then\nrams the target on the next turn."
+  },
+  {
+    "index": 131,
+    "key": "ORAS_Game_0016_0131",
+    "original": "するどい　ハリを\nあいてに　はっしゃして　こうげきする。\n２ー５かいの　あいだ　れんぞくで　だす。",
+    "translation": "Sharp spikes are shot at the target\nin rapid succession.\nThey hit two to five times in a row."
+  },
+  {
+    "index": 132,
+    "key": "ORAS_Game_0016_0132",
+    "original": "しょくしゅや　ツタ　などを　からみつけて\nこうげきする。あいての　すばやさを\nさげることが　ある。",
+    "translation": "The target is attacked with long, creeping\ntentacles or vines.\nThis may also lower the target’s Speed stat."
+  },
+  {
+    "index": 133,
+    "key": "ORAS_Game_0016_0133",
+    "original": "あたまを　からにして\nいっしゅん　なにかを　わすれる　ことで\nじぶんの　とくぼうを　ぐーんと　あげる。",
+    "translation": "The user temporarily empties its mind to\nforget its concerns.\nThis sharply raises the user’s Sp. Def stat."
+  },
+  {
+    "index": 134,
+    "key": "ORAS_Game_0016_0134",
+    "original": "スプーンを　まげて　ちゅういを　ひき\nあいての　めいちゅうりつを　さげる。\n",
+    "translation": "The user distracts the target\nby bending a spoon.\nThis lowers the target’s accuracy."
+  },
+  {
+    "index": 135,
+    "key": "ORAS_Game_0016_0135",
+    "original": "さいだい　ＨＰの　はんぶん\nじぶんの　ＨＰを　かいふく　する。\nなかまに　ＨＰを　わけることも　できる。",
+    "translation": "The user restores its own HP\nby up to half of its max HP.\nMay also be used in the field to heal HP."
+  },
+  {
+    "index": 136,
+    "key": "ORAS_Game_0016_0136",
+    "original": "ジャンプからの　ひざげりで\nあいてを　こうげきする。\nはずすと　じぶんが　ダメージを　うける。",
+    "translation": "The target is attacked with a knee kick\nfrom a jump. If it misses, the user is\nhurt instead."
+  },
+  {
+    "index": 137,
+    "key": "ORAS_Game_0016_0137",
+    "original": "おなかの　もようで　おびえさせて\nあいてを　まひの　じょうたいに　する。\n",
+    "translation": "The user intimidates the target with the\npattern on its belly to cause paralysis."
+  },
+  {
+    "index": 138,
+    "key": "ORAS_Game_0016_0138",
+    "original": "ねている　あいての　ゆめを　たべて\nこうげきする。　ダメージの　はんぶんの\nＨＰを　かいふく　する。",
+    "translation": "The user eats the dreams of a sleeping\ntarget. It absorbs half the damage\ncaused to heal its own HP."
+  },
+  {
+    "index": 139,
+    "key": "ORAS_Game_0016_0139",
+    "original": "どくガスを　あいての　かおに　ふきかけて\nどくの　じょうたいに　する。\n",
+    "translation": "A cloud of poison gas is sprayed\nin the face of opposing Pokémon.\nThis may also poison those hit."
+  },
+  {
+    "index": 140,
+    "key": "ORAS_Game_0016_0140",
+    "original": "まるい　ものを\nあいてに　なげつけて　こうげきする。\n２ー５かいの　あいだ　れんぞくで　だす。",
+    "translation": "Round objects are hurled at the target\nto strike two to five times in a row."
+  },
+  {
+    "index": 141,
+    "key": "ORAS_Game_0016_0141",
+    "original": "ちを　すいとって　あいてを\nこうげきする。　あたえた　ダメージの\nはんぶんの　ＨＰを　かいふく　できる。",
+    "translation": "The user drains the target’s blood.\nThe user’s HP is restored by half the\ndamage taken by the target."
+  },
+  {
+    "index": 142,
+    "key": "ORAS_Game_0016_0142",
+    "original": "おそろしい　かおで　キスを　せまる。\nあいてを　ねむり　じょうたいに　する。\n",
+    "translation": "With a scary face, the user tries to\nforce a kiss on the target. If it\nsucceeds, the target falls asleep."
+  },
+  {
+    "index": 143,
+    "key": "ORAS_Game_0016_0143",
+    "original": "２ターンめに　あいてを　こうげきする。\nたまに　ひるませる。\nきゅうしょにも　あたりやすい。",
+    "translation": "A second-turn attack move where\ncritical hits land more easily.\nThis may also make the target flinch."
+  },
+  {
+    "index": 144,
+    "key": "ORAS_Game_0016_0144",
+    "original": "あいての　ポケモンに　へんしん\nすることで　あいてと　まったく\nおなじ　わざが　つかえる。",
+    "translation": "The user transforms into a copy of the\ntarget right down to having\nthe same move set."
+  },
+  {
+    "index": 145,
+    "key": "ORAS_Game_0016_0145",
+    "original": "むすうの　あわを　あいてに　ふきかけて\nこうげきする。あいての　すばやさを\nさげることが　ある。",
+    "translation": "A spray of countless bubbles is jetted at\nthe opposing Pokémon.\nThis may also lower their Speed stats."
+  },
+  {
+    "index": 146,
+    "key": "ORAS_Game_0016_0146",
+    "original": "リズミカルに　パンチを　くりだして\nあいてを　こうげきする。\nこんらん　させることが　ある。",
+    "translation": "The target is hit with rhythmically\nlaunched punches. This may also\nleave the target confused."
+  },
+  {
+    "index": 147,
+    "key": "ORAS_Game_0016_0147",
+    "original": "さいみん　こうかの　ある\nほうしを　パラパラと　ふりまき\nあいてを　ねむり　じょうたいに　する。",
+    "translation": "The user scatters bursts of spores\nthat induce sleep."
+  },
+  {
+    "index": 148,
+    "key": "ORAS_Game_0016_0148",
+    "original": "まぶしい　ひかりで　あいての\nめいちゅうりつを　さげる。\nくらいばしょも　あかるく　てらせる。",
+    "translation": "The user flashes a bright light that cuts the\ntarget’s accuracy.\nIt can also be used to illuminate dark caves."
+  },
+  {
+    "index": 149,
+    "key": "ORAS_Game_0016_0149",
+    "original": "ふしぎな　ねんぱを\nあいてに　はっしゃして　こうげきする。\nつかう　たびに　ダメージが　かわる。",
+    "translation": "The target is attacked with an odd\npsychic wave.\nThe attack varies in intensity."
+  },
+  {
+    "index": 150,
+    "key": "ORAS_Game_0016_0150",
+    "original": "こうげきも　せずに　ピョン　ピョンと\nはねるだけで　なにも　おこらない……。\n",
+    "translation": "The user just flops and splashes around\nto no effect at all..."
+  },
+  {
+    "index": 151,
+    "key": "ORAS_Game_0016_0151",
+    "original": "さいぼうの　へんかで　えきじょうに　なり\nじぶんの　ぼうぎょを　ぐーんと　あげる。\n",
+    "translation": "The user alters its cellular structure to\nliquefy itself, sharply raising its\nDefense stat."
+  },
+  {
+    "index": 152,
+    "key": "ORAS_Game_0016_0152",
+    "original": "おおきな　ハサミを\nあいてに　たたきつけて　こうげきする。\nきゅうしょに　あたりやすい。",
+    "translation": "The target is hammered with a large pincer.\nCritical hits land more easily."
+  },
+  {
+    "index": 153,
+    "key": "ORAS_Game_0016_0153",
+    "original": "おおきな　ばくはつで　じぶんの\nまわりに　いるものを　こうげきする。\nつかった　あとに　ひんしに　なる。",
+    "translation": "The user attacks everything around it\nby causing a tremendous explosion.\nThe user faints upon using this move."
+  },
+  {
+    "index": 154,
+    "key": "ORAS_Game_0016_0154",
+    "original": "ツメや　カマなどで\nあいてを　ひっかいて　こうげきする。\n２ー５かいの　あいだ　れんぞくで　だす。",
+    "translation": "The target is raked with sharp claws or\nscythes quickly two to five times in a row."
+  },
+  {
+    "index": 155,
+    "key": "ORAS_Game_0016_0155",
+    "original": "てに　もった　ホネを　あいてに　なげつけ\nいきと　かえりで　２かい　れんぞくで\nダメージを　あたえる。",
+    "translation": "The user throws the bone it holds. The\nbone loops to hit the target twice,\ncoming and going."
+  },
+  {
+    "index": 156,
+    "key": "ORAS_Game_0016_0156",
+    "original": "２ターンの　あいだ　ねむり　つづける。\nじぶんの　ＨＰと　じょうたいいじょうを\nすべて　かいふく　する。",
+    "translation": "The user goes to sleep for two turns.\nThis fully restores the user’s HP and\nheals any status conditions."
+  },
+  {
+    "index": 157,
+    "key": "ORAS_Game_0016_0157",
+    "original": "おおきな　いわを\nはげしく　ぶつけて　こうげきする。\nあいてを　ひるませる　ことが　ある。",
+    "translation": "Large boulders are hurled at the opposing\nPokémon to inflict damage. This may also make\nthe opposing Pokémon flinch."
+  },
+  {
+    "index": 158,
+    "key": "ORAS_Game_0016_0158",
+    "original": "するどい　まえばで\nつよく　かみついて　こうげきする。\nあいてを　ひるませる　ことが　ある。",
+    "translation": "The user bites hard on the target\nwith its sharp front fangs.\nThis may also make the target flinch."
+  },
+  {
+    "index": 159,
+    "key": "ORAS_Game_0016_0159",
+    "original": "からだの　かどを　ふやして\nカクカクに　なることで\nじぶんの　こうげきを　あげる。",
+    "translation": "The user lowers its polygon count to\nmake itself more jagged, raising the\nAttack stat."
+  },
+  {
+    "index": 160,
+    "key": "ORAS_Game_0016_0160",
+    "original": "じぶんの　タイプを\nおぼえている　わざで　いちばん　うえの\nわざと　おなじ　タイプに　する。",
+    "translation": "The user changes its type to become the\nsame type as the move at the top of the\nlist of moves it knows."
+  },
+  {
+    "index": 161,
+    "key": "ORAS_Game_0016_0161",
+    "original": "３つの　こうせんで　こうげきする。\nまひか　やけどか　こおりじょうたいの\nどれかに　することが　ある。",
+    "translation": "The user strikes with a simultaneous\nthree-beam attack. May also burn, freeze,\nor leave the target with paralysis."
+  },
+  {
+    "index": 162,
+    "key": "ORAS_Game_0016_0162",
+    "original": "するどい　まえばで\nはげしく　かみついて　こうげきする。\nあいての　ＨＰは　はんぶんに　なる。",
+    "translation": "The user chomps hard on the\ntarget with its sharp front fangs.\nThis cuts the target’s HP in half."
+  },
+  {
+    "index": 163,
+    "key": "ORAS_Game_0016_0163",
+    "original": "ツメや　カマ　などで\nあいてを　きりさいて　こうげきする。\nきゅうしょに　あたりやすい。",
+    "translation": "The target is attacked with a slash\nof claws or blades.\nCritical hits land more easily."
+  },
+  {
+    "index": 164,
+    "key": "ORAS_Game_0016_0164",
+    "original": "じぶんの　ＨＰを　すこし　けずって\nぶんしんを　だす。\nぶんしんは　じぶんの　みがわりに　なる。",
+    "translation": "The user makes a copy of itself using\nsome of its HP.\nThe copy serves as the user’s decoy."
+  },
+  {
+    "index": 165,
+    "key": "ORAS_Game_0016_0165",
+    "original": "じぶんの　ＰＰが　なくなると\nあがいて　あいてを　こうげきする。\nじぶんも　すこし　ダメージを　うける。",
+    "translation": "An attack that is used in desperation\nonly if the user has no PP. This also\ndamages the user a little."
+  },
+  {
+    "index": 166,
+    "key": "ORAS_Game_0016_0166",
+    "original": "あいてが　つかった　わざを\nじぶんの　ものに　する。\n１かい　つかうと　スケッチは　きえる。",
+    "translation": "It enables the user to permanently learn\nthe move last used by the target.\nOnce used, Sketch disappears."
+  },
+  {
+    "index": 167,
+    "key": "ORAS_Game_0016_0167",
+    "original": "３かい　れんぞくで　キックを　くりだして\nこうげきする。わざが　あたる　たびに\nいりょくは　あがる。",
+    "translation": "A consecutive three-kick attack that\nbecomes more powerful with each\nsuccessive hit."
+  },
+  {
+    "index": 168,
+    "key": "ORAS_Game_0016_0168",
+    "original": "こうげきと　どうじに　どうぐを　ぬすむ。\nじぶんが　どうぐを　もっている　ばあいは\nぬすめない。",
+    "translation": "The user attacks and steals the target’s\nheld item simultaneously. The user can’t\nsteal anything if it already holds an item."
+  },
+  {
+    "index": 169,
+    "key": "ORAS_Game_0016_0169",
+    "original": "ネバネバした　ほそい　いとを\nグルグルと　からませて　あいてを\nせんとうから　にげられなく　する。",
+    "translation": "The user ensnares the target with thin,\ngooey silk so it can’t flee from battle."
+  },
+  {
+    "index": 170,
+    "key": "ORAS_Game_0016_0170",
+    "original": "あいての　うごきを　こころで　かんじて\nつぎの　こうげきが　かならず\nあいてに　あたるように　する。",
+    "translation": "The user senses the target’s movements\nwith its mind to ensure its next\nattack does not miss the target."
+  },
+  {
+    "index": 171,
+    "key": "ORAS_Game_0016_0171",
+    "original": "ねむり　じょうたいの　あいてに\nあくむを　みせて　まいターン　すこしずつ\nＨＰを　へらしていく。",
+    "translation": "A sleeping target sees a nightmare\nthat inflicts some damage every turn."
+  },
+  {
+    "index": 172,
+    "key": "ORAS_Game_0016_0172",
+    "original": "ほのおを　まとい\nあいてに　とっしんして　こうげきする。\nやけど　じょうたいに　することが　ある。",
+    "translation": "The user cloaks itself in fire and\ncharges at the target.\nThis may also leave the target with a burn."
+  },
+  {
+    "index": 173,
+    "key": "ORAS_Game_0016_0173",
+    "original": "じぶんが　ねている　ときに\nざつおんを　だして　こうげきする。\nあいてを　ひるませる　ことが　ある。",
+    "translation": "An attack that can be used only if the\nuser is asleep. The harsh noise may also\nmake the target flinch."
+  },
+  {
+    "index": 174,
+    "key": "ORAS_Game_0016_0174",
+    "original": "つかう　ポケモンが\nゴーストタイプと　それいがい　とでは\nこうかが　かわる。",
+    "translation": "A move that works differently for the\nGhost type than for all other types."
+  },
+  {
+    "index": 175,
+    "key": "ORAS_Game_0016_0175",
+    "original": "じたばた　あばれて　こうげきする。\nじぶんの　ＨＰが　すくないほど\nわざの　いりょくは　あがる。",
+    "translation": "The user flails about aimlessly to attack.\nThe less HP the user has,\nthe greater the move’s power."
+  },
+  {
+    "index": 176,
+    "key": "ORAS_Game_0016_0176",
+    "original": "あいてが　さいごに　つかった　わざに\nていこう　できる　ように\nじぶんの　タイプを　へんか　させる。",
+    "translation": "The user changes its type to make itself\nresistant to the type of the attack the\nopponent used last."
+  },
+  {
+    "index": 177,
+    "key": "ORAS_Game_0016_0177",
+    "original": "くうきの　うずを\nはっしゃして　こうげきする。\nきゅうしょに　あたりやすい。",
+    "translation": "A vortex of air is shot at the target to\ninflict damage.\nCritical hits land more easily."
+  },
+  {
+    "index": 178,
+    "key": "ORAS_Game_0016_0178",
+    "original": "わたのような　フワフワの　ほうしを\nまとわり　つかせて\nあいての　すばやさを　がくっと　さげる。",
+    "translation": "The user releases cotton-like spores\nthat cling to the opposing Pokémon,\nwhich harshly lowers their Speed stats."
+  },
+  {
+    "index": 179,
+    "key": "ORAS_Game_0016_0179",
+    "original": "ちからを　ふりしぼり　こうげきする。\nじぶんの　ＨＰが　すくないほど\nわざの　いりょくは　あがる。",
+    "translation": "An all-out attack that becomes more\npowerful the less HP the user has."
+  },
+  {
+    "index": 180,
+    "key": "ORAS_Game_0016_0180",
+    "original": "あいてが　さいごに　つかった　わざに\nうらみを　いだいて\nそのわざの　ＰＰを　４だけ　へらす。",
+    "translation": "The user unleashes its grudge on the move\nlast used by the target by cutting 4 PP\nfrom it."
+  },
+  {
+    "index": 181,
+    "key": "ORAS_Game_0016_0181",
+    "original": "つめたい　こなゆきを\nあいてに　ふきつけて　こうげきする。\nこおり　じょうたいに　することが　ある。",
+    "translation": "The user attacks with a chilling gust\nof powdery snow.\nThis may also freeze the opposing Pokémon."
+  },
+  {
+    "index": 182,
+    "key": "ORAS_Game_0016_0182",
+    "original": "あいての　こうげきを\nまったく　うけない。\nれんぞくで　だすと　しっぱい　しやすい。",
+    "translation": "Enables the user to evade all attacks.\nIts chance of failing rises if it is used\nin succession."
+  },
+  {
+    "index": 183,
+    "key": "ORAS_Game_0016_0183",
+    "original": "めにも　とまらぬ　ものすごい　はやさで\nパンチを　くりだす。\nかならず　せんせい　こうげき　できる。",
+    "translation": "The user throws a punch at blinding\nspeed. This move always goes first."
+  },
+  {
+    "index": 184,
+    "key": "ORAS_Game_0016_0184",
+    "original": "おそろしい　かおで　にらみ　おびえさせて\nあいての　すばやさを　がくっと　さげる。\n",
+    "translation": "The user frightens the target with a scary\nface to harshly lower its Speed stat."
+  },
+  {
+    "index": 185,
+    "key": "ORAS_Game_0016_0185",
+    "original": "さりげなく　あいてに　ちかづき\nゆだんした　すきを　みて　なぐりつける。\nこうげきは　かならず　めいちゅう　する。",
+    "translation": "The user approaches the target\ndisarmingly, then throws a sucker punch.\nThis attack never misses."
+  },
+  {
+    "index": 186,
+    "key": "ORAS_Game_0016_0186",
+    "original": "てんしのように　かわいく　キスして\nあいてを　こんらん　させる。\n",
+    "translation": "The user kisses the target with a sweet,\nangelic cuteness that causes confusion."
+  },
+  {
+    "index": 187,
+    "key": "ORAS_Game_0016_0187",
+    "original": "じぶんの　ＨＰを　さいだい　ＨＰの\nはんぶん　へらして　じぶんの　こうげきを\nさいだいに　あげる。",
+    "translation": "The user maximizes its Attack stat in\nexchange for HP equal to half its max HP."
+  },
+  {
+    "index": 188,
+    "key": "ORAS_Game_0016_0188",
+    "original": "きたない　ヘドロを\nあいてに　なげつけて　こうげきする。\nどく　じょうたいに　することが　ある。",
+    "translation": "Unsanitary sludge is hurled at the target.\nThis may also poison the target."
+  },
+  {
+    "index": 189,
+    "key": "ORAS_Game_0016_0189",
+    "original": "あいての　かおなどに\nドロを　なげつけて　こうげきする。\nめいちゅうりつを　さげる。",
+    "translation": "The user hurls mud in the target’s face to\ninflict damage and lower its accuracy."
+  },
+  {
+    "index": 190,
+    "key": "ORAS_Game_0016_0190",
+    "original": "あいての　かおなどに\nすみを　ふきかけて　こうげきする。\nめいちゅうりつを　さげることが　ある。",
+    "translation": "The user attacks by spraying ink in the\ntarget’s face or eyes.\nThis may also lower the target’s accuracy."
+  },
+  {
+    "index": 191,
+    "key": "ORAS_Game_0016_0191",
+    "original": "あいての　あしもとに　まきびしを\nしかける。こうたいで　でてきた　あいての\nポケモンに　ダメージを　あたえる。",
+    "translation": "The user lays a trap of spikes at the\nopposing team’s feet. The trap hurts\nPokémon that switch into battle."
+  },
+  {
+    "index": 192,
+    "key": "ORAS_Game_0016_0192",
+    "original": "たいほうの　ような\nでんきを　はっしゃして　こうげきする。\nあいてを　まひの　じょうたいに　する。",
+    "translation": "The user fires an electric blast like a\ncannon to inflict damage and\ncause paralysis."
+  },
+  {
+    "index": 193,
+    "key": "ORAS_Game_0016_0193",
+    "original": "ゴーストタイプに　こうかがない　わざや\nかいひりつの　たかい　あいてに\nこうげきが　あたるように　なる。",
+    "translation": "Enables a Ghost-type target to be hit by\nNormal- and Fighting-type attacks. This also\nenables an evasive target to be hit."
+  },
+  {
+    "index": 194,
+    "key": "ORAS_Game_0016_0194",
+    "original": "わざを　だしたあと　こうげきを　うけて\nひんしに　なったとき\nこうげき　あいても　ひんしに　する。",
+    "translation": "When this move is used, if the user faints,\nthe Pokémon that landed the knockout\nhit also faints."
+  },
+  {
+    "index": 195,
+    "key": "ORAS_Game_0016_0195",
+    "original": "うたを　きいた　ポケモンは\n３ターン　たつと　ひんしに　なる。\nこうたいすると　こうかは　なくなる。",
+    "translation": "Any Pokémon that hears this song\nfaints in three turns, unless it switches\nout of battle."
+  },
+  {
+    "index": 196,
+    "key": "ORAS_Game_0016_0196",
+    "original": "つめたい　れいきを\nあいてに　ふきつけて　こうげきする。\nあいての　すばやさを　さげる。",
+    "translation": "The user attacks with a gust of chilled air.\nThis also lowers the opposing Pokémon’s\nSpeed stats."
+  },
+  {
+    "index": 197,
+    "key": "ORAS_Game_0016_0197",
+    "original": "あいての　こうげきを\nまったく　うけない。\nれんぞくで　だすと　しっぱい　しやすい。",
+    "translation": "Enables the user to evade all attacks.\nIts chance of failing rises if it is used\nin succession."
+  },
+  {
+    "index": 198,
+    "key": "ORAS_Game_0016_0198",
+    "original": "かたい　ホネで\nあいてを　なぐりつけて　こうげきする。\n２ー５かいの　あいだ　れんぞくで　だす。",
+    "translation": "The user strikes the target with a hard\nbone two to five times in a row."
+  },
+  {
+    "index": 199,
+    "key": "ORAS_Game_0016_0199",
+    "original": "しょうじゅんを　しっかり　あわせて\nつぎの　こうげきが　かならず\nあいてに　あたるように　する。",
+    "translation": "The user takes sure aim at the target.\nThis ensures the next attack does not\nmiss the target."
+  },
+  {
+    "index": 200,
+    "key": "ORAS_Game_0016_0200",
+    "original": "２ー３ターンの　あいだ\nあばれまくって　こうげきする。\nあばれた　あとは　こんらん　する。",
+    "translation": "The user rampages and attacks for two\nto three turns.\nThe user then becomes confused."
+  },
+  {
+    "index": 201,
+    "key": "ORAS_Game_0016_0201",
+    "original": "５ターンの　あいだ　すなあらしで\nいわ　じめん　はがねタイプ　いがいの\nポケモンに　ダメージを　あたえる。",
+    "translation": "A five-turn sandstorm is summoned\nto hurt all combatants except the\nRock, Ground, and Steel types."
+  },
+  {
+    "index": 202,
+    "key": "ORAS_Game_0016_0202",
+    "original": "ようぶんを　すいとり　こうげきする。\nあたえた　ダメージの\nはんぶんの　ＨＰを　かいふく　できる。",
+    "translation": "A nutrient-draining attack. The user’s\nHP is restored by half the damage\ntaken by the target."
+  },
+  {
+    "index": 203,
+    "key": "ORAS_Game_0016_0203",
+    "original": "こうげきを　うけても\nＨＰを　かならず　１だけ　のこせる。\nれんぞくで　だすと　しっぱい　しやすい。",
+    "translation": "The user endures any attack with at least\n1 HP. Its chance of failing rises if it is\nused in succession."
+  },
+  {
+    "index": 204,
+    "key": "ORAS_Game_0016_0204",
+    "original": "かわいく　みつめて　ゆだんを　さそい\nあいての　こうげきを　がくっと　さげる。\n",
+    "translation": "The user gazes at the target rather\ncharmingly, making it less wary.\nThis harshly lowers its Attack stat."
+  },
+  {
+    "index": 205,
+    "key": "ORAS_Game_0016_0205",
+    "original": "５ターンの　あいだ　ころがりつづけて\nこうげきする。わざが　あたる　たびに\nいりょくが　あがる。",
+    "translation": "The user continually rolls into the target\nover five turns. It becomes more powerful\neach time it hits."
+  },
+  {
+    "index": 206,
+    "key": "ORAS_Game_0016_0206",
+    "original": "あいての　ＨＰが\nかならず　１だけ　のこる　ように\nてかげん　して　こうげきする。",
+    "translation": "A restrained attack that prevents the\ntarget from fainting.\nThe target is left with at least 1 HP."
+  },
+  {
+    "index": 207,
+    "key": "ORAS_Game_0016_0207",
+    "original": "あいてを　おこらせて　こんらん　させる。\nいかりで　あいての　こうげきは\nぐーんと　あがってしまう。",
+    "translation": "The user enrages and confuses the target.\nHowever, this also sharply raises the\ntarget’s Attack stat."
+  },
+  {
+    "index": 208,
+    "key": "ORAS_Game_0016_0208",
+    "original": "さいだい　ＨＰの　はんぶん\nじぶんの　ＨＰを　かいふく　する。\nなかまに　ＨＰを　わけることも　できる。",
+    "translation": "The user restores its own HP\nby up to half of its max HP.\nMay also be used in the field to heal HP."
+  },
+  {
+    "index": 209,
+    "key": "ORAS_Game_0016_0209",
+    "original": "でんきを　まとい\nあいてに　とっしんして　こうげきする。\nまひ　じょうたいに　することが　ある。",
+    "translation": "The user throws an electrically charged\ntackle at the target. This may also leave\nthe target with paralysis."
+  },
+  {
+    "index": 210,
+    "key": "ORAS_Game_0016_0210",
+    "original": "カマや　ツメ　などで　あいてを\nきりつけて　こうげきする。れんぞくで\nあてると　いりょくが　あがる。",
+    "translation": "The target is slashed with scythes or\nclaws. This attack becomes more powerful\nif it hits in succession."
+  },
+  {
+    "index": 211,
+    "key": "ORAS_Game_0016_0211",
+    "original": "かたい　つばさを　あいてに　たたきつけて\nこうげきする。じぶんの　ぼうぎょが\nあがることが　ある。",
+    "translation": "The target is hit with wings of steel.\nThis may also raise the user’s Defense stat."
+  },
+  {
+    "index": 212,
+    "key": "ORAS_Game_0016_0212",
+    "original": "すいこまれる　ような　くろい　まなざしで\nじっと　みつめて　あいてを\nせんとうから　にげられなく　する。",
+    "translation": "The user pins the target with a dark,\narresting look.\nThe target becomes unable to flee."
+  },
+  {
+    "index": 213,
+    "key": "ORAS_Game_0016_0213",
+    "original": "♂なら♀を　♀なら♂を　ゆうわくして\nメロメロに　する。\nあいては　わざが　だしにくく　なる。",
+    "translation": "If it is the opposite gender of the user,\nthe target becomes infatuated and less\nlikely to attack."
+  },
+  {
+    "index": 214,
+    "key": "ORAS_Game_0016_0214",
+    "original": "じぶんが　おぼえている　わざの　うち\nどれか　１つを　くりだす。\nじぶんが　ねている　ときだけ　つかえる。",
+    "translation": "While it is asleep, the user randomly uses\none of the moves it knows."
+  },
+  {
+    "index": 215,
+    "key": "ORAS_Game_0016_0215",
+    "original": "ここちよい　すずの　ねいろを　きかせて\nみかた　ぜんいんの\nじょうたい　いじょうを　かいふく　する。",
+    "translation": "The user makes a soothing bell chime\nto heal the status conditions of all the\nparty Pokémon."
+  },
+  {
+    "index": 216,
+    "key": "ORAS_Game_0016_0216",
+    "original": "トレーナーの　ために　ぜんりょくで\nあいてを　こうげきする。\nなついて　いるほど　いりょくは　あがる。",
+    "translation": "A full-power attack that grows more\npowerful the more the user likes\nits Trainer."
+  },
+  {
+    "index": 217,
+    "key": "ORAS_Game_0016_0217",
+    "original": "わなを　しかけた　はこを\nあいてに　わたして　こうげきする。ＨＰが\nかいふくして　しまうことも　ある。",
+    "translation": "The user attacks by giving the target a\ngift with a hidden trap. It restores\nHP sometimes, however."
+  },
+  {
+    "index": 218,
+    "key": "ORAS_Game_0016_0218",
+    "original": "ふまんを　はらすため　ぜんりょくで\nあいてを　こうげきする。なついて\nいないほど　いりょくは　あがる。",
+    "translation": "A full-power attack that grows more\npowerful the less the user likes\nits Trainer."
+  },
+  {
+    "index": 219,
+    "key": "ORAS_Game_0016_0219",
+    "original": "５ターンの　あいだ\nふしぎな　ちからに　まもられて\nじょうたい　いじょうに　ならなくなる。",
+    "translation": "The user creates a protective field\nthat prevents status conditions\nfor five turns."
+  },
+  {
+    "index": 220,
+    "key": "ORAS_Game_0016_0220",
+    "original": "じぶんの　ＨＰと　あいての　ＨＰを\nあわせて　それを　じぶんと　あいてで\nなかよく　わける。",
+    "translation": "The user adds its HP to the target’s HP,\nthen equally shares the combined HP\nwith the target."
+  },
+  {
+    "index": 221,
+    "key": "ORAS_Game_0016_0221",
+    "original": "しんぴの　ほのおで\nあいてを　やきつくして　こうげきする。\nやけど　じょうたいに　することが　ある。",
+    "translation": "The target is razed with a mystical fire\nof great intensity. This may also leave the\ntarget with a burn."
+  },
+  {
+    "index": 222,
+    "key": "ORAS_Game_0016_0222",
+    "original": "じめんを　ゆらして　じぶんの\nまわりに　いるものを　こうげきする。\nわざの　いりょくは　いろいろ　かわる。",
+    "translation": "The user attacks everything around it\nwith a ground-shaking quake.\nIts power varies."
+  },
+  {
+    "index": 223,
+    "key": "ORAS_Game_0016_0223",
+    "original": "こんしんの　ちからで\nパンチを　くりだして　こうげきする。\nあいてを　かならず　こんらん　させる。",
+    "translation": "The user punches the target with full,\nconcentrated power.\nThis confuses the target if it hits."
+  },
+  {
+    "index": 224,
+    "key": "ORAS_Game_0016_0224",
+    "original": "かたくて　りっぱな　つので　おもいっきり\nあいてを　つきさして　こうげきする。\n",
+    "translation": "Using its tough and impressive horn,\nthe user rams into the target\nwith no letup."
+  },
+  {
+    "index": 225,
+    "key": "ORAS_Game_0016_0225",
+    "original": "ものすごい　いきを\nあいてに　ふきつけて　こうげきする。\nまひ　じょうたいに　することが　ある。",
+    "translation": "The user exhales a mighty gust that\ninflicts damage. This may also leave the\ntarget with paralysis."
+  },
+  {
+    "index": 226,
+    "key": "ORAS_Game_0016_0226",
+    "original": "ひかえの　ポケモンと　いれかわる。\nのうりょく　へんかは　かわった\nポケモンが　そのまま　うけつぐ。",
+    "translation": "The user switches places with a party\nPokémon in waiting and passes along\nany stat changes."
+  },
+  {
+    "index": 227,
+    "key": "ORAS_Game_0016_0227",
+    "original": "あいてが　さいごに　つかった　わざを\n３ターンの　あいだ\nずっと　ださせる。",
+    "translation": "The user compels the target\nto keep using only the move\nit last used for three turns."
+  },
+  {
+    "index": 228,
+    "key": "ORAS_Game_0016_0228",
+    "original": "あいて　ポケモンが　いれかわる　ときに\nわざを　だしていると\nばいの　いりょくで　こうげき　できる。",
+    "translation": "An attack move that inflicts double damage\nif used on a target that is switching out\nof battle."
+  },
+  {
+    "index": 229,
+    "key": "ORAS_Game_0016_0229",
+    "original": "かいてんして　あいてを　こうげきする。\nしめつける　まきつく　やどりぎのタネ\nまきびし　なども　ふきとばせる。",
+    "translation": "A spin attack that can also eliminate\nsuch moves as Bind, Wrap, Leech Seed,\nand Spikes."
+  },
+  {
+    "index": 230,
+    "key": "ORAS_Game_0016_0230",
+    "original": "かおりで　あいての　かいひりつを\nがくっと　さげる。くさむら　などで\nつかうと　ポケモンが　よってくる。",
+    "translation": "A sweet scent that harshly lowers opposing\nPokémon’s evasiveness. This also lures wild\nPokémon if used in places such as tall grass."
+  },
+  {
+    "index": 231,
+    "key": "ORAS_Game_0016_0231",
+    "original": "かたい　しっぽで　あいてを　たたきつけて\nこうげきする。あいての　ぼうぎょを\nさげることが　ある。",
+    "translation": "The target is slammed with a steel-hard\ntail. This may also lower the target’s\nDefense stat."
+  },
+  {
+    "index": 232,
+    "key": "ORAS_Game_0016_0232",
+    "original": "こうてつの　ツメで　あいてを　きりさいて\nこうげきする。じぶんの　こうげきが\nあがることが　ある。",
+    "translation": "The target is raked with steel claws.\nThis may also raise the user’s Attack stat."
+  },
+  {
+    "index": 233,
+    "key": "ORAS_Game_0016_0233",
+    "original": "あいてより　あとに　こうげきする。\nそのかわり　じぶんの　こうげきは\nかならず　めいちゅうする。",
+    "translation": "The user attacks last. In return, this throw\nmove never misses."
+  },
+  {
+    "index": 234,
+    "key": "ORAS_Game_0016_0234",
+    "original": "じぶんの　ＨＰを　かいふく　する。\nてんきに　よって\nかいふくの　りょうが　へんか　する。",
+    "translation": "The user restores its own HP.\nThe amount of HP regained varies\nwith the weather."
+  },
+  {
+    "index": 235,
+    "key": "ORAS_Game_0016_0235",
+    "original": "じぶんの　ＨＰを　かいふく　する。\nてんきに　よって\nかいふくの　りょうが　へんか　する。",
+    "translation": "The user restores its own HP.\nThe amount of HP regained varies\nwith the weather."
+  },
+  {
+    "index": 236,
+    "key": "ORAS_Game_0016_0236",
+    "original": "じぶんの　ＨＰを　かいふく　する。\nてんきに　よって\nかいふくの　りょうが　へんか　する。",
+    "translation": "The user restores its own HP.\nThe amount of HP regained varies\nwith the weather."
+  },
+  {
+    "index": 237,
+    "key": "ORAS_Game_0016_0237",
+    "original": "わざを　つかった　ポケモンに　よって\nわざの　タイプが　かわる。",
+    "translation": "A unique attack that varies in type\ndepending on the Pokémon using it.\n"
+  },
+  {
+    "index": 238,
+    "key": "ORAS_Game_0016_0238",
+    "original": "りょうて　チョップを\nあいてに　たたきつけて　こうげきする。\nきゅうしょに　あたりやすい。",
+    "translation": "The user delivers a double chop with its\nforearms crossed.\nCritical hits land more easily."
+  },
+  {
+    "index": 239,
+    "key": "ORAS_Game_0016_0239",
+    "original": "たつまきを　おこして\nあいてを　まきこみ　こうげきする。\nあいてを　ひるませる　ことが　ある。",
+    "translation": "The user whips up a vicious tornado\nto tear at the opposing Pokémon.\nThis may also make them flinch."
+  },
+  {
+    "index": 240,
+    "key": "ORAS_Game_0016_0240",
+    "original": "５ターンの　あいだ　あめを　ふらせて\nみずタイプの\nわざの　いりょくを　あげる。",
+    "translation": "The user summons a heavy rain\nthat falls for five turns,\npowering up Water-type moves."
+  },
+  {
+    "index": 241,
+    "key": "ORAS_Game_0016_0241",
+    "original": "５ターンの　あいだ　ひざしを\nつよくして　ほのおタイプの\nわざの　いりょくを　あげる。",
+    "translation": "The user intensifies the sun\nfor five turns, powering up\nFire-type moves."
+  },
+  {
+    "index": 242,
+    "key": "ORAS_Game_0016_0242",
+    "original": "するどい　はで　あいてを　かみくだいて\nこうげきする。あいての　ぼうぎょを\nさげることが　ある。",
+    "translation": "The user crunches up the target\nwith sharp fangs. This may also lower\nthe target’s Defense stat."
+  },
+  {
+    "index": 243,
+    "key": "ORAS_Game_0016_0243",
+    "original": "あいてから　うけた　とくしゅ　こうげきの\nダメージを　２ばいに　して\nそのあいてに　かえす。",
+    "translation": "A retaliation move that counters any\nspecial attack, inflicting double the\ndamage taken."
+  },
+  {
+    "index": 244,
+    "key": "ORAS_Game_0016_0244",
+    "original": "じぶんに　あんじを　かけることで\nのうりょく　へんかの　じょうたいを\nあいてと　おなじにする。",
+    "translation": "The user hypnotizes itself into\ncopying any stat change made\nby the target."
+  },
+  {
+    "index": 245,
+    "key": "ORAS_Game_0016_0245",
+    "original": "めにも　とまらぬ　ものすごい　はやさで\nあいてに　とっしんして　こうげきする。\nかならず　せんせい　こうげき　できる。",
+    "translation": "The user charges the target at blinding\nspeed. This move always goes first."
+  },
+  {
+    "index": 246,
+    "key": "ORAS_Game_0016_0246",
+    "original": "げんしの　ちからで　こうげきする。\nじぶんの　すべての\nのうりょくが　あがることが　ある。",
+    "translation": "The user attacks with a prehistoric power.\nThis may also raise all the user’s stats\nat once."
+  },
+  {
+    "index": 247,
+    "key": "ORAS_Game_0016_0247",
+    "original": "くろいかげの　かたまりを　なげつけて\nこうげきする。あいての　とくぼうを\nさげることが　ある。",
+    "translation": "The user hurls a shadowy blob at the\ntarget. This may also lower the target’s\nSp. Def stat."
+  },
+  {
+    "index": 248,
+    "key": "ORAS_Game_0016_0248",
+    "original": "わざを　つかった　２ターン　あとに\nあいてに　ねんりきの\nかたまりを　おくって　こうげきする。",
+    "translation": "Two turns after this move is used,\na hunk of psychic energy\nattacks the target."
+  },
+  {
+    "index": 249,
+    "key": "ORAS_Game_0016_0249",
+    "original": "パンチで　こうげき。　あいての\nぼうぎょを　さげる　ことが　ある。\nいわを　くだくことも　できる。",
+    "translation": "The user attacks with a punch.\nThis may also lower the target’s Defense stat.\nThis move can also shatter rocks in the field."
+  },
+  {
+    "index": 250,
+    "key": "ORAS_Game_0016_0250",
+    "original": "はげしく　うずをまく　みずの　なかに\n４ー５ターンの　あいだ\nあいてを　とじこめて　こうげきする。",
+    "translation": "The user traps the target in a violent swirling\nwhirlpool for four to five turns."
+  },
+  {
+    "index": 251,
+    "key": "ORAS_Game_0016_0251",
+    "original": "みかた　ぜんいんで　こうげきする。\nなかまの　ポケモンが　おおいほど\nわざの　こうげきかいすうが　ふえる。",
+    "translation": "The user gets all party Pokémon to attack\nthe target. The more party Pokémon,\nthe greater the number of attacks."
+  },
+  {
+    "index": 252,
+    "key": "ORAS_Game_0016_0252",
+    "original": "せんせい　こうげきで　あいてを\nひるませる。せんとうに　でたら\nすぐに　ださないと　せいこう　しない。",
+    "translation": "An attack that hits first and makes the\ntarget flinch. It only works the first turn\nthe user is in battle."
+  },
+  {
+    "index": 253,
+    "key": "ORAS_Game_0016_0253",
+    "original": "３ターンの　あいだ\nさわいで　あいてを　こうげきする。\nそのあいだは　だれも　ねむれなく　なる。",
+    "translation": "The user attacks in an uproar for\nthree turns. During that time,\nno one can fall asleep."
+  },
+  {
+    "index": 254,
+    "key": "ORAS_Game_0016_0254",
+    "original": "ちからを　たくわえて　じぶんの\nぼうぎょと　とくぼうを　あげる。\nさいだい　３かいまで　たくわえられる。",
+    "translation": "The user charges up power and raises\nboth its Defense and Sp. Def stats.\nThe move can be used three times."
+  },
+  {
+    "index": 255,
+    "key": "ORAS_Game_0016_0255",
+    "original": "たくわえた　ちからを　あいてに　ぶつけて\nこうげきする。たくわえて　いるほど\nいりょくが　あがる。",
+    "translation": "The power stored using the move Stockpile\nis released at once in an attack. The more\npower is stored, the greater the move’s power."
+  },
+  {
+    "index": 256,
+    "key": "ORAS_Game_0016_0256",
+    "original": "たくわえた　ちからを　のみこんで\nじぶんの　ＨＰを　かいふく　する。\nたくわえて　いるほど　かいふく　する。",
+    "translation": "The power stored using the move Stockpile\nis absorbed by the user to heal its HP.\nStoring more power heals more HP."
+  },
+  {
+    "index": 257,
+    "key": "ORAS_Game_0016_0257",
+    "original": "あつい　いきを\nあいてに　ふきつけて　こうげきする。\nやけど　じょうたいに　することが　ある。",
+    "translation": "The user attacks by exhaling hot breath\non the opposing Pokémon. This may also leave\nthose Pokémon with a burn."
+  },
+  {
+    "index": 258,
+    "key": "ORAS_Game_0016_0258",
+    "original": "５ターンの　あいだ　あられを　ふらして\nこおりタイプで　ない　ポケモン\nぜんいんに　ダメージを　あたえる。",
+    "translation": "The user summons a hailstorm lasting five\nturns. It damages all Pokémon except the\nIce type."
+  },
+  {
+    "index": 259,
+    "key": "ORAS_Game_0016_0259",
+    "original": "あいてに　いちゃもんを　つけて\nおなじ　わざを　２かい　れんぞくで\nだせなくする。",
+    "translation": "The user torments and enrages the\ntarget, making it incapable of using\nthe same move twice in a row."
+  },
+  {
+    "index": 260,
+    "key": "ORAS_Game_0016_0260",
+    "original": "あいてを　おだてて　こんらん　させる。\nどうじに　あいての　とくこうも\nあげて　しまう。",
+    "translation": "Flattery is used to confuse the target.\nHowever, this also raises the target’s\nSp. Atk stat."
+  },
+  {
+    "index": 261,
+    "key": "ORAS_Game_0016_0261",
+    "original": "ぶきみで　あやしい　ほのおを　はなって\nあいてを　やけどの　じょうたいに　する。\n",
+    "translation": "The user shoots a sinister, bluish-white\nflame at the target to inflict a burn."
+  },
+  {
+    "index": 262,
+    "key": "ORAS_Game_0016_0262",
+    "original": "じぶんは　ひんしに　なるが　そのかわりに\nあいての　こうげきと　とくこうを\nがくっと　さげる。",
+    "translation": "The user faints when using this move.\nIn return, this harshly lowers the target’s\nAttack and Sp. Atk stats."
+  },
+  {
+    "index": 263,
+    "key": "ORAS_Game_0016_0263",
+    "original": "じぶんが　どく　まひ　やけど\nじょうたいの　とき　あいてに　くりだすと\nわざの　いりょくが　２ばいに　なる。",
+    "translation": "An attack move that doubles its power if\nthe user is poisoned, burned, or\nhas paralysis."
+  },
+  {
+    "index": 264,
+    "key": "ORAS_Game_0016_0264",
+    "original": "せいしんを　たかめて　パンチを\nくりだす。わざを　だす　までに\nこうげきを　うけると　しっぱい　する。",
+    "translation": "The user focuses its mind before\nlaunching a punch. This move fails\nif the user is hit before it is used."
+  },
+  {
+    "index": 265,
+    "key": "ORAS_Game_0016_0265",
+    "original": "まひ　じょうたいの　あいてには\nいりょくが　２ばいに　なるが\nかわりに　あいての　まひが　なおる。",
+    "translation": "This attack inflicts double damage on a\ntarget with paralysis. This also cures the\ntarget’s paralysis, however."
+  },
+  {
+    "index": 266,
+    "key": "ORAS_Game_0016_0266",
+    "original": "じぶんに　ちゅうもく　させて\nあいてからの　こうげきを\nすべて　じぶんに　むけさせる。",
+    "translation": "The user draws attention to itself,\nmaking all targets take aim\nonly at the user."
+  },
+  {
+    "index": 267,
+    "key": "ORAS_Game_0016_0267",
+    "original": "しぜんの　ちからで　こうげきする。\nつかう　ばしょで\nでてくる　わざが　へんかする。",
+    "translation": "An attack that makes use of nature’s\npower. Its effects vary depending on the\nuser’s environment."
+  },
+  {
+    "index": 268,
+    "key": "ORAS_Game_0016_0268",
+    "original": "つぎの　ターンに　だす　でんきタイプの\nわざの　いりょくを　あげる。\nじぶんの　とくぼうも　あがる。",
+    "translation": "The user boosts the power of the Electric\nmove it uses on the next turn. This also\nraises the user’s Sp. Def stat."
+  },
+  {
+    "index": 269,
+    "key": "ORAS_Game_0016_0269",
+    "original": "あいてを　おこらせる。３ターンの\nあいだ　あいては　ダメージを\nあたえる　わざしか　だせなく　なる。",
+    "translation": "The target is taunted into a rage that\nallows it to use only attack moves\nfor three turns."
+  },
+  {
+    "index": 270,
+    "key": "ORAS_Game_0016_0270",
+    "original": "なかまを　たすける。\nてだすけ　された　ポケモンの　わざの\nいりょくは　いつもより　おおきく　なる。",
+    "translation": "The user assists an ally by boosting\nthe power of that ally’s attack."
+  },
+  {
+    "index": 271,
+    "key": "ORAS_Game_0016_0271",
+    "original": "あいての　すきを　ついて\nじぶんと　あいての\nもちものを　こうかんする。",
+    "translation": "The user catches the target off guard\nand swaps its held item with its own."
+  },
+  {
+    "index": 272,
+    "key": "ORAS_Game_0016_0272",
+    "original": "あいてに　なりきって　じぶんも　あいてと\nおなじ　とくせいに　へんかする。\n",
+    "translation": "The user mimics the target completely,\ncopying the target’s natural Ability."
+  },
+  {
+    "index": 273,
+    "key": "ORAS_Game_0016_0273",
+    "original": "つぎの　ターンに\nじぶんの　ＨＰを　さいだい　ＨＰの\nはんぶん　かいふく　する。",
+    "translation": "One turn after this move is used,\nthe target’s HP is restored by\nhalf the user’s max HP."
+  },
+  {
+    "index": 274,
+    "key": "ORAS_Game_0016_0274",
+    "original": "おおいそぎで　みかたの　たすけを　かりて\nひかえの　ポケモンが　おぼえている\nわざを　どれか　１つ　つかう。",
+    "translation": "The user hurriedly and randomly\nuses a move among those known\nby other Pokémon in the party."
+  },
+  {
+    "index": 275,
+    "key": "ORAS_Game_0016_0275",
+    "original": "だいちに　ねを　はり　まいターン\nじぶんの　ＨＰを　かいふく　する。\nねを　はっているので　いれかえられない。",
+    "translation": "The user lays roots that restore\nits HP on every turn. Because it is\nrooted, it can’t switch out."
+  },
+  {
+    "index": 276,
+    "key": "ORAS_Game_0016_0276",
+    "original": "すごい　ちからを　はっきして\nあいてを　こうげきする。じぶんの\nこうげきと　ぼうぎょが　さがる。",
+    "translation": "The user attacks the target with great\npower. However, this also lowers the\nuser’s Attack and Defense stats."
+  },
+  {
+    "index": 277,
+    "key": "ORAS_Game_0016_0277",
+    "original": "じょうたい　いじょうに　なる　ワザや\nやどりぎのタネ　などを\nだされたとき　あいてに　はねかえす。",
+    "translation": "A barrier reflects back to the target\nmoves like Leech Seed and moves\nthat damage status."
+  },
+  {
+    "index": 278,
+    "key": "ORAS_Game_0016_0278",
+    "original": "せんとうちゅうに　つかって　なくなった\nじぶんの　もちものを　さいせい　させて\nつかえるように　する。",
+    "translation": "The user recycles a held item that\nhas been used in battle so it can be\nused again."
+  },
+  {
+    "index": 279,
+    "key": "ORAS_Game_0016_0279",
+    "original": "あいてから　わざを　うけていると\nその　あいてに　たいして\nあたえる　ダメージが　２ばいに　なる。",
+    "translation": "An attack move that inflicts double the\ndamage if the user has been hurt by the\nopponent in the same turn."
+  },
+  {
+    "index": 280,
+    "key": "ORAS_Game_0016_0280",
+    "original": "しゅとうを　いきおいよく　ふりおろして\nあいてを　こうげきする。ひかりのかべや\nリフレクターも　はかいできる。",
+    "translation": "The user attacks with a swift chop. It\ncan also break barriers, such as Light\nScreen and Reflect."
+  },
+  {
+    "index": 281,
+    "key": "ORAS_Game_0016_0281",
+    "original": "おおきな　あくびで　ねむけを　さそう。\nつぎの　ターンに\nあいてを　ねむり　じょうたいに　する。",
+    "translation": "The user lets loose a huge yawn that\nlulls the target into falling asleep\non the next turn."
+  },
+  {
+    "index": 282,
+    "key": "ORAS_Game_0016_0282",
+    "original": "あいての　もちものを　はたき　おとして\nせんとうが　おわるまで　つかえなくする。\nものをもつ　あいてには　ダメージがます。",
+    "translation": "The user slaps down the target’s held item, and\nthat item can’t be used in that battle. The move\ndoes more damage if the target has a held item."
+  },
+  {
+    "index": 283,
+    "key": "ORAS_Game_0016_0283",
+    "original": "あいての　ＨＰが　じぶんの　ＨＰと\nおなじ　くらいに　なるように\nダメージを　あたえる。",
+    "translation": "An attack move that cuts down the\ntarget’s HP to equal the user’s HP."
+  },
+  {
+    "index": 284,
+    "key": "ORAS_Game_0016_0284",
+    "original": "いかりを　ばくはつ　させて　あいてを\nこうげきする。じぶんの　ＨＰが　すくない\nほど　わざの　いりょくは　さがる。",
+    "translation": "The user attacks opposing Pokémon with\nexplosive fury. The lower the user’s HP,\nthe lower the move’s power."
+  },
+  {
+    "index": 285,
+    "key": "ORAS_Game_0016_0285",
+    "original": "ちょうのうりょくで　じぶんの　とくせいと\nあいての　とくせいを　いれかえる。\n",
+    "translation": "The user employs its psychic power to\nexchange Abilities with the target."
+  },
+  {
+    "index": 286,
+    "key": "ORAS_Game_0016_0286",
+    "original": "あいてが　じぶんと　おなじ　わざを\nおぼえていたら　あいてだけ\nそのわざを　つかえなく　する。",
+    "translation": "If opposing Pokémon know any move\nalso known by the user,\nthey are prevented from using it."
+  },
+  {
+    "index": 287,
+    "key": "ORAS_Game_0016_0287",
+    "original": "からだを　やすめて　じぶんが　おっている\nどく　まひ　やけどの\nじょうたい　いじょうを　なおす。",
+    "translation": "The user rests to cure itself of a\npoisoning, burn, or paralysis."
+  },
+  {
+    "index": 288,
+    "key": "ORAS_Game_0016_0288",
+    "original": "あいての　わざで　ひんしに　されたとき\nおんねんを　かけて\nそのわざの　ＰＰを　０に　する。",
+    "translation": "If the user faints, the user’s grudge\nfully depletes the PP of the opponent’s\nmove that knocked it out."
+  },
+  {
+    "index": 289,
+    "key": "ORAS_Game_0016_0289",
+    "original": "あいてが　つかおうと　した\nかいふくわざや　のうりょく　へんかの\nわざを　うばって　じぶんに　つかう。",
+    "translation": "The user steals the effects of any attempts\nto use a healing or stat-changing move."
+  },
+  {
+    "index": 290,
+    "key": "ORAS_Game_0016_0290",
+    "original": "つかう　ばしょで　ついかこうか　が\nへんかする　こうげき。ひみつきちを\nつくる　ことも　できる。",
+    "translation": "An attack whose additional effects\ndepend upon where it was used.\nCan also be used to make a Secret Base."
+  },
+  {
+    "index": 291,
+    "key": "ORAS_Game_0016_0291",
+    "original": "１ターンめで　もぐり　２ターンめに\nうきあがって　こうげきする。\nふかいうみに　もぐる　ことも　できる。",
+    "translation": "Diving on the first turn, the user floats up\nand attacks on the next turn.\nIt can be used to dive deep in the ocean."
+  },
+  {
+    "index": 292,
+    "key": "ORAS_Game_0016_0292",
+    "original": "ひらいた　りょうてで\nあいてを　つっぱって　こうげきする。\n２ー５かいの　あいだ　れんぞくで　だす。",
+    "translation": "The user lets loose a flurry of open-palmed\narm thrusts that hit two to five times in\na row."
+  },
+  {
+    "index": 293,
+    "key": "ORAS_Game_0016_0293",
+    "original": "みずべや　くさむら　どうくつなど\nいる　ばしょに　あわせて\nじぶんの　タイプを　かえる。",
+    "translation": "The user’s type is changed depending on\nits environment, such as at water’s edge,\nin grass, or in a cave."
+  },
+  {
+    "index": 294,
+    "key": "ORAS_Game_0016_0294",
+    "original": "てんめつする　ひかりを　ながめて\nじぶんの　せいしんを　とういつし\nとくこうを　ぐぐーんと　あげる。",
+    "translation": "The user stares at flashing lights to\nfocus its mind, drastically raising its\nSp. Atk stat."
+  },
+  {
+    "index": 295,
+    "key": "ORAS_Game_0016_0295",
+    "original": "まばゆい　ひかりを　ときはなって\nこうげきする。あいての　とくぼうを\nさげることが　ある。",
+    "translation": "The user lets loose a damaging burst\nof light. This may also lower the target’s\nSp. Def stat."
+  },
+  {
+    "index": 296,
+    "key": "ORAS_Game_0016_0296",
+    "original": "きりじょうの　うもうで　つつみこみ\nこうげきする。あいての　とくこうを\nさげることが　ある。",
+    "translation": "A mist-like flurry of down envelops and\ndamages the target. This may also lower\nthe target’s Sp. Atk stat."
+  },
+  {
+    "index": 297,
+    "key": "ORAS_Game_0016_0297",
+    "original": "うもうを　ふりまいて\nあいての　からだに　からませる。\nあいての　こうげきを　がくっと　さげる。",
+    "translation": "The user covers the target’s body with a\nmass of down that harshly lowers its\nAttack stat."
+  },
+  {
+    "index": 298,
+    "key": "ORAS_Game_0016_0298",
+    "original": "フラフラと　ダンスを　おどって\nじぶんの　まわりに　いるものを\nこんらん　じょうたいに　させる。",
+    "translation": "The user performs a wobbly dance that\nconfuses the Pokémon around it."
+  },
+  {
+    "index": 299,
+    "key": "ORAS_Game_0016_0299",
+    "original": "こうげきした　あいてを\nやけど　じょうたいに　することが　ある。\nきゅうしょにも　あたりやすい。",
+    "translation": "The user launches a kick that lands a\ncritical hit more easily.\nThis may also leave the target with a burn."
+  },
+  {
+    "index": 300,
+    "key": "ORAS_Game_0016_0300",
+    "original": "あたりを　どろまみれにする。\n５ターンの　あいだ\nでんきタイプの　わざを　よわめる。",
+    "translation": "The user covers itself with mud.\nThis weakens Electric-type moves\nfor five turns."
+  },
+  {
+    "index": 301,
+    "key": "ORAS_Game_0016_0301",
+    "original": "５ターンの　あいだ　ころがりつづけて\nあいてを　こうげきする。わざが\nあたるたび　いりょくが　あがる。",
+    "translation": "The user continually rolls into the target\nover five turns. It becomes stronger\neach time it hits."
+  },
+  {
+    "index": 302,
+    "key": "ORAS_Game_0016_0302",
+    "original": "トゲの　うでを\nはげしく　ふるって　こうげきする。\nあいてを　ひるませる　ことが　ある。",
+    "translation": "The user attacks by wildly swinging its\nthorny arms. This may also make the\ntarget flinch."
+  },
+  {
+    "index": 303,
+    "key": "ORAS_Game_0016_0303",
+    "original": "なまけて　やすむ。\nじぶんの　ＨＰを　さいだい　ＨＰの\nはんぶん　かいふく　する。",
+    "translation": "The user slacks off, restoring its own HP\nby up to half of its max HP."
+  },
+  {
+    "index": 304,
+    "key": "ORAS_Game_0016_0304",
+    "original": "うるさく　ひびく　おおきな　しんどうを\nあいてに　あたえて　こうげきする。\n",
+    "translation": "The user lets loose a horribly echoing\nshout with the power to inflict damage."
+  },
+  {
+    "index": 305,
+    "key": "ORAS_Game_0016_0305",
+    "original": "どくの　ある　キバで\nあいてに　かみついて　こうげきする。\nもうどくを　おわせる　ことが　ある。",
+    "translation": "The user bites the target with toxic\nfangs. This may also leave the target\nbadly poisoned."
+  },
+  {
+    "index": 306,
+    "key": "ORAS_Game_0016_0306",
+    "original": "かたく　するどい　ツメで　きりさいて\nこうげきする。あいての　ぼうぎょを\nさげることが　ある。",
+    "translation": "The user slashes the target with hard\nand sharp claws. This may also lower\nthe target’s Defense stat."
+  },
+  {
+    "index": 307,
+    "key": "ORAS_Game_0016_0307",
+    "original": "ばくはつの　ほのおで\nあいてを　やきつくして　こうげきする。\nつぎの　ターンは　うごけなく　なる。",
+    "translation": "The target is razed by a fiery explosion.\nThe user can’t move on the next turn."
+  },
+  {
+    "index": 308,
+    "key": "ORAS_Game_0016_0308",
+    "original": "みずの　たいほうを\nあいてに　はっしゃして　こうげきする。\nつぎの　ターンは　うごけなく　なる。",
+    "translation": "The target is hit with a watery blast.\nThe user can’t move on the next turn."
+  },
+  {
+    "index": 309,
+    "key": "ORAS_Game_0016_0309",
+    "original": "すいせいの　ごとく　パンチを　くりだして\nあいてを　こうげきする。じぶんの\nこうげきが　あがることが　ある。",
+    "translation": "The target is hit with a hard punch fired\nlike a meteor. This may also raise\nthe user’s Attack stat."
+  },
+  {
+    "index": 310,
+    "key": "ORAS_Game_0016_0310",
+    "original": "おおきな　こえなどで\nふいに　おどろかして　こうげきする。\nあいてを　ひるませる　ことが　ある。",
+    "translation": "The user attacks the target while shouting\nin a startling fashion.\nThis may also make the target flinch."
+  },
+  {
+    "index": 311,
+    "key": "ORAS_Game_0016_0311",
+    "original": "つかった　ときの　てんきに　よって\nわざの　タイプと　いりょくが　かわる。\n",
+    "translation": "An attack move that varies in power and\ntype depending on the weather."
+  },
+  {
+    "index": 312,
+    "key": "ORAS_Game_0016_0312",
+    "original": "ここちよい　やすらぐ　かおりを　かがせて\nみかた　ぜんいんの\nじょうたい　いじょうを　かいふく　する。",
+    "translation": "The user releases a soothing scent that\nheals all status conditions affecting\nthe user’s party."
+  },
+  {
+    "index": 313,
+    "key": "ORAS_Game_0016_0313",
+    "original": "ないた　ふりをして　なみだを　ながす。\nこまらせる　ことで\nあいての　とくぼうを　がくっと　さげる。",
+    "translation": "The user feigns crying to fluster\nthe target, harshly lowering its\nSp. Def stat."
+  },
+  {
+    "index": 314,
+    "key": "ORAS_Game_0016_0314",
+    "original": "するどい　かぜで\nあいてを　きりつけて　こうげきする。\nきゅうしょに　あたりやすい。",
+    "translation": "The user launches razor-like wind\nto slash the opposing Pokémon.\nCritical hits land more easily."
+  },
+  {
+    "index": 315,
+    "key": "ORAS_Game_0016_0315",
+    "original": "フルパワーで　あいてを　こうげきする。\nつかうと　はんどうで\nじぶんの　とくこうが　がくっと　さがる。",
+    "translation": "The user attacks the target at full power.\nThe attack’s recoil harshly lowers the\nuser’s Sp. Atk stat."
+  },
+  {
+    "index": 316,
+    "key": "ORAS_Game_0016_0316",
+    "original": "ゴーストタイプに　こうかがない　わざや\nかいひりつの　たかい　あいてに\nこうげきが　あたるように　なる。",
+    "translation": "Enables a Ghost-type target to be hit by\nNormal- and Fighting-type attacks. This also\nenables an evasive target to be hit."
+  },
+  {
+    "index": 317,
+    "key": "ORAS_Game_0016_0317",
+    "original": "がんせきを　なげつけて　こうげきする。\nあいての　うごきを　ふうじることで\nすばやさを　さげる。",
+    "translation": "Boulders are hurled at the target. This also\nlowers the target’s Speed stat by preventing\nits movement."
+  },
+  {
+    "index": 318,
+    "key": "ORAS_Game_0016_0318",
+    "original": "かぜに　りんぷんを　のせて　あいてを\nこうげきする。じぶんの　すべての\nのうりょくが　あがることが　ある。",
+    "translation": "The target is attacked with powdery\nscales blown by wind.\nThis may also raise all the user’s stats."
+  },
+  {
+    "index": 319,
+    "key": "ORAS_Game_0016_0319",
+    "original": "きんぞくを　こすって　でるような\nいやな　おとを　きかせる。\nあいての　とくぼうを　がくっと　さげる。",
+    "translation": "A horrible sound like scraping metal\nharshly lowers the target’s\nSp. Def stat."
+  },
+  {
+    "index": 320,
+    "key": "ORAS_Game_0016_0320",
+    "original": "ここちよい　ふえの　ねいろを　きかせて\nあいてを　ねむりの　じょうたいに　する。\n",
+    "translation": "The user plays a pleasant melody that\nlulls the target into a deep sleep."
+  },
+  {
+    "index": 321,
+    "key": "ORAS_Game_0016_0321",
+    "original": "からだを　くすぐり　わらわせる　ことで\nあいての　こうげきと　ぼうぎょを\nさげる。",
+    "translation": "The user tickles the target into laughing,\nreducing its Attack and Defense stats."
+  },
+  {
+    "index": 322,
+    "key": "ORAS_Game_0016_0322",
+    "original": "うちゅう　から　しんぴの　ちからを\nとりこむ　ことで　じぶんの\nぼうぎょと　とくぼうを　あげる。",
+    "translation": "The user absorbs a mystical power from\nspace to raise its Defense and\nSp. Def stats."
+  },
+  {
+    "index": 323,
+    "key": "ORAS_Game_0016_0323",
+    "original": "しおを　ふきつけて　こうげきする。\nじぶんの　ＨＰが　すくないほど\nわざの　いりょくは　さがる。",
+    "translation": "The user spouts water to damage opposing\nPokémon. The lower the user’s HP,\nthe lower the move’s power."
+  },
+  {
+    "index": 324,
+    "key": "ORAS_Game_0016_0324",
+    "original": "ふしぎな　ひかりを\nはっしゃして　こうげきする。\nあいてを　こんらん　させることが　ある。",
+    "translation": "The user attacks with a sinister beam of\nlight. This may also confuse the target."
+  },
+  {
+    "index": 325,
+    "key": "ORAS_Game_0016_0325",
+    "original": "かげに　まぎれて　パンチを　くりだす。\nこうげきは　かならず　めいちゅう　する。\n",
+    "translation": "The user throws a punch from the shadows.\nThis attack never misses."
+  },
+  {
+    "index": 326,
+    "key": "ORAS_Game_0016_0326",
+    "original": "みえない　ふしぎな　ちからを\nおくって　こうげきする。\nあいてを　ひるませる　ことが　ある。",
+    "translation": "The user attacks with an odd,\nunseeable power.\nThis may also make the target flinch."
+  },
+  {
+    "index": 327,
+    "key": "ORAS_Game_0016_0327",
+    "original": "そらに　むかうような　たかい　アッパーで\nあいてを　つきあげて　こうげきする。\n",
+    "translation": "The user attacks the target with an\nuppercut thrown skyward with force."
+  },
+  {
+    "index": 328,
+    "key": "ORAS_Game_0016_0328",
+    "original": "はげしく　ふきあれる　すなあらしの\nなかに　４ー５ターンの　あいだ\nあいてを　とじこめて　こうげきする。",
+    "translation": "The user traps the target inside a harshly\nraging sandstorm for four to five turns."
+  },
+  {
+    "index": 329,
+    "key": "ORAS_Game_0016_0329",
+    "original": "ぜったいれいどの　つめたさで\nあいてを　こうげきする。\nあたれば　いちげきで　ひんしに　する。",
+    "translation": "The target is attacked with a blast of\nabsolute-zero cold. The target faints\ninstantly if this attack hits."
+  },
+  {
+    "index": 330,
+    "key": "ORAS_Game_0016_0330",
+    "original": "にごった　みずを\nあいてに　はっしゃして　こうげきする。\nめいちゅうりつを　さげることが　ある。",
+    "translation": "The user attacks by shooting muddy water\nat the opposing Pokémon.\nThis may also lower their accuracy."
+  },
+  {
+    "index": 331,
+    "key": "ORAS_Game_0016_0331",
+    "original": "タネを　いきおいよく\nあいてに　はっしゃして　こうげきする。\n２ー５かいの　あいだ　れんぞくで　だす。",
+    "translation": "The user forcefully shoots seeds at the\ntarget two to five times in a row."
+  },
+  {
+    "index": 332,
+    "key": "ORAS_Game_0016_0332",
+    "original": "すばやい　うごきで\nあいてを　ほんろうして　きりつける。\nこうげきは　かならず　めいちゅう　する。",
+    "translation": "The user confounds the target with speed,\nthen slashes.\nThis attack never misses."
+  },
+  {
+    "index": 333,
+    "key": "ORAS_Game_0016_0333",
+    "original": "するどい　つららを\nあいてに　はっしゃして　こうげきする。\n２ー５かいの　あいだ　れんぞくで　だす。",
+    "translation": "The user launches sharp icicles at the\ntarget two to five times in a row."
+  },
+  {
+    "index": 334,
+    "key": "ORAS_Game_0016_0334",
+    "original": "ひふを　てつのように\nかたくする　ことで\nじぶんの　ぼうぎょを　ぐーんと　あげる。",
+    "translation": "The user hardens its body’s surface\nlike iron, sharply raising its\nDefense stat."
+  },
+  {
+    "index": 335,
+    "key": "ORAS_Game_0016_0335",
+    "original": "りょうてを　ひろげて　たちはだかり\nあいての　にげみちを　ふさいで\nにげられなく　する。",
+    "translation": "The user blocks the target’s way with arms\nspread wide to prevent escape."
+  },
+  {
+    "index": 336,
+    "key": "ORAS_Game_0016_0336",
+    "original": "おおごえで　ほえて　きあいを　たかめ\nじぶんの　こうげきを　あげる。\n",
+    "translation": "The user howls loudly to raise its spirit,\nwhich raises its Attack stat."
+  },
+  {
+    "index": 337,
+    "key": "ORAS_Game_0016_0337",
+    "original": "するどく　とがった　きょだいな　ツメで\nあいてを　きりさいて　こうげきする。\n",
+    "translation": "The user slashes the target with huge,\nsharp claws."
+  },
+  {
+    "index": 338,
+    "key": "ORAS_Game_0016_0338",
+    "original": "おおきな　じゅもくで\nあいてを　たたきつけて　こうげきする。\nつぎの　ターンは　うごけなく　なる。",
+    "translation": "The user slams the target with\nan enormous tree.\nThe user can’t move on the next turn."
+  },
+  {
+    "index": 339,
+    "key": "ORAS_Game_0016_0339",
+    "original": "からだに　ちからを　こめて　きんにくを\nぶあつく　することで　じぶんの\nこうげきと　ぼうぎょを　あげる。",
+    "translation": "The user tenses its muscles to bulk up\nits body, raising both its Attack and\nDefense stats."
+  },
+  {
+    "index": 340,
+    "key": "ORAS_Game_0016_0340",
+    "original": "そらたかく　とびはねて\n２ターンめに　あいてを　こうげきする。\nまひ　じょうたいに　することが　ある。",
+    "translation": "The user bounces up high, then drops on\nthe target on the second turn. This may\nalso leave the target with paralysis."
+  },
+  {
+    "index": 341,
+    "key": "ORAS_Game_0016_0341",
+    "original": "どろの　かたまりを\nあいてに　なげつけて　こうげきする。\nどうじに　あいての　すばやさを　さげる。",
+    "translation": "The user attacks by hurling a blob of mud\nat the target.\nThis also lowers the target’s Speed stat."
+  },
+  {
+    "index": 342,
+    "key": "ORAS_Game_0016_0342",
+    "original": "しっぽで　たたく。\nどく　じょうたいに　することが　あり\nきゅうしょにも　あたりやすい。",
+    "translation": "The user hits the target with its tail.\nThis may also poison the target.\nCritical hits land more easily."
+  },
+  {
+    "index": 343,
+    "key": "ORAS_Game_0016_0343",
+    "original": "かわいく　あまえながら\nあいてに　ちかづき\nもっている　どうぐを　うばう。",
+    "translation": "The user endearingly approaches\nthe target, then steals the target’s\nheld item."
+  },
+  {
+    "index": 344,
+    "key": "ORAS_Game_0016_0344",
+    "original": "でんきを　まとって　とっしんする。\nじぶんも　かなり ダメージを　うける。\nまひ　じょうたいに　することが　ある。",
+    "translation": "The user electrifies itself, then charges.\nThis also damages the user quite a lot.\nThis may leave the target with paralysis."
+  },
+  {
+    "index": 345,
+    "key": "ORAS_Game_0016_0345",
+    "original": "あいてを　ついせきする\nふしぎな　はっぱを まきちらす。\nこうげきは　かならず　めいちゅう　する。",
+    "translation": "The user scatters curious leaves\nthat chase the target.\nThis attack never misses."
+  },
+  {
+    "index": 346,
+    "key": "ORAS_Game_0016_0346",
+    "original": "あたりを　みずで　びしょびしょにする。\n５ターンの　あいだ\nほのおタイプの　わざを　よわめる。",
+    "translation": "The user soaks itself with water.\nThis weakens Fire-type moves\nfor five turns."
+  },
+  {
+    "index": 347,
+    "key": "ORAS_Game_0016_0347",
+    "original": "しずかに　せいしんを　とういつし\nこころを　しずめる　ことで　じぶんの\nとくこうと　とくぼうを　あげる。",
+    "translation": "The user quietly focuses its mind and\ncalms its spirit to raise its Sp. Atk and\nSp. Def stats."
+  },
+  {
+    "index": 348,
+    "key": "ORAS_Game_0016_0348",
+    "original": "はっぱを　つるぎのように　あやつり\nあいてを　きりつけて　こうげきする。\nきゅうしょに　あたりやすい。",
+    "translation": "The user handles a sharp leaf like a\nsword and attacks by cutting its target.\nCritical hits land more easily."
+  },
+  {
+    "index": 349,
+    "key": "ORAS_Game_0016_0349",
+    "original": "しんぴてきで　ちからづよい　まいを\nはげしく　おどる。じぶんの\nこうげきと　すばやさを　あげる。",
+    "translation": "The user vigorously performs a mystic,\npowerful dance that raises its Attack and\nSpeed stats."
+  },
+  {
+    "index": 350,
+    "key": "ORAS_Game_0016_0350",
+    "original": "かたい　がんせきを\nあいてに　はっしゃして　こうげきする。\n２ー５かいの　あいだ　れんぞくで　だす。",
+    "translation": "The user hurls hard rocks at the target.\nTwo to five rocks are launched in a row."
+  },
+  {
+    "index": 351,
+    "key": "ORAS_Game_0016_0351",
+    "original": "でんげきを　すばやく\nあいてに　あびせる。\nこうげきは　かならず　めいちゅう　する。",
+    "translation": "The user strikes the target with a quick\njolt of electricity.\nThis attack never misses."
+  },
+  {
+    "index": 352,
+    "key": "ORAS_Game_0016_0352",
+    "original": "みずの　しんどうを\nあいてに　あたえて　こうげきする。\nあいてを　こんらん　させることが　ある。",
+    "translation": "The user attacks the target with\na pulsing blast of water.\nThis may also confuse the target."
+  },
+  {
+    "index": 353,
+    "key": "ORAS_Game_0016_0353",
+    "original": "わざを　つかった　２ターン　あとに\nむすうの　ひかりの　たばで\nあいてを　こうげきする。",
+    "translation": "Two turns after this move is used, the\nuser blasts the target with a\nconcentrated bundle of light."
+  },
+  {
+    "index": 354,
+    "key": "ORAS_Game_0016_0354",
+    "original": "フルパワーで　あいてを　こうげきする。\nつかうと　はんどうで\nじぶんの　とくこうが　がくっと　さがる。",
+    "translation": "The user attacks the target at full power.\nThe attack’s recoil harshly lowers the\nuser’s Sp. Atk stat."
+  },
+  {
+    "index": 355,
+    "key": "ORAS_Game_0016_0355",
+    "original": "じめんに　おりて　からだを　やすめる。\nさいだい　ＨＰの　はんぶんの\nＨＰを　かいふく　する。",
+    "translation": "The user lands and rests its body.\nIt restores the user’s HP by up to\nhalf of its max HP."
+  },
+  {
+    "index": 356,
+    "key": "ORAS_Game_0016_0356",
+    "original": "５ターンの　あいだ\nじゅうりょくを　つよくして　ふゆうや\nそらへ　とぶ　わざを　つかえなく　する。",
+    "translation": "Gravity is intensified for five turns,\nmaking moves involving flying unusable\nand negating Levitate."
+  },
+  {
+    "index": 357,
+    "key": "ORAS_Game_0016_0357",
+    "original": "あくタイプに　こうかがない　わざや\nかいひりつの　たかい　あいてに\nこうげきが　あたるように　なる。",
+    "translation": "Enables a Dark-type target to be hit by\nPsychic-type attacks. This also enables\nan evasive target to be hit."
+  },
+  {
+    "index": 358,
+    "key": "ORAS_Game_0016_0358",
+    "original": "ねむり　じょうたいの　あいてに\nおおきな　ダメージを　あたえる。\nかわりに　あいては　ねむりから　さめる。",
+    "translation": "This attack inflicts big damage on a\nsleeping target. This also wakes the target\nup, however."
+  },
+  {
+    "index": 359,
+    "key": "ORAS_Game_0016_0359",
+    "original": "つよくて　おもい　こぶしを\nふるって　ダメージを　あたえる。\nじぶんの　すばやさが　さがる。",
+    "translation": "The user swings and hits with its strong\nand heavy fist.\nIt lowers the user’s Speed, however."
+  },
+  {
+    "index": 360,
+    "key": "ORAS_Game_0016_0360",
+    "original": "からだを　こうそくに　かいてん　させて\nたいあたりする。あいてより　すばやさが\nひくいほど　つよい。",
+    "translation": "The user tackles the target with a high-speed\nspin. The slower the user compared to the\ntarget, the greater the move’s power."
+  },
+  {
+    "index": 361,
+    "key": "ORAS_Game_0016_0361",
+    "original": "じぶんは　ひんしに　なるが　ひかえから\nでてくる　ポケモンの　じょうたい\nいじょうと　ＨＰを　かいふく　する。",
+    "translation": "The user faints. In return, the Pokémon\ntaking its place will have its HP restored\nand status conditions cured."
+  },
+  {
+    "index": 362,
+    "key": "ORAS_Game_0016_0362",
+    "original": "あいてが　ＨＰの　はんぶん　くらい\nきずを　おっていると　わざの　いりょくが\n２ばいに　なる。",
+    "translation": "If the target’s HP is half or less,\nthis attack will hit with double\nthe power."
+  },
+  {
+    "index": 363,
+    "key": "ORAS_Game_0016_0363",
+    "original": "きのみから　ちからを　もらい\nこうげきする。もたせた　きのみで\nわざの　タイプと　いりょくが　かわる。",
+    "translation": "The user draws power to attack by using\nits held Berry.\nThe Berry determines the move’s type and power."
+  },
+  {
+    "index": 364,
+    "key": "ORAS_Game_0016_0364",
+    "original": "まもるや　みきりを　している\nあいてに　こうげきが　できる。\nまもりの　こうかを　かいじょ　させる。",
+    "translation": "An attack that hits a target using\nProtect or Detect. This also lifts\nthe effects of those moves."
+  },
+  {
+    "index": 365,
+    "key": "ORAS_Game_0016_0365",
+    "original": "くちばしで　こうげき。\nあいてが　きのみを　もっている　とき\nたべて　きのみの　こうかを　うけられる。",
+    "translation": "The user pecks the target. If the target\nis holding a Berry, the user eats it and\ngains its effect."
+  },
+  {
+    "index": 366,
+    "key": "ORAS_Game_0016_0366",
+    "original": "はげしく　ふきあれる\nかぜのうずを　つくり　４ターンの　あいだ\nみかた　ぜんいんの　すばやさを　あげる。",
+    "translation": "The user whips up a turbulent whirlwind\nthat ups the Speed stat of the user and\nits allies for four turns."
+  },
+  {
+    "index": 367,
+    "key": "ORAS_Game_0016_0367",
+    "original": "つぼおしで　からだを\nかっせいか　させる。のうりょくの\nどれか　１つを　ぐーんと　あげる。",
+    "translation": "The user applies pressure to stress\npoints, sharply boosting one of its or\nits allies’ stats."
+  },
+  {
+    "index": 368,
+    "key": "ORAS_Game_0016_0368",
+    "original": "わざを　だすまえに\nさいごに　うけた　わざの　ダメージを\nおおきくして　だした　あいてに　かえす。",
+    "translation": "The user retaliates with much greater\npower against the opponent\nthat last inflicted damage on it."
+  },
+  {
+    "index": 369,
+    "key": "ORAS_Game_0016_0369",
+    "original": "こうげき　したあと\nものすごい　スピードで　もどってきて\nひかえ　ポケモンと　いれかわる。",
+    "translation": "After making its attack, the user\nrushes back to switch places with\na party Pokémon in waiting."
+  },
+  {
+    "index": 370,
+    "key": "ORAS_Game_0016_0370",
+    "original": "まもりを　すてて　あいての　ふところに\nとつげきする。じぶんの\nぼうぎょと　とくぼうが　さがる。",
+    "translation": "The user fights the target up close\nwithout guarding itself. This also lowers\nthe user’s Defense and Sp. Def stats."
+  },
+  {
+    "index": 371,
+    "key": "ORAS_Game_0016_0371",
+    "original": "ためこんで　こうげきする。\nあいてより　あとに　こうげき　できると\nわざの　いりょくは　２ばいに　なる。",
+    "translation": "The user stores power, then attacks.\nIf the user moves after the target,\nthis attack’s power will be doubled."
+  },
+  {
+    "index": 372,
+    "key": "ORAS_Game_0016_0372",
+    "original": "そのターンに　あいてが\nすでに　ダメージを　うけて　いたら\nわざの　いりょくは　２ばいに　なる。",
+    "translation": "If the target has already taken some\ndamage in the same turn, this attack’s\npower is doubled."
+  },
+  {
+    "index": 373,
+    "key": "ORAS_Game_0016_0373",
+    "original": "もたせた　どうぐを　つかえなくする。\nトレーナーも　その　ポケモンには\nどうぐを　つかえない。",
+    "translation": "This move prevents the target from\nusing its held item. Its Trainer is\nalso prevented from using items on it."
+  },
+  {
+    "index": 374,
+    "key": "ORAS_Game_0016_0374",
+    "original": "もたせた　どうぐを\nすばやく　なげつけて　こうげきする。\nどうぐで　いりょくと　こうかが　かわる。",
+    "translation": "The user flings its held item at the target\nto attack. This move’s power and effects\ndepend on the item."
+  },
+  {
+    "index": 375,
+    "key": "ORAS_Game_0016_0375",
+    "original": "ちょうのうりょくで　あんじを　かけて\nじぶんの　うけている　じょうたい\nいじょうを　あいてに　うつす。",
+    "translation": "Using its psychic power of suggestion,\nthe user transfers its status conditions\nto the target."
+  },
+  {
+    "index": 376,
+    "key": "ORAS_Game_0016_0376",
+    "original": "きりふだの　のこり　ＰＰが\nすくなければ　すくないほど\nわざの　いりょくが　あがる。",
+    "translation": "The fewer PP this move has,\nthe greater its power."
+  },
+  {
+    "index": 377,
+    "key": "ORAS_Game_0016_0377",
+    "original": "５ターンの　あいだ　わざや\nとくせいや　もっている　どうぐによって\nＨＰを　かいふく　できなく　する。",
+    "translation": "For five turns, the user prevents the\nopposing team from using any moves,\nAbilities, or held items that recover HP."
+  },
+  {
+    "index": 378,
+    "key": "ORAS_Game_0016_0378",
+    "original": "つよく　しめあげて　こうげきを　する。\nあいての　ＨＰが　のこっている　ほど\nいりょくは　あがる。",
+    "translation": "The user powerfully wrings the target.\nThe more HP the target has, the greater\nthe move’s power."
+  },
+  {
+    "index": 379,
+    "key": "ORAS_Game_0016_0379",
+    "original": "ちょうのうりょくで\nじぶんの　こうげきと　ぼうぎょの\nちからを　こうかん　する。",
+    "translation": "The user employs its psychic power to\nswitch its Attack with its Defense stat."
+  },
+  {
+    "index": 380,
+    "key": "ORAS_Game_0016_0380",
+    "original": "いえきを　あいての\nからだに　はきつける。ついた　いえきは\nあいての　とくせいの　こうかを　けす。",
+    "translation": "The user hurls up its stomach acids on\nthe target. The fluid eliminates the effect\nof the target’s Ability."
+  },
+  {
+    "index": 381,
+    "key": "ORAS_Game_0016_0381",
+    "original": "てんに　むかって　おいのりを　ささげ\nあいての　こうげきを\nきゅうしょに　あたらなく　する。",
+    "translation": "The user chants an incantation toward\nthe sky, preventing opposing Pokémon\nfrom landing critical hits."
+  },
+  {
+    "index": 382,
+    "key": "ORAS_Game_0016_0382",
+    "original": "いりょくを　あげて　あいてが\nだそうとする　わざを　さきにだす。\nさきに　だせないと　しっぱい　する。",
+    "translation": "The user cuts ahead of the target to steal and\nuse the target’s intended move with greater power.\nThis move fails if it isn’t used first."
+  },
+  {
+    "index": 383,
+    "key": "ORAS_Game_0016_0383",
+    "original": "ちょくぜんに　でた　わざを　まねして\nおなじ　わざを　だす。\nわざが　でていないと　しっぱい　する。",
+    "translation": "The user mimics the move used immediately\nbefore it. The move fails if no other move\nhas been used yet."
+  },
+  {
+    "index": 384,
+    "key": "ORAS_Game_0016_0384",
+    "original": "ちょうのうりょくで　じぶんと　あいての\nこうげきと　とくこうの\nのうりょく　へんかを　いれかえる。",
+    "translation": "The user employs its psychic power to\nswitch changes to its Attack and\nSp. Atk stats with the target."
+  },
+  {
+    "index": 385,
+    "key": "ORAS_Game_0016_0385",
+    "original": "ちょうのうりょくで　じぶんと　あいての\nぼうぎょと　とくぼうの\nのうりょく　へんかを　いれかえる。",
+    "translation": "The user employs its psychic power to\nswitch changes to its Defense and\nSp. Def stats with the target."
+  },
+  {
+    "index": 386,
+    "key": "ORAS_Game_0016_0386",
+    "original": "のうりょく　へんかで\nあいてが　パワーアップ　しているほど\nわざの　いりょくが　あがる。",
+    "translation": "The more the target has powered\nup with stat changes, the greater\nthe move’s power."
+  },
+  {
+    "index": 387,
+    "key": "ORAS_Game_0016_0387",
+    "original": "せんとうちゅうに　おぼえている　わざを\nすべて　つかうと　はじめて　だせる\nとっておきの　わざ。",
+    "translation": "This move can be used only after the user\nhas used all the other moves it knows\nin the battle."
+  },
+  {
+    "index": 388,
+    "key": "ORAS_Game_0016_0388",
+    "original": "こころを　なやませる　タネを\nうえつける。あいてを　ねむれなく　して\nとくせいを　ふみんに　する。",
+    "translation": "A seed that causes worry is planted on\nthe target. It prevents sleep by making\nthe target’s Ability Insomnia."
+  },
+  {
+    "index": 389,
+    "key": "ORAS_Game_0016_0389",
+    "original": "あいてより　さきに　こうげき　できる。\nあいてが　だすわざが\nこうげきわざ　でないと　しっぱい　する。",
+    "translation": "This move enables the user to attack\nfirst. This move fails if the target is not\nreadying an attack."
+  },
+  {
+    "index": 390,
+    "key": "ORAS_Game_0016_0390",
+    "original": "あいての　あしもとに　どくびしを\nしかける。こうたいで　でてきた　あいての\nポケモンに　どくを　おわせる。",
+    "translation": "The user lays a trap of poison spikes at the\nopposing team’s feet. They poison\nopposing Pokémon that switch into battle."
+  },
+  {
+    "index": 391,
+    "key": "ORAS_Game_0016_0391",
+    "original": "ちょうのうりょくで\nじぶんと　あいてに　かかっている\nのうりょく　へんかを　いれかえる。",
+    "translation": "The user employs its psychic power to\nswitch stat changes with the target."
+  },
+  {
+    "index": 392,
+    "key": "ORAS_Game_0016_0392",
+    "original": "じぶんの　からだの　まわりを\nみずで　つくった　ベールで　おおう。\nまいターン　ＨＰを　かいふく　する。",
+    "translation": "The user envelops itself in a veil made\nof water. It regains some HP every turn."
+  },
+  {
+    "index": 393,
+    "key": "ORAS_Game_0016_0393",
+    "original": "でんきで　つくった　じりょくの　ちからで\nちゅうに　うかぶ。\n５ターンの　あいだ　ふゆう　できる。",
+    "translation": "The user levitates using electrically\ngenerated magnetism for five turns."
+  },
+  {
+    "index": 394,
+    "key": "ORAS_Game_0016_0394",
+    "original": "ほのおを　まとって　とっしんする。\nじぶんも　かなり　ダメージを　うける。\nやけど　じょうたいに　することが　ある。",
+    "translation": "The user cloaks itself in fire and charges the target.\nThis also damages the user quite a lot.\nThis may leave the target with a burn."
+  },
+  {
+    "index": 395,
+    "key": "ORAS_Game_0016_0395",
+    "original": "あいての　からだに\nしょうげきはを　あてて　こうげきする。\nまひ　じょうたいに　することが　ある。",
+    "translation": "The target is attacked with a shock wave.\nThis may also leave the target\nwith paralysis."
+  },
+  {
+    "index": 396,
+    "key": "ORAS_Game_0016_0396",
+    "original": "からだの　おくから　はどうの　ちからを\nあいてに　うちはなつ。\nこうげきは　かならず　めいちゅう　する。",
+    "translation": "The user lets loose a blast of aura power\nfrom deep within its body at the target.\nThis attack never misses."
+  },
+  {
+    "index": 397,
+    "key": "ORAS_Game_0016_0397",
+    "original": "じぶんの　からだを　みがいて　くうきの\nていこうを　すくなくする。すばやさを\nぐーんと　あげることが　できる。",
+    "translation": "The user polishes its body to reduce drag.\nThis can sharply raise the Speed stat."
+  },
+  {
+    "index": 398,
+    "key": "ORAS_Game_0016_0398",
+    "original": "どくに　そまった　しょくしゅや　うでで\nあいてを　つきさす。\nどく　じょうたいに　することが　ある。",
+    "translation": "The target is stabbed with a tentacle or\narm steeped in poison. This may also\npoison the target."
+  },
+  {
+    "index": 399,
+    "key": "ORAS_Game_0016_0399",
+    "original": "からだから　あくいに\nみちた　おそろしい　オーラを　はっする。\nあいてを　ひるませる　ことが　ある。",
+    "translation": "The user releases a horrible aura imbued\nwith dark thoughts.\nThis may also make the target flinch."
+  },
+  {
+    "index": 400,
+    "key": "ORAS_Game_0016_0400",
+    "original": "いっしゅんの　すきを　ついて\nあいてを　きりはらう。\nきゅうしょに　あたりやすい。",
+    "translation": "The user slashes the target\nthe instant an opportunity arises.\nCritical hits land more easily."
+  },
+  {
+    "index": 401,
+    "key": "ORAS_Game_0016_0401",
+    "original": "はげしく　あれくるう　あらなみの　ように\nおおきな　しっぽを　ふって\nあいてを　こうげきする。",
+    "translation": "The user attacks by swinging its tail as if\nit were a vicious wave in a raging storm."
+  },
+  {
+    "index": 402,
+    "key": "ORAS_Game_0016_0402",
+    "original": "かたい　からを　もつ　おおきな　タネを\nうえから　たたきつけて\nあいてを　こうげきする。",
+    "translation": "The user slams a barrage of hard-shelled\nseeds down on the target from above."
+  },
+  {
+    "index": 403,
+    "key": "ORAS_Game_0016_0403",
+    "original": "そらをも　きりさく\nくうきの　やいばで　こうげきする。\nあいてを　ひるませる　ことが　ある。",
+    "translation": "The user attacks with a blade of air that\nslices even the sky. This may also make the\ntarget flinch."
+  },
+  {
+    "index": 404,
+    "key": "ORAS_Game_0016_0404",
+    "original": "カマや　ツメを　ハサミのように\nこうさ　させながら　あいてを　きりさく。\n",
+    "translation": "The user slashes at the target by\ncrossing its scythes or claws as if\nthey were a pair of scissors."
+  },
+  {
+    "index": 405,
+    "key": "ORAS_Game_0016_0405",
+    "original": "はねの　しんどうで　おんぱを　おこして\nこうげきする。あいての　とくぼうを\nさげることが　ある。",
+    "translation": "The user vibrates its wings to generate a\ndamaging sound wave. This may also lower\nthe target’s Sp. Def stat."
+  },
+  {
+    "index": 406,
+    "key": "ORAS_Game_0016_0406",
+    "original": "おおきな　くちから　しょうげきはを\nまきおこして　あいてを　こうげきする。\n",
+    "translation": "The target is attacked with a shock wave\ngenerated by the user’s gaping mouth."
+  },
+  {
+    "index": 407,
+    "key": "ORAS_Game_0016_0407",
+    "original": "すさまじい　さっきで　いあつ　しながら\nたいあたりする。\nあいてを　ひるませる　ことが　ある。",
+    "translation": "The user tackles the target while\nexhibiting overwhelming menace.\nThis may also make the target flinch."
+  },
+  {
+    "index": 408,
+    "key": "ORAS_Game_0016_0408",
+    "original": "ほうせきの　ように　きらめく　ひかりを\nはっしゃして　あいてを　こうげきする。\n",
+    "translation": "The user attacks with a ray of light that\nsparkles as if it were made of gemstones."
+  },
+  {
+    "index": 409,
+    "key": "ORAS_Game_0016_0409",
+    "original": "こぶしから　あいての　ちからを\nすいとる。あたえた　ダメージの\nはんぶんの　ＨＰを　かいふく　できる。",
+    "translation": "An energy-draining punch. The user’s\nHP is restored by half the damage taken\nby the target."
+  },
+  {
+    "index": 410,
+    "key": "ORAS_Game_0016_0410",
+    "original": "こぶしを　ふって\nしんくうの　なみを　まきおこす。\nかならず　せんせい　こうげき　できる。",
+    "translation": "The user whirls its fists to send a wave\nof pure vacuum at the target.\nThis move always goes first."
+  },
+  {
+    "index": 411,
+    "key": "ORAS_Game_0016_0411",
+    "original": "きあいを　たかめて　こんしんの　ちからを\nほうしゅつする。あいての　とくぼうを\nさげることが　ある。",
+    "translation": "The user heightens its mental focus and\nunleashes its power.\nThis may also lower the target’s Sp. Def."
+  },
+  {
+    "index": 412,
+    "key": "ORAS_Game_0016_0412",
+    "original": "しぜんから　あつめた\nいのちの　ちからを　はっしゃする。\nあいての　とくぼうを　さげることがある。",
+    "translation": "The user draws power from nature and\nfires it at the target.\nThis may also lower the target’s Sp. Def."
+  },
+  {
+    "index": 413,
+    "key": "ORAS_Game_0016_0413",
+    "original": "はねを　おりたたみ\nていくう　ひこうで　とつげきする。\nじぶんも　かなり　ダメージを　うける。",
+    "translation": "The user tucks in its wings and charges\nfrom a low altitude.\nThis also damages the user quite a lot."
+  },
+  {
+    "index": 414,
+    "key": "ORAS_Game_0016_0414",
+    "original": "あいての　あしもとへ　だいちの　ちからを\nほうしゅつする。あいての　とくぼうを\nさげることが　ある。",
+    "translation": "The user makes the ground under\nthe target erupt with power.\nThis may also lower the target’s Sp. Def."
+  },
+  {
+    "index": 415,
+    "key": "ORAS_Game_0016_0415",
+    "original": "めにも　とまらぬ　はやさで\nじぶんと　あいての\nもちものを　こうかんする。",
+    "translation": "The user trades held items with the target\nfaster than the eye can follow."
+  },
+  {
+    "index": 416,
+    "key": "ORAS_Game_0016_0416",
+    "original": "もてる　ちからを　すべて　つかって\nあいてに　とつげきする。\nつぎの　ターンは　うごけなく　なる。",
+    "translation": "The user charges at the target using\nevery bit of its power.\nThe user can’t move on the next turn."
+  },
+  {
+    "index": 417,
+    "key": "ORAS_Game_0016_0417",
+    "original": "わるいことを　かんがえて\nあたまを　かっせいか　させる。\nじぶんの　とくこうを　ぐーんと　あげる。",
+    "translation": "The user stimulates its brain by thinking\nbad thoughts.\nThis sharply raises the user’s Sp. Atk."
+  },
+  {
+    "index": 418,
+    "key": "ORAS_Game_0016_0418",
+    "original": "だんがんの　ような　はやくて　かたい\nパンチを　あいてに　くりだす。\nかならず　せんせい　こうげき　できる。",
+    "translation": "The user strikes the target\nwith tough punches as fast as bullets.\nThis move always goes first."
+  },
+  {
+    "index": 419,
+    "key": "ORAS_Game_0016_0419",
+    "original": "あいてから　わざを　うけていると\nその　あいてに　たいして\nわざの　いりょくが　２ばいに　なる。",
+    "translation": "An attack move that inflicts double the\ndamage if the user has been hurt by the\ntarget in the same turn."
+  },
+  {
+    "index": 420,
+    "key": "ORAS_Game_0016_0420",
+    "original": "こおりの　かたまりを　いっしゅんで\nつくり　あいてに　すばやく　はなつ。\nかならず　せんせい　こうげき　できる。",
+    "translation": "The user flash-freezes chunks of\nice and hurls them at the target.\nThis move always goes first."
+  },
+  {
+    "index": 421,
+    "key": "ORAS_Game_0016_0421",
+    "original": "かげから　つくった　するどい　ツメで\nあいてを　きりさく。\nきゅうしょに　あたりやすい。",
+    "translation": "The user slashes with a sharp claw made\nfrom shadows.\nCritical hits land more easily."
+  },
+  {
+    "index": 422,
+    "key": "ORAS_Game_0016_0422",
+    "original": "でんきを　ためた　キバで　かみつく。\nあいてを　ひるませたり\nまひ　じょうたいに　することが　ある。",
+    "translation": "The user bites with electrified fangs.\nThis may also make the target flinch or\nleave it with paralysis."
+  },
+  {
+    "index": 423,
+    "key": "ORAS_Game_0016_0423",
+    "original": "れいきを　ひめた　キバで　かみつく。\nあいてを　ひるませたり\nこおり　じょうたいに　することが　ある。",
+    "translation": "The user bites with cold-infused fangs.\nThis may also make the target flinch or\nleave it frozen."
+  },
+  {
+    "index": 424,
+    "key": "ORAS_Game_0016_0424",
+    "original": "ほのおを　まとった　キバで　かみつく。\nあいてを　ひるませたり\nやけど　じょうたいに　することが　ある。",
+    "translation": "The user bites with flame-cloaked fangs.\nThis may also make the target flinch or leave\nit with a burn."
+  },
+  {
+    "index": 425,
+    "key": "ORAS_Game_0016_0425",
+    "original": "かげを　のばして\nあいての　はいごから　こうげきする。\nかならず　せんせい　こうげき　できる。",
+    "translation": "The user extends its shadow and attacks\nthe target from behind.\nThis move always goes first."
+  },
+  {
+    "index": 426,
+    "key": "ORAS_Game_0016_0426",
+    "original": "かたい　どろのたまを\nあいてに　はっしゃして　こうげきする。\nめいちゅうりつを　さげることが　ある。",
+    "translation": "The user launches a hard-packed\nmud ball to attack.\nThis may also lower the target’s accuracy."
+  },
+  {
+    "index": 427,
+    "key": "ORAS_Game_0016_0427",
+    "original": "じったいか　させた\nこころの　やいばで　あいてを　きりさく。\nきゅうしょに　あたりやすい。",
+    "translation": "The user tears at the target with blades\nformed by psychic power.\nCritical hits land more easily."
+  },
+  {
+    "index": 428,
+    "key": "ORAS_Game_0016_0428",
+    "original": "しねんの　ちからを\nひたいに　あつめて　こうげきする。\nあいてを　ひるませる　ことが　ある。",
+    "translation": "The user focuses its willpower to its head\nand attacks the target.\nThis may also make the target flinch."
+  },
+  {
+    "index": 429,
+    "key": "ORAS_Game_0016_0429",
+    "original": "みがき　あげられた　からだから\nせんこうの　ちからを　あいてに　はなつ。\nめいちゅうりつを　さげることが　ある。",
+    "translation": "The user lets loose a flash of energy at\nthe target from its polished body.\nThis may also lower the target’s accuracy."
+  },
+  {
+    "index": 430,
+    "key": "ORAS_Game_0016_0430",
+    "original": "からだの　ひかりを　いってんに　あつめて\nちからを　はなつ。あいての　とくぼうを\nさげることが　ある。",
+    "translation": "The user gathers all its light energy and\nreleases it at once. This may also lower the\ntarget’s Sp. Def stat."
+  },
+  {
+    "index": 431,
+    "key": "ORAS_Game_0016_0431",
+    "original": "すごい　いきおいで　あいてに\nつっこみ　こうげきする。\nあいてを　こんらん　させることが　ある。",
+    "translation": "The user attacks the target by smashing\ninto it with incredible force.\nThis may also confuse the target."
+  },
+  {
+    "index": 432,
+    "key": "ORAS_Game_0016_0432",
+    "original": "つよいかぜで　あいての　リフレクターや\nひかりのかべ　などを　はらいのける。\nかいひりつも　さげる。",
+    "translation": "A strong wind blows away the target’s\nbarriers such as Reflect or Light Screen.\nThis also lowers the target’s evasiveness."
+  },
+  {
+    "index": 433,
+    "key": "ORAS_Game_0016_0433",
+    "original": "まかふしぎな　くうかんを　つくる。\n５ターンの　あいだ\nおそい　ポケモンから　こうどう　できる。",
+    "translation": "The user creates a bizarre area in which\nslower Pokémon get to move first for\nfive turns."
+  },
+  {
+    "index": 434,
+    "key": "ORAS_Game_0016_0434",
+    "original": "てんくうから　いんせきを\nあいてに　おとす。つかうと　はんどうで\nじぶんの　とくこうが　がくっと　さがる。",
+    "translation": "Comets are summoned down from the sky\nonto the target. The attack’s recoil\nharshly lowers the user’s Sp. Atk stat."
+  },
+  {
+    "index": 435,
+    "key": "ORAS_Game_0016_0435",
+    "original": "まばゆい　でんげきで　じぶんの\nまわりに　いるものを　こうげきする。\nまひ　じょうたいに　することが　ある。",
+    "translation": "The user strikes everything around it\nby letting loose a flare of electricity.\nThis may also cause paralysis."
+  },
+  {
+    "index": 436,
+    "key": "ORAS_Game_0016_0436",
+    "original": "まっかな　ほのおで　じぶんの\nまわりに　いるものを　こうげきする。\nやけど　じょうたいに　することが　ある。",
+    "translation": "The user torches everything around it\nwith an inferno of scarlet flames.\nThis may also leave those hit with a burn."
+  },
+  {
+    "index": 437,
+    "key": "ORAS_Game_0016_0437",
+    "original": "とがった　はっぱで　あいてに　あらしを\nおこす。つかうと　はんどうで\nじぶんの　とくこうが　がくっと　さがる。",
+    "translation": "The user whips up a storm of leaves around\nthe target. The attack’s recoil harshly\nlowers the user’s Sp. Atk stat."
+  },
+  {
+    "index": 438,
+    "key": "ORAS_Game_0016_0438",
+    "original": "ツタや　しょくしゅを　はげしく　ふるって\nあいてを　たたきつけ　こうげきする。\n",
+    "translation": "The user violently whirls its vines or\ntentacles to harshly lash the target."
+  },
+  {
+    "index": 439,
+    "key": "ORAS_Game_0016_0439",
+    "original": "きょだいな　いわを\nあいてに　はっしゃして　こうげきする。\nつぎの　ターンは　うごけなく　なる。",
+    "translation": "The user launches a huge boulder at the\ntarget to attack.\nThe user can’t move on the next turn."
+  },
+  {
+    "index": 440,
+    "key": "ORAS_Game_0016_0440",
+    "original": "どくの　やいばで　あいてを　きりさく。\nどく　じょうたいに　することが　あり\nきゅうしょにも　あたりやすい。",
+    "translation": "A slashing attack with a poisonous blade\nthat may also poison the target.\nCritical hits land more easily."
+  },
+  {
+    "index": 441,
+    "key": "ORAS_Game_0016_0441",
+    "original": "きたない　ゴミを\nあいてに　ぶつけて　こうげきする。\nどく　じょうたいに　することが　ある。",
+    "translation": "The user shoots filthy garbage\nat the target to attack.\nThis may also poison the target."
+  },
+  {
+    "index": 442,
+    "key": "ORAS_Game_0016_0442",
+    "original": "はがねの　ような\nかたい　あたまで　こうげきする。\nあいてを　ひるませる　ことが　ある。",
+    "translation": "The user slams the target\nwith its steel-hard head.\nThis may also make the target flinch."
+  },
+  {
+    "index": 443,
+    "key": "ORAS_Game_0016_0443",
+    "original": "あいてに　すいつく\nはがねの　ばくだんを　はっしゃする。\nこうげきは　かならず　めいちゅう　する。",
+    "translation": "The user launches steel bombs that\nstick to the target.\nThis attack never misses."
+  },
+  {
+    "index": 444,
+    "key": "ORAS_Game_0016_0444",
+    "original": "とがった　いわを\nあいてに　つきさして　こうげきする。\nきゅうしょに　あたりやすい。",
+    "translation": "The user stabs the target with\nsharpened stones from below.\nCritical hits land more easily."
+  },
+  {
+    "index": 445,
+    "key": "ORAS_Game_0016_0445",
+    "original": "♂なら♀を　♀なら♂を　ゆうわくして\nあいての　とくこうを　がくっと　さげる。\n",
+    "translation": "If any opposing Pokémon is the opposite\ngender of the user, it is charmed, which\nharshly lowers its Sp. Atk stat."
+  },
+  {
+    "index": 446,
+    "key": "ORAS_Game_0016_0446",
+    "original": "あいての　まわりに　むすうの　いわを\nうかべて　こうたいで　でてきた　あいての\nポケモンに　ダメージを　あたえる。",
+    "translation": "The user lays a trap of levitating stones\naround the opposing team. The trap hurts\nopposing Pokémon that switch into battle."
+  },
+  {
+    "index": 447,
+    "key": "ORAS_Game_0016_0447",
+    "original": "くさを　からませて　あいてを\nころばせる。あいてが　おもいほど\nいりょくが　あがる。",
+    "translation": "The user snares the target with grass and\ntrips it. The heavier the target,\nthe greater the move’s power."
+  },
+  {
+    "index": 448,
+    "key": "ORAS_Game_0016_0448",
+    "original": "とても　うるさい　おしゃべりの\nおんぱで　あいてを　こうげきする。\nあいてを　こんらん　させる。",
+    "translation": "The user attacks the target with\nsound waves of deafening chatter.\nThis confuses the target."
+  },
+  {
+    "index": 449,
+    "key": "ORAS_Game_0016_0449",
+    "original": "むすうの　こうだんを　あいてに\nほうしゅつする。じぶんの　もつ\nプレートに　より　タイプが　かわる。",
+    "translation": "The user releases countless shots of\nlight at the target. This move’s type varies\ndepending on the kind of Plate the user is holding."
+  },
+  {
+    "index": 450,
+    "key": "ORAS_Game_0016_0450",
+    "original": "かみついて　こうげきする。\nあいてが　きのみを　もっている　とき\nたべて　きのみの　こうかを　うけられる。",
+    "translation": "The user bites the target. If the target\nis holding a Berry, the user eats it and\ngains its effect."
+  },
+  {
+    "index": 451,
+    "key": "ORAS_Game_0016_0451",
+    "original": "でんげきの　たばを　あいてに\nはっしゃする。でんきを　ためて　じぶんの\nとくこうを　あげることが　ある。",
+    "translation": "The user attacks with an electric\ncharge. The user may use any remaining\nelectricity to raise its Sp. Atk stat."
+  },
+  {
+    "index": 452,
+    "key": "ORAS_Game_0016_0452",
+    "original": "かたい　どうたいを\nあいてに　たたきつけて　こうげきする。\nじぶんも　かなり　ダメージを　うける。",
+    "translation": "The user slams its rugged body into the\ntarget to attack. This also damages\nthe user quite a lot."
+  },
+  {
+    "index": 453,
+    "key": "ORAS_Game_0016_0453",
+    "original": "めにも　とまらぬ　ものすごい　はやさで\nあいてに　つっこむ。\nかならず　せんせい　こうげき　できる。",
+    "translation": "The user lunges at the target at a speed\nthat makes it almost invisible.\nThis move always goes first."
+  },
+  {
+    "index": 454,
+    "key": "ORAS_Game_0016_0454",
+    "original": "しもべを　よびだして\nあいてに　むかって　こうげき　させる。\nきゅうしょに　あたりやすい。",
+    "translation": "The user calls out its underlings to\npummel the target.\nCritical hits land more easily."
+  },
+  {
+    "index": 455,
+    "key": "ORAS_Game_0016_0455",
+    "original": "しもべを　よびだして　じぶんの　からだに\nおおい　つかせる。ぼうぎょと　とくぼうを\nあげることが　できる。",
+    "translation": "The user calls out its underlings to\nshield its body, raising its Defense\nand Sp. Def stats."
+  },
+  {
+    "index": 456,
+    "key": "ORAS_Game_0016_0456",
+    "original": "しもべを　よびだして　きずを　なおす。\nさいだい　ＨＰの　はんぶん\nじぶんの　ＨＰを　かいふく　する。",
+    "translation": "The user calls out its underlings to\nheal it. The user regains up to half of its\nmax HP."
+  },
+  {
+    "index": 457,
+    "key": "ORAS_Game_0016_0457",
+    "original": "いのちを　かけて　こんしんの　ちからで\nあいてに　ずつきを　する。じぶんも\nものすごい　ダメージを　うける。",
+    "translation": "The user attacks the target with a\nhazardous, full-power headbutt.\nThis also damages the user terribly."
+  },
+  {
+    "index": 458,
+    "key": "ORAS_Game_0016_0458",
+    "original": "しっぽなどを　つかい　あいてを　たたいて\nこうげきする。２かい　れんぞくで\nダメージを　あたえる。",
+    "translation": "The user slams the target with a long tail,\nvines, or a tentacle.\nThe target is hit twice in a row."
+  },
+  {
+    "index": 459,
+    "key": "ORAS_Game_0016_0459",
+    "original": "じかんが　ゆがむほどの　ちからを\nうちだして　あいてを　こうげきする。\nつぎの　ターンは　うごけなく　なる。",
+    "translation": "The user blasts the target with power\nthat distorts even time.\nThe user can’t move on the next turn."
+  },
+  {
+    "index": 460,
+    "key": "ORAS_Game_0016_0460",
+    "original": "まわりの　くうかんごと　あいてを\nひきさき　ダメージを　あたえる。\nきゅうしょに　あたりやすい。",
+    "translation": "The user tears the target along with the\nspace around it.\nCritical hits land more easily."
+  },
+  {
+    "index": 461,
+    "key": "ORAS_Game_0016_0461",
+    "original": "じぶんは　ひんしに　なるが\nひかえから　でてくる　ポケモンの\nすべての　じょうたいを　かいふく　する。",
+    "translation": "The user faints. In return, the Pokémon\ntaking its place will have its status and\nHP fully restored."
+  },
+  {
+    "index": 462,
+    "key": "ORAS_Game_0016_0462",
+    "original": "すさまじい　ちからで　あいてを　にぎり\nつぶす。あいての　ＨＰが　のこっている\nほど　いりょくが　あがる。",
+    "translation": "The target is crushed with great force.\nThe more HP the target has left,\nthe greater this move’s power."
+  },
+  {
+    "index": 463,
+    "key": "ORAS_Game_0016_0463",
+    "original": "はげしく　もえたぎる　ほのおの　なかに\n４ー５ターンの　あいだ\nあいてを　とじこめて　こうげきする。",
+    "translation": "The target becomes trapped\nwithin a maelstrom of fire that rages\nfor four to five turns."
+  },
+  {
+    "index": 464,
+    "key": "ORAS_Game_0016_0464",
+    "original": "あんこくの　せかいに　ひきずり　おとして\nあいてを　ねむり　じょうたいに　する。\n",
+    "translation": "Opposing Pokémon are dragged into\na world of total darkness that makes\nthem sleep."
+  },
+  {
+    "index": 465,
+    "key": "ORAS_Game_0016_0465",
+    "original": "からだの　なかから　しょうげきはを\nはっせい　させる。あいての　とくぼうを\nがくっと　さげることが　ある。",
+    "translation": "The user emits a shock wave from\nits body to attack its target. This may\nalso harshly lower the target’s Sp. Def."
+  },
+  {
+    "index": 466,
+    "key": "ORAS_Game_0016_0466",
+    "original": "みのけも　よだつ　とっぷうで　あいてを\nこうげきする。じぶんの　すべての\nのうりょくが　あがることが　ある。",
+    "translation": "The user blasts the target with a gust of\nrepulsive wind. This may also raise all the\nuser’s stats at once."
+  },
+  {
+    "index": 467,
+    "key": "ORAS_Game_0016_0467",
+    "original": "１ターンめで　すがたを　けして\n２ターンめに　あいてを　こうげきする。\nまもっていても　こうげきは　あたる。",
+    "translation": "The user disappears, then strikes the\ntarget on the next turn.\nThis move hits even if the target protects itself."
+  },
+  {
+    "index": 468,
+    "key": "ORAS_Game_0016_0468",
+    "original": "ツメを　みがいて　するどく　する。\nじぶんの　こうげきと\nめいちゅうりつを　あげる。",
+    "translation": "The user sharpens its claws to\nboost its Attack stat and accuracy."
+  },
+  {
+    "index": 469,
+    "key": "ORAS_Game_0016_0469",
+    "original": "みかた　ぜんいんに　あたる　こうげきを\n１ターンの　あいだ　ふせぐ。\n",
+    "translation": "The user and its allies are protected from\nwide-ranging attacks for one turn."
+  },
+  {
+    "index": 470,
+    "key": "ORAS_Game_0016_0470",
+    "original": "ちょうのうりょくで　じぶんと　あいての\nぼうぎょと　とくぼうを　たして\nはんぶんに　わける。",
+    "translation": "The user employs its psychic power to\naverage its Defense and Sp. Def stats\nwith those of the target."
+  },
+  {
+    "index": 471,
+    "key": "ORAS_Game_0016_0471",
+    "original": "ちょうのうりょくで　じぶんと　あいての\nこうげきと　とくこうを　たして\nはんぶんに　わける。",
+    "translation": "The user employs its psychic power to\naverage its Attack and Sp. Atk stats\nwith those of the target."
+  },
+  {
+    "index": 472,
+    "key": "ORAS_Game_0016_0472",
+    "original": "まかふしぎな　くうかんを　つくる。\n５ターンのあいだ　すべてのポケモンの\nぼうぎょと　とくぼうが　いれかわる。",
+    "translation": "The user creates a bizarre area in which\nPokémon’s Defense and Sp. Def\nstats are swapped for five turns."
+  },
+  {
+    "index": 473,
+    "key": "ORAS_Game_0016_0473",
+    "original": "ふしぎな　ねんぱを　じったいかして\nあいてを　こうげきする。\nぶつりてきな　ダメージを　あたえる。",
+    "translation": "The user materializes an odd\npsychic wave to attack the target.\nThis attack does physical damage."
+  },
+  {
+    "index": 474,
+    "key": "ORAS_Game_0016_0474",
+    "original": "とくしゅな　どくえきを　あびせかける。\nどく　じょうたいの　あいてには\nいりょくが　２ばいに　なる。",
+    "translation": "The user drenches the target in a special\npoisonous liquid. This move’s power is doubled\nif the target is poisoned."
+  },
+  {
+    "index": 475,
+    "key": "ORAS_Game_0016_0475",
+    "original": "からだの　ムダな　ぶぶんを　けずる。\nじぶんの　すばやさを　ぐーんと　あげて\nたいじゅうも　かるく　なる。",
+    "translation": "The user sheds part of its body\nto make itself lighter and sharply\nraise its Speed stat."
+  },
+  {
+    "index": 476,
+    "key": "ORAS_Game_0016_0476",
+    "original": "イライラさせる　こなを　じぶんに\nふりかけて　ちゅういを　ひく。あいての\nこうげきを　すべて　じぶんに　むける。",
+    "translation": "The user scatters a cloud of irritating\npowder to draw attention to itself.\nOpponents aim only at the user."
+  },
+  {
+    "index": 477,
+    "key": "ORAS_Game_0016_0477",
+    "original": "ちょうのうりょくで　あいてを　うかせる。\n３ターンの　あいだ　こうげきが\nあいてに　あたりやすく　なる。",
+    "translation": "The user makes the target float with its\npsychic power. The target is easier to\nhit for three turns."
+  },
+  {
+    "index": 478,
+    "key": "ORAS_Game_0016_0478",
+    "original": "まかふしぎな　くうかんを　つくる。\n５ターンのあいだ　すべてのポケモンの\nどうぐの　こうかが　なくなる。",
+    "translation": "The user creates a bizarre area\nin which Pokémon’s held items\nlose their effects for five turns."
+  },
+  {
+    "index": 479,
+    "key": "ORAS_Game_0016_0479",
+    "original": "いしや　たまを　なげて　とんでいる\nあいてを　こうげきする。あいては\nうちおとされて　じめんに　おちる。",
+    "translation": "The user throws a stone or similar projectile\nto attack an opponent. A flying Pokémon\nwill fall to the ground when it’s hit."
+  },
+  {
+    "index": 480,
+    "key": "ORAS_Game_0016_0480",
+    "original": "きょうれつな　いちげきを\nあいてに　くりだす。こうげきは\nかならず　きゅうしょに　あたる。",
+    "translation": "The user strikes the target with a fierce\nblow. This attack always results in a\ncritical hit."
+  },
+  {
+    "index": 481,
+    "key": "ORAS_Game_0016_0481",
+    "original": "あたると　はじける　ほのおで　あいてを\nこうげきする。はじけた　ほのおは\nとなりの　あいてにも　ふりかかる。",
+    "translation": "The user attacks the target with a\nbursting flame. The bursting flame damages\nPokémon next to the target as well."
+  },
+  {
+    "index": 482,
+    "key": "ORAS_Game_0016_0482",
+    "original": "ヘドロの　なみで　じぶんの\nまわりに　いるものを　こうげきする。\nどく　じょうたいに　することが　ある。",
+    "translation": "The user strikes everything around it\nby swamping the area with a giant sludge wave.\nThis may also poison those hit."
+  },
+  {
+    "index": 483,
+    "key": "ORAS_Game_0016_0483",
+    "original": "しんぴてきで　うつくしい　まいを\nかろやかに　おどる。じぶんの　とくこうと\nとくぼうと　すばやさを　あげる。",
+    "translation": "The user lightly performs a beautiful,\nmystic dance. This boosts the user’s\nSp. Atk, Sp. Def, and Speed stats."
+  },
+  {
+    "index": 484,
+    "key": "ORAS_Game_0016_0484",
+    "original": "おもたい　からだで　あいてに　ぶつかって\nこうげきする。じぶんが　あいてより\nおもいほど　いりょくが　あがる。",
+    "translation": "The user slams into the target with its\nheavy body. The more the user outweighs\nthe target, the greater the move’s power."
+  },
+  {
+    "index": 485,
+    "key": "ORAS_Game_0016_0485",
+    "original": "ふしぎな　でんぱで　まわりに　いる\nじぶんと　おなじ　タイプの\nポケモンに　ダメージを　あたえる。",
+    "translation": "Using an odd shock wave, the user\ninflicts damage on any Pokémon of the same\ntype in the area around it."
+  },
+  {
+    "index": 486,
+    "key": "ORAS_Game_0016_0486",
+    "original": "でんきの　かたまりを　あいてに\nぶつける。あいてより　すばやさが\nはやいほど　いりょくが　あがる。",
+    "translation": "The user hurls an electric orb\nat the target. The faster the user is\nthan the target, the greater the move’s power."
+  },
+  {
+    "index": 487,
+    "key": "ORAS_Game_0016_0487",
+    "original": "たくさんの　みずを　あびせかけて\nあいてを　みずタイプに　する。\n",
+    "translation": "The user shoots a torrent of water\nat the target and changes\nthe target’s type to Water."
+  },
+  {
+    "index": 488,
+    "key": "ORAS_Game_0016_0488",
+    "original": "ほのおを　まとい　あいてを\nこうげきする。ちからを　ためて　じぶんの\nすばやさを　あげる。",
+    "translation": "Cloaking itself in flame, the user attacks.\nThen, building up more power,\nthe user raises its Speed stat."
+  },
+  {
+    "index": 489,
+    "key": "ORAS_Game_0016_0489",
+    "original": "とぐろを　まいて　しゅうちゅう　する。\nじぶんの　こうげきと　ぼうぎょと\nめいちゅうりつを　あげる。",
+    "translation": "The user coils up and concentrates.\nThis raises its Attack and Defense stats\nas well as its accuracy."
+  },
+  {
+    "index": 490,
+    "key": "ORAS_Game_0016_0490",
+    "original": "すばやい　うごきで　あいての　あしを\nねらって　こうげきする。\nあいての　すばやさを　さげる。",
+    "translation": "The user makes a swift attack on the target’s legs,\nwhich lowers the target’s Speed stat."
+  },
+  {
+    "index": 491,
+    "key": "ORAS_Game_0016_0491",
+    "original": "あいてを　とかす　えきたいを\nはきだして　こうげきする。\nあいての　とくぼうを　がくっと　さげる。",
+    "translation": "The user spits fluid that works to melt\nthe target. This harshly lowers\nthe target’s Sp. Def stat."
+  },
+  {
+    "index": 492,
+    "key": "ORAS_Game_0016_0492",
+    "original": "あいての　ちからを　りようする。\nたたかっている　あいての　こうげきが\nたかいほど　ダメージが　あがる。",
+    "translation": "The user turns the target’s power\nagainst it. The higher the target’s Attack stat,\nthe greater the move’s power."
+  },
+  {
+    "index": 493,
+    "key": "ORAS_Game_0016_0493",
+    "original": "なぞの　ねんぱを　あいてに　おくる。\nねんぱを　うけとった　あいては\nとくせいが　たんじゅんに　なる。",
+    "translation": "The user’s mysterious psychic wave\nchanges the target’s Ability to Simple."
+  },
+  {
+    "index": 494,
+    "key": "ORAS_Game_0016_0494",
+    "original": "ふしぎな　リズムで　おどる。\nうごきを　まねさせて　じぶんと　あいての\nとくせいを　おなじに　する。",
+    "translation": "The user dances with an odd rhythm that\ncompels the target to mimic it, making the\ntarget’s Ability the same as the user’s."
+  },
+  {
+    "index": 495,
+    "key": "ORAS_Game_0016_0495",
+    "original": "あいての　こうどうを　サポートして\nじぶんの　こうどうの　あとに\nつづけて　うごけるように　する。",
+    "translation": "The user helps the target and makes it\nuse its move right after the user."
+  },
+  {
+    "index": 496,
+    "key": "ORAS_Game_0016_0496",
+    "original": "うたで　あいてを　こうげきする。\nみんなで　りんしょう　すると　つづけて\nだすことが　でき　いりょくも　あがる。",
+    "translation": "The user attacks the target with a song.\nOthers can join in the Round and make\nthe attack do greater damage."
+  },
+  {
+    "index": 497,
+    "key": "ORAS_Game_0016_0497",
+    "original": "ひびく　こえで　あいてを　こうげきする。\nまいターン　だれかが　わざを\nつかい　つづけると　いりょくが　あがる。",
+    "translation": "The user attacks the target with an\nechoing voice. If this move is used\nevery turn, it does greater damage."
+  },
+  {
+    "index": 498,
+    "key": "ORAS_Game_0016_0498",
+    "original": "すきを　みて　けんじつに　こうげきする。\nあいての　のうりょく　へんかに\nかんけいなく　ダメージを　あたえる。",
+    "translation": "Looking for an opening, the user strikes\nconsistently. The target’s stat changes\ndon’t affect this attack’s damage."
+  },
+  {
+    "index": 499,
+    "key": "ORAS_Game_0016_0499",
+    "original": "とくしゅな　どろの　かたまりを\nあいてに　なげつけて　こうげきする。\nのうりょく　へんかを　もとに　もどす。",
+    "translation": "The user attacks by throwing a clump of\nspecial mud. All stat changes are\nreturned to normal."
+  },
+  {
+    "index": 500,
+    "key": "ORAS_Game_0016_0500",
+    "original": "ちくせき　された　パワーで　あいてを\nこうげきする。じぶんの　のうりょくが\nあがって　いるほど　いりょくが　あがる。",
+    "translation": "The user attacks the target with stored\npower. The more the user’s stats are\nraised, the greater the move’s power."
+  },
+  {
+    "index": 501,
+    "key": "ORAS_Game_0016_0501",
+    "original": "じぶんと　みかたを　あいての\nせんせい　こうげきから　まもる。\n",
+    "translation": "The user protects itself and its allies\nfrom priority moves."
+  },
+  {
+    "index": 502,
+    "key": "ORAS_Game_0016_0502",
+    "original": "ふしぎな　ちからで　テレポートして\nじぶんと　みかたの　いばしょを\nいれかえる。",
+    "translation": "The user teleports using a strange\npower and switches places with one of\nits allies."
+  },
+  {
+    "index": 503,
+    "key": "ORAS_Game_0016_0503",
+    "original": "あつく　にえたぎる　みずを\nあいてに　はっしゃして　こうげきする。\nやけど　じょうたいに　することが　ある。",
+    "translation": "The user shoots boiling hot water at\nits target. This may also leave the target\nwith a burn."
+  },
+  {
+    "index": 504,
+    "key": "ORAS_Game_0016_0504",
+    "original": "からを　やぶって　じぶんの　ぼうぎょ\nとくぼうを　さげるが　こうげき　とくこう\nすばやさを　ぐーんと　あげる。",
+    "translation": "The user breaks its shell, which lowers\nDefense and Sp. Def stats but sharply\nraises its Attack, Sp. Atk, and Speed stats."
+  },
+  {
+    "index": 505,
+    "key": "ORAS_Game_0016_0505",
+    "original": "いやしのはどうを　とばして\nさいだい　ＨＰの　はんぶん\nあいての　ＨＰを　かいふく　する。",
+    "translation": "The user emits a healing pulse which\nrestores the target’s HP by up to\nhalf of its max HP."
+  },
+  {
+    "index": 506,
+    "key": "ORAS_Game_0016_0506",
+    "original": "たたみかける　ように　こうげきする。\nじょうたい　いじょうの　あいてに\nおおきな　ダメージを　あたえる。",
+    "translation": "This relentless attack does massive\ndamage to a target affected\nby status conditions."
+  },
+  {
+    "index": 507,
+    "key": "ORAS_Game_0016_0507",
+    "original": "１ターンめで　あいてを　そらへ　つれさり\n２ターンめに　おとして　こうげきする。\nつれさられた　あいては　うごけない。",
+    "translation": "The user takes the target into the sky,\nthen drops it during the next turn.\nThe target cannot attack while in the sky."
+  },
+  {
+    "index": 508,
+    "key": "ORAS_Game_0016_0508",
+    "original": "はぐるまを　まわして\nじぶんの　こうげきを　あげる　だけでなく\nすばやさも　ぐーんと　あげる。",
+    "translation": "The user rotates its gears, raising its\nAttack and sharply raising its Speed."
+  },
+  {
+    "index": 509,
+    "key": "ORAS_Game_0016_0509",
+    "original": "あいてを　なげとばして\nひかえの　ポケモンを　ひきずりだす。\nやせいの　ばあいは　せんとうが　おわる。",
+    "translation": "The target is thrown, and a different\nPokémon is dragged out. In the wild,\nthis ends a battle against a single Pokémon."
+  },
+  {
+    "index": 510,
+    "key": "ORAS_Game_0016_0510",
+    "original": "ほのおで　あいてを　こうげきする。\nあいてが　きのみなどを　もっている　とき\nもやして　つかえなく　する。",
+    "translation": "The user attacks opposing Pokémon with fire.\nIf a Pokémon is holding a certain item, such as a\nBerry, the item becomes burned up and unusable."
+  },
+  {
+    "index": 511,
+    "key": "ORAS_Game_0016_0511",
+    "original": "あいてを　おさえつけて\nこうどうの　じゅんばんを\nさいごに　する。",
+    "translation": "The user suppresses the target and\nmakes its move go last."
+  },
+  {
+    "index": 512,
+    "key": "ORAS_Game_0016_0512",
+    "original": "かろやかに　あいてを　こうげきする。\nじぶんが　どうぐを　もっていない　とき\nおおきな　ダメージを　あたえる。",
+    "translation": "The user nimbly strikes the target.\nIf the user is not holding an item,\nthis attack inflicts massive damage."
+  },
+  {
+    "index": 513,
+    "key": "ORAS_Game_0016_0513",
+    "original": "あいての　タイプを　はんしゃして\nじぶんも　おなじ　タイプに　なる。\n",
+    "translation": "The user reflects the target’s type,\nmaking it the same type as the target."
+  },
+  {
+    "index": 514,
+    "key": "ORAS_Game_0016_0514",
+    "original": "たおれた　みかたの　かたきを　うつ。\nまえの　ターンに　みかたが　たおされて\nいると　いりょくが　あがる。",
+    "translation": "The user gets revenge for a fainted ally.\nIf an ally fainted in the previous turn,\nthis move becomes more powerful."
+  },
+  {
+    "index": 515,
+    "key": "ORAS_Game_0016_0515",
+    "original": "いのちがけで　あいてを　こうげきする。\nじぶんは　ひんしに　なるが　あいてに\nＨＰぶんの　ダメージを　あたえる。",
+    "translation": "The user risks everything to attack its\ntarget. The user faints but does damage\nequal to its HP."
+  },
+  {
+    "index": 516,
+    "key": "ORAS_Game_0016_0516",
+    "original": "あいてが　どうぐを　もっていない　とき\nじぶんが　もっている　どうぐを\nあいてに　わたす。",
+    "translation": "The user passes its held item to the\ntarget when the target isn’t holding\nan item."
+  },
+  {
+    "index": 517,
+    "key": "ORAS_Game_0016_0517",
+    "original": "はげしい　ほのおで\nあいてを　つつみこみ　こうげきする。\nやけど　じょうたいに　する。",
+    "translation": "The user attacks by engulfing the target\nin an intense fire. This leaves the target\nwith a burn."
+  },
+  {
+    "index": 518,
+    "key": "ORAS_Game_0016_0518",
+    "original": "みずの　はしらで　こうげきする。\nほのおと　くみあわせると　いりょくが\nあがって　そらに　にじが　かかる。",
+    "translation": "A column of water strikes the target. When\ncombined with its fire equivalent, the\ndamage increases and a rainbow appears."
+  },
+  {
+    "index": 519,
+    "key": "ORAS_Game_0016_0519",
+    "original": "ほのおの　はしらで　こうげきする。\nくさと　くみあわせると　いりょくが\nあがって　あたりが　ひの　うみに　なる。",
+    "translation": "A column of fire hits the target. When used with\nits grass equivalent, its damage increases and\na vast sea of fire appears."
+  },
+  {
+    "index": 520,
+    "key": "ORAS_Game_0016_0520",
+    "original": "くさの　はしらで　こうげきする。\nみずと　くみあわせると　いりょくが\nあがって　あたりが　しつげんに　なる。",
+    "translation": "A column of grass hits the target. When used with\nits water equivalent, its damage increases and\na vast swamp appears."
+  },
+  {
+    "index": 521,
+    "key": "ORAS_Game_0016_0521",
+    "original": "こうげき　したあと\nものすごい　スピードで　もどってきて\nひかえ　ポケモンと　いれかわる。",
+    "translation": "After making its attack, the user\nrushes back to switch places with\na party Pokémon in waiting."
+  },
+  {
+    "index": 522,
+    "key": "ORAS_Game_0016_0522",
+    "original": "ていこう　して　あいてを　こうげきする。\nあいての　とくこうを　さげる。\n",
+    "translation": "While resisting, the user attacks the\nopposing Pokémon. This lowers the\nSp. Atk stat of those hit."
+  },
+  {
+    "index": 523,
+    "key": "ORAS_Game_0016_0523",
+    "original": "じめんを　ふみならして　じぶんの\nまわりに　いるものを　こうげきする。\nあいての　すばやさを　さげる。",
+    "translation": "The user strikes everything around it\nby stomping down on the ground.\nThis lowers the Speed stat of those hit."
+  },
+  {
+    "index": 524,
+    "key": "ORAS_Game_0016_0524",
+    "original": "つめたい　いきを\nあいてに　ふきつけて　こうげきする。\nかならず　きゅうしょに　あたる。",
+    "translation": "The user blows its cold breath on the\ntarget. This attack always results in\na critical hit."
+  },
+  {
+    "index": 525,
+    "key": "ORAS_Game_0016_0525",
+    "original": "あいてを　はじきとばして\nひかえの　ポケモンを　ひきずりだす。\nやせいの　ばあいは　せんとうが　おわる。",
+    "translation": "The target is knocked away, and a different\nPokémon is dragged out. In the wild,\nthis ends a battle against a single Pokémon."
+  },
+  {
+    "index": 526,
+    "key": "ORAS_Game_0016_0526",
+    "original": "じぶんを　ふるいたてて\nこうげきと　とくこうを　あげる。\n",
+    "translation": "The user is roused, and its Attack\nand Sp. Atk stats increase."
+  },
+  {
+    "index": 527,
+    "key": "ORAS_Game_0016_0527",
+    "original": "でんきの　ネットで\nあいてを　つかまえて　こうげきする。\nあいての　すばやさを　さげる。",
+    "translation": "The user attacks and captures opposing\nPokémon using an electric net.\nThis lowers their Speed stat."
+  },
+  {
+    "index": 528,
+    "key": "ORAS_Game_0016_0528",
+    "original": "でんきを　まとって\nあいてに　ぶつかって　こうげきする。\nじぶんも　すこし　ダメージを　うける。",
+    "translation": "The user shrouds itself in electricity\nand smashes into its target.\nThis also damages the user a little."
+  },
+  {
+    "index": 529,
+    "key": "ORAS_Game_0016_0529",
+    "original": "ドリルのように　からだを　かいてん\nしながら　あいてに　たいあたりする。\nきゅうしょに　あたりやすい。",
+    "translation": "The user crashes into its target while\nrotating its body like a drill.\nCritical hits land more easily."
+  },
+  {
+    "index": 530,
+    "key": "ORAS_Game_0016_0530",
+    "original": "からだの　かたいぶぶんで　あいてを\nたたいて　こうげきする。２かい\nれんぞくで　ダメージを　あたえる。",
+    "translation": "The user attacks its target by hitting\nit with brutal strikes.\nThe target is hit twice in a row."
+  },
+  {
+    "index": 531,
+    "key": "ORAS_Game_0016_0531",
+    "original": "かわいい　しぐさで　ゆだん　させて\nきょうれつな　いちげきを　あびせる。\nあいてを　ひるませる　ことが　ある。",
+    "translation": "The user unleashes a vicious blow after\nits cute act makes the target less wary.\nThis may also make the target flinch."
+  },
+  {
+    "index": 532,
+    "key": "ORAS_Game_0016_0532",
+    "original": "つのを　つきさして　あいての　ようぶんを\nすいとる。あたえた　ダメージの\nはんぶんの　ＨＰを　かいふく　できる。",
+    "translation": "The user drains the target’s energy with\nits horns. The user’s HP is restored\nby half the damage taken by the target."
+  },
+  {
+    "index": 533,
+    "key": "ORAS_Game_0016_0533",
+    "original": "ながい　つので　きりつけ　こうげきする。\nあいての　のうりょく　へんかに\nかんけいなく　ダメージを　あたえる。",
+    "translation": "The user attacks by slicing with a long\nhorn. The target’s stat changes\ndon’t affect this attack’s damage."
+  },
+  {
+    "index": 534,
+    "key": "ORAS_Game_0016_0534",
+    "original": "するどい　かいがらで　きりつけて\nこうげきする。あいての　ぼうぎょを\nさげることが　ある。",
+    "translation": "The user cuts its target with sharp\nshells. This may also lower\nthe target’s Defense stat."
+  },
+  {
+    "index": 535,
+    "key": "ORAS_Game_0016_0535",
+    "original": "もえる　からだで　あいてに　ぶつかって\nこうげきする。じぶんが　あいてより\nおもいほど　いりょくが　あがる。",
+    "translation": "The user slams its target with its flame-\ncovered body. The more the user outweighs\nthe target, the greater the move’s power."
+  },
+  {
+    "index": 536,
+    "key": "ORAS_Game_0016_0536",
+    "original": "するどい　はっぱで　あいてを\nつつみこんで　こうげきする。\nめいちゅうりつを　さげることが　ある。",
+    "translation": "The user attacks its target by\nencircling it in sharp leaves. This attack\nmay also lower the target’s accuracy."
+  },
+  {
+    "index": 537,
+    "key": "ORAS_Game_0016_0537",
+    "original": "まるめた　からだで　かいてんして\nあいてを　おしつぶす。\nあいてを　ひるませる　ことが　ある。",
+    "translation": "The user crushes its targets by rolling\nover them with its rolled-up body.\nThis may also make the target flinch."
+  },
+  {
+    "index": 538,
+    "key": "ORAS_Game_0016_0538",
+    "original": "フワフワの　わたげで　じぶんの\nからだを　つつみこんで　まもる。\nぼうぎょを　ぐぐーんと　あげる。",
+    "translation": "The user protects itself by wrapping\nits body in soft cotton, which drastically\nraises the user’s Defense stat."
+  },
+  {
+    "index": 539,
+    "key": "ORAS_Game_0016_0539",
+    "original": "あんこくの　しょうげきはを\nとばして　あいてを　こうげきする。\nめいちゅうりつを　さげることが　ある。",
+    "translation": "The user lets loose a pitch-black shock\nwave at its target. This may also lower the\ntarget’s accuracy."
+  },
+  {
+    "index": 540,
+    "key": "ORAS_Game_0016_0540",
+    "original": "ふしぎな　ねんぱを　じったいかして\nあいてを　こうげきする。\nぶつりてきな　ダメージを　あたえる。",
+    "translation": "The user materializes an odd\npsychic wave to attack the target.\nThis attack does physical damage."
+  },
+  {
+    "index": 541,
+    "key": "ORAS_Game_0016_0541",
+    "original": "かたい　しっぽで\nあいてを　たたいて　こうげきする。\n２ー５かいの　あいだ　れんぞくで　だす。",
+    "translation": "The user attacks by striking the target\nwith its hard tail. It hits the target two\nto five times in a row."
+  },
+  {
+    "index": 542,
+    "key": "ORAS_Game_0016_0542",
+    "original": "きょうれつな　かぜで　あいてを\nつつみこんで　こうげきする。\nあいてを　こんらん　させることが　ある。",
+    "translation": "The user attacks by wrapping its opponent\nin a fierce wind that flies up into the sky.\nThis may also confuse the target."
+  },
+  {
+    "index": 543,
+    "key": "ORAS_Game_0016_0543",
+    "original": "すごい　アフロの　あたまで\nあいてに　とっしんして　こうげきする。\nじぶんも　すこし　ダメージを　うける。",
+    "translation": "The user charges its head into its\ntarget, using its powerful guard hair.\nThis also damages the user a little."
+  },
+  {
+    "index": 544,
+    "key": "ORAS_Game_0016_0544",
+    "original": "こうてつの　ギアを　あいてに\nなげつけて　こうげきする。２かい\nれんぞくで　ダメージを　あたえる。",
+    "translation": "The user attacks by throwing\nsteel gears at its target twice."
+  },
+  {
+    "index": 545,
+    "key": "ORAS_Game_0016_0545",
+    "original": "まっかな　ほのおで　じぶんの\nまわりに　いるものを　こうげきする。\nやけど　じょうたいに　することが　ある。",
+    "translation": "The user torches everything around it\nwith an inferno of scarlet flames.\nThis may also leave those hit with a burn."
+  },
+  {
+    "index": 546,
+    "key": "ORAS_Game_0016_0546",
+    "original": "こうだんを　あいてに\nほうしゅつする。じぶんの　もつ\nカセットに　より　タイプが　かわる。",
+    "translation": "The user fires a beam of light at\nits target. The move’s type changes\ndepending on the Drive the user holds."
+  },
+  {
+    "index": 547,
+    "key": "ORAS_Game_0016_0547",
+    "original": "いにしえのうたを　あいてに　きかせて\nこころに　うったえて　こうげきする。\nねむり　じょうたいに　することが　ある。",
+    "translation": "The user sings an ancient song and attacks\nby appealing to the hearts of the listening\nopposing Pokémon. This may also induce sleep."
+  },
+  {
+    "index": 548,
+    "key": "ORAS_Game_0016_0548",
+    "original": "ながい　つので　きりつけ　こうげきする。\nつのが　まとった　ふしぎな　ちからは\nぶつりてきな　ダメージを　あたえる。",
+    "translation": "The user cuts with its long horn. The odd\npower contained in the horn does physical\ndamage to the target."
+  },
+  {
+    "index": 549,
+    "key": "ORAS_Game_0016_0549",
+    "original": "こごえる　ような　れいきを\nあいてに　ふきつけて　こうげきする。\nあいての　すばやさを　さげる。",
+    "translation": "The user attacks by blowing freezing\ncold air at opposing Pokémon.\nThis lowers their Speed stat."
+  },
+  {
+    "index": 550,
+    "key": "ORAS_Game_0016_0550",
+    "original": "ぼうだいな　でんきを　みに　まとって\nあいてに　とっしんして　こうげきする。\nまひ　じょうたいに　することが　ある。",
+    "translation": "The user surrounds itself with a great amount\nof electricity and charges its target.\nThis may also leave the target with paralysis."
+  },
+  {
+    "index": 551,
+    "key": "ORAS_Game_0016_0551",
+    "original": "うつくしくも　はげしい　あおいほのおで\nあいてを　つつみこんで　こうげきする。\nやけど　じょうたいに　することが　ある。",
+    "translation": "The user attacks by engulfing the target\nin an intense, yet beautiful, blue flame.\nThis may also leave the target with a burn."
+  },
+  {
+    "index": 552,
+    "key": "ORAS_Game_0016_0552",
+    "original": "ほのおを　まとい　はばたいて　あいてを\nこうげきする。じぶんの　とくこうが\nあがることが　ある。",
+    "translation": "Cloaked in flames, the user dances\nand flaps its wings. This may also\nraise the user’s Sp. Atk stat."
+  },
+  {
+    "index": 553,
+    "key": "ORAS_Game_0016_0553",
+    "original": "でんきを　まとった　こおりの　かたまりで\n２ターンめに　あいてを　たたきつける。\nまひ　じょうたいに　することが　ある。",
+    "translation": "On the second turn, the user hits the\ntarget with electrically charged ice.\nThis may also leave the target with paralysis."
+  },
+  {
+    "index": 554,
+    "key": "ORAS_Game_0016_0554",
+    "original": "すべてを　こおらせる　はげしい　れいきで\n２ターンめに　あいてを　つつみこむ。\nやけど　じょうたいに　することが　ある。",
+    "translation": "On the second turn, an ultracold,\nfreezing wind surrounds the target.\nThis may leave the target with a burn."
+  },
+  {
+    "index": 555,
+    "key": "ORAS_Game_0016_0555",
+    "original": "まくしたてる　ように　どなりつけて\nあいての　とくこうを　さげる。\n",
+    "translation": "The user yells as if it’s ranting about\nsomething, which lowers the Sp. Atk stat\nof opposing Pokémon."
+  },
+  {
+    "index": 556,
+    "key": "ORAS_Game_0016_0556",
+    "original": "おおきな　つららを\nはげしく　ぶつけて　こうげきする。\nあいてを　ひるませる　ことが　ある。",
+    "translation": "The user attacks by harshly dropping\nlarge icicles onto the target.\nThis may also make the target flinch."
+  },
+  {
+    "index": 557,
+    "key": "ORAS_Game_0016_0557",
+    "original": "しゃくねつの　ほのおを　ひたいから\nはっせいさせて　すてみの　たいあたり。\nぼうぎょ　とくぼう　すばやさが　さがる。",
+    "translation": "With a hot flame on its forehead, the user\nhurls itself at its target. This lowers the\nuser’s Defense, Sp. Def, and Speed stats."
+  },
+  {
+    "index": 558,
+    "key": "ORAS_Game_0016_0558",
+    "original": "きょだいな　ほのおを　たたきつける。\nきょだいな　いかずちの　えいきょうをうけ\nわざの　いりょくが　あがる。",
+    "translation": "The user brings down a giant flame.\nThis move is more powerful when\ninfluenced by an enormous thunderbolt."
+  },
+  {
+    "index": 559,
+    "key": "ORAS_Game_0016_0559",
+    "original": "きょだいな　いかずちを　たたきつける。\nきょだいな　ほのおの　えいきょうをうけ\nわざの　いりょくが　あがる。",
+    "translation": "The user throws down a giant thunderbolt.\nThis move is more powerful when\ninfluenced by an enormous flame."
+  },
+  {
+    "index": 560,
+    "key": "ORAS_Game_0016_0560",
+    "original": "くうちゅうから　あいてに　ダイブする。\nこのわざは　かくとうタイプと　どうじに\nひこうタイプでも　ある。",
+    "translation": "The user dives down onto the target\nfrom the sky. This move is Fighting\nand Flying type simultaneously."
+  },
+  {
+    "index": 561,
+    "key": "ORAS_Game_0016_0561",
+    "original": "かえした　タタミを　たてにして　じぶんや\nみかたへの　わざの　ダメージを　ふせぐ。\nへんかわざは　ふせぐことが　できない。",
+    "translation": "Using a pulled-up mat as a shield, the user\nprotects itself and its allies from damaging moves.\nThis does not stop status moves."
+  },
+  {
+    "index": 562,
+    "key": "ORAS_Game_0016_0562",
+    "original": "あいてに　むかって　ゲップを\nあびせて　ダメージを　あたえる。\nきのみを　たべないと　だせない。",
+    "translation": "The user lets out a damaging belch\nat the target. The user must eat a held\nBerry to use this move."
+  },
+  {
+    "index": 563,
+    "key": "ORAS_Game_0016_0563",
+    "original": "じめんを　たがやして　くさきが\nそだちやすいようにする。くさタイプの\nこうげきと　とくこうが　あがる。",
+    "translation": "Tilling the soil, the user makes it easier\nfor plants to grow. This raises the Attack\nand Sp. Atk stats of Grass-type Pokémon."
+  },
+  {
+    "index": 564,
+    "key": "ORAS_Game_0016_0564",
+    "original": "あいての　まわりに　ねばねばした\nネットを　はりめぐらせ　こうたいで\nでてきた　あいての　すばやさを　さげる。",
+    "translation": "The user weaves a sticky net around\nthe opposing team, which lowers their\nSpeed stat upon switching into battle."
+  },
+  {
+    "index": 565,
+    "key": "ORAS_Game_0016_0565",
+    "original": "この　わざを　つかって\nあいてを　たおすと\nこうげきが　ぐーんと　あがる。",
+    "translation": "When the user knocks out a target\nwith this move, the user’s Attack stat\nrises sharply."
+  },
+  {
+    "index": 566,
+    "key": "ORAS_Game_0016_0566",
+    "original": "１ターンめで　どこかに　きえて\n２ターンめに　あいてを　こうげきする。\nまもりを　むしして　こうげきできる。",
+    "translation": "The user vanishes somewhere, then strikes\nthe target on the next turn.\nThis move hits even if the target protects itself."
+  },
+  {
+    "index": 567,
+    "key": "ORAS_Game_0016_0567",
+    "original": "あいてを　ハロウィンに　さそう。\nあいての　タイプに\nゴーストタイプが　ついかされる。",
+    "translation": "The user takes the target trick-or-treating.\nThis adds Ghost type to the target’s type."
+  },
+  {
+    "index": 568,
+    "key": "ORAS_Game_0016_0568",
+    "original": "おたけびを　あげて\nあいてを　いかくし　あいての\nこうげきと　とくこうを　さげる。",
+    "translation": "Letting out a noble roar, the user\nintimidates the target and lowers\nits Attack and Sp. Atk stats."
+  },
+  {
+    "index": 569,
+    "key": "ORAS_Game_0016_0569",
+    "original": "でんきを　おびた　りゅうしを\nかくさんし　ノーマルタイプの　わざを\nでんきタイプに　してしまう。",
+    "translation": "The user disperses electrically charged\nparticles, which changes Normal-type\nmoves to Electric-type moves."
+  },
+  {
+    "index": 570,
+    "key": "ORAS_Game_0016_0570",
+    "original": "まわりにいる　ポケモン　ぜんいんに\nダメージ。　あたえた　ダメージの\nはんぶんを　じぶんが　かいふくする。",
+    "translation": "The user attacks everything around it.\nThe user’s HP is restored by half\nthe damage taken by those hit."
+  },
+  {
+    "index": 571,
+    "key": "ORAS_Game_0016_0571",
+    "original": "あいてに　もりののろいを　かける。\nのろいを　かけられた　あいては\nタイプに　くさタイプが　ついかされる。",
+    "translation": "The user puts a forest curse on the target.\nAfflicted targets are now Grass type as well."
+  },
+  {
+    "index": 572,
+    "key": "ORAS_Game_0016_0572",
+    "original": "はげしい　はなふぶきを　おこし\nまわりに　いるものに　こうげきして\nダメージを　あたえる。",
+    "translation": "The user stirs up a violent petal blizzard\nand attacks everything around it."
+  },
+  {
+    "index": 573,
+    "key": "ORAS_Game_0016_0573",
+    "original": "あいてを　きゅうげきに　ひやして\nこおり　じょうたいに　することが　ある。\nみずタイプにも　こうかばつぐんに　なる。",
+    "translation": "The user rapidly cools the target.\nThis may also leave the target frozen.\nThis move is super effective on Water types."
+  },
+  {
+    "index": 574,
+    "key": "ORAS_Game_0016_0574",
+    "original": "みわくの　なきごえを　だして　あいてに\nせいしんてきな　ダメージを　あたえる。\nこうげきは　かならず　めいちゅう　する。",
+    "translation": "Letting out a charming cry, the user does\nemotional damage to opposing Pokémon.\nThis attack never misses."
+  },
+  {
+    "index": 575,
+    "key": "ORAS_Game_0016_0575",
+    "original": "すてゼリフで　あいてを　いかくし\nこうげきと　とくこうを　さげたのち\nひかえの　ポケモンと　いれかわる。",
+    "translation": "With a parting threat, the user lowers\nthe target’s Attack and Sp. Atk stats.\nThen it switches with a party Pokémon."
+  },
+  {
+    "index": 576,
+    "key": "ORAS_Game_0016_0576",
+    "original": "あいてに　かかっている\nすべての　のうりょくへんかを\nひっくりかえして　ぎゃくにする。",
+    "translation": "All stat changes affecting the target\nturn topsy-turvy and become the\nopposite of what they were."
+  },
+  {
+    "index": 577,
+    "key": "ORAS_Game_0016_0577",
+    "original": "キッスによって　あいてから　ＨＰを\nすいとる。あたえた　ダメージの\nはんぶんいじょう　ＨＰを　かいふくする。",
+    "translation": "The user steals the target’s energy with a kiss.\nThe user’s HP is restored by over half\nof the damage taken by the target."
+  },
+  {
+    "index": 578,
+    "key": "ORAS_Game_0016_0578",
+    "original": "ふしぎな　ちからを　つかって\nみかたへの　へんかわざを　ふせぐ。\nダメージわざは　うけてしまう。",
+    "translation": "The user protects itself and its allies from\nstatus moves with a mysterious power.\nThis does not stop moves that do damage."
+  },
+  {
+    "index": 579,
+    "key": "ORAS_Game_0016_0579",
+    "original": "ふしぎな　ちからを　つかって\nばにいる　くさタイプの　ポケモン\nぜんいんの　ぼうぎょを　あげる。",
+    "translation": "The user raises the Defense stat\nof all Grass-type Pokémon in battle\nwith a mysterious power."
+  },
+  {
+    "index": 580,
+    "key": "ORAS_Game_0016_0580",
+    "original": "５ターンの　あいだ　あしもとを\nグラスフィールドにする。　じめんにいる\nポケモンは　まいターン　かいふくする。",
+    "translation": "The user turns the ground under everyone’s feet\nto grass for five turns. This restores the HP of\nPokémon on the ground a little every turn."
+  },
+  {
+    "index": 581,
+    "key": "ORAS_Game_0016_0581",
+    "original": "５ターンの　あいだ　あしもとを\nミストフィールドにする。　じめんにいると\nじょうたいいじょうに　ならない。",
+    "translation": "The user covers the ground under everyone’s feet\nwith mist for five turns. This protects Pokémon\non the ground from status conditions."
+  },
+  {
+    "index": 582,
+    "key": "ORAS_Game_0016_0582",
+    "original": "あいてが　わざを　だすまえに\nそうでん　すると　そのターン\nあいての　わざは　でんきタイプになる。",
+    "translation": "If the target is electrified before it uses\na move during that turn, the target’s\nmove becomes Electric type."
+  },
+  {
+    "index": 583,
+    "key": "ORAS_Game_0016_0583",
+    "original": "あいてに　じゃれついて\nこうげきする。　あいての\nこうげきを　さげる　ことがある。",
+    "translation": "The user plays rough with the target\nand attacks it. This may also lower\nthe target’s Attack stat."
+  },
+  {
+    "index": 584,
+    "key": "ORAS_Game_0016_0584",
+    "original": "ようせいのかぜを　おこし\nあいてに　ふきつけて　こうげきする。\n",
+    "translation": "The user stirs up a fairy wind\nand strikes the target with it."
+  },
+  {
+    "index": 585,
+    "key": "ORAS_Game_0016_0585",
+    "original": "つきの　パワーを　かりて\nあいてを　こうげきする。　あいての\nとくこうを　さげる　ことがある。",
+    "translation": "Borrowing the power of the moon,\nthe user attacks the target.\nThis may also lower the target’s Sp. Atk stat."
+  },
+  {
+    "index": 586,
+    "key": "ORAS_Game_0016_0586",
+    "original": "すさまじい　ばくおんの\nはかいりょくに　よって\nまわりに　いるものを　こうげきする。",
+    "translation": "The user attacks everything around it\nwith the destructive power of a terrible,\nexplosive sound."
+  },
+  {
+    "index": 587,
+    "key": "ORAS_Game_0016_0587",
+    "original": "ロックを　かけることによって\nつぎのターン　すべての\nポケモンを　にげられなくする。",
+    "translation": "By locking down the battlefield,\nthe user keeps all Pokémon from\nfleeing during the next turn."
+  },
+  {
+    "index": 588,
+    "key": "ORAS_Game_0016_0588",
+    "original": "あいての　こうげきを　ふせぐと　どうじに\nぼうぎょたいせいになる。　ふれた\nあいての　こうげきを　がくっと　さげる。",
+    "translation": "The user takes a defensive stance while it protects\nitself from damage. It also harshly lowers the Attack\nstat of any attacker who makes direct contact."
+  },
+  {
+    "index": 589,
+    "key": "ORAS_Game_0016_0589",
+    "original": "あいてと　なかよくなって\nたたかう　きりょくを　うしなわせ\nあいての　こうげきを　さげる。",
+    "translation": "The user and the target become friends,\nand the target loses its will to fight.\nThis lowers the target’s Attack stat."
+  },
+  {
+    "index": 590,
+    "key": "ORAS_Game_0016_0590",
+    "original": "ないしょばなしを　することで　あいての\nしゅうちゅうりょくを　うしなわせ\nあいての　とくこうを　さげる。",
+    "translation": "The user tells the target a secret, and the target\nloses its ability to concentrate. This lowers\nthe target’s Sp. Atk stat."
+  },
+  {
+    "index": 591,
+    "key": "ORAS_Game_0016_0591",
+    "original": "ダイヤの　あらしを　まきおこし\nダメージを　あたえる。　じぶんの\nぼうぎょを　あげることが　ある。",
+    "translation": "The user whips up a storm of diamonds\nto damage opposing Pokémon. This may\nalso raise the user’s Defense stat."
+  },
+  {
+    "index": 592,
+    "key": "ORAS_Game_0016_0592",
+    "original": "ものすごく　あつい　じょうきを\nあいてに　あびせる。\nあいては　やけどする　ことがある。",
+    "translation": "The user immerses the target in superheated steam.\nThis may also leave the target with a burn."
+  },
+  {
+    "index": 593,
+    "key": "ORAS_Game_0016_0593",
+    "original": "いじげんホールで　とつぜん　あいての\nまよこに　あらわれ　こうげきする。\nまもるや　みきりも　むし　できる。",
+    "translation": "Using a hyperspace hole, the user appears\nright next to the target and strikes. This\nalso hits a target using Protect or Detect."
+  },
+  {
+    "index": 594,
+    "key": "ORAS_Game_0016_0594",
+    "original": "ねんえきで　できた　しゅりけんを\n２ー５かいの　あいだ　れんぞくで　だす。\nかならず　せんせい　こうげき　できる。",
+    "translation": "The user hits the target with throwing\nstars two to five times in a row.\nThis move always goes first."
+  },
+  {
+    "index": 595,
+    "key": "ORAS_Game_0016_0595",
+    "original": "くちから　はきだす　とくべつ\nあつい　ほのおで　こうげきする。\nあいての　とくこうを　さげる。",
+    "translation": "The user attacks by breathing\na special, hot fire. This also\nlowers the target’s Sp. Atk stat."
+  },
+  {
+    "index": 596,
+    "key": "ORAS_Game_0016_0596",
+    "original": "あいての　こうげきを　ふせぐと\nどうじに　ふれた　あいての\nたいりょくを　けずって　しまう。",
+    "translation": "In addition to protecting the user from attacks,\nthis move also damages any attacker who\nmakes direct contact."
+  },
+  {
+    "index": 597,
+    "key": "ORAS_Game_0016_0597",
+    "original": "ふしぎな　アロマの　かおりによって\nみかたの　とくぼうを　あげる。\n",
+    "translation": "The user raises the Sp. Def stat of an ally\nPokémon by using a mysterious aroma."
+  },
+  {
+    "index": 598,
+    "key": "ORAS_Game_0016_0598",
+    "original": "からだから　かいでんぱを　はなち\nあいてに　あびせる　ことによって\nとくこうを　がくっと　さげる。",
+    "translation": "The user’s body generates an eerie impulse.\nExposing the target to it harshly lowers\nthe target’s Sp. Atk stat."
+  },
+  {
+    "index": 599,
+    "key": "ORAS_Game_0016_0599",
+    "original": "とくしゅな　どくえきを　あびせかける。\nどく　じょうたいの　あいては\nこうげき　とくこう　すばやさが　さがる。",
+    "translation": "Opposing Pokémon are drenched in an odd\npoisonous liquid. This lowers the Attack,\nSp. Atk, and Speed stats of a poisoned target."
+  },
+  {
+    "index": 600,
+    "key": "ORAS_Game_0016_0600",
+    "original": "ふんじんを　あびせた　あいてが\nほのおわざを　つかうと\nばくはつして　ダメージを　あたえる。",
+    "translation": "The user covers the target in a powder\nthat explodes and damages the target\nif it uses a Fire-type move."
+  },
+  {
+    "index": 601,
+    "key": "ORAS_Game_0016_0601",
+    "original": "１ターンめで　エネルギーを\nきゅうしゅうし　２ターンめに　とくこう\nとくぼう　すばやさを　ぐーんと　あげる。",
+    "translation": "The user absorbs energy and sharply raises\nits Sp. Atk, Sp. Def, and Speed stats\non the next turn."
+  },
+  {
+    "index": 602,
+    "key": "ORAS_Game_0016_0602",
+    "original": "じばを　そうさ　することによって\nとくせい　プラスと　マイナスの\nぼうぎょ　とくぼうが　あがる。",
+    "translation": "The user manipulates magnetic fields,\nwhich raises the Defense and Sp. Def stats\nof ally Pokémon with the Plus or Minus Ability."
+  },
+  {
+    "index": 603,
+    "key": "ORAS_Game_0016_0603",
+    "original": "ハッピータイムの　わざを　つかうと\nせんとうの　あとで　もらえる\nおかねが　ばいになる。",
+    "translation": "Using Happy Hour doubles\nthe amount of prize money\nreceived after battle."
+  },
+  {
+    "index": 604,
+    "key": "ORAS_Game_0016_0604",
+    "original": "５ターンの　あいだ　あしもとを\nエレキフィールドにする。　じめんにいる\nポケモンは　ねむらなくなる。",
+    "translation": "The user electrifies the ground under\neveryone’s feet for five turns.\nPokémon on the ground no longer fall asleep."
+  },
+  {
+    "index": 605,
+    "key": "ORAS_Game_0016_0605",
+    "original": "きょうりょくな　ひかりを　はなち\nあいてに　ダメージを　あたえる。\n",
+    "translation": "The user damages opposing Pokémon\nby emitting a powerful flash."
+  },
+  {
+    "index": 606,
+    "key": "ORAS_Game_0016_0606",
+    "original": "ポケモンが　とっても\nハッピーな　あなたのことを\nおいわい　してくれる。",
+    "translation": "The Pokémon congratulates\nyou on your special day!"
+  },
+  {
+    "index": 607,
+    "key": "ORAS_Game_0016_0607",
+    "original": "みかたの　ポケモン　どうしが\nてをつなぐ。　とっても　しあわせな\nきもちに　なれる。",
+    "translation": "The user and an ally hold hands.\nThis makes them very happy."
+  },
+  {
+    "index": 608,
+    "key": "ORAS_Game_0016_0608",
+    "original": "つぶらなひとみで　あいてを　みつめて\nこうげきを　さげる。\nかならず　せんせい　こうげき　できる。",
+    "translation": "The user stares at the target with its baby-doll\neyes, which lowers its Attack stat. This move\nalways goes first."
+  },
+  {
+    "index": 609,
+    "key": "ORAS_Game_0016_0609",
+    "original": "でんきを　おびた　ほっぺを\nすりつけて　こうげき。\nあいてを　まひ　じょうたいに　する。",
+    "translation": "The user attacks by nuzzling its electrified\ncheeks against the target. This also leaves\nthe target with paralysis."
+  },
+  {
+    "index": 610,
+    "key": "ORAS_Game_0016_0610",
+    "original": "てかげん　した　こうげきで\nあいての　ＨＰを\nかならず　１だけ　のこす。",
+    "translation": "The user holds back when it attacks\nand the target is left with at least 1 HP."
+  },
+  {
+    "index": 611,
+    "key": "ORAS_Game_0016_0611",
+    "original": "４ー５ターンの　あいだ　あいてに\nまとわりついて　こうげきする。\nそのあいだ　あいては　にげられない。",
+    "translation": "The target is infested and attacked for\nfour to five turns.\nThe target can’t flee during this time."
+  },
+  {
+    "index": 612,
+    "key": "ORAS_Game_0016_0612",
+    "original": "くりかえし　うつことで\nだんだん　こぶしが　かたくなる。\nあいてに　あてると　こうげきが　あがる。",
+    "translation": "Striking opponents over and over makes\nthe user’s fists harder.\nHitting a target raises the Attack stat."
+  },
+  {
+    "index": 613,
+    "key": "ORAS_Game_0016_0613",
+    "original": "ねらいを　さだめた　あいてから　ＨＰを\nすいとる。あたえた　ダメージの\nはんぶんいじょう　ＨＰを　かいふくする。",
+    "translation": "The user absorbs its target’s HP.\nThe user’s HP is restored by over half\nof the damage taken by the target."
+  },
+  {
+    "index": 614,
+    "key": "ORAS_Game_0016_0614",
+    "original": "ういている　ポケモンにも　あたる。\nういていた　あいては\nうちおとされて　じめんに　おちる。",
+    "translation": "This move also hits opposing Pokémon\nthat are in the air. Those Pokémon are\nknocked down to the ground."
+  },
+  {
+    "index": 615,
+    "key": "ORAS_Game_0016_0615",
+    "original": "ちをはう　なみによって　こうげき。\nなみに　まきこまれた　あいては\nせんとうから　にげられなくなる。",
+    "translation": "The user attacks with a wave\nthat crawls along the ground.\nThose hit can’t flee from battle."
+  },
+  {
+    "index": 616,
+    "key": "ORAS_Game_0016_0616",
+    "original": "だいちの　パワーを　あつめ\nちからを　あいてに　しゅうちゅう\nさせて　ダメージを　あたえる。",
+    "translation": "The user gathers the energy of the land\nand focuses that power on opposing\nPokémon to damage them."
+  },
+  {
+    "index": 617,
+    "key": "ORAS_Game_0016_0617",
+    "original": "えいえんのはな　の　パワーを　かりて\nきょうりょくな　こうせんを　うちだす。\nじぶんも　かなりの　ダメージを　うける。",
+    "translation": "Drawing power from the Eternal Flower,\nthe user fires a powerful beam of light.\nThis also damages the user quite a lot."
+  },
+  {
+    "index": 618,
+    "key": "ORAS_Game_0016_0618",
+    "original": "あおく　かがやく　むすうの　こうせんで\nあいてを　こうげきする。",
+    "translation": "The user attacks opposing Pokémon with countless\nbeams of light that glow a deep and brilliant blue."
+  },
+  {
+    "index": 619,
+    "key": "ORAS_Game_0016_0619",
+    "original": "だいちの　ちからを　やいばに　かえて\nあいてを　こうげきする。",
+    "translation": "The user attacks opposing Pokémon by manifesting\nthe power of the land in fearsome blades of stone."
+  },
+  {
+    "index": 620,
+    "key": "ORAS_Game_0016_0620",
+    "original": "おおぞらから　きゅうそくらっか　して\nあいてを　こうげきする。\nじぶんの　ぼうぎょと　とくぼうが　さがる。",
+    "translation": "After soaring upward, the user attacks its target by\ndropping out of the sky at high speeds, although it\nlowers its own Defense and Sp. Def in the process."
+  },
+  {
+    "index": 621,
+    "key": "ORAS_Game_0016_0621",
+    "original": "たくさんの　うでを　つかって　まもるや\nみきりを　むしした　れんぞくこうげき。\nじぶんの　ぼうぎょが　さがる。",
+    "translation": "Using its many arms, the user unleashes a barrage of\nattacks that ignore the effects of moves like Protect\nand Detect. This attack lowers the user’s Defense."
+  }
+]

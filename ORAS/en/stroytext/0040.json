@@ -1,0 +1,62 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Story_0040_0000",
+    "original": "あなたは……？",
+    "translation": "Oh, hello.\nYou are?"
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Story_0040_0001",
+    "original": "[VAR 0100(0000)]さん　というのですか\nあなた　トレーナー　なんですね\\c\nということは　あたしの　つくった\nあずかりシステム　つかってますね？\\c\nだって　つかいたいから\nパソコンの　まえに　いる　あたしに\\r\nはなしかけてきた　という　わけですよね\\r\nかんたんな　すいり　です",
+    "translation": "OK, you’re [VAR 0100(0000)].\nI can see that you’re a Trainer.\\c\nSo that means you use the Pokémon\nStorage System I developed.\\c\nHow I arrived at that conclusion is\na simple deductive process.\\c\nYou spoke to me because you wanted\nto access something on this PC."
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Story_0040_0002",
+    "original": "あっ　あたし　マユミ　といいます\\c\nあずかりシステムを　つかっている\nトレーナーに　あえて　すごく　うれしいです\\c\nよかったら　あたしの　いえにも\nあそびに　きてください\\r\n１１４ばんどうろに　ありますから",
+    "translation": "Oh, I’m sorry. I’m Lanette.\\c\nHonestly, I’m glad to meet you. It’s\ngreat you’re using the Storage System.\\c\nIf you could, please visit me at home.\nMy house is on Route 114."
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Story_0040_0003",
+    "original": "おおむかしの　ポケモンって\nどんな　すがた　だったのかしら？\\c\nこの　まちの　はずれにいる\nかせきマニアなら　おしえてくれるかも",
+    "translation": "I wonder what Pokémon looked like\nlong, long ago.\\c\nMaybe the Fossil Maniac at the edge\nof town will know."
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Story_0040_0004",
+    "original": "この　ハジツゲの　はたけ　ではな\nかざんばいの　なかでも　そだつような\\r\nじょうぶな　きの　なえを　うえてるんじゃ",
+    "translation": "In the fields of Fallarbor, we plant\nseedlings of hardy trees that thrive\\r\neven in volcanic ash."
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Story_0040_0005",
+    "original": "へー……　こうすれば\nやせいの　ポケモン　すぐ　でてくるのか\\r\nじゃ　これは　もう　いらないな",
+    "translation": "Oh... I see.\nThat’s how you attract wild Pokémon.\\r\nThen I don’t need this anymore."
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Story_0040_0006",
+    "original": "よかったら　これ　つかってみる？",
+    "translation": "Give it a try if you like."
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Story_0040_0007",
+    "original": "ポケモンジャーナル　よんどけば\nいろいろ　おとくだね\\c\nあまいミツなら　まだ　いえに　あるから\nあした　また　もってくるよ",
+    "translation": "The Aha! Pokémon Journal gives us a lot of\nuseful information, doesn’t it?\\c\nBy the way, I have more Honey at home,\nso I’ll bring some more tomorrow."
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Story_0040_0008",
+    "original": "やあ\nあまいミツなら　まだ　あまってるから\\r\nどーぞ",
+    "translation": "Hi!\nI still have some Honey,\\r\nso take this."
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Story_0040_0009",
+    "original": "しって　なるほど　ポケモンジャーナル\\c\nきみは　ポケモンのわざ\nあまいかおりを　しっているカナ！？\\c\nくさむらで　つかえば\nむれで　ポケモンが　でてきちゃうゾ！？",
+    "translation": "Aha! Pokémon Journal\\c\nDo you know the Pokémon move\ncalled Sweet Scent?\\c\nIf you use it in tall grass, Pokémon\ncome out in a horde!"
+  }
+]

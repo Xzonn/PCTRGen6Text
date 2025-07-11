@@ -1,0 +1,1154 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Game_0036_0000",
+    "original": "―\n―",
+    "translation": "―\n―"
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Game_0036_0001",
+    "original": "くさくて　あいてが\nひるむ　ことがある。",
+    "translation": "臭くて　相手が\nひるむ　ことがある。"
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Game_0036_0002",
+    "original": "せんとうに　でると\nあめを　ふらす。",
+    "translation": "戦闘に　でると\n雨を　降らす。"
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Game_0036_0003",
+    "original": "ちょっとずつ\nすばやく　なっていく。",
+    "translation": "ちょっとずつ\n素早く　なっていく。"
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Game_0036_0004",
+    "original": "あいての　こうげきが\nきゅうしょに　あたらない。",
+    "translation": "相手の　攻撃が\n急所に　当たらない。"
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Game_0036_0005",
+    "original": "いちげきで\nたおされない。",
+    "translation": "一撃で　倒されない。\n"
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Game_0036_0006",
+    "original": "だれも　ばくはつが\nできなくなる。",
+    "translation": "だれも　爆発が\nできなくなる。"
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Game_0036_0007",
+    "original": "まひ　じょうたいに\nならない。",
+    "translation": "まひ状態に\nならない。"
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Game_0036_0008",
+    "original": "すなあらしで\nかいひりつが　あがる。",
+    "translation": "砂あらしで\n回避率が　あがる。"
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Game_0036_0009",
+    "original": "さわった　あいてを\nまひさせる　ことがある。",
+    "translation": "触った　相手を\nまひさせる　ことがある。"
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Game_0036_0010",
+    "original": "でんきを　うけると\nかいふくする。",
+    "translation": "でんきを　受けると\n回復する。"
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Game_0036_0011",
+    "original": "みずを　うけると\nかいふくする。",
+    "translation": "みずを　受けると\n回復する。"
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Game_0036_0012",
+    "original": "メロメロや　ちょうはつ\nじょうたいに　ならない。",
+    "translation": "メロメロや　ちょうはつ\n状態に　ならない。"
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Game_0036_0013",
+    "original": "てんきの　えいきょうが\nなくなる。",
+    "translation": "天気の　影響が\nなくなる。"
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Game_0036_0014",
+    "original": "わざの　めいちゅうりつが\nあがる。",
+    "translation": "技の　命中率が\nあがる。"
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Game_0036_0015",
+    "original": "ねむり　じょうたいに\nならない。",
+    "translation": "ねむり状態に\nならない。"
+  },
+  {
+    "index": 16,
+    "key": "ORAS_Game_0036_0016",
+    "original": "うけた　わざの　タイプに\nへんかする。",
+    "translation": "受けた　技の　タイプに\n変化する。"
+  },
+  {
+    "index": 17,
+    "key": "ORAS_Game_0036_0017",
+    "original": "どく　じょうたいに\nならない。",
+    "translation": "どく状態に\nならない。"
+  },
+  {
+    "index": 18,
+    "key": "ORAS_Game_0036_0018",
+    "original": "ほのおを　うけると\nほのおわざが　つよくなる。",
+    "translation": "ほのおを　受けると\nほのお技が　強くなる。"
+  },
+  {
+    "index": 19,
+    "key": "ORAS_Game_0036_0019",
+    "original": "わざの　ついかこうかを\nうけない。",
+    "translation": "技の　追加効果を\n受けない。"
+  },
+  {
+    "index": 20,
+    "key": "ORAS_Game_0036_0020",
+    "original": "こんらん　じょうたいに\nならない。",
+    "translation": "混乱状態に\nならない。"
+  },
+  {
+    "index": 21,
+    "key": "ORAS_Game_0036_0021",
+    "original": "いれかえさせる　わざや\nどうぐが　きかない。",
+    "translation": "入れ替えさせる　技や\n道具が　効かない。"
+  },
+  {
+    "index": 22,
+    "key": "ORAS_Game_0036_0022",
+    "original": "あいての　こうげきを\nさげる。",
+    "translation": "相手の　攻撃を\nさげる。"
+  },
+  {
+    "index": 23,
+    "key": "ORAS_Game_0036_0023",
+    "original": "あいての　かげをふみ\nにげられなくする。",
+    "translation": "相手の　影をふみ\n逃げられなくする。"
+  },
+  {
+    "index": 24,
+    "key": "ORAS_Game_0036_0024",
+    "original": "ふれた　あいてを\nキズつける。",
+    "translation": "触れた　相手を\nキズつける。"
+  },
+  {
+    "index": 25,
+    "key": "ORAS_Game_0036_0025",
+    "original": "こうかばつぐん　しか\nあたらない。",
+    "translation": "効果バツグン　しか\n当たらない。"
+  },
+  {
+    "index": 26,
+    "key": "ORAS_Game_0036_0026",
+    "original": "じめんタイプの　わざを\nうけない。",
+    "translation": "じめんタイプの　技を\n受けない。"
+  },
+  {
+    "index": 27,
+    "key": "ORAS_Game_0036_0027",
+    "original": "ふれると　どく　まひ\nねむりに　することがある。",
+    "translation": "触れると　どく　まひ\nねむりに　することがある。"
+  },
+  {
+    "index": 28,
+    "key": "ORAS_Game_0036_0028",
+    "original": "どく　まひ　やけどを\nあいてに　うつす。",
+    "translation": "どく　まひ　やけどを\n相手に　うつす。"
+  },
+  {
+    "index": 29,
+    "key": "ORAS_Game_0036_0029",
+    "original": "あいてに　のうりょくを\nさげられない。",
+    "translation": "相手に　能力を\nさげられない。"
+  },
+  {
+    "index": 30,
+    "key": "ORAS_Game_0036_0030",
+    "original": "じょうたい　いじょうが\nひっこむと　なおる。",
+    "translation": "状態異常が\nひっこむと　治る。"
+  },
+  {
+    "index": 31,
+    "key": "ORAS_Game_0036_0031",
+    "original": "でんきを　よびこんで\nとくこうを　あげる。",
+    "translation": "でんきを　呼び込んで\n特攻を　あげる。"
+  },
+  {
+    "index": 32,
+    "key": "ORAS_Game_0036_0032",
+    "original": "わざの　ついかこうかが\nでやすい。",
+    "translation": "技の　追加効果が\nでやすい。"
+  },
+  {
+    "index": 33,
+    "key": "ORAS_Game_0036_0033",
+    "original": "あめのとき　すばやさが\nあがる。",
+    "translation": "雨のとき　素早さが\nあがる。"
+  },
+  {
+    "index": 34,
+    "key": "ORAS_Game_0036_0034",
+    "original": "はれのとき　すばやさが\nあがる。",
+    "translation": "晴れのとき　素早さが\nあがる。"
+  },
+  {
+    "index": 35,
+    "key": "ORAS_Game_0036_0035",
+    "original": "やせいの　ポケモンに\nそうぐう　しやすくなる。",
+    "translation": "野生の　ポケモンに\n遭遇しやすくなる。"
+  },
+  {
+    "index": 36,
+    "key": "ORAS_Game_0036_0036",
+    "original": "あいてと　おなじ\nとくせいに　なる。",
+    "translation": "相手と　同じ\n特性に　なる。"
+  },
+  {
+    "index": 37,
+    "key": "ORAS_Game_0036_0037",
+    "original": "ぶつり　こうげきの\nいりょくが　あがる。",
+    "translation": "物理攻撃の\n威力が　あがる。"
+  },
+  {
+    "index": 38,
+    "key": "ORAS_Game_0036_0038",
+    "original": "ふれた　あいてに　どくを\nおわせる　ことがある。",
+    "translation": "触れた　相手に　どくを\nおわせる　ことがある。"
+  },
+  {
+    "index": 39,
+    "key": "ORAS_Game_0036_0039",
+    "original": "ひるまない。\n",
+    "translation": "ひるまない。\n"
+  },
+  {
+    "index": 40,
+    "key": "ORAS_Game_0036_0040",
+    "original": "こおり　じょうたいに\nならない。",
+    "translation": "こおり状態に\nならない。"
+  },
+  {
+    "index": 41,
+    "key": "ORAS_Game_0036_0041",
+    "original": "やけど　じょうたいに\nならない。",
+    "translation": "やけど状態に\nならない。"
+  },
+  {
+    "index": 42,
+    "key": "ORAS_Game_0036_0042",
+    "original": "はがねの　ポケモンを\nにげられなくする。",
+    "translation": "はがねの　ポケモンを\n逃げられなくする。"
+  },
+  {
+    "index": 43,
+    "key": "ORAS_Game_0036_0043",
+    "original": "おとの　わざを\nうけない。",
+    "translation": "音の　技を\n受けない。"
+  },
+  {
+    "index": 44,
+    "key": "ORAS_Game_0036_0044",
+    "original": "あめのとき　すこしずつ\nＨＰを　かいふくする。",
+    "translation": "雨のとき　少しずつ\nＨＰを　回復する。"
+  },
+  {
+    "index": 45,
+    "key": "ORAS_Game_0036_0045",
+    "original": "せんとうで　すなあらしを\nおこす。",
+    "translation": "戦闘で　砂あらしを\nおこす。"
+  },
+  {
+    "index": 46,
+    "key": "ORAS_Game_0036_0046",
+    "original": "あいての　つかう　わざの\nＰＰを　おおく　へらす。",
+    "translation": "相手の　使う　技の\nＰＰを　多く　減らす。"
+  },
+  {
+    "index": 47,
+    "key": "ORAS_Game_0036_0047",
+    "original": "ほのおと　こおりタイプの\nわざに　つよい。",
+    "translation": "ほのおと　こおりタイプの\n技に　強い。"
+  },
+  {
+    "index": 48,
+    "key": "ORAS_Game_0036_0048",
+    "original": "おきるのが　はやくなる。\n",
+    "translation": "起きるのが　早くなる。\n"
+  },
+  {
+    "index": 49,
+    "key": "ORAS_Game_0036_0049",
+    "original": "ふれた　あいてを　やけど\nさせることがある。",
+    "translation": "触れた　相手を　やけど\nさせることがある。"
+  },
+  {
+    "index": 50,
+    "key": "ORAS_Game_0036_0050",
+    "original": "やせいの　ポケモンから\nかならず　にげられる。",
+    "translation": "野生の　ポケモンから\n必ず　逃げられる。"
+  },
+  {
+    "index": 51,
+    "key": "ORAS_Game_0036_0051",
+    "original": "めいちゅうりつを\nさげられない。",
+    "translation": "命中率を\nさげられない。"
+  },
+  {
+    "index": 52,
+    "key": "ORAS_Game_0036_0052",
+    "original": "あいてに　こうげきを\nさげられない。",
+    "translation": "相手に　攻撃を\nさげられない。"
+  },
+  {
+    "index": 53,
+    "key": "ORAS_Game_0036_0053",
+    "original": "どうぐを　ひろってくる\nことが　ある。",
+    "translation": "道具を　拾ってくる\nことが　ある。"
+  },
+  {
+    "index": 54,
+    "key": "ORAS_Game_0036_0054",
+    "original": "こうげきが　れんぞくで\nだせない。",
+    "translation": "攻撃が　連続で\nだせない。"
+  },
+  {
+    "index": 55,
+    "key": "ORAS_Game_0036_0055",
+    "original": "こうげきは　たかいが\nはずれやすい。",
+    "translation": "攻撃は　たかいが\nはずれやすい。"
+  },
+  {
+    "index": 56,
+    "key": "ORAS_Game_0036_0056",
+    "original": "ふれると　メロメロに\nすることがある。",
+    "translation": "触れると　メロメロに\nすることがある。"
+  },
+  {
+    "index": 57,
+    "key": "ORAS_Game_0036_0057",
+    "original": "プラスかマイナスがいると\nとくこうが　あがる。",
+    "translation": "プラスかマイナスがいると\n特攻が　あがる。"
+  },
+  {
+    "index": 58,
+    "key": "ORAS_Game_0036_0058",
+    "original": "プラスかマイナスがいると\nとくこうが　あがる。",
+    "translation": "プラスかマイナスがいると\n特攻が　あがる。"
+  },
+  {
+    "index": 59,
+    "key": "ORAS_Game_0036_0059",
+    "original": "てんきで　ポワルンが\nへんかする。",
+    "translation": "天気で　ポワルンが\n変化する。"
+  },
+  {
+    "index": 60,
+    "key": "ORAS_Game_0036_0060",
+    "original": "ねんちゃくして\nどうぐを　まもる。",
+    "translation": "ねんちゃくして\n道具を　守る。"
+  },
+  {
+    "index": 61,
+    "key": "ORAS_Game_0036_0061",
+    "original": "じょうたい　いじょうを\nなおす　ことがある。",
+    "translation": "状態異常を\n治すことが　ある。"
+  },
+  {
+    "index": 62,
+    "key": "ORAS_Game_0036_0062",
+    "original": "じょうたい　いじょうで\nこうげきが　あがる。",
+    "translation": "状態異常で\n攻撃が　あがる。"
+  },
+  {
+    "index": 63,
+    "key": "ORAS_Game_0036_0063",
+    "original": "じょうたい　いじょうで\nぼうぎょが　あがる。",
+    "translation": "状態異常で\n防御が　あがる。"
+  },
+  {
+    "index": 64,
+    "key": "ORAS_Game_0036_0064",
+    "original": "すいとった　あいての\nＨＰを　へらす。",
+    "translation": "吸いとった　相手の\nＨＰを　減らす。"
+  },
+  {
+    "index": 65,
+    "key": "ORAS_Game_0036_0065",
+    "original": "ピンチのとき　くさの\nいりょくが　あがる。",
+    "translation": "ピンチのとき　くさの\n威力が　あがる。"
+  },
+  {
+    "index": 66,
+    "key": "ORAS_Game_0036_0066",
+    "original": "ピンチのとき　ほのおの\nいりょくが　あがる。",
+    "translation": "ピンチのとき　ほのおの\n威力が　あがる。"
+  },
+  {
+    "index": 67,
+    "key": "ORAS_Game_0036_0067",
+    "original": "ピンチのとき　みずの\nいりょくが　あがる。",
+    "translation": "ピンチのとき　みずの\n威力が　あがる。"
+  },
+  {
+    "index": 68,
+    "key": "ORAS_Game_0036_0068",
+    "original": "ピンチのとき　むしの\nいりょくが　あがる。",
+    "translation": "ピンチのとき　むしの\n威力が　あがる。"
+  },
+  {
+    "index": 69,
+    "key": "ORAS_Game_0036_0069",
+    "original": "ぶつかっても\nはんどうを　うけない。",
+    "translation": "ぶつかっても\n反動を　受けない。"
+  },
+  {
+    "index": 70,
+    "key": "ORAS_Game_0036_0070",
+    "original": "せんとうに　でると\nひざしが　つよくなる。",
+    "translation": "戦闘に　でると\n日差しが　強くなる。"
+  },
+  {
+    "index": 71,
+    "key": "ORAS_Game_0036_0071",
+    "original": "せんとうで　あいてを\nにげられなくする。",
+    "translation": "戦闘で　相手を\n逃げられなくする。"
+  },
+  {
+    "index": 72,
+    "key": "ORAS_Game_0036_0072",
+    "original": "ねむり　じょうたいに\nならない。",
+    "translation": "ねむり状態に\nならない。"
+  },
+  {
+    "index": 73,
+    "key": "ORAS_Game_0036_0073",
+    "original": "あいてに　のうりょくを\nさげられない。",
+    "translation": "相手に　能力を\nさげられない。"
+  },
+  {
+    "index": 74,
+    "key": "ORAS_Game_0036_0074",
+    "original": "ぶつり　こうげきの\nいりょくが　あがる。",
+    "translation": "物理攻撃の\n威力が　あがる。"
+  },
+  {
+    "index": 75,
+    "key": "ORAS_Game_0036_0075",
+    "original": "あいての　こうげきが\nきゅうしょに　あたらない。",
+    "translation": "相手の　攻撃が\n急所に　当たらない。"
+  },
+  {
+    "index": 76,
+    "key": "ORAS_Game_0036_0076",
+    "original": "てんきの　えいきょうが\nなくなる。",
+    "translation": "天気の　影響が\nなくなる。"
+  },
+  {
+    "index": 77,
+    "key": "ORAS_Game_0036_0077",
+    "original": "こんらん　していると\nかいひ　しやすくなる。",
+    "translation": "混乱していると\n回避しやすくなる。"
+  },
+  {
+    "index": 78,
+    "key": "ORAS_Game_0036_0078",
+    "original": "でんきを　うけると\nすばやさが　あがる。",
+    "translation": "でんきを　受けると\n素早さが　あがる。"
+  },
+  {
+    "index": 79,
+    "key": "ORAS_Game_0036_0079",
+    "original": "あいてと　せいべつが\nおなじだと　つよくなる。",
+    "translation": "相手と　性別が\n同じだと　強くなる。"
+  },
+  {
+    "index": 80,
+    "key": "ORAS_Game_0036_0080",
+    "original": "ひるむ　たびに\nすばやさが　あがる。",
+    "translation": "ひるむ　たびに\n素早さが　あがる。"
+  },
+  {
+    "index": 81,
+    "key": "ORAS_Game_0036_0081",
+    "original": "てんきが　あられのとき\nかいひりつが　あがる。",
+    "translation": "天気が　あられのとき\n回避率が　あがる。"
+  },
+  {
+    "index": 82,
+    "key": "ORAS_Game_0036_0082",
+    "original": "きのみを　いつもより\nはやく　つかう。",
+    "translation": "きのみを　いつもより\n早く　使う。"
+  },
+  {
+    "index": 83,
+    "key": "ORAS_Game_0036_0083",
+    "original": "きゅうしょに　うけると\nこうげきが　あがる。",
+    "translation": "急所に　受けると\n攻撃が　あがる。"
+  },
+  {
+    "index": 84,
+    "key": "ORAS_Game_0036_0084",
+    "original": "どうぐが　なくなると\nすばやさが　あがる。",
+    "translation": "道具が　なくなると\n素早さが　あがる。"
+  },
+  {
+    "index": 85,
+    "key": "ORAS_Game_0036_0085",
+    "original": "ほのおタイプの　こうげきの\nいりょくを　よわめる。",
+    "translation": "ほのおタイプの　攻撃の\n威力を　弱める。"
+  },
+  {
+    "index": 86,
+    "key": "ORAS_Game_0036_0086",
+    "original": "のうりょく　へんかが\nいつもより　はげしい。",
+    "translation": "能力　変化が\nいつもより　はげしい。"
+  },
+  {
+    "index": 87,
+    "key": "ORAS_Game_0036_0087",
+    "original": "あついと　ＨＰが　へる。\nみずで　ＨＰを　かいふく。",
+    "translation": "あついと　ＨＰが　減る。\nみずで　ＨＰを　回復。"
+  },
+  {
+    "index": 88,
+    "key": "ORAS_Game_0036_0088",
+    "original": "あいての　のうりょくを\nみて　つよさを　かえる。",
+    "translation": "相手の　能力を　みて\n強さを　変える。"
+  },
+  {
+    "index": 89,
+    "key": "ORAS_Game_0036_0089",
+    "original": "パンチを　つかう　わざの\nいりょくが　あがる。",
+    "translation": "パンチを　使う　技の\n威力が　あがる。"
+  },
+  {
+    "index": 90,
+    "key": "ORAS_Game_0036_0090",
+    "original": "どくじょうたいに　なると\nＨＰを　かいふくする。",
+    "translation": "どく状態に　なると\nＨＰを　回復する。"
+  },
+  {
+    "index": 91,
+    "key": "ORAS_Game_0036_0091",
+    "original": "タイプが　おなじ　わざの\nいりょくが　あがる。",
+    "translation": "タイプが　同じ　技の\n威力が　あがる。"
+  },
+  {
+    "index": 92,
+    "key": "ORAS_Game_0036_0092",
+    "original": "れんぞく　わざを\nたくさん　だせる。",
+    "translation": "連続技を\nたくさん　だせる。"
+  },
+  {
+    "index": 93,
+    "key": "ORAS_Game_0036_0093",
+    "original": "じょうたい　いじょうが\nあめの　とき　なおる。",
+    "translation": "状態異常が\n雨の　とき　治る。"
+  },
+  {
+    "index": 94,
+    "key": "ORAS_Game_0036_0094",
+    "original": "はれると　ＨＰが　へるが\nとくこうが　あがる。",
+    "translation": "晴れると　ＨＰが　減るが\n特攻が　あがる。"
+  },
+  {
+    "index": 95,
+    "key": "ORAS_Game_0036_0095",
+    "original": "じょうたい　いじょうで\nすばやさが　あがる。",
+    "translation": "状態異常で\n素早さが　あがる。"
+  },
+  {
+    "index": 96,
+    "key": "ORAS_Game_0036_0096",
+    "original": "だしたわざが　すべて\nノーマルタイプに　なる。",
+    "translation": "だした技が　すべて\nノーマルタイプに　なる。"
+  },
+  {
+    "index": 97,
+    "key": "ORAS_Game_0036_0097",
+    "original": "きゅうしょに　あてたとき\nいりょくが　あがる。",
+    "translation": "急所に　当てたとき\n威力が　あがる。"
+  },
+  {
+    "index": 98,
+    "key": "ORAS_Game_0036_0098",
+    "original": "こうげき　いがいでは\nダメージを　うけない。",
+    "translation": "攻撃　以外では\nダメージを　受けない。"
+  },
+  {
+    "index": 99,
+    "key": "ORAS_Game_0036_0099",
+    "original": "おたがいの　わざが\nかならず　あたる。",
+    "translation": "お互いの　技が\n必ず　当たる。"
+  },
+  {
+    "index": 100,
+    "key": "ORAS_Game_0036_0100",
+    "original": "あいてより　すばやくても\nこうどうが　おそくなる。",
+    "translation": "相手より　素早くても\n行動が　遅くなる。"
+  },
+  {
+    "index": 101,
+    "key": "ORAS_Game_0036_0101",
+    "original": "よわい　わざの\nいりょくが　あがる。",
+    "translation": "弱い　技の\n威力が　あがる。"
+  },
+  {
+    "index": 102,
+    "key": "ORAS_Game_0036_0102",
+    "original": "じょうたい　いじょうに\nはれのとき　ならない。",
+    "translation": "晴れのとき\n状態異常に　ならない。"
+  },
+  {
+    "index": 103,
+    "key": "ORAS_Game_0036_0103",
+    "original": "もっている　どうぐを\nつかうことが　できない。",
+    "translation": "持っている　道具を\n使うことが　できない。"
+  },
+  {
+    "index": 104,
+    "key": "ORAS_Game_0036_0104",
+    "original": "とくせいに　かんけいなく\nあいてに　わざを　だせる。",
+    "translation": "特性に　関係なく\n相手に　技を　だせる。"
+  },
+  {
+    "index": 105,
+    "key": "ORAS_Game_0036_0105",
+    "original": "あいての　きゅうしょに\nこうげきが　あたりやすい。",
+    "translation": "相手の　急所に\n攻撃が　当たりやすい。"
+  },
+  {
+    "index": 106,
+    "key": "ORAS_Game_0036_0106",
+    "original": "ひんしの　ときに　ふれた\nあいてに　ダメージ。",
+    "translation": "ひんしの　ときに　触れた\n相手に　ダメージ。"
+  },
+  {
+    "index": 107,
+    "key": "ORAS_Game_0036_0107",
+    "original": "あいての　もつ　きけんな\nわざを　さっちする。",
+    "translation": "相手の　持つ　危険な\n技を　察知する。"
+  },
+  {
+    "index": 108,
+    "key": "ORAS_Game_0036_0108",
+    "original": "あいての　もつ　わざを\nよみとることが　できる。",
+    "translation": "相手の　持つ　技を\n読み取ることが　できる。"
+  },
+  {
+    "index": 109,
+    "key": "ORAS_Game_0036_0109",
+    "original": "あいての　のうりょくの\nへんかを　むしする。",
+    "translation": "相手の　能力の\n変化を　無視する。"
+  },
+  {
+    "index": 110,
+    "key": "ORAS_Game_0036_0110",
+    "original": "こうかいまひとつ　のとき\nわざを　つよめる。",
+    "translation": "効果いまひとつ　のとき\n技を　強める。"
+  },
+  {
+    "index": 111,
+    "key": "ORAS_Game_0036_0111",
+    "original": "こうかばつぐん　のとき\nいりょくを　よわめる。",
+    "translation": "効果バツグン　のとき\n威力を　弱める。"
+  },
+  {
+    "index": 112,
+    "key": "ORAS_Game_0036_0112",
+    "original": "こうげきと　すばやさが\nしばらく　はんぶんになる。",
+    "translation": "攻撃と　素早さが\nしばらく　半分になる。"
+  },
+  {
+    "index": 113,
+    "key": "ORAS_Game_0036_0113",
+    "original": "ゴーストタイプに\nノーマルわざが　あたる。",
+    "translation": "ゴーストタイプに\nノーマル技が　当たる。"
+  },
+  {
+    "index": 114,
+    "key": "ORAS_Game_0036_0114",
+    "original": "みずを　よびこんで\nとくこうを　あげる。",
+    "translation": "みずを　呼び込んで\n特攻を　あげる。"
+  },
+  {
+    "index": 115,
+    "key": "ORAS_Game_0036_0115",
+    "original": "あられのとき　HPを\nすこしずつ　かいふく。",
+    "translation": "あられのとき　ＨＰを\n少しずつ　回復。"
+  },
+  {
+    "index": 116,
+    "key": "ORAS_Game_0036_0116",
+    "original": "こうかばつぐん　のとき\nいりょくを　よわめる。",
+    "translation": "効果バツグン　のとき\n威力を　弱める。"
+  },
+  {
+    "index": 117,
+    "key": "ORAS_Game_0036_0117",
+    "original": "せんとうに　でると\nあられを　ふらす。",
+    "translation": "戦闘に　でると\nあられを　降らす。"
+  },
+  {
+    "index": 118,
+    "key": "ORAS_Game_0036_0118",
+    "original": "あまいミツを　あつめて\nくることが　ある。",
+    "translation": "あまいミツを　集めて\nくることが　ある。"
+  },
+  {
+    "index": 119,
+    "key": "ORAS_Game_0036_0119",
+    "original": "あいての　もちものを\nしることが　できる。",
+    "translation": "相手の　持ち物を\n知ることが　できる。"
+  },
+  {
+    "index": 120,
+    "key": "ORAS_Game_0036_0120",
+    "original": "はんどうで　ダメージを\nうけるわざが　つよくなる。",
+    "translation": "反動で　ダメージを\n受ける技が　強くなる。"
+  },
+  {
+    "index": 121,
+    "key": "ORAS_Game_0036_0121",
+    "original": "もっている　プレートで\nタイプが　かわる。",
+    "translation": "持っている　プレートで\nタイプが　変わる。"
+  },
+  {
+    "index": 122,
+    "key": "ORAS_Game_0036_0122",
+    "original": "はれのとき　じぶんと\nみかたが　つよくなる。",
+    "translation": "晴れのとき　自分と\n味方が　強くなる。"
+  },
+  {
+    "index": 123,
+    "key": "ORAS_Game_0036_0123",
+    "original": "ねむっている　あいての\nＨＰを　へらす。",
+    "translation": "ねむっている　相手の\nＨＰを　減らす。"
+  },
+  {
+    "index": 124,
+    "key": "ORAS_Game_0036_0124",
+    "original": "さわられた　あいてから\nどうぐを　ぬすむ。",
+    "translation": "触られた　相手から\n道具を　盗む。"
+  },
+  {
+    "index": 125,
+    "key": "ORAS_Game_0036_0125",
+    "original": "ちからが　つよくなるが\nついかこうかが　なくなる。",
+    "translation": "力が　強くなるが\n追加効果が　なくなる。"
+  },
+  {
+    "index": 126,
+    "key": "ORAS_Game_0036_0126",
+    "original": "のうりょくの　へんかが\nぎゃくてんする。",
+    "translation": "能力の　変化が\n逆転する。"
+  },
+  {
+    "index": 127,
+    "key": "ORAS_Game_0036_0127",
+    "original": "あいてを　きんちょうさせ\nきのみを　たべさせない。",
+    "translation": "相手を　緊張させ\nきのみを　食べさせない。"
+  },
+  {
+    "index": 128,
+    "key": "ORAS_Game_0036_0128",
+    "original": "のうりょくが　さがると\nこうげきが　あがる。",
+    "translation": "能力が　さがると\n攻撃が　あがる。"
+  },
+  {
+    "index": 129,
+    "key": "ORAS_Game_0036_0129",
+    "original": "ＨＰが　はんぶんになると\nのうりょくが　さがる。",
+    "translation": "ＨＰが　半分になると\n能力が　さがる。"
+  },
+  {
+    "index": 130,
+    "key": "ORAS_Game_0036_0130",
+    "original": "こうげきされると　たまに\nかなしばりにする。",
+    "translation": "攻撃されると　たまに\nかなしばりにする。"
+  },
+  {
+    "index": 131,
+    "key": "ORAS_Game_0036_0131",
+    "original": "じょうたい　いじょうの\nみかたを　たまに　なおす。",
+    "translation": "状態異常の\n味方を　たまに　治す。"
+  },
+  {
+    "index": 132,
+    "key": "ORAS_Game_0036_0132",
+    "original": "みかたの　ダメージを\nへらすことができる。",
+    "translation": "味方の　ダメージを\n減らすことができる。"
+  },
+  {
+    "index": 133,
+    "key": "ORAS_Game_0036_0133",
+    "original": "ぶつりわざで　ぼうぎょが\nさがり　すばやさがあがる。",
+    "translation": "物理技で　防御がさがり\n素早さが　あがる。"
+  },
+  {
+    "index": 134,
+    "key": "ORAS_Game_0036_0134",
+    "original": "じぶんの　おもさが\n２ばいに　なる。",
+    "translation": "自分の　重さが\n２倍に　なる。"
+  },
+  {
+    "index": 135,
+    "key": "ORAS_Game_0036_0135",
+    "original": "じぶんの　おもさが\nはんぶんに　なる。",
+    "translation": "自分の　重さが\n半分に　なる。"
+  },
+  {
+    "index": 136,
+    "key": "ORAS_Game_0036_0136",
+    "original": "ＨＰが　まんたんのときに\nダメージが　すくなくなる。",
+    "translation": "ＨＰが　満タンのときに\nダメージが　少なくなる。"
+  },
+  {
+    "index": 137,
+    "key": "ORAS_Game_0036_0137",
+    "original": "どくのとき　ぶつりの\nいりょくが　あがる。",
+    "translation": "どくのとき　物理の\n威力が　あがる。"
+  },
+  {
+    "index": 138,
+    "key": "ORAS_Game_0036_0138",
+    "original": "やけどのとき　とくしゅの\nいりょくが　あがる。",
+    "translation": "やけどのとき　特殊の\n威力が　あがる。"
+  },
+  {
+    "index": 139,
+    "key": "ORAS_Game_0036_0139",
+    "original": "つかった　きのみを\nなんかいも　つくりだす。",
+    "translation": "使った　きのみを\n何回も　つくりだす。"
+  },
+  {
+    "index": 140,
+    "key": "ORAS_Game_0036_0140",
+    "original": "みかたの　こうげきを\nよみとって　うけない。",
+    "translation": "味方の　攻撃を\n読み取って　受けない。"
+  },
+  {
+    "index": 141,
+    "key": "ORAS_Game_0036_0141",
+    "original": "のうりょくが　あがったり\nさがったりする。",
+    "translation": "能力が　あがったり\nさがったりする。"
+  },
+  {
+    "index": 142,
+    "key": "ORAS_Game_0036_0142",
+    "original": "ちりや　こなを\nふせぐ。",
+    "translation": "ちりや　粉を\n防ぐ。"
+  },
+  {
+    "index": 143,
+    "key": "ORAS_Game_0036_0143",
+    "original": "さわるだけで　あいてを\nどくにすることがある。",
+    "translation": "触るだけで　相手を\nどくにすることがある。"
+  },
+  {
+    "index": 144,
+    "key": "ORAS_Game_0036_0144",
+    "original": "ひっこめると ＨＰが\nすこし　かいふくする。",
+    "translation": "ひっこめると ＨＰが\n少し　回復する。"
+  },
+  {
+    "index": 145,
+    "key": "ORAS_Game_0036_0145",
+    "original": "ぼうぎょを　さげる\nこうげきを　うけない。",
+    "translation": "防御を　さげる\n攻撃を　受けない。"
+  },
+  {
+    "index": 146,
+    "key": "ORAS_Game_0036_0146",
+    "original": "すなあらしで\nすばやさが　あがる。",
+    "translation": "砂あらしで\n素早さが　あがる。"
+  },
+  {
+    "index": 147,
+    "key": "ORAS_Game_0036_0147",
+    "original": "へんかわざを　うけにくい\nからだに　なっている。",
+    "translation": "変化技を　受けにくい\n体に　なっている。"
+  },
+  {
+    "index": 148,
+    "key": "ORAS_Game_0036_0148",
+    "original": "いちばん　さいごに\nわざをだすと　つよくなる。",
+    "translation": "一番　最後に\n技をだすと　強くなる。"
+  },
+  {
+    "index": 149,
+    "key": "ORAS_Game_0036_0149",
+    "original": "うしろの　ポケモンに\nなりきって　でてくる。",
+    "translation": "後ろの　ポケモンに\nなりきって　でてくる。"
+  },
+  {
+    "index": 150,
+    "key": "ORAS_Game_0036_0150",
+    "original": "めのまえの　ポケモンに\nへんしん　してしまう。",
+    "translation": "目の前の　ポケモンに\n変身してしまう。"
+  },
+  {
+    "index": 151,
+    "key": "ORAS_Game_0036_0151",
+    "original": "あいての　かべを\nすりぬけて　こうげき。",
+    "translation": "相手の　かべを\nすりぬけて　攻撃。"
+  },
+  {
+    "index": 152,
+    "key": "ORAS_Game_0036_0152",
+    "original": "あいてに　さわられると\nあいてを　ミイラにする。",
+    "translation": "相手に　触られると\n相手を　ミイラにする。"
+  },
+  {
+    "index": 153,
+    "key": "ORAS_Game_0036_0153",
+    "original": "あいてを　たおすと\nこうげきが　あがる。",
+    "translation": "相手を　倒すと\n攻撃が　あがる。"
+  },
+  {
+    "index": 154,
+    "key": "ORAS_Game_0036_0154",
+    "original": "あくを　うけると\nこうげきが　あがる。",
+    "translation": "あくを　受けると\n攻撃が　あがる。"
+  },
+  {
+    "index": 155,
+    "key": "ORAS_Game_0036_0155",
+    "original": "びびって　すばやさが\nあがる　タイプがある。",
+    "translation": "びびって　素早さが\nあがる　タイプがある。"
+  },
+  {
+    "index": 156,
+    "key": "ORAS_Game_0036_0156",
+    "original": "へんかわざを　かえす\nことが　できる。",
+    "translation": "変化技を　返す\nことが　できる。"
+  },
+  {
+    "index": 157,
+    "key": "ORAS_Game_0036_0157",
+    "original": "くさの　わざを　うけると\nこうげきが　あがる。",
+    "translation": "くさの　技を　受けると\n攻撃が　あがる。"
+  },
+  {
+    "index": 158,
+    "key": "ORAS_Game_0036_0158",
+    "original": "へんかわざを　せんせいで\nだすことが　できる。",
+    "translation": "変化技を　先制で\nだすことが　できる。"
+  },
+  {
+    "index": 159,
+    "key": "ORAS_Game_0036_0159",
+    "original": "すなあらしで　いりょくが\nあがる　わざがある。",
+    "translation": "砂あらしで　威力が\nあがる　技がある。"
+  },
+  {
+    "index": 160,
+    "key": "ORAS_Game_0036_0160",
+    "original": "ふれた　あいてを\nキズつける。",
+    "translation": "触れた　相手を\nキズつける。"
+  },
+  {
+    "index": 161,
+    "key": "ORAS_Game_0036_0161",
+    "original": "ピンチに　なると\nすがたが　へんかする。",
+    "translation": "ピンチに　なると\n姿が　変化する。"
+  },
+  {
+    "index": 162,
+    "key": "ORAS_Game_0036_0162",
+    "original": "じぶんや　みかたの\nめいちゅうが　あがる。",
+    "translation": "自分や　味方の\n命中が　あがる。"
+  },
+  {
+    "index": 163,
+    "key": "ORAS_Game_0036_0163",
+    "original": "とくせいに　かんけいなく\nあいてに　わざを　だせる。",
+    "translation": "特性に　関係なく\n相手に　技を　だせる。"
+  },
+  {
+    "index": 164,
+    "key": "ORAS_Game_0036_0164",
+    "original": "とくせいに　かんけいなく\nあいてに　わざを　だせる。",
+    "translation": "特性に　関係なく\n相手に　技を　だせる。"
+  },
+  {
+    "index": 165,
+    "key": "ORAS_Game_0036_0165",
+    "original": "みかたへの　メンタル\nこうげきを　ふせぐ。",
+    "translation": "味方への　メンタル\n攻撃を　防ぐ。"
+  },
+  {
+    "index": 166,
+    "key": "ORAS_Game_0036_0166",
+    "original": "みかたの　くさポケモンは\nのうりょくが　さがらない。",
+    "translation": "味方の　草ポケモンは\n能力が　さがらない。"
+  },
+  {
+    "index": 167,
+    "key": "ORAS_Game_0036_0167",
+    "original": "きのみを　たべると\nＨＰも　かいふくする。",
+    "translation": "きのみを　食べると\nＨＰも　回復する。"
+  },
+  {
+    "index": 168,
+    "key": "ORAS_Game_0036_0168",
+    "original": "だした　わざと　おなじ\nタイプに　へんかする。",
+    "translation": "だした　技と　同じ\nタイプに　変化する。"
+  },
+  {
+    "index": 169,
+    "key": "ORAS_Game_0036_0169",
+    "original": "ぶつりわざの　ダメージが\nはんぶんになる。",
+    "translation": "物理技の　ダメージが\n半分になる。"
+  },
+  {
+    "index": 170,
+    "key": "ORAS_Game_0036_0170",
+    "original": "わざを　あてた　あいての\nどうぐを　うばってしまう。",
+    "translation": "技を　当てた　相手の\n道具を　奪ってしまう。"
+  },
+  {
+    "index": 171,
+    "key": "ORAS_Game_0036_0171",
+    "original": "たまや　ばくだんに\nあたらない。",
+    "translation": "たまや　ばくだんに\n当たらない。"
+  },
+  {
+    "index": 172,
+    "key": "ORAS_Game_0036_0172",
+    "original": "のうりょくが　さがると\nとくこうが　あがる。",
+    "translation": "能力が　さがると\n特攻が　あがる。"
+  },
+  {
+    "index": 173,
+    "key": "ORAS_Game_0036_0173",
+    "original": "あごが　がんじょうで\nかむ　ちからが　つよい。",
+    "translation": "あごが　頑丈で\nかむ　力が　強い。"
+  },
+  {
+    "index": 174,
+    "key": "ORAS_Game_0036_0174",
+    "original": "ノーマルタイプの　わざが\nこおりタイプになる。",
+    "translation": "ノーマルタイプの　技が\nこおりタイプに　なる。"
+  },
+  {
+    "index": 175,
+    "key": "ORAS_Game_0036_0175",
+    "original": "みかたの　ポケモンは\nねむらなくなる。",
+    "translation": "味方の　ポケモンは\n眠らなくなる。"
+  },
+  {
+    "index": 176,
+    "key": "ORAS_Game_0036_0176",
+    "original": "せんとうモードで\nすがたが　かわる。",
+    "translation": "戦闘モードで\n姿が　変わる。"
+  },
+  {
+    "index": 177,
+    "key": "ORAS_Game_0036_0177",
+    "original": "ひこうタイプの　わざが\nせんせいで　だせる。",
+    "translation": "ひこうタイプの　技が\n先制で　だせる。"
+  },
+  {
+    "index": 178,
+    "key": "ORAS_Game_0036_0178",
+    "original": "はどうの　わざの\nいりょくが　たかい。",
+    "translation": "はどうの　技の\n威力が　高い。"
+  },
+  {
+    "index": 179,
+    "key": "ORAS_Game_0036_0179",
+    "original": "グラスフィールドのとき\nぼうぎょが　あがる。",
+    "translation": "グラスフィールドの時\n防御が　あがる。"
+  },
+  {
+    "index": 180,
+    "key": "ORAS_Game_0036_0180",
+    "original": "みかたに　どうぐを\nわたせるように　なる。",
+    "translation": "味方に　道具を\n渡せるように　なる。"
+  },
+  {
+    "index": 181,
+    "key": "ORAS_Game_0036_0181",
+    "original": "せっしょくする　わざの\nいりょくが　あがる。",
+    "translation": "接触する　技の\n威力が　あがる。"
+  },
+  {
+    "index": 182,
+    "key": "ORAS_Game_0036_0182",
+    "original": "ノーマルタイプの　わざが\nフェアリータイプになる。",
+    "translation": "ノーマルタイプの　技が\nフェアリータイプになる。"
+  },
+  {
+    "index": 183,
+    "key": "ORAS_Game_0036_0183",
+    "original": "ふれた　あいての\nすばやさを　さげる。",
+    "translation": "触れた　相手の\n素早さを　さげる。"
+  },
+  {
+    "index": 184,
+    "key": "ORAS_Game_0036_0184",
+    "original": "ノーマルタイプの　わざが\nひこうタイプになる。",
+    "translation": "ノーマルタイプの　技が\nひこうタイプになる。"
+  },
+  {
+    "index": 185,
+    "key": "ORAS_Game_0036_0185",
+    "original": "おやこ　２ひきで\nこうげきする。",
+    "translation": "親子　２匹で\n攻撃する。"
+  },
+  {
+    "index": 186,
+    "key": "ORAS_Game_0036_0186",
+    "original": "ぜんいんの　あくタイプの\nわざが　つよくなる。",
+    "translation": "全員の　あくタイプの\n技が　強くなる。"
+  },
+  {
+    "index": 187,
+    "key": "ORAS_Game_0036_0187",
+    "original": "ぜんいんの　フェアリー\nわざが　つよくなる。",
+    "translation": "全員の　フェアリー\n技が　強くなる。"
+  },
+  {
+    "index": 188,
+    "key": "ORAS_Game_0036_0188",
+    "original": "オーラの　こうかが\nぎゃくに　なる。",
+    "translation": "オーラの　効果が\n逆に　なる。"
+  },
+  {
+    "index": 189,
+    "key": "ORAS_Game_0036_0189",
+    "original": "ほのおタイプの　こうげきを\nうけない　てんきにする。",
+    "translation": "ほのおタイプの　攻撃を\n受けない　天気にする。"
+  },
+  {
+    "index": 190,
+    "key": "ORAS_Game_0036_0190",
+    "original": "みずタイプの　こうげきを\nうけない　てんきに　する。",
+    "translation": "みずタイプの　攻撃を\n受けない　天気にする。"
+  },
+  {
+    "index": 191,
+    "key": "ORAS_Game_0036_0191",
+    "original": "ひこうの　じゃくてんが\nなくなる　てんきにする。",
+    "translation": "ひこうタイプの　弱点が\nなくなる　天気にする。"
+  }
+]
