@@ -22,7 +22,7 @@
     "index": 3,
     "key": "ORAS_Story_0262_0003",
     "original": "[VAR 0109(0001)]を　うめた　ばしょだ！",
-    "translation": "这里种的是一棵[VAR 0109(0001)]树呢。"
+    "translation": "这里种的是[VAR 0109(0001)]。"
   },
   {
     "index": 4,
@@ -34,13 +34,13 @@
     "index": 5,
     "key": "ORAS_Story_0262_0005",
     "original": "[VAR 018E(0007)]の　みきが\nおおきく　なってきた！",
-    "translation": "这棵[VAR 018E(0007)]树的树干开始变得\n越来越粗壮了呢。"
+    "translation": "这棵[VAR 018E(0007)]树的树干真是\n越来越粗了呢。"
   },
   {
     "index": 6,
     "key": "ORAS_Story_0262_0006",
     "original": "[VAR 018E(0007)]の\nはなが　さいている！",
-    "translation": "这棵[VAR 018E(0007)]树已经\n开花了呢。"
+    "translation": "这棵[VAR 018E(0007)]树开花了呢！"
   },
   {
     "index": 7,
@@ -64,25 +64,25 @@
     "index": 10,
     "key": "ORAS_Story_0262_0010",
     "original": "[VAR 0109(0001)]が\n[VAR 0201(0003)]こ　できている！",
-    "translation": "这棵[VAR 0109(0001)]树上有[VAR 0201(0003)]个[VAR 0109(0001)]呢。"
+    "translation": "这棵树上结出了[VAR 0201(0003)]个[VAR 0109(0001)]。"
   },
   {
     "index": 11,
     "key": "ORAS_Story_0262_0011",
     "original": "[VAR 0109(0001)]を\n[VAR 0201(0003)]こ　とった！",
-    "translation": "你从这棵[VAR 0109(0001)]树上摘下了\n[VAR 0201(0003)]个[VAR 0109(0001)]。"
+    "translation": "你从这棵树上摘下了\n[VAR 0201(0003)]个[VAR 0109(0001)]。"
   },
   {
     "index": 12,
     "key": "ORAS_Story_0262_0012",
     "original": "バッグは　いっぱい　だった\n[VAR 0109(0001)]を　あきらめた",
-    "translation": "你的包包已经满了，所以就没法\n把[VAR 0109(0001)]收起来了。"
+    "translation": "包包已经满了，所以就没法\n把[VAR 0109(0001)]收起来了。"
   },
   {
     "index": 13,
     "key": "ORAS_Story_0262_0013",
     "original": "[VAR 0109(0001)]を　バッグにしまった！\nふかふかの　つちに　もどった",
-    "translation": "被摘下来的[VAR 0109(0001)]已经被放到包包中了，\n这里又可以种东西了。"
+    "translation": "你把[VAR 0109(0001)]放进了包包，这里\n可以种别的东西了。"
   },
   {
     "index": 14,

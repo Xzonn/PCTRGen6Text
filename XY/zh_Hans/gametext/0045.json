@@ -38,12 +38,12 @@
     "index": 5,
     "key": "XY_Game_0045_0005",
     "original": "[VAR 0107(0000)]を　あきらめる！",
-    "translation": "放弃学习[VAR 0107(0000)]"
+    "translation": "放弃[VAR 0107(0000)]。"
   },
   {
     "index": 6,
     "key": "XY_Game_0045_0006",
     "original": "[VAR 0107(0000)]を　あきらめない",
-    "translation": "继续学习[VAR 0107(0000)]"
+    "translation": "不放弃[VAR 0107(0000)]。"
   }
 ]

@@ -400,7 +400,7 @@
     "index": 65,
     "key": "ORAS_Story_0330_0065",
     "original": "きりゅりしゃあああ…………ッ！！！！！",
-    "translation": "嘁啊啊啊啊啊啊啊！！！"
+    "translation": "嘁啊啊啊啊啊啊啊！"
   },
   {
     "index": 66,
@@ -436,7 +436,7 @@
     "index": 71,
     "key": "ORAS_Story_0330_0071",
     "original": "きりゅりりりり…………ッ！！！！！",
-    "translation": "嘁啊啊啊啊啊啊啊！！！"
+    "translation": "嘁啊啊啊啊啊啊啊！"
   },
   {
     "index": 72,
@@ -669,13 +669,13 @@
     "index": 110,
     "key": "ORAS_Story_0330_0110",
     "original": "その　[VAR 0102(0002)]を\nおくりかえして　いいですか？",
-    "translation": "你想要把[VAR 0102(0002)]传送到\n电脑盒子里吗？"
+    "translation": "你想把[VAR 0102(0002)]送回\n盒子里去吗？"
   },
   {
     "index": 111,
     "key": "ORAS_Story_0330_0111",
     "original": "[VAR 0101(0001)]を\nてもちに　くわえた！",
-    "translation": "[VAR 0101(0001)]进入你的队伍中了！"
+    "translation": "[VAR 0101(0001)]被转移到了\n队伍之中。"
   },
   {
     "index": 112,

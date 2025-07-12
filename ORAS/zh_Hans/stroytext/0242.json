@@ -178,13 +178,13 @@
     "index": 29,
     "key": "ORAS_Story_0242_0029",
     "original": "おつかれさま\n[VAR 0100(0000)]くん",
-    "translation": "干得漂亮，[VAR 0100(0000)]。"
+    "translation": "[VAR 0100(0000)]，这次真是\n谢谢你啦。"
   },
   {
     "index": 30,
     "key": "ORAS_Story_0242_0030",
     "original": "おつかれさま\n[VAR 0100(0000)]ちゃん",
-    "translation": "干得漂亮，[VAR 0100(0000)]。"
+    "translation": "[VAR 0100(0000)]，这次真是\n谢谢你啦。"
   },
   {
     "index": 31,
@@ -438,7 +438,7 @@
     "index": 72,
     "key": "ORAS_Story_0242_0072",
     "original": "てもちの　ポケモンが　いっぱいです！\\c\nボックスに　おくる\nポケモンを　えらんでください",
-    "translation": "你的队伍已经满员了，你就先选出一只\n宝可梦送回电脑盒子里吧。"
+    "translation": "你的队伍满员了，请选一只宝可梦\n传送到电脑盒子里去。"
   },
   {
     "index": 73,

@@ -38,13 +38,13 @@
     "index": 5,
     "key": "XY_Game_0150_0005",
     "original": "この　しゃしんを\nほぞん　しますか？",
-    "translation": "你想要保存这张照片吗？"
+    "translation": "您想要保存这张照片吗？"
   },
   {
     "index": 6,
     "key": "XY_Game_0150_0006",
     "original": "ニンテンドー3DSカメラに\nしゃしんを　ほぞん　しました！",
-    "translation": "这张照片已经被保存到你的任天堂\n3DS相机里面了！"
+    "translation": "这张照片已经被保存到你的\n任天堂3DS相机里面了！"
   },
   {
     "index": 7,
@@ -228,7 +228,7 @@
     "index": 38,
     "key": "XY_Game_0150_0038",
     "original": "ニンテンドー3DSカメラの\nしゃしんが　いっぱいで\\r\nこれいじょう　ほぞんできません\\c\nしゃしんの　ほぞんに\nしっぱい　しました",
-    "translation": "《Nintendo 3DS Camera》的相片已满，\n无法再保存更多。\\c\n相片保存失败。",
+    "translation": "任天堂3DS相机的相片已满，\n无法再保存更多。\\c\n相片保存失败。",
     "context": "官"
   },
   {

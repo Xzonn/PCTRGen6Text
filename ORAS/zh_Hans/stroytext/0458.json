@@ -24,7 +24,7 @@
     "index": 3,
     "key": "ORAS_Story_0458_0003",
     "original": "ここまでの　かつやくを\nポケモンレポートに　かきこみますか？",
-    "translation": "需要保存一下目前的游戏进度吗？"
+    "translation": "你想要保存游戏进度吗？"
   },
   {
     "index": 4,
@@ -37,7 +37,7 @@
     "index": 5,
     "key": "ORAS_Story_0458_0005",
     "original": "[VAR 0100(0000)]は\nレポートに　しっかり　かきのこした",
-    "translation": "游戏保存成功。"
+    "translation": "游戏保存完毕。"
   },
   {
     "index": 6,
@@ -57,7 +57,7 @@
     "index": 8,
     "key": "ORAS_Story_0458_0008",
     "original": "[VAR 0101(0000)]を　うけとった！",
-    "translation": "你获得了一只[VAR 0101(0000)]！"
+    "translation": "获得了\n[VAR 0101(0000)]！"
   },
   {
     "index": 9,
@@ -69,7 +69,7 @@
     "index": 10,
     "key": "ORAS_Story_0458_0010",
     "original": "ホログラムメールを　じゅしんした！",
-    "translation": "立体影像转播器上出现了\n一条新的消息！"
+    "translation": "全息影像通讯器上出现了\n一条新的消息！"
   },
   {
     "index": 11,
