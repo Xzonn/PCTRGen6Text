@@ -1,0 +1,4724 @@
+[
+  {
+    "index": 0,
+    "key": "XY_Game_0080_0000",
+    "original": "タマゴ",
+    "translation": "Egg"
+  },
+  {
+    "index": 1,
+    "key": "XY_Game_0080_0001",
+    "original": "フシギダネ",
+    "translation": "Bulbasaur"
+  },
+  {
+    "index": 2,
+    "key": "XY_Game_0080_0002",
+    "original": "フシギソウ",
+    "translation": "Ivysaur"
+  },
+  {
+    "index": 3,
+    "key": "XY_Game_0080_0003",
+    "original": "フシギバナ",
+    "translation": "Venusaur"
+  },
+  {
+    "index": 4,
+    "key": "XY_Game_0080_0004",
+    "original": "ヒトカゲ",
+    "translation": "Charmander"
+  },
+  {
+    "index": 5,
+    "key": "XY_Game_0080_0005",
+    "original": "リザード",
+    "translation": "Charmeleon"
+  },
+  {
+    "index": 6,
+    "key": "XY_Game_0080_0006",
+    "original": "リザードン",
+    "translation": "Charizard"
+  },
+  {
+    "index": 7,
+    "key": "XY_Game_0080_0007",
+    "original": "ゼニガメ",
+    "translation": "Squirtle"
+  },
+  {
+    "index": 8,
+    "key": "XY_Game_0080_0008",
+    "original": "カメール",
+    "translation": "Wartortle"
+  },
+  {
+    "index": 9,
+    "key": "XY_Game_0080_0009",
+    "original": "カメックス",
+    "translation": "Blastoise"
+  },
+  {
+    "index": 10,
+    "key": "XY_Game_0080_0010",
+    "original": "キャタピー",
+    "translation": "Caterpie"
+  },
+  {
+    "index": 11,
+    "key": "XY_Game_0080_0011",
+    "original": "トランセル",
+    "translation": "Metapod"
+  },
+  {
+    "index": 12,
+    "key": "XY_Game_0080_0012",
+    "original": "バタフリー",
+    "translation": "Butterfree"
+  },
+  {
+    "index": 13,
+    "key": "XY_Game_0080_0013",
+    "original": "ビードル",
+    "translation": "Weedle"
+  },
+  {
+    "index": 14,
+    "key": "XY_Game_0080_0014",
+    "original": "コクーン",
+    "translation": "Kakuna"
+  },
+  {
+    "index": 15,
+    "key": "XY_Game_0080_0015",
+    "original": "スピアー",
+    "translation": "Beedrill"
+  },
+  {
+    "index": 16,
+    "key": "XY_Game_0080_0016",
+    "original": "ポッポ",
+    "translation": "Pidgey"
+  },
+  {
+    "index": 17,
+    "key": "XY_Game_0080_0017",
+    "original": "ピジョン",
+    "translation": "Pidgeotto"
+  },
+  {
+    "index": 18,
+    "key": "XY_Game_0080_0018",
+    "original": "ピジョット",
+    "translation": "Pidgeot"
+  },
+  {
+    "index": 19,
+    "key": "XY_Game_0080_0019",
+    "original": "コラッタ",
+    "translation": "Rattata"
+  },
+  {
+    "index": 20,
+    "key": "XY_Game_0080_0020",
+    "original": "ラッタ",
+    "translation": "Raticate"
+  },
+  {
+    "index": 21,
+    "key": "XY_Game_0080_0021",
+    "original": "オニスズメ",
+    "translation": "Spearow"
+  },
+  {
+    "index": 22,
+    "key": "XY_Game_0080_0022",
+    "original": "オニドリル",
+    "translation": "Fearow"
+  },
+  {
+    "index": 23,
+    "key": "XY_Game_0080_0023",
+    "original": "アーボ",
+    "translation": "Ekans"
+  },
+  {
+    "index": 24,
+    "key": "XY_Game_0080_0024",
+    "original": "アーボック",
+    "translation": "Arbok"
+  },
+  {
+    "index": 25,
+    "key": "XY_Game_0080_0025",
+    "original": "ピカチュウ",
+    "translation": "Pikachu"
+  },
+  {
+    "index": 26,
+    "key": "XY_Game_0080_0026",
+    "original": "ライチュウ",
+    "translation": "Raichu"
+  },
+  {
+    "index": 27,
+    "key": "XY_Game_0080_0027",
+    "original": "サンド",
+    "translation": "Sandshrew"
+  },
+  {
+    "index": 28,
+    "key": "XY_Game_0080_0028",
+    "original": "サンドパン",
+    "translation": "Sandslash"
+  },
+  {
+    "index": 29,
+    "key": "XY_Game_0080_0029",
+    "original": "ニドラン♀",
+    "translation": "Nidoran\uE08F"
+  },
+  {
+    "index": 30,
+    "key": "XY_Game_0080_0030",
+    "original": "ニドリーナ",
+    "translation": "Nidorina"
+  },
+  {
+    "index": 31,
+    "key": "XY_Game_0080_0031",
+    "original": "ニドクイン",
+    "translation": "Nidoqueen"
+  },
+  {
+    "index": 32,
+    "key": "XY_Game_0080_0032",
+    "original": "ニドラン♂",
+    "translation": "Nidoran\uE08E"
+  },
+  {
+    "index": 33,
+    "key": "XY_Game_0080_0033",
+    "original": "ニドリーノ",
+    "translation": "Nidorino"
+  },
+  {
+    "index": 34,
+    "key": "XY_Game_0080_0034",
+    "original": "ニドキング",
+    "translation": "Nidoking"
+  },
+  {
+    "index": 35,
+    "key": "XY_Game_0080_0035",
+    "original": "ピッピ",
+    "translation": "Clefairy"
+  },
+  {
+    "index": 36,
+    "key": "XY_Game_0080_0036",
+    "original": "ピクシー",
+    "translation": "Clefable"
+  },
+  {
+    "index": 37,
+    "key": "XY_Game_0080_0037",
+    "original": "ロコン",
+    "translation": "Vulpix"
+  },
+  {
+    "index": 38,
+    "key": "XY_Game_0080_0038",
+    "original": "キュウコン",
+    "translation": "Ninetales"
+  },
+  {
+    "index": 39,
+    "key": "XY_Game_0080_0039",
+    "original": "プリン",
+    "translation": "Jigglypuff"
+  },
+  {
+    "index": 40,
+    "key": "XY_Game_0080_0040",
+    "original": "プクリン",
+    "translation": "Wigglytuff"
+  },
+  {
+    "index": 41,
+    "key": "XY_Game_0080_0041",
+    "original": "ズバット",
+    "translation": "Zubat"
+  },
+  {
+    "index": 42,
+    "key": "XY_Game_0080_0042",
+    "original": "ゴルバット",
+    "translation": "Golbat"
+  },
+  {
+    "index": 43,
+    "key": "XY_Game_0080_0043",
+    "original": "ナゾノクサ",
+    "translation": "Oddish"
+  },
+  {
+    "index": 44,
+    "key": "XY_Game_0080_0044",
+    "original": "クサイハナ",
+    "translation": "Gloom"
+  },
+  {
+    "index": 45,
+    "key": "XY_Game_0080_0045",
+    "original": "ラフレシア",
+    "translation": "Vileplume"
+  },
+  {
+    "index": 46,
+    "key": "XY_Game_0080_0046",
+    "original": "パラス",
+    "translation": "Paras"
+  },
+  {
+    "index": 47,
+    "key": "XY_Game_0080_0047",
+    "original": "パラセクト",
+    "translation": "Parasect"
+  },
+  {
+    "index": 48,
+    "key": "XY_Game_0080_0048",
+    "original": "コンパン",
+    "translation": "Venonat"
+  },
+  {
+    "index": 49,
+    "key": "XY_Game_0080_0049",
+    "original": "モルフォン",
+    "translation": "Venomoth"
+  },
+  {
+    "index": 50,
+    "key": "XY_Game_0080_0050",
+    "original": "ディグダ",
+    "translation": "Diglett"
+  },
+  {
+    "index": 51,
+    "key": "XY_Game_0080_0051",
+    "original": "ダグトリオ",
+    "translation": "Dugtrio"
+  },
+  {
+    "index": 52,
+    "key": "XY_Game_0080_0052",
+    "original": "ニャース",
+    "translation": "Meowth"
+  },
+  {
+    "index": 53,
+    "key": "XY_Game_0080_0053",
+    "original": "ペルシアン",
+    "translation": "Persian"
+  },
+  {
+    "index": 54,
+    "key": "XY_Game_0080_0054",
+    "original": "コダック",
+    "translation": "Psyduck"
+  },
+  {
+    "index": 55,
+    "key": "XY_Game_0080_0055",
+    "original": "ゴルダック",
+    "translation": "Golduck"
+  },
+  {
+    "index": 56,
+    "key": "XY_Game_0080_0056",
+    "original": "マンキー",
+    "translation": "Mankey"
+  },
+  {
+    "index": 57,
+    "key": "XY_Game_0080_0057",
+    "original": "オコリザル",
+    "translation": "Primeape"
+  },
+  {
+    "index": 58,
+    "key": "XY_Game_0080_0058",
+    "original": "ガーディ",
+    "translation": "Growlithe"
+  },
+  {
+    "index": 59,
+    "key": "XY_Game_0080_0059",
+    "original": "ウインディ",
+    "translation": "Arcanine"
+  },
+  {
+    "index": 60,
+    "key": "XY_Game_0080_0060",
+    "original": "ニョロモ",
+    "translation": "Poliwag"
+  },
+  {
+    "index": 61,
+    "key": "XY_Game_0080_0061",
+    "original": "ニョロゾ",
+    "translation": "Poliwhirl"
+  },
+  {
+    "index": 62,
+    "key": "XY_Game_0080_0062",
+    "original": "ニョロボン",
+    "translation": "Poliwrath"
+  },
+  {
+    "index": 63,
+    "key": "XY_Game_0080_0063",
+    "original": "ケーシィ",
+    "translation": "Abra"
+  },
+  {
+    "index": 64,
+    "key": "XY_Game_0080_0064",
+    "original": "ユンゲラー",
+    "translation": "Kadabra"
+  },
+  {
+    "index": 65,
+    "key": "XY_Game_0080_0065",
+    "original": "フーディン",
+    "translation": "Alakazam"
+  },
+  {
+    "index": 66,
+    "key": "XY_Game_0080_0066",
+    "original": "ワンリキー",
+    "translation": "Machop"
+  },
+  {
+    "index": 67,
+    "key": "XY_Game_0080_0067",
+    "original": "ゴーリキー",
+    "translation": "Machoke"
+  },
+  {
+    "index": 68,
+    "key": "XY_Game_0080_0068",
+    "original": "カイリキー",
+    "translation": "Machamp"
+  },
+  {
+    "index": 69,
+    "key": "XY_Game_0080_0069",
+    "original": "マダツボミ",
+    "translation": "Bellsprout"
+  },
+  {
+    "index": 70,
+    "key": "XY_Game_0080_0070",
+    "original": "ウツドン",
+    "translation": "Weepinbell"
+  },
+  {
+    "index": 71,
+    "key": "XY_Game_0080_0071",
+    "original": "ウツボット",
+    "translation": "Victreebel"
+  },
+  {
+    "index": 72,
+    "key": "XY_Game_0080_0072",
+    "original": "メノクラゲ",
+    "translation": "Tentacool"
+  },
+  {
+    "index": 73,
+    "key": "XY_Game_0080_0073",
+    "original": "ドククラゲ",
+    "translation": "Tentacruel"
+  },
+  {
+    "index": 74,
+    "key": "XY_Game_0080_0074",
+    "original": "イシツブテ",
+    "translation": "Geodude"
+  },
+  {
+    "index": 75,
+    "key": "XY_Game_0080_0075",
+    "original": "ゴローン",
+    "translation": "Graveler"
+  },
+  {
+    "index": 76,
+    "key": "XY_Game_0080_0076",
+    "original": "ゴローニャ",
+    "translation": "Golem"
+  },
+  {
+    "index": 77,
+    "key": "XY_Game_0080_0077",
+    "original": "ポニータ",
+    "translation": "Ponyta"
+  },
+  {
+    "index": 78,
+    "key": "XY_Game_0080_0078",
+    "original": "ギャロップ",
+    "translation": "Rapidash"
+  },
+  {
+    "index": 79,
+    "key": "XY_Game_0080_0079",
+    "original": "ヤドン",
+    "translation": "Slowpoke"
+  },
+  {
+    "index": 80,
+    "key": "XY_Game_0080_0080",
+    "original": "ヤドラン",
+    "translation": "Slowbro"
+  },
+  {
+    "index": 81,
+    "key": "XY_Game_0080_0081",
+    "original": "コイル",
+    "translation": "Magnemite"
+  },
+  {
+    "index": 82,
+    "key": "XY_Game_0080_0082",
+    "original": "レアコイル",
+    "translation": "Magneton"
+  },
+  {
+    "index": 83,
+    "key": "XY_Game_0080_0083",
+    "original": "カモネギ",
+    "translation": "Farfetch’d"
+  },
+  {
+    "index": 84,
+    "key": "XY_Game_0080_0084",
+    "original": "ドードー",
+    "translation": "Doduo"
+  },
+  {
+    "index": 85,
+    "key": "XY_Game_0080_0085",
+    "original": "ドードリオ",
+    "translation": "Dodrio"
+  },
+  {
+    "index": 86,
+    "key": "XY_Game_0080_0086",
+    "original": "パウワウ",
+    "translation": "Seel"
+  },
+  {
+    "index": 87,
+    "key": "XY_Game_0080_0087",
+    "original": "ジュゴン",
+    "translation": "Dewgong"
+  },
+  {
+    "index": 88,
+    "key": "XY_Game_0080_0088",
+    "original": "ベトベター",
+    "translation": "Grimer"
+  },
+  {
+    "index": 89,
+    "key": "XY_Game_0080_0089",
+    "original": "ベトベトン",
+    "translation": "Muk"
+  },
+  {
+    "index": 90,
+    "key": "XY_Game_0080_0090",
+    "original": "シェルダー",
+    "translation": "Shellder"
+  },
+  {
+    "index": 91,
+    "key": "XY_Game_0080_0091",
+    "original": "パルシェン",
+    "translation": "Cloyster"
+  },
+  {
+    "index": 92,
+    "key": "XY_Game_0080_0092",
+    "original": "ゴース",
+    "translation": "Gastly"
+  },
+  {
+    "index": 93,
+    "key": "XY_Game_0080_0093",
+    "original": "ゴースト",
+    "translation": "Haunter"
+  },
+  {
+    "index": 94,
+    "key": "XY_Game_0080_0094",
+    "original": "ゲンガー",
+    "translation": "Gengar"
+  },
+  {
+    "index": 95,
+    "key": "XY_Game_0080_0095",
+    "original": "イワーク",
+    "translation": "Onix"
+  },
+  {
+    "index": 96,
+    "key": "XY_Game_0080_0096",
+    "original": "スリープ",
+    "translation": "Drowzee"
+  },
+  {
+    "index": 97,
+    "key": "XY_Game_0080_0097",
+    "original": "スリーパー",
+    "translation": "Hypno"
+  },
+  {
+    "index": 98,
+    "key": "XY_Game_0080_0098",
+    "original": "クラブ",
+    "translation": "Krabby"
+  },
+  {
+    "index": 99,
+    "key": "XY_Game_0080_0099",
+    "original": "キングラー",
+    "translation": "Kingler"
+  },
+  {
+    "index": 100,
+    "key": "XY_Game_0080_0100",
+    "original": "ビリリダマ",
+    "translation": "Voltorb"
+  },
+  {
+    "index": 101,
+    "key": "XY_Game_0080_0101",
+    "original": "マルマイン",
+    "translation": "Electrode"
+  },
+  {
+    "index": 102,
+    "key": "XY_Game_0080_0102",
+    "original": "タマタマ",
+    "translation": "Exeggcute"
+  },
+  {
+    "index": 103,
+    "key": "XY_Game_0080_0103",
+    "original": "ナッシー",
+    "translation": "Exeggutor"
+  },
+  {
+    "index": 104,
+    "key": "XY_Game_0080_0104",
+    "original": "カラカラ",
+    "translation": "Cubone"
+  },
+  {
+    "index": 105,
+    "key": "XY_Game_0080_0105",
+    "original": "ガラガラ",
+    "translation": "Marowak"
+  },
+  {
+    "index": 106,
+    "key": "XY_Game_0080_0106",
+    "original": "サワムラー",
+    "translation": "Hitmonlee"
+  },
+  {
+    "index": 107,
+    "key": "XY_Game_0080_0107",
+    "original": "エビワラー",
+    "translation": "Hitmonchan"
+  },
+  {
+    "index": 108,
+    "key": "XY_Game_0080_0108",
+    "original": "ベロリンガ",
+    "translation": "Lickitung"
+  },
+  {
+    "index": 109,
+    "key": "XY_Game_0080_0109",
+    "original": "ドガース",
+    "translation": "Koffing"
+  },
+  {
+    "index": 110,
+    "key": "XY_Game_0080_0110",
+    "original": "マタドガス",
+    "translation": "Weezing"
+  },
+  {
+    "index": 111,
+    "key": "XY_Game_0080_0111",
+    "original": "サイホーン",
+    "translation": "Rhyhorn"
+  },
+  {
+    "index": 112,
+    "key": "XY_Game_0080_0112",
+    "original": "サイドン",
+    "translation": "Rhydon"
+  },
+  {
+    "index": 113,
+    "key": "XY_Game_0080_0113",
+    "original": "ラッキー",
+    "translation": "Chansey"
+  },
+  {
+    "index": 114,
+    "key": "XY_Game_0080_0114",
+    "original": "モンジャラ",
+    "translation": "Tangela"
+  },
+  {
+    "index": 115,
+    "key": "XY_Game_0080_0115",
+    "original": "ガルーラ",
+    "translation": "Kangaskhan"
+  },
+  {
+    "index": 116,
+    "key": "XY_Game_0080_0116",
+    "original": "タッツー",
+    "translation": "Horsea"
+  },
+  {
+    "index": 117,
+    "key": "XY_Game_0080_0117",
+    "original": "シードラ",
+    "translation": "Seadra"
+  },
+  {
+    "index": 118,
+    "key": "XY_Game_0080_0118",
+    "original": "トサキント",
+    "translation": "Goldeen"
+  },
+  {
+    "index": 119,
+    "key": "XY_Game_0080_0119",
+    "original": "アズマオウ",
+    "translation": "Seaking"
+  },
+  {
+    "index": 120,
+    "key": "XY_Game_0080_0120",
+    "original": "ヒトデマン",
+    "translation": "Staryu"
+  },
+  {
+    "index": 121,
+    "key": "XY_Game_0080_0121",
+    "original": "スターミー",
+    "translation": "Starmie"
+  },
+  {
+    "index": 122,
+    "key": "XY_Game_0080_0122",
+    "original": "バリヤード",
+    "translation": "Mr. Mime"
+  },
+  {
+    "index": 123,
+    "key": "XY_Game_0080_0123",
+    "original": "ストライク",
+    "translation": "Scyther"
+  },
+  {
+    "index": 124,
+    "key": "XY_Game_0080_0124",
+    "original": "ルージュラ",
+    "translation": "Jynx"
+  },
+  {
+    "index": 125,
+    "key": "XY_Game_0080_0125",
+    "original": "エレブー",
+    "translation": "Electabuzz"
+  },
+  {
+    "index": 126,
+    "key": "XY_Game_0080_0126",
+    "original": "ブーバー",
+    "translation": "Magmar"
+  },
+  {
+    "index": 127,
+    "key": "XY_Game_0080_0127",
+    "original": "カイロス",
+    "translation": "Pinsir"
+  },
+  {
+    "index": 128,
+    "key": "XY_Game_0080_0128",
+    "original": "ケンタロス",
+    "translation": "Tauros"
+  },
+  {
+    "index": 129,
+    "key": "XY_Game_0080_0129",
+    "original": "コイキング",
+    "translation": "Magikarp"
+  },
+  {
+    "index": 130,
+    "key": "XY_Game_0080_0130",
+    "original": "ギャラドス",
+    "translation": "Gyarados"
+  },
+  {
+    "index": 131,
+    "key": "XY_Game_0080_0131",
+    "original": "ラプラス",
+    "translation": "Lapras"
+  },
+  {
+    "index": 132,
+    "key": "XY_Game_0080_0132",
+    "original": "メタモン",
+    "translation": "Ditto"
+  },
+  {
+    "index": 133,
+    "key": "XY_Game_0080_0133",
+    "original": "イーブイ",
+    "translation": "Eevee"
+  },
+  {
+    "index": 134,
+    "key": "XY_Game_0080_0134",
+    "original": "シャワーズ",
+    "translation": "Vaporeon"
+  },
+  {
+    "index": 135,
+    "key": "XY_Game_0080_0135",
+    "original": "サンダース",
+    "translation": "Jolteon"
+  },
+  {
+    "index": 136,
+    "key": "XY_Game_0080_0136",
+    "original": "ブースター",
+    "translation": "Flareon"
+  },
+  {
+    "index": 137,
+    "key": "XY_Game_0080_0137",
+    "original": "ポリゴン",
+    "translation": "Porygon"
+  },
+  {
+    "index": 138,
+    "key": "XY_Game_0080_0138",
+    "original": "オムナイト",
+    "translation": "Omanyte"
+  },
+  {
+    "index": 139,
+    "key": "XY_Game_0080_0139",
+    "original": "オムスター",
+    "translation": "Omastar"
+  },
+  {
+    "index": 140,
+    "key": "XY_Game_0080_0140",
+    "original": "カブト",
+    "translation": "Kabuto"
+  },
+  {
+    "index": 141,
+    "key": "XY_Game_0080_0141",
+    "original": "カブトプス",
+    "translation": "Kabutops"
+  },
+  {
+    "index": 142,
+    "key": "XY_Game_0080_0142",
+    "original": "プテラ",
+    "translation": "Aerodactyl"
+  },
+  {
+    "index": 143,
+    "key": "XY_Game_0080_0143",
+    "original": "カビゴン",
+    "translation": "Snorlax"
+  },
+  {
+    "index": 144,
+    "key": "XY_Game_0080_0144",
+    "original": "フリーザー",
+    "translation": "Articuno"
+  },
+  {
+    "index": 145,
+    "key": "XY_Game_0080_0145",
+    "original": "サンダー",
+    "translation": "Zapdos"
+  },
+  {
+    "index": 146,
+    "key": "XY_Game_0080_0146",
+    "original": "ファイヤー",
+    "translation": "Moltres"
+  },
+  {
+    "index": 147,
+    "key": "XY_Game_0080_0147",
+    "original": "ミニリュウ",
+    "translation": "Dratini"
+  },
+  {
+    "index": 148,
+    "key": "XY_Game_0080_0148",
+    "original": "ハクリュー",
+    "translation": "Dragonair"
+  },
+  {
+    "index": 149,
+    "key": "XY_Game_0080_0149",
+    "original": "カイリュー",
+    "translation": "Dragonite"
+  },
+  {
+    "index": 150,
+    "key": "XY_Game_0080_0150",
+    "original": "ミュウツー",
+    "translation": "Mewtwo"
+  },
+  {
+    "index": 151,
+    "key": "XY_Game_0080_0151",
+    "original": "ミュウ",
+    "translation": "Mew"
+  },
+  {
+    "index": 152,
+    "key": "XY_Game_0080_0152",
+    "original": "チコリータ",
+    "translation": "Chikorita"
+  },
+  {
+    "index": 153,
+    "key": "XY_Game_0080_0153",
+    "original": "ベイリーフ",
+    "translation": "Bayleef"
+  },
+  {
+    "index": 154,
+    "key": "XY_Game_0080_0154",
+    "original": "メガニウム",
+    "translation": "Meganium"
+  },
+  {
+    "index": 155,
+    "key": "XY_Game_0080_0155",
+    "original": "ヒノアラシ",
+    "translation": "Cyndaquil"
+  },
+  {
+    "index": 156,
+    "key": "XY_Game_0080_0156",
+    "original": "マグマラシ",
+    "translation": "Quilava"
+  },
+  {
+    "index": 157,
+    "key": "XY_Game_0080_0157",
+    "original": "バクフーン",
+    "translation": "Typhlosion"
+  },
+  {
+    "index": 158,
+    "key": "XY_Game_0080_0158",
+    "original": "ワニノコ",
+    "translation": "Totodile"
+  },
+  {
+    "index": 159,
+    "key": "XY_Game_0080_0159",
+    "original": "アリゲイツ",
+    "translation": "Croconaw"
+  },
+  {
+    "index": 160,
+    "key": "XY_Game_0080_0160",
+    "original": "オーダイル",
+    "translation": "Feraligatr"
+  },
+  {
+    "index": 161,
+    "key": "XY_Game_0080_0161",
+    "original": "オタチ",
+    "translation": "Sentret"
+  },
+  {
+    "index": 162,
+    "key": "XY_Game_0080_0162",
+    "original": "オオタチ",
+    "translation": "Furret"
+  },
+  {
+    "index": 163,
+    "key": "XY_Game_0080_0163",
+    "original": "ホーホー",
+    "translation": "Hoothoot"
+  },
+  {
+    "index": 164,
+    "key": "XY_Game_0080_0164",
+    "original": "ヨルノズク",
+    "translation": "Noctowl"
+  },
+  {
+    "index": 165,
+    "key": "XY_Game_0080_0165",
+    "original": "レディバ",
+    "translation": "Ledyba"
+  },
+  {
+    "index": 166,
+    "key": "XY_Game_0080_0166",
+    "original": "レディアン",
+    "translation": "Ledian"
+  },
+  {
+    "index": 167,
+    "key": "XY_Game_0080_0167",
+    "original": "イトマル",
+    "translation": "Spinarak"
+  },
+  {
+    "index": 168,
+    "key": "XY_Game_0080_0168",
+    "original": "アリアドス",
+    "translation": "Ariados"
+  },
+  {
+    "index": 169,
+    "key": "XY_Game_0080_0169",
+    "original": "クロバット",
+    "translation": "Crobat"
+  },
+  {
+    "index": 170,
+    "key": "XY_Game_0080_0170",
+    "original": "チョンチー",
+    "translation": "Chinchou"
+  },
+  {
+    "index": 171,
+    "key": "XY_Game_0080_0171",
+    "original": "ランターン",
+    "translation": "Lanturn"
+  },
+  {
+    "index": 172,
+    "key": "XY_Game_0080_0172",
+    "original": "ピチュー",
+    "translation": "Pichu"
+  },
+  {
+    "index": 173,
+    "key": "XY_Game_0080_0173",
+    "original": "ピィ",
+    "translation": "Cleffa"
+  },
+  {
+    "index": 174,
+    "key": "XY_Game_0080_0174",
+    "original": "ププリン",
+    "translation": "Igglybuff"
+  },
+  {
+    "index": 175,
+    "key": "XY_Game_0080_0175",
+    "original": "トゲピー",
+    "translation": "Togepi"
+  },
+  {
+    "index": 176,
+    "key": "XY_Game_0080_0176",
+    "original": "トゲチック",
+    "translation": "Togetic"
+  },
+  {
+    "index": 177,
+    "key": "XY_Game_0080_0177",
+    "original": "ネイティ",
+    "translation": "Natu"
+  },
+  {
+    "index": 178,
+    "key": "XY_Game_0080_0178",
+    "original": "ネイティオ",
+    "translation": "Xatu"
+  },
+  {
+    "index": 179,
+    "key": "XY_Game_0080_0179",
+    "original": "メリープ",
+    "translation": "Mareep"
+  },
+  {
+    "index": 180,
+    "key": "XY_Game_0080_0180",
+    "original": "モココ",
+    "translation": "Flaaffy"
+  },
+  {
+    "index": 181,
+    "key": "XY_Game_0080_0181",
+    "original": "デンリュウ",
+    "translation": "Ampharos"
+  },
+  {
+    "index": 182,
+    "key": "XY_Game_0080_0182",
+    "original": "キレイハナ",
+    "translation": "Bellossom"
+  },
+  {
+    "index": 183,
+    "key": "XY_Game_0080_0183",
+    "original": "マリル",
+    "translation": "Marill"
+  },
+  {
+    "index": 184,
+    "key": "XY_Game_0080_0184",
+    "original": "マリルリ",
+    "translation": "Azumarill"
+  },
+  {
+    "index": 185,
+    "key": "XY_Game_0080_0185",
+    "original": "ウソッキー",
+    "translation": "Sudowoodo"
+  },
+  {
+    "index": 186,
+    "key": "XY_Game_0080_0186",
+    "original": "ニョロトノ",
+    "translation": "Politoed"
+  },
+  {
+    "index": 187,
+    "key": "XY_Game_0080_0187",
+    "original": "ハネッコ",
+    "translation": "Hoppip"
+  },
+  {
+    "index": 188,
+    "key": "XY_Game_0080_0188",
+    "original": "ポポッコ",
+    "translation": "Skiploom"
+  },
+  {
+    "index": 189,
+    "key": "XY_Game_0080_0189",
+    "original": "ワタッコ",
+    "translation": "Jumpluff"
+  },
+  {
+    "index": 190,
+    "key": "XY_Game_0080_0190",
+    "original": "エイパム",
+    "translation": "Aipom"
+  },
+  {
+    "index": 191,
+    "key": "XY_Game_0080_0191",
+    "original": "ヒマナッツ",
+    "translation": "Sunkern"
+  },
+  {
+    "index": 192,
+    "key": "XY_Game_0080_0192",
+    "original": "キマワリ",
+    "translation": "Sunflora"
+  },
+  {
+    "index": 193,
+    "key": "XY_Game_0080_0193",
+    "original": "ヤンヤンマ",
+    "translation": "Yanma"
+  },
+  {
+    "index": 194,
+    "key": "XY_Game_0080_0194",
+    "original": "ウパー",
+    "translation": "Wooper"
+  },
+  {
+    "index": 195,
+    "key": "XY_Game_0080_0195",
+    "original": "ヌオー",
+    "translation": "Quagsire"
+  },
+  {
+    "index": 196,
+    "key": "XY_Game_0080_0196",
+    "original": "エーフィ",
+    "translation": "Espeon"
+  },
+  {
+    "index": 197,
+    "key": "XY_Game_0080_0197",
+    "original": "ブラッキー",
+    "translation": "Umbreon"
+  },
+  {
+    "index": 198,
+    "key": "XY_Game_0080_0198",
+    "original": "ヤミカラス",
+    "translation": "Murkrow"
+  },
+  {
+    "index": 199,
+    "key": "XY_Game_0080_0199",
+    "original": "ヤドキング",
+    "translation": "Slowking"
+  },
+  {
+    "index": 200,
+    "key": "XY_Game_0080_0200",
+    "original": "ムウマ",
+    "translation": "Misdreavus"
+  },
+  {
+    "index": 201,
+    "key": "XY_Game_0080_0201",
+    "original": "アンノーン",
+    "translation": "Unown"
+  },
+  {
+    "index": 202,
+    "key": "XY_Game_0080_0202",
+    "original": "ソーナンス",
+    "translation": "Wobbuffet"
+  },
+  {
+    "index": 203,
+    "key": "XY_Game_0080_0203",
+    "original": "キリンリキ",
+    "translation": "Girafarig"
+  },
+  {
+    "index": 204,
+    "key": "XY_Game_0080_0204",
+    "original": "クヌギダマ",
+    "translation": "Pineco"
+  },
+  {
+    "index": 205,
+    "key": "XY_Game_0080_0205",
+    "original": "フォレトス",
+    "translation": "Forretress"
+  },
+  {
+    "index": 206,
+    "key": "XY_Game_0080_0206",
+    "original": "ノコッチ",
+    "translation": "Dunsparce"
+  },
+  {
+    "index": 207,
+    "key": "XY_Game_0080_0207",
+    "original": "グライガー",
+    "translation": "Gligar"
+  },
+  {
+    "index": 208,
+    "key": "XY_Game_0080_0208",
+    "original": "ハガネール",
+    "translation": "Steelix"
+  },
+  {
+    "index": 209,
+    "key": "XY_Game_0080_0209",
+    "original": "ブルー",
+    "translation": "Snubbull"
+  },
+  {
+    "index": 210,
+    "key": "XY_Game_0080_0210",
+    "original": "グランブル",
+    "translation": "Granbull"
+  },
+  {
+    "index": 211,
+    "key": "XY_Game_0080_0211",
+    "original": "ハリーセン",
+    "translation": "Qwilfish"
+  },
+  {
+    "index": 212,
+    "key": "XY_Game_0080_0212",
+    "original": "ハッサム",
+    "translation": "Scizor"
+  },
+  {
+    "index": 213,
+    "key": "XY_Game_0080_0213",
+    "original": "ツボツボ",
+    "translation": "Shuckle"
+  },
+  {
+    "index": 214,
+    "key": "XY_Game_0080_0214",
+    "original": "ヘラクロス",
+    "translation": "Heracross"
+  },
+  {
+    "index": 215,
+    "key": "XY_Game_0080_0215",
+    "original": "ニューラ",
+    "translation": "Sneasel"
+  },
+  {
+    "index": 216,
+    "key": "XY_Game_0080_0216",
+    "original": "ヒメグマ",
+    "translation": "Teddiursa"
+  },
+  {
+    "index": 217,
+    "key": "XY_Game_0080_0217",
+    "original": "リングマ",
+    "translation": "Ursaring"
+  },
+  {
+    "index": 218,
+    "key": "XY_Game_0080_0218",
+    "original": "マグマッグ",
+    "translation": "Slugma"
+  },
+  {
+    "index": 219,
+    "key": "XY_Game_0080_0219",
+    "original": "マグカルゴ",
+    "translation": "Magcargo"
+  },
+  {
+    "index": 220,
+    "key": "XY_Game_0080_0220",
+    "original": "ウリムー",
+    "translation": "Swinub"
+  },
+  {
+    "index": 221,
+    "key": "XY_Game_0080_0221",
+    "original": "イノムー",
+    "translation": "Piloswine"
+  },
+  {
+    "index": 222,
+    "key": "XY_Game_0080_0222",
+    "original": "サニーゴ",
+    "translation": "Corsola"
+  },
+  {
+    "index": 223,
+    "key": "XY_Game_0080_0223",
+    "original": "テッポウオ",
+    "translation": "Remoraid"
+  },
+  {
+    "index": 224,
+    "key": "XY_Game_0080_0224",
+    "original": "オクタン",
+    "translation": "Octillery"
+  },
+  {
+    "index": 225,
+    "key": "XY_Game_0080_0225",
+    "original": "デリバード",
+    "translation": "Delibird"
+  },
+  {
+    "index": 226,
+    "key": "XY_Game_0080_0226",
+    "original": "マンタイン",
+    "translation": "Mantine"
+  },
+  {
+    "index": 227,
+    "key": "XY_Game_0080_0227",
+    "original": "エアームド",
+    "translation": "Skarmory"
+  },
+  {
+    "index": 228,
+    "key": "XY_Game_0080_0228",
+    "original": "デルビル",
+    "translation": "Houndour"
+  },
+  {
+    "index": 229,
+    "key": "XY_Game_0080_0229",
+    "original": "ヘルガー",
+    "translation": "Houndoom"
+  },
+  {
+    "index": 230,
+    "key": "XY_Game_0080_0230",
+    "original": "キングドラ",
+    "translation": "Kingdra"
+  },
+  {
+    "index": 231,
+    "key": "XY_Game_0080_0231",
+    "original": "ゴマゾウ",
+    "translation": "Phanpy"
+  },
+  {
+    "index": 232,
+    "key": "XY_Game_0080_0232",
+    "original": "ドンファン",
+    "translation": "Donphan"
+  },
+  {
+    "index": 233,
+    "key": "XY_Game_0080_0233",
+    "original": "ポリゴン２",
+    "translation": "Porygon2"
+  },
+  {
+    "index": 234,
+    "key": "XY_Game_0080_0234",
+    "original": "オドシシ",
+    "translation": "Stantler"
+  },
+  {
+    "index": 235,
+    "key": "XY_Game_0080_0235",
+    "original": "ドーブル",
+    "translation": "Smeargle"
+  },
+  {
+    "index": 236,
+    "key": "XY_Game_0080_0236",
+    "original": "バルキー",
+    "translation": "Tyrogue"
+  },
+  {
+    "index": 237,
+    "key": "XY_Game_0080_0237",
+    "original": "カポエラー",
+    "translation": "Hitmontop"
+  },
+  {
+    "index": 238,
+    "key": "XY_Game_0080_0238",
+    "original": "ムチュール",
+    "translation": "Smoochum"
+  },
+  {
+    "index": 239,
+    "key": "XY_Game_0080_0239",
+    "original": "エレキッド",
+    "translation": "Elekid"
+  },
+  {
+    "index": 240,
+    "key": "XY_Game_0080_0240",
+    "original": "ブビィ",
+    "translation": "Magby"
+  },
+  {
+    "index": 241,
+    "key": "XY_Game_0080_0241",
+    "original": "ミルタンク",
+    "translation": "Miltank"
+  },
+  {
+    "index": 242,
+    "key": "XY_Game_0080_0242",
+    "original": "ハピナス",
+    "translation": "Blissey"
+  },
+  {
+    "index": 243,
+    "key": "XY_Game_0080_0243",
+    "original": "ライコウ",
+    "translation": "Raikou"
+  },
+  {
+    "index": 244,
+    "key": "XY_Game_0080_0244",
+    "original": "エンテイ",
+    "translation": "Entei"
+  },
+  {
+    "index": 245,
+    "key": "XY_Game_0080_0245",
+    "original": "スイクン",
+    "translation": "Suicune"
+  },
+  {
+    "index": 246,
+    "key": "XY_Game_0080_0246",
+    "original": "ヨーギラス",
+    "translation": "Larvitar"
+  },
+  {
+    "index": 247,
+    "key": "XY_Game_0080_0247",
+    "original": "サナギラス",
+    "translation": "Pupitar"
+  },
+  {
+    "index": 248,
+    "key": "XY_Game_0080_0248",
+    "original": "バンギラス",
+    "translation": "Tyranitar"
+  },
+  {
+    "index": 249,
+    "key": "XY_Game_0080_0249",
+    "original": "ルギア",
+    "translation": "Lugia"
+  },
+  {
+    "index": 250,
+    "key": "XY_Game_0080_0250",
+    "original": "ホウオウ",
+    "translation": "Ho-Oh"
+  },
+  {
+    "index": 251,
+    "key": "XY_Game_0080_0251",
+    "original": "セレビィ",
+    "translation": "Celebi"
+  },
+  {
+    "index": 252,
+    "key": "XY_Game_0080_0252",
+    "original": "キモリ",
+    "translation": "Treecko"
+  },
+  {
+    "index": 253,
+    "key": "XY_Game_0080_0253",
+    "original": "ジュプトル",
+    "translation": "Grovyle"
+  },
+  {
+    "index": 254,
+    "key": "XY_Game_0080_0254",
+    "original": "ジュカイン",
+    "translation": "Sceptile"
+  },
+  {
+    "index": 255,
+    "key": "XY_Game_0080_0255",
+    "original": "アチャモ",
+    "translation": "Torchic"
+  },
+  {
+    "index": 256,
+    "key": "XY_Game_0080_0256",
+    "original": "ワカシャモ",
+    "translation": "Combusken"
+  },
+  {
+    "index": 257,
+    "key": "XY_Game_0080_0257",
+    "original": "バシャーモ",
+    "translation": "Blaziken"
+  },
+  {
+    "index": 258,
+    "key": "XY_Game_0080_0258",
+    "original": "ミズゴロウ",
+    "translation": "Mudkip"
+  },
+  {
+    "index": 259,
+    "key": "XY_Game_0080_0259",
+    "original": "ヌマクロー",
+    "translation": "Marshtomp"
+  },
+  {
+    "index": 260,
+    "key": "XY_Game_0080_0260",
+    "original": "ラグラージ",
+    "translation": "Swampert"
+  },
+  {
+    "index": 261,
+    "key": "XY_Game_0080_0261",
+    "original": "ポチエナ",
+    "translation": "Poochyena"
+  },
+  {
+    "index": 262,
+    "key": "XY_Game_0080_0262",
+    "original": "グラエナ",
+    "translation": "Mightyena"
+  },
+  {
+    "index": 263,
+    "key": "XY_Game_0080_0263",
+    "original": "ジグザグマ",
+    "translation": "Zigzagoon"
+  },
+  {
+    "index": 264,
+    "key": "XY_Game_0080_0264",
+    "original": "マッスグマ",
+    "translation": "Linoone"
+  },
+  {
+    "index": 265,
+    "key": "XY_Game_0080_0265",
+    "original": "ケムッソ",
+    "translation": "Wurmple"
+  },
+  {
+    "index": 266,
+    "key": "XY_Game_0080_0266",
+    "original": "カラサリス",
+    "translation": "Silcoon"
+  },
+  {
+    "index": 267,
+    "key": "XY_Game_0080_0267",
+    "original": "アゲハント",
+    "translation": "Beautifly"
+  },
+  {
+    "index": 268,
+    "key": "XY_Game_0080_0268",
+    "original": "マユルド",
+    "translation": "Cascoon"
+  },
+  {
+    "index": 269,
+    "key": "XY_Game_0080_0269",
+    "original": "ドクケイル",
+    "translation": "Dustox"
+  },
+  {
+    "index": 270,
+    "key": "XY_Game_0080_0270",
+    "original": "ハスボー",
+    "translation": "Lotad"
+  },
+  {
+    "index": 271,
+    "key": "XY_Game_0080_0271",
+    "original": "ハスブレロ",
+    "translation": "Lombre"
+  },
+  {
+    "index": 272,
+    "key": "XY_Game_0080_0272",
+    "original": "ルンパッパ",
+    "translation": "Ludicolo"
+  },
+  {
+    "index": 273,
+    "key": "XY_Game_0080_0273",
+    "original": "タネボー",
+    "translation": "Seedot"
+  },
+  {
+    "index": 274,
+    "key": "XY_Game_0080_0274",
+    "original": "コノハナ",
+    "translation": "Nuzleaf"
+  },
+  {
+    "index": 275,
+    "key": "XY_Game_0080_0275",
+    "original": "ダーテング",
+    "translation": "Shiftry"
+  },
+  {
+    "index": 276,
+    "key": "XY_Game_0080_0276",
+    "original": "スバメ",
+    "translation": "Taillow"
+  },
+  {
+    "index": 277,
+    "key": "XY_Game_0080_0277",
+    "original": "オオスバメ",
+    "translation": "Swellow"
+  },
+  {
+    "index": 278,
+    "key": "XY_Game_0080_0278",
+    "original": "キャモメ",
+    "translation": "Wingull"
+  },
+  {
+    "index": 279,
+    "key": "XY_Game_0080_0279",
+    "original": "ペリッパー",
+    "translation": "Pelipper"
+  },
+  {
+    "index": 280,
+    "key": "XY_Game_0080_0280",
+    "original": "ラルトス",
+    "translation": "Ralts"
+  },
+  {
+    "index": 281,
+    "key": "XY_Game_0080_0281",
+    "original": "キルリア",
+    "translation": "Kirlia"
+  },
+  {
+    "index": 282,
+    "key": "XY_Game_0080_0282",
+    "original": "サーナイト",
+    "translation": "Gardevoir"
+  },
+  {
+    "index": 283,
+    "key": "XY_Game_0080_0283",
+    "original": "アメタマ",
+    "translation": "Surskit"
+  },
+  {
+    "index": 284,
+    "key": "XY_Game_0080_0284",
+    "original": "アメモース",
+    "translation": "Masquerain"
+  },
+  {
+    "index": 285,
+    "key": "XY_Game_0080_0285",
+    "original": "キノココ",
+    "translation": "Shroomish"
+  },
+  {
+    "index": 286,
+    "key": "XY_Game_0080_0286",
+    "original": "キノガッサ",
+    "translation": "Breloom"
+  },
+  {
+    "index": 287,
+    "key": "XY_Game_0080_0287",
+    "original": "ナマケロ",
+    "translation": "Slakoth"
+  },
+  {
+    "index": 288,
+    "key": "XY_Game_0080_0288",
+    "original": "ヤルキモノ",
+    "translation": "Vigoroth"
+  },
+  {
+    "index": 289,
+    "key": "XY_Game_0080_0289",
+    "original": "ケッキング",
+    "translation": "Slaking"
+  },
+  {
+    "index": 290,
+    "key": "XY_Game_0080_0290",
+    "original": "ツチニン",
+    "translation": "Nincada"
+  },
+  {
+    "index": 291,
+    "key": "XY_Game_0080_0291",
+    "original": "テッカニン",
+    "translation": "Ninjask"
+  },
+  {
+    "index": 292,
+    "key": "XY_Game_0080_0292",
+    "original": "ヌケニン",
+    "translation": "Shedinja"
+  },
+  {
+    "index": 293,
+    "key": "XY_Game_0080_0293",
+    "original": "ゴニョニョ",
+    "translation": "Whismur"
+  },
+  {
+    "index": 294,
+    "key": "XY_Game_0080_0294",
+    "original": "ドゴーム",
+    "translation": "Loudred"
+  },
+  {
+    "index": 295,
+    "key": "XY_Game_0080_0295",
+    "original": "バクオング",
+    "translation": "Exploud"
+  },
+  {
+    "index": 296,
+    "key": "XY_Game_0080_0296",
+    "original": "マクノシタ",
+    "translation": "Makuhita"
+  },
+  {
+    "index": 297,
+    "key": "XY_Game_0080_0297",
+    "original": "ハリテヤマ",
+    "translation": "Hariyama"
+  },
+  {
+    "index": 298,
+    "key": "XY_Game_0080_0298",
+    "original": "ルリリ",
+    "translation": "Azurill"
+  },
+  {
+    "index": 299,
+    "key": "XY_Game_0080_0299",
+    "original": "ノズパス",
+    "translation": "Nosepass"
+  },
+  {
+    "index": 300,
+    "key": "XY_Game_0080_0300",
+    "original": "エネコ",
+    "translation": "Skitty"
+  },
+  {
+    "index": 301,
+    "key": "XY_Game_0080_0301",
+    "original": "エネコロロ",
+    "translation": "Delcatty"
+  },
+  {
+    "index": 302,
+    "key": "XY_Game_0080_0302",
+    "original": "ヤミラミ",
+    "translation": "Sableye"
+  },
+  {
+    "index": 303,
+    "key": "XY_Game_0080_0303",
+    "original": "クチート",
+    "translation": "Mawile"
+  },
+  {
+    "index": 304,
+    "key": "XY_Game_0080_0304",
+    "original": "ココドラ",
+    "translation": "Aron"
+  },
+  {
+    "index": 305,
+    "key": "XY_Game_0080_0305",
+    "original": "コドラ",
+    "translation": "Lairon"
+  },
+  {
+    "index": 306,
+    "key": "XY_Game_0080_0306",
+    "original": "ボスゴドラ",
+    "translation": "Aggron"
+  },
+  {
+    "index": 307,
+    "key": "XY_Game_0080_0307",
+    "original": "アサナン",
+    "translation": "Meditite"
+  },
+  {
+    "index": 308,
+    "key": "XY_Game_0080_0308",
+    "original": "チャーレム",
+    "translation": "Medicham"
+  },
+  {
+    "index": 309,
+    "key": "XY_Game_0080_0309",
+    "original": "ラクライ",
+    "translation": "Electrike"
+  },
+  {
+    "index": 310,
+    "key": "XY_Game_0080_0310",
+    "original": "ライボルト",
+    "translation": "Manectric"
+  },
+  {
+    "index": 311,
+    "key": "XY_Game_0080_0311",
+    "original": "プラスル",
+    "translation": "Plusle"
+  },
+  {
+    "index": 312,
+    "key": "XY_Game_0080_0312",
+    "original": "マイナン",
+    "translation": "Minun"
+  },
+  {
+    "index": 313,
+    "key": "XY_Game_0080_0313",
+    "original": "バルビート",
+    "translation": "Volbeat"
+  },
+  {
+    "index": 314,
+    "key": "XY_Game_0080_0314",
+    "original": "イルミーゼ",
+    "translation": "Illumise"
+  },
+  {
+    "index": 315,
+    "key": "XY_Game_0080_0315",
+    "original": "ロゼリア",
+    "translation": "Roselia"
+  },
+  {
+    "index": 316,
+    "key": "XY_Game_0080_0316",
+    "original": "ゴクリン",
+    "translation": "Gulpin"
+  },
+  {
+    "index": 317,
+    "key": "XY_Game_0080_0317",
+    "original": "マルノーム",
+    "translation": "Swalot"
+  },
+  {
+    "index": 318,
+    "key": "XY_Game_0080_0318",
+    "original": "キバニア",
+    "translation": "Carvanha"
+  },
+  {
+    "index": 319,
+    "key": "XY_Game_0080_0319",
+    "original": "サメハダー",
+    "translation": "Sharpedo"
+  },
+  {
+    "index": 320,
+    "key": "XY_Game_0080_0320",
+    "original": "ホエルコ",
+    "translation": "Wailmer"
+  },
+  {
+    "index": 321,
+    "key": "XY_Game_0080_0321",
+    "original": "ホエルオー",
+    "translation": "Wailord"
+  },
+  {
+    "index": 322,
+    "key": "XY_Game_0080_0322",
+    "original": "ドンメル",
+    "translation": "Numel"
+  },
+  {
+    "index": 323,
+    "key": "XY_Game_0080_0323",
+    "original": "バクーダ",
+    "translation": "Camerupt"
+  },
+  {
+    "index": 324,
+    "key": "XY_Game_0080_0324",
+    "original": "コータス",
+    "translation": "Torkoal"
+  },
+  {
+    "index": 325,
+    "key": "XY_Game_0080_0325",
+    "original": "バネブー",
+    "translation": "Spoink"
+  },
+  {
+    "index": 326,
+    "key": "XY_Game_0080_0326",
+    "original": "ブーピッグ",
+    "translation": "Grumpig"
+  },
+  {
+    "index": 327,
+    "key": "XY_Game_0080_0327",
+    "original": "パッチール",
+    "translation": "Spinda"
+  },
+  {
+    "index": 328,
+    "key": "XY_Game_0080_0328",
+    "original": "ナックラー",
+    "translation": "Trapinch"
+  },
+  {
+    "index": 329,
+    "key": "XY_Game_0080_0329",
+    "original": "ビブラーバ",
+    "translation": "Vibrava"
+  },
+  {
+    "index": 330,
+    "key": "XY_Game_0080_0330",
+    "original": "フライゴン",
+    "translation": "Flygon"
+  },
+  {
+    "index": 331,
+    "key": "XY_Game_0080_0331",
+    "original": "サボネア",
+    "translation": "Cacnea"
+  },
+  {
+    "index": 332,
+    "key": "XY_Game_0080_0332",
+    "original": "ノクタス",
+    "translation": "Cacturne"
+  },
+  {
+    "index": 333,
+    "key": "XY_Game_0080_0333",
+    "original": "チルット",
+    "translation": "Swablu"
+  },
+  {
+    "index": 334,
+    "key": "XY_Game_0080_0334",
+    "original": "チルタリス",
+    "translation": "Altaria"
+  },
+  {
+    "index": 335,
+    "key": "XY_Game_0080_0335",
+    "original": "ザングース",
+    "translation": "Zangoose"
+  },
+  {
+    "index": 336,
+    "key": "XY_Game_0080_0336",
+    "original": "ハブネーク",
+    "translation": "Seviper"
+  },
+  {
+    "index": 337,
+    "key": "XY_Game_0080_0337",
+    "original": "ルナトーン",
+    "translation": "Lunatone"
+  },
+  {
+    "index": 338,
+    "key": "XY_Game_0080_0338",
+    "original": "ソルロック",
+    "translation": "Solrock"
+  },
+  {
+    "index": 339,
+    "key": "XY_Game_0080_0339",
+    "original": "ドジョッチ",
+    "translation": "Barboach"
+  },
+  {
+    "index": 340,
+    "key": "XY_Game_0080_0340",
+    "original": "ナマズン",
+    "translation": "Whiscash"
+  },
+  {
+    "index": 341,
+    "key": "XY_Game_0080_0341",
+    "original": "ヘイガニ",
+    "translation": "Corphish"
+  },
+  {
+    "index": 342,
+    "key": "XY_Game_0080_0342",
+    "original": "シザリガー",
+    "translation": "Crawdaunt"
+  },
+  {
+    "index": 343,
+    "key": "XY_Game_0080_0343",
+    "original": "ヤジロン",
+    "translation": "Baltoy"
+  },
+  {
+    "index": 344,
+    "key": "XY_Game_0080_0344",
+    "original": "ネンドール",
+    "translation": "Claydol"
+  },
+  {
+    "index": 345,
+    "key": "XY_Game_0080_0345",
+    "original": "リリーラ",
+    "translation": "Lileep"
+  },
+  {
+    "index": 346,
+    "key": "XY_Game_0080_0346",
+    "original": "ユレイドル",
+    "translation": "Cradily"
+  },
+  {
+    "index": 347,
+    "key": "XY_Game_0080_0347",
+    "original": "アノプス",
+    "translation": "Anorith"
+  },
+  {
+    "index": 348,
+    "key": "XY_Game_0080_0348",
+    "original": "アーマルド",
+    "translation": "Armaldo"
+  },
+  {
+    "index": 349,
+    "key": "XY_Game_0080_0349",
+    "original": "ヒンバス",
+    "translation": "Feebas"
+  },
+  {
+    "index": 350,
+    "key": "XY_Game_0080_0350",
+    "original": "ミロカロス",
+    "translation": "Milotic"
+  },
+  {
+    "index": 351,
+    "key": "XY_Game_0080_0351",
+    "original": "ポワルン",
+    "translation": "Castform"
+  },
+  {
+    "index": 352,
+    "key": "XY_Game_0080_0352",
+    "original": "カクレオン",
+    "translation": "Kecleon"
+  },
+  {
+    "index": 353,
+    "key": "XY_Game_0080_0353",
+    "original": "カゲボウズ",
+    "translation": "Shuppet"
+  },
+  {
+    "index": 354,
+    "key": "XY_Game_0080_0354",
+    "original": "ジュペッタ",
+    "translation": "Banette"
+  },
+  {
+    "index": 355,
+    "key": "XY_Game_0080_0355",
+    "original": "ヨマワル",
+    "translation": "Duskull"
+  },
+  {
+    "index": 356,
+    "key": "XY_Game_0080_0356",
+    "original": "サマヨール",
+    "translation": "Dusclops"
+  },
+  {
+    "index": 357,
+    "key": "XY_Game_0080_0357",
+    "original": "トロピウス",
+    "translation": "Tropius"
+  },
+  {
+    "index": 358,
+    "key": "XY_Game_0080_0358",
+    "original": "チリーン",
+    "translation": "Chimecho"
+  },
+  {
+    "index": 359,
+    "key": "XY_Game_0080_0359",
+    "original": "アブソル",
+    "translation": "Absol"
+  },
+  {
+    "index": 360,
+    "key": "XY_Game_0080_0360",
+    "original": "ソーナノ",
+    "translation": "Wynaut"
+  },
+  {
+    "index": 361,
+    "key": "XY_Game_0080_0361",
+    "original": "ユキワラシ",
+    "translation": "Snorunt"
+  },
+  {
+    "index": 362,
+    "key": "XY_Game_0080_0362",
+    "original": "オニゴーリ",
+    "translation": "Glalie"
+  },
+  {
+    "index": 363,
+    "key": "XY_Game_0080_0363",
+    "original": "タマザラシ",
+    "translation": "Spheal"
+  },
+  {
+    "index": 364,
+    "key": "XY_Game_0080_0364",
+    "original": "トドグラー",
+    "translation": "Sealeo"
+  },
+  {
+    "index": 365,
+    "key": "XY_Game_0080_0365",
+    "original": "トドゼルガ",
+    "translation": "Walrein"
+  },
+  {
+    "index": 366,
+    "key": "XY_Game_0080_0366",
+    "original": "パールル",
+    "translation": "Clamperl"
+  },
+  {
+    "index": 367,
+    "key": "XY_Game_0080_0367",
+    "original": "ハンテール",
+    "translation": "Huntail"
+  },
+  {
+    "index": 368,
+    "key": "XY_Game_0080_0368",
+    "original": "サクラビス",
+    "translation": "Gorebyss"
+  },
+  {
+    "index": 369,
+    "key": "XY_Game_0080_0369",
+    "original": "ジーランス",
+    "translation": "Relicanth"
+  },
+  {
+    "index": 370,
+    "key": "XY_Game_0080_0370",
+    "original": "ラブカス",
+    "translation": "Luvdisc"
+  },
+  {
+    "index": 371,
+    "key": "XY_Game_0080_0371",
+    "original": "タツベイ",
+    "translation": "Bagon"
+  },
+  {
+    "index": 372,
+    "key": "XY_Game_0080_0372",
+    "original": "コモルー",
+    "translation": "Shelgon"
+  },
+  {
+    "index": 373,
+    "key": "XY_Game_0080_0373",
+    "original": "ボーマンダ",
+    "translation": "Salamence"
+  },
+  {
+    "index": 374,
+    "key": "XY_Game_0080_0374",
+    "original": "ダンバル",
+    "translation": "Beldum"
+  },
+  {
+    "index": 375,
+    "key": "XY_Game_0080_0375",
+    "original": "メタング",
+    "translation": "Metang"
+  },
+  {
+    "index": 376,
+    "key": "XY_Game_0080_0376",
+    "original": "メタグロス",
+    "translation": "Metagross"
+  },
+  {
+    "index": 377,
+    "key": "XY_Game_0080_0377",
+    "original": "レジロック",
+    "translation": "Regirock"
+  },
+  {
+    "index": 378,
+    "key": "XY_Game_0080_0378",
+    "original": "レジアイス",
+    "translation": "Regice"
+  },
+  {
+    "index": 379,
+    "key": "XY_Game_0080_0379",
+    "original": "レジスチル",
+    "translation": "Registeel"
+  },
+  {
+    "index": 380,
+    "key": "XY_Game_0080_0380",
+    "original": "ラティアス",
+    "translation": "Latias"
+  },
+  {
+    "index": 381,
+    "key": "XY_Game_0080_0381",
+    "original": "ラティオス",
+    "translation": "Latios"
+  },
+  {
+    "index": 382,
+    "key": "XY_Game_0080_0382",
+    "original": "カイオーガ",
+    "translation": "Kyogre"
+  },
+  {
+    "index": 383,
+    "key": "XY_Game_0080_0383",
+    "original": "グラードン",
+    "translation": "Groudon"
+  },
+  {
+    "index": 384,
+    "key": "XY_Game_0080_0384",
+    "original": "レックウザ",
+    "translation": "Rayquaza"
+  },
+  {
+    "index": 385,
+    "key": "XY_Game_0080_0385",
+    "original": "ジラーチ",
+    "translation": "Jirachi"
+  },
+  {
+    "index": 386,
+    "key": "XY_Game_0080_0386",
+    "original": "デオキシス",
+    "translation": "Deoxys"
+  },
+  {
+    "index": 387,
+    "key": "XY_Game_0080_0387",
+    "original": "ナエトル",
+    "translation": "Turtwig"
+  },
+  {
+    "index": 388,
+    "key": "XY_Game_0080_0388",
+    "original": "ハヤシガメ",
+    "translation": "Grotle"
+  },
+  {
+    "index": 389,
+    "key": "XY_Game_0080_0389",
+    "original": "ドダイトス",
+    "translation": "Torterra"
+  },
+  {
+    "index": 390,
+    "key": "XY_Game_0080_0390",
+    "original": "ヒコザル",
+    "translation": "Chimchar"
+  },
+  {
+    "index": 391,
+    "key": "XY_Game_0080_0391",
+    "original": "モウカザル",
+    "translation": "Monferno"
+  },
+  {
+    "index": 392,
+    "key": "XY_Game_0080_0392",
+    "original": "ゴウカザル",
+    "translation": "Infernape"
+  },
+  {
+    "index": 393,
+    "key": "XY_Game_0080_0393",
+    "original": "ポッチャマ",
+    "translation": "Piplup"
+  },
+  {
+    "index": 394,
+    "key": "XY_Game_0080_0394",
+    "original": "ポッタイシ",
+    "translation": "Prinplup"
+  },
+  {
+    "index": 395,
+    "key": "XY_Game_0080_0395",
+    "original": "エンペルト",
+    "translation": "Empoleon"
+  },
+  {
+    "index": 396,
+    "key": "XY_Game_0080_0396",
+    "original": "ムックル",
+    "translation": "Starly"
+  },
+  {
+    "index": 397,
+    "key": "XY_Game_0080_0397",
+    "original": "ムクバード",
+    "translation": "Staravia"
+  },
+  {
+    "index": 398,
+    "key": "XY_Game_0080_0398",
+    "original": "ムクホーク",
+    "translation": "Staraptor"
+  },
+  {
+    "index": 399,
+    "key": "XY_Game_0080_0399",
+    "original": "ビッパ",
+    "translation": "Bidoof"
+  },
+  {
+    "index": 400,
+    "key": "XY_Game_0080_0400",
+    "original": "ビーダル",
+    "translation": "Bibarel"
+  },
+  {
+    "index": 401,
+    "key": "XY_Game_0080_0401",
+    "original": "コロボーシ",
+    "translation": "Kricketot"
+  },
+  {
+    "index": 402,
+    "key": "XY_Game_0080_0402",
+    "original": "コロトック",
+    "translation": "Kricketune"
+  },
+  {
+    "index": 403,
+    "key": "XY_Game_0080_0403",
+    "original": "コリンク",
+    "translation": "Shinx"
+  },
+  {
+    "index": 404,
+    "key": "XY_Game_0080_0404",
+    "original": "ルクシオ",
+    "translation": "Luxio"
+  },
+  {
+    "index": 405,
+    "key": "XY_Game_0080_0405",
+    "original": "レントラー",
+    "translation": "Luxray"
+  },
+  {
+    "index": 406,
+    "key": "XY_Game_0080_0406",
+    "original": "スボミー",
+    "translation": "Budew"
+  },
+  {
+    "index": 407,
+    "key": "XY_Game_0080_0407",
+    "original": "ロズレイド",
+    "translation": "Roserade"
+  },
+  {
+    "index": 408,
+    "key": "XY_Game_0080_0408",
+    "original": "ズガイドス",
+    "translation": "Cranidos"
+  },
+  {
+    "index": 409,
+    "key": "XY_Game_0080_0409",
+    "original": "ラムパルド",
+    "translation": "Rampardos"
+  },
+  {
+    "index": 410,
+    "key": "XY_Game_0080_0410",
+    "original": "タテトプス",
+    "translation": "Shieldon"
+  },
+  {
+    "index": 411,
+    "key": "XY_Game_0080_0411",
+    "original": "トリデプス",
+    "translation": "Bastiodon"
+  },
+  {
+    "index": 412,
+    "key": "XY_Game_0080_0412",
+    "original": "ミノムッチ",
+    "translation": "Burmy"
+  },
+  {
+    "index": 413,
+    "key": "XY_Game_0080_0413",
+    "original": "ミノマダム",
+    "translation": "Wormadam"
+  },
+  {
+    "index": 414,
+    "key": "XY_Game_0080_0414",
+    "original": "ガーメイル",
+    "translation": "Mothim"
+  },
+  {
+    "index": 415,
+    "key": "XY_Game_0080_0415",
+    "original": "ミツハニー",
+    "translation": "Combee"
+  },
+  {
+    "index": 416,
+    "key": "XY_Game_0080_0416",
+    "original": "ビークイン",
+    "translation": "Vespiquen"
+  },
+  {
+    "index": 417,
+    "key": "XY_Game_0080_0417",
+    "original": "パチリス",
+    "translation": "Pachirisu"
+  },
+  {
+    "index": 418,
+    "key": "XY_Game_0080_0418",
+    "original": "ブイゼル",
+    "translation": "Buizel"
+  },
+  {
+    "index": 419,
+    "key": "XY_Game_0080_0419",
+    "original": "フローゼル",
+    "translation": "Floatzel"
+  },
+  {
+    "index": 420,
+    "key": "XY_Game_0080_0420",
+    "original": "チェリンボ",
+    "translation": "Cherubi"
+  },
+  {
+    "index": 421,
+    "key": "XY_Game_0080_0421",
+    "original": "チェリム",
+    "translation": "Cherrim"
+  },
+  {
+    "index": 422,
+    "key": "XY_Game_0080_0422",
+    "original": "カラナクシ",
+    "translation": "Shellos"
+  },
+  {
+    "index": 423,
+    "key": "XY_Game_0080_0423",
+    "original": "トリトドン",
+    "translation": "Gastrodon"
+  },
+  {
+    "index": 424,
+    "key": "XY_Game_0080_0424",
+    "original": "エテボース",
+    "translation": "Ambipom"
+  },
+  {
+    "index": 425,
+    "key": "XY_Game_0080_0425",
+    "original": "フワンテ",
+    "translation": "Drifloon"
+  },
+  {
+    "index": 426,
+    "key": "XY_Game_0080_0426",
+    "original": "フワライド",
+    "translation": "Drifblim"
+  },
+  {
+    "index": 427,
+    "key": "XY_Game_0080_0427",
+    "original": "ミミロル",
+    "translation": "Buneary"
+  },
+  {
+    "index": 428,
+    "key": "XY_Game_0080_0428",
+    "original": "ミミロップ",
+    "translation": "Lopunny"
+  },
+  {
+    "index": 429,
+    "key": "XY_Game_0080_0429",
+    "original": "ムウマージ",
+    "translation": "Mismagius"
+  },
+  {
+    "index": 430,
+    "key": "XY_Game_0080_0430",
+    "original": "ドンカラス",
+    "translation": "Honchkrow"
+  },
+  {
+    "index": 431,
+    "key": "XY_Game_0080_0431",
+    "original": "ニャルマー",
+    "translation": "Glameow"
+  },
+  {
+    "index": 432,
+    "key": "XY_Game_0080_0432",
+    "original": "ブニャット",
+    "translation": "Purugly"
+  },
+  {
+    "index": 433,
+    "key": "XY_Game_0080_0433",
+    "original": "リーシャン",
+    "translation": "Chingling"
+  },
+  {
+    "index": 434,
+    "key": "XY_Game_0080_0434",
+    "original": "スカンプー",
+    "translation": "Stunky"
+  },
+  {
+    "index": 435,
+    "key": "XY_Game_0080_0435",
+    "original": "スカタンク",
+    "translation": "Skuntank"
+  },
+  {
+    "index": 436,
+    "key": "XY_Game_0080_0436",
+    "original": "ドーミラー",
+    "translation": "Bronzor"
+  },
+  {
+    "index": 437,
+    "key": "XY_Game_0080_0437",
+    "original": "ドータクン",
+    "translation": "Bronzong"
+  },
+  {
+    "index": 438,
+    "key": "XY_Game_0080_0438",
+    "original": "ウソハチ",
+    "translation": "Bonsly"
+  },
+  {
+    "index": 439,
+    "key": "XY_Game_0080_0439",
+    "original": "マネネ",
+    "translation": "Mime Jr."
+  },
+  {
+    "index": 440,
+    "key": "XY_Game_0080_0440",
+    "original": "ピンプク",
+    "translation": "Happiny"
+  },
+  {
+    "index": 441,
+    "key": "XY_Game_0080_0441",
+    "original": "ペラップ",
+    "translation": "Chatot"
+  },
+  {
+    "index": 442,
+    "key": "XY_Game_0080_0442",
+    "original": "ミカルゲ",
+    "translation": "Spiritomb"
+  },
+  {
+    "index": 443,
+    "key": "XY_Game_0080_0443",
+    "original": "フカマル",
+    "translation": "Gible"
+  },
+  {
+    "index": 444,
+    "key": "XY_Game_0080_0444",
+    "original": "ガバイト",
+    "translation": "Gabite"
+  },
+  {
+    "index": 445,
+    "key": "XY_Game_0080_0445",
+    "original": "ガブリアス",
+    "translation": "Garchomp"
+  },
+  {
+    "index": 446,
+    "key": "XY_Game_0080_0446",
+    "original": "ゴンベ",
+    "translation": "Munchlax"
+  },
+  {
+    "index": 447,
+    "key": "XY_Game_0080_0447",
+    "original": "リオル",
+    "translation": "Riolu"
+  },
+  {
+    "index": 448,
+    "key": "XY_Game_0080_0448",
+    "original": "ルカリオ",
+    "translation": "Lucario"
+  },
+  {
+    "index": 449,
+    "key": "XY_Game_0080_0449",
+    "original": "ヒポポタス",
+    "translation": "Hippopotas"
+  },
+  {
+    "index": 450,
+    "key": "XY_Game_0080_0450",
+    "original": "カバルドン",
+    "translation": "Hippowdon"
+  },
+  {
+    "index": 451,
+    "key": "XY_Game_0080_0451",
+    "original": "スコルピ",
+    "translation": "Skorupi"
+  },
+  {
+    "index": 452,
+    "key": "XY_Game_0080_0452",
+    "original": "ドラピオン",
+    "translation": "Drapion"
+  },
+  {
+    "index": 453,
+    "key": "XY_Game_0080_0453",
+    "original": "グレッグル",
+    "translation": "Croagunk"
+  },
+  {
+    "index": 454,
+    "key": "XY_Game_0080_0454",
+    "original": "ドクロッグ",
+    "translation": "Toxicroak"
+  },
+  {
+    "index": 455,
+    "key": "XY_Game_0080_0455",
+    "original": "マスキッパ",
+    "translation": "Carnivine"
+  },
+  {
+    "index": 456,
+    "key": "XY_Game_0080_0456",
+    "original": "ケイコウオ",
+    "translation": "Finneon"
+  },
+  {
+    "index": 457,
+    "key": "XY_Game_0080_0457",
+    "original": "ネオラント",
+    "translation": "Lumineon"
+  },
+  {
+    "index": 458,
+    "key": "XY_Game_0080_0458",
+    "original": "タマンタ",
+    "translation": "Mantyke"
+  },
+  {
+    "index": 459,
+    "key": "XY_Game_0080_0459",
+    "original": "ユキカブリ",
+    "translation": "Snover"
+  },
+  {
+    "index": 460,
+    "key": "XY_Game_0080_0460",
+    "original": "ユキノオー",
+    "translation": "Abomasnow"
+  },
+  {
+    "index": 461,
+    "key": "XY_Game_0080_0461",
+    "original": "マニューラ",
+    "translation": "Weavile"
+  },
+  {
+    "index": 462,
+    "key": "XY_Game_0080_0462",
+    "original": "ジバコイル",
+    "translation": "Magnezone"
+  },
+  {
+    "index": 463,
+    "key": "XY_Game_0080_0463",
+    "original": "ベロベルト",
+    "translation": "Lickilicky"
+  },
+  {
+    "index": 464,
+    "key": "XY_Game_0080_0464",
+    "original": "ドサイドン",
+    "translation": "Rhyperior"
+  },
+  {
+    "index": 465,
+    "key": "XY_Game_0080_0465",
+    "original": "モジャンボ",
+    "translation": "Tangrowth"
+  },
+  {
+    "index": 466,
+    "key": "XY_Game_0080_0466",
+    "original": "エレキブル",
+    "translation": "Electivire"
+  },
+  {
+    "index": 467,
+    "key": "XY_Game_0080_0467",
+    "original": "ブーバーン",
+    "translation": "Magmortar"
+  },
+  {
+    "index": 468,
+    "key": "XY_Game_0080_0468",
+    "original": "トゲキッス",
+    "translation": "Togekiss"
+  },
+  {
+    "index": 469,
+    "key": "XY_Game_0080_0469",
+    "original": "メガヤンマ",
+    "translation": "Yanmega"
+  },
+  {
+    "index": 470,
+    "key": "XY_Game_0080_0470",
+    "original": "リーフィア",
+    "translation": "Leafeon"
+  },
+  {
+    "index": 471,
+    "key": "XY_Game_0080_0471",
+    "original": "グレイシア",
+    "translation": "Glaceon"
+  },
+  {
+    "index": 472,
+    "key": "XY_Game_0080_0472",
+    "original": "グライオン",
+    "translation": "Gliscor"
+  },
+  {
+    "index": 473,
+    "key": "XY_Game_0080_0473",
+    "original": "マンムー",
+    "translation": "Mamoswine"
+  },
+  {
+    "index": 474,
+    "key": "XY_Game_0080_0474",
+    "original": "ポリゴンＺ",
+    "translation": "Porygon-Z"
+  },
+  {
+    "index": 475,
+    "key": "XY_Game_0080_0475",
+    "original": "エルレイド",
+    "translation": "Gallade"
+  },
+  {
+    "index": 476,
+    "key": "XY_Game_0080_0476",
+    "original": "ダイノーズ",
+    "translation": "Probopass"
+  },
+  {
+    "index": 477,
+    "key": "XY_Game_0080_0477",
+    "original": "ヨノワール",
+    "translation": "Dusknoir"
+  },
+  {
+    "index": 478,
+    "key": "XY_Game_0080_0478",
+    "original": "ユキメノコ",
+    "translation": "Froslass"
+  },
+  {
+    "index": 479,
+    "key": "XY_Game_0080_0479",
+    "original": "ロトム",
+    "translation": "Rotom"
+  },
+  {
+    "index": 480,
+    "key": "XY_Game_0080_0480",
+    "original": "ユクシー",
+    "translation": "Uxie"
+  },
+  {
+    "index": 481,
+    "key": "XY_Game_0080_0481",
+    "original": "エムリット",
+    "translation": "Mesprit"
+  },
+  {
+    "index": 482,
+    "key": "XY_Game_0080_0482",
+    "original": "アグノム",
+    "translation": "Azelf"
+  },
+  {
+    "index": 483,
+    "key": "XY_Game_0080_0483",
+    "original": "ディアルガ",
+    "translation": "Dialga"
+  },
+  {
+    "index": 484,
+    "key": "XY_Game_0080_0484",
+    "original": "パルキア",
+    "translation": "Palkia"
+  },
+  {
+    "index": 485,
+    "key": "XY_Game_0080_0485",
+    "original": "ヒードラン",
+    "translation": "Heatran"
+  },
+  {
+    "index": 486,
+    "key": "XY_Game_0080_0486",
+    "original": "レジギガス",
+    "translation": "Regigigas"
+  },
+  {
+    "index": 487,
+    "key": "XY_Game_0080_0487",
+    "original": "ギラティナ",
+    "translation": "Giratina"
+  },
+  {
+    "index": 488,
+    "key": "XY_Game_0080_0488",
+    "original": "クレセリア",
+    "translation": "Cresselia"
+  },
+  {
+    "index": 489,
+    "key": "XY_Game_0080_0489",
+    "original": "フィオネ",
+    "translation": "Phione"
+  },
+  {
+    "index": 490,
+    "key": "XY_Game_0080_0490",
+    "original": "マナフィ",
+    "translation": "Manaphy"
+  },
+  {
+    "index": 491,
+    "key": "XY_Game_0080_0491",
+    "original": "ダークライ",
+    "translation": "Darkrai"
+  },
+  {
+    "index": 492,
+    "key": "XY_Game_0080_0492",
+    "original": "シェイミ",
+    "translation": "Shaymin"
+  },
+  {
+    "index": 493,
+    "key": "XY_Game_0080_0493",
+    "original": "アルセウス",
+    "translation": "Arceus"
+  },
+  {
+    "index": 494,
+    "key": "XY_Game_0080_0494",
+    "original": "ビクティニ",
+    "translation": "Victini"
+  },
+  {
+    "index": 495,
+    "key": "XY_Game_0080_0495",
+    "original": "ツタージャ",
+    "translation": "Snivy"
+  },
+  {
+    "index": 496,
+    "key": "XY_Game_0080_0496",
+    "original": "ジャノビー",
+    "translation": "Servine"
+  },
+  {
+    "index": 497,
+    "key": "XY_Game_0080_0497",
+    "original": "ジャローダ",
+    "translation": "Serperior"
+  },
+  {
+    "index": 498,
+    "key": "XY_Game_0080_0498",
+    "original": "ポカブ",
+    "translation": "Tepig"
+  },
+  {
+    "index": 499,
+    "key": "XY_Game_0080_0499",
+    "original": "チャオブー",
+    "translation": "Pignite"
+  },
+  {
+    "index": 500,
+    "key": "XY_Game_0080_0500",
+    "original": "エンブオー",
+    "translation": "Emboar"
+  },
+  {
+    "index": 501,
+    "key": "XY_Game_0080_0501",
+    "original": "ミジュマル",
+    "translation": "Oshawott"
+  },
+  {
+    "index": 502,
+    "key": "XY_Game_0080_0502",
+    "original": "フタチマル",
+    "translation": "Dewott"
+  },
+  {
+    "index": 503,
+    "key": "XY_Game_0080_0503",
+    "original": "ダイケンキ",
+    "translation": "Samurott"
+  },
+  {
+    "index": 504,
+    "key": "XY_Game_0080_0504",
+    "original": "ミネズミ",
+    "translation": "Patrat"
+  },
+  {
+    "index": 505,
+    "key": "XY_Game_0080_0505",
+    "original": "ミルホッグ",
+    "translation": "Watchog"
+  },
+  {
+    "index": 506,
+    "key": "XY_Game_0080_0506",
+    "original": "ヨーテリー",
+    "translation": "Lillipup"
+  },
+  {
+    "index": 507,
+    "key": "XY_Game_0080_0507",
+    "original": "ハーデリア",
+    "translation": "Herdier"
+  },
+  {
+    "index": 508,
+    "key": "XY_Game_0080_0508",
+    "original": "ムーランド",
+    "translation": "Stoutland"
+  },
+  {
+    "index": 509,
+    "key": "XY_Game_0080_0509",
+    "original": "チョロネコ",
+    "translation": "Purrloin"
+  },
+  {
+    "index": 510,
+    "key": "XY_Game_0080_0510",
+    "original": "レパルダス",
+    "translation": "Liepard"
+  },
+  {
+    "index": 511,
+    "key": "XY_Game_0080_0511",
+    "original": "ヤナップ",
+    "translation": "Pansage"
+  },
+  {
+    "index": 512,
+    "key": "XY_Game_0080_0512",
+    "original": "ヤナッキー",
+    "translation": "Simisage"
+  },
+  {
+    "index": 513,
+    "key": "XY_Game_0080_0513",
+    "original": "バオップ",
+    "translation": "Pansear"
+  },
+  {
+    "index": 514,
+    "key": "XY_Game_0080_0514",
+    "original": "バオッキー",
+    "translation": "Simisear"
+  },
+  {
+    "index": 515,
+    "key": "XY_Game_0080_0515",
+    "original": "ヒヤップ",
+    "translation": "Panpour"
+  },
+  {
+    "index": 516,
+    "key": "XY_Game_0080_0516",
+    "original": "ヒヤッキー",
+    "translation": "Simipour"
+  },
+  {
+    "index": 517,
+    "key": "XY_Game_0080_0517",
+    "original": "ムンナ",
+    "translation": "Munna"
+  },
+  {
+    "index": 518,
+    "key": "XY_Game_0080_0518",
+    "original": "ムシャーナ",
+    "translation": "Musharna"
+  },
+  {
+    "index": 519,
+    "key": "XY_Game_0080_0519",
+    "original": "マメパト",
+    "translation": "Pidove"
+  },
+  {
+    "index": 520,
+    "key": "XY_Game_0080_0520",
+    "original": "ハトーボー",
+    "translation": "Tranquill"
+  },
+  {
+    "index": 521,
+    "key": "XY_Game_0080_0521",
+    "original": "ケンホロウ",
+    "translation": "Unfezant"
+  },
+  {
+    "index": 522,
+    "key": "XY_Game_0080_0522",
+    "original": "シママ",
+    "translation": "Blitzle"
+  },
+  {
+    "index": 523,
+    "key": "XY_Game_0080_0523",
+    "original": "ゼブライカ",
+    "translation": "Zebstrika"
+  },
+  {
+    "index": 524,
+    "key": "XY_Game_0080_0524",
+    "original": "ダンゴロ",
+    "translation": "Roggenrola"
+  },
+  {
+    "index": 525,
+    "key": "XY_Game_0080_0525",
+    "original": "ガントル",
+    "translation": "Boldore"
+  },
+  {
+    "index": 526,
+    "key": "XY_Game_0080_0526",
+    "original": "ギガイアス",
+    "translation": "Gigalith"
+  },
+  {
+    "index": 527,
+    "key": "XY_Game_0080_0527",
+    "original": "コロモリ",
+    "translation": "Woobat"
+  },
+  {
+    "index": 528,
+    "key": "XY_Game_0080_0528",
+    "original": "ココロモリ",
+    "translation": "Swoobat"
+  },
+  {
+    "index": 529,
+    "key": "XY_Game_0080_0529",
+    "original": "モグリュー",
+    "translation": "Drilbur"
+  },
+  {
+    "index": 530,
+    "key": "XY_Game_0080_0530",
+    "original": "ドリュウズ",
+    "translation": "Excadrill"
+  },
+  {
+    "index": 531,
+    "key": "XY_Game_0080_0531",
+    "original": "タブンネ",
+    "translation": "Audino"
+  },
+  {
+    "index": 532,
+    "key": "XY_Game_0080_0532",
+    "original": "ドッコラー",
+    "translation": "Timburr"
+  },
+  {
+    "index": 533,
+    "key": "XY_Game_0080_0533",
+    "original": "ドテッコツ",
+    "translation": "Gurdurr"
+  },
+  {
+    "index": 534,
+    "key": "XY_Game_0080_0534",
+    "original": "ローブシン",
+    "translation": "Conkeldurr"
+  },
+  {
+    "index": 535,
+    "key": "XY_Game_0080_0535",
+    "original": "オタマロ",
+    "translation": "Tympole"
+  },
+  {
+    "index": 536,
+    "key": "XY_Game_0080_0536",
+    "original": "ガマガル",
+    "translation": "Palpitoad"
+  },
+  {
+    "index": 537,
+    "key": "XY_Game_0080_0537",
+    "original": "ガマゲロゲ",
+    "translation": "Seismitoad"
+  },
+  {
+    "index": 538,
+    "key": "XY_Game_0080_0538",
+    "original": "ナゲキ",
+    "translation": "Throh"
+  },
+  {
+    "index": 539,
+    "key": "XY_Game_0080_0539",
+    "original": "ダゲキ",
+    "translation": "Sawk"
+  },
+  {
+    "index": 540,
+    "key": "XY_Game_0080_0540",
+    "original": "クルミル",
+    "translation": "Sewaddle"
+  },
+  {
+    "index": 541,
+    "key": "XY_Game_0080_0541",
+    "original": "クルマユ",
+    "translation": "Swadloon"
+  },
+  {
+    "index": 542,
+    "key": "XY_Game_0080_0542",
+    "original": "ハハコモリ",
+    "translation": "Leavanny"
+  },
+  {
+    "index": 543,
+    "key": "XY_Game_0080_0543",
+    "original": "フシデ",
+    "translation": "Venipede"
+  },
+  {
+    "index": 544,
+    "key": "XY_Game_0080_0544",
+    "original": "ホイーガ",
+    "translation": "Whirlipede"
+  },
+  {
+    "index": 545,
+    "key": "XY_Game_0080_0545",
+    "original": "ペンドラー",
+    "translation": "Scolipede"
+  },
+  {
+    "index": 546,
+    "key": "XY_Game_0080_0546",
+    "original": "モンメン",
+    "translation": "Cottonee"
+  },
+  {
+    "index": 547,
+    "key": "XY_Game_0080_0547",
+    "original": "エルフーン",
+    "translation": "Whimsicott"
+  },
+  {
+    "index": 548,
+    "key": "XY_Game_0080_0548",
+    "original": "チュリネ",
+    "translation": "Petilil"
+  },
+  {
+    "index": 549,
+    "key": "XY_Game_0080_0549",
+    "original": "ドレディア",
+    "translation": "Lilligant"
+  },
+  {
+    "index": 550,
+    "key": "XY_Game_0080_0550",
+    "original": "バスラオ",
+    "translation": "Basculin"
+  },
+  {
+    "index": 551,
+    "key": "XY_Game_0080_0551",
+    "original": "メグロコ",
+    "translation": "Sandile"
+  },
+  {
+    "index": 552,
+    "key": "XY_Game_0080_0552",
+    "original": "ワルビル",
+    "translation": "Krokorok"
+  },
+  {
+    "index": 553,
+    "key": "XY_Game_0080_0553",
+    "original": "ワルビアル",
+    "translation": "Krookodile"
+  },
+  {
+    "index": 554,
+    "key": "XY_Game_0080_0554",
+    "original": "ダルマッカ",
+    "translation": "Darumaka"
+  },
+  {
+    "index": 555,
+    "key": "XY_Game_0080_0555",
+    "original": "ヒヒダルマ",
+    "translation": "Darmanitan"
+  },
+  {
+    "index": 556,
+    "key": "XY_Game_0080_0556",
+    "original": "マラカッチ",
+    "translation": "Maractus"
+  },
+  {
+    "index": 557,
+    "key": "XY_Game_0080_0557",
+    "original": "イシズマイ",
+    "translation": "Dwebble"
+  },
+  {
+    "index": 558,
+    "key": "XY_Game_0080_0558",
+    "original": "イワパレス",
+    "translation": "Crustle"
+  },
+  {
+    "index": 559,
+    "key": "XY_Game_0080_0559",
+    "original": "ズルッグ",
+    "translation": "Scraggy"
+  },
+  {
+    "index": 560,
+    "key": "XY_Game_0080_0560",
+    "original": "ズルズキン",
+    "translation": "Scrafty"
+  },
+  {
+    "index": 561,
+    "key": "XY_Game_0080_0561",
+    "original": "シンボラー",
+    "translation": "Sigilyph"
+  },
+  {
+    "index": 562,
+    "key": "XY_Game_0080_0562",
+    "original": "デスマス",
+    "translation": "Yamask"
+  },
+  {
+    "index": 563,
+    "key": "XY_Game_0080_0563",
+    "original": "デスカーン",
+    "translation": "Cofagrigus"
+  },
+  {
+    "index": 564,
+    "key": "XY_Game_0080_0564",
+    "original": "プロトーガ",
+    "translation": "Tirtouga"
+  },
+  {
+    "index": 565,
+    "key": "XY_Game_0080_0565",
+    "original": "アバゴーラ",
+    "translation": "Carracosta"
+  },
+  {
+    "index": 566,
+    "key": "XY_Game_0080_0566",
+    "original": "アーケン",
+    "translation": "Archen"
+  },
+  {
+    "index": 567,
+    "key": "XY_Game_0080_0567",
+    "original": "アーケオス",
+    "translation": "Archeops"
+  },
+  {
+    "index": 568,
+    "key": "XY_Game_0080_0568",
+    "original": "ヤブクロン",
+    "translation": "Trubbish"
+  },
+  {
+    "index": 569,
+    "key": "XY_Game_0080_0569",
+    "original": "ダストダス",
+    "translation": "Garbodor"
+  },
+  {
+    "index": 570,
+    "key": "XY_Game_0080_0570",
+    "original": "ゾロア",
+    "translation": "Zorua"
+  },
+  {
+    "index": 571,
+    "key": "XY_Game_0080_0571",
+    "original": "ゾロアーク",
+    "translation": "Zoroark"
+  },
+  {
+    "index": 572,
+    "key": "XY_Game_0080_0572",
+    "original": "チラーミィ",
+    "translation": "Minccino"
+  },
+  {
+    "index": 573,
+    "key": "XY_Game_0080_0573",
+    "original": "チラチーノ",
+    "translation": "Cinccino"
+  },
+  {
+    "index": 574,
+    "key": "XY_Game_0080_0574",
+    "original": "ゴチム",
+    "translation": "Gothita"
+  },
+  {
+    "index": 575,
+    "key": "XY_Game_0080_0575",
+    "original": "ゴチミル",
+    "translation": "Gothorita"
+  },
+  {
+    "index": 576,
+    "key": "XY_Game_0080_0576",
+    "original": "ゴチルゼル",
+    "translation": "Gothitelle"
+  },
+  {
+    "index": 577,
+    "key": "XY_Game_0080_0577",
+    "original": "ユニラン",
+    "translation": "Solosis"
+  },
+  {
+    "index": 578,
+    "key": "XY_Game_0080_0578",
+    "original": "ダブラン",
+    "translation": "Duosion"
+  },
+  {
+    "index": 579,
+    "key": "XY_Game_0080_0579",
+    "original": "ランクルス",
+    "translation": "Reuniclus"
+  },
+  {
+    "index": 580,
+    "key": "XY_Game_0080_0580",
+    "original": "コアルヒー",
+    "translation": "Ducklett"
+  },
+  {
+    "index": 581,
+    "key": "XY_Game_0080_0581",
+    "original": "スワンナ",
+    "translation": "Swanna"
+  },
+  {
+    "index": 582,
+    "key": "XY_Game_0080_0582",
+    "original": "バニプッチ",
+    "translation": "Vanillite"
+  },
+  {
+    "index": 583,
+    "key": "XY_Game_0080_0583",
+    "original": "バニリッチ",
+    "translation": "Vanillish"
+  },
+  {
+    "index": 584,
+    "key": "XY_Game_0080_0584",
+    "original": "バイバニラ",
+    "translation": "Vanilluxe"
+  },
+  {
+    "index": 585,
+    "key": "XY_Game_0080_0585",
+    "original": "シキジカ",
+    "translation": "Deerling"
+  },
+  {
+    "index": 586,
+    "key": "XY_Game_0080_0586",
+    "original": "メブキジカ",
+    "translation": "Sawsbuck"
+  },
+  {
+    "index": 587,
+    "key": "XY_Game_0080_0587",
+    "original": "エモンガ",
+    "translation": "Emolga"
+  },
+  {
+    "index": 588,
+    "key": "XY_Game_0080_0588",
+    "original": "カブルモ",
+    "translation": "Karrablast"
+  },
+  {
+    "index": 589,
+    "key": "XY_Game_0080_0589",
+    "original": "シュバルゴ",
+    "translation": "Escavalier"
+  },
+  {
+    "index": 590,
+    "key": "XY_Game_0080_0590",
+    "original": "タマゲタケ",
+    "translation": "Foongus"
+  },
+  {
+    "index": 591,
+    "key": "XY_Game_0080_0591",
+    "original": "モロバレル",
+    "translation": "Amoonguss"
+  },
+  {
+    "index": 592,
+    "key": "XY_Game_0080_0592",
+    "original": "プルリル",
+    "translation": "Frillish"
+  },
+  {
+    "index": 593,
+    "key": "XY_Game_0080_0593",
+    "original": "ブルンゲル",
+    "translation": "Jellicent"
+  },
+  {
+    "index": 594,
+    "key": "XY_Game_0080_0594",
+    "original": "ママンボウ",
+    "translation": "Alomomola"
+  },
+  {
+    "index": 595,
+    "key": "XY_Game_0080_0595",
+    "original": "バチュル",
+    "translation": "Joltik"
+  },
+  {
+    "index": 596,
+    "key": "XY_Game_0080_0596",
+    "original": "デンチュラ",
+    "translation": "Galvantula"
+  },
+  {
+    "index": 597,
+    "key": "XY_Game_0080_0597",
+    "original": "テッシード",
+    "translation": "Ferroseed"
+  },
+  {
+    "index": 598,
+    "key": "XY_Game_0080_0598",
+    "original": "ナットレイ",
+    "translation": "Ferrothorn"
+  },
+  {
+    "index": 599,
+    "key": "XY_Game_0080_0599",
+    "original": "ギアル",
+    "translation": "Klink"
+  },
+  {
+    "index": 600,
+    "key": "XY_Game_0080_0600",
+    "original": "ギギアル",
+    "translation": "Klang"
+  },
+  {
+    "index": 601,
+    "key": "XY_Game_0080_0601",
+    "original": "ギギギアル",
+    "translation": "Klinklang"
+  },
+  {
+    "index": 602,
+    "key": "XY_Game_0080_0602",
+    "original": "シビシラス",
+    "translation": "Tynamo"
+  },
+  {
+    "index": 603,
+    "key": "XY_Game_0080_0603",
+    "original": "シビビール",
+    "translation": "Eelektrik"
+  },
+  {
+    "index": 604,
+    "key": "XY_Game_0080_0604",
+    "original": "シビルドン",
+    "translation": "Eelektross"
+  },
+  {
+    "index": 605,
+    "key": "XY_Game_0080_0605",
+    "original": "リグレー",
+    "translation": "Elgyem"
+  },
+  {
+    "index": 606,
+    "key": "XY_Game_0080_0606",
+    "original": "オーベム",
+    "translation": "Beheeyem"
+  },
+  {
+    "index": 607,
+    "key": "XY_Game_0080_0607",
+    "original": "ヒトモシ",
+    "translation": "Litwick"
+  },
+  {
+    "index": 608,
+    "key": "XY_Game_0080_0608",
+    "original": "ランプラー",
+    "translation": "Lampent"
+  },
+  {
+    "index": 609,
+    "key": "XY_Game_0080_0609",
+    "original": "シャンデラ",
+    "translation": "Chandelure"
+  },
+  {
+    "index": 610,
+    "key": "XY_Game_0080_0610",
+    "original": "キバゴ",
+    "translation": "Axew"
+  },
+  {
+    "index": 611,
+    "key": "XY_Game_0080_0611",
+    "original": "オノンド",
+    "translation": "Fraxure"
+  },
+  {
+    "index": 612,
+    "key": "XY_Game_0080_0612",
+    "original": "オノノクス",
+    "translation": "Haxorus"
+  },
+  {
+    "index": 613,
+    "key": "XY_Game_0080_0613",
+    "original": "クマシュン",
+    "translation": "Cubchoo"
+  },
+  {
+    "index": 614,
+    "key": "XY_Game_0080_0614",
+    "original": "ツンベアー",
+    "translation": "Beartic"
+  },
+  {
+    "index": 615,
+    "key": "XY_Game_0080_0615",
+    "original": "フリージオ",
+    "translation": "Cryogonal"
+  },
+  {
+    "index": 616,
+    "key": "XY_Game_0080_0616",
+    "original": "チョボマキ",
+    "translation": "Shelmet"
+  },
+  {
+    "index": 617,
+    "key": "XY_Game_0080_0617",
+    "original": "アギルダー",
+    "translation": "Accelgor"
+  },
+  {
+    "index": 618,
+    "key": "XY_Game_0080_0618",
+    "original": "マッギョ",
+    "translation": "Stunfisk"
+  },
+  {
+    "index": 619,
+    "key": "XY_Game_0080_0619",
+    "original": "コジョフー",
+    "translation": "Mienfoo"
+  },
+  {
+    "index": 620,
+    "key": "XY_Game_0080_0620",
+    "original": "コジョンド",
+    "translation": "Mienshao"
+  },
+  {
+    "index": 621,
+    "key": "XY_Game_0080_0621",
+    "original": "クリムガン",
+    "translation": "Druddigon"
+  },
+  {
+    "index": 622,
+    "key": "XY_Game_0080_0622",
+    "original": "ゴビット",
+    "translation": "Golett"
+  },
+  {
+    "index": 623,
+    "key": "XY_Game_0080_0623",
+    "original": "ゴルーグ",
+    "translation": "Golurk"
+  },
+  {
+    "index": 624,
+    "key": "XY_Game_0080_0624",
+    "original": "コマタナ",
+    "translation": "Pawniard"
+  },
+  {
+    "index": 625,
+    "key": "XY_Game_0080_0625",
+    "original": "キリキザン",
+    "translation": "Bisharp"
+  },
+  {
+    "index": 626,
+    "key": "XY_Game_0080_0626",
+    "original": "バッフロン",
+    "translation": "Bouffalant"
+  },
+  {
+    "index": 627,
+    "key": "XY_Game_0080_0627",
+    "original": "ワシボン",
+    "translation": "Rufflet"
+  },
+  {
+    "index": 628,
+    "key": "XY_Game_0080_0628",
+    "original": "ウォーグル",
+    "translation": "Braviary"
+  },
+  {
+    "index": 629,
+    "key": "XY_Game_0080_0629",
+    "original": "バルチャイ",
+    "translation": "Vullaby"
+  },
+  {
+    "index": 630,
+    "key": "XY_Game_0080_0630",
+    "original": "バルジーナ",
+    "translation": "Mandibuzz"
+  },
+  {
+    "index": 631,
+    "key": "XY_Game_0080_0631",
+    "original": "クイタラン",
+    "translation": "Heatmor"
+  },
+  {
+    "index": 632,
+    "key": "XY_Game_0080_0632",
+    "original": "アイアント",
+    "translation": "Durant"
+  },
+  {
+    "index": 633,
+    "key": "XY_Game_0080_0633",
+    "original": "モノズ",
+    "translation": "Deino"
+  },
+  {
+    "index": 634,
+    "key": "XY_Game_0080_0634",
+    "original": "ジヘッド",
+    "translation": "Zweilous"
+  },
+  {
+    "index": 635,
+    "key": "XY_Game_0080_0635",
+    "original": "サザンドラ",
+    "translation": "Hydreigon"
+  },
+  {
+    "index": 636,
+    "key": "XY_Game_0080_0636",
+    "original": "メラルバ",
+    "translation": "Larvesta"
+  },
+  {
+    "index": 637,
+    "key": "XY_Game_0080_0637",
+    "original": "ウルガモス",
+    "translation": "Volcarona"
+  },
+  {
+    "index": 638,
+    "key": "XY_Game_0080_0638",
+    "original": "コバルオン",
+    "translation": "Cobalion"
+  },
+  {
+    "index": 639,
+    "key": "XY_Game_0080_0639",
+    "original": "テラキオン",
+    "translation": "Terrakion"
+  },
+  {
+    "index": 640,
+    "key": "XY_Game_0080_0640",
+    "original": "ビリジオン",
+    "translation": "Virizion"
+  },
+  {
+    "index": 641,
+    "key": "XY_Game_0080_0641",
+    "original": "トルネロス",
+    "translation": "Tornadus"
+  },
+  {
+    "index": 642,
+    "key": "XY_Game_0080_0642",
+    "original": "ボルトロス",
+    "translation": "Thundurus"
+  },
+  {
+    "index": 643,
+    "key": "XY_Game_0080_0643",
+    "original": "レシラム",
+    "translation": "Reshiram"
+  },
+  {
+    "index": 644,
+    "key": "XY_Game_0080_0644",
+    "original": "ゼクロム",
+    "translation": "Zekrom"
+  },
+  {
+    "index": 645,
+    "key": "XY_Game_0080_0645",
+    "original": "ランドロス",
+    "translation": "Landorus"
+  },
+  {
+    "index": 646,
+    "key": "XY_Game_0080_0646",
+    "original": "キュレム",
+    "translation": "Kyurem"
+  },
+  {
+    "index": 647,
+    "key": "XY_Game_0080_0647",
+    "original": "ケルディオ",
+    "translation": "Keldeo"
+  },
+  {
+    "index": 648,
+    "key": "XY_Game_0080_0648",
+    "original": "メロエッタ",
+    "translation": "Meloetta"
+  },
+  {
+    "index": 649,
+    "key": "XY_Game_0080_0649",
+    "original": "ゲノセクト",
+    "translation": "Genesect"
+  },
+  {
+    "index": 650,
+    "key": "XY_Game_0080_0650",
+    "original": "ハリマロン",
+    "translation": "Chespin"
+  },
+  {
+    "index": 651,
+    "key": "XY_Game_0080_0651",
+    "original": "ハリボーグ",
+    "translation": "Quilladin"
+  },
+  {
+    "index": 652,
+    "key": "XY_Game_0080_0652",
+    "original": "ブリガロン",
+    "translation": "Chesnaught"
+  },
+  {
+    "index": 653,
+    "key": "XY_Game_0080_0653",
+    "original": "フォッコ",
+    "translation": "Fennekin"
+  },
+  {
+    "index": 654,
+    "key": "XY_Game_0080_0654",
+    "original": "テールナー",
+    "translation": "Braixen"
+  },
+  {
+    "index": 655,
+    "key": "XY_Game_0080_0655",
+    "original": "マフォクシー",
+    "translation": "Delphox"
+  },
+  {
+    "index": 656,
+    "key": "XY_Game_0080_0656",
+    "original": "ケロマツ",
+    "translation": "Froakie"
+  },
+  {
+    "index": 657,
+    "key": "XY_Game_0080_0657",
+    "original": "ゲコガシラ",
+    "translation": "Frogadier"
+  },
+  {
+    "index": 658,
+    "key": "XY_Game_0080_0658",
+    "original": "ゲッコウガ",
+    "translation": "Greninja"
+  },
+  {
+    "index": 659,
+    "key": "XY_Game_0080_0659",
+    "original": "ホルビー",
+    "translation": "Bunnelby"
+  },
+  {
+    "index": 660,
+    "key": "XY_Game_0080_0660",
+    "original": "ホルード",
+    "translation": "Diggersby"
+  },
+  {
+    "index": 661,
+    "key": "XY_Game_0080_0661",
+    "original": "ヤヤコマ",
+    "translation": "Fletchling"
+  },
+  {
+    "index": 662,
+    "key": "XY_Game_0080_0662",
+    "original": "ヒノヤコマ",
+    "translation": "Fletchinder"
+  },
+  {
+    "index": 663,
+    "key": "XY_Game_0080_0663",
+    "original": "ファイアロー",
+    "translation": "Talonflame"
+  },
+  {
+    "index": 664,
+    "key": "XY_Game_0080_0664",
+    "original": "コフキムシ",
+    "translation": "Scatterbug"
+  },
+  {
+    "index": 665,
+    "key": "XY_Game_0080_0665",
+    "original": "コフーライ",
+    "translation": "Spewpa"
+  },
+  {
+    "index": 666,
+    "key": "XY_Game_0080_0666",
+    "original": "ビビヨン",
+    "translation": "Vivillon"
+  },
+  {
+    "index": 667,
+    "key": "XY_Game_0080_0667",
+    "original": "シシコ",
+    "translation": "Litleo"
+  },
+  {
+    "index": 668,
+    "key": "XY_Game_0080_0668",
+    "original": "カエンジシ",
+    "translation": "Pyroar"
+  },
+  {
+    "index": 669,
+    "key": "XY_Game_0080_0669",
+    "original": "フラベベ",
+    "translation": "Flabébé"
+  },
+  {
+    "index": 670,
+    "key": "XY_Game_0080_0670",
+    "original": "フラエッテ",
+    "translation": "Floette"
+  },
+  {
+    "index": 671,
+    "key": "XY_Game_0080_0671",
+    "original": "フラージェス",
+    "translation": "Florges"
+  },
+  {
+    "index": 672,
+    "key": "XY_Game_0080_0672",
+    "original": "メェークル",
+    "translation": "Skiddo"
+  },
+  {
+    "index": 673,
+    "key": "XY_Game_0080_0673",
+    "original": "ゴーゴート",
+    "translation": "Gogoat"
+  },
+  {
+    "index": 674,
+    "key": "XY_Game_0080_0674",
+    "original": "ヤンチャム",
+    "translation": "Pancham"
+  },
+  {
+    "index": 675,
+    "key": "XY_Game_0080_0675",
+    "original": "ゴロンダ",
+    "translation": "Pangoro"
+  },
+  {
+    "index": 676,
+    "key": "XY_Game_0080_0676",
+    "original": "トリミアン",
+    "translation": "Furfrou"
+  },
+  {
+    "index": 677,
+    "key": "XY_Game_0080_0677",
+    "original": "ニャスパー",
+    "translation": "Espurr"
+  },
+  {
+    "index": 678,
+    "key": "XY_Game_0080_0678",
+    "original": "ニャオニクス",
+    "translation": "Meowstic"
+  },
+  {
+    "index": 679,
+    "key": "XY_Game_0080_0679",
+    "original": "ヒトツキ",
+    "translation": "Honedge"
+  },
+  {
+    "index": 680,
+    "key": "XY_Game_0080_0680",
+    "original": "ニダンギル",
+    "translation": "Doublade"
+  },
+  {
+    "index": 681,
+    "key": "XY_Game_0080_0681",
+    "original": "ギルガルド",
+    "translation": "Aegislash"
+  },
+  {
+    "index": 682,
+    "key": "XY_Game_0080_0682",
+    "original": "シュシュプ",
+    "translation": "Spritzee"
+  },
+  {
+    "index": 683,
+    "key": "XY_Game_0080_0683",
+    "original": "フレフワン",
+    "translation": "Aromatisse"
+  },
+  {
+    "index": 684,
+    "key": "XY_Game_0080_0684",
+    "original": "ペロッパフ",
+    "translation": "Swirlix"
+  },
+  {
+    "index": 685,
+    "key": "XY_Game_0080_0685",
+    "original": "ペロリーム",
+    "translation": "Slurpuff"
+  },
+  {
+    "index": 686,
+    "key": "XY_Game_0080_0686",
+    "original": "マーイーカ",
+    "translation": "Inkay"
+  },
+  {
+    "index": 687,
+    "key": "XY_Game_0080_0687",
+    "original": "カラマネロ",
+    "translation": "Malamar"
+  },
+  {
+    "index": 688,
+    "key": "XY_Game_0080_0688",
+    "original": "カメテテ",
+    "translation": "Binacle"
+  },
+  {
+    "index": 689,
+    "key": "XY_Game_0080_0689",
+    "original": "ガメノデス",
+    "translation": "Barbaracle"
+  },
+  {
+    "index": 690,
+    "key": "XY_Game_0080_0690",
+    "original": "クズモー",
+    "translation": "Skrelp"
+  },
+  {
+    "index": 691,
+    "key": "XY_Game_0080_0691",
+    "original": "ドラミドロ",
+    "translation": "Dragalge"
+  },
+  {
+    "index": 692,
+    "key": "XY_Game_0080_0692",
+    "original": "ウデッポウ",
+    "translation": "Clauncher"
+  },
+  {
+    "index": 693,
+    "key": "XY_Game_0080_0693",
+    "original": "ブロスター",
+    "translation": "Clawitzer"
+  },
+  {
+    "index": 694,
+    "key": "XY_Game_0080_0694",
+    "original": "エリキテル",
+    "translation": "Helioptile"
+  },
+  {
+    "index": 695,
+    "key": "XY_Game_0080_0695",
+    "original": "エレザード",
+    "translation": "Heliolisk"
+  },
+  {
+    "index": 696,
+    "key": "XY_Game_0080_0696",
+    "original": "チゴラス",
+    "translation": "Tyrunt"
+  },
+  {
+    "index": 697,
+    "key": "XY_Game_0080_0697",
+    "original": "ガチゴラス",
+    "translation": "Tyrantrum"
+  },
+  {
+    "index": 698,
+    "key": "XY_Game_0080_0698",
+    "original": "アマルス",
+    "translation": "Amaura"
+  },
+  {
+    "index": 699,
+    "key": "XY_Game_0080_0699",
+    "original": "アマルルガ",
+    "translation": "Aurorus"
+  },
+  {
+    "index": 700,
+    "key": "XY_Game_0080_0700",
+    "original": "ニンフィア",
+    "translation": "Sylveon"
+  },
+  {
+    "index": 701,
+    "key": "XY_Game_0080_0701",
+    "original": "ルチャブル",
+    "translation": "Hawlucha"
+  },
+  {
+    "index": 702,
+    "key": "XY_Game_0080_0702",
+    "original": "デデンネ",
+    "translation": "Dedenne"
+  },
+  {
+    "index": 703,
+    "key": "XY_Game_0080_0703",
+    "original": "メレシー",
+    "translation": "Carbink"
+  },
+  {
+    "index": 704,
+    "key": "XY_Game_0080_0704",
+    "original": "ヌメラ",
+    "translation": "Goomy"
+  },
+  {
+    "index": 705,
+    "key": "XY_Game_0080_0705",
+    "original": "ヌメイル",
+    "translation": "Sliggoo"
+  },
+  {
+    "index": 706,
+    "key": "XY_Game_0080_0706",
+    "original": "ヌメルゴン",
+    "translation": "Goodra"
+  },
+  {
+    "index": 707,
+    "key": "XY_Game_0080_0707",
+    "original": "クレッフィ",
+    "translation": "Klefki"
+  },
+  {
+    "index": 708,
+    "key": "XY_Game_0080_0708",
+    "original": "ボクレー",
+    "translation": "Phantump"
+  },
+  {
+    "index": 709,
+    "key": "XY_Game_0080_0709",
+    "original": "オーロット",
+    "translation": "Trevenant"
+  },
+  {
+    "index": 710,
+    "key": "XY_Game_0080_0710",
+    "original": "バケッチャ",
+    "translation": "Pumpkaboo"
+  },
+  {
+    "index": 711,
+    "key": "XY_Game_0080_0711",
+    "original": "パンプジン",
+    "translation": "Gourgeist"
+  },
+  {
+    "index": 712,
+    "key": "XY_Game_0080_0712",
+    "original": "カチコール",
+    "translation": "Bergmite"
+  },
+  {
+    "index": 713,
+    "key": "XY_Game_0080_0713",
+    "original": "クレベース",
+    "translation": "Avalugg"
+  },
+  {
+    "index": 714,
+    "key": "XY_Game_0080_0714",
+    "original": "オンバット",
+    "translation": "Noibat"
+  },
+  {
+    "index": 715,
+    "key": "XY_Game_0080_0715",
+    "original": "オンバーン",
+    "translation": "Noivern"
+  },
+  {
+    "index": 716,
+    "key": "XY_Game_0080_0716",
+    "original": "ゼルネアス",
+    "translation": "Xerneas"
+  },
+  {
+    "index": 717,
+    "key": "XY_Game_0080_0717",
+    "original": "イベルタル",
+    "translation": "Yveltal"
+  },
+  {
+    "index": 718,
+    "key": "XY_Game_0080_0718",
+    "original": "ジガルデ",
+    "translation": "Zygarde"
+  },
+  {
+    "index": 719,
+    "key": "XY_Game_0080_0719",
+    "original": "ディアンシー",
+    "translation": "Diancie"
+  },
+  {
+    "index": 720,
+    "key": "XY_Game_0080_0720",
+    "original": "フーパ",
+    "translation": "Hoopa"
+  },
+  {
+    "index": 721,
+    "key": "XY_Game_0080_0721",
+    "original": "ボルケニオン",
+    "translation": "Volcanion"
+  },
+  {
+    "index": 722,
+    "key": "XY_Game_0080_0722",
+    "trash": true
+  },
+  {
+    "index": 723,
+    "key": "XY_Game_0080_0723",
+    "trash": true
+  },
+  {
+    "index": 724,
+    "key": "XY_Game_0080_0724",
+    "trash": true
+  },
+  {
+    "index": 725,
+    "key": "XY_Game_0080_0725",
+    "trash": true
+  },
+  {
+    "index": 726,
+    "key": "XY_Game_0080_0726",
+    "trash": true
+  },
+  {
+    "index": 727,
+    "key": "XY_Game_0080_0727",
+    "trash": true
+  },
+  {
+    "index": 728,
+    "key": "XY_Game_0080_0728",
+    "trash": true
+  },
+  {
+    "index": 729,
+    "key": "XY_Game_0080_0729",
+    "trash": true
+  },
+  {
+    "index": 730,
+    "key": "XY_Game_0080_0730",
+    "trash": true
+  },
+  {
+    "index": 731,
+    "key": "XY_Game_0080_0731",
+    "trash": true
+  },
+  {
+    "index": 732,
+    "key": "XY_Game_0080_0732",
+    "trash": true
+  },
+  {
+    "index": 733,
+    "key": "XY_Game_0080_0733",
+    "trash": true
+  },
+  {
+    "index": 734,
+    "key": "XY_Game_0080_0734",
+    "trash": true
+  },
+  {
+    "index": 735,
+    "key": "XY_Game_0080_0735",
+    "trash": true
+  },
+  {
+    "index": 736,
+    "key": "XY_Game_0080_0736",
+    "trash": true
+  },
+  {
+    "index": 737,
+    "key": "XY_Game_0080_0737",
+    "trash": true
+  },
+  {
+    "index": 738,
+    "key": "XY_Game_0080_0738",
+    "trash": true
+  },
+  {
+    "index": 739,
+    "key": "XY_Game_0080_0739",
+    "trash": true
+  },
+  {
+    "index": 740,
+    "key": "XY_Game_0080_0740",
+    "trash": true
+  },
+  {
+    "index": 741,
+    "key": "XY_Game_0080_0741",
+    "trash": true
+  },
+  {
+    "index": 742,
+    "key": "XY_Game_0080_0742",
+    "trash": true
+  },
+  {
+    "index": 743,
+    "key": "XY_Game_0080_0743",
+    "trash": true
+  },
+  {
+    "index": 744,
+    "key": "XY_Game_0080_0744",
+    "trash": true
+  },
+  {
+    "index": 745,
+    "key": "XY_Game_0080_0745",
+    "trash": true
+  },
+  {
+    "index": 746,
+    "key": "XY_Game_0080_0746",
+    "trash": true
+  },
+  {
+    "index": 747,
+    "key": "XY_Game_0080_0747",
+    "trash": true
+  },
+  {
+    "index": 748,
+    "key": "XY_Game_0080_0748",
+    "trash": true
+  },
+  {
+    "index": 749,
+    "key": "XY_Game_0080_0749",
+    "trash": true
+  },
+  {
+    "index": 750,
+    "key": "XY_Game_0080_0750",
+    "trash": true
+  },
+  {
+    "index": 751,
+    "key": "XY_Game_0080_0751",
+    "trash": true
+  },
+  {
+    "index": 752,
+    "key": "XY_Game_0080_0752",
+    "trash": true
+  },
+  {
+    "index": 753,
+    "key": "XY_Game_0080_0753",
+    "trash": true
+  },
+  {
+    "index": 754,
+    "key": "XY_Game_0080_0754",
+    "trash": true
+  },
+  {
+    "index": 755,
+    "key": "XY_Game_0080_0755",
+    "trash": true
+  },
+  {
+    "index": 756,
+    "key": "XY_Game_0080_0756",
+    "trash": true
+  },
+  {
+    "index": 757,
+    "key": "XY_Game_0080_0757",
+    "trash": true
+  },
+  {
+    "index": 758,
+    "key": "XY_Game_0080_0758",
+    "trash": true
+  },
+  {
+    "index": 759,
+    "key": "XY_Game_0080_0759",
+    "trash": true
+  },
+  {
+    "index": 760,
+    "key": "XY_Game_0080_0760",
+    "trash": true
+  },
+  {
+    "index": 761,
+    "key": "XY_Game_0080_0761",
+    "trash": true
+  },
+  {
+    "index": 762,
+    "key": "XY_Game_0080_0762",
+    "trash": true
+  },
+  {
+    "index": 763,
+    "key": "XY_Game_0080_0763",
+    "trash": true
+  },
+  {
+    "index": 764,
+    "key": "XY_Game_0080_0764",
+    "trash": true
+  },
+  {
+    "index": 765,
+    "key": "XY_Game_0080_0765",
+    "trash": true
+  },
+  {
+    "index": 766,
+    "key": "XY_Game_0080_0766",
+    "trash": true
+  },
+  {
+    "index": 767,
+    "key": "XY_Game_0080_0767",
+    "trash": true
+  },
+  {
+    "index": 768,
+    "key": "XY_Game_0080_0768",
+    "trash": true
+  },
+  {
+    "index": 769,
+    "key": "XY_Game_0080_0769",
+    "trash": true
+  },
+  {
+    "index": 770,
+    "key": "XY_Game_0080_0770",
+    "trash": true
+  },
+  {
+    "index": 771,
+    "key": "XY_Game_0080_0771",
+    "trash": true
+  },
+  {
+    "index": 772,
+    "key": "XY_Game_0080_0772",
+    "trash": true
+  },
+  {
+    "index": 773,
+    "key": "XY_Game_0080_0773",
+    "trash": true
+  },
+  {
+    "index": 774,
+    "key": "XY_Game_0080_0774",
+    "trash": true
+  },
+  {
+    "index": 775,
+    "key": "XY_Game_0080_0775",
+    "trash": true
+  },
+  {
+    "index": 776,
+    "key": "XY_Game_0080_0776",
+    "trash": true
+  },
+  {
+    "index": 777,
+    "key": "XY_Game_0080_0777",
+    "trash": true
+  },
+  {
+    "index": 778,
+    "key": "XY_Game_0080_0778",
+    "trash": true
+  },
+  {
+    "index": 779,
+    "key": "XY_Game_0080_0779",
+    "trash": true
+  },
+  {
+    "index": 780,
+    "key": "XY_Game_0080_0780",
+    "trash": true
+  },
+  {
+    "index": 781,
+    "key": "XY_Game_0080_0781",
+    "trash": true
+  },
+  {
+    "index": 782,
+    "key": "XY_Game_0080_0782",
+    "trash": true
+  },
+  {
+    "index": 783,
+    "key": "XY_Game_0080_0783",
+    "trash": true
+  },
+  {
+    "index": 784,
+    "key": "XY_Game_0080_0784",
+    "trash": true
+  },
+  {
+    "index": 785,
+    "key": "XY_Game_0080_0785",
+    "trash": true
+  },
+  {
+    "index": 786,
+    "key": "XY_Game_0080_0786",
+    "trash": true
+  },
+  {
+    "index": 787,
+    "key": "XY_Game_0080_0787",
+    "trash": true
+  },
+  {
+    "index": 788,
+    "key": "XY_Game_0080_0788",
+    "trash": true
+  },
+  {
+    "index": 789,
+    "key": "XY_Game_0080_0789",
+    "trash": true
+  },
+  {
+    "index": 790,
+    "key": "XY_Game_0080_0790",
+    "trash": true
+  },
+  {
+    "index": 791,
+    "key": "XY_Game_0080_0791",
+    "trash": true
+  },
+  {
+    "index": 792,
+    "key": "XY_Game_0080_0792",
+    "trash": true
+  },
+  {
+    "index": 793,
+    "key": "XY_Game_0080_0793",
+    "trash": true
+  },
+  {
+    "index": 794,
+    "key": "XY_Game_0080_0794",
+    "trash": true
+  },
+  {
+    "index": 795,
+    "key": "XY_Game_0080_0795",
+    "trash": true
+  },
+  {
+    "index": 796,
+    "key": "XY_Game_0080_0796",
+    "trash": true
+  },
+  {
+    "index": 797,
+    "key": "XY_Game_0080_0797",
+    "trash": true
+  },
+  {
+    "index": 798,
+    "key": "XY_Game_0080_0798",
+    "trash": true
+  },
+  {
+    "index": 799,
+    "key": "XY_Game_0080_0799",
+    "trash": true
+  }
+]
