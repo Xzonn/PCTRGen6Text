@@ -69,8 +69,7 @@
     "index": 11,
     "key": "XY_Game_0040_0011",
     "original": "[VAR 0197(0000)]",
-    "translation": "[VAR 0197(0000)]",
-    "trash": true
+    "translation": "[VAR 0197(0000)]"
   },
   {
     "index": 12,
@@ -88,8 +87,7 @@
     "index": 14,
     "key": "XY_Game_0040_0014",
     "original": "[VAR 010A(0001)]",
-    "translation": "[VAR 010A(0001)]",
-    "trash": true
+    "translation": "[VAR 010A(0001)]"
   },
   {
     "index": 15,
@@ -101,8 +99,7 @@
     "index": 16,
     "key": "XY_Game_0040_0016",
     "original": "[VAR 0109(0002)]",
-    "translation": "[VAR 0109(0002)]",
-    "trash": true
+    "translation": "[VAR 0109(0002)]"
   },
   {
     "index": 17,
@@ -222,37 +219,37 @@
     "index": 35,
     "key": "XY_Game_0040_0035",
     "original": "[VAR 0102(0009)]は\n[VAR 010D(000A)]が　きたえられ\\r\nスパーリングでの　たいりょくアップ！",
-    "translation": "[VAR 0102(0000)]在锻炼了它的[VAR 010D(0001)]基础点数后，\n抗击打能力提高了。"
+    "translation": "[VAR 0102(0009)]在锻炼了它的[VAR 010D(000A)]基础点数后，\n抗击打能力提高了。"
   },
   {
     "index": 36,
     "key": "XY_Game_0040_0036",
     "original": "[VAR 0102(0009)]は\n[VAR 010D(000A)]が　きたえられ\\r\nたまの　ちから　アップ！",
-    "translation": "[VAR 0102(0000)]在锻炼了它的[VAR 010D(0001)]基础点数后，\n射门强度提高了。"
+    "translation": "[VAR 0102(0009)]在锻炼了它的[VAR 010D(000A)]基础点数后，\n射门强度提高了。"
   },
   {
     "index": 37,
     "key": "XY_Game_0040_0037",
     "original": "[VAR 0102(0009)]は\n[VAR 010D(000A)]が　きたえられ\\r\nガッツの　たまりやすさ　アップ！",
-    "translation": "[VAR 0102(0000)]在锻炼了它的[VAR 010D(0001)]基础点数后，\n蓄力速度提高了。"
+    "translation": "[VAR 0102(0009)]在锻炼了它的[VAR 010D(000A)]基础点数后，\n蓄力速度提高了。"
   },
   {
     "index": 38,
     "key": "XY_Game_0040_0038",
     "original": "[VAR 0102(0009)]は\n[VAR 010D(000A)]が　きたえられ\\r\nいどうスピード　アップ！",
-    "translation": "[VAR 0102(0000)]在锻炼了它的[VAR 010D(0001)]基础点数后，\n行动速度提高了。"
+    "translation": "[VAR 0102(0009)]在锻炼了它的[VAR 010D(000A)]基础点数后，\n行动速度提高了。"
   },
   {
     "index": 39,
     "key": "XY_Game_0040_0039",
     "original": "[VAR 0102(0009)]は\nバランスよく　きたえられ\\r\nぜんたいてきに　つよくなった！",
-    "translation": "[VAR 0102(0000)]在进行了比较均衡的锻炼后，\n所有方面都提高了。"
+    "translation": "[VAR 0102(0009)]在进行了比较均衡的锻炼后，\n所有方面都提高了。"
   },
   {
     "index": 40,
     "key": "XY_Game_0040_0040",
     "original": "[VAR 0102(0009)]の　[VAR 010D(000A)]の\nきそポイントは　もう　あがらない！\\r\nイッツ　ア　[VAR 010D(000A)]マスター！",
-    "translation": "[VAR 0102(0000)]的[VAR 010D(0001)]基础点数\n已经不能再提升了。\\c\n它在[VAR 010D(0001)]方面已经出类拔萃了。"
+    "translation": "[VAR 0102(0009)]的[VAR 010D(000A)]基础点数\n已经不能再提升了。\\c\n它在[VAR 010D(0001)]方面已经出类拔萃了。"
   },
   {
     "index": 41,
@@ -270,7 +267,7 @@
     "index": 43,
     "key": "XY_Game_0040_0043",
     "original": "さすがは　[VAR 0102(0009)]！\nなんかん　うらスパーリングでも\\r\nかわらない　つよさ！",
-    "translation": "这只宝可梦的实力就算是在挑战隐藏特训时\n也是丝毫不会逊色的。"
+    "translation": "不愧是[VAR 0102(0009)]！\n它的实力就算是在挑战隐藏特训时\\r\n也是丝毫不会逊色的。"
   },
   {
     "index": 44,

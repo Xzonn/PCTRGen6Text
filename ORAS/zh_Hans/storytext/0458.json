@@ -3,14 +3,14 @@
     "index": 0,
     "key": "ORAS_Story_0458_0000",
     "original": "はい",
-    "translation": "是",
+    "translation": " 是 ",
     "context": "官"
   },
   {
     "index": 1,
     "key": "ORAS_Story_0458_0001",
     "original": "いいえ",
-    "translation": "否",
+    "translation": " 否 ",
     "context": "官"
   },
   {
@@ -37,7 +37,7 @@
     "index": 5,
     "key": "ORAS_Story_0458_0005",
     "original": "[VAR 0100(0000)]は\nレポートに　しっかり　かきのこした",
-    "translation": "游戏保存完毕。"
+    "translation": "[VAR 0100(0000)]\n完好地写下了记录。"
   },
   {
     "index": 6,

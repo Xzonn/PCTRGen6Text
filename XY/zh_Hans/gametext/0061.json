@@ -3,15 +3,13 @@
     "index": 0,
     "key": "XY_Game_0061_0000",
     "original": "[VAR 0100(0000)]",
-    "translation": "[VAR 0100(0000)]",
-    "trash": true
+    "translation": "[VAR 0100(0000)]"
   },
   {
     "index": 1,
     "key": "XY_Game_0061_0001",
     "original": "[VAR 0100(0000)]",
-    "translation": "[VAR 0100(0000)]",
-    "trash": true
+    "translation": "[VAR 0100(0000)]"
   },
   {
     "index": 2,
@@ -251,13 +249,13 @@
     "index": 40,
     "key": "XY_Game_0061_0040",
     "original": "[VAR 0101(0000)]　の　[VAR 0102(0001)]！",
-    "translation": "看，这就是[VAR 0100(0000)]了。"
+    "translation": "[VAR 0101(0000)]的[VAR 0102(0001)]！"
   },
   {
     "index": 41,
     "key": "XY_Game_0061_0041",
     "original": "[VAR 0101(0000)]　の　[VAR 0102(0001)]！",
-    "translation": "看，这就是[VAR 0100(0000)]了。"
+    "translation": "[VAR 0101(0000)]的[VAR 0102(0001)]！"
   },
   {
     "index": 42,
@@ -335,13 +333,13 @@
     "index": 54,
     "key": "XY_Game_0061_0054",
     "original": "[VAR 0102(0000)]と　であった！",
-    "translation": "这就是[VAR 0100(0000)]了。"
+    "translation": "遇到了[VAR 0102(0000)]！"
   },
   {
     "index": 55,
     "key": "XY_Game_0061_0055",
     "original": "[VAR 0102(0000)]と　であった！",
-    "translation": "这就是[VAR 0100(0000)]了。"
+    "translation": "遇到了[VAR 0102(0000)]！"
   },
   {
     "index": 56,

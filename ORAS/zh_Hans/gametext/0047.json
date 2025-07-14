@@ -9,8 +9,7 @@
     "index": 1,
     "key": "ORAS_Game_0047_0001",
     "original": "[VAR 0105(0000)]",
-    "translation": "[VAR 0105(0000)]",
-    "trash": true
+    "translation": "[VAR 0105(0000)]"
   },
   {
     "index": 2,
@@ -52,14 +51,14 @@
     "index": 8,
     "key": "ORAS_Game_0047_0008",
     "original": "はい",
-    "translation": "是",
+    "translation": " 是 ",
     "context": "官"
   },
   {
     "index": 9,
     "key": "ORAS_Game_0047_0009",
     "original": "いいえ",
-    "translation": "否",
+    "translation": " 否 ",
     "context": "官"
   },
   {

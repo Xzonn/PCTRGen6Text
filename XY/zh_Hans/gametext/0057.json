@@ -44,8 +44,7 @@
     "index": 7,
     "key": "XY_Game_0057_0007",
     "original": "[VAR 0124(0000)]",
-    "translation": "[VAR 0124(0000)]",
-    "trash": true
+    "translation": "[VAR 0124(0000)]"
   },
   {
     "index": 8,
@@ -57,8 +56,7 @@
     "index": 9,
     "key": "XY_Game_0057_0009",
     "original": "[VAR 0100(0000)]",
-    "translation": "[VAR 0100(0000)]",
-    "trash": true
+    "translation": "[VAR 0100(0000)]"
   },
   {
     "index": 10,
@@ -130,14 +128,14 @@
     "index": 21,
     "key": "XY_Game_0057_0021",
     "original": "はい",
-    "translation": "是",
+    "translation": " 是 ",
     "context": "官"
   },
   {
     "index": 22,
     "key": "XY_Game_0057_0022",
     "original": "いいえ",
-    "translation": "否",
+    "translation": " 否 ",
     "context": "官"
   },
   {
@@ -755,8 +753,7 @@
     "index": 127,
     "key": "XY_Game_0057_0127",
     "original": "[VAR 0100(0000)]",
-    "translation": "[VAR 0100(0000)]",
-    "trash": true
+    "translation": "[VAR 0100(0000)]"
   },
   {
     "index": 128,
@@ -1270,8 +1267,7 @@
     "index": 212,
     "key": "XY_Game_0057_0212",
     "original": "[VAR 018B(0000)]",
-    "translation": "[VAR 018B(0000)]",
-    "trash": true
+    "translation": "[VAR 018B(0000)]"
   },
   {
     "index": 213,

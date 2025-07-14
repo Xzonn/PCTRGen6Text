@@ -21,20 +21,20 @@
     "index": 3,
     "key": "XY_Story_0035_0003",
     "original": "[VAR 0189(0000)]\nフレアだん　こなかったか？",
-    "translation": "[VAR 0189(0000)]，刚才这里有闪焰队的人吗？"
+    "translation": "[VAR 0189(0000)]，\n刚才这里闪焰队的人来过吗？"
   },
   {
     "index": 4,
     "key": "XY_Story_0035_0004",
     "original": "きたけど",
-    "translation": "是",
+    "translation": "来过",
     "context": "官"
   },
   {
     "index": 5,
     "key": "XY_Story_0035_0005",
     "original": "ううん……",
-    "translation": "嗯、嗯……",
+    "translation": "嗯……",
     "context": "官"
   },
   {

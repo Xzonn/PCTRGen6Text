@@ -8,8 +8,7 @@
     "index": 1,
     "key": "XY_Game_0055_0001",
     "original": "[VAR 0100(0000)]",
-    "translation": "[VAR 0100(0000)]",
-    "trash": true
+    "translation": "[VAR 0100(0000)]"
   },
   {
     "index": 2,
@@ -51,8 +50,7 @@
     "index": 8,
     "key": "XY_Game_0055_0008",
     "original": "[VAR 0208(0000,0000)]",
-    "translation": "[VAR 0208(0000,002C)]",
-    "trash": true
+    "translation": "[VAR 0208(0000,002C)]"
   },
   {
     "index": 9,
@@ -99,8 +97,7 @@
     "index": 16,
     "key": "XY_Game_0055_0016",
     "original": "[VAR 018B(0000)]",
-    "translation": "[VAR 018B(0000)]",
-    "trash": true
+    "translation": "[VAR 018B(0000)]"
   },
   {
     "index": 17,
@@ -1457,15 +1454,13 @@
     "index": 250,
     "key": "XY_Game_0055_0250",
     "original": "[VAR 0204(0000,0000)]",
-    "translation": "[VAR 0204(0000,002C)]",
-    "trash": true
+    "translation": "[VAR 0204(0000,002C)]"
   },
   {
     "index": 251,
     "key": "XY_Game_0055_0251",
     "original": "[VAR 0204(0000,0000)]",
-    "translation": "[VAR 0204(0000,002C)]",
-    "trash": true
+    "translation": "[VAR 0204(0000,002C)]"
   },
   {
     "index": 252,

@@ -51,8 +51,7 @@
     "index": 8,
     "key": "ORAS_Game_0053_0008",
     "original": "[VAR 0205(0000,0000)]",
-    "translation": "[VAR 0205(0000,0000)]",
-    "trash": true
+    "translation": "[VAR 0205(0000,0000)]"
   },
   {
     "index": 9,
@@ -302,8 +301,7 @@
     "index": 50,
     "key": "ORAS_Game_0053_0050",
     "original": "[VAR 0100(0000)]",
-    "translation": "[VAR 0100(0000)]",
-    "trash": true
+    "translation": "[VAR 0100(0000)]"
   },
   {
     "index": 51,
@@ -319,14 +317,14 @@
     "index": 53,
     "key": "ORAS_Game_0053_0053",
     "original": "はい",
-    "translation": "是",
+    "translation": " 是 ",
     "context": "官"
   },
   {
     "index": 54,
     "key": "ORAS_Game_0053_0054",
     "original": "いいえ",
-    "translation": "否",
+    "translation": " 否 ",
     "context": "官"
   },
   {
@@ -428,8 +426,7 @@
     "index": 71,
     "key": "ORAS_Game_0053_0071",
     "original": "[VAR 0100(0000)]",
-    "translation": "[VAR 0100(0000)]",
-    "trash": true
+    "translation": "[VAR 0100(0000)]"
   },
   {
     "index": 72,

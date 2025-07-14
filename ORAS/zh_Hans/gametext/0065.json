@@ -16,8 +16,7 @@
     "index": 2,
     "key": "ORAS_Game_0065_0002",
     "original": "[VAR 0200(0000)]",
-    "translation": "[VAR 0200(0000)]",
-    "trash": true
+    "translation": "[VAR 0200(0000)]"
   },
   {
     "index": 3,
@@ -37,8 +36,7 @@
     "index": 5,
     "key": "ORAS_Game_0065_0005",
     "original": "[VAR 0202(0000)]",
-    "translation": "[VAR 0202(0000)]",
-    "trash": true
+    "translation": "[VAR 0202(0000)]"
   },
   {
     "index": 6,
@@ -51,15 +49,13 @@
     "index": 7,
     "key": "ORAS_Game_0065_0007",
     "original": "[VAR 0202(0000)]",
-    "translation": "[VAR 0202(0000)]",
-    "trash": true
+    "translation": "[VAR 0202(0000)]"
   },
   {
     "index": 8,
     "key": "ORAS_Game_0065_0008",
     "original": "[VAR 0201(0000)]",
-    "translation": "[VAR 0201(0000)]",
-    "trash": true
+    "translation": "[VAR 0201(0000)]"
   },
   {
     "index": 9,
@@ -86,22 +82,19 @@
     "index": 12,
     "key": "ORAS_Game_0065_0012",
     "original": "[VAR 0201(0000)]",
-    "translation": "[VAR 0201(0000)]",
-    "trash": true
+    "translation": "[VAR 0201(0000)]"
   },
   {
     "index": 13,
     "key": "ORAS_Game_0065_0013",
     "original": "[VAR 0201(0000)]",
-    "translation": "[VAR 0201(0000)]",
-    "trash": true
+    "translation": "[VAR 0201(0000)]"
   },
   {
     "index": 14,
     "key": "ORAS_Game_0065_0014",
     "original": "[VAR 0105(0000)]",
-    "translation": "[VAR 0105(0000)]",
-    "trash": true
+    "translation": "[VAR 0105(0000)]"
   },
   {
     "index": 15,
@@ -120,7 +113,7 @@
     "index": 17,
     "key": "ORAS_Game_0065_0017",
     "original": "[VAR 0100(0000)]は\nレポートに　しっかり　かきのこした",
-    "translation": "游戏保存完毕。"
+    "translation": "[VAR 0100(0000)]\n完好地写下了记录。"
   },
   {
     "index": 18,

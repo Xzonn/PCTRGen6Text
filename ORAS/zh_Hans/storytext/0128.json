@@ -112,8 +112,7 @@
     "index": 16,
     "key": "ORAS_Story_0128_0016",
     "original": "[VAR 0109(0000)]",
-    "translation": "[VAR 0109(0000)]",
-    "trash": true
+    "translation": "[VAR 0109(0000)]"
   },
   {
     "index": 17,
@@ -126,8 +125,7 @@
     "index": 18,
     "key": "ORAS_Story_0128_0018",
     "original": "[VAR 0202(0000)]",
-    "translation": "[VAR 0202(0000)]",
-    "trash": true
+    "translation": "[VAR 0202(0000)]"
   },
   {
     "index": 19,
@@ -152,8 +150,7 @@
     "index": 22,
     "key": "ORAS_Story_0128_0022",
     "original": "[VAR 0201(0000)]",
-    "translation": "[VAR 0201(0000)]",
-    "trash": true
+    "translation": "[VAR 0201(0000)]"
   },
   {
     "index": 23,
@@ -187,14 +184,14 @@
     "index": 27,
     "key": "ORAS_Story_0128_0027",
     "original": "はい",
-    "translation": "是",
+    "translation": " 是 ",
     "context": "官"
   },
   {
     "index": 28,
     "key": "ORAS_Story_0128_0028",
     "original": "いいえ",
-    "translation": "否",
+    "translation": " 否 ",
     "context": "官"
   },
   {
@@ -524,14 +521,14 @@
     "index": 85,
     "key": "ORAS_Story_0128_0085",
     "original": "はい",
-    "translation": "是",
+    "translation": " 是 ",
     "context": "官"
   },
   {
     "index": 86,
     "key": "ORAS_Story_0128_0086",
     "original": "いいえ",
-    "translation": "否",
+    "translation": " 否 ",
     "context": "官"
   },
   {
