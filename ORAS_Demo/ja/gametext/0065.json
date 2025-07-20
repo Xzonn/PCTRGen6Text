@@ -1,0 +1,554 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Demo_Game_0065_0000",
+    "original": "カロス　チャンプリボン",
+    "translation": "カロス　チャンプリボン"
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Demo_Game_0065_0001",
+    "original": "チャンプリボン",
+    "translation": "チャンプリボン"
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Demo_Game_0065_0002",
+    "original": "シンオウ　チャンプリボン",
+    "translation": "シンオウ　チャンプリボン"
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Demo_Game_0065_0003",
+    "original": "なかよしリボン",
+    "translation": "なかよしリボン"
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Demo_Game_0065_0004",
+    "original": "しゅぎょうリボン",
+    "translation": "しゅぎょうリボン"
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Demo_Game_0065_0005",
+    "original": "グレートバトルリボン",
+    "translation": "グレートバトルリボン"
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Demo_Game_0065_0006",
+    "original": "マスターバトルリボン",
+    "translation": "マスターバトルリボン"
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Demo_Game_0065_0007",
+    "original": "がんばリボン",
+    "translation": "がんばリボン"
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Demo_Game_0065_0008",
+    "original": "しゃっきリボン",
+    "translation": "しゃっきリボン"
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Demo_Game_0065_0009",
+    "original": "どっきリボン",
+    "translation": "どっきリボン"
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Demo_Game_0065_0010",
+    "original": "しょんぼリボン",
+    "translation": "しょんぼリボン"
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Demo_Game_0065_0011",
+    "original": "うっかリボン",
+    "translation": "うっかリボン"
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Demo_Game_0065_0012",
+    "original": "すっきリボン",
+    "translation": "すっきリボン"
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Demo_Game_0065_0013",
+    "original": "ぐっすリボン",
+    "translation": "ぐっすリボン"
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Demo_Game_0065_0014",
+    "original": "にっこリボン",
+    "translation": "にっこリボン"
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Demo_Game_0065_0015",
+    "original": "ゴージャスリボン",
+    "translation": "ゴージャスリボン"
+  },
+  {
+    "index": 16,
+    "key": "ORAS_Demo_Game_0065_0016",
+    "original": "ロイヤルリボン",
+    "translation": "ロイヤルリボン"
+  },
+  {
+    "index": 17,
+    "key": "ORAS_Demo_Game_0065_0017",
+    "original": "ゴージャスロイヤルリボン",
+    "translation": "ゴージャスロイヤルリボン"
+  },
+  {
+    "index": 18,
+    "key": "ORAS_Demo_Game_0065_0018",
+    "original": "ブロマイドリボン",
+    "translation": "ブロマイドリボン"
+  },
+  {
+    "index": 19,
+    "key": "ORAS_Demo_Game_0065_0019",
+    "original": "あしあとリボン",
+    "translation": "あしあとリボン"
+  },
+  {
+    "index": 20,
+    "key": "ORAS_Demo_Game_0065_0020",
+    "original": "レコードリボン",
+    "translation": "レコードリボン"
+  },
+  {
+    "index": 21,
+    "key": "ORAS_Demo_Game_0065_0021",
+    "original": "レジェンドリボン",
+    "translation": "レジェンドリボン"
+  },
+  {
+    "index": 22,
+    "key": "ORAS_Demo_Game_0065_0022",
+    "original": "カントリーリボン",
+    "translation": "カントリーリボン"
+  },
+  {
+    "index": 23,
+    "key": "ORAS_Demo_Game_0065_0023",
+    "original": "ナショナルリボン",
+    "translation": "ナショナルリボン"
+  },
+  {
+    "index": 24,
+    "key": "ORAS_Demo_Game_0065_0024",
+    "original": "アースリボン",
+    "translation": "アースリボン"
+  },
+  {
+    "index": 25,
+    "key": "ORAS_Demo_Game_0065_0025",
+    "original": "ワールドリボン",
+    "translation": "ワールドリボン"
+  },
+  {
+    "index": 26,
+    "key": "ORAS_Demo_Game_0065_0026",
+    "original": "クラシックリボン",
+    "translation": "クラシックリボン"
+  },
+  {
+    "index": 27,
+    "key": "ORAS_Demo_Game_0065_0027",
+    "original": "プレミアリボン",
+    "translation": "プレミアリボン"
+  },
+  {
+    "index": 28,
+    "key": "ORAS_Demo_Game_0065_0028",
+    "original": "イベントリボン",
+    "translation": "イベントリボン"
+  },
+  {
+    "index": 29,
+    "key": "ORAS_Demo_Game_0065_0029",
+    "original": "バースデーリボン",
+    "translation": "バースデーリボン"
+  },
+  {
+    "index": 30,
+    "key": "ORAS_Demo_Game_0065_0030",
+    "original": "スペシャルリボン",
+    "translation": "スペシャルリボン"
+  },
+  {
+    "index": 31,
+    "key": "ORAS_Demo_Game_0065_0031",
+    "original": "メモリアルリボン",
+    "translation": "メモリアルリボン"
+  },
+  {
+    "index": 32,
+    "key": "ORAS_Demo_Game_0065_0032",
+    "original": "ウィッシュリボン",
+    "translation": "ウィッシュリボン"
+  },
+  {
+    "index": 33,
+    "key": "ORAS_Demo_Game_0065_0033",
+    "original": "バトルチャンプリボン",
+    "translation": "バトルチャンプリボン"
+  },
+  {
+    "index": 34,
+    "key": "ORAS_Demo_Game_0065_0034",
+    "original": "エリアチャンプリボン",
+    "translation": "エリアチャンプリボン"
+  },
+  {
+    "index": 35,
+    "key": "ORAS_Demo_Game_0065_0035",
+    "original": "ナショナルチャンプリボン",
+    "translation": "ナショナルチャンプリボン"
+  },
+  {
+    "index": 36,
+    "key": "ORAS_Demo_Game_0065_0036",
+    "original": "ワールドチャンプリボン",
+    "translation": "ワールドチャンプリボン"
+  },
+  {
+    "index": 37,
+    "key": "ORAS_Demo_Game_0065_0037",
+    "original": "おもいでコンテストリボン",
+    "translation": "おもいでコンテストリボン"
+  },
+  {
+    "index": 38,
+    "key": "ORAS_Demo_Game_0065_0038",
+    "original": "おもいでバトルリボン",
+    "translation": "おもいでバトルリボン"
+  },
+  {
+    "index": 39,
+    "key": "ORAS_Demo_Game_0065_0039",
+    "original": "ホウエン　チャンプリボン",
+    "translation": "ホウエン　チャンプリボン"
+  },
+  {
+    "index": 40,
+    "key": "ORAS_Demo_Game_0065_0040",
+    "original": "コンテストスターリボン",
+    "translation": "コンテストスターリボン"
+  },
+  {
+    "index": 41,
+    "key": "ORAS_Demo_Game_0065_0041",
+    "original": "かっこよさマスターリボン",
+    "translation": "かっこよさマスターリボン"
+  },
+  {
+    "index": 42,
+    "key": "ORAS_Demo_Game_0065_0042",
+    "original": "うつくしさマスターリボン",
+    "translation": "うつくしさマスターリボン"
+  },
+  {
+    "index": 43,
+    "key": "ORAS_Demo_Game_0065_0043",
+    "original": "かわいさマスターリボン",
+    "translation": "かわいさマスターリボン"
+  },
+  {
+    "index": 44,
+    "key": "ORAS_Demo_Game_0065_0044",
+    "original": "かしこさマスターリボン",
+    "translation": "かしこさマスターリボン"
+  },
+  {
+    "index": 45,
+    "key": "ORAS_Demo_Game_0065_0045",
+    "original": "たくましさマスターリボン",
+    "translation": "たくましさマスターリボン"
+  },
+  {
+    "index": 46,
+    "key": "ORAS_Demo_Game_0065_0046",
+    "original": "カロスで　チャンピオンに　かって\nでんどういり　した　きねんリボン",
+    "translation": "カロスで　チャンピオンに　かって\nでんどういり　した　きねんリボン"
+  },
+  {
+    "index": 47,
+    "key": "ORAS_Demo_Game_0065_0047",
+    "original": "むかし　どこかの　リーグで　かちぬき\nでんどういり　した　きねんリボン",
+    "translation": "むかし　どこかの　リーグで　かちぬき\nでんどういり　した　きねんリボン"
+  },
+  {
+    "index": 48,
+    "key": "ORAS_Demo_Game_0065_0048",
+    "original": "シンオウで　チャンピオンに　かって\nでんどういり　した　きねんリボン",
+    "translation": "シンオウで　チャンピオンに　かって\nでんどういり　した　きねんリボン"
+  },
+  {
+    "index": 49,
+    "key": "ORAS_Demo_Game_0065_0049",
+    "original": "ふかい　きずなで　むすばれた\nポケモンに　おくられる　リボン",
+    "translation": "ふかい　きずなで　むすばれた\nポケモンに　おくられる　リボン"
+  },
+  {
+    "index": 50,
+    "key": "ORAS_Demo_Game_0065_0050",
+    "original": "かこくな　しれんを　のりこえた\nポケモンに　おくられる　リボン",
+    "translation": "かこくな　しれんを　のりこえた\nポケモンに　おくられる　リボン"
+  },
+  {
+    "index": 51,
+    "key": "ORAS_Demo_Game_0065_0051",
+    "original": "きびしい　たたかいを　かちぬいた\nポケモンに　おくられる　リボン",
+    "translation": "きびしい　たたかいを　かちぬいた\nポケモンに　おくられる　リボン"
+  },
+  {
+    "index": 52,
+    "key": "ORAS_Demo_Game_0065_0052",
+    "original": "たたかいを　きわめた　つわものの\nポケモンに　おくられる　リボン",
+    "translation": "たたかいを　きわめた　つわものの\nポケモンに　おくられる　リボン"
+  },
+  {
+    "index": 53,
+    "key": "ORAS_Demo_Game_0065_0053",
+    "original": "たくさん　どりょく　している\nポケモンに　おくられる　リボン",
+    "translation": "たくさん　どりょく　している\nポケモンに　おくられる　リボン"
+  },
+  {
+    "index": 54,
+    "key": "ORAS_Demo_Game_0065_0054",
+    "original": "しゃっきりする　できごとを　おもいだして\nじんせいの　エネルギーとなる　リボン",
+    "translation": "しゃっきりする　できごとを　おもいだして\nじんせいの　エネルギーとなる　リボン"
+  },
+  {
+    "index": 55,
+    "key": "ORAS_Demo_Game_0065_0055",
+    "original": "どきどきした　ことがらを　おもいだして\nじんせいを　わくわくさせてくれる　リボン",
+    "translation": "どきどきした　ことがらを　おもいだして\nじんせいを　わくわくさせてくれる　リボン"
+  },
+  {
+    "index": 56,
+    "key": "ORAS_Demo_Game_0065_0056",
+    "original": "しょんぼりした　きもちを　おもいだして\nじんせいの　スパイスとなる　リボン",
+    "translation": "しょんぼりした　きもちを　おもいだして\nじんせいの　スパイスとなる　リボン"
+  },
+  {
+    "index": 57,
+    "key": "ORAS_Demo_Game_0065_0057",
+    "original": "うっかりした　しっぱいを　おもいだして\nじんせいの　エッセンスとなる　リボン",
+    "translation": "うっかりした　しっぱいを　おもいだして\nじんせいの　エッセンスとなる　リボン"
+  },
+  {
+    "index": 58,
+    "key": "ORAS_Demo_Game_0065_0058",
+    "original": "すっきりした　けいけんを　おもいだして\nじんせいを　リフレッシュさせる　リボン",
+    "translation": "すっきりした　けいけんを　おもいだして\nじんせいを　リフレッシュさせる　リボン"
+  },
+  {
+    "index": 59,
+    "key": "ORAS_Demo_Game_0065_0059",
+    "original": "ぐっすり　ねむったことを　おもいだして\nじんせいの　やすらぎとなる　リボン",
+    "translation": "ぐっすり　ねむったことを　おもいだして\nじんせいの　やすらぎとなる　リボン"
+  },
+  {
+    "index": 60,
+    "key": "ORAS_Demo_Game_0065_0060",
+    "original": "にっこり　ほほえむことを　おもいだして\nじんせいを　ゆたかにしてくれる　リボン",
+    "translation": "にっこり　ほほえむことを　おもいだして\nじんせいを　ゆたかにしてくれる　リボン"
+  },
+  {
+    "index": 61,
+    "key": "ORAS_Demo_Game_0065_0061",
+    "original": "このうえなく　ゴージャスで\nきらびやかな　かんじの　リボン",
+    "translation": "このうえなく　ゴージャスで\nきらびやかな　かんじの　リボン"
+  },
+  {
+    "index": 62,
+    "key": "ORAS_Demo_Game_0065_0062",
+    "original": "とてつもなく　ロイヤルで\nけだかい　かんじのする　リボン",
+    "translation": "とてつもなく　ロイヤルで\nけだかい　かんじのする　リボン"
+  },
+  {
+    "index": 63,
+    "key": "ORAS_Demo_Game_0065_0063",
+    "original": "これいじょう　すばらしいものは　ない\nゴージャスで　ロイヤルな　リボン",
+    "translation": "これいじょう　すばらしいものは　ない\nゴージャスで　ロイヤルな　リボン"
+  },
+  {
+    "index": 64,
+    "key": "ORAS_Demo_Game_0065_0064",
+    "original": "ホウエンで　ごうかな　にがおえの\nモデルになった　きねんの　リボン",
+    "translation": "ホウエンで　ごうかな　にがおえの\nモデルになった　きねんの　リボン"
+  },
+  {
+    "index": 65,
+    "key": "ORAS_Demo_Game_0065_0065",
+    "original": "さいこうの　あしあとを　もつ\nポケモンが　もらえる　リボン",
+    "translation": "さいこうの　あしあとを　もつ\nポケモンが　もらえる　リボン"
+  },
+  {
+    "index": 66,
+    "key": "ORAS_Demo_Game_0065_0066",
+    "original": "ものすごい　きろくを　のこした\nきねんの　リボン",
+    "translation": "ものすごい　きろくを　のこした\nきねんの　リボン"
+  },
+  {
+    "index": 67,
+    "key": "ORAS_Demo_Game_0065_0067",
+    "original": "でんせつてき　きろくを　のこした\nきねんの　リボン",
+    "translation": "でんせつてき　きろくを　のこした\nきねんの　リボン"
+  },
+  {
+    "index": 68,
+    "key": "ORAS_Demo_Game_0065_0068",
+    "original": "ポケモンリーグ\nゆうしょう　きねんリボン",
+    "translation": "ポケモンリーグ\nゆうしょう　きねんリボン"
+  },
+  {
+    "index": 69,
+    "key": "ORAS_Demo_Game_0065_0069",
+    "original": "すべての　こんなんを\nのりこえた　きねんリボン",
+    "translation": "すべての　こんなんを\nのりこえた　きねんリボン"
+  },
+  {
+    "index": 70,
+    "key": "ORAS_Demo_Game_0065_0070",
+    "original": "１００にんぬき　たっせい\nきねんリボン",
+    "translation": "１００にんぬき　たっせい\nきねんリボン"
+  },
+  {
+    "index": 71,
+    "key": "ORAS_Demo_Game_0065_0071",
+    "original": "ポケモンリーグ\nゆうしょう　きねんリボン",
+    "translation": "ポケモンリーグ\nゆうしょう　きねんリボン"
+  },
+  {
+    "index": 72,
+    "key": "ORAS_Demo_Game_0065_0072",
+    "original": "ポケモンが　だいすきな　ことを\nしょうめいする　きねんリボン",
+    "translation": "ポケモンが　だいすきな　ことを\nしょうめいする　きねんリボン"
+  },
+  {
+    "index": 73,
+    "key": "ORAS_Demo_Game_0065_0073",
+    "original": "きねんび　きねんリボン",
+    "translation": "きねんび　きねんリボン"
+  },
+  {
+    "index": 74,
+    "key": "ORAS_Demo_Game_0065_0074",
+    "original": "ポケモンの　イベントに\nさんかした　きねんリボン",
+    "translation": "ポケモンの　イベントに\nさんかした　きねんリボン"
+  },
+  {
+    "index": 75,
+    "key": "ORAS_Demo_Game_0065_0075",
+    "original": "おたんじょうび　きねん　リボン",
+    "translation": "おたんじょうび　きねん　リボン"
+  },
+  {
+    "index": 76,
+    "key": "ORAS_Demo_Game_0065_0076",
+    "original": "とくべつな　ひの　とくべつな　リボン",
+    "translation": "とくべつな　ひの　とくべつな　リボン"
+  },
+  {
+    "index": 77,
+    "key": "ORAS_Demo_Game_0065_0077",
+    "original": "とくべつな　おもいでを　きねんする　リボン",
+    "translation": "とくべつな　おもいでを　きねんする　リボン"
+  },
+  {
+    "index": 78,
+    "key": "ORAS_Demo_Game_0065_0078",
+    "original": "ねがいが　かなうと　いわれている　リボン",
+    "translation": "ねがいが　かなうと　いわれている　リボン"
+  },
+  {
+    "index": 79,
+    "key": "ORAS_Demo_Game_0065_0079",
+    "original": "バトルたいかい　ゆうしょうきねんリボン",
+    "translation": "バトルたいかい　ゆうしょうきねんリボン"
+  },
+  {
+    "index": 80,
+    "key": "ORAS_Demo_Game_0065_0080",
+    "original": "ポケモンワールドチャンピオンシップス\nエリアたいかい　ゆうしょうきねんリボン",
+    "translation": "ポケモンワールドチャンピオンシップス\nエリアたいかい　ゆうしょうきねんリボン"
+  },
+  {
+    "index": 81,
+    "key": "ORAS_Demo_Game_0065_0081",
+    "original": "ポケモンワールドチャンピオンシップス\nこくないたいかい　ゆうしょうきねんリボン",
+    "translation": "ポケモンワールドチャンピオンシップス\nこくないたいかい　ゆうしょうきねんリボン"
+  },
+  {
+    "index": 82,
+    "key": "ORAS_Demo_Game_0065_0082",
+    "original": "ポケモンワールドチャンピオンシップス\nせかいたいかい　ゆうしょうきねんリボン",
+    "translation": "ポケモンワールドチャンピオンシップス\nせかいたいかい　ゆうしょうきねんリボン"
+  },
+  {
+    "index": 83,
+    "key": "ORAS_Demo_Game_0065_0083",
+    "original": "むかし　どこかで　あつめた　リボン\nコンテストの　おもいでが　つまっている！",
+    "translation": "むかし　どこかで　あつめた　リボン\nコンテストの　おもいでが　つまっている！"
+  },
+  {
+    "index": 84,
+    "key": "ORAS_Demo_Game_0065_0084",
+    "original": "むかし　どこかで　あつめた　リボン\nたたかいの　おもいでが　つまっている！",
+    "translation": "むかし　どこかで　あつめた　リボン\nたたかいの　おもいでが　つまっている！"
+  },
+  {
+    "index": 85,
+    "key": "ORAS_Demo_Game_0065_0085",
+    "original": "ホウエンで　チャンピオンに　かって\nでんどういり　した　きねんリボン",
+    "translation": "ホウエンで　チャンピオンに　かって\nでんどういり　した　きねんリボン"
+  },
+  {
+    "index": 86,
+    "key": "ORAS_Demo_Game_0065_0086",
+    "original": "あらゆる　コンテストで　だいかつやくした\nポケモンに　おくられる　きねんリボン",
+    "translation": "あらゆる　コンテストで　だいかつやくした\nポケモンに　おくられる　きねんリボン"
+  },
+  {
+    "index": 87,
+    "key": "ORAS_Demo_Game_0065_0087",
+    "original": "コンテストで　かっこよさを　はっきした\nポケモンに　おくられる　きねんリボン",
+    "translation": "コンテストで　かっこよさを　はっきした\nポケモンに　おくられる　きねんリボン"
+  },
+  {
+    "index": 88,
+    "key": "ORAS_Demo_Game_0065_0088",
+    "original": "コンテストで　うつくしさを　はっきした\nポケモンに　おくられる　きねんリボン",
+    "translation": "コンテストで　うつくしさを　はっきした\nポケモンに　おくられる　きねんリボン"
+  },
+  {
+    "index": 89,
+    "key": "ORAS_Demo_Game_0065_0089",
+    "original": "コンテストで　かわいさを　はっきした\nポケモンに　おくられる　きねんリボン",
+    "translation": "コンテストで　かわいさを　はっきした\nポケモンに　おくられる　きねんリボン"
+  },
+  {
+    "index": 90,
+    "key": "ORAS_Demo_Game_0065_0090",
+    "original": "コンテストで　かしこさを　はっきした\nポケモンに　おくられる　きねんリボン",
+    "translation": "コンテストで　かしこさを　はっきした\nポケモンに　おくられる　きねんリボン"
+  },
+  {
+    "index": 91,
+    "key": "ORAS_Demo_Game_0065_0091",
+    "original": "コンテストで　たくましさを　はっきした\nポケモンに　おくられる　きねんリボン",
+    "translation": "コンテストで　たくましさを　はっきした\nポケモンに　おくられる　きねんリボン"
+  }
+]

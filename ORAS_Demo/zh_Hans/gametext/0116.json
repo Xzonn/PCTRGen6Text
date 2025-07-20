@@ -1,0 +1,5328 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Demo_Game_0116_0000",
+    "original": "なし",
+    "translation": "无",
+    "context": "1"
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Demo_Game_0116_0001",
+    "original": "マスターボール",
+    "translation": "大师球",
+    "context": "1"
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Demo_Game_0116_0002",
+    "original": "ハイパーボール",
+    "translation": "高级球",
+    "context": "1"
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Demo_Game_0116_0003",
+    "original": "スーパーボール",
+    "translation": "超级球",
+    "context": "1"
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Demo_Game_0116_0004",
+    "original": "モンスターボール",
+    "translation": "精灵球",
+    "context": "1"
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Demo_Game_0116_0005",
+    "original": "サファリボール",
+    "translation": "狩猎球",
+    "context": "1"
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Demo_Game_0116_0006",
+    "original": "ネットボール",
+    "translation": "捕网球",
+    "context": "1"
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Demo_Game_0116_0007",
+    "original": "ダイブボール",
+    "translation": "潜水球",
+    "context": "1"
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Demo_Game_0116_0008",
+    "original": "ネストボール",
+    "translation": "巢穴球",
+    "context": "1"
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Demo_Game_0116_0009",
+    "original": "リピートボール",
+    "translation": "重复球",
+    "context": "1"
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Demo_Game_0116_0010",
+    "original": "タイマーボール",
+    "translation": "计时球",
+    "context": "1"
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Demo_Game_0116_0011",
+    "original": "ゴージャスボール",
+    "translation": "豪华球",
+    "context": "1"
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Demo_Game_0116_0012",
+    "original": "プレミアボール",
+    "translation": "纪念球",
+    "context": "1"
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Demo_Game_0116_0013",
+    "original": "ダークボール",
+    "translation": "黑暗球",
+    "context": "1"
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Demo_Game_0116_0014",
+    "original": "ヒールボール",
+    "translation": "治愈球",
+    "context": "1"
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Demo_Game_0116_0015",
+    "original": "クイックボール",
+    "translation": "先机球",
+    "context": "1"
+  },
+  {
+    "index": 16,
+    "key": "ORAS_Demo_Game_0116_0016",
+    "original": "プレシャスボール",
+    "translation": "贵重球",
+    "context": "1"
+  },
+  {
+    "index": 17,
+    "key": "ORAS_Demo_Game_0116_0017",
+    "original": "キズぐすり",
+    "translation": "伤药",
+    "context": "1"
+  },
+  {
+    "index": 18,
+    "key": "ORAS_Demo_Game_0116_0018",
+    "original": "どくけし",
+    "translation": "解毒药",
+    "context": "1"
+  },
+  {
+    "index": 19,
+    "key": "ORAS_Demo_Game_0116_0019",
+    "original": "やけどなおし",
+    "translation": "灼伤药",
+    "context": "1"
+  },
+  {
+    "index": 20,
+    "key": "ORAS_Demo_Game_0116_0020",
+    "original": "こおりなおし",
+    "translation": "解冻药",
+    "context": "1"
+  },
+  {
+    "index": 21,
+    "key": "ORAS_Demo_Game_0116_0021",
+    "original": "ねむけざまし",
+    "translation": "解眠药",
+    "context": "1"
+  },
+  {
+    "index": 22,
+    "key": "ORAS_Demo_Game_0116_0022",
+    "original": "まひなおし",
+    "translation": "解麻药",
+    "context": "1"
+  },
+  {
+    "index": 23,
+    "key": "ORAS_Demo_Game_0116_0023",
+    "original": "かいふくのくすり",
+    "translation": "全复药",
+    "context": "1"
+  },
+  {
+    "index": 24,
+    "key": "ORAS_Demo_Game_0116_0024",
+    "original": "まんたんのくすり",
+    "translation": "全满药",
+    "context": "1"
+  },
+  {
+    "index": 25,
+    "key": "ORAS_Demo_Game_0116_0025",
+    "original": "すごいキズぐすり",
+    "translation": "厉害伤药",
+    "context": "1"
+  },
+  {
+    "index": 26,
+    "key": "ORAS_Demo_Game_0116_0026",
+    "original": "いいキズぐすり",
+    "translation": "好伤药",
+    "context": "1"
+  },
+  {
+    "index": 27,
+    "key": "ORAS_Demo_Game_0116_0027",
+    "original": "なんでもなおし",
+    "translation": "万灵药",
+    "context": "1"
+  },
+  {
+    "index": 28,
+    "key": "ORAS_Demo_Game_0116_0028",
+    "original": "げんきのかけら",
+    "translation": "活力碎片",
+    "context": "1"
+  },
+  {
+    "index": 29,
+    "key": "ORAS_Demo_Game_0116_0029",
+    "original": "げんきのかたまり",
+    "translation": "活力块",
+    "context": "1"
+  },
+  {
+    "index": 30,
+    "key": "ORAS_Demo_Game_0116_0030",
+    "original": "おいしいみず",
+    "translation": "美味之水",
+    "context": "1"
+  },
+  {
+    "index": 31,
+    "key": "ORAS_Demo_Game_0116_0031",
+    "original": "サイコソーダ",
+    "translation": "劲爽汽水",
+    "context": "1"
+  },
+  {
+    "index": 32,
+    "key": "ORAS_Demo_Game_0116_0032",
+    "original": "ミックスオレ",
+    "translation": "果汁牛奶",
+    "context": "1"
+  },
+  {
+    "index": 33,
+    "key": "ORAS_Demo_Game_0116_0033",
+    "original": "モーモーミルク",
+    "translation": "哞哞鲜奶",
+    "context": "1"
+  },
+  {
+    "index": 34,
+    "key": "ORAS_Demo_Game_0116_0034",
+    "original": "ちからのこな",
+    "translation": "元气粉",
+    "context": "1"
+  },
+  {
+    "index": 35,
+    "key": "ORAS_Demo_Game_0116_0035",
+    "original": "ちからのねっこ",
+    "translation": "元气根",
+    "context": "1"
+  },
+  {
+    "index": 36,
+    "key": "ORAS_Demo_Game_0116_0036",
+    "original": "ばんのうごな",
+    "translation": "万能粉",
+    "context": "1"
+  },
+  {
+    "index": 37,
+    "key": "ORAS_Demo_Game_0116_0037",
+    "original": "ふっかつそう",
+    "translation": "复活草",
+    "context": "1"
+  },
+  {
+    "index": 38,
+    "key": "ORAS_Demo_Game_0116_0038",
+    "original": "ピーピーエイド",
+    "translation": "ＰＰ单项小补剂",
+    "context": "1"
+  },
+  {
+    "index": 39,
+    "key": "ORAS_Demo_Game_0116_0039",
+    "original": "ピーピーリカバー",
+    "translation": "ＰＰ单项全补剂",
+    "context": "1"
+  },
+  {
+    "index": 40,
+    "key": "ORAS_Demo_Game_0116_0040",
+    "original": "ピーピーエイダー",
+    "translation": "ＰＰ多项小补剂",
+    "context": "1"
+  },
+  {
+    "index": 41,
+    "key": "ORAS_Demo_Game_0116_0041",
+    "original": "ピーピーマックス",
+    "translation": "ＰＰ多项全补剂",
+    "context": "1"
+  },
+  {
+    "index": 42,
+    "key": "ORAS_Demo_Game_0116_0042",
+    "original": "フエンせんべい",
+    "translation": "釜炎仙贝",
+    "context": "1"
+  },
+  {
+    "index": 43,
+    "key": "ORAS_Demo_Game_0116_0043",
+    "original": "きのみジュース",
+    "translation": "树果汁",
+    "context": "1"
+  },
+  {
+    "index": 44,
+    "key": "ORAS_Demo_Game_0116_0044",
+    "original": "せいなるはい",
+    "translation": "圣灰",
+    "context": "1"
+  },
+  {
+    "index": 45,
+    "key": "ORAS_Demo_Game_0116_0045",
+    "original": "マックスアップ",
+    "translation": "ＨＰ增强剂",
+    "context": "1"
+  },
+  {
+    "index": 46,
+    "key": "ORAS_Demo_Game_0116_0046",
+    "original": "タウリン",
+    "translation": "攻击增强剂",
+    "context": "1"
+  },
+  {
+    "index": 47,
+    "key": "ORAS_Demo_Game_0116_0047",
+    "original": "ブロムヘキシン",
+    "translation": "防御增强剂",
+    "context": "1"
+  },
+  {
+    "index": 48,
+    "key": "ORAS_Demo_Game_0116_0048",
+    "original": "インドメタシン",
+    "translation": "速度增强剂",
+    "context": "1"
+  },
+  {
+    "index": 49,
+    "key": "ORAS_Demo_Game_0116_0049",
+    "original": "リゾチウム",
+    "translation": "特攻增强剂",
+    "context": "1"
+  },
+  {
+    "index": 50,
+    "key": "ORAS_Demo_Game_0116_0050",
+    "original": "ふしぎなアメ",
+    "translation": "神奇糖果",
+    "context": "1"
+  },
+  {
+    "index": 51,
+    "key": "ORAS_Demo_Game_0116_0051",
+    "original": "ポイントアップ",
+    "translation": "ＰＰ提升剂",
+    "context": "1"
+  },
+  {
+    "index": 52,
+    "key": "ORAS_Demo_Game_0116_0052",
+    "original": "キトサン",
+    "translation": "特防增强剂",
+    "context": "1"
+  },
+  {
+    "index": 53,
+    "key": "ORAS_Demo_Game_0116_0053",
+    "original": "ポイントマックス",
+    "translation": "ＰＰ极限提升剂",
+    "context": "1"
+  },
+  {
+    "index": 54,
+    "key": "ORAS_Demo_Game_0116_0054",
+    "original": "もりのヨウカン",
+    "translation": "森之羊羹",
+    "context": "1"
+  },
+  {
+    "index": 55,
+    "key": "ORAS_Demo_Game_0116_0055",
+    "original": "エフェクトガード",
+    "translation": "能力防守",
+    "context": "1"
+  },
+  {
+    "index": 56,
+    "key": "ORAS_Demo_Game_0116_0056",
+    "original": "クリティカット",
+    "translation": "要害攻击",
+    "context": "1"
+  },
+  {
+    "index": 57,
+    "key": "ORAS_Demo_Game_0116_0057",
+    "original": "プラスパワー",
+    "translation": "力量强化",
+    "context": "1"
+  },
+  {
+    "index": 58,
+    "key": "ORAS_Demo_Game_0116_0058",
+    "original": "ディフェンダー",
+    "translation": "防御强化",
+    "context": "1"
+  },
+  {
+    "index": 59,
+    "key": "ORAS_Demo_Game_0116_0059",
+    "original": "スピーダー",
+    "translation": "速度强化",
+    "context": "1"
+  },
+  {
+    "index": 60,
+    "key": "ORAS_Demo_Game_0116_0060",
+    "original": "ヨクアタール",
+    "translation": "命中强化",
+    "context": "1"
+  },
+  {
+    "index": 61,
+    "key": "ORAS_Demo_Game_0116_0061",
+    "original": "スペシャルアップ",
+    "translation": "特攻强化",
+    "context": "1"
+  },
+  {
+    "index": 62,
+    "key": "ORAS_Demo_Game_0116_0062",
+    "original": "スペシャルガード",
+    "translation": "特防强化",
+    "context": "1"
+  },
+  {
+    "index": 63,
+    "key": "ORAS_Demo_Game_0116_0063",
+    "original": "ピッピにんぎょう",
+    "translation": "皮皮玩偶",
+    "context": "1"
+  },
+  {
+    "index": 64,
+    "key": "ORAS_Demo_Game_0116_0064",
+    "original": "エネコのシッポ",
+    "translation": "向尾喵的尾巴",
+    "context": "1"
+  },
+  {
+    "index": 65,
+    "key": "ORAS_Demo_Game_0116_0065",
+    "original": "あおいビードロ",
+    "translation": "蓝色玻璃哨",
+    "context": "1"
+  },
+  {
+    "index": 66,
+    "key": "ORAS_Demo_Game_0116_0066",
+    "original": "きいろビードロ",
+    "translation": "黄色玻璃哨",
+    "context": "1"
+  },
+  {
+    "index": 67,
+    "key": "ORAS_Demo_Game_0116_0067",
+    "original": "あかいビードロ",
+    "translation": "红色玻璃哨",
+    "context": "1"
+  },
+  {
+    "index": 68,
+    "key": "ORAS_Demo_Game_0116_0068",
+    "original": "くろいビードロ",
+    "translation": "黑色玻璃哨",
+    "context": "1"
+  },
+  {
+    "index": 69,
+    "key": "ORAS_Demo_Game_0116_0069",
+    "original": "しろいビードロ",
+    "translation": "白色玻璃哨",
+    "context": "1"
+  },
+  {
+    "index": 70,
+    "key": "ORAS_Demo_Game_0116_0070",
+    "original": "あさせのしお",
+    "translation": "浅滩海盐",
+    "context": "1"
+  },
+  {
+    "index": 71,
+    "key": "ORAS_Demo_Game_0116_0071",
+    "original": "あさせのかいがら",
+    "translation": "浅滩贝壳",
+    "context": "1"
+  },
+  {
+    "index": 72,
+    "key": "ORAS_Demo_Game_0116_0072",
+    "original": "あかいかけら",
+    "translation": "红色碎片",
+    "context": "1"
+  },
+  {
+    "index": 73,
+    "key": "ORAS_Demo_Game_0116_0073",
+    "original": "あおいかけら",
+    "translation": "蓝色碎片",
+    "context": "1"
+  },
+  {
+    "index": 74,
+    "key": "ORAS_Demo_Game_0116_0074",
+    "original": "きいろいかけら",
+    "translation": "黄色碎片",
+    "context": "1"
+  },
+  {
+    "index": 75,
+    "key": "ORAS_Demo_Game_0116_0075",
+    "original": "みどりのかけら",
+    "translation": "绿色碎片",
+    "context": "1"
+  },
+  {
+    "index": 76,
+    "key": "ORAS_Demo_Game_0116_0076",
+    "original": "シルバースプレー",
+    "translation": "白银喷雾",
+    "context": "1"
+  },
+  {
+    "index": 77,
+    "key": "ORAS_Demo_Game_0116_0077",
+    "original": "ゴールドスプレー",
+    "translation": "黄金喷雾",
+    "context": "1"
+  },
+  {
+    "index": 78,
+    "key": "ORAS_Demo_Game_0116_0078",
+    "original": "あなぬけのヒモ",
+    "translation": "离洞绳",
+    "context": "1"
+  },
+  {
+    "index": 79,
+    "key": "ORAS_Demo_Game_0116_0079",
+    "original": "むしよけスプレー",
+    "translation": "除虫喷雾",
+    "context": "1"
+  },
+  {
+    "index": 80,
+    "key": "ORAS_Demo_Game_0116_0080",
+    "original": "たいようのいし",
+    "translation": "日之石",
+    "context": "1"
+  },
+  {
+    "index": 81,
+    "key": "ORAS_Demo_Game_0116_0081",
+    "original": "つきのいし",
+    "translation": "月之石",
+    "context": "1"
+  },
+  {
+    "index": 82,
+    "key": "ORAS_Demo_Game_0116_0082",
+    "original": "ほのおのいし",
+    "translation": "火之石",
+    "context": "1"
+  },
+  {
+    "index": 83,
+    "key": "ORAS_Demo_Game_0116_0083",
+    "original": "かみなりのいし",
+    "translation": "雷之石",
+    "context": "1"
+  },
+  {
+    "index": 84,
+    "key": "ORAS_Demo_Game_0116_0084",
+    "original": "みずのいし",
+    "translation": "水之石",
+    "context": "1"
+  },
+  {
+    "index": 85,
+    "key": "ORAS_Demo_Game_0116_0085",
+    "original": "リーフのいし",
+    "translation": "叶之石",
+    "context": "1"
+  },
+  {
+    "index": 86,
+    "key": "ORAS_Demo_Game_0116_0086",
+    "original": "ちいさなキノコ",
+    "translation": "小蘑菇",
+    "context": "1"
+  },
+  {
+    "index": 87,
+    "key": "ORAS_Demo_Game_0116_0087",
+    "original": "おおきなキノコ",
+    "translation": "大蘑菇",
+    "context": "1"
+  },
+  {
+    "index": 88,
+    "key": "ORAS_Demo_Game_0116_0088",
+    "original": "しんじゅ",
+    "translation": "珍珠",
+    "context": "1"
+  },
+  {
+    "index": 89,
+    "key": "ORAS_Demo_Game_0116_0089",
+    "original": "おおきなしんじゅ",
+    "translation": "大珍珠",
+    "context": "1"
+  },
+  {
+    "index": 90,
+    "key": "ORAS_Demo_Game_0116_0090",
+    "original": "ほしのすな",
+    "translation": "星星沙子",
+    "context": "1"
+  },
+  {
+    "index": 91,
+    "key": "ORAS_Demo_Game_0116_0091",
+    "original": "ほしのかけら",
+    "translation": "星星碎片",
+    "context": "1"
+  },
+  {
+    "index": 92,
+    "key": "ORAS_Demo_Game_0116_0092",
+    "original": "きんのたま",
+    "translation": "金珠",
+    "context": "1"
+  },
+  {
+    "index": 93,
+    "key": "ORAS_Demo_Game_0116_0093",
+    "original": "ハートのウロコ",
+    "translation": "心之鳞片",
+    "context": "1"
+  },
+  {
+    "index": 94,
+    "key": "ORAS_Demo_Game_0116_0094",
+    "original": "あまいミツ",
+    "translation": "甜甜蜜",
+    "context": "1"
+  },
+  {
+    "index": 95,
+    "key": "ORAS_Demo_Game_0116_0095",
+    "original": "すくすくこやし",
+    "translation": "速速肥",
+    "context": "1"
+  },
+  {
+    "index": 96,
+    "key": "ORAS_Demo_Game_0116_0096",
+    "original": "じめじめこやし",
+    "translation": "湿湿肥",
+    "context": "1"
+  },
+  {
+    "index": 97,
+    "key": "ORAS_Demo_Game_0116_0097",
+    "original": "ながながこやし",
+    "translation": "久久肥",
+    "context": "1"
+  },
+  {
+    "index": 98,
+    "key": "ORAS_Demo_Game_0116_0098",
+    "original": "ねばねばこやし",
+    "translation": "粘粘肥",
+    "context": "1"
+  },
+  {
+    "index": 99,
+    "key": "ORAS_Demo_Game_0116_0099",
+    "original": "ねっこのカセキ",
+    "translation": "根状化石",
+    "context": "1"
+  },
+  {
+    "index": 100,
+    "key": "ORAS_Demo_Game_0116_0100",
+    "original": "ツメのカセキ",
+    "translation": "爪子化石",
+    "context": "1"
+  },
+  {
+    "index": 101,
+    "key": "ORAS_Demo_Game_0116_0101",
+    "original": "かいのカセキ",
+    "translation": "贝壳化石",
+    "context": "1"
+  },
+  {
+    "index": 102,
+    "key": "ORAS_Demo_Game_0116_0102",
+    "original": "こうらのカセキ",
+    "translation": "甲壳化石",
+    "context": "1"
+  },
+  {
+    "index": 103,
+    "key": "ORAS_Demo_Game_0116_0103",
+    "original": "ひみつのコハク",
+    "translation": "秘密琥珀",
+    "context": "1"
+  },
+  {
+    "index": 104,
+    "key": "ORAS_Demo_Game_0116_0104",
+    "original": "たてのカセキ",
+    "translation": "盾甲化石",
+    "context": "1"
+  },
+  {
+    "index": 105,
+    "key": "ORAS_Demo_Game_0116_0105",
+    "original": "ずがいのカセキ",
+    "translation": "头盖化石",
+    "context": "1"
+  },
+  {
+    "index": 106,
+    "key": "ORAS_Demo_Game_0116_0106",
+    "original": "きちょうなホネ",
+    "translation": "贵重骨头",
+    "context": "1"
+  },
+  {
+    "index": 107,
+    "key": "ORAS_Demo_Game_0116_0107",
+    "original": "ひかりのいし",
+    "translation": "光之石",
+    "context": "1"
+  },
+  {
+    "index": 108,
+    "key": "ORAS_Demo_Game_0116_0108",
+    "original": "やみのいし",
+    "translation": "暗之石",
+    "context": "1"
+  },
+  {
+    "index": 109,
+    "key": "ORAS_Demo_Game_0116_0109",
+    "original": "めざめいし",
+    "translation": "觉醒之石",
+    "context": "1"
+  },
+  {
+    "index": 110,
+    "key": "ORAS_Demo_Game_0116_0110",
+    "original": "まんまるいし",
+    "translation": "浑圆之石",
+    "context": "1"
+  },
+  {
+    "index": 111,
+    "key": "ORAS_Demo_Game_0116_0111",
+    "original": "かなめいし",
+    "translation": "楔石",
+    "context": "1"
+  },
+  {
+    "index": 112,
+    "key": "ORAS_Demo_Game_0116_0112",
+    "original": "はっきんだま",
+    "translation": "白金宝珠",
+    "context": "1"
+  },
+  {
+    "index": 113,
+    "key": "ORAS_Demo_Game_0116_0113",
+    "original": "？？？",
+    "translation": "？？？",
+    "context": "1"
+  },
+  {
+    "index": 114,
+    "key": "ORAS_Demo_Game_0116_0114",
+    "original": "？？？",
+    "translation": "？？？",
+    "context": "1"
+  },
+  {
+    "index": 115,
+    "key": "ORAS_Demo_Game_0116_0115",
+    "original": "？？？",
+    "translation": "？？？",
+    "context": "1"
+  },
+  {
+    "index": 116,
+    "key": "ORAS_Demo_Game_0116_0116",
+    "original": "アクアカセット",
+    "translation": "水流卡带",
+    "context": "1"
+  },
+  {
+    "index": 117,
+    "key": "ORAS_Demo_Game_0116_0117",
+    "original": "イナズマカセット",
+    "translation": "闪电卡带",
+    "context": "1"
+  },
+  {
+    "index": 118,
+    "key": "ORAS_Demo_Game_0116_0118",
+    "original": "ブレイズカセット",
+    "translation": "火焰卡带",
+    "context": "1"
+  },
+  {
+    "index": 119,
+    "key": "ORAS_Demo_Game_0116_0119",
+    "original": "フリーズカセット",
+    "translation": "冰冻卡带",
+    "context": "1"
+  },
+  {
+    "index": 120,
+    "key": "ORAS_Demo_Game_0116_0120",
+    "original": "？？？",
+    "translation": "？？？",
+    "context": "1"
+  },
+  {
+    "index": 121,
+    "key": "ORAS_Demo_Game_0116_0121",
+    "original": "？？？",
+    "translation": "？？？",
+    "context": "1"
+  },
+  {
+    "index": 122,
+    "key": "ORAS_Demo_Game_0116_0122",
+    "original": "？？？",
+    "translation": "？？？",
+    "context": "1"
+  },
+  {
+    "index": 123,
+    "key": "ORAS_Demo_Game_0116_0123",
+    "original": "？？？",
+    "translation": "？？？",
+    "context": "1"
+  },
+  {
+    "index": 124,
+    "key": "ORAS_Demo_Game_0116_0124",
+    "original": "？？？",
+    "translation": "？？？",
+    "context": "1"
+  },
+  {
+    "index": 125,
+    "key": "ORAS_Demo_Game_0116_0125",
+    "original": "？？？",
+    "translation": "？？？",
+    "context": "1"
+  },
+  {
+    "index": 126,
+    "key": "ORAS_Demo_Game_0116_0126",
+    "original": "？？？",
+    "translation": "？？？",
+    "context": "1"
+  },
+  {
+    "index": 127,
+    "key": "ORAS_Demo_Game_0116_0127",
+    "original": "？？？",
+    "translation": "？？？",
+    "context": "1"
+  },
+  {
+    "index": 128,
+    "key": "ORAS_Demo_Game_0116_0128",
+    "original": "？？？",
+    "translation": "？？？",
+    "context": "1"
+  },
+  {
+    "index": 129,
+    "key": "ORAS_Demo_Game_0116_0129",
+    "original": "？？？",
+    "translation": "？？？",
+    "context": "1"
+  },
+  {
+    "index": 130,
+    "key": "ORAS_Demo_Game_0116_0130",
+    "original": "？？？",
+    "translation": "？？？",
+    "context": "1"
+  },
+  {
+    "index": 131,
+    "key": "ORAS_Demo_Game_0116_0131",
+    "original": "？？？",
+    "translation": "？？？",
+    "context": "1"
+  },
+  {
+    "index": 132,
+    "key": "ORAS_Demo_Game_0116_0132",
+    "original": "？？？",
+    "translation": "？？？",
+    "context": "1"
+  },
+  {
+    "index": 133,
+    "key": "ORAS_Demo_Game_0116_0133",
+    "original": "？？？",
+    "translation": "？？？",
+    "context": "1"
+  },
+  {
+    "index": 134,
+    "key": "ORAS_Demo_Game_0116_0134",
+    "original": "ハートスイーツ",
+    "translation": "心形甜点",
+    "context": "1"
+  },
+  {
+    "index": 135,
+    "key": "ORAS_Demo_Game_0116_0135",
+    "original": "こんごうだま",
+    "translation": "金刚宝珠",
+    "context": "1"
+  },
+  {
+    "index": 136,
+    "key": "ORAS_Demo_Game_0116_0136",
+    "original": "しらたま",
+    "translation": "白玉宝珠",
+    "context": "1"
+  },
+  {
+    "index": 137,
+    "key": "ORAS_Demo_Game_0116_0137",
+    "original": "はじめてメール",
+    "translation": "初次邮件",
+    "context": "1"
+  },
+  {
+    "index": 138,
+    "key": "ORAS_Demo_Game_0116_0138",
+    "original": "だいすきメール",
+    "translation": "喜爱邮件",
+    "context": "1"
+  },
+  {
+    "index": 139,
+    "key": "ORAS_Demo_Game_0116_0139",
+    "original": "おさそいメール",
+    "translation": "邀请邮件",
+    "context": "1"
+  },
+  {
+    "index": 140,
+    "key": "ORAS_Demo_Game_0116_0140",
+    "original": "かんしゃメール",
+    "translation": "感谢邮件",
+    "context": "1"
+  },
+  {
+    "index": 141,
+    "key": "ORAS_Demo_Game_0116_0141",
+    "original": "しつもんメール",
+    "translation": "询问邮件",
+    "context": "1"
+  },
+  {
+    "index": 142,
+    "key": "ORAS_Demo_Game_0116_0142",
+    "original": "おすすめメール",
+    "translation": "推荐邮件",
+    "context": "1"
+  },
+  {
+    "index": 143,
+    "key": "ORAS_Demo_Game_0116_0143",
+    "original": "おかえしメール",
+    "translation": "回复邮件",
+    "context": "1"
+  },
+  {
+    "index": 144,
+    "key": "ORAS_Demo_Game_0116_0144",
+    "original": "ブリッジメールＳ",
+    "translation": "桥梁邮件Ｓ",
+    "context": "1"
+  },
+  {
+    "index": 145,
+    "key": "ORAS_Demo_Game_0116_0145",
+    "original": "ブリッジメールＨ",
+    "translation": "桥梁邮件Ｈ",
+    "context": "1"
+  },
+  {
+    "index": 146,
+    "key": "ORAS_Demo_Game_0116_0146",
+    "original": "ブリッジメールＣ",
+    "translation": "桥梁邮件Ｃ",
+    "context": "1"
+  },
+  {
+    "index": 147,
+    "key": "ORAS_Demo_Game_0116_0147",
+    "original": "ブリッジメールＶ",
+    "translation": "桥梁邮件Ｖ",
+    "context": "1"
+  },
+  {
+    "index": 148,
+    "key": "ORAS_Demo_Game_0116_0148",
+    "original": "ブリッジメールＷ",
+    "translation": "桥梁邮件Ｗ",
+    "context": "1"
+  },
+  {
+    "index": 149,
+    "key": "ORAS_Demo_Game_0116_0149",
+    "original": "クラボのみ",
+    "translation": "樱子果",
+    "context": "1"
+  },
+  {
+    "index": 150,
+    "key": "ORAS_Demo_Game_0116_0150",
+    "original": "カゴのみ",
+    "translation": "零余果",
+    "context": "1"
+  },
+  {
+    "index": 151,
+    "key": "ORAS_Demo_Game_0116_0151",
+    "original": "モモンのみ",
+    "translation": "桃桃果",
+    "context": "1"
+  },
+  {
+    "index": 152,
+    "key": "ORAS_Demo_Game_0116_0152",
+    "original": "チーゴのみ",
+    "translation": "莓莓果",
+    "context": "1"
+  },
+  {
+    "index": 153,
+    "key": "ORAS_Demo_Game_0116_0153",
+    "original": "ナナシのみ",
+    "translation": "利木果",
+    "context": "1"
+  },
+  {
+    "index": 154,
+    "key": "ORAS_Demo_Game_0116_0154",
+    "original": "ヒメリのみ",
+    "translation": "苹野果",
+    "context": "1"
+  },
+  {
+    "index": 155,
+    "key": "ORAS_Demo_Game_0116_0155",
+    "original": "オレンのみ",
+    "translation": "橙橙果",
+    "context": "1"
+  },
+  {
+    "index": 156,
+    "key": "ORAS_Demo_Game_0116_0156",
+    "original": "キーのみ",
+    "translation": "柿仔果",
+    "context": "1"
+  },
+  {
+    "index": 157,
+    "key": "ORAS_Demo_Game_0116_0157",
+    "original": "ラムのみ",
+    "translation": "木子果",
+    "context": "1"
+  },
+  {
+    "index": 158,
+    "key": "ORAS_Demo_Game_0116_0158",
+    "original": "オボンのみ",
+    "translation": "文柚果",
+    "context": "1"
+  },
+  {
+    "index": 159,
+    "key": "ORAS_Demo_Game_0116_0159",
+    "original": "フィラのみ",
+    "translation": "勿花果",
+    "context": "1"
+  },
+  {
+    "index": 160,
+    "key": "ORAS_Demo_Game_0116_0160",
+    "original": "ウイのみ",
+    "translation": "异奇果",
+    "context": "1"
+  },
+  {
+    "index": 161,
+    "key": "ORAS_Demo_Game_0116_0161",
+    "original": "マゴのみ",
+    "translation": "芒芒果",
+    "context": "1"
+  },
+  {
+    "index": 162,
+    "key": "ORAS_Demo_Game_0116_0162",
+    "original": "バンジのみ",
+    "translation": "乐芭果",
+    "context": "1"
+  },
+  {
+    "index": 163,
+    "key": "ORAS_Demo_Game_0116_0163",
+    "original": "イアのみ",
+    "translation": "芭亚果",
+    "context": "1"
+  },
+  {
+    "index": 164,
+    "key": "ORAS_Demo_Game_0116_0164",
+    "original": "ズリのみ",
+    "translation": "蔓莓果",
+    "context": "1"
+  },
+  {
+    "index": 165,
+    "key": "ORAS_Demo_Game_0116_0165",
+    "original": "ブリーのみ",
+    "translation": "墨莓果",
+    "context": "1"
+  },
+  {
+    "index": 166,
+    "key": "ORAS_Demo_Game_0116_0166",
+    "original": "ナナのみ",
+    "translation": "蕉香果",
+    "context": "1"
+  },
+  {
+    "index": 167,
+    "key": "ORAS_Demo_Game_0116_0167",
+    "original": "セシナのみ",
+    "translation": "西梨果",
+    "context": "1"
+  },
+  {
+    "index": 168,
+    "key": "ORAS_Demo_Game_0116_0168",
+    "original": "パイルのみ",
+    "translation": "凰梨果",
+    "context": "1"
+  },
+  {
+    "index": 169,
+    "key": "ORAS_Demo_Game_0116_0169",
+    "original": "ザロクのみ",
+    "translation": "榴石果",
+    "context": "1"
+  },
+  {
+    "index": 170,
+    "key": "ORAS_Demo_Game_0116_0170",
+    "original": "ネコブのみ",
+    "translation": "藻根果",
+    "context": "1"
+  },
+  {
+    "index": 171,
+    "key": "ORAS_Demo_Game_0116_0171",
+    "original": "タポルのみ",
+    "translation": "比巴果",
+    "context": "1"
+  },
+  {
+    "index": 172,
+    "key": "ORAS_Demo_Game_0116_0172",
+    "original": "ロメのみ",
+    "translation": "哈密果",
+    "context": "1"
+  },
+  {
+    "index": 173,
+    "key": "ORAS_Demo_Game_0116_0173",
+    "original": "ウブのみ",
+    "translation": "萄葡果",
+    "context": "1"
+  },
+  {
+    "index": 174,
+    "key": "ORAS_Demo_Game_0116_0174",
+    "original": "マトマのみ",
+    "translation": "茄番果",
+    "context": "1"
+  },
+  {
+    "index": 175,
+    "key": "ORAS_Demo_Game_0116_0175",
+    "original": "モコシのみ",
+    "translation": "玉黍果",
+    "context": "1"
+  },
+  {
+    "index": 176,
+    "key": "ORAS_Demo_Game_0116_0176",
+    "original": "ゴスのみ",
+    "translation": "岳竹果",
+    "context": "1"
+  },
+  {
+    "index": 177,
+    "key": "ORAS_Demo_Game_0116_0177",
+    "original": "ラブタのみ",
+    "translation": "茸丹果",
+    "context": "1"
+  },
+  {
+    "index": 178,
+    "key": "ORAS_Demo_Game_0116_0178",
+    "original": "ノメルのみ",
+    "translation": "檬柠果",
+    "context": "1"
+  },
+  {
+    "index": 179,
+    "key": "ORAS_Demo_Game_0116_0179",
+    "original": "ノワキのみ",
+    "translation": "刺角果",
+    "context": "1"
+  },
+  {
+    "index": 180,
+    "key": "ORAS_Demo_Game_0116_0180",
+    "original": "シーヤのみ",
+    "translation": "椰木果",
+    "context": "1"
+  },
+  {
+    "index": 181,
+    "key": "ORAS_Demo_Game_0116_0181",
+    "original": "カイスのみ",
+    "translation": "瓜西果",
+    "context": "1"
+  },
+  {
+    "index": 182,
+    "key": "ORAS_Demo_Game_0116_0182",
+    "original": "ドリのみ",
+    "translation": "金枕果",
+    "context": "1"
+  },
+  {
+    "index": 183,
+    "key": "ORAS_Demo_Game_0116_0183",
+    "original": "ベリブのみ",
+    "translation": "靛莓果",
+    "context": "1"
+  },
+  {
+    "index": 184,
+    "key": "ORAS_Demo_Game_0116_0184",
+    "original": "オッカのみ",
+    "translation": "巧可果",
+    "context": "1"
+  },
+  {
+    "index": 185,
+    "key": "ORAS_Demo_Game_0116_0185",
+    "original": "イトケのみ",
+    "translation": "千香果",
+    "context": "1"
+  },
+  {
+    "index": 186,
+    "key": "ORAS_Demo_Game_0116_0186",
+    "original": "ソクノのみ",
+    "translation": "烛木果",
+    "context": "1"
+  },
+  {
+    "index": 187,
+    "key": "ORAS_Demo_Game_0116_0187",
+    "original": "リンドのみ",
+    "translation": "罗子果",
+    "context": "1"
+  },
+  {
+    "index": 188,
+    "key": "ORAS_Demo_Game_0116_0188",
+    "original": "ヤチェのみ",
+    "translation": "番荔果",
+    "context": "1"
+  },
+  {
+    "index": 189,
+    "key": "ORAS_Demo_Game_0116_0189",
+    "original": "ヨプのみ",
+    "translation": "莲蒲果",
+    "context": "1"
+  },
+  {
+    "index": 190,
+    "key": "ORAS_Demo_Game_0116_0190",
+    "original": "ビアーのみ",
+    "translation": "通通果",
+    "context": "1"
+  },
+  {
+    "index": 191,
+    "key": "ORAS_Demo_Game_0116_0191",
+    "original": "シュカのみ",
+    "translation": "腰木果",
+    "context": "1"
+  },
+  {
+    "index": 192,
+    "key": "ORAS_Demo_Game_0116_0192",
+    "original": "バコウのみ",
+    "translation": "棱瓜果",
+    "context": "1"
+  },
+  {
+    "index": 193,
+    "key": "ORAS_Demo_Game_0116_0193",
+    "original": "ウタンのみ",
+    "translation": "福禄果",
+    "context": "1"
+  },
+  {
+    "index": 194,
+    "key": "ORAS_Demo_Game_0116_0194",
+    "original": "タンガのみ",
+    "translation": "扁樱果",
+    "context": "1"
+  },
+  {
+    "index": 195,
+    "key": "ORAS_Demo_Game_0116_0195",
+    "original": "ヨロギのみ",
+    "translation": "草蚕果",
+    "context": "1"
+  },
+  {
+    "index": 196,
+    "key": "ORAS_Demo_Game_0116_0196",
+    "original": "カシブのみ",
+    "translation": "佛柑果",
+    "context": "1"
+  },
+  {
+    "index": 197,
+    "key": "ORAS_Demo_Game_0116_0197",
+    "original": "ハバンのみ",
+    "translation": "莓榴果",
+    "context": "1"
+  },
+  {
+    "index": 198,
+    "key": "ORAS_Demo_Game_0116_0198",
+    "original": "ナモのみ",
+    "translation": "刺耳果",
+    "context": "1"
+  },
+  {
+    "index": 199,
+    "key": "ORAS_Demo_Game_0116_0199",
+    "original": "リリバのみ",
+    "translation": "霹霹果",
+    "context": "1"
+  },
+  {
+    "index": 200,
+    "key": "ORAS_Demo_Game_0116_0200",
+    "original": "ホズのみ",
+    "translation": "灯浆果",
+    "context": "1"
+  },
+  {
+    "index": 201,
+    "key": "ORAS_Demo_Game_0116_0201",
+    "original": "チイラのみ",
+    "translation": "枝荔果",
+    "context": "1"
+  },
+  {
+    "index": 202,
+    "key": "ORAS_Demo_Game_0116_0202",
+    "original": "リュガのみ",
+    "translation": "龙睛果",
+    "context": "1"
+  },
+  {
+    "index": 203,
+    "key": "ORAS_Demo_Game_0116_0203",
+    "original": "カムラのみ",
+    "translation": "沙鳞果",
+    "context": "1"
+  },
+  {
+    "index": 204,
+    "key": "ORAS_Demo_Game_0116_0204",
+    "original": "ヤタピのみ",
+    "translation": "龙火果",
+    "context": "1"
+  },
+  {
+    "index": 205,
+    "key": "ORAS_Demo_Game_0116_0205",
+    "original": "ズアのみ",
+    "translation": "杏仔果",
+    "context": "1"
+  },
+  {
+    "index": 206,
+    "key": "ORAS_Demo_Game_0116_0206",
+    "original": "サンのみ",
+    "translation": "兰萨果",
+    "context": "1"
+  },
+  {
+    "index": 207,
+    "key": "ORAS_Demo_Game_0116_0207",
+    "original": "スターのみ",
+    "translation": "星桃果",
+    "context": "1"
+  },
+  {
+    "index": 208,
+    "key": "ORAS_Demo_Game_0116_0208",
+    "original": "ナゾのみ",
+    "translation": "谜芝果",
+    "context": "1"
+  },
+  {
+    "index": 209,
+    "key": "ORAS_Demo_Game_0116_0209",
+    "original": "ミクルのみ",
+    "translation": "奇秘果",
+    "context": "1"
+  },
+  {
+    "index": 210,
+    "key": "ORAS_Demo_Game_0116_0210",
+    "original": "イバンのみ",
+    "translation": "释陀果",
+    "context": "1"
+  },
+  {
+    "index": 211,
+    "key": "ORAS_Demo_Game_0116_0211",
+    "original": "ジャポのみ",
+    "translation": "嘉珍果",
+    "context": "1"
+  },
+  {
+    "index": 212,
+    "key": "ORAS_Demo_Game_0116_0212",
+    "original": "レンブのみ",
+    "translation": "雾莲果",
+    "context": "1"
+  },
+  {
+    "index": 213,
+    "key": "ORAS_Demo_Game_0116_0213",
+    "original": "ひかりのこな",
+    "translation": "光粉",
+    "context": "1"
+  },
+  {
+    "index": 214,
+    "key": "ORAS_Demo_Game_0116_0214",
+    "original": "しろいハーブ",
+    "translation": "白色香草",
+    "context": "1"
+  },
+  {
+    "index": 215,
+    "key": "ORAS_Demo_Game_0116_0215",
+    "original": "きょうせいギプス",
+    "translation": "强制锻炼器",
+    "context": "1"
+  },
+  {
+    "index": 216,
+    "key": "ORAS_Demo_Game_0116_0216",
+    "original": "がくしゅうそうち",
+    "translation": "学习装置",
+    "context": "1"
+  },
+  {
+    "index": 217,
+    "key": "ORAS_Demo_Game_0116_0217",
+    "original": "せんせいのツメ",
+    "translation": "先制之爪",
+    "context": "1"
+  },
+  {
+    "index": 218,
+    "key": "ORAS_Demo_Game_0116_0218",
+    "original": "やすらぎのすず",
+    "translation": "安抚之铃",
+    "context": "1"
+  },
+  {
+    "index": 219,
+    "key": "ORAS_Demo_Game_0116_0219",
+    "original": "メンタルハーブ",
+    "translation": "心灵香草",
+    "context": "1"
+  },
+  {
+    "index": 220,
+    "key": "ORAS_Demo_Game_0116_0220",
+    "original": "こだわりハチマキ",
+    "translation": "讲究头带",
+    "context": "1"
+  },
+  {
+    "index": 221,
+    "key": "ORAS_Demo_Game_0116_0221",
+    "original": "おうじゃのしるし",
+    "translation": "王者之证",
+    "context": "1"
+  },
+  {
+    "index": 222,
+    "key": "ORAS_Demo_Game_0116_0222",
+    "original": "ぎんのこな",
+    "translation": "银粉",
+    "context": "1"
+  },
+  {
+    "index": 223,
+    "key": "ORAS_Demo_Game_0116_0223",
+    "original": "おまもりこばん",
+    "translation": "护符金币",
+    "context": "1"
+  },
+  {
+    "index": 224,
+    "key": "ORAS_Demo_Game_0116_0224",
+    "original": "きよめのおふだ",
+    "translation": "洁净之符",
+    "context": "1"
+  },
+  {
+    "index": 225,
+    "key": "ORAS_Demo_Game_0116_0225",
+    "original": "こころのしずく",
+    "translation": "心之水滴",
+    "context": "1"
+  },
+  {
+    "index": 226,
+    "key": "ORAS_Demo_Game_0116_0226",
+    "original": "しんかいのキバ",
+    "translation": "深海之牙",
+    "context": "1"
+  },
+  {
+    "index": 227,
+    "key": "ORAS_Demo_Game_0116_0227",
+    "original": "しんかいのウロコ",
+    "translation": "深海鳞片",
+    "context": "1"
+  },
+  {
+    "index": 228,
+    "key": "ORAS_Demo_Game_0116_0228",
+    "original": "けむりだま",
+    "translation": "烟雾球",
+    "context": "1"
+  },
+  {
+    "index": 229,
+    "key": "ORAS_Demo_Game_0116_0229",
+    "original": "かわらずのいし",
+    "translation": "不变之石",
+    "context": "1"
+  },
+  {
+    "index": 230,
+    "key": "ORAS_Demo_Game_0116_0230",
+    "original": "きあいのハチマキ",
+    "translation": "气势头带",
+    "context": "1"
+  },
+  {
+    "index": 231,
+    "key": "ORAS_Demo_Game_0116_0231",
+    "original": "しあわせタマゴ",
+    "translation": "幸运蛋",
+    "context": "1"
+  },
+  {
+    "index": 232,
+    "key": "ORAS_Demo_Game_0116_0232",
+    "original": "ピントレンズ",
+    "translation": "焦点镜",
+    "context": "1"
+  },
+  {
+    "index": 233,
+    "key": "ORAS_Demo_Game_0116_0233",
+    "original": "メタルコート",
+    "translation": "金属膜",
+    "context": "1"
+  },
+  {
+    "index": 234,
+    "key": "ORAS_Demo_Game_0116_0234",
+    "original": "たべのこし",
+    "translation": "吃剩的东西",
+    "context": "1"
+  },
+  {
+    "index": 235,
+    "key": "ORAS_Demo_Game_0116_0235",
+    "original": "りゅうのウロコ",
+    "translation": "龙之鳞片",
+    "context": "1"
+  },
+  {
+    "index": 236,
+    "key": "ORAS_Demo_Game_0116_0236",
+    "original": "でんきだま",
+    "translation": "电气球",
+    "context": "1"
+  },
+  {
+    "index": 237,
+    "key": "ORAS_Demo_Game_0116_0237",
+    "original": "やわらかいすな",
+    "translation": "柔软沙子",
+    "context": "1"
+  },
+  {
+    "index": 238,
+    "key": "ORAS_Demo_Game_0116_0238",
+    "original": "かたいいし",
+    "translation": "硬石头",
+    "context": "1"
+  },
+  {
+    "index": 239,
+    "key": "ORAS_Demo_Game_0116_0239",
+    "original": "きせきのタネ",
+    "translation": "奇迹种子",
+    "context": "1"
+  },
+  {
+    "index": 240,
+    "key": "ORAS_Demo_Game_0116_0240",
+    "original": "くろいメガネ",
+    "translation": "黑色眼镜",
+    "context": "1"
+  },
+  {
+    "index": 241,
+    "key": "ORAS_Demo_Game_0116_0241",
+    "original": "くろおび",
+    "translation": "黑带",
+    "context": "1"
+  },
+  {
+    "index": 242,
+    "key": "ORAS_Demo_Game_0116_0242",
+    "original": "じしゃく",
+    "translation": "磁铁",
+    "context": "1"
+  },
+  {
+    "index": 243,
+    "key": "ORAS_Demo_Game_0116_0243",
+    "original": "しんぴのしずく",
+    "translation": "神秘水滴",
+    "context": "1"
+  },
+  {
+    "index": 244,
+    "key": "ORAS_Demo_Game_0116_0244",
+    "original": "するどいくちばし",
+    "translation": "锐利鸟嘴",
+    "context": "1"
+  },
+  {
+    "index": 245,
+    "key": "ORAS_Demo_Game_0116_0245",
+    "original": "どくバリ",
+    "translation": "毒针",
+    "context": "1"
+  },
+  {
+    "index": 246,
+    "key": "ORAS_Demo_Game_0116_0246",
+    "original": "とけないこおり",
+    "translation": "不融冰",
+    "context": "1"
+  },
+  {
+    "index": 247,
+    "key": "ORAS_Demo_Game_0116_0247",
+    "original": "のろいのおふだ",
+    "translation": "咒术之符",
+    "context": "1"
+  },
+  {
+    "index": 248,
+    "key": "ORAS_Demo_Game_0116_0248",
+    "original": "まがったスプーン",
+    "translation": "弯曲的汤匙",
+    "context": "1"
+  },
+  {
+    "index": 249,
+    "key": "ORAS_Demo_Game_0116_0249",
+    "original": "もくたん",
+    "translation": "木炭",
+    "context": "1"
+  },
+  {
+    "index": 250,
+    "key": "ORAS_Demo_Game_0116_0250",
+    "original": "りゅうのキバ",
+    "translation": "龙之牙",
+    "context": "1"
+  },
+  {
+    "index": 251,
+    "key": "ORAS_Demo_Game_0116_0251",
+    "original": "シルクのスカーフ",
+    "translation": "丝绸围巾",
+    "context": "1"
+  },
+  {
+    "index": 252,
+    "key": "ORAS_Demo_Game_0116_0252",
+    "original": "アップグレード",
+    "translation": "升级数据",
+    "context": "1"
+  },
+  {
+    "index": 253,
+    "key": "ORAS_Demo_Game_0116_0253",
+    "original": "かいがらのすず",
+    "translation": "贝壳之铃",
+    "context": "1"
+  },
+  {
+    "index": 254,
+    "key": "ORAS_Demo_Game_0116_0254",
+    "original": "うしおのおこう",
+    "translation": "海潮薰香",
+    "context": "1"
+  },
+  {
+    "index": 255,
+    "key": "ORAS_Demo_Game_0116_0255",
+    "original": "のんきのおこう",
+    "translation": "悠闲薰香",
+    "context": "1"
+  },
+  {
+    "index": 256,
+    "key": "ORAS_Demo_Game_0116_0256",
+    "original": "ラッキーパンチ",
+    "translation": "吉利拳",
+    "context": "1"
+  },
+  {
+    "index": 257,
+    "key": "ORAS_Demo_Game_0116_0257",
+    "original": "メタルパウダー",
+    "translation": "金属粉",
+    "context": "1"
+  },
+  {
+    "index": 258,
+    "key": "ORAS_Demo_Game_0116_0258",
+    "original": "ふといホネ",
+    "translation": "粗骨头",
+    "context": "1"
+  },
+  {
+    "index": 259,
+    "key": "ORAS_Demo_Game_0116_0259",
+    "original": "ながねぎ",
+    "translation": "大葱",
+    "context": "1"
+  },
+  {
+    "index": 260,
+    "key": "ORAS_Demo_Game_0116_0260",
+    "original": "あかいバンダナ",
+    "translation": "红色头巾",
+    "context": "1"
+  },
+  {
+    "index": 261,
+    "key": "ORAS_Demo_Game_0116_0261",
+    "original": "あおいバンダナ",
+    "translation": "蓝色头巾",
+    "context": "1"
+  },
+  {
+    "index": 262,
+    "key": "ORAS_Demo_Game_0116_0262",
+    "original": "ピンクのバンダナ",
+    "translation": "粉红头巾",
+    "context": "1"
+  },
+  {
+    "index": 263,
+    "key": "ORAS_Demo_Game_0116_0263",
+    "original": "みどりのバンダナ",
+    "translation": "绿色头巾",
+    "context": "1"
+  },
+  {
+    "index": 264,
+    "key": "ORAS_Demo_Game_0116_0264",
+    "original": "きいろのバンダナ",
+    "translation": "黄色头巾",
+    "context": "1"
+  },
+  {
+    "index": 265,
+    "key": "ORAS_Demo_Game_0116_0265",
+    "original": "こうかくレンズ",
+    "translation": "广角镜",
+    "context": "1"
+  },
+  {
+    "index": 266,
+    "key": "ORAS_Demo_Game_0116_0266",
+    "original": "ちからのハチマキ",
+    "translation": "力量头带",
+    "context": "1"
+  },
+  {
+    "index": 267,
+    "key": "ORAS_Demo_Game_0116_0267",
+    "original": "ものしりメガネ",
+    "translation": "博识眼镜",
+    "context": "1"
+  },
+  {
+    "index": 268,
+    "key": "ORAS_Demo_Game_0116_0268",
+    "original": "たつじんのおび",
+    "translation": "达人带",
+    "context": "1"
+  },
+  {
+    "index": 269,
+    "key": "ORAS_Demo_Game_0116_0269",
+    "original": "ひかりのねんど",
+    "translation": "光之黏土",
+    "context": "1"
+  },
+  {
+    "index": 270,
+    "key": "ORAS_Demo_Game_0116_0270",
+    "original": "いのちのたま",
+    "translation": "生命宝珠",
+    "context": "1"
+  },
+  {
+    "index": 271,
+    "key": "ORAS_Demo_Game_0116_0271",
+    "original": "パワフルハーブ",
+    "translation": "强力香草",
+    "context": "1"
+  },
+  {
+    "index": 272,
+    "key": "ORAS_Demo_Game_0116_0272",
+    "original": "どくどくだま",
+    "translation": "剧毒宝珠",
+    "context": "1"
+  },
+  {
+    "index": 273,
+    "key": "ORAS_Demo_Game_0116_0273",
+    "original": "かえんだま",
+    "translation": "火焰宝珠",
+    "context": "1"
+  },
+  {
+    "index": 274,
+    "key": "ORAS_Demo_Game_0116_0274",
+    "original": "スピードパウダー",
+    "translation": "速度粉",
+    "context": "1"
+  },
+  {
+    "index": 275,
+    "key": "ORAS_Demo_Game_0116_0275",
+    "original": "きあいのタスキ",
+    "translation": "气势披带",
+    "context": "1"
+  },
+  {
+    "index": 276,
+    "key": "ORAS_Demo_Game_0116_0276",
+    "original": "フォーカスレンズ",
+    "translation": "对焦镜",
+    "context": "1"
+  },
+  {
+    "index": 277,
+    "key": "ORAS_Demo_Game_0116_0277",
+    "original": "メトロノーム",
+    "translation": "节拍器",
+    "context": "1"
+  },
+  {
+    "index": 278,
+    "key": "ORAS_Demo_Game_0116_0278",
+    "original": "くろいてっきゅう",
+    "translation": "黑色铁球",
+    "context": "1"
+  },
+  {
+    "index": 279,
+    "key": "ORAS_Demo_Game_0116_0279",
+    "original": "こうこうのしっぽ",
+    "translation": "后攻之尾",
+    "context": "1"
+  },
+  {
+    "index": 280,
+    "key": "ORAS_Demo_Game_0116_0280",
+    "original": "あかいいと",
+    "translation": "红线",
+    "context": "1"
+  },
+  {
+    "index": 281,
+    "key": "ORAS_Demo_Game_0116_0281",
+    "original": "くろいヘドロ",
+    "translation": "黑色污泥",
+    "context": "1"
+  },
+  {
+    "index": 282,
+    "key": "ORAS_Demo_Game_0116_0282",
+    "original": "つめたいいわ",
+    "translation": "冰冷岩石",
+    "context": "1"
+  },
+  {
+    "index": 283,
+    "key": "ORAS_Demo_Game_0116_0283",
+    "original": "さらさらいわ",
+    "translation": "沙沙岩石",
+    "context": "1"
+  },
+  {
+    "index": 284,
+    "key": "ORAS_Demo_Game_0116_0284",
+    "original": "あついいわ",
+    "translation": "炽热岩石",
+    "context": "1"
+  },
+  {
+    "index": 285,
+    "key": "ORAS_Demo_Game_0116_0285",
+    "original": "しめったいわ",
+    "translation": "潮湿岩石",
+    "context": "1"
+  },
+  {
+    "index": 286,
+    "key": "ORAS_Demo_Game_0116_0286",
+    "original": "ねばりのかぎづめ",
+    "translation": "紧缠钩爪",
+    "context": "1"
+  },
+  {
+    "index": 287,
+    "key": "ORAS_Demo_Game_0116_0287",
+    "original": "こだわりスカーフ",
+    "translation": "讲究围巾",
+    "context": "1"
+  },
+  {
+    "index": 288,
+    "key": "ORAS_Demo_Game_0116_0288",
+    "original": "くっつきバリ",
+    "translation": "附着针",
+    "context": "1"
+  },
+  {
+    "index": 289,
+    "key": "ORAS_Demo_Game_0116_0289",
+    "original": "パワーリスト",
+    "translation": "力量护腕",
+    "context": "1"
+  },
+  {
+    "index": 290,
+    "key": "ORAS_Demo_Game_0116_0290",
+    "original": "パワーベルト",
+    "translation": "力量腰带",
+    "context": "1"
+  },
+  {
+    "index": 291,
+    "key": "ORAS_Demo_Game_0116_0291",
+    "original": "パワーレンズ",
+    "translation": "力量镜",
+    "context": "1"
+  },
+  {
+    "index": 292,
+    "key": "ORAS_Demo_Game_0116_0292",
+    "original": "パワーバンド",
+    "translation": "力量束带",
+    "context": "1"
+  },
+  {
+    "index": 293,
+    "key": "ORAS_Demo_Game_0116_0293",
+    "original": "パワーアンクル",
+    "translation": "力量护踝",
+    "context": "1"
+  },
+  {
+    "index": 294,
+    "key": "ORAS_Demo_Game_0116_0294",
+    "original": "パワーウエイト",
+    "translation": "力量负重",
+    "context": "1"
+  },
+  {
+    "index": 295,
+    "key": "ORAS_Demo_Game_0116_0295",
+    "original": "きれいなぬけがら",
+    "translation": "美丽空壳",
+    "context": "1"
+  },
+  {
+    "index": 296,
+    "key": "ORAS_Demo_Game_0116_0296",
+    "original": "おおきなねっこ",
+    "translation": "大根茎",
+    "context": "1"
+  },
+  {
+    "index": 297,
+    "key": "ORAS_Demo_Game_0116_0297",
+    "original": "こだわりメガネ",
+    "translation": "讲究眼镜",
+    "context": "1"
+  },
+  {
+    "index": 298,
+    "key": "ORAS_Demo_Game_0116_0298",
+    "original": "ひのたまプレート",
+    "translation": "火球石板",
+    "context": "1"
+  },
+  {
+    "index": 299,
+    "key": "ORAS_Demo_Game_0116_0299",
+    "original": "しずくプレート",
+    "translation": "水滴石板",
+    "context": "1"
+  },
+  {
+    "index": 300,
+    "key": "ORAS_Demo_Game_0116_0300",
+    "original": "いかずちプレート",
+    "translation": "雷电石板",
+    "context": "1"
+  },
+  {
+    "index": 301,
+    "key": "ORAS_Demo_Game_0116_0301",
+    "original": "みどりのプレート",
+    "translation": "碧绿石板",
+    "context": "1"
+  },
+  {
+    "index": 302,
+    "key": "ORAS_Demo_Game_0116_0302",
+    "original": "つららのプレート",
+    "translation": "冰柱石板",
+    "context": "1"
+  },
+  {
+    "index": 303,
+    "key": "ORAS_Demo_Game_0116_0303",
+    "original": "こぶしのプレート",
+    "translation": "拳头石板",
+    "context": "1"
+  },
+  {
+    "index": 304,
+    "key": "ORAS_Demo_Game_0116_0304",
+    "original": "もうどくプレート",
+    "translation": "剧毒石板",
+    "context": "1"
+  },
+  {
+    "index": 305,
+    "key": "ORAS_Demo_Game_0116_0305",
+    "original": "だいちのプレート",
+    "translation": "大地石板",
+    "context": "1"
+  },
+  {
+    "index": 306,
+    "key": "ORAS_Demo_Game_0116_0306",
+    "original": "あおぞらプレート",
+    "translation": "蓝天石板",
+    "context": "1"
+  },
+  {
+    "index": 307,
+    "key": "ORAS_Demo_Game_0116_0307",
+    "original": "ふしぎのプレート",
+    "translation": "神奇石板",
+    "context": "1"
+  },
+  {
+    "index": 308,
+    "key": "ORAS_Demo_Game_0116_0308",
+    "original": "たまむしプレート",
+    "translation": "玉虫石板",
+    "context": "1"
+  },
+  {
+    "index": 309,
+    "key": "ORAS_Demo_Game_0116_0309",
+    "original": "がんせきプレート",
+    "translation": "岩石石板",
+    "context": "1"
+  },
+  {
+    "index": 310,
+    "key": "ORAS_Demo_Game_0116_0310",
+    "original": "もののけプレート",
+    "translation": "妖怪石板",
+    "context": "1"
+  },
+  {
+    "index": 311,
+    "key": "ORAS_Demo_Game_0116_0311",
+    "original": "りゅうのプレート",
+    "translation": "龙之石板",
+    "context": "1"
+  },
+  {
+    "index": 312,
+    "key": "ORAS_Demo_Game_0116_0312",
+    "original": "こわもてプレート",
+    "translation": "恶颜石板",
+    "context": "1"
+  },
+  {
+    "index": 313,
+    "key": "ORAS_Demo_Game_0116_0313",
+    "original": "こうてつプレート",
+    "translation": "钢铁石板",
+    "context": "1"
+  },
+  {
+    "index": 314,
+    "key": "ORAS_Demo_Game_0116_0314",
+    "original": "あやしいおこう",
+    "translation": "奇异薰香",
+    "context": "1"
+  },
+  {
+    "index": 315,
+    "key": "ORAS_Demo_Game_0116_0315",
+    "original": "がんせきおこう",
+    "translation": "岩石薰香",
+    "context": "1"
+  },
+  {
+    "index": 316,
+    "key": "ORAS_Demo_Game_0116_0316",
+    "original": "まんぷくおこう",
+    "translation": "饱腹薰香",
+    "context": "1"
+  },
+  {
+    "index": 317,
+    "key": "ORAS_Demo_Game_0116_0317",
+    "original": "さざなみのおこう",
+    "translation": "涟漪薰香",
+    "context": "1"
+  },
+  {
+    "index": 318,
+    "key": "ORAS_Demo_Game_0116_0318",
+    "original": "おはなのおこう",
+    "translation": "花朵薰香",
+    "context": "1"
+  },
+  {
+    "index": 319,
+    "key": "ORAS_Demo_Game_0116_0319",
+    "original": "こううんのおこう",
+    "translation": "幸运薰香",
+    "context": "1"
+  },
+  {
+    "index": 320,
+    "key": "ORAS_Demo_Game_0116_0320",
+    "original": "きよめのおこう",
+    "translation": "洁净薰香",
+    "context": "1"
+  },
+  {
+    "index": 321,
+    "key": "ORAS_Demo_Game_0116_0321",
+    "original": "プロテクター",
+    "translation": "护具",
+    "context": "1"
+  },
+  {
+    "index": 322,
+    "key": "ORAS_Demo_Game_0116_0322",
+    "original": "エレキブースター",
+    "translation": "电力增幅器",
+    "context": "1"
+  },
+  {
+    "index": 323,
+    "key": "ORAS_Demo_Game_0116_0323",
+    "original": "マグマブースター",
+    "translation": "熔岩增幅器",
+    "context": "1"
+  },
+  {
+    "index": 324,
+    "key": "ORAS_Demo_Game_0116_0324",
+    "original": "あやしいパッチ",
+    "translation": "可疑补丁",
+    "context": "1"
+  },
+  {
+    "index": 325,
+    "key": "ORAS_Demo_Game_0116_0325",
+    "original": "れいかいのぬの",
+    "translation": "灵界之布",
+    "context": "1"
+  },
+  {
+    "index": 326,
+    "key": "ORAS_Demo_Game_0116_0326",
+    "original": "するどいツメ",
+    "translation": "锐利之爪",
+    "context": "1"
+  },
+  {
+    "index": 327,
+    "key": "ORAS_Demo_Game_0116_0327",
+    "original": "するどいキバ",
+    "translation": "锐利之牙",
+    "context": "1"
+  },
+  {
+    "index": 328,
+    "key": "ORAS_Demo_Game_0116_0328",
+    "original": "わざマシン０１",
+    "translation": "招式学习器０１",
+    "context": "1"
+  },
+  {
+    "index": 329,
+    "key": "ORAS_Demo_Game_0116_0329",
+    "original": "わざマシン０２",
+    "translation": "招式学习器０２",
+    "context": "1"
+  },
+  {
+    "index": 330,
+    "key": "ORAS_Demo_Game_0116_0330",
+    "original": "わざマシン０３",
+    "translation": "招式学习器０３",
+    "context": "1"
+  },
+  {
+    "index": 331,
+    "key": "ORAS_Demo_Game_0116_0331",
+    "original": "わざマシン０４",
+    "translation": "招式学习器０４",
+    "context": "1"
+  },
+  {
+    "index": 332,
+    "key": "ORAS_Demo_Game_0116_0332",
+    "original": "わざマシン０５",
+    "translation": "招式学习器０５",
+    "context": "1"
+  },
+  {
+    "index": 333,
+    "key": "ORAS_Demo_Game_0116_0333",
+    "original": "わざマシン０６",
+    "translation": "招式学习器０６",
+    "context": "1"
+  },
+  {
+    "index": 334,
+    "key": "ORAS_Demo_Game_0116_0334",
+    "original": "わざマシン０７",
+    "translation": "招式学习器０７",
+    "context": "1"
+  },
+  {
+    "index": 335,
+    "key": "ORAS_Demo_Game_0116_0335",
+    "original": "わざマシン０８",
+    "translation": "招式学习器０８",
+    "context": "1"
+  },
+  {
+    "index": 336,
+    "key": "ORAS_Demo_Game_0116_0336",
+    "original": "わざマシン０９",
+    "translation": "招式学习器０９",
+    "context": "1"
+  },
+  {
+    "index": 337,
+    "key": "ORAS_Demo_Game_0116_0337",
+    "original": "わざマシン１０",
+    "translation": "招式学习器１０",
+    "context": "1"
+  },
+  {
+    "index": 338,
+    "key": "ORAS_Demo_Game_0116_0338",
+    "original": "わざマシン１１",
+    "translation": "招式学习器１１",
+    "context": "1"
+  },
+  {
+    "index": 339,
+    "key": "ORAS_Demo_Game_0116_0339",
+    "original": "わざマシン１２",
+    "translation": "招式学习器１２",
+    "context": "1"
+  },
+  {
+    "index": 340,
+    "key": "ORAS_Demo_Game_0116_0340",
+    "original": "わざマシン１３",
+    "translation": "招式学习器１３",
+    "context": "1"
+  },
+  {
+    "index": 341,
+    "key": "ORAS_Demo_Game_0116_0341",
+    "original": "わざマシン１４",
+    "translation": "招式学习器１４",
+    "context": "1"
+  },
+  {
+    "index": 342,
+    "key": "ORAS_Demo_Game_0116_0342",
+    "original": "わざマシン１５",
+    "translation": "招式学习器１５",
+    "context": "1"
+  },
+  {
+    "index": 343,
+    "key": "ORAS_Demo_Game_0116_0343",
+    "original": "わざマシン１６",
+    "translation": "招式学习器１６",
+    "context": "1"
+  },
+  {
+    "index": 344,
+    "key": "ORAS_Demo_Game_0116_0344",
+    "original": "わざマシン１７",
+    "translation": "招式学习器１７",
+    "context": "1"
+  },
+  {
+    "index": 345,
+    "key": "ORAS_Demo_Game_0116_0345",
+    "original": "わざマシン１８",
+    "translation": "招式学习器１８",
+    "context": "1"
+  },
+  {
+    "index": 346,
+    "key": "ORAS_Demo_Game_0116_0346",
+    "original": "わざマシン１９",
+    "translation": "招式学习器１９",
+    "context": "1"
+  },
+  {
+    "index": 347,
+    "key": "ORAS_Demo_Game_0116_0347",
+    "original": "わざマシン２０",
+    "translation": "招式学习器２０",
+    "context": "1"
+  },
+  {
+    "index": 348,
+    "key": "ORAS_Demo_Game_0116_0348",
+    "original": "わざマシン２１",
+    "translation": "招式学习器２１",
+    "context": "1"
+  },
+  {
+    "index": 349,
+    "key": "ORAS_Demo_Game_0116_0349",
+    "original": "わざマシン２２",
+    "translation": "招式学习器２２",
+    "context": "1"
+  },
+  {
+    "index": 350,
+    "key": "ORAS_Demo_Game_0116_0350",
+    "original": "わざマシン２３",
+    "translation": "招式学习器２３",
+    "context": "1"
+  },
+  {
+    "index": 351,
+    "key": "ORAS_Demo_Game_0116_0351",
+    "original": "わざマシン２４",
+    "translation": "招式学习器２４",
+    "context": "1"
+  },
+  {
+    "index": 352,
+    "key": "ORAS_Demo_Game_0116_0352",
+    "original": "わざマシン２５",
+    "translation": "招式学习器２５",
+    "context": "1"
+  },
+  {
+    "index": 353,
+    "key": "ORAS_Demo_Game_0116_0353",
+    "original": "わざマシン２６",
+    "translation": "招式学习器２６",
+    "context": "1"
+  },
+  {
+    "index": 354,
+    "key": "ORAS_Demo_Game_0116_0354",
+    "original": "わざマシン２７",
+    "translation": "招式学习器２７",
+    "context": "1"
+  },
+  {
+    "index": 355,
+    "key": "ORAS_Demo_Game_0116_0355",
+    "original": "わざマシン２８",
+    "translation": "招式学习器２８",
+    "context": "1"
+  },
+  {
+    "index": 356,
+    "key": "ORAS_Demo_Game_0116_0356",
+    "original": "わざマシン２９",
+    "translation": "招式学习器２９",
+    "context": "1"
+  },
+  {
+    "index": 357,
+    "key": "ORAS_Demo_Game_0116_0357",
+    "original": "わざマシン３０",
+    "translation": "招式学习器３０",
+    "context": "1"
+  },
+  {
+    "index": 358,
+    "key": "ORAS_Demo_Game_0116_0358",
+    "original": "わざマシン３１",
+    "translation": "招式学习器３１",
+    "context": "1"
+  },
+  {
+    "index": 359,
+    "key": "ORAS_Demo_Game_0116_0359",
+    "original": "わざマシン３２",
+    "translation": "招式学习器３２",
+    "context": "1"
+  },
+  {
+    "index": 360,
+    "key": "ORAS_Demo_Game_0116_0360",
+    "original": "わざマシン３３",
+    "translation": "招式学习器３３",
+    "context": "1"
+  },
+  {
+    "index": 361,
+    "key": "ORAS_Demo_Game_0116_0361",
+    "original": "わざマシン３４",
+    "translation": "招式学习器３４",
+    "context": "1"
+  },
+  {
+    "index": 362,
+    "key": "ORAS_Demo_Game_0116_0362",
+    "original": "わざマシン３５",
+    "translation": "招式学习器３５",
+    "context": "1"
+  },
+  {
+    "index": 363,
+    "key": "ORAS_Demo_Game_0116_0363",
+    "original": "わざマシン３６",
+    "translation": "招式学习器３６",
+    "context": "1"
+  },
+  {
+    "index": 364,
+    "key": "ORAS_Demo_Game_0116_0364",
+    "original": "わざマシン３７",
+    "translation": "招式学习器３７",
+    "context": "1"
+  },
+  {
+    "index": 365,
+    "key": "ORAS_Demo_Game_0116_0365",
+    "original": "わざマシン３８",
+    "translation": "招式学习器３８",
+    "context": "1"
+  },
+  {
+    "index": 366,
+    "key": "ORAS_Demo_Game_0116_0366",
+    "original": "わざマシン３９",
+    "translation": "招式学习器３９",
+    "context": "1"
+  },
+  {
+    "index": 367,
+    "key": "ORAS_Demo_Game_0116_0367",
+    "original": "わざマシン４０",
+    "translation": "招式学习器４０",
+    "context": "1"
+  },
+  {
+    "index": 368,
+    "key": "ORAS_Demo_Game_0116_0368",
+    "original": "わざマシン４１",
+    "translation": "招式学习器４１",
+    "context": "1"
+  },
+  {
+    "index": 369,
+    "key": "ORAS_Demo_Game_0116_0369",
+    "original": "わざマシン４２",
+    "translation": "招式学习器４２",
+    "context": "1"
+  },
+  {
+    "index": 370,
+    "key": "ORAS_Demo_Game_0116_0370",
+    "original": "わざマシン４３",
+    "translation": "招式学习器４３",
+    "context": "1"
+  },
+  {
+    "index": 371,
+    "key": "ORAS_Demo_Game_0116_0371",
+    "original": "わざマシン４４",
+    "translation": "招式学习器４４",
+    "context": "1"
+  },
+  {
+    "index": 372,
+    "key": "ORAS_Demo_Game_0116_0372",
+    "original": "わざマシン４５",
+    "translation": "招式学习器４５",
+    "context": "1"
+  },
+  {
+    "index": 373,
+    "key": "ORAS_Demo_Game_0116_0373",
+    "original": "わざマシン４６",
+    "translation": "招式学习器４６",
+    "context": "1"
+  },
+  {
+    "index": 374,
+    "key": "ORAS_Demo_Game_0116_0374",
+    "original": "わざマシン４７",
+    "translation": "招式学习器４７",
+    "context": "1"
+  },
+  {
+    "index": 375,
+    "key": "ORAS_Demo_Game_0116_0375",
+    "original": "わざマシン４８",
+    "translation": "招式学习器４８",
+    "context": "1"
+  },
+  {
+    "index": 376,
+    "key": "ORAS_Demo_Game_0116_0376",
+    "original": "わざマシン４９",
+    "translation": "招式学习器４９",
+    "context": "1"
+  },
+  {
+    "index": 377,
+    "key": "ORAS_Demo_Game_0116_0377",
+    "original": "わざマシン５０",
+    "translation": "招式学习器５０",
+    "context": "1"
+  },
+  {
+    "index": 378,
+    "key": "ORAS_Demo_Game_0116_0378",
+    "original": "わざマシン５１",
+    "translation": "招式学习器５１",
+    "context": "1"
+  },
+  {
+    "index": 379,
+    "key": "ORAS_Demo_Game_0116_0379",
+    "original": "わざマシン５２",
+    "translation": "招式学习器５２",
+    "context": "1"
+  },
+  {
+    "index": 380,
+    "key": "ORAS_Demo_Game_0116_0380",
+    "original": "わざマシン５３",
+    "translation": "招式学习器５３",
+    "context": "1"
+  },
+  {
+    "index": 381,
+    "key": "ORAS_Demo_Game_0116_0381",
+    "original": "わざマシン５４",
+    "translation": "招式学习器５４",
+    "context": "1"
+  },
+  {
+    "index": 382,
+    "key": "ORAS_Demo_Game_0116_0382",
+    "original": "わざマシン５５",
+    "translation": "招式学习器５５",
+    "context": "1"
+  },
+  {
+    "index": 383,
+    "key": "ORAS_Demo_Game_0116_0383",
+    "original": "わざマシン５６",
+    "translation": "招式学习器５６",
+    "context": "1"
+  },
+  {
+    "index": 384,
+    "key": "ORAS_Demo_Game_0116_0384",
+    "original": "わざマシン５７",
+    "translation": "招式学习器５７",
+    "context": "1"
+  },
+  {
+    "index": 385,
+    "key": "ORAS_Demo_Game_0116_0385",
+    "original": "わざマシン５８",
+    "translation": "招式学习器５８",
+    "context": "1"
+  },
+  {
+    "index": 386,
+    "key": "ORAS_Demo_Game_0116_0386",
+    "original": "わざマシン５９",
+    "translation": "招式学习器５９",
+    "context": "1"
+  },
+  {
+    "index": 387,
+    "key": "ORAS_Demo_Game_0116_0387",
+    "original": "わざマシン６０",
+    "translation": "招式学习器６０",
+    "context": "1"
+  },
+  {
+    "index": 388,
+    "key": "ORAS_Demo_Game_0116_0388",
+    "original": "わざマシン６１",
+    "translation": "招式学习器６１",
+    "context": "1"
+  },
+  {
+    "index": 389,
+    "key": "ORAS_Demo_Game_0116_0389",
+    "original": "わざマシン６２",
+    "translation": "招式学习器６２",
+    "context": "1"
+  },
+  {
+    "index": 390,
+    "key": "ORAS_Demo_Game_0116_0390",
+    "original": "わざマシン６３",
+    "translation": "招式学习器６３",
+    "context": "1"
+  },
+  {
+    "index": 391,
+    "key": "ORAS_Demo_Game_0116_0391",
+    "original": "わざマシン６４",
+    "translation": "招式学习器６４",
+    "context": "1"
+  },
+  {
+    "index": 392,
+    "key": "ORAS_Demo_Game_0116_0392",
+    "original": "わざマシン６５",
+    "translation": "招式学习器６５",
+    "context": "1"
+  },
+  {
+    "index": 393,
+    "key": "ORAS_Demo_Game_0116_0393",
+    "original": "わざマシン６６",
+    "translation": "招式学习器６６",
+    "context": "1"
+  },
+  {
+    "index": 394,
+    "key": "ORAS_Demo_Game_0116_0394",
+    "original": "わざマシン６７",
+    "translation": "招式学习器６７",
+    "context": "1"
+  },
+  {
+    "index": 395,
+    "key": "ORAS_Demo_Game_0116_0395",
+    "original": "わざマシン６８",
+    "translation": "招式学习器６８",
+    "context": "1"
+  },
+  {
+    "index": 396,
+    "key": "ORAS_Demo_Game_0116_0396",
+    "original": "わざマシン６９",
+    "translation": "招式学习器６９",
+    "context": "1"
+  },
+  {
+    "index": 397,
+    "key": "ORAS_Demo_Game_0116_0397",
+    "original": "わざマシン７０",
+    "translation": "招式学习器７０",
+    "context": "1"
+  },
+  {
+    "index": 398,
+    "key": "ORAS_Demo_Game_0116_0398",
+    "original": "わざマシン７１",
+    "translation": "招式学习器７１",
+    "context": "1"
+  },
+  {
+    "index": 399,
+    "key": "ORAS_Demo_Game_0116_0399",
+    "original": "わざマシン７２",
+    "translation": "招式学习器７２",
+    "context": "1"
+  },
+  {
+    "index": 400,
+    "key": "ORAS_Demo_Game_0116_0400",
+    "original": "わざマシン７３",
+    "translation": "招式学习器７３",
+    "context": "1"
+  },
+  {
+    "index": 401,
+    "key": "ORAS_Demo_Game_0116_0401",
+    "original": "わざマシン７４",
+    "translation": "招式学习器７４",
+    "context": "1"
+  },
+  {
+    "index": 402,
+    "key": "ORAS_Demo_Game_0116_0402",
+    "original": "わざマシン７５",
+    "translation": "招式学习器７５",
+    "context": "1"
+  },
+  {
+    "index": 403,
+    "key": "ORAS_Demo_Game_0116_0403",
+    "original": "わざマシン７６",
+    "translation": "招式学习器７６",
+    "context": "1"
+  },
+  {
+    "index": 404,
+    "key": "ORAS_Demo_Game_0116_0404",
+    "original": "わざマシン７７",
+    "translation": "招式学习器７７",
+    "context": "1"
+  },
+  {
+    "index": 405,
+    "key": "ORAS_Demo_Game_0116_0405",
+    "original": "わざマシン７８",
+    "translation": "招式学习器７８",
+    "context": "1"
+  },
+  {
+    "index": 406,
+    "key": "ORAS_Demo_Game_0116_0406",
+    "original": "わざマシン７９",
+    "translation": "招式学习器７９",
+    "context": "1"
+  },
+  {
+    "index": 407,
+    "key": "ORAS_Demo_Game_0116_0407",
+    "original": "わざマシン８０",
+    "translation": "招式学习器８０",
+    "context": "1"
+  },
+  {
+    "index": 408,
+    "key": "ORAS_Demo_Game_0116_0408",
+    "original": "わざマシン８１",
+    "translation": "招式学习器８１",
+    "context": "1"
+  },
+  {
+    "index": 409,
+    "key": "ORAS_Demo_Game_0116_0409",
+    "original": "わざマシン８２",
+    "translation": "招式学习器８２",
+    "context": "1"
+  },
+  {
+    "index": 410,
+    "key": "ORAS_Demo_Game_0116_0410",
+    "original": "わざマシン８３",
+    "translation": "招式学习器８３",
+    "context": "1"
+  },
+  {
+    "index": 411,
+    "key": "ORAS_Demo_Game_0116_0411",
+    "original": "わざマシン８４",
+    "translation": "招式学习器８４",
+    "context": "1"
+  },
+  {
+    "index": 412,
+    "key": "ORAS_Demo_Game_0116_0412",
+    "original": "わざマシン８５",
+    "translation": "招式学习器８５",
+    "context": "1"
+  },
+  {
+    "index": 413,
+    "key": "ORAS_Demo_Game_0116_0413",
+    "original": "わざマシン８６",
+    "translation": "招式学习器８６",
+    "context": "1"
+  },
+  {
+    "index": 414,
+    "key": "ORAS_Demo_Game_0116_0414",
+    "original": "わざマシン８７",
+    "translation": "招式学习器８７",
+    "context": "1"
+  },
+  {
+    "index": 415,
+    "key": "ORAS_Demo_Game_0116_0415",
+    "original": "わざマシン８８",
+    "translation": "招式学习器８８",
+    "context": "1"
+  },
+  {
+    "index": 416,
+    "key": "ORAS_Demo_Game_0116_0416",
+    "original": "わざマシン８９",
+    "translation": "招式学习器８９",
+    "context": "1"
+  },
+  {
+    "index": 417,
+    "key": "ORAS_Demo_Game_0116_0417",
+    "original": "わざマシン９０",
+    "translation": "招式学习器９０",
+    "context": "1"
+  },
+  {
+    "index": 418,
+    "key": "ORAS_Demo_Game_0116_0418",
+    "original": "わざマシン９１",
+    "translation": "招式学习器９１",
+    "context": "1"
+  },
+  {
+    "index": 419,
+    "key": "ORAS_Demo_Game_0116_0419",
+    "original": "わざマシン９２",
+    "translation": "招式学习器９２",
+    "context": "1"
+  },
+  {
+    "index": 420,
+    "key": "ORAS_Demo_Game_0116_0420",
+    "original": "ひでんマシン０１",
+    "translation": "秘传学习器０１",
+    "context": "1"
+  },
+  {
+    "index": 421,
+    "key": "ORAS_Demo_Game_0116_0421",
+    "original": "ひでんマシン０２",
+    "translation": "秘传学习器０２",
+    "context": "1"
+  },
+  {
+    "index": 422,
+    "key": "ORAS_Demo_Game_0116_0422",
+    "original": "ひでんマシン０３",
+    "translation": "秘传学习器０３",
+    "context": "1"
+  },
+  {
+    "index": 423,
+    "key": "ORAS_Demo_Game_0116_0423",
+    "original": "ひでんマシン０４",
+    "translation": "秘传学习器０４",
+    "context": "1"
+  },
+  {
+    "index": 424,
+    "key": "ORAS_Demo_Game_0116_0424",
+    "original": "ひでんマシン０５",
+    "translation": "秘传学习器０５",
+    "context": "1"
+  },
+  {
+    "index": 425,
+    "key": "ORAS_Demo_Game_0116_0425",
+    "original": "ひでんマシン０６",
+    "translation": "秘传学习器０６",
+    "context": "1"
+  },
+  {
+    "index": 426,
+    "key": "ORAS_Demo_Game_0116_0426",
+    "original": "？？？",
+    "translation": "？？？",
+    "context": "1"
+  },
+  {
+    "index": 427,
+    "key": "ORAS_Demo_Game_0116_0427",
+    "original": "？？？",
+    "translation": "？？？",
+    "context": "1"
+  },
+  {
+    "index": 428,
+    "key": "ORAS_Demo_Game_0116_0428",
+    "original": "たんけんセット",
+    "translation": "探险套装",
+    "context": "1"
+  },
+  {
+    "index": 429,
+    "key": "ORAS_Demo_Game_0116_0429",
+    "original": "たからぶくろ",
+    "translation": "宝物袋",
+    "context": "1"
+  },
+  {
+    "index": 430,
+    "key": "ORAS_Demo_Game_0116_0430",
+    "original": "ルールブック",
+    "translation": "规则书",
+    "context": "1"
+  },
+  {
+    "index": 431,
+    "key": "ORAS_Demo_Game_0116_0431",
+    "original": "ポケトレ",
+    "translation": "宝可追踪",
+    "context": "1"
+  },
+  {
+    "index": 432,
+    "key": "ORAS_Demo_Game_0116_0432",
+    "original": "ポイントカード",
+    "translation": "点数卡",
+    "context": "1"
+  },
+  {
+    "index": 433,
+    "key": "ORAS_Demo_Game_0116_0433",
+    "original": "ぼうけんノート",
+    "translation": "冒险笔记",
+    "context": "1"
+  },
+  {
+    "index": 434,
+    "key": "ORAS_Demo_Game_0116_0434",
+    "original": "シールいれ",
+    "translation": "贴纸盒",
+    "context": "1"
+  },
+  {
+    "index": 435,
+    "key": "ORAS_Demo_Game_0116_0435",
+    "original": "アクセサリーいれ",
+    "translation": "饰品盒",
+    "context": "1"
+  },
+  {
+    "index": 436,
+    "key": "ORAS_Demo_Game_0116_0436",
+    "original": "シールぶくろ",
+    "translation": "贴纸袋",
+    "context": "1"
+  },
+  {
+    "index": 437,
+    "key": "ORAS_Demo_Game_0116_0437",
+    "original": "ともだちてちょう",
+    "translation": "朋友手册",
+    "context": "1"
+  },
+  {
+    "index": 438,
+    "key": "ORAS_Demo_Game_0116_0438",
+    "original": "はつでんしょキー",
+    "translation": "发电厂钥匙",
+    "context": "1"
+  },
+  {
+    "index": 439,
+    "key": "ORAS_Demo_Game_0116_0439",
+    "original": "こだいのおまもり",
+    "translation": "古代护符",
+    "context": "1"
+  },
+  {
+    "index": 440,
+    "key": "ORAS_Demo_Game_0116_0440",
+    "original": "ギンガだんのカギ",
+    "translation": "银河队钥匙",
+    "context": "1"
+  },
+  {
+    "index": 441,
+    "key": "ORAS_Demo_Game_0116_0441",
+    "original": "あかいくさり",
+    "translation": "红色锁链",
+    "context": "1"
+  },
+  {
+    "index": 442,
+    "key": "ORAS_Demo_Game_0116_0442",
+    "original": "タウンマップ",
+    "translation": "城镇地图",
+    "context": "1"
+  },
+  {
+    "index": 443,
+    "key": "ORAS_Demo_Game_0116_0443",
+    "original": "バトルサーチャー",
+    "translation": "对战搜寻器",
+    "context": "1"
+  },
+  {
+    "index": 444,
+    "key": "ORAS_Demo_Game_0116_0444",
+    "original": "コインケース",
+    "translation": "代币盒",
+    "context": "1"
+  },
+  {
+    "index": 445,
+    "key": "ORAS_Demo_Game_0116_0445",
+    "original": "ボロのつりざお",
+    "translation": "破旧钓竿",
+    "context": "1"
+  },
+  {
+    "index": 446,
+    "key": "ORAS_Demo_Game_0116_0446",
+    "original": "いいつりざお",
+    "translation": "好钓竿",
+    "context": "1"
+  },
+  {
+    "index": 447,
+    "key": "ORAS_Demo_Game_0116_0447",
+    "original": "すごいつりざお",
+    "translation": "厉害钓竿",
+    "context": "1"
+  },
+  {
+    "index": 448,
+    "key": "ORAS_Demo_Game_0116_0448",
+    "original": "コダックじょうろ",
+    "translation": "可达鸭喷壶",
+    "context": "1"
+  },
+  {
+    "index": 449,
+    "key": "ORAS_Demo_Game_0116_0449",
+    "original": "ポフィンケース",
+    "translation": "宝芬盒",
+    "context": "1"
+  },
+  {
+    "index": 450,
+    "key": "ORAS_Demo_Game_0116_0450",
+    "original": "じてんしゃ",
+    "translation": "自行车",
+    "context": "1"
+  },
+  {
+    "index": 451,
+    "key": "ORAS_Demo_Game_0116_0451",
+    "original": "ルームキー",
+    "translation": "房间钥匙",
+    "context": "1"
+  },
+  {
+    "index": 452,
+    "key": "ORAS_Demo_Game_0116_0452",
+    "original": "オーキドのてがみ",
+    "translation": "大木的信",
+    "context": "1"
+  },
+  {
+    "index": 453,
+    "key": "ORAS_Demo_Game_0116_0453",
+    "original": "みかづきのはね",
+    "translation": "新月之羽",
+    "context": "1"
+  },
+  {
+    "index": 454,
+    "key": "ORAS_Demo_Game_0116_0454",
+    "original": "メンバーズカード",
+    "translation": "会员卡",
+    "context": "1"
+  },
+  {
+    "index": 455,
+    "key": "ORAS_Demo_Game_0116_0455",
+    "original": "てんかいのふえ",
+    "translation": "天界之笛",
+    "context": "1"
+  },
+  {
+    "index": 456,
+    "key": "ORAS_Demo_Game_0116_0456",
+    "original": "ふねのチケット",
+    "translation": "船票",
+    "context": "1"
+  },
+  {
+    "index": 457,
+    "key": "ORAS_Demo_Game_0116_0457",
+    "original": "コンテストパス",
+    "translation": "华丽大赛参加证",
+    "context": "1"
+  },
+  {
+    "index": 458,
+    "key": "ORAS_Demo_Game_0116_0458",
+    "original": "かざんのおきいし",
+    "translation": "火山镇石",
+    "context": "1"
+  },
+  {
+    "index": 459,
+    "key": "ORAS_Demo_Game_0116_0459",
+    "original": "おとどけもの",
+    "translation": "包裹",
+    "context": "1"
+  },
+  {
+    "index": 460,
+    "key": "ORAS_Demo_Game_0116_0460",
+    "original": "ひきかえけん１",
+    "translation": "兑换券１",
+    "context": "1"
+  },
+  {
+    "index": 461,
+    "key": "ORAS_Demo_Game_0116_0461",
+    "original": "ひきかえけん２",
+    "translation": "兑换券２",
+    "context": "1"
+  },
+  {
+    "index": 462,
+    "key": "ORAS_Demo_Game_0116_0462",
+    "original": "ひきかえけん３",
+    "translation": "兑换券３",
+    "context": "1"
+  },
+  {
+    "index": 463,
+    "key": "ORAS_Demo_Game_0116_0463",
+    "original": "そうこのカギ",
+    "translation": "仓库钥匙",
+    "context": "1"
+  },
+  {
+    "index": 464,
+    "key": "ORAS_Demo_Game_0116_0464",
+    "original": "ひでんのくすり",
+    "translation": "秘传之药",
+    "context": "1"
+  },
+  {
+    "index": 465,
+    "key": "ORAS_Demo_Game_0116_0465",
+    "original": "バトルレコーダー",
+    "translation": "对战记录器",
+    "context": "1"
+  },
+  {
+    "index": 466,
+    "key": "ORAS_Demo_Game_0116_0466",
+    "original": "グラシデアのはな",
+    "translation": "葛拉西蒂亚花",
+    "context": "1"
+  },
+  {
+    "index": 467,
+    "key": "ORAS_Demo_Game_0116_0467",
+    "original": "ひみつのカギ",
+    "translation": "秘密钥匙",
+    "context": "1"
+  },
+  {
+    "index": 468,
+    "key": "ORAS_Demo_Game_0116_0468",
+    "original": "ぼんぐりケース",
+    "translation": "球果盒",
+    "context": "1"
+  },
+  {
+    "index": 469,
+    "key": "ORAS_Demo_Game_0116_0469",
+    "original": "アンノーンノート",
+    "translation": "未知图腾笔记",
+    "context": "1"
+  },
+  {
+    "index": 470,
+    "key": "ORAS_Demo_Game_0116_0470",
+    "original": "きのみプランター",
+    "translation": "树果种植盆",
+    "context": "1"
+  },
+  {
+    "index": 471,
+    "key": "ORAS_Demo_Game_0116_0471",
+    "original": "ダウジングマシン",
+    "translation": "探宝器",
+    "context": "1"
+  },
+  {
+    "index": 472,
+    "key": "ORAS_Demo_Game_0116_0472",
+    "original": "ブルーカード",
+    "translation": "蓝卡",
+    "context": "1"
+  },
+  {
+    "index": 473,
+    "key": "ORAS_Demo_Game_0116_0473",
+    "original": "おいしいシッポ",
+    "translation": "美味尾巴",
+    "context": "1"
+  },
+  {
+    "index": 474,
+    "key": "ORAS_Demo_Game_0116_0474",
+    "original": "とうめいなスズ",
+    "translation": "透明铃铛",
+    "context": "1"
+  },
+  {
+    "index": 475,
+    "key": "ORAS_Demo_Game_0116_0475",
+    "original": "カードキー",
+    "translation": "钥匙卡",
+    "context": "1"
+  },
+  {
+    "index": 476,
+    "key": "ORAS_Demo_Game_0116_0476",
+    "original": "ちかのかぎ",
+    "translation": "地下钥匙",
+    "context": "1"
+  },
+  {
+    "index": 477,
+    "key": "ORAS_Demo_Game_0116_0477",
+    "original": "ゼニガメじょうろ",
+    "translation": "杰尼龟喷壶",
+    "context": "1"
+  },
+  {
+    "index": 478,
+    "key": "ORAS_Demo_Game_0116_0478",
+    "original": "あかいウロコ",
+    "translation": "红色鳞片",
+    "context": "1"
+  },
+  {
+    "index": 479,
+    "key": "ORAS_Demo_Game_0116_0479",
+    "original": "おとしもの",
+    "translation": "遗失物",
+    "context": "1"
+  },
+  {
+    "index": 480,
+    "key": "ORAS_Demo_Game_0116_0480",
+    "original": "リニアパス",
+    "translation": "磁浮列车自由票",
+    "context": "1"
+  },
+  {
+    "index": 481,
+    "key": "ORAS_Demo_Game_0116_0481",
+    "original": "きかいのぶひん",
+    "translation": "机械零件",
+    "context": "1"
+  },
+  {
+    "index": 482,
+    "key": "ORAS_Demo_Game_0116_0482",
+    "original": "ぎんいろのはね",
+    "translation": "银色之羽",
+    "context": "1"
+  },
+  {
+    "index": 483,
+    "key": "ORAS_Demo_Game_0116_0483",
+    "original": "にじいろのはね",
+    "translation": "虹色之羽",
+    "context": "1"
+  },
+  {
+    "index": 484,
+    "key": "ORAS_Demo_Game_0116_0484",
+    "original": "ふしぎなタマゴ",
+    "translation": "神奇蛋",
+    "context": "1"
+  },
+  {
+    "index": 485,
+    "key": "ORAS_Demo_Game_0116_0485",
+    "original": "あかぼんぐり",
+    "translation": "红球果",
+    "context": "1"
+  },
+  {
+    "index": 486,
+    "key": "ORAS_Demo_Game_0116_0486",
+    "original": "あおぼんぐり",
+    "translation": "蓝球果",
+    "context": "1"
+  },
+  {
+    "index": 487,
+    "key": "ORAS_Demo_Game_0116_0487",
+    "original": "きぼんぐり",
+    "translation": "黄球果",
+    "context": "1"
+  },
+  {
+    "index": 488,
+    "key": "ORAS_Demo_Game_0116_0488",
+    "original": "みどぼんぐり",
+    "translation": "绿球果",
+    "context": "1"
+  },
+  {
+    "index": 489,
+    "key": "ORAS_Demo_Game_0116_0489",
+    "original": "ももぼんぐり",
+    "translation": "粉球果",
+    "context": "1"
+  },
+  {
+    "index": 490,
+    "key": "ORAS_Demo_Game_0116_0490",
+    "original": "しろぼんぐり",
+    "translation": "白球果",
+    "context": "1"
+  },
+  {
+    "index": 491,
+    "key": "ORAS_Demo_Game_0116_0491",
+    "original": "くろぼんぐり",
+    "translation": "黑球果",
+    "context": "1"
+  },
+  {
+    "index": 492,
+    "key": "ORAS_Demo_Game_0116_0492",
+    "original": "スピードボール",
+    "translation": "速度球",
+    "context": "1"
+  },
+  {
+    "index": 493,
+    "key": "ORAS_Demo_Game_0116_0493",
+    "original": "レベルボール",
+    "translation": "等级球",
+    "context": "1"
+  },
+  {
+    "index": 494,
+    "key": "ORAS_Demo_Game_0116_0494",
+    "original": "ルアーボール",
+    "translation": "诱饵球",
+    "context": "1"
+  },
+  {
+    "index": 495,
+    "key": "ORAS_Demo_Game_0116_0495",
+    "original": "ヘビーボール",
+    "translation": "沉重球",
+    "context": "1"
+  },
+  {
+    "index": 496,
+    "key": "ORAS_Demo_Game_0116_0496",
+    "original": "ラブラブボール",
+    "translation": "甜蜜球",
+    "context": "1"
+  },
+  {
+    "index": 497,
+    "key": "ORAS_Demo_Game_0116_0497",
+    "original": "フレンドボール",
+    "translation": "友友球",
+    "context": "1"
+  },
+  {
+    "index": 498,
+    "key": "ORAS_Demo_Game_0116_0498",
+    "original": "ムーンボール",
+    "translation": "月亮球",
+    "context": "1"
+  },
+  {
+    "index": 499,
+    "key": "ORAS_Demo_Game_0116_0499",
+    "original": "コンペボール",
+    "translation": "竞赛球",
+    "context": "1"
+  },
+  {
+    "index": 500,
+    "key": "ORAS_Demo_Game_0116_0500",
+    "original": "パークボール",
+    "translation": "公园球",
+    "context": "1"
+  },
+  {
+    "index": 501,
+    "key": "ORAS_Demo_Game_0116_0501",
+    "original": "フォトアルバム",
+    "translation": "相册",
+    "context": "1"
+  },
+  {
+    "index": 502,
+    "key": "ORAS_Demo_Game_0116_0502",
+    "original": "ＧＢプレイヤー",
+    "translation": "ＧＢ播放器",
+    "context": "1"
+  },
+  {
+    "index": 503,
+    "key": "ORAS_Demo_Game_0116_0503",
+    "original": "うみなりのスズ",
+    "translation": "海声铃铛",
+    "context": "1"
+  },
+  {
+    "index": 504,
+    "key": "ORAS_Demo_Game_0116_0504",
+    "original": "いかりまんじゅう",
+    "translation": "愤怒馒头",
+    "context": "1"
+  },
+  {
+    "index": 505,
+    "key": "ORAS_Demo_Game_0116_0505",
+    "original": "データカード０１",
+    "translation": "数据卡０１",
+    "context": "1"
+  },
+  {
+    "index": 506,
+    "key": "ORAS_Demo_Game_0116_0506",
+    "original": "データカード０２",
+    "translation": "数据卡０２",
+    "context": "1"
+  },
+  {
+    "index": 507,
+    "key": "ORAS_Demo_Game_0116_0507",
+    "original": "データカード０３",
+    "translation": "数据卡０３",
+    "context": "1"
+  },
+  {
+    "index": 508,
+    "key": "ORAS_Demo_Game_0116_0508",
+    "original": "データカード０４",
+    "translation": "数据卡０４",
+    "context": "1"
+  },
+  {
+    "index": 509,
+    "key": "ORAS_Demo_Game_0116_0509",
+    "original": "データカード０５",
+    "translation": "数据卡０５",
+    "context": "1"
+  },
+  {
+    "index": 510,
+    "key": "ORAS_Demo_Game_0116_0510",
+    "original": "データカード０６",
+    "translation": "数据卡０６",
+    "context": "1"
+  },
+  {
+    "index": 511,
+    "key": "ORAS_Demo_Game_0116_0511",
+    "original": "データカード０７",
+    "translation": "数据卡０７",
+    "context": "1"
+  },
+  {
+    "index": 512,
+    "key": "ORAS_Demo_Game_0116_0512",
+    "original": "データカード０８",
+    "translation": "数据卡０８",
+    "context": "1"
+  },
+  {
+    "index": 513,
+    "key": "ORAS_Demo_Game_0116_0513",
+    "original": "データカード０９",
+    "translation": "数据卡０９",
+    "context": "1"
+  },
+  {
+    "index": 514,
+    "key": "ORAS_Demo_Game_0116_0514",
+    "original": "データカード１０",
+    "translation": "数据卡１０",
+    "context": "1"
+  },
+  {
+    "index": 515,
+    "key": "ORAS_Demo_Game_0116_0515",
+    "original": "データカード１１",
+    "translation": "数据卡１１",
+    "context": "1"
+  },
+  {
+    "index": 516,
+    "key": "ORAS_Demo_Game_0116_0516",
+    "original": "データカード１２",
+    "translation": "数据卡１２",
+    "context": "1"
+  },
+  {
+    "index": 517,
+    "key": "ORAS_Demo_Game_0116_0517",
+    "original": "データカード１３",
+    "translation": "数据卡１３",
+    "context": "1"
+  },
+  {
+    "index": 518,
+    "key": "ORAS_Demo_Game_0116_0518",
+    "original": "データカード１４",
+    "translation": "数据卡１４",
+    "context": "1"
+  },
+  {
+    "index": 519,
+    "key": "ORAS_Demo_Game_0116_0519",
+    "original": "データカード１５",
+    "translation": "数据卡１５",
+    "context": "1"
+  },
+  {
+    "index": 520,
+    "key": "ORAS_Demo_Game_0116_0520",
+    "original": "データカード１６",
+    "translation": "数据卡１６",
+    "context": "1"
+  },
+  {
+    "index": 521,
+    "key": "ORAS_Demo_Game_0116_0521",
+    "original": "データカード１７",
+    "translation": "数据卡１７",
+    "context": "1"
+  },
+  {
+    "index": 522,
+    "key": "ORAS_Demo_Game_0116_0522",
+    "original": "データカード１８",
+    "translation": "数据卡１８",
+    "context": "1"
+  },
+  {
+    "index": 523,
+    "key": "ORAS_Demo_Game_0116_0523",
+    "original": "データカード１９",
+    "translation": "数据卡１９",
+    "context": "1"
+  },
+  {
+    "index": 524,
+    "key": "ORAS_Demo_Game_0116_0524",
+    "original": "データカード２０",
+    "translation": "数据卡２０",
+    "context": "1"
+  },
+  {
+    "index": 525,
+    "key": "ORAS_Demo_Game_0116_0525",
+    "original": "データカード２１",
+    "translation": "数据卡２１",
+    "context": "1"
+  },
+  {
+    "index": 526,
+    "key": "ORAS_Demo_Game_0116_0526",
+    "original": "データカード２２",
+    "translation": "数据卡２２",
+    "context": "1"
+  },
+  {
+    "index": 527,
+    "key": "ORAS_Demo_Game_0116_0527",
+    "original": "データカード２３",
+    "translation": "数据卡２３",
+    "context": "1"
+  },
+  {
+    "index": 528,
+    "key": "ORAS_Demo_Game_0116_0528",
+    "original": "データカード２４",
+    "translation": "数据卡２４",
+    "context": "1"
+  },
+  {
+    "index": 529,
+    "key": "ORAS_Demo_Game_0116_0529",
+    "original": "データカード２５",
+    "translation": "数据卡２５",
+    "context": "1"
+  },
+  {
+    "index": 530,
+    "key": "ORAS_Demo_Game_0116_0530",
+    "original": "データカード２６",
+    "translation": "数据卡２６",
+    "context": "1"
+  },
+  {
+    "index": 531,
+    "key": "ORAS_Demo_Game_0116_0531",
+    "original": "データカード２７",
+    "translation": "数据卡２７",
+    "context": "1"
+  },
+  {
+    "index": 532,
+    "key": "ORAS_Demo_Game_0116_0532",
+    "original": "もえぎいろのたま",
+    "translation": "草绿色宝珠",
+    "context": "1"
+  },
+  {
+    "index": 533,
+    "key": "ORAS_Demo_Game_0116_0533",
+    "original": "ロックカプセル",
+    "translation": "上锁的容器",
+    "context": "1"
+  },
+  {
+    "index": 534,
+    "key": "ORAS_Demo_Game_0116_0534",
+    "original": "べにいろのたま",
+    "translation": "朱红色宝珠",
+    "context": "1"
+  },
+  {
+    "index": 535,
+    "key": "ORAS_Demo_Game_0116_0535",
+    "original": "あいいろのたま",
+    "translation": "靛蓝色宝珠",
+    "context": "1"
+  },
+  {
+    "index": 536,
+    "key": "ORAS_Demo_Game_0116_0536",
+    "original": "なぞのすいしょう",
+    "translation": "谜之水晶",
+    "context": "1"
+  },
+  {
+    "index": 537,
+    "key": "ORAS_Demo_Game_0116_0537",
+    "original": "きれいなウロコ",
+    "translation": "美丽鳞片",
+    "context": "1"
+  },
+  {
+    "index": 538,
+    "key": "ORAS_Demo_Game_0116_0538",
+    "original": "しんかのきせき",
+    "translation": "进化奇石",
+    "context": "1"
+  },
+  {
+    "index": 539,
+    "key": "ORAS_Demo_Game_0116_0539",
+    "original": "かるいし",
+    "translation": "轻石",
+    "context": "1"
+  },
+  {
+    "index": 540,
+    "key": "ORAS_Demo_Game_0116_0540",
+    "original": "ゴツゴツメット",
+    "translation": "凸凸头盔",
+    "context": "1"
+  },
+  {
+    "index": 541,
+    "key": "ORAS_Demo_Game_0116_0541",
+    "original": "ふうせん",
+    "translation": "气球",
+    "context": "1"
+  },
+  {
+    "index": 542,
+    "key": "ORAS_Demo_Game_0116_0542",
+    "original": "レッドカード",
+    "translation": "红牌",
+    "context": "1"
+  },
+  {
+    "index": 543,
+    "key": "ORAS_Demo_Game_0116_0543",
+    "original": "ねらいのまと",
+    "translation": "标靶",
+    "context": "1"
+  },
+  {
+    "index": 544,
+    "key": "ORAS_Demo_Game_0116_0544",
+    "original": "しめつけバンド",
+    "translation": "紧绑束带",
+    "context": "1"
+  },
+  {
+    "index": 545,
+    "key": "ORAS_Demo_Game_0116_0545",
+    "original": "きゅうこん",
+    "translation": "球根",
+    "context": "1"
+  },
+  {
+    "index": 546,
+    "key": "ORAS_Demo_Game_0116_0546",
+    "original": "じゅうでんち",
+    "translation": "充电电池",
+    "context": "1"
+  },
+  {
+    "index": 547,
+    "key": "ORAS_Demo_Game_0116_0547",
+    "original": "だっしゅつボタン",
+    "translation": "逃脱按键",
+    "context": "1"
+  },
+  {
+    "index": 548,
+    "key": "ORAS_Demo_Game_0116_0548",
+    "original": "ほのおのジュエル",
+    "translation": "火之宝石",
+    "context": "1"
+  },
+  {
+    "index": 549,
+    "key": "ORAS_Demo_Game_0116_0549",
+    "original": "みずのジュエル",
+    "translation": "水之宝石",
+    "context": "1"
+  },
+  {
+    "index": 550,
+    "key": "ORAS_Demo_Game_0116_0550",
+    "original": "でんきのジュエル",
+    "translation": "电之宝石",
+    "context": "1"
+  },
+  {
+    "index": 551,
+    "key": "ORAS_Demo_Game_0116_0551",
+    "original": "くさのジュエル",
+    "translation": "草之宝石",
+    "context": "1"
+  },
+  {
+    "index": 552,
+    "key": "ORAS_Demo_Game_0116_0552",
+    "original": "こおりのジュエル",
+    "translation": "冰之宝石",
+    "context": "1"
+  },
+  {
+    "index": 553,
+    "key": "ORAS_Demo_Game_0116_0553",
+    "original": "かくとうジュエル",
+    "translation": "格斗宝石",
+    "context": "1"
+  },
+  {
+    "index": 554,
+    "key": "ORAS_Demo_Game_0116_0554",
+    "original": "どくのジュエル",
+    "translation": "毒之宝石",
+    "context": "1"
+  },
+  {
+    "index": 555,
+    "key": "ORAS_Demo_Game_0116_0555",
+    "original": "じめんのジュエル",
+    "translation": "地面宝石",
+    "context": "1"
+  },
+  {
+    "index": 556,
+    "key": "ORAS_Demo_Game_0116_0556",
+    "original": "ひこうのジュエル",
+    "translation": "飞行宝石",
+    "context": "1"
+  },
+  {
+    "index": 557,
+    "key": "ORAS_Demo_Game_0116_0557",
+    "original": "エスパージュエル",
+    "translation": "超能力宝石",
+    "context": "1"
+  },
+  {
+    "index": 558,
+    "key": "ORAS_Demo_Game_0116_0558",
+    "original": "むしのジュエル",
+    "translation": "虫之宝石",
+    "context": "1"
+  },
+  {
+    "index": 559,
+    "key": "ORAS_Demo_Game_0116_0559",
+    "original": "いわのジュエル",
+    "translation": "岩石宝石",
+    "context": "1"
+  },
+  {
+    "index": 560,
+    "key": "ORAS_Demo_Game_0116_0560",
+    "original": "ゴーストジュエル",
+    "translation": "幽灵宝石",
+    "context": "1"
+  },
+  {
+    "index": 561,
+    "key": "ORAS_Demo_Game_0116_0561",
+    "original": "ドラゴンジュエル",
+    "translation": "龙之宝石",
+    "context": "1"
+  },
+  {
+    "index": 562,
+    "key": "ORAS_Demo_Game_0116_0562",
+    "original": "あくのジュエル",
+    "translation": "恶之宝石",
+    "context": "1"
+  },
+  {
+    "index": 563,
+    "key": "ORAS_Demo_Game_0116_0563",
+    "original": "はがねのジュエル",
+    "translation": "钢之宝石",
+    "context": "1"
+  },
+  {
+    "index": 564,
+    "key": "ORAS_Demo_Game_0116_0564",
+    "original": "ノーマルジュエル",
+    "translation": "一般宝石",
+    "context": "1"
+  },
+  {
+    "index": 565,
+    "key": "ORAS_Demo_Game_0116_0565",
+    "original": "たいりょくのハネ",
+    "translation": "体力之羽",
+    "context": "1"
+  },
+  {
+    "index": 566,
+    "key": "ORAS_Demo_Game_0116_0566",
+    "original": "きんりょくのハネ",
+    "translation": "肌力之羽",
+    "context": "1"
+  },
+  {
+    "index": 567,
+    "key": "ORAS_Demo_Game_0116_0567",
+    "original": "ていこうのハネ",
+    "translation": "抵抗之羽",
+    "context": "1"
+  },
+  {
+    "index": 568,
+    "key": "ORAS_Demo_Game_0116_0568",
+    "original": "ちりょくのハネ",
+    "translation": "智力之羽",
+    "context": "1"
+  },
+  {
+    "index": 569,
+    "key": "ORAS_Demo_Game_0116_0569",
+    "original": "せいしんのハネ",
+    "translation": "精神之羽",
+    "context": "1"
+  },
+  {
+    "index": 570,
+    "key": "ORAS_Demo_Game_0116_0570",
+    "original": "しゅんぱつのハネ",
+    "translation": "瞬发之羽",
+    "context": "1"
+  },
+  {
+    "index": 571,
+    "key": "ORAS_Demo_Game_0116_0571",
+    "original": "きれいなハネ",
+    "translation": "美丽之羽",
+    "context": "1"
+  },
+  {
+    "index": 572,
+    "key": "ORAS_Demo_Game_0116_0572",
+    "original": "ふたのカセキ",
+    "translation": "背盖化石",
+    "context": "1"
+  },
+  {
+    "index": 573,
+    "key": "ORAS_Demo_Game_0116_0573",
+    "original": "はねのカセキ",
+    "translation": "羽毛化石",
+    "context": "1"
+  },
+  {
+    "index": 574,
+    "key": "ORAS_Demo_Game_0116_0574",
+    "original": "リバティチケット",
+    "translation": "自由船票",
+    "context": "1"
+  },
+  {
+    "index": 575,
+    "key": "ORAS_Demo_Game_0116_0575",
+    "original": "デルダマ",
+    "translation": "释出之玉",
+    "context": "1"
+  },
+  {
+    "index": 576,
+    "key": "ORAS_Demo_Game_0116_0576",
+    "original": "ドリームボール",
+    "translation": "梦境球",
+    "context": "1"
+  },
+  {
+    "index": 577,
+    "key": "ORAS_Demo_Game_0116_0577",
+    "original": "ポケじゃらし",
+    "translation": "宝可尾草",
+    "context": "1"
+  },
+  {
+    "index": 578,
+    "key": "ORAS_Demo_Game_0116_0578",
+    "original": "グッズケース",
+    "translation": "物品箱",
+    "context": "1"
+  },
+  {
+    "index": 579,
+    "key": "ORAS_Demo_Game_0116_0579",
+    "original": "ドラゴンのホネ",
+    "translation": "龙之骨",
+    "context": "1"
+  },
+  {
+    "index": 580,
+    "key": "ORAS_Demo_Game_0116_0580",
+    "original": "かおるキノコ",
+    "translation": "芳香蘑菇",
+    "context": "1"
+  },
+  {
+    "index": 581,
+    "key": "ORAS_Demo_Game_0116_0581",
+    "original": "でかいきんのたま",
+    "translation": "巨大金珠",
+    "context": "1"
+  },
+  {
+    "index": 582,
+    "key": "ORAS_Demo_Game_0116_0582",
+    "original": "おだんごしんじゅ",
+    "translation": "丸子珍珠",
+    "context": "1"
+  },
+  {
+    "index": 583,
+    "key": "ORAS_Demo_Game_0116_0583",
+    "original": "すいせいのかけら",
+    "translation": "彗星碎片",
+    "context": "1"
+  },
+  {
+    "index": 584,
+    "key": "ORAS_Demo_Game_0116_0584",
+    "original": "こだいのどうか",
+    "translation": "古代铜币",
+    "context": "1"
+  },
+  {
+    "index": 585,
+    "key": "ORAS_Demo_Game_0116_0585",
+    "original": "こだいのぎんか",
+    "translation": "古代银币",
+    "context": "1"
+  },
+  {
+    "index": 586,
+    "key": "ORAS_Demo_Game_0116_0586",
+    "original": "こだいのきんか",
+    "translation": "古代金币",
+    "context": "1"
+  },
+  {
+    "index": 587,
+    "key": "ORAS_Demo_Game_0116_0587",
+    "original": "こだいのツボ",
+    "translation": "古代之壶",
+    "context": "1"
+  },
+  {
+    "index": 588,
+    "key": "ORAS_Demo_Game_0116_0588",
+    "original": "こだいのうでわ",
+    "translation": "古代手镯",
+    "context": "1"
+  },
+  {
+    "index": 589,
+    "key": "ORAS_Demo_Game_0116_0589",
+    "original": "こだいのせきぞう",
+    "translation": "古代石像",
+    "context": "1"
+  },
+  {
+    "index": 590,
+    "key": "ORAS_Demo_Game_0116_0590",
+    "original": "こだいのおうかん",
+    "translation": "古代王冠",
+    "context": "1"
+  },
+  {
+    "index": 591,
+    "key": "ORAS_Demo_Game_0116_0591",
+    "original": "ヒウンアイス",
+    "translation": "飞云冰淇淋",
+    "context": "1"
+  },
+  {
+    "index": 592,
+    "key": "ORAS_Demo_Game_0116_0592",
+    "original": "クリティカット２",
+    "translation": "要害攻击２",
+    "context": "1"
+  },
+  {
+    "index": 593,
+    "key": "ORAS_Demo_Game_0116_0593",
+    "original": "スピーダー２",
+    "translation": "速度强化２",
+    "context": "1"
+  },
+  {
+    "index": 594,
+    "key": "ORAS_Demo_Game_0116_0594",
+    "original": "ＳＰアップ２",
+    "translation": "特攻强化２",
+    "context": "1"
+  },
+  {
+    "index": 595,
+    "key": "ORAS_Demo_Game_0116_0595",
+    "original": "ＳＰガード２",
+    "translation": "特防强化２",
+    "context": "1"
+  },
+  {
+    "index": 596,
+    "key": "ORAS_Demo_Game_0116_0596",
+    "original": "ディフェンダー２",
+    "translation": "防御强化２",
+    "context": "1"
+  },
+  {
+    "index": 597,
+    "key": "ORAS_Demo_Game_0116_0597",
+    "original": "プラスパワー２",
+    "translation": "力量强化２",
+    "context": "1"
+  },
+  {
+    "index": 598,
+    "key": "ORAS_Demo_Game_0116_0598",
+    "original": "ヨクアタール２",
+    "translation": "命中强化２",
+    "context": "1"
+  },
+  {
+    "index": 599,
+    "key": "ORAS_Demo_Game_0116_0599",
+    "original": "スピーダー３",
+    "translation": "速度强化３",
+    "context": "1"
+  },
+  {
+    "index": 600,
+    "key": "ORAS_Demo_Game_0116_0600",
+    "original": "ＳＰアップ３",
+    "translation": "特攻强化３",
+    "context": "1"
+  },
+  {
+    "index": 601,
+    "key": "ORAS_Demo_Game_0116_0601",
+    "original": "ＳＰガード３",
+    "translation": "特防强化３",
+    "context": "1"
+  },
+  {
+    "index": 602,
+    "key": "ORAS_Demo_Game_0116_0602",
+    "original": "ディフェンダー３",
+    "translation": "防御强化３",
+    "context": "1"
+  },
+  {
+    "index": 603,
+    "key": "ORAS_Demo_Game_0116_0603",
+    "original": "プラスパワー３",
+    "translation": "力量强化３",
+    "context": "1"
+  },
+  {
+    "index": 604,
+    "key": "ORAS_Demo_Game_0116_0604",
+    "original": "ヨクアタール３",
+    "translation": "命中强化３",
+    "context": "1"
+  },
+  {
+    "index": 605,
+    "key": "ORAS_Demo_Game_0116_0605",
+    "original": "スピーダー６",
+    "translation": "速度强化６",
+    "context": "1"
+  },
+  {
+    "index": 606,
+    "key": "ORAS_Demo_Game_0116_0606",
+    "original": "ＳＰアップ６",
+    "translation": "特攻强化６",
+    "context": "1"
+  },
+  {
+    "index": 607,
+    "key": "ORAS_Demo_Game_0116_0607",
+    "original": "ＳＰガード６",
+    "translation": "特防强化６",
+    "context": "1"
+  },
+  {
+    "index": 608,
+    "key": "ORAS_Demo_Game_0116_0608",
+    "original": "ディフェンダー６",
+    "translation": "防御强化６",
+    "context": "1"
+  },
+  {
+    "index": 609,
+    "key": "ORAS_Demo_Game_0116_0609",
+    "original": "プラスパワー６",
+    "translation": "力量强化６",
+    "context": "1"
+  },
+  {
+    "index": 610,
+    "key": "ORAS_Demo_Game_0116_0610",
+    "original": "ヨクアタール６",
+    "translation": "命中强化６",
+    "context": "1"
+  },
+  {
+    "index": 611,
+    "key": "ORAS_Demo_Game_0116_0611",
+    "original": "スキルコール",
+    "translation": "？？？",
+    "context": "1"
+  },
+  {
+    "index": 612,
+    "key": "ORAS_Demo_Game_0116_0612",
+    "original": "アイテムドロップ",
+    "translation": "？？？",
+    "context": "1"
+  },
+  {
+    "index": 613,
+    "key": "ORAS_Demo_Game_0116_0613",
+    "original": "アイテムコール",
+    "translation": "？？？",
+    "context": "1"
+  },
+  {
+    "index": 614,
+    "key": "ORAS_Demo_Game_0116_0614",
+    "original": "フラットコール",
+    "translation": "？？？",
+    "context": "1"
+  },
+  {
+    "index": 615,
+    "key": "ORAS_Demo_Game_0116_0615",
+    "original": "クリティカット３",
+    "translation": "要害攻击３",
+    "context": "1"
+  },
+  {
+    "index": 616,
+    "key": "ORAS_Demo_Game_0116_0616",
+    "original": "ライトストーン",
+    "translation": "光明石",
+    "context": "1"
+  },
+  {
+    "index": 617,
+    "key": "ORAS_Demo_Game_0116_0617",
+    "original": "ダークストーン",
+    "translation": "黑暗石",
+    "context": "1"
+  },
+  {
+    "index": 618,
+    "key": "ORAS_Demo_Game_0116_0618",
+    "original": "わざマシン９３",
+    "translation": "招式学习器９３",
+    "context": "1"
+  },
+  {
+    "index": 619,
+    "key": "ORAS_Demo_Game_0116_0619",
+    "original": "わざマシン９４",
+    "translation": "招式学习器９４",
+    "context": "1"
+  },
+  {
+    "index": 620,
+    "key": "ORAS_Demo_Game_0116_0620",
+    "original": "わざマシン９５",
+    "translation": "招式学习器９５",
+    "context": "1"
+  },
+  {
+    "index": 621,
+    "key": "ORAS_Demo_Game_0116_0621",
+    "original": "ライブキャスター",
+    "translation": "即时通讯器",
+    "context": "1"
+  },
+  {
+    "index": 622,
+    "key": "ORAS_Demo_Game_0116_0622",
+    "original": "ゴッドストーン",
+    "translation": "神石",
+    "context": "1"
+  },
+  {
+    "index": 623,
+    "key": "ORAS_Demo_Game_0116_0623",
+    "original": "はいたつぶつ１",
+    "translation": "配送物品１",
+    "context": "1"
+  },
+  {
+    "index": 624,
+    "key": "ORAS_Demo_Game_0116_0624",
+    "original": "はいたつぶつ２",
+    "translation": "配送物品２",
+    "context": "1"
+  },
+  {
+    "index": 625,
+    "key": "ORAS_Demo_Game_0116_0625",
+    "original": "はいたつぶつ３",
+    "translation": "配送物品３",
+    "context": "1"
+  },
+  {
+    "index": 626,
+    "key": "ORAS_Demo_Game_0116_0626",
+    "original": "ライブキャスター",
+    "translation": "即时通讯器",
+    "context": "1"
+  },
+  {
+    "index": 627,
+    "key": "ORAS_Demo_Game_0116_0627",
+    "original": "メダルボックス",
+    "translation": "奖牌盒",
+    "context": "1"
+  },
+  {
+    "index": 628,
+    "key": "ORAS_Demo_Game_0116_0628",
+    "original": "いでんしのくさび",
+    "translation": "基因之楔",
+    "context": "1"
+  },
+  {
+    "index": 629,
+    "key": "ORAS_Demo_Game_0116_0629",
+    "original": "いでんしのくさび",
+    "translation": "基因之楔",
+    "context": "1"
+  },
+  {
+    "index": 630,
+    "key": "ORAS_Demo_Game_0116_0630",
+    "original": "きょかしょう",
+    "translation": "许可证",
+    "context": "1"
+  },
+  {
+    "index": 631,
+    "key": "ORAS_Demo_Game_0116_0631",
+    "original": "まるいおまもり",
+    "translation": "圆形护符",
+    "context": "1"
+  },
+  {
+    "index": 632,
+    "key": "ORAS_Demo_Game_0116_0632",
+    "original": "ひかるおまもり",
+    "translation": "闪耀护符",
+    "context": "1"
+  },
+  {
+    "index": 633,
+    "key": "ORAS_Demo_Game_0116_0633",
+    "original": "プラズマカード",
+    "translation": "等离子卡",
+    "context": "1"
+  },
+  {
+    "index": 634,
+    "key": "ORAS_Demo_Game_0116_0634",
+    "original": "よごれたハンカチ",
+    "translation": "脏手帕",
+    "context": "1"
+  },
+  {
+    "index": 635,
+    "key": "ORAS_Demo_Game_0116_0635",
+    "original": "アクロママシーン",
+    "translation": "阿克罗玛机器",
+    "context": "1"
+  },
+  {
+    "index": 636,
+    "key": "ORAS_Demo_Game_0116_0636",
+    "original": "わすれもの",
+    "translation": "遗忘物",
+    "context": "1"
+  },
+  {
+    "index": 637,
+    "key": "ORAS_Demo_Game_0116_0637",
+    "original": "わすれもの",
+    "translation": "遗忘物",
+    "context": "1"
+  },
+  {
+    "index": 638,
+    "key": "ORAS_Demo_Game_0116_0638",
+    "original": "うつしかがみ",
+    "translation": "现形镜",
+    "context": "1"
+  },
+  {
+    "index": 639,
+    "key": "ORAS_Demo_Game_0116_0639",
+    "original": "じゃくてんほけん",
+    "translation": "弱点保险",
+    "context": "1"
+  },
+  {
+    "index": 640,
+    "key": "ORAS_Demo_Game_0116_0640",
+    "original": "とつげきチョッキ",
+    "translation": "突击背心",
+    "context": "1"
+  },
+  {
+    "index": 641,
+    "key": "ORAS_Demo_Game_0116_0641",
+    "original": "ホロキャスター",
+    "translation": "全息影像通讯器",
+    "context": "1"
+  },
+  {
+    "index": 642,
+    "key": "ORAS_Demo_Game_0116_0642",
+    "original": "はかせのてがみ",
+    "translation": "博士的信",
+    "context": "1"
+  },
+  {
+    "index": 643,
+    "key": "ORAS_Demo_Game_0116_0643",
+    "original": "ローラースケート",
+    "translation": "轮滑鞋",
+    "context": "1"
+  },
+  {
+    "index": 644,
+    "key": "ORAS_Demo_Game_0116_0644",
+    "original": "せいれいプレート",
+    "translation": "妖精石板",
+    "context": "1"
+  },
+  {
+    "index": 645,
+    "key": "ORAS_Demo_Game_0116_0645",
+    "original": "とくせいカプセル",
+    "translation": "特性胶囊",
+    "context": "1"
+  },
+  {
+    "index": 646,
+    "key": "ORAS_Demo_Game_0116_0646",
+    "original": "ホイップポップ",
+    "translation": "泡沫奶油",
+    "context": "1"
+  },
+  {
+    "index": 647,
+    "key": "ORAS_Demo_Game_0116_0647",
+    "original": "においぶくろ",
+    "translation": "香袋",
+    "context": "1"
+  },
+  {
+    "index": 648,
+    "key": "ORAS_Demo_Game_0116_0648",
+    "original": "ひかりごけ",
+    "translation": "光苔",
+    "context": "1"
+  },
+  {
+    "index": 649,
+    "key": "ORAS_Demo_Game_0116_0649",
+    "original": "ゆきだま",
+    "translation": "雪球",
+    "context": "1"
+  },
+  {
+    "index": 650,
+    "key": "ORAS_Demo_Game_0116_0650",
+    "original": "ぼうじんゴーグル",
+    "translation": "防尘护目镜",
+    "context": "1"
+  },
+  {
+    "index": 651,
+    "key": "ORAS_Demo_Game_0116_0651",
+    "original": "ポケモンのふえ",
+    "translation": "宝可梦之笛",
+    "context": "1"
+  },
+  {
+    "index": 652,
+    "key": "ORAS_Demo_Game_0116_0652",
+    "original": "たわわこやし",
+    "translation": "硕果肥",
+    "context": "1"
+  },
+  {
+    "index": 653,
+    "key": "ORAS_Demo_Game_0116_0653",
+    "original": "びっくりこやし",
+    "translation": "吃惊肥",
+    "context": "1"
+  },
+  {
+    "index": 654,
+    "key": "ORAS_Demo_Game_0116_0654",
+    "original": "ぐんぐんこやし",
+    "translation": "劲劲肥",
+    "context": "1"
+  },
+  {
+    "index": 655,
+    "key": "ORAS_Demo_Game_0116_0655",
+    "original": "とんでもこやし",
+    "translation": "超效肥",
+    "context": "1"
+  },
+  {
+    "index": 656,
+    "key": "ORAS_Demo_Game_0116_0656",
+    "original": "ゲンガナイト",
+    "translation": "耿鬼进化石",
+    "context": "1"
+  },
+  {
+    "index": 657,
+    "key": "ORAS_Demo_Game_0116_0657",
+    "original": "サーナイトナイト",
+    "translation": "沙奈朵进化石",
+    "context": "1"
+  },
+  {
+    "index": 658,
+    "key": "ORAS_Demo_Game_0116_0658",
+    "original": "デンリュウナイト",
+    "translation": "电龙进化石",
+    "context": "1"
+  },
+  {
+    "index": 659,
+    "key": "ORAS_Demo_Game_0116_0659",
+    "original": "フシギバナイト",
+    "translation": "妙蛙花进化石",
+    "context": "1"
+  },
+  {
+    "index": 660,
+    "key": "ORAS_Demo_Game_0116_0660",
+    "original": "リザードナイトＸ",
+    "translation": "喷火龙进化石Ｘ",
+    "context": "1"
+  },
+  {
+    "index": 661,
+    "key": "ORAS_Demo_Game_0116_0661",
+    "original": "カメックスナイト",
+    "translation": "水箭龟进化石",
+    "context": "1"
+  },
+  {
+    "index": 662,
+    "key": "ORAS_Demo_Game_0116_0662",
+    "original": "ミュウツナイトＸ",
+    "translation": "超梦进化石Ｘ",
+    "context": "1"
+  },
+  {
+    "index": 663,
+    "key": "ORAS_Demo_Game_0116_0663",
+    "original": "ミュウツナイトＹ",
+    "translation": "超梦进化石Ｙ",
+    "context": "1"
+  },
+  {
+    "index": 664,
+    "key": "ORAS_Demo_Game_0116_0664",
+    "original": "バシャーモナイト",
+    "translation": "火焰鸡进化石",
+    "context": "1"
+  },
+  {
+    "index": 665,
+    "key": "ORAS_Demo_Game_0116_0665",
+    "original": "チャーレムナイト",
+    "translation": "恰雷姆进化石",
+    "context": "1"
+  },
+  {
+    "index": 666,
+    "key": "ORAS_Demo_Game_0116_0666",
+    "original": "ヘルガナイト",
+    "translation": "黑鲁加进化石",
+    "context": "1"
+  },
+  {
+    "index": 667,
+    "key": "ORAS_Demo_Game_0116_0667",
+    "original": "ボスゴドラナイト",
+    "translation": "波士可多拉进化石",
+    "context": "1"
+  },
+  {
+    "index": 668,
+    "key": "ORAS_Demo_Game_0116_0668",
+    "original": "ジュペッタナイト",
+    "translation": "诅咒娃娃进化石",
+    "context": "1"
+  },
+  {
+    "index": 669,
+    "key": "ORAS_Demo_Game_0116_0669",
+    "original": "バンギラスナイト",
+    "translation": "班基拉斯进化石",
+    "context": "1"
+  },
+  {
+    "index": 670,
+    "key": "ORAS_Demo_Game_0116_0670",
+    "original": "ハッサムナイト",
+    "translation": "巨钳螳螂进化石",
+    "context": "1"
+  },
+  {
+    "index": 671,
+    "key": "ORAS_Demo_Game_0116_0671",
+    "original": "カイロスナイト",
+    "translation": "凯罗斯进化石",
+    "context": "1"
+  },
+  {
+    "index": 672,
+    "key": "ORAS_Demo_Game_0116_0672",
+    "original": "プテラナイト",
+    "translation": "化石翼龙进化石",
+    "context": "1"
+  },
+  {
+    "index": 673,
+    "key": "ORAS_Demo_Game_0116_0673",
+    "original": "ルカリオナイト",
+    "translation": "路卡利欧进化石",
+    "context": "1"
+  },
+  {
+    "index": 674,
+    "key": "ORAS_Demo_Game_0116_0674",
+    "original": "ユキノオナイト",
+    "translation": "暴雪王进化石",
+    "context": "1"
+  },
+  {
+    "index": 675,
+    "key": "ORAS_Demo_Game_0116_0675",
+    "original": "ガルーラナイト",
+    "translation": "袋兽进化石",
+    "context": "1"
+  },
+  {
+    "index": 676,
+    "key": "ORAS_Demo_Game_0116_0676",
+    "original": "ギャラドスナイト",
+    "translation": "暴鲤龙进化石",
+    "context": "1"
+  },
+  {
+    "index": 677,
+    "key": "ORAS_Demo_Game_0116_0677",
+    "original": "アブソルナイト",
+    "translation": "阿勃梭鲁进化石",
+    "context": "1"
+  },
+  {
+    "index": 678,
+    "key": "ORAS_Demo_Game_0116_0678",
+    "original": "リザードナイトＹ",
+    "translation": "喷火龙进化石Ｙ",
+    "context": "1"
+  },
+  {
+    "index": 679,
+    "key": "ORAS_Demo_Game_0116_0679",
+    "original": "フーディナイト",
+    "translation": "胡地进化石",
+    "context": "1"
+  },
+  {
+    "index": 680,
+    "key": "ORAS_Demo_Game_0116_0680",
+    "original": "ヘラクロスナイト",
+    "translation": "赫拉克罗斯进化石",
+    "context": "1"
+  },
+  {
+    "index": 681,
+    "key": "ORAS_Demo_Game_0116_0681",
+    "original": "クチートナイト",
+    "translation": "大嘴娃进化石",
+    "context": "1"
+  },
+  {
+    "index": 682,
+    "key": "ORAS_Demo_Game_0116_0682",
+    "original": "ライボルトナイト",
+    "translation": "雷电兽进化石",
+    "context": "1"
+  },
+  {
+    "index": 683,
+    "key": "ORAS_Demo_Game_0116_0683",
+    "original": "ガブリアスナイト",
+    "translation": "烈咬陆鲨进化石",
+    "context": "1"
+  },
+  {
+    "index": 684,
+    "key": "ORAS_Demo_Game_0116_0684",
+    "original": "ラティアスナイト",
+    "translation": "拉帝亚斯进化石",
+    "context": "1"
+  },
+  {
+    "index": 685,
+    "key": "ORAS_Demo_Game_0116_0685",
+    "original": "ラティオスナイト",
+    "translation": "拉帝欧斯进化石",
+    "context": "1"
+  },
+  {
+    "index": 686,
+    "key": "ORAS_Demo_Game_0116_0686",
+    "original": "ロゼルのみ",
+    "translation": "洛玫果",
+    "context": "1"
+  },
+  {
+    "index": 687,
+    "key": "ORAS_Demo_Game_0116_0687",
+    "original": "アッキのみ",
+    "translation": "亚开果",
+    "context": "1"
+  },
+  {
+    "index": 688,
+    "key": "ORAS_Demo_Game_0116_0688",
+    "original": "タラプのみ",
+    "translation": "香罗果",
+    "context": "1"
+  },
+  {
+    "index": 689,
+    "key": "ORAS_Demo_Game_0116_0689",
+    "original": "ハスボーじょうろ",
+    "translation": "莲叶童子喷壶",
+    "context": "1"
+  },
+  {
+    "index": 690,
+    "key": "ORAS_Demo_Game_0116_0690",
+    "original": "わざマシン９６",
+    "translation": "招式学习器９６",
+    "context": "1"
+  },
+  {
+    "index": 691,
+    "key": "ORAS_Demo_Game_0116_0691",
+    "original": "わざマシン９７",
+    "translation": "招式学习器９７",
+    "context": "1"
+  },
+  {
+    "index": 692,
+    "key": "ORAS_Demo_Game_0116_0692",
+    "original": "わざマシン９８",
+    "translation": "招式学习器９８",
+    "context": "1"
+  },
+  {
+    "index": 693,
+    "key": "ORAS_Demo_Game_0116_0693",
+    "original": "わざマシン９９",
+    "translation": "招式学习器９９",
+    "context": "1"
+  },
+  {
+    "index": 694,
+    "key": "ORAS_Demo_Game_0116_0694",
+    "original": "わざマシン１００",
+    "translation": "招式学习器１００",
+    "context": "1"
+  },
+  {
+    "index": 695,
+    "key": "ORAS_Demo_Game_0116_0695",
+    "original": "はつでんしょパス",
+    "translation": "发电厂通行证",
+    "context": "1"
+  },
+  {
+    "index": 696,
+    "key": "ORAS_Demo_Game_0116_0696",
+    "original": "メガリング",
+    "translation": "超级环",
+    "context": "1"
+  },
+  {
+    "index": 697,
+    "key": "ORAS_Demo_Game_0116_0697",
+    "original": "すごそうないし",
+    "translation": "似珍石",
+    "context": "1"
+  },
+  {
+    "index": 698,
+    "key": "ORAS_Demo_Game_0116_0698",
+    "original": "ありふれたいし",
+    "translation": "常见石",
+    "context": "1"
+  },
+  {
+    "index": 699,
+    "key": "ORAS_Demo_Game_0116_0699",
+    "original": "バーゲンチケット",
+    "translation": "折价券",
+    "context": "1"
+  },
+  {
+    "index": 700,
+    "key": "ORAS_Demo_Game_0116_0700",
+    "original": "エレベータのキー",
+    "translation": "电梯钥匙",
+    "context": "1"
+  },
+  {
+    "index": 701,
+    "key": "ORAS_Demo_Game_0116_0701",
+    "original": "ＴＭＶパス",
+    "translation": "ＴＭＶ自由票",
+    "context": "1"
+  },
+  {
+    "index": 702,
+    "key": "ORAS_Demo_Game_0116_0702",
+    "original": "カロスエンブレム",
+    "translation": "卡洛斯勋章",
+    "context": "1"
+  },
+  {
+    "index": 703,
+    "key": "ORAS_Demo_Game_0116_0703",
+    "original": "たんけんこころえ",
+    "translation": "探险心得",
+    "context": "1"
+  },
+  {
+    "index": 704,
+    "key": "ORAS_Demo_Game_0116_0704",
+    "original": "ふしぎなおきもの",
+    "translation": "神秘摆设",
+    "context": "1"
+  },
+  {
+    "index": 705,
+    "key": "ORAS_Demo_Game_0116_0705",
+    "original": "レンズケース",
+    "translation": "隐形眼镜盒",
+    "context": "1"
+  },
+  {
+    "index": 706,
+    "key": "ORAS_Demo_Game_0116_0706",
+    "original": "いしょうトランク",
+    "translation": "衣物箱",
+    "context": "1"
+  },
+  {
+    "index": 707,
+    "key": "ORAS_Demo_Game_0116_0707",
+    "original": "いしょうトランク",
+    "translation": "衣物箱",
+    "context": "1"
+  },
+  {
+    "index": 708,
+    "key": "ORAS_Demo_Game_0116_0708",
+    "original": "ミアレガレット",
+    "translation": "密阿雷格雷派饼",
+    "context": "1"
+  },
+  {
+    "index": 709,
+    "key": "ORAS_Demo_Game_0116_0709",
+    "original": "シャラサブレ",
+    "translation": "娑罗沙布蕾",
+    "context": "1"
+  },
+  {
+    "index": 710,
+    "key": "ORAS_Demo_Game_0116_0710",
+    "original": "アゴのカセキ",
+    "translation": "颚之化石",
+    "context": "1"
+  },
+  {
+    "index": 711,
+    "key": "ORAS_Demo_Game_0116_0711",
+    "original": "ヒレのカセキ",
+    "translation": "鳍之化石",
+    "context": "1"
+  },
+  {
+    "index": 712,
+    "key": "ORAS_Demo_Game_0116_0712",
+    "original": "ハンサムチケット",
+    "translation": "帅哥券",
+    "context": "1"
+  },
+  {
+    "index": 713,
+    "key": "ORAS_Demo_Game_0116_0713",
+    "original": "じてんしゃ",
+    "translation": "自行车",
+    "context": "1"
+  },
+  {
+    "index": 714,
+    "key": "ORAS_Demo_Game_0116_0714",
+    "original": "ホロキャスター",
+    "translation": "全息影像通讯器",
+    "context": "1"
+  },
+  {
+    "index": 715,
+    "key": "ORAS_Demo_Game_0116_0715",
+    "original": "ようせいジュエル",
+    "translation": "妖精宝石",
+    "context": "1"
+  },
+  {
+    "index": 716,
+    "key": "ORAS_Demo_Game_0116_0716",
+    "original": "メガチャーム",
+    "translation": "超级坠饰",
+    "context": "1"
+  },
+  {
+    "index": 717,
+    "key": "ORAS_Demo_Game_0116_0717",
+    "original": "メガグローブ",
+    "translation": "超级手套",
+    "context": "1"
+  },
+  {
+    "index": 718,
+    "key": "ORAS_Demo_Game_0116_0718",
+    "trash": true
+  },
+  {
+    "index": 719,
+    "key": "ORAS_Demo_Game_0116_0719",
+    "trash": true
+  },
+  {
+    "index": 720,
+    "key": "ORAS_Demo_Game_0116_0720",
+    "trash": true
+  },
+  {
+    "index": 721,
+    "key": "ORAS_Demo_Game_0116_0721",
+    "trash": true
+  },
+  {
+    "index": 722,
+    "key": "ORAS_Demo_Game_0116_0722",
+    "trash": true
+  },
+  {
+    "index": 723,
+    "key": "ORAS_Demo_Game_0116_0723",
+    "trash": true
+  },
+  {
+    "index": 724,
+    "key": "ORAS_Demo_Game_0116_0724",
+    "trash": true
+  },
+  {
+    "index": 725,
+    "key": "ORAS_Demo_Game_0116_0725",
+    "trash": true
+  },
+  {
+    "index": 726,
+    "key": "ORAS_Demo_Game_0116_0726",
+    "trash": true
+  },
+  {
+    "index": 727,
+    "key": "ORAS_Demo_Game_0116_0727",
+    "trash": true
+  },
+  {
+    "index": 728,
+    "key": "ORAS_Demo_Game_0116_0728",
+    "trash": true
+  },
+  {
+    "index": 729,
+    "key": "ORAS_Demo_Game_0116_0729",
+    "trash": true
+  },
+  {
+    "index": 730,
+    "key": "ORAS_Demo_Game_0116_0730",
+    "trash": true
+  },
+  {
+    "index": 731,
+    "key": "ORAS_Demo_Game_0116_0731",
+    "trash": true
+  },
+  {
+    "index": 732,
+    "key": "ORAS_Demo_Game_0116_0732",
+    "trash": true
+  },
+  {
+    "index": 733,
+    "key": "ORAS_Demo_Game_0116_0733",
+    "trash": true
+  },
+  {
+    "index": 734,
+    "key": "ORAS_Demo_Game_0116_0734",
+    "trash": true
+  },
+  {
+    "index": 735,
+    "key": "ORAS_Demo_Game_0116_0735",
+    "trash": true
+  },
+  {
+    "index": 736,
+    "key": "ORAS_Demo_Game_0116_0736",
+    "trash": true
+  },
+  {
+    "index": 737,
+    "key": "ORAS_Demo_Game_0116_0737",
+    "trash": true
+  },
+  {
+    "index": 738,
+    "key": "ORAS_Demo_Game_0116_0738",
+    "trash": true
+  },
+  {
+    "index": 739,
+    "key": "ORAS_Demo_Game_0116_0739",
+    "trash": true
+  },
+  {
+    "index": 740,
+    "key": "ORAS_Demo_Game_0116_0740",
+    "trash": true
+  },
+  {
+    "index": 741,
+    "key": "ORAS_Demo_Game_0116_0741",
+    "trash": true
+  },
+  {
+    "index": 742,
+    "key": "ORAS_Demo_Game_0116_0742",
+    "trash": true
+  },
+  {
+    "index": 743,
+    "key": "ORAS_Demo_Game_0116_0743",
+    "trash": true
+  },
+  {
+    "index": 744,
+    "key": "ORAS_Demo_Game_0116_0744",
+    "original": "メガバングル",
+    "translation": "超级手镯",
+    "context": "1"
+  },
+  {
+    "index": 745,
+    "key": "ORAS_Demo_Game_0116_0745",
+    "trash": true
+  },
+  {
+    "index": 746,
+    "key": "ORAS_Demo_Game_0116_0746",
+    "trash": true
+  },
+  {
+    "index": 747,
+    "key": "ORAS_Demo_Game_0116_0747",
+    "trash": true
+  },
+  {
+    "index": 748,
+    "key": "ORAS_Demo_Game_0116_0748",
+    "trash": true
+  },
+  {
+    "index": 749,
+    "key": "ORAS_Demo_Game_0116_0749",
+    "trash": true
+  },
+  {
+    "index": 750,
+    "key": "ORAS_Demo_Game_0116_0750",
+    "trash": true
+  },
+  {
+    "index": 751,
+    "key": "ORAS_Demo_Game_0116_0751",
+    "trash": true
+  },
+  {
+    "index": 752,
+    "key": "ORAS_Demo_Game_0116_0752",
+    "original": "ラグラージナイト",
+    "translation": "巨沼怪进化石",
+    "context": "1"
+  },
+  {
+    "index": 753,
+    "key": "ORAS_Demo_Game_0116_0753",
+    "original": "ジュカインナイト",
+    "translation": "蜥蜴王进化石",
+    "context": "1"
+  },
+  {
+    "index": 754,
+    "key": "ORAS_Demo_Game_0116_0754",
+    "trash": true
+  },
+  {
+    "index": 755,
+    "key": "ORAS_Demo_Game_0116_0755",
+    "trash": true
+  },
+  {
+    "index": 756,
+    "key": "ORAS_Demo_Game_0116_0756",
+    "trash": true
+  },
+  {
+    "index": 757,
+    "key": "ORAS_Demo_Game_0116_0757",
+    "trash": true
+  },
+  {
+    "index": 758,
+    "key": "ORAS_Demo_Game_0116_0758",
+    "trash": true
+  },
+  {
+    "index": 759,
+    "key": "ORAS_Demo_Game_0116_0759",
+    "trash": true
+  },
+  {
+    "index": 760,
+    "key": "ORAS_Demo_Game_0116_0760",
+    "trash": true
+  },
+  {
+    "index": 761,
+    "key": "ORAS_Demo_Game_0116_0761",
+    "original": "ハガネールナイト",
+    "translation": "大钢蛇进化石",
+    "context": "1"
+  },
+  {
+    "index": 762,
+    "key": "ORAS_Demo_Game_0116_0762",
+    "trash": true
+  },
+  {
+    "index": 763,
+    "key": "ORAS_Demo_Game_0116_0763",
+    "original": "オニゴーリナイト",
+    "translation": "冰鬼护进化石",
+    "context": "1"
+  },
+  {
+    "index": 764,
+    "key": "ORAS_Demo_Game_0116_0764",
+    "trash": true
+  },
+  {
+    "index": 765,
+    "key": "ORAS_Demo_Game_0116_0765",
+    "trash": true
+  },
+  {
+    "index": 766,
+    "key": "ORAS_Demo_Game_0116_0766",
+    "trash": true
+  },
+  {
+    "index": 767,
+    "key": "ORAS_Demo_Game_0116_0767",
+    "trash": true
+  },
+  {
+    "index": 768,
+    "key": "ORAS_Demo_Game_0116_0768",
+    "trash": true
+  },
+  {
+    "index": 769,
+    "key": "ORAS_Demo_Game_0116_0769",
+    "trash": true
+  },
+  {
+    "index": 770,
+    "key": "ORAS_Demo_Game_0116_0770",
+    "trash": true
+  },
+  {
+    "index": 771,
+    "key": "ORAS_Demo_Game_0116_0771",
+    "trash": true
+  },
+  {
+    "index": 772,
+    "key": "ORAS_Demo_Game_0116_0772",
+    "trash": true
+  },
+  {
+    "index": 773,
+    "key": "ORAS_Demo_Game_0116_0773",
+    "trash": true
+  },
+  {
+    "index": 774,
+    "key": "ORAS_Demo_Game_0116_0774",
+    "trash": true
+  },
+  {
+    "index": 775,
+    "key": "ORAS_Demo_Game_0116_0775",
+    "trash": true
+  }
+]

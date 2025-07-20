@@ -1,0 +1,152 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Demo_Game_0066_0000",
+    "original": "バッジ",
+    "translation": "Gym Badges:"
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Demo_Game_0066_0001",
+    "original": "こ",
+    "translation": ""
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Demo_Game_0066_0002",
+    "original": "[VAR 0200(0000)]",
+    "translation": "[VAR 0200(0000)]",
+    "trash": true
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Demo_Game_0066_0003",
+    "original": "ずかん",
+    "translation": "Pokédex:"
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Demo_Game_0066_0004",
+    "original": "ひき",
+    "translation": ""
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Demo_Game_0066_0005",
+    "original": "[VAR 0202(0000)]",
+    "translation": "[VAR 0202(0000)]",
+    "trash": true
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Demo_Game_0066_0006",
+    "original": "プレイじかん",
+    "translation": "Time:"
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Demo_Game_0066_0007",
+    "original": "[VAR 0202(0000)]",
+    "translation": "[VAR 0202(0000)]",
+    "trash": true
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Demo_Game_0066_0008",
+    "original": "[VAR 0201(0000)]",
+    "translation": "[VAR 0201(0000)]",
+    "trash": true
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Demo_Game_0066_0009",
+    "original": "ぜんかいのレポート",
+    "translation": "Last saved on"
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Demo_Game_0066_0010",
+    "original": ":",
+    "translation": ":"
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Demo_Game_0066_0011",
+    "original": "[VAR 0203(0000,0000)]/[VAR 0201(0001)]/[VAR 0201(0002)]",
+    "translation": "[VAR 0201(0001)]/[VAR 0201(0002)]/[VAR 0203(0000,0000)]"
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Demo_Game_0066_0012",
+    "original": "[VAR 0201(0000)]",
+    "translation": "[VAR 0201(0000)]",
+    "trash": true
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Demo_Game_0066_0013",
+    "original": "[VAR 0201(0000)]",
+    "translation": "[VAR 0201(0000)]",
+    "trash": true
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Demo_Game_0066_0014",
+    "original": "[VAR 0105(0000)]",
+    "translation": "[VAR 0105(0000)]",
+    "trash": true
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Demo_Game_0066_0015",
+    "original": "ここまでの　かつやくを\nポケモンレポートに　かきこみますか？",
+    "translation": "Would you like to save the game?"
+  },
+  {
+    "index": 16,
+    "key": "ORAS_Demo_Game_0066_0016",
+    "original": "ポケモンレポートを　かきこんでいます\nでんげんを　きらないでください",
+    "translation": "Saving...\nDon’t turn off the power."
+  },
+  {
+    "index": 17,
+    "key": "ORAS_Demo_Game_0066_0017",
+    "original": "[VAR 0100(0000)]は\nレポートに　しっかり　かきのこした",
+    "translation": "[VAR 0100(0000)] saved the game."
+  },
+  {
+    "index": 18,
+    "key": "ORAS_Demo_Game_0066_0018",
+    "original": "すでに　べつの　ポケモンレポートが\nかかれていますので\\r\nレポートが　かけません\\c\nくわしくは　とりあつかい\nせつめいしょを　ごらんください",
+    "translation": "There’s already a saved game file,\nso you can’t save now.\\c\nRefer to the electronic manual for details."
+  },
+  {
+    "index": 19,
+    "key": "ORAS_Demo_Game_0066_0019",
+    "original": "レポートの　きろくに\nしっぱいしました",
+    "translation": "Failed to save the game."
+  },
+  {
+    "index": 20,
+    "key": "ORAS_Demo_Game_0066_0020",
+    "original": "ゲームシンクちゅうです\nでんげんを　きらないでください",
+    "translation": "Game Sync is in progress...\nDon’t turn off the power."
+  },
+  {
+    "index": 21,
+    "key": "ORAS_Demo_Game_0066_0021",
+    "original": "サーバーが　こみあっています……\nゲームシンクを　ちゅうし　します……",
+    "translation": "The server is busy.\nQuitting Game Sync..."
+  },
+  {
+    "index": 22,
+    "key": "ORAS_Demo_Game_0066_0022",
+    "trash": true
+  },
+  {
+    "index": 23,
+    "key": "ORAS_Demo_Game_0066_0023",
+    "original": "インターネットの　せつぞくに\nひつような　データを　うけとりました\\c\nここまでの　ぼうけんを\nレポートに　きろくしますか？",
+    "translation": "The data necessary for the Internet connection\nhas been obtained.\\c\nWould you like to save the game?\n"
+  }
+]

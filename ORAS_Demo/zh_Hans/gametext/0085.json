@@ -1,0 +1,469 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Demo_Game_0085_0000",
+    "original": "[VAR 0105(0000)]",
+    "translation": "[VAR 0105(0000)]",
+    "trash": true
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Demo_Game_0085_0001",
+    "original": "げんざいち　ふめい",
+    "translation": "当前地点不明",
+    "context": "2"
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Demo_Game_0085_0002",
+    "original": "つうしんで　あそぶ",
+    "translation": "通过连接来玩",
+    "context": "2"
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Demo_Game_0085_0003",
+    "original": "ポケモンと　あそぶ",
+    "translation": "和你的宝可梦一起玩",
+    "context": "2"
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Demo_Game_0085_0004",
+    "original": "ポケモンを　きたえる",
+    "translation": "给你的宝可梦做特训",
+    "context": "2"
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Demo_Game_0085_0005",
+    "original": "おめでとう！\nコンプリートしました！",
+    "translation": "干得不错！\n你已经把这里所有的宝可梦都抓到了！",
+    "context": "2"
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Demo_Game_0085_0006",
+    "original": "このばしょには\nやせいのポケモンが　いないよ",
+    "translation": "这个地方一只野生的宝可梦也没有。",
+    "context": "2"
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Demo_Game_0085_0007",
+    "original": "このばしょには　つかまえていない\nポケモンが　まだ　いるよ！",
+    "translation": "这个地方还存在你没有抓到过的宝可梦呢。",
+    "context": "2"
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Demo_Game_0085_0008",
+    "original": "すごい！　すばらしい！\nすべて　コンプリートしました！",
+    "translation": "你真是太了不起了，你已经把这个区域中\n所有可能出现的宝可梦都抓到了呢！",
+    "context": "2"
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Demo_Game_0085_0009",
+    "original": "ちかくにいるポケモン",
+    "translation": "附近的宝可梦",
+    "context": "2"
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Demo_Game_0085_0010",
+    "original": "みつけたポケモン",
+    "translation": "发现过的宝可梦",
+    "context": "2"
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Demo_Game_0085_0011",
+    "original": "いまみたポケモン",
+    "translation": "上次见到的宝可梦",
+    "context": "2"
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Demo_Game_0085_0012",
+    "original": "かくれているポケモン",
+    "translation": "隐藏着的宝可梦",
+    "context": "2"
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Demo_Game_0085_0013",
+    "original": "なまえ",
+    "translation": "名字",
+    "context": "2"
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Demo_Game_0085_0014",
+    "original": "[VAR 0101(0000)]",
+    "translation": "[VAR 0101(0000)]",
+    "trash": true
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Demo_Game_0085_0015",
+    "original": "サーチレベル",
+    "translation": "搜寻等级",
+    "context": "2"
+  },
+  {
+    "index": 16,
+    "key": "ORAS_Demo_Game_0085_0016",
+    "original": "[VAR 0200(0000)]",
+    "translation": "[VAR 0200(0000)]",
+    "trash": true
+  },
+  {
+    "index": 17,
+    "key": "ORAS_Demo_Game_0085_0017",
+    "original": "MAX",
+    "translation": "MAX",
+    "context": "2"
+  },
+  {
+    "index": 18,
+    "key": "ORAS_Demo_Game_0085_0018",
+    "original": "[VAR 0101(0000)]",
+    "translation": "[VAR 0101(0000)]",
+    "trash": true
+  },
+  {
+    "index": 19,
+    "key": "ORAS_Demo_Game_0085_0019",
+    "original": "レベル",
+    "translation": "等级",
+    "context": "2"
+  },
+  {
+    "index": 20,
+    "key": "ORAS_Demo_Game_0085_0020",
+    "original": "Lv.",
+    "translation": "Lv.",
+    "context": "2"
+  },
+  {
+    "index": 21,
+    "key": "ORAS_Demo_Game_0085_0021",
+    "original": "[VAR 0202(0000)]",
+    "translation": "[VAR 0202(0000)]",
+    "trash": true
+  },
+  {
+    "index": 22,
+    "key": "ORAS_Demo_Game_0085_0022",
+    "original": "タイプ",
+    "translation": "属性",
+    "context": "2"
+  },
+  {
+    "index": 23,
+    "key": "ORAS_Demo_Game_0085_0023",
+    "original": "のうりょく",
+    "translation": "能力",
+    "context": "2"
+  },
+  {
+    "index": 24,
+    "key": "ORAS_Demo_Game_0085_0024",
+    "original": "わざ",
+    "translation": "招式",
+    "context": "2"
+  },
+  {
+    "index": 25,
+    "key": "ORAS_Demo_Game_0085_0025",
+    "original": "[VAR 0107(0000)]",
+    "translation": "[VAR 0107(0000)]",
+    "trash": true
+  },
+  {
+    "index": 26,
+    "key": "ORAS_Demo_Game_0085_0026",
+    "original": "とくせい",
+    "translation": "特性",
+    "context": "2"
+  },
+  {
+    "index": 27,
+    "key": "ORAS_Demo_Game_0085_0027",
+    "original": "[VAR 0106(0000)]",
+    "translation": "[VAR 0106(0000)]",
+    "trash": true
+  },
+  {
+    "index": 28,
+    "key": "ORAS_Demo_Game_0085_0028",
+    "original": "サーチする",
+    "translation": "搜索",
+    "context": "2"
+  },
+  {
+    "index": 29,
+    "key": "ORAS_Demo_Game_0085_0029",
+    "original": "はんのう　なし",
+    "translation": "反应已经消失了。",
+    "context": "2"
+  },
+  {
+    "index": 30,
+    "key": "ORAS_Demo_Game_0085_0030",
+    "original": "ちかくに　いない　みたい\nべつの　ところを　さがそう",
+    "translation": "它已经不在这附近了，\n你还是换个地方看看吧。",
+    "context": "2"
+  },
+  {
+    "index": 31,
+    "key": "ORAS_Demo_Game_0085_0031",
+    "original": "サーチした　ポケモンは\nこの　ばしょには　いません",
+    "translation": "你所搜索的宝可梦并不在这里。",
+    "context": "2"
+  },
+  {
+    "index": 32,
+    "key": "ORAS_Demo_Game_0085_0032",
+    "original": "もちもの",
+    "translation": "持有物",
+    "context": "2"
+  },
+  {
+    "index": 33,
+    "key": "ORAS_Demo_Game_0085_0033",
+    "original": "[VAR 0109(0000)]",
+    "translation": "[VAR 0109(0000)]",
+    "trash": true
+  },
+  {
+    "index": 34,
+    "key": "ORAS_Demo_Game_0085_0034",
+    "original": "テレビナビへ　ようこそ！\n\nテレビナビでは　さまざまな\nニュースを　おとどけします！",
+    "translation": "欢迎收看电视导航节目！\n\n我们电视导航会为您带来丰缘\n地区的最新资讯。",
+    "context": "2"
+  },
+  {
+    "index": 35,
+    "key": "ORAS_Demo_Game_0085_0035",
+    "original": "すれちがいつうしんで\nニュースの　こうかんが　できます\n\nすれちがいつうしんを\nとうろく　しますか？",
+    "translation": "瞬缘连接是可以让你和\n其他玩家交换咨询的。\n\n要不要打开\n瞬缘连接功能呢？",
+    "context": "2"
+  },
+  {
+    "index": 36,
+    "key": "ORAS_Demo_Game_0085_0036",
+    "original": "すれちがいつうしんを\nとうろく　しました！\n\n（このソフトを　しゅうりょう　しても\nすれちがいつうしんは　おこなわれます）",
+    "translation": "瞬缘连接已开启！\n\n（瞬缘连接在本游戏关闭后\n　仍然会处于开启状态。）",
+    "context": "2"
+  },
+  {
+    "index": 37,
+    "key": "ORAS_Demo_Game_0085_0037",
+    "original": "すれちがいつうしんが　いっぱいです\nほんたいせっていで　ほかの　ソフトの\nすれちがいつうしんを　やめてください",
+    "translation": "瞬缘连接数据已满。\n请先在系统设置中的瞬缘连接\n设置里取消其他游戏的\n瞬缘连接。",
+    "context": "2"
+  },
+  {
+    "index": 38,
+    "key": "ORAS_Demo_Game_0085_0038",
+    "original": "ほごしゃによる　しようせいげんのため\nすれちがいつうしんを\nりよう　できません",
+    "translation": "由于家长控制，您是不能使用\n瞬缘连接功能的。",
+    "context": "2"
+  },
+  {
+    "index": 39,
+    "key": "ORAS_Demo_Game_0085_0039",
+    "original": "ネットワークサービスに　かんする\nさいしんの　りようきやくに\nどうい　しないと\nすれちがいつうしんは　できません",
+    "translation": "在同意最新的任天堂3DS\n服务用户协议之前，\n您是不能使用\n瞬缘连接功能的。",
+    "context": "2"
+  },
+  {
+    "index": 40,
+    "key": "ORAS_Demo_Game_0085_0040",
+    "original": "はい",
+    "translation": " 是 ",
+    "context": "2"
+  },
+  {
+    "index": 41,
+    "key": "ORAS_Demo_Game_0085_0041",
+    "original": "いいえ",
+    "translation": " 否 ",
+    "context": "2"
+  },
+  {
+    "index": 42,
+    "key": "ORAS_Demo_Game_0085_0042",
+    "original": "つぎへ",
+    "translation": "下一步",
+    "context": "2"
+  },
+  {
+    "index": 43,
+    "key": "ORAS_Demo_Game_0085_0043",
+    "original": "おわり",
+    "translation": "结束",
+    "context": "2"
+  },
+  {
+    "index": 44,
+    "key": "ORAS_Demo_Game_0085_0044",
+    "original": "あたらしい　ニュースが　あるか\nチェック　しますか？",
+    "translation": "您要不要检查一下最新的咨询呢？",
+    "context": "2"
+  },
+  {
+    "index": 45,
+    "key": "ORAS_Demo_Game_0085_0045",
+    "original": "ニュースを　チェックちゅうです\nしばらく　おまちください……",
+    "translation": "正在检查最新的咨询，\n请稍候……",
+    "context": "2"
+  },
+  {
+    "index": 46,
+    "key": "ORAS_Demo_Game_0085_0046",
+    "original": "あたらしい　ニュースを　うけとった！",
+    "translation": "您收到了一些最新的咨询。",
+    "context": "2"
+  },
+  {
+    "index": 47,
+    "key": "ORAS_Demo_Game_0085_0047",
+    "original": "[VAR 0201(0007)]",
+    "translation": "[VAR 0201(0007)]",
+    "trash": true
+  },
+  {
+    "index": 48,
+    "key": "ORAS_Demo_Game_0085_0048",
+    "original": "[VAR 0201(0000)]にんと　すれちがった！",
+    "translation": "您已经和[VAR 0201(0000)]个人擦身而过了。",
+    "context": "2"
+  },
+  {
+    "index": 49,
+    "key": "ORAS_Demo_Game_0085_0049",
+    "original": "ひみつきちが　こうしんされた！",
+    "translation": "秘密基地已更新。",
+    "context": "2"
+  },
+  {
+    "index": 50,
+    "key": "ORAS_Demo_Game_0085_0050",
+    "original": "マボロシのばしょが　はっけんされた！",
+    "translation": "您发现了新的幻影地点。",
+    "context": "2"
+  },
+  {
+    "index": 51,
+    "key": "ORAS_Demo_Game_0085_0051",
+    "original": "むげんのチケットを　うけとった！\nポケモンセンターへ　いってみよう！",
+    "translation": "你获得了一张无限船票，\n快去宝可梦中心一趟吧。",
+    "context": "2"
+  },
+  {
+    "index": 52,
+    "key": "ORAS_Demo_Game_0085_0052",
+    "trash": true
+  },
+  {
+    "index": 53,
+    "key": "ORAS_Demo_Game_0085_0053",
+    "trash": true
+  },
+  {
+    "index": 54,
+    "key": "ORAS_Demo_Game_0085_0054",
+    "trash": true
+  },
+  {
+    "index": 55,
+    "key": "ORAS_Demo_Game_0085_0055",
+    "trash": true
+  },
+  {
+    "index": 56,
+    "key": "ORAS_Demo_Game_0085_0056",
+    "trash": true
+  },
+  {
+    "index": 57,
+    "key": "ORAS_Demo_Game_0085_0057",
+    "trash": true
+  },
+  {
+    "index": 58,
+    "key": "ORAS_Demo_Game_0085_0058",
+    "trash": true
+  },
+  {
+    "index": 59,
+    "key": "ORAS_Demo_Game_0085_0059",
+    "trash": true
+  },
+  {
+    "index": 60,
+    "key": "ORAS_Demo_Game_0085_0060",
+    "original": "コンプリートまで　あとすこし！",
+    "translation": "这里的宝可梦已经快要抓完了。",
+    "context": "2"
+  },
+  {
+    "index": 61,
+    "key": "ORAS_Demo_Game_0085_0061",
+    "original": "ずかん",
+    "translation": "图鉴",
+    "context": "2"
+  },
+  {
+    "index": 62,
+    "key": "ORAS_Demo_Game_0085_0062",
+    "original": "にげられた！",
+    "translation": "这只宝可梦已经给跑掉了。",
+    "context": "2"
+  },
+  {
+    "index": 63,
+    "key": "ORAS_Demo_Game_0085_0063",
+    "original": "きづかれた！\nゆっくり　ちかづこう",
+    "translation": "你已经被它给发现了，\n下次要把脚步再放慢一些哦！",
+    "context": "2"
+  },
+  {
+    "index": 64,
+    "key": "ORAS_Demo_Game_0085_0064",
+    "original": "すれちがいつうしんを　おこなうと\nにゅうりょくした　フリーワードや\nひみつきちを　おくったり\nうけとったりしますが　よろしい　ですか？",
+    "translation": "在开启瞬缘连接后，您的秘密基地\n还有您想说的话就都会被发送到\n其他玩家的设备上了。\n您的设备上也会接收到他们的\n秘密基地还有他们想说的话。\n您确定要开启这个功能吗？",
+    "context": "2"
+  },
+  {
+    "index": 65,
+    "key": "ORAS_Demo_Game_0085_0065",
+    "original": "プレイナビの　ＰＳＳで\nインターネットせつぞくを　すれば\nせかいじゅうの　ニュースを　みられます",
+    "translation": "在通过游戏导航中的玩家\n搜索系统联网之后，\n您就可以查看全世界的咨询了。",
+    "context": "2"
+  },
+  {
+    "index": 66,
+    "key": "ORAS_Demo_Game_0085_0066",
+    "original": "とうろくが　かんりょう　しないと\nニュースの　こうかんは　おこなわれません\n\nテレビナビがめんの　みぎうえに　ある\nあおいアイコンを　おすと\nもういちど　とうろく　できます",
+    "translation": "瞬缘连接功能关闭的时候，您是\n不能和他人交换咨询的。\n\n请先点击电视导航界面右上角的蓝色\n按钮开启瞬缘连接功能。",
+    "context": "2"
+  },
+  {
+    "index": 67,
+    "key": "ORAS_Demo_Game_0085_0067",
+    "original": "どこかに　ポケモンが　いるみたい",
+    "translation": "这附近好像藏着一只宝可梦呢……",
+    "context": "2"
+  },
+  {
+    "index": 68,
+    "key": "ORAS_Demo_Game_0085_0068",
+    "original": "ゆっくり　ちかづこう",
+    "translation": "把脚步再放慢一些吧。",
+    "context": "2"
+  }
+]

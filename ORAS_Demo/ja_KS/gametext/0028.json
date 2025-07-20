@@ -1,0 +1,536 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Demo_Game_0028_0000",
+    "original": "[VAR FF00(0002)]がんばりや[VAR FF00(0000)]な　せいかく。",
+    "translation": "[VAR FF00(0002)]がんばりや[VAR FF00(0000)]な　性格。"
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Demo_Game_0028_0001",
+    "original": "[VAR FF00(0002)]さみしがり[VAR FF00(0000)]な　せいかく。",
+    "translation": "[VAR FF00(0002)]さみしがり[VAR FF00(0000)]な　性格。"
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Demo_Game_0028_0002",
+    "original": "[VAR FF00(0002)]ゆうかん[VAR FF00(0000)]な　せいかく。",
+    "translation": "[VAR FF00(0002)]ゆうかん[VAR FF00(0000)]な　性格。"
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Demo_Game_0028_0003",
+    "original": "[VAR FF00(0002)]いじっぱり[VAR FF00(0000)]な　せいかく。",
+    "translation": "[VAR FF00(0002)]いじっぱり[VAR FF00(0000)]な　性格。"
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Demo_Game_0028_0004",
+    "original": "[VAR FF00(0002)]やんちゃ[VAR FF00(0000)]な　せいかく。",
+    "translation": "[VAR FF00(0002)]やんちゃ[VAR FF00(0000)]な　性格。"
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Demo_Game_0028_0005",
+    "original": "[VAR FF00(0002)]ずぶとい[VAR FF00(0000)]　せいかく。",
+    "translation": "[VAR FF00(0002)]ずぶとい[VAR FF00(0000)]　性格。"
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Demo_Game_0028_0006",
+    "original": "[VAR FF00(0002)]すなお[VAR FF00(0000)]な　せいかく。",
+    "translation": "[VAR FF00(0002)]すなお[VAR FF00(0000)]な　性格。"
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Demo_Game_0028_0007",
+    "original": "[VAR FF00(0002)]のんき[VAR FF00(0000)]な　せいかく。",
+    "translation": "[VAR FF00(0002)]のんき[VAR FF00(0000)]な　性格。"
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Demo_Game_0028_0008",
+    "original": "[VAR FF00(0002)]わんぱく[VAR FF00(0000)]な　せいかく。",
+    "translation": "[VAR FF00(0002)]わんぱく[VAR FF00(0000)]な　性格。"
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Demo_Game_0028_0009",
+    "original": "[VAR FF00(0002)]のうてんき[VAR FF00(0000)]な　せいかく。",
+    "translation": "[VAR FF00(0002)]のうてんき[VAR FF00(0000)]な　性格。"
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Demo_Game_0028_0010",
+    "original": "[VAR FF00(0002)]おくびょう[VAR FF00(0000)]な　せいかく。",
+    "translation": "[VAR FF00(0002)]おくびょう[VAR FF00(0000)]な　性格。"
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Demo_Game_0028_0011",
+    "original": "[VAR FF00(0002)]せっかち[VAR FF00(0000)]な　せいかく。",
+    "translation": "[VAR FF00(0002)]せっかち[VAR FF00(0000)]な　性格。"
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Demo_Game_0028_0012",
+    "original": "[VAR FF00(0002)]まじめ[VAR FF00(0000)]な　せいかく。",
+    "translation": "[VAR FF00(0002)]まじめ[VAR FF00(0000)]な　性格。"
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Demo_Game_0028_0013",
+    "original": "[VAR FF00(0002)]ようき[VAR FF00(0000)]な　せいかく。",
+    "translation": "[VAR FF00(0002)]ようき[VAR FF00(0000)]な　性格。"
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Demo_Game_0028_0014",
+    "original": "[VAR FF00(0002)]むじゃき[VAR FF00(0000)]な　せいかく。",
+    "translation": "[VAR FF00(0002)]むじゃき[VAR FF00(0000)]な　性格。"
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Demo_Game_0028_0015",
+    "original": "[VAR FF00(0002)]ひかえめ[VAR FF00(0000)]な　せいかく。",
+    "translation": "[VAR FF00(0002)]ひかえめ[VAR FF00(0000)]な　性格。"
+  },
+  {
+    "index": 16,
+    "key": "ORAS_Demo_Game_0028_0016",
+    "original": "[VAR FF00(0002)]おっとり[VAR FF00(0000)]した　せいかく。",
+    "translation": "[VAR FF00(0002)]おっとり[VAR FF00(0000)]した　性格。"
+  },
+  {
+    "index": 17,
+    "key": "ORAS_Demo_Game_0028_0017",
+    "original": "[VAR FF00(0002)]れいせい[VAR FF00(0000)]な　せいかく。",
+    "translation": "[VAR FF00(0002)]れいせい[VAR FF00(0000)]な　性格。"
+  },
+  {
+    "index": 18,
+    "key": "ORAS_Demo_Game_0028_0018",
+    "original": "[VAR FF00(0002)]てれや[VAR FF00(0000)]な　せいかく。",
+    "translation": "[VAR FF00(0002)]てれや[VAR FF00(0000)]な　性格。"
+  },
+  {
+    "index": 19,
+    "key": "ORAS_Demo_Game_0028_0019",
+    "original": "[VAR FF00(0002)]うっかりや[VAR FF00(0000)]な　せいかく。",
+    "translation": "[VAR FF00(0002)]うっかりや[VAR FF00(0000)]な　性格。"
+  },
+  {
+    "index": 20,
+    "key": "ORAS_Demo_Game_0028_0020",
+    "original": "[VAR FF00(0002)]おだやか[VAR FF00(0000)]な　せいかく。",
+    "translation": "[VAR FF00(0002)]おだやか[VAR FF00(0000)]な　性格。"
+  },
+  {
+    "index": 21,
+    "key": "ORAS_Demo_Game_0028_0021",
+    "original": "[VAR FF00(0002)]おとなしい[VAR FF00(0000)]　せいかく。",
+    "translation": "[VAR FF00(0002)]おとなしい[VAR FF00(0000)]　性格。"
+  },
+  {
+    "index": 22,
+    "key": "ORAS_Demo_Game_0028_0022",
+    "original": "[VAR FF00(0002)]なまいき[VAR FF00(0000)]な　せいかく。",
+    "translation": "[VAR FF00(0002)]なまいき[VAR FF00(0000)]な　性格。"
+  },
+  {
+    "index": 23,
+    "key": "ORAS_Demo_Game_0028_0023",
+    "original": "[VAR FF00(0002)]しんちょう[VAR FF00(0000)]な　せいかく。",
+    "translation": "[VAR FF00(0002)]しんちょう[VAR FF00(0000)]な　性格。"
+  },
+  {
+    "index": 24,
+    "key": "ORAS_Demo_Game_0028_0024",
+    "original": "[VAR FF00(0002)]きまぐれ[VAR FF00(0000)]な　せいかく。",
+    "translation": "[VAR FF00(0002)]きまぐれ[VAR FF00(0000)]な　性格。"
+  },
+  {
+    "index": 25,
+    "key": "ORAS_Demo_Game_0028_0025",
+    "original": "20[VAR 0201(0000)]ねん[VAR 0201(0001)]がつ[VAR 0201(0002)]にち\n[VAR FF00(0002)][VAR 0105(0004)][VAR FF00(0000)]で\nLv.[VAR 0202(0003)]のときに\nであった。",
+    "translation": "20[VAR 0201(0000)]年[VAR 0201(0001)]月[VAR 0201(0002)]日\n[VAR FF00(0002)][VAR 0105(0004)][VAR FF00(0000)]で\nLv.[VAR 0202(0003)]のときに\n出会った。"
+  },
+  {
+    "index": 26,
+    "key": "ORAS_Demo_Game_0028_0026",
+    "original": "20[VAR 0201(0000)]ねん[VAR 0201(0001)]がつ[VAR 0201(0002)]にち\n[VAR FF00(0002)][VAR 0105(0004)][VAR FF00(0000)]で\nLv.[VAR 0202(0003)]のときに\nであった　ようだ。",
+    "translation": "20[VAR 0201(0000)]年[VAR 0201(0001)]月[VAR 0201(0002)]日\n[VAR FF00(0002)][VAR 0105(0004)][VAR FF00(0000)]で\nLv.[VAR 0202(0003)]のときに\n出会った　ようだ。"
+  },
+  {
+    "index": 27,
+    "key": "ORAS_Demo_Game_0028_0027",
+    "original": "20[VAR 0201(0000)]ねん[VAR 0201(0001)]がつ[VAR 0201(0002)]にち\n[VAR FF00(0002)][VAR 0105(0004)][VAR FF00(0000)]で\nLv.[VAR 0202(0003)]のときに\nやってきた。",
+    "translation": "20[VAR 0201(0000)]年[VAR 0201(0001)]月[VAR 0201(0002)]日\n[VAR FF00(0002)][VAR 0105(0004)][VAR FF00(0000)]で\nLv.[VAR 0202(0003)]のときに\nやってきた。"
+  },
+  {
+    "index": 28,
+    "key": "ORAS_Demo_Game_0028_0028",
+    "original": "20[VAR 0201(0000)]ねん[VAR 0201(0001)]がつ[VAR 0201(0002)]にち\n[VAR FF00(0002)][VAR 0105(0004)][VAR FF00(0000)]で\nLv.[VAR 0202(0003)]のときに\nやってきた　ようだ。",
+    "translation": "20[VAR 0201(0000)]年[VAR 0201(0001)]月[VAR 0201(0002)]日\n[VAR FF00(0002)][VAR 0105(0004)][VAR FF00(0000)]で\nLv.[VAR 0202(0003)]のときに\nやってきた　ようだ。"
+  },
+  {
+    "index": 29,
+    "key": "ORAS_Demo_Game_0028_0029",
+    "original": "20[VAR 0201(0005)]ねん[VAR 0201(0006)]がつ[VAR 0201(0007)]にち\n[VAR FF00(0002)][VAR 0105(0008)][VAR FF00(0000)]で\nてにいれた　タマゴが\n20[VAR 0201(0000)]ねん[VAR 0201(0001)]がつ[VAR 0201(0002)]にち\n[VAR FF00(0002)][VAR 0105(0004)][VAR FF00(0000)]で\nかえって　であった。",
+    "translation": "20[VAR 0201(0005)]年[VAR 0201(0006)]月[VAR 0201(0007)]日\n[VAR FF00(0002)][VAR 0105(0008)][VAR FF00(0000)]で\n手に入れた　タマゴが\n20[VAR 0201(0000)]年[VAR 0201(0001)]月[VAR 0201(0002)]日\n[VAR FF00(0002)][VAR 0105(0004)][VAR FF00(0000)]で\nかえって　出会った。"
+  },
+  {
+    "index": 30,
+    "key": "ORAS_Demo_Game_0028_0030",
+    "original": "20[VAR 0201(0005)]ねん[VAR 0201(0006)]がつ[VAR 0201(0007)]にち\n[VAR FF00(0002)][VAR 0105(0008)][VAR FF00(0000)]で\nてにいれた　タマゴが\n20[VAR 0201(0000)]ねん[VAR 0201(0001)]がつ[VAR 0201(0002)]にち\n[VAR FF00(0002)][VAR 0105(0004)][VAR FF00(0000)]で\nかえり　であったようだ。",
+    "translation": "20[VAR 0201(0005)]年[VAR 0201(0006)]月[VAR 0201(0007)]日\n[VAR FF00(0002)][VAR 0105(0008)][VAR FF00(0000)]で\n手に入れた　タマゴが\n20[VAR 0201(0000)]年[VAR 0201(0001)]月[VAR 0201(0002)]日\n[VAR FF00(0002)][VAR 0105(0004)][VAR FF00(0000)]で\nかえり　出会ったようだ。"
+  },
+  {
+    "index": 31,
+    "key": "ORAS_Demo_Game_0028_0031",
+    "original": "20[VAR 0201(0005)]ねん[VAR 0201(0006)]がつ[VAR 0201(0007)]にち\n[VAR FF00(0002)][VAR 0105(0008)][VAR FF00(0000)]から\nもらった　タマゴが\n20[VAR 0201(0000)]ねん[VAR 0201(0001)]がつ[VAR 0201(0002)]にち\n[VAR FF00(0002)][VAR 0105(0004)][VAR FF00(0000)]で\nかえって　であった。",
+    "translation": "20[VAR 0201(0005)]年[VAR 0201(0006)]月[VAR 0201(0007)]日\n[VAR FF00(0002)][VAR 0105(0008)][VAR FF00(0000)]から\nもらった　タマゴが\n20[VAR 0201(0000)]年[VAR 0201(0001)]月[VAR 0201(0002)]日\n[VAR FF00(0002)][VAR 0105(0004)][VAR FF00(0000)]で\nかえって　出会った。"
+  },
+  {
+    "index": 32,
+    "key": "ORAS_Demo_Game_0028_0032",
+    "original": "20[VAR 0201(0005)]ねん[VAR 0201(0006)]がつ[VAR 0201(0007)]にち\n[VAR FF00(0002)][VAR 0105(0008)][VAR FF00(0000)]から\nもらった　タマゴが\n20[VAR 0201(0000)]ねん[VAR 0201(0001)]がつ[VAR 0201(0002)]にち\n[VAR FF00(0002)][VAR 0105(0004)][VAR FF00(0000)]で\nかえり　であったようだ。",
+    "translation": "20[VAR 0201(0005)]年[VAR 0201(0006)]月[VAR 0201(0007)]日\n[VAR FF00(0002)][VAR 0105(0008)][VAR FF00(0000)]から\nもらった　タマゴが\n20[VAR 0201(0000)]年[VAR 0201(0001)]月[VAR 0201(0002)]日\n[VAR FF00(0002)][VAR 0105(0004)][VAR FF00(0000)]で\nかえり　出会ったようだ。"
+  },
+  {
+    "index": 33,
+    "key": "ORAS_Demo_Game_0028_0033",
+    "original": "20[VAR 0201(0000)]ねん[VAR 0201(0001)]がつ[VAR 0201(0002)]にち\n[VAR FF00(0002)][VAR 0105(0004)][VAR FF00(0000)]で\nLv.[VAR 0202(0003)]のときに\nうんめいてきな\nであいをした。",
+    "translation": "20[VAR 0201(0000)]年[VAR 0201(0001)]月[VAR 0201(0002)]日\n[VAR FF00(0002)][VAR 0105(0004)][VAR FF00(0000)]で\nLv.[VAR 0202(0003)]のときに\n運命的な\n出会いをした。"
+  },
+  {
+    "index": 34,
+    "key": "ORAS_Demo_Game_0028_0034",
+    "original": "20[VAR 0201(0000)]ねん[VAR 0201(0001)]がつ[VAR 0201(0002)]にち\n[VAR FF00(0002)][VAR 0105(0004)][VAR FF00(0000)]で\nLv.[VAR 0202(0003)]のときに\nうんめいてきな\nであいをした　ようだ。",
+    "translation": "20[VAR 0201(0000)]年[VAR 0201(0001)]月[VAR 0201(0002)]日\n[VAR FF00(0002)][VAR 0105(0004)][VAR FF00(0000)]で\nLv.[VAR 0202(0003)]のときに\n運命的な\n出会いをした　ようだ。"
+  },
+  {
+    "index": 35,
+    "key": "ORAS_Demo_Game_0028_0035",
+    "original": "20[VAR 0201(0005)]ねん[VAR 0201(0006)]がつ[VAR 0201(0007)]にち\n[VAR FF00(0002)][VAR 0105(0008)][VAR FF00(0000)]で\nてにいれた　タマゴが\n20[VAR 0201(0000)]ねん[VAR 0201(0001)]がつ[VAR 0201(0002)]にち\n[VAR FF00(0002)][VAR 0105(0004)][VAR FF00(0000)]で\nかえって　うんめいてきな\nであいをした。",
+    "translation": "20[VAR 0201(0005)]年[VAR 0201(0006)]月[VAR 0201(0007)]日\n[VAR FF00(0002)][VAR 0105(0008)][VAR FF00(0000)]で\n手に入れた　タマゴが\n20[VAR 0201(0000)]年[VAR 0201(0001)]月[VAR 0201(0002)]日\n[VAR FF00(0002)][VAR 0105(0004)][VAR FF00(0000)]で\nかえって　運命的な\n出会いをした。"
+  },
+  {
+    "index": 36,
+    "key": "ORAS_Demo_Game_0028_0036",
+    "original": "20[VAR 0201(0005)]ねん[VAR 0201(0006)]がつ[VAR 0201(0007)]にち\n[VAR FF00(0002)][VAR 0105(0008)][VAR FF00(0000)]で\nてにいれた　タマゴが\n20[VAR 0201(0000)]ねん[VAR 0201(0001)]がつ[VAR 0201(0002)]にち\n[VAR FF00(0002)][VAR 0105(0004)][VAR FF00(0000)]で\nかえって　うんめいてきな\nであいをした　ようだ。",
+    "translation": "20[VAR 0201(0005)]年[VAR 0201(0006)]月[VAR 0201(0007)]日\n[VAR FF00(0002)][VAR 0105(0008)][VAR FF00(0000)]で\n手に入れた　タマゴが\n20[VAR 0201(0000)]年[VAR 0201(0001)]月[VAR 0201(0002)]日\n[VAR FF00(0002)][VAR 0105(0004)][VAR FF00(0000)]で\nかえって　運命的な\n出会いをした　ようだ。"
+  },
+  {
+    "index": 37,
+    "key": "ORAS_Demo_Game_0028_0037",
+    "original": "[VAR FF00(0002)][VAR 0105(0008)][VAR FF00(0000)]から\nじかんと　くうかんを　こえて\nはるばる　やってきた。",
+    "translation": "[VAR FF00(0002)][VAR 0105(0008)][VAR FF00(0000)]から\n時間と　空間を　こえて\nはるばる　やってきた。"
+  },
+  {
+    "index": 38,
+    "key": "ORAS_Demo_Game_0028_0038",
+    "original": "[VAR FF00(0002)][VAR 0105(0008)][VAR FF00(0000)]から\nじかんと　くうかんを　こえて\nはるばる　やってきたようだ。",
+    "translation": "[VAR FF00(0002)][VAR 0105(0008)][VAR FF00(0000)]から\n時間と　空間を　こえて\nはるばる　やってきたようだ。"
+  },
+  {
+    "index": 39,
+    "key": "ORAS_Demo_Game_0028_0039",
+    "original": "うんめいてきな　であいをした\n[VAR FF00(0002)][VAR 0105(0008)][VAR FF00(0000)]から\nじかんと　くうかんを　こえて\nはるばる　やってきた。",
+    "translation": "運命的な　出会いをした\n[VAR FF00(0002)][VAR 0105(0008)][VAR FF00(0000)]から\n時間と　空間を　こえて\nはるばる　やってきた。"
+  },
+  {
+    "index": 40,
+    "key": "ORAS_Demo_Game_0028_0040",
+    "original": "うんめいてきな　であいをした\n[VAR FF00(0002)][VAR 0105(0008)][VAR FF00(0000)]から\nじかんと　くうかんを　こえて\nはるばる　やってきたようだ。",
+    "translation": "運命的な　出会いをした\n[VAR FF00(0002)][VAR 0105(0008)][VAR FF00(0000)]から\n時間と　空間を　こえて\nはるばる　やってきたようだ。"
+  },
+  {
+    "index": 41,
+    "key": "ORAS_Demo_Game_0028_0041",
+    "trash": true
+  },
+  {
+    "index": 42,
+    "key": "ORAS_Demo_Game_0028_0042",
+    "trash": true
+  },
+  {
+    "index": 43,
+    "key": "ORAS_Demo_Game_0028_0043",
+    "trash": true
+  },
+  {
+    "index": 44,
+    "key": "ORAS_Demo_Game_0028_0044",
+    "trash": true
+  },
+  {
+    "index": 45,
+    "key": "ORAS_Demo_Game_0028_0045",
+    "original": "20[VAR 0201(0000)]ねん[VAR 0201(0001)]がつ[VAR 0201(0002)]にち\n[VAR FF00(0002)][VAR 0105(0004)][VAR FF00(0000)]で\nLv.[VAR 0202(0003)]のときに\nやってきた。",
+    "translation": "20[VAR 0201(0000)]年[VAR 0201(0001)]月[VAR 0201(0002)]日\n[VAR FF00(0002)][VAR 0105(0004)][VAR FF00(0000)]で\nLv.[VAR 0202(0003)]のときに\nやってきた。"
+  },
+  {
+    "index": 46,
+    "key": "ORAS_Demo_Game_0028_0046",
+    "original": "20[VAR 0201(0000)]ねん[VAR 0201(0001)]がつ[VAR 0201(0002)]にち\n[VAR FF00(0002)][VAR 0105(0004)][VAR FF00(0000)]で\nLv.[VAR 0202(0003)]のときに\nやってきた　ようだ。",
+    "translation": "20[VAR 0201(0000)]年[VAR 0201(0001)]月[VAR 0201(0002)]日\n[VAR FF00(0002)][VAR 0105(0004)][VAR FF00(0000)]で\nLv.[VAR 0202(0003)]のときに\nやってきた　ようだ。"
+  },
+  {
+    "index": 47,
+    "key": "ORAS_Demo_Game_0028_0047",
+    "original": "20[VAR 0201(0005)]ねん[VAR 0201(0006)]がつ[VAR 0201(0007)]にち\n[VAR FF00(0002)][VAR 0105(0008)][VAR FF00(0000)]で\nてにいれた　タマゴが\n20[VAR 0201(0000)]ねん[VAR 0201(0001)]がつ[VAR 0201(0002)]にち\n[VAR FF00(0002)][VAR 0105(0004)][VAR FF00(0000)]で\nかえって　であった。",
+    "translation": "20[VAR 0201(0005)]年[VAR 0201(0006)]月[VAR 0201(0007)]日\n[VAR FF00(0002)][VAR 0105(0008)][VAR FF00(0000)]で\n手に入れた　タマゴが\n20[VAR 0201(0000)]年[VAR 0201(0001)]月[VAR 0201(0002)]日\n[VAR FF00(0002)][VAR 0105(0004)][VAR FF00(0000)]で\nかえって　出会った。"
+  },
+  {
+    "index": 48,
+    "key": "ORAS_Demo_Game_0028_0048",
+    "original": "20[VAR 0201(0005)]ねん[VAR 0201(0006)]がつ[VAR 0201(0007)]にち\n[VAR FF00(0002)][VAR 0105(0008)][VAR FF00(0000)]で\nてにいれた　タマゴが\n20[VAR 0201(0000)]ねん[VAR 0201(0001)]がつ[VAR 0201(0002)]にち\n[VAR FF00(0002)][VAR 0105(0004)][VAR FF00(0000)]で\nかえり　であったようだ。",
+    "translation": "20[VAR 0201(0005)]年[VAR 0201(0006)]月[VAR 0201(0007)]日\n[VAR FF00(0002)][VAR 0105(0008)][VAR FF00(0000)]で\n手に入れた　タマゴが\n20[VAR 0201(0000)]年[VAR 0201(0001)]月[VAR 0201(0002)]日\n[VAR FF00(0002)][VAR 0105(0004)][VAR FF00(0000)]で\nかえり　出会ったようだ。"
+  },
+  {
+    "index": 49,
+    "key": "ORAS_Demo_Game_0028_0049",
+    "original": "たべるのが　だいすき。",
+    "translation": "食べるのが　大好き。"
+  },
+  {
+    "index": 50,
+    "key": "ORAS_Demo_Game_0028_0050",
+    "original": "ひるねを　よくする。",
+    "translation": "昼寝を　よくする。"
+  },
+  {
+    "index": 51,
+    "key": "ORAS_Demo_Game_0028_0051",
+    "original": "いねむりが　おおい。",
+    "translation": "居眠りが　多い。"
+  },
+  {
+    "index": 52,
+    "key": "ORAS_Demo_Game_0028_0052",
+    "original": "ものを　よく　ちらかす。",
+    "translation": "ものを　よく　散らかす。"
+  },
+  {
+    "index": 53,
+    "key": "ORAS_Demo_Game_0028_0053",
+    "original": "のんびりするのが　すき。",
+    "translation": "のんびりするのが　好き。"
+  },
+  {
+    "index": 54,
+    "key": "ORAS_Demo_Game_0028_0054",
+    "original": "ちからが　じまん。",
+    "translation": "力が　自慢。"
+  },
+  {
+    "index": 55,
+    "key": "ORAS_Demo_Game_0028_0055",
+    "original": "あばれることが　すき。",
+    "translation": "暴れることが　好き。"
+  },
+  {
+    "index": 56,
+    "key": "ORAS_Demo_Game_0028_0056",
+    "original": "ちょっと　おこりっぽい。",
+    "translation": "ちょっと　怒りっぽい。"
+  },
+  {
+    "index": 57,
+    "key": "ORAS_Demo_Game_0028_0057",
+    "original": "ケンカを　するのが　すき。",
+    "translation": "ケンカを　するのが　好き。"
+  },
+  {
+    "index": 58,
+    "key": "ORAS_Demo_Game_0028_0058",
+    "original": "ちのけが　おおい。",
+    "translation": "血の気が　多い。"
+  },
+  {
+    "index": 59,
+    "key": "ORAS_Demo_Game_0028_0059",
+    "original": "からだが　じょうぶ。",
+    "translation": "体が　丈夫。"
+  },
+  {
+    "index": 60,
+    "key": "ORAS_Demo_Game_0028_0060",
+    "original": "うたれ　づよい。",
+    "translation": "打たれ強い。"
+  },
+  {
+    "index": 61,
+    "key": "ORAS_Demo_Game_0028_0061",
+    "original": "ねばり　づよい。",
+    "translation": "粘り強い。"
+  },
+  {
+    "index": 62,
+    "key": "ORAS_Demo_Game_0028_0062",
+    "original": "しんぼう　づよい。",
+    "translation": "辛抱強い。"
+  },
+  {
+    "index": 63,
+    "key": "ORAS_Demo_Game_0028_0063",
+    "original": "がまん　づよい。",
+    "translation": "我慢強い。"
+  },
+  {
+    "index": 64,
+    "key": "ORAS_Demo_Game_0028_0064",
+    "original": "かけっこが　すき。",
+    "translation": "駆けっこが　好き。"
+  },
+  {
+    "index": 65,
+    "key": "ORAS_Demo_Game_0028_0065",
+    "original": "ものおとに　びんかん。",
+    "translation": "物音に　敏感。"
+  },
+  {
+    "index": 66,
+    "key": "ORAS_Demo_Game_0028_0066",
+    "original": "おっちょこちょい。",
+    "translation": "おっちょこちょい。"
+  },
+  {
+    "index": 67,
+    "key": "ORAS_Demo_Game_0028_0067",
+    "original": "すこし　おちょうしもの。",
+    "translation": "すこし　お調子者。"
+  },
+  {
+    "index": 68,
+    "key": "ORAS_Demo_Game_0028_0068",
+    "original": "にげるのが　はやい。",
+    "translation": "逃げるのが　はやい。"
+  },
+  {
+    "index": 69,
+    "key": "ORAS_Demo_Game_0028_0069",
+    "original": "こうきしんが　つよい。",
+    "translation": "好奇心が　強い。"
+  },
+  {
+    "index": 70,
+    "key": "ORAS_Demo_Game_0028_0070",
+    "original": "イタズラが　すき。",
+    "translation": "イタズラが　好き。"
+  },
+  {
+    "index": 71,
+    "key": "ORAS_Demo_Game_0028_0071",
+    "original": "ぬけめが　ない。",
+    "translation": "抜け目が　ない。"
+  },
+  {
+    "index": 72,
+    "key": "ORAS_Demo_Game_0028_0072",
+    "original": "かんがえごとが　おおい。",
+    "translation": "考え事が　多い。"
+  },
+  {
+    "index": 73,
+    "key": "ORAS_Demo_Game_0028_0073",
+    "original": "とても　きちょうめん。",
+    "translation": "とても　きちょうめん。"
+  },
+  {
+    "index": 74,
+    "key": "ORAS_Demo_Game_0028_0074",
+    "original": "きが　つよい。",
+    "translation": "気が　強い。"
+  },
+  {
+    "index": 75,
+    "key": "ORAS_Demo_Game_0028_0075",
+    "original": "ちょっぴり　みえっぱり。",
+    "translation": "ちょっぴり　みえっぱり。"
+  },
+  {
+    "index": 76,
+    "key": "ORAS_Demo_Game_0028_0076",
+    "original": "まけんきが　つよい。",
+    "translation": "負けん気が　強い。"
+  },
+  {
+    "index": 77,
+    "key": "ORAS_Demo_Game_0028_0077",
+    "original": "まけずぎらい。",
+    "translation": "負けず嫌い。"
+  },
+  {
+    "index": 78,
+    "key": "ORAS_Demo_Game_0028_0078",
+    "original": "ちょっぴり　ごうじょう。",
+    "translation": "ちょっぴり　強情。"
+  },
+  {
+    "index": 79,
+    "key": "ORAS_Demo_Game_0028_0079",
+    "original": "20[VAR 0201(0005)]ねん[VAR 0201(0006)]がつ[VAR 0201(0007)]にち\n[VAR FF00(0002)][VAR 0105(0008)][VAR FF00(0000)]から\nもらった　ふしぎな\nポケモンの　タマゴ。",
+    "translation": "20[VAR 0201(0005)]年[VAR 0201(0006)]月[VAR 0201(0007)]日\n[VAR FF00(0002)][VAR 0105(0008)][VAR FF00(0000)]から\nもらった　不思議な\nポケモンの　タマゴ。"
+  },
+  {
+    "index": 80,
+    "key": "ORAS_Demo_Game_0028_0080",
+    "original": "20[VAR 0201(0000)]ねん[VAR 0201(0001)]がつ[VAR 0201(0002)]にち\n[VAR FF00(0002)][VAR 0105(0004)][VAR FF00(0000)]で\nてにいれた　ふしぎな\nポケモンの　タマゴ。",
+    "translation": "20[VAR 0201(0000)]年[VAR 0201(0001)]月[VAR 0201(0002)]日\n[VAR FF00(0002)][VAR 0105(0004)][VAR FF00(0000)]で\n手に入れた　不思議な\nポケモンの　タマゴ。"
+  },
+  {
+    "index": 81,
+    "key": "ORAS_Demo_Game_0028_0081",
+    "original": "20[VAR 0201(0005)]ねん[VAR 0201(0006)]がつ[VAR 0201(0007)]にち\n[VAR FF00(0002)][VAR 0105(0008)][VAR FF00(0000)]で\nてにいれた　とっても\nふしぎな　ふしぎな\nポケモンの　タマゴ。",
+    "translation": "20[VAR 0201(0005)]年[VAR 0201(0006)]月[VAR 0201(0007)]日\n[VAR FF00(0002)][VAR 0105(0008)][VAR FF00(0000)]で\n手に入れた　とっても\n不思議な　不思議な\nポケモンの　タマゴ。"
+  },
+  {
+    "index": 82,
+    "key": "ORAS_Demo_Game_0028_0082",
+    "original": "20[VAR 0201(0000)]ねん[VAR 0201(0001)]がつ[VAR 0201(0002)]にち\n[VAR FF00(0002)][VAR 0105(0004)][VAR FF00(0000)]で\nてにいれた\nふしぎな　ふしぎな\nポケモンの　タマゴ。",
+    "translation": "20[VAR 0201(0000)]年[VAR 0201(0001)]月[VAR 0201(0002)]日\n[VAR FF00(0002)][VAR 0105(0004)][VAR FF00(0000)]で\n手に入れた\n不思議な　不思議な\nポケモンの　タマゴ。"
+  },
+  {
+    "index": 83,
+    "key": "ORAS_Demo_Game_0028_0083",
+    "trash": true
+  },
+  {
+    "index": 84,
+    "key": "ORAS_Demo_Game_0028_0084",
+    "trash": true
+  },
+  {
+    "index": 85,
+    "key": "ORAS_Demo_Game_0028_0085",
+    "original": "20[VAR 0201(0005)]ねん[VAR 0201(0006)]がつ[VAR 0201(0007)]にち\n[VAR FF00(0002)][VAR 0105(0008)][VAR FF00(0000)]で\nてにいれた　ふしぎな\nポケモンの　タマゴ。",
+    "translation": "20[VAR 0201(0005)]年[VAR 0201(0006)]月[VAR 0201(0007)]日\n[VAR FF00(0002)][VAR 0105(0008)][VAR FF00(0000)]で\n手に入れた　不思議な\nポケモンの　タマゴ。"
+  },
+  {
+    "index": 86,
+    "key": "ORAS_Demo_Game_0028_0086",
+    "original": "「タマゴのようす」\nなかから　おとが\nきこえてくる！\nもうすぐ　うまれそう！",
+    "translation": "「タマゴの様子」\n中から　音が\nきこえてくる！\nもうすぐ　うまれそう！"
+  },
+  {
+    "index": 87,
+    "key": "ORAS_Demo_Game_0028_0087",
+    "original": "「タマゴのようす」\nときどき　うごいている\nみたい。　うまれるまで\nもう　ちょっとかな？",
+    "translation": "「タマゴの様子」\nときどき　動いている\nみたい。　うまれるまで\nもう　ちょっとかな？"
+  },
+  {
+    "index": 88,
+    "key": "ORAS_Demo_Game_0028_0088",
+    "original": "「タマゴのようす」\nなにが　うまれてくるのかな？\nうまれるまで　まだまだ\nじかんが　かかりそう。",
+    "translation": "「タマゴの様子」\nなにが　うまれてくるのかな？\nうまれるまで　まだまだ\n時間が　かかりそう。"
+  },
+  {
+    "index": 89,
+    "key": "ORAS_Demo_Game_0028_0089",
+    "original": "「タマゴのようす」\nこの　タマゴは\nうまれるまで　かなり\nじかんが　かかりそう。",
+    "translation": "「タマゴの様子」\nこの　タマゴは\nうまれるまで　かなり\n時間が　かかりそう。"
+  }
+]

@@ -1,0 +1,392 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Demo_Story_0069_0000",
+    "original": "もう　じゅんびは　できたのかな？\nポケモンを　たすけに　しゅっぱつ　するかい？",
+    "translation": "Looks like you’re ready.\nShall we go help that Pokémon?"
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Demo_Story_0069_0001",
+    "original": "どうする　オメガくん？\nたんけんに　しゅっぱつ　するのかな？\\r\nそれとも　ほかに　なにか　ようかな？",
+    "translation": "What do you want to do, Orlando?\nShould we head out for an adventure?\\r\nOr was there something else you wanted?"
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Demo_Story_0069_0002",
+    "original": "ほんとうに　やめて　いいのかな？",
+    "translation": "Are you sure you’d like to quit?"
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Demo_Story_0069_0003",
+    "original": "……なるほど　オメガくんは\nようじんぶかい　ひと　なんだね\\r\nきみの　そういうところ　いいと　おもうよ\\c\nしゅっぱつの　じゅんびが　できたら\nボクに　こえを　かけて　ほしいな",
+    "translation": "Ah, I see you like to be well prepared\nbefore setting out. An admirable quality!\\c\nWhen you feel ready to depart,\nplease come and talk to me."
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Demo_Story_0069_0004",
+    "original": "また　あえる　ひを　たのしみに　してるよ",
+    "translation": "I’ll look forward to the day we meet again."
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Demo_Story_0069_0005",
+    "original": "りょうかい　したよ\nそれじゃあ　いこうか",
+    "translation": "Understood.\nThen shall we go?"
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Demo_Story_0069_0006",
+    "original": "ある　しまで　とっくんを　している\nポケモントレーナーたちが　いるんだけど\\r\nかれらの　ポケモンしょうぶの\\r\nあいてを　してあげて　ほしいんだ",
+    "translation": "I happen to know of some Pokémon Trainers doing\nspecial training on a certain island nearby.\\r\nI’ll ask you to take them on in Pokémon battle."
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Demo_Story_0069_0007",
+    "original": "ある　しまで　だれかが\nまいごに　なって　しまった　らしい\\c\nたすけに　いくので\nオメガくんにも　てつだって　ほしいんだ",
+    "translation": "I heard that someone has gotten lost\non a particular island near here.\\c\nOrlando, I trust that I can count on your\nassistance in helping the poor little thing."
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Demo_Story_0069_0008",
+    "original": "ある　しまに　せいそく　している\nポケモンを　さがしに　いくんだけど\\r\nオメガくんにも　てつだって　ほしいんだ",
+    "translation": "I’m setting out to search for a Pokémon\nsaid to inhabit a certain island nearby.\\r\nCome along and lend me a hand, Orlando."
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Demo_Story_0069_0009",
+    "original": "ある　しまに　ある　おじさんが\nしゅつぼつ　するって　ウワサなんだ\\c\nなにやら　あぶない　よかんが　するので\nオメガくんにも　ついてきて　ほしいんだ",
+    "translation": "There’s a rumor that a strange man has\nbeen appearing often on a nearby island.\\c\nThese tales give me a bad feeling,\nso I’d appreciate your company."
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Demo_Story_0069_0010",
+    "original": "どうやら　まえに　おいはらった　はずの\nあいつらが　また　わるさを　しているらしい\\r\nオメガくんにも　きょうりょくを　たのみたいんだ",
+    "translation": "It looks as though running them off once wasn’t enough.\nThat foolish team is back and causing more trouble.\\r\nOrlando, I’ll ask for your assistance once more."
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Demo_Story_0069_0011",
+    "original": "１にち１かい　までしか\nポケモンリンクは　つかえないんだ",
+    "translation": "You can only use Pokémon Link once a day."
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Demo_Story_0069_0012",
+    "original": "あした　また　きてくれないか？",
+    "translation": "Come back tomorrow, and we’ll talk."
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Demo_Story_0069_0013",
+    "original": "どれを　ポケモンリンクで　おくるのか\nえらんで　もらえるかな？",
+    "translation": "Let’s get started by having you pick what\nyou’d like to send through Pokémon Link."
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Demo_Story_0069_0014",
+    "original": "せいひんばんでは\nポケモンが　うまく　いうことを\\r\nきいてくれないかも　しれないから\\r\nちゅうい　してね",
+    "translation": "Be aware that this Pokémon may not listen very well\nto your commands in the full game. Be careful."
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Demo_Story_0069_0015",
+    "original": "あした　また　きてくれないか？",
+    "translation": "We can do this again tomorrow."
+  },
+  {
+    "index": 16,
+    "key": "ORAS_Demo_Story_0069_0016",
+    "original": "だいじょうぶかい　オメガくん！？\\c\nポケモンと　いっしょに\nすぐ　てあて　しなくては！\\r\nほら　きずぐちを　みせてごらん",
+    "translation": "Are you all right, Orlando?!\\c\nWe have to get you and your\nPokémon healed at once!\\r\nShow me where you’re hurt."
+  },
+  {
+    "index": 17,
+    "key": "ORAS_Demo_Story_0069_0017",
+    "original": "ポケモンの　たいりょく（ＨＰ）や　じょうたいは\nこまめに　チェックしておこう\\c\nたいりょくの　のこりが　すくなくなったら\nバッグの　なかの　すごいキズぐすり　を\\r\nじょうたいいじょう　には\\r\nなんでもなおしを　つかったほうが　いいだろうね",
+    "translation": "Try to keep an eye on your Pokémon’s\nhealth (HP) and condition.\\c\nIf your Pokémon is losing HP and getting\nweak, use the Super Potion in your Bag.\\c\nIf your Pokémon is afflicted by a status\ncondition, using a Full Heal is the answer."
+  },
+  {
+    "index": 18,
+    "key": "ORAS_Demo_Story_0069_0018",
+    "original": "しゅっぱつする！",
+    "translation": "Let’s have an adventure!"
+  },
+  {
+    "index": 19,
+    "key": "ORAS_Demo_Story_0069_0019",
+    "original": "ひみつのばしょに！",
+    "translation": "Let’s go somewhere secret!"
+  },
+  {
+    "index": 20,
+    "key": "ORAS_Demo_Story_0069_0020",
+    "original": "せいひんばんに　おくる",
+    "translation": "Send to full game"
+  },
+  {
+    "index": 21,
+    "key": "ORAS_Demo_Story_0069_0021",
+    "original": "ゲームをやめる",
+    "translation": "Quit playing"
+  },
+  {
+    "index": 22,
+    "key": "ORAS_Demo_Story_0069_0022",
+    "original": "ちょっと　まって",
+    "translation": "Hold on a second"
+  },
+  {
+    "index": 23,
+    "key": "ORAS_Demo_Story_0069_0023",
+    "original": "ハガネール",
+    "translation": "Steelix"
+  },
+  {
+    "index": 24,
+    "key": "ORAS_Demo_Story_0069_0024",
+    "original": "オニゴーリ",
+    "translation": "Glalie"
+  },
+  {
+    "index": 25,
+    "key": "ORAS_Demo_Story_0069_0025",
+    "original": "モンスターボールセット",
+    "translation": "Poké Ball set"
+  },
+  {
+    "index": 26,
+    "key": "ORAS_Demo_Story_0069_0026",
+    "original": "ヒールボールセット",
+    "translation": "Heal Ball set"
+  },
+  {
+    "index": 27,
+    "key": "ORAS_Demo_Story_0069_0027",
+    "original": "ハートのウロコセット",
+    "translation": "Heart Scale set"
+  },
+  {
+    "index": 28,
+    "key": "ORAS_Demo_Story_0069_0028",
+    "original": "きんのたま",
+    "translation": "Nugget"
+  },
+  {
+    "index": 29,
+    "key": "ORAS_Demo_Story_0069_0029",
+    "original": "やめる",
+    "translation": "Quit"
+  },
+  {
+    "index": 30,
+    "key": "ORAS_Demo_Story_0069_0030",
+    "original": "ポケットモンスター\nオメガルビー・アルファサファイアの\\r\nレポートが　みつかりません\\c\nポケモンリンクを　りよう　するには\\c\nポケットモンスター\nオメガルビー・アルファサファイアの\\r\nゲームソフトが　ひつよう　です\\c\nまた　ポケモンずかんを　もらうまで\nゲームを　すすめないと\\r\nポケモンリンクを　りよう　できません",
+    "translation": "No saved data found for Pokémon Omega Ruby\nor Pokémon Alpha Sapphire.\\c\nYou must have a copy of either Pokémon Omega Ruby\nor Pokémon Alpha Sapphire to use Pokémon Link.\\c\nYou also need to have obtained a Pokédex in your\ngame in order to use Pokémon Link."
+  },
+  {
+    "index": 31,
+    "key": "ORAS_Demo_Story_0069_0031",
+    "original": "ポケモンリンクで　しようする\nポケットモンスターの　ゲームソフトを\\r\nえらんで　ください",
+    "translation": "Select the Pokémon game you want\nto use with Pokémon Link."
+  },
+  {
+    "index": 32,
+    "key": "ORAS_Demo_Story_0069_0032",
+    "original": "※　ちゅうい　※\\c\nパッケージばん　と　ダウンロードばんが\nりょうほう　あるばあいは\\r\nパッケージばんが　ゆうせん　されます\\c\nおくる　プレゼントを　えらんで　ください",
+    "translation": "★ Caution! ★\\c\nIf you have both the package version and downloadable\nsoftware of a game in your system, your gift will be sent\\r\nto the package version automatically.\\c\nPlease select what you would like to send today."
+  },
+  {
+    "index": 33,
+    "key": "ORAS_Demo_Story_0069_0033",
+    "original": "その　プレゼントは\nすでに　そうしんずみ　です",
+    "translation": "You’ve already sent that to a copy of the full game."
+  },
+  {
+    "index": 34,
+    "key": "ORAS_Demo_Story_0069_0034",
+    "original": "ポケモンリンクが　いっぱいの　ため\\c\nあたらしい　プレゼントを\nうけとることが　できません\\c\nあたらしい　プレゼントを　うけとるには\nまず　ポケモンリンクの　プレゼントを\\r\nうけとってください",
+    "translation": "There is already something waiting in the Pokémon Link,\nso nothing else can be sent to it at this time.\\c\nIf you want to send something else through\nPokémon Link, first claim the items or Pokémon\\r\nthat are waiting for you in your copy of the full game."
+  },
+  {
+    "index": 35,
+    "key": "ORAS_Demo_Story_0069_0035",
+    "original": "プレゼントを　ほぞんしています\nでんげんを　きらないで　ください",
+    "translation": "Now transmitting to Pokémon Link...\nPlease do not turn off the power to your system."
+  },
+  {
+    "index": 36,
+    "key": "ORAS_Demo_Story_0069_0036",
+    "original": "プレゼントの　ほぞんに\nしっぱい　しました\\c\nゲームカードが　ぬけていないか　かくにんして\nもういちど　おためし　ください",
+    "translation": "Transmission to Pokémon Link failed!\\c\nPlease make sure that your Game Card is properly\ninserted in the system before trying again."
+  },
+  {
+    "index": 37,
+    "key": "ORAS_Demo_Story_0069_0037",
+    "original": "プレゼントの　ほぞんが\nせいじょうに　しゅうりょう　しました",
+    "translation": "Transmission to Pokémon Link successful!"
+  },
+  {
+    "index": 38,
+    "key": "ORAS_Demo_Story_0069_0038",
+    "original": "※　ちゅうい　※\\c\nポケットモンスター\nオメガルビー・アルファサファイアで\\r\nダイナモバッジを　てにいれるまで\\r\nこのポケモンは　いうことを　きいてくれません\\r\nごちゅうい　ください",
+    "translation": "★ Caution! ★\\c\nThis Pokémon will not obey you properly until you have\nproved your worthiness by obtaining the Dynamo Badge\\r\nin Pokémon Omega Ruby or Pokémon Alpha Sapphire."
+  },
+  {
+    "index": 39,
+    "key": "ORAS_Demo_Story_0069_0039",
+    "original": "すでに　プレゼントの　ポケモンを\nうけとっている　ゲームソフトです",
+    "translation": "That game has already received a special Pokémon\nfrom the special demo."
+  },
+  {
+    "index": 40,
+    "key": "ORAS_Demo_Story_0069_0040",
+    "original": "ポケモン Ωルビー",
+    "translation": "Pokémon Omega Ruby"
+  },
+  {
+    "index": 41,
+    "key": "ORAS_Demo_Story_0069_0041",
+    "original": "ポケモン αサファイア",
+    "translation": "Pokémon Alpha Sapphire"
+  },
+  {
+    "index": 42,
+    "key": "ORAS_Demo_Story_0069_0042",
+    "original": "[VAR BD00(0009,0000,0000)]ハガネール[VAR BD01]",
+    "translation": "[VAR BD00(0009,0000,0000)]Steelix[VAR BD01]"
+  },
+  {
+    "index": 43,
+    "key": "ORAS_Demo_Story_0069_0043",
+    "original": "[VAR BD00(0009,0000,0000)]オニゴーリ[VAR BD01]",
+    "translation": "[VAR BD00(0009,0000,0000)]Glalie[VAR BD01]"
+  },
+  {
+    "index": 44,
+    "key": "ORAS_Demo_Story_0069_0044",
+    "original": "[VAR BD00(0009,0000,0000)]モンスターボールセット[VAR BD01]",
+    "translation": "[VAR BD00(0009,0000,0000)]Poké Ball set[VAR BD01]"
+  },
+  {
+    "index": 45,
+    "key": "ORAS_Demo_Story_0069_0045",
+    "original": "[VAR BD00(0009,0000,0000)]ヒールボールセット[VAR BD01]",
+    "translation": "[VAR BD00(0009,0000,0000)]Heal Ball set[VAR BD01]"
+  },
+  {
+    "index": 46,
+    "key": "ORAS_Demo_Story_0069_0046",
+    "original": "[VAR BD00(0009,0000,0000)]ハートのウロコセット[VAR BD01]",
+    "translation": "[VAR BD00(0009,0000,0000)]Heart Scale set[VAR BD01]"
+  },
+  {
+    "index": 47,
+    "key": "ORAS_Demo_Story_0069_0047",
+    "original": "[VAR BD00(0009,0000,0000)]きんのたま[VAR BD01]",
+    "translation": "[VAR BD00(0009,0000,0000)]Nugget[VAR BD01]"
+  },
+  {
+    "index": 48,
+    "key": "ORAS_Demo_Story_0069_0048",
+    "original": "ゲームカードの　にんしきに\nしっぱい　しました\\c\nゲームカードが　ぬけていないか　かくにんして\nもういちど　おためしください",
+    "translation": "Your Game Card was not recognized.\\c\nPlease make sure your Game Card is properly\ninserted in the system before trying again."
+  },
+  {
+    "index": 49,
+    "key": "ORAS_Demo_Story_0069_0049",
+    "original": "たいへんだ！\nきみに　ちょうせんじょうが　とどいた！\\c\nオメガくんの　トレーナーとしての\nじつりょくを　みこんで\\r\nポケモンしょうぶを　いどんできた　みたいだ！",
+    "translation": "My, my!\nIt seems someone has sent you a challenge.\\c\nHe appears to have recognized your skill as a\nTrainer and now wishes to ask you for a battle!"
+  },
+  {
+    "index": 50,
+    "key": "ORAS_Demo_Story_0069_0050",
+    "original": "たいへんだ！　また\nきみに　ちょうせんじょうが　とどいた！\\c\nどうやら　このあいだの　ろうじんとは\nちがう　ひとの　ようだけど……",
+    "translation": "My, my!\nAnother challenger has appeared, hoping to meet you.\\c\nIt seems this is a new challenger, not the elderly\ngentleman from last time."
+  },
+  {
+    "index": 51,
+    "key": "ORAS_Demo_Story_0069_0051",
+    "original": "ポケットモンスター アルファサファイアに\nプレゼントを　おくります",
+    "translation": "Your package will be sent to Pokémon Alpha Sapphire."
+  },
+  {
+    "index": 52,
+    "key": "ORAS_Demo_Story_0069_0052",
+    "original": "ポケットモンスター オメガルビーに\nプレゼントを　おくります",
+    "translation": "Your package will be sent to Pokémon Omega Ruby."
+  },
+  {
+    "index": 53,
+    "key": "ORAS_Demo_Story_0069_0053",
+    "original": "ある　しまで　だれかが\nまいごに　なって　しまった　らしい\\c\nたすけに　いくので\nオメガくんにも　てつだって　ほしいんだ",
+    "translation": "I heard that someone has gotten lost\non a particular island near here.\\c\nOrlando, I trust that I can count on your\nassistance in helping the poor little thing."
+  },
+  {
+    "index": 54,
+    "key": "ORAS_Demo_Story_0069_0054",
+    "original": "プレゼントを　かくにん",
+    "translation": "Check rewards"
+  },
+  {
+    "index": 55,
+    "key": "ORAS_Demo_Story_0069_0055",
+    "original": "せいひんばんに　おくれる\nプレゼントに　ついて\\r\nワンポイント　アドバイス　しようか",
+    "translation": "Perhaps I ought to give you a bit of advice about\nthe rewards you can send to your full game."
+  },
+  {
+    "index": 56,
+    "key": "ORAS_Demo_Story_0069_0056",
+    "original": "きみが　つかまえた　ハガネールを\nせいひんばんに　つれて　いけるよ\\c\nこころづよい　なかま　として\nだいかつやく　してくれる　はずさ",
+    "translation": "You can send the Steelix you\ncaught to your copy of the full game.\\c\nI expect it will be a great ally—\none you can depend on."
+  },
+  {
+    "index": 57,
+    "key": "ORAS_Demo_Story_0069_0057",
+    "original": "きみが　つかまえた　オニゴーリを\nせいひんばんに　つれて　いけるよ\\c\nこころづよい　なかま　として\nだいかつやく　してくれる　はずさ",
+    "translation": "You can send the Glalie you\ncaught to your copy of the full game.\\c\nI expect it will be a great ally—\none you can depend on."
+  },
+  {
+    "index": 58,
+    "key": "ORAS_Demo_Story_0069_0058",
+    "original": "まえに　わたした\nモンスターボール　１０こ　セットを\\r\nせいひんばんに　おくることが　できるよ",
+    "translation": "You can send the set of 10 Poké Balls\nthat I gave you earlier to your full game."
+  },
+  {
+    "index": 59,
+    "key": "ORAS_Demo_Story_0069_0059",
+    "original": "まえに　わたした\nヒールボール　１０こ　セットを\\r\nせいひんばんに　おくることが　できるよ",
+    "translation": "You can send the set of 10 Heal Balls\nthat I gave you earlier to your full game."
+  },
+  {
+    "index": 60,
+    "key": "ORAS_Demo_Story_0069_0060",
+    "original": "まえに　わたした\nハートのウロコ　５まい　セットを\\r\nせいひんばんに　おくることが　できるよ",
+    "translation": "You can send the set of five Heart Scales\nthat I gave you earlier to your full game."
+  },
+  {
+    "index": 61,
+    "key": "ORAS_Demo_Story_0069_0061",
+    "original": "まえに　なぞのおじさん　から\nもらった　きんのたま　を\\r\nせいひんばんに　おくることが　できるよ\\c\nぴかぴか　まるんまるん　とした\nうるわしの　たま……\\c\nフレンドリィショップで\nたかく　かいとって　もらえるからね\\r\nたいせつに　しておくと　いいよ",
+    "translation": "You can send the Nugget that you got\nfrom the rather suspicious gentleman\\r\nto your copy of the full game.\\c\nThose shiny round Nuggets...\nYou can sell them at Poké Marts,\\r\nand they’ll fetch a pretty price.\\c\nHold tight to your Nuggets!"
+  },
+  {
+    "index": 62,
+    "key": "ORAS_Demo_Story_0069_0062",
+    "original": "……すまない　オメガくん\\c\nいまは　おくれる　プレゼントが\nない　みたいだね",
+    "translation": "Ah, I’m sorry, Orlando...\\c\nYou don’t seem to have any rewards\nyet that you can send off, do you?"
+  },
+  {
+    "index": 63,
+    "key": "ORAS_Demo_Story_0069_0063",
+    "original": "ポケモンリンクの　システムを　つかって\nせいひんばんに　プレゼントを　おくります",
+    "translation": "You can use the Pokémon Link system\nto send rewards to the full game."
+  },
+  {
+    "index": 64,
+    "key": "ORAS_Demo_Story_0069_0064",
+    "original": "もどる",
+    "translation": "Cancel"
+  }
+]

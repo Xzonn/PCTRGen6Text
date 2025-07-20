@@ -1,0 +1,137 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Demo_Story_0266_0000",
+    "original": "[VAR 0100(0000)]は\n[VAR BD00(0007,0000,0000)][VAR 0109(0001)][VAR BD01]を　てにいれた！",
+    "translation": "[VAR 0100(0000)]\n获得了[VAR BD00(0007,0000,0000)][VAR 0109(0001)][VAR BD01]！",
+    "context": "2"
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Demo_Story_0266_0001",
+    "original": "[VAR 0100(0000)]は\n[VAR BD00(0007,0000,0000)][VAR 0109(0001)][VAR BD01]を　てにいれた！",
+    "translation": "[VAR 0100(0000)]\n获得了[VAR BD00(0007,0000,0000)][VAR 0109(0001)][VAR BD01]！",
+    "context": "2"
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Demo_Story_0266_0002",
+    "original": "[VAR 0100(0000)]は\n[VAR BD00(0007,0000,0000)][VAR 0109(0001)][VAR BD01]を　てにいれた！",
+    "translation": "[VAR 0100(0000)]\n获得了[VAR BD00(0007,0000,0000)][VAR 0109(0001)][VAR BD01]！",
+    "context": "2"
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Demo_Story_0266_0003",
+    "original": "[VAR 0100(0000)]は　[VAR 0109(0001)]\n「[VAR BD00(0007,0000,0000)][VAR 0107(0002)][VAR BD01]」を　てにいれた！",
+    "translation": "[VAR 0100(0000)]获得了[VAR 0109(0001)][VAR BD00(0007,0000,0000)][VAR 0107(0002)][VAR BD01]！",
+    "context": "2"
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Demo_Story_0266_0004",
+    "original": "[VAR 0100(0000)]は\n[VAR BD00(0007,0000,0000)][VAR 0109(0001)][VAR BD01]を　みつけた！",
+    "translation": "[VAR 0100(0000)]发现了[VAR BD00(0007,0000,0000)][VAR 0109(0001)][VAR BD01]！",
+    "context": "2"
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Demo_Story_0266_0005",
+    "original": "[VAR 0100(0000)]は\n[VAR BD00(0007,0000,0000)][VAR 0109(0001)][VAR BD01]を　みつけた！",
+    "translation": "[VAR 0100(0000)]发现了[VAR BD00(0007,0000,0000)][VAR 0109(0001)][VAR BD01]！",
+    "context": "2"
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Demo_Story_0266_0006",
+    "original": "[VAR 0100(0000)]は　[VAR 0109(0001)]\n「[VAR BD00(0007,0000,0000)][VAR 0107(0002)][VAR BD01]」を　みつけた！",
+    "translation": "[VAR 0100(0000)]发现了[VAR 0109(0001)][VAR BD00(0007,0000,0000)][VAR 0107(0002)][VAR BD01]！",
+    "context": "2"
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Demo_Story_0266_0007",
+    "original": "ざんねん！　[VAR 0109(0000)]は\nいっぱいで　これいじょう　もてない！",
+    "translation": "麻烦了，你的包包已经装不下\n更多的[VAR 0109(0000)]了。",
+    "context": "2"
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Demo_Story_0266_0008",
+    "original": "[VAR 0109(0000)]を　てにいれた！\\c\nざんねん！\nバッグが　いっぱいだ……",
+    "translation": "得到了[VAR 0109(0000)]！\\c\n真遗憾！\n包包已满……",
+    "context": "2"
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Demo_Story_0266_0009",
+    "original": "[VAR 0100(0000)]は　[VAR 0109(0001)]を\n「[VAR BD00(0007,0000,0000)][VAR 0112(0002)]ポケット[VAR BD01]」に　しまった",
+    "translation": "[VAR 0100(0000)]把[VAR 0109(0001)]放入了\n[VAR BD00(0007,0000,0000)][VAR 0112(0002)]口袋[VAR BD01]中。",
+    "context": "2"
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Demo_Story_0266_0010",
+    "trash": true
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Demo_Story_0266_0011",
+    "trash": true
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Demo_Story_0266_0012",
+    "trash": true
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Demo_Story_0266_0013",
+    "trash": true
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Demo_Story_0266_0014",
+    "trash": true
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Demo_Story_0266_0015",
+    "trash": true
+  },
+  {
+    "index": 16,
+    "key": "ORAS_Demo_Story_0266_0016",
+    "trash": true
+  },
+  {
+    "index": 17,
+    "key": "ORAS_Demo_Story_0266_0017",
+    "trash": true
+  },
+  {
+    "index": 18,
+    "key": "ORAS_Demo_Story_0266_0018",
+    "trash": true
+  },
+  {
+    "index": 19,
+    "key": "ORAS_Demo_Story_0266_0019",
+    "trash": true
+  },
+  {
+    "index": 20,
+    "key": "ORAS_Demo_Story_0266_0020",
+    "trash": true
+  },
+  {
+    "index": 21,
+    "key": "ORAS_Demo_Story_0266_0021",
+    "trash": true
+  },
+  {
+    "index": 22,
+    "key": "ORAS_Demo_Story_0266_0022",
+    "trash": true
+  }
+]

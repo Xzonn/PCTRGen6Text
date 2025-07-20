@@ -1,0 +1,112 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Demo_Story_0464_0000",
+    "original": "はい",
+    "translation": " 是 ",
+    "context": "2"
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Demo_Story_0464_0001",
+    "original": "いいえ",
+    "translation": " 否 ",
+    "context": "2"
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Demo_Story_0464_0002",
+    "original": "[VAR 0206(0008,0000)]円",
+    "translation": "$[VAR 0206(0008,0000)]",
+    "context": "2"
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Demo_Story_0464_0003",
+    "original": "ここまでの　かつやくを\nポケモンレポートに　かきこみますか？",
+    "translation": "你想要保存游戏进度吗？",
+    "context": "2"
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Demo_Story_0464_0004",
+    "original": "データを　ほぞん　しています\nでんげんを　きらないでください",
+    "translation": ""
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Demo_Story_0464_0005",
+    "original": "データは　ただしく　ほぞん　されました！",
+    "translation": ""
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Demo_Story_0464_0006",
+    "original": "すでに　べつの　ポケモンレポートが\nかかれていますので\\r\nレポートが　かけません\\c\nくわしくは　とりあつかい\nせつめいしょを　ごらんください",
+    "translation": "因为已经写入了其他的宝可梦记录，\n所以不能再写入。\\c\n详情请查看使用说明书。",
+    "context": "2"
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Demo_Story_0464_0007",
+    "original": "レポートの　きろくに\nしっぱい　しました",
+    "translation": "保存记录失败。",
+    "context": "2"
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Demo_Story_0464_0008",
+    "original": "[VAR 0101(0000)]を　うけとった！",
+    "translation": "获得了\n[VAR 0101(0000)]！",
+    "context": "2"
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Demo_Story_0464_0009",
+    "original": "[VAR 0101(0000)]を　[VAR 010B(0001)]へ\nてんそう　しました！",
+    "translation": "[VAR 0101(0000)]已经被传送到\n[VAR 010B(0001)]里了。",
+    "context": "2"
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Demo_Story_0464_0010",
+    "original": "ホログラムメールを　じゅしんした！",
+    "translation": "全息影像通讯器上出现了\n一条新的消息！",
+    "context": "2"
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Demo_Story_0464_0011",
+    "original": "おかえり　[VAR 0100(0000)]\\c\nあなたも　ポケモンも\nたいへん　だったわね……\\c\nまずは　ゆっくり　おやすみ\\c\n……　……　……\n……　……　……",
+    "translation": "[VAR 0100(0000)]，欢迎回家！\\c\n在路上累不累啊？\\c\n就先休息一下再走吧。",
+    "context": "2"
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Demo_Story_0464_0012",
+    "original": "うん！　あなたも　ポケモンも\nげんき　いっぱい　みたい！\\c\n……えっとね　[VAR 0100(0000)]\\c\nポケモンの　ＨＰが　すくなく　なってきたら\nこまめに　ウチに　かえって　くるのよ\\c\nげんきの　たりない　ときに　かてるほど\nしょうぶの　せかいは　あまく　ないんだから！\\r\n……って　パパも　よく　いってるわ\\c\nじゃあ　あらためて　いってらっしゃい\n[VAR 0100(0000)]\\r\nがんばりすぎずに　がんばってね！",
+    "translation": "瞧，你和你的宝可梦都精神多了！\\c\n每当宝可梦累得筋疲力尽的时候，你都可以\n把它们带回家休息一下。\\c\n一定不要忘了你爸爸一直在\n嘱咐你的那些话哦……\\c\n宝可梦对战在有的时候还是挺残酷的，所以\n每一次对战都一定要做好充足的准备。\\c\n[VAR 0100(0000)]，你一定要注意安全哦！\\c\n想妈妈了就多回来看看吧。\\c\n拼尽全力是件好事，但也不要\n对自己要求过高了！",
+    "context": "2"
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Demo_Story_0464_0013",
+    "original": "まずは　ポケモンを\nかいふく　させましょう",
+    "translation": "先让宝可梦回复一下吧！",
+    "context": "2"
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Demo_Story_0464_0014",
+    "original": "ポケモンの　たいりょく……\nＨＰが　なくなってきたら\\r\nこまめに　ここに　きてくださいね\\c\nすこしでも　とおいところへ\nおでかけに　なるときは\\c\nフレンドリィショップで\nキズぐすりを　かっておくのが\\r\nおすすめです\\c\nそれでは　がんばってください！",
+    "translation": "宝可梦的体力……\n也就是ＨＰ变少了的话，\\r\n请随时来这里回复吧。\\c\n如果要去稍微有点远的地方，\n建议你先去友好商店购买伤药备用。\\c\n那么，请加油吧！",
+    "context": "2"
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Demo_Story_0464_0015",
+    "original": "みんな　げんきに　なりましたよ！\\c\nそれでは　がんばってください！",
+    "translation": "大家都变得精力充沛了哦！\\c\n那么，请加油吧！",
+    "context": "2"
+  }
+]

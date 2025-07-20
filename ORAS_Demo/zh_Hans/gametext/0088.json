@@ -1,0 +1,555 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Demo_Game_0088_0000",
+    "original": "すてきなばしょ",
+    "translation": "美丽的地方",
+    "context": "2"
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Demo_Game_0088_0001",
+    "original": "とおいばしょ",
+    "translation": "遥远的地方",
+    "context": "2"
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Demo_Game_0088_0002",
+    "original": "ポケモンえいが",
+    "translation": "宝可梦电影",
+    "context": "2"
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Demo_Game_0088_0003",
+    "original": "ポケモンえいが１３",
+    "translation": "宝可梦电影１３",
+    "context": "2"
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Demo_Game_0088_0004",
+    "original": "ポケモンえいが１４",
+    "translation": "宝可梦电影１４",
+    "context": "2"
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Demo_Game_0088_0005",
+    "original": "ポケモンえいが１５",
+    "translation": "宝可梦电影１５",
+    "context": "2"
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Demo_Game_0088_0006",
+    "original": "ポケモンえいが１６",
+    "translation": "宝可梦电影１６",
+    "context": "2"
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Demo_Game_0088_0007",
+    "original": "ポケモンえいが１７",
+    "translation": "宝可梦电影１７",
+    "context": "2"
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Demo_Game_0088_0008",
+    "original": "ポケモンえいが１８",
+    "translation": "宝可梦电影１８",
+    "context": "2"
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Demo_Game_0088_0009",
+    "original": "ポケモンセンター",
+    "translation": "宝可梦中心",
+    "context": "2"
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Demo_Game_0088_0010",
+    "original": "ポケモンアニメ",
+    "translation": "宝可梦动画片",
+    "context": "2"
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Demo_Game_0088_0011",
+    "original": "ＰＣトウキョー",
+    "translation": "东京ＰＣ",
+    "context": "2"
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Demo_Game_0088_0012",
+    "original": "ＰＣオーサカ",
+    "translation": "大阪ＰＣ",
+    "context": "2"
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Demo_Game_0088_0013",
+    "original": "ＰＣフクオカ",
+    "translation": "福冈ＰＣ",
+    "context": "2"
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Demo_Game_0088_0014",
+    "original": "ＰＣナゴヤ",
+    "translation": "名古屋ＰＣ",
+    "context": "2"
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Demo_Game_0088_0015",
+    "original": "ＰＣサッポロ",
+    "translation": "札幌ＰＣ",
+    "context": "2"
+  },
+  {
+    "index": 16,
+    "key": "ORAS_Demo_Game_0088_0016",
+    "original": "ＰＣヨコハマ",
+    "translation": "横滨ＰＣ",
+    "context": "2"
+  },
+  {
+    "index": 17,
+    "key": "ORAS_Demo_Game_0088_0017",
+    "original": "ＰＣトウホク",
+    "translation": "东北ＰＣ",
+    "context": "2"
+  },
+  {
+    "index": 18,
+    "key": "ORAS_Demo_Game_0088_0018",
+    "original": "ＰＣトウキョーベイ",
+    "translation": "东京湾ＰＣ",
+    "context": "2"
+  },
+  {
+    "index": 19,
+    "key": "ORAS_Demo_Game_0088_0019",
+    "original": "ポケモンストア",
+    "translation": "宝可梦商店",
+    "context": "2"
+  },
+  {
+    "index": 20,
+    "key": "ORAS_Demo_Game_0088_0020",
+    "original": "WCS",
+    "translation": "WCS",
+    "context": "2"
+  },
+  {
+    "index": 21,
+    "key": "ORAS_Demo_Game_0088_0021",
+    "original": "WCS２０１３",
+    "translation": "WCS２０１３",
+    "context": "2"
+  },
+  {
+    "index": 22,
+    "key": "ORAS_Demo_Game_0088_0022",
+    "original": "WCS２０１４",
+    "translation": "WCS２０１４",
+    "context": "2"
+  },
+  {
+    "index": 23,
+    "key": "ORAS_Demo_Game_0088_0023",
+    "original": "WCS２０１５",
+    "translation": "WCS２０１５",
+    "context": "2"
+  },
+  {
+    "index": 24,
+    "key": "ORAS_Demo_Game_0088_0024",
+    "original": "WCS２０１６",
+    "translation": "WCS２０１６",
+    "context": "2"
+  },
+  {
+    "index": 25,
+    "key": "ORAS_Demo_Game_0088_0025",
+    "original": "WCS２０１７",
+    "translation": "WCS２０１７",
+    "context": "2"
+  },
+  {
+    "index": 26,
+    "key": "ORAS_Demo_Game_0088_0026",
+    "original": "WCS２０１８",
+    "translation": "WCS２０１８",
+    "context": "2"
+  },
+  {
+    "index": 27,
+    "key": "ORAS_Demo_Game_0088_0027",
+    "original": "Ｗｏｒｌｄｓ",
+    "translation": "Ｗｏｒｌｄｓ",
+    "context": "2"
+  },
+  {
+    "index": 28,
+    "key": "ORAS_Demo_Game_0088_0028",
+    "original": "Ｗｏｒｌｄｓ２０１３",
+    "translation": "Ｗｏｒｌｄｓ２０１３",
+    "context": "2"
+  },
+  {
+    "index": 29,
+    "key": "ORAS_Demo_Game_0088_0029",
+    "original": "Ｗｏｒｌｄｓ２０１４",
+    "translation": "Ｗｏｒｌｄｓ２０１４",
+    "context": "2"
+  },
+  {
+    "index": 30,
+    "key": "ORAS_Demo_Game_0088_0030",
+    "original": "Ｗｏｒｌｄｓ２０１５",
+    "translation": "Ｗｏｒｌｄｓ２０１５",
+    "context": "2"
+  },
+  {
+    "index": 31,
+    "key": "ORAS_Demo_Game_0088_0031",
+    "original": "Ｗｏｒｌｄｓ２０１６",
+    "translation": "Ｗｏｒｌｄｓ２０１６",
+    "context": "2"
+  },
+  {
+    "index": 32,
+    "key": "ORAS_Demo_Game_0088_0032",
+    "original": "Ｗｏｒｌｄｓ２０１７",
+    "translation": "Ｗｏｒｌｄｓ２０１７",
+    "context": "2"
+  },
+  {
+    "index": 33,
+    "key": "ORAS_Demo_Game_0088_0033",
+    "original": "Ｗｏｒｌｄｓ２０１８",
+    "translation": "Ｗｏｒｌｄｓ２０１８",
+    "context": "2"
+  },
+  {
+    "index": 34,
+    "key": "ORAS_Demo_Game_0088_0034",
+    "original": "VGE",
+    "translation": "VGE",
+    "context": "2"
+  },
+  {
+    "index": 35,
+    "key": "ORAS_Demo_Game_0088_0035",
+    "original": "VGE２０１３",
+    "translation": "VGE２０１３",
+    "context": "2"
+  },
+  {
+    "index": 36,
+    "key": "ORAS_Demo_Game_0088_0036",
+    "original": "VGE２０１４",
+    "translation": "VGE２０１４",
+    "context": "2"
+  },
+  {
+    "index": 37,
+    "key": "ORAS_Demo_Game_0088_0037",
+    "original": "VGE２０１５",
+    "translation": "VGE２０１５",
+    "context": "2"
+  },
+  {
+    "index": 38,
+    "key": "ORAS_Demo_Game_0088_0038",
+    "original": "VGE２０１６",
+    "translation": "VGE２０１６",
+    "context": "2"
+  },
+  {
+    "index": 39,
+    "key": "ORAS_Demo_Game_0088_0039",
+    "original": "VGE２０１７",
+    "translation": "VGE２０１７",
+    "context": "2"
+  },
+  {
+    "index": 40,
+    "key": "ORAS_Demo_Game_0088_0040",
+    "original": "VGE２０１８",
+    "translation": "VGE２０１８",
+    "context": "2"
+  },
+  {
+    "index": 41,
+    "key": "ORAS_Demo_Game_0088_0041",
+    "original": "ポケモンイベント",
+    "translation": "宝可梦活动",
+    "context": "2"
+  },
+  {
+    "index": 42,
+    "key": "ORAS_Demo_Game_0088_0042",
+    "original": "バトルたいかい",
+    "translation": "对战大赛",
+    "context": "2"
+  },
+  {
+    "index": 43,
+    "key": "ORAS_Demo_Game_0088_0043",
+    "original": "ゲームイベント",
+    "translation": "游戏活动",
+    "context": "2"
+  },
+  {
+    "index": 44,
+    "key": "ORAS_Demo_Game_0088_0044",
+    "original": "だいすきクラブ",
+    "translation": "发烧友俱乐部",
+    "context": "2"
+  },
+  {
+    "index": 45,
+    "key": "ORAS_Demo_Game_0088_0045",
+    "original": "ポケモンばんぐみ",
+    "translation": "宝可梦节目",
+    "context": "2"
+  },
+  {
+    "index": 46,
+    "key": "ORAS_Demo_Game_0088_0046",
+    "original": "コンサート",
+    "translation": "音乐会",
+    "context": "2"
+  },
+  {
+    "index": 47,
+    "key": "ORAS_Demo_Game_0088_0047",
+    "original": "オンラインプレゼント",
+    "translation": "在线礼物",
+    "context": "2"
+  },
+  {
+    "index": 48,
+    "key": "ORAS_Demo_Game_0088_0048",
+    "original": "PGL",
+    "translation": "PGL",
+    "context": "2"
+  },
+  {
+    "index": 49,
+    "key": "ORAS_Demo_Game_0088_0049",
+    "original": "ポケモンイベント１３",
+    "translation": "宝可梦活动１３",
+    "context": "2"
+  },
+  {
+    "index": 50,
+    "key": "ORAS_Demo_Game_0088_0050",
+    "original": "ポケモンイベント１４",
+    "translation": "宝可梦活动１４",
+    "context": "2"
+  },
+  {
+    "index": 51,
+    "key": "ORAS_Demo_Game_0088_0051",
+    "original": "ポケモンイベント１５",
+    "translation": "宝可梦活动１５",
+    "context": "2"
+  },
+  {
+    "index": 52,
+    "key": "ORAS_Demo_Game_0088_0052",
+    "original": "ポケモンイベント１６",
+    "translation": "宝可梦活动１６",
+    "context": "2"
+  },
+  {
+    "index": 53,
+    "key": "ORAS_Demo_Game_0088_0053",
+    "original": "ポケモンイベント１７",
+    "translation": "宝可梦活动１７",
+    "context": "2"
+  },
+  {
+    "index": 54,
+    "key": "ORAS_Demo_Game_0088_0054",
+    "original": "ポケモンイベント１８",
+    "translation": "宝可梦活动１８",
+    "context": "2"
+  },
+  {
+    "index": 55,
+    "key": "ORAS_Demo_Game_0088_0055",
+    "original": "ポケモンフェスタ",
+    "translation": "宝可梦庆典",
+    "context": "2"
+  },
+  {
+    "index": 56,
+    "key": "ORAS_Demo_Game_0088_0056",
+    "original": "ポケモンフェスタ１３",
+    "translation": "宝可梦庆典１３",
+    "context": "2"
+  },
+  {
+    "index": 57,
+    "key": "ORAS_Demo_Game_0088_0057",
+    "original": "ポケモンフェスタ１４",
+    "translation": "宝可梦庆典１４",
+    "context": "2"
+  },
+  {
+    "index": 58,
+    "key": "ORAS_Demo_Game_0088_0058",
+    "original": "ポケモンフェスタ１５",
+    "translation": "宝可梦庆典１５",
+    "context": "2"
+  },
+  {
+    "index": 59,
+    "key": "ORAS_Demo_Game_0088_0059",
+    "original": "ポケモンフェスタ１６",
+    "translation": "宝可梦庆典１６",
+    "context": "2"
+  },
+  {
+    "index": 60,
+    "key": "ORAS_Demo_Game_0088_0060",
+    "original": "ポケモンフェスタ１７",
+    "translation": "宝可梦庆典１７",
+    "context": "2"
+  },
+  {
+    "index": 61,
+    "key": "ORAS_Demo_Game_0088_0061",
+    "original": "ポケモンフェスタ１８",
+    "translation": "宝可梦庆典１８",
+    "context": "2"
+  },
+  {
+    "index": 62,
+    "key": "ORAS_Demo_Game_0088_0062",
+    "original": "ポケパーク",
+    "translation": "宝可公园",
+    "context": "2"
+  },
+  {
+    "index": 63,
+    "key": "ORAS_Demo_Game_0088_0063",
+    "original": "ポケパーク１３",
+    "translation": "宝可公园１３",
+    "context": "2"
+  },
+  {
+    "index": 64,
+    "key": "ORAS_Demo_Game_0088_0064",
+    "original": "ポケパーク１４",
+    "translation": "宝可公园１４",
+    "context": "2"
+  },
+  {
+    "index": 65,
+    "key": "ORAS_Demo_Game_0088_0065",
+    "original": "ポケパーク１５",
+    "translation": "宝可公园１５",
+    "context": "2"
+  },
+  {
+    "index": 66,
+    "key": "ORAS_Demo_Game_0088_0066",
+    "original": "ポケパーク１６",
+    "translation": "宝可公园１６",
+    "context": "2"
+  },
+  {
+    "index": 67,
+    "key": "ORAS_Demo_Game_0088_0067",
+    "original": "ポケパーク１７",
+    "translation": "宝可公园１７",
+    "context": "2"
+  },
+  {
+    "index": 68,
+    "key": "ORAS_Demo_Game_0088_0068",
+    "original": "ポケパーク１８",
+    "translation": "宝可公园１８",
+    "context": "2"
+  },
+  {
+    "index": 69,
+    "key": "ORAS_Demo_Game_0088_0069",
+    "original": "イベントかいじょう",
+    "translation": "活动会场",
+    "context": "2"
+  },
+  {
+    "index": 70,
+    "key": "ORAS_Demo_Game_0088_0070",
+    "original": "ゲームフリーク",
+    "translation": "GAME FREAK",
+    "context": "2"
+  },
+  {
+    "index": 71,
+    "key": "ORAS_Demo_Game_0088_0071",
+    "original": "スタジアム",
+    "translation": "竞技场",
+    "context": "2"
+  },
+  {
+    "index": 72,
+    "key": "ORAS_Demo_Game_0088_0072",
+    "original": "VGC",
+    "translation": "VGC",
+    "context": "2"
+  },
+  {
+    "index": 73,
+    "key": "ORAS_Demo_Game_0088_0073",
+    "original": "VGC２０１３",
+    "translation": "VGC２０１３",
+    "context": "2"
+  },
+  {
+    "index": 74,
+    "key": "ORAS_Demo_Game_0088_0074",
+    "original": "VGC２０１４",
+    "translation": "VGC２０１４",
+    "context": "2"
+  },
+  {
+    "index": 75,
+    "key": "ORAS_Demo_Game_0088_0075",
+    "original": "VGC２０１５",
+    "translation": "VGC２０１５",
+    "context": "2"
+  },
+  {
+    "index": 76,
+    "key": "ORAS_Demo_Game_0088_0076",
+    "original": "VGC２０１６",
+    "translation": "VGC２０１６",
+    "context": "2"
+  },
+  {
+    "index": 77,
+    "key": "ORAS_Demo_Game_0088_0077",
+    "original": "VGC２０１７",
+    "translation": "VGC２０１７",
+    "context": "2"
+  },
+  {
+    "index": 78,
+    "key": "ORAS_Demo_Game_0088_0078",
+    "original": "VGC２０１８",
+    "translation": "VGC２０１８",
+    "context": "2"
+  }
+]

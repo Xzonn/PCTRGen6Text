@@ -1,0 +1,205 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Demo_Game_0039_0000",
+    "original": "あなたの　なまえは？",
+    "translation": "你的名字是？",
+    "context": "1"
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Demo_Game_0039_0001",
+    "original": "[VAR 0101(0000)]の　なまえは？",
+    "translation": "[VAR 0101(0000)]的名字是？",
+    "context": "1"
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Demo_Game_0039_0002",
+    "original": "ボックスの　なまえは？",
+    "translation": "盒子的名字是？",
+    "context": "1"
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Demo_Game_0039_0003",
+    "original": "みんなへの　あいさつは？",
+    "translation": "给大家的问候语是？",
+    "context": "1"
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Demo_Game_0039_0004",
+    "original": "あなたの　ニックネームは？",
+    "translation": "你的昵称是？",
+    "context": "1"
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Demo_Game_0039_0005",
+    "original": "こうかんする　あいてへ　つたえたい\nひとこと　メッセージは？",
+    "translation": "想要给交换的对方转达的一句话是？",
+    "context": "1"
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Demo_Game_0039_0006",
+    "original": "さがしたい　ポケモンは？",
+    "translation": "想要寻找的宝可梦是？",
+    "context": "1"
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Demo_Game_0039_0007",
+    "original": "ハッピーな　ことは？",
+    "translation": "开心的事是？",
+    "context": "1"
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Demo_Game_0039_0008",
+    "original": "あなたの　こたえは？",
+    "translation": "你的回答是？",
+    "context": "1"
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Demo_Game_0039_0009",
+    "original": "なにに　しますか？",
+    "translation": "要选择哪个？",
+    "context": "1"
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Demo_Game_0039_0010",
+    "original": "うれしい　ときの　ことばは？",
+    "translation": "高兴时的话是？",
+    "context": "1"
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Demo_Game_0039_0011",
+    "original": "はげます　ときの　ことばは？",
+    "translation": "鼓励时的话是？",
+    "context": "1"
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Demo_Game_0039_0012",
+    "original": "みんなへ　ひとこと！",
+    "translation": "给大家的一句话！",
+    "context": "1"
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Demo_Game_0039_0013",
+    "original": "なんて　かく？",
+    "translation": "写的什么？",
+    "context": "1"
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Demo_Game_0039_0014",
+    "original": "その　もじは\nにゅうりょく　できません",
+    "translation": "这个文字无法输入。",
+    "context": "1"
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Demo_Game_0039_0015",
+    "original": "にゅうりょく　できる　すうじは\n５もじ　までです",
+    "translation": "可输入的数字最多５个。",
+    "context": "1"
+  },
+  {
+    "index": 16,
+    "key": "ORAS_Demo_Game_0039_0016",
+    "original": "その　なまえは\nにゅうりょく　できません",
+    "translation": "这个名字无法输入。",
+    "context": "1"
+  },
+  {
+    "index": 17,
+    "key": "ORAS_Demo_Game_0039_0017",
+    "original": "ニックネームを\nにゅうりょく　してください",
+    "translation": "请输入昵称。",
+    "context": "1"
+  },
+  {
+    "index": 18,
+    "key": "ORAS_Demo_Game_0039_0018",
+    "original": "なまえを\nにゅうりょく　してください",
+    "translation": "请输入名字。",
+    "context": "1"
+  },
+  {
+    "index": 19,
+    "key": "ORAS_Demo_Game_0039_0019",
+    "original": "なにか　こたえを　いれてください！",
+    "translation": "请输入一个答案！",
+    "context": "1"
+  },
+  {
+    "index": 20,
+    "key": "ORAS_Demo_Game_0039_0020",
+    "original": "けす",
+    "translation": "删除",
+    "context": "1"
+  },
+  {
+    "index": 21,
+    "key": "ORAS_Demo_Game_0039_0021",
+    "original": "おわり",
+    "translation": "结束",
+    "context": "1"
+  },
+  {
+    "index": 22,
+    "key": "ORAS_Demo_Game_0039_0022",
+    "original": "Space",
+    "translation": "Space",
+    "context": "1"
+  },
+  {
+    "index": 23,
+    "key": "ORAS_Demo_Game_0039_0023",
+    "original": "Delete",
+    "translation": "Delete",
+    "context": "1"
+  },
+  {
+    "index": 24,
+    "key": "ORAS_Demo_Game_0039_0024",
+    "original": "[VAR FF00(0002)]♂[VAR FF00(0000)]",
+    "translation": "[VAR FF00(0002)]♂[VAR FF00(0000)]",
+    "context": "1"
+  },
+  {
+    "index": 25,
+    "key": "ORAS_Demo_Game_0039_0025",
+    "original": "[VAR FF00(0001)]♀[VAR FF00(0000)]",
+    "translation": "[VAR FF00(0001)]♀[VAR FF00(0000)]",
+    "context": "1"
+  },
+  {
+    "index": 26,
+    "key": "ORAS_Demo_Game_0039_0026",
+    "original": "[VAR 0101(0000)]",
+    "translation": "[VAR 0101(0000)]",
+    "trash": true
+  },
+  {
+    "index": 27,
+    "key": "ORAS_Demo_Game_0039_0027",
+    "original": "ほしい　ポケモンは？",
+    "translation": "想要的宝可梦是？",
+    "context": "1"
+  },
+  {
+    "index": 28,
+    "key": "ORAS_Demo_Game_0039_0028",
+    "original": "にゅうりょくした　もじは　つうしんで\nほかのひとに　おくられることが　あります",
+    "translation": "输入的文字可能会通过连接发送给其他人。",
+    "context": "1"
+  }
+]

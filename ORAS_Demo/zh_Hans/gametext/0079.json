@@ -1,0 +1,437 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Demo_Game_0079_0000",
+    "original": "ずかんNo.",
+    "translation": "图鉴No.",
+    "context": "2"
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Demo_Game_0079_0001",
+    "original": "[VAR 0202(0000)]",
+    "translation": "[VAR 0202(0000)]",
+    "trash": true
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Demo_Game_0079_0002",
+    "original": "なまえ",
+    "translation": "名字",
+    "context": "2"
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Demo_Game_0079_0003",
+    "original": "タイプ",
+    "translation": "属性",
+    "context": "2"
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Demo_Game_0079_0004",
+    "original": "[VAR FF00(0002)]♂[VAR FF00(0000)]",
+    "translation": "[VAR FF00(0002)]♂[VAR FF00(0000)]",
+    "context": "2"
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Demo_Game_0079_0005",
+    "original": "[VAR FF00(0001)]♀[VAR FF00(0000)]",
+    "translation": "[VAR FF00(0001)]♀[VAR FF00(0000)]",
+    "context": "2"
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Demo_Game_0079_0006",
+    "trash": true
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Demo_Game_0079_0007",
+    "original": "－",
+    "translation": "－",
+    "context": "2"
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Demo_Game_0079_0008",
+    "original": "おや",
+    "translation": "初训家",
+    "context": "2"
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Demo_Game_0079_0009",
+    "original": "IDNo.",
+    "translation": "IDNo.",
+    "context": "2"
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Demo_Game_0079_0010",
+    "original": "げんざいのけいけんち",
+    "translation": "现在的经验值",
+    "context": "2"
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Demo_Game_0079_0011",
+    "original": "[VAR 0206(0000,0000)]",
+    "translation": "[VAR 0206(0000,0000)]",
+    "trash": true
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Demo_Game_0079_0012",
+    "original": "つぎのレベルまで",
+    "translation": "距离下一等级",
+    "context": "2"
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Demo_Game_0079_0013",
+    "original": "あと",
+    "translation": "还有",
+    "context": "2"
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Demo_Game_0079_0014",
+    "original": "[VAR 0206(0000,0000)]",
+    "translation": "[VAR 0206(0000,0000)]",
+    "trash": true
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Demo_Game_0079_0015",
+    "original": "HP",
+    "translation": "HP",
+    "context": "2"
+  },
+  {
+    "index": 16,
+    "key": "ORAS_Demo_Game_0079_0016",
+    "original": "[VAR 0202(0000)]",
+    "translation": "[VAR 0202(0000)]",
+    "trash": true
+  },
+  {
+    "index": 17,
+    "key": "ORAS_Demo_Game_0079_0017",
+    "original": "[VAR 0202(0000)]",
+    "translation": "[VAR 0202(0000)]",
+    "trash": true
+  },
+  {
+    "index": 18,
+    "key": "ORAS_Demo_Game_0079_0018",
+    "original": "こうげき",
+    "translation": "攻击",
+    "context": "2"
+  },
+  {
+    "index": 19,
+    "key": "ORAS_Demo_Game_0079_0019",
+    "original": "[VAR 0202(0000)]",
+    "translation": "[VAR 0202(0000)]",
+    "trash": true
+  },
+  {
+    "index": 20,
+    "key": "ORAS_Demo_Game_0079_0020",
+    "original": "ぼうぎょ",
+    "translation": "防御",
+    "context": "2"
+  },
+  {
+    "index": 21,
+    "key": "ORAS_Demo_Game_0079_0021",
+    "original": "[VAR 0202(0000)]",
+    "translation": "[VAR 0202(0000)]",
+    "trash": true
+  },
+  {
+    "index": 22,
+    "key": "ORAS_Demo_Game_0079_0022",
+    "original": "とくこう",
+    "translation": "特攻",
+    "context": "2"
+  },
+  {
+    "index": 23,
+    "key": "ORAS_Demo_Game_0079_0023",
+    "original": "[VAR 0202(0000)]",
+    "translation": "[VAR 0202(0000)]",
+    "trash": true
+  },
+  {
+    "index": 24,
+    "key": "ORAS_Demo_Game_0079_0024",
+    "original": "とくぼう",
+    "translation": "特防",
+    "context": "2"
+  },
+  {
+    "index": 25,
+    "key": "ORAS_Demo_Game_0079_0025",
+    "original": "[VAR 0202(0000)]",
+    "translation": "[VAR 0202(0000)]",
+    "trash": true
+  },
+  {
+    "index": 26,
+    "key": "ORAS_Demo_Game_0079_0026",
+    "original": "すばやさ",
+    "translation": "速度",
+    "context": "2"
+  },
+  {
+    "index": 27,
+    "key": "ORAS_Demo_Game_0079_0027",
+    "original": "[VAR 0202(0000)]",
+    "translation": "[VAR 0202(0000)]",
+    "trash": true
+  },
+  {
+    "index": 28,
+    "key": "ORAS_Demo_Game_0079_0028",
+    "trash": true
+  },
+  {
+    "index": 29,
+    "key": "ORAS_Demo_Game_0079_0029",
+    "original": "Lv.",
+    "translation": "Lv.",
+    "context": "2"
+  },
+  {
+    "index": 30,
+    "key": "ORAS_Demo_Game_0079_0030",
+    "original": "[VAR 0202(0000)]",
+    "translation": "[VAR 0202(0000)]",
+    "trash": true
+  },
+  {
+    "index": 31,
+    "key": "ORAS_Demo_Game_0079_0031",
+    "trash": true
+  },
+  {
+    "index": 32,
+    "key": "ORAS_Demo_Game_0079_0032",
+    "original": "PP",
+    "translation": "PP",
+    "context": "2"
+  },
+  {
+    "index": 33,
+    "key": "ORAS_Demo_Game_0079_0033",
+    "original": "/",
+    "translation": "/",
+    "context": "2"
+  },
+  {
+    "index": 34,
+    "key": "ORAS_Demo_Game_0079_0034",
+    "original": "[VAR 0201(0000)]",
+    "translation": "[VAR 0201(0000)]",
+    "trash": true
+  },
+  {
+    "index": 35,
+    "key": "ORAS_Demo_Game_0079_0035",
+    "original": "[VAR 0201(0000)]",
+    "translation": "[VAR 0201(0000)]",
+    "trash": true
+  },
+  {
+    "index": 36,
+    "key": "ORAS_Demo_Game_0079_0036",
+    "original": "ぶんるい",
+    "translation": "分类",
+    "context": "2"
+  },
+  {
+    "index": 37,
+    "key": "ORAS_Demo_Game_0079_0037",
+    "original": "いりょく",
+    "translation": "威力",
+    "context": "2"
+  },
+  {
+    "index": 38,
+    "key": "ORAS_Demo_Game_0079_0038",
+    "original": "[VAR 0202(0000)]",
+    "translation": "[VAR 0202(0000)]",
+    "trash": true
+  },
+  {
+    "index": 39,
+    "key": "ORAS_Demo_Game_0079_0039",
+    "original": "めいちゅう",
+    "translation": "命中",
+    "context": "2"
+  },
+  {
+    "index": 40,
+    "key": "ORAS_Demo_Game_0079_0040",
+    "original": "[VAR 0202(0000)]",
+    "translation": "[VAR 0202(0000)]",
+    "trash": true
+  },
+  {
+    "index": 41,
+    "key": "ORAS_Demo_Game_0079_0041",
+    "trash": true
+  },
+  {
+    "index": 42,
+    "key": "ORAS_Demo_Game_0079_0042",
+    "original": "[VAR 0201(0000)]",
+    "translation": "[VAR 0201(0000)]",
+    "trash": true
+  },
+  {
+    "index": 43,
+    "key": "ORAS_Demo_Game_0079_0043",
+    "original": "こ",
+    "translation": "个",
+    "context": "2"
+  },
+  {
+    "index": 44,
+    "key": "ORAS_Demo_Game_0079_0044",
+    "original": "[VAR 0102(0000)]",
+    "translation": "[VAR 0102(0000)]",
+    "trash": true
+  },
+  {
+    "index": 45,
+    "key": "ORAS_Demo_Game_0079_0045",
+    "original": "[VAR 0101(0000)]",
+    "translation": "[VAR 0101(0000)]",
+    "trash": true
+  },
+  {
+    "index": 46,
+    "key": "ORAS_Demo_Game_0079_0046",
+    "original": "[VAR 0109(0000)]",
+    "translation": "[VAR 0109(0000)]",
+    "trash": true
+  },
+  {
+    "index": 47,
+    "key": "ORAS_Demo_Game_0079_0047",
+    "original": "[VAR 0100(0000)]",
+    "translation": "[VAR 0100(0000)]",
+    "trash": true
+  },
+  {
+    "index": 48,
+    "key": "ORAS_Demo_Game_0079_0048",
+    "original": "[VAR 0204(0000,0000)]",
+    "translation": "[VAR 0204(0000,0000)]",
+    "trash": true
+  },
+  {
+    "index": 49,
+    "key": "ORAS_Demo_Game_0079_0049",
+    "original": "[VAR 0106(0000)]",
+    "translation": "[VAR 0106(0000)]",
+    "trash": true
+  },
+  {
+    "index": 50,
+    "key": "ORAS_Demo_Game_0079_0050",
+    "original": "[VAR 0107(0000)]",
+    "translation": "[VAR 0107(0000)]",
+    "trash": true
+  },
+  {
+    "index": 51,
+    "key": "ORAS_Demo_Game_0079_0051",
+    "original": "???",
+    "translation": "???",
+    "context": "2"
+  },
+  {
+    "index": 52,
+    "key": "ORAS_Demo_Game_0079_0052",
+    "original": "わざの　ならびかえが　できます",
+    "translation": "可以更改招式的排序。",
+    "context": "2"
+  },
+  {
+    "index": 53,
+    "key": "ORAS_Demo_Game_0079_0053",
+    "original": "どこに　いどうする？",
+    "translation": "要移动到哪里呢？",
+    "context": "2"
+  },
+  {
+    "index": 54,
+    "key": "ORAS_Demo_Game_0079_0054",
+    "trash": true
+  },
+  {
+    "index": 55,
+    "key": "ORAS_Demo_Game_0079_0055",
+    "trash": true
+  },
+  {
+    "index": 56,
+    "key": "ORAS_Demo_Game_0079_0056",
+    "trash": true
+  },
+  {
+    "index": 57,
+    "key": "ORAS_Demo_Game_0079_0057",
+    "trash": true
+  },
+  {
+    "index": 58,
+    "key": "ORAS_Demo_Game_0079_0058",
+    "trash": true
+  },
+  {
+    "index": 59,
+    "key": "ORAS_Demo_Game_0079_0059",
+    "trash": true
+  },
+  {
+    "index": 60,
+    "key": "ORAS_Demo_Game_0079_0060",
+    "original": "こうか",
+    "translation": "效果",
+    "context": "2"
+  },
+  {
+    "index": 61,
+    "key": "ORAS_Demo_Game_0079_0061",
+    "original": "アピール",
+    "translation": "表演点数",
+    "context": "2"
+  },
+  {
+    "index": 62,
+    "key": "ORAS_Demo_Game_0079_0062",
+    "original": "ぼうがい",
+    "translation": "妨害点数",
+    "context": "2"
+  },
+  {
+    "index": 63,
+    "key": "ORAS_Demo_Game_0079_0063",
+    "original": "わざをみる",
+    "translation": "查看招式",
+    "context": "2"
+  },
+  {
+    "index": 64,
+    "key": "ORAS_Demo_Game_0079_0064",
+    "original": "リボンをみる",
+    "translation": "查看奖章",
+    "context": "2"
+  }
+]

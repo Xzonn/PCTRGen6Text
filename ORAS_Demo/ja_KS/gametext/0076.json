@@ -1,0 +1,601 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Demo_Game_0076_0000",
+    "original": "ポロックケース",
+    "translation": "ポロックケース"
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Demo_Game_0076_0001",
+    "original": "きのみブレンダー",
+    "translation": "きのみブレンダー"
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Demo_Game_0076_0002",
+    "original": "ポロックを　あげる",
+    "translation": "ポロックを　あげる"
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Demo_Game_0076_0003",
+    "original": "あげる",
+    "translation": "あげる"
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Demo_Game_0076_0004",
+    "original": "ポロックを　つくる",
+    "translation": "ポロックを　つくる"
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Demo_Game_0076_0005",
+    "original": "つくる",
+    "translation": "つくる"
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Demo_Game_0076_0006",
+    "trash": true
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Demo_Game_0076_0007",
+    "original": "いろ",
+    "translation": "いろ"
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Demo_Game_0076_0008",
+    "original": "[VAR 0202(0000)]",
+    "translation": "[VAR 0202(0000)]",
+    "trash": true
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Demo_Game_0076_0009",
+    "original": "[VAR 0102(0000)]",
+    "translation": "[VAR 0102(0000)]",
+    "trash": true
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Demo_Game_0076_0010",
+    "original": "[VAR 0107(0000)]",
+    "translation": "[VAR 0107(0000)]",
+    "trash": true
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Demo_Game_0076_0011",
+    "original": "どのポケモンに　あげますか？",
+    "translation": "どのポケモンに　あげますか？"
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Demo_Game_0076_0012",
+    "original": "[VAR 0102(0000)]に　ポロックを　あげた！",
+    "translation": "[VAR 0102(0000)]に　ポロックを　あげた！"
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Demo_Game_0076_0013",
+    "original": "しぼりこむ　いろを　えらんでください",
+    "translation": "しぼりこむ　色を選んでください"
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Demo_Game_0076_0014",
+    "original": "ポロックを　えらんでください",
+    "translation": "ポロックを　選んでください"
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Demo_Game_0076_0015",
+    "original": "ポロックを　どうしますか？",
+    "translation": "ポロックを　どうしますか？"
+  },
+  {
+    "index": 16,
+    "key": "ORAS_Demo_Game_0076_0016",
+    "original": "まぜる　きのみを　えらんでください",
+    "translation": "まぜる　きのみを　選んでください"
+  },
+  {
+    "index": 17,
+    "key": "ORAS_Demo_Game_0076_0017",
+    "trash": true
+  },
+  {
+    "index": 18,
+    "key": "ORAS_Demo_Game_0076_0018",
+    "original": "[VAR 01A3(0000)]が\n[VAR 0200(0001)]コ　できた！[VAR BE05(0000)][VAR BE05(0001)]\\c",
+    "translation": "[VAR 01A3(0000)]が\n[VAR 0200(0001)]個　できた！[VAR BE05(0000)][VAR BE05(0001)]\\c"
+  },
+  {
+    "index": 19,
+    "key": "ORAS_Demo_Game_0076_0019",
+    "original": "[VAR 0102(0000)]に　ポロックをあげますか？",
+    "translation": "[VAR 0102(0000)]に　ポロックをあげますか？"
+  },
+  {
+    "index": 20,
+    "key": "ORAS_Demo_Game_0076_0020",
+    "original": "タマゴは　たべられません！",
+    "translation": "タマゴは　たべられません！"
+  },
+  {
+    "index": 21,
+    "key": "ORAS_Demo_Game_0076_0021",
+    "original": "どのポケモンに　あげますか？",
+    "translation": "どのポケモンに　あげますか？"
+  },
+  {
+    "index": 22,
+    "key": "ORAS_Demo_Game_0076_0022",
+    "original": "４つ　までしか　いれられません！",
+    "translation": "４つ　までしか　いれられません！"
+  },
+  {
+    "index": 23,
+    "key": "ORAS_Demo_Game_0076_0023",
+    "original": "あか　で　しぼりこみました",
+    "translation": "あか　で　しぼりこみました"
+  },
+  {
+    "index": 24,
+    "key": "ORAS_Demo_Game_0076_0024",
+    "original": "あお　で　しぼりこみました",
+    "translation": "あお　で　しぼりこみました"
+  },
+  {
+    "index": 25,
+    "key": "ORAS_Demo_Game_0076_0025",
+    "original": "ももいろ　で　しぼりこみました",
+    "translation": "ももいろ　で　しぼりこみました"
+  },
+  {
+    "index": 26,
+    "key": "ORAS_Demo_Game_0076_0026",
+    "original": "みどり　で　しぼりこみました",
+    "translation": "みどり　で　しぼりこみました"
+  },
+  {
+    "index": 27,
+    "key": "ORAS_Demo_Game_0076_0027",
+    "original": "きいろ　で　しぼりこみました",
+    "translation": "きいろ　で　しぼりこみました"
+  },
+  {
+    "index": 28,
+    "key": "ORAS_Demo_Game_0076_0028",
+    "original": "ブレンドスタート",
+    "translation": "ブレンドスタート"
+  },
+  {
+    "index": 29,
+    "key": "ORAS_Demo_Game_0076_0029",
+    "original": "きのみを　もどす",
+    "translation": "きのみを　もどす"
+  },
+  {
+    "index": 30,
+    "key": "ORAS_Demo_Game_0076_0030",
+    "original": "ポケモンにあげる",
+    "translation": "ポケモンにあげる"
+  },
+  {
+    "index": 31,
+    "key": "ORAS_Demo_Game_0076_0031",
+    "original": "やめる",
+    "translation": "やめる"
+  },
+  {
+    "index": 32,
+    "key": "ORAS_Demo_Game_0076_0032",
+    "original": "はい",
+    "translation": "はい"
+  },
+  {
+    "index": 33,
+    "key": "ORAS_Demo_Game_0076_0033",
+    "original": "いいえ",
+    "translation": "いいえ"
+  },
+  {
+    "index": 34,
+    "key": "ORAS_Demo_Game_0076_0034",
+    "original": "ぜんぶ",
+    "translation": "ぜんぶ"
+  },
+  {
+    "index": 35,
+    "key": "ORAS_Demo_Game_0076_0035",
+    "original": "あか",
+    "translation": "あか"
+  },
+  {
+    "index": 36,
+    "key": "ORAS_Demo_Game_0076_0036",
+    "original": "あお",
+    "translation": "あお"
+  },
+  {
+    "index": 37,
+    "key": "ORAS_Demo_Game_0076_0037",
+    "original": "ももいろ",
+    "translation": "ももいろ"
+  },
+  {
+    "index": 38,
+    "key": "ORAS_Demo_Game_0076_0038",
+    "original": "みどり",
+    "translation": "みどり"
+  },
+  {
+    "index": 39,
+    "key": "ORAS_Demo_Game_0076_0039",
+    "original": "きいろ",
+    "translation": "きいろ"
+  },
+  {
+    "index": 40,
+    "key": "ORAS_Demo_Game_0076_0040",
+    "trash": true
+  },
+  {
+    "index": 41,
+    "key": "ORAS_Demo_Game_0076_0041",
+    "trash": true
+  },
+  {
+    "index": 42,
+    "key": "ORAS_Demo_Game_0076_0042",
+    "trash": true
+  },
+  {
+    "index": 43,
+    "key": "ORAS_Demo_Game_0076_0043",
+    "trash": true
+  },
+  {
+    "index": 44,
+    "key": "ORAS_Demo_Game_0076_0044",
+    "trash": true
+  },
+  {
+    "index": 45,
+    "key": "ORAS_Demo_Game_0076_0045",
+    "trash": true
+  },
+  {
+    "index": 46,
+    "key": "ORAS_Demo_Game_0076_0046",
+    "trash": true
+  },
+  {
+    "index": 47,
+    "key": "ORAS_Demo_Game_0076_0047",
+    "trash": true
+  },
+  {
+    "index": 48,
+    "key": "ORAS_Demo_Game_0076_0048",
+    "trash": true
+  },
+  {
+    "index": 49,
+    "key": "ORAS_Demo_Game_0076_0049",
+    "trash": true
+  },
+  {
+    "index": 50,
+    "key": "ORAS_Demo_Game_0076_0050",
+    "trash": true
+  },
+  {
+    "index": 51,
+    "key": "ORAS_Demo_Game_0076_0051",
+    "original": "[VAR 01A3(0000)]",
+    "translation": "[VAR 01A3(0000)]",
+    "trash": true
+  },
+  {
+    "index": 52,
+    "key": "ORAS_Demo_Game_0076_0052",
+    "trash": true
+  },
+  {
+    "index": 53,
+    "key": "ORAS_Demo_Game_0076_0053",
+    "trash": true
+  },
+  {
+    "index": 54,
+    "key": "ORAS_Demo_Game_0076_0054",
+    "trash": true
+  },
+  {
+    "index": 55,
+    "key": "ORAS_Demo_Game_0076_0055",
+    "trash": true
+  },
+  {
+    "index": 56,
+    "key": "ORAS_Demo_Game_0076_0056",
+    "trash": true
+  },
+  {
+    "index": 57,
+    "key": "ORAS_Demo_Game_0076_0057",
+    "trash": true
+  },
+  {
+    "index": 58,
+    "key": "ORAS_Demo_Game_0076_0058",
+    "trash": true
+  },
+  {
+    "index": 59,
+    "key": "ORAS_Demo_Game_0076_0059",
+    "trash": true
+  },
+  {
+    "index": 60,
+    "key": "ORAS_Demo_Game_0076_0060",
+    "trash": true
+  },
+  {
+    "index": 61,
+    "key": "ORAS_Demo_Game_0076_0061",
+    "trash": true
+  },
+  {
+    "index": 62,
+    "key": "ORAS_Demo_Game_0076_0062",
+    "trash": true
+  },
+  {
+    "index": 63,
+    "key": "ORAS_Demo_Game_0076_0063",
+    "trash": true
+  },
+  {
+    "index": 64,
+    "key": "ORAS_Demo_Game_0076_0064",
+    "trash": true
+  },
+  {
+    "index": 65,
+    "key": "ORAS_Demo_Game_0076_0065",
+    "trash": true
+  },
+  {
+    "index": 66,
+    "key": "ORAS_Demo_Game_0076_0066",
+    "trash": true
+  },
+  {
+    "index": 67,
+    "key": "ORAS_Demo_Game_0076_0067",
+    "trash": true
+  },
+  {
+    "index": 68,
+    "key": "ORAS_Demo_Game_0076_0068",
+    "trash": true
+  },
+  {
+    "index": 69,
+    "key": "ORAS_Demo_Game_0076_0069",
+    "trash": true
+  },
+  {
+    "index": 70,
+    "key": "ORAS_Demo_Game_0076_0070",
+    "trash": true
+  },
+  {
+    "index": 71,
+    "key": "ORAS_Demo_Game_0076_0071",
+    "trash": true
+  },
+  {
+    "index": 72,
+    "key": "ORAS_Demo_Game_0076_0072",
+    "trash": true
+  },
+  {
+    "index": 73,
+    "key": "ORAS_Demo_Game_0076_0073",
+    "trash": true
+  },
+  {
+    "index": 74,
+    "key": "ORAS_Demo_Game_0076_0074",
+    "trash": true
+  },
+  {
+    "index": 75,
+    "key": "ORAS_Demo_Game_0076_0075",
+    "original": "アピール",
+    "translation": "アピール"
+  },
+  {
+    "index": 76,
+    "key": "ORAS_Demo_Game_0076_0076",
+    "original": "ぼうがい",
+    "translation": "ぼうがい"
+  },
+  {
+    "index": 77,
+    "key": "ORAS_Demo_Game_0076_0077",
+    "trash": true
+  },
+  {
+    "index": 78,
+    "key": "ORAS_Demo_Game_0076_0078",
+    "trash": true
+  },
+  {
+    "index": 79,
+    "key": "ORAS_Demo_Game_0076_0079",
+    "trash": true
+  },
+  {
+    "index": 80,
+    "key": "ORAS_Demo_Game_0076_0080",
+    "trash": true
+  },
+  {
+    "index": 81,
+    "key": "ORAS_Demo_Game_0076_0081",
+    "trash": true
+  },
+  {
+    "index": 82,
+    "key": "ORAS_Demo_Game_0076_0082",
+    "original": "あかいポロック",
+    "translation": "あかいポロック"
+  },
+  {
+    "index": 83,
+    "key": "ORAS_Demo_Game_0076_0083",
+    "original": "あおいポロック",
+    "translation": "あおいポロック"
+  },
+  {
+    "index": 84,
+    "key": "ORAS_Demo_Game_0076_0084",
+    "original": "ももいろポロック",
+    "translation": "ももいろポロック"
+  },
+  {
+    "index": 85,
+    "key": "ORAS_Demo_Game_0076_0085",
+    "original": "みどりのポロック",
+    "translation": "みどりのポロック"
+  },
+  {
+    "index": 86,
+    "key": "ORAS_Demo_Game_0076_0086",
+    "original": "きいろのポロック",
+    "translation": "きいろのポロック"
+  },
+  {
+    "index": 87,
+    "key": "ORAS_Demo_Game_0076_0087",
+    "original": "にじいろポロック",
+    "translation": "にじいろポロック"
+  },
+  {
+    "index": 88,
+    "key": "ORAS_Demo_Game_0076_0088",
+    "original": "すごいあかいポロック",
+    "translation": "すごいあかいポロック"
+  },
+  {
+    "index": 89,
+    "key": "ORAS_Demo_Game_0076_0089",
+    "original": "すごいあおいポロック",
+    "translation": "すごいあおいポロック"
+  },
+  {
+    "index": 90,
+    "key": "ORAS_Demo_Game_0076_0090",
+    "original": "すごいももいろポロック",
+    "translation": "すごいももいろポロック"
+  },
+  {
+    "index": 91,
+    "key": "ORAS_Demo_Game_0076_0091",
+    "original": "すごいみどりのポロック",
+    "translation": "すごいみどりのポロック"
+  },
+  {
+    "index": 92,
+    "key": "ORAS_Demo_Game_0076_0092",
+    "original": "すごいきいろのポロック",
+    "translation": "すごいきいろのポロック"
+  },
+  {
+    "index": 93,
+    "key": "ORAS_Demo_Game_0076_0093",
+    "original": "すごいにじいろポロック",
+    "translation": "すごいにじいろポロック"
+  },
+  {
+    "index": 94,
+    "key": "ORAS_Demo_Game_0076_0094",
+    "original": "あかいポロック",
+    "translation": "あかいポロック"
+  },
+  {
+    "index": 95,
+    "key": "ORAS_Demo_Game_0076_0095",
+    "original": "あおいポロック",
+    "translation": "あおいポロック"
+  },
+  {
+    "index": 96,
+    "key": "ORAS_Demo_Game_0076_0096",
+    "original": "ももいろポロック",
+    "translation": "ももいろポロック"
+  },
+  {
+    "index": 97,
+    "key": "ORAS_Demo_Game_0076_0097",
+    "original": "みどりのポロック",
+    "translation": "みどりのポロック"
+  },
+  {
+    "index": 98,
+    "key": "ORAS_Demo_Game_0076_0098",
+    "original": "きいろのポロック",
+    "translation": "きいろのポロック"
+  },
+  {
+    "index": 99,
+    "key": "ORAS_Demo_Game_0076_0099",
+    "original": "にじいろポロック",
+    "translation": "にじいろポロック"
+  },
+  {
+    "index": 100,
+    "key": "ORAS_Demo_Game_0076_0100",
+    "original": "すごいあかいポロック",
+    "translation": "すごいあかいポロック"
+  },
+  {
+    "index": 101,
+    "key": "ORAS_Demo_Game_0076_0101",
+    "original": "すごいあおいポロック",
+    "translation": "すごいあおいポロック"
+  },
+  {
+    "index": 102,
+    "key": "ORAS_Demo_Game_0076_0102",
+    "original": "すごいももいろポロック",
+    "translation": "すごいももいろポロック"
+  },
+  {
+    "index": 103,
+    "key": "ORAS_Demo_Game_0076_0103",
+    "original": "すごいみどりのポロック",
+    "translation": "すごいみどりのポロック"
+  },
+  {
+    "index": 104,
+    "key": "ORAS_Demo_Game_0076_0104",
+    "original": "すごいきいろのポロック",
+    "translation": "すごいきいろのポロック"
+  },
+  {
+    "index": 105,
+    "key": "ORAS_Demo_Game_0076_0105",
+    "original": "すごいにじいろポロック",
+    "translation": "すごいにじいろポロック"
+  }
+]

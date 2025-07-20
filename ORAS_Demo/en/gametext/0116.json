@@ -1,0 +1,4605 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Demo_Game_0116_0000",
+    "original": "なし",
+    "translation": "???"
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Demo_Game_0116_0001",
+    "original": "マスターボール",
+    "translation": "Master Balls"
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Demo_Game_0116_0002",
+    "original": "ハイパーボール",
+    "translation": "Ultra Balls"
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Demo_Game_0116_0003",
+    "original": "スーパーボール",
+    "translation": "Great Balls"
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Demo_Game_0116_0004",
+    "original": "モンスターボール",
+    "translation": "Poké Balls"
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Demo_Game_0116_0005",
+    "original": "サファリボール",
+    "translation": "Safari Balls"
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Demo_Game_0116_0006",
+    "original": "ネットボール",
+    "translation": "Net Balls"
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Demo_Game_0116_0007",
+    "original": "ダイブボール",
+    "translation": "Dive Balls"
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Demo_Game_0116_0008",
+    "original": "ネストボール",
+    "translation": "Nest Balls"
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Demo_Game_0116_0009",
+    "original": "リピートボール",
+    "translation": "Repeat Balls"
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Demo_Game_0116_0010",
+    "original": "タイマーボール",
+    "translation": "Timer Balls"
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Demo_Game_0116_0011",
+    "original": "ゴージャスボール",
+    "translation": "Luxury Balls"
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Demo_Game_0116_0012",
+    "original": "プレミアボール",
+    "translation": "Premier Balls"
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Demo_Game_0116_0013",
+    "original": "ダークボール",
+    "translation": "Dusk Balls"
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Demo_Game_0116_0014",
+    "original": "ヒールボール",
+    "translation": "Heal Balls"
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Demo_Game_0116_0015",
+    "original": "クイックボール",
+    "translation": "Quick Balls"
+  },
+  {
+    "index": 16,
+    "key": "ORAS_Demo_Game_0116_0016",
+    "original": "プレシャスボール",
+    "translation": "Cherish Balls"
+  },
+  {
+    "index": 17,
+    "key": "ORAS_Demo_Game_0116_0017",
+    "original": "キズぐすり",
+    "translation": "Potions"
+  },
+  {
+    "index": 18,
+    "key": "ORAS_Demo_Game_0116_0018",
+    "original": "どくけし",
+    "translation": "Antidotes"
+  },
+  {
+    "index": 19,
+    "key": "ORAS_Demo_Game_0116_0019",
+    "original": "やけどなおし",
+    "translation": "Burn Heals"
+  },
+  {
+    "index": 20,
+    "key": "ORAS_Demo_Game_0116_0020",
+    "original": "こおりなおし",
+    "translation": "Ice Heals"
+  },
+  {
+    "index": 21,
+    "key": "ORAS_Demo_Game_0116_0021",
+    "original": "ねむけざまし",
+    "translation": "Awakenings"
+  },
+  {
+    "index": 22,
+    "key": "ORAS_Demo_Game_0116_0022",
+    "original": "まひなおし",
+    "translation": "Paralyze Heals"
+  },
+  {
+    "index": 23,
+    "key": "ORAS_Demo_Game_0116_0023",
+    "original": "かいふくのくすり",
+    "translation": "Full Restores"
+  },
+  {
+    "index": 24,
+    "key": "ORAS_Demo_Game_0116_0024",
+    "original": "まんたんのくすり",
+    "translation": "Max Potions"
+  },
+  {
+    "index": 25,
+    "key": "ORAS_Demo_Game_0116_0025",
+    "original": "すごいキズぐすり",
+    "translation": "Hyper Potions"
+  },
+  {
+    "index": 26,
+    "key": "ORAS_Demo_Game_0116_0026",
+    "original": "いいキズぐすり",
+    "translation": "Super Potions"
+  },
+  {
+    "index": 27,
+    "key": "ORAS_Demo_Game_0116_0027",
+    "original": "なんでもなおし",
+    "translation": "Full Heals"
+  },
+  {
+    "index": 28,
+    "key": "ORAS_Demo_Game_0116_0028",
+    "original": "げんきのかけら",
+    "translation": "Revives"
+  },
+  {
+    "index": 29,
+    "key": "ORAS_Demo_Game_0116_0029",
+    "original": "げんきのかたまり",
+    "translation": "Max Revives"
+  },
+  {
+    "index": 30,
+    "key": "ORAS_Demo_Game_0116_0030",
+    "original": "おいしいみず",
+    "translation": "Fresh Waters"
+  },
+  {
+    "index": 31,
+    "key": "ORAS_Demo_Game_0116_0031",
+    "original": "サイコソーダ",
+    "translation": "Soda Pops"
+  },
+  {
+    "index": 32,
+    "key": "ORAS_Demo_Game_0116_0032",
+    "original": "ミックスオレ",
+    "translation": "Lemonades"
+  },
+  {
+    "index": 33,
+    "key": "ORAS_Demo_Game_0116_0033",
+    "original": "モーモーミルク",
+    "translation": "Moomoo Milks"
+  },
+  {
+    "index": 34,
+    "key": "ORAS_Demo_Game_0116_0034",
+    "original": "ちからのこな",
+    "translation": "Energy Powders"
+  },
+  {
+    "index": 35,
+    "key": "ORAS_Demo_Game_0116_0035",
+    "original": "ちからのねっこ",
+    "translation": "Energy Roots"
+  },
+  {
+    "index": 36,
+    "key": "ORAS_Demo_Game_0116_0036",
+    "original": "ばんのうごな",
+    "translation": "Heal Powders"
+  },
+  {
+    "index": 37,
+    "key": "ORAS_Demo_Game_0116_0037",
+    "original": "ふっかつそう",
+    "translation": "Revival Herbs"
+  },
+  {
+    "index": 38,
+    "key": "ORAS_Demo_Game_0116_0038",
+    "original": "ピーピーエイド",
+    "translation": "Ethers"
+  },
+  {
+    "index": 39,
+    "key": "ORAS_Demo_Game_0116_0039",
+    "original": "ピーピーリカバー",
+    "translation": "Max Ethers"
+  },
+  {
+    "index": 40,
+    "key": "ORAS_Demo_Game_0116_0040",
+    "original": "ピーピーエイダー",
+    "translation": "Elixirs"
+  },
+  {
+    "index": 41,
+    "key": "ORAS_Demo_Game_0116_0041",
+    "original": "ピーピーマックス",
+    "translation": "Max Elixirs"
+  },
+  {
+    "index": 42,
+    "key": "ORAS_Demo_Game_0116_0042",
+    "original": "フエンせんべい",
+    "translation": "Lava Cookies"
+  },
+  {
+    "index": 43,
+    "key": "ORAS_Demo_Game_0116_0043",
+    "original": "きのみジュース",
+    "translation": "Berry Juices"
+  },
+  {
+    "index": 44,
+    "key": "ORAS_Demo_Game_0116_0044",
+    "original": "せいなるはい",
+    "translation": "Sacred Ashes"
+  },
+  {
+    "index": 45,
+    "key": "ORAS_Demo_Game_0116_0045",
+    "original": "マックスアップ",
+    "translation": "HP Ups"
+  },
+  {
+    "index": 46,
+    "key": "ORAS_Demo_Game_0116_0046",
+    "original": "タウリン",
+    "translation": "Proteins"
+  },
+  {
+    "index": 47,
+    "key": "ORAS_Demo_Game_0116_0047",
+    "original": "ブロムヘキシン",
+    "translation": "Irons"
+  },
+  {
+    "index": 48,
+    "key": "ORAS_Demo_Game_0116_0048",
+    "original": "インドメタシン",
+    "translation": "Carbos"
+  },
+  {
+    "index": 49,
+    "key": "ORAS_Demo_Game_0116_0049",
+    "original": "リゾチウム",
+    "translation": "Calciums"
+  },
+  {
+    "index": 50,
+    "key": "ORAS_Demo_Game_0116_0050",
+    "original": "ふしぎなアメ",
+    "translation": "Rare Candies"
+  },
+  {
+    "index": 51,
+    "key": "ORAS_Demo_Game_0116_0051",
+    "original": "ポイントアップ",
+    "translation": "PP Ups"
+  },
+  {
+    "index": 52,
+    "key": "ORAS_Demo_Game_0116_0052",
+    "original": "キトサン",
+    "translation": "Zincs"
+  },
+  {
+    "index": 53,
+    "key": "ORAS_Demo_Game_0116_0053",
+    "original": "ポイントマックス",
+    "translation": "PP Maxes"
+  },
+  {
+    "index": 54,
+    "key": "ORAS_Demo_Game_0116_0054",
+    "original": "もりのヨウカン",
+    "translation": "Old Gateaux"
+  },
+  {
+    "index": 55,
+    "key": "ORAS_Demo_Game_0116_0055",
+    "original": "エフェクトガード",
+    "translation": "Guard Specs."
+  },
+  {
+    "index": 56,
+    "key": "ORAS_Demo_Game_0116_0056",
+    "original": "クリティカット",
+    "translation": "Dire Hits"
+  },
+  {
+    "index": 57,
+    "key": "ORAS_Demo_Game_0116_0057",
+    "original": "プラスパワー",
+    "translation": "X Attacks"
+  },
+  {
+    "index": 58,
+    "key": "ORAS_Demo_Game_0116_0058",
+    "original": "ディフェンダー",
+    "translation": "X Defenses"
+  },
+  {
+    "index": 59,
+    "key": "ORAS_Demo_Game_0116_0059",
+    "original": "スピーダー",
+    "translation": "X Speeds"
+  },
+  {
+    "index": 60,
+    "key": "ORAS_Demo_Game_0116_0060",
+    "original": "ヨクアタール",
+    "translation": "X Accuracies"
+  },
+  {
+    "index": 61,
+    "key": "ORAS_Demo_Game_0116_0061",
+    "original": "スペシャルアップ",
+    "translation": "X Sp. Atks"
+  },
+  {
+    "index": 62,
+    "key": "ORAS_Demo_Game_0116_0062",
+    "original": "スペシャルガード",
+    "translation": "X Sp. Defs"
+  },
+  {
+    "index": 63,
+    "key": "ORAS_Demo_Game_0116_0063",
+    "original": "ピッピにんぎょう",
+    "translation": "Poké Dolls"
+  },
+  {
+    "index": 64,
+    "key": "ORAS_Demo_Game_0116_0064",
+    "original": "エネコのシッポ",
+    "translation": "Fluffy Tails"
+  },
+  {
+    "index": 65,
+    "key": "ORAS_Demo_Game_0116_0065",
+    "original": "あおいビードロ",
+    "translation": "Blue Flutes"
+  },
+  {
+    "index": 66,
+    "key": "ORAS_Demo_Game_0116_0066",
+    "original": "きいろビードロ",
+    "translation": "Yellow Flutes"
+  },
+  {
+    "index": 67,
+    "key": "ORAS_Demo_Game_0116_0067",
+    "original": "あかいビードロ",
+    "translation": "Red Flutes"
+  },
+  {
+    "index": 68,
+    "key": "ORAS_Demo_Game_0116_0068",
+    "original": "くろいビードロ",
+    "translation": "Black Flutes"
+  },
+  {
+    "index": 69,
+    "key": "ORAS_Demo_Game_0116_0069",
+    "original": "しろいビードロ",
+    "translation": "White Flutes"
+  },
+  {
+    "index": 70,
+    "key": "ORAS_Demo_Game_0116_0070",
+    "original": "あさせのしお",
+    "translation": "Shoal Salts"
+  },
+  {
+    "index": 71,
+    "key": "ORAS_Demo_Game_0116_0071",
+    "original": "あさせのかいがら",
+    "translation": "Shoal Shells"
+  },
+  {
+    "index": 72,
+    "key": "ORAS_Demo_Game_0116_0072",
+    "original": "あかいかけら",
+    "translation": "Red Shards"
+  },
+  {
+    "index": 73,
+    "key": "ORAS_Demo_Game_0116_0073",
+    "original": "あおいかけら",
+    "translation": "Blue Shards"
+  },
+  {
+    "index": 74,
+    "key": "ORAS_Demo_Game_0116_0074",
+    "original": "きいろいかけら",
+    "translation": "Yellow Shards"
+  },
+  {
+    "index": 75,
+    "key": "ORAS_Demo_Game_0116_0075",
+    "original": "みどりのかけら",
+    "translation": "Green Shards"
+  },
+  {
+    "index": 76,
+    "key": "ORAS_Demo_Game_0116_0076",
+    "original": "シルバースプレー",
+    "translation": "Super Repels"
+  },
+  {
+    "index": 77,
+    "key": "ORAS_Demo_Game_0116_0077",
+    "original": "ゴールドスプレー",
+    "translation": "Max Repels"
+  },
+  {
+    "index": 78,
+    "key": "ORAS_Demo_Game_0116_0078",
+    "original": "あなぬけのヒモ",
+    "translation": "Escape Ropes"
+  },
+  {
+    "index": 79,
+    "key": "ORAS_Demo_Game_0116_0079",
+    "original": "むしよけスプレー",
+    "translation": "Repels"
+  },
+  {
+    "index": 80,
+    "key": "ORAS_Demo_Game_0116_0080",
+    "original": "たいようのいし",
+    "translation": "Sun Stones"
+  },
+  {
+    "index": 81,
+    "key": "ORAS_Demo_Game_0116_0081",
+    "original": "つきのいし",
+    "translation": "Moon Stones"
+  },
+  {
+    "index": 82,
+    "key": "ORAS_Demo_Game_0116_0082",
+    "original": "ほのおのいし",
+    "translation": "Fire Stones"
+  },
+  {
+    "index": 83,
+    "key": "ORAS_Demo_Game_0116_0083",
+    "original": "かみなりのいし",
+    "translation": "Thunder Stones"
+  },
+  {
+    "index": 84,
+    "key": "ORAS_Demo_Game_0116_0084",
+    "original": "みずのいし",
+    "translation": "Water Stones"
+  },
+  {
+    "index": 85,
+    "key": "ORAS_Demo_Game_0116_0085",
+    "original": "リーフのいし",
+    "translation": "Leaf Stones"
+  },
+  {
+    "index": 86,
+    "key": "ORAS_Demo_Game_0116_0086",
+    "original": "ちいさなキノコ",
+    "translation": "Tiny Mushrooms"
+  },
+  {
+    "index": 87,
+    "key": "ORAS_Demo_Game_0116_0087",
+    "original": "おおきなキノコ",
+    "translation": "Big Mushrooms"
+  },
+  {
+    "index": 88,
+    "key": "ORAS_Demo_Game_0116_0088",
+    "original": "しんじゅ",
+    "translation": "Pearls"
+  },
+  {
+    "index": 89,
+    "key": "ORAS_Demo_Game_0116_0089",
+    "original": "おおきなしんじゅ",
+    "translation": "Big Pearls"
+  },
+  {
+    "index": 90,
+    "key": "ORAS_Demo_Game_0116_0090",
+    "original": "ほしのすな",
+    "translation": "Stardusts"
+  },
+  {
+    "index": 91,
+    "key": "ORAS_Demo_Game_0116_0091",
+    "original": "ほしのかけら",
+    "translation": "Star Pieces"
+  },
+  {
+    "index": 92,
+    "key": "ORAS_Demo_Game_0116_0092",
+    "original": "きんのたま",
+    "translation": "Nuggets"
+  },
+  {
+    "index": 93,
+    "key": "ORAS_Demo_Game_0116_0093",
+    "original": "ハートのウロコ",
+    "translation": "Heart Scales"
+  },
+  {
+    "index": 94,
+    "key": "ORAS_Demo_Game_0116_0094",
+    "original": "あまいミツ",
+    "translation": "Honey"
+  },
+  {
+    "index": 95,
+    "key": "ORAS_Demo_Game_0116_0095",
+    "original": "すくすくこやし",
+    "translation": "Growth Mulch"
+  },
+  {
+    "index": 96,
+    "key": "ORAS_Demo_Game_0116_0096",
+    "original": "じめじめこやし",
+    "translation": "Damp Mulch"
+  },
+  {
+    "index": 97,
+    "key": "ORAS_Demo_Game_0116_0097",
+    "original": "ながながこやし",
+    "translation": "Stable Mulch"
+  },
+  {
+    "index": 98,
+    "key": "ORAS_Demo_Game_0116_0098",
+    "original": "ねばねばこやし",
+    "translation": "Gooey Mulch"
+  },
+  {
+    "index": 99,
+    "key": "ORAS_Demo_Game_0116_0099",
+    "original": "ねっこのカセキ",
+    "translation": "Root Fossils"
+  },
+  {
+    "index": 100,
+    "key": "ORAS_Demo_Game_0116_0100",
+    "original": "ツメのカセキ",
+    "translation": "Claw Fossils"
+  },
+  {
+    "index": 101,
+    "key": "ORAS_Demo_Game_0116_0101",
+    "original": "かいのカセキ",
+    "translation": "Helix Fossils"
+  },
+  {
+    "index": 102,
+    "key": "ORAS_Demo_Game_0116_0102",
+    "original": "こうらのカセキ",
+    "translation": "Dome Fossils"
+  },
+  {
+    "index": 103,
+    "key": "ORAS_Demo_Game_0116_0103",
+    "original": "ひみつのコハク",
+    "translation": "Old Ambers"
+  },
+  {
+    "index": 104,
+    "key": "ORAS_Demo_Game_0116_0104",
+    "original": "たてのカセキ",
+    "translation": "Armor Fossils"
+  },
+  {
+    "index": 105,
+    "key": "ORAS_Demo_Game_0116_0105",
+    "original": "ずがいのカセキ",
+    "translation": "Skull Fossils"
+  },
+  {
+    "index": 106,
+    "key": "ORAS_Demo_Game_0116_0106",
+    "original": "きちょうなホネ",
+    "translation": "Rare Bones"
+  },
+  {
+    "index": 107,
+    "key": "ORAS_Demo_Game_0116_0107",
+    "original": "ひかりのいし",
+    "translation": "Shiny Stones"
+  },
+  {
+    "index": 108,
+    "key": "ORAS_Demo_Game_0116_0108",
+    "original": "やみのいし",
+    "translation": "Dusk Stones"
+  },
+  {
+    "index": 109,
+    "key": "ORAS_Demo_Game_0116_0109",
+    "original": "めざめいし",
+    "translation": "Dawn Stones"
+  },
+  {
+    "index": 110,
+    "key": "ORAS_Demo_Game_0116_0110",
+    "original": "まんまるいし",
+    "translation": "Oval Stones"
+  },
+  {
+    "index": 111,
+    "key": "ORAS_Demo_Game_0116_0111",
+    "original": "かなめいし",
+    "translation": "Odd Keystones"
+  },
+  {
+    "index": 112,
+    "key": "ORAS_Demo_Game_0116_0112",
+    "original": "はっきんだま",
+    "translation": "Griseous Orbs"
+  },
+  {
+    "index": 113,
+    "key": "ORAS_Demo_Game_0116_0113",
+    "original": "？？？",
+    "translation": "???"
+  },
+  {
+    "index": 114,
+    "key": "ORAS_Demo_Game_0116_0114",
+    "original": "？？？",
+    "translation": "???"
+  },
+  {
+    "index": 115,
+    "key": "ORAS_Demo_Game_0116_0115",
+    "original": "？？？",
+    "translation": "???"
+  },
+  {
+    "index": 116,
+    "key": "ORAS_Demo_Game_0116_0116",
+    "original": "アクアカセット",
+    "translation": "Douse Drives"
+  },
+  {
+    "index": 117,
+    "key": "ORAS_Demo_Game_0116_0117",
+    "original": "イナズマカセット",
+    "translation": "Shock Drives"
+  },
+  {
+    "index": 118,
+    "key": "ORAS_Demo_Game_0116_0118",
+    "original": "ブレイズカセット",
+    "translation": "Burn Drives"
+  },
+  {
+    "index": 119,
+    "key": "ORAS_Demo_Game_0116_0119",
+    "original": "フリーズカセット",
+    "translation": "Chill Drives"
+  },
+  {
+    "index": 120,
+    "key": "ORAS_Demo_Game_0116_0120",
+    "original": "？？？",
+    "translation": "???"
+  },
+  {
+    "index": 121,
+    "key": "ORAS_Demo_Game_0116_0121",
+    "original": "？？？",
+    "translation": "???"
+  },
+  {
+    "index": 122,
+    "key": "ORAS_Demo_Game_0116_0122",
+    "original": "？？？",
+    "translation": "???"
+  },
+  {
+    "index": 123,
+    "key": "ORAS_Demo_Game_0116_0123",
+    "original": "？？？",
+    "translation": "???"
+  },
+  {
+    "index": 124,
+    "key": "ORAS_Demo_Game_0116_0124",
+    "original": "？？？",
+    "translation": "???"
+  },
+  {
+    "index": 125,
+    "key": "ORAS_Demo_Game_0116_0125",
+    "original": "？？？",
+    "translation": "???"
+  },
+  {
+    "index": 126,
+    "key": "ORAS_Demo_Game_0116_0126",
+    "original": "？？？",
+    "translation": "???"
+  },
+  {
+    "index": 127,
+    "key": "ORAS_Demo_Game_0116_0127",
+    "original": "？？？",
+    "translation": "???"
+  },
+  {
+    "index": 128,
+    "key": "ORAS_Demo_Game_0116_0128",
+    "original": "？？？",
+    "translation": "???"
+  },
+  {
+    "index": 129,
+    "key": "ORAS_Demo_Game_0116_0129",
+    "original": "？？？",
+    "translation": "???"
+  },
+  {
+    "index": 130,
+    "key": "ORAS_Demo_Game_0116_0130",
+    "original": "？？？",
+    "translation": "???"
+  },
+  {
+    "index": 131,
+    "key": "ORAS_Demo_Game_0116_0131",
+    "original": "？？？",
+    "translation": "???"
+  },
+  {
+    "index": 132,
+    "key": "ORAS_Demo_Game_0116_0132",
+    "original": "？？？",
+    "translation": "???"
+  },
+  {
+    "index": 133,
+    "key": "ORAS_Demo_Game_0116_0133",
+    "original": "？？？",
+    "translation": "???"
+  },
+  {
+    "index": 134,
+    "key": "ORAS_Demo_Game_0116_0134",
+    "original": "ハートスイーツ",
+    "translation": "Sweet Hearts"
+  },
+  {
+    "index": 135,
+    "key": "ORAS_Demo_Game_0116_0135",
+    "original": "こんごうだま",
+    "translation": "Adamant Orbs"
+  },
+  {
+    "index": 136,
+    "key": "ORAS_Demo_Game_0116_0136",
+    "original": "しらたま",
+    "translation": "Lustrous Orbs"
+  },
+  {
+    "index": 137,
+    "key": "ORAS_Demo_Game_0116_0137",
+    "original": "はじめてメール",
+    "translation": "Greet Mail"
+  },
+  {
+    "index": 138,
+    "key": "ORAS_Demo_Game_0116_0138",
+    "original": "だいすきメール",
+    "translation": "Favored Mail"
+  },
+  {
+    "index": 139,
+    "key": "ORAS_Demo_Game_0116_0139",
+    "original": "おさそいメール",
+    "translation": "RSVP Mail"
+  },
+  {
+    "index": 140,
+    "key": "ORAS_Demo_Game_0116_0140",
+    "original": "かんしゃメール",
+    "translation": "Thanks Mail"
+  },
+  {
+    "index": 141,
+    "key": "ORAS_Demo_Game_0116_0141",
+    "original": "しつもんメール",
+    "translation": "Inquiry Mail"
+  },
+  {
+    "index": 142,
+    "key": "ORAS_Demo_Game_0116_0142",
+    "original": "おすすめメール",
+    "translation": "Like Mail"
+  },
+  {
+    "index": 143,
+    "key": "ORAS_Demo_Game_0116_0143",
+    "original": "おかえしメール",
+    "translation": "Reply Mail"
+  },
+  {
+    "index": 144,
+    "key": "ORAS_Demo_Game_0116_0144",
+    "original": "ブリッジメールＳ",
+    "translation": "Bridge Mail S"
+  },
+  {
+    "index": 145,
+    "key": "ORAS_Demo_Game_0116_0145",
+    "original": "ブリッジメールＨ",
+    "translation": "Bridge Mail D"
+  },
+  {
+    "index": 146,
+    "key": "ORAS_Demo_Game_0116_0146",
+    "original": "ブリッジメールＣ",
+    "translation": "Bridge Mail T"
+  },
+  {
+    "index": 147,
+    "key": "ORAS_Demo_Game_0116_0147",
+    "original": "ブリッジメールＶ",
+    "translation": "Bridge Mail V"
+  },
+  {
+    "index": 148,
+    "key": "ORAS_Demo_Game_0116_0148",
+    "original": "ブリッジメールＷ",
+    "translation": "Bridge Mail M"
+  },
+  {
+    "index": 149,
+    "key": "ORAS_Demo_Game_0116_0149",
+    "original": "クラボのみ",
+    "translation": "Cheri Berries"
+  },
+  {
+    "index": 150,
+    "key": "ORAS_Demo_Game_0116_0150",
+    "original": "カゴのみ",
+    "translation": "Chesto Berries"
+  },
+  {
+    "index": 151,
+    "key": "ORAS_Demo_Game_0116_0151",
+    "original": "モモンのみ",
+    "translation": "Pecha Berries"
+  },
+  {
+    "index": 152,
+    "key": "ORAS_Demo_Game_0116_0152",
+    "original": "チーゴのみ",
+    "translation": "Rawst Berries"
+  },
+  {
+    "index": 153,
+    "key": "ORAS_Demo_Game_0116_0153",
+    "original": "ナナシのみ",
+    "translation": "Aspear Berries"
+  },
+  {
+    "index": 154,
+    "key": "ORAS_Demo_Game_0116_0154",
+    "original": "ヒメリのみ",
+    "translation": "Leppa Berries"
+  },
+  {
+    "index": 155,
+    "key": "ORAS_Demo_Game_0116_0155",
+    "original": "オレンのみ",
+    "translation": "Oran Berries"
+  },
+  {
+    "index": 156,
+    "key": "ORAS_Demo_Game_0116_0156",
+    "original": "キーのみ",
+    "translation": "Persim Berries"
+  },
+  {
+    "index": 157,
+    "key": "ORAS_Demo_Game_0116_0157",
+    "original": "ラムのみ",
+    "translation": "Lum Berries"
+  },
+  {
+    "index": 158,
+    "key": "ORAS_Demo_Game_0116_0158",
+    "original": "オボンのみ",
+    "translation": "Sitrus Berries"
+  },
+  {
+    "index": 159,
+    "key": "ORAS_Demo_Game_0116_0159",
+    "original": "フィラのみ",
+    "translation": "Figy Berries"
+  },
+  {
+    "index": 160,
+    "key": "ORAS_Demo_Game_0116_0160",
+    "original": "ウイのみ",
+    "translation": "Wiki Berries"
+  },
+  {
+    "index": 161,
+    "key": "ORAS_Demo_Game_0116_0161",
+    "original": "マゴのみ",
+    "translation": "Mago Berries"
+  },
+  {
+    "index": 162,
+    "key": "ORAS_Demo_Game_0116_0162",
+    "original": "バンジのみ",
+    "translation": "Aguav Berries"
+  },
+  {
+    "index": 163,
+    "key": "ORAS_Demo_Game_0116_0163",
+    "original": "イアのみ",
+    "translation": "Iapapa Berries"
+  },
+  {
+    "index": 164,
+    "key": "ORAS_Demo_Game_0116_0164",
+    "original": "ズリのみ",
+    "translation": "Razz Berries"
+  },
+  {
+    "index": 165,
+    "key": "ORAS_Demo_Game_0116_0165",
+    "original": "ブリーのみ",
+    "translation": "Bluk Berries"
+  },
+  {
+    "index": 166,
+    "key": "ORAS_Demo_Game_0116_0166",
+    "original": "ナナのみ",
+    "translation": "Nanab Berries"
+  },
+  {
+    "index": 167,
+    "key": "ORAS_Demo_Game_0116_0167",
+    "original": "セシナのみ",
+    "translation": "Wepear Berries"
+  },
+  {
+    "index": 168,
+    "key": "ORAS_Demo_Game_0116_0168",
+    "original": "パイルのみ",
+    "translation": "Pinap Berries"
+  },
+  {
+    "index": 169,
+    "key": "ORAS_Demo_Game_0116_0169",
+    "original": "ザロクのみ",
+    "translation": "Pomeg Berries"
+  },
+  {
+    "index": 170,
+    "key": "ORAS_Demo_Game_0116_0170",
+    "original": "ネコブのみ",
+    "translation": "Kelpsy Berries"
+  },
+  {
+    "index": 171,
+    "key": "ORAS_Demo_Game_0116_0171",
+    "original": "タポルのみ",
+    "translation": "Qualot Berries"
+  },
+  {
+    "index": 172,
+    "key": "ORAS_Demo_Game_0116_0172",
+    "original": "ロメのみ",
+    "translation": "Hondew Berries"
+  },
+  {
+    "index": 173,
+    "key": "ORAS_Demo_Game_0116_0173",
+    "original": "ウブのみ",
+    "translation": "Grepa Berries"
+  },
+  {
+    "index": 174,
+    "key": "ORAS_Demo_Game_0116_0174",
+    "original": "マトマのみ",
+    "translation": "Tamato Berries"
+  },
+  {
+    "index": 175,
+    "key": "ORAS_Demo_Game_0116_0175",
+    "original": "モコシのみ",
+    "translation": "Cornn Berries"
+  },
+  {
+    "index": 176,
+    "key": "ORAS_Demo_Game_0116_0176",
+    "original": "ゴスのみ",
+    "translation": "Magost Berries"
+  },
+  {
+    "index": 177,
+    "key": "ORAS_Demo_Game_0116_0177",
+    "original": "ラブタのみ",
+    "translation": "Rabuta Berries"
+  },
+  {
+    "index": 178,
+    "key": "ORAS_Demo_Game_0116_0178",
+    "original": "ノメルのみ",
+    "translation": "Nomel Berries"
+  },
+  {
+    "index": 179,
+    "key": "ORAS_Demo_Game_0116_0179",
+    "original": "ノワキのみ",
+    "translation": "Spelon Berries"
+  },
+  {
+    "index": 180,
+    "key": "ORAS_Demo_Game_0116_0180",
+    "original": "シーヤのみ",
+    "translation": "Pamtre Berries"
+  },
+  {
+    "index": 181,
+    "key": "ORAS_Demo_Game_0116_0181",
+    "original": "カイスのみ",
+    "translation": "Watmel Berries"
+  },
+  {
+    "index": 182,
+    "key": "ORAS_Demo_Game_0116_0182",
+    "original": "ドリのみ",
+    "translation": "Durin Berries"
+  },
+  {
+    "index": 183,
+    "key": "ORAS_Demo_Game_0116_0183",
+    "original": "ベリブのみ",
+    "translation": "Belue Berries"
+  },
+  {
+    "index": 184,
+    "key": "ORAS_Demo_Game_0116_0184",
+    "original": "オッカのみ",
+    "translation": "Occa Berries"
+  },
+  {
+    "index": 185,
+    "key": "ORAS_Demo_Game_0116_0185",
+    "original": "イトケのみ",
+    "translation": "Passho Berries"
+  },
+  {
+    "index": 186,
+    "key": "ORAS_Demo_Game_0116_0186",
+    "original": "ソクノのみ",
+    "translation": "Wacan Berries"
+  },
+  {
+    "index": 187,
+    "key": "ORAS_Demo_Game_0116_0187",
+    "original": "リンドのみ",
+    "translation": "Rindo Berries"
+  },
+  {
+    "index": 188,
+    "key": "ORAS_Demo_Game_0116_0188",
+    "original": "ヤチェのみ",
+    "translation": "Yache Berries"
+  },
+  {
+    "index": 189,
+    "key": "ORAS_Demo_Game_0116_0189",
+    "original": "ヨプのみ",
+    "translation": "Chople Berries"
+  },
+  {
+    "index": 190,
+    "key": "ORAS_Demo_Game_0116_0190",
+    "original": "ビアーのみ",
+    "translation": "Kebia Berries"
+  },
+  {
+    "index": 191,
+    "key": "ORAS_Demo_Game_0116_0191",
+    "original": "シュカのみ",
+    "translation": "Shuca Berries"
+  },
+  {
+    "index": 192,
+    "key": "ORAS_Demo_Game_0116_0192",
+    "original": "バコウのみ",
+    "translation": "Coba Berries"
+  },
+  {
+    "index": 193,
+    "key": "ORAS_Demo_Game_0116_0193",
+    "original": "ウタンのみ",
+    "translation": "Payapa Berries"
+  },
+  {
+    "index": 194,
+    "key": "ORAS_Demo_Game_0116_0194",
+    "original": "タンガのみ",
+    "translation": "Tanga Berries"
+  },
+  {
+    "index": 195,
+    "key": "ORAS_Demo_Game_0116_0195",
+    "original": "ヨロギのみ",
+    "translation": "Charti Berries"
+  },
+  {
+    "index": 196,
+    "key": "ORAS_Demo_Game_0116_0196",
+    "original": "カシブのみ",
+    "translation": "Kasib Berries"
+  },
+  {
+    "index": 197,
+    "key": "ORAS_Demo_Game_0116_0197",
+    "original": "ハバンのみ",
+    "translation": "Haban Berries"
+  },
+  {
+    "index": 198,
+    "key": "ORAS_Demo_Game_0116_0198",
+    "original": "ナモのみ",
+    "translation": "Colbur Berries"
+  },
+  {
+    "index": 199,
+    "key": "ORAS_Demo_Game_0116_0199",
+    "original": "リリバのみ",
+    "translation": "Babiri Berries"
+  },
+  {
+    "index": 200,
+    "key": "ORAS_Demo_Game_0116_0200",
+    "original": "ホズのみ",
+    "translation": "Chilan Berries"
+  },
+  {
+    "index": 201,
+    "key": "ORAS_Demo_Game_0116_0201",
+    "original": "チイラのみ",
+    "translation": "Liechi Berries"
+  },
+  {
+    "index": 202,
+    "key": "ORAS_Demo_Game_0116_0202",
+    "original": "リュガのみ",
+    "translation": "Ganlon Berries"
+  },
+  {
+    "index": 203,
+    "key": "ORAS_Demo_Game_0116_0203",
+    "original": "カムラのみ",
+    "translation": "Salac Berries"
+  },
+  {
+    "index": 204,
+    "key": "ORAS_Demo_Game_0116_0204",
+    "original": "ヤタピのみ",
+    "translation": "Petaya Berries"
+  },
+  {
+    "index": 205,
+    "key": "ORAS_Demo_Game_0116_0205",
+    "original": "ズアのみ",
+    "translation": "Apicot Berries"
+  },
+  {
+    "index": 206,
+    "key": "ORAS_Demo_Game_0116_0206",
+    "original": "サンのみ",
+    "translation": "Lansat Berries"
+  },
+  {
+    "index": 207,
+    "key": "ORAS_Demo_Game_0116_0207",
+    "original": "スターのみ",
+    "translation": "Starf Berries"
+  },
+  {
+    "index": 208,
+    "key": "ORAS_Demo_Game_0116_0208",
+    "original": "ナゾのみ",
+    "translation": "Enigma Berries"
+  },
+  {
+    "index": 209,
+    "key": "ORAS_Demo_Game_0116_0209",
+    "original": "ミクルのみ",
+    "translation": "Micle Berries"
+  },
+  {
+    "index": 210,
+    "key": "ORAS_Demo_Game_0116_0210",
+    "original": "イバンのみ",
+    "translation": "Custap Berries"
+  },
+  {
+    "index": 211,
+    "key": "ORAS_Demo_Game_0116_0211",
+    "original": "ジャポのみ",
+    "translation": "Jaboca Berries"
+  },
+  {
+    "index": 212,
+    "key": "ORAS_Demo_Game_0116_0212",
+    "original": "レンブのみ",
+    "translation": "Rowap Berries"
+  },
+  {
+    "index": 213,
+    "key": "ORAS_Demo_Game_0116_0213",
+    "original": "ひかりのこな",
+    "translation": "Bright Powders"
+  },
+  {
+    "index": 214,
+    "key": "ORAS_Demo_Game_0116_0214",
+    "original": "しろいハーブ",
+    "translation": "White Herbs"
+  },
+  {
+    "index": 215,
+    "key": "ORAS_Demo_Game_0116_0215",
+    "original": "きょうせいギプス",
+    "translation": "Macho Braces"
+  },
+  {
+    "index": 216,
+    "key": "ORAS_Demo_Game_0116_0216",
+    "original": "がくしゅうそうち",
+    "translation": "Exp. Shares"
+  },
+  {
+    "index": 217,
+    "key": "ORAS_Demo_Game_0116_0217",
+    "original": "せんせいのツメ",
+    "translation": "Quick Claws"
+  },
+  {
+    "index": 218,
+    "key": "ORAS_Demo_Game_0116_0218",
+    "original": "やすらぎのすず",
+    "translation": "Soothe Bells"
+  },
+  {
+    "index": 219,
+    "key": "ORAS_Demo_Game_0116_0219",
+    "original": "メンタルハーブ",
+    "translation": "Mental Herbs"
+  },
+  {
+    "index": 220,
+    "key": "ORAS_Demo_Game_0116_0220",
+    "original": "こだわりハチマキ",
+    "translation": "Choice Bands"
+  },
+  {
+    "index": 221,
+    "key": "ORAS_Demo_Game_0116_0221",
+    "original": "おうじゃのしるし",
+    "translation": "King’s Rocks"
+  },
+  {
+    "index": 222,
+    "key": "ORAS_Demo_Game_0116_0222",
+    "original": "ぎんのこな",
+    "translation": "Silver Powders"
+  },
+  {
+    "index": 223,
+    "key": "ORAS_Demo_Game_0116_0223",
+    "original": "おまもりこばん",
+    "translation": "Amulet Coins"
+  },
+  {
+    "index": 224,
+    "key": "ORAS_Demo_Game_0116_0224",
+    "original": "きよめのおふだ",
+    "translation": "Cleanse Tags"
+  },
+  {
+    "index": 225,
+    "key": "ORAS_Demo_Game_0116_0225",
+    "original": "こころのしずく",
+    "translation": "Soul Dews"
+  },
+  {
+    "index": 226,
+    "key": "ORAS_Demo_Game_0116_0226",
+    "original": "しんかいのキバ",
+    "translation": "Deep Sea Teeth"
+  },
+  {
+    "index": 227,
+    "key": "ORAS_Demo_Game_0116_0227",
+    "original": "しんかいのウロコ",
+    "translation": "Deep Sea Scales"
+  },
+  {
+    "index": 228,
+    "key": "ORAS_Demo_Game_0116_0228",
+    "original": "けむりだま",
+    "translation": "Smoke Balls"
+  },
+  {
+    "index": 229,
+    "key": "ORAS_Demo_Game_0116_0229",
+    "original": "かわらずのいし",
+    "translation": "Everstones"
+  },
+  {
+    "index": 230,
+    "key": "ORAS_Demo_Game_0116_0230",
+    "original": "きあいのハチマキ",
+    "translation": "Focus Bands"
+  },
+  {
+    "index": 231,
+    "key": "ORAS_Demo_Game_0116_0231",
+    "original": "しあわせタマゴ",
+    "translation": "Lucky Eggs"
+  },
+  {
+    "index": 232,
+    "key": "ORAS_Demo_Game_0116_0232",
+    "original": "ピントレンズ",
+    "translation": "Scope Lenses"
+  },
+  {
+    "index": 233,
+    "key": "ORAS_Demo_Game_0116_0233",
+    "original": "メタルコート",
+    "translation": "Metal Coats"
+  },
+  {
+    "index": 234,
+    "key": "ORAS_Demo_Game_0116_0234",
+    "original": "たべのこし",
+    "translation": "Leftovers"
+  },
+  {
+    "index": 235,
+    "key": "ORAS_Demo_Game_0116_0235",
+    "original": "りゅうのウロコ",
+    "translation": "Dragon Scales"
+  },
+  {
+    "index": 236,
+    "key": "ORAS_Demo_Game_0116_0236",
+    "original": "でんきだま",
+    "translation": "Light Balls"
+  },
+  {
+    "index": 237,
+    "key": "ORAS_Demo_Game_0116_0237",
+    "original": "やわらかいすな",
+    "translation": "Soft Sand"
+  },
+  {
+    "index": 238,
+    "key": "ORAS_Demo_Game_0116_0238",
+    "original": "かたいいし",
+    "translation": "Hard Stones"
+  },
+  {
+    "index": 239,
+    "key": "ORAS_Demo_Game_0116_0239",
+    "original": "きせきのタネ",
+    "translation": "Miracle Seeds"
+  },
+  {
+    "index": 240,
+    "key": "ORAS_Demo_Game_0116_0240",
+    "original": "くろいメガネ",
+    "translation": "Black Glasses"
+  },
+  {
+    "index": 241,
+    "key": "ORAS_Demo_Game_0116_0241",
+    "original": "くろおび",
+    "translation": "Black Belts"
+  },
+  {
+    "index": 242,
+    "key": "ORAS_Demo_Game_0116_0242",
+    "original": "じしゃく",
+    "translation": "Magnets"
+  },
+  {
+    "index": 243,
+    "key": "ORAS_Demo_Game_0116_0243",
+    "original": "しんぴのしずく",
+    "translation": "Mystic Waters"
+  },
+  {
+    "index": 244,
+    "key": "ORAS_Demo_Game_0116_0244",
+    "original": "するどいくちばし",
+    "translation": "Sharp Beaks"
+  },
+  {
+    "index": 245,
+    "key": "ORAS_Demo_Game_0116_0245",
+    "original": "どくバリ",
+    "translation": "Poison Barbs"
+  },
+  {
+    "index": 246,
+    "key": "ORAS_Demo_Game_0116_0246",
+    "original": "とけないこおり",
+    "translation": "Never-Melt Ices"
+  },
+  {
+    "index": 247,
+    "key": "ORAS_Demo_Game_0116_0247",
+    "original": "のろいのおふだ",
+    "translation": "Spell Tags"
+  },
+  {
+    "index": 248,
+    "key": "ORAS_Demo_Game_0116_0248",
+    "original": "まがったスプーン",
+    "translation": "Twisted Spoons"
+  },
+  {
+    "index": 249,
+    "key": "ORAS_Demo_Game_0116_0249",
+    "original": "もくたん",
+    "translation": "Charcoals"
+  },
+  {
+    "index": 250,
+    "key": "ORAS_Demo_Game_0116_0250",
+    "original": "りゅうのキバ",
+    "translation": "Dragon Fangs"
+  },
+  {
+    "index": 251,
+    "key": "ORAS_Demo_Game_0116_0251",
+    "original": "シルクのスカーフ",
+    "translation": "Silk Scarves"
+  },
+  {
+    "index": 252,
+    "key": "ORAS_Demo_Game_0116_0252",
+    "original": "アップグレード",
+    "translation": "Up-Grades"
+  },
+  {
+    "index": 253,
+    "key": "ORAS_Demo_Game_0116_0253",
+    "original": "かいがらのすず",
+    "translation": "Shell Bells"
+  },
+  {
+    "index": 254,
+    "key": "ORAS_Demo_Game_0116_0254",
+    "original": "うしおのおこう",
+    "translation": "Sea Incenses"
+  },
+  {
+    "index": 255,
+    "key": "ORAS_Demo_Game_0116_0255",
+    "original": "のんきのおこう",
+    "translation": "Lax Incenses"
+  },
+  {
+    "index": 256,
+    "key": "ORAS_Demo_Game_0116_0256",
+    "original": "ラッキーパンチ",
+    "translation": "Lucky Punches"
+  },
+  {
+    "index": 257,
+    "key": "ORAS_Demo_Game_0116_0257",
+    "original": "メタルパウダー",
+    "translation": "Metal Powders"
+  },
+  {
+    "index": 258,
+    "key": "ORAS_Demo_Game_0116_0258",
+    "original": "ふといホネ",
+    "translation": "Thick Clubs"
+  },
+  {
+    "index": 259,
+    "key": "ORAS_Demo_Game_0116_0259",
+    "original": "ながねぎ",
+    "translation": "Sticks"
+  },
+  {
+    "index": 260,
+    "key": "ORAS_Demo_Game_0116_0260",
+    "original": "あかいバンダナ",
+    "translation": "Red Scarves"
+  },
+  {
+    "index": 261,
+    "key": "ORAS_Demo_Game_0116_0261",
+    "original": "あおいバンダナ",
+    "translation": "Blue Scarves"
+  },
+  {
+    "index": 262,
+    "key": "ORAS_Demo_Game_0116_0262",
+    "original": "ピンクのバンダナ",
+    "translation": "Pink Scarves"
+  },
+  {
+    "index": 263,
+    "key": "ORAS_Demo_Game_0116_0263",
+    "original": "みどりのバンダナ",
+    "translation": "Green Scarves"
+  },
+  {
+    "index": 264,
+    "key": "ORAS_Demo_Game_0116_0264",
+    "original": "きいろのバンダナ",
+    "translation": "Yellow Scarves"
+  },
+  {
+    "index": 265,
+    "key": "ORAS_Demo_Game_0116_0265",
+    "original": "こうかくレンズ",
+    "translation": "Wide Lenses"
+  },
+  {
+    "index": 266,
+    "key": "ORAS_Demo_Game_0116_0266",
+    "original": "ちからのハチマキ",
+    "translation": "Muscle Bands"
+  },
+  {
+    "index": 267,
+    "key": "ORAS_Demo_Game_0116_0267",
+    "original": "ものしりメガネ",
+    "translation": "Wise Glasses"
+  },
+  {
+    "index": 268,
+    "key": "ORAS_Demo_Game_0116_0268",
+    "original": "たつじんのおび",
+    "translation": "Expert Belts"
+  },
+  {
+    "index": 269,
+    "key": "ORAS_Demo_Game_0116_0269",
+    "original": "ひかりのねんど",
+    "translation": "Light Clays"
+  },
+  {
+    "index": 270,
+    "key": "ORAS_Demo_Game_0116_0270",
+    "original": "いのちのたま",
+    "translation": "Life Orbs"
+  },
+  {
+    "index": 271,
+    "key": "ORAS_Demo_Game_0116_0271",
+    "original": "パワフルハーブ",
+    "translation": "Power Herbs"
+  },
+  {
+    "index": 272,
+    "key": "ORAS_Demo_Game_0116_0272",
+    "original": "どくどくだま",
+    "translation": "Toxic Orbs"
+  },
+  {
+    "index": 273,
+    "key": "ORAS_Demo_Game_0116_0273",
+    "original": "かえんだま",
+    "translation": "Flame Orbs"
+  },
+  {
+    "index": 274,
+    "key": "ORAS_Demo_Game_0116_0274",
+    "original": "スピードパウダー",
+    "translation": "Quick Powders"
+  },
+  {
+    "index": 275,
+    "key": "ORAS_Demo_Game_0116_0275",
+    "original": "きあいのタスキ",
+    "translation": "Focus Sashes"
+  },
+  {
+    "index": 276,
+    "key": "ORAS_Demo_Game_0116_0276",
+    "original": "フォーカスレンズ",
+    "translation": "Zoom Lenses"
+  },
+  {
+    "index": 277,
+    "key": "ORAS_Demo_Game_0116_0277",
+    "original": "メトロノーム",
+    "translation": "Metronomes"
+  },
+  {
+    "index": 278,
+    "key": "ORAS_Demo_Game_0116_0278",
+    "original": "くろいてっきゅう",
+    "translation": "Iron Balls"
+  },
+  {
+    "index": 279,
+    "key": "ORAS_Demo_Game_0116_0279",
+    "original": "こうこうのしっぽ",
+    "translation": "Lagging Tails"
+  },
+  {
+    "index": 280,
+    "key": "ORAS_Demo_Game_0116_0280",
+    "original": "あかいいと",
+    "translation": "Destiny Knots"
+  },
+  {
+    "index": 281,
+    "key": "ORAS_Demo_Game_0116_0281",
+    "original": "くろいヘドロ",
+    "translation": "Black Sludges"
+  },
+  {
+    "index": 282,
+    "key": "ORAS_Demo_Game_0116_0282",
+    "original": "つめたいいわ",
+    "translation": "Icy Rocks"
+  },
+  {
+    "index": 283,
+    "key": "ORAS_Demo_Game_0116_0283",
+    "original": "さらさらいわ",
+    "translation": "Smooth Rocks"
+  },
+  {
+    "index": 284,
+    "key": "ORAS_Demo_Game_0116_0284",
+    "original": "あついいわ",
+    "translation": "Heat Rocks"
+  },
+  {
+    "index": 285,
+    "key": "ORAS_Demo_Game_0116_0285",
+    "original": "しめったいわ",
+    "translation": "Damp Rocks"
+  },
+  {
+    "index": 286,
+    "key": "ORAS_Demo_Game_0116_0286",
+    "original": "ねばりのかぎづめ",
+    "translation": "Grip Claws"
+  },
+  {
+    "index": 287,
+    "key": "ORAS_Demo_Game_0116_0287",
+    "original": "こだわりスカーフ",
+    "translation": "Choice Scarves"
+  },
+  {
+    "index": 288,
+    "key": "ORAS_Demo_Game_0116_0288",
+    "original": "くっつきバリ",
+    "translation": "Sticky Barbs"
+  },
+  {
+    "index": 289,
+    "key": "ORAS_Demo_Game_0116_0289",
+    "original": "パワーリスト",
+    "translation": "Power Bracers"
+  },
+  {
+    "index": 290,
+    "key": "ORAS_Demo_Game_0116_0290",
+    "original": "パワーベルト",
+    "translation": "Power Belts"
+  },
+  {
+    "index": 291,
+    "key": "ORAS_Demo_Game_0116_0291",
+    "original": "パワーレンズ",
+    "translation": "Power Lenses"
+  },
+  {
+    "index": 292,
+    "key": "ORAS_Demo_Game_0116_0292",
+    "original": "パワーバンド",
+    "translation": "Power Bands"
+  },
+  {
+    "index": 293,
+    "key": "ORAS_Demo_Game_0116_0293",
+    "original": "パワーアンクル",
+    "translation": "Power Anklets"
+  },
+  {
+    "index": 294,
+    "key": "ORAS_Demo_Game_0116_0294",
+    "original": "パワーウエイト",
+    "translation": "Power Weights"
+  },
+  {
+    "index": 295,
+    "key": "ORAS_Demo_Game_0116_0295",
+    "original": "きれいなぬけがら",
+    "translation": "Shed Shells"
+  },
+  {
+    "index": 296,
+    "key": "ORAS_Demo_Game_0116_0296",
+    "original": "おおきなねっこ",
+    "translation": "Big Roots"
+  },
+  {
+    "index": 297,
+    "key": "ORAS_Demo_Game_0116_0297",
+    "original": "こだわりメガネ",
+    "translation": "Choice Specs"
+  },
+  {
+    "index": 298,
+    "key": "ORAS_Demo_Game_0116_0298",
+    "original": "ひのたまプレート",
+    "translation": "Flame Plates"
+  },
+  {
+    "index": 299,
+    "key": "ORAS_Demo_Game_0116_0299",
+    "original": "しずくプレート",
+    "translation": "Splash Plates"
+  },
+  {
+    "index": 300,
+    "key": "ORAS_Demo_Game_0116_0300",
+    "original": "いかずちプレート",
+    "translation": "Zap Plates"
+  },
+  {
+    "index": 301,
+    "key": "ORAS_Demo_Game_0116_0301",
+    "original": "みどりのプレート",
+    "translation": "Meadow Plates"
+  },
+  {
+    "index": 302,
+    "key": "ORAS_Demo_Game_0116_0302",
+    "original": "つららのプレート",
+    "translation": "Icicle Plates"
+  },
+  {
+    "index": 303,
+    "key": "ORAS_Demo_Game_0116_0303",
+    "original": "こぶしのプレート",
+    "translation": "Fist Plates"
+  },
+  {
+    "index": 304,
+    "key": "ORAS_Demo_Game_0116_0304",
+    "original": "もうどくプレート",
+    "translation": "Toxic Plates"
+  },
+  {
+    "index": 305,
+    "key": "ORAS_Demo_Game_0116_0305",
+    "original": "だいちのプレート",
+    "translation": "Earth Plates"
+  },
+  {
+    "index": 306,
+    "key": "ORAS_Demo_Game_0116_0306",
+    "original": "あおぞらプレート",
+    "translation": "Sky Plates"
+  },
+  {
+    "index": 307,
+    "key": "ORAS_Demo_Game_0116_0307",
+    "original": "ふしぎのプレート",
+    "translation": "Mind Plates"
+  },
+  {
+    "index": 308,
+    "key": "ORAS_Demo_Game_0116_0308",
+    "original": "たまむしプレート",
+    "translation": "Insect Plates"
+  },
+  {
+    "index": 309,
+    "key": "ORAS_Demo_Game_0116_0309",
+    "original": "がんせきプレート",
+    "translation": "Stone Plates"
+  },
+  {
+    "index": 310,
+    "key": "ORAS_Demo_Game_0116_0310",
+    "original": "もののけプレート",
+    "translation": "Spooky Plates"
+  },
+  {
+    "index": 311,
+    "key": "ORAS_Demo_Game_0116_0311",
+    "original": "りゅうのプレート",
+    "translation": "Draco Plates"
+  },
+  {
+    "index": 312,
+    "key": "ORAS_Demo_Game_0116_0312",
+    "original": "こわもてプレート",
+    "translation": "Dread Plates"
+  },
+  {
+    "index": 313,
+    "key": "ORAS_Demo_Game_0116_0313",
+    "original": "こうてつプレート",
+    "translation": "Iron Plates"
+  },
+  {
+    "index": 314,
+    "key": "ORAS_Demo_Game_0116_0314",
+    "original": "あやしいおこう",
+    "translation": "Odd Incenses"
+  },
+  {
+    "index": 315,
+    "key": "ORAS_Demo_Game_0116_0315",
+    "original": "がんせきおこう",
+    "translation": "Rock Incenses"
+  },
+  {
+    "index": 316,
+    "key": "ORAS_Demo_Game_0116_0316",
+    "original": "まんぷくおこう",
+    "translation": "Full Incenses"
+  },
+  {
+    "index": 317,
+    "key": "ORAS_Demo_Game_0116_0317",
+    "original": "さざなみのおこう",
+    "translation": "Wave Incenses"
+  },
+  {
+    "index": 318,
+    "key": "ORAS_Demo_Game_0116_0318",
+    "original": "おはなのおこう",
+    "translation": "Rose Incenses"
+  },
+  {
+    "index": 319,
+    "key": "ORAS_Demo_Game_0116_0319",
+    "original": "こううんのおこう",
+    "translation": "Luck Incenses"
+  },
+  {
+    "index": 320,
+    "key": "ORAS_Demo_Game_0116_0320",
+    "original": "きよめのおこう",
+    "translation": "Pure Incenses"
+  },
+  {
+    "index": 321,
+    "key": "ORAS_Demo_Game_0116_0321",
+    "original": "プロテクター",
+    "translation": "Protectors"
+  },
+  {
+    "index": 322,
+    "key": "ORAS_Demo_Game_0116_0322",
+    "original": "エレキブースター",
+    "translation": "Electirizers"
+  },
+  {
+    "index": 323,
+    "key": "ORAS_Demo_Game_0116_0323",
+    "original": "マグマブースター",
+    "translation": "Magmarizers"
+  },
+  {
+    "index": 324,
+    "key": "ORAS_Demo_Game_0116_0324",
+    "original": "あやしいパッチ",
+    "translation": "Dubious Discs"
+  },
+  {
+    "index": 325,
+    "key": "ORAS_Demo_Game_0116_0325",
+    "original": "れいかいのぬの",
+    "translation": "Reaper Cloths"
+  },
+  {
+    "index": 326,
+    "key": "ORAS_Demo_Game_0116_0326",
+    "original": "するどいツメ",
+    "translation": "Razor Claws"
+  },
+  {
+    "index": 327,
+    "key": "ORAS_Demo_Game_0116_0327",
+    "original": "するどいキバ",
+    "translation": "Razor Fangs"
+  },
+  {
+    "index": 328,
+    "key": "ORAS_Demo_Game_0116_0328",
+    "original": "わざマシン０１",
+    "translation": "TM01s"
+  },
+  {
+    "index": 329,
+    "key": "ORAS_Demo_Game_0116_0329",
+    "original": "わざマシン０２",
+    "translation": "TM02s"
+  },
+  {
+    "index": 330,
+    "key": "ORAS_Demo_Game_0116_0330",
+    "original": "わざマシン０３",
+    "translation": "TM03s"
+  },
+  {
+    "index": 331,
+    "key": "ORAS_Demo_Game_0116_0331",
+    "original": "わざマシン０４",
+    "translation": "TM04s"
+  },
+  {
+    "index": 332,
+    "key": "ORAS_Demo_Game_0116_0332",
+    "original": "わざマシン０５",
+    "translation": "TM05s"
+  },
+  {
+    "index": 333,
+    "key": "ORAS_Demo_Game_0116_0333",
+    "original": "わざマシン０６",
+    "translation": "TM06s"
+  },
+  {
+    "index": 334,
+    "key": "ORAS_Demo_Game_0116_0334",
+    "original": "わざマシン０７",
+    "translation": "TM07s"
+  },
+  {
+    "index": 335,
+    "key": "ORAS_Demo_Game_0116_0335",
+    "original": "わざマシン０８",
+    "translation": "TM08s"
+  },
+  {
+    "index": 336,
+    "key": "ORAS_Demo_Game_0116_0336",
+    "original": "わざマシン０９",
+    "translation": "TM09s"
+  },
+  {
+    "index": 337,
+    "key": "ORAS_Demo_Game_0116_0337",
+    "original": "わざマシン１０",
+    "translation": "TM10s"
+  },
+  {
+    "index": 338,
+    "key": "ORAS_Demo_Game_0116_0338",
+    "original": "わざマシン１１",
+    "translation": "TM11s"
+  },
+  {
+    "index": 339,
+    "key": "ORAS_Demo_Game_0116_0339",
+    "original": "わざマシン１２",
+    "translation": "TM12s"
+  },
+  {
+    "index": 340,
+    "key": "ORAS_Demo_Game_0116_0340",
+    "original": "わざマシン１３",
+    "translation": "TM13s"
+  },
+  {
+    "index": 341,
+    "key": "ORAS_Demo_Game_0116_0341",
+    "original": "わざマシン１４",
+    "translation": "TM14s"
+  },
+  {
+    "index": 342,
+    "key": "ORAS_Demo_Game_0116_0342",
+    "original": "わざマシン１５",
+    "translation": "TM15s"
+  },
+  {
+    "index": 343,
+    "key": "ORAS_Demo_Game_0116_0343",
+    "original": "わざマシン１６",
+    "translation": "TM16s"
+  },
+  {
+    "index": 344,
+    "key": "ORAS_Demo_Game_0116_0344",
+    "original": "わざマシン１７",
+    "translation": "TM17s"
+  },
+  {
+    "index": 345,
+    "key": "ORAS_Demo_Game_0116_0345",
+    "original": "わざマシン１８",
+    "translation": "TM18s"
+  },
+  {
+    "index": 346,
+    "key": "ORAS_Demo_Game_0116_0346",
+    "original": "わざマシン１９",
+    "translation": "TM19s"
+  },
+  {
+    "index": 347,
+    "key": "ORAS_Demo_Game_0116_0347",
+    "original": "わざマシン２０",
+    "translation": "TM20s"
+  },
+  {
+    "index": 348,
+    "key": "ORAS_Demo_Game_0116_0348",
+    "original": "わざマシン２１",
+    "translation": "TM21s"
+  },
+  {
+    "index": 349,
+    "key": "ORAS_Demo_Game_0116_0349",
+    "original": "わざマシン２２",
+    "translation": "TM22s"
+  },
+  {
+    "index": 350,
+    "key": "ORAS_Demo_Game_0116_0350",
+    "original": "わざマシン２３",
+    "translation": "TM23s"
+  },
+  {
+    "index": 351,
+    "key": "ORAS_Demo_Game_0116_0351",
+    "original": "わざマシン２４",
+    "translation": "TM24s"
+  },
+  {
+    "index": 352,
+    "key": "ORAS_Demo_Game_0116_0352",
+    "original": "わざマシン２５",
+    "translation": "TM25s"
+  },
+  {
+    "index": 353,
+    "key": "ORAS_Demo_Game_0116_0353",
+    "original": "わざマシン２６",
+    "translation": "TM26s"
+  },
+  {
+    "index": 354,
+    "key": "ORAS_Demo_Game_0116_0354",
+    "original": "わざマシン２７",
+    "translation": "TM27s"
+  },
+  {
+    "index": 355,
+    "key": "ORAS_Demo_Game_0116_0355",
+    "original": "わざマシン２８",
+    "translation": "TM28s"
+  },
+  {
+    "index": 356,
+    "key": "ORAS_Demo_Game_0116_0356",
+    "original": "わざマシン２９",
+    "translation": "TM29s"
+  },
+  {
+    "index": 357,
+    "key": "ORAS_Demo_Game_0116_0357",
+    "original": "わざマシン３０",
+    "translation": "TM30s"
+  },
+  {
+    "index": 358,
+    "key": "ORAS_Demo_Game_0116_0358",
+    "original": "わざマシン３１",
+    "translation": "TM31s"
+  },
+  {
+    "index": 359,
+    "key": "ORAS_Demo_Game_0116_0359",
+    "original": "わざマシン３２",
+    "translation": "TM32s"
+  },
+  {
+    "index": 360,
+    "key": "ORAS_Demo_Game_0116_0360",
+    "original": "わざマシン３３",
+    "translation": "TM33s"
+  },
+  {
+    "index": 361,
+    "key": "ORAS_Demo_Game_0116_0361",
+    "original": "わざマシン３４",
+    "translation": "TM34s"
+  },
+  {
+    "index": 362,
+    "key": "ORAS_Demo_Game_0116_0362",
+    "original": "わざマシン３５",
+    "translation": "TM35s"
+  },
+  {
+    "index": 363,
+    "key": "ORAS_Demo_Game_0116_0363",
+    "original": "わざマシン３６",
+    "translation": "TM36s"
+  },
+  {
+    "index": 364,
+    "key": "ORAS_Demo_Game_0116_0364",
+    "original": "わざマシン３７",
+    "translation": "TM37s"
+  },
+  {
+    "index": 365,
+    "key": "ORAS_Demo_Game_0116_0365",
+    "original": "わざマシン３８",
+    "translation": "TM38s"
+  },
+  {
+    "index": 366,
+    "key": "ORAS_Demo_Game_0116_0366",
+    "original": "わざマシン３９",
+    "translation": "TM39s"
+  },
+  {
+    "index": 367,
+    "key": "ORAS_Demo_Game_0116_0367",
+    "original": "わざマシン４０",
+    "translation": "TM40s"
+  },
+  {
+    "index": 368,
+    "key": "ORAS_Demo_Game_0116_0368",
+    "original": "わざマシン４１",
+    "translation": "TM41s"
+  },
+  {
+    "index": 369,
+    "key": "ORAS_Demo_Game_0116_0369",
+    "original": "わざマシン４２",
+    "translation": "TM42s"
+  },
+  {
+    "index": 370,
+    "key": "ORAS_Demo_Game_0116_0370",
+    "original": "わざマシン４３",
+    "translation": "TM43s"
+  },
+  {
+    "index": 371,
+    "key": "ORAS_Demo_Game_0116_0371",
+    "original": "わざマシン４４",
+    "translation": "TM44s"
+  },
+  {
+    "index": 372,
+    "key": "ORAS_Demo_Game_0116_0372",
+    "original": "わざマシン４５",
+    "translation": "TM45s"
+  },
+  {
+    "index": 373,
+    "key": "ORAS_Demo_Game_0116_0373",
+    "original": "わざマシン４６",
+    "translation": "TM46s"
+  },
+  {
+    "index": 374,
+    "key": "ORAS_Demo_Game_0116_0374",
+    "original": "わざマシン４７",
+    "translation": "TM47s"
+  },
+  {
+    "index": 375,
+    "key": "ORAS_Demo_Game_0116_0375",
+    "original": "わざマシン４８",
+    "translation": "TM48s"
+  },
+  {
+    "index": 376,
+    "key": "ORAS_Demo_Game_0116_0376",
+    "original": "わざマシン４９",
+    "translation": "TM49s"
+  },
+  {
+    "index": 377,
+    "key": "ORAS_Demo_Game_0116_0377",
+    "original": "わざマシン５０",
+    "translation": "TM50s"
+  },
+  {
+    "index": 378,
+    "key": "ORAS_Demo_Game_0116_0378",
+    "original": "わざマシン５１",
+    "translation": "TM51s"
+  },
+  {
+    "index": 379,
+    "key": "ORAS_Demo_Game_0116_0379",
+    "original": "わざマシン５２",
+    "translation": "TM52s"
+  },
+  {
+    "index": 380,
+    "key": "ORAS_Demo_Game_0116_0380",
+    "original": "わざマシン５３",
+    "translation": "TM53s"
+  },
+  {
+    "index": 381,
+    "key": "ORAS_Demo_Game_0116_0381",
+    "original": "わざマシン５４",
+    "translation": "TM54s"
+  },
+  {
+    "index": 382,
+    "key": "ORAS_Demo_Game_0116_0382",
+    "original": "わざマシン５５",
+    "translation": "TM55s"
+  },
+  {
+    "index": 383,
+    "key": "ORAS_Demo_Game_0116_0383",
+    "original": "わざマシン５６",
+    "translation": "TM56s"
+  },
+  {
+    "index": 384,
+    "key": "ORAS_Demo_Game_0116_0384",
+    "original": "わざマシン５７",
+    "translation": "TM57s"
+  },
+  {
+    "index": 385,
+    "key": "ORAS_Demo_Game_0116_0385",
+    "original": "わざマシン５８",
+    "translation": "TM58s"
+  },
+  {
+    "index": 386,
+    "key": "ORAS_Demo_Game_0116_0386",
+    "original": "わざマシン５９",
+    "translation": "TM59s"
+  },
+  {
+    "index": 387,
+    "key": "ORAS_Demo_Game_0116_0387",
+    "original": "わざマシン６０",
+    "translation": "TM60s"
+  },
+  {
+    "index": 388,
+    "key": "ORAS_Demo_Game_0116_0388",
+    "original": "わざマシン６１",
+    "translation": "TM61s"
+  },
+  {
+    "index": 389,
+    "key": "ORAS_Demo_Game_0116_0389",
+    "original": "わざマシン６２",
+    "translation": "TM62s"
+  },
+  {
+    "index": 390,
+    "key": "ORAS_Demo_Game_0116_0390",
+    "original": "わざマシン６３",
+    "translation": "TM63s"
+  },
+  {
+    "index": 391,
+    "key": "ORAS_Demo_Game_0116_0391",
+    "original": "わざマシン６４",
+    "translation": "TM64s"
+  },
+  {
+    "index": 392,
+    "key": "ORAS_Demo_Game_0116_0392",
+    "original": "わざマシン６５",
+    "translation": "TM65s"
+  },
+  {
+    "index": 393,
+    "key": "ORAS_Demo_Game_0116_0393",
+    "original": "わざマシン６６",
+    "translation": "TM66s"
+  },
+  {
+    "index": 394,
+    "key": "ORAS_Demo_Game_0116_0394",
+    "original": "わざマシン６７",
+    "translation": "TM67s"
+  },
+  {
+    "index": 395,
+    "key": "ORAS_Demo_Game_0116_0395",
+    "original": "わざマシン６８",
+    "translation": "TM68s"
+  },
+  {
+    "index": 396,
+    "key": "ORAS_Demo_Game_0116_0396",
+    "original": "わざマシン６９",
+    "translation": "TM69s"
+  },
+  {
+    "index": 397,
+    "key": "ORAS_Demo_Game_0116_0397",
+    "original": "わざマシン７０",
+    "translation": "TM70s"
+  },
+  {
+    "index": 398,
+    "key": "ORAS_Demo_Game_0116_0398",
+    "original": "わざマシン７１",
+    "translation": "TM71s"
+  },
+  {
+    "index": 399,
+    "key": "ORAS_Demo_Game_0116_0399",
+    "original": "わざマシン７２",
+    "translation": "TM72s"
+  },
+  {
+    "index": 400,
+    "key": "ORAS_Demo_Game_0116_0400",
+    "original": "わざマシン７３",
+    "translation": "TM73s"
+  },
+  {
+    "index": 401,
+    "key": "ORAS_Demo_Game_0116_0401",
+    "original": "わざマシン７４",
+    "translation": "TM74s"
+  },
+  {
+    "index": 402,
+    "key": "ORAS_Demo_Game_0116_0402",
+    "original": "わざマシン７５",
+    "translation": "TM75s"
+  },
+  {
+    "index": 403,
+    "key": "ORAS_Demo_Game_0116_0403",
+    "original": "わざマシン７６",
+    "translation": "TM76s"
+  },
+  {
+    "index": 404,
+    "key": "ORAS_Demo_Game_0116_0404",
+    "original": "わざマシン７７",
+    "translation": "TM77s"
+  },
+  {
+    "index": 405,
+    "key": "ORAS_Demo_Game_0116_0405",
+    "original": "わざマシン７８",
+    "translation": "TM78s"
+  },
+  {
+    "index": 406,
+    "key": "ORAS_Demo_Game_0116_0406",
+    "original": "わざマシン７９",
+    "translation": "TM79s"
+  },
+  {
+    "index": 407,
+    "key": "ORAS_Demo_Game_0116_0407",
+    "original": "わざマシン８０",
+    "translation": "TM80s"
+  },
+  {
+    "index": 408,
+    "key": "ORAS_Demo_Game_0116_0408",
+    "original": "わざマシン８１",
+    "translation": "TM81s"
+  },
+  {
+    "index": 409,
+    "key": "ORAS_Demo_Game_0116_0409",
+    "original": "わざマシン８２",
+    "translation": "TM82s"
+  },
+  {
+    "index": 410,
+    "key": "ORAS_Demo_Game_0116_0410",
+    "original": "わざマシン８３",
+    "translation": "TM83s"
+  },
+  {
+    "index": 411,
+    "key": "ORAS_Demo_Game_0116_0411",
+    "original": "わざマシン８４",
+    "translation": "TM84s"
+  },
+  {
+    "index": 412,
+    "key": "ORAS_Demo_Game_0116_0412",
+    "original": "わざマシン８５",
+    "translation": "TM85s"
+  },
+  {
+    "index": 413,
+    "key": "ORAS_Demo_Game_0116_0413",
+    "original": "わざマシン８６",
+    "translation": "TM86s"
+  },
+  {
+    "index": 414,
+    "key": "ORAS_Demo_Game_0116_0414",
+    "original": "わざマシン８７",
+    "translation": "TM87s"
+  },
+  {
+    "index": 415,
+    "key": "ORAS_Demo_Game_0116_0415",
+    "original": "わざマシン８８",
+    "translation": "TM88s"
+  },
+  {
+    "index": 416,
+    "key": "ORAS_Demo_Game_0116_0416",
+    "original": "わざマシン８９",
+    "translation": "TM89s"
+  },
+  {
+    "index": 417,
+    "key": "ORAS_Demo_Game_0116_0417",
+    "original": "わざマシン９０",
+    "translation": "TM90s"
+  },
+  {
+    "index": 418,
+    "key": "ORAS_Demo_Game_0116_0418",
+    "original": "わざマシン９１",
+    "translation": "TM91s"
+  },
+  {
+    "index": 419,
+    "key": "ORAS_Demo_Game_0116_0419",
+    "original": "わざマシン９２",
+    "translation": "TM92s"
+  },
+  {
+    "index": 420,
+    "key": "ORAS_Demo_Game_0116_0420",
+    "original": "ひでんマシン０１",
+    "translation": "HM01s"
+  },
+  {
+    "index": 421,
+    "key": "ORAS_Demo_Game_0116_0421",
+    "original": "ひでんマシン０２",
+    "translation": "HM02s"
+  },
+  {
+    "index": 422,
+    "key": "ORAS_Demo_Game_0116_0422",
+    "original": "ひでんマシン０３",
+    "translation": "HM03s"
+  },
+  {
+    "index": 423,
+    "key": "ORAS_Demo_Game_0116_0423",
+    "original": "ひでんマシン０４",
+    "translation": "HM04s"
+  },
+  {
+    "index": 424,
+    "key": "ORAS_Demo_Game_0116_0424",
+    "original": "ひでんマシン０５",
+    "translation": "HM05s"
+  },
+  {
+    "index": 425,
+    "key": "ORAS_Demo_Game_0116_0425",
+    "original": "ひでんマシン０６",
+    "translation": "HM06s"
+  },
+  {
+    "index": 426,
+    "key": "ORAS_Demo_Game_0116_0426",
+    "original": "？？？",
+    "translation": "???"
+  },
+  {
+    "index": 427,
+    "key": "ORAS_Demo_Game_0116_0427",
+    "original": "？？？",
+    "translation": "???"
+  },
+  {
+    "index": 428,
+    "key": "ORAS_Demo_Game_0116_0428",
+    "original": "たんけんセット",
+    "translation": "Explorer Kits"
+  },
+  {
+    "index": 429,
+    "key": "ORAS_Demo_Game_0116_0429",
+    "original": "たからぶくろ",
+    "translation": "Loot Sacks"
+  },
+  {
+    "index": 430,
+    "key": "ORAS_Demo_Game_0116_0430",
+    "original": "ルールブック",
+    "translation": "Rule Books"
+  },
+  {
+    "index": 431,
+    "key": "ORAS_Demo_Game_0116_0431",
+    "original": "ポケトレ",
+    "translation": "Poké Radars"
+  },
+  {
+    "index": 432,
+    "key": "ORAS_Demo_Game_0116_0432",
+    "original": "ポイントカード",
+    "translation": "Point Cards"
+  },
+  {
+    "index": 433,
+    "key": "ORAS_Demo_Game_0116_0433",
+    "original": "ぼうけんノート",
+    "translation": "Journals"
+  },
+  {
+    "index": 434,
+    "key": "ORAS_Demo_Game_0116_0434",
+    "original": "シールいれ",
+    "translation": "Seal Cases"
+  },
+  {
+    "index": 435,
+    "key": "ORAS_Demo_Game_0116_0435",
+    "original": "アクセサリーいれ",
+    "translation": "Fashion Cases"
+  },
+  {
+    "index": 436,
+    "key": "ORAS_Demo_Game_0116_0436",
+    "original": "シールぶくろ",
+    "translation": "Seal Bags"
+  },
+  {
+    "index": 437,
+    "key": "ORAS_Demo_Game_0116_0437",
+    "original": "ともだちてちょう",
+    "translation": "Pal Pads"
+  },
+  {
+    "index": 438,
+    "key": "ORAS_Demo_Game_0116_0438",
+    "original": "はつでんしょキー",
+    "translation": "Works Keys"
+  },
+  {
+    "index": 439,
+    "key": "ORAS_Demo_Game_0116_0439",
+    "original": "こだいのおまもり",
+    "translation": "Old Charms"
+  },
+  {
+    "index": 440,
+    "key": "ORAS_Demo_Game_0116_0440",
+    "original": "ギンガだんのカギ",
+    "translation": "Galactic Keys"
+  },
+  {
+    "index": 441,
+    "key": "ORAS_Demo_Game_0116_0441",
+    "original": "あかいくさり",
+    "translation": "Red Chains"
+  },
+  {
+    "index": 442,
+    "key": "ORAS_Demo_Game_0116_0442",
+    "original": "タウンマップ",
+    "translation": "Town Maps"
+  },
+  {
+    "index": 443,
+    "key": "ORAS_Demo_Game_0116_0443",
+    "original": "バトルサーチャー",
+    "translation": "Vs. Seekers"
+  },
+  {
+    "index": 444,
+    "key": "ORAS_Demo_Game_0116_0444",
+    "original": "コインケース",
+    "translation": "Coin Cases"
+  },
+  {
+    "index": 445,
+    "key": "ORAS_Demo_Game_0116_0445",
+    "original": "ボロのつりざお",
+    "translation": "Old Rods"
+  },
+  {
+    "index": 446,
+    "key": "ORAS_Demo_Game_0116_0446",
+    "original": "いいつりざお",
+    "translation": "Good Rods"
+  },
+  {
+    "index": 447,
+    "key": "ORAS_Demo_Game_0116_0447",
+    "original": "すごいつりざお",
+    "translation": "Super Rods"
+  },
+  {
+    "index": 448,
+    "key": "ORAS_Demo_Game_0116_0448",
+    "original": "コダックじょうろ",
+    "translation": "Sprayducks"
+  },
+  {
+    "index": 449,
+    "key": "ORAS_Demo_Game_0116_0449",
+    "original": "ポフィンケース",
+    "translation": "Poffin Cases"
+  },
+  {
+    "index": 450,
+    "key": "ORAS_Demo_Game_0116_0450",
+    "original": "じてんしゃ",
+    "translation": "Bikes"
+  },
+  {
+    "index": 451,
+    "key": "ORAS_Demo_Game_0116_0451",
+    "original": "ルームキー",
+    "translation": "Suite Keys"
+  },
+  {
+    "index": 452,
+    "key": "ORAS_Demo_Game_0116_0452",
+    "original": "オーキドのてがみ",
+    "translation": "Oak’s Letters"
+  },
+  {
+    "index": 453,
+    "key": "ORAS_Demo_Game_0116_0453",
+    "original": "みかづきのはね",
+    "translation": "Lunar Wings"
+  },
+  {
+    "index": 454,
+    "key": "ORAS_Demo_Game_0116_0454",
+    "original": "メンバーズカード",
+    "translation": "Member Cards"
+  },
+  {
+    "index": 455,
+    "key": "ORAS_Demo_Game_0116_0455",
+    "original": "てんかいのふえ",
+    "translation": "Azure Flutes"
+  },
+  {
+    "index": 456,
+    "key": "ORAS_Demo_Game_0116_0456",
+    "original": "ふねのチケット",
+    "translation": "S.S. Tickets"
+  },
+  {
+    "index": 457,
+    "key": "ORAS_Demo_Game_0116_0457",
+    "original": "コンテストパス",
+    "translation": "Contest Passes"
+  },
+  {
+    "index": 458,
+    "key": "ORAS_Demo_Game_0116_0458",
+    "original": "かざんのおきいし",
+    "translation": "Magma Stones"
+  },
+  {
+    "index": 459,
+    "key": "ORAS_Demo_Game_0116_0459",
+    "original": "おとどけもの",
+    "translation": "Parcels"
+  },
+  {
+    "index": 460,
+    "key": "ORAS_Demo_Game_0116_0460",
+    "original": "ひきかえけん１",
+    "translation": "Coupon 1s"
+  },
+  {
+    "index": 461,
+    "key": "ORAS_Demo_Game_0116_0461",
+    "original": "ひきかえけん２",
+    "translation": "Coupon 2s"
+  },
+  {
+    "index": 462,
+    "key": "ORAS_Demo_Game_0116_0462",
+    "original": "ひきかえけん３",
+    "translation": "Coupon 3s"
+  },
+  {
+    "index": 463,
+    "key": "ORAS_Demo_Game_0116_0463",
+    "original": "そうこのカギ",
+    "translation": "Storage Keys"
+  },
+  {
+    "index": 464,
+    "key": "ORAS_Demo_Game_0116_0464",
+    "original": "ひでんのくすり",
+    "translation": "Secret Potions"
+  },
+  {
+    "index": 465,
+    "key": "ORAS_Demo_Game_0116_0465",
+    "original": "バトルレコーダー",
+    "translation": "Vs. Recorders"
+  },
+  {
+    "index": 466,
+    "key": "ORAS_Demo_Game_0116_0466",
+    "original": "グラシデアのはな",
+    "translation": "Gracideas"
+  },
+  {
+    "index": 467,
+    "key": "ORAS_Demo_Game_0116_0467",
+    "original": "ひみつのカギ",
+    "translation": "Secret Keys"
+  },
+  {
+    "index": 468,
+    "key": "ORAS_Demo_Game_0116_0468",
+    "original": "ぼんぐりケース",
+    "translation": "Apricorn Boxes"
+  },
+  {
+    "index": 469,
+    "key": "ORAS_Demo_Game_0116_0469",
+    "original": "アンノーンノート",
+    "translation": "Unown Reports"
+  },
+  {
+    "index": 470,
+    "key": "ORAS_Demo_Game_0116_0470",
+    "original": "きのみプランター",
+    "translation": "Berry Pots"
+  },
+  {
+    "index": 471,
+    "key": "ORAS_Demo_Game_0116_0471",
+    "original": "ダウジングマシン",
+    "translation": "Dowsing Machines"
+  },
+  {
+    "index": 472,
+    "key": "ORAS_Demo_Game_0116_0472",
+    "original": "ブルーカード",
+    "translation": "Blue Cards"
+  },
+  {
+    "index": 473,
+    "key": "ORAS_Demo_Game_0116_0473",
+    "original": "おいしいシッポ",
+    "translation": "Slowpoke Tails"
+  },
+  {
+    "index": 474,
+    "key": "ORAS_Demo_Game_0116_0474",
+    "original": "とうめいなスズ",
+    "translation": "Clear Bells"
+  },
+  {
+    "index": 475,
+    "key": "ORAS_Demo_Game_0116_0475",
+    "original": "カードキー",
+    "translation": "Card Keys"
+  },
+  {
+    "index": 476,
+    "key": "ORAS_Demo_Game_0116_0476",
+    "original": "ちかのかぎ",
+    "translation": "Basement Keys"
+  },
+  {
+    "index": 477,
+    "key": "ORAS_Demo_Game_0116_0477",
+    "original": "ゼニガメじょうろ",
+    "translation": "Squirt Bottles"
+  },
+  {
+    "index": 478,
+    "key": "ORAS_Demo_Game_0116_0478",
+    "original": "あかいウロコ",
+    "translation": "Red Scales"
+  },
+  {
+    "index": 479,
+    "key": "ORAS_Demo_Game_0116_0479",
+    "original": "おとしもの",
+    "translation": "Lost Items"
+  },
+  {
+    "index": 480,
+    "key": "ORAS_Demo_Game_0116_0480",
+    "original": "リニアパス",
+    "translation": "Passes"
+  },
+  {
+    "index": 481,
+    "key": "ORAS_Demo_Game_0116_0481",
+    "original": "きかいのぶひん",
+    "translation": "Machine Parts"
+  },
+  {
+    "index": 482,
+    "key": "ORAS_Demo_Game_0116_0482",
+    "original": "ぎんいろのはね",
+    "translation": "Silver Wings"
+  },
+  {
+    "index": 483,
+    "key": "ORAS_Demo_Game_0116_0483",
+    "original": "にじいろのはね",
+    "translation": "Rainbow Wings"
+  },
+  {
+    "index": 484,
+    "key": "ORAS_Demo_Game_0116_0484",
+    "original": "ふしぎなタマゴ",
+    "translation": "Mystery Eggs"
+  },
+  {
+    "index": 485,
+    "key": "ORAS_Demo_Game_0116_0485",
+    "original": "あかぼんぐり",
+    "translation": "Red Apricorns"
+  },
+  {
+    "index": 486,
+    "key": "ORAS_Demo_Game_0116_0486",
+    "original": "あおぼんぐり",
+    "translation": "Blue Apricorns"
+  },
+  {
+    "index": 487,
+    "key": "ORAS_Demo_Game_0116_0487",
+    "original": "きぼんぐり",
+    "translation": "Yellow Apricorns"
+  },
+  {
+    "index": 488,
+    "key": "ORAS_Demo_Game_0116_0488",
+    "original": "みどぼんぐり",
+    "translation": "Green Apricorns"
+  },
+  {
+    "index": 489,
+    "key": "ORAS_Demo_Game_0116_0489",
+    "original": "ももぼんぐり",
+    "translation": "Pink Apricorns"
+  },
+  {
+    "index": 490,
+    "key": "ORAS_Demo_Game_0116_0490",
+    "original": "しろぼんぐり",
+    "translation": "White Apricorns"
+  },
+  {
+    "index": 491,
+    "key": "ORAS_Demo_Game_0116_0491",
+    "original": "くろぼんぐり",
+    "translation": "Black Apricorns"
+  },
+  {
+    "index": 492,
+    "key": "ORAS_Demo_Game_0116_0492",
+    "original": "スピードボール",
+    "translation": "Fast Balls"
+  },
+  {
+    "index": 493,
+    "key": "ORAS_Demo_Game_0116_0493",
+    "original": "レベルボール",
+    "translation": "Level Balls"
+  },
+  {
+    "index": 494,
+    "key": "ORAS_Demo_Game_0116_0494",
+    "original": "ルアーボール",
+    "translation": "Lure Balls"
+  },
+  {
+    "index": 495,
+    "key": "ORAS_Demo_Game_0116_0495",
+    "original": "ヘビーボール",
+    "translation": "Heavy Balls"
+  },
+  {
+    "index": 496,
+    "key": "ORAS_Demo_Game_0116_0496",
+    "original": "ラブラブボール",
+    "translation": "Love Balls"
+  },
+  {
+    "index": 497,
+    "key": "ORAS_Demo_Game_0116_0497",
+    "original": "フレンドボール",
+    "translation": "Friend Balls"
+  },
+  {
+    "index": 498,
+    "key": "ORAS_Demo_Game_0116_0498",
+    "original": "ムーンボール",
+    "translation": "Moon Balls"
+  },
+  {
+    "index": 499,
+    "key": "ORAS_Demo_Game_0116_0499",
+    "original": "コンペボール",
+    "translation": "Sport Balls"
+  },
+  {
+    "index": 500,
+    "key": "ORAS_Demo_Game_0116_0500",
+    "original": "パークボール",
+    "translation": "Park Balls"
+  },
+  {
+    "index": 501,
+    "key": "ORAS_Demo_Game_0116_0501",
+    "original": "フォトアルバム",
+    "translation": "Photo Albums"
+  },
+  {
+    "index": 502,
+    "key": "ORAS_Demo_Game_0116_0502",
+    "original": "ＧＢプレイヤー",
+    "translation": "GB Sounds"
+  },
+  {
+    "index": 503,
+    "key": "ORAS_Demo_Game_0116_0503",
+    "original": "うみなりのスズ",
+    "translation": "Tidal Bells"
+  },
+  {
+    "index": 504,
+    "key": "ORAS_Demo_Game_0116_0504",
+    "original": "いかりまんじゅう",
+    "translation": "Rage Candy Bars"
+  },
+  {
+    "index": 505,
+    "key": "ORAS_Demo_Game_0116_0505",
+    "original": "データカード０１",
+    "translation": "Data Card 01s"
+  },
+  {
+    "index": 506,
+    "key": "ORAS_Demo_Game_0116_0506",
+    "original": "データカード０２",
+    "translation": "Data Card 02s"
+  },
+  {
+    "index": 507,
+    "key": "ORAS_Demo_Game_0116_0507",
+    "original": "データカード０３",
+    "translation": "Data Card 03s"
+  },
+  {
+    "index": 508,
+    "key": "ORAS_Demo_Game_0116_0508",
+    "original": "データカード０４",
+    "translation": "Data Card 04s"
+  },
+  {
+    "index": 509,
+    "key": "ORAS_Demo_Game_0116_0509",
+    "original": "データカード０５",
+    "translation": "Data Card 05s"
+  },
+  {
+    "index": 510,
+    "key": "ORAS_Demo_Game_0116_0510",
+    "original": "データカード０６",
+    "translation": "Data Card 06s"
+  },
+  {
+    "index": 511,
+    "key": "ORAS_Demo_Game_0116_0511",
+    "original": "データカード０７",
+    "translation": "Data Card 07s"
+  },
+  {
+    "index": 512,
+    "key": "ORAS_Demo_Game_0116_0512",
+    "original": "データカード０８",
+    "translation": "Data Card 08s"
+  },
+  {
+    "index": 513,
+    "key": "ORAS_Demo_Game_0116_0513",
+    "original": "データカード０９",
+    "translation": "Data Card 09s"
+  },
+  {
+    "index": 514,
+    "key": "ORAS_Demo_Game_0116_0514",
+    "original": "データカード１０",
+    "translation": "Data Card 10s"
+  },
+  {
+    "index": 515,
+    "key": "ORAS_Demo_Game_0116_0515",
+    "original": "データカード１１",
+    "translation": "Data Card 11s"
+  },
+  {
+    "index": 516,
+    "key": "ORAS_Demo_Game_0116_0516",
+    "original": "データカード１２",
+    "translation": "Data Card 12s"
+  },
+  {
+    "index": 517,
+    "key": "ORAS_Demo_Game_0116_0517",
+    "original": "データカード１３",
+    "translation": "Data Card 13s"
+  },
+  {
+    "index": 518,
+    "key": "ORAS_Demo_Game_0116_0518",
+    "original": "データカード１４",
+    "translation": "Data Card 14s"
+  },
+  {
+    "index": 519,
+    "key": "ORAS_Demo_Game_0116_0519",
+    "original": "データカード１５",
+    "translation": "Data Card 15s"
+  },
+  {
+    "index": 520,
+    "key": "ORAS_Demo_Game_0116_0520",
+    "original": "データカード１６",
+    "translation": "Data Card 16s"
+  },
+  {
+    "index": 521,
+    "key": "ORAS_Demo_Game_0116_0521",
+    "original": "データカード１７",
+    "translation": "Data Card 17s"
+  },
+  {
+    "index": 522,
+    "key": "ORAS_Demo_Game_0116_0522",
+    "original": "データカード１８",
+    "translation": "Data Card 18s"
+  },
+  {
+    "index": 523,
+    "key": "ORAS_Demo_Game_0116_0523",
+    "original": "データカード１９",
+    "translation": "Data Card 19s"
+  },
+  {
+    "index": 524,
+    "key": "ORAS_Demo_Game_0116_0524",
+    "original": "データカード２０",
+    "translation": "Data Card 20s"
+  },
+  {
+    "index": 525,
+    "key": "ORAS_Demo_Game_0116_0525",
+    "original": "データカード２１",
+    "translation": "Data Card 21s"
+  },
+  {
+    "index": 526,
+    "key": "ORAS_Demo_Game_0116_0526",
+    "original": "データカード２２",
+    "translation": "Data Card 22s"
+  },
+  {
+    "index": 527,
+    "key": "ORAS_Demo_Game_0116_0527",
+    "original": "データカード２３",
+    "translation": "Data Card 23s"
+  },
+  {
+    "index": 528,
+    "key": "ORAS_Demo_Game_0116_0528",
+    "original": "データカード２４",
+    "translation": "Data Card 24s"
+  },
+  {
+    "index": 529,
+    "key": "ORAS_Demo_Game_0116_0529",
+    "original": "データカード２５",
+    "translation": "Data Card 25s"
+  },
+  {
+    "index": 530,
+    "key": "ORAS_Demo_Game_0116_0530",
+    "original": "データカード２６",
+    "translation": "Data Card 26s"
+  },
+  {
+    "index": 531,
+    "key": "ORAS_Demo_Game_0116_0531",
+    "original": "データカード２７",
+    "translation": "Data Card 27s"
+  },
+  {
+    "index": 532,
+    "key": "ORAS_Demo_Game_0116_0532",
+    "original": "もえぎいろのたま",
+    "translation": "Jade Orbs"
+  },
+  {
+    "index": 533,
+    "key": "ORAS_Demo_Game_0116_0533",
+    "original": "ロックカプセル",
+    "translation": "Lock Capsules"
+  },
+  {
+    "index": 534,
+    "key": "ORAS_Demo_Game_0116_0534",
+    "original": "べにいろのたま",
+    "translation": "Red Orbs"
+  },
+  {
+    "index": 535,
+    "key": "ORAS_Demo_Game_0116_0535",
+    "original": "あいいろのたま",
+    "translation": "Blue Orbs"
+  },
+  {
+    "index": 536,
+    "key": "ORAS_Demo_Game_0116_0536",
+    "original": "なぞのすいしょう",
+    "translation": "Enigma Stones"
+  },
+  {
+    "index": 537,
+    "key": "ORAS_Demo_Game_0116_0537",
+    "original": "きれいなウロコ",
+    "translation": "Prism Scales"
+  },
+  {
+    "index": 538,
+    "key": "ORAS_Demo_Game_0116_0538",
+    "original": "しんかのきせき",
+    "translation": "Eviolites"
+  },
+  {
+    "index": 539,
+    "key": "ORAS_Demo_Game_0116_0539",
+    "original": "かるいし",
+    "translation": "Float Stones"
+  },
+  {
+    "index": 540,
+    "key": "ORAS_Demo_Game_0116_0540",
+    "original": "ゴツゴツメット",
+    "translation": "Rocky Helmets"
+  },
+  {
+    "index": 541,
+    "key": "ORAS_Demo_Game_0116_0541",
+    "original": "ふうせん",
+    "translation": "Air Balloons"
+  },
+  {
+    "index": 542,
+    "key": "ORAS_Demo_Game_0116_0542",
+    "original": "レッドカード",
+    "translation": "Red Cards"
+  },
+  {
+    "index": 543,
+    "key": "ORAS_Demo_Game_0116_0543",
+    "original": "ねらいのまと",
+    "translation": "Ring Targets"
+  },
+  {
+    "index": 544,
+    "key": "ORAS_Demo_Game_0116_0544",
+    "original": "しめつけバンド",
+    "translation": "Binding Bands"
+  },
+  {
+    "index": 545,
+    "key": "ORAS_Demo_Game_0116_0545",
+    "original": "きゅうこん",
+    "translation": "Absorb Bulbs"
+  },
+  {
+    "index": 546,
+    "key": "ORAS_Demo_Game_0116_0546",
+    "original": "じゅうでんち",
+    "translation": "Cell Batteries"
+  },
+  {
+    "index": 547,
+    "key": "ORAS_Demo_Game_0116_0547",
+    "original": "だっしゅつボタン",
+    "translation": "Eject Buttons"
+  },
+  {
+    "index": 548,
+    "key": "ORAS_Demo_Game_0116_0548",
+    "original": "ほのおのジュエル",
+    "translation": "Fire Gems"
+  },
+  {
+    "index": 549,
+    "key": "ORAS_Demo_Game_0116_0549",
+    "original": "みずのジュエル",
+    "translation": "Water Gems"
+  },
+  {
+    "index": 550,
+    "key": "ORAS_Demo_Game_0116_0550",
+    "original": "でんきのジュエル",
+    "translation": "Electric Gems"
+  },
+  {
+    "index": 551,
+    "key": "ORAS_Demo_Game_0116_0551",
+    "original": "くさのジュエル",
+    "translation": "Grass Gems"
+  },
+  {
+    "index": 552,
+    "key": "ORAS_Demo_Game_0116_0552",
+    "original": "こおりのジュエル",
+    "translation": "Ice Gems"
+  },
+  {
+    "index": 553,
+    "key": "ORAS_Demo_Game_0116_0553",
+    "original": "かくとうジュエル",
+    "translation": "Fighting Gems"
+  },
+  {
+    "index": 554,
+    "key": "ORAS_Demo_Game_0116_0554",
+    "original": "どくのジュエル",
+    "translation": "Poison Gems"
+  },
+  {
+    "index": 555,
+    "key": "ORAS_Demo_Game_0116_0555",
+    "original": "じめんのジュエル",
+    "translation": "Ground Gems"
+  },
+  {
+    "index": 556,
+    "key": "ORAS_Demo_Game_0116_0556",
+    "original": "ひこうのジュエル",
+    "translation": "Flying Gems"
+  },
+  {
+    "index": 557,
+    "key": "ORAS_Demo_Game_0116_0557",
+    "original": "エスパージュエル",
+    "translation": "Psychic Gems"
+  },
+  {
+    "index": 558,
+    "key": "ORAS_Demo_Game_0116_0558",
+    "original": "むしのジュエル",
+    "translation": "Bug Gems"
+  },
+  {
+    "index": 559,
+    "key": "ORAS_Demo_Game_0116_0559",
+    "original": "いわのジュエル",
+    "translation": "Rock Gems"
+  },
+  {
+    "index": 560,
+    "key": "ORAS_Demo_Game_0116_0560",
+    "original": "ゴーストジュエル",
+    "translation": "Ghost Gems"
+  },
+  {
+    "index": 561,
+    "key": "ORAS_Demo_Game_0116_0561",
+    "original": "ドラゴンジュエル",
+    "translation": "Dragon Gems"
+  },
+  {
+    "index": 562,
+    "key": "ORAS_Demo_Game_0116_0562",
+    "original": "あくのジュエル",
+    "translation": "Dark Gems"
+  },
+  {
+    "index": 563,
+    "key": "ORAS_Demo_Game_0116_0563",
+    "original": "はがねのジュエル",
+    "translation": "Steel Gems"
+  },
+  {
+    "index": 564,
+    "key": "ORAS_Demo_Game_0116_0564",
+    "original": "ノーマルジュエル",
+    "translation": "Normal Gems"
+  },
+  {
+    "index": 565,
+    "key": "ORAS_Demo_Game_0116_0565",
+    "original": "たいりょくのハネ",
+    "translation": "Health Wings"
+  },
+  {
+    "index": 566,
+    "key": "ORAS_Demo_Game_0116_0566",
+    "original": "きんりょくのハネ",
+    "translation": "Muscle Wings"
+  },
+  {
+    "index": 567,
+    "key": "ORAS_Demo_Game_0116_0567",
+    "original": "ていこうのハネ",
+    "translation": "Resist Wings"
+  },
+  {
+    "index": 568,
+    "key": "ORAS_Demo_Game_0116_0568",
+    "original": "ちりょくのハネ",
+    "translation": "Genius Wings"
+  },
+  {
+    "index": 569,
+    "key": "ORAS_Demo_Game_0116_0569",
+    "original": "せいしんのハネ",
+    "translation": "Clever Wings"
+  },
+  {
+    "index": 570,
+    "key": "ORAS_Demo_Game_0116_0570",
+    "original": "しゅんぱつのハネ",
+    "translation": "Swift Wings"
+  },
+  {
+    "index": 571,
+    "key": "ORAS_Demo_Game_0116_0571",
+    "original": "きれいなハネ",
+    "translation": "Pretty Wings"
+  },
+  {
+    "index": 572,
+    "key": "ORAS_Demo_Game_0116_0572",
+    "original": "ふたのカセキ",
+    "translation": "Cover Fossils"
+  },
+  {
+    "index": 573,
+    "key": "ORAS_Demo_Game_0116_0573",
+    "original": "はねのカセキ",
+    "translation": "Plume Fossils"
+  },
+  {
+    "index": 574,
+    "key": "ORAS_Demo_Game_0116_0574",
+    "original": "リバティチケット",
+    "translation": "Liberty Passes"
+  },
+  {
+    "index": 575,
+    "key": "ORAS_Demo_Game_0116_0575",
+    "original": "デルダマ",
+    "translation": "Pass Orbs"
+  },
+  {
+    "index": 576,
+    "key": "ORAS_Demo_Game_0116_0576",
+    "original": "ドリームボール",
+    "translation": "Dream Balls"
+  },
+  {
+    "index": 577,
+    "key": "ORAS_Demo_Game_0116_0577",
+    "original": "ポケじゃらし",
+    "translation": "Poké Toys"
+  },
+  {
+    "index": 578,
+    "key": "ORAS_Demo_Game_0116_0578",
+    "original": "グッズケース",
+    "translation": "Prop Cases"
+  },
+  {
+    "index": 579,
+    "key": "ORAS_Demo_Game_0116_0579",
+    "original": "ドラゴンのホネ",
+    "translation": "Dragon Skulls"
+  },
+  {
+    "index": 580,
+    "key": "ORAS_Demo_Game_0116_0580",
+    "original": "かおるキノコ",
+    "translation": "Balm Mushrooms"
+  },
+  {
+    "index": 581,
+    "key": "ORAS_Demo_Game_0116_0581",
+    "original": "でかいきんのたま",
+    "translation": "Big Nuggets"
+  },
+  {
+    "index": 582,
+    "key": "ORAS_Demo_Game_0116_0582",
+    "original": "おだんごしんじゅ",
+    "translation": "Pearl Strings"
+  },
+  {
+    "index": 583,
+    "key": "ORAS_Demo_Game_0116_0583",
+    "original": "すいせいのかけら",
+    "translation": "Comet Shards"
+  },
+  {
+    "index": 584,
+    "key": "ORAS_Demo_Game_0116_0584",
+    "original": "こだいのどうか",
+    "translation": "Relic Coppers"
+  },
+  {
+    "index": 585,
+    "key": "ORAS_Demo_Game_0116_0585",
+    "original": "こだいのぎんか",
+    "translation": "Relic Silvers"
+  },
+  {
+    "index": 586,
+    "key": "ORAS_Demo_Game_0116_0586",
+    "original": "こだいのきんか",
+    "translation": "Relic Golds"
+  },
+  {
+    "index": 587,
+    "key": "ORAS_Demo_Game_0116_0587",
+    "original": "こだいのツボ",
+    "translation": "Relic Vases"
+  },
+  {
+    "index": 588,
+    "key": "ORAS_Demo_Game_0116_0588",
+    "original": "こだいのうでわ",
+    "translation": "Relic Bands"
+  },
+  {
+    "index": 589,
+    "key": "ORAS_Demo_Game_0116_0589",
+    "original": "こだいのせきぞう",
+    "translation": "Relic Statues"
+  },
+  {
+    "index": 590,
+    "key": "ORAS_Demo_Game_0116_0590",
+    "original": "こだいのおうかん",
+    "translation": "Relic Crowns"
+  },
+  {
+    "index": 591,
+    "key": "ORAS_Demo_Game_0116_0591",
+    "original": "ヒウンアイス",
+    "translation": "Casteliacones"
+  },
+  {
+    "index": 592,
+    "key": "ORAS_Demo_Game_0116_0592",
+    "original": "クリティカット２",
+    "translation": "Dire Hit 2s"
+  },
+  {
+    "index": 593,
+    "key": "ORAS_Demo_Game_0116_0593",
+    "original": "スピーダー２",
+    "translation": "X Speed 2s"
+  },
+  {
+    "index": 594,
+    "key": "ORAS_Demo_Game_0116_0594",
+    "original": "ＳＰアップ２",
+    "translation": "X Sp. Atk 2s"
+  },
+  {
+    "index": 595,
+    "key": "ORAS_Demo_Game_0116_0595",
+    "original": "ＳＰガード２",
+    "translation": "X Sp. Def 2s"
+  },
+  {
+    "index": 596,
+    "key": "ORAS_Demo_Game_0116_0596",
+    "original": "ディフェンダー２",
+    "translation": "X Defense 2s"
+  },
+  {
+    "index": 597,
+    "key": "ORAS_Demo_Game_0116_0597",
+    "original": "プラスパワー２",
+    "translation": "X Attack 2s"
+  },
+  {
+    "index": 598,
+    "key": "ORAS_Demo_Game_0116_0598",
+    "original": "ヨクアタール２",
+    "translation": "X Accuracy 2s"
+  },
+  {
+    "index": 599,
+    "key": "ORAS_Demo_Game_0116_0599",
+    "original": "スピーダー３",
+    "translation": "X Speed 3s"
+  },
+  {
+    "index": 600,
+    "key": "ORAS_Demo_Game_0116_0600",
+    "original": "ＳＰアップ３",
+    "translation": "X Sp. Atk 3s"
+  },
+  {
+    "index": 601,
+    "key": "ORAS_Demo_Game_0116_0601",
+    "original": "ＳＰガード３",
+    "translation": "X Sp. Def 3s"
+  },
+  {
+    "index": 602,
+    "key": "ORAS_Demo_Game_0116_0602",
+    "original": "ディフェンダー３",
+    "translation": "X Defense 3s"
+  },
+  {
+    "index": 603,
+    "key": "ORAS_Demo_Game_0116_0603",
+    "original": "プラスパワー３",
+    "translation": "X Attack 3s"
+  },
+  {
+    "index": 604,
+    "key": "ORAS_Demo_Game_0116_0604",
+    "original": "ヨクアタール３",
+    "translation": "X Accuracy 3s"
+  },
+  {
+    "index": 605,
+    "key": "ORAS_Demo_Game_0116_0605",
+    "original": "スピーダー６",
+    "translation": "X Speed 6s"
+  },
+  {
+    "index": 606,
+    "key": "ORAS_Demo_Game_0116_0606",
+    "original": "ＳＰアップ６",
+    "translation": "X Sp. Atk 6s"
+  },
+  {
+    "index": 607,
+    "key": "ORAS_Demo_Game_0116_0607",
+    "original": "ＳＰガード６",
+    "translation": "X Sp. Def 6s"
+  },
+  {
+    "index": 608,
+    "key": "ORAS_Demo_Game_0116_0608",
+    "original": "ディフェンダー６",
+    "translation": "X Defense 6s"
+  },
+  {
+    "index": 609,
+    "key": "ORAS_Demo_Game_0116_0609",
+    "original": "プラスパワー６",
+    "translation": "X Attack 6s"
+  },
+  {
+    "index": 610,
+    "key": "ORAS_Demo_Game_0116_0610",
+    "original": "ヨクアタール６",
+    "translation": "X Accuracy 6s"
+  },
+  {
+    "index": 611,
+    "key": "ORAS_Demo_Game_0116_0611",
+    "original": "スキルコール",
+    "translation": "Ability Urges"
+  },
+  {
+    "index": 612,
+    "key": "ORAS_Demo_Game_0116_0612",
+    "original": "アイテムドロップ",
+    "translation": "Item Drops"
+  },
+  {
+    "index": 613,
+    "key": "ORAS_Demo_Game_0116_0613",
+    "original": "アイテムコール",
+    "translation": "Item Urges"
+  },
+  {
+    "index": 614,
+    "key": "ORAS_Demo_Game_0116_0614",
+    "original": "フラットコール",
+    "translation": "Reset Urges"
+  },
+  {
+    "index": 615,
+    "key": "ORAS_Demo_Game_0116_0615",
+    "original": "クリティカット３",
+    "translation": "Dire Hit 3s"
+  },
+  {
+    "index": 616,
+    "key": "ORAS_Demo_Game_0116_0616",
+    "original": "ライトストーン",
+    "translation": "Light Stones"
+  },
+  {
+    "index": 617,
+    "key": "ORAS_Demo_Game_0116_0617",
+    "original": "ダークストーン",
+    "translation": "Dark Stones"
+  },
+  {
+    "index": 618,
+    "key": "ORAS_Demo_Game_0116_0618",
+    "original": "わざマシン９３",
+    "translation": "TM93s"
+  },
+  {
+    "index": 619,
+    "key": "ORAS_Demo_Game_0116_0619",
+    "original": "わざマシン９４",
+    "translation": "TM94s"
+  },
+  {
+    "index": 620,
+    "key": "ORAS_Demo_Game_0116_0620",
+    "original": "わざマシン９５",
+    "translation": "TM95s"
+  },
+  {
+    "index": 621,
+    "key": "ORAS_Demo_Game_0116_0621",
+    "original": "ライブキャスター",
+    "translation": "Xtransceivers"
+  },
+  {
+    "index": 622,
+    "key": "ORAS_Demo_Game_0116_0622",
+    "original": "ゴッドストーン",
+    "translation": "???"
+  },
+  {
+    "index": 623,
+    "key": "ORAS_Demo_Game_0116_0623",
+    "original": "はいたつぶつ１",
+    "translation": "Gram 1s"
+  },
+  {
+    "index": 624,
+    "key": "ORAS_Demo_Game_0116_0624",
+    "original": "はいたつぶつ２",
+    "translation": "Gram 2s"
+  },
+  {
+    "index": 625,
+    "key": "ORAS_Demo_Game_0116_0625",
+    "original": "はいたつぶつ３",
+    "translation": "Gram 3s"
+  },
+  {
+    "index": 626,
+    "key": "ORAS_Demo_Game_0116_0626",
+    "original": "ライブキャスター",
+    "translation": "Xtransceivers"
+  },
+  {
+    "index": 627,
+    "key": "ORAS_Demo_Game_0116_0627",
+    "original": "メダルボックス",
+    "translation": "Medal Boxes"
+  },
+  {
+    "index": 628,
+    "key": "ORAS_Demo_Game_0116_0628",
+    "original": "いでんしのくさび",
+    "translation": "DNA Splicers"
+  },
+  {
+    "index": 629,
+    "key": "ORAS_Demo_Game_0116_0629",
+    "original": "いでんしのくさび",
+    "translation": "DNA Splicers"
+  },
+  {
+    "index": 630,
+    "key": "ORAS_Demo_Game_0116_0630",
+    "original": "きょかしょう",
+    "translation": "Permits"
+  },
+  {
+    "index": 631,
+    "key": "ORAS_Demo_Game_0116_0631",
+    "original": "まるいおまもり",
+    "translation": "Oval Charms"
+  },
+  {
+    "index": 632,
+    "key": "ORAS_Demo_Game_0116_0632",
+    "original": "ひかるおまもり",
+    "translation": "Shiny Charms"
+  },
+  {
+    "index": 633,
+    "key": "ORAS_Demo_Game_0116_0633",
+    "original": "プラズマカード",
+    "translation": "Plasma Cards"
+  },
+  {
+    "index": 634,
+    "key": "ORAS_Demo_Game_0116_0634",
+    "original": "よごれたハンカチ",
+    "translation": "Grubby Hankies"
+  },
+  {
+    "index": 635,
+    "key": "ORAS_Demo_Game_0116_0635",
+    "original": "アクロママシーン",
+    "translation": "Colress Machines"
+  },
+  {
+    "index": 636,
+    "key": "ORAS_Demo_Game_0116_0636",
+    "original": "わすれもの",
+    "translation": "Dropped Items"
+  },
+  {
+    "index": 637,
+    "key": "ORAS_Demo_Game_0116_0637",
+    "original": "わすれもの",
+    "translation": "Dropped Items"
+  },
+  {
+    "index": 638,
+    "key": "ORAS_Demo_Game_0116_0638",
+    "original": "うつしかがみ",
+    "translation": "Reveal Glasses"
+  },
+  {
+    "index": 639,
+    "key": "ORAS_Demo_Game_0116_0639",
+    "original": "じゃくてんほけん",
+    "translation": "Weakness Policies"
+  },
+  {
+    "index": 640,
+    "key": "ORAS_Demo_Game_0116_0640",
+    "original": "とつげきチョッキ",
+    "translation": "Assault Vests"
+  },
+  {
+    "index": 641,
+    "key": "ORAS_Demo_Game_0116_0641",
+    "original": "ホロキャスター",
+    "translation": "Holo Casters"
+  },
+  {
+    "index": 642,
+    "key": "ORAS_Demo_Game_0116_0642",
+    "original": "はかせのてがみ",
+    "translation": "Prof’s Letters"
+  },
+  {
+    "index": 643,
+    "key": "ORAS_Demo_Game_0116_0643",
+    "original": "ローラースケート",
+    "translation": "Roller Skates"
+  },
+  {
+    "index": 644,
+    "key": "ORAS_Demo_Game_0116_0644",
+    "original": "せいれいプレート",
+    "translation": "Pixie Plates"
+  },
+  {
+    "index": 645,
+    "key": "ORAS_Demo_Game_0116_0645",
+    "original": "とくせいカプセル",
+    "translation": "Ability Capsules"
+  },
+  {
+    "index": 646,
+    "key": "ORAS_Demo_Game_0116_0646",
+    "original": "ホイップポップ",
+    "translation": "Whipped Dreams"
+  },
+  {
+    "index": 647,
+    "key": "ORAS_Demo_Game_0116_0647",
+    "original": "においぶくろ",
+    "translation": "Sachets"
+  },
+  {
+    "index": 648,
+    "key": "ORAS_Demo_Game_0116_0648",
+    "original": "ひかりごけ",
+    "translation": "Luminous Moss"
+  },
+  {
+    "index": 649,
+    "key": "ORAS_Demo_Game_0116_0649",
+    "original": "ゆきだま",
+    "translation": "Snowballs"
+  },
+  {
+    "index": 650,
+    "key": "ORAS_Demo_Game_0116_0650",
+    "original": "ぼうじんゴーグル",
+    "translation": "Safety Goggles"
+  },
+  {
+    "index": 651,
+    "key": "ORAS_Demo_Game_0116_0651",
+    "original": "ポケモンのふえ",
+    "translation": "Poké Flutes"
+  },
+  {
+    "index": 652,
+    "key": "ORAS_Demo_Game_0116_0652",
+    "original": "たわわこやし",
+    "translation": "Rich Mulch"
+  },
+  {
+    "index": 653,
+    "key": "ORAS_Demo_Game_0116_0653",
+    "original": "びっくりこやし",
+    "translation": "Surprise Mulch"
+  },
+  {
+    "index": 654,
+    "key": "ORAS_Demo_Game_0116_0654",
+    "original": "ぐんぐんこやし",
+    "translation": "Boost Mulch"
+  },
+  {
+    "index": 655,
+    "key": "ORAS_Demo_Game_0116_0655",
+    "original": "とんでもこやし",
+    "translation": "Amaze Mulch"
+  },
+  {
+    "index": 656,
+    "key": "ORAS_Demo_Game_0116_0656",
+    "original": "ゲンガナイト",
+    "translation": "Gengarites"
+  },
+  {
+    "index": 657,
+    "key": "ORAS_Demo_Game_0116_0657",
+    "original": "サーナイトナイト",
+    "translation": "Gardevoirites"
+  },
+  {
+    "index": 658,
+    "key": "ORAS_Demo_Game_0116_0658",
+    "original": "デンリュウナイト",
+    "translation": "Ampharosites"
+  },
+  {
+    "index": 659,
+    "key": "ORAS_Demo_Game_0116_0659",
+    "original": "フシギバナイト",
+    "translation": "Venusaurites"
+  },
+  {
+    "index": 660,
+    "key": "ORAS_Demo_Game_0116_0660",
+    "original": "リザードナイトＸ",
+    "translation": "Charizardite Xs"
+  },
+  {
+    "index": 661,
+    "key": "ORAS_Demo_Game_0116_0661",
+    "original": "カメックスナイト",
+    "translation": "Blastoisinites"
+  },
+  {
+    "index": 662,
+    "key": "ORAS_Demo_Game_0116_0662",
+    "original": "ミュウツナイトＸ",
+    "translation": "Mewtwonite Xs"
+  },
+  {
+    "index": 663,
+    "key": "ORAS_Demo_Game_0116_0663",
+    "original": "ミュウツナイトＹ",
+    "translation": "Mewtwonite Ys"
+  },
+  {
+    "index": 664,
+    "key": "ORAS_Demo_Game_0116_0664",
+    "original": "バシャーモナイト",
+    "translation": "Blazikenites"
+  },
+  {
+    "index": 665,
+    "key": "ORAS_Demo_Game_0116_0665",
+    "original": "チャーレムナイト",
+    "translation": "Medichamites"
+  },
+  {
+    "index": 666,
+    "key": "ORAS_Demo_Game_0116_0666",
+    "original": "ヘルガナイト",
+    "translation": "Houndoominites"
+  },
+  {
+    "index": 667,
+    "key": "ORAS_Demo_Game_0116_0667",
+    "original": "ボスゴドラナイト",
+    "translation": "Aggronites"
+  },
+  {
+    "index": 668,
+    "key": "ORAS_Demo_Game_0116_0668",
+    "original": "ジュペッタナイト",
+    "translation": "Banettites"
+  },
+  {
+    "index": 669,
+    "key": "ORAS_Demo_Game_0116_0669",
+    "original": "バンギラスナイト",
+    "translation": "Tyranitarites"
+  },
+  {
+    "index": 670,
+    "key": "ORAS_Demo_Game_0116_0670",
+    "original": "ハッサムナイト",
+    "translation": "Scizorites"
+  },
+  {
+    "index": 671,
+    "key": "ORAS_Demo_Game_0116_0671",
+    "original": "カイロスナイト",
+    "translation": "Pinsirites"
+  },
+  {
+    "index": 672,
+    "key": "ORAS_Demo_Game_0116_0672",
+    "original": "プテラナイト",
+    "translation": "Aerodactylites"
+  },
+  {
+    "index": 673,
+    "key": "ORAS_Demo_Game_0116_0673",
+    "original": "ルカリオナイト",
+    "translation": "Lucarionites"
+  },
+  {
+    "index": 674,
+    "key": "ORAS_Demo_Game_0116_0674",
+    "original": "ユキノオナイト",
+    "translation": "Abomasites"
+  },
+  {
+    "index": 675,
+    "key": "ORAS_Demo_Game_0116_0675",
+    "original": "ガルーラナイト",
+    "translation": "Kangaskhanites"
+  },
+  {
+    "index": 676,
+    "key": "ORAS_Demo_Game_0116_0676",
+    "original": "ギャラドスナイト",
+    "translation": "Gyaradosites"
+  },
+  {
+    "index": 677,
+    "key": "ORAS_Demo_Game_0116_0677",
+    "original": "アブソルナイト",
+    "translation": "Absolites"
+  },
+  {
+    "index": 678,
+    "key": "ORAS_Demo_Game_0116_0678",
+    "original": "リザードナイトＹ",
+    "translation": "Charizardite Ys"
+  },
+  {
+    "index": 679,
+    "key": "ORAS_Demo_Game_0116_0679",
+    "original": "フーディナイト",
+    "translation": "Alakazites"
+  },
+  {
+    "index": 680,
+    "key": "ORAS_Demo_Game_0116_0680",
+    "original": "ヘラクロスナイト",
+    "translation": "Heracronites"
+  },
+  {
+    "index": 681,
+    "key": "ORAS_Demo_Game_0116_0681",
+    "original": "クチートナイト",
+    "translation": "Mawilites"
+  },
+  {
+    "index": 682,
+    "key": "ORAS_Demo_Game_0116_0682",
+    "original": "ライボルトナイト",
+    "translation": "Manectites"
+  },
+  {
+    "index": 683,
+    "key": "ORAS_Demo_Game_0116_0683",
+    "original": "ガブリアスナイト",
+    "translation": "Garchompites"
+  },
+  {
+    "index": 684,
+    "key": "ORAS_Demo_Game_0116_0684",
+    "original": "ラティアスナイト",
+    "translation": "Latiasites"
+  },
+  {
+    "index": 685,
+    "key": "ORAS_Demo_Game_0116_0685",
+    "original": "ラティオスナイト",
+    "translation": "Latiosites"
+  },
+  {
+    "index": 686,
+    "key": "ORAS_Demo_Game_0116_0686",
+    "original": "ロゼルのみ",
+    "translation": "Roseli Berries"
+  },
+  {
+    "index": 687,
+    "key": "ORAS_Demo_Game_0116_0687",
+    "original": "アッキのみ",
+    "translation": "Kee Berries"
+  },
+  {
+    "index": 688,
+    "key": "ORAS_Demo_Game_0116_0688",
+    "original": "タラプのみ",
+    "translation": "Maranga Berries"
+  },
+  {
+    "index": 689,
+    "key": "ORAS_Demo_Game_0116_0689",
+    "original": "ハスボーじょうろ",
+    "translation": "Sprinklotads"
+  },
+  {
+    "index": 690,
+    "key": "ORAS_Demo_Game_0116_0690",
+    "original": "わざマシン９６",
+    "translation": "TM96s"
+  },
+  {
+    "index": 691,
+    "key": "ORAS_Demo_Game_0116_0691",
+    "original": "わざマシン９７",
+    "translation": "TM97s"
+  },
+  {
+    "index": 692,
+    "key": "ORAS_Demo_Game_0116_0692",
+    "original": "わざマシン９８",
+    "translation": "TM98s"
+  },
+  {
+    "index": 693,
+    "key": "ORAS_Demo_Game_0116_0693",
+    "original": "わざマシン９９",
+    "translation": "TM99s"
+  },
+  {
+    "index": 694,
+    "key": "ORAS_Demo_Game_0116_0694",
+    "original": "わざマシン１００",
+    "translation": "TM100s"
+  },
+  {
+    "index": 695,
+    "key": "ORAS_Demo_Game_0116_0695",
+    "original": "はつでんしょパス",
+    "translation": "Power Plant Passes"
+  },
+  {
+    "index": 696,
+    "key": "ORAS_Demo_Game_0116_0696",
+    "original": "メガリング",
+    "translation": "Mega Rings"
+  },
+  {
+    "index": 697,
+    "key": "ORAS_Demo_Game_0116_0697",
+    "original": "すごそうないし",
+    "translation": "Intriguing Stones"
+  },
+  {
+    "index": 698,
+    "key": "ORAS_Demo_Game_0116_0698",
+    "original": "ありふれたいし",
+    "translation": "Common Stones"
+  },
+  {
+    "index": 699,
+    "key": "ORAS_Demo_Game_0116_0699",
+    "original": "バーゲンチケット",
+    "translation": "Discount Coupons"
+  },
+  {
+    "index": 700,
+    "key": "ORAS_Demo_Game_0116_0700",
+    "original": "エレベータのキー",
+    "translation": "Elevator Keys"
+  },
+  {
+    "index": 701,
+    "key": "ORAS_Demo_Game_0116_0701",
+    "original": "ＴＭＶパス",
+    "translation": "TMV Passes"
+  },
+  {
+    "index": 702,
+    "key": "ORAS_Demo_Game_0116_0702",
+    "original": "カロスエンブレム",
+    "translation": "Honors of Kalos"
+  },
+  {
+    "index": 703,
+    "key": "ORAS_Demo_Game_0116_0703",
+    "original": "たんけんこころえ",
+    "translation": "Adventure Rules"
+  },
+  {
+    "index": 704,
+    "key": "ORAS_Demo_Game_0116_0704",
+    "original": "ふしぎなおきもの",
+    "translation": "Strange Souvenirs"
+  },
+  {
+    "index": 705,
+    "key": "ORAS_Demo_Game_0116_0705",
+    "original": "レンズケース",
+    "translation": "Lens Cases"
+  },
+  {
+    "index": 706,
+    "key": "ORAS_Demo_Game_0116_0706",
+    "original": "いしょうトランク",
+    "translation": "Travel Trunks"
+  },
+  {
+    "index": 707,
+    "key": "ORAS_Demo_Game_0116_0707",
+    "original": "いしょうトランク",
+    "translation": "Travel Trunks"
+  },
+  {
+    "index": 708,
+    "key": "ORAS_Demo_Game_0116_0708",
+    "original": "ミアレガレット",
+    "translation": "Lumiose Galettes"
+  },
+  {
+    "index": 709,
+    "key": "ORAS_Demo_Game_0116_0709",
+    "original": "シャラサブレ",
+    "translation": "Shalour Sables"
+  },
+  {
+    "index": 710,
+    "key": "ORAS_Demo_Game_0116_0710",
+    "original": "アゴのカセキ",
+    "translation": "Jaw Fossils"
+  },
+  {
+    "index": 711,
+    "key": "ORAS_Demo_Game_0116_0711",
+    "original": "ヒレのカセキ",
+    "translation": "Sail Fossils"
+  },
+  {
+    "index": 712,
+    "key": "ORAS_Demo_Game_0116_0712",
+    "original": "ハンサムチケット",
+    "translation": "Looker Tickets"
+  },
+  {
+    "index": 713,
+    "key": "ORAS_Demo_Game_0116_0713",
+    "original": "じてんしゃ",
+    "translation": "Bikes"
+  },
+  {
+    "index": 714,
+    "key": "ORAS_Demo_Game_0116_0714",
+    "original": "ホロキャスター",
+    "translation": "Holo Casters"
+  },
+  {
+    "index": 715,
+    "key": "ORAS_Demo_Game_0116_0715",
+    "original": "ようせいジュエル",
+    "translation": "Fairy Gems"
+  },
+  {
+    "index": 716,
+    "key": "ORAS_Demo_Game_0116_0716",
+    "original": "メガチャーム",
+    "translation": "Mega Charms"
+  },
+  {
+    "index": 717,
+    "key": "ORAS_Demo_Game_0116_0717",
+    "original": "メガグローブ",
+    "translation": "Mega Gloves"
+  },
+  {
+    "index": 718,
+    "key": "ORAS_Demo_Game_0116_0718",
+    "trash": true
+  },
+  {
+    "index": 719,
+    "key": "ORAS_Demo_Game_0116_0719",
+    "trash": true
+  },
+  {
+    "index": 720,
+    "key": "ORAS_Demo_Game_0116_0720",
+    "trash": true
+  },
+  {
+    "index": 721,
+    "key": "ORAS_Demo_Game_0116_0721",
+    "trash": true
+  },
+  {
+    "index": 722,
+    "key": "ORAS_Demo_Game_0116_0722",
+    "trash": true
+  },
+  {
+    "index": 723,
+    "key": "ORAS_Demo_Game_0116_0723",
+    "trash": true
+  },
+  {
+    "index": 724,
+    "key": "ORAS_Demo_Game_0116_0724",
+    "trash": true
+  },
+  {
+    "index": 725,
+    "key": "ORAS_Demo_Game_0116_0725",
+    "trash": true
+  },
+  {
+    "index": 726,
+    "key": "ORAS_Demo_Game_0116_0726",
+    "trash": true
+  },
+  {
+    "index": 727,
+    "key": "ORAS_Demo_Game_0116_0727",
+    "trash": true
+  },
+  {
+    "index": 728,
+    "key": "ORAS_Demo_Game_0116_0728",
+    "trash": true
+  },
+  {
+    "index": 729,
+    "key": "ORAS_Demo_Game_0116_0729",
+    "trash": true
+  },
+  {
+    "index": 730,
+    "key": "ORAS_Demo_Game_0116_0730",
+    "trash": true
+  },
+  {
+    "index": 731,
+    "key": "ORAS_Demo_Game_0116_0731",
+    "trash": true
+  },
+  {
+    "index": 732,
+    "key": "ORAS_Demo_Game_0116_0732",
+    "trash": true
+  },
+  {
+    "index": 733,
+    "key": "ORAS_Demo_Game_0116_0733",
+    "trash": true
+  },
+  {
+    "index": 734,
+    "key": "ORAS_Demo_Game_0116_0734",
+    "trash": true
+  },
+  {
+    "index": 735,
+    "key": "ORAS_Demo_Game_0116_0735",
+    "trash": true
+  },
+  {
+    "index": 736,
+    "key": "ORAS_Demo_Game_0116_0736",
+    "trash": true
+  },
+  {
+    "index": 737,
+    "key": "ORAS_Demo_Game_0116_0737",
+    "trash": true
+  },
+  {
+    "index": 738,
+    "key": "ORAS_Demo_Game_0116_0738",
+    "trash": true
+  },
+  {
+    "index": 739,
+    "key": "ORAS_Demo_Game_0116_0739",
+    "trash": true
+  },
+  {
+    "index": 740,
+    "key": "ORAS_Demo_Game_0116_0740",
+    "trash": true
+  },
+  {
+    "index": 741,
+    "key": "ORAS_Demo_Game_0116_0741",
+    "trash": true
+  },
+  {
+    "index": 742,
+    "key": "ORAS_Demo_Game_0116_0742",
+    "trash": true
+  },
+  {
+    "index": 743,
+    "key": "ORAS_Demo_Game_0116_0743",
+    "trash": true
+  },
+  {
+    "index": 744,
+    "key": "ORAS_Demo_Game_0116_0744",
+    "original": "メガバングル",
+    "translation": "Mega Bracelets"
+  },
+  {
+    "index": 745,
+    "key": "ORAS_Demo_Game_0116_0745",
+    "trash": true
+  },
+  {
+    "index": 746,
+    "key": "ORAS_Demo_Game_0116_0746",
+    "trash": true
+  },
+  {
+    "index": 747,
+    "key": "ORAS_Demo_Game_0116_0747",
+    "trash": true
+  },
+  {
+    "index": 748,
+    "key": "ORAS_Demo_Game_0116_0748",
+    "trash": true
+  },
+  {
+    "index": 749,
+    "key": "ORAS_Demo_Game_0116_0749",
+    "trash": true
+  },
+  {
+    "index": 750,
+    "key": "ORAS_Demo_Game_0116_0750",
+    "trash": true
+  },
+  {
+    "index": 751,
+    "key": "ORAS_Demo_Game_0116_0751",
+    "trash": true
+  },
+  {
+    "index": 752,
+    "key": "ORAS_Demo_Game_0116_0752",
+    "original": "ラグラージナイト",
+    "translation": "Swampertites"
+  },
+  {
+    "index": 753,
+    "key": "ORAS_Demo_Game_0116_0753",
+    "original": "ジュカインナイト",
+    "translation": "Sceptilites"
+  },
+  {
+    "index": 754,
+    "key": "ORAS_Demo_Game_0116_0754",
+    "trash": true
+  },
+  {
+    "index": 755,
+    "key": "ORAS_Demo_Game_0116_0755",
+    "trash": true
+  },
+  {
+    "index": 756,
+    "key": "ORAS_Demo_Game_0116_0756",
+    "trash": true
+  },
+  {
+    "index": 757,
+    "key": "ORAS_Demo_Game_0116_0757",
+    "trash": true
+  },
+  {
+    "index": 758,
+    "key": "ORAS_Demo_Game_0116_0758",
+    "trash": true
+  },
+  {
+    "index": 759,
+    "key": "ORAS_Demo_Game_0116_0759",
+    "trash": true
+  },
+  {
+    "index": 760,
+    "key": "ORAS_Demo_Game_0116_0760",
+    "trash": true
+  },
+  {
+    "index": 761,
+    "key": "ORAS_Demo_Game_0116_0761",
+    "original": "ハガネールナイト",
+    "translation": "Steelixites"
+  },
+  {
+    "index": 762,
+    "key": "ORAS_Demo_Game_0116_0762",
+    "trash": true
+  },
+  {
+    "index": 763,
+    "key": "ORAS_Demo_Game_0116_0763",
+    "original": "オニゴーリナイト",
+    "translation": "Glalitites"
+  },
+  {
+    "index": 764,
+    "key": "ORAS_Demo_Game_0116_0764",
+    "trash": true
+  },
+  {
+    "index": 765,
+    "key": "ORAS_Demo_Game_0116_0765",
+    "trash": true
+  },
+  {
+    "index": 766,
+    "key": "ORAS_Demo_Game_0116_0766",
+    "trash": true
+  },
+  {
+    "index": 767,
+    "key": "ORAS_Demo_Game_0116_0767",
+    "trash": true
+  },
+  {
+    "index": 768,
+    "key": "ORAS_Demo_Game_0116_0768",
+    "trash": true
+  },
+  {
+    "index": 769,
+    "key": "ORAS_Demo_Game_0116_0769",
+    "trash": true
+  },
+  {
+    "index": 770,
+    "key": "ORAS_Demo_Game_0116_0770",
+    "trash": true
+  },
+  {
+    "index": 771,
+    "key": "ORAS_Demo_Game_0116_0771",
+    "trash": true
+  },
+  {
+    "index": 772,
+    "key": "ORAS_Demo_Game_0116_0772",
+    "trash": true
+  },
+  {
+    "index": 773,
+    "key": "ORAS_Demo_Game_0116_0773",
+    "trash": true
+  },
+  {
+    "index": 774,
+    "key": "ORAS_Demo_Game_0116_0774",
+    "trash": true
+  },
+  {
+    "index": 775,
+    "key": "ORAS_Demo_Game_0116_0775",
+    "trash": true
+  }
+]

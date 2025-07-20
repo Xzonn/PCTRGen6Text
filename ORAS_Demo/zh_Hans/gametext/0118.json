@@ -1,0 +1,5332 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Demo_Game_0118_0000",
+    "original": "？？？",
+    "translation": "？？？",
+    "context": "2"
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Demo_Game_0118_0001",
+    "original": "やせいの　ポケモンを　かならず\nつかまえることが　できる\nさいこう　せいのうの　ボール。",
+    "translation": "必定能捉到野生宝可梦的，\n性能最好的球。",
+    "context": "2"
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Demo_Game_0118_0002",
+    "original": "スーパーボールよりも　さらに\nポケモンを　つかまえやすくなった\nすごく　せいのうのいい　ボール。",
+    "translation": "比起超级球来\n更容易捉到宝可梦的，\n性能非常不错的球。",
+    "context": "2"
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Demo_Game_0118_0003",
+    "original": "モンスターボールよりも　さらに\nポケモンを　つかまえやすくなった\nすこし　せいのうのいい　ボール。",
+    "translation": "比起精灵球来\n更容易捉到宝可梦的，\n性能还算不错的球。",
+    "context": "2"
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Demo_Game_0118_0004",
+    "original": "やせいの　ポケモンに　なげて\nつかまえる　ための　ボール。\nカプセルしきに　なっている。",
+    "translation": "用于投向野生宝可梦\n并将其捕捉的球。\n它是胶囊样式的。",
+    "context": "2"
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Demo_Game_0118_0005",
+    "original": "だいしつげんの　なか　だけで\nつかう　とくべつな　ボール。\nめいさいがらに　なっている。",
+    "translation": "仅能在大湿地中使用的特殊的球。\n上面有迷彩花纹。",
+    "context": "2"
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Demo_Game_0118_0006",
+    "original": "みずタイプと　むしタイプの\nポケモンが　つかまえやすくなる\nちょっと　かわった　ボール。",
+    "translation": "有点与众不同的球。\n能很容易地捕捉\n水属性和虫属性的宝可梦。",
+    "context": "2"
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Demo_Game_0118_0007",
+    "original": "みずの　せかいで　くらしている\nポケモンが　つかまえやすくなる\nちょっと　かわった　ボール。",
+    "translation": "有点与众不同的球。\n能很容易地捕捉\n生活在水世界里的宝可梦。",
+    "context": "2"
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Demo_Game_0118_0008",
+    "original": "つかまえる　やせいの　ポケモンが\nよわいほど　つかまえやすくなる\nちょっと　かわった　ボール。",
+    "translation": "有点与众不同的球。\n捕捉的野生宝可梦越弱，\n就会越容易捕捉。",
+    "context": "2"
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Demo_Game_0118_0009",
+    "original": "つかまえたことの　ある\nポケモンが　つかまえやすくなる\nちょっと　かわった　ボール。",
+    "translation": "有点与众不同的球。\n能很容易地捕捉\n以前曾捉到过的宝可梦。",
+    "context": "2"
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Demo_Game_0118_0010",
+    "original": "ターンすうが　かかれば　かかるほど\nポケモンが　つかまえやすくなる\nちょっと　かわった　ボール。",
+    "translation": "有点与众不同的球。\n回合数花费得越多，\n宝可梦就会越容易捕捉。",
+    "context": "2"
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Demo_Game_0118_0011",
+    "original": "つかまえた　やせいポケモンが\nとても　なつきやすくなる\nいごこちの　いい　ボール。",
+    "translation": "住着十分惬意的球。\n捉到的野生宝可梦会\n变得容易和训练家亲密。",
+    "context": "2"
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Demo_Game_0118_0012",
+    "original": "なにかの　きねんの　しなとして\nとくべつに　つくられた\nちょっと　めずらしい　ボール。",
+    "translation": "有点珍贵的球。\n特制出来的某种纪念品。",
+    "context": "2"
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Demo_Game_0118_0013",
+    "original": "よるや　どうくつなど　くらいところで\nポケモンが　つかまえやすくなる\nちょっと　かわった　ボール。",
+    "translation": "有点与众不同的球。\n能很容易地在夜晚或洞窟等\n阴暗的地方捕捉宝可梦。",
+    "context": "2"
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Demo_Game_0118_0014",
+    "original": "つかまえた　ポケモンの　ＨＰと\nじょうたい　いじょうを　かいふくする\nちょっと　やさしい　ボール。",
+    "translation": "有点温柔的球。\n能回复捉到的宝可梦的\nＨＰ并治愈异常状态。",
+    "context": "2"
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Demo_Game_0118_0015",
+    "original": "せんとうが　はじまって　すぐに\nつかうと　つかまえやすくなる\nちょっと　かわった　ボール。",
+    "translation": "有点与众不同的球。\n如果战斗开始后立刻使用，\n就能很容易地捉到宝可梦。",
+    "context": "2"
+  },
+  {
+    "index": 16,
+    "key": "ORAS_Demo_Game_0118_0016",
+    "original": "なにかの　きねんの　しなとして\nとくべつに　つくられた\nかなり　めずらしい　ボール。",
+    "translation": "相当珍贵的球。\n特制出来的某种纪念品。",
+    "context": "2"
+  },
+  {
+    "index": 17,
+    "key": "ORAS_Demo_Game_0118_0017",
+    "original": "スプレーしきの　キズぐすり。\nポケモン　１ひきの　ＨＰを\n２０だけ　かいふくする。",
+    "translation": "喷雾式伤药。\n能让１只宝可梦\n回复２０ＨＰ。",
+    "context": "2"
+  },
+  {
+    "index": 18,
+    "key": "ORAS_Demo_Game_0118_0018",
+    "original": "スプレーしきの　くすり。\nポケモン　１ひきの　どくの\nじょうたいを　かいふくする。",
+    "translation": "喷雾式药水。\n能治愈１只宝可梦的\n中毒状态。",
+    "context": "2"
+  },
+  {
+    "index": 19,
+    "key": "ORAS_Demo_Game_0118_0019",
+    "original": "スプレーしきの　くすり。\nポケモン　１ひきの　やけどの\nじょうたいを　かいふくする。",
+    "translation": "喷雾式药水。\n能治愈１只宝可梦的\n灼伤状态。",
+    "context": "2"
+  },
+  {
+    "index": 20,
+    "key": "ORAS_Demo_Game_0118_0020",
+    "original": "スプレーしきの　くすり。\nポケモン　１ひきの　こおりの\nじょうたいを　かいふくする。",
+    "translation": "喷雾式药水。\n能治愈１只宝可梦的\n冰冻状态。",
+    "context": "2"
+  },
+  {
+    "index": 21,
+    "key": "ORAS_Demo_Game_0118_0021",
+    "original": "スプレーしきの　くすり。\nポケモン　１ひきの　ねむりの\nじょうたいを　かいふくする。",
+    "translation": "喷雾式药水。\n能治愈１只宝可梦的\n睡眠状态。",
+    "context": "2"
+  },
+  {
+    "index": 22,
+    "key": "ORAS_Demo_Game_0118_0022",
+    "original": "スプレーしきの　くすり。\nポケモン　１ひきの　まひの\nじょうたいを　かいふくする。",
+    "translation": "喷雾式药水。\n能治愈１只宝可梦的\n麻痹状态。",
+    "context": "2"
+  },
+  {
+    "index": 23,
+    "key": "ORAS_Demo_Game_0118_0023",
+    "original": "ポケモン　１ひきの　ＨＰと\nじょうたい　いじょうを　すべて\nかいふくする。",
+    "translation": "能回复１只宝可梦的\n所有ＨＰ并治愈所有异常状态。",
+    "context": "2"
+  },
+  {
+    "index": 24,
+    "key": "ORAS_Demo_Game_0118_0024",
+    "original": "スプレーしきの　キズぐすり。\nポケモン　１ひきの　ＨＰを\nすべて　かいふくする。",
+    "translation": "喷雾式伤药。\n能让１只宝可梦\n回复所有ＨＰ。",
+    "context": "2"
+  },
+  {
+    "index": 25,
+    "key": "ORAS_Demo_Game_0118_0025",
+    "original": "スプレーしきの　キズぐすり。\nポケモン　１ひきの　ＨＰを\n２００だけ　かいふくする。",
+    "translation": "喷雾式伤药。\n能让1只宝可梦\n回复200HP。",
+    "context": "2"
+  },
+  {
+    "index": 26,
+    "key": "ORAS_Demo_Game_0118_0026",
+    "original": "スプレーしきの　キズぐすり。\nポケモン　１ひきの　ＨＰを\n５０だけ　かいふくする。",
+    "translation": "喷雾式伤药。\n能让1只宝可梦\n回复50HP。",
+    "context": "2"
+  },
+  {
+    "index": 27,
+    "key": "ORAS_Demo_Game_0118_0027",
+    "original": "スプレーしきの　くすり。\nポケモン　１ひきの　じょうたいの\nいじょうを　すべて　かいふくする。",
+    "translation": "喷雾式药水。\n能治愈１只宝可梦的\n所有异常状态。",
+    "context": "2"
+  },
+  {
+    "index": 28,
+    "key": "ORAS_Demo_Game_0118_0028",
+    "original": "ひんしに　なった　ポケモン\n１ひきを　げんきに　したうえで\nＨＰを　はんぶんまで　かいふくする。",
+    "translation": "能让１只陷入昏厥的\n宝可梦重获生机，\n并回复一半ＨＰ。",
+    "context": "2"
+  },
+  {
+    "index": 29,
+    "key": "ORAS_Demo_Game_0118_0029",
+    "original": "ひんしに　なった　ポケモン\n１ひきを　げんきに　したうえで\nＨＰを　すべて　かいふくする。",
+    "translation": "能让１只陷入昏厥的\n宝可梦重获生机，\n并回复所有ＨＰ。",
+    "context": "2"
+  },
+  {
+    "index": 30,
+    "key": "ORAS_Demo_Game_0118_0030",
+    "original": "ミネラル　たっぷりの　みず。\nポケモン　１ひきの　ＨＰを\n５０だけ　かいふくする。",
+    "translation": "富含矿物质的水。\n能让1只宝可梦\n回复50HP。",
+    "context": "2"
+  },
+  {
+    "index": 31,
+    "key": "ORAS_Demo_Game_0118_0031",
+    "original": "シュワっと　はじける　ソーダ。\nポケモン　１ひきの　ＨＰを\n６０だけ　かいふくする。",
+    "translation": "翻腾着气泡的汽水。\n能让1只宝可梦\n回复60HP。",
+    "context": "2"
+  },
+  {
+    "index": 32,
+    "key": "ORAS_Demo_Game_0118_0032",
+    "original": "とても　あまい　ジュース。\nポケモン　１ひきの　ＨＰを\n８０だけ　かいふくする。",
+    "translation": "非常香甜的牛奶。\n能让1只宝可梦\n回复80HP。",
+    "context": "2"
+  },
+  {
+    "index": 33,
+    "key": "ORAS_Demo_Game_0118_0033",
+    "original": "えいよう　まんてんの　ミルク。\nポケモン　１ひきの　ＨＰを\n１００だけ　かいふくする。",
+    "translation": "营养百分百的牛奶。\n能让１只宝可梦\n回复１００ＨＰ。",
+    "context": "2"
+  },
+  {
+    "index": 34,
+    "key": "ORAS_Demo_Game_0118_0034",
+    "original": "とても　にがい　こなぐすり。\nポケモン　１ひきの　ＨＰを\n５０だけ　かいふくする。",
+    "translation": "非常苦的药粉。\n能让1只宝可梦\n回复50HP。",
+    "context": "2"
+  },
+  {
+    "index": 35,
+    "key": "ORAS_Demo_Game_0118_0035",
+    "original": "とても　にがい　ねっこ。\nポケモン　１ひきの　ＨＰを\n２００だけ　かいふくする。",
+    "translation": "非常苦的根。\n能让1只宝可梦\n回复200HP。",
+    "context": "2"
+  },
+  {
+    "index": 36,
+    "key": "ORAS_Demo_Game_0118_0036",
+    "original": "とても　にがい　こなぐすり。\nポケモン　１ひきの　じょうたいの\nいじょうを　すべて　かいふくする。",
+    "translation": "非常苦的药粉。\n能治愈１只宝可梦的\n所有异常状态。",
+    "context": "2"
+  },
+  {
+    "index": 37,
+    "key": "ORAS_Demo_Game_0118_0037",
+    "original": "とても　にがい　やくそう。\nひんしの　ポケモン　１ひきの\nＨＰを　すべて　かいふくする。",
+    "translation": "非常苦的药草。\n能让１只昏厥的宝可梦\n回复所有ＨＰ。",
+    "context": "2"
+  },
+  {
+    "index": 38,
+    "key": "ORAS_Demo_Game_0118_0038",
+    "original": "ポケモンが　おぼえている\nわざのうち　１つの　ＰＰを\n１０だけ　かいふくする。",
+    "translation": "能让宝可梦学会的\n其中１个招式\n回复１０ＰＰ。",
+    "context": "2"
+  },
+  {
+    "index": 39,
+    "key": "ORAS_Demo_Game_0118_0039",
+    "original": "ポケモンが　おぼえている\nわざのうち　１つの　ＰＰを\nすべて　かいふくする。",
+    "translation": "能让宝可梦学会的\n其中１个招式\n回复所有ＰＰ。",
+    "context": "2"
+  },
+  {
+    "index": 40,
+    "key": "ORAS_Demo_Game_0118_0040",
+    "original": "ポケモンが　おぼえている\n４つの　わざの　ＰＰを\n１０ずつ　かいふくする。",
+    "translation": "能让宝可梦学会的\n４个招式各\n回复１０ＰＰ。",
+    "context": "2"
+  },
+  {
+    "index": 41,
+    "key": "ORAS_Demo_Game_0118_0041",
+    "original": "ポケモンが　おぼえている\n４つの　わざの　ＰＰを\nすべて　かいふくする。",
+    "translation": "能让宝可梦学会的\n４个招式\n回复所有ＰＰ。",
+    "context": "2"
+  },
+  {
+    "index": 42,
+    "key": "ORAS_Demo_Game_0118_0042",
+    "original": "フエンめいぶつの　せんべい。\nポケモン　１ひきの　じょうたいの\nいじょうを　すべて　かいふくする。",
+    "translation": "釜炎特产的仙贝。\n能治愈１只宝可梦的\n所有异常状态。",
+    "context": "2"
+  },
+  {
+    "index": 43,
+    "key": "ORAS_Demo_Game_0118_0043",
+    "original": "きのみ　１００％の　ジュース。\nポケモン　１ひきの　ＨＰを\n２０だけ　かいふくする。",
+    "translation": "１００％树果果汁。\n能让１只宝可梦\n回复２０ＨＰ。",
+    "context": "2"
+  },
+  {
+    "index": 44,
+    "key": "ORAS_Demo_Game_0118_0044",
+    "original": "ひんしに　なってしまった\nポケモン　ぜんいんの　ＨＰを\nすべて　かいふくする。",
+    "translation": "能让陷入昏厥的\n全部宝可梦\n回复所有ＨＰ。",
+    "context": "2"
+  },
+  {
+    "index": 45,
+    "key": "ORAS_Demo_Game_0118_0045",
+    "original": "ポケモンの　えいようドリンク。\nポケモン　１ひきの　ＨＰの\nきそポイントを　あげる。",
+    "translation": "宝可梦的营养饮料。\n能提高１只宝可梦的\nＨＰ的基础点数。",
+    "context": "2"
+  },
+  {
+    "index": 46,
+    "key": "ORAS_Demo_Game_0118_0046",
+    "original": "ポケモンの　えいようドリンク。\nポケモン　１ひきの　こうげきの\nきそポイントを　あげる。",
+    "translation": "宝可梦的营养饮料。\n能提高１只宝可梦的\n攻击的基础点数。",
+    "context": "2"
+  },
+  {
+    "index": 47,
+    "key": "ORAS_Demo_Game_0118_0047",
+    "original": "ポケモンの　えいようドリンク。\nポケモン　１ひきの　ぼうぎょの\nきそポイントを　あげる。",
+    "translation": "宝可梦的营养饮料。\n能提高１只宝可梦的\n防御的基础点数。",
+    "context": "2"
+  },
+  {
+    "index": 48,
+    "key": "ORAS_Demo_Game_0118_0048",
+    "original": "ポケモンの　えいようドリンク。\nポケモン　１ひきの　すばやさの\nきそポイントを　あげる。",
+    "translation": "宝可梦的营养饮料。\n能提高１只宝可梦的\n速度的基础点数。",
+    "context": "2"
+  },
+  {
+    "index": 49,
+    "key": "ORAS_Demo_Game_0118_0049",
+    "original": "ポケモンの　えいようドリンク。\nポケモン　１ひきの　とくこうの\nきそポイントを　あげる。",
+    "translation": "宝可梦的营养饮料。\n能提高１只宝可梦的\n特攻的基础点数。",
+    "context": "2"
+  },
+  {
+    "index": 50,
+    "key": "ORAS_Demo_Game_0118_0050",
+    "original": "エネルギーの　つまった　アメ。\nあたえると　ポケモン　１ひきの\nレベルが　１だけ　あがる。",
+    "translation": "充满能量的糖果。\n将它交给宝可梦后，\n１只宝可梦的等级仅会提高１。",
+    "context": "2"
+  },
+  {
+    "index": 51,
+    "key": "ORAS_Demo_Game_0118_0051",
+    "original": "ポケモンが　おぼえている\nわざのうち　１つの　ＰＰの\nさいだいちを　すこし　あげる。",
+    "translation": "能让宝可梦学会的\n其中１个招式的\nＰＰ最大值少量提高。",
+    "context": "2"
+  },
+  {
+    "index": 52,
+    "key": "ORAS_Demo_Game_0118_0052",
+    "original": "ポケモンの　えいようドリンク。\nポケモン　１ひきの　とくぼうの\nきそポイントを　あげる。",
+    "translation": "宝可梦的营养饮料。\n能提高１只宝可梦的\n特防的基础点数。",
+    "context": "2"
+  },
+  {
+    "index": 53,
+    "key": "ORAS_Demo_Game_0118_0053",
+    "original": "おぼえている　わざのうち\n１つの　ＰＰの　さいだいちを\nさいこうまで　あげる。",
+    "translation": "能将宝可梦学会的\n其中１个招式的\nＰＰ最大值提至最高。",
+    "context": "2"
+  },
+  {
+    "index": 54,
+    "key": "ORAS_Demo_Game_0118_0054",
+    "original": "ハクタイの　かくれた　めいぶつ。\nポケモン　１ひきの　じょうたいの\nいじょうを　すべて　かいふくする。",
+    "translation": "百代不为人知的特产。\n能治愈１只宝可梦的\n所有异常状态。",
+    "context": "2"
+  },
+  {
+    "index": 55,
+    "key": "ORAS_Demo_Game_0118_0055",
+    "original": "せんとうちゅう　５ターンの　あいだ\nみかたの　のうりょくを\nさげられなくする　どうぐ。",
+    "translation": "在战斗中，\n５回合内不让我方\n能力降低的道具。",
+    "context": "2"
+  },
+  {
+    "index": 56,
+    "key": "ORAS_Demo_Game_0118_0056",
+    "original": "きゅうしょりつが　おおきく　あがる。\nいちどしか　つかうことが　できない。\nひっこめると　もとに　もどる。",
+    "translation": "击中要害的几率会大幅提高。\n只能使用１次。\n离场后，效果便会消失。",
+    "context": "2"
+  },
+  {
+    "index": 57,
+    "key": "ORAS_Demo_Game_0118_0057",
+    "original": "せんとうちゅうの　ポケモンの\nこうげきを　あげる　どうぐ。\nひっこめると　もとに　もどる。",
+    "translation": "大幅提高战斗中\n宝可梦攻击的道具。\n离场后，效果便会消失。",
+    "context": "2"
+  },
+  {
+    "index": 58,
+    "key": "ORAS_Demo_Game_0118_0058",
+    "original": "せんとうちゅうの　ポケモンの\nぼうぎょを　あげる　どうぐ。\nひっこめると　もとに　もどる。",
+    "translation": "大幅提高战斗中\n宝可梦防御的道具。\n离场后，效果便会消失。",
+    "context": "2"
+  },
+  {
+    "index": 59,
+    "key": "ORAS_Demo_Game_0118_0059",
+    "original": "せんとうちゅうの　ポケモンの\nすばやさを　あげる　どうぐ。\nひっこめると　もとに　もどる。",
+    "translation": "大幅提高战斗中\n宝可梦速度的道具。\n离场后，效果便会消失。",
+    "context": "2"
+  },
+  {
+    "index": 60,
+    "key": "ORAS_Demo_Game_0118_0060",
+    "original": "せんとうちゅうの　ポケモンの\nめいちゅうを　あげる　どうぐ。\nひっこめると　もとに　もどる。",
+    "translation": "大幅提高战斗中\n宝可梦命中的道具。\n离场后，效果便会消失。",
+    "context": "2"
+  },
+  {
+    "index": 61,
+    "key": "ORAS_Demo_Game_0118_0061",
+    "original": "せんとうちゅうの　ポケモンの\nとくこうを　あげる　どうぐ。\nひっこめると　もとに　もどる。",
+    "translation": "大幅提高战斗中\n宝可梦特攻的道具。\n离场后，效果便会消失。",
+    "context": "2"
+  },
+  {
+    "index": 62,
+    "key": "ORAS_Demo_Game_0118_0062",
+    "original": "せんとうちゅうの　ポケモンの\nとくぼうを　あげる　どうぐ。\nひっこめると　もとに　もどる。",
+    "translation": "大幅提高战斗中\n宝可梦特防的道具。\n离场后，效果便会消失。",
+    "context": "2"
+  },
+  {
+    "index": 63,
+    "key": "ORAS_Demo_Game_0118_0063",
+    "original": "ポケモンの　きを　ひかせる　どうぐ。\nやせいポケモンとの　せんとうから\nぜったいに　にげられる。",
+    "translation": "能吸引宝可梦注意的道具。\n在和野生宝可梦的\n战斗中绝对可以逃走。",
+    "context": "2"
+  },
+  {
+    "index": 64,
+    "key": "ORAS_Demo_Game_0118_0064",
+    "original": "ポケモンの　きを　ひかせる　どうぐ。\nやせいポケモンとの　せんとうから\nぜったいに　にげられる。",
+    "translation": "能吸引宝可梦注意的道具。\n在和野生宝可梦的\n战斗中绝对可以逃走。",
+    "context": "2"
+  },
+  {
+    "index": 65,
+    "key": "ORAS_Demo_Game_0118_0065",
+    "original": "あおいガラスで　できた　ふえ。\nねむり　じょうたいを\nかいふくする。",
+    "translation": "以蓝色玻璃制成的哨子。\n可以治愈睡眠状态。",
+    "context": "2"
+  },
+  {
+    "index": 66,
+    "key": "ORAS_Demo_Game_0118_0066",
+    "original": "きいろのガラスで　できた　ふえ。\nこんらん　じょうたいを\nかいふくする。",
+    "translation": "以黄色玻璃制成的哨子。\n可以治愈混乱状态。",
+    "context": "2"
+  },
+  {
+    "index": 67,
+    "key": "ORAS_Demo_Game_0118_0067",
+    "original": "あかいガラスで　できた　ふえ。\nメロメロ　じょうたいを\nかいふくする。",
+    "translation": "以红色玻璃制成的哨子。\n可以治愈着迷状态。",
+    "context": "2"
+  },
+  {
+    "index": 68,
+    "key": "ORAS_Demo_Game_0118_0068",
+    "original": "くろいガラスで　できた　ふえ。\nつかった　ばしょで　つよいポケモンと\nそうぐう　しやすくなる。",
+    "translation": "以黑色玻璃制成的哨子。\n在使用的地方更容易\n遇到强大的宝可梦。",
+    "context": "2"
+  },
+  {
+    "index": 69,
+    "key": "ORAS_Demo_Game_0118_0069",
+    "original": "しろいガラスで　できた　ふえ。\nつかった　ばしょで　よわいポケモンと\nそうぐう　しやすくなる。",
+    "translation": "以白色玻璃制成的哨子。\n在使用的地方更容易\n遇到弱小的宝可梦。",
+    "context": "2"
+  },
+  {
+    "index": 70,
+    "key": "ORAS_Demo_Game_0118_0070",
+    "original": "あさせのほらあなで\nみつけた　しお。",
+    "translation": "在浅滩洞穴这地方\n找到的海盐。",
+    "context": "2"
+  },
+  {
+    "index": 71,
+    "key": "ORAS_Demo_Game_0118_0071",
+    "original": "あさせのほらあなで\nみつけた　かいがら。",
+    "translation": "在浅滩洞穴这地方\n找到的贝壳。",
+    "context": "2"
+  },
+  {
+    "index": 72,
+    "key": "ORAS_Demo_Game_0118_0072",
+    "original": "あかい　ちいさな　かけら。\nむかしに　つくられた　なにかの\nどうぐの　いちぶ　らしい。",
+    "translation": "红色的小碎片。\n好像是以前制作的\n某道具的一部分。",
+    "context": "2"
+  },
+  {
+    "index": 73,
+    "key": "ORAS_Demo_Game_0118_0073",
+    "original": "あおい　ちいさな　かけら。\nむかしに　つくられた　なにかの\nどうぐの　いちぶ　らしい。",
+    "translation": "蓝色的小碎片。\n好像是以前制作的\n某道具的一部分。",
+    "context": "2"
+  },
+  {
+    "index": 74,
+    "key": "ORAS_Demo_Game_0118_0074",
+    "original": "きいろい　ちいさな　かけら。\nむかしに　つくられた　なにかの\nどうぐの　いちぶ　らしい。",
+    "translation": "黄色的小碎片。\n好像是以前制作的\n某道具的一部分。",
+    "context": "2"
+  },
+  {
+    "index": 75,
+    "key": "ORAS_Demo_Game_0118_0075",
+    "original": "みどりの　ちいさな　かけら。\nむかしに　つくられた　なにかの\nどうぐの　いちぶ　らしい。",
+    "translation": "绿色的小碎片。\n好像是以前制作的\n某道具的一部分。",
+    "context": "2"
+  },
+  {
+    "index": 76,
+    "key": "ORAS_Demo_Game_0118_0076",
+    "original": "２００ぽ　すすむ　あいだ\nよわい　やせいの　ポケモンが\nまったく　でて　こなくなる。",
+    "translation": "弱小的野生宝可梦\n将完全不会出现。\n效果可以持续200步。",
+    "context": "2"
+  },
+  {
+    "index": 77,
+    "key": "ORAS_Demo_Game_0118_0077",
+    "original": "２５０ぽ　すすむ　あいだ\nよわい　やせいの　ポケモンが\nまったく　でて　こなくなる。",
+    "translation": "弱小的野生宝可梦\n将完全不会出现。\n效果可以持续250步。",
+    "context": "2"
+  },
+  {
+    "index": 78,
+    "key": "ORAS_Demo_Game_0118_0078",
+    "original": "ながくて　じょうぶな　ヒモ。\nどうくつや　ダンジョンから\nぬけだすことが　できる。",
+    "translation": "结实的长绳。\n可以从洞窟或迷宫中脱身。",
+    "context": "2"
+  },
+  {
+    "index": 79,
+    "key": "ORAS_Demo_Game_0118_0079",
+    "original": "１００ぽ　すすむ　あいだ\nよわい　やせいの　ポケモンが\nまったく　でて　こなくなる。",
+    "translation": "弱小的野生宝可梦\n将完全不会出现。\n效果可以持续100步。",
+    "context": "2"
+  },
+  {
+    "index": 80,
+    "key": "ORAS_Demo_Game_0118_0080",
+    "original": "ある　とくていの　ポケモンを\nしんかさせる　ふしぎな　いし。\nたいようのように　あかい。",
+    "translation": "能让某些特定宝可梦\n进化的神奇石头。\n像太阳一样赤红。",
+    "context": "2"
+  },
+  {
+    "index": 81,
+    "key": "ORAS_Demo_Game_0118_0081",
+    "original": "ある　とくていの　ポケモンを\nしんかさせる　ふしぎな　いし。\nよぞらのように　くろい。",
+    "translation": "能让某些特定宝可梦\n进化的神奇石头。\n像夜空一样乌黑。",
+    "context": "2"
+  },
+  {
+    "index": 82,
+    "key": "ORAS_Demo_Game_0118_0082",
+    "original": "ある　とくていの　ポケモンを\nしんかさせる　ふしぎな　いし。\nだいだいいろを　している。",
+    "translation": "能让某些特定宝可梦\n进化的神奇石头。\n看上去是橙黄色的。",
+    "context": "2"
+  },
+  {
+    "index": 83,
+    "key": "ORAS_Demo_Game_0118_0083",
+    "original": "ある　とくていの　ポケモンを\nしんかさせる　ふしぎな　いし。\nいなずまの　もようが　ある。",
+    "translation": "能让某些特定宝可梦\n进化的神奇石头。\n有着闪电般的花纹。",
+    "context": "2"
+  },
+  {
+    "index": 84,
+    "key": "ORAS_Demo_Game_0118_0084",
+    "original": "ある　とくていの　ポケモンを\nしんかさせる　ふしぎな　いし。\nすんだ　みずいろを　している。",
+    "translation": "能让某些特定宝可梦\n进化的神奇石头。\n看上去是澄蓝色的。",
+    "context": "2"
+  },
+  {
+    "index": 85,
+    "key": "ORAS_Demo_Game_0118_0085",
+    "original": "ある　とくていの　ポケモンを\nしんかさせる　ふしぎな　いし。\nはっぱの　もようが　ある。",
+    "translation": "能让某些特定宝可梦\n进化的神奇石头。\n有着叶子般的花纹。",
+    "context": "2"
+  },
+  {
+    "index": 86,
+    "key": "ORAS_Demo_Game_0118_0086",
+    "original": "ちいさな　めずらしい　キノコ。\nいちぶの　マニアの　あいだでは\nけっこう　にんきが　たかい。",
+    "translation": "珍稀的小蘑菇。\n在一些爱好者中\n有着相当高的人气。",
+    "context": "2"
+  },
+  {
+    "index": 87,
+    "key": "ORAS_Demo_Game_0118_0087",
+    "original": "おおきな　めずらしい　キノコ。\nいちぶの　マニアの　あいだでは\nとても　にんきが　たかい。",
+    "translation": "珍稀的大蘑菇。\n在一些爱好者中\n有着非常高的人气。",
+    "context": "2"
+  },
+  {
+    "index": 88,
+    "key": "ORAS_Demo_Game_0118_0088",
+    "original": "きれいな　ぎんいろに　ひかる\nすこし　ちいさめの　しんじゅ。\nショップで　やすく　うれる。",
+    "translation": "散发着美丽银辉\n且有点小的珍珠。\n可以在商店低价出售。",
+    "context": "2"
+  },
+  {
+    "index": 89,
+    "key": "ORAS_Demo_Game_0118_0089",
+    "original": "きれいな　ぎんいろに　ひかる\nかなり　おおつぶの　しんじゅ。\nショップで　たかく　うれる。",
+    "translation": "散发着美丽银辉\n且相当大颗的珍珠。\n可以在商店高价出售。",
+    "context": "2"
+  },
+  {
+    "index": 90,
+    "key": "ORAS_Demo_Game_0118_0090",
+    "original": "てざわりが　サラサラの\nあかくて　きれいな　すな。\nショップで　たかく　うれる。",
+    "translation": "手感细腻且十分\n美丽的红色沙子。\n可以在商店低价出售。",
+    "context": "2"
+  },
+  {
+    "index": 91,
+    "key": "ORAS_Demo_Game_0118_0091",
+    "original": "キラキラと　あかく　ひかる\nきれいな　ほうせきの　かけら。\nショップで　たかく　うれる。",
+    "translation": "闪着红光且十分\n美丽的宝石碎片。\n可以在商店高价出售。",
+    "context": "2"
+  },
+  {
+    "index": 92,
+    "key": "ORAS_Demo_Game_0118_0092",
+    "original": "キラキラと　きんいろに　ひかる\nじゅんきん　せいの　たま。\nショップで　たかく　うれる。",
+    "translation": "闪着金光，\n以纯金制成的珠子。\n可以在商店高价出售。",
+    "context": "2"
+  },
+  {
+    "index": 93,
+    "key": "ORAS_Demo_Game_0118_0093",
+    "original": "きれいな　ハートの　かたちの\nとても　めずらしい　ウロコ。\nにじいろに　うすく　かがやく。",
+    "translation": "有着美丽心形外形的\n非常珍稀的鳞片。\n发出的微光包含了彩虹中所有的颜色。",
+    "context": "2"
+  },
+  {
+    "index": 94,
+    "key": "ORAS_Demo_Game_0118_0094",
+    "original": "くさむらや　どうくつ　などで\nつかうと　あまいにおいに　さそわれて\nやせいポケモンが　あらわれる。",
+    "translation": "在草丛或洞窟等地方使用后，\n被甜甜香气吸引的\n野生宝可梦就会出现。",
+    "context": "2"
+  },
+  {
+    "index": 95,
+    "key": "ORAS_Demo_Game_0118_0095",
+    "original": "きのみを　そだてるときの　ひりょう。\nしかし　ホウエンちほうの　つちには\nまるで　なじまないので　こうかが　ない。",
+    "translation": "培育树果时的肥料。\n但完全不适合丰缘地区的土壤，\n所以没什么效果。",
+    "context": "2"
+  },
+  {
+    "index": 96,
+    "key": "ORAS_Demo_Game_0118_0096",
+    "original": "きのみを　そだてるときの　ひりょう。\nしかし　ホウエンちほうの　つちには\nまるで　なじまないので　こうかが　ない。",
+    "translation": "培育树果时的肥料。\n但完全不适合丰缘地区的土壤，\n所以没什么效果。",
+    "context": "2"
+  },
+  {
+    "index": 97,
+    "key": "ORAS_Demo_Game_0118_0097",
+    "original": "きのみを　そだてるときの　ひりょう。\nしかし　ホウエンちほうの　つちには\nまるで　なじまないので　こうかが　ない。",
+    "translation": "培育树果时的肥料。\n但完全不适合丰缘地区的土壤，\n所以没什么效果。",
+    "context": "2"
+  },
+  {
+    "index": 98,
+    "key": "ORAS_Demo_Game_0118_0098",
+    "original": "きのみを　そだてるときの　ひりょう。\nしかし　ホウエンちほうの　つちには\nまるで　なじまないので　こうかが　ない。",
+    "translation": "培育树果时的肥料。\n但完全不适合丰缘地区的土壤，\n所以没什么效果。",
+    "context": "2"
+  },
+  {
+    "index": 99,
+    "key": "ORAS_Demo_Game_0118_0099",
+    "original": "おおむかし　うみに　すんでいた\nこだい　ポケモンの　カセキ。\nねっこの　いちぶ　らしい。",
+    "translation": "很久以前栖息在海里的\n古代宝可梦的化石。\n好像是根的一部分。",
+    "context": "2"
+  },
+  {
+    "index": 100,
+    "key": "ORAS_Demo_Game_0118_0100",
+    "original": "おおむかし　うみに　すんでいた\nこだい　ポケモンの　カセキ。\nツメの　いちぶ　らしい。",
+    "translation": "很久以前栖息在海里的\n古代宝可梦的化石。\n好像是爪子的一部分。",
+    "context": "2"
+  },
+  {
+    "index": 101,
+    "key": "ORAS_Demo_Game_0118_0101",
+    "original": "おおむかし　うみに　すんでいた\nこだい　ポケモンの　カセキ。\nかいがらの　いちぶ　らしい。",
+    "translation": "很久以前栖息在海里的\n古代宝可梦的化石。\n好像是贝壳的一部分。",
+    "context": "2"
+  },
+  {
+    "index": 102,
+    "key": "ORAS_Demo_Game_0118_0102",
+    "original": "おおむかし　うみに　すんでいた\nこだい　ポケモンの　カセキ。\nこうらの　いちぶ　らしい。",
+    "translation": "很久以前栖息在海里的\n古代宝可梦的化石。\n好像是甲壳的一部分。",
+    "context": "2"
+  },
+  {
+    "index": 103,
+    "key": "ORAS_Demo_Game_0118_0103",
+    "original": "こだい　ポケモンの　いでんしが\nとじこめられている　コハク。\nあかみを　おびて　すけている。",
+    "translation": "封存着古代宝可梦\n遗传基因的琥珀，\n透着点红色。",
+    "context": "2"
+  },
+  {
+    "index": 104,
+    "key": "ORAS_Demo_Game_0118_0104",
+    "original": "おおむかし　ちじょうで　くらした\nこだい　ポケモンの　カセキ。\nえりかざりの　いちぶ　らしい。",
+    "translation": "很久以前生活在地上的\n古代宝可梦的化石。\n好像是领饰的一部分。",
+    "context": "2"
+  },
+  {
+    "index": 105,
+    "key": "ORAS_Demo_Game_0118_0105",
+    "original": "おおむかし　ちじょうで　くらした\nこだい　ポケモンの　カセキ。\nあたまの　いちぶ　らしい。",
+    "translation": "很久以前生活在地上的\n古代宝可梦的化石。\n好像是头部的一部分。",
+    "context": "2"
+  },
+  {
+    "index": 106,
+    "key": "ORAS_Demo_Game_0118_0106",
+    "original": "ポケモンこうこがくの　うえで\nとても　きちょうな　ホネ。\nショップで　たかく　うれる。",
+    "translation": "在宝可梦考古学上\n非常贵重的骨头。\n可以在商店高价出售。",
+    "context": "2"
+  },
+  {
+    "index": 107,
+    "key": "ORAS_Demo_Game_0118_0107",
+    "original": "ある　とくていの　ポケモンを\nしんかさせる　ふしぎな　いし。\nひかりのように　まぶしい。",
+    "translation": "能让某些特定宝可梦\n进化的神奇石头。\n像光芒一样耀眼。",
+    "context": "2"
+  },
+  {
+    "index": 108,
+    "key": "ORAS_Demo_Game_0118_0108",
+    "original": "ある　とくていの　ポケモンを\nしんかさせる　ふしぎな　いし。\nやみのように　くらい。",
+    "translation": "能让某些特定宝可梦\n进化的神奇石头。\n像黑夜一般漆黑。",
+    "context": "2"
+  },
+  {
+    "index": 109,
+    "key": "ORAS_Demo_Game_0118_0109",
+    "original": "ある　とくていの　ポケモンを\nしんかさせる　ふしぎな　いし。\nひとみのように　まばゆい。",
+    "translation": "能让某些特定宝可梦\n进化的神奇石头。\n像眼眸一般光彩动人。",
+    "context": "2"
+  },
+  {
+    "index": 110,
+    "key": "ORAS_Demo_Game_0118_0110",
+    "original": "ある　とくていの　ポケモンを\nしんかさせる　ふしぎな　いし。\nたまのように　まるい。",
+    "translation": "能让某些特定宝可梦\n进化的神奇石头。\n像珠子一般圆润。",
+    "context": "2"
+  },
+  {
+    "index": 111,
+    "key": "ORAS_Demo_Game_0118_0111",
+    "original": "これがないと　いしのとうが\nくずれてしまう　だいじないし。\nときどき　いしから　こえがきこえる。",
+    "translation": "没有它，石塔就会\n崩塌的重要石头。\n有时能从石头里听到声音。",
+    "context": "2"
+  },
+  {
+    "index": 112,
+    "key": "ORAS_Demo_Game_0118_0112",
+    "original": "ギラティナに　もたせると　ドラゴンと\nゴーストタイプの　わざの　いりょくが\nあがる　ひかり　かがやく　たま。",
+    "translation": "让骑拉帝纳携带的话，\n龙和幽灵属性的招式威力就会提高。\n散发着光辉的宝珠。",
+    "context": "2"
+  },
+  {
+    "index": 113,
+    "key": "ORAS_Demo_Game_0118_0113",
+    "original": "ー\nー\nー",
+    "translation": "ー\nー\nー",
+    "context": "2"
+  },
+  {
+    "index": 114,
+    "key": "ORAS_Demo_Game_0118_0114",
+    "original": "ー\nー\nー",
+    "translation": "ー\nー\nー",
+    "context": "2"
+  },
+  {
+    "index": 115,
+    "key": "ORAS_Demo_Game_0118_0115",
+    "original": "ー\nー\nー",
+    "translation": "ー\nー\nー",
+    "context": "2"
+  },
+  {
+    "index": 116,
+    "key": "ORAS_Demo_Game_0118_0116",
+    "original": "ゲノセクトに　もたせると\nテクノバスターという　わざが\nみずタイプになる　カセット。",
+    "translation": "这是让盖诺赛克特携带的卡带。\n携带后，高科技光炮这招式\n就会变为水属性。",
+    "context": "2"
+  },
+  {
+    "index": 117,
+    "key": "ORAS_Demo_Game_0118_0117",
+    "original": "ゲノセクトに　もたせると\nテクノバスターという　わざが\nでんきタイプになる　カセット。",
+    "translation": "这是让盖诺赛克特携带的卡带。\n携带后，高科技光炮这招式\n就会变为电属性。",
+    "context": "2"
+  },
+  {
+    "index": 118,
+    "key": "ORAS_Demo_Game_0118_0118",
+    "original": "ゲノセクトに　もたせると\nテクノバスターという　わざが\nほのおタイプになる　カセット。",
+    "translation": "这是让盖诺赛克特携带的卡带。\n携带后，高科技光炮这招式\n就会变为火属性。",
+    "context": "2"
+  },
+  {
+    "index": 119,
+    "key": "ORAS_Demo_Game_0118_0119",
+    "original": "ゲノセクトに　もたせると\nテクノバスターという　わざが\nこおりタイプになる　カセット。",
+    "translation": "这是让盖诺赛克特携带的卡带。\n携带后，高科技光炮这招式\n就会变为冰属性。",
+    "context": "2"
+  },
+  {
+    "index": 120,
+    "key": "ORAS_Demo_Game_0118_0120",
+    "original": "ー\nー\nー",
+    "translation": "ー\nー\nー",
+    "context": "2"
+  },
+  {
+    "index": 121,
+    "key": "ORAS_Demo_Game_0118_0121",
+    "original": "ー\nー\nー",
+    "translation": "ー\nー\nー",
+    "context": "2"
+  },
+  {
+    "index": 122,
+    "key": "ORAS_Demo_Game_0118_0122",
+    "original": "ー\nー\nー",
+    "translation": "ー\nー\nー",
+    "context": "2"
+  },
+  {
+    "index": 123,
+    "key": "ORAS_Demo_Game_0118_0123",
+    "original": "ー\nー\nー",
+    "translation": "ー\nー\nー",
+    "context": "2"
+  },
+  {
+    "index": 124,
+    "key": "ORAS_Demo_Game_0118_0124",
+    "original": "ー\nー\nー",
+    "translation": "ー\nー\nー",
+    "context": "2"
+  },
+  {
+    "index": 125,
+    "key": "ORAS_Demo_Game_0118_0125",
+    "original": "ー\nー\nー",
+    "translation": "ー\nー\nー",
+    "context": "2"
+  },
+  {
+    "index": 126,
+    "key": "ORAS_Demo_Game_0118_0126",
+    "original": "ー\nー\nー",
+    "translation": "ー\nー\nー",
+    "context": "2"
+  },
+  {
+    "index": 127,
+    "key": "ORAS_Demo_Game_0118_0127",
+    "original": "ー\nー\nー",
+    "translation": "ー\nー\nー",
+    "context": "2"
+  },
+  {
+    "index": 128,
+    "key": "ORAS_Demo_Game_0118_0128",
+    "original": "ー\nー\nー",
+    "translation": "ー\nー\nー",
+    "context": "2"
+  },
+  {
+    "index": 129,
+    "key": "ORAS_Demo_Game_0118_0129",
+    "original": "ー\nー\nー",
+    "translation": "ー\nー\nー",
+    "context": "2"
+  },
+  {
+    "index": 130,
+    "key": "ORAS_Demo_Game_0118_0130",
+    "original": "ー\nー\nー",
+    "translation": "ー\nー\nー",
+    "context": "2"
+  },
+  {
+    "index": 131,
+    "key": "ORAS_Demo_Game_0118_0131",
+    "original": "ー\nー\nー",
+    "translation": "ー\nー\nー",
+    "context": "2"
+  },
+  {
+    "index": 132,
+    "key": "ORAS_Demo_Game_0118_0132",
+    "original": "ー\nー\nー",
+    "translation": "ー\nー\nー",
+    "context": "2"
+  },
+  {
+    "index": 133,
+    "key": "ORAS_Demo_Game_0118_0133",
+    "original": "ー\nー\nー",
+    "translation": "ー\nー\nー",
+    "context": "2"
+  },
+  {
+    "index": 134,
+    "key": "ORAS_Demo_Game_0118_0134",
+    "original": "とても　あまったるい　チョコレート。\nポケモン　１ひきの　ＨＰを\n２０だけ　かいふくする。",
+    "translation": "非常甜腻的巧克力。\n能让１只宝可梦\n回复２０ＨＰ。",
+    "context": "2"
+  },
+  {
+    "index": 135,
+    "key": "ORAS_Demo_Game_0118_0135",
+    "original": "ディアルガに　もたせると　ドラゴンと\nはがねタイプの　わざの　いりょくが\nあがる　ひかり　かがやく　たま。",
+    "translation": "让帝牙卢卡携带的话，\n龙和钢属性的招式威力就会提高。\n散发着光辉的宝珠。",
+    "context": "2"
+  },
+  {
+    "index": 136,
+    "key": "ORAS_Demo_Game_0118_0136",
+    "original": "パルキアに　もたせると　ドラゴンと\nみずタイプの　わざの　いりょくが\nあがる　うつくしく　かがやく　たま。",
+    "translation": "让帕路奇亚携带的话，\n龙和水属性的招式威力就会提高。\n散发着美丽光辉的宝珠。",
+    "context": "2"
+  },
+  {
+    "index": 137,
+    "key": "ORAS_Demo_Game_0118_0137",
+    "original": "はじめましての　あいさつが\nかきやすい　びんせん。\nポケモンに　もたせて　つかう。",
+    "translation": "方便写初次见面这类寒暄语的信纸。\n使用该道具时，\n需要让宝可梦携带着来用。",
+    "context": "2"
+  },
+  {
+    "index": 138,
+    "key": "ORAS_Demo_Game_0118_0138",
+    "original": "すきなものを　つたえる　メールが\nかきやすい　びんせん。\nポケモンに　もたせて　つかう。",
+    "translation": "方便写表达自己喜好这类邮件的信纸。\n使用该道具时，\n需要让宝可梦携带着来用。",
+    "context": "2"
+  },
+  {
+    "index": 139,
+    "key": "ORAS_Demo_Game_0118_0139",
+    "original": "あいてを　おさそいする　メールが\nかきやすい　びんせん。\nポケモンに　もたせて　つかう。",
+    "translation": "方便写邀请对方这类邮件的信纸。\n使用该道具时，\n需要让宝可梦携带着来用。",
+    "context": "2"
+  },
+  {
+    "index": 140,
+    "key": "ORAS_Demo_Game_0118_0140",
+    "original": "かんしゃを　つたえる　メールが\nかきやすい　びんせん。\nポケモンに　もたせて　つかう。",
+    "translation": "方便写表达感谢这类邮件的信纸。\n使用该道具时，\n需要让宝可梦携带着来用。",
+    "context": "2"
+  },
+  {
+    "index": 141,
+    "key": "ORAS_Demo_Game_0118_0141",
+    "original": "あいてへの　しつもんの　メールが\nかきやすい　びんせん。\nポケモンに　もたせて　つかう。",
+    "translation": "方便写询问对方这类邮件的信纸。\n使用该道具时，\n需要让宝可梦携带着来用。",
+    "context": "2"
+  },
+  {
+    "index": 142,
+    "key": "ORAS_Demo_Game_0118_0142",
+    "original": "なにかを　おすすめする　メールが\nかきやすい　びんせん。\nポケモンに　もたせて　つかう。",
+    "translation": "方便写推荐内容这类邮件的信纸。\n使用该道具时，\n需要让宝可梦携带着来用。",
+    "context": "2"
+  },
+  {
+    "index": 143,
+    "key": "ORAS_Demo_Game_0118_0143",
+    "original": "もらった　メールへの　おかえしが\nかきやすい　びんせん。\nポケモンに　もたせて　つかう。",
+    "translation": "方便写回复邮件的信纸。\n使用该道具时，\n需要让宝可梦携带着来用。",
+    "context": "2"
+  },
+  {
+    "index": 144,
+    "key": "ORAS_Demo_Game_0118_0144",
+    "original": "そらを　つらぬく　はしの　えがらが\nプリントされた　びんせん。\nポケモンに　もたせて　つかう。",
+    "translation": "印有通天桥图案的信纸。\n使用该道具时，\n需要让宝可梦携带着来用。",
+    "context": "2"
+  },
+  {
+    "index": 145,
+    "key": "ORAS_Demo_Game_0118_0145",
+    "original": "まっかな　はねばしの　えがらが\nプリントされた　びんせん。\nポケモンに　もたせて　つかう。",
+    "translation": "印有鲜红色活动桥图案的信纸。\n使用该道具时，\n需要让宝可梦携带着来用。",
+    "context": "2"
+  },
+  {
+    "index": 146,
+    "key": "ORAS_Demo_Game_0118_0146",
+    "original": "こうてつの　つりばしの　えがらが\nプリントされた　びんせん。\nポケモンに　もたせて　つかう。",
+    "translation": "印有钢铁吊桥图案的信纸。\n使用该道具时，\n需要让宝可梦携带着来用。",
+    "context": "2"
+  },
+  {
+    "index": 147,
+    "key": "ORAS_Demo_Game_0118_0147",
+    "original": "レンガづくりの　はしの　えがらが\nプリントされた　びんせん。\nポケモンに　もたせて　つかう。",
+    "translation": "印有砖桥图案的信纸。\n使用该道具时，\n需要让宝可梦携带着来用。",
+    "context": "2"
+  },
+  {
+    "index": 148,
+    "key": "ORAS_Demo_Game_0118_0148",
+    "original": "アーチを　えがいた　はしの　えがらが\nプリントされた　びんせん。\nポケモンに　もたせて　つかう。",
+    "translation": "印有拱桥图案的信纸。\n使用该道具时，\n需要让宝可梦携带着来用。",
+    "context": "2"
+  },
+  {
+    "index": 149,
+    "key": "ORAS_Demo_Game_0118_0149",
+    "original": "ポケモンに　もたせると\nまひを　かいふくする。\n",
+    "translation": "让宝可梦携带后，\n可以治愈麻痹。",
+    "context": "2"
+  },
+  {
+    "index": 150,
+    "key": "ORAS_Demo_Game_0118_0150",
+    "original": "ポケモンに　もたせると\nねむりを　かいふくする。\n",
+    "translation": "让宝可梦携带后，\n可以治愈睡眠。",
+    "context": "2"
+  },
+  {
+    "index": 151,
+    "key": "ORAS_Demo_Game_0118_0151",
+    "original": "ポケモンに　もたせると\nどくを　かいふくする。\n",
+    "translation": "让宝可梦携带后，\n可以治愈中毒。",
+    "context": "2"
+  },
+  {
+    "index": 152,
+    "key": "ORAS_Demo_Game_0118_0152",
+    "original": "ポケモンに　もたせると\nやけどを　かいふくする。\n",
+    "translation": "让宝可梦携带后，\n可以治愈灼伤。",
+    "context": "2"
+  },
+  {
+    "index": 153,
+    "key": "ORAS_Demo_Game_0118_0153",
+    "original": "ポケモンに　もたせると\nこおりを　かいふくする。\n",
+    "translation": "让宝可梦携带后，\n可以治愈冰冻。",
+    "context": "2"
+  },
+  {
+    "index": 154,
+    "key": "ORAS_Demo_Game_0118_0154",
+    "original": "ポケモンに　もたせると\nＰＰを　１０だけ　かいふくする。\n",
+    "translation": "让宝可梦携带后，\n可以回复１０ＰＰ。",
+    "context": "2"
+  },
+  {
+    "index": 155,
+    "key": "ORAS_Demo_Game_0118_0155",
+    "original": "ポケモンに　もたせると\nＨＰを　１０だけ　かいふくする。\n",
+    "translation": "让宝可梦携带后，\n可以回复１０ＨＰ。",
+    "context": "2"
+  },
+  {
+    "index": 156,
+    "key": "ORAS_Demo_Game_0118_0156",
+    "original": "ポケモンに　もたせると\nこんらんを　かいふくする。\n",
+    "translation": "让宝可梦携带后，\n可以治愈混乱。",
+    "context": "2"
+  },
+  {
+    "index": 157,
+    "key": "ORAS_Demo_Game_0118_0157",
+    "original": "ポケモンに　もたせると\nすべての　じょうたい　いじょうを\nかいふくする。",
+    "translation": "让宝可梦携带后，\n可以治愈所有异常状态。",
+    "context": "2"
+  },
+  {
+    "index": 158,
+    "key": "ORAS_Demo_Game_0118_0158",
+    "original": "ポケモンに　もたせると\nＨＰを　すこしだけ　かいふくする。\n",
+    "translation": "让宝可梦携带后，\n可以回复少量ＨＰ。",
+    "context": "2"
+  },
+  {
+    "index": 159,
+    "key": "ORAS_Demo_Game_0118_0159",
+    "original": "ポケモンに　もたせると\nピンチのとき　ＨＰを　かいふくする。\nきらいな　あじだと　こんらん　する。",
+    "translation": "让宝可梦携带后，\n危机时可以回复ＨＰ。\n如果讨厌这味道就会混乱。",
+    "context": "2"
+  },
+  {
+    "index": 160,
+    "key": "ORAS_Demo_Game_0118_0160",
+    "original": "ポケモンに　もたせると\nピンチのとき　ＨＰを　かいふくする。\nきらいな　あじだと　こんらん　する。",
+    "translation": "让宝可梦携带后，\n危机时可以回复ＨＰ。\n如果讨厌这味道就会混乱。",
+    "context": "2"
+  },
+  {
+    "index": 161,
+    "key": "ORAS_Demo_Game_0118_0161",
+    "original": "ポケモンに　もたせると\nピンチのとき　ＨＰを　かいふくする。\nきらいな　あじだと　こんらん　する。",
+    "translation": "让宝可梦携带后，\n危机时可以回复ＨＰ。\n如果讨厌这味道就会混乱。",
+    "context": "2"
+  },
+  {
+    "index": 162,
+    "key": "ORAS_Demo_Game_0118_0162",
+    "original": "ポケモンに　もたせると\nピンチのとき　ＨＰを　かいふくする。\nきらいな　あじだと　こんらん　する。",
+    "translation": "让宝可梦携带后，\n危机时可以回复ＨＰ。\n如果讨厌这味道就会混乱。",
+    "context": "2"
+  },
+  {
+    "index": 163,
+    "key": "ORAS_Demo_Game_0118_0163",
+    "original": "ポケモンに　もたせると\nピンチのとき　ＨＰを　かいふくする。\nきらいな　あじだと　こんらん　する。",
+    "translation": "让宝可梦携带后，\n危机时可以回复ＨＰ。\n如果讨厌这味道就会混乱。",
+    "context": "2"
+  },
+  {
+    "index": 164,
+    "key": "ORAS_Demo_Game_0118_0164",
+    "original": "かっこよさに　みがきを　かける　ための\nポロックを　つくるとき　つかわれる。\nあかいろの　みは　たべると　からい。",
+    "translation": "用于制作宝可方块，\n制作出来的宝可方块可用来打磨帅气。\n红色的果实尝起来是辣的。",
+    "context": "2"
+  },
+  {
+    "index": 165,
+    "key": "ORAS_Demo_Game_0118_0165",
+    "original": "うつくしさに　みがきを　かける　ための\nポロックを　つくるとき　つかわれる。\nあおいろの　みは　たべると　しぶい。",
+    "translation": "用于制作宝可方块，\n制作出来的宝可方块可用来打磨美丽。\n蓝色的果实尝起来是涩的。",
+    "context": "2"
+  },
+  {
+    "index": 166,
+    "key": "ORAS_Demo_Game_0118_0166",
+    "original": "かわいさに　みがきを　かける　ための\nポロックを　つくるとき　つかわれる。\nももいろの　みは　たべると　あまい。",
+    "translation": "用于制作宝可方块，\n制作出来的宝可方块可用来打磨可爱。\n粉红色的果实尝起来是甜的。",
+    "context": "2"
+  },
+  {
+    "index": 167,
+    "key": "ORAS_Demo_Game_0118_0167",
+    "original": "かしこさに　みがきを　かける　ための\nポロックを　つくるとき　つかわれる。\nみどりいろの　みは　たべると　にがい。",
+    "translation": "用于制作宝可方块，\n制作出来的宝可方块可用来打磨聪明。\n绿色的果实尝起来是苦的。",
+    "context": "2"
+  },
+  {
+    "index": 168,
+    "key": "ORAS_Demo_Game_0118_0168",
+    "original": "たくましさに　みがきを　かける　ための\nポロックを　つくるとき　つかわれる。\nきいろの　みは　たべると　すっぱい。",
+    "translation": "用于制作宝可方块，\n制作出来的宝可方块可用来打磨强壮。\n黄色的果实尝起来是酸的。",
+    "context": "2"
+  },
+  {
+    "index": 169,
+    "key": "ORAS_Demo_Game_0118_0169",
+    "original": "ポケモンに　あげると\nとても　なつき　やすくなるが\nＨＰの　きそポイントは　さがる。",
+    "translation": "如果把它交给宝可梦，\n宝可梦就会变得非常容易和训练家亲密，\n但ＨＰ的基础点数会降低。",
+    "context": "2"
+  },
+  {
+    "index": 170,
+    "key": "ORAS_Demo_Game_0118_0170",
+    "original": "ポケモンに　あげると\nとても　なつき　やすくなるが\nこうげきの　きそポイントは　さがる。",
+    "translation": "如果把它交给宝可梦，\n宝可梦就会变得非常容易和训练家亲密，\n但攻击的基础点数会降低。",
+    "context": "2"
+  },
+  {
+    "index": 171,
+    "key": "ORAS_Demo_Game_0118_0171",
+    "original": "ポケモンに　あげると\nとても　なつき　やすくなるが\nぼうぎょの　きそポイントは　さがる。",
+    "translation": "如果把它交给宝可梦，\n宝可梦就会变得非常容易和训练家亲密，\n但防御的基础点数会降低。",
+    "context": "2"
+  },
+  {
+    "index": 172,
+    "key": "ORAS_Demo_Game_0118_0172",
+    "original": "ポケモンに　あげると\nとても　なつき　やすくなるが\nとくこうの　きそポイントは　さがる。",
+    "translation": "如果把它交给宝可梦，\n宝可梦就会变得非常容易和训练家亲密，\n但特攻的基础点数会降低。",
+    "context": "2"
+  },
+  {
+    "index": 173,
+    "key": "ORAS_Demo_Game_0118_0173",
+    "original": "ポケモンに　あげると\nとても　なつき　やすくなるが\nとくぼうの　きそポイントは　さがる。",
+    "translation": "如果把它交给宝可梦，\n宝可梦就会变得非常容易和训练家亲密，\n但特防的基础点数会降低。",
+    "context": "2"
+  },
+  {
+    "index": 174,
+    "key": "ORAS_Demo_Game_0118_0174",
+    "original": "ポケモンに　あげると\nとても　なつき　やすくなるが\nすばやさの　きそポイントは　さがる。",
+    "translation": "如果把它交给宝可梦，\n宝可梦就会变得非常容易和训练家亲密，\n但速度的基础点数会降低。",
+    "context": "2"
+  },
+  {
+    "index": 175,
+    "key": "ORAS_Demo_Game_0118_0175",
+    "original": "うつくしさに　みがきを　かける　ための\nポロックを　つくるとき　つかわれる。\nほかの　ちほうでは　めずらしい　きのみ。",
+    "translation": "用于制作宝可方块，\n制作出来的宝可方块可用来打磨美丽。\n在其他地区很少见的树果。",
+    "context": "2"
+  },
+  {
+    "index": 176,
+    "key": "ORAS_Demo_Game_0118_0176",
+    "original": "かわいさに　みがきを　かける　ための\nポロックを　つくるとき　つかわれる。\nほかの　ちほうでは　めずらしい　きのみ。",
+    "translation": "用于制作宝可方块，\n制作出来的宝可方块可用来打磨可爱。\n在其他地区很少见的树果。",
+    "context": "2"
+  },
+  {
+    "index": 177,
+    "key": "ORAS_Demo_Game_0118_0177",
+    "original": "かしこさに　みがきを　かける　ための\nポロックを　つくるとき　つかわれる。\nほかの　ちほうでは　めずらしい　きのみ。",
+    "translation": "用于制作宝可方块，\n制作出来的宝可方块可用来打磨聪明。\n在其他地区很少见的树果。",
+    "context": "2"
+  },
+  {
+    "index": 178,
+    "key": "ORAS_Demo_Game_0118_0178",
+    "original": "たくましさに　みがきを　かける　ための\nポロックを　つくるとき　つかわれる。\nほかの　ちほうでは　めずらしい　きのみ。",
+    "translation": "用于制作宝可方块，\n制作出来的宝可方块可用来打磨强壮。\n在其他地区很少见的树果。",
+    "context": "2"
+  },
+  {
+    "index": 179,
+    "key": "ORAS_Demo_Game_0118_0179",
+    "original": "かわいさに　みがきを　かける　ための\nポロックを　つくるとき　つかわれる。\nほかの　ちほうでは　めずらしい　きのみ。",
+    "translation": "用于制作宝可方块，\n制作出来的宝可方块可用来打磨可爱。\n在其他地区很少见的树果。",
+    "context": "2"
+  },
+  {
+    "index": 180,
+    "key": "ORAS_Demo_Game_0118_0180",
+    "original": "うつくしさに　みがきを　かける　ための\nポロックを　つくるとき　つかわれる。\nほかの　ちほうでは　めずらしい　きのみ。",
+    "translation": "用于制作宝可方块，\n制作出来的宝可方块可用来打磨美丽。\n在其他地区很少见的树果。",
+    "context": "2"
+  },
+  {
+    "index": 181,
+    "key": "ORAS_Demo_Game_0118_0181",
+    "original": "かしこさに　みがきを　かける　ための\nポロックを　つくるとき　つかわれる。\nほかの　ちほうでは　めずらしい　きのみ。",
+    "translation": "用于制作宝可方块，\n制作出来的宝可方块可用来打磨聪明。\n在其他地区很少见的树果。",
+    "context": "2"
+  },
+  {
+    "index": 182,
+    "key": "ORAS_Demo_Game_0118_0182",
+    "original": "かしこさに　みがきを　かける　ための\nポロックを　つくるとき　つかわれる。\nほかの　ちほうでは　めずらしい　きのみ。",
+    "translation": "用于制作宝可方块，\n制作出来的宝可方块可用来打磨聪明。\n在其他地区很少见的树果。",
+    "context": "2"
+  },
+  {
+    "index": 183,
+    "key": "ORAS_Demo_Game_0118_0183",
+    "original": "うつくしさに　みがきを　かける　ための\nポロックを　つくるとき　つかわれる。\nほかの　ちほうでは　めずらしい　きのみ。",
+    "translation": "用于制作宝可方块，\n制作出来的宝可方块可用来打磨美丽。\n在其他地区很少见的树果。",
+    "context": "2"
+  },
+  {
+    "index": 184,
+    "key": "ORAS_Demo_Game_0118_0184",
+    "original": "ポケモンに　もたせると\nこうかばつぐんの　ほのお　わざを\nうけたとき　いりょくが　よわまる。",
+    "translation": "让宝可梦携带后，\n在受到效果绝佳的火属性招式\n攻击时，能令其威力减弱。",
+    "context": "2"
+  },
+  {
+    "index": 185,
+    "key": "ORAS_Demo_Game_0118_0185",
+    "original": "ポケモンに　もたせると\nこうかばつぐんの　みず　わざを\nうけたとき　いりょくが　よわまる。",
+    "translation": "让宝可梦携带后，\n在受到效果绝佳的水属性招式\n攻击时，能令其威力减弱。",
+    "context": "2"
+  },
+  {
+    "index": 186,
+    "key": "ORAS_Demo_Game_0118_0186",
+    "original": "ポケモンに　もたせると\nこうかばつぐんの　でんき　わざを\nうけたとき　いりょくが　よわまる。",
+    "translation": "让宝可梦携带后，\n在受到效果绝佳的电属性招式\n攻击时，能令其威力减弱。",
+    "context": "2"
+  },
+  {
+    "index": 187,
+    "key": "ORAS_Demo_Game_0118_0187",
+    "original": "ポケモンに　もたせると\nこうかばつぐんの　くさ　わざを\nうけたとき　いりょくが　よわまる。",
+    "translation": "让宝可梦携带后，\n在受到效果绝佳的草属性招式\n攻击时，能令其威力减弱。",
+    "context": "2"
+  },
+  {
+    "index": 188,
+    "key": "ORAS_Demo_Game_0118_0188",
+    "original": "ポケモンに　もたせると\nこうかばつぐんの　こおり　わざを\nうけたとき　いりょくが　よわまる。",
+    "translation": "让宝可梦携带后，\n在受到效果绝佳的冰属性招式\n攻击时，能令其威力减弱。",
+    "context": "2"
+  },
+  {
+    "index": 189,
+    "key": "ORAS_Demo_Game_0118_0189",
+    "original": "ポケモンに　もたせると\nこうかばつぐんの　かくとう　わざを\nうけたとき　いりょくが　よわまる。",
+    "translation": "让宝可梦携带后，\n在受到效果绝佳的格斗属性招式\n攻击时，能令其威力减弱。",
+    "context": "2"
+  },
+  {
+    "index": 190,
+    "key": "ORAS_Demo_Game_0118_0190",
+    "original": "ポケモンに　もたせると\nこうかばつぐんの　どく　わざを\nうけたとき　いりょくが　よわまる。",
+    "translation": "让宝可梦携带后，\n在受到效果绝佳的毒属性招式\n攻击时，能令其威力减弱。",
+    "context": "2"
+  },
+  {
+    "index": 191,
+    "key": "ORAS_Demo_Game_0118_0191",
+    "original": "ポケモンに　もたせると\nこうかばつぐんの　じめん　わざを\nうけたとき　いりょくが　よわまる。",
+    "translation": "让宝可梦携带后，\n在受到效果绝佳的地面属性招式\n攻击时，能令其威力减弱。",
+    "context": "2"
+  },
+  {
+    "index": 192,
+    "key": "ORAS_Demo_Game_0118_0192",
+    "original": "ポケモンに　もたせると\nこうかばつぐんの　ひこう　わざを\nうけたとき　いりょくが　よわまる。",
+    "translation": "让宝可梦携带后，\n在受到效果绝佳的飞行属性招式\n攻击时，能令其威力减弱。",
+    "context": "2"
+  },
+  {
+    "index": 193,
+    "key": "ORAS_Demo_Game_0118_0193",
+    "original": "ポケモンに　もたせると\nこうかばつぐんの　エスパー　わざを\nうけたとき　いりょくが　よわまる。",
+    "translation": "让宝可梦携带后，\n在受到效果绝佳的超能力属性招式\n攻击时，能令其威力减弱。",
+    "context": "2"
+  },
+  {
+    "index": 194,
+    "key": "ORAS_Demo_Game_0118_0194",
+    "original": "ポケモンに　もたせると\nこうかばつぐんの　むし　わざを\nうけたとき　いりょくが　よわまる。",
+    "translation": "让宝可梦携带后，\n在受到效果绝佳的虫属性招式\n攻击时，能令其威力减弱。",
+    "context": "2"
+  },
+  {
+    "index": 195,
+    "key": "ORAS_Demo_Game_0118_0195",
+    "original": "ポケモンに　もたせると\nこうかばつぐんの　いわ　わざを\nうけたとき　いりょくが　よわまる。",
+    "translation": "让宝可梦携带后，\n在受到效果绝佳的岩石属性招式\n攻击时，能令其威力减弱。",
+    "context": "2"
+  },
+  {
+    "index": 196,
+    "key": "ORAS_Demo_Game_0118_0196",
+    "original": "ポケモンに　もたせると\nこうかばつぐんの　ゴースト　わざを\nうけたとき　いりょくが　よわまる。",
+    "translation": "让宝可梦携带后，\n在受到效果绝佳的幽灵属性招式\n攻击时，能令其威力减弱。",
+    "context": "2"
+  },
+  {
+    "index": 197,
+    "key": "ORAS_Demo_Game_0118_0197",
+    "original": "ポケモンに　もたせると\nこうかばつぐんの　ドラゴン　わざを\nうけたとき　いりょくが　よわまる。",
+    "translation": "让宝可梦携带后，\n在受到效果绝佳的龙属性招式\n攻击时，能令其威力减弱。",
+    "context": "2"
+  },
+  {
+    "index": 198,
+    "key": "ORAS_Demo_Game_0118_0198",
+    "original": "ポケモンに　もたせると\nこうかばつぐんの　あく　わざを\nうけたとき　いりょくが　よわまる。",
+    "translation": "让宝可梦携带后，\n在受到效果绝佳的恶属性招式\n攻击时，能令其威力减弱。",
+    "context": "2"
+  },
+  {
+    "index": 199,
+    "key": "ORAS_Demo_Game_0118_0199",
+    "original": "ポケモンに　もたせると\nこうかばつぐんの　はがね　わざを\nうけたとき　いりょくが　よわまる。",
+    "translation": "让宝可梦携带后，\n在受到效果绝佳的钢属性招式\n攻击时，能令其威力减弱。",
+    "context": "2"
+  },
+  {
+    "index": 200,
+    "key": "ORAS_Demo_Game_0118_0200",
+    "original": "ポケモンに　もたせると\nノーマル　わざを　うけたとき\nいりょくが　よわまる。",
+    "translation": "让宝可梦携带后，\n在受到一般属性招式攻击时，\n能令其威力减弱。",
+    "context": "2"
+  },
+  {
+    "index": 201,
+    "key": "ORAS_Demo_Game_0118_0201",
+    "original": "ポケモンに　もたせると\nピンチのとき　じぶんの\nこうげきが　あがる。",
+    "translation": "让宝可梦携带后，危机时，\n自己的攻击就会提高。",
+    "context": "2"
+  },
+  {
+    "index": 202,
+    "key": "ORAS_Demo_Game_0118_0202",
+    "original": "ポケモンに　もたせると\nピンチのとき　じぶんの\nぼうぎょが　あがる。",
+    "translation": "让宝可梦携带后，危机时，\n自己的防御就会提高。",
+    "context": "2"
+  },
+  {
+    "index": 203,
+    "key": "ORAS_Demo_Game_0118_0203",
+    "original": "ポケモンに　もたせると\nピンチのとき　じぶんの\nすばやさが　あがる。",
+    "translation": "让宝可梦携带后，危机时，\n自己的速度就会提高。",
+    "context": "2"
+  },
+  {
+    "index": 204,
+    "key": "ORAS_Demo_Game_0118_0204",
+    "original": "ポケモンに　もたせると\nピンチのとき　じぶんの\nとくこうが　あがる。",
+    "translation": "让宝可梦携带后，危机时，\n自己的特攻就会提高。",
+    "context": "2"
+  },
+  {
+    "index": 205,
+    "key": "ORAS_Demo_Game_0118_0205",
+    "original": "ポケモンに　もたせると\nピンチのとき　じぶんの\nとくぼうが　あがる。",
+    "translation": "让宝可梦携带后，危机时，\n自己的特防就会提高。",
+    "context": "2"
+  },
+  {
+    "index": 206,
+    "key": "ORAS_Demo_Game_0118_0206",
+    "original": "ポケモンに　もたせると\nピンチのとき　こうげきが\nきゅうしょに　あたりやすくなる。",
+    "translation": "让宝可梦携带后，危机时，\n攻击会变得容易击中要害。",
+    "context": "2"
+  },
+  {
+    "index": 207,
+    "key": "ORAS_Demo_Game_0118_0207",
+    "original": "ポケモンに　もたせると\nピンチのとき　どれか　１つの\nのうりょくが　ぐーんと　あがる。",
+    "translation": "让宝可梦携带后，危机时，\n某一项能力就会大幅提高。",
+    "context": "2"
+  },
+  {
+    "index": 208,
+    "key": "ORAS_Demo_Game_0118_0208",
+    "original": "ポケモンに　もたせると\nこうかばつぐんの　わざを\nうけたとき　ＨＰを　かいふくする。",
+    "translation": "让宝可梦携带后，\n在受到效果绝佳的招式攻击时，\n可以回复ＨＰ。",
+    "context": "2"
+  },
+  {
+    "index": 209,
+    "key": "ORAS_Demo_Game_0118_0209",
+    "original": "ポケモンに　もたせると\nピンチのとき　いちどだけ\nわざの　めいちゅうりつが　あがる。",
+    "translation": "让宝可梦携带后，危机时，\n招式的命中率仅会提高１次。",
+    "context": "2"
+  },
+  {
+    "index": 210,
+    "key": "ORAS_Demo_Game_0118_0210",
+    "original": "ポケモンに　もたせると\nピンチのとき　いちどだけ\nこうどうが　はやくなる。",
+    "translation": "让宝可梦携带后，危机时，\n行动仅会变快１次。",
+    "context": "2"
+  },
+  {
+    "index": 211,
+    "key": "ORAS_Demo_Game_0118_0211",
+    "original": "ポケモンに　もたせると\nぶつりわざを　うけたとき\nあいてにも　ダメージを　あたえる。",
+    "translation": "让宝可梦携带后，\n在受到物理招式攻击时，\n能给予对手伤害。",
+    "context": "2"
+  },
+  {
+    "index": 212,
+    "key": "ORAS_Demo_Game_0118_0212",
+    "original": "ポケモンに　もたせると\nとくしゅわざを　うけたとき\nあいてにも　ダメージを　あたえる。",
+    "translation": "让宝可梦携带后，\n在受到特殊招式攻击时，\n能给予对手伤害。",
+    "context": "2"
+  },
+  {
+    "index": 213,
+    "key": "ORAS_Demo_Game_0118_0213",
+    "original": "キラキラ　ひかるこな。　もたせると\nひかりが　あいてを　まどわして\nわざが　めいちゅう　しにくくなる。",
+    "translation": "闪闪发光的粉末。\n携带后，光芒会迷惑对手，\n从而使其招式变得不容易命中。",
+    "context": "2"
+  },
+  {
+    "index": 214,
+    "key": "ORAS_Demo_Game_0118_0214",
+    "original": "もたせた　ポケモンの　のうりょくが\nさがったとき　いちどだけ　もとの\nじょうたいに　もどす。",
+    "translation": "当携带它的宝可梦能力降低时，\n仅能回到之前的状态１次。",
+    "context": "2"
+  },
+  {
+    "index": 215,
+    "key": "ORAS_Demo_Game_0118_0215",
+    "original": "かたくて　おもい　ギプス。\nもたせると　すばやさは　さがるが\nふつうより　つよく　そだちやすい。",
+    "translation": "又硬又重的锻炼器。\n虽然携带后速度会降低，\n但会比平时更容易茁壮成长。",
+    "context": "2"
+  },
+  {
+    "index": 216,
+    "key": "ORAS_Demo_Game_0118_0216",
+    "original": "スイッチを　いれると\nてもちの　ポケモン　すべてが\nけいけんちを　もらえる　そうち。",
+    "translation": "打开开关后，\n能让同行的所有宝可梦\n获得经验值的装置。",
+    "context": "2"
+  },
+  {
+    "index": 217,
+    "key": "ORAS_Demo_Game_0118_0217",
+    "original": "かるくて　するどい　ツメ。\nもたせると　あいてより　さきに\nこうどう　できることが　ある。",
+    "translation": "又轻又尖锐的爪子。\n携带后，有时能比对手\n先一步行动。",
+    "context": "2"
+  },
+  {
+    "index": 218,
+    "key": "ORAS_Demo_Game_0118_0218",
+    "original": "ここちよい　ねいろの　すず。\nもたせた　ポケモンは　こころが\nやすらぎ　なつきやすくなる。",
+    "translation": "音色悦耳的铃铛。\n携带它的宝可梦会受到安抚，\n变得容易和训练家亲密。",
+    "context": "2"
+  },
+  {
+    "index": 219,
+    "key": "ORAS_Demo_Game_0118_0219",
+    "original": "もたせた　ポケモンが　じゆうに\nわざを　だせなくなったときに\nいちどだけ　かいふくする。",
+    "translation": "当携带它的宝可梦\n无法自由使出招式时，\n仅会回复１次。",
+    "context": "2"
+  },
+  {
+    "index": 220,
+    "key": "ORAS_Demo_Game_0118_0220",
+    "original": "ちょっと　こだわった　ハチマキ。\nもたせると　こうげきは　あがるが\nおなじ　わざしか　だせなくなる。",
+    "translation": "有点讲究的头带。\n虽然携带后攻击会提高，\n但只能使出相同的招式。",
+    "context": "2"
+  },
+  {
+    "index": 221,
+    "key": "ORAS_Demo_Game_0118_0221",
+    "original": "もたせると　こうげきして\nダメージを　あたえたときに\nあいてを　ひるませることが　ある。",
+    "translation": "携带后进行攻击，\n在造成伤害时，\n有时会让对手畏缩。",
+    "context": "2"
+  },
+  {
+    "index": 222,
+    "key": "ORAS_Demo_Game_0118_0222",
+    "original": "ぎんいろに　かがやく　こな。\nもたせると　むしタイプの\nわざの　いりょくが　あがる。",
+    "translation": "散发着银色光辉的粉末。\n携带后，虫属性的\n招式威力就会提高。",
+    "context": "2"
+  },
+  {
+    "index": 223,
+    "key": "ORAS_Demo_Game_0118_0223",
+    "original": "もたせた　ポケモンが　いちどでも\nせんとうに　かおを　だすと\nおかねが　２ばい　もらえる。",
+    "translation": "只要携带它的宝可梦\n在战斗时出场一次，\n就能获得２倍金钱。",
+    "context": "2"
+  },
+  {
+    "index": 224,
+    "key": "ORAS_Demo_Game_0118_0224",
+    "original": "いちばん　まえの　ポケモンに\nもたせると　やせいポケモンが\nでて　きにくくなる。",
+    "translation": "让排在最前面的宝可梦携带后，\n野生宝可梦就会不容易出现。",
+    "context": "2"
+  },
+  {
+    "index": 225,
+    "key": "ORAS_Demo_Game_0118_0225",
+    "original": "ラティオス　または　ラティアスに\nもたせると　とくこうと　とくぼうが\nあがる　ふしぎな　たま。",
+    "translation": "让拉帝欧斯或拉帝亚斯携带后，\n可以提高其特攻和特防的神奇珠子。",
+    "context": "2"
+  },
+  {
+    "index": 226,
+    "key": "ORAS_Demo_Game_0118_0226",
+    "original": "パールルに　もたせると\nとくこうが　あがる　キバ。\nするどく　ぎんいろに　ひかる。",
+    "translation": "让珍珠贝携带后，\n特攻就会提高的牙齿。\n散发着闪亮的银光。",
+    "context": "2"
+  },
+  {
+    "index": 227,
+    "key": "ORAS_Demo_Game_0118_0227",
+    "original": "パールルに　もたせると\nとくぼうが　あがる　ウロコ。\nうすい　ピンクいろに　ひかる。",
+    "translation": "让珍珠贝携带后，\n特防就会提高的鳞片。\n散发着淡淡的粉红色光芒。",
+    "context": "2"
+  },
+  {
+    "index": 228,
+    "key": "ORAS_Demo_Game_0118_0228",
+    "original": "もたせた　ポケモンは　やせいの\nポケモンとの　せんとうから\nぜったいに　にげられる。",
+    "translation": "携带它的宝可梦在和\n野生宝可梦的战斗中\n绝对可以逃走。",
+    "context": "2"
+  },
+  {
+    "index": 229,
+    "key": "ORAS_Demo_Game_0118_0229",
+    "original": "ポケモンに　もたせると\nそのあいだ　しんか　しなくなる\nふしぎな　いし。",
+    "translation": "携带后，宝可梦在此期间\n不会进化的神奇石头。",
+    "context": "2"
+  },
+  {
+    "index": 230,
+    "key": "ORAS_Demo_Game_0118_0230",
+    "original": "もたせると　ひんしに　なりそうな\nわざを　うけても　ＨＰを　１だけ\nのこして　たえることが　ある。",
+    "translation": "携带后，即便受到\n可能会导致昏厥的招式，\n有时也能仅以１ＨＰ撑过去。",
+    "context": "2"
+  },
+  {
+    "index": 231,
+    "key": "ORAS_Demo_Game_0118_0231",
+    "original": "しあわせが　つまった　タマゴ。\nもたせた　ポケモンは　もらえる\nけいけんちが　すこし　ふえる。",
+    "translation": "满载着幸福的蛋。\n携带它的宝可梦获得的\n经验值会少量增加。",
+    "context": "2"
+  },
+  {
+    "index": 232,
+    "key": "ORAS_Demo_Game_0118_0232",
+    "original": "じゃくてんが　みえる　レンズ。\nもたせた　ポケモンの　わざが\nきゅうしょに　あたりやすくなる。",
+    "translation": "能看见弱点的镜片。\n携带它的宝可梦的招式\n会变得容易击中要害。",
+    "context": "2"
+  },
+  {
+    "index": 233,
+    "key": "ORAS_Demo_Game_0118_0233",
+    "original": "とくしゅな　きんぞくの　まく。\nもたせると　はがねタイプの\nわざの　いりょくが　あがる。",
+    "translation": "特殊的金属膜。\n携带后，钢属性的\n招式威力就会提高。",
+    "context": "2"
+  },
+  {
+    "index": 234,
+    "key": "ORAS_Demo_Game_0118_0234",
+    "original": "もたせると　ポケモンの　ＨＰが\nせんとうの　あいだ　すこしずつ\nかいふくする。",
+    "translation": "携带后，宝可梦的ＨＰ\n会在战斗期间缓缓回复。",
+    "context": "2"
+  },
+  {
+    "index": 235,
+    "key": "ORAS_Demo_Game_0118_0235",
+    "original": "かたくて　じょうぶな　ウロコ。\nドラゴンタイプの　ポケモンが\nもっていることが　ある。",
+    "translation": "又硬又坚固的鳞片。\n龙属性宝可梦有时会携带它。",
+    "context": "2"
+  },
+  {
+    "index": 236,
+    "key": "ORAS_Demo_Game_0118_0236",
+    "original": "ピカチュウに　もたせると\nこうげきと　とくこうの　いりょくが\nあがる　ふしぎな　たま。",
+    "translation": "让皮卡丘携带后，\n攻击和特攻的威力\n就会提高的神奇之球。",
+    "context": "2"
+  },
+  {
+    "index": 237,
+    "key": "ORAS_Demo_Game_0118_0237",
+    "original": "さわると　サラサラする　すな。\nもたせると　じめんタイプの\nわざの　いりょくが　あがる。",
+    "translation": "手感细腻的沙子。\n携带后，地面属性的\n招式威力就会提高。",
+    "context": "2"
+  },
+  {
+    "index": 238,
+    "key": "ORAS_Demo_Game_0118_0238",
+    "original": "ぜったいに　われない　いし。\nもたせると　いわタイプの\nわざの　いりょくが　あがる。",
+    "translation": "绝对不会裂开的石头。\n携带后，岩石属性的\n招式威力就会提高。",
+    "context": "2"
+  },
+  {
+    "index": 239,
+    "key": "ORAS_Demo_Game_0118_0239",
+    "original": "せいめいが　やどる　タネ。\nもたせると　くさタイプの\nわざの　いりょくが　あがる。",
+    "translation": "孕育生命的种子。\n携带后，草属性的\n招式威力就会提高。",
+    "context": "2"
+  },
+  {
+    "index": 240,
+    "key": "ORAS_Demo_Game_0118_0240",
+    "original": "あやしく　みえる　メガネ。\nもたせると　あくタイプの\nわざの　いりょくが　あがる。",
+    "translation": "看上去很奇怪的眼镜。\n携带后，恶属性的\n招式威力就会提高。",
+    "context": "2"
+  },
+  {
+    "index": 241,
+    "key": "ORAS_Demo_Game_0118_0241",
+    "original": "きが　ひきしまる　おび。\nもたせると　かくとうタイプの\nわざの　いりょくが　あがる。",
+    "translation": "能振作精神的带子。\n携带后，格斗属性的\n招式威力就会提高。",
+    "context": "2"
+  },
+  {
+    "index": 242,
+    "key": "ORAS_Demo_Game_0118_0242",
+    "original": "きょうりょくな　じしゃく。\nもたせると　でんきタイプの\nわざの　いりょくが　あがる。",
+    "translation": "强力的磁铁。\n携带后，电属性的\n招式威力就会提高。",
+    "context": "2"
+  },
+  {
+    "index": 243,
+    "key": "ORAS_Demo_Game_0118_0243",
+    "original": "しずくの　かたちの　ほうせき。\nもたせると　みずタイプの\nわざの　いりょくが　あがる。",
+    "translation": "水滴形状的宝石。\n携带后，水属性的\n招式威力就会提高。",
+    "context": "2"
+  },
+  {
+    "index": 244,
+    "key": "ORAS_Demo_Game_0118_0244",
+    "original": "ながく　とがった　くちばし。\nもたせると　ひこうタイプの\nわざの　いりょくが　あがる。",
+    "translation": "又长又尖的鸟嘴。\n携带后，飞行属性的\n招式威力就会提高。",
+    "context": "2"
+  },
+  {
+    "index": 245,
+    "key": "ORAS_Demo_Game_0118_0245",
+    "original": "どくのある　ちいさな　ハリ。\nもたせると　どくタイプの\nわざの　いりょくが　あがる。",
+    "translation": "有毒的小针。\n携带后，毒属性的\n招式威力就会提高。",
+    "context": "2"
+  },
+  {
+    "index": 246,
+    "key": "ORAS_Demo_Game_0118_0246",
+    "original": "ねつを　よせつけない　こおり。\nもたせると　こおりタイプの\nわざの　いりょくが　あがる。",
+    "translation": "能隔绝热量的冰。\n携带后，冰属性的\n招式威力就会提高。",
+    "context": "2"
+  },
+  {
+    "index": 247,
+    "key": "ORAS_Demo_Game_0118_0247",
+    "original": "あやしくて　ぶきみな　おふだ。\nもたせると　ゴーストタイプの\nわざの　いりょくが　あがる。",
+    "translation": "古怪可怕的咒符。\n携带后，幽灵属性的\n招式威力就会提高。",
+    "context": "2"
+  },
+  {
+    "index": 248,
+    "key": "ORAS_Demo_Game_0118_0248",
+    "original": "ねんりきを　こめた　スプーン。\nもたせると　エスパータイプの\nわざの　いりょくが　あがる。",
+    "translation": "注入了念力的汤匙。\n携带后，超能力属性的\n招式威力就会提高。",
+    "context": "2"
+  },
+  {
+    "index": 249,
+    "key": "ORAS_Demo_Game_0118_0249",
+    "original": "ものを　もやす　ねんりょう。\nもたせると　ほのおタイプの\nわざの　いりょくが　あがる。",
+    "translation": "焚烧用的燃料。\n携带后，火属性的\n招式威力就会提高。",
+    "context": "2"
+  },
+  {
+    "index": 250,
+    "key": "ORAS_Demo_Game_0118_0250",
+    "original": "かたくて　するどい　キバ。\nもたせると　ドラゴンタイプの\nわざの　いりょくが　あがる。",
+    "translation": "坚硬锐利的牙齿。\n携带后，龙属性的\n招式威力就会提高。",
+    "context": "2"
+  },
+  {
+    "index": 251,
+    "key": "ORAS_Demo_Game_0118_0251",
+    "original": "はだざわりの　よい　スカーフ。\nもたせると　ノーマルタイプの\nわざの　いりょくが　あがる。",
+    "translation": "手感不错的围巾。\n携带后，一般属性的\n招式威力就会提高。",
+    "context": "2"
+  },
+  {
+    "index": 252,
+    "key": "ORAS_Demo_Game_0118_0252",
+    "original": "なかに　いろんな　じょうほうが\nつまった　とうめいな　きかい。\nシルフ　カンパニーせい。",
+    "translation": "内部储存了各种信息的透明机器。\n西尔佛公司制造。",
+    "context": "2"
+  },
+  {
+    "index": 253,
+    "key": "ORAS_Demo_Game_0118_0253",
+    "original": "もたせた　ポケモンが　こうげきして\nあいてに　ダメージを　あたえたとき\nＨＰを　すこし　かいふく　できる。",
+    "translation": "当携带它的宝可梦\n攻击对手并造成伤害时，\n能回复少量ＨＰ。",
+    "context": "2"
+  },
+  {
+    "index": 254,
+    "key": "ORAS_Demo_Game_0118_0254",
+    "original": "ふしぎな　かおりの　おこう。\nもたせると　みずタイプの\nわざの　いりょくが　あがる。",
+    "translation": "有着神奇香气的薰香。\n携带后，水属性的\n招式威力就会提高。",
+    "context": "2"
+  },
+  {
+    "index": 255,
+    "key": "ORAS_Demo_Game_0118_0255",
+    "original": "もたせると　おこうの　ふしぎな\nかおりが　あいてを　まどわせて\nわざが　めいちゅう　しにくくなる。",
+    "translation": "携带后，薰香的\n神奇香气会迷惑对手，\n其招式会变得不容易命中。",
+    "context": "2"
+  },
+  {
+    "index": 256,
+    "key": "ORAS_Demo_Game_0118_0256",
+    "original": "こううんを　よぶ　グローブ。\nラッキーに　もたせると　わざが\nきゅうしょに　あたりやすくなる。",
+    "translation": "能带来幸运的拳套。\n让吉利蛋携带后，\n招式会变得容易击中要害。",
+    "context": "2"
+  },
+  {
+    "index": 257,
+    "key": "ORAS_Demo_Game_0118_0257",
+    "original": "メタモンに　もたせると　ぼうぎょが\nあがる　ふしぎなこな。\nとても　こまかくて　かたい。",
+    "translation": "让百变怪携带后，\n防御就会提高的神奇粉末。\n非常细腻坚硬。",
+    "context": "2"
+  },
+  {
+    "index": 258,
+    "key": "ORAS_Demo_Game_0118_0258",
+    "original": "なにかの　かたい　ホネ。\nカラカラ　または　ガラガラに\nもたせると　こうげきが　あがる。",
+    "translation": "某种坚硬的骨头。\n让卡拉卡拉或嘎啦嘎啦携带后，\n攻击就会提高。",
+    "context": "2"
+  },
+  {
+    "index": 259,
+    "key": "ORAS_Demo_Game_0118_0259",
+    "original": "とても　ながくて　かたい　クキ。\nカモネギに　もたせると　わざが\nきゅうしょに　あたりやすくなる。",
+    "translation": "非常长且坚硬的茎。\n让大葱鸭携带后，\n招式会变得容易击中要害。",
+    "context": "2"
+  },
+  {
+    "index": 260,
+    "key": "ORAS_Demo_Game_0118_0260",
+    "original": "もたせて　コンテストに　さんかすると\nその　ポケモンは　いつもより\nかっこよく　みられる。",
+    "translation": "携带它去参加华丽大赛的\n宝可梦会比平时\n看上去更加帅气。",
+    "context": "2"
+  },
+  {
+    "index": 261,
+    "key": "ORAS_Demo_Game_0118_0261",
+    "original": "もたせて　コンテストに　さんかすると\nその　ポケモンは　いつもより\nうつくしく　みられる。",
+    "translation": "携带它去参加华丽大赛的\n宝可梦会比平时\n看上去更加美丽。",
+    "context": "2"
+  },
+  {
+    "index": 262,
+    "key": "ORAS_Demo_Game_0118_0262",
+    "original": "もたせて　コンテストに　さんかすると\nその　ポケモンは　いつもより\nかわいく　みられる。",
+    "translation": "携带它去参加华丽大赛的\n宝可梦会比平时\n看上去更加可爱。",
+    "context": "2"
+  },
+  {
+    "index": 263,
+    "key": "ORAS_Demo_Game_0118_0263",
+    "original": "もたせて　コンテストに　さんかすると\nその　ポケモンは　いつもより\nかしこく　みられる。",
+    "translation": "携带它去参加华丽大赛的\n宝可梦会比平时\n看上去更加聪明。",
+    "context": "2"
+  },
+  {
+    "index": 264,
+    "key": "ORAS_Demo_Game_0118_0264",
+    "original": "もたせて　コンテストに　さんかすると\nその　ポケモンは　いつもより\nたくましく　みられる。",
+    "translation": "携带它去参加华丽大赛的\n宝可梦会比平时\n看上去更加强壮。",
+    "context": "2"
+  },
+  {
+    "index": 265,
+    "key": "ORAS_Demo_Game_0118_0265",
+    "original": "ものが　おおきく　みえる　レンズ。\nもたせると　わざの　めいちゅうりつが\nすこし　あがる。",
+    "translation": "能放大观看物体的镜片。\n携带后，招式的命中率\n就会少量提高。",
+    "context": "2"
+  },
+  {
+    "index": 266,
+    "key": "ORAS_Demo_Game_0118_0266",
+    "original": "ちからが　わいてくる　ハチマキ。\nもたせると　ぶつりわざの\nいりょくが　すこし　あがる。",
+    "translation": "力如泉涌的头带。\n携带后，物理招式的\n威力就会少量提高。",
+    "context": "2"
+  },
+  {
+    "index": 267,
+    "key": "ORAS_Demo_Game_0118_0267",
+    "original": "ぶあつい　レンズの　ついた　メガネ。\nもたせると　とくしゅわざの\nいりょくが　すこし　あがる。",
+    "translation": "装着很厚镜片的眼镜。\n携带后，特殊招式的\n威力就会少量提高。",
+    "context": "2"
+  },
+  {
+    "index": 268,
+    "key": "ORAS_Demo_Game_0118_0268",
+    "original": "つかいこまれた　くろい　おび。\nもたせると　こうかばつぐんの　とき\nわざの　いりょくが　すこし　あがる。",
+    "translation": "用惯了的黑色带子。\n携带后，效果绝佳时的\n招式威力就会少量提高。",
+    "context": "2"
+  },
+  {
+    "index": 269,
+    "key": "ORAS_Demo_Game_0118_0269",
+    "original": "もたせた　ポケモンが　ひかりのかべや\nリフレクターを　つかったとき\nいつもよりも　ながく　のこる。",
+    "translation": "当携带它的宝可梦\n使出光墙或反射壁时，\n效果会比平时持续得更长。",
+    "context": "2"
+  },
+  {
+    "index": 270,
+    "key": "ORAS_Demo_Game_0118_0270",
+    "original": "もたせると　こうげきする　たびに\nＨＰが　すこし　へってしまうが\nわざの　いりょくが　あがる。",
+    "translation": "携带后，虽然每次攻击时\nＨＰ少量减少，\n但招式的威力会提高。",
+    "context": "2"
+  },
+  {
+    "index": 271,
+    "key": "ORAS_Demo_Game_0118_0271",
+    "original": "もたせた　ポケモンは　いちどだけ\n１ターンめに　ちからを　ためるわざを\nすぐに　つかうことが　できる。",
+    "translation": "携带它的宝可梦仅有１次机会\n可以在第１回合使出\n需要蓄力的招式。",
+    "context": "2"
+  },
+  {
+    "index": 272,
+    "key": "ORAS_Demo_Game_0118_0272",
+    "original": "さわると　どくをだす　ふしぎなたま。\nもたせると　せんとうちゅうに\nもうどくの　じょうたいに　なる。",
+    "translation": "触碰后会放出毒的神奇宝珠。\n携带后，在战斗时会变成剧毒状态。",
+    "context": "2"
+  },
+  {
+    "index": 273,
+    "key": "ORAS_Demo_Game_0118_0273",
+    "original": "さわると　ねつをだす　ふしぎなたま。\nもたせると　せんとうちゅうに\nやけどの　じょうたいに　なる。",
+    "translation": "触碰后会放出热量的神奇宝珠。\n携带后，在战斗时会变成灼伤状态。",
+    "context": "2"
+  },
+  {
+    "index": 274,
+    "key": "ORAS_Demo_Game_0118_0274",
+    "original": "メタモンに　もたせると　すばやさが\nあがる　ふしぎなこな。\nとても　こまかくて　かたい。",
+    "translation": "让百变怪携带后，\n速度就会提高的神奇粉末。\n非常细腻坚硬。",
+    "context": "2"
+  },
+  {
+    "index": 275,
+    "key": "ORAS_Demo_Game_0118_0275",
+    "original": "もたせると　ＨＰが　まんたんのとき\nひんしになりそうな　わざを　うけても\nＨＰ１で　いちどだけ　たえる。",
+    "translation": "携带后，在ＨＰ全满时，\n即便受到可能会导致昏厥的招式，\n也能仅以１ＨＰ撑过去１次。",
+    "context": "2"
+  },
+  {
+    "index": 276,
+    "key": "ORAS_Demo_Game_0118_0276",
+    "original": "もたせた　ポケモンが　あいてよりも\nこうどうするのが　おそいとき\nわざが　めいちゅう　しやすくなる。",
+    "translation": "当携带它的宝可梦比\n对手行动迟缓时，\n招式会变得容易命中。",
+    "context": "2"
+  },
+  {
+    "index": 277,
+    "key": "ORAS_Demo_Game_0118_0277",
+    "original": "もたせると　おなじわざを　れんぞくで\nつかったとき　いりょくが　あがる。\nやめると　いりょくは　もどる。",
+    "translation": "携带后，连续使出相同招式时，\n威力就会提高。不再使出\n相同招式时，威力就会复原。",
+    "context": "2"
+  },
+  {
+    "index": 278,
+    "key": "ORAS_Demo_Game_0118_0278",
+    "original": "もたせると　すばやさが　さがる。\nひこうタイプや　ふゆう　ポケモンは\nじめんわざが　あたって　しまう。",
+    "translation": "携带后，速度会降低。\n飞行属性以及飘浮宝可梦\n会被地面招式击中。",
+    "context": "2"
+  },
+  {
+    "index": 279,
+    "key": "ORAS_Demo_Game_0118_0279",
+    "original": "とても　おもたい　なにかの　しっぽ。\nもたせると　いつもより　こうどうが\nおそくなる。",
+    "translation": "非常沉重的某种尾巴。\n携带后，行动会比平时更加迟缓。",
+    "context": "2"
+  },
+  {
+    "index": 280,
+    "key": "ORAS_Demo_Game_0118_0280",
+    "original": "ほそくて　ながい　まっかな　いと。\nもたせると　メロメロに　なったとき\nあいても　メロメロに　できる。",
+    "translation": "长长的鲜红色细线。\n携带后，在自己着迷时\n能让对手也着迷。",
+    "context": "2"
+  },
+  {
+    "index": 281,
+    "key": "ORAS_Demo_Game_0118_0281",
+    "original": "もたせると　どくタイプの　ポケモンは\nすこしずつ　ＨＰを　かいふくする。\nそれいがいは　ＨＰが　へってしまう。",
+    "translation": "携带后，毒属性的宝可梦\n会缓缓回复ＨＰ。\n其他属性的话，ＨＰ则会减少。",
+    "context": "2"
+  },
+  {
+    "index": 282,
+    "key": "ORAS_Demo_Game_0118_0282",
+    "original": "もたせた　ポケモンが　あられを\nつかうと　いつもより　あられの\nじかんが　ながくなる。",
+    "translation": "携带它的宝可梦使出冰雹的话，\n冰雹的时间就会比平时更长。",
+    "context": "2"
+  },
+  {
+    "index": 283,
+    "key": "ORAS_Demo_Game_0118_0283",
+    "original": "もたせた　ポケモンが　すなあらしを\nつかうと　いつもより　すなあらしの\nじかんが　ながくなる。",
+    "translation": "携带它的宝可梦使出沙暴的话，\n沙暴的时间就会比平时更长。",
+    "context": "2"
+  },
+  {
+    "index": 284,
+    "key": "ORAS_Demo_Game_0118_0284",
+    "original": "もたせた　ポケモンが　にほんばれを\nつかうと　いつもより　はれの\nじかんが　ながくなる。",
+    "translation": "携带它的宝可梦使出大晴天的话，\n晴天的时间就会比平时更长。",
+    "context": "2"
+  },
+  {
+    "index": 285,
+    "key": "ORAS_Demo_Game_0118_0285",
+    "original": "もたせた　ポケモンが　あまごいを\nつかうと　いつもより　あめの\nじかんが　ながくなる。",
+    "translation": "携带它的宝可梦使出求雨的话，\n下雨的时间就会比平时更长。",
+    "context": "2"
+  },
+  {
+    "index": 286,
+    "key": "ORAS_Demo_Game_0118_0286",
+    "original": "もたせると　しめつける　まきつくなど\nダメージを　あたえつづける　わざの\nターンすうが　ふえる。",
+    "translation": "携带后，绑紧以及紧束等\n会持续造成伤害的招式的\n回合数会增加。",
+    "context": "2"
+  },
+  {
+    "index": 287,
+    "key": "ORAS_Demo_Game_0118_0287",
+    "original": "ちょっと　こだわった　スカーフ。\nもたせると　すばやさは　あがるが\nおなじ　わざしか　だせなくなる。",
+    "translation": "有点讲究的围巾。\n虽然携带后速度会提高，\n但只能使出相同的招式。",
+    "context": "2"
+  },
+  {
+    "index": 288,
+    "key": "ORAS_Demo_Game_0118_0288",
+    "original": "もたせると　まいターン　ダメージを\nうける。　じぶんに　ふれてきた\nあいてに　くっつくことも　ある。",
+    "translation": "携带后，每回合都会受到伤害。\n有时也会附着到\n碰到自己的对手身上。",
+    "context": "2"
+  },
+  {
+    "index": 289,
+    "key": "ORAS_Demo_Game_0118_0289",
+    "original": "もたせると　すばやさが　さがるが\nふつうよりも　ポケモンの　こうげきが\nたかく　そだちやすい。",
+    "translation": "虽然携带后速度会降低，\n但宝可梦的攻击\n会比平时成长得更高。",
+    "context": "2"
+  },
+  {
+    "index": 290,
+    "key": "ORAS_Demo_Game_0118_0290",
+    "original": "もたせると　すばやさが　さがるが\nふつうよりも　ポケモンの　ぼうぎょが\nたかく　そだちやすい。",
+    "translation": "虽然携带后速度会降低，\n但宝可梦的防御\n会比平时成长得更高。",
+    "context": "2"
+  },
+  {
+    "index": 291,
+    "key": "ORAS_Demo_Game_0118_0291",
+    "original": "もたせると　すばやさが　さがるが\nふつうよりも　ポケモンの　とくこうが\nたかく　そだちやすい。",
+    "translation": "虽然携带后速度会降低，\n但宝可梦的特攻\n会比平时成长得更高。",
+    "context": "2"
+  },
+  {
+    "index": 292,
+    "key": "ORAS_Demo_Game_0118_0292",
+    "original": "もたせると　すばやさが　さがるが\nふつうよりも　ポケモンの　とくぼうが\nたかく　そだちやすい。",
+    "translation": "虽然携带后速度会降低，\n但宝可梦的特防\n会比平时成长得更高。",
+    "context": "2"
+  },
+  {
+    "index": 293,
+    "key": "ORAS_Demo_Game_0118_0293",
+    "original": "もたせると　すばやさが　さがるが\nふつうよりも　ポケモンの　すばやさが\nたかく　そだちやすい。",
+    "translation": "虽然携带后速度会降低，\n但宝可梦的速度\n会比平时成长得更高。",
+    "context": "2"
+  },
+  {
+    "index": 294,
+    "key": "ORAS_Demo_Game_0118_0294",
+    "original": "もたせると　すばやさが　さがるが\nふつうよりも　ポケモンの　ＨＰが\nたかく　そだちやすい。",
+    "translation": "虽然携带后速度会降低，\n但宝可梦的ＨＰ\n会比平时成长得更高。",
+    "context": "2"
+  },
+  {
+    "index": 295,
+    "key": "ORAS_Demo_Game_0118_0295",
+    "original": "じょうぶで　かたい　ぬけがら。\nもたせた　ポケモンは　ひかえの\nポケモンと　かならず　いれかわれる。",
+    "translation": "结实坚硬的空壳。\n携带它的宝可梦必定可以\n和后备的宝可梦进行替换。",
+    "context": "2"
+  },
+  {
+    "index": 296,
+    "key": "ORAS_Demo_Game_0118_0296",
+    "original": "もたせると　ＨＰを　すいとる　わざで\nいつもより　おおく　じぶんの　ＨＰを\nかいふくできる。",
+    "translation": "携带后，吸取ＨＰ的招式\n可以比平时更多地回复自己的ＨＰ。",
+    "context": "2"
+  },
+  {
+    "index": 297,
+    "key": "ORAS_Demo_Game_0118_0297",
+    "original": "ちょっと　こだわった　メガネ。\nもたせると　とくこうは　あがるが\nおなじ　わざしか　だせなくなる。",
+    "translation": "有点讲究的眼镜。\n虽然携带后特攻会提高，\n但只能使出相同的招式。",
+    "context": "2"
+  },
+  {
+    "index": 298,
+    "key": "ORAS_Demo_Game_0118_0298",
+    "original": "ほのおの　タイプの　せきばん。\nもたせると　ほのおタイプの\nわざの　いりょくが　つよまる。",
+    "translation": "火属性的石板。\n携带后，火属性的\n招式威力就会增强。",
+    "context": "2"
+  },
+  {
+    "index": 299,
+    "key": "ORAS_Demo_Game_0118_0299",
+    "original": "みずの　タイプの　せきばん。\nもたせると　みずタイプの\nわざの　いりょくが　つよまる。",
+    "translation": "水属性的石板。\n携带后，水属性的\n招式威力就会增强。",
+    "context": "2"
+  },
+  {
+    "index": 300,
+    "key": "ORAS_Demo_Game_0118_0300",
+    "original": "でんきの　タイプの　せきばん。\nもたせると　でんきタイプの\nわざの　いりょくが　つよまる。",
+    "translation": "电属性的石板。\n携带后，电属性的\n招式威力就会增强。",
+    "context": "2"
+  },
+  {
+    "index": 301,
+    "key": "ORAS_Demo_Game_0118_0301",
+    "original": "くさの　タイプの　せきばん。\nもたせると　くさタイプの\nわざの　いりょくが　つよまる。",
+    "translation": "草属性的石板。\n携带后，草属性的\n招式威力就会增强。",
+    "context": "2"
+  },
+  {
+    "index": 302,
+    "key": "ORAS_Demo_Game_0118_0302",
+    "original": "こおりの　タイプの　せきばん。\nもたせると　こおりタイプの\nわざの　いりょくが　つよまる。",
+    "translation": "冰属性的石板。\n携带后，冰属性的\n招式威力就会增强。",
+    "context": "2"
+  },
+  {
+    "index": 303,
+    "key": "ORAS_Demo_Game_0118_0303",
+    "original": "かくとうの　タイプの　せきばん。\nもたせると　かくとうタイプの\nわざの　いりょくが　つよまる。",
+    "translation": "格斗属性的石板。\n携带后，格斗属性的\n招式威力就会增强。",
+    "context": "2"
+  },
+  {
+    "index": 304,
+    "key": "ORAS_Demo_Game_0118_0304",
+    "original": "どくの　タイプの　せきばん。\nもたせると　どくタイプの\nわざの　いりょくが　つよまる。",
+    "translation": "毒属性的石板。\n携带后，毒属性的\n招式威力就会增强。",
+    "context": "2"
+  },
+  {
+    "index": 305,
+    "key": "ORAS_Demo_Game_0118_0305",
+    "original": "じめんの　タイプの　せきばん。\nもたせると　じめんタイプの\nわざの　いりょくが　つよまる。",
+    "translation": "地面属性的石板。\n携带后，地面属性的\n招式威力就会增强。",
+    "context": "2"
+  },
+  {
+    "index": 306,
+    "key": "ORAS_Demo_Game_0118_0306",
+    "original": "ひこうの　タイプの　せきばん。\nもたせると　ひこうタイプの\nわざの　いりょくが　つよまる。",
+    "translation": "飞行属性的石板。\n携带后，飞行属性的\n招式威力就会增强。",
+    "context": "2"
+  },
+  {
+    "index": 307,
+    "key": "ORAS_Demo_Game_0118_0307",
+    "original": "エスパーの　タイプの　せきばん。\nもたせると　エスパータイプの\nわざの　いりょくが　つよまる。",
+    "translation": "超能力属性的石板。\n携带后，超能力属性的\n招式威力就会增强。",
+    "context": "2"
+  },
+  {
+    "index": 308,
+    "key": "ORAS_Demo_Game_0118_0308",
+    "original": "むしの　タイプの　せきばん。\nもたせると　むしタイプの\nわざの　いりょくが　つよまる。",
+    "translation": "虫属性的石板。\n携带后，虫属性的\n招式威力就会增强。",
+    "context": "2"
+  },
+  {
+    "index": 309,
+    "key": "ORAS_Demo_Game_0118_0309",
+    "original": "いわの　タイプの　せきばん。\nもたせると　いわタイプの\nわざの　いりょくが　つよまる。",
+    "translation": "岩石属性的石板。\n携带后，岩石属性的\n招式威力就会增强。",
+    "context": "2"
+  },
+  {
+    "index": 310,
+    "key": "ORAS_Demo_Game_0118_0310",
+    "original": "ゴーストの　タイプの　せきばん。\nもたせると　ゴーストタイプの\nわざの　いりょくが　つよまる。",
+    "translation": "幽灵属性的石板。\n携带后，幽灵属性的\n招式威力就会增强。",
+    "context": "2"
+  },
+  {
+    "index": 311,
+    "key": "ORAS_Demo_Game_0118_0311",
+    "original": "ドラゴンの　タイプの　せきばん。\nもたせると　ドラゴンタイプの\nわざの　いりょくが　つよまる。",
+    "translation": "龙属性的石板。\n携带后，龙属性的\n招式威力就会增强。",
+    "context": "2"
+  },
+  {
+    "index": 312,
+    "key": "ORAS_Demo_Game_0118_0312",
+    "original": "あくの　タイプの　せきばん。\nもたせると　あくタイプの\nわざの　いりょくが　つよまる。",
+    "translation": "恶属性的石板。\n携带后，恶属性的\n招式威力就会增强。",
+    "context": "2"
+  },
+  {
+    "index": 313,
+    "key": "ORAS_Demo_Game_0118_0313",
+    "original": "はがねの　タイプの　せきばん。\nもたせると　はがねタイプの\nわざの　いりょくが　つよまる。",
+    "translation": "钢属性的石板。\n携带后，钢属性的\n招式威力就会增强。",
+    "context": "2"
+  },
+  {
+    "index": 314,
+    "key": "ORAS_Demo_Game_0118_0314",
+    "original": "ふしぎな　かおりの　おこう。\nもたせると　エスパータイプの\nわざの　いりょくが　あがる。",
+    "translation": "有着神奇香气的薰香。\n携带后，超能力属性的\n招式威力就会提高。",
+    "context": "2"
+  },
+  {
+    "index": 315,
+    "key": "ORAS_Demo_Game_0118_0315",
+    "original": "ふしぎな　かおりの　おこう。\nもたせると　いわタイプの\nわざの　いりょくが　あがる。",
+    "translation": "有着神奇香气的薰香。\n携带后，岩石属性的\n招式威力就会提高。",
+    "context": "2"
+  },
+  {
+    "index": 316,
+    "key": "ORAS_Demo_Game_0118_0316",
+    "original": "ふしぎな　かおりの　おこう。\nもたせた　ポケモンは　いつもより\nこうどうが　おそくなる。",
+    "translation": "有着神奇香气的薰香。\n携带后，宝可梦的行动\n会比平时更加迟缓。",
+    "context": "2"
+  },
+  {
+    "index": 317,
+    "key": "ORAS_Demo_Game_0118_0317",
+    "original": "ふしぎな　かおりの　おこう。\nもたせると　みずタイプの\nわざの　いりょくが　あがる。",
+    "translation": "有着神奇香气的薰香。\n携带后，水属性的\n招式威力就会提高。",
+    "context": "2"
+  },
+  {
+    "index": 318,
+    "key": "ORAS_Demo_Game_0118_0318",
+    "original": "ふしぎな　かおりの　おこう。\nもたせると　くさタイプの\nわざの　いりょくが　あがる。",
+    "translation": "有着神奇香气的薰香。\n携带后，草属性的\n招式威力就会提高。",
+    "context": "2"
+  },
+  {
+    "index": 319,
+    "key": "ORAS_Demo_Game_0118_0319",
+    "original": "もたせた　ポケモンが　いちどでも\nせんとうに　かおを　だすと\nおかねが　２ばい　もらえる。",
+    "translation": "只要携带它的宝可梦\n在战斗时出场一次，\n就能获得２倍金钱。",
+    "context": "2"
+  },
+  {
+    "index": 320,
+    "key": "ORAS_Demo_Game_0118_0320",
+    "original": "いちばん　まえの　ポケモンに\nもたせると　やせいポケモンが\nでて　きにくくなる。",
+    "translation": "让排在最前面的宝可梦携带后，\n野生宝可梦就会不容易出现。",
+    "context": "2"
+  },
+  {
+    "index": 321,
+    "key": "ORAS_Demo_Game_0118_0321",
+    "original": "なにかの　プロテクター。\nとても　かたくて　おもい。\nある　ポケモンが　このんでいる。",
+    "translation": "某种护具。\n非常坚硬而且沉重。\n某种宝可梦很喜欢它。",
+    "context": "2"
+  },
+  {
+    "index": 322,
+    "key": "ORAS_Demo_Game_0118_0322",
+    "original": "とてつもない　でんきの　エネルギーが\nたくわえられている　はこ。\nある　ポケモンが　このんでいる。",
+    "translation": "积蓄着庞大电气能量的箱子。\n某种宝可梦很喜欢它。",
+    "context": "2"
+  },
+  {
+    "index": 323,
+    "key": "ORAS_Demo_Game_0118_0323",
+    "original": "とてつもない　マグマの　エネルギーが\nたくわえられている　はこ。\nある　ポケモンが　このんでいる。",
+    "translation": "积蓄着庞大熔岩能量的箱子。\n某种宝可梦很喜欢它。",
+    "context": "2"
+  },
+  {
+    "index": 324,
+    "key": "ORAS_Demo_Game_0118_0324",
+    "original": "なかに　あやしい　じょうほうが\nつまった　とうめいな　きかい。\nせいさくしゃは　ふめい。",
+    "translation": "内部储存了奇怪信息的透明机器。\n制造者不明。",
+    "context": "2"
+  },
+  {
+    "index": 325,
+    "key": "ORAS_Demo_Game_0118_0325",
+    "original": "おそろしく　つよい　れいりょくが\nこめられている　ぬの。\nある　ポケモンが　このんでいる。",
+    "translation": "蕴含着惊人强大灵力的布。\n某种宝可梦很喜欢它。",
+    "context": "2"
+  },
+  {
+    "index": 326,
+    "key": "ORAS_Demo_Game_0118_0326",
+    "original": "するどく　とがった　ツメ。\nもたせると　わざが　きゅうしょに\nあたりやすくなる。",
+    "translation": "尖锐的爪子。\n携带后，招式会\n变得容易击中要害。",
+    "context": "2"
+  },
+  {
+    "index": 327,
+    "key": "ORAS_Demo_Game_0118_0327",
+    "original": "するどく　とがった　キバ。\nもたせると　ダメージを　あたえたとき\nひるませることが　ある。",
+    "translation": "尖锐的牙齿。\n携带后，在给予伤害时，\n有时会让对手畏缩。",
+    "context": "2"
+  },
+  {
+    "index": 328,
+    "key": "ORAS_Demo_Game_0118_0328",
+    "original": "つめを　みがいて　するどく　する。\nじぶんの　こうげきと\nめいちゅうりつを　あげる。",
+    "translation": "激励自己，\n从而提高攻击和命中。",
+    "context": "2"
+  },
+  {
+    "index": 329,
+    "key": "ORAS_Demo_Game_0118_0329",
+    "original": "するどく　とがった　きょだいな\nツメで　ひっかいて　こうげきする。\n",
+    "translation": "用尖锐的巨爪\n劈开对手进行攻击。",
+    "context": "2"
+  },
+  {
+    "index": 330,
+    "key": "ORAS_Demo_Game_0118_0330",
+    "original": "ふしぎな　ねんぱを　じったいかして\nあいてを　こうげきする。\nぶつりてきな　ダメージを　あたえる。",
+    "translation": "将神奇的念波实体化攻击对手。\n给予物理伤害。",
+    "context": "2"
+  },
+  {
+    "index": 331,
+    "key": "ORAS_Demo_Game_0118_0331",
+    "original": "しずかに　せいしんを　とういつして\nこころを　しずめることで　じぶんの\nとくこうと　とくぼうを　あげる。",
+    "translation": "静心凝神，\n从而提高自己的特攻和特防。",
+    "context": "2"
+  },
+  {
+    "index": 332,
+    "key": "ORAS_Demo_Game_0118_0332",
+    "original": "あいてを　にがして　ひかえポケモンを\nひきずりだす。　やせいポケモンなら\nせんとうは　おわる。",
+    "translation": "放走对手，强制拉后备宝可梦上场。\n如果对手为野生宝可梦，\n战斗将直接结束。",
+    "context": "2"
+  },
+  {
+    "index": 333,
+    "key": "ORAS_Demo_Game_0118_0333",
+    "original": "もうどくの　じょうたいに　する。\nターンすうが　すすむほど　どくの\nダメージりょうは　ふえる。",
+    "translation": "让对手陷入剧毒状态。\n随着回合的推进，\n中毒伤害会增加。",
+    "context": "2"
+  },
+  {
+    "index": 334,
+    "key": "ORAS_Demo_Game_0118_0334",
+    "original": "５ターンの　あいだ　あられを\nふらして　こおりタイプ　いがいの\nポケモンに　ダメージを　あたえる。",
+    "translation": "在５回合内一直降冰雹，\n除冰属性的宝可梦以外，\n给予其他宝可梦伤害。",
+    "context": "2"
+  },
+  {
+    "index": 335,
+    "key": "ORAS_Demo_Game_0118_0335",
+    "original": "ちからを　こめて　きんにくを\nぶあつくする　ことで　じぶんの\nこうげきと　ぼうぎょを　あげる。",
+    "translation": "使出全身力气绷紧肌肉，\n从而提高自己的攻击和防御。",
+    "context": "2"
+  },
+  {
+    "index": 336,
+    "key": "ORAS_Demo_Game_0118_0336",
+    "original": "とくしゅな　どくえきを　あびせる。\nどく　じょうたいの　あいてには\nいりょくが　２ばいに　なる。",
+    "translation": "将特殊的毒液泼向对手。\n对处于中毒状态的对手，\n威力会变成２倍。",
+    "context": "2"
+  },
+  {
+    "index": 337,
+    "key": "ORAS_Demo_Game_0118_0337",
+    "original": "わざを　つかった　ポケモンに　よって\nわざの　タイプが　かわる。\n",
+    "translation": "根据所使用招式的宝可梦，\n招式属性也会改变。",
+    "context": "2"
+  },
+  {
+    "index": 338,
+    "key": "ORAS_Demo_Game_0118_0338",
+    "original": "５ターンの　あいだ　ひざしを\nつよくして　ほのおタイプの\nわざの　いりょくを　あげる。",
+    "translation": "在５回合内阳光变得强烈，\n从而提高火属性的招式威力。",
+    "context": "2"
+  },
+  {
+    "index": 339,
+    "key": "ORAS_Demo_Game_0118_0339",
+    "original": "あいてを　おこらせる。３ターンの\nあいだ　あいては　ダメージを\nあたえる　わざしか　だせなくなる。",
+    "translation": "使对手愤怒。\n在３回合内让对手\n只能使出给予伤害的招式。",
+    "context": "2"
+  },
+  {
+    "index": 340,
+    "key": "ORAS_Demo_Game_0118_0340",
+    "original": "れいきの　ビームを　はっしゃして\nこうげきする。　あいてを　こおりの\nじょうたいに　することが　ある。",
+    "translation": "向对手发射\n冰冻光束进行攻击。\n有时会让对手陷入冰冻状态。",
+    "context": "2"
+  },
+  {
+    "index": 341,
+    "key": "ORAS_Demo_Game_0118_0341",
+    "original": "はげしい　ふぶきを　ぶつけて\nこうげきする。　あいてを　こおりの\nじょうたいに　することが　ある。",
+    "translation": "将猛烈的暴风雪\n刮向对手进行攻击。\n有时会让对手陷入冰冻状态。",
+    "context": "2"
+  },
+  {
+    "index": 342,
+    "key": "ORAS_Demo_Game_0118_0342",
+    "original": "つよい　こうせんを　はっしゃする。\nつかった　つぎのターンは　はんどうで\nうごけなくなる。",
+    "translation": "向对手发射\n强烈的光线进行攻击。\n下一回合自己将无法动弹。",
+    "context": "2"
+  },
+  {
+    "index": 343,
+    "key": "ORAS_Demo_Game_0118_0343",
+    "original": "５ターンの　あいだ　ふしぎな　かべで\nあいてから　うける　とくしゅわざの\nダメージを　よわめる。",
+    "translation": "在５回合内使用神奇的墙，\n减弱从对手那受到的\n特殊攻击的伤害。",
+    "context": "2"
+  },
+  {
+    "index": 344,
+    "key": "ORAS_Demo_Game_0118_0344",
+    "original": "こうげきを　まったく　うけない。\nわざを　れんぞくで　だすと\nしっぱい　しやすくなる。",
+    "translation": "完全抵挡\n对手的攻击。\n连续使出则容易失败。",
+    "context": "2"
+  },
+  {
+    "index": 345,
+    "key": "ORAS_Demo_Game_0118_0345",
+    "original": "５ターンの　あいだ　あめを　ふらして\nみずタイプの　わざの　いりょくを\nあげる。",
+    "translation": "在5回合内一直降雨，\n从而提高水属性的招式威力。\n火属性的招式威力则降低。",
+    "context": "2"
+  },
+  {
+    "index": 346,
+    "key": "ORAS_Demo_Game_0118_0346",
+    "original": "じめんに　おりて　からだを　やすめる。\nさいだい　ＨＰの　はんぶんの\nＨＰを　かいふく　する。",
+    "translation": "降到地面，使身体休息。\n回复自己最大ＨＰ的一半。",
+    "context": "2"
+  },
+  {
+    "index": 347,
+    "key": "ORAS_Demo_Game_0118_0347",
+    "original": "５ターンの　あいだ\nふしぎな　ちからに　まもられて\nじょうたい　いじょうに　ならなくなる。",
+    "translation": "在５回合内\n被神奇的力量守护，\n从而不会陷入异常状态。",
+    "context": "2"
+  },
+  {
+    "index": 348,
+    "key": "ORAS_Demo_Game_0118_0348",
+    "original": "ふまんを　はらすために　ぜんりょくで\nこうげきする。　なついて　いないほど\nいりょくは　あがる。",
+    "translation": "为了发泄不满而\n全力进行攻击。\n亲密度越低，威力越大。",
+    "context": "2"
+  },
+  {
+    "index": 349,
+    "key": "ORAS_Demo_Game_0118_0349",
+    "original": "１ターンめに　ひかりを　あつめて\n２ターンめに　ひかりの　こうせんを\nはっしゃして　こうげきする。",
+    "translation": "第１回合收集满满的日光，\n第２回合发射光束进行攻击。",
+    "context": "2"
+  },
+  {
+    "index": 350,
+    "key": "ORAS_Demo_Game_0118_0350",
+    "original": "いしや　たまを　なげて　とんでいる\nあいてを　こうげきする。あいては\nうちおとされて　じめんに　おちる。",
+    "translation": "扔石头或炮弹，\n攻击飞行的对手。\n对手会被击落，掉到地面。",
+    "context": "2"
+  },
+  {
+    "index": 351,
+    "key": "ORAS_Demo_Game_0118_0351",
+    "original": "つよい　でんげきを　あびせて\nこうげきする。　あいてを　まひの\nじょうたいに　することが　ある。",
+    "translation": "向对手发出\n强力电击进行攻击。\n有时会让对手陷入麻痹状态。",
+    "context": "2"
+  },
+  {
+    "index": 352,
+    "key": "ORAS_Demo_Game_0118_0352",
+    "original": "はげしい　かみなりを　おとして\nこうげきする。　あいてを　まひの\nじょうたいに　することが　ある。",
+    "translation": "向对手劈下暴雷进行攻击。\n有时会让对手陷入麻痹状态。",
+    "context": "2"
+  },
+  {
+    "index": 353,
+    "key": "ORAS_Demo_Game_0118_0353",
+    "original": "じぶんの　まわりの　ポケモンに\nじしんの　しょうげきを　あたえて\nこうげきする。",
+    "translation": "利用地震的冲击，\n攻击自己周围所有的宝可梦。",
+    "context": "2"
+  },
+  {
+    "index": 354,
+    "key": "ORAS_Demo_Game_0118_0354",
+    "original": "トレーナーのために　ぜんりょくで\nこうげきする。　なついて　いるほど\nいりょくは　あがる。",
+    "translation": "为了训练家而\n全力攻击对手。\n亲密度越高，威力越大。",
+    "context": "2"
+  },
+  {
+    "index": 355,
+    "key": "ORAS_Demo_Game_0118_0355",
+    "original": "１ターンめに　もぐり　２ターンめで\nこうげきする。　どうくつで　つかうと\nそとに　だっしゅつ　できる。",
+    "translation": "第１回合钻入，\n第２回合攻击对手。",
+    "context": "2"
+  },
+  {
+    "index": 356,
+    "key": "ORAS_Demo_Game_0118_0356",
+    "original": "つよい　ねんりきを　おくって\nこうげきする。　あいての　とくぼうを\nさげることが　ある。",
+    "translation": "向对手发送\n强大的念力进行攻击。\n有时会降低对手的特防。",
+    "context": "2"
+  },
+  {
+    "index": 357,
+    "key": "ORAS_Demo_Game_0118_0357",
+    "original": "くろいかげの　かたまりを　なげて\nこうげきする。　あいての　とくぼうを\nさげることが　ある。",
+    "translation": "投掷一团黑影进行攻击。\n有时会降低对手的特防。",
+    "context": "2"
+  },
+  {
+    "index": 358,
+    "key": "ORAS_Demo_Game_0118_0358",
+    "original": "こぶしなどで　こうげきする。\nひかりのかべや　リフレクターも\nはかいできる。",
+    "translation": "将手刀猛烈地挥下攻击对手。\n还可以破坏光墙和反射壁等。",
+    "context": "2"
+  },
+  {
+    "index": 359,
+    "key": "ORAS_Demo_Game_0118_0359",
+    "original": "すばやい　うごきで　ぶんしんを\nつくる。　あいてを　まどわせることで\nかいひりつを　あげる。",
+    "translation": "通过快速移动来制造分身，\n扰乱对手，从而提高闪避率。",
+    "context": "2"
+  },
+  {
+    "index": 360,
+    "key": "ORAS_Demo_Game_0118_0360",
+    "original": "５ターンの　あいだ　ふしぎな　かべで\nあいてから　うける　ぶつりわざの\nダメージを　よわめる。",
+    "translation": "在５回合内使用神奇的墙，\n减弱从对手那受到的\n物理攻击的伤害。",
+    "context": "2"
+  },
+  {
+    "index": 361,
+    "key": "ORAS_Demo_Game_0118_0361",
+    "original": "ヘドロの　なみで　じぶんの　まわりに\nいるものを　こうげきする。\nどくに　することが　ある。",
+    "translation": "用污泥波攻击\n自己周围所有的宝可梦。\n有时会陷入中毒状态。",
+    "context": "2"
+  },
+  {
+    "index": 362,
+    "key": "ORAS_Demo_Game_0118_0362",
+    "original": "はげしい　ほのおを　はっしゃして\nこうげきする。　あいてを　やけどの\nじょうたいに　することが　ある。",
+    "translation": "向对手发射\n烈焰进行攻击。\n有时会让对手陷入灼伤状态。",
+    "context": "2"
+  },
+  {
+    "index": 363,
+    "key": "ORAS_Demo_Game_0118_0363",
+    "original": "きたない　ヘドロを　なげつける。\nあいてを　どくの　じょうたいに\nすることが　ある。",
+    "translation": "用污泥投掷对手进行攻击。\n有时会让对手陷入中毒状态。",
+    "context": "2"
+  },
+  {
+    "index": 364,
+    "key": "ORAS_Demo_Game_0118_0364",
+    "original": "５ターンの　あいだ　すなあらしで\nじめん　いわ　はがね　タイプいがいに\nダメージを　あたえる。",
+    "translation": "在5回合内，除岩石、地面和\n钢属性以外的宝可梦，都会受到伤害。\n岩石属性的特防还会提高。",
+    "context": "2"
+  },
+  {
+    "index": 365,
+    "key": "ORAS_Demo_Game_0118_0365",
+    "original": "だいのじの　ほのおで　あいてを\nやきつくす。　やけどの　じょうたいに\nすることが　ある。",
+    "translation": "用大字的火焰烧净对手。\n有时会让对手陷入灼伤状态。",
+    "context": "2"
+  },
+  {
+    "index": 366,
+    "key": "ORAS_Demo_Game_0118_0366",
+    "original": "いわを　なげつけ　こうげきする。\nおちた　いわが　うごきを　ふうじて\nあいての　すばやさを　さげる。",
+    "translation": "投掷岩石进行攻击。\n封住对手的行动，\n从而降低速度。",
+    "context": "2"
+  },
+  {
+    "index": 367,
+    "key": "ORAS_Demo_Game_0118_0367",
+    "original": "すばやい　うごきで　ほんろうする。\nこうげきは　かならず　あいてに\nめいちゅうする。",
+    "translation": "以敏捷的动作\n戏弄对手后进行切斩。\n攻击必定会命中。",
+    "context": "2"
+  },
+  {
+    "index": 368,
+    "key": "ORAS_Demo_Game_0118_0368",
+    "original": "いちゃもんを　つけて　おなじわざを\nれんぞくで　だせない　ようにする。\n",
+    "translation": "向对手无理取闹，\n令其不能连续２次\n使出相同招式。",
+    "context": "2"
+  },
+  {
+    "index": 369,
+    "key": "ORAS_Demo_Game_0118_0369",
+    "original": "どく　まひ　やけど　のじょうたいで\nわざを　だすと　２ばいの　いりょくで\nこうげき　できる。",
+    "translation": "当自己处于中毒、麻痹、灼伤状态时，\n向对手使出此招式的话，\n威力会变成２倍。",
+    "context": "2"
+  },
+  {
+    "index": 370,
+    "key": "ORAS_Demo_Game_0118_0370",
+    "original": "ほのおを　まとい　あいてを\nこうげきする。　ちからを　ためて\nじぶんの　すばやさを　あげる。",
+    "translation": "将火焰围绕身体攻击对手。\n积蓄力量并提高自己的速度。",
+    "context": "2"
+  },
+  {
+    "index": 371,
+    "key": "ORAS_Demo_Game_0118_0371",
+    "original": "２ターンの　あいだ　ねむりつづける。\nＨＰと　からだの　いじょうを\nすべて　かいふくする。",
+    "translation": "连续睡上２回合。\n回复自己的全部ＨＰ\n以及治愈所有异常状态。",
+    "context": "2"
+  },
+  {
+    "index": 372,
+    "key": "ORAS_Demo_Game_0118_0372",
+    "original": "♂なら♀を　♀なら♂を　ゆうわくして\nメロメロにする。　メロメロに　なった\nあいては　わざが　だしにくくなる。",
+    "translation": "♂诱惑♀或♀诱惑♂，\n让对手着迷。\n对手将很难使出招式。",
+    "context": "2"
+  },
+  {
+    "index": 373,
+    "key": "ORAS_Demo_Game_0118_0373",
+    "original": "こうげきと　どうじに　もちものを\nぬすむ。　じぶんに　もちものが\nあると　しっぱいする。",
+    "translation": "攻击的同时盗取道具。\n当自己携带道具时，\n不会去盗取。",
+    "context": "2"
+  },
+  {
+    "index": 374,
+    "key": "ORAS_Demo_Game_0118_0374",
+    "original": "すばやい　うごきで　あいての　あしを\nねらって　こうげきする。\nあいての　すばやさを　さげる。",
+    "translation": "以敏捷的动作瞄准\n对手的脚进行攻击。\n会降低对手的速度。",
+    "context": "2"
+  },
+  {
+    "index": 375,
+    "key": "ORAS_Demo_Game_0118_0375",
+    "original": "うたで　あいてを　こうげきする。\nみんなで　つかうと　れんぞくで\nだせて　いりょくも　あがる。",
+    "translation": "用歌声攻击对手。\n大家一起轮唱便可以接连使出，\n威力也会提高。",
+    "context": "2"
+  },
+  {
+    "index": 376,
+    "key": "ORAS_Demo_Game_0118_0376",
+    "original": "こえで　あいてを　こうげきする。\nまいターン　だれかが　つかうと\nいりょくが　あがる。",
+    "translation": "用回声攻击对手。\n如果每回合都有宝可梦接着\n使用该招式，威力就会提高。",
+    "context": "2"
+  },
+  {
+    "index": 377,
+    "key": "ORAS_Demo_Game_0118_0377",
+    "original": "フルパワーで　ほのおの　こうげき。\nつかったあと　じぶんの　とくこうは\nがくっと　さがる。",
+    "translation": "使出全部力量攻击对手。\n使用之后会因为反作用力，\n自己的特攻大幅降低。",
+    "context": "2"
+  },
+  {
+    "index": 378,
+    "key": "ORAS_Demo_Game_0118_0378",
+    "original": "かたい　つばさを　あいてに　たたきつけて\nこうげきする。じぶんの　ぼうぎょが\nあがることが　ある。",
+    "translation": "用坚硬的翅膀敲打\n对手进行攻击。\n有时会提高自己的防御。",
+    "context": "2"
+  },
+  {
+    "index": 379,
+    "key": "ORAS_Demo_Game_0118_0379",
+    "original": "こんしんの　ちからで　こうげきする。\nあたった　あいての　とくぼうを\nさげることが　ある。",
+    "translation": "提高气势，\n释放出全部力量。\n有时会降低对手的特防。",
+    "context": "2"
+  },
+  {
+    "index": 380,
+    "key": "ORAS_Demo_Game_0118_0380",
+    "original": "いのちの　ちからを　あつめて\nこうげきする。　あたった　あいての\nとくぼうを　さげることが　ある。",
+    "translation": "发射从自然收集的生命力量。\n有时会降低对手的特防。",
+    "context": "2"
+  },
+  {
+    "index": 381,
+    "key": "ORAS_Demo_Game_0118_0381",
+    "original": "てかげんして　こうげきする。\nこうげきした　あいての　ＨＰは\nかならず　１　のこる。",
+    "translation": "对手的ＨＰ\n至少会留下１ＨＰ，\n如此般手下留情地攻击。",
+    "context": "2"
+  },
+  {
+    "index": 382,
+    "key": "ORAS_Demo_Game_0118_0382",
+    "original": "あつく　にえたぎる　みずを\nはっしゃして　こうげきする。\nやけどに　することが　ある。",
+    "translation": "向对手喷射\n煮得翻滚的开水进行攻击。\n有时会让对手陷入灼伤状态。",
+    "context": "2"
+  },
+  {
+    "index": 383,
+    "key": "ORAS_Demo_Game_0118_0383",
+    "original": "どうぐを　なげつけて　こうげきする。\nなげる　もちものに　よって　わざの\nいりょくと　こうかは　かわる。",
+    "translation": "快速投掷携带的道具进行攻击。\n根据道具不同，\n威力和效果会改变。",
+    "context": "2"
+  },
+  {
+    "index": 384,
+    "key": "ORAS_Demo_Game_0118_0384",
+    "original": "でんげきを　あびせて　こうげきする。\nのこった　でんきを　ためて　じぶんの\nとくこうを　あげることが　ある。",
+    "translation": "向对手发射电击光束。\n由于蓄满电流，\n有时会提高自己的特攻。",
+    "context": "2"
+  },
+  {
+    "index": 385,
+    "key": "ORAS_Demo_Game_0118_0385",
+    "original": "つれさった　あいてを　２ターンめに\nそらから　おとして　こうげきする。\nつれさられた　あいては　うごけない。",
+    "translation": "将带走的对手在第２回合\n从空中摔下进行攻击。\n被带到空中的对手不能动弹。",
+    "context": "2"
+  },
+  {
+    "index": 386,
+    "key": "ORAS_Demo_Game_0118_0386",
+    "original": "ほのおで　あいてを　こうげきする。\nあいてが　きのみを　もっている　とき\nもやして　つかえなく　する。",
+    "translation": "用火焰攻击对手。\n对手携带树果等时，\n会烧掉，使其不能使用。",
+    "context": "2"
+  },
+  {
+    "index": 387,
+    "key": "ORAS_Demo_Game_0118_0387",
+    "original": "あいてを　おさえつけて\nこうどうの　じゅんばんを\nさいごに　する。",
+    "translation": "压制对手，\n从而将其行动顺序放到最后。",
+    "context": "2"
+  },
+  {
+    "index": 388,
+    "key": "ORAS_Demo_Game_0118_0388",
+    "original": "あおじろく　もえる　あやしげな\nほのおを　はなつ。　あいてを\nやけどの　じょうたいに　する。",
+    "translation": "放出怪异的火焰，\n从而让对手陷入灼伤状态。",
+    "context": "2"
+  },
+  {
+    "index": 389,
+    "key": "ORAS_Demo_Game_0118_0389",
+    "original": "かろやかに　あいてを　こうげきする。\nじぶんが　どうぐを　もっていないと\nおおきな　ダメージを　あたえる。",
+    "translation": "轻巧地攻击对手。\n自己没有携带道具时，\n会给予较大的伤害。",
+    "context": "2"
+  },
+  {
+    "index": 390,
+    "key": "ORAS_Demo_Game_0118_0390",
+    "original": "もたせた　どうぐを　つかえなくする。\nトレーナーも　その　ポケモンには\nどうぐを　つかうことが　できない。",
+    "translation": "让对手在5回合内不能使用\n宝可梦携带的道具。训练家也\n不能给那只宝可梦使用道具。",
+    "context": "2"
+  },
+  {
+    "index": 391,
+    "key": "ORAS_Demo_Game_0118_0391",
+    "original": "おおきな　ばくはつで　じぶんの\nまわりに　いるものを　こうげきする。\nつかったあと　ひんしに　なる。",
+    "translation": "引发大爆炸，\n攻击自己周围所有的宝可梦。\n使用后自己会陷入昏厥。",
+    "context": "2"
+  },
+  {
+    "index": 392,
+    "key": "ORAS_Demo_Game_0118_0392",
+    "original": "かげで　つくった　するどいツメで\nきりさいて　こうげきする。\nきゅうしょに　あたりやすい。",
+    "translation": "以影子做成的锐爪，\n劈开对手。\n容易击中要害。",
+    "context": "2"
+  },
+  {
+    "index": 393,
+    "key": "ORAS_Demo_Game_0118_0393",
+    "original": "ちからを　ためこみ　こうげきする。\nあいてより　あとに　だせると\nわざの　いりょくは　２ばいに　なる。",
+    "translation": "蓄力攻击。\n如果能在对手之后攻击，\n招式的威力会变成２倍。",
+    "context": "2"
+  },
+  {
+    "index": 394,
+    "key": "ORAS_Demo_Game_0118_0394",
+    "original": "たおれた　みかたの　かたきを　うつ。\nまえの　ターンに　たおされて\nいると　いりょくが　あがる。",
+    "translation": "为倒下的同伴报仇。\n如果上一回合有同伴倒下，\n威力就会提高。",
+    "context": "2"
+  },
+  {
+    "index": 395,
+    "key": "ORAS_Demo_Game_0118_0395",
+    "original": "もてる　ちからの　すべてを　あつめて\nとつげきする。　つぎの　ターン\nはんどうで　うごけなくなる。",
+    "translation": "使出自己浑身力量突击对手。\n下一回合自己将无法动弹。",
+    "context": "2"
+  },
+  {
+    "index": 396,
+    "key": "ORAS_Demo_Game_0118_0396",
+    "original": "からだを　みがきあげて　くうきの\nていこうを　すくなくする。\nすばやさを　ぐーんと　あげる。",
+    "translation": "打磨自己的身体，\n减少空气阻力。\n可以大幅提高自己的速度。",
+    "context": "2"
+  },
+  {
+    "index": 397,
+    "key": "ORAS_Demo_Game_0118_0397",
+    "original": "まぶしい　ひかりで　あいての\nめいちゅうりつを　さげる。",
+    "translation": "使出耀眼光芒，\n从而降低对手的命中率。",
+    "context": "2"
+  },
+  {
+    "index": 398,
+    "key": "ORAS_Demo_Game_0118_0398",
+    "original": "とがった　がんせきを　したから\nつきさして　こうげきする。\nきゅうしょに　あたりやすい。",
+    "translation": "用尖尖的岩石\n刺入对手进行攻击。\n容易击中要害。",
+    "context": "2"
+  },
+  {
+    "index": 399,
+    "key": "ORAS_Demo_Game_0118_0399",
+    "original": "こうげき　したあと\nものすごい　スピードで　もどってきて\nひかえ　ポケモンと　いれかわる。",
+    "translation": "在攻击之后急速返回，\n和后备宝可梦进行替换。",
+    "context": "2"
+  },
+  {
+    "index": 400,
+    "key": "ORAS_Demo_Game_0118_0400",
+    "original": "よわい　でんきを　あびせることで\nあいてを　まひじょうたいに　する。\n",
+    "translation": "向对手发出\n微弱的电击，\n从而让对手陷入麻痹状态。",
+    "context": "2"
+  },
+  {
+    "index": 401,
+    "key": "ORAS_Demo_Game_0118_0401",
+    "original": "からだを　こうそくに　かいてん\nさせて　たいあたりする。　あいてより\nおそいほど　いりょくは　あがる。",
+    "translation": "让身体高速旋转并撞击对手。\n速度比对手越慢，威力越大。",
+    "context": "2"
+  },
+  {
+    "index": 402,
+    "key": "ORAS_Demo_Game_0118_0402",
+    "original": "たたかいのまいを　はげしく　おどり\nきあいを　たかめる。　じぶんの\nこうげきを　ぐーんと　あげる。",
+    "translation": "激烈地跳起战舞提高气势。\n大幅提高自己的攻击。",
+    "context": "2"
+  },
+  {
+    "index": 403,
+    "key": "ORAS_Demo_Game_0118_0403",
+    "original": "ていこう　して\nあいてを　こうげきする。\nあいての　とくこうを　さげる。",
+    "translation": "抵抗并攻击对手，\n降低对手的特攻。",
+    "context": "2"
+  },
+  {
+    "index": 404,
+    "key": "ORAS_Demo_Game_0118_0404",
+    "original": "じぶんに　あんじを　かけることで\nのうりょく　へんかの　じょうたいを\nあいてと　おなじにする。",
+    "translation": "向自己施以自我暗示，\n将能力变化的状态\n变得和对手一样。",
+    "context": "2"
+  },
+  {
+    "index": 405,
+    "key": "ORAS_Demo_Game_0118_0405",
+    "original": "じめんを　ふみならして　じぶんの\nまわりに　いるものを　こうげきする。\nあいての　すばやさを　さげる。",
+    "translation": "用力踩踏地面并攻击\n自己周围所有的宝可梦。\n会降低对方的速度。",
+    "context": "2"
+  },
+  {
+    "index": 406,
+    "key": "ORAS_Demo_Game_0118_0406",
+    "original": "つめたい　いきを\nあいてに　ふきつけて　こうげきする。\nかならず　きゅうしょに　あたる。",
+    "translation": "将冰冷的气息\n吹向对手进行攻击。\n必定会击中要害。",
+    "context": "2"
+  },
+  {
+    "index": 407,
+    "key": "ORAS_Demo_Game_0118_0407",
+    "original": "おおきな　がんせきを　なげつけて\nこうげきする。\nあいてを　ひるませることが　ある。",
+    "translation": "将大岩石\n猛烈地撞向对手进行攻击。\n有时会使对手畏缩。",
+    "context": "2"
+  },
+  {
+    "index": 408,
+    "key": "ORAS_Demo_Game_0118_0408",
+    "original": "カマや　ツメを　ハサミのように\nこうさ　させながら　きりさいて\nこうげきする。",
+    "translation": "将镰刀或爪子像剪刀般地交叉，\n顺势劈开对手。",
+    "context": "2"
+  },
+  {
+    "index": 409,
+    "key": "ORAS_Demo_Game_0118_0409",
+    "original": "あいてを　はじきとばして\nひかえの　ポケモンを　ひきずりだす。\nやせいなら　せんとうが　おわる。",
+    "translation": "弹飞对手，强制拉后备宝可梦上场。\n如果对手为野生宝可梦，\n战斗将直接结束。",
+    "context": "2"
+  },
+  {
+    "index": 410,
+    "key": "ORAS_Demo_Game_0118_0410",
+    "original": "４ー５ターンの　あいだ　あいてに\nまとわりついて　こうげきする。\nそのあいだ　あいては　にげられない。",
+    "translation": "在４～５回合内\n纠缠不休地进行攻击。\n在此期间对手将无法逃走。",
+    "context": "2"
+  },
+  {
+    "index": 411,
+    "key": "ORAS_Demo_Game_0118_0411",
+    "original": "どくに　そまった　しょくしゅや\nうでで　こうげきする。どくの\nじょうたいに　することが　ある。",
+    "translation": "用带毒的触手或手臂刺入对手。\n有时会让对手陷入中毒状态。",
+    "context": "2"
+  },
+  {
+    "index": 412,
+    "key": "ORAS_Demo_Game_0118_0412",
+    "original": "ねている　あいての　ゆめを　たべて\nこうげきする。　あたえた　ダメージの\nはんぶん　ＨＰを　かいふくする。",
+    "translation": "吃掉正在睡觉的对手的梦\n进行攻击。回复对手\n所受到伤害的一半ＨＰ。",
+    "context": "2"
+  },
+  {
+    "index": 413,
+    "key": "ORAS_Demo_Game_0118_0413",
+    "original": "くさを　からませて　ころばせる。\nあいてが　おもいほど　わざの\nいりょくは　あがる。",
+    "translation": "用草缠住并绊倒对手。\n对手越重，威力越大。",
+    "context": "2"
+  },
+  {
+    "index": 414,
+    "key": "ORAS_Demo_Game_0118_0414",
+    "original": "おこらせて　こんらんさせる。\nいかりで　あいての　こうげきは\nぐーんと　あがってしまう。",
+    "translation": "激怒对手，使其混乱。\n因为愤怒，对手的攻击\n会大幅提高。",
+    "context": "2"
+  },
+  {
+    "index": 415,
+    "key": "ORAS_Demo_Game_0118_0415",
+    "original": "じぶんが　おぼえている　わざの　うち\nどれか　１つを　くりだす。\nじぶんが　ねている　ときだけ　つかえる。",
+    "translation": "从自己已学会的招式中\n任意使出１个。\n只能在自己睡觉时使用。",
+    "context": "2"
+  },
+  {
+    "index": 416,
+    "key": "ORAS_Demo_Game_0118_0416",
+    "original": "あいてを　こうげきした　あとに\nひかえの　ポケモンと　いれかわる。\n",
+    "translation": "在攻击之后急速返回，\n和后备宝可梦进行替换。",
+    "context": "2"
+  },
+  {
+    "index": 417,
+    "key": "ORAS_Demo_Game_0118_0417",
+    "original": "じぶんの　ＨＰを　すこし　けずって\nぶんしんを　だす。　じぶんの\nかわりに　こうげきを　うける。",
+    "translation": "削减少许自己的ＨＰ，\n制造分身。\n分身将成为自己的替身。",
+    "context": "2"
+  },
+  {
+    "index": 418,
+    "key": "ORAS_Demo_Game_0118_0418",
+    "original": "からだの　ひかりを　いってんに\nあつめ　ひかりを　はなつ。　あいての\nとくぼうを　さげることがある。",
+    "translation": "将身体的光芒\n聚集在一点释放出去。\n有时会降低对手的特防。",
+    "context": "2"
+  },
+  {
+    "index": 419,
+    "key": "ORAS_Demo_Game_0118_0419",
+    "original": "まかふしぎな　くうかんを　つくる。\n５ターンの　あいだ　うごきの　おそい\nポケモンから　こうげきできる。",
+    "translation": "制造出离奇的空间。\n在５回合内\n速度慢的宝可梦可以先行动。",
+    "context": "2"
+  },
+  {
+    "index": 420,
+    "key": "ORAS_Demo_Game_0118_0420",
+    "original": "カマや　ツメなどの　するどいもので\nきりつけて　こうげきする。\nほそいきを　きることも　できる。",
+    "translation": "用镰刀或爪子等\n切斩对手进行攻击。\n还可以切断细的树木。",
+    "context": "2"
+  },
+  {
+    "index": 421,
+    "key": "ORAS_Demo_Game_0118_0421",
+    "original": "１ターンめで　そらへ　とびあがって\n２ターンめで　こうげきする。\nしっているまちに　いどうも　できる。",
+    "translation": "第１回合飞上天空，\n第２回合攻击对手。\n还可以飞到去过的城镇。",
+    "context": "2"
+  },
+  {
+    "index": 422,
+    "key": "ORAS_Demo_Game_0118_0422",
+    "original": "おおきな　なみで　じぶんの　まわりに\nいるものを　こうげきする。\nみずのうえを　すすむことも　できる。",
+    "translation": "利用大浪攻击自己周围\n所有的宝可梦。\n也可以游在水面上前进。",
+    "context": "2"
+  },
+  {
+    "index": 423,
+    "key": "ORAS_Demo_Game_0118_0423",
+    "original": "こんしんの　ちからで　こうげきする。\nおもいいわを　おすことも　できる。\n",
+    "translation": "使出浑身力气\n殴打对手进行攻击。\n还可以推动沉重的岩石。",
+    "context": "2"
+  },
+  {
+    "index": 424,
+    "key": "ORAS_Demo_Game_0118_0424",
+    "original": "たきを　さかのぼるような　すさまじい\nいきおいで　とっしん　こうげきする。\nたきを　のぼることも　できる。",
+    "translation": "以惊人的气势扑向对手。\n有时会使对手畏缩。\n还可以游泳登上瀑布。",
+    "context": "2"
+  },
+  {
+    "index": 425,
+    "key": "ORAS_Demo_Game_0118_0425",
+    "original": "パンチで　こうげき。　あいての\nぼうぎょを　さげる　ことが　ある。\nいわを　くだくことも　できる。",
+    "translation": "用拳头进行攻击。\n有时会降低对手的防御。\n还可以击碎岩石。",
+    "context": "2"
+  },
+  {
+    "index": 426,
+    "key": "ORAS_Demo_Game_0118_0426",
+    "original": "ー\nー\nー",
+    "translation": "ー\nー\nー",
+    "context": "2"
+  },
+  {
+    "index": 427,
+    "key": "ORAS_Demo_Game_0118_0427",
+    "original": "ー\nー\nー",
+    "translation": "ー\nー\nー",
+    "context": "2"
+  },
+  {
+    "index": 428,
+    "key": "ORAS_Demo_Game_0118_0428",
+    "original": "たんけんに　やくだつ　べんりな\nどうぐが　はいった　ふくろ。\nちかつうろに　はいれる。",
+    "translation": "装着有助于探险且\n方便使用的道具的袋子。\n有了它就可以进入地下通道。",
+    "context": "2"
+  },
+  {
+    "index": 429,
+    "key": "ORAS_Demo_Game_0118_0429",
+    "original": "たんこうで　てにいれた\nたからものを　しまっておける\nおおきくて　じょうぶな　ふくろ。",
+    "translation": "结实的大袋子。\n可以将在煤矿里\n获得的宝物放进去。",
+    "context": "2"
+  },
+  {
+    "index": 430,
+    "key": "ORAS_Demo_Game_0118_0430",
+    "original": "たいせんの　ルールが　かかれている。\nつうしんたいせん　するとき\nルールを　えらぶことが　できる。",
+    "translation": "写着对战规则。\n在进行连接对战时，\n可以选择规则。",
+    "context": "2"
+  },
+  {
+    "index": 431,
+    "key": "ORAS_Demo_Game_0118_0431",
+    "original": "くさむらに　かくれている　ポケモンを\nさがしだせる　どうぐ。\nあるくと　でんちが　たまる。",
+    "translation": "能够将藏在草丛里的\n宝可梦找出来的道具。\n走路就能给电池充电。",
+    "context": "2"
+  },
+  {
+    "index": 432,
+    "key": "ORAS_Demo_Game_0118_0432",
+    "original": "かちとった　バトルポイントの　かずを\nみることが　できる　カード。\n",
+    "translation": "可以查看赢得的\n对战点数的卡片。",
+    "context": "2"
+  },
+  {
+    "index": 433,
+    "key": "ORAS_Demo_Game_0118_0433",
+    "original": "これまでの　ぼうけんの　ようすが\nきろく　されている　ノート。\n",
+    "translation": "记录着到现在为止的\n冒险经历的笔记。",
+    "context": "2"
+  },
+  {
+    "index": 434,
+    "key": "ORAS_Demo_Game_0118_0434",
+    "original": "ボールカプセルに　はりつけられる\nシールが　はいった　いれもの。\n",
+    "translation": "放有贴在球壳上的\n贴纸的容器。",
+    "context": "2"
+  },
+  {
+    "index": 435,
+    "key": "ORAS_Demo_Game_0118_0435",
+    "original": "ミュージカルで　ポケモンに　つける\nいろとりどりの　グッズを　たくさん\nしまえる　きれいで　すてきなケース。",
+    "translation": "漂亮精美的盒子。\n可以存放宝可梦出演音乐剧时\n用来装扮自己的多种小物件。",
+    "context": "2"
+  },
+  {
+    "index": 436,
+    "key": "ORAS_Demo_Game_0118_0436",
+    "original": "シールが　１０まい　いれられる\nちっちゃな　ふくろ。\n",
+    "translation": "可以放入１０张\n贴纸的小袋子。",
+    "context": "2"
+  },
+  {
+    "index": 437,
+    "key": "ORAS_Demo_Game_0118_0437",
+    "original": "ともだちを　とうろくしたり\nあそんだ　ことを　きろくする\nべんりな　てちょう。",
+    "translation": "使用方便的手册。\n可以添加朋友或\n记录游戏的内容。",
+    "context": "2"
+  },
+  {
+    "index": 438,
+    "key": "ORAS_Demo_Game_0118_0438",
+    "original": "たにまのはつでんしょの　とびらを\nあけしめする　おおきな　カギ。\nなぜか　ギンガだんが　もっていた。",
+    "translation": "用来打开或关闭\n山谷发电厂大门的大钥匙。\n不知为何，它落入了银河队的手中。",
+    "context": "2"
+  },
+  {
+    "index": 439,
+    "key": "ORAS_Demo_Game_0118_0439",
+    "original": "カンナギタウンの　ちょうろうに\nとどける　おおむかしの　おまもり。\nポケモンの　ホネで　つくられている。",
+    "translation": "要交给神和镇上长老的远古护符。\n由宝可梦的骨头制成。",
+    "context": "2"
+  },
+  {
+    "index": 440,
+    "key": "ORAS_Demo_Game_0118_0440",
+    "original": "ギンガだんアジトの　セキュリティを\nかいじょ　するための　カードキー。\nなくすと　おしおき　されるらしい。",
+    "translation": "用于解除银河队基地\n安全防范系统的钥匙卡。\n弄丢了的话，好像会受到惩罚。",
+    "context": "2"
+  },
+  {
+    "index": 441,
+    "key": "ORAS_Demo_Game_0118_0441",
+    "original": "シンオウちほうを　うみだした\nでんせつの　ポケモンを　つなぐと\nいわれる　しんわの　どうぐ。",
+    "translation": "神话道具。\n据说连接着孕育出\n神奥地区的传说的宝可梦。",
+    "context": "2"
+  },
+  {
+    "index": 442,
+    "key": "ORAS_Demo_Game_0118_0442",
+    "original": "いつでも　てがるに　みることが\nできる　べんりな　ちず。\nじぶんの　ばしょも　わかる。",
+    "translation": "可以随时轻松\n查看的便利地图。\n也能清楚自己的位置。",
+    "context": "2"
+  },
+  {
+    "index": 443,
+    "key": "ORAS_Demo_Game_0118_0443",
+    "original": "たたかいたい　トレーナーを\nおしえてくれる　きかい。\nあるくと　でんちが　たまる。",
+    "translation": "会告诉你想对战的\n训练家在哪里的机器。\n走路就能给电池充电。",
+    "context": "2"
+  },
+  {
+    "index": 444,
+    "key": "ORAS_Demo_Game_0118_0444",
+    "original": "ゲームコーナーで　てにいれた\nコインを　５００００まい　まで\nいれることが　できる　ケース。",
+    "translation": "可以存放代币的盒子。\n最多能放入５００００枚\n在游戏城获得的代币。",
+    "context": "2"
+  },
+  {
+    "index": 445,
+    "key": "ORAS_Demo_Game_0118_0445",
+    "original": "ふるくて　ボロい　つりざお。\nみずの　ある　ばしょで　つかうと\nポケモンが　つれる。",
+    "translation": "又破又旧的钓竿。\n在有水的地方使用的话，\n可以钓到宝可梦。",
+    "context": "2"
+  },
+  {
+    "index": 446,
+    "key": "ORAS_Demo_Game_0118_0446",
+    "original": "あたらしくて　いい　つりざお。\nみずの　ある　ばしょで　つかうと\nポケモンが　つれる。",
+    "translation": "不错的新钓竿。\n在有水的地方使用的话，\n可以钓到宝可梦。",
+    "context": "2"
+  },
+  {
+    "index": 447,
+    "key": "ORAS_Demo_Game_0118_0447",
+    "original": "さいしんの　すごい　つりざお。\nみずの　ある　ばしょで　つかうと\nポケモンが　つれる。",
+    "translation": "最新的厉害钓竿。\n在有水的地方使用的话，\n可以钓到宝可梦。",
+    "context": "2"
+  },
+  {
+    "index": 448,
+    "key": "ORAS_Demo_Game_0118_0448",
+    "original": "みずを　かける　どうぐ。\nふかふかのつちに　うめた　きのみを\nすくすく　そだてる。",
+    "translation": "浇水的道具。\n能让埋在松软土壤里的\n树果快快长大。",
+    "context": "2"
+  },
+  {
+    "index": 449,
+    "key": "ORAS_Demo_Game_0118_0449",
+    "original": "おりょうりで　つくった　ポフィンを\nほぞんする　いれもの。\n",
+    "translation": "用来保存烹饪好的\n宝芬的容器。",
+    "context": "2"
+  },
+  {
+    "index": 450,
+    "key": "ORAS_Demo_Game_0118_0450",
+    "original": "ランニングシューズ　よりも\nはやく　はしることが　できる\nおりたたみしきの　じてんしゃ。",
+    "translation": "能比跑步鞋跑得还快的\n折叠式自行车。",
+    "context": "2"
+  },
+  {
+    "index": 451,
+    "key": "ORAS_Demo_Game_0118_0451",
+    "original": "みずうみの　ほとりにある\nこうきゅうホテルの　ルームキー。\nなぜか　よく　なくなってしまう。",
+    "translation": "湖畔高级宾馆的房间钥匙。\n不知为何，它经常会丢失。",
+    "context": "2"
+  },
+  {
+    "index": 452,
+    "key": "ORAS_Demo_Game_0118_0452",
+    "original": "オーキドはかせ　からの　てがみ。\nなかには　２２４ばんどうろに\nきてほしいと　かかれている。",
+    "translation": "大木博士的来信。\n上面写着请来２２４号道路。",
+    "context": "2"
+  },
+  {
+    "index": 453,
+    "key": "ORAS_Demo_Game_0118_0453",
+    "original": "つきのような　かがやきを　はなつ\nはね。　あくむを　ふりはらう　ちからを\nひめていると　つたえられている。",
+    "translation": "散发着月辉般光芒的羽毛。\n据说隐藏着可以驱散恶梦的力量。",
+    "context": "2"
+  },
+  {
+    "index": 454,
+    "key": "ORAS_Demo_Game_0118_0454",
+    "original": "ミオシティの　やどやに　はいれる\nカード。　なぜか　５０ねんほどまえの\nひづけが　きざまれている。",
+    "translation": "可以进入水脉市旅馆的卡片。\n不知为何，上面刻有\n５０年前左右的日期。",
+    "context": "2"
+  },
+  {
+    "index": 455,
+    "key": "ORAS_Demo_Game_0118_0455",
+    "original": "このよの　ものとは　おもえない\nねいろが　なりひびく　ふえ。　いつ\nだれが　つくったのか　わからない。",
+    "translation": "能发出响彻云霄的天籁之音的笛子。\n不知道是谁在什么时候制造的它。",
+    "context": "2"
+  },
+  {
+    "index": 456,
+    "key": "ORAS_Demo_Game_0118_0456",
+    "original": "こうそくせん　アクアごうに　のるとき\nひつような　ふねの　チケット。\nふねの　えが　かかれている。",
+    "translation": "乘坐高速船水流号时所需的船票。\n上面绘有船的图案。",
+    "context": "2"
+  },
+  {
+    "index": 457,
+    "key": "ORAS_Demo_Game_0118_0457",
+    "original": "もっていれば　ポケモンコンテストに\nさんか　することが　できる。\nきねんリボンが　かかれている。",
+    "translation": "拿着它就可以参加宝可梦华丽大赛。\n上面印有纪念奖章。",
+    "context": "2"
+  },
+  {
+    "index": 458,
+    "key": "ORAS_Demo_Game_0118_0458",
+    "original": "しゃくねつの　マグマの　ねつでとけた\nがんせきが　かたまって　できたもの。\nなかに　マグマが　のこっている。",
+    "translation": "被灼热熔岩熔化的岩石\n凝固后形成的产物。\n里面还留有熔岩。",
+    "context": "2"
+  },
+  {
+    "index": 459,
+    "key": "ORAS_Demo_Game_0118_0459",
+    "original": "フタバタウンから　たびだった\nおさななじみに　わたすように\nたのまれた　おとどけもの。",
+    "translation": "这是别人托付给你的包裹。\n需要将它交给从双叶镇启程\n踏上旅途的青梅竹马。",
+    "context": "2"
+  },
+  {
+    "index": 460,
+    "key": "ORAS_Demo_Game_0118_0460",
+    "original": "ポケモンウォッチ　ちぢめて\nポケッチを　もらうために　ひつような\nひきかえけん。　３まい　ひつよう。",
+    "translation": "获取宝可梦手表，简称宝可表时\n所需的兑换券。需要３张。",
+    "context": "2"
+  },
+  {
+    "index": 461,
+    "key": "ORAS_Demo_Game_0118_0461",
+    "original": "ポケモンウォッチ　ちぢめて\nポケッチを　もらうために　ひつような\nひきかえけん。　３まい　ひつよう。",
+    "translation": "获取宝可梦手表，简称宝可表时\n所需的兑换券。需要３张。",
+    "context": "2"
+  },
+  {
+    "index": 462,
+    "key": "ORAS_Demo_Game_0118_0462",
+    "original": "ポケモンウォッチ　ちぢめて\nポケッチを　もらうために　ひつような\nひきかえけん。　３まい　ひつよう。",
+    "translation": "获取宝可梦手表，简称宝可表时\n所需的兑换券。需要３张。",
+    "context": "2"
+  },
+  {
+    "index": 463,
+    "key": "ORAS_Demo_Game_0118_0463",
+    "original": "トバリシティの　はずれにある\nギンガだんの　あやしい\nそうこに　はいるための　カギ。",
+    "translation": "用于进入银河队在帷幕市市郊的\n可疑仓库的钥匙。",
+    "context": "2"
+  },
+  {
+    "index": 464,
+    "key": "ORAS_Demo_Game_0118_0464",
+    "original": "タンバシティの　くすりやで　もらった\nどんな　ポケモンでも　たちまち\nげんきになる　すごい　くすり。",
+    "translation": "在湛蓝市的药店里得到的，\n能让任何宝可梦立刻变得\n精力充沛的高效药。",
+    "context": "2"
+  },
+  {
+    "index": 465,
+    "key": "ORAS_Demo_Game_0118_0465",
+    "original": "ともだち　との　しょうぶや\nとくしゅな　しせつでの　しょうぶを\nきろくできる　かっこいい　きかい。",
+    "translation": "很酷的机器。\n可以记录和朋友或\n在特殊设施里的对战过程。",
+    "context": "2"
+  },
+  {
+    "index": 466,
+    "key": "ORAS_Demo_Game_0118_0466",
+    "original": "たんじょうびや　きねんび　などに\nかんしゃの　きもちを　つたえるため\nブーケにして　おくることが　ある。",
+    "translation": "在生日或纪念日等日子里，\n为了表达感激之情，\n有时会将其扎成花束送出。",
+    "context": "2"
+  },
+  {
+    "index": 467,
+    "key": "ORAS_Demo_Game_0118_0467",
+    "original": "きまった　ばしょで　つかうことで\nとくしゅな　でんきしんごうを　だして\nとびらを　あける　ハイテクな　カギ。",
+    "translation": "在特定的地方使用，\n就会发出特殊电信号\n来开门的高科技钥匙。",
+    "context": "2"
+  },
+  {
+    "index": 468,
+    "key": "ORAS_Demo_Game_0118_0468",
+    "original": "ぼんぐりを　９９こ　ほぞん　できる\nべんりな　いれもの。\n",
+    "translation": "使用方便，可以保存\n９９个球果的容器。",
+    "context": "2"
+  },
+  {
+    "index": 469,
+    "key": "ORAS_Demo_Game_0118_0469",
+    "original": "みつけた　アンノーンの　ようすが\nきろく　されている　ノート。\n",
+    "translation": "记录着已找到的\n未知图腾样子的笔记本。",
+    "context": "2"
+  },
+  {
+    "index": 470,
+    "key": "ORAS_Demo_Game_0118_0470",
+    "original": "いつでも　てがるに　きのみを\nそだてられる　けいたいしきの\nさいばい　ようき。",
+    "translation": "可以随时轻松培育树果的\n便携式栽培容器。",
+    "context": "2"
+  },
+  {
+    "index": 471,
+    "key": "ORAS_Demo_Game_0118_0471",
+    "original": "みえない　どうぐに　はんのうして\nばしょを　おしえてくれる　さいしんの\nきかい。あたまに　つけて　つかう。",
+    "translation": "会对看不见的道具起反应，\n并将它的位置告诉你的最尖端机器。\n戴在头上使用。",
+    "context": "2"
+  },
+  {
+    "index": 472,
+    "key": "ORAS_Demo_Game_0118_0472",
+    "original": "「アオイのあいことば」　ばんぐみの\nポイントを　ためる　カード。\n",
+    "translation": "可以将《葵妍的密语》\n这节目的点数积攒起来的卡片。",
+    "context": "2"
+  },
+  {
+    "index": 473,
+    "key": "ORAS_Demo_Game_0118_0473",
+    "original": "とても　おいしい　なにかの　しっぽ。\nショップで　たかく　うれる。\n",
+    "translation": "非常美味的某种尾巴。\n可以在商店高价出售。",
+    "context": "2"
+  },
+  {
+    "index": 474,
+    "key": "ORAS_Demo_Game_0118_0474",
+    "original": "こころ　やすまる　ねいろが　きける\nとても　ふるめかしい　スズ。\n",
+    "translation": "能发出静心宁神音色的，\n非常古旧的铃铛。",
+    "context": "2"
+  },
+  {
+    "index": 475,
+    "key": "ORAS_Demo_Game_0118_0475",
+    "original": "ラジオきょくの　シャッターを　あける\nカードしきの　カギ。\n",
+    "translation": "用来打开电台卷帘门的\n卡片式钥匙。",
+    "context": "2"
+  },
+  {
+    "index": 476,
+    "key": "ORAS_Demo_Game_0118_0476",
+    "original": "コガネちかどうに　ある　とびらを\nあける　カギ。\n",
+    "translation": "用来打开满金地道\n大门的钥匙。",
+    "context": "2"
+  },
+  {
+    "index": 477,
+    "key": "ORAS_Demo_Game_0118_0477",
+    "original": "みずを　かける　どうぐ。\nきのみプランターの　きのみを\nすくすく　そだてる。",
+    "translation": "浇水的道具。\n能让树果种植盆里的\n树果快快长大。",
+    "context": "2"
+  },
+  {
+    "index": 478,
+    "key": "ORAS_Demo_Game_0118_0478",
+    "original": "いかりのみずうみに　あらわれた\nあかい　ギャラドスの　ウロコ。\nほのおのように　あかく　かがやく。",
+    "translation": "在愤怒之湖里出现的\n红色暴鲤龙的鳞片。\n散发着像火一样的红色光芒。",
+    "context": "2"
+  },
+  {
+    "index": 479,
+    "key": "ORAS_Demo_Game_0118_0479",
+    "original": "モノマネむすめが　なくした\nマネネの　にんぎょう。\n",
+    "translation": "模仿少女丢失的\n魔尼尼人偶。",
+    "context": "2"
+  },
+  {
+    "index": 480,
+    "key": "ORAS_Demo_Game_0118_0480",
+    "original": "リニアカーに　のるときに　ひつような\nチケット。　いつでも　のりほうだい。\n",
+    "translation": "乘坐磁浮列车时所需的车票。\n可以随时自由乘坐。",
+    "context": "2"
+  },
+  {
+    "index": 481,
+    "key": "ORAS_Demo_Game_0118_0481",
+    "original": "はつでんしょから　ぬすまれた\nはつでんきの　たいせつな　ぶひん。\n",
+    "translation": "发电厂里被盗的，\n用于发电机的重要零件。",
+    "context": "2"
+  },
+  {
+    "index": 482,
+    "key": "ORAS_Demo_Game_0118_0482",
+    "original": "ぎんいろに　ひかり　かがやく\nふしぎな　はね。\n",
+    "translation": "散发着银色光辉的\n神奇羽毛。",
+    "context": "2"
+  },
+  {
+    "index": 483,
+    "key": "ORAS_Demo_Game_0118_0483",
+    "original": "にじいろに　ひかり　かがやく\nふしぎな　はね。\n",
+    "translation": "散发着虹色光辉的\n神奇羽毛。",
+    "context": "2"
+  },
+  {
+    "index": 484,
+    "key": "ORAS_Demo_Game_0118_0484",
+    "original": "ポケモンじいさんから　あずかった\nふしぎな　もようの　タマゴ。\nなんの　タマゴか　わからない。",
+    "translation": "从宝可梦爷爷那里得到的\n有着神奇花纹的蛋。\n不知道是什么的蛋。",
+    "context": "2"
+  },
+  {
+    "index": 485,
+    "key": "ORAS_Demo_Game_0118_0485",
+    "original": "あかい　ぼんぐり。\nつーんと　はなにくる　においがする。\n",
+    "translation": "红色的球果。\n有种刺鼻的气味。",
+    "context": "2"
+  },
+  {
+    "index": 486,
+    "key": "ORAS_Demo_Game_0118_0486",
+    "original": "あおい　ぼんぐり。\nすこし　あおくさい　かおりがする。\n",
+    "translation": "蓝色的球果。\n略有一股青草的香味。",
+    "context": "2"
+  },
+  {
+    "index": 487,
+    "key": "ORAS_Demo_Game_0118_0487",
+    "original": "きいろの　ぼんぐり。\nさわやかな　かおりが　する。\n",
+    "translation": "黄色的球果。\n有种清爽的香味。",
+    "context": "2"
+  },
+  {
+    "index": 488,
+    "key": "ORAS_Demo_Game_0118_0488",
+    "original": "みどりの　ぼんぐり。\nふしぎと　こうばしい　かおりがする。\n",
+    "translation": "绿色的球果。\n有种焦香的香味，非常神奇。",
+    "context": "2"
+  },
+  {
+    "index": 489,
+    "key": "ORAS_Demo_Game_0118_0489",
+    "original": "ももいろの　ぼんぐり。\nあまそうな　いい　においがする。\n",
+    "translation": "粉红色的球果。\n有种甜甜的，好闻的香味。",
+    "context": "2"
+  },
+  {
+    "index": 490,
+    "key": "ORAS_Demo_Game_0118_0490",
+    "original": "しろい　ぼんぐり。\nなんの　においも　しない。\n",
+    "translation": "白色的球果。\n没有任何气味。",
+    "context": "2"
+  },
+  {
+    "index": 491,
+    "key": "ORAS_Demo_Game_0118_0491",
+    "original": "くろい　ぼんぐり。\nなんともいえない　においがする。\n",
+    "translation": "黑色的球果。\n有种无法形容的气味。",
+    "context": "2"
+  },
+  {
+    "index": 492,
+    "key": "ORAS_Demo_Game_0118_0492",
+    "original": "にげあしの　はやい　ポケモンが\nつかまえやすくなる\nちょっと　かわった　ボール。",
+    "translation": "有点与众不同的球。\n能很容易地捕捉\n逃跑速度很快的宝可梦。",
+    "context": "2"
+  },
+  {
+    "index": 493,
+    "key": "ORAS_Demo_Game_0118_0493",
+    "original": "じぶんの　ポケモンより　レベルが\nひくいほど　つかまえやすくなる\nちょっと　かわった　ボール。",
+    "translation": "有点与众不同的球。\n要捕捉的宝可梦比自己宝可梦的\n等级越低，就会越容易捕捉。",
+    "context": "2"
+  },
+  {
+    "index": 494,
+    "key": "ORAS_Demo_Game_0118_0494",
+    "original": "つりざおで　つりあげた　ポケモンだと\nつかまえやすくなる\nちょっと　かわった　ボール。",
+    "translation": "有点与众不同的球。\n能很容易地捕捉\n用钓竿钓上来的宝可梦。",
+    "context": "2"
+  },
+  {
+    "index": 495,
+    "key": "ORAS_Demo_Game_0118_0495",
+    "original": "たいじゅうの　おもい　ポケモンが\nつかまえやすくなる\nちょっと　かわった　ボール。",
+    "translation": "有点与众不同的球。\n能很容易地捕捉\n身体沉重的宝可梦。",
+    "context": "2"
+  },
+  {
+    "index": 496,
+    "key": "ORAS_Demo_Game_0118_0496",
+    "original": "じぶんの　ポケモンと　せいべつが\nちがうと　つかまえやすくなる\nちょっと　かわった　ボール。",
+    "translation": "有点与众不同的球。\n能很容易地捕捉\n和自己宝可梦性别不同的宝可梦。",
+    "context": "2"
+  },
+  {
+    "index": 497,
+    "key": "ORAS_Demo_Game_0118_0497",
+    "original": "つかまえた　やせいポケモンが\nすぐに　なついて　くれる\nちょっと　かわった　ボール。",
+    "translation": "有点与众不同的球。\n捉到的野生宝可梦会立刻\n变得和训练家亲密起来。",
+    "context": "2"
+  },
+  {
+    "index": 498,
+    "key": "ORAS_Demo_Game_0118_0498",
+    "original": "つきのいしで　しんかする　ポケモンが\nつかまえやすくなる\nちょっと　かわった　ボール。",
+    "translation": "有点与众不同的球。\n能很容易地捕捉\n使用月之石进化的宝可梦。",
+    "context": "2"
+  },
+  {
+    "index": 499,
+    "key": "ORAS_Demo_Game_0118_0499",
+    "original": "むしとりたいかいの　なかで\nつかう　とくべつな　ボール。\n",
+    "translation": "在捕虫大赛上使用的\n特殊的球。",
+    "context": "2"
+  },
+  {
+    "index": 500,
+    "key": "ORAS_Demo_Game_0118_0500",
+    "original": "パルパークの　なかで\nつかう　とくべつな　ボール。\n",
+    "translation": "在伙伴公园里使用的\n特殊的球。",
+    "context": "2"
+  },
+  {
+    "index": 501,
+    "key": "ORAS_Demo_Game_0118_0501",
+    "original": "ぼうけんちゅうに　さつえいした\nきねんしゃしんを　かざる　アルバム。\n",
+    "translation": "用来摆放在冒险中拍摄的\n纪念相片的相册。",
+    "context": "2"
+  },
+  {
+    "index": 502,
+    "key": "ORAS_Demo_Game_0118_0502",
+    "original": "なつかしい　きょくが　きける\nおんがく　プレイヤー。\nスイッチ　ひとつで　きりかえられる。",
+    "translation": "可以听到怀旧歌曲的音乐播放器。\n可用一个开关切换歌曲。",
+    "context": "2"
+  },
+  {
+    "index": 503,
+    "key": "ORAS_Demo_Game_0118_0503",
+    "original": "こころ　やすまる　ねいろが　きける\nとても　ふるめかしい　スズ。\n",
+    "translation": "能发出静心宁神音色的，\n非常古旧的铃铛。",
+    "context": "2"
+  },
+  {
+    "index": 504,
+    "key": "ORAS_Demo_Game_0118_0504",
+    "original": "チョウジめいぶつの　まんじゅう。\nおみやげひん　として　ゆうめい。\n",
+    "translation": "卡吉镇特产的馒头，\n能回复1只宝可梦20HP。",
+    "context": "2"
+  },
+  {
+    "index": 505,
+    "key": "ORAS_Demo_Game_0118_0505",
+    "original": "ポケスロンの　きろくが　はいっている。\nゆうしょう　かいすうが\n",
+    "translation": "ー\nー\nー",
+    "context": "2"
+  },
+  {
+    "index": 506,
+    "key": "ORAS_Demo_Game_0118_0506",
+    "original": "ポケスロンの　きろくが　はいっている。\nビリになった　かいすうが\nきろくされた　カード。",
+    "translation": "ー\nー\nー",
+    "context": "2"
+  },
+  {
+    "index": 507,
+    "key": "ORAS_Demo_Game_0118_0507",
+    "original": "ポケスロンの　きろくが　はいっている。\nポケモンの　ダッシュした　かいすうが\nきろくされた　カード。",
+    "translation": "ー\nー\nー",
+    "context": "2"
+  },
+  {
+    "index": 508,
+    "key": "ORAS_Demo_Game_0118_0508",
+    "original": "ポケスロンの　きろくが　はいっている。\nポケモンの　ジャンプした　かいすうが\nきろくされた　カード。",
+    "translation": "ー\nー\nー",
+    "context": "2"
+  },
+  {
+    "index": 509,
+    "key": "ORAS_Demo_Game_0118_0509",
+    "original": "ポケスロンの　きろくが　はいっている。\nダッシュハードル　１い　かいすうが\nきろくされた　カード。",
+    "translation": "ー\nー\nー",
+    "context": "2"
+  },
+  {
+    "index": 510,
+    "key": "ORAS_Demo_Game_0118_0510",
+    "original": "ポケスロンの　きろくが　はいっている。\nチェンジリレー　１い　かいすうが\nきろくされた　カード。",
+    "translation": "ー\nー\nー",
+    "context": "2"
+  },
+  {
+    "index": 511,
+    "key": "ORAS_Demo_Game_0118_0511",
+    "original": "ポケスロンの　きろくが　はいっている。\nスティールフラッグ　１い　かいすうが\nきろくされた　カード。",
+    "translation": "ー\nー\nー",
+    "context": "2"
+  },
+  {
+    "index": 512,
+    "key": "ORAS_Demo_Game_0118_0512",
+    "original": "ポケスロンの　きろくが　はいっている。\nブレイクブロック　１い　かいすうが\nきろくされた　カード。",
+    "translation": "ー\nー\nー",
+    "context": "2"
+  },
+  {
+    "index": 513,
+    "key": "ORAS_Demo_Game_0118_0513",
+    "original": "ポケスロンの　きろくが　はいっている。\nキャッチソーサー　１い　かいすうが\nきろくされた　カード。",
+    "translation": "ー\nー\nー",
+    "context": "2"
+  },
+  {
+    "index": 514,
+    "key": "ORAS_Demo_Game_0118_0514",
+    "original": "ポケスロンの　きろくが　はいっている。\nシューティングスノー　１い\nかいすうが　きろくされた　カード。",
+    "translation": "ー\nー\nー",
+    "context": "2"
+  },
+  {
+    "index": 515,
+    "key": "ORAS_Demo_Game_0118_0515",
+    "original": "ポケスロンの　きろくが　はいっている。\nポケモンの　かくとく　ポイントが\nきろくされた　カード。",
+    "translation": "ー\nー\nー",
+    "context": "2"
+  },
+  {
+    "index": 516,
+    "key": "ORAS_Demo_Game_0118_0516",
+    "original": "ポケスロンの　きろくが　はいっている。\nポケモンの　しっぱいした　かいすうが\nきろくされた　カード。",
+    "translation": "ー\nー\nー",
+    "context": "2"
+  },
+  {
+    "index": 517,
+    "key": "ORAS_Demo_Game_0118_0517",
+    "original": "ポケスロンの　きろくが　はいっている。\nポケモンの　じめつした　かいすうが\nきろくされた　カード。",
+    "translation": "ー\nー\nー",
+    "context": "2"
+  },
+  {
+    "index": 518,
+    "key": "ORAS_Demo_Game_0118_0518",
+    "original": "ポケスロンの　きろくが　はいっている。\nポケモンの　たいあたり　かいすうが\nきろくされた　カード。",
+    "translation": "ー\nー\nー",
+    "context": "2"
+  },
+  {
+    "index": 519,
+    "key": "ORAS_Demo_Game_0118_0519",
+    "original": "ポケスロンの　きろくが　はいっている。\nポケモンの　おちた　かいすうが\nきろくされた　カード。",
+    "translation": "ー\nー\nー",
+    "context": "2"
+  },
+  {
+    "index": 520,
+    "key": "ORAS_Demo_Game_0118_0520",
+    "original": "ポケスロンの　きろくが　はいっている。\nリングアウトファイト　１い\nかいすうが　きろくされた　カード。",
+    "translation": "ー\nー\nー",
+    "context": "2"
+  },
+  {
+    "index": 521,
+    "key": "ORAS_Demo_Game_0118_0521",
+    "original": "ポケスロンの　きろくが　はいっている。\nゲットトランポリン　１い　かいすうが\nきろくされた　カード。",
+    "translation": "持有宝可梦全能竞技赛的记录\n可以显示你的弹跳摸灯获胜次数。",
+    "context": "2"
+  },
+  {
+    "index": 522,
+    "key": "ORAS_Demo_Game_0118_0522",
+    "original": "ポケスロンの　きろくが　はいっている。\nプッシュサークル　１い　かいすうが\nきろくされた　カード。",
+    "translation": "ー\nー\nー",
+    "context": "2"
+  },
+  {
+    "index": 523,
+    "key": "ORAS_Demo_Game_0118_0523",
+    "original": "ポケスロンの　きろくが　はいっている。\nつうしん　ポケスロンの　ゆうしょう\nかいすうが　きろくされた　カード。",
+    "translation": "ー\nー\nー",
+    "context": "2"
+  },
+  {
+    "index": 524,
+    "key": "ORAS_Demo_Game_0118_0524",
+    "original": "ポケスロンの　きろくが　はいっている。\nつうしん　ポケスロンの　ビリになった\nかいすうが　きろくされた　カード。",
+    "translation": "ー\nー\nー",
+    "context": "2"
+  },
+  {
+    "index": 525,
+    "key": "ORAS_Demo_Game_0118_0525",
+    "original": "ポケスロンの　きろくが　はいっている。\nきょうぎで　１い　になった\nかいすうが　きろくされた　カード。",
+    "translation": "ー\nー\nー",
+    "context": "2"
+  },
+  {
+    "index": 526,
+    "key": "ORAS_Demo_Game_0118_0526",
+    "original": "ポケスロンの　きろくが　はいっている。\nきょうぎで　ビリになった\nかいすうが　きろくされた　カード。",
+    "translation": "ー\nー\nー",
+    "context": "2"
+  },
+  {
+    "index": 527,
+    "key": "ORAS_Demo_Game_0118_0527",
+    "original": "ポケスロンの　きろくが　はいっている。\nポケモンの　こうたい　かいすうが\nきろくされた　カード。",
+    "translation": "ー\nー\nー",
+    "context": "2"
+  },
+  {
+    "index": 528,
+    "key": "ORAS_Demo_Game_0118_0528",
+    "original": "ポケスロンの　きろくが　はいっている。\nスマッシュゴール　１い　かいすうが\nきろくされた　カード。",
+    "translation": "ー\nー\nー",
+    "context": "2"
+  },
+  {
+    "index": 529,
+    "key": "ORAS_Demo_Game_0118_0529",
+    "original": "ポケスロンの　きろくが　はいっている。\nこじんしょう　かくとく　かいすうが\nきろくされた　カード。",
+    "translation": "ー\nー\nー",
+    "context": "2"
+  },
+  {
+    "index": 530,
+    "key": "ORAS_Demo_Game_0118_0530",
+    "original": "ポケスロンの　きろくが　はいっている。\nポケモンを　タッチした　かいすうが\nきろくされた　カード。",
+    "translation": "ー\nー\nー",
+    "context": "2"
+  },
+  {
+    "index": 531,
+    "key": "ORAS_Demo_Game_0118_0531",
+    "original": "ポケスロンの　きろくが　はいっている。\nポケスロンで　あそんだ　じかんが\nきろくされた　カード。",
+    "translation": "ー\nー\nー",
+    "context": "2"
+  },
+  {
+    "index": 532,
+    "key": "ORAS_Demo_Game_0118_0532",
+    "original": "ホウエンちほうの　でんせつと\nふかい　かかわりが　あると　いわれる\nみどりいろに　かがやく　たま。",
+    "translation": "散发着绿色光辉的宝珠。\n据说和丰缘地区的传说渊源颇深。",
+    "context": "2"
+  },
+  {
+    "index": 533,
+    "key": "ORAS_Demo_Game_0118_0533",
+    "original": "とくしゅな　カギで　あけられる\nがんじょうな　カプセル。\n",
+    "translation": "需用特殊钥匙打开的\n坚固的容器。",
+    "context": "2"
+  },
+  {
+    "index": 534,
+    "key": "ORAS_Demo_Game_0118_0534",
+    "original": "ホウエンちほうの　でんせつと\nふかい　かかわりが　あると　いわれる\nあかく　かがやく　たま。",
+    "translation": "散发着红色光辉的宝珠。\n据说和丰缘地区的传说渊源颇深。",
+    "context": "2"
+  },
+  {
+    "index": 535,
+    "key": "ORAS_Demo_Game_0118_0535",
+    "original": "ホウエンちほうの　でんせつと\nふかい　かかわりが　あると　いわれる\nあおく　かがやく　たま。",
+    "translation": "散发着蓝色光辉的宝珠。\n据说和丰缘地区的传说渊源颇深。",
+    "context": "2"
+  },
+  {
+    "index": 536,
+    "key": "ORAS_Demo_Game_0118_0536",
+    "original": "じめんから　ほりだされた\nすいしょうだま。いわと　つちで\nおおわれているが　とても　きれい。",
+    "translation": "从地下挖出的水晶球。\n虽然表面覆盖着岩石和尘土，\n但非常漂亮。",
+    "context": "2"
+  },
+  {
+    "index": 537,
+    "key": "ORAS_Demo_Game_0118_0537",
+    "original": "ある　とくていの　ポケモンを\nしんかさせる　ふしぎな　ウロコ。\nにじいろに　かがやいている。",
+    "translation": "能让某些特定宝可梦\n进化的神奇鳞片。\n散发着虹色光辉。",
+    "context": "2"
+  },
+  {
+    "index": 538,
+    "key": "ORAS_Demo_Game_0118_0538",
+    "original": "しんかの　ふしぎな　かたまり。\nもたせると　しんかまえ　ポケモンの\nぼうぎょと　とくぼうが　あがる。",
+    "translation": "进化的神奇石块。\n携带后，还能进化的宝可梦的\n防御和特防就会提高。",
+    "context": "2"
+  },
+  {
+    "index": 539,
+    "key": "ORAS_Demo_Game_0118_0539",
+    "original": "とても　かるい　いし。\nもたせると　ポケモンの\nたいじゅうが　かるくなる。",
+    "translation": "非常轻的石头。\n携带后，宝可梦的体重会变轻。",
+    "context": "2"
+  },
+  {
+    "index": 540,
+    "key": "ORAS_Demo_Game_0118_0540",
+    "original": "ポケモンに　もたせると\nだげきわざを　うけたとき\nあいてにも　ダメージを　あたえる。",
+    "translation": "让宝可梦携带后，\n在受到打击招式攻击时，\n能给予对手伤害。",
+    "context": "2"
+  },
+  {
+    "index": 541,
+    "key": "ORAS_Demo_Game_0118_0541",
+    "original": "ポケモンに　もたせると\nポケモンが　ちゅうに　うく。\nこうげきを　うけると　われてしまう。",
+    "translation": "让宝可梦携带后，\n宝可梦会浮在空中。\n受到攻击就会破裂。",
+    "context": "2"
+  },
+  {
+    "index": 542,
+    "key": "ORAS_Demo_Game_0118_0542",
+    "original": "ふしぎな　ちからのある　カード。\nもたせると　わざをつかってきた　あいてを\nたいじょう　させることが　できる。",
+    "translation": "有着神奇力量的卡片。\n携带后，能让使用了\n招式的对手退场。",
+    "context": "2"
+  },
+  {
+    "index": 543,
+    "key": "ORAS_Demo_Game_0118_0543",
+    "original": "ポケモンの　タイプの　あいしょうで\nむこう　だった　わざが\nあたるように　なってしまう。",
+    "translation": "原本因宝可梦的属性相克关系\n而无效的招式现在会变得\n能够击中自己。",
+    "context": "2"
+  },
+  {
+    "index": 544,
+    "key": "ORAS_Demo_Game_0118_0544",
+    "original": "しめつけるわざを　ほじょする　バンド。\nもたせると　しめつけるわざの\nいりょくが　つよく　なる。",
+    "translation": "能增强绑紧招式的束带。\n携带后，绑紧招式的威力会变强。",
+    "context": "2"
+  },
+  {
+    "index": 545,
+    "key": "ORAS_Demo_Game_0118_0545",
+    "original": "つかいすての　きゅうこん。\nもたせて　みずの　わざを　うけると\nとくこうが　あがる。",
+    "translation": "一次性使用的球根。\n携带它的宝可梦如果受到水属性\n招式的攻击，特攻就会提高。",
+    "context": "2"
+  },
+  {
+    "index": 546,
+    "key": "ORAS_Demo_Game_0118_0546",
+    "original": "つかいすての　じゅうでんち。\nもたせて　でんきの　わざを　うけると\nこうげきが　あがる。",
+    "translation": "一次性使用的充电电池。\n携带它的宝可梦如果受到电属性\n招式的攻击，攻击就会提高。",
+    "context": "2"
+  },
+  {
+    "index": 547,
+    "key": "ORAS_Demo_Game_0118_0547",
+    "original": "もたせて　わざを　うけると\nせんとうから　だっしゅつして\nてもちと　いれかわる　ことができる。",
+    "translation": "携带它的宝可梦如果受到招式攻击，\n就能逃脱战斗，并和同行的\n其他宝可梦进行替换。",
+    "context": "2"
+  },
+  {
+    "index": 548,
+    "key": "ORAS_Demo_Game_0118_0548",
+    "original": "ほのおの　タイプの　ジュエル。\nもたせると　いちどだけ　ほのおの\nわざの　いりょくが　つよまる。",
+    "translation": "火属性的宝石。\n携带后，火属性的\n招式威力仅会增强１次。",
+    "context": "2"
+  },
+  {
+    "index": 549,
+    "key": "ORAS_Demo_Game_0118_0549",
+    "original": "みずの　タイプの　ジュエル。\nもたせると　いちどだけ　みずの\nわざの　いりょくが　つよまる。",
+    "translation": "水属性的宝石。\n携带后，水属性的\n招式威力仅会增强１次。",
+    "context": "2"
+  },
+  {
+    "index": 550,
+    "key": "ORAS_Demo_Game_0118_0550",
+    "original": "でんきの　タイプの　ジュエル。\nもたせると　いちどだけ　でんきの\nわざの　いりょくが　つよまる。",
+    "translation": "电属性的宝石。\n携带后，电属性的\n招式威力仅会增强１次。",
+    "context": "2"
+  },
+  {
+    "index": 551,
+    "key": "ORAS_Demo_Game_0118_0551",
+    "original": "くさの　タイプの　ジュエル。\nもたせると　いちどだけ　くさの\nわざの　いりょくが　つよまる。",
+    "translation": "草属性的宝石。\n携带后，草属性的\n招式威力仅会增强１次。",
+    "context": "2"
+  },
+  {
+    "index": 552,
+    "key": "ORAS_Demo_Game_0118_0552",
+    "original": "こおりの　タイプの　ジュエル。\nもたせると　いちどだけ　こおりの\nわざの　いりょくが　つよまる。",
+    "translation": "冰属性的宝石。\n携带后，冰属性的\n招式威力仅会增强１次。",
+    "context": "2"
+  },
+  {
+    "index": 553,
+    "key": "ORAS_Demo_Game_0118_0553",
+    "original": "かくとうの　タイプの　ジュエル。\nもたせると　いちどだけ　かくとうの\nわざの　いりょくが　つよまる。",
+    "translation": "格斗属性的宝石。\n携带后，格斗属性的\n招式威力仅会增强１次。",
+    "context": "2"
+  },
+  {
+    "index": 554,
+    "key": "ORAS_Demo_Game_0118_0554",
+    "original": "どくの　タイプの　ジュエル。\nもたせると　いちどだけ　どくの\nわざの　いりょくが　つよまる。",
+    "translation": "毒属性的宝石。\n携带后，毒属性的\n招式威力仅会增强１次。",
+    "context": "2"
+  },
+  {
+    "index": 555,
+    "key": "ORAS_Demo_Game_0118_0555",
+    "original": "じめんの　タイプの　ジュエル。\nもたせると　いちどだけ　じめんの\nわざの　いりょくが　つよまる。",
+    "translation": "地面属性的宝石。\n携带后，地面属性的\n招式威力仅会增强１次。",
+    "context": "2"
+  },
+  {
+    "index": 556,
+    "key": "ORAS_Demo_Game_0118_0556",
+    "original": "ひこうの　タイプの　ジュエル。\nもたせると　いちどだけ　ひこうの\nわざの　いりょくが　つよまる。",
+    "translation": "飞行属性的宝石。\n携带后，飞行属性的\n招式威力仅会增强１次。",
+    "context": "2"
+  },
+  {
+    "index": 557,
+    "key": "ORAS_Demo_Game_0118_0557",
+    "original": "エスパーの　タイプの　ジュエル。\nもたせると　いちどだけ　エスパーの\nわざの　いりょくが　つよまる。",
+    "translation": "超能力属性的宝石。\n携带后，超能力属性的\n招式威力仅会增强１次。",
+    "context": "2"
+  },
+  {
+    "index": 558,
+    "key": "ORAS_Demo_Game_0118_0558",
+    "original": "むしの　タイプの　ジュエル。\nもたせると　いちどだけ　むしの\nわざの　いりょくが　つよまる。",
+    "translation": "虫属性的宝石。\n携带后，虫属性的\n招式威力仅会增强１次。",
+    "context": "2"
+  },
+  {
+    "index": 559,
+    "key": "ORAS_Demo_Game_0118_0559",
+    "original": "いわの　タイプの　ジュエル。\nもたせると　いちどだけ　いわの\nわざの　いりょくが　つよまる。",
+    "translation": "岩石属性的宝石。\n携带后，岩石属性的\n招式威力仅会增强１次。",
+    "context": "2"
+  },
+  {
+    "index": 560,
+    "key": "ORAS_Demo_Game_0118_0560",
+    "original": "ゴーストの　タイプの　ジュエル。\nもたせると　いちどだけ　ゴーストの\nわざの　いりょくが　つよまる。",
+    "translation": "幽灵属性的宝石。\n携带后，幽灵属性的\n招式威力仅会增强１次。",
+    "context": "2"
+  },
+  {
+    "index": 561,
+    "key": "ORAS_Demo_Game_0118_0561",
+    "original": "ドラゴンの　タイプの　ジュエル。\nもたせると　いちどだけ　ドラゴンの\nわざの　いりょくが　つよまる。",
+    "translation": "龙属性的宝石。\n携带后，龙属性的\n招式威力仅会增强１次。",
+    "context": "2"
+  },
+  {
+    "index": 562,
+    "key": "ORAS_Demo_Game_0118_0562",
+    "original": "あくの　タイプの　ジュエル。\nもたせると　いちどだけ　あくの\nわざの　いりょくが　つよまる。",
+    "translation": "恶属性的宝石。\n携带后，恶属性的\n招式威力仅会增强１次。",
+    "context": "2"
+  },
+  {
+    "index": 563,
+    "key": "ORAS_Demo_Game_0118_0563",
+    "original": "はがねの　タイプの　ジュエル。\nもたせると　いちどだけ　はがねの\nわざの　いりょくが　つよまる。",
+    "translation": "钢属性的宝石。\n携带后，钢属性的\n招式威力仅会增强１次。",
+    "context": "2"
+  },
+  {
+    "index": 564,
+    "key": "ORAS_Demo_Game_0118_0564",
+    "original": "ノーマルの　タイプの　ジュエル。\nもたせると　いちどだけ　ノーマルの\nわざの　いりょくが　つよまる。",
+    "translation": "一般属性的宝石。\n携带后，一般属性的\n招式威力仅会增强１次。",
+    "context": "2"
+  },
+  {
+    "index": 565,
+    "key": "ORAS_Demo_Game_0118_0565",
+    "original": "ポケモンに　つかう　どうぐ。\nポケモン　１ひきの　ＨＰの\nきそポイントを　ちょっと　あげる。",
+    "translation": "用于宝可梦的道具。\n能稍微提高１只宝可梦的\nＨＰ的基础点数。",
+    "context": "2"
+  },
+  {
+    "index": 566,
+    "key": "ORAS_Demo_Game_0118_0566",
+    "original": "ポケモンに　つかう　どうぐ。\nポケモン　１ひきの　こうげきの\nきそポイントを　ちょっと　あげる。",
+    "translation": "用于宝可梦的道具。\n能稍微提高１只宝可梦的\n攻击的基础点数。",
+    "context": "2"
+  },
+  {
+    "index": 567,
+    "key": "ORAS_Demo_Game_0118_0567",
+    "original": "ポケモンに　つかう　どうぐ。\nポケモン　１ひきの　ぼうぎょの\nきそポイントを　ちょっと　あげる。",
+    "translation": "用于宝可梦的道具。\n能稍微提高１只宝可梦的\n防御的基础点数。",
+    "context": "2"
+  },
+  {
+    "index": 568,
+    "key": "ORAS_Demo_Game_0118_0568",
+    "original": "ポケモンに　つかう　どうぐ。\nポケモン　１ひきの　とくこうの\nきそポイントを　ちょっと　あげる。",
+    "translation": "用于宝可梦的道具。\n能稍微提高１只宝可梦的\n特攻的基础点数。",
+    "context": "2"
+  },
+  {
+    "index": 569,
+    "key": "ORAS_Demo_Game_0118_0569",
+    "original": "ポケモンに　つかう　どうぐ。\nポケモン　１ひきの　とくぼうの\nきそポイントを　ちょっと　あげる。",
+    "translation": "用于宝可梦的道具。\n能稍微提高１只宝可梦的\n特防的基础点数。",
+    "context": "2"
+  },
+  {
+    "index": 570,
+    "key": "ORAS_Demo_Game_0118_0570",
+    "original": "ポケモンに　つかう　どうぐ。\nポケモン　１ひきの　すばやさの\nきそポイントを　ちょっと　あげる。",
+    "translation": "用于宝可梦的道具。\n能稍微提高１只宝可梦的\n速度的基础点数。",
+    "context": "2"
+  },
+  {
+    "index": 571,
+    "key": "ORAS_Demo_Game_0118_0571",
+    "original": "きれいなだけで　なんの　こうかもない\nごくごく　ふつうの　ハネ。\n",
+    "translation": "仅仅只是漂亮，\n没有任何效果，\n极其普通的羽毛。",
+    "context": "2"
+  },
+  {
+    "index": 572,
+    "key": "ORAS_Demo_Game_0118_0572",
+    "original": "おおむかし　うみに　すんでいた\nこだい　ポケモンの　カセキ。\nせなかの　いちぶ　らしい。",
+    "translation": "很久以前栖息在海里的\n古代宝可梦的化石。\n好像是后背的一部分。",
+    "context": "2"
+  },
+  {
+    "index": 573,
+    "key": "ORAS_Demo_Game_0118_0573",
+    "original": "とりポケモンの　そせんと　いわれる\nこだい　ポケモンの　カセキ。\nつばさの　いちぶ　らしい。",
+    "translation": "据说是鸟宝可梦的祖先，\n古代宝可梦的化石。\n好像是翅膀的一部分。",
+    "context": "2"
+  },
+  {
+    "index": 574,
+    "key": "ORAS_Demo_Game_0118_0574",
+    "original": "リバティガーデンとうに　いくための\nとくべつな　チケット。\nヒウンシティから　ふねに　のれる。",
+    "translation": "用于前往自由庭园岛的特殊船票。\n可以从飞云市上船。",
+    "context": "2"
+  },
+  {
+    "index": 575,
+    "key": "ORAS_Demo_Game_0118_0575",
+    "original": "デルパワーを　はっせいさせる\nときにつかう　イッシュの　パワーが\nとじこめられた　ふしぎな　たま。",
+    "translation": "在这块神奇的玉石里，\n封存着用于产生\n释出之力的合众之力。",
+    "context": "2"
+  },
+  {
+    "index": 576,
+    "key": "ORAS_Demo_Game_0118_0576",
+    "original": "ハイリンクのもりで　いつのまにか\nバッグに　あらわれる　ゆめのボール。\nどんな　ポケモンも　つかまえられる。",
+    "translation": "在连入之森中，不知何时\n出现在包包里的梦中球。\n能捉到任何宝可梦。",
+    "context": "2"
+  },
+  {
+    "index": 577,
+    "key": "ORAS_Demo_Game_0118_0577",
+    "original": "ポケモンの　きをひかせる　どうぐ。\nやせいポケモンとの　せんとうから\nぜったいに　にげられる。",
+    "translation": "能吸引宝可梦注意的道具。\n在和野生宝可梦的\n战斗中绝对可以逃走。",
+    "context": "2"
+  },
+  {
+    "index": 578,
+    "key": "ORAS_Demo_Game_0118_0578",
+    "original": "ミュージカルで　ポケモンに　つける\nいろとりどりの　グッズを　たくさん\nしまえる　きれいで　すてきなケース。",
+    "translation": "漂亮精美的盒子。\n可以存放宝可梦出演音乐剧时\n用来装扮自己的多种小物件。",
+    "context": "2"
+  },
+  {
+    "index": 579,
+    "key": "ORAS_Demo_Game_0118_0579",
+    "original": "あれくるう　うみを　ものともせず\nじゆうに　とびまわっていたと　される\nポケモンの　あたまの　ホネ。",
+    "translation": "据说是能在狂风暴雨的\n大海上随意翱翔的宝可梦的头骨。",
+    "context": "2"
+  },
+  {
+    "index": 580,
+    "key": "ORAS_Demo_Game_0118_0580",
+    "original": "あたりいったいに　いい　かおりが\nひろがる　めずらしい　キノコ。\nショップで　たかく　うれる。",
+    "translation": "能让附近一带\n芳香四溢的珍稀蘑菇。\n可以在商店高价出售。",
+    "context": "2"
+  },
+  {
+    "index": 581,
+    "key": "ORAS_Demo_Game_0118_0581",
+    "original": "キラキラと　きんいろに　ひかる\nじゅんきんせいの　おおきな　たま。\nショップで　たかく　うれる。",
+    "translation": "以纯金制成，\n闪着金光的大珠子。\n可以在商店高价出售。",
+    "context": "2"
+  },
+  {
+    "index": 582,
+    "key": "ORAS_Demo_Game_0118_0582",
+    "original": "きれいな　ぎんいろに　ひかる\nとても　おおつぶの　しんじゅ。\nショップで　たかく　うれる。",
+    "translation": "散发着美丽银辉\n且非常大颗的珍珠。\n可以在商店高价出售。",
+    "context": "2"
+  },
+  {
+    "index": 583,
+    "key": "ORAS_Demo_Game_0118_0583",
+    "original": "すいせいが　ちかづいたとき\nちひょうに　おちた　かけら。\nショップで　たかく　うれる。",
+    "translation": "彗星临近时，\n掉落到地表上的碎片。\n可以在商店高价出售。",
+    "context": "2"
+  },
+  {
+    "index": 584,
+    "key": "ORAS_Demo_Game_0118_0584",
+    "original": "３０００ねんほど　むかしの\nぶんめいで　つかわれた　どうか。",
+    "translation": "约３０００年前的\n文明使用的铜币。",
+    "context": "2"
+  },
+  {
+    "index": 585,
+    "key": "ORAS_Demo_Game_0118_0585",
+    "original": "３０００ねんほど　むかしの\nぶんめいで　つかわれた　ぎんか。",
+    "translation": "约３０００年前的\n文明使用的银币。",
+    "context": "2"
+  },
+  {
+    "index": 586,
+    "key": "ORAS_Demo_Game_0118_0586",
+    "original": "３０００ねんほど　むかしの\nぶんめいで　つかわれた　きんか。",
+    "translation": "约３０００年前的\n文明使用的金币。",
+    "context": "2"
+  },
+  {
+    "index": 587,
+    "key": "ORAS_Demo_Game_0118_0587",
+    "original": "３０００ねんほど　むかしの\nぶんめいで　つくられた　ツボ。",
+    "translation": "约３０００年前的\n文明制造的壶。",
+    "context": "2"
+  },
+  {
+    "index": 588,
+    "key": "ORAS_Demo_Game_0118_0588",
+    "original": "３０００ねんほど　むかしの\nぶんめいで　つくられた　うでわ。",
+    "translation": "约３０００年前的\n文明制造的手镯。",
+    "context": "2"
+  },
+  {
+    "index": 589,
+    "key": "ORAS_Demo_Game_0118_0589",
+    "original": "３０００ねんほど　むかしの\nぶんめいで　つくられた　せきぞう。",
+    "translation": "约３０００年前的\n文明制造的石像。",
+    "context": "2"
+  },
+  {
+    "index": 590,
+    "key": "ORAS_Demo_Game_0118_0590",
+    "original": "３０００ねんほど　むかしの\nぶんめいで　つくられた　おうかん。",
+    "translation": "约３０００年前的\n文明制造的王冠。",
+    "context": "2"
+  },
+  {
+    "index": 591,
+    "key": "ORAS_Demo_Game_0118_0591",
+    "original": "ヒウンシティの　めいぶつアイス。\nポケモン　１ひきの　じょうたいの\nいじょうを　すべて　かいふくする。",
+    "translation": "飞云市特产的冰淇淋。\n能治愈１只宝可梦的\n所有异常状态。",
+    "context": "2"
+  },
+  {
+    "index": 592,
+    "key": "ORAS_Demo_Game_0118_0592",
+    "original": "きゅうしょりつが　あがる。\nつかうたびに　こうかが　アップする。\nひっこめると　もとに　もどる。",
+    "translation": "击中要害的几率会提高。\n每次使用效果都会提升。\n离场后，效果便会消失。",
+    "context": "2"
+  },
+  {
+    "index": 593,
+    "key": "ORAS_Demo_Game_0118_0593",
+    "original": "せんとうちゅうの　ポケモンの\nすばやさを　それなりに　あげる。\nひっこめると　もとに　もどる。",
+    "translation": "能相对提高战斗中\n宝可梦的速度。\n离场后，效果便会消失。",
+    "context": "2"
+  },
+  {
+    "index": 594,
+    "key": "ORAS_Demo_Game_0118_0594",
+    "original": "せんとうちゅうの　ポケモンの\nとくこうを　それなりに　あげる。\nひっこめると　もとに　もどる。",
+    "translation": "能相对提高战斗中\n宝可梦的特攻。\n离场后，效果便会消失。",
+    "context": "2"
+  },
+  {
+    "index": 595,
+    "key": "ORAS_Demo_Game_0118_0595",
+    "original": "せんとうちゅうの　ポケモンの\nとくぼうを　それなりに　あげる。\nひっこめると　もとに　もどる。",
+    "translation": "能相对提高战斗中\n宝可梦的特防。\n离场后，效果便会消失。",
+    "context": "2"
+  },
+  {
+    "index": 596,
+    "key": "ORAS_Demo_Game_0118_0596",
+    "original": "せんとうちゅうの　ポケモンの\nぼうぎょを　それなりに　あげる。\nひっこめると　もとに　もどる。",
+    "translation": "能相对提高战斗中\n宝可梦的防御。\n离场后，效果便会消失。",
+    "context": "2"
+  },
+  {
+    "index": 597,
+    "key": "ORAS_Demo_Game_0118_0597",
+    "original": "せんとうちゅうの　ポケモンの\nこうげきを　それなりに　あげる。\nひっこめると　もとに　もどる。",
+    "translation": "能相对提高战斗中\n宝可梦的攻击。\n离场后，效果便会消失。",
+    "context": "2"
+  },
+  {
+    "index": 598,
+    "key": "ORAS_Demo_Game_0118_0598",
+    "original": "せんとうちゅうの　ポケモンの\nめいちゅうを　それなりに　あげる。\nひっこめると　もとに　もどる。",
+    "translation": "能相对提高战斗中\n宝可梦的命中。\n离场后，效果便会消失。",
+    "context": "2"
+  },
+  {
+    "index": 599,
+    "key": "ORAS_Demo_Game_0118_0599",
+    "original": "せんとうちゅうの　ポケモンの\nすばやさを　かなり　あげる。\nひっこめると　もとに　もどる。",
+    "translation": "能大量提高战斗中\n宝可梦的速度。\n离场后，效果便会消失。",
+    "context": "2"
+  },
+  {
+    "index": 600,
+    "key": "ORAS_Demo_Game_0118_0600",
+    "original": "せんとうちゅうの　ポケモンの\nとくこうを　かなり　あげる。\nひっこめると　もとに　もどる。",
+    "translation": "能大量提高战斗中\n宝可梦的特攻。\n离场后，效果便会消失。",
+    "context": "2"
+  },
+  {
+    "index": 601,
+    "key": "ORAS_Demo_Game_0118_0601",
+    "original": "せんとうちゅうの　ポケモンの\nとくぼうを　かなり　あげる。\nひっこめると　もとに　もどる。",
+    "translation": "能大量提高战斗中\n宝可梦的特防。\n离场后，效果便会消失。",
+    "context": "2"
+  },
+  {
+    "index": 602,
+    "key": "ORAS_Demo_Game_0118_0602",
+    "original": "せんとうちゅうの　ポケモンの\nぼうぎょを　かなり　あげる。\nひっこめると　もとに　もどる。",
+    "translation": "能大量提高战斗中\n宝可梦的防御。\n离场后，效果便会消失。",
+    "context": "2"
+  },
+  {
+    "index": 603,
+    "key": "ORAS_Demo_Game_0118_0603",
+    "original": "せんとうちゅうの　ポケモンの\nこうげきを　かなり　あげる。\nひっこめると　もとに　もどる。",
+    "translation": "能大量提高战斗中\n宝可梦的攻击。\n离场后，效果便会消失。",
+    "context": "2"
+  },
+  {
+    "index": 604,
+    "key": "ORAS_Demo_Game_0118_0604",
+    "original": "せんとうちゅうの　ポケモンの\nめいちゅうを　かなり　あげる。\nひっこめると　もとに　もどる。",
+    "translation": "能大量提高战斗中\n宝可梦的命中。\n离场后，效果便会消失。",
+    "context": "2"
+  },
+  {
+    "index": 605,
+    "key": "ORAS_Demo_Game_0118_0605",
+    "original": "せんとうちゅうの　ポケモンの\nすばやさを　ものすごく　あげる。\nひっこめると　もとに　もどる。",
+    "translation": "能极大提高战斗中\n宝可梦的速度。\n离场后，效果便会消失。",
+    "context": "2"
+  },
+  {
+    "index": 606,
+    "key": "ORAS_Demo_Game_0118_0606",
+    "original": "せんとうちゅうの　ポケモンの\nとくこうを　ものすごく　あげる。\nひっこめると　もとに　もどる。",
+    "translation": "能极大提高战斗中\n宝可梦的特攻。\n离场后，效果便会消失。",
+    "context": "2"
+  },
+  {
+    "index": 607,
+    "key": "ORAS_Demo_Game_0118_0607",
+    "original": "せんとうちゅうの　ポケモンの\nとくぼうを　ものすごく　あげる。\nひっこめると　もとに　もどる。",
+    "translation": "能极大提高战斗中\n宝可梦的特防。\n离场后，效果便会消失。",
+    "context": "2"
+  },
+  {
+    "index": 608,
+    "key": "ORAS_Demo_Game_0118_0608",
+    "original": "せんとうちゅうの　ポケモンの\nぼうぎょを　ものすごく　あげる。\nひっこめると　もとに　もどる。",
+    "translation": "能极大提高战斗中\n宝可梦的防御。\n离场后，效果便会消失。",
+    "context": "2"
+  },
+  {
+    "index": 609,
+    "key": "ORAS_Demo_Game_0118_0609",
+    "original": "せんとうちゅうの　ポケモンの\nこうげきを　ものすごく　あげる。\nひっこめると　もとに　もどる。",
+    "translation": "能极大提高战斗中\n宝可梦的攻击。\n离场后，效果便会消失。",
+    "context": "2"
+  },
+  {
+    "index": 610,
+    "key": "ORAS_Demo_Game_0118_0610",
+    "original": "せんとうちゅうの　ポケモンの\nめいちゅうを　ものすごく　あげる。\nひっこめると　もとに　もどる。",
+    "translation": "能极大提高战斗中\n宝可梦的命中。\n离场后，效果便会消失。",
+    "context": "2"
+  },
+  {
+    "index": 611,
+    "key": "ORAS_Demo_Game_0118_0611",
+    "original": "つかうと　みかたの　ポケモンの\nとくせいを　はつどう　させる。\n",
+    "translation": "使用后，能令我方\n宝可梦的特性启动。",
+    "context": "2"
+  },
+  {
+    "index": 612,
+    "key": "ORAS_Demo_Game_0118_0612",
+    "original": "つかうと　みかたの　ポケモンが\nもっている　どうぐを　なくす。\n",
+    "translation": "使用后，能立刻丢弃\n我方宝可梦携带的道具。",
+    "context": "2"
+  },
+  {
+    "index": 613,
+    "key": "ORAS_Demo_Game_0118_0613",
+    "original": "つかうと　みかたの　ポケモンが\nもっている　どうぐを　すぐつかう。\n",
+    "translation": "使用后，能立刻使用\n我方宝可梦携带的道具。",
+    "context": "2"
+  },
+  {
+    "index": 614,
+    "key": "ORAS_Demo_Game_0118_0614",
+    "original": "つかうと　みかたの　ポケモンの\nのうりょく　へんかが　もとにもどる。\n",
+    "translation": "使用后，我方宝可梦的\n能力变化将消失。",
+    "context": "2"
+  },
+  {
+    "index": 615,
+    "key": "ORAS_Demo_Game_0118_0615",
+    "original": "きゅうしょりつが　おおきく　あがる。\nつかうたびに　こうかが　アップする。\nひっこめると　もとに　もどる。",
+    "translation": "击中要害的几率会大幅提高。\n每次使用效果都会提升。\n离场后，效果便会消失。",
+    "context": "2"
+  },
+  {
+    "index": 616,
+    "key": "ORAS_Demo_Game_0118_0616",
+    "original": "レシラムの　にくたいが　ほろび\nへんかした　すがた。えいゆうの\nとうじょうを　まっていると　される。",
+    "translation": "莱希拉姆的肉体\n毁灭后变成的样子。\n据说它在等待着英雄的到来。",
+    "context": "2"
+  },
+  {
+    "index": 617,
+    "key": "ORAS_Demo_Game_0118_0617",
+    "original": "ゼクロムの　にくたいが　ほろび\nへんかした　すがた。えいゆうの\nとうじょうを　まっていると　される。",
+    "translation": "捷克罗姆的肉体\n毁灭后变成的样子。\n据说它在等待着英雄的到来。",
+    "context": "2"
+  },
+  {
+    "index": 618,
+    "key": "ORAS_Demo_Game_0118_0618",
+    "original": "でんきを　まとって\nあいてに　ぶつかって　こうげきする。\nじぶんも　ダメージを　うける。",
+    "translation": "让电流覆盖全身，\n撞向对手进行攻击。\n自己也会受到少许伤害。",
+    "context": "2"
+  },
+  {
+    "index": 619,
+    "key": "ORAS_Demo_Game_0118_0619",
+    "original": "つかう　ばしょで　ついかこうか　が\nへんかする　こうげき。ひみつきちを\nつくる　ことも　できる。",
+    "translation": "根据使用场所不同，\n该招式的追加效果也会有所变化。\n可以用来建造秘密基地。",
+    "context": "2"
+  },
+  {
+    "index": 620,
+    "key": "ORAS_Demo_Game_0118_0620",
+    "original": "まくしたてる　ように　どなりつけて\nあいての　とくこうを　さげる。\n",
+    "translation": "没完没了地大声斥责，\n从而降低对手的特攻。",
+    "context": "2"
+  },
+  {
+    "index": 621,
+    "key": "ORAS_Demo_Game_0118_0621",
+    "original": "さいだい　４にんで　つうわができる\nテレビカメラきのうつきの\nさいしんがた　トランシーバー。",
+    "translation": "带摄像头功能，\n最多能让４人进行通话的\n最新型对讲机。",
+    "context": "2"
+  },
+  {
+    "index": 622,
+    "key": "ORAS_Demo_Game_0118_0622",
+    "original": "まぼろしの　いし。\n\n",
+    "translation": "奇幻之石。",
+    "context": "2"
+  },
+  {
+    "index": 623,
+    "key": "ORAS_Demo_Game_0118_0623",
+    "original": "キャモメが　はいたつ　している\nたいせつな　てがみ。\n",
+    "translation": "长翅鸥投递的\n重要信件。",
+    "context": "2"
+  },
+  {
+    "index": 624,
+    "key": "ORAS_Demo_Game_0118_0624",
+    "original": "キャモメが　はいたつ　している\nたいせつな　てがみ。\n",
+    "translation": "长翅鸥投递的\n重要信件。",
+    "context": "2"
+  },
+  {
+    "index": 625,
+    "key": "ORAS_Demo_Game_0118_0625",
+    "original": "キャモメが　はいたつ　している\nたいせつな　てがみ。\n",
+    "translation": "长翅鸥投递的\n重要信件。",
+    "context": "2"
+  },
+  {
+    "index": 626,
+    "key": "ORAS_Demo_Game_0118_0626",
+    "original": "さいだい　４にんで　つうわができる\nテレビカメラきのうつきの\nさいしんがた　トランシーバー。",
+    "translation": "带摄像头功能，\n最多能让４人进行通话的\n最新型对讲机。",
+    "context": "2"
+  },
+  {
+    "index": 627,
+    "key": "ORAS_Demo_Game_0118_0627",
+    "original": "かくとくした　メダルを　しゅうのうし\nメダルについての　じょうほうを\nきろくする　はこがたの　きかい。",
+    "translation": "可以放入获得的奖牌，\n并记录奖牌信息的箱形机器。",
+    "context": "2"
+  },
+  {
+    "index": 628,
+    "key": "ORAS_Demo_Game_0118_0628",
+    "original": "もとは　ひとつだったと　いわれる\nキュレムと　あるポケモンを\nがったいさせる　いっついの　くさび。",
+    "translation": "据说是能让原本为一体的\n酋雷姆和某宝可梦\n合体的一对楔子。",
+    "context": "2"
+  },
+  {
+    "index": 629,
+    "key": "ORAS_Demo_Game_0118_0629",
+    "original": "がったいした　キュレムと\nあるポケモンを　もとどおりに\nぶんりさせる　いっついの　くさび。",
+    "translation": "能让合体后的\n酋雷姆和某宝可梦\n分离成原状的一对楔子。",
+    "context": "2"
+  },
+  {
+    "index": 630,
+    "key": "ORAS_Demo_Game_0118_0630",
+    "original": "わずかな　ひとしか　しらない\nしぜんほごくに　はいるために\nひつような　ライセンスカード。",
+    "translation": "只有极少数人才知道的，\n进入自然保护区所需的授权卡。",
+    "context": "2"
+  },
+  {
+    "index": 631,
+    "key": "ORAS_Demo_Game_0118_0631",
+    "original": "もっていると　そだてやさんで\nタマゴが　みつかりやすくなる\nふしぎで　とてもまるい　おまもり。",
+    "translation": "拥有它之后，在培育屋里\n会更容易找到蛋的\n神奇浑圆护符。",
+    "context": "2"
+  },
+  {
+    "index": 632,
+    "key": "ORAS_Demo_Game_0118_0632",
+    "original": "もっていると　ひかる　ポケモンと\nであいやすくなる　といわれる\nふしぎで　ひかりかがやく　おまもり。",
+    "translation": "拥有它之后，据说会\n更容易遇见发光宝可梦的\n神奇闪光护符。",
+    "context": "2"
+  },
+  {
+    "index": 633,
+    "key": "ORAS_Demo_Game_0118_0633",
+    "original": "プラズマフリゲートの　せんないで\nパスワードを　にゅうりょくするときに\nひつようとなる　カードキー。",
+    "translation": "在等离子驱逐舰的\n船内输入密码时，\n需要用到的钥匙卡。",
+    "context": "2"
+  },
+  {
+    "index": 634,
+    "key": "ORAS_Demo_Game_0118_0634",
+    "original": "シッポウシティにある　カフェソーコの\nじょうれんが　おとした　ハンカチ。\nほのかに　ポケモンの　かおりがする。",
+    "translation": "七宝市仓库咖啡馆的\n熟客遗失的手帕。\n隐约有着宝可梦的香气。",
+    "context": "2"
+  },
+  {
+    "index": 635,
+    "key": "ORAS_Demo_Game_0118_0635",
+    "original": "ポケモンの　のうりょくを　むりやり\nめざめさせる　とくしゅな　そうち。\nだが　しさくひんのため　ふかんぜん。",
+    "translation": "能强行让宝可梦的能力\n觉醒的特殊装置。\n但由于是试制品，功能尚未完善。",
+    "context": "2"
+  },
+  {
+    "index": 636,
+    "key": "ORAS_Demo_Game_0118_0636",
+    "original": "ライモンシティの　ゆうえんちで\nひろった　ライブキャスター。\nおとしぬしは　おとこのこ　らしい。",
+    "translation": "在雷文市的游乐园里\n捡到的即时通讯器。\n失主好像是个男孩子。",
+    "context": "2"
+  },
+  {
+    "index": 637,
+    "key": "ORAS_Demo_Game_0118_0637",
+    "original": "ライモンシティの　ゆうえんちで\nひろった　ライブキャスター。\nおとしぬしは　おんなのこ　らしい。",
+    "translation": "在雷文市的游乐园里\n捡到的即时通讯器。\n失主好像是个女孩子。",
+    "context": "2"
+  },
+  {
+    "index": 638,
+    "key": "ORAS_Demo_Game_0118_0638",
+    "original": "しんじつを　うつしだすことで\nポケモンを　ほんらいの　すがたに\nかえてしまう　ふしぎな　かがみ。",
+    "translation": "能够通过照出真实，\n让宝可梦变回原来\n样子的神奇镜子。",
+    "context": "2"
+  },
+  {
+    "index": 639,
+    "key": "ORAS_Demo_Game_0118_0639",
+    "original": "じゃくてんを　つかれたとき\nこうげきと　とくこうが\nそれぞれ　ぐーんと　あがる。",
+    "translation": "被针对弱点时，\n攻击和特攻就会大幅提高。",
+    "context": "2"
+  },
+  {
+    "index": 640,
+    "key": "ORAS_Demo_Game_0118_0640",
+    "original": "こうげきてきに　なる　チョッキ。\nもたせると　とくぼうが　あがるが\nへんかわざを　だせなくなる。",
+    "translation": "会变得富有攻击性的背心。\n虽然携带后特防会提高，\n但会无法使出变化招式。",
+    "context": "2"
+  },
+  {
+    "index": 641,
+    "key": "ORAS_Demo_Game_0118_0641",
+    "original": "じゅしんした　ホログラムの\nえいぞうデータを　いつでも\nみることが　できる　そうち。",
+    "translation": "可以随时查看接收到的\n全息影像数据的装置。",
+    "context": "2"
+  },
+  {
+    "index": 642,
+    "key": "ORAS_Demo_Game_0118_0642",
+    "original": "プラターヌはかせから\nママあてに　かかれた　てがみ。\nほんのり　いい　かおりがする。",
+    "translation": "布拉塔诺博士写给妈妈的信。\n上面带有微微的香气。",
+    "context": "2"
+  },
+  {
+    "index": 643,
+    "key": "ORAS_Demo_Game_0118_0643",
+    "original": "クツぞこに　ローラーが　ついている。\nじめんを　かっそう　したり\nトリックプレイを　きめたりできる。",
+    "translation": "鞋底下装着滑轮。\n能在地面上滑行，\n或漂亮地表演特技。",
+    "context": "2"
+  },
+  {
+    "index": 644,
+    "key": "ORAS_Demo_Game_0118_0644",
+    "original": "フェアリーの　タイプの　せきばん。\nもたせると　フェアリータイプの\nわざの　いりょくが　つよまる。",
+    "translation": "妖精属性的石板。\n携带后，妖精属性的\n招式威力就会增强。",
+    "context": "2"
+  },
+  {
+    "index": 645,
+    "key": "ORAS_Demo_Game_0118_0645",
+    "original": "２しゅるいの　とくせいを　もつ\nポケモンに　つかうと　いまとはちがう\nとくせいに　かえられる　カプセル。",
+    "translation": "如果用于有着２种特性的宝可梦，\n就能令其现有特性变为另一种的胶囊。",
+    "context": "2"
+  },
+  {
+    "index": 646,
+    "key": "ORAS_Demo_Game_0118_0646",
+    "original": "ふんわり　ふわふわに　あわだてた\nほんのり　あまい　クリーム。\nある　ポケモンが　このんでいる。",
+    "translation": "松松软软起着泡的，\n稍微有点甜的奶油。\n某种宝可梦很喜欢它。",
+    "context": "2"
+  },
+  {
+    "index": 647,
+    "key": "ORAS_Demo_Game_0118_0647",
+    "original": "ちょっと　きつめの　かおりをだす\nこうりょうを　つめた　ふくろ。\nある　ポケモンが　このんでいる。",
+    "translation": "装着散发微浓香气的\n香料的袋子。\n某种宝可梦很喜欢它。",
+    "context": "2"
+  },
+  {
+    "index": 648,
+    "key": "ORAS_Demo_Game_0118_0648",
+    "original": "つかいすての　ひかりごけ。\nもたせて　みずの　わざを　うけると\nとくぼうが　あがる。",
+    "translation": "一次性使用的光苔。\n携带它的宝可梦如果受到水属性\n招式攻击，特防就会提高。",
+    "context": "2"
+  },
+  {
+    "index": 649,
+    "key": "ORAS_Demo_Game_0118_0649",
+    "original": "つかいすての　ゆきだま。\nもたせて　こおりの　わざを　うけると\nこうげきが　あがる。",
+    "translation": "一次性使用的雪球。\n携带它的宝可梦如果受到冰属性\n招式攻击，攻击就会提高。",
+    "context": "2"
+  },
+  {
+    "index": 650,
+    "key": "ORAS_Demo_Game_0118_0650",
+    "original": "てんこうの　ダメージだけでなく\nこなを　だす　わざの\nこうかも　ふせげる　ゴーグル。",
+    "translation": "不单是天气造成的伤害，\n就连粉末类招式的效果\n也能防御的护目镜。",
+    "context": "2"
+  },
+  {
+    "index": 651,
+    "key": "ORAS_Demo_Game_0118_0651",
+    "original": "ねむっている　ポケモンも\nおもわず　めざめるほど　すばらしい\nねいろを　かなでる　ふえ。",
+    "translation": "能吹出让睡着的宝可梦\n都会情不自禁醒来的\n美妙音色的笛子。",
+    "context": "2"
+  },
+  {
+    "index": 652,
+    "key": "ORAS_Demo_Game_0118_0652",
+    "original": "きのみを　そだてるときの　ひりょう。\nしかし　ホウエンちほうの　つちには\nまるで　なじまないので　こうかが　ない。",
+    "translation": "培育树果时的肥料。\n但完全不适合丰缘地区的土壤，\n所以没什么效果。",
+    "context": "2"
+  },
+  {
+    "index": 653,
+    "key": "ORAS_Demo_Game_0118_0653",
+    "original": "きのみを　そだてるときの　ひりょう。\nしかし　ホウエンちほうの　つちには\nまるで　なじまないので　こうかが　ない。",
+    "translation": "培育树果时的肥料。\n但完全不适合丰缘地区的土壤，\n所以没什么效果。",
+    "context": "2"
+  },
+  {
+    "index": 654,
+    "key": "ORAS_Demo_Game_0118_0654",
+    "original": "きのみを　そだてるときの　ひりょう。\nしかし　ホウエンちほうの　つちには\nまるで　なじまないので　こうかが　ない。",
+    "translation": "培育树果时的肥料。\n但完全不适合丰缘地区的土壤，\n所以没什么效果。",
+    "context": "2"
+  },
+  {
+    "index": 655,
+    "key": "ORAS_Demo_Game_0118_0655",
+    "original": "きのみを　そだてるときの　ひりょう。\nしかし　ホウエンちほうの　つちには\nまるで　なじまないので　こうかが　ない。",
+    "translation": "培育树果时的肥料。\n但完全不适合丰缘地区的土壤，\n所以没什么效果。",
+    "context": "2"
+  },
+  {
+    "index": 656,
+    "key": "ORAS_Demo_Game_0118_0656",
+    "original": "ゲンガーに　もたせておくと\nたたかいのとき　メガシンカが　できる\nふしぎな　メガストーンの　いっしゅ。",
+    "translation": "让耿鬼携带后，\n在战斗时就能进行超级进化的\n一种神奇超级石。",
+    "context": "2"
+  },
+  {
+    "index": 657,
+    "key": "ORAS_Demo_Game_0118_0657",
+    "original": "サーナイトに　もたせておくと\nたたかいのとき　メガシンカが　できる\nふしぎな　メガストーンの　いっしゅ。",
+    "translation": "让沙奈朵携带后，\n在战斗时就能进行超级进化的\n一种神奇超级石。",
+    "context": "2"
+  },
+  {
+    "index": 658,
+    "key": "ORAS_Demo_Game_0118_0658",
+    "original": "デンリュウに　もたせておくと\nたたかいのとき　メガシンカが　できる\nふしぎな　メガストーンの　いっしゅ。",
+    "translation": "让电龙携带后，\n在战斗时就能进行超级进化的\n一种神奇超级石。",
+    "context": "2"
+  },
+  {
+    "index": 659,
+    "key": "ORAS_Demo_Game_0118_0659",
+    "original": "フシギバナに　もたせておくと\nたたかいのとき　メガシンカが　できる\nふしぎな　メガストーンの　いっしゅ。",
+    "translation": "让妙蛙花携带后，\n在战斗时就能进行超级进化的\n一种神奇超级石。",
+    "context": "2"
+  },
+  {
+    "index": 660,
+    "key": "ORAS_Demo_Game_0118_0660",
+    "original": "リザードンに　もたせておくと\nたたかいのとき　メガシンカが　できる\nふしぎな　メガストーンの　いっしゅ。",
+    "translation": "让喷火龙携带后，\n在战斗时就能进行超级进化的\n一种神奇超级石。",
+    "context": "2"
+  },
+  {
+    "index": 661,
+    "key": "ORAS_Demo_Game_0118_0661",
+    "original": "カメックスに　もたせておくと\nたたかいのとき　メガシンカが　できる\nふしぎな　メガストーンの　いっしゅ。",
+    "translation": "让水箭龟携带后，\n在战斗时就能进行超级进化的\n一种神奇超级石。",
+    "context": "2"
+  },
+  {
+    "index": 662,
+    "key": "ORAS_Demo_Game_0118_0662",
+    "original": "ミュウツーに　もたせておくと\nたたかいのとき　メガシンカが　できる\nふしぎな　メガストーンの　いっしゅ。",
+    "translation": "让超梦携带后，\n在战斗时就能进行超级进化的\n一种神奇超级石。",
+    "context": "2"
+  },
+  {
+    "index": 663,
+    "key": "ORAS_Demo_Game_0118_0663",
+    "original": "ミュウツーに　もたせておくと\nたたかいのとき　メガシンカが　できる\nふしぎな　メガストーンの　いっしゅ。",
+    "translation": "让超梦携带后，\n在战斗时就能进行超级进化的\n一种神奇超级石。",
+    "context": "2"
+  },
+  {
+    "index": 664,
+    "key": "ORAS_Demo_Game_0118_0664",
+    "original": "バシャーモに　もたせておくと\nたたかいのとき　メガシンカが　できる\nふしぎな　メガストーンの　いっしゅ。",
+    "translation": "让火焰鸡携带后，\n在战斗时就能进行超级进化的\n一种神奇超级石。",
+    "context": "2"
+  },
+  {
+    "index": 665,
+    "key": "ORAS_Demo_Game_0118_0665",
+    "original": "チャーレムに　もたせておくと\nたたかいのとき　メガシンカが　できる\nふしぎな　メガストーンの　いっしゅ。",
+    "translation": "让恰雷姆携带后，\n在战斗时就能进行超级进化的\n一种神奇超级石。",
+    "context": "2"
+  },
+  {
+    "index": 666,
+    "key": "ORAS_Demo_Game_0118_0666",
+    "original": "ヘルガーに　もたせておくと\nたたかいのとき　メガシンカが　できる\nふしぎな　メガストーンの　いっしゅ。",
+    "translation": "让黑鲁加携带后，\n在战斗时就能进行超级进化的\n一种神奇超级石。",
+    "context": "2"
+  },
+  {
+    "index": 667,
+    "key": "ORAS_Demo_Game_0118_0667",
+    "original": "ボスゴドラに　もたせておくと\nたたかいのとき　メガシンカが　できる\nふしぎな　メガストーンの　いっしゅ。",
+    "translation": "让波士可多拉携带后，\n在战斗时就能进行超级进化的\n一种神奇超级石。",
+    "context": "2"
+  },
+  {
+    "index": 668,
+    "key": "ORAS_Demo_Game_0118_0668",
+    "original": "ジュペッタに　もたせておくと\nたたかいのとき　メガシンカが　できる\nふしぎな　メガストーンの　いっしゅ。",
+    "translation": "让诅咒娃娃携带后，\n在战斗时就能进行超级进化的\n一种神奇超级石。",
+    "context": "2"
+  },
+  {
+    "index": 669,
+    "key": "ORAS_Demo_Game_0118_0669",
+    "original": "バンギラスに　もたせておくと\nたたかいのとき　メガシンカが　できる\nふしぎな　メガストーンの　いっしゅ。",
+    "translation": "让班基拉斯携带后，\n在战斗时就能进行超级进化的\n一种神奇超级石。",
+    "context": "2"
+  },
+  {
+    "index": 670,
+    "key": "ORAS_Demo_Game_0118_0670",
+    "original": "ハッサムに　もたせておくと\nたたかいのとき　メガシンカが　できる\nふしぎな　メガストーンの　いっしゅ。",
+    "translation": "让巨钳螳螂携带后，\n在战斗时就能进行超级进化的\n一种神奇超级石。",
+    "context": "2"
+  },
+  {
+    "index": 671,
+    "key": "ORAS_Demo_Game_0118_0671",
+    "original": "カイロスに　もたせておくと\nたたかいのとき　メガシンカが　できる\nふしぎな　メガストーンの　いっしゅ。",
+    "translation": "让凯罗斯携带后，\n在战斗时就能进行超级进化的\n一种神奇超级石。",
+    "context": "2"
+  },
+  {
+    "index": 672,
+    "key": "ORAS_Demo_Game_0118_0672",
+    "original": "プテラに　もたせておくと\nたたかいのとき　メガシンカが　できる\nふしぎな　メガストーンの　いっしゅ。",
+    "translation": "让化石翼龙携带后，\n在战斗时就能进行超级进化的\n一种神奇超级石。",
+    "context": "2"
+  },
+  {
+    "index": 673,
+    "key": "ORAS_Demo_Game_0118_0673",
+    "original": "ルカリオに　もたせておくと\nたたかいのとき　メガシンカが　できる\nふしぎな　メガストーンの　いっしゅ。",
+    "translation": "让路卡利欧携带后，\n在战斗时就能进行超级进化的\n一种神奇超级石。",
+    "context": "2"
+  },
+  {
+    "index": 674,
+    "key": "ORAS_Demo_Game_0118_0674",
+    "original": "ユキノオーに　もたせておくと\nたたかいのとき　メガシンカが　できる\nふしぎな　メガストーンの　いっしゅ。",
+    "translation": "让暴雪王携带后，\n在战斗时就能进行超级进化的\n一种神奇超级石。",
+    "context": "2"
+  },
+  {
+    "index": 675,
+    "key": "ORAS_Demo_Game_0118_0675",
+    "original": "ガルーラに　もたせておくと\nたたかいのとき　メガシンカが　できる\nふしぎな　メガストーンの　いっしゅ。",
+    "translation": "让袋兽携带后，\n在战斗时就能进行超级进化的\n一种神奇超级石。",
+    "context": "2"
+  },
+  {
+    "index": 676,
+    "key": "ORAS_Demo_Game_0118_0676",
+    "original": "ギャラドスに　もたせておくと\nたたかいのとき　メガシンカが　できる\nふしぎな　メガストーンの　いっしゅ。",
+    "translation": "让暴鲤龙携带后，\n在战斗时就能进行超级进化的\n一种神奇超级石。",
+    "context": "2"
+  },
+  {
+    "index": 677,
+    "key": "ORAS_Demo_Game_0118_0677",
+    "original": "アブソルに　もたせておくと\nたたかいのとき　メガシンカが　できる\nふしぎな　メガストーンの　いっしゅ。",
+    "translation": "让阿勃梭鲁携带后，\n在战斗时就能进行超级进化的\n一种神奇超级石。",
+    "context": "2"
+  },
+  {
+    "index": 678,
+    "key": "ORAS_Demo_Game_0118_0678",
+    "original": "リザードンに　もたせておくと\nたたかいのとき　メガシンカが　できる\nふしぎな　メガストーンの　いっしゅ。",
+    "translation": "让喷火龙携带后，\n在战斗时就能进行超级进化的\n一种神奇超级石。",
+    "context": "2"
+  },
+  {
+    "index": 679,
+    "key": "ORAS_Demo_Game_0118_0679",
+    "original": "フーディンに　もたせておくと\nたたかいのとき　メガシンカが　できる\nふしぎな　メガストーンの　いっしゅ。",
+    "translation": "让胡地携带后，\n在战斗时就能进行超级进化的\n一种神奇超级石。",
+    "context": "2"
+  },
+  {
+    "index": 680,
+    "key": "ORAS_Demo_Game_0118_0680",
+    "original": "ヘラクロスに　もたせておくと\nたたかいのとき　メガシンカが　できる\nふしぎな　メガストーンの　いっしゅ。",
+    "translation": "让赫拉克罗斯携带后，\n在战斗时就能进行超级进化的\n一种神奇超级石。",
+    "context": "2"
+  },
+  {
+    "index": 681,
+    "key": "ORAS_Demo_Game_0118_0681",
+    "original": "クチートに　もたせておくと\nたたかいのとき　メガシンカが　できる\nふしぎな　メガストーンの　いっしゅ。",
+    "translation": "让大嘴娃携带后，\n在战斗时就能进行超级进化的\n一种神奇超级石。",
+    "context": "2"
+  },
+  {
+    "index": 682,
+    "key": "ORAS_Demo_Game_0118_0682",
+    "original": "ライボルトに　もたせておくと\nたたかいのとき　メガシンカが　できる\nふしぎな　メガストーンの　いっしゅ。",
+    "translation": "让雷电兽携带后，\n在战斗时就能进行超级进化的\n一种神奇超级石。",
+    "context": "2"
+  },
+  {
+    "index": 683,
+    "key": "ORAS_Demo_Game_0118_0683",
+    "original": "ガブリアスに　もたせておくと\nたたかいのとき　メガシンカが　できる\nふしぎな　メガストーンの　いっしゅ。",
+    "translation": "让烈咬陆鲨携带后，\n在战斗时就能进行超级进化的\n一种神奇超级石。",
+    "context": "2"
+  },
+  {
+    "index": 684,
+    "key": "ORAS_Demo_Game_0118_0684",
+    "original": "ラティアスに　もたせておくと\nたたかいのとき　メガシンカが　できる\nふしぎな　メガストーンの　いっしゅ。",
+    "translation": "让拉帝亚斯携带后，\n在战斗时就能进行超级进化的\n一种神奇超级石。",
+    "context": "2"
+  },
+  {
+    "index": 685,
+    "key": "ORAS_Demo_Game_0118_0685",
+    "original": "ラティオスに　もたせておくと\nたたかいのとき　メガシンカが　できる\nふしぎな　メガストーンの　いっしゅ。",
+    "translation": "让拉帝欧斯携带后，\n在战斗时就能进行超级进化的\n一种神奇超级石。",
+    "context": "2"
+  },
+  {
+    "index": 686,
+    "key": "ORAS_Demo_Game_0118_0686",
+    "original": "ポケモンに　もたせると\nこうかばつぐんの　フェアリー　わざを\nうけたとき　いりょくが　よわまる。",
+    "translation": "让宝可梦携带后，\n在受到效果绝佳的妖精属性招式\n攻击时，能令其威力减弱。",
+    "context": "2"
+  },
+  {
+    "index": 687,
+    "key": "ORAS_Demo_Game_0118_0687",
+    "original": "ポケモンに　もたせると\nぶつりわざを　うけたとき\nじぶんの　ぼうぎょが　あがる。",
+    "translation": "让宝可梦携带后，\n在受到物理招式攻击时，\n自己的防御就会提高。",
+    "context": "2"
+  },
+  {
+    "index": 688,
+    "key": "ORAS_Demo_Game_0118_0688",
+    "original": "ポケモンに　もたせると\nとくしゅわざを　うけたとき\nじぶんの　とくぼうが　あがる。",
+    "translation": "让宝可梦携带后，\n在受到特殊招式攻击时，\n自己的特防就会提高。",
+    "context": "2"
+  },
+  {
+    "index": 689,
+    "key": "ORAS_Demo_Game_0118_0689",
+    "original": "みずを　かける　どうぐ。\nふかふかのつちに　うめた\nきのみを　すくすく　そだてる。",
+    "translation": "浇水的道具。\n能让埋在松软土壤里的\n树果快快长大。",
+    "context": "2"
+  },
+  {
+    "index": 690,
+    "key": "ORAS_Demo_Game_0118_0690",
+    "original": "しぜんの　ちからで　こうげきする。\nつかう　ばしょで\nでてくる　わざが　へんかする。",
+    "translation": "用自然之力进行攻击。\n根据所使用场所的不同，\n使出的招式也会有所变化。",
+    "context": "2"
+  },
+  {
+    "index": 691,
+    "key": "ORAS_Demo_Game_0118_0691",
+    "original": "からだから　あくいに\nみちた　おそろしい　オーラを　はっする。\nあいてを　ひるませる　ことが　ある。",
+    "translation": "从体内发出\n充满恶意的恐怖气场。\n有时会使对手畏缩。",
+    "context": "2"
+  },
+  {
+    "index": 692,
+    "key": "ORAS_Demo_Game_0118_0692",
+    "original": "くりかえし　うつことで\nだんだん　こぶしが　かたくなる。\nあいてに　あてると　こうげきが　あがる。",
+    "translation": "通过反复击打对手，\n使自己的拳头慢慢变硬。\n打中对手攻击就会提高。",
+    "context": "2"
+  },
+  {
+    "index": 693,
+    "key": "ORAS_Demo_Game_0118_0693",
+    "original": "きょうりょくな　ひかりを　はなち\nあいてに　ダメージを　あたえる。\n",
+    "translation": "向对手发出强光，\n并给予伤害。",
+    "context": "2"
+  },
+  {
+    "index": 694,
+    "key": "ORAS_Demo_Game_0118_0694",
+    "original": "ないしょばなしを　することで　あいての\nしゅうちゅうりょくを　うしなわせ\nあいての　とくこうを　さげる。",
+    "translation": "和对手进行密语，\n使其失去集中力，\n从而降低对手的特攻。",
+    "context": "2"
+  },
+  {
+    "index": 695,
+    "key": "ORAS_Demo_Game_0118_0695",
+    "original": "１３ばんどうろに　ある\nはつでんしょに　はいるための\nみぶんしょうとなる　パス。",
+    "translation": "该通行证可用作进入\n１３号道路上的发电厂时\n所需的身份证明。",
+    "context": "2"
+  },
+  {
+    "index": 696,
+    "key": "ORAS_Demo_Game_0118_0696",
+    "original": "メガストーンを　もったまま　たたかう\nポケモンを　メガシンカさせる\nみちのパワーを　ひめた　リング。",
+    "translation": "蕴藏着未知力量的圆环。\n能让携带着超级石战斗的\n宝可梦进行超级进化。",
+    "context": "2"
+  },
+  {
+    "index": 697,
+    "key": "ORAS_Demo_Game_0118_0697",
+    "original": "みる　ひとに　よっては\nきちょう　かもしれない\nかなり　かわった　いし。",
+    "translation": "在有些人看来\n可能会觉得它十分贵重。\n非常与众不同的石头。",
+    "context": "2"
+  },
+  {
+    "index": 698,
+    "key": "ORAS_Demo_Game_0118_0698",
+    "original": "みる　ひとに　よっては\nきちょう　かもしれない\nでも　ふつうの　いし。",
+    "translation": "在有些人看来\n可能会觉得它十分贵重。\n但其实是块普通的石头。",
+    "context": "2"
+  },
+  {
+    "index": 699,
+    "key": "ORAS_Demo_Game_0118_0699",
+    "original": "ブティックで　アイテムを　かうとき\nいつもより　やすくなる　チケット。\n",
+    "translation": "在时装店买道具时，\n能以比平时更低的\n价格购买的券。",
+    "context": "2"
+  },
+  {
+    "index": 700,
+    "key": "ORAS_Demo_Game_0118_0700",
+    "original": "フラダリラボに　ある\nエレベータを　うごかす　カードキー。\nフレアだんの マークいり。",
+    "translation": "可以启动弗拉达利\n研究所里电梯的钥匙卡。\n上面有着闪焰队的标志。",
+    "context": "2"
+  },
+  {
+    "index": 701,
+    "key": "ORAS_Demo_Game_0118_0701",
+    "original": "ミアレシティと　キナンシティを\nむすぶ　ちょうこうそくてつどうに\nいつでも　のれる　チケット。",
+    "translation": "可以随时乘坐连接着\n密阿雷市和奇楠市的\n超高速列车的车票。",
+    "context": "2"
+  },
+  {
+    "index": 702,
+    "key": "ORAS_Demo_Game_0118_0702",
+    "original": "カロスちほうで　すばらしい\nかつやくを　した　じんぶつに\nおくられる　きちょうな　シンボル。",
+    "translation": "颁发给为卡洛斯地区\n作出杰出贡献的人的宝贵勋章。",
+    "context": "2"
+  },
+  {
+    "index": 703,
+    "key": "ORAS_Demo_Game_0118_0703",
+    "original": "トレーナーが　たびを　するときの\nポイントが　まとめられている\nともだち　てづくりの　ガイドブック。",
+    "translation": "朋友亲手制作的指南手册。\n里面汇总了训练家在旅行时\n所需注意的各种事项。",
+    "context": "2"
+  },
+  {
+    "index": 704,
+    "key": "ORAS_Demo_Game_0118_0704",
+    "original": "カロスちほうから　とおく　はなれた\nばしょで　まもりがみ　とされる\nポケモンを　かたどった　おきもの。",
+    "translation": "在一个离卡洛斯很远的地区，据说是\n模仿古时候被称为守护神的\n神奇宝可梦而制作的摆设。",
+    "context": "2"
+  },
+  {
+    "index": 705,
+    "key": "ORAS_Demo_Game_0118_0705",
+    "original": "コンタクトレンズを　しまっておける\nちょっと　おしゃれな　ケース。\n",
+    "translation": "可以存放隐形眼镜的，\n有点漂亮的盒子。",
+    "context": "2"
+  },
+  {
+    "index": 706,
+    "key": "ORAS_Demo_Game_0118_0706",
+    "original": "どんな　ファッションアイテムでも\nつめこんでおける　しゅうのうりょく\nばつぐんの　かるい　トランク。",
+    "translation": "能塞入任意时尚物品，\n收纳能力极佳的轻箱子。",
+    "context": "2"
+  },
+  {
+    "index": 707,
+    "key": "ORAS_Demo_Game_0118_0707",
+    "original": "どんな　ファッションアイテムでも\nつめこんでおける　しゅうのうりょく\nばつぐんの　かるい　トランク。",
+    "translation": "能塞入任意时尚物品，\n收纳能力极佳的轻箱子。",
+    "context": "2"
+  },
+  {
+    "index": 708,
+    "key": "ORAS_Demo_Game_0118_0708",
+    "original": "ミアレシティで　にんきの　おかし。\nポケモン　１ひきの　じょうたいの\nいじょうを　すべて　かいふくする。",
+    "translation": "在密阿雷市很受欢迎的点心。\n能治愈１只宝可梦的\n所有异常状态。",
+    "context": "2"
+  },
+  {
+    "index": 709,
+    "key": "ORAS_Demo_Game_0118_0709",
+    "original": "シャラシティ　めいぶつの　サブレ。\nポケモン　１ひきの　じょうたいの\nいじょうを　すべて　かいふくする。",
+    "translation": "娑罗市特产的沙布蕾。\n能治愈１只宝可梦的\n所有异常状态。",
+    "context": "2"
+  },
+  {
+    "index": 710,
+    "key": "ORAS_Demo_Game_0118_0710",
+    "original": "おおむかし　ちじょうで　くらした\nこだい　ポケモンの　カセキ。\nおおきな　アゴの　いちぶ　らしい。",
+    "translation": "很久以前生活在地上的\n古代宝可梦的化石。\n好像是很大的颚的一部分。",
+    "context": "2"
+  },
+  {
+    "index": 711,
+    "key": "ORAS_Demo_Game_0118_0711",
+    "original": "おおむかし　ちじょうで　くらした\nこだい　ポケモンの　カセキ。\nくびの　ヒレの　いちぶ　らしい。",
+    "translation": "很久以前生活在地上的\n古代宝可梦的化石。\n好像是头鳍的一部分。",
+    "context": "2"
+  },
+  {
+    "index": 712,
+    "key": "ORAS_Demo_Game_0118_0712",
+    "original": "きらきら　かがやく\nとりょうが　ふきつけられた\nハンサム　てづくりの　チケット。",
+    "translation": "喷有闪闪发光的涂料，\n帅哥亲手制作的券。",
+    "context": "2"
+  },
+  {
+    "index": 713,
+    "key": "ORAS_Demo_Game_0118_0713",
+    "original": "ランニングシューズ　よりも\nはやく　はしることが　できる\nおりたたみしきの　じてんしゃ。",
+    "translation": "能比跑步鞋跑得还快的\n折叠式自行车。",
+    "context": "2"
+  },
+  {
+    "index": 714,
+    "key": "ORAS_Demo_Game_0118_0714",
+    "original": "じゅしんした　ホログラムの\nえいぞうデータを　いつでも\nみることが　できる　そうち。",
+    "translation": "可以随时查看接收到的\n全息影像数据的装置。",
+    "context": "2"
+  },
+  {
+    "index": 715,
+    "key": "ORAS_Demo_Game_0118_0715",
+    "original": "フェアリーの　タイプの　ジュエル。\nもたせると　いちどだけ　フェアリーの\nわざの　いりょくが　つよまる。",
+    "translation": "妖精属性的宝石。\n携带后，妖精属性的\n招式威力会仅增强１次。",
+    "context": "2"
+  },
+  {
+    "index": 716,
+    "key": "ORAS_Demo_Game_0118_0716",
+    "original": "メガストーンを　もったまま　たたかう\nポケモンを　メガシンカさせる\nみちのパワーを　ひめた　チャーム。",
+    "translation": "蕴藏着未知力量的坠饰。\n能让携带着超级石战斗的\n宝可梦进行超级进化。",
+    "context": "2"
+  },
+  {
+    "index": 717,
+    "key": "ORAS_Demo_Game_0118_0717",
+    "original": "メガストーンを　もったまま　たたかう\nポケモンを　メガシンカさせる\nみちのパワーを　ひめた　グローブ。",
+    "translation": "蕴藏着未知力量的手套。\n能让携带着超级石战斗的\n宝可梦进行超级进化。",
+    "context": "2"
+  },
+  {
+    "index": 718,
+    "key": "ORAS_Demo_Game_0118_0718",
+    "trash": true
+  },
+  {
+    "index": 719,
+    "key": "ORAS_Demo_Game_0118_0719",
+    "trash": true
+  },
+  {
+    "index": 720,
+    "key": "ORAS_Demo_Game_0118_0720",
+    "trash": true
+  },
+  {
+    "index": 721,
+    "key": "ORAS_Demo_Game_0118_0721",
+    "trash": true
+  },
+  {
+    "index": 722,
+    "key": "ORAS_Demo_Game_0118_0722",
+    "trash": true
+  },
+  {
+    "index": 723,
+    "key": "ORAS_Demo_Game_0118_0723",
+    "trash": true
+  },
+  {
+    "index": 724,
+    "key": "ORAS_Demo_Game_0118_0724",
+    "trash": true
+  },
+  {
+    "index": 725,
+    "key": "ORAS_Demo_Game_0118_0725",
+    "trash": true
+  },
+  {
+    "index": 726,
+    "key": "ORAS_Demo_Game_0118_0726",
+    "trash": true
+  },
+  {
+    "index": 727,
+    "key": "ORAS_Demo_Game_0118_0727",
+    "trash": true
+  },
+  {
+    "index": 728,
+    "key": "ORAS_Demo_Game_0118_0728",
+    "trash": true
+  },
+  {
+    "index": 729,
+    "key": "ORAS_Demo_Game_0118_0729",
+    "trash": true
+  },
+  {
+    "index": 730,
+    "key": "ORAS_Demo_Game_0118_0730",
+    "trash": true
+  },
+  {
+    "index": 731,
+    "key": "ORAS_Demo_Game_0118_0731",
+    "trash": true
+  },
+  {
+    "index": 732,
+    "key": "ORAS_Demo_Game_0118_0732",
+    "trash": true
+  },
+  {
+    "index": 733,
+    "key": "ORAS_Demo_Game_0118_0733",
+    "trash": true
+  },
+  {
+    "index": 734,
+    "key": "ORAS_Demo_Game_0118_0734",
+    "trash": true
+  },
+  {
+    "index": 735,
+    "key": "ORAS_Demo_Game_0118_0735",
+    "trash": true
+  },
+  {
+    "index": 736,
+    "key": "ORAS_Demo_Game_0118_0736",
+    "trash": true
+  },
+  {
+    "index": 737,
+    "key": "ORAS_Demo_Game_0118_0737",
+    "trash": true
+  },
+  {
+    "index": 738,
+    "key": "ORAS_Demo_Game_0118_0738",
+    "trash": true
+  },
+  {
+    "index": 739,
+    "key": "ORAS_Demo_Game_0118_0739",
+    "trash": true
+  },
+  {
+    "index": 740,
+    "key": "ORAS_Demo_Game_0118_0740",
+    "trash": true
+  },
+  {
+    "index": 741,
+    "key": "ORAS_Demo_Game_0118_0741",
+    "trash": true
+  },
+  {
+    "index": 742,
+    "key": "ORAS_Demo_Game_0118_0742",
+    "trash": true
+  },
+  {
+    "index": 743,
+    "key": "ORAS_Demo_Game_0118_0743",
+    "trash": true
+  },
+  {
+    "index": 744,
+    "key": "ORAS_Demo_Game_0118_0744",
+    "original": "メガストーンを　もったまま　たたかう\nポケモンを　メガシンカさせる\nみちのパワーを　ひめた　バングル。",
+    "translation": "蕴藏着未知力量的手镯。\n能让携带着超级石战斗的\n宝可梦进行超级进化。",
+    "context": "2"
+  },
+  {
+    "index": 745,
+    "key": "ORAS_Demo_Game_0118_0745",
+    "trash": true
+  },
+  {
+    "index": 746,
+    "key": "ORAS_Demo_Game_0118_0746",
+    "trash": true
+  },
+  {
+    "index": 747,
+    "key": "ORAS_Demo_Game_0118_0747",
+    "trash": true
+  },
+  {
+    "index": 748,
+    "key": "ORAS_Demo_Game_0118_0748",
+    "original": "メガストーンを　もったまま　たたかう\nポケモンを　メガシンカさせる\nみちのパワーを　ひめた　ラペルピン。",
+    "translation": "蕴藏着未知力量的领针。\n能让携带着超级石战斗的\n宝可梦进行超级进化。",
+    "context": "2"
+  },
+  {
+    "index": 749,
+    "key": "ORAS_Demo_Game_0118_0749",
+    "trash": true
+  },
+  {
+    "index": 750,
+    "key": "ORAS_Demo_Game_0118_0750",
+    "trash": true
+  },
+  {
+    "index": 751,
+    "key": "ORAS_Demo_Game_0118_0751",
+    "trash": true
+  },
+  {
+    "index": 752,
+    "key": "ORAS_Demo_Game_0118_0752",
+    "original": "ラグラージに　もたせておくと\nたたかいのとき　メガシンカが　できる\nふしぎな　メガストーンの　いっしゅ。",
+    "translation": "让巨沼怪携带后，\n在战斗时就能进行超级进化的\n一种神奇超级石。",
+    "context": "2"
+  },
+  {
+    "index": 753,
+    "key": "ORAS_Demo_Game_0118_0753",
+    "original": "ジュカインに　もたせておくと\nたたかいのとき　メガシンカが　できる\nふしぎな　メガストーンの　いっしゅ。",
+    "translation": "让蜥蜴王携带后，\n在战斗时就能进行超级进化的\n一种神奇超级石。",
+    "context": "2"
+  },
+  {
+    "index": 754,
+    "key": "ORAS_Demo_Game_0118_0754",
+    "trash": true
+  },
+  {
+    "index": 755,
+    "key": "ORAS_Demo_Game_0118_0755",
+    "trash": true
+  },
+  {
+    "index": 756,
+    "key": "ORAS_Demo_Game_0118_0756",
+    "trash": true
+  },
+  {
+    "index": 757,
+    "key": "ORAS_Demo_Game_0118_0757",
+    "trash": true
+  },
+  {
+    "index": 758,
+    "key": "ORAS_Demo_Game_0118_0758",
+    "original": "メタグロスに　もたせておくと\nたたかいのとき　メガシンカが　できる\nふしぎな　メガストーンの　いっしゅ。",
+    "translation": "让巨金怪携带后，\n在战斗时就能进行超级进化的\n一种神奇超级石。",
+    "context": "2"
+  },
+  {
+    "index": 759,
+    "key": "ORAS_Demo_Game_0118_0759",
+    "trash": true
+  },
+  {
+    "index": 760,
+    "key": "ORAS_Demo_Game_0118_0760",
+    "trash": true
+  },
+  {
+    "index": 761,
+    "key": "ORAS_Demo_Game_0118_0761",
+    "original": "ハガネールに　もたせておくと\nたたかいのとき　メガシンカが　できる\nふしぎな　メガストーンの　いっしゅ。",
+    "translation": "让大钢蛇携带后，\n在战斗时就能进行超级进化的\n一种神奇超级石。",
+    "context": "2"
+  },
+  {
+    "index": 762,
+    "key": "ORAS_Demo_Game_0118_0762",
+    "trash": true
+  },
+  {
+    "index": 763,
+    "key": "ORAS_Demo_Game_0118_0763",
+    "original": "オニゴーリに　もたせておくと\nたたかいのとき　メガシンカが　できる\nふしぎな　メガストーンの　いっしゅ。",
+    "translation": "让冰鬼护携带后，\n在战斗时就能进行超级进化的\n一种神奇超级石。",
+    "context": "2"
+  },
+  {
+    "index": 764,
+    "key": "ORAS_Demo_Game_0118_0764",
+    "trash": true
+  },
+  {
+    "index": 765,
+    "key": "ORAS_Demo_Game_0118_0765",
+    "trash": true
+  },
+  {
+    "index": 766,
+    "key": "ORAS_Demo_Game_0118_0766",
+    "trash": true
+  },
+  {
+    "index": 767,
+    "key": "ORAS_Demo_Game_0118_0767",
+    "trash": true
+  },
+  {
+    "index": 768,
+    "key": "ORAS_Demo_Game_0118_0768",
+    "trash": true
+  },
+  {
+    "index": 769,
+    "key": "ORAS_Demo_Game_0118_0769",
+    "trash": true
+  },
+  {
+    "index": 770,
+    "key": "ORAS_Demo_Game_0118_0770",
+    "trash": true
+  },
+  {
+    "index": 771,
+    "key": "ORAS_Demo_Game_0118_0771",
+    "trash": true
+  },
+  {
+    "index": 772,
+    "key": "ORAS_Demo_Game_0118_0772",
+    "trash": true
+  },
+  {
+    "index": 773,
+    "key": "ORAS_Demo_Game_0118_0773",
+    "trash": true
+  },
+  {
+    "index": 774,
+    "key": "ORAS_Demo_Game_0118_0774",
+    "trash": true
+  },
+  {
+    "index": 775,
+    "key": "ORAS_Demo_Game_0118_0775",
+    "trash": true
+  }
+]

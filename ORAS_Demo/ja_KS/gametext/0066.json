@@ -1,0 +1,152 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Demo_Game_0066_0000",
+    "original": "バッジ",
+    "translation": "バッジ"
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Demo_Game_0066_0001",
+    "original": "こ",
+    "translation": "個"
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Demo_Game_0066_0002",
+    "original": "[VAR 0200(0000)]",
+    "translation": "[VAR 0200(0000)]",
+    "trash": true
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Demo_Game_0066_0003",
+    "original": "ずかん",
+    "translation": "図鑑"
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Demo_Game_0066_0004",
+    "original": "ひき",
+    "translation": "匹"
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Demo_Game_0066_0005",
+    "original": "[VAR 0202(0000)]",
+    "translation": "[VAR 0202(0000)]",
+    "trash": true
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Demo_Game_0066_0006",
+    "original": "プレイじかん",
+    "translation": "プレイ時間"
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Demo_Game_0066_0007",
+    "original": "[VAR 0202(0000)]",
+    "translation": "[VAR 0202(0000)]",
+    "trash": true
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Demo_Game_0066_0008",
+    "original": "[VAR 0201(0000)]",
+    "translation": "[VAR 0201(0000)]",
+    "trash": true
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Demo_Game_0066_0009",
+    "original": "ぜんかいのレポート",
+    "translation": "前回のレポート"
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Demo_Game_0066_0010",
+    "original": ":",
+    "translation": ":"
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Demo_Game_0066_0011",
+    "original": "[VAR 0203(0000,0000)]/[VAR 0201(0001)]/[VAR 0201(0002)]",
+    "translation": "[VAR 0203(0000,0000)]/[VAR 0201(0001)]/[VAR 0201(0002)]"
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Demo_Game_0066_0012",
+    "original": "[VAR 0201(0000)]",
+    "translation": "[VAR 0201(0000)]",
+    "trash": true
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Demo_Game_0066_0013",
+    "original": "[VAR 0201(0000)]",
+    "translation": "[VAR 0201(0000)]",
+    "trash": true
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Demo_Game_0066_0014",
+    "original": "[VAR 0105(0000)]",
+    "translation": "[VAR 0105(0000)]",
+    "trash": true
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Demo_Game_0066_0015",
+    "original": "ここまでの　かつやくを\nポケモンレポートに　かきこみますか？",
+    "translation": "ここまでの　活躍を\nポケモンレポートに　書き込みますか？"
+  },
+  {
+    "index": 16,
+    "key": "ORAS_Demo_Game_0066_0016",
+    "original": "ポケモンレポートを　かきこんでいます\nでんげんを　きらないでください",
+    "translation": "ポケモンレポートを　書き込んでいます\n電源を　切らないでください"
+  },
+  {
+    "index": 17,
+    "key": "ORAS_Demo_Game_0066_0017",
+    "original": "[VAR 0100(0000)]は\nレポートに　しっかり　かきのこした",
+    "translation": "[VAR 0100(0000)]は\nレポートに　しっかり　書き残した"
+  },
+  {
+    "index": 18,
+    "key": "ORAS_Demo_Game_0066_0018",
+    "original": "すでに　べつの　ポケモンレポートが\nかかれていますので\\r\nレポートが　かけません\\c\nくわしくは　とりあつかい\nせつめいしょを　ごらんください",
+    "translation": "すでに　別の　ポケモンレポートが\n書かれていますので\\r\nレポートが　書けません\\c\n詳しくは　取り扱い説明書を\nご覧ください"
+  },
+  {
+    "index": 19,
+    "key": "ORAS_Demo_Game_0066_0019",
+    "original": "レポートの　きろくに\nしっぱいしました",
+    "translation": "レポートの　記録に　失敗しました"
+  },
+  {
+    "index": 20,
+    "key": "ORAS_Demo_Game_0066_0020",
+    "original": "ゲームシンクちゅうです\nでんげんを　きらないでください",
+    "translation": "ゲームシンク中です\n電源を　切らないでください"
+  },
+  {
+    "index": 21,
+    "key": "ORAS_Demo_Game_0066_0021",
+    "original": "サーバーが　こみあっています……\nゲームシンクを　ちゅうし　します……",
+    "translation": "サーバーが　混みあっています……\nゲームシンクを　中止します……"
+  },
+  {
+    "index": 22,
+    "key": "ORAS_Demo_Game_0066_0022",
+    "trash": true
+  },
+  {
+    "index": 23,
+    "key": "ORAS_Demo_Game_0066_0023",
+    "original": "インターネットの　せつぞくに\nひつような　データを　うけとりました\\c\nここまでの　ぼうけんを\nレポートに　きろくしますか？",
+    "translation": "インターネットの　接続に\n必要な　データを　受け取りました\\c\nここまでの　冒険を\nレポートに　記録しますか？"
+  }
+]

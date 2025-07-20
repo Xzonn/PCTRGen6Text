@@ -1,0 +1,177 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Demo_Game_0039_0000",
+    "original": "あなたの　なまえは？",
+    "translation": "あなたの　名前は？"
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Demo_Game_0039_0001",
+    "original": "[VAR 0101(0000)]の　なまえは？",
+    "translation": "[VAR 0101(0000)]の　名前は？"
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Demo_Game_0039_0002",
+    "original": "ボックスの　なまえは？",
+    "translation": "ボックスの　名前は？"
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Demo_Game_0039_0003",
+    "original": "みんなへの　あいさつは？",
+    "translation": "みんなへの　あいさつは？"
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Demo_Game_0039_0004",
+    "original": "あなたの　ニックネームは？",
+    "translation": "あなたの　ニックネームは？"
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Demo_Game_0039_0005",
+    "original": "こうかんする　あいてへ　つたえたい\nひとこと　メッセージは？",
+    "translation": "交換する　相手へ　伝えたい\nひとこと　メッセージは？"
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Demo_Game_0039_0006",
+    "original": "さがしたい　ポケモンは？",
+    "translation": "探したい　ポケモンは？"
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Demo_Game_0039_0007",
+    "original": "ハッピーな　ことは？",
+    "translation": "ハッピーな　ことは？"
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Demo_Game_0039_0008",
+    "original": "あなたの　こたえは？",
+    "translation": "あなたの　答えは？"
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Demo_Game_0039_0009",
+    "original": "なにに　しますか？",
+    "translation": "何に　しますか？"
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Demo_Game_0039_0010",
+    "original": "うれしい　ときの　ことばは？",
+    "translation": "うれしい　ときの　言葉は？"
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Demo_Game_0039_0011",
+    "original": "はげます　ときの　ことばは？",
+    "translation": "励ます　ときの　言葉は？"
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Demo_Game_0039_0012",
+    "original": "みんなへ　ひとこと！",
+    "translation": "みんなへ　一言！"
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Demo_Game_0039_0013",
+    "original": "なんて　かく？",
+    "translation": "なんて　書く？"
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Demo_Game_0039_0014",
+    "original": "その　もじは\nにゅうりょく　できません",
+    "translation": "その文字は\n入力できません"
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Demo_Game_0039_0015",
+    "original": "にゅうりょく　できる　すうじは\n５もじ　までです",
+    "translation": "入力できる　数字は\n５文字　までです"
+  },
+  {
+    "index": 16,
+    "key": "ORAS_Demo_Game_0039_0016",
+    "original": "その　なまえは\nにゅうりょく　できません",
+    "translation": "その名前は\n入力できません"
+  },
+  {
+    "index": 17,
+    "key": "ORAS_Demo_Game_0039_0017",
+    "original": "ニックネームを\nにゅうりょく　してください",
+    "translation": "ニックネームを\n入力してください"
+  },
+  {
+    "index": 18,
+    "key": "ORAS_Demo_Game_0039_0018",
+    "original": "なまえを\nにゅうりょく　してください",
+    "translation": "名前を\n入力してください"
+  },
+  {
+    "index": 19,
+    "key": "ORAS_Demo_Game_0039_0019",
+    "original": "なにか　こたえを　いれてください！",
+    "translation": "なにか　答えを　入れてください！"
+  },
+  {
+    "index": 20,
+    "key": "ORAS_Demo_Game_0039_0020",
+    "original": "けす",
+    "translation": "消す"
+  },
+  {
+    "index": 21,
+    "key": "ORAS_Demo_Game_0039_0021",
+    "original": "おわり",
+    "translation": "おわり"
+  },
+  {
+    "index": 22,
+    "key": "ORAS_Demo_Game_0039_0022",
+    "original": "Space",
+    "translation": "Space"
+  },
+  {
+    "index": 23,
+    "key": "ORAS_Demo_Game_0039_0023",
+    "original": "Delete",
+    "translation": "Delete"
+  },
+  {
+    "index": 24,
+    "key": "ORAS_Demo_Game_0039_0024",
+    "original": "[VAR FF00(0002)]♂[VAR FF00(0000)]",
+    "translation": "[VAR FF00(0002)]♂[VAR FF00(0000)]"
+  },
+  {
+    "index": 25,
+    "key": "ORAS_Demo_Game_0039_0025",
+    "original": "[VAR FF00(0001)]♀[VAR FF00(0000)]",
+    "translation": "[VAR FF00(0001)]♀[VAR FF00(0000)]"
+  },
+  {
+    "index": 26,
+    "key": "ORAS_Demo_Game_0039_0026",
+    "original": "[VAR 0101(0000)]",
+    "translation": "[VAR 0101(0000)]",
+    "trash": true
+  },
+  {
+    "index": 27,
+    "key": "ORAS_Demo_Game_0039_0027",
+    "original": "ほしい　ポケモンは？",
+    "translation": "欲しい　ポケモンは？"
+  },
+  {
+    "index": 28,
+    "key": "ORAS_Demo_Game_0039_0028",
+    "original": "にゅうりょくした　もじは　つうしんで\nほかのひとに　おくられることが　あります",
+    "translation": "入力した文字は　通信で\n他の人に　送られることが　あります"
+  }
+]

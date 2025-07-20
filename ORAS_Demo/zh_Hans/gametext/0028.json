@@ -1,0 +1,620 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Demo_Game_0028_0000",
+    "original": "[VAR FF00(0002)]がんばりや[VAR FF00(0000)]な　せいかく。",
+    "translation": "[VAR FF00(0002)]勤奋[VAR FF00(0000)]的性格。",
+    "context": "1"
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Demo_Game_0028_0001",
+    "original": "[VAR FF00(0002)]さみしがり[VAR FF00(0000)]な　せいかく。",
+    "translation": "[VAR FF00(0002)]怕寂寞[VAR FF00(0000)]的性格。",
+    "context": "1"
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Demo_Game_0028_0002",
+    "original": "[VAR FF00(0002)]ゆうかん[VAR FF00(0000)]な　せいかく。",
+    "translation": "[VAR FF00(0002)]勇敢[VAR FF00(0000)]的性格。",
+    "context": "1"
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Demo_Game_0028_0003",
+    "original": "[VAR FF00(0002)]いじっぱり[VAR FF00(0000)]な　せいかく。",
+    "translation": "[VAR FF00(0002)]固执[VAR FF00(0000)]的性格。",
+    "context": "1"
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Demo_Game_0028_0004",
+    "original": "[VAR FF00(0002)]やんちゃ[VAR FF00(0000)]な　せいかく。",
+    "translation": "[VAR FF00(0002)]顽皮[VAR FF00(0000)]的性格。",
+    "context": "1"
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Demo_Game_0028_0005",
+    "original": "[VAR FF00(0002)]ずぶとい[VAR FF00(0000)]　せいかく。",
+    "translation": "[VAR FF00(0002)]大胆[VAR FF00(0000)]的性格。",
+    "context": "1"
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Demo_Game_0028_0006",
+    "original": "[VAR FF00(0002)]すなお[VAR FF00(0000)]な　せいかく。",
+    "translation": "[VAR FF00(0002)]坦率[VAR FF00(0000)]的性格。",
+    "context": "1"
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Demo_Game_0028_0007",
+    "original": "[VAR FF00(0002)]のんき[VAR FF00(0000)]な　せいかく。",
+    "translation": "[VAR FF00(0002)]悠闲[VAR FF00(0000)]的性格。",
+    "context": "1"
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Demo_Game_0028_0008",
+    "original": "[VAR FF00(0002)]わんぱく[VAR FF00(0000)]な　せいかく。",
+    "translation": "[VAR FF00(0002)]淘气[VAR FF00(0000)]的性格。",
+    "context": "1"
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Demo_Game_0028_0009",
+    "original": "[VAR FF00(0002)]のうてんき[VAR FF00(0000)]な　せいかく。",
+    "translation": "[VAR FF00(0002)]乐天[VAR FF00(0000)]的性格。",
+    "context": "1"
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Demo_Game_0028_0010",
+    "original": "[VAR FF00(0002)]おくびょう[VAR FF00(0000)]な　せいかく。",
+    "translation": "[VAR FF00(0002)]胆小[VAR FF00(0000)]的性格。",
+    "context": "1"
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Demo_Game_0028_0011",
+    "original": "[VAR FF00(0002)]せっかち[VAR FF00(0000)]な　せいかく。",
+    "translation": "[VAR FF00(0002)]急躁[VAR FF00(0000)]的性格。",
+    "context": "1"
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Demo_Game_0028_0012",
+    "original": "[VAR FF00(0002)]まじめ[VAR FF00(0000)]な　せいかく。",
+    "translation": "[VAR FF00(0002)]认真[VAR FF00(0000)]的性格。",
+    "context": "1"
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Demo_Game_0028_0013",
+    "original": "[VAR FF00(0002)]ようき[VAR FF00(0000)]な　せいかく。",
+    "translation": "[VAR FF00(0002)]爽朗[VAR FF00(0000)]的性格。",
+    "context": "1"
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Demo_Game_0028_0014",
+    "original": "[VAR FF00(0002)]むじゃき[VAR FF00(0000)]な　せいかく。",
+    "translation": "[VAR FF00(0002)]天真[VAR FF00(0000)]的性格。",
+    "context": "1"
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Demo_Game_0028_0015",
+    "original": "[VAR FF00(0002)]ひかえめ[VAR FF00(0000)]な　せいかく。",
+    "translation": "[VAR FF00(0002)]内敛[VAR FF00(0000)]的性格。",
+    "context": "1"
+  },
+  {
+    "index": 16,
+    "key": "ORAS_Demo_Game_0028_0016",
+    "original": "[VAR FF00(0002)]おっとり[VAR FF00(0000)]した　せいかく。",
+    "translation": "[VAR FF00(0002)]慢吞吞[VAR FF00(0000)]的性格。",
+    "context": "1"
+  },
+  {
+    "index": 17,
+    "key": "ORAS_Demo_Game_0028_0017",
+    "original": "[VAR FF00(0002)]れいせい[VAR FF00(0000)]な　せいかく。",
+    "translation": "[VAR FF00(0002)]冷静[VAR FF00(0000)]的性格。",
+    "context": "1"
+  },
+  {
+    "index": 18,
+    "key": "ORAS_Demo_Game_0028_0018",
+    "original": "[VAR FF00(0002)]てれや[VAR FF00(0000)]な　せいかく。",
+    "translation": "[VAR FF00(0002)]害羞[VAR FF00(0000)]的性格。",
+    "context": "1"
+  },
+  {
+    "index": 19,
+    "key": "ORAS_Demo_Game_0028_0019",
+    "original": "[VAR FF00(0002)]うっかりや[VAR FF00(0000)]な　せいかく。",
+    "translation": "[VAR FF00(0002)]马虎[VAR FF00(0000)]的性格。",
+    "context": "1"
+  },
+  {
+    "index": 20,
+    "key": "ORAS_Demo_Game_0028_0020",
+    "original": "[VAR FF00(0002)]おだやか[VAR FF00(0000)]な　せいかく。",
+    "translation": "[VAR FF00(0002)]温和[VAR FF00(0000)]的性格。",
+    "context": "1"
+  },
+  {
+    "index": 21,
+    "key": "ORAS_Demo_Game_0028_0021",
+    "original": "[VAR FF00(0002)]おとなしい[VAR FF00(0000)]　せいかく。",
+    "translation": "[VAR FF00(0002)]温顺[VAR FF00(0000)]的性格。",
+    "context": "1"
+  },
+  {
+    "index": 22,
+    "key": "ORAS_Demo_Game_0028_0022",
+    "original": "[VAR FF00(0002)]なまいき[VAR FF00(0000)]な　せいかく。",
+    "translation": "[VAR FF00(0002)]自大[VAR FF00(0000)]的性格。",
+    "context": "1"
+  },
+  {
+    "index": 23,
+    "key": "ORAS_Demo_Game_0028_0023",
+    "original": "[VAR FF00(0002)]しんちょう[VAR FF00(0000)]な　せいかく。",
+    "translation": "[VAR FF00(0002)]慎重[VAR FF00(0000)]的性格。",
+    "context": "1"
+  },
+  {
+    "index": 24,
+    "key": "ORAS_Demo_Game_0028_0024",
+    "original": "[VAR FF00(0002)]きまぐれ[VAR FF00(0000)]な　せいかく。",
+    "translation": "[VAR FF00(0002)]浮躁[VAR FF00(0000)]的性格。",
+    "context": "1"
+  },
+  {
+    "index": 25,
+    "key": "ORAS_Demo_Game_0028_0025",
+    "original": "20[VAR 0201(0000)]ねん[VAR 0201(0001)]がつ[VAR 0201(0002)]にち\n[VAR FF00(0002)][VAR 0105(0004)][VAR FF00(0000)]で\nLv.[VAR 0202(0003)]のときに\nであった。",
+    "translation": "20[VAR 0201(0000)]年[VAR 0201(0001)]月[VAR 0201(0002)]日\n在[VAR FF00(0002)][VAR 0105(0004)][VAR FF00(0000)]，\n遇见了当时Lv.[VAR 0202(0003)]的它。",
+    "context": "1"
+  },
+  {
+    "index": 26,
+    "key": "ORAS_Demo_Game_0028_0026",
+    "original": "20[VAR 0201(0000)]ねん[VAR 0201(0001)]がつ[VAR 0201(0002)]にち\n[VAR FF00(0002)][VAR 0105(0004)][VAR FF00(0000)]で\nLv.[VAR 0202(0003)]のときに\nであった　ようだ。",
+    "translation": "20[VAR 0201(0000)]年[VAR 0201(0001)]月[VAR 0201(0002)]日\n好像是在[VAR FF00(0002)][VAR 0105(0004)][VAR FF00(0000)]，\n遇见了当时Lv.[VAR 0202(0003)]的它。",
+    "context": "1"
+  },
+  {
+    "index": 27,
+    "key": "ORAS_Demo_Game_0028_0027",
+    "original": "20[VAR 0201(0000)]ねん[VAR 0201(0001)]がつ[VAR 0201(0002)]にち\n[VAR FF00(0002)][VAR 0105(0004)][VAR FF00(0000)]で\nLv.[VAR 0202(0003)]のときに\nやってきた。",
+    "translation": "20[VAR 0201(0000)]年[VAR 0201(0001)]月[VAR 0201(0002)]日\n在[VAR FF00(0002)][VAR 0105(0004)][VAR FF00(0000)]，\n当时Lv.[VAR 0202(0003)]的它到来了。",
+    "context": "1"
+  },
+  {
+    "index": 28,
+    "key": "ORAS_Demo_Game_0028_0028",
+    "original": "20[VAR 0201(0000)]ねん[VAR 0201(0001)]がつ[VAR 0201(0002)]にち\n[VAR FF00(0002)][VAR 0105(0004)][VAR FF00(0000)]で\nLv.[VAR 0202(0003)]のときに\nやってきた　ようだ。",
+    "translation": "20[VAR 0201(0000)]年[VAR 0201(0001)]月[VAR 0201(0002)]日\n好像是在[VAR FF00(0002)][VAR 0105(0004)][VAR FF00(0000)]，\n当时Lv.[VAR 0202(0003)]的它到来了。",
+    "context": "1"
+  },
+  {
+    "index": 29,
+    "key": "ORAS_Demo_Game_0028_0029",
+    "original": "20[VAR 0201(0005)]ねん[VAR 0201(0006)]がつ[VAR 0201(0007)]にち\n[VAR FF00(0002)][VAR 0105(0008)][VAR FF00(0000)]で\nてにいれた　タマゴが\n20[VAR 0201(0000)]ねん[VAR 0201(0001)]がつ[VAR 0201(0002)]にち\n[VAR FF00(0002)][VAR 0105(0004)][VAR FF00(0000)]で\nかえって　であった。",
+    "translation": "20[VAR 0201(0005)]年[VAR 0201(0006)]月[VAR 0201(0007)]日\n在[VAR FF00(0002)][VAR 0105(0008)][VAR FF00(0000)]\n得到的蛋，于20[VAR 0201(0000)]年[VAR 0201(0001)]月[VAR 0201(0002)]日\n在[VAR FF00(0002)][VAR 0105(0004)][VAR FF00(0000)]孵化了，\n你和它相遇了。",
+    "context": "1"
+  },
+  {
+    "index": 30,
+    "key": "ORAS_Demo_Game_0028_0030",
+    "original": "20[VAR 0201(0005)]ねん[VAR 0201(0006)]がつ[VAR 0201(0007)]にち\n[VAR FF00(0002)][VAR 0105(0008)][VAR FF00(0000)]で\nてにいれた　タマゴが\n20[VAR 0201(0000)]ねん[VAR 0201(0001)]がつ[VAR 0201(0002)]にち\n[VAR FF00(0002)][VAR 0105(0004)][VAR FF00(0000)]で\nかえり　であったようだ。",
+    "translation": "20[VAR 0201(0005)]年[VAR 0201(0006)]月[VAR 0201(0007)]日\n在[VAR FF00(0002)][VAR 0105(0008)][VAR FF00(0000)]\n得到的蛋，好像于20[VAR 0201(0000)]年[VAR 0201(0001)]月[VAR 0201(0002)]日\n在[VAR FF00(0002)][VAR 0105(0004)][VAR FF00(0000)]孵化了，\n你和它相遇了。",
+    "context": "1"
+  },
+  {
+    "index": 31,
+    "key": "ORAS_Demo_Game_0028_0031",
+    "original": "20[VAR 0201(0005)]ねん[VAR 0201(0006)]がつ[VAR 0201(0007)]にち\n[VAR FF00(0002)][VAR 0105(0008)][VAR FF00(0000)]から\nもらった　タマゴが\n20[VAR 0201(0000)]ねん[VAR 0201(0001)]がつ[VAR 0201(0002)]にち\n[VAR FF00(0002)][VAR 0105(0004)][VAR FF00(0000)]で\nかえって　であった。",
+    "translation": "20[VAR 0201(0005)]年[VAR 0201(0006)]月[VAR 0201(0007)]日\n从[VAR FF00(0002)][VAR 0105(0008)][VAR FF00(0000)]\n得到的蛋，于20[VAR 0201(0000)]年[VAR 0201(0001)]月[VAR 0201(0002)]日\n在[VAR FF00(0002)][VAR 0105(0004)][VAR FF00(0000)]孵化了，\n你和它相遇了。",
+    "context": "1"
+  },
+  {
+    "index": 32,
+    "key": "ORAS_Demo_Game_0028_0032",
+    "original": "20[VAR 0201(0005)]ねん[VAR 0201(0006)]がつ[VAR 0201(0007)]にち\n[VAR FF00(0002)][VAR 0105(0008)][VAR FF00(0000)]から\nもらった　タマゴが\n20[VAR 0201(0000)]ねん[VAR 0201(0001)]がつ[VAR 0201(0002)]にち\n[VAR FF00(0002)][VAR 0105(0004)][VAR FF00(0000)]で\nかえり　であったようだ。",
+    "translation": "20[VAR 0201(0005)]年[VAR 0201(0006)]月[VAR 0201(0007)]日\n从[VAR FF00(0002)][VAR 0105(0008)][VAR FF00(0000)]\n得到的蛋，好像于20[VAR 0201(0000)]年[VAR 0201(0001)]月[VAR 0201(0002)]日\n在[VAR FF00(0002)][VAR 0105(0004)][VAR FF00(0000)]孵化了，\n你和它相遇了。",
+    "context": "1"
+  },
+  {
+    "index": 33,
+    "key": "ORAS_Demo_Game_0028_0033",
+    "original": "20[VAR 0201(0000)]ねん[VAR 0201(0001)]がつ[VAR 0201(0002)]にち\n[VAR FF00(0002)][VAR 0105(0004)][VAR FF00(0000)]で\nLv.[VAR 0202(0003)]のときに\nうんめいてきな\nであいをした。",
+    "translation": "20[VAR 0201(0000)]年[VAR 0201(0001)]月[VAR 0201(0002)]日\n在[VAR FF00(0002)][VAR 0105(0004)][VAR FF00(0000)]，\n命中注定般地遇见了当时Lv.[VAR 0202(0003)]的它。",
+    "context": "1"
+  },
+  {
+    "index": 34,
+    "key": "ORAS_Demo_Game_0028_0034",
+    "original": "20[VAR 0201(0000)]ねん[VAR 0201(0001)]がつ[VAR 0201(0002)]にち\n[VAR FF00(0002)][VAR 0105(0004)][VAR FF00(0000)]で\nLv.[VAR 0202(0003)]のときに\nうんめいてきな\nであいをした　ようだ。",
+    "translation": "20[VAR 0201(0000)]年[VAR 0201(0001)]月[VAR 0201(0002)]日\n好像是在[VAR FF00(0002)][VAR 0105(0004)][VAR FF00(0000)]，\n命中注定般地遇见了当时Lv.[VAR 0202(0003)]的它。",
+    "context": "1"
+  },
+  {
+    "index": 35,
+    "key": "ORAS_Demo_Game_0028_0035",
+    "original": "20[VAR 0201(0005)]ねん[VAR 0201(0006)]がつ[VAR 0201(0007)]にち\n[VAR FF00(0002)][VAR 0105(0008)][VAR FF00(0000)]で\nてにいれた　タマゴが\n20[VAR 0201(0000)]ねん[VAR 0201(0001)]がつ[VAR 0201(0002)]にち\n[VAR FF00(0002)][VAR 0105(0004)][VAR FF00(0000)]で\nかえって　うんめいてきな\nであいをした。",
+    "translation": "20[VAR 0201(0005)]年[VAR 0201(0006)]月[VAR 0201(0007)]日\n在[VAR FF00(0002)][VAR 0105(0008)][VAR FF00(0000)]\n得到的蛋，于20[VAR 0201(0000)]年[VAR 0201(0001)]月[VAR 0201(0002)]日\n在[VAR FF00(0002)][VAR 0105(0004)][VAR FF00(0000)]孵化了，\n你和它命中注定般地相遇了。",
+    "context": "1"
+  },
+  {
+    "index": 36,
+    "key": "ORAS_Demo_Game_0028_0036",
+    "original": "20[VAR 0201(0005)]ねん[VAR 0201(0006)]がつ[VAR 0201(0007)]にち\n[VAR FF00(0002)][VAR 0105(0008)][VAR FF00(0000)]で\nてにいれた　タマゴが\n20[VAR 0201(0000)]ねん[VAR 0201(0001)]がつ[VAR 0201(0002)]にち\n[VAR FF00(0002)][VAR 0105(0004)][VAR FF00(0000)]で\nかえって　うんめいてきな\nであいをした　ようだ。",
+    "translation": "20[VAR 0201(0005)]年[VAR 0201(0006)]月[VAR 0201(0007)]日\n在[VAR FF00(0002)][VAR 0105(0008)][VAR FF00(0000)]\n得到的蛋，好像于20[VAR 0201(0000)]年[VAR 0201(0001)]月[VAR 0201(0002)]日\n在[VAR FF00(0002)][VAR 0105(0004)][VAR FF00(0000)]孵化了，\n你和它命中注定般地相遇了。",
+    "context": "1"
+  },
+  {
+    "index": 37,
+    "key": "ORAS_Demo_Game_0028_0037",
+    "original": "[VAR FF00(0002)][VAR 0105(0008)][VAR FF00(0000)]から\nじかんと　くうかんを　こえて\nはるばる　やってきた。",
+    "translation": "从[VAR FF00(0002)][VAR 0105(0008)][VAR FF00(0000)]\n穿越时间和空间，\n千里迢迢地到来了。",
+    "context": "1"
+  },
+  {
+    "index": 38,
+    "key": "ORAS_Demo_Game_0028_0038",
+    "original": "[VAR FF00(0002)][VAR 0105(0008)][VAR FF00(0000)]から\nじかんと　くうかんを　こえて\nはるばる　やってきたようだ。",
+    "translation": "好像是从[VAR FF00(0002)][VAR 0105(0008)][VAR FF00(0000)]\n穿越时间和空间，\n千里迢迢地到来了。",
+    "context": "1"
+  },
+  {
+    "index": 39,
+    "key": "ORAS_Demo_Game_0028_0039",
+    "original": "うんめいてきな　であいをした\n[VAR FF00(0002)][VAR 0105(0008)][VAR FF00(0000)]から\nじかんと　くうかんを　こえて\nはるばる　やってきた。",
+    "translation": "从曾经命中注定般相遇的\n[VAR FF00(0002)][VAR 0105(0008)][VAR FF00(0000)]\n穿越时间和空间，\n千里迢迢地到来了。",
+    "context": "1"
+  },
+  {
+    "index": 40,
+    "key": "ORAS_Demo_Game_0028_0040",
+    "original": "うんめいてきな　であいをした\n[VAR FF00(0002)][VAR 0105(0008)][VAR FF00(0000)]から\nじかんと　くうかんを　こえて\nはるばる　やってきたようだ。",
+    "translation": "好像是从曾经命中注定般相遇的\n[VAR FF00(0002)][VAR 0105(0008)][VAR FF00(0000)]\n穿越时间和空间，\n千里迢迢地到来了。",
+    "context": "1"
+  },
+  {
+    "index": 41,
+    "key": "ORAS_Demo_Game_0028_0041",
+    "trash": true
+  },
+  {
+    "index": 42,
+    "key": "ORAS_Demo_Game_0028_0042",
+    "trash": true
+  },
+  {
+    "index": 43,
+    "key": "ORAS_Demo_Game_0028_0043",
+    "trash": true
+  },
+  {
+    "index": 44,
+    "key": "ORAS_Demo_Game_0028_0044",
+    "trash": true
+  },
+  {
+    "index": 45,
+    "key": "ORAS_Demo_Game_0028_0045",
+    "original": "20[VAR 0201(0000)]ねん[VAR 0201(0001)]がつ[VAR 0201(0002)]にち\n[VAR FF00(0002)][VAR 0105(0004)][VAR FF00(0000)]で\nLv.[VAR 0202(0003)]のときに\nやってきた。",
+    "translation": "20[VAR 0201(0000)]年[VAR 0201(0001)]月[VAR 0201(0002)]日\n在[VAR FF00(0002)][VAR 0105(0004)][VAR FF00(0000)]，\n当时Lv.[VAR 0202(0003)]的它到来了。",
+    "context": "1"
+  },
+  {
+    "index": 46,
+    "key": "ORAS_Demo_Game_0028_0046",
+    "original": "20[VAR 0201(0000)]ねん[VAR 0201(0001)]がつ[VAR 0201(0002)]にち\n[VAR FF00(0002)][VAR 0105(0004)][VAR FF00(0000)]で\nLv.[VAR 0202(0003)]のときに\nやってきた　ようだ。",
+    "translation": "20[VAR 0201(0000)]年[VAR 0201(0001)]月[VAR 0201(0002)]日\n好像是在[VAR FF00(0002)][VAR 0105(0004)][VAR FF00(0000)]，\n当时Lv.[VAR 0202(0003)]的它到来了。",
+    "context": "1"
+  },
+  {
+    "index": 47,
+    "key": "ORAS_Demo_Game_0028_0047",
+    "original": "20[VAR 0201(0005)]ねん[VAR 0201(0006)]がつ[VAR 0201(0007)]にち\n[VAR FF00(0002)][VAR 0105(0008)][VAR FF00(0000)]で\nてにいれた　タマゴが\n20[VAR 0201(0000)]ねん[VAR 0201(0001)]がつ[VAR 0201(0002)]にち\n[VAR FF00(0002)][VAR 0105(0004)][VAR FF00(0000)]で\nかえって　であった。",
+    "translation": "20[VAR 0201(0005)]年[VAR 0201(0006)]月[VAR 0201(0007)]日\n在[VAR FF00(0002)][VAR 0105(0008)][VAR FF00(0000)]\n得到的蛋，于20[VAR 0201(0000)]年[VAR 0201(0001)]月[VAR 0201(0002)]日\n在[VAR FF00(0002)][VAR 0105(0004)][VAR FF00(0000)]孵化了，\n你和它相遇了。",
+    "context": "1"
+  },
+  {
+    "index": 48,
+    "key": "ORAS_Demo_Game_0028_0048",
+    "original": "20[VAR 0201(0005)]ねん[VAR 0201(0006)]がつ[VAR 0201(0007)]にち\n[VAR FF00(0002)][VAR 0105(0008)][VAR FF00(0000)]で\nてにいれた　タマゴが\n20[VAR 0201(0000)]ねん[VAR 0201(0001)]がつ[VAR 0201(0002)]にち\n[VAR FF00(0002)][VAR 0105(0004)][VAR FF00(0000)]で\nかえり　であったようだ。",
+    "translation": "20[VAR 0201(0005)]年[VAR 0201(0006)]月[VAR 0201(0007)]日\n在[VAR FF00(0002)][VAR 0105(0008)][VAR FF00(0000)]\n得到的蛋，好像于20[VAR 0201(0000)]年[VAR 0201(0001)]月[VAR 0201(0002)]日\n在[VAR FF00(0002)][VAR 0105(0004)][VAR FF00(0000)]孵化了，\n你和它相遇了。",
+    "context": "1"
+  },
+  {
+    "index": 49,
+    "key": "ORAS_Demo_Game_0028_0049",
+    "original": "たべるのが　だいすき。",
+    "translation": "非常喜欢吃东西。",
+    "context": "1"
+  },
+  {
+    "index": 50,
+    "key": "ORAS_Demo_Game_0028_0050",
+    "original": "ひるねを　よくする。",
+    "translation": "经常睡午觉。",
+    "context": "1"
+  },
+  {
+    "index": 51,
+    "key": "ORAS_Demo_Game_0028_0051",
+    "original": "いねむりが　おおい。",
+    "translation": "常常打瞌睡。",
+    "context": "1"
+  },
+  {
+    "index": 52,
+    "key": "ORAS_Demo_Game_0028_0052",
+    "original": "ものを　よく　ちらかす。",
+    "translation": "经常乱扔东西。",
+    "context": "1"
+  },
+  {
+    "index": 53,
+    "key": "ORAS_Demo_Game_0028_0053",
+    "original": "のんびりするのが　すき。",
+    "translation": "喜欢悠然自在。",
+    "context": "1"
+  },
+  {
+    "index": 54,
+    "key": "ORAS_Demo_Game_0028_0054",
+    "original": "ちからが　じまん。",
+    "translation": "以力气大为傲。",
+    "context": "1"
+  },
+  {
+    "index": 55,
+    "key": "ORAS_Demo_Game_0028_0055",
+    "original": "あばれることが　すき。",
+    "translation": "喜欢胡闹。",
+    "context": "1"
+  },
+  {
+    "index": 56,
+    "key": "ORAS_Demo_Game_0028_0056",
+    "original": "ちょっと　おこりっぽい。",
+    "translation": "有点容易生气。",
+    "context": "1"
+  },
+  {
+    "index": 57,
+    "key": "ORAS_Demo_Game_0028_0057",
+    "original": "ケンカを　するのが　すき。",
+    "translation": "喜欢打架。",
+    "context": "1"
+  },
+  {
+    "index": 58,
+    "key": "ORAS_Demo_Game_0028_0058",
+    "original": "ちのけが　おおい。",
+    "translation": "血气方刚。",
+    "context": "1"
+  },
+  {
+    "index": 59,
+    "key": "ORAS_Demo_Game_0028_0059",
+    "original": "からだが　じょうぶ。",
+    "translation": "身体强壮。",
+    "context": "1"
+  },
+  {
+    "index": 60,
+    "key": "ORAS_Demo_Game_0028_0060",
+    "original": "うたれ　づよい。",
+    "translation": "抗打能力强。",
+    "context": "1"
+  },
+  {
+    "index": 61,
+    "key": "ORAS_Demo_Game_0028_0061",
+    "original": "ねばり　づよい。",
+    "translation": "顽强不屈。",
+    "context": "1"
+  },
+  {
+    "index": 62,
+    "key": "ORAS_Demo_Game_0028_0062",
+    "original": "しんぼう　づよい。",
+    "translation": "能吃苦耐劳。",
+    "context": "1"
+  },
+  {
+    "index": 63,
+    "key": "ORAS_Demo_Game_0028_0063",
+    "original": "がまん　づよい。",
+    "translation": "善于忍耐。",
+    "context": "1"
+  },
+  {
+    "index": 64,
+    "key": "ORAS_Demo_Game_0028_0064",
+    "original": "かけっこが　すき。",
+    "translation": "喜欢比谁跑得快。",
+    "context": "1"
+  },
+  {
+    "index": 65,
+    "key": "ORAS_Demo_Game_0028_0065",
+    "original": "ものおとに　びんかん。",
+    "translation": "对声音敏感。",
+    "context": "1"
+  },
+  {
+    "index": 66,
+    "key": "ORAS_Demo_Game_0028_0066",
+    "original": "おっちょこちょい。",
+    "translation": "冒冒失失。",
+    "context": "1"
+  },
+  {
+    "index": 67,
+    "key": "ORAS_Demo_Game_0028_0067",
+    "original": "すこし　おちょうしもの。",
+    "translation": "有点容易得意忘形。",
+    "context": "1"
+  },
+  {
+    "index": 68,
+    "key": "ORAS_Demo_Game_0028_0068",
+    "original": "にげるのが　はやい。",
+    "translation": "逃得快。",
+    "context": "1"
+  },
+  {
+    "index": 69,
+    "key": "ORAS_Demo_Game_0028_0069",
+    "original": "こうきしんが　つよい。",
+    "translation": "好奇心强。",
+    "context": "1"
+  },
+  {
+    "index": 70,
+    "key": "ORAS_Demo_Game_0028_0070",
+    "original": "イタズラが　すき。",
+    "translation": "喜欢恶作剧。",
+    "context": "1"
+  },
+  {
+    "index": 71,
+    "key": "ORAS_Demo_Game_0028_0071",
+    "original": "ぬけめが　ない。",
+    "translation": "做事万无一失。",
+    "context": "1"
+  },
+  {
+    "index": 72,
+    "key": "ORAS_Demo_Game_0028_0072",
+    "original": "かんがえごとが　おおい。",
+    "translation": "经常思考。",
+    "context": "1"
+  },
+  {
+    "index": 73,
+    "key": "ORAS_Demo_Game_0028_0073",
+    "original": "とても　きちょうめん。",
+    "translation": "一丝不苟。",
+    "context": "1"
+  },
+  {
+    "index": 74,
+    "key": "ORAS_Demo_Game_0028_0074",
+    "original": "きが　つよい。",
+    "translation": "性格强势。",
+    "context": "1"
+  },
+  {
+    "index": 75,
+    "key": "ORAS_Demo_Game_0028_0075",
+    "original": "ちょっぴり　みえっぱり。",
+    "translation": "有一点点爱慕虚荣。",
+    "context": "1"
+  },
+  {
+    "index": 76,
+    "key": "ORAS_Demo_Game_0028_0076",
+    "original": "まけんきが　つよい。",
+    "translation": "争强好胜。",
+    "context": "1"
+  },
+  {
+    "index": 77,
+    "key": "ORAS_Demo_Game_0028_0077",
+    "original": "まけずぎらい。",
+    "translation": "不服输。",
+    "context": "1"
+  },
+  {
+    "index": 78,
+    "key": "ORAS_Demo_Game_0028_0078",
+    "original": "ちょっぴり　ごうじょう。",
+    "translation": "有一点点固执。",
+    "context": "1"
+  },
+  {
+    "index": 79,
+    "key": "ORAS_Demo_Game_0028_0079",
+    "original": "20[VAR 0201(0005)]ねん[VAR 0201(0006)]がつ[VAR 0201(0007)]にち\n[VAR FF00(0002)][VAR 0105(0008)][VAR FF00(0000)]から\nもらった　ふしぎな\nポケモンの　タマゴ。",
+    "translation": "20[VAR 0201(0005)]年[VAR 0201(0006)]月[VAR 0201(0007)]日\n从[VAR FF00(0002)][VAR 0105(0008)][VAR FF00(0000)]\n拿到了神奇的宝可梦蛋。",
+    "context": "1"
+  },
+  {
+    "index": 80,
+    "key": "ORAS_Demo_Game_0028_0080",
+    "original": "20[VAR 0201(0000)]ねん[VAR 0201(0001)]がつ[VAR 0201(0002)]にち\n[VAR FF00(0002)][VAR 0105(0004)][VAR FF00(0000)]で\nてにいれた　ふしぎな\nポケモンの　タマゴ。",
+    "translation": "20[VAR 0201(0000)]年[VAR 0201(0001)]月[VAR 0201(0002)]日\n在[VAR FF00(0002)][VAR 0105(0004)][VAR FF00(0000)]\n得到了神奇的宝可梦蛋。",
+    "context": "1"
+  },
+  {
+    "index": 81,
+    "key": "ORAS_Demo_Game_0028_0081",
+    "original": "20[VAR 0201(0005)]ねん[VAR 0201(0006)]がつ[VAR 0201(0007)]にち\n[VAR FF00(0002)][VAR 0105(0008)][VAR FF00(0000)]で\nてにいれた　とっても\nふしぎな　ふしぎな\nポケモンの　タマゴ。",
+    "translation": "20[VAR 0201(0005)]年[VAR 0201(0006)]月[VAR 0201(0007)]日\n在[VAR FF00(0002)][VAR 0105(0008)][VAR FF00(0000)]\n得到了无比神奇的宝可梦蛋。",
+    "context": "1"
+  },
+  {
+    "index": 82,
+    "key": "ORAS_Demo_Game_0028_0082",
+    "original": "20[VAR 0201(0000)]ねん[VAR 0201(0001)]がつ[VAR 0201(0002)]にち\n[VAR FF00(0002)][VAR 0105(0004)][VAR FF00(0000)]で\nてにいれた\nふしぎな　ふしぎな\nポケモンの　タマゴ。",
+    "translation": "这是一个20[VAR 0201(0000)]年[VAR 0201(0001)]月[VAR 0201(0002)]日\n在[VAR FF00(0002)][VAR 0105(0004)][VAR FF00(0000)]获得的\n有点不可思议的蛋。",
+    "context": "1"
+  },
+  {
+    "index": 83,
+    "key": "ORAS_Demo_Game_0028_0083",
+    "trash": true
+  },
+  {
+    "index": 84,
+    "key": "ORAS_Demo_Game_0028_0084",
+    "trash": true
+  },
+  {
+    "index": 85,
+    "key": "ORAS_Demo_Game_0028_0085",
+    "original": "20[VAR 0201(0005)]ねん[VAR 0201(0006)]がつ[VAR 0201(0007)]にち\n[VAR FF00(0002)][VAR 0105(0008)][VAR FF00(0000)]で\nてにいれた　ふしぎな\nポケモンの　タマゴ。",
+    "translation": "20[VAR 0201(0005)]年[VAR 0201(0006)]月[VAR 0201(0007)]日\n在[VAR FF00(0002)][VAR 0105(0008)][VAR FF00(0000)]\n得到了神奇的宝可梦蛋。",
+    "context": "1"
+  },
+  {
+    "index": 86,
+    "key": "ORAS_Demo_Game_0028_0086",
+    "original": "「タマゴのようす」\nなかから　おとが\nきこえてくる！\nもうすぐ　うまれそう！",
+    "translation": "＜蛋的状况＞\n能听到从里面传来的声音！\n好像快要孵出来了！",
+    "context": "1"
+  },
+  {
+    "index": 87,
+    "key": "ORAS_Demo_Game_0028_0087",
+    "original": "「タマゴのようす」\nときどき　うごいている\nみたい。　うまれるまで\nもう　ちょっとかな？",
+    "translation": "＜蛋的状况＞\n好像偶尔在动。\n再过一点时间才会孵出来吧？",
+    "context": "1"
+  },
+  {
+    "index": 88,
+    "key": "ORAS_Demo_Game_0028_0088",
+    "original": "「タマゴのようす」\nなにが　うまれてくるのかな？\nうまれるまで　まだまだ\nじかんが　かかりそう。",
+    "translation": "＜蛋的状况＞\n会孵出来什么呢？\n好像还要过段时间才会孵出来。",
+    "context": "1"
+  },
+  {
+    "index": 89,
+    "key": "ORAS_Demo_Game_0028_0089",
+    "original": "「タマゴのようす」\nこの　タマゴは\nうまれるまで　かなり\nじかんが　かかりそう。",
+    "translation": "＜蛋的状况＞\n这只蛋孵出来好像\n需要很长一段时间。",
+    "context": "1"
+  }
+]

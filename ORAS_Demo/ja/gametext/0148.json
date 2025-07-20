@@ -1,0 +1,1729 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Demo_Game_0148_0000",
+    "original": "●●",
+    "translation": "●●"
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Demo_Game_0148_0001",
+    "original": "あっ！　やせいの\n[VAR 0101(0000)]が　とびだしてきた！",
+    "translation": "あっ！　やせいの\n[VAR 0101(0000)]が　とびだしてきた！"
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Demo_Game_0148_0002",
+    "original": "うわっ！　やせいの\n[VAR 0101(0000)]が　とびかかってきた！",
+    "translation": "うわっ！　やせいの\n[VAR 0101(0000)]が　とびかかってきた！"
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Demo_Game_0148_0003",
+    "original": "あっ！　やせいの\n[VAR 0101(0000)]が　あらわれた！",
+    "translation": "あっ！　やせいの\n[VAR 0101(0000)]が　あらわれた！"
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Demo_Game_0148_0004",
+    "original": "やせいの\n[VAR 0101(0000)]が　あらわれた！",
+    "translation": "やせいの\n[VAR 0101(0000)]が　あらわれた！"
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Demo_Game_0148_0005",
+    "original": "うわっ！　ふみつけた\n[VAR 0101(0000)]が　とびかかってきた！",
+    "translation": "うわっ！　ふみつけた\n[VAR 0101(0000)]が　とびかかってきた！"
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Demo_Game_0148_0006",
+    "original": "[VAR 0101(0000)]が　あらわれた！",
+    "translation": "[VAR 0101(0000)]が　あらわれた！"
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Demo_Game_0148_0007",
+    "original": "うわっ！　[VAR 0101(0000)]の　むれに\nそうぐうした！",
+    "translation": "うわっ！　[VAR 0101(0000)]の　むれに\nそうぐうした！"
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Demo_Game_0148_0008",
+    "original": "[VAR 010E(0000)]の　[VAR 0100(0001)]が\nしょうぶを　しかけてきた！\\c",
+    "translation": "[VAR 010E(0000)]の　[VAR 0100(0001)]が\nしょうぶを　しかけてきた！\\c"
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Demo_Game_0148_0009",
+    "original": "[VAR 0100(0000)]が\nしょうぶを　しかけてきた！\\c",
+    "translation": "[VAR 0100(0000)]が\nしょうぶを　しかけてきた！\\c"
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Demo_Game_0148_0010",
+    "original": "[VAR 010E(0000)]の　[VAR 0100(0001)]と\n[VAR 010E(0002)]の　[VAR 0100(0003)]が\\r\nしょうぶを　しかけてきた！\\c",
+    "translation": "[VAR 010E(0000)]の　[VAR 0100(0001)]と\n[VAR 010E(0002)]の　[VAR 0100(0003)]が\\r\nしょうぶを　しかけてきた！\\c"
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Demo_Game_0148_0011",
+    "original": "[VAR 0100(0000)]と　[VAR 0100(0001)]が\nしょうぶを　しかけてきた！\\c",
+    "translation": "[VAR 0100(0000)]と　[VAR 0100(0001)]が\nしょうぶを　しかけてきた！\\c"
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Demo_Game_0148_0012",
+    "original": "ゆけっ！　[VAR 0102(0000)]！\n",
+    "translation": "ゆけっ！　[VAR 0102(0000)]！\n"
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Demo_Game_0148_0013",
+    "original": "ゆけっ！　[VAR 0102(0000)]！\n[VAR 0102(0001)]！",
+    "translation": "ゆけっ！　[VAR 0102(0000)]！\n[VAR 0102(0001)]！"
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Demo_Game_0148_0014",
+    "original": "ゆけっ！　[VAR 0102(0000)]！\n[VAR 0102(0001)]！　[VAR 0102(0002)]！",
+    "translation": "ゆけっ！　[VAR 0102(0000)]！\n[VAR 0102(0001)]！　[VAR 0102(0002)]！"
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Demo_Game_0148_0015",
+    "original": "[VAR 010E(0000)]の　[VAR 0100(0001)]は\n[VAR 0102(0002)]を　くりだした！",
+    "translation": "[VAR 010E(0000)]の　[VAR 0100(0001)]は\n[VAR 0102(0002)]を　くりだした！"
+  },
+  {
+    "index": 16,
+    "key": "ORAS_Demo_Game_0148_0016",
+    "original": "[VAR 010E(0000)]の　[VAR 0100(0001)]は\n[VAR 0102(0002)]と\\r\n[VAR 0102(0003)]を　くりだした！",
+    "translation": "[VAR 010E(0000)]の　[VAR 0100(0001)]は\n[VAR 0102(0002)]と\\r\n[VAR 0102(0003)]を　くりだした！"
+  },
+  {
+    "index": 17,
+    "key": "ORAS_Demo_Game_0148_0017",
+    "original": "[VAR 010E(0000)]の　[VAR 0100(0001)]は\n[VAR 0102(0002)]と　[VAR 0102(0003)]と\\r\n[VAR 0102(0004)]を　くりだした！",
+    "translation": "[VAR 010E(0000)]の　[VAR 0100(0001)]は\n[VAR 0102(0002)]と　[VAR 0102(0003)]と\\r\n[VAR 0102(0004)]を　くりだした！"
+  },
+  {
+    "index": 18,
+    "key": "ORAS_Demo_Game_0148_0018",
+    "original": "[VAR 0100(0000)]は\n[VAR 0102(0001)]を　くりだした！",
+    "translation": "[VAR 0100(0000)]は\n[VAR 0102(0001)]を　くりだした！"
+  },
+  {
+    "index": 19,
+    "key": "ORAS_Demo_Game_0148_0019",
+    "original": "[VAR 0100(0000)]は　[VAR 0102(0001)]と\n[VAR 0102(0002)]を　くりだした！",
+    "translation": "[VAR 0100(0000)]は　[VAR 0102(0001)]と\n[VAR 0102(0002)]を　くりだした！"
+  },
+  {
+    "index": 20,
+    "key": "ORAS_Demo_Game_0148_0020",
+    "original": "[VAR 0100(0000)]は\n[VAR 0102(0001)]と　[VAR 0102(0002)]と\\r\n[VAR 0102(0003)]を　くりだした！",
+    "translation": "[VAR 0100(0000)]は\n[VAR 0102(0001)]と　[VAR 0102(0002)]と\\r\n[VAR 0102(0003)]を　くりだした！"
+  },
+  {
+    "index": 21,
+    "key": "ORAS_Demo_Game_0148_0021",
+    "original": "[VAR 010E(0000)]の　[VAR 0100(0001)]は\n[VAR 0102(0002)]を　くりだそうとしている\\r\nポケモンを　いれかえますか？",
+    "translation": "[VAR 010E(0000)]の　[VAR 0100(0001)]は\n[VAR 0102(0002)]を　くりだそうとしている\\r\nポケモンを　いれかえますか？"
+  },
+  {
+    "index": 22,
+    "key": "ORAS_Demo_Game_0148_0022",
+    "original": "まかせた！　[VAR 0102(0000)]！",
+    "translation": "まかせた！　[VAR 0102(0000)]！"
+  },
+  {
+    "index": 23,
+    "key": "ORAS_Demo_Game_0148_0023",
+    "original": "がんばれ！　[VAR 0102(0000)]！",
+    "translation": "がんばれ！　[VAR 0102(0000)]！"
+  },
+  {
+    "index": 24,
+    "key": "ORAS_Demo_Game_0148_0024",
+    "original": "あとすこしだ！\nがんばれ！　[VAR 0102(0000)]！",
+    "translation": "あとすこしだ！\nがんばれ！　[VAR 0102(0000)]！"
+  },
+  {
+    "index": 25,
+    "key": "ORAS_Demo_Game_0148_0025",
+    "original": "あいてが　よわっている！\nチャンスだ！　[VAR 0102(0000)]！",
+    "translation": "あいてが　よわっている！\nチャンスだ！　[VAR 0102(0000)]！"
+  },
+  {
+    "index": 26,
+    "key": "ORAS_Demo_Game_0148_0026",
+    "original": "[VAR 0102(0000)]　こうたい！\nもどれ！",
+    "translation": "[VAR 0102(0000)]　こうたい！\nもどれ！"
+  },
+  {
+    "index": 27,
+    "key": "ORAS_Demo_Game_0148_0027",
+    "original": "[VAR 0102(0000)]\nもどれ！",
+    "translation": "[VAR 0102(0000)]\nもどれ！"
+  },
+  {
+    "index": 28,
+    "key": "ORAS_Demo_Game_0148_0028",
+    "original": "[VAR 0102(0000)]　よし！\nもどれ！",
+    "translation": "[VAR 0102(0000)]　よし！\nもどれ！"
+  },
+  {
+    "index": 29,
+    "key": "ORAS_Demo_Game_0148_0029",
+    "original": "[VAR 0102(0000)]　いいぞ！\nもどれ！",
+    "translation": "[VAR 0102(0000)]　いいぞ！\nもどれ！"
+  },
+  {
+    "index": 30,
+    "key": "ORAS_Demo_Game_0148_0030",
+    "original": "[VAR 0102(0000)]　よくやった！\nもどれ！",
+    "translation": "[VAR 0102(0000)]　よくやった！\nもどれ！"
+  },
+  {
+    "index": 31,
+    "key": "ORAS_Demo_Game_0148_0031",
+    "original": "[VAR 010E(0000)]の　[VAR 0100(0001)]は\n[VAR 0102(0002)]を　ひっこめた！",
+    "translation": "[VAR 010E(0000)]の　[VAR 0100(0001)]は\n[VAR 0102(0002)]を　ひっこめた！"
+  },
+  {
+    "index": 32,
+    "key": "ORAS_Demo_Game_0148_0032",
+    "original": "[VAR 0100(0000)]は\n[VAR 0102(0001)]を　ひっこめた！",
+    "translation": "[VAR 0100(0000)]は\n[VAR 0102(0001)]を　ひっこめた！"
+  },
+  {
+    "index": 33,
+    "key": "ORAS_Demo_Game_0148_0033",
+    "original": "[VAR 0200(0000)]かい　あたった！",
+    "translation": "[VAR 0200(0000)]かい　あたった！"
+  },
+  {
+    "index": 34,
+    "key": "ORAS_Demo_Game_0148_0034",
+    "original": "[VAR 0100(0000)]は\n[VAR 0109(0001)]を　つかった！",
+    "translation": "[VAR 0100(0000)]は\n[VAR 0109(0001)]を　つかった！"
+  },
+  {
+    "index": 35,
+    "key": "ORAS_Demo_Game_0148_0035",
+    "original": "[VAR 0100(0000)]は\n[VAR 0109(0001)]を　つかった！",
+    "translation": "[VAR 0100(0000)]は\n[VAR 0109(0001)]を　つかった！"
+  },
+  {
+    "index": 36,
+    "key": "ORAS_Demo_Game_0148_0036",
+    "original": "[VAR 010E(0000)]の　[VAR 0100(0001)]は\n[VAR 0109(0002)]を　つかった！",
+    "translation": "[VAR 010E(0000)]の　[VAR 0100(0001)]は\n[VAR 0109(0002)]を　つかった！"
+  },
+  {
+    "index": 37,
+    "key": "ORAS_Demo_Game_0148_0037",
+    "original": "[VAR 0100(0000)]が　[VAR 0102(0001)]に\n[VAR 0109(0002)]を　シュートした！！",
+    "translation": "[VAR 0100(0000)]が　[VAR 0102(0001)]に\n[VAR 0109(0002)]を　シュートした！！"
+  },
+  {
+    "index": 38,
+    "key": "ORAS_Demo_Game_0148_0038",
+    "original": "いまは　ミラクルシューターを\nつかうことが　できない！",
+    "translation": "いまは　ミラクルシューターを\nつかうことが　できない！"
+  },
+  {
+    "index": 39,
+    "key": "ORAS_Demo_Game_0148_0039",
+    "original": "[VAR 0100(0000)]の　ポケモンが\nひだりへ　ローテーション！",
+    "translation": "[VAR 0100(0000)]の　ポケモンが\nひだりへ　ローテーション！"
+  },
+  {
+    "index": 40,
+    "key": "ORAS_Demo_Game_0148_0040",
+    "original": "[VAR 0100(0000)]の　ポケモンが\nひだりへ　ローテーション！",
+    "translation": "[VAR 0100(0000)]の　ポケモンが\nひだりへ　ローテーション！"
+  },
+  {
+    "index": 41,
+    "key": "ORAS_Demo_Game_0148_0041",
+    "original": "[VAR 0100(0000)]の　ポケモンが\nみぎへ　ローテーション！",
+    "translation": "[VAR 0100(0000)]の　ポケモンが\nみぎへ　ローテーション！"
+  },
+  {
+    "index": 42,
+    "key": "ORAS_Demo_Game_0148_0042",
+    "original": "[VAR 0100(0000)]の　ポケモンが\nみぎへ　ローテーション！",
+    "translation": "[VAR 0100(0000)]の　ポケモンが\nみぎへ　ローテーション！"
+  },
+  {
+    "index": 43,
+    "key": "ORAS_Demo_Game_0148_0043",
+    "original": "[VAR 010C(0000)]は\n[VAR 0206(0001,0000)] けいけんちを　もらった！",
+    "translation": "[VAR 010C(0000)]は\n[VAR 0206(0001,0000)] けいけんちを　もらった！"
+  },
+  {
+    "index": 44,
+    "key": "ORAS_Demo_Game_0148_0044",
+    "original": "[VAR 010C(0000)]は　おおめに\n[VAR 0206(0001,0000)] けいけんちを　もらった！",
+    "translation": "[VAR 010C(0000)]は　おおめに\n[VAR 0206(0001,0000)] けいけんちを　もらった！"
+  },
+  {
+    "index": 45,
+    "key": "ORAS_Demo_Game_0148_0045",
+    "original": "がくしゅうそうちで　それぞれ\nけいけんちを　もらった！",
+    "translation": "がくしゅうそうちで　それぞれ\nけいけんちを　もらった！"
+  },
+  {
+    "index": 46,
+    "key": "ORAS_Demo_Game_0148_0046",
+    "original": "[VAR 010E(0000)]の　[VAR 0100(0001)]との\nしょうぶに　かった！",
+    "translation": "[VAR 010E(0000)]の　[VAR 0100(0001)]との\nしょうぶに　かった！"
+  },
+  {
+    "index": 47,
+    "key": "ORAS_Demo_Game_0148_0047",
+    "original": "[VAR 010E(0000)]の　[VAR 0100(0001)]と\n[VAR 010E(0002)]の　[VAR 0100(0003)]との\\r\nしょうぶに　かった！",
+    "translation": "[VAR 010E(0000)]の　[VAR 0100(0001)]と\n[VAR 010E(0002)]の　[VAR 0100(0003)]との\\r\nしょうぶに　かった！"
+  },
+  {
+    "index": 48,
+    "key": "ORAS_Demo_Game_0148_0048",
+    "original": "[VAR 010E(0000)]の　[VAR 0100(0001)]との\nしょうぶに　まけた！",
+    "translation": "[VAR 010E(0000)]の　[VAR 0100(0001)]との\nしょうぶに　まけた！"
+  },
+  {
+    "index": 49,
+    "key": "ORAS_Demo_Game_0148_0049",
+    "original": "[VAR 010E(0000)]の　[VAR 0100(0001)]との\nしょうぶは　ひきわけだ！",
+    "translation": "[VAR 010E(0000)]の　[VAR 0100(0001)]との\nしょうぶは　ひきわけだ！"
+  },
+  {
+    "index": 50,
+    "key": "ORAS_Demo_Game_0148_0050",
+    "original": "[VAR 0100(0000)]との\nしょうぶに　かった！",
+    "translation": "[VAR 0100(0000)]との\nしょうぶに　かった！"
+  },
+  {
+    "index": 51,
+    "key": "ORAS_Demo_Game_0148_0051",
+    "original": "[VAR 0100(0000)]と　[VAR 0100(0001)]との\nしょうぶに　かった！",
+    "translation": "[VAR 0100(0000)]と　[VAR 0100(0001)]との\nしょうぶに　かった！"
+  },
+  {
+    "index": 52,
+    "key": "ORAS_Demo_Game_0148_0052",
+    "original": "[VAR 0100(0000)]との\nしょうぶに　まけた！",
+    "translation": "[VAR 0100(0000)]との\nしょうぶに　まけた！"
+  },
+  {
+    "index": 53,
+    "key": "ORAS_Demo_Game_0148_0053",
+    "original": "[VAR 0100(0000)]と　[VAR 0100(0001)]との\nしょうぶに　まけた！",
+    "translation": "[VAR 0100(0000)]と　[VAR 0100(0001)]との\nしょうぶに　まけた！"
+  },
+  {
+    "index": 54,
+    "key": "ORAS_Demo_Game_0148_0054",
+    "original": "[VAR 0100(0000)]との\nしょうぶは　ひきわけだ！",
+    "translation": "[VAR 0100(0000)]との\nしょうぶは　ひきわけだ！"
+  },
+  {
+    "index": 55,
+    "key": "ORAS_Demo_Game_0148_0055",
+    "original": "[VAR 0100(0000)]と　[VAR 0100(0001)]との\nしょうぶは　ひきわけだ！",
+    "translation": "[VAR 0100(0000)]と　[VAR 0100(0001)]との\nしょうぶは　ひきわけだ！"
+  },
+  {
+    "index": 56,
+    "key": "ORAS_Demo_Game_0148_0056",
+    "original": "[VAR 0100(0000)]の　てもとには\nたたかえる　ポケモンが　いない！\\c",
+    "translation": "[VAR 0100(0000)]の　てもとには\nたたかえる　ポケモンが　いない！\\c"
+  },
+  {
+    "index": 57,
+    "key": "ORAS_Demo_Game_0148_0057",
+    "original": "[VAR 0100(0000)]は　あわてて\n[VAR 0204(0001,0000)]円　なくしてしまった……",
+    "translation": "[VAR 0100(0000)]は　あわてて\n[VAR 0204(0001,0000)]円　なくしてしまった……"
+  },
+  {
+    "index": 58,
+    "key": "ORAS_Demo_Game_0148_0058",
+    "original": "[VAR 0100(0000)]は　しょうきんとして\n[VAR 0204(0001,0000)]円　しはらった……",
+    "translation": "[VAR 0100(0000)]は　しょうきんとして\n[VAR 0204(0001,0000)]円　しはらった……"
+  },
+  {
+    "index": 59,
+    "key": "ORAS_Demo_Game_0148_0059",
+    "original": "……　……　……\n……　……　……\\c\n[VAR 0100(0000)]は\nめのまえが　まっくらに　なった！",
+    "translation": "……　……　……\n……　……　……\\c\n[VAR 0100(0000)]は\nめのまえが　まっくらに　なった！"
+  },
+  {
+    "index": 60,
+    "key": "ORAS_Demo_Game_0148_0060",
+    "original": "[VAR 0100(0000)]は　しょうきんとして\n[VAR 0205(0001,0000)]円　てにいれた！\\c",
+    "translation": "[VAR 0100(0000)]は　しょうきんとして\n[VAR 0205(0001,0000)]円　てにいれた！\\c"
+  },
+  {
+    "index": 61,
+    "key": "ORAS_Demo_Game_0148_0061",
+    "original": "[VAR 0100(0000)]は　[VAR 0204(0001,0000)]円　ひろった！",
+    "translation": "[VAR 0100(0000)]は　[VAR 0204(0001,0000)]円　ひろった！"
+  },
+  {
+    "index": 62,
+    "key": "ORAS_Demo_Game_0148_0062",
+    "original": "[VAR 010C(0000)]は\nレベル[VAR 0202(0001)]　に　あがった！",
+    "translation": "[VAR 010C(0000)]は\nレベル[VAR 0202(0001)]　に　あがった！"
+  },
+  {
+    "index": 63,
+    "key": "ORAS_Demo_Game_0148_0063",
+    "original": "だめだ！　ポケモンが\nボールから　でてしまった！",
+    "translation": "だめだ！　ポケモンが\nボールから　でてしまった！"
+  },
+  {
+    "index": 64,
+    "key": "ORAS_Demo_Game_0148_0064",
+    "original": "ああ！\nつかまえたと　おもったのに！",
+    "translation": "ああ！\nつかまえたと　おもったのに！"
+  },
+  {
+    "index": 65,
+    "key": "ORAS_Demo_Game_0148_0065",
+    "original": "ざんねん！\nもうすこしで　つかまえられたのに！",
+    "translation": "ざんねん！\nもうすこしで　つかまえられたのに！"
+  },
+  {
+    "index": 66,
+    "key": "ORAS_Demo_Game_0148_0066",
+    "original": "おしい！\nあとちょっとの　ところだったのに！",
+    "translation": "おしい！\nあとちょっとの　ところだったのに！"
+  },
+  {
+    "index": 67,
+    "key": "ORAS_Demo_Game_0148_0067",
+    "original": "やったー！\n[VAR 0101(0000)]を　つかまえたぞ！",
+    "translation": "やったー！\n[VAR 0101(0000)]を　つかまえたぞ！"
+  },
+  {
+    "index": 68,
+    "key": "ORAS_Demo_Game_0148_0068",
+    "original": "[VAR 0101(0000)]の　データが　あたらしく\nポケモンずかんに　とうろく　されます！",
+    "translation": "[VAR 0101(0000)]の　データが　あたらしく\nポケモンずかんに　とうろく　されます！"
+  },
+  {
+    "index": 69,
+    "key": "ORAS_Demo_Game_0148_0069",
+    "original": "トレーナーに　ボールをはじかれた！\\c\nひとのものを　とったら　どろぼう！",
+    "translation": "トレーナーに　ボールをはじかれた！\\c\nひとのものを　とったら　どろぼう！"
+  },
+  {
+    "index": 70,
+    "key": "ORAS_Demo_Game_0148_0070",
+    "original": "しかし　こうかが　なかった！",
+    "translation": "しかし　こうかが　なかった！"
+  },
+  {
+    "index": 71,
+    "key": "ORAS_Demo_Game_0148_0071",
+    "original": "[VAR 010C(0000)]は　どうする？",
+    "translation": "[VAR 010C(0000)]は　どうする？"
+  },
+  {
+    "index": 72,
+    "key": "ORAS_Demo_Game_0148_0072",
+    "original": "[VAR 0100(0000)]は　どうする？",
+    "translation": "[VAR 0100(0000)]は　どうする？"
+  },
+  {
+    "index": 73,
+    "key": "ORAS_Demo_Game_0148_0073",
+    "original": "[VAR 010C(0000)]は　[VAR 0100(0001)]の\nしじを　まっている……",
+    "translation": "[VAR 010C(0000)]は　[VAR 0100(0001)]の\nしじを　まっている……"
+  },
+  {
+    "index": 74,
+    "key": "ORAS_Demo_Game_0148_0074",
+    "original": "しかし　うまく　きまらなかった！！",
+    "translation": "しかし　うまく　きまらなかった！！"
+  },
+  {
+    "index": 75,
+    "key": "ORAS_Demo_Game_0148_0075",
+    "original": "うまく　にげきれた！",
+    "translation": "うまく　にげきれた！"
+  },
+  {
+    "index": 76,
+    "key": "ORAS_Demo_Game_0148_0076",
+    "original": "にげられなかった！",
+    "translation": "にげられなかった！"
+  },
+  {
+    "index": 77,
+    "key": "ORAS_Demo_Game_0148_0077",
+    "original": "にげることが　できない！",
+    "translation": "にげることが　できない！"
+  },
+  {
+    "index": 78,
+    "key": "ORAS_Demo_Game_0148_0078",
+    "original": "やせいの　[VAR 0102(0000)]は\nにげだした！",
+    "translation": "やせいの　[VAR 0102(0000)]は\nにげだした！"
+  },
+  {
+    "index": 79,
+    "key": "ORAS_Demo_Game_0148_0079",
+    "original": "ダメだ！　しょうぶのさいちゅうに\nあいてに　せなかを　みせられない！",
+    "translation": "ダメだ！　しょうぶのさいちゅうに\nあいてに　せなかを　みせられない！"
+  },
+  {
+    "index": 80,
+    "key": "ORAS_Demo_Game_0148_0080",
+    "original": "しょうぶを　あきらめて\nこうさん　しますか？",
+    "translation": "しょうぶを　あきらめて\nこうさん　しますか？"
+  },
+  {
+    "index": 81,
+    "key": "ORAS_Demo_Game_0148_0081",
+    "original": "こうかは　ばつぐんだ！",
+    "translation": "こうかは　ばつぐんだ！"
+  },
+  {
+    "index": 82,
+    "key": "ORAS_Demo_Game_0148_0082",
+    "original": "こうかは　いまひとつ　のようだ……",
+    "translation": "こうかは　いまひとつ　のようだ……"
+  },
+  {
+    "index": 83,
+    "key": "ORAS_Demo_Game_0148_0083",
+    "original": "わけも　わからず\nじぶんを　こうげきした！",
+    "translation": "わけも　わからず\nじぶんを　こうげきした！"
+  },
+  {
+    "index": 84,
+    "key": "ORAS_Demo_Game_0148_0084",
+    "original": "[VAR BD00(0007,0000,0000)]きゅうしょに　あたった！[VAR BD01]",
+    "translation": "[VAR BD00(0007,0000,0000)]きゅうしょに　あたった！[VAR BD01]"
+  },
+  {
+    "index": 85,
+    "key": "ORAS_Demo_Game_0148_0085",
+    "original": "しかし　わざの　のこりポイントが\nなかった！",
+    "translation": "しかし　わざの　のこりポイントが\nなかった！"
+  },
+  {
+    "index": 86,
+    "key": "ORAS_Demo_Game_0148_0086",
+    "original": "たすけにきた　[VAR 0100(0000)]の　おかげで\n[VAR 0102(0001)]の　たいりょくが　かいふくした！",
+    "translation": "たすけにきた　[VAR 0100(0000)]の　おかげで\n[VAR 0102(0001)]の　たいりょくが　かいふくした！"
+  },
+  {
+    "index": 87,
+    "key": "ORAS_Demo_Game_0148_0087",
+    "original": "ひざしが　つよくなった！",
+    "translation": "ひざしが　つよくなった！"
+  },
+  {
+    "index": 88,
+    "key": "ORAS_Demo_Game_0148_0088",
+    "original": "あめが　ふりはじめた！",
+    "translation": "あめが　ふりはじめた！"
+  },
+  {
+    "index": 89,
+    "key": "ORAS_Demo_Game_0148_0089",
+    "original": "すなあらしが　ふきはじめた！",
+    "translation": "すなあらしが　ふきはじめた！"
+  },
+  {
+    "index": 90,
+    "key": "ORAS_Demo_Game_0148_0090",
+    "original": "あられが　ふりはじめた！",
+    "translation": "あられが　ふりはじめた！"
+  },
+  {
+    "index": 91,
+    "key": "ORAS_Demo_Game_0148_0091",
+    "original": "きりが　ただよいはじめた！",
+    "translation": "きりが　ただよいはじめた！"
+  },
+  {
+    "index": 92,
+    "key": "ORAS_Demo_Game_0148_0092",
+    "original": "ひざしが　もとに　もどった！",
+    "translation": "ひざしが　もとに　もどった！"
+  },
+  {
+    "index": 93,
+    "key": "ORAS_Demo_Game_0148_0093",
+    "original": "あめが　あがった！",
+    "translation": "あめが　あがった！"
+  },
+  {
+    "index": 94,
+    "key": "ORAS_Demo_Game_0148_0094",
+    "original": "すなあらしが　おさまった！",
+    "translation": "すなあらしが　おさまった！"
+  },
+  {
+    "index": 95,
+    "key": "ORAS_Demo_Game_0148_0095",
+    "original": "あられが　やんだ！",
+    "translation": "あられが　やんだ！"
+  },
+  {
+    "index": 96,
+    "key": "ORAS_Demo_Game_0148_0096",
+    "original": "きりが　はれた！",
+    "translation": "きりが　はれた！"
+  },
+  {
+    "index": 97,
+    "key": "ORAS_Demo_Game_0148_0097",
+    "original": "てんこうの　えいきょうが　なくなった！",
+    "translation": "てんこうの　えいきょうが　なくなった！"
+  },
+  {
+    "index": 98,
+    "key": "ORAS_Demo_Game_0148_0098",
+    "original": "すなあらしが　ふきあれる！",
+    "translation": "すなあらしが　ふきあれる！"
+  },
+  {
+    "index": 99,
+    "key": "ORAS_Demo_Game_0148_0099",
+    "original": "あられが　ふきすさぶ！",
+    "translation": "あられが　ふきすさぶ！"
+  },
+  {
+    "index": 100,
+    "key": "ORAS_Demo_Game_0148_0100",
+    "original": "いちげきひっさつ！",
+    "translation": "いちげきひっさつ！"
+  },
+  {
+    "index": 101,
+    "key": "ORAS_Demo_Game_0148_0101",
+    "original": "[VAR 0109(0000)]は\n[VAR 0107(0001)]の　いりょくを　よわめた！",
+    "translation": "[VAR 0109(0000)]は\n[VAR 0107(0001)]の　いりょくを　よわめた！"
+  },
+  {
+    "index": 102,
+    "key": "ORAS_Demo_Game_0148_0102",
+    "original": "[VAR 0109(0000)]の　こうかで\n[VAR 0107(0001)]しか　だせない！",
+    "translation": "[VAR 0109(0000)]の　こうかで\n[VAR 0107(0001)]しか　だせない！"
+  },
+  {
+    "index": 103,
+    "key": "ORAS_Demo_Game_0148_0103",
+    "original": "[VAR 0109(0000)]の　こうかで\nへんかわざが　だせない！",
+    "translation": "[VAR 0109(0000)]の　こうかで\nへんかわざが　だせない！"
+  },
+  {
+    "index": 104,
+    "key": "ORAS_Demo_Game_0148_0104",
+    "original": "[VAR 010C(0000)]は\n[VAR 0107(0001)]しか　だせない！",
+    "translation": "[VAR 010C(0000)]は\n[VAR 0107(0001)]しか　だせない！"
+  },
+  {
+    "index": 105,
+    "key": "ORAS_Demo_Game_0148_0105",
+    "original": "すべての　ステータスが\nもとに　もどった！",
+    "translation": "すべての　ステータスが\nもとに　もどった！"
+  },
+  {
+    "index": 106,
+    "key": "ORAS_Demo_Game_0148_0106",
+    "original": "しかし　なにもおこらない！",
+    "translation": "しかし　なにもおこらない！"
+  },
+  {
+    "index": 107,
+    "key": "ORAS_Demo_Game_0148_0107",
+    "original": "[VAR 0102(0000)]の\n[VAR 0106(0001)]",
+    "translation": "[VAR 0102(0000)]の\n[VAR 0106(0001)]"
+  },
+  {
+    "index": 108,
+    "key": "ORAS_Demo_Game_0148_0108",
+    "original": "マグニチュード4！",
+    "translation": "マグニチュード4！"
+  },
+  {
+    "index": 109,
+    "key": "ORAS_Demo_Game_0148_0109",
+    "original": "マグニチュード5！",
+    "translation": "マグニチュード5！"
+  },
+  {
+    "index": 110,
+    "key": "ORAS_Demo_Game_0148_0110",
+    "original": "マグニチュード6！",
+    "translation": "マグニチュード6！"
+  },
+  {
+    "index": 111,
+    "key": "ORAS_Demo_Game_0148_0111",
+    "original": "マグニチュード7！",
+    "translation": "マグニチュード7！"
+  },
+  {
+    "index": 112,
+    "key": "ORAS_Demo_Game_0148_0112",
+    "original": "マグニチュード8！",
+    "translation": "マグニチュード8！"
+  },
+  {
+    "index": 113,
+    "key": "ORAS_Demo_Game_0148_0113",
+    "original": "マグニチュード9！",
+    "translation": "マグニチュード9！"
+  },
+  {
+    "index": 114,
+    "key": "ORAS_Demo_Game_0148_0114",
+    "original": "マグニチュード10！！！",
+    "translation": "マグニチュード10！！！"
+  },
+  {
+    "index": 115,
+    "key": "ORAS_Demo_Game_0148_0115",
+    "original": "すずのねが　ひびきわたった！",
+    "translation": "すずのねが　ひびきわたった！"
+  },
+  {
+    "index": 116,
+    "key": "ORAS_Demo_Game_0148_0116",
+    "original": "ここちよい　かおりが　ひろがった！",
+    "translation": "ここちよい　かおりが　ひろがった！"
+  },
+  {
+    "index": 117,
+    "key": "ORAS_Demo_Game_0148_0117",
+    "original": "おたがいの　たいりょくを　わかちあった！",
+    "translation": "おたがいの　たいりょくを　わかちあった！"
+  },
+  {
+    "index": 118,
+    "key": "ORAS_Demo_Game_0148_0118",
+    "original": "ほのおの　いりょくが　よわまった！",
+    "translation": "ほのおの　いりょくが　よわまった！"
+  },
+  {
+    "index": 119,
+    "key": "ORAS_Demo_Game_0148_0119",
+    "original": "みずあそびの　こうかが\nなくなった！",
+    "translation": "みずあそびの　こうかが\nなくなった！"
+  },
+  {
+    "index": 120,
+    "key": "ORAS_Demo_Game_0148_0120",
+    "original": "でんきの　いりょくが　よわまった！",
+    "translation": "でんきの　いりょくが　よわまった！"
+  },
+  {
+    "index": 121,
+    "key": "ORAS_Demo_Game_0148_0121",
+    "original": "どろあそびの　こうかが\nなくなった！",
+    "translation": "どろあそびの　こうかが\nなくなった！"
+  },
+  {
+    "index": 122,
+    "key": "ORAS_Demo_Game_0148_0122",
+    "original": "ゆがんだ　じくうが　もとに　もどった！",
+    "translation": "ゆがんだ　じくうが　もとに　もどった！"
+  },
+  {
+    "index": 123,
+    "key": "ORAS_Demo_Game_0148_0123",
+    "original": "じゅうりょくが　つよくなった！",
+    "translation": "じゅうりょくが　つよくなった！"
+  },
+  {
+    "index": 124,
+    "key": "ORAS_Demo_Game_0148_0124",
+    "original": "じゅうりょくが　もとにもどった！",
+    "translation": "じゅうりょくが　もとにもどった！"
+  },
+  {
+    "index": 125,
+    "key": "ORAS_Demo_Game_0148_0125",
+    "original": "ほろびのうたを　きいた　ポケモンは\n３ターンごに　ほろびてしまう！",
+    "translation": "ほろびのうたを　きいた　ポケモンは\n３ターンごに　ほろびてしまう！"
+  },
+  {
+    "index": 126,
+    "key": "ORAS_Demo_Game_0148_0126",
+    "original": "ゆびをふったら　[VAR 0107(0000)]がでた！",
+    "translation": "ゆびをふったら　[VAR 0107(0000)]がでた！"
+  },
+  {
+    "index": 127,
+    "key": "ORAS_Demo_Game_0148_0127",
+    "original": "しぜんのちからは\n[VAR 0107(0000)]　になった！",
+    "translation": "しぜんのちからは\n[VAR 0107(0000)]　になった！"
+  },
+  {
+    "index": 128,
+    "key": "ORAS_Demo_Game_0148_0128",
+    "original": "こばんが　あたりに　ちらばった！",
+    "translation": "こばんが　あたりに　ちらばった！"
+  },
+  {
+    "index": 129,
+    "key": "ORAS_Demo_Game_0148_0129",
+    "original": "しかし　みがわりを　だすには\nたいりょくが　たりなかった！",
+    "translation": "しかし　みがわりを　だすには\nたいりょくが　たりなかった！"
+  },
+  {
+    "index": 130,
+    "key": "ORAS_Demo_Game_0148_0130",
+    "original": "みかたは　リフレクターで\nぶつりに　つよくなった！",
+    "translation": "みかたは　リフレクターで\nぶつりに　つよくなった！"
+  },
+  {
+    "index": 131,
+    "key": "ORAS_Demo_Game_0148_0131",
+    "original": "あいては　リフレクターで\nぶつりに　つよくなった！",
+    "translation": "あいては　リフレクターで\nぶつりに　つよくなった！"
+  },
+  {
+    "index": 132,
+    "key": "ORAS_Demo_Game_0148_0132",
+    "original": "みかたの　リフレクターが\nなくなった！",
+    "translation": "みかたの　リフレクターが\nなくなった！"
+  },
+  {
+    "index": 133,
+    "key": "ORAS_Demo_Game_0148_0133",
+    "original": "あいての　リフレクターが\nなくなった！",
+    "translation": "あいての　リフレクターが\nなくなった！"
+  },
+  {
+    "index": 134,
+    "key": "ORAS_Demo_Game_0148_0134",
+    "original": "みかたは　ひかりのかべで\nとくしゅに　つよくなった！",
+    "translation": "みかたは　ひかりのかべで\nとくしゅに　つよくなった！"
+  },
+  {
+    "index": 135,
+    "key": "ORAS_Demo_Game_0148_0135",
+    "original": "あいては　ひかりのかべで\nとくしゅに　つよくなった！",
+    "translation": "あいては　ひかりのかべで\nとくしゅに　つよくなった！"
+  },
+  {
+    "index": 136,
+    "key": "ORAS_Demo_Game_0148_0136",
+    "original": "みかたの　ひかりのかべが\nなくなった！",
+    "translation": "みかたの　ひかりのかべが\nなくなった！"
+  },
+  {
+    "index": 137,
+    "key": "ORAS_Demo_Game_0148_0137",
+    "original": "あいての　ひかりのかべが\nなくなった！",
+    "translation": "あいての　ひかりのかべが\nなくなった！"
+  },
+  {
+    "index": 138,
+    "key": "ORAS_Demo_Game_0148_0138",
+    "original": "みかたは\nしんぴのベールに　つつまれた！",
+    "translation": "みかたは\nしんぴのベールに　つつまれた！"
+  },
+  {
+    "index": 139,
+    "key": "ORAS_Demo_Game_0148_0139",
+    "original": "あいては\nしんぴのベールに　つつまれた！",
+    "translation": "あいては\nしんぴのベールに　つつまれた！"
+  },
+  {
+    "index": 140,
+    "key": "ORAS_Demo_Game_0148_0140",
+    "original": "みかたを　つつんでいた\nしんぴのベールが　なくなった！",
+    "translation": "みかたを　つつんでいた\nしんぴのベールが　なくなった！"
+  },
+  {
+    "index": 141,
+    "key": "ORAS_Demo_Game_0148_0141",
+    "original": "あいてを　つつんでいた\nしんぴのベールが　なくなった！",
+    "translation": "あいてを　つつんでいた\nしんぴのベールが　なくなった！"
+  },
+  {
+    "index": 142,
+    "key": "ORAS_Demo_Game_0148_0142",
+    "original": "みかたは\nしろいきりに　つつまれた！",
+    "translation": "みかたは\nしろいきりに　つつまれた！"
+  },
+  {
+    "index": 143,
+    "key": "ORAS_Demo_Game_0148_0143",
+    "original": "あいては\nしろいきりに　つつまれた！",
+    "translation": "あいては\nしろいきりに　つつまれた！"
+  },
+  {
+    "index": 144,
+    "key": "ORAS_Demo_Game_0148_0144",
+    "original": "みかたを　つつんでいた\nしろいきりが　なくなった！",
+    "translation": "みかたを　つつんでいた\nしろいきりが　なくなった！"
+  },
+  {
+    "index": 145,
+    "key": "ORAS_Demo_Game_0148_0145",
+    "original": "あいてを　つつんでいた\nしろいきりが　なくなった！",
+    "translation": "あいてを　つつんでいた\nしろいきりが　なくなった！"
+  },
+  {
+    "index": 146,
+    "key": "ORAS_Demo_Game_0148_0146",
+    "original": "みかたに\nおいかぜが　ふきはじめた！",
+    "translation": "みかたに\nおいかぜが　ふきはじめた！"
+  },
+  {
+    "index": 147,
+    "key": "ORAS_Demo_Game_0148_0147",
+    "original": "あいてに\nおいかぜが　ふきはじめた！",
+    "translation": "あいてに\nおいかぜが　ふきはじめた！"
+  },
+  {
+    "index": 148,
+    "key": "ORAS_Demo_Game_0148_0148",
+    "original": "みかたの\nおいかぜが　やんだ！",
+    "translation": "みかたの\nおいかぜが　やんだ！"
+  },
+  {
+    "index": 149,
+    "key": "ORAS_Demo_Game_0148_0149",
+    "original": "あいての\nおいかぜが　やんだ！",
+    "translation": "あいての\nおいかぜが　やんだ！"
+  },
+  {
+    "index": 150,
+    "key": "ORAS_Demo_Game_0148_0150",
+    "original": "おまじないの　ちからで\nみかたの　きゅうしょが　かくれた！",
+    "translation": "おまじないの　ちからで\nみかたの　きゅうしょが　かくれた！"
+  },
+  {
+    "index": 151,
+    "key": "ORAS_Demo_Game_0148_0151",
+    "original": "おまじないの　ちからで\nあいての　きゅうしょが　かくれた！",
+    "translation": "おまじないの　ちからで\nあいての　きゅうしょが　かくれた！"
+  },
+  {
+    "index": 152,
+    "key": "ORAS_Demo_Game_0148_0152",
+    "original": "みかたの　おまじないが　とけた！",
+    "translation": "みかたの　おまじないが　とけた！"
+  },
+  {
+    "index": 153,
+    "key": "ORAS_Demo_Game_0148_0153",
+    "original": "あいての　おまじないが　とけた！",
+    "translation": "あいての　おまじないが　とけた！"
+  },
+  {
+    "index": 154,
+    "key": "ORAS_Demo_Game_0148_0154",
+    "original": "みかたの　あしもとに\nまきびしが　ちらばった！",
+    "translation": "みかたの　あしもとに\nまきびしが　ちらばった！"
+  },
+  {
+    "index": 155,
+    "key": "ORAS_Demo_Game_0148_0155",
+    "original": "あいての　あしもとに\nまきびしが　ちらばった！",
+    "translation": "あいての　あしもとに\nまきびしが　ちらばった！"
+  },
+  {
+    "index": 156,
+    "key": "ORAS_Demo_Game_0148_0156",
+    "original": "みかたの　あしもとの\nまきびしが　きえさった！",
+    "translation": "みかたの　あしもとの\nまきびしが　きえさった！"
+  },
+  {
+    "index": 157,
+    "key": "ORAS_Demo_Game_0148_0157",
+    "original": "あいての　あしもとの\nまきびしが　きえさった！",
+    "translation": "あいての　あしもとの\nまきびしが　きえさった！"
+  },
+  {
+    "index": 158,
+    "key": "ORAS_Demo_Game_0148_0158",
+    "original": "みかたの　あしもとに\nどくびしが　ちらばった！",
+    "translation": "みかたの　あしもとに\nどくびしが　ちらばった！"
+  },
+  {
+    "index": 159,
+    "key": "ORAS_Demo_Game_0148_0159",
+    "original": "あいての　あしもとに\nどくびしが　ちらばった！",
+    "translation": "あいての　あしもとに\nどくびしが　ちらばった！"
+  },
+  {
+    "index": 160,
+    "key": "ORAS_Demo_Game_0148_0160",
+    "original": "みかたの　あしもとの\nどくびしが　きえさった！",
+    "translation": "みかたの　あしもとの\nどくびしが　きえさった！"
+  },
+  {
+    "index": 161,
+    "key": "ORAS_Demo_Game_0148_0161",
+    "original": "あいての　あしもとの\nどくびしが　きえさった！",
+    "translation": "あいての　あしもとの\nどくびしが　きえさった！"
+  },
+  {
+    "index": 162,
+    "key": "ORAS_Demo_Game_0148_0162",
+    "original": "みかたの　まわりに\nとがった　いわが　ただよいはじめた！",
+    "translation": "みかたの　まわりに\nとがった　いわが　ただよいはじめた！"
+  },
+  {
+    "index": 163,
+    "key": "ORAS_Demo_Game_0148_0163",
+    "original": "あいての　まわりに\nとがった　いわが　ただよいはじめた！",
+    "translation": "あいての　まわりに\nとがった　いわが　ただよいはじめた！"
+  },
+  {
+    "index": 164,
+    "key": "ORAS_Demo_Game_0148_0164",
+    "original": "みかたの　まわりの\nステルスロックが　きえさった！",
+    "translation": "みかたの　まわりの\nステルスロックが　きえさった！"
+  },
+  {
+    "index": 165,
+    "key": "ORAS_Demo_Game_0148_0165",
+    "original": "あいての　まわりの\nステルスロックが　きえさった！",
+    "translation": "あいての　まわりの\nステルスロックが　きえさった！"
+  },
+  {
+    "index": 166,
+    "key": "ORAS_Demo_Game_0148_0166",
+    "original": "みかたの　まわりを\nワイドガードが　まもっている！",
+    "translation": "みかたの　まわりを\nワイドガードが　まもっている！"
+  },
+  {
+    "index": 167,
+    "key": "ORAS_Demo_Game_0148_0167",
+    "original": "あいての　まわりを\nワイドガードが　まもっている！",
+    "translation": "あいての　まわりを\nワイドガードが　まもっている！"
+  },
+  {
+    "index": 168,
+    "key": "ORAS_Demo_Game_0148_0168",
+    "original": "みかたの　まわりを\nファストガードが　まもっている！",
+    "translation": "みかたの　まわりを\nファストガードが　まもっている！"
+  },
+  {
+    "index": 169,
+    "key": "ORAS_Demo_Game_0148_0169",
+    "original": "あいての　まわりを\nファストガードが　まもっている！",
+    "translation": "あいての　まわりを\nファストガードが　まもっている！"
+  },
+  {
+    "index": 170,
+    "key": "ORAS_Demo_Game_0148_0170",
+    "original": "みかたの　そらに　にじが　かかった！",
+    "translation": "みかたの　そらに　にじが　かかった！"
+  },
+  {
+    "index": 171,
+    "key": "ORAS_Demo_Game_0148_0171",
+    "original": "あいての　そらに　にじが　かかった！",
+    "translation": "あいての　そらに　にじが　かかった！"
+  },
+  {
+    "index": 172,
+    "key": "ORAS_Demo_Game_0148_0172",
+    "original": "みかたの　そらから　にじが　きえた！",
+    "translation": "みかたの　そらから　にじが　きえた！"
+  },
+  {
+    "index": 173,
+    "key": "ORAS_Demo_Game_0148_0173",
+    "original": "あいての　そらから　にじが　きえた！",
+    "translation": "あいての　そらから　にじが　きえた！"
+  },
+  {
+    "index": 174,
+    "key": "ORAS_Demo_Game_0148_0174",
+    "original": "みかたの　まわりが\nひのうみに　つつまれた！",
+    "translation": "みかたの　まわりが\nひのうみに　つつまれた！"
+  },
+  {
+    "index": 175,
+    "key": "ORAS_Demo_Game_0148_0175",
+    "original": "あいての　まわりが\nひのうみに　つつまれた！",
+    "translation": "あいての　まわりが\nひのうみに　つつまれた！"
+  },
+  {
+    "index": 176,
+    "key": "ORAS_Demo_Game_0148_0176",
+    "original": "みかたの　まわりの\nひのうみが　きえさった！",
+    "translation": "みかたの　まわりの\nひのうみが　きえさった！"
+  },
+  {
+    "index": 177,
+    "key": "ORAS_Demo_Game_0148_0177",
+    "original": "あいての　まわりの\nひのうみが　きえさった！",
+    "translation": "あいての　まわりの\nひのうみが　きえさった！"
+  },
+  {
+    "index": 178,
+    "key": "ORAS_Demo_Game_0148_0178",
+    "original": "みかたの　まわりに\nしつげんが　ひろがった！",
+    "translation": "みかたの　まわりに\nしつげんが　ひろがった！"
+  },
+  {
+    "index": 179,
+    "key": "ORAS_Demo_Game_0148_0179",
+    "original": "あいての　まわりに\nしつげんが　ひろがった！",
+    "translation": "あいての　まわりに\nしつげんが　ひろがった！"
+  },
+  {
+    "index": 180,
+    "key": "ORAS_Demo_Game_0148_0180",
+    "original": "みかたの　まわりの\nしつげんが　きえさった！",
+    "translation": "みかたの　まわりの\nしつげんが　きえさった！"
+  },
+  {
+    "index": 181,
+    "key": "ORAS_Demo_Game_0148_0181",
+    "original": "あいての　まわりの\nしつげんが　きえさった！",
+    "translation": "あいての　まわりの\nしつげんが　きえさった！"
+  },
+  {
+    "index": 182,
+    "key": "ORAS_Demo_Game_0148_0182",
+    "original": "みかたは　きんちょうして\nきのみが　たべられなくなった！",
+    "translation": "みかたは　きんちょうして\nきのみが　たべられなくなった！"
+  },
+  {
+    "index": 183,
+    "key": "ORAS_Demo_Game_0148_0183",
+    "original": "あいては　きんちょうして\nきのみが　たべられなくなった！",
+    "translation": "あいては　きんちょうして\nきのみが　たべられなくなった！"
+  },
+  {
+    "index": 184,
+    "key": "ORAS_Demo_Game_0148_0184",
+    "original": "ぼうぎょと　とくぼうが　いれかわる\nくうかんを　つくりだした！",
+    "translation": "ぼうぎょと　とくぼうが　いれかわる\nくうかんを　つくりだした！"
+  },
+  {
+    "index": 185,
+    "key": "ORAS_Demo_Game_0148_0185",
+    "original": "ワンダールームが　かいじょされ\nぼうぎょと　とくぼうが　もとにもどった！",
+    "translation": "ワンダールームが　かいじょされ\nぼうぎょと　とくぼうが　もとにもどった！"
+  },
+  {
+    "index": 186,
+    "key": "ORAS_Demo_Game_0148_0186",
+    "original": "もたせた　どうぐの　こうかが\nなくなる　くうかんを　つくりだした！",
+    "translation": "もたせた　どうぐの　こうかが\nなくなる　くうかんを　つくりだした！"
+  },
+  {
+    "index": 187,
+    "key": "ORAS_Demo_Game_0148_0187",
+    "original": "マジックルームが　かいじょされ\nどうぐの　こうかが　もとにもどった！",
+    "translation": "マジックルームが　かいじょされ\nどうぐの　こうかが　もとにもどった！"
+  },
+  {
+    "index": 188,
+    "key": "ORAS_Demo_Game_0148_0188",
+    "original": "[VAR 0109(0000)]は　[VAR 0107(0001)]の\nいりょくを　つよめた！",
+    "translation": "[VAR 0109(0000)]は　[VAR 0107(0001)]の\nいりょくを　つよめた！"
+  },
+  {
+    "index": 189,
+    "key": "ORAS_Demo_Game_0148_0189",
+    "original": "せいげんじかんが　なくなりました！\nたいせんを　しゅうりょう　します！",
+    "translation": "せいげんじかんが　なくなりました！\nたいせんを　しゅうりょう　します！"
+  },
+  {
+    "index": 190,
+    "key": "ORAS_Demo_Game_0148_0190",
+    "original": "しょうぶの　じかんが　ながすぎるため\nさいせいを　ちゅうだん　します！",
+    "translation": "しょうぶの　じかんが　ながすぎるため\nさいせいを　ちゅうだん　します！"
+  },
+  {
+    "index": 191,
+    "key": "ORAS_Demo_Game_0148_0191",
+    "original": "ダルマモード　はつどう！",
+    "translation": "ダルマモード　はつどう！"
+  },
+  {
+    "index": 192,
+    "key": "ORAS_Demo_Game_0148_0192",
+    "original": "ダルマモード　かいじょ！",
+    "translation": "ダルマモード　かいじょ！"
+  },
+  {
+    "index": 193,
+    "key": "ORAS_Demo_Game_0148_0193",
+    "original": "2つのわざが　1つになった！\nコンビネーションわざ　だ！",
+    "translation": "2つのわざが　1つになった！\nコンビネーションわざ　だ！"
+  },
+  {
+    "index": 194,
+    "key": "ORAS_Demo_Game_0148_0194",
+    "original": "[VAR 010C(0000)]は　いうことを　きかない！",
+    "translation": "[VAR 010C(0000)]は　いうことを　きかない！"
+  },
+  {
+    "index": 195,
+    "key": "ORAS_Demo_Game_0148_0195",
+    "original": "[VAR 010C(0000)]は　なまけている！",
+    "translation": "[VAR 010C(0000)]は　なまけている！"
+  },
+  {
+    "index": 196,
+    "key": "ORAS_Demo_Game_0148_0196",
+    "original": "[VAR 010C(0000)]は　そっぽをむいた！",
+    "translation": "[VAR 010C(0000)]は　そっぽをむいた！"
+  },
+  {
+    "index": 197,
+    "key": "ORAS_Demo_Game_0148_0197",
+    "original": "[VAR 010C(0000)]は　しらんぷりした！",
+    "translation": "[VAR 010C(0000)]は　しらんぷりした！"
+  },
+  {
+    "index": 198,
+    "key": "ORAS_Demo_Game_0148_0198",
+    "original": "[VAR 010C(0000)]は　めいれいを　むしした！",
+    "translation": "[VAR 010C(0000)]は　めいれいを　むしした！"
+  },
+  {
+    "index": 199,
+    "key": "ORAS_Demo_Game_0148_0199",
+    "original": "[VAR 010C(0000)]は　ひるねを　はじめた！",
+    "translation": "[VAR 010C(0000)]は　ひるねを　はじめた！"
+  },
+  {
+    "index": 200,
+    "key": "ORAS_Demo_Game_0148_0200",
+    "original": "[VAR 010C(0000)]は　ねむったまま\nめいれいを　むしした！",
+    "translation": "[VAR 010C(0000)]は　ねむったまま\nめいれいを　むしした！"
+  },
+  {
+    "index": 201,
+    "key": "ORAS_Demo_Game_0148_0201",
+    "original": "リセットムーブ！！",
+    "translation": "リセットムーブ！！"
+  },
+  {
+    "index": 202,
+    "key": "ORAS_Demo_Game_0148_0202",
+    "original": "しかし　この　どうぐを\nつかえる　ばしょに　いなかった！",
+    "translation": "しかし　この　どうぐを\nつかえる　ばしょに　いなかった！"
+  },
+  {
+    "index": 203,
+    "key": "ORAS_Demo_Game_0148_0203",
+    "original": "[VAR 010C(0000)]は　フリーフォールで\nじゆうに　ならない！",
+    "translation": "[VAR 010C(0000)]は　フリーフォールで\nじゆうに　ならない！"
+  },
+  {
+    "index": 204,
+    "key": "ORAS_Demo_Game_0148_0204",
+    "original": "こうさんが　えらばれました",
+    "translation": "こうさんが　えらばれました"
+  },
+  {
+    "index": 205,
+    "key": "ORAS_Demo_Game_0148_0205",
+    "original": "あしもとに　くさが　おいしげった！",
+    "translation": "あしもとに　くさが　おいしげった！"
+  },
+  {
+    "index": 206,
+    "key": "ORAS_Demo_Game_0148_0206",
+    "original": "あしもとの　くさが　きえさった！",
+    "translation": "あしもとの　くさが　きえさった！"
+  },
+  {
+    "index": 207,
+    "key": "ORAS_Demo_Game_0148_0207",
+    "original": "あしもとに　きりが　たちこめた！",
+    "translation": "あしもとに　きりが　たちこめた！"
+  },
+  {
+    "index": 208,
+    "key": "ORAS_Demo_Game_0148_0208",
+    "original": "あしもとの　きりが　きえさった！",
+    "translation": "あしもとの　きりが　きえさった！"
+  },
+  {
+    "index": 209,
+    "key": "ORAS_Demo_Game_0148_0209",
+    "original": "あしもとに　でんきが　かけめぐる！",
+    "translation": "あしもとに　でんきが　かけめぐる！"
+  },
+  {
+    "index": 210,
+    "key": "ORAS_Demo_Game_0148_0210",
+    "original": "あしもとの　でんきが　きえさった！",
+    "translation": "あしもとの　でんきが　きえさった！"
+  },
+  {
+    "index": 211,
+    "key": "ORAS_Demo_Game_0148_0211",
+    "original": "みかたの　まわりを\nトリックガードが　まもっている！",
+    "translation": "みかたの　まわりを\nトリックガードが　まもっている！"
+  },
+  {
+    "index": 212,
+    "key": "ORAS_Demo_Game_0148_0212",
+    "original": "あいての　まわりを\nトリックガードが　まもっている！",
+    "translation": "あいての　まわりを\nトリックガードが　まもっている！"
+  },
+  {
+    "index": 213,
+    "key": "ORAS_Demo_Game_0148_0213",
+    "original": "[VAR 0107(0000)]は\nたたみがえしで　ふせがれた！",
+    "translation": "[VAR 0107(0000)]は\nたたみがえしで　ふせがれた！"
+  },
+  {
+    "index": 214,
+    "key": "ORAS_Demo_Game_0148_0214",
+    "original": "みかたの　あしもとに\nねばねばネットが　ひろがった！",
+    "translation": "みかたの　あしもとに\nねばねばネットが　ひろがった！"
+  },
+  {
+    "index": 215,
+    "key": "ORAS_Demo_Game_0148_0215",
+    "original": "あいての　あしもとに\nねばねばネットが　ひろがった！",
+    "translation": "あいての　あしもとに\nねばねばネットが　ひろがった！"
+  },
+  {
+    "index": 216,
+    "key": "ORAS_Demo_Game_0148_0216",
+    "original": "みかたの　あしもとの\nねばねばネットが　きえさった！",
+    "translation": "みかたの　あしもとの\nねばねばネットが　きえさった！"
+  },
+  {
+    "index": 217,
+    "key": "ORAS_Demo_Game_0148_0217",
+    "original": "あいての　あしもとの\nねばねばネットが　きえさった！",
+    "translation": "あいての　あしもとの\nねばねばネットが　きえさった！"
+  },
+  {
+    "index": 218,
+    "key": "ORAS_Demo_Game_0148_0218",
+    "original": "きのみを　たべていないので\nわざが　だせない！",
+    "translation": "きのみを　たべていないので\nわざが　だせない！"
+  },
+  {
+    "index": 219,
+    "key": "ORAS_Demo_Game_0148_0219",
+    "original": "[VAR 0100(0000)]は\n[VAR 0109(0001)]を　ひろった！",
+    "translation": "[VAR 0100(0000)]は\n[VAR 0109(0001)]を　ひろった！"
+  },
+  {
+    "index": 220,
+    "key": "ORAS_Demo_Game_0148_0220",
+    "original": "[VAR 010C(0000)]は　[VAR 0100(0001)]に\nいいところを　みせようと　ふんばった！",
+    "translation": "[VAR 010C(0000)]は　[VAR 0100(0001)]に\nいいところを　みせようと　ふんばった！"
+  },
+  {
+    "index": 221,
+    "key": "ORAS_Demo_Game_0148_0221",
+    "original": "[VAR 010C(0000)]は　[VAR 0100(0001)]に　しんぱいを\nさせまいと　なんとか　めをさました！",
+    "translation": "[VAR 010C(0000)]は　[VAR 0100(0001)]に　しんぱいを\nさせまいと　なんとか　めをさました！"
+  },
+  {
+    "index": 222,
+    "key": "ORAS_Demo_Game_0148_0222",
+    "original": "[VAR 010C(0000)]は　[VAR 0100(0001)]に　しんぱいを\nさせまいと　じりきで　どくを　なおした！",
+    "translation": "[VAR 010C(0000)]は　[VAR 0100(0001)]に　しんぱいを\nさせまいと　じりきで　どくを　なおした！"
+  },
+  {
+    "index": 223,
+    "key": "ORAS_Demo_Game_0148_0223",
+    "original": "[VAR 010C(0000)]は　[VAR 0100(0001)]に　しんぱいを\nさせまいと　フーフーして　やけどを　なおした！",
+    "translation": "[VAR 010C(0000)]は　[VAR 0100(0001)]に　しんぱいを\nさせまいと　フーフーして　やけどを　なおした！"
+  },
+  {
+    "index": 224,
+    "key": "ORAS_Demo_Game_0148_0224",
+    "original": "[VAR 010C(0000)]は　[VAR 0100(0001)]に　しんぱいを\nさせまいと　きあいで　まひを　なおした！",
+    "translation": "[VAR 010C(0000)]は　[VAR 0100(0001)]に　しんぱいを\nさせまいと　きあいで　まひを　なおした！"
+  },
+  {
+    "index": 225,
+    "key": "ORAS_Demo_Game_0148_0225",
+    "original": "[VAR 010C(0000)]は　[VAR 0100(0001)]に　しんぱいを\nさせまいと　がんばって　こおりを　とかした！",
+    "translation": "[VAR 010C(0000)]は　[VAR 0100(0001)]に　しんぱいを\nさせまいと　がんばって　こおりを　とかした！"
+  },
+  {
+    "index": 226,
+    "key": "ORAS_Demo_Game_0148_0226",
+    "original": "[VAR 010C(0000)]は　[VAR 0100(0001)]の　しじに\nいきをあわせて　わざを　よけた！",
+    "translation": "[VAR 010C(0000)]は　[VAR 0100(0001)]の　しじに\nいきをあわせて　わざを　よけた！"
+  },
+  {
+    "index": 227,
+    "key": "ORAS_Demo_Game_0148_0227",
+    "original": "[VAR 010C(0000)]は　[VAR 0100(0001)]の　しじに\nいきをあわせて　わざを　[VAR BD00(0007,0000,0000)]きゅうしょに　あてた！[VAR BD01]",
+    "translation": "[VAR 010C(0000)]は　[VAR 0100(0001)]の　しじに\nいきをあわせて　わざを　[VAR BD00(0007,0000,0000)]きゅうしょに　あてた！[VAR BD01]"
+  },
+  {
+    "index": 228,
+    "key": "ORAS_Demo_Game_0148_0228",
+    "original": "[VAR 010C(0000)]は\n[VAR 0100(0001)]のほうを　むいて　うなずいた！",
+    "translation": "[VAR 010C(0000)]は\n[VAR 0100(0001)]のほうを　むいて　うなずいた！"
+  },
+  {
+    "index": 229,
+    "key": "ORAS_Demo_Game_0148_0229",
+    "original": "[VAR 010C(0000)]は　[VAR 0100(0001)]を\nしんらいの　めで　みている！",
+    "translation": "[VAR 010C(0000)]は　[VAR 0100(0001)]を\nしんらいの　めで　みている！"
+  },
+  {
+    "index": 230,
+    "key": "ORAS_Demo_Game_0148_0230",
+    "original": "[VAR 010C(0000)]は　[VAR 0100(0001)]の\nさくせんを　たよりにしている！",
+    "translation": "[VAR 010C(0000)]は　[VAR 0100(0001)]の\nさくせんを　たよりにしている！"
+  },
+  {
+    "index": 231,
+    "key": "ORAS_Demo_Game_0148_0231",
+    "original": "[VAR 010C(0000)]は　[VAR 0100(0001)]と\nいきが　ぴったりだ！",
+    "translation": "[VAR 010C(0000)]は　[VAR 0100(0001)]と\nいきが　ぴったりだ！"
+  },
+  {
+    "index": 232,
+    "key": "ORAS_Demo_Game_0148_0232",
+    "original": "[VAR 010C(0000)]は　[VAR 0100(0001)]の\nバッグが　きになるみたい……",
+    "translation": "[VAR 010C(0000)]は　[VAR 0100(0001)]の\nバッグが　きになるみたい……"
+  },
+  {
+    "index": 233,
+    "key": "ORAS_Demo_Game_0148_0233",
+    "original": "[VAR 010C(0000)]は　いつになく\nやるきマンマンだ！",
+    "translation": "[VAR 010C(0000)]は　いつになく\nやるきマンマンだ！"
+  },
+  {
+    "index": 234,
+    "key": "ORAS_Demo_Game_0148_0234",
+    "original": "[VAR 010C(0000)]は　[VAR 0100(0001)]と\nあそびたいのを　がまんしている……",
+    "translation": "[VAR 010C(0000)]は　[VAR 0100(0001)]と\nあそびたいのを　がまんしている……"
+  },
+  {
+    "index": 235,
+    "key": "ORAS_Demo_Game_0148_0235",
+    "original": "[VAR 010C(0000)]は　あいての　ポケモンの\nにおいが　きになるみたい……",
+    "translation": "[VAR 010C(0000)]は　あいての　ポケモンの\nにおいが　きになるみたい……"
+  },
+  {
+    "index": 236,
+    "key": "ORAS_Demo_Game_0148_0236",
+    "original": "[VAR 010C(0000)]は　[VAR 0100(0001)]の\nにおいに　うっとりしている……",
+    "translation": "[VAR 010C(0000)]は　[VAR 0100(0001)]の\nにおいに　うっとりしている……"
+  },
+  {
+    "index": 237,
+    "key": "ORAS_Demo_Game_0148_0237",
+    "original": "[VAR 010C(0000)]は　まわりの\nようすが　きになるみたい……",
+    "translation": "[VAR 010C(0000)]は　まわりの\nようすが　きになるみたい……"
+  },
+  {
+    "index": 238,
+    "key": "ORAS_Demo_Game_0148_0238",
+    "original": "[VAR 010C(0000)]は　[VAR 0100(0001)]と\nであったときを　おもいだしている……",
+    "translation": "[VAR 010C(0000)]は　[VAR 0100(0001)]と\nであったときを　おもいだしている……"
+  },
+  {
+    "index": 239,
+    "key": "ORAS_Demo_Game_0148_0239",
+    "original": "[VAR 010C(0000)]は\nちょっぴり　はりきっている",
+    "translation": "[VAR 010C(0000)]は\nちょっぴり　はりきっている"
+  },
+  {
+    "index": 240,
+    "key": "ORAS_Demo_Game_0148_0240",
+    "original": "[VAR 010C(0000)]は\nすこし　ボーッと　している……",
+    "translation": "[VAR 010C(0000)]は\nすこし　ボーッと　している……"
+  },
+  {
+    "index": 241,
+    "key": "ORAS_Demo_Game_0148_0241",
+    "original": "[VAR 010C(0000)]は\nちょっと　ふあんそう……",
+    "translation": "[VAR 010C(0000)]は\nちょっと　ふあんそう……"
+  },
+  {
+    "index": 242,
+    "key": "ORAS_Demo_Game_0148_0242",
+    "original": "[VAR 010C(0000)]の　テンションが\nちょっと　たかい",
+    "translation": "[VAR 010C(0000)]の　テンションが\nちょっと　たかい"
+  },
+  {
+    "index": 243,
+    "key": "ORAS_Demo_Game_0148_0243",
+    "original": "[VAR 010C(0000)]は\nうずうず　している……",
+    "translation": "[VAR 010C(0000)]は\nうずうず　している……"
+  },
+  {
+    "index": 244,
+    "key": "ORAS_Demo_Game_0148_0244",
+    "original": "いっておいで！　[VAR 010C(0000)]！",
+    "translation": "いっておいで！　[VAR 010C(0000)]！"
+  },
+  {
+    "index": 245,
+    "key": "ORAS_Demo_Game_0148_0245",
+    "original": "[VAR 010C(0000)]　こうたい！\nもどっておいで！",
+    "translation": "[VAR 010C(0000)]　こうたい！\nもどっておいで！"
+  },
+  {
+    "index": 246,
+    "key": "ORAS_Demo_Game_0148_0246",
+    "original": "やったね！",
+    "translation": "やったね！"
+  },
+  {
+    "index": 247,
+    "key": "ORAS_Demo_Game_0148_0247",
+    "original": "[VAR 010C(0000)]は　ちょっと\nピンチで　なきそう……",
+    "translation": "[VAR 010C(0000)]は　ちょっと\nピンチで　なきそう……"
+  },
+  {
+    "index": 248,
+    "key": "ORAS_Demo_Game_0148_0248",
+    "original": "[VAR 010C(0000)]は　よろこんでいる！",
+    "translation": "[VAR 010C(0000)]は　よろこんでいる！"
+  },
+  {
+    "index": 249,
+    "key": "ORAS_Demo_Game_0148_0249",
+    "original": "むにゃむにゃ……",
+    "translation": "むにゃむにゃ……"
+  },
+  {
+    "index": 250,
+    "key": "ORAS_Demo_Game_0148_0250",
+    "original": "[VAR 018D(0000)]から\n[VAR 0110(0001)]が　おくられてきた！",
+    "translation": "[VAR 018D(0000)]から\n[VAR 0110(0001)]が　おくられてきた！"
+  },
+  {
+    "index": 251,
+    "key": "ORAS_Demo_Game_0148_0251",
+    "original": "[VAR 0200(0000)]ひき　どうじに　たおした！",
+    "translation": "[VAR 0200(0000)]ひき　どうじに　たおした！"
+  },
+  {
+    "index": 252,
+    "key": "ORAS_Demo_Game_0148_0252",
+    "original": "ブレードフォルム　チェンジ！",
+    "translation": "ブレードフォルム　チェンジ！"
+  },
+  {
+    "index": 253,
+    "key": "ORAS_Demo_Game_0148_0253",
+    "original": "シールドフォルム　チェンジ！",
+    "translation": "シールドフォルム　チェンジ！"
+  },
+  {
+    "index": 254,
+    "key": "ORAS_Demo_Game_0148_0254",
+    "original": "[VAR 0102(0000)]の\n[VAR 0109(0001)]も　おみとおしだ！",
+    "translation": "[VAR 0102(0000)]の\n[VAR 0109(0001)]も　おみとおしだ！"
+  },
+  {
+    "index": 255,
+    "key": "ORAS_Demo_Game_0148_0255",
+    "original": "みんなが　ハッピーなきぶんに\nつつまれた！",
+    "translation": "みんなが　ハッピーなきぶんに\nつつまれた！"
+  },
+  {
+    "index": 256,
+    "key": "ORAS_Demo_Game_0148_0256",
+    "original": "この　わざは　スカイバトルで\nうまく　だせない！",
+    "translation": "この　わざは　スカイバトルで\nうまく　だせない！"
+  },
+  {
+    "index": 257,
+    "key": "ORAS_Demo_Game_0148_0257",
+    "original": "でんしのシャワーが　ふりそそいだ！",
+    "translation": "でんしのシャワーが　ふりそそいだ！"
+  },
+  {
+    "index": 258,
+    "key": "ORAS_Demo_Game_0148_0258",
+    "original": "つぎのターンは　にげられない！",
+    "translation": "つぎのターンは　にげられない！"
+  },
+  {
+    "index": 259,
+    "key": "ORAS_Demo_Game_0148_0259",
+    "original": "[VAR 0107(0000)]に　はんのうして\nふんじんが　ばくはつした！",
+    "translation": "[VAR 0107(0000)]に　はんのうして\nふんじんが　ばくはつした！"
+  },
+  {
+    "index": 260,
+    "key": "ORAS_Demo_Game_0148_0260",
+    "original": "（[VAR 0200(0000)]）のゆびをふる　[VAR 0202(0001)]：[VAR 0107(0002)]",
+    "translation": "（[VAR 0200(0000)]）のゆびをふる　[VAR 0202(0001)]：[VAR 0107(0002)]"
+  },
+  {
+    "index": 261,
+    "key": "ORAS_Demo_Game_0148_0261",
+    "original": "うわっ！　やせいの\n[VAR 0101(0000)]が　くさのなかから　でてきた！",
+    "translation": "うわっ！　やせいの\n[VAR 0101(0000)]が　くさのなかから　でてきた！"
+  },
+  {
+    "index": 262,
+    "key": "ORAS_Demo_Game_0148_0262",
+    "original": "うわっ！　やせいの\n[VAR 0101(0000)]が　つちのなかから　でてきた！",
+    "translation": "うわっ！　やせいの\n[VAR 0101(0000)]が　つちのなかから　でてきた！"
+  },
+  {
+    "index": 263,
+    "key": "ORAS_Demo_Game_0148_0263",
+    "original": "うわっ！　やせいの\n[VAR 0101(0000)]が　そらから　とびかかってきた！",
+    "translation": "うわっ！　やせいの\n[VAR 0101(0000)]が　そらから　とびかかってきた！"
+  },
+  {
+    "index": 264,
+    "key": "ORAS_Demo_Game_0148_0264",
+    "original": "うわっ！　やせいの\n[VAR 0101(0000)]が　てんじょうから　おちてきた！",
+    "translation": "うわっ！　やせいの\n[VAR 0101(0000)]が　てんじょうから　おちてきた！"
+  },
+  {
+    "index": 265,
+    "key": "ORAS_Demo_Game_0148_0265",
+    "original": "うわっ！　やせいの\n[VAR 0101(0000)]が　ゴミばこから　でてきた！",
+    "translation": "うわっ！　やせいの\n[VAR 0101(0000)]が　ゴミばこから　でてきた！"
+  },
+  {
+    "index": 266,
+    "key": "ORAS_Demo_Game_0148_0266",
+    "original": "[VAR 018D(0000)]が　つかった\n[VAR 0110(0001)]が　はつどうした！",
+    "translation": "[VAR 018D(0000)]が　つかった\n[VAR 0110(0001)]が　はつどうした！"
+  },
+  {
+    "index": 267,
+    "key": "ORAS_Demo_Game_0148_0267",
+    "original": "おめでとう！\n[VAR 0100(0000)]！！",
+    "translation": "おめでとう！\n[VAR 0100(0000)]！！"
+  },
+  {
+    "index": 268,
+    "key": "ORAS_Demo_Game_0148_0268",
+    "original": "オダマキ『み　みすてないでくれー！』",
+    "translation": "オダマキ『み　みすてないでくれー！』"
+  },
+  {
+    "index": 269,
+    "key": "ORAS_Demo_Game_0148_0269",
+    "original": "つよい　あめが　ふりはじめた！",
+    "translation": "つよい　あめが　ふりはじめた！"
+  },
+  {
+    "index": 270,
+    "key": "ORAS_Demo_Game_0148_0270",
+    "original": "つよい　あめが　あがった！",
+    "translation": "つよい　あめが　あがった！"
+  },
+  {
+    "index": 271,
+    "key": "ORAS_Demo_Game_0148_0271",
+    "original": "ひざしが　とても　つよくなった！",
+    "translation": "ひざしが　とても　つよくなった！"
+  },
+  {
+    "index": 272,
+    "key": "ORAS_Demo_Game_0148_0272",
+    "original": "ひざしが　もとに　もどった！",
+    "translation": "ひざしが　もとに　もどった！"
+  },
+  {
+    "index": 273,
+    "key": "ORAS_Demo_Game_0148_0273",
+    "original": "なぞの　らんきりゅうが\nひこうポケモンを　まもる！",
+    "translation": "なぞの　らんきりゅうが\nひこうポケモンを　まもる！"
+  },
+  {
+    "index": 274,
+    "key": "ORAS_Demo_Game_0148_0274",
+    "original": "なぞの　らんきりゅうが　おさまった！",
+    "translation": "なぞの　らんきりゅうが　おさまった！"
+  },
+  {
+    "index": 275,
+    "key": "ORAS_Demo_Game_0148_0275",
+    "original": "つよい　あめの　えいきょうで\nほのおタイプの　こうげきが　かきけされた！",
+    "translation": "つよい　あめの　えいきょうで\nほのおタイプの　こうげきが　かきけされた！"
+  },
+  {
+    "index": 276,
+    "key": "ORAS_Demo_Game_0148_0276",
+    "original": "つよいひざしの　えいきょうで\nみずタイプの　こうげきが　じょうはつした！",
+    "translation": "つよいひざしの　えいきょうで\nみずタイプの　こうげきが　じょうはつした！"
+  },
+  {
+    "index": 277,
+    "key": "ORAS_Demo_Game_0148_0277",
+    "original": "つよい　あめの　いきおいは　とまらない！",
+    "translation": "つよい　あめの　いきおいは　とまらない！"
+  },
+  {
+    "index": 278,
+    "key": "ORAS_Demo_Game_0148_0278",
+    "original": "つよい　ひざしの　いきおいは　とまらない！",
+    "translation": "つよい　ひざしの　いきおいは　とまらない！"
+  },
+  {
+    "index": 279,
+    "key": "ORAS_Demo_Game_0148_0279",
+    "original": "なぞの　らんきりゅうが　こうげきを　よわめた！",
+    "translation": "なぞの　らんきりゅうが　こうげきを　よわめた！"
+  },
+  {
+    "index": 280,
+    "key": "ORAS_Demo_Game_0148_0280",
+    "original": "なぞの　らんきりゅうの　いきおいは　とまらない！",
+    "translation": "なぞの　らんきりゅうの　いきおいは　とまらない！"
+  },
+  {
+    "index": 281,
+    "key": "ORAS_Demo_Game_0148_0281",
+    "original": "しかし　いまの　[VAR 0102(0000)]には\nつかうことが　できなかった！",
+    "translation": "しかし　いまの　[VAR 0102(0000)]には\nつかうことが　できなかった！"
+  },
+  {
+    "index": 282,
+    "key": "ORAS_Demo_Game_0148_0282",
+    "original": "しかし　[VAR 0102(0000)]には\nつかうことが　できなかった！",
+    "translation": "しかし　[VAR 0102(0000)]には\nつかうことが　できなかった！"
+  },
+  {
+    "index": 283,
+    "key": "ORAS_Demo_Game_0148_0283",
+    "original": "[VAR 010E(0000)]の　したっぱたちは\nポチエナの　むれを　くりだした！",
+    "translation": "[VAR 010E(0000)]の　したっぱたちは\nポチエナの　むれを　くりだした！"
+  },
+  {
+    "index": 284,
+    "key": "ORAS_Demo_Game_0148_0284",
+    "original": "[VAR 010E(0000)]の　したっぱたちは\nグラエナの　むれを　くりだした！",
+    "translation": "[VAR 010E(0000)]の　したっぱたちは\nグラエナの　むれを　くりだした！"
+  },
+  {
+    "index": 285,
+    "key": "ORAS_Demo_Game_0148_0285",
+    "original": "[VAR 010E(0000)]の　[VAR 0100(0001)]が\nしょうぶを　しかけてきた！\\c",
+    "translation": "[VAR 010E(0000)]の　[VAR 0100(0001)]が\nしょうぶを　しかけてきた！\\c"
+  },
+  {
+    "index": 286,
+    "key": "ORAS_Demo_Game_0148_0286",
+    "original": "[VAR 010E(0000)]の　[VAR 0100(0001)]との\nしょうぶに　かった！",
+    "translation": "[VAR 010E(0000)]の　[VAR 0100(0001)]との\nしょうぶに　かった！"
+  },
+  {
+    "index": 287,
+    "key": "ORAS_Demo_Game_0148_0287",
+    "trash": true
+  }
+]

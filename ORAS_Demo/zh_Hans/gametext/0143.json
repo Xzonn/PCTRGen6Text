@@ -1,0 +1,79 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Demo_Game_0143_0000",
+    "original": "つうしん　しています\nしばらく　おまち　ください",
+    "translation": "正在连接……\n请稍等片刻。",
+    "context": "2"
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Demo_Game_0143_0001",
+    "original": "つうしんに　しっぱいしました",
+    "translation": "连接失败。",
+    "context": "2"
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Demo_Game_0143_0002",
+    "original": "しゃしんアイコンを　ほぞんしています\nでんげんを　きらないで　ください……",
+    "translation": "正在保存照片……\n请不要关闭电源。",
+    "context": "2"
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Demo_Game_0143_0003",
+    "original": "SDカードの ファイルに\nはそんが　みつかりました……",
+    "translation": "SD卡上的数据已经损坏了……",
+    "context": "2"
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Demo_Game_0143_0004",
+    "original": "データを　けしています\nSDカードを　ぬかないで　ください……",
+    "translation": "正在删除数据……\n请不要拔掉SD卡……",
+    "context": "2"
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Demo_Game_0143_0005",
+    "original": "SDカードのようりょうが　たりないため\nほぞん　できませんでした……",
+    "translation": "数据无法保存，SD卡空间不足。",
+    "context": "2"
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Demo_Game_0143_0006",
+    "original": "ともだちと　たいせんや　こうかんを　すると\nがぞうを　うけとることが　あります。\nPSSの　ともだちの　プロフィールで\nうけとった　がぞうは　ひょうじ　されます。",
+    "translation": "在和朋友进行交换或是对战的时候，\n您有时会接收到对方的头像。\\c\n之后这个头像就会在对方的玩家搜索系统\n简介中显示了。",
+    "context": "2"
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Demo_Game_0143_0007",
+    "original": "あいての　もっている　ポケモンと\nたいせんが　できません",
+    "translation": "您不能和对方的宝可梦进行对战。",
+    "context": "2"
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Demo_Game_0143_0008",
+    "original": "あいての　つごうが\nわるいようです",
+    "translation": "对方现在并不是很方便。",
+    "context": "2"
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Demo_Game_0143_0009",
+    "original": "アッパーのテストメッセージ",
+    "translation": "上方的测试消息",
+    "context": "2"
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Demo_Game_0143_0010",
+    "original": "こうかんあいて　：　[VAR 0100(0000)]",
+    "translation": "交换伙伴：[VAR 0100(0000)]",
+    "context": "2"
+  }
+]

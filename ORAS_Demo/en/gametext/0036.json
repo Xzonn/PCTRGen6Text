@@ -1,0 +1,1151 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Demo_Game_0036_0000",
+    "original": "―\n―",
+    "translation": "-"
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Demo_Game_0036_0001",
+    "original": "くさくて　あいてが\nひるむ　ことがある。",
+    "translation": "The stench may cause\nthe target to flinch."
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Demo_Game_0036_0002",
+    "original": "せんとうに　でると\nあめを　ふらす。",
+    "translation": "The Pokémon makes it rain\nwhen it enters a battle."
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Demo_Game_0036_0003",
+    "original": "ちょっとずつ\nすばやく　なっていく。",
+    "translation": "Its Speed stat is\ngradually boosted."
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Demo_Game_0036_0004",
+    "original": "あいての　こうげきが\nきゅうしょに　あたらない。",
+    "translation": "Protects the Pokémon\nfrom critical hits."
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Demo_Game_0036_0005",
+    "original": "いちげきで\nたおされない。",
+    "translation": "It cannot be knocked\nout with one hit."
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Demo_Game_0036_0006",
+    "original": "だれも　ばくはつが\nできなくなる。",
+    "translation": "Prevents the use of\nself-destructing moves."
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Demo_Game_0036_0007",
+    "original": "まひ　じょうたいに\nならない。",
+    "translation": "Protects the Pokémon\nfrom paralysis."
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Demo_Game_0036_0008",
+    "original": "すなあらしで\nかいひりつが　あがる。",
+    "translation": "Boosts the Pokémon’s\nevasion in a sandstorm."
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Demo_Game_0036_0009",
+    "original": "さわった　あいてを\nまひさせる　ことがある。",
+    "translation": "Contact with the Pokémon\nmay cause paralysis."
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Demo_Game_0036_0010",
+    "original": "でんきを　うけると\nかいふくする。",
+    "translation": "Restores HP if hit by an\nElectric-type move."
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Demo_Game_0036_0011",
+    "original": "みずを　うけると\nかいふくする。",
+    "translation": "Restores HP if hit by a\nWater-type move."
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Demo_Game_0036_0012",
+    "original": "メロメロや　ちょうはつ\nじょうたいに　ならない。",
+    "translation": "Keeps the Pokémon from being\ninfatuated or falling for taunts."
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Demo_Game_0036_0013",
+    "original": "てんきの　えいきょうが\nなくなる。",
+    "translation": "Eliminates the effects of weather."
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Demo_Game_0036_0014",
+    "original": "わざの　めいちゅうりつが\nあがる。",
+    "translation": "Boosts the Pokémon’s accuracy."
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Demo_Game_0036_0015",
+    "original": "ねむり　じょうたいに\nならない。",
+    "translation": "Prevents the Pokémon\nfrom falling asleep."
+  },
+  {
+    "index": 16,
+    "key": "ORAS_Demo_Game_0036_0016",
+    "original": "うけた　わざの　タイプに\nへんかする。",
+    "translation": "The Pokémon’s type becomes\nthe type of the move used on it."
+  },
+  {
+    "index": 17,
+    "key": "ORAS_Demo_Game_0036_0017",
+    "original": "どく　じょうたいに\nならない。",
+    "translation": "Prevents the Pokémon\nfrom getting poisoned."
+  },
+  {
+    "index": 18,
+    "key": "ORAS_Demo_Game_0036_0018",
+    "original": "ほのおを　うけると\nほのおわざが　つよくなる。",
+    "translation": "Powers up the Pokémon’s\nFire-type moves if it’s hit by one."
+  },
+  {
+    "index": 19,
+    "key": "ORAS_Demo_Game_0036_0019",
+    "original": "わざの　ついかこうかを\nうけない。",
+    "translation": "Blocks the additional effects\nof attacks taken."
+  },
+  {
+    "index": 20,
+    "key": "ORAS_Demo_Game_0036_0020",
+    "original": "こんらん　じょうたいに\nならない。",
+    "translation": "Prevents the Pokémon\nfrom becoming confused."
+  },
+  {
+    "index": 21,
+    "key": "ORAS_Demo_Game_0036_0021",
+    "original": "いれかえさせる　わざや\nどうぐが　きかない。",
+    "translation": "Negates all moves and items\nthat force switching out."
+  },
+  {
+    "index": 22,
+    "key": "ORAS_Demo_Game_0036_0022",
+    "original": "あいての　こうげきを\nさげる。",
+    "translation": "Lowers the opposing Pokémon’s\nAttack stat."
+  },
+  {
+    "index": 23,
+    "key": "ORAS_Demo_Game_0036_0023",
+    "original": "あいての　かげをふみ\nにげられなくする。",
+    "translation": "Prevents opposing Pokémon\nfrom escaping."
+  },
+  {
+    "index": 24,
+    "key": "ORAS_Demo_Game_0036_0024",
+    "original": "ふれた　あいてを\nキズつける。",
+    "translation": "Inflicts damage to the\nattacker on contact."
+  },
+  {
+    "index": 25,
+    "key": "ORAS_Demo_Game_0036_0025",
+    "original": "こうかばつぐん　しか\nあたらない。",
+    "translation": "Only supereffective\nmoves will hit."
+  },
+  {
+    "index": 26,
+    "key": "ORAS_Demo_Game_0036_0026",
+    "original": "じめんタイプの　わざを\nうけない。",
+    "translation": "Gives full immunity to all\nGround-type moves."
+  },
+  {
+    "index": 27,
+    "key": "ORAS_Demo_Game_0036_0027",
+    "original": "ふれると　どく　まひ\nねむりに　することがある。",
+    "translation": "Contact may poison or\ncause paralysis or sleep."
+  },
+  {
+    "index": 28,
+    "key": "ORAS_Demo_Game_0036_0028",
+    "original": "どく　まひ　やけどを\nあいてに　うつす。",
+    "translation": "Passes poison, paralyze, or burn\nto the Pokémon that inflicted it."
+  },
+  {
+    "index": 29,
+    "key": "ORAS_Demo_Game_0036_0029",
+    "original": "あいてに　のうりょくを\nさげられない。",
+    "translation": "Prevents other Pokémon\nfrom lowering its stats."
+  },
+  {
+    "index": 30,
+    "key": "ORAS_Demo_Game_0036_0030",
+    "original": "じょうたい　いじょうが\nひっこむと　なおる。",
+    "translation": "All status conditions heal when\nthe Pokémon switches out."
+  },
+  {
+    "index": 31,
+    "key": "ORAS_Demo_Game_0036_0031",
+    "original": "でんきを　よびこんで\nとくこうを　あげる。",
+    "translation": "Draws in all Electric-type moves\nto boost its Sp. Atk stat."
+  },
+  {
+    "index": 32,
+    "key": "ORAS_Demo_Game_0036_0032",
+    "original": "わざの　ついかこうかが\nでやすい。",
+    "translation": "Boosts the likelihood of\nadditional effects occurring."
+  },
+  {
+    "index": 33,
+    "key": "ORAS_Demo_Game_0036_0033",
+    "original": "あめのとき　すばやさが\nあがる。",
+    "translation": "Boosts the Pokémon’s\nSpeed stat in rain."
+  },
+  {
+    "index": 34,
+    "key": "ORAS_Demo_Game_0036_0034",
+    "original": "はれのとき　すばやさが\nあがる。",
+    "translation": "Boosts the Pokémon’s\nSpeed stat in sunshine."
+  },
+  {
+    "index": 35,
+    "key": "ORAS_Demo_Game_0036_0035",
+    "original": "やせいの　ポケモンに\nそうぐう　しやすくなる。",
+    "translation": "Raises the likelihood of\nmeeting wild Pokémon."
+  },
+  {
+    "index": 36,
+    "key": "ORAS_Demo_Game_0036_0036",
+    "original": "あいてと　おなじ\nとくせいに　なる。",
+    "translation": "The Pokémon copies an\nopposing Pokémon’s Ability."
+  },
+  {
+    "index": 37,
+    "key": "ORAS_Demo_Game_0036_0037",
+    "original": "ぶつり　こうげきの\nいりょくが　あがる。",
+    "translation": "Boosts the Pokémon’s\nAttack stat."
+  },
+  {
+    "index": 38,
+    "key": "ORAS_Demo_Game_0036_0038",
+    "original": "ふれた　あいてに　どくを\nおわせる　ことがある。",
+    "translation": "Contact with the Pokémon\nmay poison the attacker."
+  },
+  {
+    "index": 39,
+    "key": "ORAS_Demo_Game_0036_0039",
+    "original": "ひるまない。\n",
+    "translation": "Protects the Pokémon\nfrom flinching."
+  },
+  {
+    "index": 40,
+    "key": "ORAS_Demo_Game_0036_0040",
+    "original": "こおり　じょうたいに\nならない。",
+    "translation": "Prevents the Pokémon\nfrom becoming frozen."
+  },
+  {
+    "index": 41,
+    "key": "ORAS_Demo_Game_0036_0041",
+    "original": "やけど　じょうたいに\nならない。",
+    "translation": "Prevents the Pokémon\nfrom getting a burn."
+  },
+  {
+    "index": 42,
+    "key": "ORAS_Demo_Game_0036_0042",
+    "original": "はがねの　ポケモンを\nにげられなくする。",
+    "translation": "Prevents Steel-type\nPokémon from escaping."
+  },
+  {
+    "index": 43,
+    "key": "ORAS_Demo_Game_0036_0043",
+    "original": "おとの　わざを\nうけない。",
+    "translation": "Gives full immunity to all\nsound-based moves."
+  },
+  {
+    "index": 44,
+    "key": "ORAS_Demo_Game_0036_0044",
+    "original": "あめのとき　すこしずつ\nＨＰを　かいふくする。",
+    "translation": "The Pokémon gradually\nregains HP in rain."
+  },
+  {
+    "index": 45,
+    "key": "ORAS_Demo_Game_0036_0045",
+    "original": "せんとうで　すなあらしを\nおこす。",
+    "translation": "The Pokémon summons a\nsandstorm in battle."
+  },
+  {
+    "index": 46,
+    "key": "ORAS_Demo_Game_0036_0046",
+    "original": "あいての　つかう　わざの\nＰＰを　おおく　へらす。",
+    "translation": "The Pokémon raises opposing\nPokémon’s PP usage."
+  },
+  {
+    "index": 47,
+    "key": "ORAS_Demo_Game_0036_0047",
+    "original": "ほのおと　こおりタイプの\nわざに　つよい。",
+    "translation": "Boosts resistance to Fire-\nand Ice-type moves."
+  },
+  {
+    "index": 48,
+    "key": "ORAS_Demo_Game_0036_0048",
+    "original": "おきるのが　はやくなる。\n",
+    "translation": "The Pokémon awakens\nquickly from sleep."
+  },
+  {
+    "index": 49,
+    "key": "ORAS_Demo_Game_0036_0049",
+    "original": "ふれた　あいてを　やけど\nさせることがある。",
+    "translation": "Contact with the Pokémon\nmay burn the attacker."
+  },
+  {
+    "index": 50,
+    "key": "ORAS_Demo_Game_0036_0050",
+    "original": "やせいの　ポケモンから\nかならず　にげられる。",
+    "translation": "Enables a sure getaway\nfrom wild Pokémon."
+  },
+  {
+    "index": 51,
+    "key": "ORAS_Demo_Game_0036_0051",
+    "original": "めいちゅうりつを\nさげられない。",
+    "translation": "Prevents other Pokémon\nfrom lowering accuracy."
+  },
+  {
+    "index": 52,
+    "key": "ORAS_Demo_Game_0036_0052",
+    "original": "あいてに　こうげきを\nさげられない。",
+    "translation": "Prevents other Pokémon\nfrom lowering its Attack stat."
+  },
+  {
+    "index": 53,
+    "key": "ORAS_Demo_Game_0036_0053",
+    "original": "どうぐを　ひろってくる\nことが　ある。",
+    "translation": "The Pokémon may\npick up items."
+  },
+  {
+    "index": 54,
+    "key": "ORAS_Demo_Game_0036_0054",
+    "original": "こうげきが　れんぞくで\nだせない。",
+    "translation": "The Pokémon can’t attack\non consecutive turns."
+  },
+  {
+    "index": 55,
+    "key": "ORAS_Demo_Game_0036_0055",
+    "original": "こうげきは　たかいが\nはずれやすい。",
+    "translation": "Boosts the Attack stat,\nbut lowers accuracy."
+  },
+  {
+    "index": 56,
+    "key": "ORAS_Demo_Game_0036_0056",
+    "original": "ふれると　メロメロに\nすることがある。",
+    "translation": "Contact with the Pokémon\nmay cause infatuation."
+  },
+  {
+    "index": 57,
+    "key": "ORAS_Demo_Game_0036_0057",
+    "original": "プラスかマイナスがいると\nとくこうが　あがる。",
+    "translation": "Boosts the Sp. Atk stat if another\nPokémon has Plus or Minus."
+  },
+  {
+    "index": 58,
+    "key": "ORAS_Demo_Game_0036_0058",
+    "original": "プラスかマイナスがいると\nとくこうが　あがる。",
+    "translation": "Boosts the Sp. Atk stat if another\nPokémon has Plus or Minus."
+  },
+  {
+    "index": 59,
+    "key": "ORAS_Demo_Game_0036_0059",
+    "original": "てんきで　ポワルンが\nへんかする。",
+    "translation": "Castform transforms with\nthe weather."
+  },
+  {
+    "index": 60,
+    "key": "ORAS_Demo_Game_0036_0060",
+    "original": "ねんちゃくして\nどうぐを　まもる。",
+    "translation": "Protects the Pokémon\nfrom item theft."
+  },
+  {
+    "index": 61,
+    "key": "ORAS_Demo_Game_0036_0061",
+    "original": "じょうたい　いじょうを\nなおす　ことがある。",
+    "translation": "The Pokémon may heal its\nown status conditions."
+  },
+  {
+    "index": 62,
+    "key": "ORAS_Demo_Game_0036_0062",
+    "original": "じょうたい　いじょうで\nこうげきが　あがる。",
+    "translation": "Boosts the Attack stat if the\nPokémon has a status condition."
+  },
+  {
+    "index": 63,
+    "key": "ORAS_Demo_Game_0036_0063",
+    "original": "じょうたい　いじょうで\nぼうぎょが　あがる。",
+    "translation": "Boosts the Defense stat if the\nPokémon has a status condition."
+  },
+  {
+    "index": 64,
+    "key": "ORAS_Demo_Game_0036_0064",
+    "original": "すいとった　あいての\nＨＰを　へらす。",
+    "translation": "Damages attackers\nusing any draining move."
+  },
+  {
+    "index": 65,
+    "key": "ORAS_Demo_Game_0036_0065",
+    "original": "ピンチのとき　くさの\nいりょくが　あがる。",
+    "translation": "Powers up Grass-type moves\nwhen the Pokémon is in trouble."
+  },
+  {
+    "index": 66,
+    "key": "ORAS_Demo_Game_0036_0066",
+    "original": "ピンチのとき　ほのおの\nいりょくが　あがる。",
+    "translation": "Powers up Fire-type moves when\nthe Pokémon is in trouble."
+  },
+  {
+    "index": 67,
+    "key": "ORAS_Demo_Game_0036_0067",
+    "original": "ピンチのとき　みずの\nいりょくが　あがる。",
+    "translation": "Powers up Water-type moves\nwhen the Pokémon is in trouble."
+  },
+  {
+    "index": 68,
+    "key": "ORAS_Demo_Game_0036_0068",
+    "original": "ピンチのとき　むしの\nいりょくが　あがる。",
+    "translation": "Powers up Bug-type moves when\nthe Pokémon is in trouble."
+  },
+  {
+    "index": 69,
+    "key": "ORAS_Demo_Game_0036_0069",
+    "original": "ぶつかっても\nはんどうを　うけない。",
+    "translation": "Protects the Pokémon\nfrom recoil damage."
+  },
+  {
+    "index": 70,
+    "key": "ORAS_Demo_Game_0036_0070",
+    "original": "せんとうに　でると\nひざしが　つよくなる。",
+    "translation": "Turns the sunlight harsh when\nthe Pokémon enters a battle."
+  },
+  {
+    "index": 71,
+    "key": "ORAS_Demo_Game_0036_0071",
+    "original": "せんとうで　あいてを\nにげられなくする。",
+    "translation": "Prevents opposing Pokémon\nfrom fleeing."
+  },
+  {
+    "index": 72,
+    "key": "ORAS_Demo_Game_0036_0072",
+    "original": "ねむり　じょうたいに\nならない。",
+    "translation": "Prevents the Pokémon\nfrom falling asleep."
+  },
+  {
+    "index": 73,
+    "key": "ORAS_Demo_Game_0036_0073",
+    "original": "あいてに　のうりょくを\nさげられない。",
+    "translation": "Prevents other Pokémon\nfrom lowering its stats."
+  },
+  {
+    "index": 74,
+    "key": "ORAS_Demo_Game_0036_0074",
+    "original": "ぶつり　こうげきの\nいりょくが　あがる。",
+    "translation": "Boosts the Pokémon’s\nAttack stat."
+  },
+  {
+    "index": 75,
+    "key": "ORAS_Demo_Game_0036_0075",
+    "original": "あいての　こうげきが\nきゅうしょに　あたらない。",
+    "translation": "Protects the Pokémon\nfrom critical hits."
+  },
+  {
+    "index": 76,
+    "key": "ORAS_Demo_Game_0036_0076",
+    "original": "てんきの　えいきょうが\nなくなる。",
+    "translation": "Eliminates the effects of weather."
+  },
+  {
+    "index": 77,
+    "key": "ORAS_Demo_Game_0036_0077",
+    "original": "こんらん　していると\nかいひ　しやすくなる。",
+    "translation": "Raises evasion if the\nPokémon is confused."
+  },
+  {
+    "index": 78,
+    "key": "ORAS_Demo_Game_0036_0078",
+    "original": "でんきを　うけると\nすばやさが　あがる。",
+    "translation": "Boosts the Speed stat when it’s\nhit by an Electric-type move."
+  },
+  {
+    "index": 79,
+    "key": "ORAS_Demo_Game_0036_0079",
+    "original": "あいてと　せいべつが\nおなじだと　つよくなる。",
+    "translation": "Deals more damage to Pokémon\nof the same gender."
+  },
+  {
+    "index": 80,
+    "key": "ORAS_Demo_Game_0036_0080",
+    "original": "ひるむ　たびに\nすばやさが　あがる。",
+    "translation": "Boosts the Speed stat each time\nthe Pokémon flinches."
+  },
+  {
+    "index": 81,
+    "key": "ORAS_Demo_Game_0036_0081",
+    "original": "てんきが　あられのとき\nかいひりつが　あがる。",
+    "translation": "Boosts evasion in a hailstorm."
+  },
+  {
+    "index": 82,
+    "key": "ORAS_Demo_Game_0036_0082",
+    "original": "きのみを　いつもより\nはやく　つかう。",
+    "translation": "Makes the Pokémon use a held\nBerry earlier than usual."
+  },
+  {
+    "index": 83,
+    "key": "ORAS_Demo_Game_0036_0083",
+    "original": "きゅうしょに　うけると\nこうげきが　あがる。",
+    "translation": "Maxes the Attack stat after\nthe Pokémon takes a critical hit."
+  },
+  {
+    "index": 84,
+    "key": "ORAS_Demo_Game_0036_0084",
+    "original": "どうぐが　なくなると\nすばやさが　あがる。",
+    "translation": "Boosts the Speed stat if its\nheld item is used or lost."
+  },
+  {
+    "index": 85,
+    "key": "ORAS_Demo_Game_0036_0085",
+    "original": "ほのおタイプの　こうげきの\nいりょくを　よわめる。",
+    "translation": "Weakens the power of\nFire-type moves."
+  },
+  {
+    "index": 86,
+    "key": "ORAS_Demo_Game_0036_0086",
+    "original": "のうりょく　へんかが\nいつもより　はげしい。",
+    "translation": "The Pokémon is prone to\nwild stat changes."
+  },
+  {
+    "index": 87,
+    "key": "ORAS_Demo_Game_0036_0087",
+    "original": "あついと　ＨＰが　へる。\nみずで　ＨＰを　かいふく。",
+    "translation": "Reduces HP if it’s hot.\nWater restores HP."
+  },
+  {
+    "index": 88,
+    "key": "ORAS_Demo_Game_0036_0088",
+    "original": "あいての　のうりょくを\nみて　つよさを　かえる。",
+    "translation": "Adjusts power based on an\nopposing Pokémon’s stats."
+  },
+  {
+    "index": 89,
+    "key": "ORAS_Demo_Game_0036_0089",
+    "original": "パンチを　つかう　わざの\nいりょくが　あがる。",
+    "translation": "Powers up punching moves."
+  },
+  {
+    "index": 90,
+    "key": "ORAS_Demo_Game_0036_0090",
+    "original": "どくじょうたいに　なると\nＨＰを　かいふくする。",
+    "translation": "Restores HP if the\nPokémon is poisoned."
+  },
+  {
+    "index": 91,
+    "key": "ORAS_Demo_Game_0036_0091",
+    "original": "タイプが　おなじ　わざの\nいりょくが　あがる。",
+    "translation": "Powers up moves of the\nsame type as the Pokémon."
+  },
+  {
+    "index": 92,
+    "key": "ORAS_Demo_Game_0036_0092",
+    "original": "れんぞく　わざを\nたくさん　だせる。",
+    "translation": "Increases the number of times\nmulti-strike moves hit."
+  },
+  {
+    "index": 93,
+    "key": "ORAS_Demo_Game_0036_0093",
+    "original": "じょうたい　いじょうが\nあめの　とき　なおる。",
+    "translation": "Heals status conditions if\nit’s raining."
+  },
+  {
+    "index": 94,
+    "key": "ORAS_Demo_Game_0036_0094",
+    "original": "はれると　ＨＰが　へるが\nとくこうが　あがる。",
+    "translation": "Boosts the Sp. Atk stat in sunny\nweather, but HP decreases."
+  },
+  {
+    "index": 95,
+    "key": "ORAS_Demo_Game_0036_0095",
+    "original": "じょうたい　いじょうで\nすばやさが　あがる。",
+    "translation": "Boosts the Speed stat if the\nPokémon has a status condition."
+  },
+  {
+    "index": 96,
+    "key": "ORAS_Demo_Game_0036_0096",
+    "original": "だしたわざが　すべて\nノーマルタイプに　なる。",
+    "translation": "All the Pokémon’s moves\nbecome Normal type."
+  },
+  {
+    "index": 97,
+    "key": "ORAS_Demo_Game_0036_0097",
+    "original": "きゅうしょに　あてたとき\nいりょくが　あがる。",
+    "translation": "Powers up moves if they\nbecome critical hits."
+  },
+  {
+    "index": 98,
+    "key": "ORAS_Demo_Game_0036_0098",
+    "original": "こうげき　いがいでは\nダメージを　うけない。",
+    "translation": "The Pokémon only takes\ndamage from attacks."
+  },
+  {
+    "index": 99,
+    "key": "ORAS_Demo_Game_0036_0099",
+    "original": "おたがいの　わざが\nかならず　あたる。",
+    "translation": "Ensures that attacks by or\nagainst the Pokémon will land."
+  },
+  {
+    "index": 100,
+    "key": "ORAS_Demo_Game_0036_0100",
+    "original": "あいてより　すばやくても\nこうどうが　おそくなる。",
+    "translation": "The Pokémon moves after\nall other Pokémon do."
+  },
+  {
+    "index": 101,
+    "key": "ORAS_Demo_Game_0036_0101",
+    "original": "よわい　わざの\nいりょくが　あがる。",
+    "translation": "Powers up the Pokémon’s\nweaker moves."
+  },
+  {
+    "index": 102,
+    "key": "ORAS_Demo_Game_0036_0102",
+    "original": "じょうたい　いじょうに\nはれのとき　ならない。",
+    "translation": "Prevents status conditions\nin sunny weather."
+  },
+  {
+    "index": 103,
+    "key": "ORAS_Demo_Game_0036_0103",
+    "original": "もっている　どうぐを\nつかうことが　できない。",
+    "translation": "The Pokémon can’t use\nany held items."
+  },
+  {
+    "index": 104,
+    "key": "ORAS_Demo_Game_0036_0104",
+    "original": "とくせいに　かんけいなく\nあいてに　わざを　だせる。",
+    "translation": "Moves can be used on the target\nregardless of its Abilities."
+  },
+  {
+    "index": 105,
+    "key": "ORAS_Demo_Game_0036_0105",
+    "original": "あいての　きゅうしょに\nこうげきが　あたりやすい。",
+    "translation": "Boosts the critical-hit\nratios of moves."
+  },
+  {
+    "index": 106,
+    "key": "ORAS_Demo_Game_0036_0106",
+    "original": "ひんしの　ときに　ふれた\nあいてに　ダメージ。",
+    "translation": "Damages the attacker\nlanding the finishing hit."
+  },
+  {
+    "index": 107,
+    "key": "ORAS_Demo_Game_0036_0107",
+    "original": "あいての　もつ　きけんな\nわざを　さっちする。",
+    "translation": "Senses an opposing Pokémon’s\ndangerous moves."
+  },
+  {
+    "index": 108,
+    "key": "ORAS_Demo_Game_0036_0108",
+    "original": "あいての　もつ　わざを\nよみとることが　できる。",
+    "translation": "Determines what moves\nan opposing Pokémon has."
+  },
+  {
+    "index": 109,
+    "key": "ORAS_Demo_Game_0036_0109",
+    "original": "あいての　のうりょくの\nへんかを　むしする。",
+    "translation": "Ignores the opposing\nPokémon’s stat changes."
+  },
+  {
+    "index": 110,
+    "key": "ORAS_Demo_Game_0036_0110",
+    "original": "こうかいまひとつ　のとき\nわざを　つよめる。",
+    "translation": "Powers up “not very\neffective” moves."
+  },
+  {
+    "index": 111,
+    "key": "ORAS_Demo_Game_0036_0111",
+    "original": "こうかばつぐん　のとき\nいりょくを　よわめる。",
+    "translation": "Reduces damage from\nsupereffective attacks."
+  },
+  {
+    "index": 112,
+    "key": "ORAS_Demo_Game_0036_0112",
+    "original": "こうげきと　すばやさが\nしばらく　はんぶんになる。",
+    "translation": "Temporarily halves the Pokémon’s\nAttack and Speed stats."
+  },
+  {
+    "index": 113,
+    "key": "ORAS_Demo_Game_0036_0113",
+    "original": "ゴーストタイプに\nノーマルわざが　あたる。",
+    "translation": "Makes Normal- and Fighting-type\nmoves hit Ghost-type Pokémon."
+  },
+  {
+    "index": 114,
+    "key": "ORAS_Demo_Game_0036_0114",
+    "original": "みずを　よびこんで\nとくこうを　あげる。",
+    "translation": "Draws in all Water-type moves\nto boost its Sp. Atk stat."
+  },
+  {
+    "index": 115,
+    "key": "ORAS_Demo_Game_0036_0115",
+    "original": "あられのとき　HPを\nすこしずつ　かいふく。",
+    "translation": "The Pokémon gradually\nregains HP in a hailstorm."
+  },
+  {
+    "index": 116,
+    "key": "ORAS_Demo_Game_0036_0116",
+    "original": "こうかばつぐん　のとき\nいりょくを　よわめる。",
+    "translation": "Reduces damage from\nsupereffective attacks."
+  },
+  {
+    "index": 117,
+    "key": "ORAS_Demo_Game_0036_0117",
+    "original": "せんとうに　でると\nあられを　ふらす。",
+    "translation": "The Pokémon summons a\nhailstorm when it enters a battle."
+  },
+  {
+    "index": 118,
+    "key": "ORAS_Demo_Game_0036_0118",
+    "original": "あまいミツを　あつめて\nくることが　ある。",
+    "translation": "The Pokémon may gather\nHoney from somewhere."
+  },
+  {
+    "index": 119,
+    "key": "ORAS_Demo_Game_0036_0119",
+    "original": "あいての　もちものを\nしることが　できる。",
+    "translation": "The Pokémon can check an\nopposing Pokémon’s held item."
+  },
+  {
+    "index": 120,
+    "key": "ORAS_Demo_Game_0036_0120",
+    "original": "はんどうで　ダメージを\nうけるわざが　つよくなる。",
+    "translation": "Powers up moves that\nhave recoil damage."
+  },
+  {
+    "index": 121,
+    "key": "ORAS_Demo_Game_0036_0121",
+    "original": "もっている　プレートで\nタイプが　かわる。",
+    "translation": "Changes the Pokémon’s type\nto match the Plate it holds."
+  },
+  {
+    "index": 122,
+    "key": "ORAS_Demo_Game_0036_0122",
+    "original": "はれのとき　じぶんと\nみかたが　つよくなる。",
+    "translation": "Powers up party Pokémon\nwhen it is sunny."
+  },
+  {
+    "index": 123,
+    "key": "ORAS_Demo_Game_0036_0123",
+    "original": "ねむっている　あいての\nＨＰを　へらす。",
+    "translation": "Reduces the HP of sleeping\nopposing Pokémon."
+  },
+  {
+    "index": 124,
+    "key": "ORAS_Demo_Game_0036_0124",
+    "original": "さわられた　あいてから\nどうぐを　ぬすむ。",
+    "translation": "Steals an item from an attacker\nthat made direct contact."
+  },
+  {
+    "index": 125,
+    "key": "ORAS_Demo_Game_0036_0125",
+    "original": "ちからが　つよくなるが\nついかこうかが　なくなる。",
+    "translation": "Removes additional effects to\nincrease move damage."
+  },
+  {
+    "index": 126,
+    "key": "ORAS_Demo_Game_0036_0126",
+    "original": "のうりょくの　へんかが\nぎゃくてんする。",
+    "translation": "Makes stat changes have\nan opposite effect."
+  },
+  {
+    "index": 127,
+    "key": "ORAS_Demo_Game_0036_0127",
+    "original": "あいてを　きんちょうさせ\nきのみを　たべさせない。",
+    "translation": "Unnerves opposing Pokémon and\nmakes them unable to eat Berries."
+  },
+  {
+    "index": 128,
+    "key": "ORAS_Demo_Game_0036_0128",
+    "original": "のうりょくが　さがると\nこうげきが　あがる。",
+    "translation": "Boosts the Pokémon’s Attack stat\nwhen its stats are lowered."
+  },
+  {
+    "index": 129,
+    "key": "ORAS_Demo_Game_0036_0129",
+    "original": "ＨＰが　はんぶんになると\nのうりょくが　さがる。",
+    "translation": "Lowers stats when HP\nbecomes half or less."
+  },
+  {
+    "index": 130,
+    "key": "ORAS_Demo_Game_0036_0130",
+    "original": "こうげきされると　たまに\nかなしばりにする。",
+    "translation": "May disable a move used\non the Pokémon."
+  },
+  {
+    "index": 131,
+    "key": "ORAS_Demo_Game_0036_0131",
+    "original": "じょうたい　いじょうの\nみかたを　たまに　なおす。",
+    "translation": "Sometimes heals an\nally’s status condition."
+  },
+  {
+    "index": 132,
+    "key": "ORAS_Demo_Game_0036_0132",
+    "original": "みかたの　ダメージを\nへらすことができる。",
+    "translation": "Reduces damage done to allies."
+  },
+  {
+    "index": 133,
+    "key": "ORAS_Demo_Game_0036_0133",
+    "original": "ぶつりわざで　ぼうぎょが\nさがり　すばやさがあがる。",
+    "translation": "Physical attacks lower its Defense\nstat and raise its Speed stat."
+  },
+  {
+    "index": 134,
+    "key": "ORAS_Demo_Game_0036_0134",
+    "original": "じぶんの　おもさが\n２ばいに　なる。",
+    "translation": "Doubles the Pokémon’s weight."
+  },
+  {
+    "index": 135,
+    "key": "ORAS_Demo_Game_0036_0135",
+    "original": "じぶんの　おもさが\nはんぶんに　なる。",
+    "translation": "Halves the Pokémon’s weight."
+  },
+  {
+    "index": 136,
+    "key": "ORAS_Demo_Game_0036_0136",
+    "original": "ＨＰが　まんたんのときに\nダメージが　すくなくなる。",
+    "translation": "Reduces the damage taken by the\nPokémon when its HP is full."
+  },
+  {
+    "index": 137,
+    "key": "ORAS_Demo_Game_0036_0137",
+    "original": "どくのとき　ぶつりの\nいりょくが　あがる。",
+    "translation": "Powers up physical attacks when\nthe Pokémon is poisoned."
+  },
+  {
+    "index": 138,
+    "key": "ORAS_Demo_Game_0036_0138",
+    "original": "やけどのとき　とくしゅの\nいりょくが　あがる。",
+    "translation": "Powers up special attacks when\nthe Pokémon is burned."
+  },
+  {
+    "index": 139,
+    "key": "ORAS_Demo_Game_0036_0139",
+    "original": "つかった　きのみを\nなんかいも　つくりだす。",
+    "translation": "May create another\nBerry after one is used."
+  },
+  {
+    "index": 140,
+    "key": "ORAS_Demo_Game_0036_0140",
+    "original": "みかたの　こうげきを\nよみとって　うけない。",
+    "translation": "Anticipates an ally’s\nattack and dodges it."
+  },
+  {
+    "index": 141,
+    "key": "ORAS_Demo_Game_0036_0141",
+    "original": "のうりょくが　あがったり\nさがったりする。",
+    "translation": "Raises one stat and\nlowers another."
+  },
+  {
+    "index": 142,
+    "key": "ORAS_Demo_Game_0036_0142",
+    "original": "ちりや　こなを\nふせぐ。",
+    "translation": "Protects the Pokémon from things\nlike sand, hail, and powder."
+  },
+  {
+    "index": 143,
+    "key": "ORAS_Demo_Game_0036_0143",
+    "original": "さわるだけで　あいてを\nどくにすることがある。",
+    "translation": "May poison a target when the\nPokémon makes contact."
+  },
+  {
+    "index": 144,
+    "key": "ORAS_Demo_Game_0036_0144",
+    "original": "ひっこめると ＨＰが\nすこし　かいふくする。",
+    "translation": "Restores a little HP when\nwithdrawn from battle."
+  },
+  {
+    "index": 145,
+    "key": "ORAS_Demo_Game_0036_0145",
+    "original": "ぼうぎょを　さげる\nこうげきを　うけない。",
+    "translation": "Protects the Pokémon from\nDefense-lowering attacks."
+  },
+  {
+    "index": 146,
+    "key": "ORAS_Demo_Game_0036_0146",
+    "original": "すなあらしで\nすばやさが　あがる。",
+    "translation": "Boosts the Pokémon’s\nSpeed stat in a sandstorm."
+  },
+  {
+    "index": 147,
+    "key": "ORAS_Demo_Game_0036_0147",
+    "original": "へんかわざを　うけにくい\nからだに　なっている。",
+    "translation": "Makes status moves\nmore likely to miss."
+  },
+  {
+    "index": 148,
+    "key": "ORAS_Demo_Game_0036_0148",
+    "original": "いちばん　さいごに\nわざをだすと　つよくなる。",
+    "translation": "Boosts move power when the\nPokémon moves after the target."
+  },
+  {
+    "index": 149,
+    "key": "ORAS_Demo_Game_0036_0149",
+    "original": "うしろの　ポケモンに\nなりきって　でてくる。",
+    "translation": "Comes out disguised as the\nPokémon in the party’s last spot."
+  },
+  {
+    "index": 150,
+    "key": "ORAS_Demo_Game_0036_0150",
+    "original": "めのまえの　ポケモンに\nへんしん　してしまう。",
+    "translation": "The Pokémon transforms itself\ninto the Pokémon it’s facing."
+  },
+  {
+    "index": 151,
+    "key": "ORAS_Demo_Game_0036_0151",
+    "original": "あいての　かべを\nすりぬけて　こうげき。",
+    "translation": "Passes through the opposing\nPokémon’s barrier and strikes."
+  },
+  {
+    "index": 152,
+    "key": "ORAS_Demo_Game_0036_0152",
+    "original": "あいてに　さわられると\nあいてを　ミイラにする。",
+    "translation": "Contact with the Pokémon\nspreads this Ability."
+  },
+  {
+    "index": 153,
+    "key": "ORAS_Demo_Game_0036_0153",
+    "original": "あいてを　たおすと\nこうげきが　あがる。",
+    "translation": "Boosts the Attack stat after\nknocking out any Pokémon."
+  },
+  {
+    "index": 154,
+    "key": "ORAS_Demo_Game_0036_0154",
+    "original": "あくを　うけると\nこうげきが　あがる。",
+    "translation": "Boosts the Attack stat when\nit’s hit by a Dark-type move."
+  },
+  {
+    "index": 155,
+    "key": "ORAS_Demo_Game_0036_0155",
+    "original": "びびって　すばやさが\nあがる　タイプがある。",
+    "translation": "Some move types scare\nit and boost its Speed stat."
+  },
+  {
+    "index": 156,
+    "key": "ORAS_Demo_Game_0036_0156",
+    "original": "へんかわざを　かえす\nことが　できる。",
+    "translation": "Reflects status moves."
+  },
+  {
+    "index": 157,
+    "key": "ORAS_Demo_Game_0036_0157",
+    "original": "くさの　わざを　うけると\nこうげきが　あがる。",
+    "translation": "Boosts the Attack stat when hit\nby a Grass-type move."
+  },
+  {
+    "index": 158,
+    "key": "ORAS_Demo_Game_0036_0158",
+    "original": "へんかわざを　せんせいで\nだすことが　できる。",
+    "translation": "Gives priority to a status move."
+  },
+  {
+    "index": 159,
+    "key": "ORAS_Demo_Game_0036_0159",
+    "original": "すなあらしで　いりょくが\nあがる　わざがある。",
+    "translation": "Boosts certain moves’\npower in a sandstorm."
+  },
+  {
+    "index": 160,
+    "key": "ORAS_Demo_Game_0036_0160",
+    "original": "ふれた　あいてを\nキズつける。",
+    "translation": "Inflicts damage to the\nattacker on contact."
+  },
+  {
+    "index": 161,
+    "key": "ORAS_Demo_Game_0036_0161",
+    "original": "ピンチに　なると\nすがたが　へんかする。",
+    "translation": "Changes the Pokémon’s\nshape when HP is half or less."
+  },
+  {
+    "index": 162,
+    "key": "ORAS_Demo_Game_0036_0162",
+    "original": "じぶんや　みかたの\nめいちゅうが　あがる。",
+    "translation": "Boosts the accuracy of its\nallies and itself."
+  },
+  {
+    "index": 163,
+    "key": "ORAS_Demo_Game_0036_0163",
+    "original": "とくせいに　かんけいなく\nあいてに　わざを　だせる。",
+    "translation": "Moves can be used on the target\nregardless of its Abilities."
+  },
+  {
+    "index": 164,
+    "key": "ORAS_Demo_Game_0036_0164",
+    "original": "とくせいに　かんけいなく\nあいてに　わざを　だせる。",
+    "translation": "Moves can be used on the target\nregardless of its Abilities."
+  },
+  {
+    "index": 165,
+    "key": "ORAS_Demo_Game_0036_0165",
+    "original": "みかたへの　メンタル\nこうげきを　ふせぐ。",
+    "translation": "Protects allies from attacks that\nlimit their move choices."
+  },
+  {
+    "index": 166,
+    "key": "ORAS_Demo_Game_0036_0166",
+    "original": "みかたの　くさポケモンは\nのうりょくが　さがらない。",
+    "translation": "Prevents lowering of ally\nGrass-type Pokémon’s stats."
+  },
+  {
+    "index": 167,
+    "key": "ORAS_Demo_Game_0036_0167",
+    "original": "きのみを　たべると\nＨＰも　かいふくする。",
+    "translation": "Restores HP as well when\nthe Pokémon eats a Berry."
+  },
+  {
+    "index": 168,
+    "key": "ORAS_Demo_Game_0036_0168",
+    "original": "だした　わざと　おなじ\nタイプに　へんかする。",
+    "translation": "Changes the Pokémon’s type to\nthe type of the move it’s using."
+  },
+  {
+    "index": 169,
+    "key": "ORAS_Demo_Game_0036_0169",
+    "original": "ぶつりわざの　ダメージが\nはんぶんになる。",
+    "translation": "Halves damage from\nphysical moves."
+  },
+  {
+    "index": 170,
+    "key": "ORAS_Demo_Game_0036_0170",
+    "original": "わざを　あてた　あいての\nどうぐを　うばってしまう。",
+    "translation": "The Pokémon steals the held item\nof a Pokémon it hits with a move."
+  },
+  {
+    "index": 171,
+    "key": "ORAS_Demo_Game_0036_0171",
+    "original": "たまや　ばくだんに\nあたらない。",
+    "translation": "Protects the Pokémon from\nsome ball and bomb moves."
+  },
+  {
+    "index": 172,
+    "key": "ORAS_Demo_Game_0036_0172",
+    "original": "のうりょくが　さがると\nとくこうが　あがる。",
+    "translation": "Boosts the Sp. Atk stat when\na stat is lowered."
+  },
+  {
+    "index": 173,
+    "key": "ORAS_Demo_Game_0036_0173",
+    "original": "あごが　がんじょうで\nかむ　ちからが　つよい。",
+    "translation": "The Pokémon’s strong jaw gives\nit tremendous biting power."
+  },
+  {
+    "index": 174,
+    "key": "ORAS_Demo_Game_0036_0174",
+    "original": "ノーマルタイプの　わざが\nこおりタイプになる。",
+    "translation": "Normal-type moves become\nIce-type moves."
+  },
+  {
+    "index": 175,
+    "key": "ORAS_Demo_Game_0036_0175",
+    "original": "みかたの　ポケモンは\nねむらなくなる。",
+    "translation": "Prevents itself and ally Pokémon\nfrom falling asleep."
+  },
+  {
+    "index": 176,
+    "key": "ORAS_Demo_Game_0036_0176",
+    "original": "せんとうモードで\nすがたが　かわる。",
+    "translation": "The Pokémon changes form\ndepending on how it battles."
+  },
+  {
+    "index": 177,
+    "key": "ORAS_Demo_Game_0036_0177",
+    "original": "ひこうタイプの　わざが\nせんせいで　だせる。",
+    "translation": "Gives priority to\nFlying-type moves."
+  },
+  {
+    "index": 178,
+    "key": "ORAS_Demo_Game_0036_0178",
+    "original": "はどうの　わざの\nいりょくが　たかい。",
+    "translation": "Powers up aura and pulse moves."
+  },
+  {
+    "index": 179,
+    "key": "ORAS_Demo_Game_0036_0179",
+    "original": "グラスフィールドのとき\nぼうぎょが　あがる。",
+    "translation": "Boosts the Defense stat\nin Grassy Terrain."
+  },
+  {
+    "index": 180,
+    "key": "ORAS_Demo_Game_0036_0180",
+    "original": "みかたに　どうぐを\nわたせるように　なる。",
+    "translation": "The Pokémon can pass\nan item to an ally."
+  },
+  {
+    "index": 181,
+    "key": "ORAS_Demo_Game_0036_0181",
+    "original": "せっしょくする　わざの\nいりょくが　あがる。",
+    "translation": "Powers up moves that\nmake direct contact."
+  },
+  {
+    "index": 182,
+    "key": "ORAS_Demo_Game_0036_0182",
+    "original": "ノーマルタイプの　わざが\nフェアリータイプになる。",
+    "translation": "Normal-type moves become\nFairy-type moves."
+  },
+  {
+    "index": 183,
+    "key": "ORAS_Demo_Game_0036_0183",
+    "original": "ふれた　あいての\nすばやさを　さげる。",
+    "translation": "Contact with the Pokémon\nlowers the attacker’s Speed stat."
+  },
+  {
+    "index": 184,
+    "key": "ORAS_Demo_Game_0036_0184",
+    "original": "ノーマルタイプの　わざが\nひこうタイプになる。",
+    "translation": "Normal-type moves become\nFlying-type moves."
+  },
+  {
+    "index": 185,
+    "key": "ORAS_Demo_Game_0036_0185",
+    "original": "おやこ　２ひきで\nこうげきする。",
+    "translation": "Parent and child attack together."
+  },
+  {
+    "index": 186,
+    "key": "ORAS_Demo_Game_0036_0186",
+    "original": "ぜんいんの　あくタイプの\nわざが　つよくなる。",
+    "translation": "Powers up each Pokémon’s\nDark-type moves."
+  },
+  {
+    "index": 187,
+    "key": "ORAS_Demo_Game_0036_0187",
+    "original": "ぜんいんの　フェアリー\nわざが　つよくなる。",
+    "translation": "Powers up each Pokémon’s\nFairy-type moves."
+  },
+  {
+    "index": 188,
+    "key": "ORAS_Demo_Game_0036_0188",
+    "original": "オーラの　こうかが\nぎゃくに　なる。",
+    "translation": "The effects of “Aura” Abilities\nare reversed."
+  },
+  {
+    "index": 189,
+    "key": "ORAS_Demo_Game_0036_0189",
+    "trash": true
+  },
+  {
+    "index": 190,
+    "key": "ORAS_Demo_Game_0036_0190",
+    "trash": true
+  },
+  {
+    "index": 191,
+    "key": "ORAS_Demo_Game_0036_0191",
+    "trash": true
+  }
+]

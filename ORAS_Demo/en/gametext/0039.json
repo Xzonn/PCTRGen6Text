@@ -1,0 +1,177 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Demo_Game_0039_0000",
+    "original": "あなたの　なまえは？",
+    "translation": "Your name?"
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Demo_Game_0039_0001",
+    "original": "[VAR 0101(0000)]の　なまえは？",
+    "translation": "[VAR 0101(0000)]’s nickname?"
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Demo_Game_0039_0002",
+    "original": "ボックスの　なまえは？",
+    "translation": "Box name?"
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Demo_Game_0039_0003",
+    "original": "みんなへの　あいさつは？",
+    "translation": "Your greeting to everyone?"
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Demo_Game_0039_0004",
+    "original": "あなたの　ニックネームは？",
+    "translation": "Your nickname?"
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Demo_Game_0039_0005",
+    "original": "こうかんする　あいてへ　つたえたい\nひとこと　メッセージは？",
+    "translation": "What brief message do you want\nto share with your trade partner?"
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Demo_Game_0039_0006",
+    "original": "さがしたい　ポケモンは？",
+    "translation": "Pokémon you want to find?"
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Demo_Game_0039_0007",
+    "original": "ハッピーな　ことは？",
+    "translation": "What do you say when you are happy?"
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Demo_Game_0039_0008",
+    "original": "あなたの　こたえは？",
+    "translation": "What do you have to say?"
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Demo_Game_0039_0009",
+    "original": "なにに　しますか？",
+    "translation": "What will you go with?"
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Demo_Game_0039_0010",
+    "original": "うれしい　ときの　ことばは？",
+    "translation": "What do you say when you’re happy?"
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Demo_Game_0039_0011",
+    "original": "はげます　ときの　ことばは？",
+    "translation": "What do you say to encourage others?"
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Demo_Game_0039_0012",
+    "original": "みんなへ　ひとこと！",
+    "translation": "What message would you like to share?"
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Demo_Game_0039_0013",
+    "original": "なんて　かく？",
+    "translation": "What will you write?"
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Demo_Game_0039_0014",
+    "original": "その　もじは\nにゅうりょく　できません",
+    "translation": "You can’t enter that word."
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Demo_Game_0039_0015",
+    "original": "にゅうりょく　できる　すうじは\n５もじ　までです",
+    "translation": "You can only enter up to five numbers."
+  },
+  {
+    "index": 16,
+    "key": "ORAS_Demo_Game_0039_0016",
+    "original": "その　なまえは\nにゅうりょく　できません",
+    "translation": "You can’t enter that name."
+  },
+  {
+    "index": 17,
+    "key": "ORAS_Demo_Game_0039_0017",
+    "original": "ニックネームを\nにゅうりょく　してください",
+    "translation": "Please enter a nickname."
+  },
+  {
+    "index": 18,
+    "key": "ORAS_Demo_Game_0039_0018",
+    "original": "なまえを\nにゅうりょく　してください",
+    "translation": "Please enter a name."
+  },
+  {
+    "index": 19,
+    "key": "ORAS_Demo_Game_0039_0019",
+    "original": "なにか　こたえを　いれてください！",
+    "translation": "Please enter a response of some kind!"
+  },
+  {
+    "index": 20,
+    "key": "ORAS_Demo_Game_0039_0020",
+    "original": "けす",
+    "translation": "Delete"
+  },
+  {
+    "index": 21,
+    "key": "ORAS_Demo_Game_0039_0021",
+    "original": "おわり",
+    "translation": "OK"
+  },
+  {
+    "index": 22,
+    "key": "ORAS_Demo_Game_0039_0022",
+    "original": "Space",
+    "translation": "Space"
+  },
+  {
+    "index": 23,
+    "key": "ORAS_Demo_Game_0039_0023",
+    "original": "Delete",
+    "translation": "Delete"
+  },
+  {
+    "index": 24,
+    "key": "ORAS_Demo_Game_0039_0024",
+    "original": "[VAR FF00(0002)]♂[VAR FF00(0000)]",
+    "translation": "[VAR FF00(0002)]\uE08E[VAR FF00(0000)]"
+  },
+  {
+    "index": 25,
+    "key": "ORAS_Demo_Game_0039_0025",
+    "original": "[VAR FF00(0001)]♀[VAR FF00(0000)]",
+    "translation": "[VAR FF00(0001)]\uE08F[VAR FF00(0000)]"
+  },
+  {
+    "index": 26,
+    "key": "ORAS_Demo_Game_0039_0026",
+    "original": "[VAR 0101(0000)]",
+    "translation": "[VAR 0101(0000)]",
+    "trash": true
+  },
+  {
+    "index": 27,
+    "key": "ORAS_Demo_Game_0039_0027",
+    "original": "ほしい　ポケモンは？",
+    "translation": "What kind of Pokémon do you want?"
+  },
+  {
+    "index": 28,
+    "key": "ORAS_Demo_Game_0039_0028",
+    "original": "にゅうりょくした　もじは　つうしんで\nほかのひとに　おくられることが　あります",
+    "translation": "The text that you enter here may be sent to others\nthrough various communication features."
+  }
+]

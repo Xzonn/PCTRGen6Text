@@ -1,0 +1,50 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Demo_Game_0078_0000",
+    "original": "ポケモンを　えらんでください",
+    "translation": "ポケモンを　選んでください"
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Demo_Game_0078_0001",
+    "original": "くさタイプの　ポケモン\n[VAR 0101(0000)]",
+    "translation": "くさタイプの　ポケモン\n[VAR 0101(0000)]"
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Demo_Game_0078_0002",
+    "original": "ほのおタイプの　ポケモン\n[VAR 0101(0000)]",
+    "translation": "ほのおタイプの　ポケモン\n[VAR 0101(0000)]"
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Demo_Game_0078_0003",
+    "original": "みずタイプの　ポケモン\n[VAR 0101(0000)]",
+    "translation": "みずタイプの　ポケモン\n[VAR 0101(0000)]"
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Demo_Game_0078_0004",
+    "original": "この　ポケモンに　きめますか？",
+    "translation": "この　ポケモンに　決めますか？"
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Demo_Game_0078_0005",
+    "original": "[VAR 0101(0000)]に　きめた！",
+    "translation": "[VAR 0101(0000)]に　決めた！"
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Demo_Game_0078_0006",
+    "original": "はい",
+    "translation": "はい"
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Demo_Game_0078_0007",
+    "original": "いいえ",
+    "translation": "いいえ"
+  }
+]

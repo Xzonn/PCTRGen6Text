@@ -1,0 +1,467 @@
+[
+  {
+    "index": 0,
+    "key": "ORAS_Demo_Game_0147_0000",
+    "trash": true
+  },
+  {
+    "index": 1,
+    "key": "ORAS_Demo_Game_0147_0001",
+    "trash": true
+  },
+  {
+    "index": 2,
+    "key": "ORAS_Demo_Game_0147_0002",
+    "trash": true
+  },
+  {
+    "index": 3,
+    "key": "ORAS_Demo_Game_0147_0003",
+    "trash": true
+  },
+  {
+    "index": 4,
+    "key": "ORAS_Demo_Game_0147_0004",
+    "trash": true
+  },
+  {
+    "index": 5,
+    "key": "ORAS_Demo_Game_0147_0005",
+    "original": "つぎの　ポケモンを　えらぶ",
+    "translation": "选择下只宝可梦",
+    "context": "2"
+  },
+  {
+    "index": 6,
+    "key": "ORAS_Demo_Game_0147_0006",
+    "original": "ポケモンを　いれかえる",
+    "translation": "替换宝可梦",
+    "context": "2"
+  },
+  {
+    "index": 7,
+    "key": "ORAS_Demo_Game_0147_0007",
+    "original": "そのまま　たたかう",
+    "translation": "继续战斗",
+    "context": "2"
+  },
+  {
+    "index": 8,
+    "key": "ORAS_Demo_Game_0147_0008",
+    "original": "はい",
+    "translation": " 是 ",
+    "context": "2"
+  },
+  {
+    "index": 9,
+    "key": "ORAS_Demo_Game_0147_0009",
+    "original": "いいえ",
+    "translation": " 否 ",
+    "context": "2"
+  },
+  {
+    "index": 10,
+    "key": "ORAS_Demo_Game_0147_0010",
+    "trash": true
+  },
+  {
+    "index": 11,
+    "key": "ORAS_Demo_Game_0147_0011",
+    "trash": true
+  },
+  {
+    "index": 12,
+    "key": "ORAS_Demo_Game_0147_0012",
+    "original": "[VAR 0102(0000)]は　もう\nたたかう　ちからが　のこっていない！",
+    "translation": "[VAR 0102(0000)]已没有\n再战的力气了！",
+    "context": "2"
+  },
+  {
+    "index": 13,
+    "key": "ORAS_Demo_Game_0147_0013",
+    "original": "[VAR 0102(0000)]は\nすでに　せんとうに　でています！",
+    "translation": "[VAR 0102(0000)]已经在战斗了。",
+    "context": "2"
+  },
+  {
+    "index": 14,
+    "key": "ORAS_Demo_Game_0147_0014",
+    "original": "[VAR 0102(0000)]は　もう　えらんだよ！",
+    "translation": "[VAR 0102(0000)]已经选过了！",
+    "context": "2"
+  },
+  {
+    "index": 15,
+    "key": "ORAS_Demo_Game_0147_0015",
+    "original": "つうしんたいきちゅう…",
+    "translation": "正在等待连接……",
+    "context": "2"
+  },
+  {
+    "index": 16,
+    "key": "ORAS_Demo_Game_0147_0016",
+    "trash": true
+  },
+  {
+    "index": 17,
+    "key": "ORAS_Demo_Game_0147_0017",
+    "trash": true
+  },
+  {
+    "index": 18,
+    "key": "ORAS_Demo_Game_0147_0018",
+    "original": "[VAR 0202(0000)]",
+    "translation": "[VAR 0202(0000)]",
+    "trash": true
+  },
+  {
+    "index": 19,
+    "key": "ORAS_Demo_Game_0147_0019",
+    "original": "[VAR 0202(0000)]/[VAR 0202(0001)]",
+    "translation": "[VAR 0202(0000)]/[VAR 0202(0001)]",
+    "context": "2"
+  },
+  {
+    "index": 20,
+    "key": "ORAS_Demo_Game_0147_0020",
+    "original": "♂",
+    "translation": "♂",
+    "context": "2"
+  },
+  {
+    "index": 21,
+    "key": "ORAS_Demo_Game_0147_0021",
+    "original": "♀",
+    "translation": "♀",
+    "context": "2"
+  },
+  {
+    "index": 22,
+    "key": "ORAS_Demo_Game_0147_0022",
+    "original": "Game Set",
+    "translation": "对战时间：",
+    "context": "2"
+  },
+  {
+    "index": 23,
+    "key": "ORAS_Demo_Game_0147_0023",
+    "original": "Command Time",
+    "translation": "命令时间：",
+    "context": "2"
+  },
+  {
+    "index": 24,
+    "key": "ORAS_Demo_Game_0147_0024",
+    "original": "： ０  １  ２  ３  ４\n ５  ６  ７  ８  ９",
+    "translation": "：0 1 2 3 4\n5 6 7 8 9",
+    "context": "2"
+  },
+  {
+    "index": 25,
+    "key": "ORAS_Demo_Game_0147_0025",
+    "original": "ＨＰ",
+    "translation": "ＨＰ",
+    "context": "2"
+  },
+  {
+    "index": 26,
+    "key": "ORAS_Demo_Game_0147_0026",
+    "original": "こうげき",
+    "translation": "攻击",
+    "context": "2"
+  },
+  {
+    "index": 27,
+    "key": "ORAS_Demo_Game_0147_0027",
+    "original": "ぼうぎょ",
+    "translation": "防御",
+    "context": "2"
+  },
+  {
+    "index": 28,
+    "key": "ORAS_Demo_Game_0147_0028",
+    "original": "とくこう",
+    "translation": "特攻",
+    "context": "2"
+  },
+  {
+    "index": 29,
+    "key": "ORAS_Demo_Game_0147_0029",
+    "original": "とくぼう",
+    "translation": "特防",
+    "context": "2"
+  },
+  {
+    "index": 30,
+    "key": "ORAS_Demo_Game_0147_0030",
+    "original": "すばやさ",
+    "translation": "速度",
+    "context": "2"
+  },
+  {
+    "index": 31,
+    "key": "ORAS_Demo_Game_0147_0031",
+    "original": "＋[VAR 0201(0000)]",
+    "translation": "＋[VAR 0201(0000)]",
+    "context": "2"
+  },
+  {
+    "index": 32,
+    "key": "ORAS_Demo_Game_0147_0032",
+    "original": "＋[VAR 0201(0001)]",
+    "translation": "+ [VAR 0201(0001)]",
+    "context": "2"
+  },
+  {
+    "index": 33,
+    "key": "ORAS_Demo_Game_0147_0033",
+    "original": "＋[VAR 0201(0002)]",
+    "translation": "+ [VAR 0201(0002)]",
+    "context": "2"
+  },
+  {
+    "index": 34,
+    "key": "ORAS_Demo_Game_0147_0034",
+    "original": "＋[VAR 0201(0003)]",
+    "translation": "+ [VAR 0201(0003)]",
+    "context": "2"
+  },
+  {
+    "index": 35,
+    "key": "ORAS_Demo_Game_0147_0035",
+    "original": "＋[VAR 0201(0004)]",
+    "translation": "+ [VAR 0201(0004)]",
+    "context": "2"
+  },
+  {
+    "index": 36,
+    "key": "ORAS_Demo_Game_0147_0036",
+    "original": "＋[VAR 0201(0005)]",
+    "translation": "+ [VAR 0201(0005)]",
+    "context": "2"
+  },
+  {
+    "index": 37,
+    "key": "ORAS_Demo_Game_0147_0037",
+    "original": "[VAR 0202(0000)]",
+    "translation": "[VAR 0202(0000)]",
+    "trash": true
+  },
+  {
+    "index": 38,
+    "key": "ORAS_Demo_Game_0147_0038",
+    "original": "[VAR 0202(0001)]",
+    "translation": "[VAR 0202(0001)]",
+    "trash": true
+  },
+  {
+    "index": 39,
+    "key": "ORAS_Demo_Game_0147_0039",
+    "original": "[VAR 0202(0002)]",
+    "translation": "[VAR 0202(0002)]",
+    "trash": true
+  },
+  {
+    "index": 40,
+    "key": "ORAS_Demo_Game_0147_0040",
+    "original": "[VAR 0202(0003)]",
+    "translation": "[VAR 0202(0003)]",
+    "trash": true
+  },
+  {
+    "index": 41,
+    "key": "ORAS_Demo_Game_0147_0041",
+    "original": "[VAR 0202(0004)]",
+    "translation": "[VAR 0202(0004)]",
+    "trash": true
+  },
+  {
+    "index": 42,
+    "key": "ORAS_Demo_Game_0147_0042",
+    "original": "[VAR 0202(0005)]",
+    "translation": "[VAR 0202(0005)]",
+    "trash": true
+  },
+  {
+    "index": 43,
+    "key": "ORAS_Demo_Game_0147_0043",
+    "original": "[VAR 0100(0000)]",
+    "translation": "[VAR 0100(0000)]",
+    "trash": true
+  },
+  {
+    "index": 44,
+    "key": "ORAS_Demo_Game_0147_0044",
+    "original": "すんでいる　ばしょ",
+    "translation": "住所",
+    "context": "2"
+  },
+  {
+    "index": 45,
+    "key": "ORAS_Demo_Game_0147_0045",
+    "original": "[VAR 0124(0001)]",
+    "translation": "[VAR 0124(0001)]",
+    "trash": true
+  },
+  {
+    "index": 46,
+    "key": "ORAS_Demo_Game_0147_0046",
+    "original": "[VAR 0124(0001)]…",
+    "translation": "[VAR 0124(0001)]……",
+    "context": "2"
+  },
+  {
+    "index": 47,
+    "key": "ORAS_Demo_Game_0147_0047",
+    "original": "つうしんたいせん",
+    "translation": "连接对战",
+    "context": "2"
+  },
+  {
+    "index": 48,
+    "key": "ORAS_Demo_Game_0147_0048",
+    "original": "[VAR 0204(0001,0000)]かい",
+    "translation": "[VAR 0204(0001,0000)]次",
+    "context": "2"
+  },
+  {
+    "index": 49,
+    "key": "ORAS_Demo_Game_0147_0049",
+    "original": "ふかさせた　タマゴ",
+    "translation": "孵化的蛋",
+    "context": "2"
+  },
+  {
+    "index": 50,
+    "key": "ORAS_Demo_Game_0147_0050",
+    "original": "[VAR 0204(0001,0000)]こ",
+    "translation": "[VAR 0204(0001,0000)]个",
+    "context": "2"
+  },
+  {
+    "index": 51,
+    "key": "ORAS_Demo_Game_0147_0051",
+    "original": "バトルハウス",
+    "translation": "对战屋",
+    "context": "2"
+  },
+  {
+    "index": 52,
+    "key": "ORAS_Demo_Game_0147_0052",
+    "original": "[VAR 0203(0001,0000)]れんしょう",
+    "translation": "[VAR 0203(0001,0000)][VAR 1101(0001,0201)]胜连胜",
+    "context": "2"
+  },
+  {
+    "index": 53,
+    "key": "ORAS_Demo_Game_0147_0053",
+    "original": "バトルけんてい",
+    "translation": "对战测试",
+    "context": "2"
+  },
+  {
+    "index": 54,
+    "key": "ORAS_Demo_Game_0147_0054",
+    "original": "[VAR 0203(0001,0000)]てん",
+    "translation": "[VAR 0203(0001,0000)]分",
+    "context": "2"
+  },
+  {
+    "index": 55,
+    "key": "ORAS_Demo_Game_0147_0055",
+    "original": "つかまえた　ポケモン",
+    "translation": "已捉到的宝可梦",
+    "context": "2"
+  },
+  {
+    "index": 56,
+    "key": "ORAS_Demo_Game_0147_0056",
+    "original": "[VAR 0204(0001,0000)]ひき",
+    "translation": "[VAR 0204(0001,0000)]只",
+    "context": "2"
+  },
+  {
+    "index": 57,
+    "key": "ORAS_Demo_Game_0147_0057",
+    "original": "ポケモンしんか",
+    "translation": "宝可梦进化",
+    "context": "2"
+  },
+  {
+    "index": 58,
+    "key": "ORAS_Demo_Game_0147_0058",
+    "original": "[VAR 0204(0001,0000)]かい",
+    "translation": "[VAR 0204(0001,0000)]次",
+    "context": "2"
+  },
+  {
+    "index": 59,
+    "key": "ORAS_Demo_Game_0147_0059",
+    "original": "かちとった　BP",
+    "translation": "拥有的对战点数",
+    "context": "2"
+  },
+  {
+    "index": 60,
+    "key": "ORAS_Demo_Game_0147_0060",
+    "original": "[VAR 0205(0001,0000)]BP",
+    "translation": "[VAR 0205(0001,0000)]点",
+    "context": "2"
+  },
+  {
+    "index": 61,
+    "key": "ORAS_Demo_Game_0147_0061",
+    "original": "ジャッジの　はんてい",
+    "translation": "被评定员检测",
+    "context": "2"
+  },
+  {
+    "index": 62,
+    "key": "ORAS_Demo_Game_0147_0062",
+    "original": "[VAR 0205(0001,0000)]かい",
+    "translation": "[VAR 0205(0001,0000)]次",
+    "context": "2"
+  },
+  {
+    "index": 63,
+    "key": "ORAS_Demo_Game_0147_0063",
+    "original": "スパトレ　クリア",
+    "translation": "超级特训完成",
+    "context": "2"
+  },
+  {
+    "index": 64,
+    "key": "ORAS_Demo_Game_0147_0064",
+    "original": "[VAR 0204(0001,0000)]かい",
+    "translation": "[VAR 0204(0001,0000)]次",
+    "context": "2"
+  },
+  {
+    "index": 65,
+    "key": "ORAS_Demo_Game_0147_0065",
+    "original": "ポイントアップ",
+    "translation": "ＰＰ提升",
+    "context": "2"
+  },
+  {
+    "index": 66,
+    "key": "ORAS_Demo_Game_0147_0066",
+    "original": "[VAR 0203(0001,0000)]かい",
+    "translation": "[VAR 0203(0001,0000)]次",
+    "context": "2"
+  },
+  {
+    "index": 67,
+    "key": "ORAS_Demo_Game_0147_0067",
+    "original": "でんどういり",
+    "translation": "登入名人堂",
+    "context": "2"
+  },
+  {
+    "index": 68,
+    "key": "ORAS_Demo_Game_0147_0068",
+    "original": "[VAR 0203(0001,0000)]かい",
+    "translation": "[VAR 0203(0001,0000)]次",
+    "context": "2"
+  }
+]
