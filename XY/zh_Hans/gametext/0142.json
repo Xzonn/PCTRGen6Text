@@ -479,7 +479,8 @@
     "index": 90,
     "key": "XY_Game_0142_0090",
     "original": "ブラウン",
-    "translation": "棕色"
+    "translation": "棕",
+    "context": "官"
   },
   {
     "index": 91,
@@ -491,19 +492,22 @@
     "index": 92,
     "key": "XY_Game_0142_0092",
     "original": "グレー",
-    "translation": "灰色"
+    "translation": "灰",
+    "context": "官"
   },
   {
     "index": 93,
     "key": "XY_Game_0142_0093",
     "original": "グリーン",
-    "translation": "绿色"
+    "translation": "绿",
+    "context": "官"
   },
   {
     "index": 94,
     "key": "XY_Game_0142_0094",
     "original": "ブルー",
-    "translation": "蓝色"
+    "translation": "蓝",
+    "context": "官"
   },
   {
     "index": 95,
@@ -746,19 +750,22 @@
     "index": 136,
     "key": "XY_Game_0142_0136",
     "original": "あか",
-    "translation": "红色"
+    "translation": "红",
+    "context": "官"
   },
   {
     "index": 137,
     "key": "XY_Game_0142_0137",
     "original": "オレンジ",
-    "translation": "橙色"
+    "translation": "橙",
+    "context": "官"
   },
   {
     "index": 138,
     "key": "XY_Game_0142_0138",
     "original": "きいろ",
-    "translation": "黄色"
+    "translation": "黄",
+    "context": "官"
   },
   {
     "index": 139,
@@ -770,49 +777,57 @@
     "index": 140,
     "key": "XY_Game_0142_0140",
     "original": "みどり",
-    "translation": "绿色"
+    "translation": "绿",
+    "context": "官"
   },
   {
     "index": 141,
     "key": "XY_Game_0142_0141",
     "original": "あお",
-    "translation": "蓝色"
+    "translation": "蓝",
+    "context": "官"
   },
   {
     "index": 142,
     "key": "XY_Game_0142_0142",
     "original": "みずいろ",
-    "translation": "海蓝色"
+    "translation": "水蓝",
+    "context": "官"
   },
   {
     "index": 143,
     "key": "XY_Game_0142_0143",
     "original": "ピンク",
-    "translation": "粉色"
+    "translation": "粉红",
+    "context": "官"
   },
   {
     "index": 144,
     "key": "XY_Game_0142_0144",
     "original": "むらさき",
-    "translation": "紫色"
+    "translation": "紫",
+    "context": "官"
   },
   {
     "index": 145,
     "key": "XY_Game_0142_0145",
     "original": "ちゃいろ",
-    "translation": "棕色"
+    "translation": "棕",
+    "context": "官"
   },
   {
     "index": 146,
     "key": "XY_Game_0142_0146",
     "original": "くろ",
-    "translation": "黑色"
+    "translation": "黑",
+    "context": "官"
   },
   {
     "index": 147,
     "key": "XY_Game_0142_0147",
     "original": "グレー",
-    "translation": "灰色"
+    "translation": "灰",
+    "context": "官"
   },
   {
     "index": 148,
@@ -824,31 +839,36 @@
     "index": 149,
     "key": "XY_Game_0142_0149",
     "original": "ベージュ",
-    "translation": "米黄色"
+    "translation": "米黄",
+    "context": "官"
   },
   {
     "index": 150,
     "key": "XY_Game_0142_0150",
     "original": "オリーブ",
-    "translation": "橄榄树"
+    "translation": "橄榄",
+    "context": "官"
   },
   {
     "index": 151,
     "key": "XY_Game_0142_0151",
     "original": "うすピンク",
-    "translation": "浅粉色"
+    "translation": "淡粉红",
+    "context": "官"
   },
   {
     "index": 152,
     "key": "XY_Game_0142_0152",
     "original": "きん",
-    "translation": "金色"
+    "translation": "金",
+    "context": "官"
   },
   {
     "index": 153,
     "key": "XY_Game_0142_0153",
     "original": "ぎん",
-    "translation": "银色"
+    "translation": "银",
+    "context": "官"
   },
   {
     "index": 154,
@@ -1298,7 +1318,8 @@
     "index": 229,
     "key": "XY_Game_0142_0229",
     "original": "しろ",
-    "translation": "白色"
+    "translation": "白",
+    "context": "官"
   },
   {
     "index": 230,

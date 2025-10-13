@@ -304,7 +304,8 @@
     "index": 49,
     "key": "XY_Game_0060_0049",
     "original": "[VAR 0201(0000)]",
-    "translation": "[VAR 0201(0000)]"
+    "translation": "[VAR 0201(0000)]",
+    "context": "官"
   },
   {
     "index": 50,
@@ -430,7 +431,8 @@
     "index": 69,
     "key": "XY_Game_0060_0069",
     "original": "まっくら",
-    "translation": "漆黑"
+    "translation": "浓黑",
+    "context": "官"
   },
   {
     "index": 70,
@@ -448,7 +450,8 @@
     "index": 72,
     "key": "XY_Game_0060_0072",
     "original": "まっしろ",
-    "translation": "高亮"
+    "translation": "白",
+    "context": "官"
   },
   {
     "index": 73,
@@ -492,13 +495,15 @@
     "index": 79,
     "key": "XY_Game_0060_0079",
     "original": "ピンク",
-    "translation": "粉色"
+    "translation": "粉红",
+    "context": "官"
   },
   {
     "index": 80,
     "key": "XY_Game_0060_0080",
     "original": "みず",
-    "translation": "水底"
+    "translation": "水",
+    "context": "官"
   },
   {
     "index": 81,
@@ -585,7 +590,8 @@
     "index": 94,
     "key": "XY_Game_0060_0094",
     "original": "おんがく",
-    "translation": "音乐"
+    "translation": "音乐",
+    "context": "官"
   },
   {
     "index": 95,
@@ -1485,7 +1491,8 @@
     "index": 242,
     "key": "XY_Game_0060_0242",
     "original": "ほのお",
-    "translation": "火焰"
+    "translation": "火",
+    "context": "官"
   },
   {
     "index": 243,
@@ -1511,7 +1518,8 @@
     "index": 246,
     "key": "XY_Game_0060_0246",
     "original": "とじる",
-    "translation": "闭眼"
+    "translation": "关闭",
+    "context": "官"
   },
   {
     "index": 247,
@@ -1547,7 +1555,8 @@
     "index": 252,
     "key": "XY_Game_0060_0252",
     "original": "にっこり",
-    "translation": "微笑"
+    "translation": "眉开眼笑",
+    "context": "官"
   },
   {
     "index": 253,
@@ -1679,7 +1688,8 @@
     "index": 273,
     "key": "XY_Game_0060_0273",
     "original": "カメラ",
-    "translation": "镜头"
+    "translation": "镜头",
+    "context": "官"
   },
   {
     "index": 274,
@@ -1945,7 +1955,8 @@
     "index": 318,
     "key": "XY_Game_0060_0318",
     "original": "[VAR 0201(0000)]",
-    "translation": "[VAR 0201(0000)]"
+    "translation": "[VAR 0201(0000)]",
+    "context": "官"
   },
   {
     "index": 319,

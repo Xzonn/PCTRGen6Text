@@ -9,13 +9,15 @@
     "index": 1,
     "key": "XY_Game_0143_0001",
     "original": "トップス",
-    "translation": "上衣"
+    "translation": "上装",
+    "context": "官"
   },
   {
     "index": 2,
     "key": "XY_Game_0143_0002",
     "original": "ボトムス",
-    "translation": "裤子"
+    "translation": "下装",
+    "context": "官"
   },
   {
     "index": 3,
@@ -83,7 +85,8 @@
     "index": 14,
     "key": "XY_Game_0143_0014",
     "original": "オレンジ",
-    "translation": "橙色"
+    "translation": "橙",
+    "context": "官"
   },
   {
     "index": 15,
@@ -119,7 +122,8 @@
     "index": 20,
     "key": "XY_Game_0143_0020",
     "original": "ピンク",
-    "translation": "粉色"
+    "translation": "粉红",
+    "context": "官"
   },
   {
     "index": 21,
@@ -149,7 +153,8 @@
     "index": 25,
     "key": "XY_Game_0143_0025",
     "original": "グレー",
-    "translation": "灰色"
+    "translation": "灰",
+    "context": "官"
   },
   {
     "index": 26,
@@ -161,13 +166,15 @@
     "index": 27,
     "key": "XY_Game_0143_0027",
     "original": "ベージュ",
-    "translation": "米黄色"
+    "translation": "米黄",
+    "context": "官"
   },
   {
     "index": 28,
     "key": "XY_Game_0143_0028",
     "original": "オリーブ",
-    "translation": "橄榄色"
+    "translation": "橄榄",
+    "context": "官"
   },
   {
     "index": 29,

@@ -4332,13 +4332,15 @@
     "index": 741,
     "key": "XY_Game_0022_0741",
     "original": "あなたは　おいしい　サラダを\nさらに　おいしく　たべる　ひと",
-    "translation": "你真是个懂得欣赏沙拉的[VAR 1100(00FF,0101)]男女孩啊。"
+    "translation": "沙拉好吃滋味美，\n你吃起来味更美。",
+    "context": "官"
   },
   {
     "index": 742,
     "key": "XY_Game_0022_0742",
     "original": "あじを　みきわめる　ために\nじぶんの　したを　きたえてください",
-    "translation": "等你鉴赏美食的水平可以欣赏得起\n我的大餐了……\\c\n再考虑回不回来吧。"
+    "translation": "为了精准分辨味道，\n请锻炼自己的舌头。",
+    "context": "官"
   },
   {
     "index": 743,
@@ -4350,49 +4352,57 @@
     "index": 744,
     "key": "XY_Game_0022_0744",
     "original": "これは　これは……\nさすがの　おてまえで　ございます",
-    "translation": "你这对战技巧真是\n让人吃惊啊！"
+    "translation": "哎呀哎呀……\n手艺真不错啊。",
+    "context": "官"
   },
   {
     "index": 745,
     "key": "XY_Game_0022_0745",
     "original": "なんと　あざやかな……",
-    "translation": "你赢得好漂亮啊……"
+    "translation": "多么鲜艳啊……",
+    "context": "官"
   },
   {
     "index": 746,
     "key": "XY_Game_0022_0746",
     "original": "じつに！　じつに　すばらしい！！\nわたくし　かんどう　いたしました！",
-    "translation": "厉害，真是厉害！\\c\n你让我见识到了一个宝可梦\n对战的新次元。"
+    "translation": "精彩！太精彩了！！\n我好感动啊！",
+    "context": "官"
   },
   {
     "index": 747,
     "key": "XY_Game_0022_0747",
     "original": "さいこう　という　ほかに\nひょうげん　が　ありませんね",
-    "translation": "总而言之，你就是最棒的，其他的\n说法都不怎么贴切。"
+    "translation": "除了顶级，\n我还能说什么呢？",
+    "context": "官"
   },
   {
     "index": 748,
     "key": "XY_Game_0022_0748",
     "original": "これは　これは……\nさすがの　おてまえで　ございます",
-    "translation": "你这对战技巧真是\n让人吃惊啊！"
+    "translation": "哎呀哎呀……\n手艺真不错啊。",
+    "context": "官"
   },
   {
     "index": 749,
     "key": "XY_Game_0022_0749",
     "original": "なんと　あざやかな……",
-    "translation": "你赢得好漂亮啊……"
+    "translation": "多么鲜艳啊……",
+    "context": "官"
   },
   {
     "index": 750,
     "key": "XY_Game_0022_0750",
     "original": "じつに！　じつに　すばらしい！！\nわたくし　かんどう　いたしました！",
-    "translation": "厉害，真是厉害！\\c\n你让我见识到了一个宝可梦\n对战的新次元。"
+    "translation": "精彩！太精彩了！！\n我好感动啊！",
+    "context": "官"
   },
   {
     "index": 751,
     "key": "XY_Game_0022_0751",
     "original": "さいこう　という　ほかに\nひょうげん　が　ありませんね",
-    "translation": "总而言之，你就是最棒的，其他的\n说法都不怎么贴切。"
+    "translation": "除了顶级，\n我还能说什么呢？",
+    "context": "官"
   },
   {
     "index": 752,
@@ -4410,19 +4420,22 @@
     "index": 754,
     "key": "XY_Game_0022_0754",
     "original": "さいこうの　ポケモンしょうぶ……\nそれすなわち　しこうの　スパイス！",
-    "translation": "真是场完美的宝可梦对战啊，就像\n是顶级香料的完美混合一样。"
+    "translation": "所谓顶级的宝可梦对战……\n就是至高无上的香料！",
+    "context": "官"
   },
   {
     "index": 755,
     "key": "XY_Game_0022_0755",
     "original": "にくの　じゅくせい\nここに　きわまれり……ッ！",
-    "translation": "我娴熟的对战技巧比起你的来\n完全不够看啊。"
+    "translation": "肉之熟成，\n已达极致……！",
+    "context": "官"
   },
   {
     "index": 756,
     "key": "XY_Game_0022_0756",
     "original": "もはや　しごとを　わすれ\nわたくし　すっかり　ほねぬき　です！",
-    "translation": "搞得这么砸，麻烦确实\n有点大了。"
+    "translation": "工作彻底抛脑后，\n削皮去骨神无主！",
+    "context": "官"
   },
   {
     "index": 757,
@@ -4440,19 +4453,22 @@
     "index": 759,
     "key": "XY_Game_0022_0759",
     "original": "さいこうの　ポケモンしょうぶ……\nそれすなわち　しこうの　スパイス！",
-    "translation": "真是场完美的宝可梦对战啊，就像\n是顶级香料的完美混合一样。"
+    "translation": "所谓顶级的宝可梦对战……\n就是至高无上的香料！",
+    "context": "官"
   },
   {
     "index": 760,
     "key": "XY_Game_0022_0760",
     "original": "にくの　じゅくせい\nここに　きわまれり……ッ！",
-    "translation": "我娴熟的对战技巧比起你的来\n完全不够看啊。"
+    "translation": "肉之熟成，\n已达极致……！",
+    "context": "官"
   },
   {
     "index": 761,
     "key": "XY_Game_0022_0761",
     "original": "もはや　しごとを　わすれ\nわたくし　すっかり　ほねぬき　です！",
-    "translation": "搞得这么砸，麻烦确实\n有点大了。"
+    "translation": "工作彻底抛脑后，\n削皮去骨神无主！",
+    "context": "官"
   },
   {
     "index": 762,
@@ -4470,19 +4486,22 @@
     "index": 764,
     "key": "XY_Game_0022_0764",
     "original": "さいこうの　ポケモンしょうぶ……\nそれすなわち　しこうの　スパイス！",
-    "translation": "真是场完美的宝可梦对战啊，就像\n是顶级香料的完美混合一样。"
+    "translation": "所谓顶级的宝可梦对战……\n就是至高无上的香料！",
+    "context": "官"
   },
   {
     "index": 765,
     "key": "XY_Game_0022_0765",
     "original": "にくの　じゅくせい\nここに　きわまれり……ッ！",
-    "translation": "我娴熟的对战技巧比起你的来\n完全不够看啊。"
+    "translation": "肉之熟成，\n已达极致……！",
+    "context": "官"
   },
   {
     "index": 766,
     "key": "XY_Game_0022_0766",
     "original": "もはや　しごとを　わすれ\nわたくし　すっかり　ほねぬき　です！",
-    "translation": "搞得这么砸，麻烦确实\n有点大了。"
+    "translation": "工作彻底抛脑后，\n削皮去骨神无主！",
+    "context": "官"
   },
   {
     "index": 767,
@@ -4632,7 +4651,8 @@
     "index": 791,
     "key": "XY_Game_0022_0791",
     "original": "きみたちの　こころの　おくそこで\nもえる　しんねんの　ほのお！　いいぞ",
-    "translation": "厉害厉害，我可以感觉到你的信念之火\n在胸中猛烈地燃烧着。"
+    "translation": "你内心深处燃烧着\n信念的火焰！真不错啊。",
+    "context": "官"
   },
   {
     "index": 792,
@@ -7043,7 +7063,8 @@
     "index": 1200,
     "key": "XY_Game_0022_1200",
     "original": "うーん……\nまけちゃった……",
-    "translation": "呃……我输了……"
+    "translation": "嗯……\n我输了……",
+    "context": "官"
   },
   {
     "index": 1201,
@@ -7301,7 +7322,8 @@
     "index": 1243,
     "key": "XY_Game_0022_1243",
     "original": "ひとりたびに　ひつような　ものは\nひとにぎりの　こうきしん　それだけ！",
-    "translation": "踏上旅行不需要多少\n好奇心的。\\c\n真的，一点点就已经足够了。"
+    "translation": "一个人旅行只需要\n带上一点点好奇心就足够了！",
+    "context": "官"
   },
   {
     "index": 1244,

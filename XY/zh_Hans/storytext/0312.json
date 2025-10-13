@@ -3,7 +3,8 @@
     "index": 0,
     "key": "XY_Story_0312_0000",
     "original": "メゾン・ド・ポルテ",
-    "translation": "时尚服饰馆"
+    "translation": "时尚服饰馆",
+    "context": "官"
   },
   {
     "index": 1,
@@ -21,13 +22,15 @@
     "index": 3,
     "key": "XY_Story_0312_0003",
     "original": "カフェ・トウトウ",
-    "translation": "汪汪咖啡馆"
+    "translation": "汪汪咖啡馆",
+    "context": "官"
   },
   {
     "index": 4,
     "key": "XY_Story_0312_0004",
     "original": "カフェ・ツイスター",
-    "translation": "龙卷风咖啡馆"
+    "translation": "龙卷风咖啡馆",
+    "context": "官"
   },
   {
     "index": 5,
@@ -39,7 +42,8 @@
     "index": 6,
     "key": "XY_Story_0312_0006",
     "original": "カフェ・アラモード",
-    "translation": "时髦咖啡馆"
+    "translation": "时髦咖啡馆",
+    "context": "官"
   },
   {
     "index": 7,
@@ -51,7 +55,8 @@
     "index": 8,
     "key": "XY_Story_0312_0008",
     "original": "いしや",
-    "translation": "石头馆"
+    "translation": "石头馆",
+    "context": "官"
   },
   {
     "index": 9,
@@ -116,7 +121,8 @@
     "index": 19,
     "key": "XY_Story_0312_0019",
     "original": "ミアレって　めいろ　みたいでしょ？\nあたし　だいすき　なんだ",
-    "translation": "密阿雷市蜿蜒曲折得就像个迷宫一样，\n所以我特别喜欢这儿。"
+    "translation": "密阿雷就像迷宫一样对吧？\n我太喜欢了。",
+    "context": "官"
   },
   {
     "index": 20,

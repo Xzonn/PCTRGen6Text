@@ -111,7 +111,8 @@
     "index": 18,
     "key": "XY_Game_0123_0018",
     "original": "[VAR 0202(0000)]",
-    "translation": "[VAR 0202(0000)]"
+    "translation": "[VAR 0202(0000)]",
+    "context": "官"
   },
   {
     "index": 19,
@@ -235,7 +236,8 @@
     "index": 37,
     "key": "XY_Game_0123_0037",
     "original": "[VAR 0202(0000)]",
-    "translation": "[VAR 0202(0000)]"
+    "translation": "[VAR 0202(0000)]",
+    "context": "官"
   },
   {
     "index": 38,
@@ -247,7 +249,8 @@
     "index": 39,
     "key": "XY_Game_0123_0039",
     "original": "[VAR 0202(0002)]",
-    "translation": "[VAR 0202(0002)]"
+    "translation": "[VAR 0202(0002)]",
+    "context": "官"
   },
   {
     "index": 40,
@@ -271,7 +274,8 @@
     "index": 43,
     "key": "XY_Game_0123_0043",
     "original": "[VAR 0100(0000)]",
-    "translation": "[VAR 0100(0000)]"
+    "translation": "[VAR 0100(0000)]",
+    "context": "官"
   },
   {
     "index": 44,
@@ -360,7 +364,8 @@
     "index": 57,
     "key": "XY_Game_0123_0057",
     "original": "ポケモンしんか",
-    "translation": "宝可梦进化"
+    "translation": "宝可梦的进化",
+    "context": "官"
   },
   {
     "index": 58,
@@ -416,7 +421,8 @@
     "index": 66,
     "key": "XY_Game_0123_0066",
     "original": "[VAR 0203(0001,0000)]かい",
-    "translation": "[VAR 0203(0001,0000)]次"
+    "translation": "[VAR 0203(0001,0000)]次",
+    "context": "官"
   },
   {
     "index": 67,
@@ -429,6 +435,7 @@
     "index": 68,
     "key": "XY_Game_0123_0068",
     "original": "[VAR 0203(0001,0000)]かい",
-    "translation": "[VAR 0203(0001,0000)]次"
+    "translation": "[VAR 0203(0001,0000)]次",
+    "context": "官"
   }
 ]

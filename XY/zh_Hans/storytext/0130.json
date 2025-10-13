@@ -46,7 +46,8 @@
     "index": 7,
     "key": "XY_Story_0130_0007",
     "original": "[VAR 0102(0000)]は\nかいりきを　はっき　した！",
-    "translation": "[VAR 0102(0000)]使用了怪力！"
+    "translation": "[VAR 0102(0000)]使出了\n怪力！",
+    "context": "官"
   },
   {
     "index": 8,
@@ -107,7 +108,8 @@
     "index": 17,
     "key": "XY_Story_0130_0017",
     "original": "[VAR 0102(0000)]は\nフラッシュを　つかった！",
-    "translation": "[VAR 0102(0000)]使用了闪光！"
+    "translation": "[VAR 0102(0000)]使出了\n闪光！",
+    "context": "官"
   },
   {
     "index": 18,

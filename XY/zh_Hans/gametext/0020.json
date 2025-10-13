@@ -92,7 +92,8 @@
     "index": 13,
     "key": "XY_Game_0020_0013",
     "original": "オカルトマニア",
-    "translation": "灵异迷"
+    "translation": "灵异迷",
+    "context": "官"
   },
   {
     "index": 14,
@@ -174,7 +175,8 @@
     "index": 25,
     "key": "XY_Game_0020_0025",
     "original": "ギャルソン",
-    "translation": "男服务生"
+    "translation": "男服务生",
+    "context": "官"
   },
   {
     "index": 26,
@@ -496,25 +498,29 @@
     "index": 73,
     "key": "XY_Game_0020_0073",
     "original": "ふりそで",
-    "translation": "长袖和服少女"
+    "translation": "长袖和服少女",
+    "context": "官"
   },
   {
     "index": 74,
     "key": "XY_Game_0020_0074",
     "original": "ふりそで",
-    "translation": "长袖和服少女"
+    "translation": "长袖和服少女",
+    "context": "官"
   },
   {
     "index": 75,
     "key": "XY_Game_0020_0075",
     "original": "ふりそで",
-    "translation": "长袖和服少女"
+    "translation": "长袖和服少女",
+    "context": "官"
   },
   {
     "index": 76,
     "key": "XY_Game_0020_0076",
     "original": "ふりそで",
-    "translation": "长袖和服少女"
+    "translation": "长袖和服少女",
+    "context": "官"
   },
   {
     "index": 77,
@@ -1068,19 +1074,22 @@
     "index": 162,
     "key": "XY_Game_0020_0162",
     "original": "ドライバー",
-    "translation": "司机"
+    "translation": "司机",
+    "context": "官"
   },
   {
     "index": 163,
     "key": "XY_Game_0020_0163",
     "original": "ドライバー",
-    "translation": "司机"
+    "translation": "司机",
+    "context": "官"
   },
   {
     "index": 164,
     "key": "XY_Game_0020_0164",
     "original": "ドライバー",
-    "translation": "司机"
+    "translation": "司机",
+    "context": "官"
   },
   {
     "index": 165,
@@ -1104,7 +1113,8 @@
     "index": 168,
     "key": "XY_Game_0020_0168",
     "original": "あやしいおとな",
-    "translation": "可疑的女人"
+    "translation": "可疑的大人",
+    "context": "官"
   },
   {
     "index": 169,

@@ -111,7 +111,8 @@
     "index": 18,
     "key": "XY_Story_0315_0018",
     "original": "あなたと　そだてる　カロスの　あじ！\nまたの　おこしを　おまちしてます",
-    "translation": "我们的成功源自顾客的支持，\n希望您下次再来！"
+    "translation": "和您一起培育的卡洛斯味道！\n期待您的再次光临。",
+    "context": "官"
   },
   {
     "index": 19,
@@ -129,7 +130,8 @@
     "index": 21,
     "key": "XY_Story_0315_0021",
     "original": "あらら\nおかねが　たりないみたいです……",
-    "translation": "哎呀，您的钱好像\n没带够呢。"
+    "translation": "哎呀，您的钱似乎不够呀……",
+    "context": "官"
   },
   {
     "index": 22,
@@ -177,13 +179,15 @@
     "index": 29,
     "key": "XY_Story_0315_0029",
     "original": "ミアレびじゅつかん",
-    "translation": "密阿雷美术馆"
+    "translation": "密阿雷美术馆",
+    "context": "官"
   },
   {
     "index": 30,
     "key": "XY_Story_0315_0030",
     "original": "カフェ・カンコドール",
-    "translation": "罗雀咖啡馆"
+    "translation": "罗雀咖啡馆",
+    "context": "官"
   },
   {
     "index": 31,

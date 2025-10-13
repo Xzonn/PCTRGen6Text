@@ -713,13 +713,15 @@
     "index": 130,
     "key": "XY_Story_0399_0130",
     "original": "レストラン・ド・フツー",
-    "translation": "谱通餐馆"
+    "translation": "谱通餐馆",
+    "context": "官"
   },
   {
     "index": 131,
     "key": "XY_Story_0399_0131",
     "original": "カフェ・ツイスター",
-    "translation": "龙卷风咖啡馆"
+    "translation": "龙卷风咖啡馆",
+    "context": "官"
   },
   {
     "index": 132,
@@ -737,25 +739,29 @@
     "index": 134,
     "key": "XY_Story_0399_0134",
     "original": "ベールひろば",
-    "translation": "绿色广场"
+    "translation": "绿色广场",
+    "context": "官"
   },
   {
     "index": 135,
     "key": "XY_Story_0399_0135",
     "original": "メゾン・ド・ポルテ",
-    "translation": "时尚服饰馆"
+    "translation": "时尚服饰馆",
+    "context": "官"
   },
   {
     "index": 136,
     "key": "XY_Story_0399_0136",
     "original": "カフェ・ひとみしり",
-    "translation": "帕生咖啡馆"
+    "translation": "帕生咖啡店",
+    "context": "官"
   },
   {
     "index": 137,
     "key": "XY_Story_0399_0137",
     "original": "カフェ・アラモード",
-    "translation": "时髦咖啡馆"
+    "translation": "时髦咖啡馆",
+    "context": "官"
   },
   {
     "index": 138,
@@ -786,7 +792,8 @@
     "index": 142,
     "key": "XY_Story_0399_0142",
     "original": "サロン・ド・ロージュ",
-    "translation": "包厢沙龙"
+    "translation": "包厢沙龙",
+    "context": "官"
   },
   {
     "index": 143,
@@ -804,7 +811,8 @@
     "index": 145,
     "key": "XY_Story_0399_0145",
     "original": "カフェ・トウトウ",
-    "translation": "汪汪咖啡馆"
+    "translation": "汪汪咖啡馆",
+    "context": "官"
   },
   {
     "index": 146,
@@ -816,7 +824,8 @@
     "index": 147,
     "key": "XY_Story_0399_0147",
     "original": "ブルーひろば",
-    "translation": "蓝色广场"
+    "translation": "蓝色广场",
+    "context": "官"
   },
   {
     "index": 148,
@@ -840,19 +849,22 @@
     "index": 151,
     "key": "XY_Story_0399_0151",
     "original": "いしや",
-    "translation": "石头馆"
+    "translation": "石头馆",
+    "context": "官"
   },
   {
     "index": 152,
     "key": "XY_Story_0399_0152",
     "original": "カフェ・ソレイユ",
-    "translation": "旭日咖啡馆"
+    "translation": "旭日咖啡馆",
+    "context": "官"
   },
   {
     "index": 153,
     "key": "XY_Story_0399_0153",
     "original": "カフェ・フォーカス",
-    "translation": "定焦咖啡馆"
+    "translation": "定焦咖啡馆",
+    "context": "官"
   },
   {
     "index": 154,
@@ -870,13 +882,15 @@
     "index": 156,
     "key": "XY_Story_0399_0156",
     "original": "カフェ・スラローム",
-    "translation": "回旋咖啡馆"
+    "translation": "回旋咖啡馆",
+    "context": "官"
   },
   {
     "index": 157,
     "key": "XY_Story_0399_0157",
     "original": "カフェ・おとこまえ",
-    "translation": "英俊咖啡馆"
+    "translation": "英俊咖啡馆",
+    "context": "官"
   },
   {
     "index": 158,
@@ -894,25 +908,29 @@
     "index": 160,
     "key": "XY_Story_0399_0160",
     "original": "カフェ・カンコドール",
-    "translation": "罗雀咖啡馆"
+    "translation": "罗雀咖啡馆",
+    "context": "官"
   },
   {
     "index": 161,
     "key": "XY_Story_0399_0161",
     "original": "フラダリカフェ",
-    "translation": "弗拉达利咖啡馆"
+    "translation": "弗拉达利咖啡店",
+    "context": "官"
   },
   {
     "index": 162,
     "key": "XY_Story_0399_0162",
     "original": "カフェ・かわいがり",
-    "translation": "拍乐乐咖啡馆"
+    "translation": "友友乐咖啡馆",
+    "context": "官"
   },
   {
     "index": 163,
     "key": "XY_Story_0399_0163",
     "original": "ローズひろば",
-    "translation": "玫瑰广场"
+    "translation": "粉色广场",
+    "context": "官"
   },
   {
     "index": 164,
@@ -942,19 +960,22 @@
     "index": 168,
     "key": "XY_Story_0399_0168",
     "original": "ハンサムハウス",
-    "translation": "帅哥侦探事务所"
+    "translation": "帅哥侦探事务所",
+    "context": "官"
   },
   {
     "index": 169,
     "key": "XY_Story_0399_0169",
     "original": "たまや",
-    "translation": "精灵球馆"
+    "translation": "精灵球馆",
+    "context": "官"
   },
   {
     "index": 170,
     "key": "XY_Story_0399_0170",
     "original": "リストランテ　ニ・リュー",
-    "translation": "贰流餐馆"
+    "translation": "贰流餐馆",
+    "context": "官"
   },
   {
     "index": 171,
@@ -966,7 +987,8 @@
     "index": 172,
     "key": "XY_Story_0399_0172",
     "original": "ルージュひろば",
-    "translation": "红色广场"
+    "translation": "红色广场",
+    "context": "官"
   },
   {
     "index": 173,
@@ -978,7 +1000,8 @@
     "index": 174,
     "key": "XY_Story_0399_0174",
     "original": "レストラン・ド・キワミ",
-    "translation": "鼎极餐馆"
+    "translation": "鼎极餐馆",
+    "context": "官"
   },
   {
     "index": 175,
@@ -991,7 +1014,8 @@
     "index": 176,
     "key": "XY_Story_0399_0176",
     "original": "ミアレびじゅつかん",
-    "translation": "密阿雷美术馆"
+    "translation": "密阿雷美术馆",
+    "context": "官"
   },
   {
     "index": 177,
@@ -1003,7 +1027,8 @@
     "index": 178,
     "key": "XY_Story_0399_0178",
     "original": "グランドホテル　シュールリッシュ",
-    "translation": "秀丽世大酒店"
+    "translation": "秀丽世大酒店",
+    "context": "官"
   },
   {
     "index": 179,
@@ -1015,31 +1040,36 @@
     "index": 180,
     "key": "XY_Story_0399_0180",
     "original": "カフェ・アルティメット",
-    "translation": "极训咖啡馆"
+    "translation": "极训咖啡馆",
+    "context": "官"
   },
   {
     "index": 181,
     "key": "XY_Story_0399_0181",
     "original": "カフェ・パルトネール",
-    "translation": "牵绊咖啡馆"
+    "translation": "牵绊咖啡馆",
+    "context": "官"
   },
   {
     "index": 182,
     "key": "XY_Story_0399_0182",
     "original": "カフェ・リテイク",
-    "translation": "开拍咖啡馆"
+    "translation": "开拍咖啡馆",
+    "context": "官"
   },
   {
     "index": 183,
     "key": "XY_Story_0399_0183",
     "original": "カフェ・バタイユ",
-    "translation": "对战迷咖啡馆"
+    "translation": "对战迷咖啡馆",
+    "context": "官"
   },
   {
     "index": 184,
     "key": "XY_Story_0399_0184",
     "original": "ジョーヌひろば",
-    "translation": "黄色广场"
+    "translation": "黄色广场",
+    "context": "官"
   },
   {
     "index": 185,
@@ -1077,7 +1107,7 @@
     "index": 190,
     "key": "XY_Story_0399_0190",
     "original": "ローズひろばまえ　ポケモンセンター",
-    "translation": "玫瑰广场宝可梦中心"
+    "translation": "粉色广场宝可梦中心"
   },
   {
     "index": 191,
@@ -1167,7 +1197,8 @@
     "index": 205,
     "key": "XY_Story_0399_0205",
     "original": "しせつ",
-    "translation": "设施"
+    "translation": "设施",
+    "context": "官"
   },
   {
     "index": 206,
@@ -1186,7 +1217,8 @@
     "index": 208,
     "key": "XY_Story_0399_0208",
     "original": "カフェ",
-    "translation": "咖啡馆"
+    "translation": "咖啡馆",
+    "context": "官"
   },
   {
     "index": 209,
