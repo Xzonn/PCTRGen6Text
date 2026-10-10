@@ -15,7 +15,8 @@
     "index": 2,
     "key": "ORAS_Game_0003_0002",
     "original": "[VAR 0202(0000)]",
-    "translation": "[VAR 0202(0000)]"
+    "translation": "[VAR 0202(0000)]",
+    "context": "官"
   },
   {
     "index": 3,
@@ -28,7 +29,8 @@
     "index": 4,
     "key": "ORAS_Game_0003_0004",
     "original": "[VAR 0202(0000)]",
-    "translation": "[VAR 0202(0000)]"
+    "translation": "[VAR 0202(0000)]",
+    "context": "官"
   },
   {
     "index": 5,
@@ -41,7 +43,8 @@
     "index": 6,
     "key": "ORAS_Game_0003_0006",
     "original": "[VAR 0202(0000)]",
-    "translation": "[VAR 0202(0000)]"
+    "translation": "[VAR 0202(0000)]",
+    "context": "官"
   },
   {
     "index": 7,
@@ -151,7 +154,8 @@
     "index": 24,
     "key": "ORAS_Game_0003_0024",
     "original": "[VAR 0105(0000)]",
-    "translation": "[VAR 0105(0000)]"
+    "translation": "[VAR 0105(0000)]",
+    "context": "官"
   },
   {
     "index": 25,
@@ -400,7 +404,8 @@
     "index": 62,
     "key": "ORAS_Game_0003_0062",
     "original": "[VAR 0101(0000)]",
-    "translation": "[VAR 0101(0000)]"
+    "translation": "[VAR 0101(0000)]",
+    "context": "官"
   },
   {
     "index": 63,
@@ -422,13 +427,15 @@
     "index": 66,
     "key": "ORAS_Game_0003_0066",
     "original": "[VAR 0202(0000)]",
-    "translation": "[VAR 0202(0000)]"
+    "translation": "[VAR 0202(0000)]",
+    "context": "官"
   },
   {
     "index": 67,
     "key": "ORAS_Game_0003_0067",
     "original": "[VAR 0202(0000)]",
-    "translation": "[VAR 0202(0000)]"
+    "translation": "[VAR 0202(0000)]",
+    "context": "官"
   },
   {
     "index": 68,
@@ -487,7 +494,8 @@
     "index": 76,
     "key": "ORAS_Game_0003_0076",
     "original": "[VAR 0101(0000)]",
-    "translation": "[VAR 0101(0000)]"
+    "translation": "[VAR 0101(0000)]",
+    "context": "官"
   },
   {
     "index": 77,
@@ -558,7 +566,8 @@
     "index": 89,
     "key": "ORAS_Game_0003_0089",
     "original": "[VAR 0202(0000)]",
-    "translation": "[VAR 0202(0000)]"
+    "translation": "[VAR 0202(0000)]",
+    "context": "官"
   },
   {
     "index": 90,
@@ -570,13 +579,14 @@
     "index": 91,
     "key": "ORAS_Game_0003_0091",
     "original": "みつけたかず",
-    "translation": "发现的数量"
+    "translation": "发现的数量",
+    "context": "官"
   },
   {
     "index": 92,
     "key": "ORAS_Game_0003_0092",
     "original": "つかまえたかず",
-    "translation": "捕获的次数",
+    "translation": "捕获的数量",
     "context": "官"
   },
   {
@@ -692,7 +702,8 @@
     "index": 109,
     "key": "ORAS_Game_0003_0109",
     "original": "[VAR 0203(0000,0000)]",
-    "translation": "[VAR 0203(0000,0000)]"
+    "translation": "[VAR 0203(0000,0000)]",
+    "context": "官"
   },
   {
     "index": 110,

@@ -8,7 +8,8 @@
     "index": 1,
     "key": "ORAS_Game_0068_0001",
     "original": "[VAR 0100(0000)]",
-    "translation": "[VAR 0100(0000)]"
+    "translation": "[VAR 0100(0000)]",
+    "context": "官"
   },
   {
     "index": 2,
@@ -413,25 +414,29 @@
     "index": 75,
     "key": "ORAS_Game_0068_0075",
     "original": "あか",
-    "translation": "红色"
+    "translation": "红",
+    "context": "官"
   },
   {
     "index": 76,
     "key": "ORAS_Game_0068_0076",
     "original": "ピンク",
-    "translation": "粉色"
+    "translation": "粉红",
+    "context": "官"
   },
   {
     "index": 77,
     "key": "ORAS_Game_0068_0077",
     "original": "オレンジ",
-    "translation": "橙色"
+    "translation": "橙",
+    "context": "官"
   },
   {
     "index": 78,
     "key": "ORAS_Game_0068_0078",
     "original": "きいろ",
-    "translation": "黄色"
+    "translation": "黄",
+    "context": "官"
   },
   {
     "index": 79,
@@ -443,13 +448,15 @@
     "index": 80,
     "key": "ORAS_Game_0068_0080",
     "original": "みどり",
-    "translation": "绿色"
+    "translation": "绿",
+    "context": "官"
   },
   {
     "index": 81,
     "key": "ORAS_Game_0068_0081",
     "original": "みずいろ",
-    "translation": "水绿色"
+    "translation": "水蓝",
+    "context": "官"
   },
   {
     "index": 82,
@@ -461,31 +468,36 @@
     "index": 83,
     "key": "ORAS_Game_0068_0083",
     "original": "むらさき",
-    "translation": "紫色"
+    "translation": "紫",
+    "context": "官"
   },
   {
     "index": 84,
     "key": "ORAS_Game_0068_0084",
     "original": "ちゃいろ",
-    "translation": "棕色"
+    "translation": "棕",
+    "context": "官"
   },
   {
     "index": 85,
     "key": "ORAS_Game_0068_0085",
     "original": "くろ",
-    "translation": "黑色"
+    "translation": "黑",
+    "context": "官"
   },
   {
     "index": 86,
     "key": "ORAS_Game_0068_0086",
     "original": "しろ",
-    "translation": "白色"
+    "translation": "白",
+    "context": "官"
   },
   {
     "index": 87,
     "key": "ORAS_Game_0068_0087",
     "original": "グレー",
-    "translation": "灰色"
+    "translation": "灰",
+    "context": "官"
   },
   {
     "index": 88,
@@ -982,7 +994,8 @@
     "index": 159,
     "key": "ORAS_Game_0068_0159",
     "original": "ロック",
-    "translation": "摇滚"
+    "translation": "岩石",
+    "context": "官"
   },
   {
     "index": 160,
@@ -1404,7 +1417,8 @@
     "index": 225,
     "key": "ORAS_Game_0068_0225",
     "original": "カフェ",
-    "translation": "咖啡馆"
+    "translation": "咖啡馆",
+    "context": "官"
   },
   {
     "index": 226,
@@ -1552,13 +1566,15 @@
     "index": 250,
     "key": "ORAS_Game_0068_0250",
     "original": "[VAR 0204(0000,0000)]",
-    "translation": "[VAR 0204(0000,0000)]"
+    "translation": "[VAR 0204(0000,0000)]",
+    "context": "官"
   },
   {
     "index": 251,
     "key": "ORAS_Game_0068_0251",
     "original": "[VAR 0204(0000,0000)]",
-    "translation": "[VAR 0204(0000,0000)]"
+    "translation": "[VAR 0204(0000,0000)]",
+    "context": "官"
   },
   {
     "index": 252,

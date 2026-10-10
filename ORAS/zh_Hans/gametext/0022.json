@@ -3,7 +3,8 @@
     "index": 0,
     "key": "ORAS_Game_0022_0000",
     "original": "ー",
-    "translation": "ー"
+    "translation": "ー",
+    "context": "官"
   },
   {
     "index": 1,
@@ -142,13 +143,15 @@
     "index": 20,
     "key": "ORAS_Game_0022_0020",
     "original": "したっぱ",
-    "translation": "队员"
+    "translation": "手下",
+    "context": "官"
   },
   {
     "index": 21,
     "key": "ORAS_Game_0022_0021",
     "original": "したっぱ",
-    "translation": "队员"
+    "translation": "手下",
+    "context": "官"
   },
   {
     "index": 22,
@@ -411,7 +414,8 @@
     "index": 60,
     "key": "ORAS_Game_0022_0060",
     "original": "ミサト",
-    "translation": "美里"
+    "translation": "美里",
+    "context": "官"
   },
   {
     "index": 61,
@@ -427,7 +431,8 @@
     "index": 63,
     "key": "ORAS_Game_0022_0063",
     "original": "トシキ",
-    "translation": "俊树"
+    "translation": "俊树",
+    "context": "官"
   },
   {
     "index": 64,
@@ -457,7 +462,8 @@
     "index": 68,
     "key": "ORAS_Game_0022_0068",
     "original": "ヒトミ",
-    "translation": "仁美"
+    "translation": "仁美",
+    "context": "官"
   },
   {
     "index": 69,
@@ -535,7 +541,8 @@
     "index": 81,
     "key": "ORAS_Game_0022_0081",
     "original": "アキラ",
-    "translation": "小明"
+    "translation": "晶晶",
+    "context": "官"
   },
   {
     "index": 82,
@@ -1038,7 +1045,8 @@
     "index": 157,
     "key": "ORAS_Game_0022_0157",
     "original": "ヒロム",
-    "translation": "宏"
+    "translation": "宏武",
+    "context": "官"
   },
   {
     "index": 158,
@@ -1050,7 +1058,8 @@
     "index": 159,
     "key": "ORAS_Game_0022_0159",
     "original": "サトル",
-    "translation": "悟"
+    "translation": "悟聪",
+    "context": "官"
   },
   {
     "index": 160,
@@ -1169,25 +1178,29 @@
     "index": 179,
     "key": "ORAS_Game_0022_0179",
     "original": "したっぱ",
-    "translation": "队员"
+    "translation": "手下",
+    "context": "官"
   },
   {
     "index": 180,
     "key": "ORAS_Game_0022_0180",
     "original": "したっぱ",
-    "translation": "队员"
+    "translation": "手下",
+    "context": "官"
   },
   {
     "index": 181,
     "key": "ORAS_Game_0022_0181",
     "original": "したっぱ",
-    "translation": "队员"
+    "translation": "手下",
+    "context": "官"
   },
   {
     "index": 182,
     "key": "ORAS_Game_0022_0182",
     "original": "したっぱ",
-    "translation": "队员"
+    "translation": "手下",
+    "context": "官"
   },
   {
     "index": 183,
@@ -1198,25 +1211,29 @@
     "index": 184,
     "key": "ORAS_Game_0022_0184",
     "original": "したっぱ",
-    "translation": "队员"
+    "translation": "手下",
+    "context": "官"
   },
   {
     "index": 185,
     "key": "ORAS_Game_0022_0185",
     "original": "したっぱ",
-    "translation": "队员"
+    "translation": "手下",
+    "context": "官"
   },
   {
     "index": 186,
     "key": "ORAS_Game_0022_0186",
     "original": "したっぱ",
-    "translation": "队员"
+    "translation": "手下",
+    "context": "官"
   },
   {
     "index": 187,
     "key": "ORAS_Game_0022_0187",
     "original": "したっぱ",
-    "translation": "队员"
+    "translation": "手下",
+    "context": "官"
   },
   {
     "index": 188,
@@ -1344,13 +1361,15 @@
     "index": 206,
     "key": "ORAS_Game_0022_0206",
     "original": "したっぱ",
-    "translation": "队员"
+    "translation": "手下",
+    "context": "官"
   },
   {
     "index": 207,
     "key": "ORAS_Game_0022_0207",
     "original": "したっぱ",
-    "translation": "队员"
+    "translation": "手下",
+    "context": "官"
   },
   {
     "index": 208,
@@ -1510,19 +1529,22 @@
     "index": 232,
     "key": "ORAS_Game_0022_0232",
     "original": "したっぱ",
-    "translation": "队员"
+    "translation": "手下",
+    "context": "官"
   },
   {
     "index": 233,
     "key": "ORAS_Game_0022_0233",
     "original": "したっぱ",
-    "translation": "队员"
+    "translation": "手下",
+    "context": "官"
   },
   {
     "index": 234,
     "key": "ORAS_Game_0022_0234",
     "original": "したっぱ",
-    "translation": "队员"
+    "translation": "手下",
+    "context": "官"
   },
   {
     "index": 235,
@@ -1542,49 +1564,57 @@
     "index": 237,
     "key": "ORAS_Game_0022_0237",
     "original": "したっぱ",
-    "translation": "队员"
+    "translation": "手下",
+    "context": "官"
   },
   {
     "index": 238,
     "key": "ORAS_Game_0022_0238",
     "original": "したっぱ",
-    "translation": "队员"
+    "translation": "手下",
+    "context": "官"
   },
   {
     "index": 239,
     "key": "ORAS_Game_0022_0239",
     "original": "したっぱ",
-    "translation": "队员"
+    "translation": "手下",
+    "context": "官"
   },
   {
     "index": 240,
     "key": "ORAS_Game_0022_0240",
     "original": "したっぱ",
-    "translation": "队员"
+    "translation": "手下",
+    "context": "官"
   },
   {
     "index": 241,
     "key": "ORAS_Game_0022_0241",
     "original": "したっぱ",
-    "translation": "队员"
+    "translation": "手下",
+    "context": "官"
   },
   {
     "index": 242,
     "key": "ORAS_Game_0022_0242",
     "original": "したっぱ",
-    "translation": "队员"
+    "translation": "手下",
+    "context": "官"
   },
   {
     "index": 243,
     "key": "ORAS_Game_0022_0243",
     "original": "したっぱ",
-    "translation": "队员"
+    "translation": "手下",
+    "context": "官"
   },
   {
     "index": 244,
     "key": "ORAS_Game_0022_0244",
     "original": "したっぱ",
-    "translation": "队员"
+    "translation": "手下",
+    "context": "官"
   },
   {
     "index": 245,
@@ -1600,79 +1630,92 @@
     "index": 247,
     "key": "ORAS_Game_0022_0247",
     "original": "したっぱ",
-    "translation": "队员"
+    "translation": "手下",
+    "context": "官"
   },
   {
     "index": 248,
     "key": "ORAS_Game_0022_0248",
     "original": "したっぱ",
-    "translation": "队员"
+    "translation": "手下",
+    "context": "官"
   },
   {
     "index": 249,
     "key": "ORAS_Game_0022_0249",
     "original": "したっぱ",
-    "translation": "队员"
+    "translation": "手下",
+    "context": "官"
   },
   {
     "index": 250,
     "key": "ORAS_Game_0022_0250",
     "original": "したっぱ",
-    "translation": "队员"
+    "translation": "手下",
+    "context": "官"
   },
   {
     "index": 251,
     "key": "ORAS_Game_0022_0251",
     "original": "したっぱ",
-    "translation": "队员"
+    "translation": "手下",
+    "context": "官"
   },
   {
     "index": 252,
     "key": "ORAS_Game_0022_0252",
     "original": "したっぱ",
-    "translation": "队员"
+    "translation": "手下",
+    "context": "官"
   },
   {
     "index": 253,
     "key": "ORAS_Game_0022_0253",
     "original": "したっぱ",
-    "translation": "队员"
+    "translation": "手下",
+    "context": "官"
   },
   {
     "index": 254,
     "key": "ORAS_Game_0022_0254",
     "original": "したっぱ",
-    "translation": "队员"
+    "translation": "手下",
+    "context": "官"
   },
   {
     "index": 255,
     "key": "ORAS_Game_0022_0255",
     "original": "したっぱ",
-    "translation": "队员"
+    "translation": "手下",
+    "context": "官"
   },
   {
     "index": 256,
     "key": "ORAS_Game_0022_0256",
     "original": "したっぱ",
-    "translation": "队员"
+    "translation": "手下",
+    "context": "官"
   },
   {
     "index": 257,
     "key": "ORAS_Game_0022_0257",
     "original": "したっぱ",
-    "translation": "队员"
+    "translation": "手下",
+    "context": "官"
   },
   {
     "index": 258,
     "key": "ORAS_Game_0022_0258",
     "original": "したっぱ",
-    "translation": "队员"
+    "translation": "手下",
+    "context": "官"
   },
   {
     "index": 259,
     "key": "ORAS_Game_0022_0259",
     "original": "したっぱ",
-    "translation": "队员"
+    "translation": "手下",
+    "context": "官"
   },
   {
     "index": 260,
@@ -1683,25 +1726,29 @@
     "index": 261,
     "key": "ORAS_Game_0022_0261",
     "original": "したっぱ",
-    "translation": "队员"
+    "translation": "手下",
+    "context": "官"
   },
   {
     "index": 262,
     "key": "ORAS_Game_0022_0262",
     "original": "したっぱ",
-    "translation": "队员"
+    "translation": "手下",
+    "context": "官"
   },
   {
     "index": 263,
     "key": "ORAS_Game_0022_0263",
     "original": "したっぱ",
-    "translation": "队员"
+    "translation": "手下",
+    "context": "官"
   },
   {
     "index": 264,
     "key": "ORAS_Game_0022_0264",
     "original": "したっぱ",
-    "translation": "队员"
+    "translation": "手下",
+    "context": "官"
   },
   {
     "index": 265,
@@ -1719,25 +1766,29 @@
     "index": 267,
     "key": "ORAS_Game_0022_0267",
     "original": "したっぱ",
-    "translation": "队员"
+    "translation": "手下",
+    "context": "官"
   },
   {
     "index": 268,
     "key": "ORAS_Game_0022_0268",
     "original": "したっぱ",
-    "translation": "队员"
+    "translation": "手下",
+    "context": "官"
   },
   {
     "index": 269,
     "key": "ORAS_Game_0022_0269",
     "original": "したっぱ",
-    "translation": "队员"
+    "translation": "手下",
+    "context": "官"
   },
   {
     "index": 270,
     "key": "ORAS_Game_0022_0270",
     "original": "したっぱ",
-    "translation": "队员"
+    "translation": "手下",
+    "context": "官"
   },
   {
     "index": 271,
@@ -1821,37 +1872,43 @@
     "index": 283,
     "key": "ORAS_Game_0022_0283",
     "original": "したっぱ",
-    "translation": "队员"
+    "translation": "手下",
+    "context": "官"
   },
   {
     "index": 284,
     "key": "ORAS_Game_0022_0284",
     "original": "したっぱ",
-    "translation": "队员"
+    "translation": "手下",
+    "context": "官"
   },
   {
     "index": 285,
     "key": "ORAS_Game_0022_0285",
     "original": "したっぱ",
-    "translation": "队员"
+    "translation": "手下",
+    "context": "官"
   },
   {
     "index": 286,
     "key": "ORAS_Game_0022_0286",
     "original": "したっぱ",
-    "translation": "队员"
+    "translation": "手下",
+    "context": "官"
   },
   {
     "index": 287,
     "key": "ORAS_Game_0022_0287",
     "original": "したっぱ",
-    "translation": "队员"
+    "translation": "手下",
+    "context": "官"
   },
   {
     "index": 288,
     "key": "ORAS_Game_0022_0288",
     "original": "したっぱ",
-    "translation": "队员"
+    "translation": "手下",
+    "context": "官"
   },
   {
     "index": 289,
@@ -2124,13 +2181,15 @@
     "index": 328,
     "key": "ORAS_Game_0022_0328",
     "original": "したっぱ",
-    "translation": "队员"
+    "translation": "手下",
+    "context": "官"
   },
   {
     "index": 329,
     "key": "ORAS_Game_0022_0329",
     "original": "したっぱ",
-    "translation": "队员"
+    "translation": "手下",
+    "context": "官"
   },
   {
     "index": 330,
@@ -2164,25 +2223,29 @@
     "index": 334,
     "key": "ORAS_Game_0022_0334",
     "original": "したっぱ",
-    "translation": "队员"
+    "translation": "手下",
+    "context": "官"
   },
   {
     "index": 335,
     "key": "ORAS_Game_0022_0335",
     "original": "したっぱ",
-    "translation": "队员"
+    "translation": "手下",
+    "context": "官"
   },
   {
     "index": 336,
     "key": "ORAS_Game_0022_0336",
     "original": "したっぱ",
-    "translation": "队员"
+    "translation": "手下",
+    "context": "官"
   },
   {
     "index": 337,
     "key": "ORAS_Game_0022_0337",
     "original": "したっぱ",
-    "translation": "队员"
+    "translation": "手下",
+    "context": "官"
   },
   {
     "index": 338,
@@ -2206,7 +2269,8 @@
     "index": 341,
     "key": "ORAS_Game_0022_0341",
     "original": "ミキ",
-    "translation": "美纪"
+    "translation": "楚安",
+    "context": "官"
   },
   {
     "index": 342,
@@ -2279,7 +2343,8 @@
     "index": 353,
     "key": "ORAS_Game_0022_0353",
     "original": "したっぱ",
-    "translation": "队员"
+    "translation": "手下",
+    "context": "官"
   },
   {
     "index": 354,
@@ -2369,7 +2434,8 @@
     "index": 366,
     "key": "ORAS_Game_0022_0366",
     "original": "ノブマサ",
-    "translation": "信彦"
+    "translation": "温井",
+    "context": "官"
   },
   {
     "index": 367,
@@ -2633,25 +2699,29 @@
     "index": 405,
     "key": "ORAS_Game_0022_0405",
     "original": "ノブマサ",
-    "translation": "信彦"
+    "translation": "温井",
+    "context": "官"
   },
   {
     "index": 406,
     "key": "ORAS_Game_0022_0406",
     "original": "ノブマサ",
-    "translation": "信彦"
+    "translation": "温井",
+    "context": "官"
   },
   {
     "index": 407,
     "key": "ORAS_Game_0022_0407",
     "original": "ノブマサ",
-    "translation": "信彦"
+    "translation": "温井",
+    "context": "官"
   },
   {
     "index": 408,
     "key": "ORAS_Game_0022_0408",
     "original": "ノブマサ",
-    "translation": "信彦"
+    "translation": "温井",
+    "context": "官"
   },
   {
     "index": 409,
@@ -3366,7 +3436,8 @@
     "index": 517,
     "key": "ORAS_Game_0022_0517",
     "original": "ミキコ",
-    "translation": "美季子"
+    "translation": "美季子",
+    "context": "官"
   },
   {
     "index": 518,
@@ -4011,7 +4082,8 @@
     "index": 613,
     "key": "ORAS_Game_0022_0613",
     "original": "タクロウ",
-    "translation": "卓郎"
+    "translation": "拓郎",
+    "context": "官"
   },
   {
     "index": 614,
@@ -4611,43 +4683,50 @@
     "index": 702,
     "key": "ORAS_Game_0022_0702",
     "original": "ゲンヤ",
-    "translation": "原野"
+    "translation": "源也",
+    "context": "官"
   },
   {
     "index": 703,
     "key": "ORAS_Game_0022_0703",
     "original": "ゲンヤ",
-    "translation": "原野"
+    "translation": "源也",
+    "context": "官"
   },
   {
     "index": 704,
     "key": "ORAS_Game_0022_0704",
     "original": "ゲンヤ",
-    "translation": "原野"
+    "translation": "源也",
+    "context": "官"
   },
   {
     "index": 705,
     "key": "ORAS_Game_0022_0705",
     "original": "ゲンヤ",
-    "translation": "原野"
+    "translation": "源也",
+    "context": "官"
   },
   {
     "index": 706,
     "key": "ORAS_Game_0022_0706",
     "original": "ゲンヤ",
-    "translation": "原野"
+    "translation": "源也",
+    "context": "官"
   },
   {
     "index": 707,
     "key": "ORAS_Game_0022_0707",
     "original": "ゲンヤ",
-    "translation": "原野"
+    "translation": "源也",
+    "context": "官"
   },
   {
     "index": 708,
     "key": "ORAS_Game_0022_0708",
     "original": "ゲンヤ",
-    "translation": "原野"
+    "translation": "源也",
+    "context": "官"
   },
   {
     "index": 709,
@@ -5666,241 +5745,281 @@
     "index": 858,
     "key": "ORAS_Game_0022_0858",
     "original": "したっぱ",
-    "translation": "队员"
+    "translation": "手下",
+    "context": "官"
   },
   {
     "index": 859,
     "key": "ORAS_Game_0022_0859",
     "original": "したっぱ",
-    "translation": "队员"
+    "translation": "手下",
+    "context": "官"
   },
   {
     "index": 860,
     "key": "ORAS_Game_0022_0860",
     "original": "したっぱ",
-    "translation": "队员"
+    "translation": "手下",
+    "context": "官"
   },
   {
     "index": 861,
     "key": "ORAS_Game_0022_0861",
     "original": "したっぱ",
-    "translation": "队员"
+    "translation": "手下",
+    "context": "官"
   },
   {
     "index": 862,
     "key": "ORAS_Game_0022_0862",
     "original": "したっぱ",
-    "translation": "队员"
+    "translation": "手下",
+    "context": "官"
   },
   {
     "index": 863,
     "key": "ORAS_Game_0022_0863",
     "original": "したっぱ",
-    "translation": "队员"
+    "translation": "手下",
+    "context": "官"
   },
   {
     "index": 864,
     "key": "ORAS_Game_0022_0864",
     "original": "したっぱ",
-    "translation": "队员"
+    "translation": "手下",
+    "context": "官"
   },
   {
     "index": 865,
     "key": "ORAS_Game_0022_0865",
     "original": "したっぱ",
-    "translation": "队员"
+    "translation": "手下",
+    "context": "官"
   },
   {
     "index": 866,
     "key": "ORAS_Game_0022_0866",
     "original": "したっぱ",
-    "translation": "队员"
+    "translation": "手下",
+    "context": "官"
   },
   {
     "index": 867,
     "key": "ORAS_Game_0022_0867",
     "original": "したっぱ",
-    "translation": "队员"
+    "translation": "手下",
+    "context": "官"
   },
   {
     "index": 868,
     "key": "ORAS_Game_0022_0868",
     "original": "したっぱ",
-    "translation": "队员"
+    "translation": "手下",
+    "context": "官"
   },
   {
     "index": 869,
     "key": "ORAS_Game_0022_0869",
     "original": "したっぱ",
-    "translation": "队员"
+    "translation": "手下",
+    "context": "官"
   },
   {
     "index": 870,
     "key": "ORAS_Game_0022_0870",
     "original": "したっぱ",
-    "translation": "队员"
+    "translation": "手下",
+    "context": "官"
   },
   {
     "index": 871,
     "key": "ORAS_Game_0022_0871",
     "original": "したっぱ",
-    "translation": "队员"
+    "translation": "手下",
+    "context": "官"
   },
   {
     "index": 872,
     "key": "ORAS_Game_0022_0872",
     "original": "したっぱ",
-    "translation": "队员"
+    "translation": "手下",
+    "context": "官"
   },
   {
     "index": 873,
     "key": "ORAS_Game_0022_0873",
     "original": "したっぱ",
-    "translation": "队员"
+    "translation": "手下",
+    "context": "官"
   },
   {
     "index": 874,
     "key": "ORAS_Game_0022_0874",
     "original": "したっぱ",
-    "translation": "队员"
+    "translation": "手下",
+    "context": "官"
   },
   {
     "index": 875,
     "key": "ORAS_Game_0022_0875",
     "original": "したっぱ",
-    "translation": "队员"
+    "translation": "手下",
+    "context": "官"
   },
   {
     "index": 876,
     "key": "ORAS_Game_0022_0876",
     "original": "したっぱ",
-    "translation": "队员"
+    "translation": "手下",
+    "context": "官"
   },
   {
     "index": 877,
     "key": "ORAS_Game_0022_0877",
     "original": "したっぱ",
-    "translation": "队员"
+    "translation": "手下",
+    "context": "官"
   },
   {
     "index": 878,
     "key": "ORAS_Game_0022_0878",
     "original": "したっぱ",
-    "translation": "队员"
+    "translation": "手下",
+    "context": "官"
   },
   {
     "index": 879,
     "key": "ORAS_Game_0022_0879",
     "original": "したっぱ",
-    "translation": "队员"
+    "translation": "手下",
+    "context": "官"
   },
   {
     "index": 880,
     "key": "ORAS_Game_0022_0880",
     "original": "したっぱ",
-    "translation": "队员"
+    "translation": "手下",
+    "context": "官"
   },
   {
     "index": 881,
     "key": "ORAS_Game_0022_0881",
     "original": "したっぱ",
-    "translation": "队员"
+    "translation": "手下",
+    "context": "官"
   },
   {
     "index": 882,
     "key": "ORAS_Game_0022_0882",
     "original": "したっぱ",
-    "translation": "队员"
+    "translation": "手下",
+    "context": "官"
   },
   {
     "index": 883,
     "key": "ORAS_Game_0022_0883",
     "original": "したっぱ",
-    "translation": "队员"
+    "translation": "手下",
+    "context": "官"
   },
   {
     "index": 884,
     "key": "ORAS_Game_0022_0884",
     "original": "したっぱ",
-    "translation": "队员"
+    "translation": "手下",
+    "context": "官"
   },
   {
     "index": 885,
     "key": "ORAS_Game_0022_0885",
     "original": "したっぱ",
-    "translation": "队员"
+    "translation": "手下",
+    "context": "官"
   },
   {
     "index": 886,
     "key": "ORAS_Game_0022_0886",
     "original": "したっぱ",
-    "translation": "队员"
+    "translation": "手下",
+    "context": "官"
   },
   {
     "index": 887,
     "key": "ORAS_Game_0022_0887",
     "original": "したっぱ",
-    "translation": "队员"
+    "translation": "手下",
+    "context": "官"
   },
   {
     "index": 888,
     "key": "ORAS_Game_0022_0888",
     "original": "したっぱ",
-    "translation": "队员"
+    "translation": "手下",
+    "context": "官"
   },
   {
     "index": 889,
     "key": "ORAS_Game_0022_0889",
     "original": "したっぱ",
-    "translation": "队员"
+    "translation": "手下",
+    "context": "官"
   },
   {
     "index": 890,
     "key": "ORAS_Game_0022_0890",
     "original": "したっぱ",
-    "translation": "队员"
+    "translation": "手下",
+    "context": "官"
   },
   {
     "index": 891,
     "key": "ORAS_Game_0022_0891",
     "original": "したっぱ",
-    "translation": "队员"
+    "translation": "手下",
+    "context": "官"
   },
   {
     "index": 892,
     "key": "ORAS_Game_0022_0892",
     "original": "したっぱ",
-    "translation": "队员"
+    "translation": "手下",
+    "context": "官"
   },
   {
     "index": 893,
     "key": "ORAS_Game_0022_0893",
     "original": "したっぱ",
-    "translation": "队员"
+    "translation": "手下",
+    "context": "官"
   },
   {
     "index": 894,
     "key": "ORAS_Game_0022_0894",
     "original": "したっぱ",
-    "translation": "队员"
+    "translation": "手下",
+    "context": "官"
   },
   {
     "index": 895,
     "key": "ORAS_Game_0022_0895",
     "original": "したっぱ",
-    "translation": "队员"
+    "translation": "手下",
+    "context": "官"
   },
   {
     "index": 896,
     "key": "ORAS_Game_0022_0896",
     "original": "したっぱ",
-    "translation": "队员"
+    "translation": "手下",
+    "context": "官"
   },
   {
     "index": 897,
     "key": "ORAS_Game_0022_0897",
     "original": "したっぱ",
-    "translation": "队员"
+    "translation": "手下",
+    "context": "官"
   },
   {
     "index": 898,
@@ -5913,43 +6032,50 @@
     "index": 899,
     "key": "ORAS_Game_0022_0899",
     "original": "したっぱ",
-    "translation": "队员"
+    "translation": "手下",
+    "context": "官"
   },
   {
     "index": 900,
     "key": "ORAS_Game_0022_0900",
     "original": "したっぱ",
-    "translation": "队员"
+    "translation": "手下",
+    "context": "官"
   },
   {
     "index": 901,
     "key": "ORAS_Game_0022_0901",
     "original": "したっぱ",
-    "translation": "队员"
+    "translation": "手下",
+    "context": "官"
   },
   {
     "index": 902,
     "key": "ORAS_Game_0022_0902",
     "original": "したっぱ",
-    "translation": "队员"
+    "translation": "手下",
+    "context": "官"
   },
   {
     "index": 903,
     "key": "ORAS_Game_0022_0903",
     "original": "したっぱ",
-    "translation": "队员"
+    "translation": "手下",
+    "context": "官"
   },
   {
     "index": 904,
     "key": "ORAS_Game_0022_0904",
     "original": "したっぱ",
-    "translation": "队员"
+    "translation": "手下",
+    "context": "官"
   },
   {
     "index": 905,
     "key": "ORAS_Game_0022_0905",
     "original": "したっぱ",
-    "translation": "队员"
+    "translation": "手下",
+    "context": "官"
   },
   {
     "index": 906,
@@ -6237,12 +6363,14 @@
     "index": 948,
     "key": "ORAS_Game_0022_0948",
     "original": "したっぱ",
-    "translation": "队员"
+    "translation": "手下",
+    "context": "官"
   },
   {
     "index": 949,
     "key": "ORAS_Game_0022_0949",
     "original": "したっぱ",
-    "translation": "队员"
+    "translation": "手下",
+    "context": "官"
   }
 ]

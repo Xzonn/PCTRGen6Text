@@ -21,7 +21,8 @@
     "index": 3,
     "key": "ORAS_Game_0075_0003",
     "original": "あげる",
-    "translation": "喂食"
+    "translation": "让出",
+    "context": "官"
   },
   {
     "index": 4,
@@ -51,19 +52,22 @@
     "index": 8,
     "key": "ORAS_Game_0075_0008",
     "original": "[VAR 0202(0000)]",
-    "translation": "[VAR 0202(0000)]"
+    "translation": "[VAR 0202(0000)]",
+    "context": "官"
   },
   {
     "index": 9,
     "key": "ORAS_Game_0075_0009",
     "original": "[VAR 0102(0000)]",
-    "translation": "[VAR 0102(0000)]"
+    "translation": "[VAR 0102(0000)]",
+    "context": "官"
   },
   {
     "index": 10,
     "key": "ORAS_Game_0075_0010",
     "original": "[VAR 0107(0000)]",
-    "translation": "[VAR 0107(0000)]"
+    "translation": "[VAR 0107(0000)]",
+    "context": "官"
   },
   {
     "index": 11,
@@ -245,7 +249,8 @@
     "index": 39,
     "key": "ORAS_Game_0075_0039",
     "original": "きいろ",
-    "translation": "黄色"
+    "translation": "黄",
+    "context": "官"
   },
   {
     "index": 40,

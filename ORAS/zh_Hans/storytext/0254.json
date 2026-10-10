@@ -46,7 +46,8 @@
     "index": 7,
     "key": "ORAS_Story_0254_0007",
     "original": "[VAR 0102(0000)]は\nかいりきを　はっき　した！",
-    "translation": "[VAR 0102(0000)]使用了怪力！"
+    "translation": "[VAR 0102(0000)]使出了\n怪力！",
+    "context": "官"
   },
   {
     "index": 8,
@@ -107,7 +108,8 @@
     "index": 17,
     "key": "ORAS_Story_0254_0017",
     "original": "[VAR 0102(0000)]は\nフラッシュを　つかった！",
-    "translation": "[VAR 0102(0000)]使用了闪光！"
+    "translation": "[VAR 0102(0000)]使出了\n闪光！",
+    "context": "官"
   },
   {
     "index": 18,
@@ -179,7 +181,8 @@
     "index": 29,
     "key": "ORAS_Story_0254_0029",
     "original": "[VAR 0102(0000)]は\nダイビングを　つかった！",
-    "translation": "[VAR 0102(0000)]使用了潜水！"
+    "translation": "[VAR 0102(0000)]使出了\n潜水！",
+    "context": "官"
   },
   {
     "index": 30,

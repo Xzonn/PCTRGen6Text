@@ -27,7 +27,8 @@
     "index": 4,
     "key": "ORAS_Game_0109_0004",
     "original": "[VAR 0201(0000)]",
-    "translation": "[VAR 0201(0000)]"
+    "translation": "[VAR 0201(0000)]",
+    "context": "官"
   },
   {
     "index": 5,
@@ -106,6 +107,7 @@
     "index": 17,
     "key": "ORAS_Game_0109_0017",
     "original": "[VAR 01A0(0000)]",
-    "translation": "[VAR 01A0(0000)]"
+    "translation": "[VAR 01A0(0000)]",
+    "context": "官"
   }
 ]

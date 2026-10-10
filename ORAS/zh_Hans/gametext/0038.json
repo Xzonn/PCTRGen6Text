@@ -51,37 +51,43 @@
     "index": 7,
     "key": "ORAS_Game_0038_0007",
     "original": "[VAR 0100(0000)]",
-    "translation": "[VAR 0100(0000)]"
+    "translation": "[VAR 0100(0000)]",
+    "context": "官"
   },
   {
     "index": 8,
     "key": "ORAS_Game_0038_0008",
     "original": "[VAR 0105(0000)]",
-    "translation": "[VAR 0105(0000)]"
+    "translation": "[VAR 0105(0000)]",
+    "context": "官"
   },
   {
     "index": 9,
     "key": "ORAS_Game_0038_0009",
     "original": "[VAR 0200(0000)]",
-    "translation": "[VAR 0200(0000)]"
+    "translation": "[VAR 0200(0000)]",
+    "context": "官"
   },
   {
     "index": 10,
     "key": "ORAS_Game_0038_0010",
     "original": "[VAR 0202(0000)]",
-    "translation": "[VAR 0202(0000)]"
+    "translation": "[VAR 0202(0000)]",
+    "context": "官"
   },
   {
     "index": 11,
     "key": "ORAS_Game_0038_0011",
     "original": "[VAR 0202(0000)]",
-    "translation": "[VAR 0202(0000)]"
+    "translation": "[VAR 0202(0000)]",
+    "context": "官"
   },
   {
     "index": 12,
     "key": "ORAS_Game_0038_0012",
     "original": "[VAR 0201(0000)]",
-    "translation": "[VAR 0201(0000)]"
+    "translation": "[VAR 0201(0000)]",
+    "context": "官"
   },
   {
     "index": 13,
@@ -148,6 +154,6 @@
     "index": 22,
     "key": "ORAS_Game_0038_0022",
     "original": "Ver. 1.4",
-    "translation": "Ver. 1.4 21/6/8"
+    "translation": "Ver. 1.4 261013"
   }
 ]

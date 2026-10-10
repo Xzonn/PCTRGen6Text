@@ -305,7 +305,8 @@
     "index": 47,
     "key": "ORAS_Story_0202_0047",
     "original": "やすくなる",
-    "translation": "1个活力碎片"
+    "translation": "活力碎片",
+    "context": "官"
   },
   {
     "index": 48,
@@ -341,7 +342,8 @@
     "index": 53,
     "key": "ORAS_Story_0202_0053",
     "original": "メス",
-    "translation": "雌性"
+    "translation": "雌性的样子",
+    "context": "官"
   },
   {
     "index": 54,
@@ -391,13 +393,15 @@
     "index": 61,
     "key": "ORAS_Story_0202_0061",
     "original": "だんせい",
-    "translation": "男性"
+    "translation": "雄性的样子",
+    "context": "官"
   },
   {
     "index": 62,
     "key": "ORAS_Story_0202_0062",
     "original": "じょせい",
-    "translation": "女性"
+    "translation": "雌性的样子",
+    "context": "官"
   },
   {
     "index": 63,

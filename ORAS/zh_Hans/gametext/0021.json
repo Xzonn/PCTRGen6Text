@@ -92,7 +92,8 @@
     "index": 13,
     "key": "ORAS_Game_0021_0013",
     "original": "オカルトマニア",
-    "translation": "灵异迷"
+    "translation": "灵异迷",
+    "context": "官"
   },
   {
     "index": 14,
@@ -174,7 +175,8 @@
     "index": 25,
     "key": "ORAS_Game_0021_0025",
     "original": "ギャルソン",
-    "translation": "男服务生"
+    "translation": "男服务生",
+    "context": "官"
   },
   {
     "index": 26,
@@ -498,25 +500,29 @@
     "index": 73,
     "key": "ORAS_Game_0021_0073",
     "original": "ふりそで",
-    "translation": "长袖和服少女"
+    "translation": "长袖和服少女",
+    "context": "官"
   },
   {
     "index": 74,
     "key": "ORAS_Game_0021_0074",
     "original": "ふりそで",
-    "translation": "长袖和服少女"
+    "translation": "长袖和服少女",
+    "context": "官"
   },
   {
     "index": 75,
     "key": "ORAS_Game_0021_0075",
     "original": "ふりそで",
-    "translation": "长袖和服少女"
+    "translation": "长袖和服少女",
+    "context": "官"
   },
   {
     "index": 76,
     "key": "ORAS_Game_0021_0076",
     "original": "ふりそで",
-    "translation": "长袖和服少女"
+    "translation": "长袖和服少女",
+    "context": "官"
   },
   {
     "index": 77,
@@ -753,19 +759,22 @@
     "index": 111,
     "key": "ORAS_Game_0021_0111",
     "original": "ドライバー",
-    "translation": "司机"
+    "translation": "司机",
+    "context": "官"
   },
   {
     "index": 112,
     "key": "ORAS_Game_0021_0112",
     "original": "ドライバー",
-    "translation": "司机"
+    "translation": "司机",
+    "context": "官"
   },
   {
     "index": 113,
     "key": "ORAS_Game_0021_0113",
     "original": "ドライバー",
-    "translation": "司机"
+    "translation": "司机",
+    "context": "官"
   },
   {
     "index": 114,
@@ -789,7 +798,8 @@
     "index": 117,
     "key": "ORAS_Game_0021_0117",
     "original": "あやしいおとな",
-    "translation": "可疑的女人"
+    "translation": "可疑的大人",
+    "context": "官"
   },
   {
     "index": 118,
@@ -1191,7 +1201,8 @@
     "index": 177,
     "key": "ORAS_Game_0021_0177",
     "original": "オカルトマニア",
-    "translation": "灵异迷"
+    "translation": "灵异迷",
+    "context": "官"
   },
   {
     "index": 178,
